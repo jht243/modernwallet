@@ -2655,11 +2655,32 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                 'slug': slug,
                 'kind': 'missing-substantive-internal-proof',
                 'detail': (
-                    f'Non-exempt draft {target} has zero substantive internal proof in body prose/tables. '
-                    'Add a top-half 150-240w 3-scenario cost/spec/workload comparison table + explicit counterexample '
+                    f'Non-exempt draft {target} has zero substantive internal proof in body prose/tables (generic "in our review of primary docs" / "on the pages we read" boilerplate does not count). '
+                    'Add a top-half 150-240w 3-scenario cost/spec/workload comparison table + explicit break-even counterexample '
                     '(or, when the subject publishes zero public pricing/specs, a sourced Buyer/Operator Verification Checklist table + walk-away counterexample).'
                 ),
             })
+        if enforce_track_proof and proof_rec is not None and not proof_rec.get('legitimateExemption'):
+            q_flags_now = set((q_adv if 'q_adv' in locals() and isinstance(q_adv, dict) else {}).get('qualityFlags') or [])
+            if 'boilerplate-doc-review-filler' in q_flags_now or 'tagline-only-no-substantive-proof' in q_flags_now:
+                r1_coaching_items.append({
+                    'slug': slug,
+                    'kind': 'boilerplate-doc-review-filler',
+                    'detail': (
+                        f'Draft {target} falls back on repetitive "in our review of primary documentation" / "on the pages we read" boilerplate. '
+                        'Replace generic doc-reading filler with direct verified numbers (or "Quote-based; no public price") and a concrete 3-scenario cost/break-even comparison in the top half.'
+                    ),
+                })
+            if 'missed-matching-site-calculator' in q_flags_now and m_calcs:
+                top_mc = m_calcs[0]
+                r1_coaching_items.append({
+                    'slug': slug,
+                    'kind': 'missed-matching-site-calculator',
+                    'detail': (
+                        f'Draft {target} omitted this site\'s matching calculator/tool `{top_mc.get("route")}` ({top_mc.get("title")}). '
+                        f'Add a natural internal link to `{top_mc.get("route")}` near the scenario comparison.'
+                    ),
+                })
         if tracks_mod is not None and hasattr(tracks_mod, 'has_registered_reviewer_note') and not tracks_mod.has_registered_reviewer_note(root, target):
             r1_coaching_items.append({
                 'slug': slug,

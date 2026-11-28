@@ -347,6 +347,42 @@ class MindmapTracksTests(unittest.TestCase):
             self.assertIn('generic-publishers-take-restates-pricing', q_generic_take['qualityFlags'])
             self.assertEqual(q_generic_take['qualityTier'], 'thin')
 
+    def test_boilerplate_on_pages_we_read_rejected_and_pool_calculators_exposed(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            fake_root = Path(tmp) / 'metabolic_journal'
+            (fake_root / '.claude').mkdir(parents=True)
+            (fake_root / '.claude/reviewer-voice-profile.json').write_text(json.dumps({'reviewer': 'Dr. Test'}))
+            pool_med = tracks.resolve_page_type_and_evidence_pool(
+                fake_root,
+                route='/compare/best-creatine-supplements',
+                track='roundup',
+                title='Best Creatine Supplements',
+            )
+            self.assertFalse(pool_med['requiresPublishersTake'])
+            self.assertIsNone(pool_med['reviewerVoiceProfile'])
+
+            rec_filler = tracks.log_internal_proof_outcome(
+                fake_root,
+                route='/alternatives/flickr',
+                draft_obj={
+                    'h1': 'Flickr Alternatives',
+                    'introText': ['At Ban the Bots, we read each product\'s own pricing page.'],
+                    'sections': [{'id': 's1', 'heading': 'Overview', 'content': ['Prices are not shown on the pages we read, and in our comparison iCloud fits Apple users on the page we read.']}],
+                },
+                job_id='test-filler-1',
+            )
+            self.assertFalse(rec_filler['usedInternalProof'])
+            self.assertIn('boilerplate-doc-review-filler', rec_filler['qualityFlags'])
+
+        pool_l3 = tracks.resolve_page_type_and_evidence_pool(
+            REPO,
+            route='/guides/how-to-get-off-wordpress',
+            track='guide',
+            title='How to Get Off WordPress Hosting Cost',
+        )
+        self.assertTrue(pool_l3['requiresPublishersTake'])
+        self.assertTrue(any(c['route'] == '/tools/wordpress-cost-calculator' for c in pool_l3['matchedCalculators']))
+
 
 if __name__ == '__main__':
     unittest.main()

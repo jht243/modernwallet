@@ -445,13 +445,39 @@ def register_reviewer_note(
     }
 
 
+def _is_medical_or_excluded_no_quote_site(root: Path) -> bool:
+    """Return True for physician-reviewed medical/psychedelic sites and excluded client sites."""
+    rname = root.name.removesuffix('-wt').lower()
+    if rname in (
+        'longevitybenchmark', 'medicalfrontier', 'metabolic_journal', 'psych_report',
+        'git-darklight', 'opt-health', 'harmonica-ayahuasca-preview', 'spin',
+    ):
+        return True
+    hosts = set()
+    crp = root / '.claude/content-review-policy.json'
+    if crp.is_file():
+        try:
+            for h in (json.loads(crp.read_text(errors='ignore')).get('canonicalHosts') or []):
+                if isinstance(h, str) and h.strip():
+                    hosts.add(h.strip().lower().removeprefix('www.'))
+        except Exception:
+            pass
+    canon_h = (urlsplit(_detect_canonical_base(root)).hostname or '').lower().removeprefix('www.')
+    if canon_h and canon_h != 'layer3labs.io':
+        hosts.add(canon_h)
+    return bool(hosts & {
+        'longevitybenchmark.com', 'medicalfrontier.org', 'themetabolicjournal.com', 'mindmedicinelaw.com',
+        'darklightcollection.com', 'getopt.com', 'harmonicaayahuasca.com', 'wearespin.com',
+    })
+
+
 def has_registered_reviewer_note(root: Path, route: str) -> bool:
     """Return True if `route` has a registered Reviewer Note (or if `root` is quote-exempt / medical)."""
     root = root.resolve()
-    profile = load_reviewer_voice_profile(root)
-    if profile is None:
+    if _is_medical_or_excluded_no_quote_site(root):
         return True
-    store_rel = profile.get('reviewerNotesStorePath') or ''
+    profile = load_reviewer_voice_profile(root)
+    store_rel = (profile or {}).get('reviewerNotesStorePath') or ''
     candidates = [store_rel] if store_rel else [
         'src/data/reviewer-notes.ts',
         'src/utils/reviewerNotes.ts',
@@ -596,6 +622,19 @@ def resolve_page_type_and_evidence_pool(
 
     legitimate_zero_data_domain = page_category in ('regulated-medical-or-psychedelic', 'regulated-legal-or-financial')
     voice_profile = load_reviewer_voice_profile(root)
+    is_medical_no_quote = _is_medical_or_excluded_no_quote_site(root)
+    has_reviewer_store = any((root / rel).is_file() for rel in (
+        'src/data/reviewer-notes.ts',
+        'src/utils/reviewerNotes.ts',
+        'lib/reviewer-notes.ts',
+        'src/reviewer_notes.py',
+    ))
+    matched_calcs = match_site_calculators_and_usage(
+        root,
+        ' '.join(filter(None, [clean_route.replace('/', ' '), title, h1, description, subtitle])),
+        target_route=clean_route,
+        limit=3,
+    )
     return {
         'route': clean_route,
         'pageCategory': page_category,
@@ -606,7 +645,9 @@ def resolve_page_type_and_evidence_pool(
         'poolCount': len(pool),
         'pool': pool,
         'excludedPoolOptions': excluded_from_pool,
-        'reviewerVoiceProfile': voice_profile,
+        'matchedCalculators': matched_calcs,
+        'requiresPublishersTake': bool((voice_profile is not None or has_reviewer_store) and not is_medical_no_quote),
+        'reviewerVoiceProfile': None if is_medical_no_quote else voice_profile,
     }
 
 
@@ -647,40 +688,48 @@ def log_internal_proof_outcome(
         pool_info = pool_receipt
         pool_presented = bool(pool_receipt.get('poolPresented', True))
 
+    _generic_doc_boilerplate_re = re.compile(
+        r'at\s+layer3\s*labs,\s+we\s+(?:build|run|design|help|implement|operate|advise|map|audit|inspect)[^.!?\n]*[.!?]?|'
+        r'in\s+our\s+review\s+of\s+(?:the\s+)?(?:primary|published|official|vendor)\s+(?:program\s+)?(?:docs|documentation|documents|pricing|sources)[^.!?\n]*[.!?]?|'
+        r'based\s+on\s+our\s+reading\s+of\s+(?:the\s+)?[a-z0-9\'\s,&-]{0,45}(?:published|official|primary)\s+(?:pricing\s+)?(?:pages|docs|documentation)[^.!?\n]*[.!?]?|'
+        r'we\s+(?:read|reviewed|checked|inspected)\s+(?:each\s+product\'?s\s+own\s+|the\s+)?(?:official\s+|published\s+|primary\s+|vendor\s+)?(?:documentation|docs|pricing\s+pages?|terms|sources)[^.!?\n]*[.!?]?|'
+        r'(?:on|in)\s+the\s+(?:pages?|sources?|docs?)\s+we\s+(?:could\s+read|read|reviewed|checked|saved)|'
+        r'at\s+(?:ban\s+the\s+bots|readnext|the\s+modern\s+wallet|pipeflare|orbitalintel|the\s+bot\s+scout|the\s+hoa\s+guide|chalkbox|the\s+metabolic\s+journal),\s+we\s+(?:line\s+up|lay\s+out|compare|track|read|publish|evaluate)[^.!?\n]*[.!?]?',
+        re.I,
+    )
     used_types = []
     ev_basis = str(evidence_obj.get('basis') or '').strip()
-    has_generic_tagline_only = bool(
-        re.search(r'\bat layer3labs,\s+we\b|\bin our review of primary\b|\bwe read the documentation\b', low)
-    )
-    if ev_basis == 'measured' or draft_obj.get('howWeTested') or re.search(r'\(tested\s+20\d\d\)|\bin our (?:internal )?testing\b|\bwe tested\b|\bread and reviewed\b', low):
+    has_generic_tagline_only = bool(_generic_doc_boilerplate_re.search(low))
+    cleaned_low = _generic_doc_boilerplate_re.sub(' ', low)
+    if ev_basis == 'measured' or draft_obj.get('howWeTested') or re.search(r'\(tested\s+20\d\d\)|\bin our (?:internal )?testing\b|\bwe tested\b|\bread and reviewed\b', cleaned_low):
         used_types.append('hands_on_test')
-    if re.search(r'\blive free-tier\b|\bfree-tier check\b|\bin a live (?:sandbox|workspace|free-tier|cli|api) check\b|\bpublic sandbox check\b', low):
+    if re.search(r'\blive free-tier\b|\bfree-tier check\b|\bin a live (?:sandbox|workspace|free-tier|cli|api) check\b|\bpublic sandbox check\b', cleaned_low):
         used_types.append('live_free_tier_or_workflow_probe')
     if (evidence_obj.get('caseUses') and len(evidence_obj['caseUses']) > 0) or re.search(
         r'\bin our client\b|\bin client work with\b|\bworking with (?:a |an |several |over \d+ )?[a-z0-9 -]{2,45}(?:client|founder|founders|small business|medical practice|medical practices|doctor|doctors|practice|practices|law firm|law firms)\b|\bworking with an executive\b|\bas we saw working with\b|\bin our conversations with\b|\bbased on our (?:publisher team\'?s |team\'?s )?(?:work|experience) (?:with|working with)\b|\bacross (?:more than |over )?\d+ years working with\b|\bover \d+ (?:small )?(?:medical practices|small business founders|doctors|law firms)\b|\bacross our (?:~?\d+-site )?.*?(?:client|fleet|portfolio|production|medical practice|founder)\b',
-        low,
+        cleaned_low,
     ):
         used_types.append('client_and_operator_experience')
-    if re.search(r'\breader survey\b|\breader poll\b|\bour survey of\b|\bacross \d+ real runs of our\b|\bverified tool telemetry\b', low):
-        small_n = re.search(r'\b(?:n\s*=\s*|survey of\s+|poll of\s+|across\s+)(\d+)\b', low)
+    if re.search(r'\breader survey\b|\breader poll\b|\bour survey of\b|\bacross \d+ real runs of our\b|\bverified tool telemetry\b', cleaned_low):
+        small_n = re.search(r'\b(?:n\s*=\s*|survey of\s+|poll of\s+|across\s+)(\d+)\b', cleaned_low)
         if not small_n or int(small_n.group(1)) >= 25:
             used_types.append('proprietary_reader_survey')
-    if re.search(r'\b10-page pdfs?\b|\b8-hour workdays?\b|\b30-minute meetings?\b|\bin our workload (?:modeling|analysis|translation)\b|\bworkload translation\b', low):
+    if re.search(r'\b10-page pdfs?\b|\b8-hour workdays?\b|\b30-minute meetings?\b|\bin our workload (?:modeling|analysis|translation)\b|\bworkload translation\b', cleaned_low):
         used_types.append('practical_workload_and_unit_translation')
     has_substantive_modeling = bool(
-        ev_basis in ('modeled', 'calculated')
-        or draft_obj.get('scenarioTable')
+        draft_obj.get('scenarioTable')
         or re.search(
-            r'\bin our (?:internal |specification |hardware |fleet-readiness |procurement )?(?:cost |scenario |workload |3-year |margin |travel |sizer )?(?:modeling|analysis|comparison|evaluation|breakdown)\b'
-            r'|\bwe modeled\b|\bwe calculated\b|\bbreak-even\b|\bworked cost example\b'
-            r'|\bacross (?:three|3) (?:standardized |common |travel |workload |procurement |deployment |site-readiness |buyer |observing )?(?:scenarios?|workloads?|profiles?)\b'
-            r'|\b(?:buyer|procurement|operator)\s+(?:verification\s+)?checklist\b',
-            low,
+            r'\bin our (?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|hardware|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|3-year|two-year|24-month|annual|margin|travel|sizer|orbital|storage|governance)\s+(?:modeling|analysis|calculation|comparison|evaluation|breakdown|matrix)\b'
+            r'|\bin our (?:internal\s+modeling|internal\s+calculation|internal\s+price\s+calculation|calculated\s+comparison|scenario\s+modeling|specification\s+modeling)\b'
+            r'|\bwe modeled\b|\bwe calculated\b|\bbreak-even\s+(?:is\s+where|threshold|point|month|apr|rule|step|transfers|hours|balance|counterexample|member|members|unit|units|door|doors|mass|kg)\b|\bbreaks\s+even\s+at\b|\bworked\s+cost\s+(?:example|model)\b'
+            r'|\b(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|travel\s+|workload\s+|procurement\s+|deployment\s+|site-readiness\s+|buyer\s+|observing\s+|hoa\s+|community\s+|transfer\s+|launch\s+|payload\s+|supplement\s+)?(?:scenarios?|workloads?|profiles?|sizes?|tiers?)\b'
+            r'|\b(?:buyer|procurement|operator|hoa|board)\s+(?:verification|readiness|decision)\s+(?:checklist|matrix)\b',
+            cleaned_low,
         )
     )
     if has_substantive_modeling:
         used_types.append('internal_cost_or_spec_modeling')
-    if ((evidence_obj.get('presentation') or {}).get('interaction') or {}).get('decision') in ('build', 'reuse') or re.search(r'/(?:tools|roi)/[a-z0-9-]+', low):
+    if ((evidence_obj.get('presentation') or {}).get('interaction') or {}).get('decision') in ('build', 'reuse') or re.search(r'/(?:tools|roi|calculators|board-toolkit)(?:/[a-z0-9-]+|/)', cleaned_low):
         used_types.append('interactive_tool_or_calculator')
 
     used_internal = len(used_types) > 0
@@ -805,7 +854,12 @@ def assess_draft_proof_quality(
 
     if has_generic_tagline_only:
         flags.append('tagline-only-no-substantive-proof')
-        suggestions.append('Replace generic company intro tagline with a concrete 150-250 word scenario calculation, live sandbox check, or verified operator benchmark.')
+        suggestions.append('Replace generic company/documentation-reading boilerplate ("in our review of primary docs" / "on the pages we read") with a concrete 150-250 word scenario calculation, live sandbox check, or verified operator benchmark.')
+    dump_for_filler = (json.dumps(draft_obj, ensure_ascii=False) if draft_obj else '') + '\n' + (raw_text or '')
+    if re.search(r'(?:in\s+our\s+review\s+of\s+(?:the\s+)?(?:primary|published|official|vendor)\s+(?:docs|documentation|pricing|sources)|(?:on|in)\s+the\s+(?:pages?|sources?|docs?)\s+we\s+(?:could\s+read|read|reviewed|checked|saved))', dump_for_filler, re.I):
+        if len(re.findall(r'(?:on|in)\s+the\s+(?:pages?|sources?|docs?)\s+we\s+(?:could\s+read|read|reviewed|checked|saved)|in\s+our\s+review\s+of\s+(?:the\s+)?(?:primary|published|official|vendor)', dump_for_filler, re.I)) >= 2:
+            flags.append('boilerplate-doc-review-filler')
+            suggestions.append('Remove repetitive "in our review of primary documentation" / "on the pages we read" filler and state the verified price/cap or "Not published" directly alongside a concrete 3-scenario comparison + break-even counterexample.')
     if not used_types:
         flags.append('missing-internal-proof')
         suggestions.append('Add at least one substantive Evidence Pool proof block (scenario table + counterexample, live free-tier probe, or matched operator/client workflow).')
@@ -988,15 +1042,31 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
             t_label = title_m.group(1).split('|')[0].strip() if title_m else fp.stem.replace('-', ' ').title()
             _maybe_add(rt, fp.stem, t_label)
 
+    # Also check top-level toolkits and nested calculator pages (e.g. `/board-toolkit/` on thehoaguide, `/investing/*-calculator/` on modernwallet)
+    if _safe_is_file(root / 'src/pages/board-toolkit/index.astro'):
+        _maybe_add('/board-toolkit/', 'board-toolkit hoa software accounting payhoa buildium appfolio', 'HOA Board Toolkit')
+    if _safe_is_dir(root / 'src/pages'):
+        for fp in sorted((root / 'src/pages').rglob('*')):
+            if not _safe_is_file(fp) or fp.suffix not in ('.tsx', '.astro') or fp.stem in ('index', '[slug]', '[...slug]'):
+                continue
+            if not any(k in fp.stem for k in ('calculator', 'converter', 'tracker', 'picker', 'matcher')):
+                continue
+            rel_parts = fp.relative_to(root / 'src/pages').with_suffix('').parts
+            rt = '/' + '/'.join(rel_parts)
+            head_txt = fp.read_text(errors='ignore')[:2500]
+            title_m = re.search(r'(?:title|h1)\s*[=:]\s*["\']([^"\']{8,110})["\']', head_txt)
+            t_label = title_m.group(1).split('|')[0].strip() if title_m else fp.stem.replace('-', ' ').title()
+            _maybe_add(rt, fp.stem, t_label)
+
     if not found_tools:
         # Sparse checkouts exclude src/pages/*; fall back to checked-in tool/main sitemaps.
-        for sm_rel in ('public/sitemap-tools.xml', 'public/sitemap.xml'):
+        for sm_rel in ('public/sitemap-tools.xml', 'public/sitemap.xml', 'public/sitemap-0.xml'):
             sm_path = root / sm_rel
             if not _safe_is_file(sm_path):
                 continue
             sm_txt = sm_path.read_text(errors='ignore')
-            for m in re.finditer(r'<loc>\s*https?://[^/<\s]+(/(?:tools|roi|calculators)/([a-z0-9][a-z0-9-]+))/?\s*</loc>', sm_txt, re.IGNORECASE):
-                slug = m.group(2)
+            for m in re.finditer(r'<loc>\s*https?://[^/<\s]+(/(?:(?:tools|roi|calculators)/([a-z0-9][a-z0-9-]+)|[a-z0-9-]+/([a-z0-9-]+-calculator)|board-toolkit))/?\s*</loc>', sm_txt, re.IGNORECASE):
+                slug = m.group(2) or m.group(3) or 'board-toolkit'
                 _maybe_add(m.group(1), slug, slug.replace('-', ' ').title())
 
     if not found_tools:

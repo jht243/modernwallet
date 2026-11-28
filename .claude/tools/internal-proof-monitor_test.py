@@ -262,6 +262,26 @@ class InternalProofMonitorTest(unittest.TestCase):
         actionable = [e for e in events if not e["usedInternalProof"] and not e["legitimateExemption"]]
         self.assertEqual(actionable, [])
 
+    def test_resolves_flask_static_pages_module_on_metabolic_journal(self):
+        def fake_get_file(full_repo, rel_path, ref="main"):
+            if rel_path == "scripts/generate_seo_pages.py":
+                return "from scripts.vr1128_best_creatine_supplements import PAGE as CR_PAGE\n"
+            if rel_path == "scripts/vr1128_best_creatine_supplements.py":
+                return (
+                    "PAGE = {'path': '/compare/best-creatine-supplements', "
+                    "'introText': '<p>Naked Nutrition lists at $0.22 per 5 g serving.</p>', "
+                    "'sections': [{'heading': 'Cost Model', 'content': '<p>In our internal price calculation across 3 supplement scenarios, break-even is where daily 5 g intake crosses 90 days.</p>'}]}"
+                )
+            return ""
+
+        with mock.patch.object(ipm, "_local_scratch_root", return_value=None), mock.patch.object(
+            ipm, "_get_cached_repo_file", side_effect=fake_get_file
+        ):
+            ev = {"route": "/compare/best-creatine-supplements", "routine": "vendor-roundup", "legitimateExemption": False}
+            scored = ipm.evaluate_page_quality(ev, "jht243/metabolic_journal")
+        self.assertTrue(scored["usedInternalProof"])
+        self.assertIn("internal_cost_or_spec_modeling", scored["proofTypesUsed"])
+
 
 if __name__ == "__main__":
     unittest.main()

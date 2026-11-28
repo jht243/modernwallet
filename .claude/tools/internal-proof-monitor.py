@@ -251,6 +251,11 @@ FLEET_CALCULATORS: dict[str, list[tuple[str, tuple[str, ...], int]]] = {
     'jht243/humidor-atlas': [
         ('/humidor-tracker', ('humidor', 'rh', 'boveda', 'seasoning', 'hygrometer'), 1),
     ],
+    'jht243/colombia-concierge': [
+        ('/tools/closing-cost-calculator/', ('closing-cost', 'notary-fee', 'property-purchase', 'buying-property'), 1),
+        ('/tools/house-price-converter/', ('cop-to-usd', 'exchange-rate', 'trm', 'send-money', 'wire-transfer'), 2),
+        ('/tools/investor-visa-checker/', ('investor-visa', 'm-visa', 'real-estate-visa'), 1),
+    ],
 }
 
 # Exclude non-article navigation, IA, taxonomy, author, and ledger JSON/TS files in data/ and lib/
@@ -259,6 +264,7 @@ CONTENT_PATH_RE = re.compile(
     r'(?:src/)?data/(?!ia(?:\.|[-_])|related(?:\.|[-_])|links?(?:\.|[-_])|nav(?:igation)?(?:\.|[-_])|menu(?:\.|[-_])|categor(?:y|ies)|clusters?(?:\.|[-_])|hubs?(?:\.|[-_])|routes?(?:\.|[-_])|redirects?(?:\.|[-_])|taxonom(?:y|ies)|authors?(?:\.|[-_])|team(?:\.|[-_])|site(?:\.|[-_])|config(?:\.|[-_])|tested-methods|placement|testing-|alternatives-pages|sponsored|affiliate|paid-placements|reviewer-notes|pricing|gear-prices|search-index|sitemap|ledger|backlog|snapshot)[^/]+\.(?:ts|tsx|json)|'
     r'(?:src/)?data/(?:alternatives|explainers|toolPages)/[^/]+\.json|'
     r'lib/(?!rates|utils|seo|sitemap|schema|constants|ia|related|nav|navigation)[^/]*(?:content|trends|guides|articles|posts|alternatives|comparisons|reviews)[^/]*\.(?:ts|tsx|json)|'
+    r'scripts/(?:vr|kw|sg|xtr)[0-9a-z_]+\.py|'
     r'src/content/.*\.(?:md|mdx|json)|'
     r'content/.*\.(?:md|mdx|json)|'
     r'posts/.*\.(?:md|mdx)'
@@ -321,13 +327,13 @@ GENERIC_TAGLINE_RE = re.compile(
 
 # Substantive proof signals (evaluated AFTER stripping generic boilerplate taglines)
 SUBSTANTIVE_MATH_RE = re.compile(
-    r'worked\s+cost\s+example|'
-    r'in\s+our\s+(?:internal\s+)?(?:cost|scenario|specification|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|margin|vram|bandwidth|two-year|24-month|3-year|annual|orbital(?:\s+cadence)?(?:\s+and\s+power)?|cadence|power|hardware(?:\s+and\s+memory)?|memory|room-sizing|governance|provenance|storage|battery)\s+(?:modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)|'
-    r'in\s+our\s+(?:internal\s+modeling|internal\s+calculation|calculated\s+comparison|simple\s+arithmetic\s+from\s+the\s+published\s+figures|scenario\s+modeling|specification\s+modeling)|'
-    r'(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|production\s+|representative\s+|verified\s+|publishing\s+|hardware\s+|recording\s+|buyer\s+|travel\s+|carry-on\s+|procurement\s+|site-readiness\s+|deployment\s+|observing\s+)?(?:workloads?|scenarios?|profiles?|provenance\s+scenarios?)|'
-    r'(?:buyer|procurement|operator)\s+(?:verification|readiness)\s+checklist|'
+    r'worked\s+cost\s+(?:example|model)|'
+    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|margin|vram|bandwidth|two-year|24-month|3-year|annual|orbital(?:\s+cadence)?(?:\s+and\s+power)?|cadence|power|hardware(?:\s+and\s+memory)?|memory|room-sizing|governance|provenance|storage|battery)\s+(?:modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)|'
+    r'in\s+our\s+(?:internal\s+modeling|internal\s+calculation|internal\s+price\s+calculation|calculated\s+comparison|simple\s+arithmetic\s+from\s+the\s+published\s+figures|scenario\s+modeling|specification\s+modeling)|'
+    r'(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|production\s+|representative\s+|verified\s+|publishing\s+|hardware\s+|recording\s+|buyer\s+|travel\s+|carry-on\s+|procurement\s+|site-readiness\s+|deployment\s+|observing\s+|hoa\s+|community\s+|transfer\s+|launch\s+|payload\s+|supplement\s+)?(?:workloads?|scenarios?|profiles?|provenance\s+scenarios?|sizes?|tiers?)|'
+    r'(?:buyer|procurement|operator|hoa|board)\s+(?:verification|readiness|decision)\s+(?:checklist|matrix)|'
     r'we\s+modeled\b|we\s+calculated\b|calculated\s+(?:directly\s+)?from\s+(?:amd|apple|nvidia|order\s+da|[a-z0-9_-]+\'s)\s+|'
-    r'break-even\s+(?:threshold|point|month|apr|rule|step|transfers|hours|balance|counterexample)|breaks\s+even\s+at|'
+    r'break-even\s+(?:is\s+where|threshold|point|month|apr|rule|step|transfers|hours|balance|counterexample|member|members|unit|units|door|doors|mass|kg)|breaks\s+even\s+at|'
     r'10-page\s+pdfs?|30-minute\s+meetings?|8-hour\s+workdays?|22\s+workdays|260\s+workdays|'
     r'scenariotable',
     re.I,
@@ -803,6 +809,12 @@ def _resolve_page_text(full_repo: str, route: str, routine: str = '', fallback_t
             if (local_dir / page_cand).is_file():
                 return (local_dir / page_cand).read_text(encoding='utf-8', errors='ignore')
 
+        # 3c. Check Flask static PAGES python modules (e.g. `scripts/vr1128_best_creatine_supplements.py`)
+        slug_py = slug.replace('-', '_')
+        for p in sorted(local_dir.glob(f'scripts/*{slug_py}*.py')):
+            if p.is_file():
+                return p.read_text(encoding='utf-8', errors='ignore')
+
         # 4. Fallback to local mindmap draft/page JSON
         for pattern in (
             f'reports/mindmap-pass/**/pages/{slug}.json',
@@ -813,6 +825,15 @@ def _resolve_page_text(full_repo: str, route: str, routine: str = '', fallback_t
                     return p.read_text(encoding='utf-8', errors='ignore')
 
     # 5. Remote GitHub lookup for sparse/remote-only repos
+    if full_repo == 'jht243/metabolic_journal':
+        slug_py = slug.replace('-', '_')
+        gen_txt = _get_cached_repo_file(full_repo, 'scripts/generate_seo_pages.py', ref)
+        if gen_txt:
+            m_mod = re.search(rf'from\s+scripts\.([a-z0-9_]*{re.escape(slug_py)}[a-z0-9_]*)\s+import', gen_txt)
+            if m_mod:
+                py_txt = _get_cached_repo_file(full_repo, f'scripts/{m_mod.group(1)}.py', ref)
+                if py_txt:
+                    return py_txt
     if 'alternatives' in slug and full_repo == 'jht243/the_bot_scout':
         raw = _get_cached_repo_file(full_repo, 'src/data/alternativesDaily.json', ref)
         if raw:
