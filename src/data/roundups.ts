@@ -2,6 +2,7 @@ import type { FAQ, Source } from "./types";
 import { BUSINESS_ROUNDUPS } from "./roundups-business";
 import { SELF_EMPLOYED_ROUNDUPS } from "./roundups-self-employed";
 import { PRO_SERVICES_ROUNDUPS } from "./roundups-pro-services";
+import { LLMS_INTEL_ROUNDUPS } from "./roundups-llms-intel";
 
 export interface RoundupOption {
   name: string;
@@ -10079,6 +10080,7 @@ export const ROUNDUPS: RoundupEntry[] = [
   ...BUSINESS_ROUNDUPS,
   ...SELF_EMPLOYED_ROUNDUPS,
   ...PRO_SERVICES_ROUNDUPS,
+  ...LLMS_INTEL_ROUNDUPS,
 ];
 
 export const ROUNDUP_BY_SLUG = Object.fromEntries(

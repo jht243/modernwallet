@@ -15,6 +15,570 @@
       "llms_hash": "sha256:80923df1d19508d8319cb1624deca7c29359b79de63f3362743d7fee09ab920a",
       "llms_link_count": 38,
       "name": "Bankrate",
+      "pages": {
+        "https://www.bankrate.com/banking/best-online-banks": {
+          "fingerprint": "sha256:13c081bd5c61eda50a1315ca653a6b3f69f943c667668d6f13632589e5bcaff7",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "rank": 20,
+          "section": "Deposits and Banking",
+          "status": "skipped-off-niche",
+          "title": "Best Online Banks"
+        },
+        "https://www.bankrate.com/banking/cds/best-1-year-cd-rates": {
+          "fingerprint": "sha256:dc0f297577832d9af23b3cf9ebe1e986ecd9a255d8b57bf7230a82abfb426ee7",
+          "kind": "comparison",
+          "last_seen": "2026-11-28",
+          "rank": 18,
+          "section": "Deposits and Banking",
+          "status": "skipped-off-niche",
+          "title": "Best 1-Year CD Rates"
+        },
+        "https://www.bankrate.com/banking/cds/cd-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "Calculates CD earnings at maturity.",
+          "fingerprint": "sha256:642d8594751d48f8905d94ed36e05e68a4390f9140ebfc0766222d0d8496de39",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 23,
+          "relevance_hits": [
+            "calculator"
+          ],
+          "section": "Deposits and Banking",
+          "status": "pending",
+          "title": "CD Calculator"
+        },
+        "https://www.bankrate.com/banking/cds/cd-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "Current top CD rates by term length across online banks and credit unions. Updated daily.",
+          "fingerprint": "sha256:b2ec92b610b348e60a60ade56cc3753d56762f8dd302406edbb21588f8cd777e",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 17,
+          "relevance_hits": [
+            "credit"
+          ],
+          "section": "Deposits and Banking",
+          "status": "pending",
+          "title": "Best CD Rates"
+        },
+        "https://www.bankrate.com/banking/checking/best-checking-accounts": {
+          "fingerprint": "sha256:4d9ae549cf1331e71f7cda16160b1c58bd459e1feee59e283ef10e1e8608fcd7",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "rank": 19,
+          "section": "Deposits and Banking",
+          "status": "skipped-off-niche",
+          "title": "Best Checking Accounts"
+        },
+        "https://www.bankrate.com/banking/review-methodology": {
+          "change_reason": "new-in-llms",
+          "desc": "Detailed scoring criteria for Bankrate's bank and savings account rankings.",
+          "fingerprint": "sha256:79054b357c46f5052c79c2ffa41c6ea74b36c5761f6ddc438771c5a43575aecb",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 37,
+          "relevance_hits": [
+            "savings"
+          ],
+          "section": "Links",
+          "status": "pending",
+          "title": "Bank Review Methodology"
+        },
+        "https://www.bankrate.com/banking/savings/best-high-yield-interests-savings-accounts": {
+          "change_reason": "new-in-llms",
+          "desc": "Editorial rankings of savings accounts by APY, fees, and accessibility.",
+          "fingerprint": "sha256:ae120a85c3363b856240576125a2452bd13869a232a33a3499fb835016372829",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 16,
+          "relevance_hits": [
+            "savings"
+          ],
+          "section": "Deposits and Banking",
+          "status": "pending",
+          "title": "Best High-Yield Savings Accounts"
+        },
+        "https://www.bankrate.com/banking/savings/simple-savings-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "Projects savings growth based on deposit, rate, and time horizon.",
+          "fingerprint": "sha256:cadd0e5c9f66ccc3d43f2ab002ffadf428ddaa4bd60720e1cdd7589987bf1abd",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 22,
+          "relevance_hits": [
+            "calculator",
+            "savings"
+          ],
+          "section": "Deposits and Banking",
+          "status": "pending",
+          "title": "Savings Calculator"
+        },
+        "https://www.bankrate.com/credit-cards/balance-transfer/best-balance-transfer-credit-cards": {
+          "change_reason": "new-in-llms",
+          "desc": "Top cards for consolidating and paying down existing credit card debt.",
+          "fingerprint": "sha256:695c32e5f9eb02ca67cda9e88c7703dc8c27114ef624002657ca8f3443f7003b",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 30,
+          "relevance_hits": [
+            "credit",
+            "debt"
+          ],
+          "section": "Credit Cards",
+          "status": "pending",
+          "title": "Best Balance Transfer Credit Cards"
+        },
+        "https://www.bankrate.com/credit-cards/best-credit-cards": {
+          "change_reason": "new-in-llms",
+          "desc": "Best credit cards ranked editorially by rewards, APR, and cardholder benefits.",
+          "fingerprint": "sha256:a3cf01c4a47c5af7b333249d4c7388158e20182e67ce6bff55f256cf66655c8d",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 29,
+          "relevance_hits": [
+            "apr",
+            "credit"
+          ],
+          "section": "Credit Cards",
+          "status": "pending",
+          "title": "Best Credit Cards"
+        },
+        "https://www.bankrate.com/credit-cards/zero-interest/best-zero-interest-cards": {
+          "change_reason": "new-in-llms",
+          "desc": "0% intro APR credit cards ranked editorially by introductory period length, purchase and balance transfer eligibility, and ongoing APR.",
+          "fingerprint": "sha256:1fe1786de4629a15dd31403377275080939e7657cb4d1db53082d8bde044a986",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 31,
+          "relevance_hits": [
+            "apr",
+            "credit",
+            "interest"
+          ],
+          "section": "Credit Cards",
+          "status": "pending",
+          "title": "Best 0% Intro APR Credit Cards"
+        },
+        "https://www.bankrate.com/home-equity/heloc-rates": {
+          "fingerprint": "sha256:b88f63623b5e35c76af0828ea1bcf3bdfa8c07d0b9fe34e1d6b19cb00bde6f1f",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "rank": 24,
+          "section": "Home Equity",
+          "status": "skipped-off-niche",
+          "title": "Today's HELOC Rates"
+        },
+        "https://www.bankrate.com/home-equity/home-equity-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "Estimates available equity based on home value and mortgage balance.",
+          "fingerprint": "sha256:31eae243f71b23acc272a07b10301b141fa0e85cd20d777bc18025839062d6cc",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 28,
+          "relevance_hits": [
+            "calculator",
+            "mortgage"
+          ],
+          "section": "Home Equity",
+          "status": "pending",
+          "title": "Home Equity Calculator"
+        },
+        "https://www.bankrate.com/home-equity/home-equity-loan-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "Current national average home equity loan rates. Updated regularly.",
+          "fingerprint": "sha256:1ce4984eeae128592135af5875b16619e34c5e8e911aee5f1d082b0affc7b932",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 25,
+          "relevance_hits": [
+            "loan"
+          ],
+          "section": "Home Equity",
+          "status": "pending",
+          "title": "Today's Home Equity Loan Rates"
+        },
+        "https://www.bankrate.com/home-equity/what-is-heloc": {
+          "fingerprint": "sha256:7ea69a8c5e0197bd4bdb520e5738f97fda891055c1a86030eb8bb1143113067c",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "rank": 26,
+          "section": "Home Equity",
+          "status": "skipped-off-niche",
+          "title": "What Is a HELOC"
+        },
+        "https://www.bankrate.com/loans/auto-loans/rates": {
+          "change_reason": "new-in-llms",
+          "desc": "Editorial rankings of auto loan lenders by APR, fees, and borrower eligibility.",
+          "fingerprint": "sha256:93247c27a3689ccc2b6af8dd1966ecaf9ca4f1831268ad725a930263a590b1a7",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 33,
+          "relevance_hits": [
+            "apr",
+            "auto loan",
+            "loans"
+          ],
+          "section": "Personal Loans",
+          "status": "pending",
+          "title": "Best Auto Loans"
+        },
+        "https://www.bankrate.com/loans/personal-loans/personal-loan-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "Estimates monthly payment and total interest for personal loan scenarios.",
+          "fingerprint": "sha256:2aae1927a5a1f07cbd8d2a61565dd824f66b342b9e572b0c4f5ffbb4ac094879",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 35,
+          "relevance_hits": [
+            "calculator",
+            "interest",
+            "loan",
+            "loans",
+            "payment"
+          ],
+          "section": "Personal Loans",
+          "status": "pending",
+          "title": "Personal Loan Calculator"
+        },
+        "https://www.bankrate.com/loans/personal-loans/rates": {
+          "change_reason": "new-in-llms",
+          "desc": "Editorial rankings of personal loan lenders by APR, fees, and borrower eligibility.",
+          "fingerprint": "sha256:a7da211bf85136b92f30b83d52fc7586d185f8b0817c0d6d7a184d131b1d2c0d",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 32,
+          "relevance_hits": [
+            "apr",
+            "loan",
+            "loans"
+          ],
+          "section": "Personal Loans",
+          "status": "pending",
+          "title": "Best Personal Loans"
+        },
+        "https://www.bankrate.com/loans/student-loans/rates": {
+          "change_reason": "new-in-llms",
+          "desc": "Editorial rankings of student loan lenders by APR, fees, and borrower eligibility.",
+          "fingerprint": "sha256:34cd263adba3de8b15d2a2a0a9ccf0ade526fe7dfea2ac04a33d365c6ef2055c",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 34,
+          "relevance_hits": [
+            "apr",
+            "loan",
+            "loans"
+          ],
+          "section": "Personal Loans",
+          "status": "pending",
+          "title": "Best Student Loans"
+        },
+        "https://www.bankrate.com/mortgages/15-year-refinance-rates": {
+          "acted_date": "2026-11-28",
+          "change_reason": "new-in-llms",
+          "desc": "Current 15-year refinance rate data with lender comparison.",
+          "disposition": "skipped-low-value",
+          "fingerprint": "sha256:8c22e97a34f0e9686718813ccf452d19f50c71c68b244b029fbce626374fea1f",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "comparison",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "our_url": "https://www.themodernwallet.com/compare/15-year-vs-30-year-mortgage/",
+          "processed_fingerprint": "sha256:8c22e97a34f0e9686718813ccf452d19f50c71c68b244b029fbce626374fea1f",
+          "rank": 6,
+          "reason": "Live daily 15-year refinance rate-table ticker unsuitable for a static editorial site without a real-time lender rate feed; evergreen 15-vs-30 mortgage and refinance coverage already exists at /compare/15-year-vs-30-year-mortgage/ and /mortgage/refinance-calculator/.",
+          "relevance_hits": [
+            "refinance"
+          ],
+          "section": "Mortgages",
+          "status": "done",
+          "title": "15-Year Refinance Rates"
+        },
+        "https://www.bankrate.com/mortgages/30-year-refinance-rates": {
+          "acted_date": "2026-11-28",
+          "change_reason": "new-in-llms",
+          "desc": "Current 30-year refinance rate data with lender comparison.",
+          "disposition": "skipped-low-value",
+          "fingerprint": "sha256:8d13e966fcca03223a880514291262eb34e2d78ca190e31e8508bf5ed773c80e",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "comparison",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "our_url": "https://www.themodernwallet.com/mortgage/refinance-calculator/",
+          "processed_fingerprint": "sha256:8d13e966fcca03223a880514291262eb34e2d78ca190e31e8508bf5ed773c80e",
+          "rank": 5,
+          "reason": "Live daily 30-year refinance rate-table ticker unsuitable for a static editorial site without a real-time lender rate feed; evergreen refinance break-even and lender coverage already exists at /mortgage/refinance-calculator/ and /roundup/best-mortgage-lenders/.",
+          "relevance_hits": [
+            "refinance"
+          ],
+          "section": "Mortgages",
+          "status": "done",
+          "title": "30-Year Refinance Rates"
+        },
+        "https://www.bankrate.com/mortgages/about-our-mortgage-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "Methodology behind Bankrate's rate data collection.",
+          "fingerprint": "sha256:202b6c5fed06d9c04b7b8359b680cf8578677ba0d8e4e9d04001fd925a1e3719",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 14,
+          "relevance_hits": [
+            "mortgage"
+          ],
+          "section": "Mortgages",
+          "status": "pending",
+          "title": "About Bankrate Mortgage Rates"
+        },
+        "https://www.bankrate.com/mortgages/bankrate-low-offers-methodology": {
+          "fingerprint": "sha256:427403669df79de4710bbc89793d596615d429f11b83ae86ed9dce90c40f7a91",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "rank": 15,
+          "section": "Mortgages",
+          "status": "skipped-off-niche",
+          "title": "Bankrate Home Lending Advantage Methodology"
+        },
+        "https://www.bankrate.com/mortgages/best-lenders": {
+          "change_reason": "new-in-llms",
+          "desc": "Editorial rankings of mortgage lenders based on rates, fees, and borrower experience.",
+          "fingerprint": "sha256:c5a62f073958dbea6cb688e36131df03d5f429628590256ee078c705bcf4ad04",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 9,
+          "relevance_hits": [
+            "mortgage"
+          ],
+          "section": "Mortgages",
+          "status": "pending",
+          "title": "Best Mortgage Lenders"
+        },
+        "https://www.bankrate.com/mortgages/first-time-homebuyer-loans-and-programs": {
+          "change_reason": "new-in-llms",
+          "desc": "Guide to loan types, down payment assistance programs, and eligibility requirements for first-time homebuyers.",
+          "fingerprint": "sha256:ebafaddc28c3f7d3783ec57dc138859adf449425cf16b0ea20de33fb9fb3164a",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 10,
+          "relevance_hits": [
+            "loan",
+            "loans",
+            "payment"
+          ],
+          "section": "Mortgages",
+          "status": "pending",
+          "title": "First-Time Homebuyer Loans and Programs"
+        },
+        "https://www.bankrate.com/mortgages/how-does-refinancing-a-mortgage-work": {
+          "change_reason": "new-in-llms",
+          "desc": "Explainer guide on the refinance process.",
+          "fingerprint": "sha256:c3ed8da2cf8be41d8aaf58312cf959d30179e54b6fadbc18807652db5f2a7095",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 11,
+          "relevance_hits": [
+            "mortgage",
+            "refinance"
+          ],
+          "section": "Mortgages",
+          "status": "pending",
+          "title": "How Mortgage Refinancing Works"
+        },
+        "https://www.bankrate.com/mortgages/how-much-it-costs-to-refinance": {
+          "change_reason": "new-in-llms",
+          "desc": "Breakdown of typical refinance closing costs.",
+          "fingerprint": "sha256:934ab77c2dbd829771bb42e348d27a161d85925e1915874688fc211500968a32",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 13,
+          "relevance_hits": [
+            "refinance"
+          ],
+          "section": "Mortgages",
+          "status": "pending",
+          "title": "How Much Does It Cost to Refinance"
+        },
+        "https://www.bankrate.com/mortgages/lender-review-methodology": {
+          "change_reason": "new-in-llms",
+          "desc": "Detailed scoring criteria for Bankrate's mortgage lender rankings.",
+          "fingerprint": "sha256:89d7a467f7fbbe943071fd9a591cffe64708682b024ee2afbbb5380940e8303b",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 36,
+          "relevance_hits": [
+            "mortgage"
+          ],
+          "section": "Links",
+          "status": "pending",
+          "title": "Mortgage Lender Review Methodology"
+        },
+        "https://www.bankrate.com/mortgages/mortgage-calculator": {
+          "acted_date": "2026-11-28",
+          "change_reason": "new-in-llms",
+          "desc": "Estimates monthly payment based on loan amount, rate, and term.",
+          "disposition": "skipped-duplicate",
+          "fingerprint": "sha256:90fe699e7befdef80277f5643cae9d1a8c61ddcbb552c8932976b61e721ca023",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "our_url": "https://www.themodernwallet.com/mortgage/",
+          "processed_fingerprint": "sha256:90fe699e7befdef80277f5643cae9d1a8c61ddcbb552c8932976b61e721ca023",
+          "rank": 7,
+          "reason": "Core Mortgage Calculator hub and 10+ mortgage spoke calculators already exist at /mortgage/.",
+          "relevance_hits": [
+            "calculator",
+            "loan",
+            "mortgage",
+            "payment"
+          ],
+          "section": "Mortgages",
+          "status": "done",
+          "title": "Mortgage Calculator"
+        },
+        "https://www.bankrate.com/mortgages/mortgage-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "Current national average rates for 30-year fixed, 15-year fixed, FHA, VA, and jumbo loans. Updated daily.",
+          "fingerprint": "sha256:455c0ea11f335a38d5dd574ab38710e5e837ec8802e0fe3a142faf460798d860",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 3,
+          "relevance_hits": [
+            "loans",
+            "mortgage"
+          ],
+          "section": "Mortgages",
+          "status": "pending",
+          "title": "Today's Mortgage Rates"
+        },
+        "https://www.bankrate.com/mortgages/refinance-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "Current national average refinance rates by loan type. Updated daily.",
+          "fingerprint": "sha256:7c4b3d83f73a85fdd4eb089d9da3097abf2a0ea48b327642577c260656bff034",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 4,
+          "relevance_hits": [
+            "loan",
+            "refinance"
+          ],
+          "section": "Mortgages",
+          "status": "pending",
+          "title": "Today's Refinance Rates"
+        },
+        "https://www.bankrate.com/mortgages/todays-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "Historical daily mortgage rate data published by Bankrate.",
+          "fingerprint": "sha256:0284e3d8918ed71b3fa1e826e931225d2a2df243e516ca075c57c13a4ef8a584",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 38,
+          "relevance_hits": [
+            "mortgage"
+          ],
+          "section": "Links",
+          "status": "pending",
+          "title": "Daily Mortgage Rates Archive"
+        },
+        "https://www.bankrate.com/mortgages/when-to-refinance": {
+          "change_reason": "new-in-llms",
+          "desc": "Guide on evaluating whether refinancing makes financial sense.",
+          "fingerprint": "sha256:ae4667750376be9141b16944f43481e21e8bb9c212032de9d783fd05afc16c50",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 12,
+          "relevance_hits": [
+            "financial",
+            "refinance"
+          ],
+          "section": "Mortgages",
+          "status": "pending",
+          "title": "When to Refinance"
+        },
+        "https://www.bankrate.com/review-guidelines": {
+          "fingerprint": "sha256:9150a8245792daf8fcde7065ebe75fc0eff4d19945b13521b399ac85d18fed16",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "rank": 2,
+          "section": "",
+          "status": "skipped-off-niche",
+          "title": "Review Guidelines"
+        }
+      },
       "top10_urls": [
         "https://www.bankrate.com/about",
         "https://www.bankrate.com/review-guidelines",
@@ -39,6 +603,7 @@
       "llms_hash": "",
       "llms_link_count": 0,
       "name": "Calculator.net",
+      "pages": {},
       "top10_urls": []
     },
     "calcxml.com": {
@@ -52,6 +617,7 @@
       "llms_hash": "",
       "llms_link_count": 0,
       "name": "CalcXML",
+      "pages": {},
       "top10_urls": []
     },
     "dinkytown.net": {
@@ -65,6 +631,7 @@
       "llms_hash": "",
       "llms_link_count": 0,
       "name": "Dinkytown",
+      "pages": {},
       "top10_urls": []
     },
     "financialmentor.com": {
@@ -78,6 +645,7 @@
       "llms_hash": "",
       "llms_link_count": 0,
       "name": "Financial Mentor",
+      "pages": {},
       "top10_urls": []
     },
     "investopedia.com": {
@@ -91,6 +659,7 @@
       "llms_hash": "",
       "llms_link_count": 0,
       "name": "Investopedia",
+      "pages": {},
       "top10_urls": []
     },
     "investor.gov": {
@@ -104,6 +673,7 @@
       "llms_hash": "",
       "llms_link_count": 0,
       "name": "Investor.gov",
+      "pages": {},
       "top10_urls": []
     },
     "mortgagecalculator.org": {
@@ -117,6 +687,7 @@
       "llms_hash": "",
       "llms_link_count": 0,
       "name": "MortgageCalculator.org",
+      "pages": {},
       "top10_urls": []
     },
     "nerdwallet.com": {
@@ -130,6 +701,7 @@
       "llms_hash": "",
       "llms_link_count": 0,
       "name": "NerdWallet",
+      "pages": {},
       "top10_urls": []
     },
     "omnicalculator.com": {
@@ -143,6 +715,7 @@
       "llms_hash": "",
       "llms_link_count": 0,
       "name": "Omni Calculator",
+      "pages": {},
       "top10_urls": []
     },
     "smartasset.com": {
@@ -161,8 +734,1106 @@
       "last_checked": "2026-11-28",
       "llms_generator": "curated",
       "llms_hash": "sha256:dcf0f2001028d3c50071eddf0358da83219e50a86ac43432e73a044efc40e3d4",
-      "llms_link_count": 68,
+      "llms_link_count": 66,
       "name": "SmartAsset",
+      "pages": {
+        "https://get.smartasset.com/advisor-testimonials": {
+          "fingerprint": "sha256:9afaa418eb868ef83293d84f0cb0e84661ca756be3532675624eecb93e0af234",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "rank": 5,
+          "section": "Company Information",
+          "status": "skipped-off-niche",
+          "title": "Advisor Testimonials"
+        },
+        "https://smartasset.com//checking-account/checking-account-comparison": {
+          "acted_date": "2026-11-28",
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "disposition": "published",
+          "fingerprint": "sha256:8ac4935e998a7c36290bf67ba31410385664ca8521bf9a2b8bb52a29e2862db4",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "comparison",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "our_url": "https://www.themodernwallet.com/roundup/best-online-checking-accounts/",
+          "processed_fingerprint": "sha256:8ac4935e998a7c36290bf67ba31410385664ca8521bf9a2b8bb52a29e2862db4",
+          "rank": 59,
+          "reason": "Published net-new roundup comparing 5 major FDIC-insured $0-fee online checking accounts (Ally, Capital One 360, SoFi, Charles Schwab, Discover) with annual value modeling and cash-deposit counterexample.",
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "Financial Products",
+          "status": "done",
+          "title": "Compare Online Checking Accounts"
+        },
+        "https://smartasset.com/advisor-resources/articles": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:e3e09f08cef029037954438ec5b368a7a045573cfa5739406124080e972341f1",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 50,
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "Content Guides",
+          "status": "pending",
+          "title": "Resources for Financial Advisors"
+        },
+        "https://smartasset.com/checking-account/articles": {
+          "fingerprint": "sha256:1e91fee95e6c5d24cf52ff75a856b75ff281375267e7b6c4a2593f996cba68bf",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "rank": 47,
+          "section": "Content Guides",
+          "status": "skipped-off-niche",
+          "title": "Banking"
+        },
+        "https://smartasset.com/checking-account/cd-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:07954568a2486e7b96a44697befa4494a93e5e60eb8e38fb70d802b9ff29fea5",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 32,
+          "relevance_hits": [
+            "calculator"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "CD Calculator"
+        },
+        "https://smartasset.com/checking-account/cd-rate-comparison": {
+          "acted_date": "2026-11-28",
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "disposition": "published",
+          "fingerprint": "sha256:93454a01fd2438a30f6f857d9485cd8cd065605e83fb16f85974a3f96760fb69",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "comparison",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "our_url": "https://www.themodernwallet.com/roundup/best-cd-rates/",
+          "processed_fingerprint": "sha256:93454a01fd2438a30f6f857d9485cd8cd065605e83fb16f85974a3f96760fb69",
+          "rank": 58,
+          "reason": "Published net-new roundup comparing 5 major FDIC-insured online CD banks (Ally, Barclays, Marcus, Capital One 360, Synchrony) on APY, $0 minimums, and early withdrawal penalty break-even math.",
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "Financial Products",
+          "status": "done",
+          "title": "Compare Online CD Rates"
+        },
+        "https://smartasset.com/checking-account/money-market-account-comparison": {
+          "acted_date": "2026-11-28",
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "disposition": "skipped-duplicate",
+          "fingerprint": "sha256:7a8db49c06af9670588cab66a02090443be76b714a084c4a6b77bf453b716667",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "comparison",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "our_url": "https://www.themodernwallet.com/roundup/best-money-market-accounts/",
+          "processed_fingerprint": "sha256:7a8db49c06af9670588cab66a02090443be76b714a084c4a6b77bf453b716667",
+          "rank": 60,
+          "reason": "Online money market account comparison is already covered at /roundup/best-money-market-accounts/.",
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "Financial Products",
+          "status": "done",
+          "title": "Compare Online Money Market Accounts"
+        },
+        "https://smartasset.com/checking-account/savings-account-comparison": {
+          "acted_date": "2026-11-28",
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "disposition": "skipped-duplicate",
+          "fingerprint": "sha256:b778e9d62df26cbb35ad397b84c78fb4f6043647035aa8a99da076034a93d0c5",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "comparison",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "our_url": "https://www.themodernwallet.com/roundup/best-high-yield-savings-accounts/",
+          "processed_fingerprint": "sha256:b778e9d62df26cbb35ad397b84c78fb4f6043647035aa8a99da076034a93d0c5",
+          "rank": 57,
+          "reason": "Online savings account comparison is already covered at /roundup/best-high-yield-savings-accounts/.",
+          "relevance_hits": [
+            "financial",
+            "savings"
+          ],
+          "section": "Financial Products",
+          "status": "done",
+          "title": "Compare Online Savings Accounts"
+        },
+        "https://smartasset.com/checking-account/savings-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:35840fcb027e24319cd992e2441be19840667876e41b1dae34543da1181f50de",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 31,
+          "relevance_hits": [
+            "calculator",
+            "savings"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Savings Calculator"
+        },
+        "https://smartasset.com/data-studies/articles": {
+          "fingerprint": "sha256:c2c088b57558f1fa42a8026d7e8a2e73f11888b5f6446dbf68f9f1e29ac630a4",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "rank": 51,
+          "section": "Content Guides",
+          "status": "skipped-off-niche",
+          "title": "Data Studies"
+        },
+        "https://smartasset.com/estate-planning/articles": {
+          "fingerprint": "sha256:47d038057426d45489b1aea0b1e59db9647ecbab0ff4a762a8f03b6669bb5642",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "rank": 49,
+          "section": "Content Guides",
+          "status": "skipped-off-niche",
+          "title": "Estate Planning"
+        },
+        "https://smartasset.com/estate-planning/s/estate-tax": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:73ae1ff78c5e39a26b3b919f7ef88aea2edfe4e6ca478af1756f96e653c4c306",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 55,
+          "relevance_hits": [
+            "tax"
+          ],
+          "section": "Content Guides",
+          "status": "pending",
+          "title": "Estate Tax"
+        },
+        "https://smartasset.com/financial-advisor/articles": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:af2990925ed3b4cafccd827a30458faef9fddb937789ecc8fe6cbfb2452ccdda",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 46,
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "Content Guides",
+          "status": "pending",
+          "title": "Financial Advisor Articles"
+        },
+        "https://smartasset.com/financial-advisor/do-i-need-a-financial-advisor": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:c8740bb5c753506096ba3d9f7277a4a61b1acc558319880a7419b292b92778af",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 11,
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "pending",
+          "title": "Do I Need a Financial Advisor?"
+        },
+        "https://smartasset.com/financial-advisor/fee-based-vs-fee-only-financial-advisor": {
+          "acted_date": "2026-11-28",
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "disposition": "published",
+          "fingerprint": "sha256:0338ffb9e140d9a9f9602b1b32467f24732e4a156d68d407db4e2d7952349a15",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "comparison",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "our_url": "https://www.themodernwallet.com/compare/fee-only-vs-fee-based-financial-advisor/",
+          "processed_fingerprint": "sha256:0338ffb9e140d9a9f9602b1b32467f24732e4a156d68d407db4e2d7952349a15",
+          "rank": 14,
+          "reason": "Published net-new comparison covering fee-only vs. fee-based compensation, SEC Reg BI vs. Investment Advisers Act fiduciary duty, 10-year portfolio cost math, and Form ADV/BrokerCheck verification.",
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "done",
+          "title": "Financial Advisor Fees: Fee-Only vs. Fee-Based"
+        },
+        "https://smartasset.com/financial-advisor/fee-only-financial-planner": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:2ce7daf851b5d4f849b7d1af36a4030534fd568d1e6a74bc1a2002af50bc620f",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 13,
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "pending",
+          "title": "What Is a Fee-Only Financial Planner?"
+        },
+        "https://smartasset.com/financial-advisor/financial-advisor-cost": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:089972a194d1c2c9936555f94651266ac4172750ccab3d81a89f289f92325fa4",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 12,
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "pending",
+          "title": "How Much Does a Financial Advisor Cost?"
+        },
+        "https://smartasset.com/financial-advisor/financial-advisor-value-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:e8b66afe282f245a7ca74f31a206cfe17c2223b9ef1ba8d12c0598a1bab638ab",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 22,
+          "relevance_hits": [
+            "calculator",
+            "financial"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Financial Advisor Value Calculator"
+        },
+        "https://smartasset.com/financial-advisor/is-it-worth-paying-a-financial-advisor": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:e76536c870a806e419266bcddd62a1230fd7f537bb4d0e757f96e1b418801bea",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 9,
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "pending",
+          "title": "Is It Worth Paying a Financial Advisor"
+        },
+        "https://smartasset.com/financial-advisor/questions-to-ask-a-financial-advisor": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:358b6424fd0e22c1b9aeca427beb7a75f136f845fa570dc4fdcc3cd57f0a264b",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 10,
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "pending",
+          "title": "Questions to Ask a Financial Advisor"
+        },
+        "https://smartasset.com/financial-advisor/s/ask-an-advisor": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:1208e8e59ec33578b5ba81288babce9899ede4d8ea17d67d78ec6cd5bcdd0e18",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 53,
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "Content Guides",
+          "status": "pending",
+          "title": "Ask an Advisor"
+        },
+        "https://smartasset.com/financial-advisor/the-minimum-investment-for-a-financial-advisor": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:3dce0d475655789acbbe9a6ba83db3f44887aa5161dedd6995505652bb82228c",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 15,
+          "relevance_hits": [
+            "financial",
+            "investment"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "pending",
+          "title": "The Minimum Investment for a Financial Advisor"
+        },
+        "https://smartasset.com/financial-advisor/us-top-financial-advisors": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:003703e2d1294119258a88e116bc88d22eb7991f259c3cfc9d6f609efee96da2",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 8,
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "pending",
+          "title": "Top Financial Advisors in the U.S."
+        },
+        "https://smartasset.com/financial-advisor/what-is-a-financial-plan": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:ab664c794dbfa2e3932c3a4a05d9d35b8371c3469939261c5eaea442a733eafd",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 17,
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "pending",
+          "title": "What Is a Financial Plan and How Do You Build One?"
+        },
+        "https://smartasset.com/financial-advisor/what-is-fiduciary-financial-advisor": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:6a7d23155fece7367268593a6fcbe03993d1407e5026ab645f2f9ef0dbaa959f",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 16,
+          "relevance_hits": [
+            "financial"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "pending",
+          "title": "What Is a Fiduciary Financial Advisor? Definition, Types and Examples"
+        },
+        "https://smartasset.com/investing/articles": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:19d4bdd66f5336c2f50d26f7a51f6e737de7eefc5ac121b69c104fa11f698235",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 48,
+          "relevance_hits": [
+            "investing"
+          ],
+          "section": "Content Guides",
+          "status": "pending",
+          "title": "Investing"
+        },
+        "https://smartasset.com/investing/asset-allocation-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:daf8a93c5b2d26f4014eeef06fe44f5643eb5b312d84bd7543833c885e7061d2",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 26,
+          "relevance_hits": [
+            "calculator",
+            "investing"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Asset Allocation Calculator"
+        },
+        "https://smartasset.com/investing/capital-gains-tax-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:c1702abd9213b5d5e11ae17a53b631a6c2dcc2ff78376c500f525d1a03ec475a",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 25,
+          "relevance_hits": [
+            "calculator",
+            "investing",
+            "tax"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Capital Gains Tax Calculator"
+        },
+        "https://smartasset.com/investing/inflation-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:b4aca41334f9b4d81cfafc5ba1b24c59bc114f2c8bbe1278bc190c4bdd12fd8b",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 27,
+          "relevance_hits": [
+            "calculator",
+            "investing"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Inflation Calculator"
+        },
+        "https://smartasset.com/investing/investment-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:21ae28de19006d0e96c8ce73578f4c8a5cdf95f040e3a3ed78193f315e645394",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 24,
+          "relevance_hits": [
+            "calculator",
+            "investing",
+            "investment"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Investment Calculator"
+        },
+        "https://smartasset.com/investing/online-brokerage-accounts": {
+          "acted_date": "2026-11-28",
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "disposition": "skipped-duplicate",
+          "fingerprint": "sha256:c0437b77fdaac67f98f9b37fbb2155702bbf58434f309bda278961c12e49e6f0",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "comparison",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "our_url": "https://www.themodernwallet.com/compare/vanguard-vs-fidelity-vs-schwab/",
+          "processed_fingerprint": "sha256:c0437b77fdaac67f98f9b37fbb2155702bbf58434f309bda278961c12e49e6f0",
+          "rank": 56,
+          "reason": "Online brokerage accounts are already covered across /compare/vanguard-vs-fidelity-vs-schwab/, /roundup/best-investment-apps-for-beginners/, /roundup/best-brokerage-accounts-for-interest-on-cash/, and /roundup/best-ira-accounts/.",
+          "relevance_hits": [
+            "financial",
+            "investing"
+          ],
+          "section": "Financial Products",
+          "status": "done",
+          "title": "Compare Online Brokerage Accounts"
+        },
+        "https://smartasset.com/life-insurance/articles": {
+          "fingerprint": "sha256:2f97f0f3b27103f7c432b93c3125bdfd48f0b804dd93dfb26a4e6e2f0679ae22",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "rank": 52,
+          "section": "Content Guides",
+          "status": "skipped-off-niche",
+          "title": "Life Insurance"
+        },
+        "https://smartasset.com/life-insurance/how-much-life-insurance-do-i-need": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:6e7c98f1fb81322cc38ae8d0bbc7eedd88c1942463588f81676852949ebd1e0f",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 40,
+          "relevance_hits": [
+            "calculator"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Life Insurance Calculator"
+        },
+        "https://smartasset.com/mortgage/15-yr-fixed-mortgage-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:5402a825a3def0e5a0c055c894a428a416d305c33dd861373c830dbf4f718c2f",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 62,
+          "relevance_hits": [
+            "financial",
+            "mortgage"
+          ],
+          "section": "Financial Products",
+          "status": "pending",
+          "title": "15 Year Fixed Mortgage Rates"
+        },
+        "https://smartasset.com/mortgage/3-1-arm-mortgage-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:e055a510d276777b738f2f0bd8da32e4c01f339e73522194bdd5faa23bb6641c",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 63,
+          "relevance_hits": [
+            "financial",
+            "mortgage"
+          ],
+          "section": "Financial Products",
+          "status": "pending",
+          "title": "3/1 ARM Mortgage Rates"
+        },
+        "https://smartasset.com/mortgage/30-yr-fixed-mortgage-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:b75bc6404c12bf34800ab1e31412cba6bb1f09a700dad5bbb81c1065a56bb59c",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 61,
+          "relevance_hits": [
+            "financial",
+            "mortgage"
+          ],
+          "section": "Financial Products",
+          "status": "pending",
+          "title": "30 Year Fixed Mortgage Rates"
+        },
+        "https://smartasset.com/mortgage/5-1-arm-mortgage-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:8adea8ba7c0f74e0d025d69e2a686d7cb0f8e73676fe8cacbcca01a2dc14c489",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 64,
+          "relevance_hits": [
+            "financial",
+            "mortgage"
+          ],
+          "section": "Financial Products",
+          "status": "pending",
+          "title": "5/1 ARM Mortgage Rates"
+        },
+        "https://smartasset.com/mortgage/7-1-arm-mortgage-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:21b375fda03b5078b670b5665f637e152375ae1dbb37d5bbf0ab184978b24a41",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 65,
+          "relevance_hits": [
+            "financial",
+            "mortgage"
+          ],
+          "section": "Financial Products",
+          "status": "pending",
+          "title": "7/1 ARM Mortgage Rates"
+        },
+        "https://smartasset.com/mortgage/articles": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:6da0dab178c347646f7e780ad747ee2f6832c8077605e488fef39514d5b2e035",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 44,
+          "relevance_hits": [
+            "mortgage"
+          ],
+          "section": "Content Guides",
+          "status": "pending",
+          "title": "Mortgage"
+        },
+        "https://smartasset.com/mortgage/budget-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:2d35671f895b9bb09fa99cca3b8c76a19c26627a3ea399a6d34b221104317d1d",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 33,
+          "relevance_hits": [
+            "budget",
+            "calculator",
+            "mortgage"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Budget Calculator"
+        },
+        "https://smartasset.com/mortgage/closing-costs": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:327b3fae99ee6d7bba0b91b2c06444847a0d42afaacf76462883c393b8167569",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 38,
+          "relevance_hits": [
+            "calculator",
+            "mortgage"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Closing Costs Calculator"
+        },
+        "https://smartasset.com/mortgage/cost-of-living-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:47e66b067541e764883e4990ac8650e99ca66956b1a351e79aea323a7f1e2920",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 36,
+          "relevance_hits": [
+            "calculator",
+            "mortgage"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Cost of Living Calculator"
+        },
+        "https://smartasset.com/mortgage/down-payment-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:a2c5445291c865f98b53ce30d1003eb0bbf0439ec38881cba8f8ecea745672e8",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 39,
+          "relevance_hits": [
+            "calculator",
+            "mortgage",
+            "payment"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Down Payment Calculator"
+        },
+        "https://smartasset.com/mortgage/how-much-house-can-i-afford": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:42b15480e8b88be7ee1ec86a69641a636c2c2957588772370124ee152719ca19",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 35,
+          "relevance_hits": [
+            "calculator",
+            "mortgage"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Home Affordability Calculator"
+        },
+        "https://smartasset.com/mortgage/mortgage-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:393fe194c221f7a4e921bfd4259dfaca07815d16d6395e7f7f3c0c4d8c2a6d8c",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 34,
+          "relevance_hits": [
+            "calculator",
+            "mortgage"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Mortgage Calculator"
+        },
+        "https://smartasset.com/personal-loans/personal-loan-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:a5f56bc3641e475d4c0daed096fd0a445a2f26af6499e2d47e9159007d3e3987",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 41,
+          "relevance_hits": [
+            "calculator",
+            "loan",
+            "loans"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Personal Loan Calculator"
+        },
+        "https://smartasset.com/refinance/refinance-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:7e19fce218804fd4989c1703b0f28e06b85adb5d564d25c748caeb3b56ca2e2c",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 37,
+          "relevance_hits": [
+            "calculator",
+            "refinance"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Refinance Calculator"
+        },
+        "https://smartasset.com/refinance/refinance-mortgage-rates": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:953099a4f3365a4f0a516c849755028f8ba6bce4d0e741ecfa5722d82f3df6a6",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 66,
+          "relevance_hits": [
+            "financial",
+            "mortgage",
+            "refinance"
+          ],
+          "section": "Financial Products",
+          "status": "pending",
+          "title": "Refinance Rates"
+        },
+        "https://smartasset.com/retirement/401k-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:5daf43edf63ff0f9676cf4beae87a00af8db3c8fb517f20edeeaf9dd73fb67c4",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 20,
+          "relevance_hits": [
+            "401k",
+            "calculator",
+            "retirement"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "401K Calculator"
+        },
+        "https://smartasset.com/retirement/articles": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:742a5d0bb965fbe697b3840c20a50af7774a5c1df1c97a7adecddb8fe8060e09",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 45,
+          "relevance_hits": [
+            "retirement"
+          ],
+          "section": "Content Guides",
+          "status": "pending",
+          "title": "Retirement Planning"
+        },
+        "https://smartasset.com/retirement/calculate-rmd": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:f98736419b130854166cbf9b93b49942856f6449f6866a472e337f4ccd8d70ed",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 23,
+          "relevance_hits": [
+            "calculator",
+            "retirement"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "RMD Calculator"
+        },
+        "https://smartasset.com/retirement/financial-advisor": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:bf9ef0151c823734e4edb9bbe67d8e1ae24094f8a9f98b3348340ac5c0149223",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 7,
+          "relevance_hits": [
+            "financial",
+            "retirement"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "pending",
+          "title": "How to Find and Choose a Financial Advisor"
+        },
+        "https://smartasset.com/retirement/find-a-financial-planner": {
+          "acted_date": "2026-11-28",
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "disposition": "skipped-low-value",
+          "fingerprint": "sha256:4a339ec756f093555291bb58f90917adb79470957014de6f91ebc9dbeb5651ef",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "our_url": "https://www.themodernwallet.com/guides/how-to-choose-a-financial-advisor/",
+          "processed_fingerprint": "sha256:4a339ec756f093555291bb58f90917adb79470957014de6f91ebc9dbeb5651ef",
+          "rank": 6,
+          "reason": "Competitor proprietary paid lead-generation advisor matching funnel; evergreen advisor-selection guidance already exists at /guides/how-to-choose-a-financial-advisor/.",
+          "relevance_hits": [
+            "financial",
+            "retirement"
+          ],
+          "section": "How to Find a Financial Advisor",
+          "status": "done",
+          "title": "Financial Advisor Matching Tool"
+        },
+        "https://smartasset.com/retirement/retirement-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:db2fb5b3a8c7e15664e21c774ceb0319d8efc237e9bfb1b213537ee683ef3ea5",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 18,
+          "relevance_hits": [
+            "calculator",
+            "retirement"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Retirement Calculator"
+        },
+        "https://smartasset.com/retirement/retirement-taxes": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:44dc39b8b023632e250a0de5ae4e16698e628f40edab15924c27e65aacce42c4",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 21,
+          "relevance_hits": [
+            "calculator",
+            "retirement",
+            "tax",
+            "taxes"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Retirement Tax Calculator"
+        },
+        "https://smartasset.com/retirement/s/retirement-tax": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:3c8cd0b9868004f638728fe40baf36c916d6298c612621de6bc0c244d236de91",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 54,
+          "relevance_hits": [
+            "retirement",
+            "tax"
+          ],
+          "section": "Content Guides",
+          "status": "pending",
+          "title": "Retirement Tax"
+        },
+        "https://smartasset.com/retirement/social-security-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:64258950a98630a41bf15af73344d345560852f375cd00bb21aab49f7be4774b",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 19,
+          "relevance_hits": [
+            "calculator",
+            "retirement"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Social Security Calculator"
+        },
+        "https://smartasset.com/student-loans/student-loan-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:e552974be2f5bfe51b7213da414435d11440d8a46eb4c1bc15014cbf222a82fc",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 42,
+          "relevance_hits": [
+            "calculator",
+            "loan",
+            "loans"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Student Loan Calculator"
+        },
+        "https://smartasset.com/taxes/articles": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:45775aa3fe9cfb94461cece0caf34aab3e6be76e653c7cf49215daf1541ece5e",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "page",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 43,
+          "relevance_hits": [
+            "taxes"
+          ],
+          "section": "Content Guides",
+          "status": "pending",
+          "title": "Taxes"
+        },
+        "https://smartasset.com/taxes/income-taxes": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:21b3daeebb4860fc8c5d624c38eb1cb00134349a21da026cffb96599fa09ffb0",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 28,
+          "relevance_hits": [
+            "calculator",
+            "tax",
+            "taxes"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Income Tax Calculator"
+        },
+        "https://smartasset.com/taxes/paycheck-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:0e17d011e4ef7d125174f52e33e85ee08998373af56e4b581445fcc7abdcc474",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 29,
+          "relevance_hits": [
+            "calculator",
+            "taxes"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Paycheck Calculator"
+        },
+        "https://smartasset.com/taxes/tax-return-calculator": {
+          "change_reason": "new-in-llms",
+          "desc": "",
+          "fingerprint": "sha256:e36fe1249437f4699e183a3b0893866118cb71dc614d486b1737dec4b2432c79",
+          "first_seen": "2026-11-28",
+          "generator": "curated",
+          "kind": "tool",
+          "last_seen": "2026-11-28",
+          "llms_full_excerpt": "",
+          "rank": 30,
+          "relevance_hits": [
+            "calculator",
+            "tax",
+            "taxes"
+          ],
+          "section": "Calculators & Tools",
+          "status": "pending",
+          "title": "Tax Return Calculator"
+        }
+      },
       "top10_urls": [
         "https://smartasset.com/about",
         "https://smartasset.com/press",
@@ -187,8 +1858,9 @@
       "llms_hash": "",
       "llms_link_count": 0,
       "name": "The Calculator Site",
+      "pages": {},
       "top10_urls": []
     }
   },
-  "version": 1
+  "version": 2
 }
