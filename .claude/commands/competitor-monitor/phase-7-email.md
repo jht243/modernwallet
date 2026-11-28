@@ -63,6 +63,9 @@ Use these EXACT headings (include a section even if empty — "None this run"). 
 - <Competitor>: Δ <delta> on-niche (<n> new) — e.g. "Markovate: +2 (2 new)"
 - Chart refreshed → `reports/competitor-monitor/baseline-<today>.md`
 
+## AI Positioning Shifts (llms.txt)
+<paste the summary from `reports/competitor-monitor/llms-shifts-<TODAY>.md` — new competitor `/llms.txt` or `/llms-full.txt` launches, top-10 promotions, new `vs`/comparison targets, or "None this run">
+
 ## IndexNow
 <URLs submitted, or "skipped — failure / no-changes">
 ```

@@ -48,6 +48,18 @@ Startup returns a fresh `runId` after verification; pass it via `--run-id` to th
 **Complete instructions and rule application:** Before substantive content planning, writing, audit or publication, follow `.claude/commands/_workflow-checkpoints.md`. Use `.claude/tools/workflow-preflight.py` to deliver the current phase and required contracts in complete bounded chunks, then pass its completeness/freshness check. The existing chart reviewer and independent Phase 4 reviewer must audit application with artifact evidence, including source provenance, local exclusions, visible attribution, intent-based takeaways and consistent tested labels. Follow the sibling `_rendered-page-audit.md`: finish central source research before the preparation PASS; audit the complete rendered pages after all template/affiliate/link changes, block inherited contradictions affecting the answer, and verify exact reviewed output live with `rendered-audit.py` before closing deployment and measurement records. Install that contract and helper with the checkpoint dependencies. A read-only reviewer may write internal evidence receipts without editing content. Delivery receipts are not proof of understanding or an audit PASS. Keep existing phases and the sole Phase 0 human gate. Global routines resolve/install the sibling shared checkpoint contract and helper into the active project while preserving local rules.
 <!-- /workflow-checkpoints-v1 -->
 
+<!-- competitor-llms-intel-v1 -->
+**Competitor `/llms.txt` & `/llms-full.txt` intelligence (additive — keeps full sitemap/blog monitoring intact):** Immediately after running `scraper.py` in STEP 1, also run:
+```bash
+python3 scripts/competitor_monitor/llms_intel.py scan \
+  --out "reports/competitor-monitor/llms-shifts-$TODAY.json" \
+  --enrich-candidates "reports/competitor-monitor/candidates-$TODAY.json"
+```
+- This NEVER drops or reduces normal sitemap/blog candidates. It annotates matching candidates with untrusted competitor positioning context (`in_llms_txt`, `llms_rank`, `llms_pitch`, `llms_full_excerpt`) so `/mindmap-pass` writers can directly counter competitor claims with primary-sourced evidence, and records competitor AI-positioning shifts (new `/llms.txt` or `/llms-full.txt` launches, top-10 promotions, new `vs`/`compare`/`alternative` targets, and `/llms-full.txt` claim edits) in `reports/competitor-monitor/llms-ledger.json` + `llms-shifts-$TODAY.md`.
+- Include the `llms-shifts-$TODAY.md` summary under `## AI Positioning Shifts (llms.txt)` in the run email digest, and commit `reports/competitor-monitor/llms-ledger.json` alongside the main competitor ledger.
+<!-- /competitor-llms-intel-v1 -->
+
+
 
 > **‼️ AUTONOMOUS.** No human checkpoint. Never print "Approve?". Nothing new → commit the ledger, exit 0 silently.
 > Run `.claude/scripts/land-run.sh mark` FIRST, before any commit.
