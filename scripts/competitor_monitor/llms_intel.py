@@ -1,33 +1,27 @@
 #!/usr/bin/env python3
 """
-Competitor /llms.txt & /llms-full.txt Intelligence Layer.
+Competitor /llms.txt & /llms-full.txt Intelligence + Persistent Queue Engine.
 
 Companion to scripts/competitor_monitor/scraper.py. Pure Python stdlib,
 zero LLM spend, portable across every fleet repo and competitors.json schema.
 
-What it does:
-  1. Probes /llms.txt and /llms-full.txt for every enabled competitor in
-     scripts/competitor_monitor/competitors.json (concurrently, fast timeouts,
-     rejecting HTML soft-404s and classifying curated vs. auto-generated files).
-  2. Diffs against reports/competitor-monitor/llms-ledger.json to detect:
-       - New /llms.txt or /llms-full.txt launches
-       - Newly added or top-10 promoted pages in curated /llms.txt files
-       - New vs / compare / alternative targets pushed to AI engines
-       - Content/claim edits in /llms-full.txt
-       - Direct mentions of our own site domain/brand (optional --our-domain)
-  3. Optionally annotates matching candidates in scraper.py's candidates JSON
-     (--enrich-candidates) with untrusted competitor positioning context
-     (in_llms_txt, llms_rank, llms_pitch, llms_full_excerpt) WITHOUT dropping
-     or altering any normal sitemap/blog candidates.
-  4. Writes a crisp executive Markdown summary for the Competitor Monitor
-     email digest ("AI Positioning Shifts (llms.txt)").
-
-Usage:
-  python3 scripts/competitor_monitor/llms_intel.py scan \\
-      --out reports/competitor-monitor/llms-shifts-YYYY-MM-DD.json \\
-      [--out-md reports/competitor-monitor/llms-shifts-YYYY-MM-DD.md] \\
-      [--enrich-candidates reports/competitor-monitor/candidates-YYYY-MM-DD.json] \\
-      [--our-domain layer3labs.io] [--dry-run]
+Queue & Fingerprint Lifecycle (in reports/competitor-monitor/llms-ledger.json):
+  - Every on-niche page discovered in a competitor's /llms.txt gets a per-URL
+    record in `competitors[host]["pages"][url]`.
+  - New URLs (or previously `done` URLs whose /llms.txt pitch, section, or
+    /llms-full.txt excerpt fingerprint changed!) enter `status = "pending"`.
+  - Off-niche URLs (matching niche.exclude or missing niche.include when a
+    niche filter is configured) are recorded as `skipped-off-niche`.
+  - Each `scan` run emits up to `--cap N` (default 20) `pending` candidates
+    (prioritizing comparisons and curated top-10 items first), while keeping
+    ALL remaining `pending` items safely queued in `llms-ledger.json` for the
+    next run so nothing is ever lost.
+  - `record --dispositions <json>` marks the processed batch items `done` with
+    their `processed_fingerprint` (so unchanged items are skipped next time,
+    while any future /llms.txt or /llms-full.txt edit automatically flips them
+    back to `pending`), leaving unprocessed `pending` queue items untouched.
+  - `--force-all` (test mode) temporarily bypasses the unchanged-fingerprint
+    skip so a full batch can be pulled on demand.
 """
 from __future__ import annotations
 
@@ -36,7 +30,6 @@ import hashlib
 import json
 import re
 import ssl
-import sys
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor, as_completed
@@ -54,9 +47,13 @@ MAX_WORKERS = 16
 MAX_LLMS_BYTES = 400_000
 MAX_FULL_BYTES = 300_000
 
+TOOL_RE = re.compile(r"\b(calculator|calculate|tool|assessment|quiz|configurator|estimator|simulator|checker|generator)\b", re.I)
 COMP_RE = re.compile(
     r"(?:\b(?:vs|versus|compare|comparison|alternative|alternatives|compared)\b|-vs-)",
     re.I,
+)
+NON_ARTICLE_RE = re.compile(
+    r"(?i)(?:/(?:tag|tags|category|categories|author|authors|page|cart|checkout|account|login|register|wp-json|wp-content|wp-admin|feed|rss|privacy-policy|terms-of-service|terms|cookie-policy|contact|contact-us|careers|jobs|about|about-us|portfolio|case-studies|testimonials|reviews|sitemap|our-focus|team|leadership|press|newsroom)(?:/|$))"
 )
 
 
@@ -70,13 +67,38 @@ def canonical_url(url: str) -> str:
     return urllib.parse.urlunsplit(((p.scheme or "https").lower(), p.netloc.lower(), p.path.rstrip("/"), "", ""))
 
 
-def load_roster() -> list[dict]:
+def is_utility_url(url: str) -> bool:
+    p = urllib.parse.urlsplit(url)
+    path = (p.path or "").rstrip("/")
+    if not path or path == "/":
+        return True
+    return bool(NON_ARTICLE_RE.search(path))
+
+
+def classify_kind(url: str, title: str, desc: str = "") -> str:
+    blob = f"{url} {title} {desc}"
+    if TOOL_RE.search(blob):
+        return "tool"
+    if COMP_RE.search(blob):
+        return "comparison"
+    return "page"
+
+
+def load_roster_and_niche() -> tuple[list[dict], re.Pattern | None, re.Pattern | None]:
     if not ROSTER_FILE.is_file():
-        return []
+        return [], None, None
     data = json.loads(ROSTER_FILE.read_text(encoding="utf-8", errors="replace"))
     raw = data if isinstance(data, list) else (
         data.get("competitors") or data.get("sites") or data.get("roster") or []
     )
+    inc_re = exc_re = None
+    if isinstance(data, dict) and isinstance(data.get("niche"), dict):
+        niche = data["niche"]
+        if niche.get("include"):
+            inc_re = re.compile(r"(?i)\b(" + "|".join(re.escape(t) for t in niche["include"]) + r")\b")
+        if niche.get("exclude"):
+            exc_re = re.compile(r"(?i)\b(" + "|".join(re.escape(t) for t in niche["exclude"]) + r")\b")
+
     out = []
     seen = set()
     for c in raw:
@@ -102,7 +124,18 @@ def load_roster() -> list[dict]:
         if host and host not in seen:
             seen.add(host)
             out.append({"name": name or host, "host": host})
-    return out
+    return out, inc_re, exc_re
+
+
+def check_relevance(url: str, title: str, desc: str, section: str, inc_re, exc_re) -> tuple[bool, list[str]]:
+    url_path = urllib.parse.urlsplit(url).path.replace("-", " ").replace("/", " ")
+    blob = f"{url_path} {title} {desc} {section}"
+    if exc_re and exc_re.search(blob):
+        return False, []
+    if inc_re:
+        hits = sorted({m.group(0).lower() for m in inc_re.finditer(blob)})
+        return bool(hits), hits
+    return True, []
 
 
 def is_real_llms(body: str, content_type: str) -> bool:
@@ -144,6 +177,7 @@ def parse_llms(text: str, host: str) -> dict:
     current_section = ""
     links = []
     comparisons = []
+    seen_urls = set()
 
     for ln in lines:
         if ln.startswith("## "):
@@ -151,18 +185,22 @@ def parse_llms(text: str, host: str) -> dict:
             if len(sections) < 15:
                 sections.append(current_section)
             continue
-        m = re.search(r"\[([^\]]{2,160})\]\((https?://[^\s\)]+|[^\s\)]+\.md)\)(?:\s*[:\-–—]\s*(.*))?", ln)
+        m = re.search(r"\[([^\]]{2,180})\]\((https?://[^\s\)]+|[^\s\)]+\.md)\)(?:\s*[:\-–—]\s*(.*))?", ln)
         if m:
             title = m.group(1).strip()
             raw_url = m.group(2).strip()
             if not raw_url.startswith("http"):
                 raw_url = f"https://{raw_url.lstrip('/')}" if "." in raw_url.split("/")[0] else f"https://{host}/{raw_url.lstrip('/')}"
-            desc = (m.group(3) or "").strip()[:220]
+            cu = canonical_url(raw_url)
+            if not cu or cu in seen_urls:
+                continue
+            seen_urls.add(cu)
+            desc = (m.group(3) or "").strip()[:260]
             rec = {
                 "rank": len(links) + 1,
                 "section": current_section,
                 "title": title,
-                "url": canonical_url(raw_url),
+                "url": cu,
                 "desc": desc,
             }
             links.append(rec)
@@ -177,8 +215,8 @@ def parse_llms(text: str, host: str) -> dict:
         "summary": summary[:300],
         "sections": sections,
         "link_count": len(links),
-        "links": links[:250],
-        "comparisons": comparisons[:80],
+        "links": links[:400],
+        "comparisons": comparisons[:100],
     }
 
 
@@ -241,10 +279,11 @@ def load_ledger() -> dict:
             return json.loads(LEDGER_FILE.read_text(encoding="utf-8", errors="replace"))
         except Exception:
             pass
-    return {"version": 1, "competitors": {}}
+    return {"version": 2, "competitors": {}}
 
 
 def save_ledger(ledger: dict) -> None:
+    ledger["version"] = 2
     LEDGER_FILE.parent.mkdir(parents=True, exist_ok=True)
     LEDGER_FILE.write_text(json.dumps(ledger, indent=2, sort_keys=True) + "\n", encoding="utf-8")
 
@@ -259,9 +298,14 @@ def extract_full_excerpt(full_raw: str, url: str, title: str) -> str:
         idx = full_raw.lower().find(needle.lower())
         if idx != -1:
             start = max(0, idx - 120)
-            snippet = " ".join(full_raw[start:idx + 680].split())
-            return snippet[:600]
+            snippet = " ".join(full_raw[start:idx + 720].split())
+            return snippet[:650]
     return ""
+
+
+def compute_item_fingerprint(link: dict, excerpt: str) -> str:
+    payload = f"{link.get('title','')}|{link.get('desc','')}|{link.get('section','')}|{excerpt}"
+    return sha256_text(payload)
 
 
 def enrich_candidates_file(cand_path: Path, scan_by_host: dict[str, dict]) -> int:
@@ -307,38 +351,34 @@ def build_markdown(report: dict) -> str:
             f"Scanned **{report['competitors_scanned']}** competitors: "
             f"**{report['with_llms_txt']}** publish `/llms.txt` "
             f"(**{report['curated_llms_txt']}** curated) and "
-            f"**{report['with_llms_full_txt']}** publish `/llms-full.txt`."
+            f"**{report['with_llms_full_txt']}** publish `/llms-full.txt`. "
+            f"Selected **{report['selected_count']}** candidate(s) this run; "
+            f"**{report['queued_remaining_count']}** remain queued in `llms-ledger.json` for next run."
         ),
         "",
     ]
-    shifts = report["shifts"]
-    if report["seeded_first_run"]:
-        lines.append(
-            f"- Baseline seeded for **{report['seeded_first_run']}** competitor(s) this run; "
-            "future runs will flag new launches, top-10 promotions, new `vs`/comparison targets, and `/llms-full.txt` claim edits."
-        )
     if report["brand_alerts"]:
-        lines.append("")
         lines.append("### Brand Mention Alerts")
         for a in report["brand_alerts"]:
             lines.append(f"- **{a['name']}** (`{a['host']}`) mentions `{', '.join(a['terms'])}` in its AI positioning files.")
-    if shifts:
         lines.append("")
+    if report["shifts"]:
         lines.append("### Detected Positioning Moves")
-        for s in shifts[:25]:
+        for s in report["shifts"][:25]:
             lines.append(f"- **{s['name']}** (`{s['host']}`): {s['summary']}")
             for u in s.get("new_comparisons", [])[:4]:
                 lines.append(f"  - New comparison pushed to AI: {u['title']} ({u['url']})")
             for u in s.get("top10_promoted", [])[:3]:
                 lines.append(f"  - Promoted into top 10 (#{u['rank']}): {u['title']} ({u['url']})")
-    elif not report["seeded_first_run"]:
-        lines.append("- None this run (no competitor changed `/llms.txt` or `/llms-full.txt`).")
+    else:
+        lines.append("- No new `/llms.txt` structural shifts since last check.")
     return "\n".join(lines) + "\n"
 
 
 def cmd_scan(args) -> int:
     today = args.today or date.today().isoformat()
-    roster = load_roster()
+    cap = args.cap
+    roster, inc_re, exc_re = load_roster_and_niche()
     if not roster:
         print("llms_intel: no enabled competitors in competitors.json")
         return 0
@@ -346,8 +386,7 @@ def cmd_scan(args) -> int:
     our_terms = []
     if args.our_domain:
         d = args.our_domain.strip().lower().removeprefix("https://").removeprefix("http://").strip("/")
-        our_terms.append(d)
-        our_terms.append(d.removeprefix("www."))
+        our_terms.extend([d, d.removeprefix("www.")])
         stem = d.removeprefix("www.").split(".")[0]
         if len(stem) >= 4:
             our_terms.append(stem)
@@ -364,8 +403,8 @@ def cmd_scan(args) -> int:
 
     shifts = []
     brand_alerts = []
-    seeded_count = 0
     scan_by_host = {}
+    all_pending = []
 
     for r in results:
         host = r["host"]
@@ -377,25 +416,21 @@ def cmd_scan(args) -> int:
         if r["brand_mentions"]:
             brand_alerts.append({"name": r["name"], "host": host, "terms": r["brand_mentions"]})
 
-        prev = prev_comps.get(host)
-        cur_links_by_url = {x["url"]: x for x in (llms["links"] if llms else [])}
+        prev = prev_comps.get(host) or {}
+        pages_ledger = prev.get("pages") if isinstance(prev.get("pages"), dict) else {}
         cur_comps_by_url = {x["url"]: x for x in (llms["comparisons"] if llms else [])}
 
-        if prev is None:
-            if llms or full:
-                seeded_count += 1
-        else:
+        # Detect competitor-level shifts
+        if prev:
             events = []
             new_comps = []
             top10_promoted = []
-
             if llms and not prev.get("has_llms"):
                 events.append(f"launched `/llms.txt` ({llms['generator']}, {llms['link_count']} links)")
             if full and not prev.get("has_full"):
                 events.append(f"launched `/llms-full.txt` ({max(1, full['bytes']//1024)} KB)")
             elif full and prev.get("full_hash") and full["hash"] != prev.get("full_hash"):
                 events.append("updated claims/content in `/llms-full.txt`")
-
             if llms and prev.get("has_llms"):
                 prev_comp_urls = set(prev.get("comparison_urls", []))
                 for u, rec in cur_comps_by_url.items():
@@ -403,7 +438,6 @@ def cmd_scan(args) -> int:
                         new_comps.append({"title": rec["title"], "url": u, "rank": rec["rank"]})
                 if new_comps:
                     events.append(f"added {len(new_comps)} new `vs`/comparison target(s) in `/llms.txt`")
-
                 if llms["generator"] == "curated":
                     prev_top10 = set(prev.get("top10_urls", []))
                     for rec in llms["links"][:10]:
@@ -411,7 +445,6 @@ def cmd_scan(args) -> int:
                             top10_promoted.append({"title": rec["title"], "url": rec["url"], "rank": rec["rank"]})
                     if top10_promoted:
                         events.append(f"promoted {len(top10_promoted)} page(s) into top 10 of curated `/llms.txt`")
-
             if events:
                 shifts.append({
                     "name": r["name"],
@@ -420,6 +453,87 @@ def cmd_scan(args) -> int:
                     "summary": "; ".join(events),
                     "new_comparisons": new_comps[:20],
                     "top10_promoted": top10_promoted[:10],
+                })
+
+        # Update per-URL persistent queue from live /llms.txt
+        if llms:
+            for link in llms["links"]:
+                u = link["url"]
+                if is_utility_url(u):
+                    continue
+                excerpt = extract_full_excerpt(r.get("_full_raw", ""), u, link["title"])
+                fp = compute_item_fingerprint(link, excerpt)
+                kind = classify_kind(u, link["title"], link["desc"])
+                on_niche, hits = check_relevance(u, link["title"], link["desc"], link["section"], inc_re, exc_re)
+                existing = pages_ledger.get(u)
+
+                if not on_niche:
+                    pages_ledger[u] = {
+                        "title": link["title"],
+                        "kind": kind,
+                        "rank": link["rank"],
+                        "section": link["section"],
+                        "fingerprint": fp,
+                        "status": "skipped-off-niche",
+                        "last_seen": today,
+                    }
+                    continue
+
+                # Determine whether item should be queued as 'pending':
+                # - Never seen before -> pending
+                # - Already 'pending' -> stays pending
+                # - Previously 'done', AND (--force-all OR fingerprint changed!) -> flips back to pending!
+                prev_status = existing.get("status") if isinstance(existing, dict) else None
+                prev_proc_fp = existing.get("processed_fingerprint", "") if isinstance(existing, dict) else ""
+                reason = "new-in-llms"
+                if args.force_all:
+                    status = "pending"
+                    reason = "forced-full-scan" if prev_status == "done" else "new-in-llms"
+                elif prev_status == "pending" or existing is None:
+                    status = "pending"
+                    reason = existing.get("change_reason", "new-in-llms") if isinstance(existing, dict) else "new-in-llms"
+                elif prev_status == "done" and fp != prev_proc_fp:
+                    status = "pending"
+                    reason = "llms-claims-updated"
+                else:
+                    status = "done"
+                    reason = "unchanged"
+
+                rec_entry = {
+                    **(existing if isinstance(existing, dict) else {}),
+                    "title": link["title"],
+                    "desc": link["desc"],
+                    "section": link["section"],
+                    "rank": link["rank"],
+                    "kind": kind,
+                    "generator": llms["generator"],
+                    "fingerprint": fp,
+                    "llms_full_excerpt": excerpt,
+                    "relevance_hits": hits,
+                    "status": status,
+                    "change_reason": reason,
+                    "first_seen": (existing or {}).get("first_seen", today) if isinstance(existing, dict) else today,
+                    "last_seen": today,
+                }
+                pages_ledger[u] = rec_entry
+
+        # Collect all currently pending items across this competitor (including queued carry-overs)
+        for u, pg in pages_ledger.items():
+            if pg.get("status") == "pending":
+                all_pending.append({
+                    "competitor": host,
+                    "competitor_name": r["name"],
+                    "url": u,
+                    "title": pg.get("title", ""),
+                    "kind": pg.get("kind", "page"),
+                    "change": pg.get("change_reason", "new-in-llms"),
+                    "llms_generator": pg.get("generator", "curated"),
+                    "llms_rank": pg.get("rank", 999),
+                    "llms_section": pg.get("section", ""),
+                    "llms_pitch": pg.get("desc", ""),
+                    "llms_full_excerpt": pg.get("llms_full_excerpt", ""),
+                    "fingerprint": pg.get("fingerprint", ""),
+                    "relevance_hits": pg.get("relevance_hits", []),
                 })
 
         prev_comps[host] = {
@@ -434,7 +548,22 @@ def cmd_scan(args) -> int:
             "has_full": bool(full),
             "full_hash": full["hash"] if full else "",
             "full_bytes": full["bytes"] if full else 0,
+            "pages": pages_ledger,
         }
+
+    # Priority sort:
+    # 1) Comparisons & tools first
+    # 2) Curated /llms.txt before auto-generated Yoast/RankMath
+    # 3) Higher /llms.txt rank (top of file = highest competitor priority)
+    def sort_key(item: dict):
+        kind_prio = 0 if item["kind"] == "comparison" else (1 if item["kind"] == "tool" else 2)
+        cur_prio = 0 if item["llms_generator"] == "curated" else 1
+        has_full = 0 if item.get("llms_full_excerpt") else 1
+        return (kind_prio, cur_prio, has_full, item["llms_rank"], item["competitor"], item["url"])
+
+    all_pending.sort(key=sort_key)
+    selected = all_pending[:cap] if cap and cap > 0 else all_pending
+    overflow = all_pending[len(selected):]
 
     enriched_candidates = 0
     if args.enrich_candidates and not args.dry_run:
@@ -442,26 +571,22 @@ def cmd_scan(args) -> int:
 
     report = {
         "generated": today,
+        "cap": cap,
+        "force_all": bool(args.force_all),
         "competitors_scanned": len(results),
         "with_llms_txt": sum(1 for r in results if r["llms"]),
         "curated_llms_txt": sum(1 for r in results if r["llms"] and r["llms"]["generator"] == "curated"),
         "with_llms_full_txt": sum(1 for r in results if r["llms_full"]),
-        "seeded_first_run": seeded_count,
+        "total_pending_in_queue": len(all_pending),
+        "selected_count": len(selected),
+        "queued_remaining_count": len(overflow),
         "enriched_candidates": enriched_candidates,
         "brand_alerts": brand_alerts,
         "shifts": shifts,
-        "competitors": [
-            {
-                "name": r["name"],
-                "host": r["host"],
-                "has_llms_txt": bool(r["llms"]),
-                "generator": r["llms"]["generator"] if r["llms"] else "",
-                "link_count": r["llms"]["link_count"] if r["llms"] else 0,
-                "comparison_count": len(r["llms"]["comparisons"]) if r["llms"] else 0,
-                "has_llms_full_txt": bool(r["llms_full"]),
-                "llms_full_bytes": r["llms_full"]["bytes"] if r["llms_full"] else 0,
-            }
-            for r in results
+        "selected_candidates": selected,
+        "queued_for_next_run_preview": [
+            {"competitor": x["competitor_name"], "kind": x["kind"], "rank": x["llms_rank"], "title": x["title"], "url": x["url"]}
+            for x in overflow[:50]
         ],
     }
     md = build_markdown(report)
@@ -469,12 +594,12 @@ def cmd_scan(args) -> int:
     print(
         f"llms_intel: scanned={report['competitors_scanned']} "
         f"llms_txt={report['with_llms_txt']} (curated={report['curated_llms_txt']}) "
-        f"llms_full={report['with_llms_full_txt']} shifts={len(shifts)} "
-        f"seeded={seeded_count} enriched_candidates={enriched_candidates}"
+        f"llms_full={report['with_llms_full_txt']} | "
+        f"queue_total={len(all_pending)} selected={len(selected)} "
+        f"queued_for_next_run={len(overflow)}"
     )
 
     if args.dry_run:
-        print("\n" + md)
         return 0
 
     save_ledger(ledger)
@@ -483,21 +608,58 @@ def cmd_scan(args) -> int:
     out_json.parent.mkdir(parents=True, exist_ok=True)
     out_json.write_text(json.dumps(report, indent=2) + "\n", encoding="utf-8")
     out_md.write_text(md, encoding="utf-8")
-    print(f"llms_intel: wrote {out_json} and {out_md}")
+    print(f"llms_intel: wrote {out_json} and {out_md} (ledger updated: {LEDGER_FILE.relative_to(ROOT)})")
+    return 0
+
+
+def cmd_record(args) -> int:
+    today = args.today or date.today().isoformat()
+    raw = json.loads(Path(args.dispositions).read_text(encoding="utf-8"))
+    dispo_map = raw.get("dispositions", raw)
+    ledger = load_ledger()
+    recorded = 0
+    remaining_pending = 0
+    for comp in ledger.get("competitors", {}).values():
+        pages = comp.get("pages", {})
+        for u, pg in pages.items():
+            if u in dispo_map:
+                d = dispo_map[u] if isinstance(dispo_map[u], dict) else {"disposition": str(dispo_map[u])}
+                pg["status"] = "done"
+                pg["disposition"] = d.get("disposition", "skipped-low-value")
+                pg["our_url"] = d.get("our_url", "")
+                pg["reason"] = d.get("reason", "")
+                pg["acted_date"] = today
+                pg["processed_fingerprint"] = pg.get("fingerprint", "")
+                recorded += 1
+            elif pg.get("status") == "pending":
+                remaining_pending += 1
+    if not args.dry_run:
+        save_ledger(ledger)
+    print(f"llms_intel record: marked {recorded} item(s) done; {remaining_pending} item(s) remain queued as pending for next run.")
     return 0
 
 
 def main() -> int:
-    p = argparse.ArgumentParser(description="Competitor /llms.txt & /llms-full.txt monitor")
+    p = argparse.ArgumentParser(description="Competitor /llms.txt & /llms-full.txt queue monitor")
     sub = p.add_subparsers(dest="cmd", required=True)
-    sc = sub.add_parser("scan", help="probe competitors for /llms.txt & /llms-full.txt and diff against ledger")
-    sc.add_argument("--out", help="JSON report output path")
+
+    sc = sub.add_parser("scan", help="probe competitors, update persistent queue, and emit up to --cap items")
+    sc.add_argument("--out", help="JSON report + selected candidates output path")
     sc.add_argument("--out-md", help="Markdown summary output path")
-    sc.add_argument("--enrich-candidates", help="Optional scraper.py candidates JSON to annotate with llms.txt context")
-    sc.add_argument("--our-domain", help="Our site domain to flag brand mentions in competitor llms.txt")
+    sc.add_argument("--cap", type=int, default=20, help="Max pending items to emit this run (remainders stay pending in queue)")
+    sc.add_argument("--force-all", action="store_true", help="Test flag: ignore prior processed fingerprints and queue all on-niche items")
+    sc.add_argument("--enrich-candidates", help="Optional scraper.py candidates JSON to annotate")
+    sc.add_argument("--our-domain", help="Our site domain to flag brand mentions")
     sc.add_argument("--today", help="Override YYYY-MM-DD date")
-    sc.add_argument("--dry-run", action="store_true", help="Print findings without writing ledger or reports")
+    sc.add_argument("--dry-run", action="store_true")
     sc.set_defaults(func=cmd_scan)
+
+    rc = sub.add_parser("record", help="record Mindmap dispositions for processed batch, preserving remaining pending queue")
+    rc.add_argument("--dispositions", required=True, help="JSON {url: {disposition, our_url, reason}}")
+    rc.add_argument("--today", help="Override YYYY-MM-DD date")
+    rc.add_argument("--dry-run", action="store_true")
+    rc.set_defaults(func=cmd_record)
+
     args = p.parse_args()
     return args.func(args)
 
