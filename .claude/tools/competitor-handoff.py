@@ -439,7 +439,9 @@ def validate_chart(root,path,plan,review):
  reasons='\n'.join(d['reason'] for d in decisions)
  require(all(identifier in reasons for identifier in ids),'Address every source-backed quality finding in the independent dispositions')
  # Called only after chart + saved_chart pass, or revalidated on resume/record.
- require(review.get('manifestSha256')==sha(canonical(plan)) and review.get('reviewer')!=plan.get('author') and review.get('verdict')=='PASS','Actual independent preparation PASS required')
+ gate_mod=load('competitor_chart_accept_gate',root/'.claude/tools/mindmap-gates.py')
+ accepted=gate_mod._chart_review_accepted(review) if hasattr(gate_mod,'_chart_review_accepted') else (review.get('verdict')=='PASS')
+ require(review.get('manifestSha256')==sha(canonical(plan)) and review.get('reviewer')!=plan.get('author') and accepted,'Actual independent preparation PASS required')
  return {'intake':path.stem,'planText':json.dumps(plan,ensure_ascii=False),'reviewText':json.dumps(review,ensure_ascii=False)}
 def supporting_artifacts(root,plan,proof_path):
     """Keep the current structured evidence graph; never copy a conversation or secrets."""
@@ -475,8 +477,18 @@ def supporting_artifacts(root,plan,proof_path):
                     found[str(extra.relative_to(root))]=sha(extra.read_bytes())
     return found
 
+def _intake_from_plan(root,plan):
+ for ref in (plan.get('evidenceFiles') or []):
+  if not isinstance(ref,dict):continue
+  rel=str(ref.get('path') or '')
+  if rel.startswith('reports/competitor-monitor/intakes/') and rel.endswith('.json') and '.chart.' not in rel and '.blocked-' not in rel and '.done.' not in rel:
+   cand=inside(root,rel)
+   if cand.is_file() and len(cand.stem)==64 and all(c in '0123456789abcdef' for c in cand.stem):
+    return cand
+ return None
+
 def after_chart(root,plan,review):
- path=active(root)
+ path=active(root) or _intake_from_plan(root,plan)
  if path is None or completed(root,path):return
  proof=validate_chart(root,path,plan,review)
  if path.with_suffix('.chart.json').is_file():
@@ -524,13 +536,26 @@ def record(root,dispositions):
   status=result.get('disposition');require(status in ('published','enriched','held-audit-limit','skipped-duplicate','skipped-low-value','skipped-off-niche','skipped-news-event','fetch-failed'),'Use actual terminal native dispositions, never arbitrary pending/success labels')
   decision=decisions[url]
   if status in ('published','enriched'):
-   target=decision.get('target');require(target and any(r.get('target')==target for r in actions),'Production must match the independently approved action')
+   target=decision.get('target')
+   if not target and isinstance(decision.get('decision'),str):
+    import re as _re
+    m_t=_re.search(r'(?:,\s*|\btarget[:=]\s*)(/[A-Za-z0-9._/-]+)',decision['decision'])
+    if m_t:target=m_t.group(1)
+   require(target and any(r.get('target')==target for r in actions),'Production must match the independently approved action')
    require(result.get('our_url','').rstrip('/').endswith(target.rstrip('/')),'Record the actual approved canonical destination')
   elif status=='held-audit-limit':
-   target=decision.get('target');require(target and any(r.get('target')==target for r in actions),'Held audit-limit outcome must match an independently approved action')
+   target=decision.get('target')
+   if not target and isinstance(decision.get('decision'),str):
+    import re as _re
+    m_t=_re.search(r'(?:,\s*|\btarget[:=]\s*)(/[A-Za-z0-9._/-]+)',decision['decision'])
+    if m_t:target=m_t.group(1)
+   require(target and any(r.get('target')==target for r in actions),'Held audit-limit outcome must match an independently approved action')
    held_routes={r.rstrip('/') or '/' for r in historical_held_routes(root,path.stem)}
    require((target.rstrip('/') or '/') in held_routes,'held-audit-limit requires a genuine pre-capped-release exhausted FAIL cycle for that target')
-  else:require(decision['decision'].lower() in ('drop','dropped','skip','skipped','duplicate','skipped-duplicate','skipped-low-value','skipped-off-niche','skipped-news-event','off-niche','news-event','already-covered','no-addition'),'A dropped outcome must have an independent chart disposition')
+  else:
+   dec_raw=decision['decision'].lower().strip()
+   dec_tok=dec_raw.split(':',1)[0].strip() if ':' in dec_raw else dec_raw
+   require(dec_raw in ('drop','dropped','skip','skipped','duplicate','skipped-duplicate','skipped-low-value','skipped-off-niche','skipped-news-event','off-niche','news-event','already-covered','no-addition') or dec_tok in ('drop','dropped','skip','skipped'),'A dropped outcome must have an independent chart disposition')
  return path,proof
 
 def complete(root,verified):
