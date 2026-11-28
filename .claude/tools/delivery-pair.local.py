@@ -49,7 +49,7 @@ def _expand_call_parts(part, through):
         return []
     if through is None:
         return [part]
-    if not isinstance(through, int) or through < part or through - part + 1 > 3:
+    if not isinstance(through, int) or through < part or through - part + 1 > 6:
         return []
     return list(range(part, through + 1))
 
@@ -145,7 +145,7 @@ def pair_message(directory, first, total):
     range_cmds = []
     cur = first
     while cur <= total and len(range_cmds) < 6:
-        end = min(cur + 2, total)
+        end = min(cur + 5, total)
         if end > cur:
             range_cmds.append(
                 f"python3 .claude/tools/workflow-delivery-serial.local.py --run-dir {qdir} --part {cur} --through {end}"
@@ -159,7 +159,7 @@ def pair_message(directory, first, total):
     numbers = list(range(first, min(first + span, total + 1))) if first < total else [first]
     commands = [f"python3 .claude/tools/workflow-delivery-serial.local.py --run-dir {qdir} --part {n}" for n in numbers]
     return (
-        "Request 4-6 parallel 3-part range calls in the SAME assistant message ("
+        "Request 4-6 parallel <=6-part range calls in the SAME assistant message ("
         + " | ".join(range_cmds)
         + "), or request these as separate Bash calls in the SAME assistant message: "
         + " | ".join(commands)
