@@ -1549,10 +1549,12 @@ def _find_route_commit_after(created_at, routes):
     head = _origin_main_head()
     if not head:
         return None
-    slugs = {r.strip('/').rsplit('/', 1)[-1] for r in routes if r.strip('/')}
+    normalized_routes = [r.strip('/') for r in routes if r and r.strip('/')]
+    slugs = {r.rsplit('/', 1)[-1] for r in normalized_routes}
     log = subprocess.run(['git', 'log', '--format=%H %cI', '-n', '30', head], capture_output=True, text=True)
     if log.returncode != 0:
         return None
+    candidates = []
     for line in log.stdout.splitlines():
         parts = line.strip().split(' ', 1)
         if len(parts) != 2:
@@ -1564,12 +1566,32 @@ def _find_route_commit_after(created_at, routes):
         except ValueError:
             continue
         diff = subprocess.run(['git', 'show', '--name-only', '--format=', sha], capture_output=True, text=True)
+        if diff.returncode != 0:
+            continue
         changed = [p for p in diff.stdout.splitlines() if p and not p.startswith('reports/') and not p.startswith('.claude/')]
         if not changed:
             continue
-        if not slugs or any(any(sl in p for sl in slugs) or p.startswith(('src/', 'app/', 'pages/', 'content/', 'data/', 'public/')) for p in changed):
+        if slugs and any(any(sl in p for sl in slugs) for p in changed):
             return sha
-    return None
+        if not slugs:
+            return sha
+        candidates.append((sha, changed))
+    search_gap_fallback = None
+    generic_fallback = None
+    needles = tuple(dict.fromkeys(normalized_routes + sorted(slugs)))
+    content_prefixes = ('src/', 'app/', 'pages/', 'content/', 'data/', 'public/')
+    for sha, changed in candidates:
+        patch = subprocess.run(['git', 'show', '--unified=0', '--format=%B', sha, '--', *changed], capture_output=True, text=True)
+        text = patch.stdout if patch.returncode == 0 else ''
+        if needles and any(n in text for n in needles):
+            return sha
+        if any(p.startswith(content_prefixes) for p in changed):
+            low_msg = text.splitlines()[0].lower() if text else ''
+            if search_gap_fallback is None and ('search gap' in low_msg or 'search-gap' in low_msg):
+                search_gap_fallback = sha
+            if generic_fallback is None:
+                generic_fallback = sha
+    return search_gap_fallback or generic_fallback
 
 
 def _harvest_canonical_jobs(swept_paths, created_at):

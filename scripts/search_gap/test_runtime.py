@@ -964,4 +964,30 @@ class SessionEndHookAndArchiveTests(unittest.TestCase):
         self.assertIn('reports/mindmap-pass/2026-11-28-search-gap.md', swept)
         self.assertNotIn('reports/search-gap/intake-current.json', swept)
 
+    def test_find_route_commit_after_prefers_matching_route_commit_over_newer_unrelated_content(self):
+        root = Path(self.tmp.name)
+        subprocess.run(['git', 'init', '-b', 'main', '-q', str(root)], check=True)
+        subprocess.run(['git', 'config', 'user.email', 'test@example.com'], cwd=root, check=True)
+        subprocess.run(['git', 'config', 'user.name', 'Test'], cwd=root, check=True)
+        (root / 'data').mkdir()
+        (root / 'data/guides-new.ts').write_text('export const guides = [];\n')
+        subprocess.run(['git', 'add', '.'], cwd=root, check=True)
+        subprocess.run(['git', 'commit', '-q', '-m', 'init', '--date', '2026-11-27T13:00:00Z'], cwd=root, check=True, env={**os.environ, 'GIT_COMMITTER_DATE': '2026-11-27T13:00:00Z'})
+        (root / 'data/guides-new.ts').write_text('export const guides = ["nexos-ai-explained"];\n')
+        subprocess.run(['git', 'add', '.'], cwd=root, check=True)
+        subprocess.run(['git', 'commit', '-q', '-m', 'Search gap: add nexos-ai-explained', '--date', '2026-11-27T15:00:00Z'], cwd=root, check=True, env={**os.environ, 'GIT_COMMITTER_DATE': '2026-11-27T15:00:00Z'})
+        sg_sha = subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=root, text=True).strip()
+        (root / 'data/alternatives.ts').write_text('export const alts = ["unrelated-tool"];\n')
+        subprocess.run(['git', 'add', '.'], cwd=root, check=True)
+        subprocess.run(['git', 'commit', '-q', '-m', 'alternatives-daily: unrelated-tool', '--date', '2026-11-27T15:30:00Z'], cwd=root, check=True, env={**os.environ, 'GIT_COMMITTER_DATE': '2026-11-27T15:30:00Z'})
+        subprocess.run(['git', 'update-ref', 'refs/remotes/origin/main', 'HEAD'], cwd=root, check=True)
+        created = worker.native.dt.datetime.fromisoformat('2026-11-27T14:00:00+00:00')
+        with patch.object(worker, '_origin_main_head', return_value=subprocess.check_output(['git', 'rev-parse', 'HEAD'], cwd=root, text=True).strip()):
+            old_cwd = os.getcwd()
+            try:
+                os.chdir(root)
+                self.assertEqual(worker._find_route_commit_after(created, ['/guides/nexos-ai-explained']), sg_sha)
+            finally:
+                os.chdir(old_cwd)
+
 if __name__=='__main__':unittest.main()
