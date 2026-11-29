@@ -1,0 +1,41 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Only Wave's $0 plan costs less.",
+   "problem": "QuickBooks Free ($0/mo, 1 user, 2 invoices a month) is also listed on QuickBooks' own page, so the claim (and 'lowest-priced plan with invoicing at 1 user' framing, and the QuickBooks row/section that list only Simple Start at $38 for 1 user) is incomplete/false. Page could not be read by fetch_page.py (502); confirmed twice via WebFetch.",
+   "fix": "Add QuickBooks Free with its 2-invoice cap to the row, 1-user list and QuickBooks section, and rewrite the sentence.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Wave Pro: card payments 2.9% + $0 per transaction",
+   "problem": "Wave's pricing page limits the 2.9% + $0 Pro rate to the first 10 cumulative transactions per monthly period; after that it is 2.9% + $0.60 (Amex 3.4% + $0.60). Stated without the limit it understates Wave Pro fees. Appears in the Wave section.",
+   "fix": "State: 'Pro: 2.9% + $0 on the first 10 card transactions a month, then 2.9% + $0.60.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Depth: prose fields total 1,414 words",
+   "problem": "Measured from source (intro + sections + still-better-fit + verdict + FAQ answers, links stripped, tables excluded) = 1,414 words, under the 1,500 floor for page type comparison. Rendered main text is 1,827 words only when table, headings and CTA text are counted. No check-depth script exists in the repo.",
+   "fix": "Add about 150 words of substantive content (e.g. Dubsado Premier at $525, HoneyBook Premium $109 unlimited team members, QuickBooks Free) and re-measure.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Dubsado is the lowest-priced option from 2 users up",
+   "problem": "Ignores Wave Starter $0 and QuickBooks Free $0, neither of which is in the 3- or 10-user lists; 'FreshBooks and QuickBooks cost more at most sizes' is also loose (FreshBooks Plus is $48 below Bonsai at 10 users).",
+   "fix": "Qualify as 'among plans with per-user or team pricing' and fix the FreshBooks wording.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "HoneyBook does not publish a price for a third team member",
+   "problem": "HoneyBook's page lists Premium at $109/month billed yearly with unlimited team members, so a 3-user price is published. The claim in the HoneyBook section, chooseSection and FAQ is wrong.",
+   "fix": "Add HoneyBook Premium $109 (unlimited team members) as the 3 and 10 user option and correct the FAQ.",
+   "hard_blocker": true
+  }
+ ]
+}

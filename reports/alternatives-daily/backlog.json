@@ -6108,10 +6108,24 @@
           "at": "2026-11-29T16:39:11+00:00",
           "status": "in_progress",
           "note": "claimed for 2026-11-29"
+        },
+        {
+          "at": "2026-11-29T16:48:40+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        },
+        {
+          "at": "2026-11-29T16:52:13+00:00",
+          "status": "in_progress",
+          "note": "audited, findings fixed",
+          "fields": [
+            "slug",
+            "writer"
+          ]
         }
       ],
       "status": "in_progress",
-      "updatedAt": "2026-11-29T16:39:11+00:00",
+      "updatedAt": "2026-11-29T16:52:13+00:00",
       "precheck": {
         "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://www.bill.com/pricing",
@@ -6119,7 +6133,72 @@
       },
       "claimedOn": "2026-11-29",
       "attempts": 1,
-      "lastNextAt": "2026-11-29T16:39:11+00:00"
+      "lastNextAt": "2026-11-29T16:39:11+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "The BILL pricing page we read does not list ACH fees",
+            "problem": "BILL's pricing page has a 'Transaction and other fees' table: ACH/ePayment $0.59 per payment, check $1.99, plus other fees. The break-even counterexample (68 payments, 'assuming BILL charges nothing per payment') and the matching verdict sentence rest on a false premise. With $0.59 per ACH on BILL against $0.50 on Melio, Melio's per-payment cost is lower, so the stated crossover at 68 payments does not exist for ACH.",
+            "fix": "Rebuild the counterexample from BILL's $0.59 ACH fee and Melio's $0.50 fee (e.g. where Melio Core's extra per-user seat charges exceed the savings), or choose a genuine counterexample such as Xero or a plan with more users; correct the verdict.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Both plans pay by ACH, wire or check ... Core costs $25 a month",
+            "problem": "Melio's page also lists Boost ($55/mo, 50 free ACH, +$10/user) and Unlimited ($80/mo, unlimited users and unlimited free ACH), plus a 90-day free period. At 10 users Unlimited at $80 is below Core at $115, so the 10-user total, the '$375 a month / $4,500 yearly gap' and the 'both plans' wording are wrong or incomplete.",
+            "fix": "Add Boost and Unlimited to the Melio row and section and use Melio Unlimited $80 at 10 users (BILL gap $410/month, $4,920/year).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "two of them list a $0 starting price: Melio's free plan and Ramp's Free plan",
+            "problem": "BILL's own pricing page says BILL Spend & Expense is $0 per user per month (cards, budgets, expense tracking). The subject's $0 tier is omitted from the BILL row, intro and cheapest-alternative FAQ, so 'BILL lists Essentials at $49' presents BILL as having no free tier.",
+            "fix": "Add 'Spend & Expense: $0 per user' to the BILL row and adjust the intro/FAQ.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Enterprise adds single sign-on, dual control and multi-entity accounting",
+            "problem": "BILL's feature grid marks single sign-on and multi-entity as Included on Corporate as well; only dual control and premium phone support are Enterprise-only.",
+            "fix": "Say Corporate adds single sign-on and multi-entity; Enterprise adds dual control and premium phone support and more ERP syncs.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Depth: prose fields total 1,387 words",
+            "problem": "Measured from source (intro, sections, still-better-fit, verdict, FAQ answers, links stripped, tables excluded) = 1,387 words, under the 1,500 floor; no check-depth script exists. Rendered main text is 1,810 words only when table, headings and CTA text are included.",
+            "fix": "Add about 150 words of substantive content (Melio Boost/Unlimited, BILL per-payment fees, BILL Spend & Expense) and re-measure.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "a vendor claim we did not test",
+            "problem": "Contains the word 'test' in a testing-wording scan; the adapter bans 'tested'/'we tried' wording and the model is basis modeled.",
+            "fix": "Rewrite: 'a vendor claim not verified here'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "Airbase invites visitors to request pricing with a free demo",
+            "problem": "airbase.com/pricing now serves a Paylocity-branded page ('Request Pricing with a Free Demo'; Paylocity copyright). The Airbase identity and its spend-management description are not confirmed on that page.",
+            "fix": "Name the Paylocity ownership/branding on the page or confirm Airbase's own page before describing it.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "BILL remains the pick on this list for teams that need its Corporate or Enterprise controls",
+            "problem": "Site adapter says pages list products and never recommend or rank; 'pick' reads as a recommendation.",
+            "fix": "Reword to 'BILL lists controls the others do not'.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-11-29T16:48:40+00:00"
+      },
+      "slug": "bill",
+      "writer": "in_context_fallback"
     },
     {
       "vendor": "Fundbox",
@@ -6176,10 +6255,24 @@
           "at": "2026-11-29T16:39:03+00:00",
           "status": "in_progress",
           "note": "claimed for 2026-11-29"
+        },
+        {
+          "at": "2026-11-29T16:48:40+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        },
+        {
+          "at": "2026-11-29T16:52:12+00:00",
+          "status": "in_progress",
+          "note": "audited, findings fixed",
+          "fields": [
+            "slug",
+            "writer"
+          ]
         }
       ],
       "status": "in_progress",
-      "updatedAt": "2026-11-29T16:39:03+00:00",
+      "updatedAt": "2026-11-29T16:52:12+00:00",
       "precheck": {
         "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://www.hellobonsai.com/pricing",
@@ -6187,7 +6280,51 @@
       },
       "claimedOn": "2026-11-29",
       "attempts": 1,
-      "lastNextAt": "2026-11-29T16:39:03+00:00"
+      "lastNextAt": "2026-11-29T16:39:03+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Only Wave's $0 plan costs less.",
+            "problem": "QuickBooks Free ($0/mo, 1 user, 2 invoices a month) is also listed on QuickBooks' own page, so the claim (and 'lowest-priced plan with invoicing at 1 user' framing, and the QuickBooks row/section that list only Simple Start at $38 for 1 user) is incomplete/false. Page could not be read by fetch_page.py (502); confirmed twice via WebFetch.",
+            "fix": "Add QuickBooks Free with its 2-invoice cap to the row, 1-user list and QuickBooks section, and rewrite the sentence.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Wave Pro: card payments 2.9% + $0 per transaction",
+            "problem": "Wave's pricing page limits the 2.9% + $0 Pro rate to the first 10 cumulative transactions per monthly period; after that it is 2.9% + $0.60 (Amex 3.4% + $0.60). Stated without the limit it understates Wave Pro fees. Appears in the Wave section.",
+            "fix": "State: 'Pro: 2.9% + $0 on the first 10 card transactions a month, then 2.9% + $0.60.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Depth: prose fields total 1,414 words",
+            "problem": "Measured from source (intro + sections + still-better-fit + verdict + FAQ answers, links stripped, tables excluded) = 1,414 words, under the 1,500 floor for page type comparison. Rendered main text is 1,827 words only when table, headings and CTA text are counted. No check-depth script exists in the repo.",
+            "fix": "Add about 150 words of substantive content (e.g. Dubsado Premier at $525, HoneyBook Premium $109 unlimited team members, QuickBooks Free) and re-measure.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Dubsado is the lowest-priced option from 2 users up",
+            "problem": "Ignores Wave Starter $0 and QuickBooks Free $0, neither of which is in the 3- or 10-user lists; 'FreshBooks and QuickBooks cost more at most sizes' is also loose (FreshBooks Plus is $48 below Bonsai at 10 users).",
+            "fix": "Qualify as 'among plans with per-user or team pricing' and fix the FreshBooks wording.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F5",
+            "quote": "HoneyBook does not publish a price for a third team member",
+            "problem": "HoneyBook's page lists Premium at $109/month billed yearly with unlimited team members, so a 3-user price is published. The claim in the HoneyBook section, chooseSection and FAQ is wrong.",
+            "fix": "Add HoneyBook Premium $109 (unlimited team members) as the 3 and 10 user option and correct the FAQ.",
+            "hard_blocker": true
+          }
+        ],
+        "recordedAt": "2026-11-29T16:48:40+00:00"
+      },
+      "slug": "bonsai",
+      "writer": "in_context_fallback"
     },
     {
       "vendor": "Wealthsimple",
@@ -6258,10 +6395,24 @@
           "at": "2026-11-29T16:39:03+00:00",
           "status": "in_progress",
           "note": "claimed for 2026-11-29"
+        },
+        {
+          "at": "2026-11-29T16:48:40+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        },
+        {
+          "at": "2026-11-29T16:52:12+00:00",
+          "status": "in_progress",
+          "note": "audited, findings fixed",
+          "fields": [
+            "slug",
+            "writer"
+          ]
         }
       ],
       "status": "in_progress",
-      "updatedAt": "2026-11-29T16:39:03+00:00",
+      "updatedAt": "2026-11-29T16:52:12+00:00",
       "precheck": {
         "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://www.zoho.com/us/books/pricing/",
@@ -6269,7 +6420,58 @@
       },
       "claimedOn": "2026-11-29",
       "attempts": 1,
-      "lastNextAt": "2026-11-29T16:39:03+00:00"
+      "lastNextAt": "2026-11-29T16:39:03+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "while QuickBooks lists no $0 plan",
+            "problem": "QuickBooks' own pricing page (quickbooks.intuit.com/pricing, read via WebFetch after fetch_page.py returned 502) shows a Free plan at $0/mo, 1 user, 2 invoices a month, no accountant access. The claim is false; the 1-user list, intro ('the cheapest ones cost nothing') and 'Wave Starter and Zoho Books Free tie at $0' also omit it. QuickBooks promo banner reads 'Ends 11/29' (today).",
+            "fix": "Delete the claim; add QuickBooks Free ($0, 1 user, 2 invoices/month) to the QuickBooks row, the 1-user list and the QuickBooks section; note the promo end date.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Wave Pro: card payments 2.9% + $0 per transaction",
+            "problem": "Wave's pricing page limits the 2.9% + $0 Pro rate to the first 10 cumulative transactions per monthly period; after that it is 2.9% + $0.60 (Amex 3.4% + $0.60). Stated without the limit it understates Wave Pro fees. Appears in the Wave table row and the Wave section.",
+            "fix": "State: 'Pro: 2.9% + $0 on the first 10 card transactions a month, then 2.9% + $0.60.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "At 3 users Zoho Books Standard at $20 a month undercuts every other provider in our model",
+            "problem": "Wave Starter is $0 and QuickBooks Free is $0, and neither appears in the 3-user list, so 'every other provider' is not supported by the page's own prices (also 'Zoho Books costs less than QuickBooks Online, FreshBooks and BILL at every modeled size' is fine, but the verdict sentence is not).",
+            "fix": "Qualify: 'undercuts every paid plan in the model that lists 3 users' or add Wave/QuickBooks Free with their user limits.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Zoho Books Free lists 1 user plus 1 accountant",
+            "problem": "Zoho's FAQ says the Free plan is available only while annual revenue is under $50K and caps invoices at 1,000/year; the page presents Free as an unconditional $0 option in intro, row, verdict and FAQ.",
+            "fix": "Add 'free while annual revenue stays under $50K' to the Free row and FAQ answer.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F5",
+            "quote": "Xero Growing is the only provider that beats Zoho Books on price above 5 users",
+            "problem": "Xero Early ($27, no per-user fee) is also below Zoho Premium ($70) at 10 users; the model uses Growing only because of Early's 20-invoice/5-bill cap, but the sentence does not say so (3-user list uses Early with the same cap).",
+            "fix": "Say 'among plans without a document cap' or list Xero Early at 10 users with its limits.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F6",
+            "quote": "the Wave page we read does not state a user count",
+            "problem": "Wave's page says extra users (admin, editor, viewer) are a Pro feature, so Starter is effectively single-owner; the hedge is weaker than the source supports.",
+            "fix": "State that added users are listed under Pro.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-11-29T16:48:40+00:00"
+      },
+      "slug": "zoho-books",
+      "writer": "in_context_fallback"
     }
   ]
 }

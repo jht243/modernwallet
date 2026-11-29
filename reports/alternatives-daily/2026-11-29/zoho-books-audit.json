@@ -1,0 +1,48 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "while QuickBooks lists no $0 plan",
+   "problem": "QuickBooks' own pricing page (quickbooks.intuit.com/pricing, read via WebFetch after fetch_page.py returned 502) shows a Free plan at $0/mo, 1 user, 2 invoices a month, no accountant access. The claim is false; the 1-user list, intro ('the cheapest ones cost nothing') and 'Wave Starter and Zoho Books Free tie at $0' also omit it. QuickBooks promo banner reads 'Ends 11/29' (today).",
+   "fix": "Delete the claim; add QuickBooks Free ($0, 1 user, 2 invoices/month) to the QuickBooks row, the 1-user list and the QuickBooks section; note the promo end date.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Wave Pro: card payments 2.9% + $0 per transaction",
+   "problem": "Wave's pricing page limits the 2.9% + $0 Pro rate to the first 10 cumulative transactions per monthly period; after that it is 2.9% + $0.60 (Amex 3.4% + $0.60). Stated without the limit it understates Wave Pro fees. Appears in the Wave table row and the Wave section.",
+   "fix": "State: 'Pro: 2.9% + $0 on the first 10 card transactions a month, then 2.9% + $0.60.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "At 3 users Zoho Books Standard at $20 a month undercuts every other provider in our model",
+   "problem": "Wave Starter is $0 and QuickBooks Free is $0, and neither appears in the 3-user list, so 'every other provider' is not supported by the page's own prices (also 'Zoho Books costs less than QuickBooks Online, FreshBooks and BILL at every modeled size' is fine, but the verdict sentence is not).",
+   "fix": "Qualify: 'undercuts every paid plan in the model that lists 3 users' or add Wave/QuickBooks Free with their user limits.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Zoho Books Free lists 1 user plus 1 accountant",
+   "problem": "Zoho's FAQ says the Free plan is available only while annual revenue is under $50K and caps invoices at 1,000/year; the page presents Free as an unconditional $0 option in intro, row, verdict and FAQ.",
+   "fix": "Add 'free while annual revenue stays under $50K' to the Free row and FAQ answer.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "Xero Growing is the only provider that beats Zoho Books on price above 5 users",
+   "problem": "Xero Early ($27, no per-user fee) is also below Zoho Premium ($70) at 10 users; the model uses Growing only because of Early's 20-invoice/5-bill cap, but the sentence does not say so (3-user list uses Early with the same cap).",
+   "fix": "Say 'among plans without a document cap' or list Xero Early at 10 users with its limits.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F6",
+   "quote": "the Wave page we read does not state a user count",
+   "problem": "Wave's page says extra users (admin, editor, viewer) are a Pro feature, so Starter is effectively single-owner; the hedge is weaker than the source supports.",
+   "fix": "State that added users are listed under Pro.",
+   "hard_blocker": false
+  }
+ ]
+}

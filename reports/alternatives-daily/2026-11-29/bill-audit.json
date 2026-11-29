@@ -1,0 +1,62 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "The BILL pricing page we read does not list ACH fees",
+   "problem": "BILL's pricing page has a 'Transaction and other fees' table: ACH/ePayment $0.59 per payment, check $1.99, plus other fees. The break-even counterexample (68 payments, 'assuming BILL charges nothing per payment') and the matching verdict sentence rest on a false premise. With $0.59 per ACH on BILL against $0.50 on Melio, Melio's per-payment cost is lower, so the stated crossover at 68 payments does not exist for ACH.",
+   "fix": "Rebuild the counterexample from BILL's $0.59 ACH fee and Melio's $0.50 fee (e.g. where Melio Core's extra per-user seat charges exceed the savings), or choose a genuine counterexample such as Xero or a plan with more users; correct the verdict.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Both plans pay by ACH, wire or check ... Core costs $25 a month",
+   "problem": "Melio's page also lists Boost ($55/mo, 50 free ACH, +$10/user) and Unlimited ($80/mo, unlimited users and unlimited free ACH), plus a 90-day free period. At 10 users Unlimited at $80 is below Core at $115, so the 10-user total, the '$375 a month / $4,500 yearly gap' and the 'both plans' wording are wrong or incomplete.",
+   "fix": "Add Boost and Unlimited to the Melio row and section and use Melio Unlimited $80 at 10 users (BILL gap $410/month, $4,920/year).",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "two of them list a $0 starting price: Melio's free plan and Ramp's Free plan",
+   "problem": "BILL's own pricing page says BILL Spend & Expense is $0 per user per month (cards, budgets, expense tracking). The subject's $0 tier is omitted from the BILL row, intro and cheapest-alternative FAQ, so 'BILL lists Essentials at $49' presents BILL as having no free tier.",
+   "fix": "Add 'Spend & Expense: $0 per user' to the BILL row and adjust the intro/FAQ.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Enterprise adds single sign-on, dual control and multi-entity accounting",
+   "problem": "BILL's feature grid marks single sign-on and multi-entity as Included on Corporate as well; only dual control and premium phone support are Enterprise-only.",
+   "fix": "Say Corporate adds single sign-on and multi-entity; Enterprise adds dual control and premium phone support and more ERP syncs.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "Depth: prose fields total 1,387 words",
+   "problem": "Measured from source (intro, sections, still-better-fit, verdict, FAQ answers, links stripped, tables excluded) = 1,387 words, under the 1,500 floor; no check-depth script exists. Rendered main text is 1,810 words only when table, headings and CTA text are included.",
+   "fix": "Add about 150 words of substantive content (Melio Boost/Unlimited, BILL per-payment fees, BILL Spend & Expense) and re-measure.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "a vendor claim we did not test",
+   "problem": "Contains the word 'test' in a testing-wording scan; the adapter bans 'tested'/'we tried' wording and the model is basis modeled.",
+   "fix": "Rewrite: 'a vendor claim not verified here'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "Airbase invites visitors to request pricing with a free demo",
+   "problem": "airbase.com/pricing now serves a Paylocity-branded page ('Request Pricing with a Free Demo'; Paylocity copyright). The Airbase identity and its spend-management description are not confirmed on that page.",
+   "fix": "Name the Paylocity ownership/branding on the page or confirm Airbase's own page before describing it.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "BILL remains the pick on this list for teams that need its Corporate or Enterprise controls",
+   "problem": "Site adapter says pages list products and never recommend or rank; 'pick' reads as a recommendation.",
+   "fix": "Reword to 'BILL lists controls the others do not'.",
+   "hard_blocker": false
+  }
+ ]
+}
