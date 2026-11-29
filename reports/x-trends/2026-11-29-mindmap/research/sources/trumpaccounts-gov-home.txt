@@ -1,0 +1,4 @@
+URL: https://trumpaccounts.gov
+Retrieved: 2026-11-29T16:51:00Z
+Capture-mode: WebFetch summarized extract only.
+Must claim account to control it; auto-enrolled child still needs parent/guardian to claim; claim verifies identity and relationship; use official Trump Accounts app (App Store/Google Play). "All U.S. children under 18 with a valid Social Security number are eligible." ITINs not mentioned on the page (so ITIN claim in scout bullet NOT verified). Dell terms not described on this page.

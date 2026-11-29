@@ -1,0 +1,49 @@
+coverage_lookup: 1 candidate(s) vs 905 repo pages / 926 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1353 past-chart lines
+
+### /guides/property-tax-appeal/  — row - · create new content
+keyword: property tax appeal
+reader question (new page intent): My property tax bill jumped 28%, how do I appeal my assessment?
+lookup terms: property tax appeal   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/rental-property-tax-deductions  [in sitemap · src/data/guides.ts · topic match 0.67 on property tax]
+    title: Rental Property Tax Deductions Landlords Can Claim
+    desc:  Discover the top rental property tax deductions for landlords, including mortgage interest, depreciation, repairs, insurance, and mileage rules.
+- /guides/capital-gains-tax-on-inherited-property  [in sitemap · src/data/guides.ts · topic match 0.67 on property tax]
+    title: Capital Gains Tax on Inherited Property: The Stepped-Up Basis
+    desc:  Inheriting a house doesn't create an automatic tax bill. Learn how the stepped-up basis resets your cost basis at death, with a real-number example.
+- /compare/tenants-in-common-vs-joint-tenancy  [in sitemap · src/data/comparisons.ts · topic match 0.67 on property tax]
+    title: Tenants in Common vs Joint Tenancy Death and Tax Rules
+    desc:  Compare tenants in common vs joint tenancy property ownership. Learn how death, survivorship, Florida statute rules, and federal tax basis change your share.
+- /guides/minnesota-truth-in-taxation-notice  [in sitemap · src/data/guides.ts · topic match 0.67 on property tax]
+    title: Minnesota Truth-in-Taxation Notice for 2027 Property Tax
+    desc:  A Minnesota Truth-in-Taxation notice is a proposal, not a bill. See what its columns mean, why levies rose and how to use local hearings before final votes.
+- /guides/property-tax-by-state-mortgage-payment  [in sitemap · src/data/guides.ts · topic match 0.67 on property tax]
+    title: Property Tax by State: What It Adds to Your Mortgage Payment
+    desc:  See what property taxes add to a monthly mortgage payment by state, from $97 in Hawaii to $627 in New Jersey on a $400,000 home.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-28-autocomplete.md [table] | Stock capital gains tax calculator | capital gains tax calculator stocks; stock capital gains tax calculator; capital gains tax calculator for stock sale; on sale of stock | coverage gap at theme level (rental-property
+- 2026-10-29-xtrends.md [table] | Lens 1 direct intent + news-driven (Zillow and Thumbtack 2026 study, Fox Business 2026-10-22). 'hidden cost of owning a home' 210/mo KD 4, 'cost of owning a home calculator' 170/mo KD 25, 'home maintenance cost calcula
+- 2026-11-04-podcast.md [exclusions] - Deferred, not rejected: how-to-appeal-property-taxes (590/mo) - procedures are set per county/state; next step: choose official assessor sources or scope per state.
+- 2026-11-04-tool-usage.md [exclusions] - Walked, no monetization fit: florida-amendment-3-calculator (only self-published Florida property-tax books returned; verdict no-fit).
+- 2026-11-17-xtrends.md [table] | Lens 1 direct intent plus seasonal news (Minnesota DOR press release 2026-11-12; notices mailed Nov 11-24). lookup: no match (no property-tax-notice page anywhere on the site). Autocomplete bands (estimate, NOT measure
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'mortgage calculator <state> / with taxes and insurance / property tax / escrow' 90 completions across ~45 states. Source: estimate (autocomplete) NOT measured. lookup: /mortgage/piti-calculator generic; no s
+Commits naming the topic: none
+Same run overlap: none
+
+
+=== Enrichment route existence check (A1) ===
+coverage_lookup: 1 candidate(s) vs 905 repo pages / 926 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1353 past-chart lines
+
+### /guides/dell-trump-account-250/  — row - · create new content
+keyword: dell trump account 250 not activated
+reader question (new page intent): Why don't I see Dell's $250 in my child's Trump Account?
+lookup terms: dell trump account v250 not activated   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/dell-trump-account-250  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.67 on dell trump account v250]
+    title: Dell Trump Account: Who Gets the $250 Deposit?
+    desc:  Check if your child qualifies for the $250 Dell Trump Account deposit: birth years 2016 to 2024, ZIP code median family income limits, and funding details.
+

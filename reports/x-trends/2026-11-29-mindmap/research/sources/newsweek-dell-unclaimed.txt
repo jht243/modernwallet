@@ -1,0 +1,5 @@
+URL: https://www.newsweek.com/michael-dell-says-over-90-of-25m-trump-accounts-he-funded-are-unclaimed-12776527
+Retrieved: 2026-11-29T16:51:00Z
+Capture-mode: WebFetch returned a summarized extract only (verbatim reproduction refused). Extract verbatim below.
+Byline Emma Marsden. Date not stated in extract. Dell said in an X post that more than 90% of the 25 million children eligible for his $250 have not had Trump Accounts claimed. "Vast majority ... unclaimed" is Newsweek paraphrase, not a direct Dell quote. Treasury said in October more than 60 million accounts created via automatic enrollment; Bloomberg Law reported fewer than 1% claimed in first week. Claiming requires parent/guardian to verify eligibility; automatic enrollment alone does not activate an account. Pledge text in Newsweek says "median household incomes below $150,000" (the original December 2025 framing).
+NOT VERIFIED by any source: ">22 million", "10,000 activations a day", "nearly seven years" (X post status 2126800841780638024 not fetched; WebSearch found no confirmation of 22 million).

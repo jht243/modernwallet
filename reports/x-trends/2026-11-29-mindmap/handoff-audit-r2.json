@@ -1,0 +1,248 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-11-29",
+  "producer": "main",
+  "routes": [
+    "/guides/dell-trump-account-250/",
+    "/guides/property-tax-appeal/",
+    "/guides/property-tax-by-state-mortgage-payment/",
+    "/guides/minnesota-truth-in-taxation-notice/"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/ec2a919fc6aebb003c5caa6a39b92749b1d4c80b57e344e861b63c5efd60e232/approval-manifest.json",
+      "sha256": "ec2a919fc6aebb003c5caa6a39b92749b1d4c80b57e344e861b63c5efd60e232",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/approval-manifest.json"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/a2b372a57524d93931800883c6025f5d7ef8020e98060e65a430abc289fdea65/2026-11-29-xtrends.md",
+      "sha256": "a2b372a57524d93931800883c6025f5d7ef8020e98060e65a430abc289fdea65",
+      "originPath": "reports/mindmap-pass/2026-11-29-xtrends.md"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/5ba5c0a741fbae24cd7ce98f20112e7f226e2e666d8435a6b63fa57582b975cb/preview-snapshot-r2.json",
+      "sha256": "5ba5c0a741fbae24cd7ce98f20112e7f226e2e666d8435a6b63fa57582b975cb",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/audit/preview-snapshot-r2.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/30b2306533c4d8352a931af362abe708a8978d096e521712a1dc4b1cfcff166f/readiness.md",
+      "sha256": "30b2306533c4d8352a931af362abe708a8978d096e521712a1dc4b1cfcff166f",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/readiness.md"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/63744712ad85f4e1113854d3e841cc89fe6df61bf95edd75f67707a48f5ab60d/chart-review.json",
+      "sha256": "63744712ad85f4e1113854d3e841cc89fe6df61bf95edd75f67707a48f5ab60d",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/chart-review.json"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/6b58755eb2aa4683719e879ab766299e965c0e405f2ae22d02f99b1d01f0e271/brief.txt",
+      "sha256": "6b58755eb2aa4683719e879ab766299e965c0e405f2ae22d02f99b1d01f0e271",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/brief.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/3f2f48225be4b203e662f6cf3eb49a4d96572a613d4e8db89729ddbdb24b38ab/coverage-lookup.txt",
+      "sha256": "3f2f48225be4b203e662f6cf3eb49a4d96572a613d4e8db89729ddbdb24b38ab",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/579a1b49a47dd7877bbde23a2b7982f2038cd906510a139b1da8b14cc90b8368/keyword-volumes.json",
+      "sha256": "579a1b49a47dd7877bbde23a2b7982f2038cd906510a139b1da8b14cc90b8368",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977/serp-property-tax-appeal.json",
+      "sha256": "cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/serp-property-tax-appeal.json"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/4e214537f0e4d53c1b37ea2df0398cf8ba55ee28e381d72ca4314bb278a7580c/newsweek-dell-unclaimed.txt",
+      "sha256": "4e214537f0e4d53c1b37ea2df0398cf8ba55ee28e381d72ca4314bb278a7580c",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/newsweek-dell-unclaimed.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/ef38fa2e9317e94b6eecad0c9450cc2706b5101b90a9db1ada61e90aef814e44/investamerica-dell-250.txt",
+      "sha256": "ef38fa2e9317e94b6eecad0c9450cc2706b5101b90a9db1ada61e90aef814e44",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/investamerica-dell-250.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/d663d2f0f16360002f558eb92265ec867d9ffa2fefaee70e714deb82a3b694d7/trumpaccounts-gov-home.txt",
+      "sha256": "d663d2f0f16360002f558eb92265ec867d9ffa2fefaee70e714deb82a3b694d7",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/trumpaccounts-gov-home.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/742edabc2c78d8223e9dfdc2b10afd4ccaf946438ccbb6298db278a9295379dc/wa-dor-county-board.txt",
+      "sha256": "742edabc2c78d8223e9dfdc2b10afd4ccaf946438ccbb6298db278a9295379dc",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/wa-dor-county-board.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/1d5808ee524c56b2b5f2f1ee265df48539ad228a8c3ab597e58df673b3edfd99/texas-comptroller-protests.txt",
+      "sha256": "1d5808ee524c56b2b5f2f1ee265df48539ad228a8c3ab597e58df673b3edfd99",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/texas-comptroller-protests.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/8c8503dfa74e439adcc086c7315936c22560232fc3adf02137264f45c3465626/cook-county-bor-home.txt",
+      "sha256": "8c8503dfa74e439adcc086c7315936c22560232fc3adf02137264f45c3465626",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/cook-county-bor-home.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/30b2306533c4d8352a931af362abe708a8978d096e521712a1dc4b1cfcff166f/readiness.md",
+      "sha256": "30b2306533c4d8352a931af362abe708a8978d096e521712a1dc4b1cfcff166f",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/readiness.md"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/63744712ad85f4e1113854d3e841cc89fe6df61bf95edd75f67707a48f5ab60d/chart-review.json",
+      "sha256": "63744712ad85f4e1113854d3e841cc89fe6df61bf95edd75f67707a48f5ab60d",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/chart-review.json"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/6b58755eb2aa4683719e879ab766299e965c0e405f2ae22d02f99b1d01f0e271/brief.txt",
+      "sha256": "6b58755eb2aa4683719e879ab766299e965c0e405f2ae22d02f99b1d01f0e271",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/brief.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/3f2f48225be4b203e662f6cf3eb49a4d96572a613d4e8db89729ddbdb24b38ab/coverage-lookup.txt",
+      "sha256": "3f2f48225be4b203e662f6cf3eb49a4d96572a613d4e8db89729ddbdb24b38ab",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/579a1b49a47dd7877bbde23a2b7982f2038cd906510a139b1da8b14cc90b8368/keyword-volumes.json",
+      "sha256": "579a1b49a47dd7877bbde23a2b7982f2038cd906510a139b1da8b14cc90b8368",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977/serp-property-tax-appeal.json",
+      "sha256": "cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/serp-property-tax-appeal.json"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/4e214537f0e4d53c1b37ea2df0398cf8ba55ee28e381d72ca4314bb278a7580c/newsweek-dell-unclaimed.txt",
+      "sha256": "4e214537f0e4d53c1b37ea2df0398cf8ba55ee28e381d72ca4314bb278a7580c",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/newsweek-dell-unclaimed.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/ef38fa2e9317e94b6eecad0c9450cc2706b5101b90a9db1ada61e90aef814e44/investamerica-dell-250.txt",
+      "sha256": "ef38fa2e9317e94b6eecad0c9450cc2706b5101b90a9db1ada61e90aef814e44",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/investamerica-dell-250.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/d663d2f0f16360002f558eb92265ec867d9ffa2fefaee70e714deb82a3b694d7/trumpaccounts-gov-home.txt",
+      "sha256": "d663d2f0f16360002f558eb92265ec867d9ffa2fefaee70e714deb82a3b694d7",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/trumpaccounts-gov-home.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/742edabc2c78d8223e9dfdc2b10afd4ccaf946438ccbb6298db278a9295379dc/wa-dor-county-board.txt",
+      "sha256": "742edabc2c78d8223e9dfdc2b10afd4ccaf946438ccbb6298db278a9295379dc",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/wa-dor-county-board.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/1d5808ee524c56b2b5f2f1ee265df48539ad228a8c3ab597e58df673b3edfd99/texas-comptroller-protests.txt",
+      "sha256": "1d5808ee524c56b2b5f2f1ee265df48539ad228a8c3ab597e58df673b3edfd99",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/texas-comptroller-protests.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/8c8503dfa74e439adcc086c7315936c22560232fc3adf02137264f45c3465626/cook-county-bor-home.txt",
+      "sha256": "8c8503dfa74e439adcc086c7315936c22560232fc3adf02137264f45c3465626",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/cook-county-bor-home.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/aadc83930c014b3c42a090806b6eb788167bf762a47466d2f395402632e44c08/review.json",
+      "sha256": "aadc83930c014b3c42a090806b6eb788167bf762a47466d2f395402632e44c08",
+      "checkedAt": "2026-11-29T17:15:01.178452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/audit/review.json"
+    }
+  ],
+  "findings": [],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "previous": {
+    "path": "reports/x-trends/2026-11-29-mindmap/blobs/48098903e3f1ff1cdca336973a489f4cf8b9627b546dc0f9f6a5ffa1a888296a/handoff-audit.json",
+    "sha256": "48098903e3f1ff1cdca336973a489f4cf8b9627b546dc0f9f6a5ffa1a888296a",
+    "originPath": "reports/x-trends/2026-11-29-mindmap/handoff-audit.json"
+  },
+  "snapshot": {
+    "path": "reports/x-trends/2026-11-29-mindmap/blobs/5ba5c0a741fbae24cd7ce98f20112e7f226e2e666d8435a6b63fa57582b975cb/preview-snapshot-r2.json",
+    "sha256": "5ba5c0a741fbae24cd7ce98f20112e7f226e2e666d8435a6b63fa57582b975cb",
+    "originPath": "reports/x-trends/2026-11-29-mindmap/audit/preview-snapshot-r2.json"
+  }
+}

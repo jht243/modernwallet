@@ -1,0 +1,58 @@
+changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/newsweek-dell-unclaimed.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/ef38fa2e9317e94b6eecad0c9450cc2706b5101b90a9db1ada61e90aef814e44/investamerica-dell-250.txt",
+      "sha256": "ef38fa2e9317e94b6eecad0c9450cc2706b5101b90a9db1ada61e90aef814e44",
+      "checkedAt": "2026-11-29T16:55:27.254299+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/investamerica-dell-250.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/d663d2f0f16360002f558eb92265ec867d9ffa2fefaee70e714deb82a3b694d7/trumpaccounts-gov-home.txt",
+      "sha256": "d663d2f0f16360002f558eb92265ec867d9ffa2fefaee70e714deb82a3b694d7",
+      "checkedAt": "2026-11-29T16:55:27.254299+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/trumpaccounts-gov-home.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/742edabc2c78d8223e9dfdc2b10afd4ccaf946438ccbb6298db278a9295379dc/wa-dor-county-board.txt",
+      "sha256": "742edabc2c78d8223e9dfdc2b10afd4ccaf946438ccbb6298db278a9295379dc",
+      "checkedAt": "2026-11-29T16:55:27.254299+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/wa-dor-county-board.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/1d5808ee524c56b2b5f2f1ee265df48539ad228a8c3ab597e58df673b3edfd99/texas-comptroller-protests.txt",
+      "sha256": "1d5808ee524c56b2b5f2f1ee265df48539ad228a8c3ab597e58df673b3edfd99",
+      "checkedAt": "2026-11-29T16:55:27.254299+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/texas-comptroller-protests.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/8c8503dfa74e439adcc086c7315936c22560232fc3adf02137264f45c3465626/cook-county-bor-home.txt",
+      "sha256": "8c8503dfa74e439adcc086c7315936c22560232fc3adf02137264f45c3465626",
+      "checkedAt": "2026-11-29T16:55:27.254299+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/sources/cook-county-bor-home.txt"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/x-trends/2026-11-29-mindmap/handoff-write.json",
+    "sha256": "7e235bac5807db262f1d2a9bb4bd239f770e07607f1041912020a96c1a9a4a18"
+  }
+}
+

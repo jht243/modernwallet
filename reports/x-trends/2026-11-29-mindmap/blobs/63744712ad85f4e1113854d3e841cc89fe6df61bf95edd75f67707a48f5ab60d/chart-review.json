@@ -1,0 +1,79 @@
+{
+  "jobId": "xtrends-2026-11-29",
+  "reviewer": "mindmap-chart-reviewer",
+  "round": 1,
+  "manifestSha256": "dbcce00ef2d912bf90c33e6d9d03abc31ab861126e8a23c15724418f5466c981",
+  "manifestFileSha256": "ec2a919fc6aebb003c5caa6a39b92749b1d4c80b57e344e861b63c5efd60e232",
+  "readinessSha256": "30b2306533c4d8352a931af362abe708a8978d096e521712a1dc4b1cfcff166f",
+  "verdict": "PASS",
+  "evidence": "Round 1 independent review read from disk: approval-manifest.json, readiness.md, draft-chart.md, brief.txt, research/coverage-lookup.txt, keyword-volumes.json, serp json, and all six research/sources/*.txt (WebFetch summarized extracts, not verbatim; several headers say 'Extract verbatim below' though content is paraphrase; no live refetch needed to reach verdict). Passed: intake accounting (both surviving bullets A1/A2, Turkey dropped in MAIN, brief sha 6b58755e matches); duplicate check (no /guides/property-tax-appeal exists in src/data/guides.ts or sitemap, nearest 4 property-tax pages serve different intents, A1 targets EXACT existing slug, no duplicate-collision); exclusions (>22M, 10,000/day, ~7 years, ITIN, 28%, Florida/Save Our Homes all unsupported in sources and excluded; Dell X post unfetched, only Newsweek 'over 90%' attributed); no tests, 'Tested' labels, outcomes or affiliate links; demand honestly labeled estimate-not-measured, SERP unavailable disclosed; claim-risk A2 HIGH and A1 STANDARD acceptable (A1 touches a child-savings program, arguably financial but no action risk); A2 WA/TX/Cook rows map to saved extracts; inbound/outbound link sha 80122701 matches current src/data/guides.ts; planned takeaway is intent-based with when-it-does-not-apply; visible attribution planned (Newsweek/Dell, official pages). Failed: CR1 A2 presentation block is a verbatim copy of A1's (wrong medium/placement/reason, mentions missing deposit) contradicting the A2 brief medium; CR2 Texas deadline ambiguity (source extract says delivery vs mailing, internally inconsistent, extract itself says flag to reader) is stated flatly as 'notice is mailed' in the A2 answer and nowhere carried as a WRITE constraint; CR3 generic 'typical steps' (informal review then written appeal) is sourced only for Texas, WA source has no informal assessor step, Cook source has no deadline/evidence/next-level data yet planned table has those columns; CR4 A1 presents 'unclaimed account' as a cause of the missing $250 but sources only say claiming is needed to control the account, not that the deposit is withheld; CR5 existing page inherited contradictions (says 'No application is needed', 'about $118,000' repeated in multiple places incl. other guides' bodies at guides.ts ~4214, 7797, 7963-8007) not scoped; CR6 HIGH-risk deadline/threshold specifics rest on summarized extracts only.",
+  "findings": [
+    {
+      "id": "CR1",
+      "severity": "high",
+      "category": "chart-structure",
+      "summary": "A2 presentation block is a copy of A1's: medium 'short checklist section in the existing guide', placement 'New H2 near the top of the existing guide', reason about a missing deposit, interaction reason about Invest America/Treasury. Contradicts A2's new-page structured guide with comparison table.",
+      "fix": "BUILD rewrites A2 presentation: medium 'structured guide with comparison table', placement 'opening answer then table in section 5', reason about converting three official procedures into a comparable table, interaction/animation decisions justified for property tax (no sourced input rule predicts a result). Re-seal manifest and draft-chart.",
+      "status": "open"
+    },
+    {
+      "id": "CR2",
+      "severity": "high",
+      "category": "correctness",
+      "summary": "Texas deadline ambiguity. texas-comptroller-protests.txt shows the page says both '30 days from the appraisal district notice's delivery date' and '30 days from the date the district mails a notice, not delivery date'; the extract itself says flag to reader. A2 answer states 'May 15 or 30 days after the notice is mailed, whichever is later' as fact, and no brief field instructs WRITE to carry the caveat. HIGH claim-risk deadline.",
+      "fix": "Reword answer and table to 'the later of May 15 or 30 days after the date on the appraisal district notice (Comptroller wording varies between mailing and delivery; follow the deadline printed on your notice)'. Add an explicit WRITE constraint and a Phase 4 check; WRITE should re-fetch the live Comptroller protests page and quote the exact deadline sentence, or keep the hedge. Do not state a single trigger date.",
+      "status": "open"
+    },
+    {
+      "id": "CR3",
+      "severity": "high",
+      "category": "correctness",
+      "summary": "Overgeneralized steps and unsourced table cells. 'Ask the assessor for informal review, then file written appeal' is sourced only for Texas (optional informal conference). wa-dor extract has no informal assessor step and says letters/calls not accepted. cook-county-bor-home.txt gives no deadline, evidence rule or next-level appeal (only per-township dates, BOR portal). Planned table columns Deadline rule, Evidence/standard, Next level cannot be filled for Cook County from the saved source.",
+      "fix": "Scope the steps as 'in Texas an informal conference is available; in Washington you file the petition directly'. State for Cook County 'deadline set per township, see the Board of Review township schedule' and leave evidence/next-level as 'not covered here, see Board of Review', or fetch the township deadline PDF and Illinois sources and save them. Remove 'Illinois next level' claims unless sourced. Remove or source the 'check exemptions' step beyond the Texas 10% cap.",
+      "status": "open"
+    },
+    {
+      "id": "CR4",
+      "severity": "medium",
+      "category": "correctness",
+      "summary": "A1 lists 'account not yet claimed' as a cause for not seeing the $250 and the answer implies unclaimed accounts show no deposit. trumpaccounts.gov/Newsweek say only that a parent must claim to control the account and that auto-enrollment alone does not activate it; no saved source says the Dell $250 is withheld or hidden until claiming. Also Invest America says cutoff finalized as of Oct 9 2026 and children who claimed or filed Form 4547 before Oct 1 stay eligible under earlier rules, which the checklist omits.",
+      "fix": "Reword to 'you cannot see or control the account until a parent or guardian claims it; none of the saved sources says whether the deposit posts before claiming, so check the account at trumpaccounts.gov or the app'. Add the Oct 9 / Form 4547 note or explicitly exclude it. Keep 'over 90% unclaimed' attributed to Dell via Newsweek paraphrase, not as a quote or Treasury figure.",
+      "status": "open"
+    },
+    {
+      "id": "CR5",
+      "severity": "medium",
+      "category": "correctness",
+      "summary": "Inherited contradictions on the existing Dell page and related guide bodies: the page says 'No application is needed' and repeats 'about $118,000' (src/data/guides.ts introText and sections near lines 7963-8007; also bodies at 4214 and 7797 on other guides). A1 adds that parents must claim and uses $117,300, creating on-page conflict unless the old wording is reconciled.",
+      "fix": "Add to A1 solution an explicit sweep of the Dell guide (intro, FAQ, table '$118,000' cells, 'no application') so the rendered page is internally consistent, and decide whether to change $118,000 on the sibling guides (4214, 7797) or leave 'about $118,000' as acceptable rounding with a note. List these routes in the manifest as in-scope or explicitly out of scope.",
+      "status": "open"
+    },
+    {
+      "id": "CR6",
+      "severity": "medium",
+      "category": "correctness",
+      "summary": "All A2 procedural claims (deadlines, SOAH $1,500 deposit, 60/90-day windows, 45-day decision, 10% cap) rest on WebFetch summaries, not verbatim page text; for a HIGH-risk topic that is thin. Readiness acknowledges the caveat but the manifest provides no mitigation.",
+      "fix": "Before WRITE, re-read the live WA DOR, Texas Comptroller and Cook BOR pages (or save fuller captures) and cite only claims confirmed in the rendered text; keep numeric deadlines hedged with 'confirm on your notice'. Keep not-legal-or-tax-advice limit. Phase 4 must verify against live pages.",
+      "status": "open"
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "A1 items map to investamerica-dell-250.txt, trumpaccounts-gov-home.txt and newsweek extract (birth years, $117,300 family income, Sept 29 ZIP snapshot, foster care, claim requirement, over-90% via Dell/Newsweek); unverified scout figures excluded. Fails on CR4 (causal framing of unclaimed accounts) and CR5 (inherited 'no application'/'$118,000' wording not scoped).",
+      "priorStatus": "FAIL"
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "A2 new page exists once, duplicate check recorded, WA/TX/Cook rows traceable to extracts, no invented tests. Fails on CR1 (copied presentation block), CR2 (Texas deadline ambiguity not carried), CR3 (unsourced generic steps and Cook columns), CR6 (HIGH claims on summarized extracts).",
+      "priorStatus": "FAIL"
+    }
+  ],
+  "liabilityBlock": false,
+  "duplicateCollision": false,
+  "atReviewLimit": true,
+  "priorVerdictRetained": "FAIL"
+}

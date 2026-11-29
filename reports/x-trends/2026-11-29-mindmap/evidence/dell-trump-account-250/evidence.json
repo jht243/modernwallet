@@ -1,0 +1,85 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "writer-xtrends",
+  "route": "/guides/dell-trump-account-250/",
+  "readerQuestion": "Why don't I see Dell's $250 in my child's Trump Account, and what should I check?",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/x-trends/2026-11-29-mindmap/approval-manifest.json",
+      "sha256": "ec2a919fc6aebb003c5caa6a39b92749b1d4c80b57e344e861b63c5efd60e232"
+    },
+    "review": {
+      "path": "reports/x-trends/2026-11-29-mindmap/chart-review.json",
+      "sha256": "63744712ad85f4e1113854d3e841cc89fe6df61bf95edd75f67707a48f5ab60d"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "short checklist section in the existing guide",
+    "placement": "New H2 near the top of the existing guide",
+    "reason": "Parents with a missing deposit need an ordered list of causes, which a short checklist in the existing guide answers without a new page or widget.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The causes are fixed facts from Invest America and Treasury sources; no reader input changes a computed result."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable layout answers faster."
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "Parents who do not see the Dell $250 have no ordered list of what to check, and the existing page mixes the $118,000 rounding, 'No application is needed' and a claim requirement without reconciling them.",
+  "finding": "Four sourced checks explain a missing $250: the account must be claimed by a parent or guardian before you can see or control it (trumpaccounts.gov); birth year must be 2016 to 2024; Treasury's ZIP data as of Sept 29, 2026 must fall at or under the final $117,300 median family income cutoff (Invest America), and family income, not household income, is the measure; foster-care funds are reserved with details pending. Dell reportedly said more than 90% of the 25 million children had unclaimed accounts (Newsweek paraphrase of an X post).",
+  "conditions": "Holds for children born Jan 1 2016 to Dec 31 2024 per Invest America. Treasury ZIP data cannot be updated; if the family moved in 2026 and Treasury lacked the new address by Sept 29, the last known address was used. No saved source says whether the deposit posts before the account is claimed, so the page must not claim it is withheld. Children who claimed or filed Form 4547 before Oct 1 stay eligible under earlier rules.",
+  "whatWouldChange": "Invest America or Treasury publishing a rule that the deposit waits for claiming, a revised cutoff, a way to update the ZIP, or published foster-care details.",
+  "caseSelection": {
+    "path": "reports/x-trends/2026-11-29-mindmap/evidence/dell-trump-account-250/cases.json",
+    "sha256": "a7b62f64b7a93a237b52f732a11a5c5472257fe8bfe5a8338d796e43397fec3f"
+  },
+  "caseDecisions": "No retrieved cases.json record applies: the candidates are unrelated app and finance projects, and no first-party testing or client claim is made on this page.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/brief.txt",
+      "sha256": "6b58755eb2aa4683719e879ab766299e965c0e405f2ae22d02f99b1d01f0e271"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/research/coverage-lookup.txt",
+      "sha256": "3f2f48225be4b203e662f6cf3eb49a4d96572a613d4e8db89729ddbdb24b38ab"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/research/keyword-volumes.json",
+      "sha256": "579a1b49a47dd7877bbde23a2b7982f2038cd906510a139b1da8b14cc90b8368"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/research/serp-property-tax-appeal.json",
+      "sha256": "cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/research/sources/newsweek-dell-unclaimed.txt",
+      "sha256": "4e214537f0e4d53c1b37ea2df0398cf8ba55ee28e381d72ca4314bb278a7580c"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/research/sources/investamerica-dell-250.txt",
+      "sha256": "ef38fa2e9317e94b6eecad0c9450cc2706b5101b90a9db1ada61e90aef814e44"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/research/sources/trumpaccounts-gov-home.txt",
+      "sha256": "d663d2f0f16360002f558eb92265ec867d9ffa2fefaee70e714deb82a3b694d7"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/research/sources/wa-dor-county-board.txt",
+      "sha256": "742edabc2c78d8223e9dfdc2b10afd4ccaf946438ccbb6298db278a9295379dc"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/research/sources/texas-comptroller-protests.txt",
+      "sha256": "1d5808ee524c56b2b5f2f1ee265df48539ad228a8c3ab597e58df673b3edfd99"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/research/sources/cook-county-bor-home.txt",
+      "sha256": "8c8503dfa74e439adcc086c7315936c22560232fc3adf02137264f45c3465626"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "The answer is a set of published program rules (birth years, ZIP income cutoff, claim requirement); no modeling or calculation is needed and none is claimed.",
+  "reasoning": "investamerica-dell-250.txt gives birth years, the $117,300 final cutoff as of Oct 9, ZIP snapshot Sept 29, family vs household income, foster care and the pre-Oct 1 Form 4547 note. trumpaccounts.gov and newsweek-dell-unclaimed.txt give the claim requirement and the over-90% Dell paraphrase. Takeaway: check claim status first, then birth year, then the Treasury ZIP and family income; this does not apply to children outside 2016 to 2024, whose rules differ."
+}

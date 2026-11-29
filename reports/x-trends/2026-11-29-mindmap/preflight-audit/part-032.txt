@@ -1,0 +1,93 @@
+l snapshot and review references, validated by the site's existing rendered-review and native release gates. Preserve qualifying paid-client/upsell exceptions and all their real evidence. Use workflow-handoff.py reconcile-findings only with an actual independent preparation PASS explicitly resolving those finding IDs. Never infer that a generic PASS resolves unrelated findings. No extra planned human gate is introduced.
+
+Canonical identity: the chart manifest and its actual independently authored preparation review must carry the same stable jobId as the canonical handoff. Retain that identity across retries; do not create a date-based replacement job or edit another reviewer’s findings/verdict to fill a missing field.
+
+Owner preparation/continuation correction 2026-11-09: Every preflight prepare needs the worker's actual context-id and context-epoch, including its first reading. Keep those identities across ordinary handoff or artifact revisions; change epoch after real context loss. On a missing-identity error, supply the correct actual flags and retain --reuse when access and understanding are still current. Prepare a new current-task bundle with --reuse OLD_READING and the NEW handoff, rather than rereading unchanged rules or using the old task as the current handoff. Same actor/context/epoch can retain unchanged source hashes across stages; new/changed applicable rules and the current task are delivered completely. Distinct authors/reviewers, native understanding/application receipts, full first readings and all existing review/release requirements remain.
+
+Before dispatching a writer, run the existing render-chart/validate-chart preparation checks. They check already-referenced current analysis packets, exact reader-question/case identities and the installed writer's canonical job scope together, without reserving paid generation. Keep the original jobId in both manifest and the actual independent review. Use the exact approved reader_question string, including internal evidence annotations, for packet.readerQuestion and deterministic case lookup; when it changes, regenerate that lookup and refresh its references in the same preparation correction. Keep these internal annotations out of public copy. Historical chart receipts retain their original structural validation scope.
+
+Join each native worker's terminal handback, including blocked/failure handbacks, before the next phase. Workers retain a current internal result on every exit through the existing handoff path. A dispatcher must not wait only for a successful content diff that will never appear after a blocked handback, or add fixed sleeps after completion. Use native completion or an artifact-aware blocking wait for the current terminal result; keep genuine deployment/readiness checks. No new human gate.
+
+<!-- credential-free-deployment-proof-20261110 -->
+Before paid content production, use the installed `deployment-evidence.py --check --timeout 0` to confirm the native public host-source proof is available. Its endpoint contains only the actual provider-bound commit/repository metadata; no keys are needed. During publication, run `python3 .claude/tools/deployment-evidence.py --expected-commit FULL_CONTENT_COMMIT --out NEW_INTERNAL_HOST_PROOF.json` as one foreground command with the existing long Bash timeout. This waits boundedly for the actual deployed source to include the intended commit and verifies repository ancestry. Use the proof’s actual `commit` in `rendered-audit.py record-deployment`, together with exact live comparison and genuine retained reviews. Do not replace it with a URL/200 assertion or fabricate host evidence; genuine required customer/professional holds and platform protections remain. Competitor publication recovery begins with `competitor-handoff.py publication-plan --out NEW_INTERNAL_DIRECTORY/plan.json`, which selects the actual last per-route journal records and projects existing decisions without adding reviews. A remaining original content round is distinct from an exhausted budget. Native clients retain their scoped release rules.
+<!-- /credential-free-deployment-proof-20261110 -->
+
+For new scheduled editorial runs, use this repository’s checked-in land-run.sh mark and land commands from the start. Continue to build and compare the exact approved content live. An explicit production denial remains pending at its original boundary; never try a different release path after a denial.
+
+[Source: reports/x-trends/2026-11-29-mindmap/preflight-audit/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-11-29",
+  "producer": "main",
+  "routes": [
+    "/guides/dell-trump-account-250/",
+    "/guides/property-tax-appeal/",
+    "/guides/property-tax-by-state-mortgage-payment/",
+    "/guides/minnesota-truth-in-taxation-notice/"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/ec2a919fc6aebb003c5caa6a39b92749b1d4c80b57e344e861b63c5efd60e232/approval-manifest.json",
+      "sha256": "ec2a919fc6aebb003c5caa6a39b92749b1d4c80b57e344e861b63c5efd60e232",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/approval-manifest.json"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/a2b372a57524d93931800883c6025f5d7ef8020e98060e65a430abc289fdea65/2026-11-29-xtrends.md",
+      "sha256": "a2b372a57524d93931800883c6025f5d7ef8020e98060e65a430abc289fdea65",
+      "originPath": "reports/mindmap-pass/2026-11-29-xtrends.md"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/7a6723e32eb7d65787bcc5e7dcac44a05fe75b04f510dab29890bd92b3c244cb/preview-snapshot.json",
+      "sha256": "7a6723e32eb7d65787bcc5e7dcac44a05fe75b04f510dab29890bd92b3c244cb",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/audit/preview-snapshot.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/30b2306533c4d8352a931af362abe708a8978d096e521712a1dc4b1cfcff166f/readiness.md",
+      "sha256": "30b2306533c4d8352a931af362abe708a8978d096e521712a1dc4b1cfcff166f",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/readiness.md"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/63744712ad85f4e1113854d3e841cc89fe6df61bf95edd75f67707a48f5ab60d/chart-review.json",
+      "sha256": "63744712ad85f4e1113854d3e841cc89fe6df61bf95edd75f67707a48f5ab60d",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/chart-review.json"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/6b58755eb2aa4683719e879ab766299e965c0e405f2ae22d02f99b1d01f0e271/brief.txt",
+      "sha256": "6b58755eb2aa4683719e879ab766299e965c0e405f2ae22d02f99b1d01f0e271",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/brief.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/3f2f48225be4b203e662f6cf3eb49a4d96572a613d4e8db89729ddbdb24b38ab/coverage-lookup.txt",
+      "sha256": "3f2f48225be4b203e662f6cf3eb49a4d96572a613d4e8db89729ddbdb24b38ab",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/579a1b49a47dd7877bbde23a2b7982f2038cd906510a139b1da8b14cc90b8368/keyword-volumes.json",
+      "sha256": "579a1b49a47dd7877bbde23a2b7982f2038cd906510a139b1da8b14cc90b8368",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-11-29-mindmap/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/x-trends/2026-11-29-mindmap/blobs/cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977/serp-property-tax-appeal.json",
+      "sha256": "cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977",
+      "checkedAt": "2026-11-29T17:08:09.930029+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidenc

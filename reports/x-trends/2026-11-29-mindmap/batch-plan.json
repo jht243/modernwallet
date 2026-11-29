@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "jobId": "xtrends-2026-11-29",
+  "subBatchingRecommended": false,
+  "batchCount": 1,
+  "totalNewPages": 1,
+  "totalEnrichments": 1,
+  "totalSubstantiveRoutes": 2,
+  "totalRoutes": 4,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A2",
+        "A1"
+      ],
+      "newPageRoutes": [
+        "/guides/property-tax-appeal/"
+      ],
+      "existingRoutes": [
+        "/guides/dell-trump-account-250/",
+        "/guides/property-tax-by-state-mortgage-payment/",
+        "/guides/minnesota-truth-in-taxation-notice/"
+      ],
+      "routes": [
+        "/guides/property-tax-appeal/",
+        "/guides/dell-trump-account-250/",
+        "/guides/property-tax-by-state-mortgage-payment/",
+        "/guides/minnesota-truth-in-taxation-notice/"
+      ],
+      "routeFlags": "--route /guides/property-tax-appeal/ --route /guides/dell-trump-account-250/ --route /guides/property-tax-by-state-mortgage-payment/ --route /guides/minnesota-truth-in-taxation-notice/"
+    }
+  ]
+}

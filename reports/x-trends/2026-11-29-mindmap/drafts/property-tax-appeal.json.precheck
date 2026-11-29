@@ -1,0 +1,230 @@
+{
+  "slug": "property-tax-appeal",
+  "metaTitle": "How to Appeal Your Property Tax Assessment by the Deadline",
+  "metaDescription": "A property tax appeal challenges the assessed value. Compare Washington, Texas and Cook County deadlines and the evidence each board accepts.",
+  "h1": "How to Appeal Your Property Tax Assessment",
+  "subtitle": "Where to file and by when in three official appeal systems, with the Texas homestead cap explained.",
+  "introText": [
+    "To appeal a property tax assessment, you contest the assessed value on your notice and file with the local review board by the deadline printed there. At The Modern Wallet, we built this guide from the official appeal pages of the [Washington Department of Revenue](https://dor.wa.gov/taxes-rates/property-tax/appealing-your-property-assessment-county-board-equalization), the [Texas Comptroller](https://comptroller.texas.gov/taxes/property-tax/protests/index.php) and the [Cook County Board of Review](https://www.cookcountyboardofreview.com/). In Washington, the deadline is the later of July 1 of the assessment year or 30 days after the Change of Value Notice was issued, and some counties allow 60 days.",
+    "Texas uses the later of May 15 or 30 days after the date on the appraisal district notice. The Comptroller's own wording varies between mailing and delivery date, so follow the deadline printed on your notice. Cook County, Illinois sets its deadlines township by township on a Board of Review schedule."
+  ],
+  "inlineCta": {
+    "text": "Before you file a property tax appeal, see what a property tax bill adds to a monthly mortgage payment in each state.",
+    "buttonLabel": "See Tax by State",
+    "buttonHref": "/guides/property-tax-by-state-mortgage-payment/"
+  },
+  "sections": [
+    {
+      "id": "appeal-the-value",
+      "heading": "A Property Tax Appeal Targets the Assessed Value",
+      "content": [
+        "A property tax appeal asks a review board to lower the assessed value of your property, and it must be filed by the deadline on your assessment notice. Texas spells out where the rate comes from. The Texas Comptroller says every Texas appraisal notice must state: \"The Texas Legislature does not set the amount of your local taxes.\"",
+        "According to the Comptroller, the appraisal district only determines value, and the governing body of each taxing unit determines tax increases. An appeal can move the value. A rate decision stays with the taxing unit that adopted it.",
+        "The working answer has three parts, and each one comes off your own notice: the assessed value, the deadline and the board that hears appeals. After that, you build market evidence that the value is too high.",
+        "The three systems in this guide split on timing. Washington wants your comparable sales inside the petition itself, while Texas accepts a short written protest first and the evidence later.",
+        "This guide does not fit a bill that rose because a taxing unit raised its rate or levy, since appealing the value will not change either one. It also gives exact rules only for Washington, Texas and Cook County, Illinois. Owners elsewhere should work from the value, deadline and board printed on their own notice."
+      ]
+    },
+    {
+      "id": "why-bills-rise",
+      "heading": "Why a Reassessment Can Raise a Property Tax Bill",
+      "content": [
+        "A reassessment can raise a property tax bill because the assessed value is set to follow the market. The Washington Department of Revenue says assessors value property at 100% of true and fair market value.",
+        "Texas Tax Code 23.01 requires appraisal at market value as of January 1. It defines market value as the price for \"cash or its equivalent under prevailing market conditions.\" A Texas appraisal district must reappraise at least every three years, using the sales comparison, income or cost method.",
+        "Because the value follows market prices, a notice can show a higher number when local sale prices rise. The bill then applies the rates each taxing unit adopts to that value.",
+        "Before filing, compare this year's notice value with last year's. If the value barely moved and the bill still rose, the increase came from rates or levies, and a value appeal is the wrong tool for it.",
+        "To see what a higher annual bill adds to a monthly mortgage payment, our [property tax by state](/guides/property-tax-by-state-mortgage-payment/) guide shows the payment effect state by state."
+      ]
+    },
+    {
+      "id": "steps",
+      "heading": "How to Appeal Property Taxes from Notice to Hearing",
+      "content": [
+        "Appealing property taxes in Washington and Texas follows the same order: read the notice, file a written appeal by the deadline, present evidence at a hearing and, if needed, appeal the decision. The informal meeting is where they part ways. In Texas an informal conference with the appraisal district is available before the hearing, and in Washington you file the petition with the county board of equalization directly.",
+        "The largest practical difference between Washington and Texas is when the evidence work has to be finished. A Washington petition must already contain the parcel number, the assessor's value, your estimated value and comparable sales or other evidence. That means the research is done before the deadline, not after it.",
+        "Texas runs the other way. The Comptroller says a written notice that identifies the property and shows dissatisfaction is enough to file, so a Texas owner can file Form 50-132 early and build the case before the Appraisal Review Board (ARB) hearing.",
+        "For a Washington owner, the first move is pulling comparable sales as soon as the Change of Value Notice arrives. For a Texas owner, the first move is filing the short protest. The file-first route does not excuse a thin case, because the Comptroller warns: \"You cannot go to the hearing and just say the appraisal district is wrong.\"",
+        "In Texas, an authorized representative files with Form 50-162. A lessee can protest only if the lease requires paying the owner's property taxes.",
+        "In Cook County, the Board of Review (BOR) homepage describes \"an opportunity to appeal the over-valuation of property assessments\" through its online BOR Portal. It notes that mail filing is possible but gives no instructions for it.",
+        "Follow these steps in order:"
+      ],
+      "bullets": [
+        "Read the notice for the assessed value, the parcel number and the appeal deadline. Washington's petition asks for the parcel number and the assessor's value, so copy both exactly.",
+        "In Texas, decide whether to ask for an informal conference. The Comptroller's page says, \"You may request an informal conference with the appraisal district to try to resolve your protest before the ARB hearing.\" Washington has no such step on its official page.",
+        "File the written appeal. Washington uses the Taxpayer Petition for Review of Property Valuation Determination, and mailed forms must be postmarked by the deadline. Texas owners file Form 50-132, and Cook County owners file through the BOR Portal.",
+        "Assemble evidence that the market value is lower than the assessed value, using the evidence types in the next section.",
+        "Attend the hearing. In Washington the hearing is informal, you may represent yourself, and the board issues a written decision within 45 days.",
+        "If the decision still looks wrong, file the next-level appeal before its own deadline, covered in the final section."
+      ],
+      "orderedList": true
+    },
+    {
+      "id": "evidence",
+      "heading": "What Evidence Appeal Boards Accept",
+      "content": [
+        "Appeal boards accept evidence about market value and reject complaints about the size of the tax. The Washington Department of Revenue says you need specific market evidence and that \"taxes too high\" is not a ground for appeal.",
+        "Washington also presumes the assessor is correct. To change the value, you must show it is wrong by clear and convincing evidence, so plan a packet that meets that higher bar.",
+        "Comparable sales connect the two state systems. Washington's petition names comparable sales directly, and Texas asks for photographs of your property and of comparables plus sales price documentation.",
+        "The Cook County Board of Review homepage does not publish evidence rules, so Cook County standards are not covered here; see the [Cook County Board of Review](https://www.cookcountyboardofreview.com/) for them.",
+        "The Texas Comptroller lists the following evidence types for an ARB hearing, and its advice is to \"Take anything that will help make your case.\""
+      ],
+      "bullets": [
+        "Property photographs, yours and comparables",
+        "Sales price documentation, such as listings, closing statements and other information",
+        "Receipts and repair estimates",
+        "Affidavits",
+        "Appraisal or engineering reports",
+        "Surveys and deed records"
+      ]
+    },
+    {
+      "id": "compare-systems",
+      "heading": "How Washington, Texas and Cook County Differ",
+      "content": [
+        "Washington, Texas and Cook County differ most on deadline rules and on how much each official page publishes about evidence and further appeals. The table below puts each official procedure into the same five columns, using only what each page states.",
+        "Two Cook County cells read \"Not covered here, see the Board of Review\" because the [Cook County Board of Review](https://www.cookcountyboardofreview.com/) homepage publishes neither an evidence standard nor a next-level appeal route. Read the township deadline schedule on that site before you file.",
+        "The table stops being reliable in two cases: when your notice prints a different deadline, which Washington allows for counties that give 60 days, and when the property sits outside these three systems. In both cases the date on your notice controls, so confirm on your notice and on the [Washington Department of Revenue appeal page](https://dor.wa.gov/taxes-rates/property-tax/appealing-your-property-assessment-county-board-equalization) or the [Texas Comptroller protests page](https://comptroller.texas.gov/taxes/property-tax/protests/index.php)."
+      ],
+      "table": {
+        "caption": "Property tax appeal rules in three official systems, read November 29, 2026",
+        "headers": [
+          "Jurisdiction",
+          "Where you file",
+          "Deadline rule",
+          "Evidence standard",
+          "Next-level appeal",
+          "Official source"
+        ],
+        "rows": [
+          [
+            "Washington",
+            "County board of equalization, using the Taxpayer Petition for Review of Property Valuation Determination (letters and calls not accepted)",
+            "Later of July 1 of the assessment year or 30 days after the Change of Value Notice was issued; some counties allow 60 days; confirm on your notice",
+            "Specific market evidence such as comparable sales; assessor presumed correct; clear and convincing evidence",
+            "State Board of Tax Appeals within 30 calendar days of the postmark, or pay under protest and sue in Superior Court (RCW 84.68)",
+            "Washington Department of Revenue"
+          ],
+          [
+            "Texas",
+            "Appraisal Review Board (ARB), using Form 50-132; optional informal conference with the appraisal district first",
+            "Later of May 15 or 30 days after the date on the appraisal district notice; Comptroller wording varies between mailing and delivery date; follow the deadline printed on your notice",
+            "Photographs, sales price documentation, repair estimates, affidavits, appraisal or engineering reports, surveys, deed records; saying the district is wrong is not enough",
+            "Binding arbitration (homestead or value of $5 million or less), SOAH (ARB value over $1 million) or district court within 60 days of the ARB order",
+            "Texas Comptroller"
+          ],
+          [
+            "Cook County, Illinois",
+            "Board of Review, through the online BOR Portal",
+            "Set per township; see the Board of Review township schedule",
+            "Not covered here, see the Board of Review",
+            "Not covered here, see the Board of Review",
+            "Cook County Board of Review"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "caps-exemptions",
+      "heading": "Caps and Exemptions to Read on the Notice",
+      "content": [
+        "The Texas residence homestead cap limits how fast a homestead's appraised value can rise, to no more than 10 percent per year. It applies only if the home qualified for the homestead exemption in both the preceding and current year, per the Comptroller's [valuing property page](https://comptroller.texas.gov/taxes/property-tax/valuing-property.php).",
+        "Under Tax Code 23.23(a), the capped appraised value is the lesser of market value or the prior-year appraised value plus 10 percent plus the market value of new improvements. The cap starts January 1 of the tax year after the home qualifies.",
+        "Repairs and ordinary maintenance do not count as new improvements. So a qualifying Texas homestead whose appraised value rose more than 10 percent over the prior year, with no new improvements, has a specific point to raise in a protest.",
+        "Other states have their own caps and exemptions, and this guide does not list them. Read the exemption and cap lines printed on your own notice before you file.",
+        "If a notice proposes levies rather than values, it belongs to the rate side of the bill. Our [Minnesota Truth-in-Taxation notice](/guides/minnesota-truth-in-taxation-notice/) guide shows how to read one of those proposals and use local hearings before final votes."
+      ]
+    },
+    {
+      "id": "missed-deadline-or-lost",
+      "heading": "If You Miss the Deadline or Lose the Hearing",
+      "content": [
+        "Washington and Texas each allow a late property tax appeal only in narrow cases. In Washington, late appeals are waived only for serious illness, reliance on incorrect written advice or a postal delay. In Texas, offshore workers and full-time military may file late.",
+        "If none of those cases fit, the [Washington Department of Revenue](https://dor.wa.gov/taxes-rates/property-tax/appealing-your-property-assessment-county-board-equalization) and [Texas Comptroller](https://comptroller.texas.gov/taxes/property-tax/protests/index.php) pages list no other late route. Cook County late rules are not covered here; see the [Cook County Board of Review](https://www.cookcountyboardofreview.com/) for them.",
+        "A Washington owner who loses at the county board can appeal to the state Board of Tax Appeals within 30 calendar days of the postmark. The other route is to pay under protest and sue in Superior Court under Revised Code of Washington (RCW) 84.68.",
+        "A Texas owner who disagrees with the ARB order has three published routes, each with its own clock. Under the Comptroller's summary, Texas owners generally pay the undisputed portion of the tax before the delinquency date.",
+        "The Comptroller's [protests page](https://comptroller.texas.gov/taxes/property-tax/protests/index.php) recommends consulting an attorney. Cook County next-level appeals are not covered here; see the [Cook County Board of Review](https://www.cookcountyboardofreview.com/)."
+      ],
+      "bullets": [
+        "Regular binding arbitration, for a residence homestead or an appraised value of $5 million or less, requested within 60 days of the notice of the ARB order",
+        "An appeal to the State Office of Administrative Hearings (SOAH) when the ARB value is over $1 million, with a $1,500 deposit within 90 days and a notice of appeal within 30 days",
+        "A district court petition within 60 days of receiving the ARB's written order"
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "If your property tax bill jumped, your lever is the assessed value: read the notice, find the exact local deadline and board, and file with comparable-sale evidence. Based on our reading of the Washington, Texas and Cook County official pages, the first move is the same in all three: take the deadline off your own notice before doing anything else.",
+      "In Texas, file Form 50-132 early and build evidence for the ARB hearing. In Washington, finish the comparable sales before the petition goes in, because the petition must contain them.",
+      "Open the assessment notice today, write down the value, deadline and board, and start the property tax appeal from there."
+    ],
+    "conditions": "This holds when the assessor's value is above what the home would sell for, and only for the Washington, Texas and Cook County rules as read on November 29, 2026. Deadlines vary by notice and county. This is not legal or tax advice.",
+    "whatWouldChange": "The answer changes if the rise came from a rate or levy increase, because appealing the value will not fix it. It also changes if the deadline has passed outside the narrow late-filing cases, if an official page changes its deadline or procedure, or if the home is in a different state or county."
+  },
+  "faqItems": [
+    {
+      "question": "Can I appeal my property tax rate instead of my assessed value?",
+      "answer": "No, a value appeal reaches only the assessed value. The Texas Comptroller says the appraisal district only determines value and the governing body of each taxing unit determines tax increases, so a rate or levy increase is decided by that taxing unit."
+    },
+    {
+      "question": "What is the deadline to protest property taxes in Texas?",
+      "answer": "The deadline is the later of May 15 or 30 days after the date on the appraisal district notice. The Comptroller's wording varies between the delivery date and the mailing date, so confirm on your notice and on the [Texas Comptroller protests page](https://comptroller.texas.gov/taxes/property-tax/protests/index.php)."
+    },
+    {
+      "question": "What is the deadline to appeal a property assessment in Washington?",
+      "answer": "The deadline is the later of July 1 of the assessment year or 30 days after the Change of Value Notice was issued, and some counties allow 60 days. Mailed petitions must be postmarked by the deadline, so confirm on your notice and on the [Washington Department of Revenue page](https://dor.wa.gov/taxes-rates/property-tax/appealing-your-property-assessment-county-board-equalization)."
+    },
+    {
+      "question": "Can I appeal by letter or phone call in Washington?",
+      "answer": "No. Washington requires the Taxpayer Petition for Review of Property Valuation Determination filed with the county, and the Department of Revenue says letters and calls are not accepted."
+    },
+    {
+      "question": "Do I need a professional appraisal to appeal?",
+      "answer": "Neither official page names an appraisal as the only accepted evidence. Washington's petition asks for comparable sales or other evidence, and the Texas Comptroller lists appraisal reports as one of several evidence types alongside photographs and sales documents."
+    },
+    {
+      "question": "Who can file a Texas property tax protest for me?",
+      "answer": "An authorized representative can file using Form 50-162. A lessee can protest only if the lease requires paying the owner's property taxes."
+    },
+    {
+      "question": "Does the Texas 10 percent cap apply to every property?",
+      "answer": "No, it applies to a residence homestead that qualified for the exemption in the preceding and current year. That homestead's appraised value may not increase more than 10 percent per year, plus the market value of new improvements."
+    },
+    {
+      "question": "How do I appeal a property assessment in Cook County, Illinois?",
+      "answer": "File through the Board of Review's online BOR Portal by the deadline set for your township on the Board's township schedule. Evidence rules and next-level appeals are not covered here; see the [Cook County Board of Review](https://www.cookcountyboardofreview.com/) for them."
+    }
+  ],
+  "ctaTitle": "Start with the Deadline on the Notice",
+  "ctaText": "Pull up the assessment notice, write down the value, deadline and board, then use the comparison table above to see what each system asks for. For the payment side, compare what property tax adds to a mortgage in each state.",
+  "ctaButton": "Compare Property Tax by State",
+  "relatedLinks": [
+    {
+      "title": "Property Tax by State: What It Adds to Your Mortgage Payment",
+      "description": "See what property taxes add to a monthly mortgage payment in each state.",
+      "href": "/guides/property-tax-by-state-mortgage-payment/",
+      "category": "Guides"
+    },
+    {
+      "title": "Minnesota Truth-in-Taxation Notice for 2027 Property Tax",
+      "description": "Read the columns on a levy proposal notice and use local hearings before final votes.",
+      "href": "/guides/minnesota-truth-in-taxation-notice/",
+      "category": "Guides"
+    },
+    {
+      "title": "Rental Property Tax Deductions Landlords Can Claim",
+      "description": "Mortgage interest, depreciation, repairs, insurance and mileage rules for landlords.",
+      "href": "/guides/rental-property-tax-deductions/",
+      "category": "Guides"
+    }
+  ],
+  "sourceNote": "Sources: [Washington Department of Revenue, appealing your property assessment to the county board of equalization](https://dor.wa.gov/taxes-rates/property-tax/appealing-your-property-assessment-county-board-equalization); Texas Comptroller [property tax protests](https://comptroller.texas.gov/taxes/property-tax/protests/index.php) and [valuing property](https://comptroller.texas.gov/taxes/property-tax/valuing-property.php) pages; [Cook County Board of Review](https://www.cookcountyboardofreview.com/) homepage. All read November 29, 2026. The deadline printed on your notice controls. This guide is general information and is not legal or tax advice.",
+  "pricingNote": "This guide quotes no appeal filing fees. The one dollar figure in these procedures is the Texas $1,500 deposit for a SOAH appeal, which applies when the ARB value is over $1 million.",
+  "publishedDate": "2026-11-29",
+  "updatedDate": "2026-11-29",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-11-29",
+    "note": "As a licensed Florida real estate agent, I'd tell any owner that a review board can change the assessed value on the notice and has no say over the tax rate. If you can't put comparable sales into a filed petition before your deadline, you don't have an appeal yet, and a levy-driven jump isn't worth filing over."
+  }
+}
