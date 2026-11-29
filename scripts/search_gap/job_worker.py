@@ -1978,6 +1978,29 @@ def _send_fast_noop(site):
         return False
 
 
+def _parse_trailing_json(raw):
+    text = (raw or '').strip()
+    if not text:
+        raise ValueError('workflow-start.sh produced empty output')
+    try:
+        obj = json.loads(text)
+        if isinstance(obj, dict):
+            return obj
+    except ValueError:
+        pass
+    decoder = json.JSONDecoder()
+    starts = [m.start() for m in re.finditer(r'(?:^|\n)\s*\{', text)]
+    for idx in reversed(starts):
+        brace = text.find('{', idx)
+        try:
+            obj, _ = decoder.raw_decode(text[brace:])
+            if isinstance(obj, dict) and 'runId' in obj:
+                return obj
+        except ValueError:
+            continue
+    raise ValueError(f'Could not parse JSON output from workflow-start.sh: {text[:240]}')
+
+
 def run_workflow_startup(cloud=False, source=None):
     cmd = ['bash', '.claude/tools/workflow-start.sh']
     if cloud:
@@ -1988,9 +2011,7 @@ def run_workflow_startup(cloud=False, source=None):
     if res.returncode != 0:
         detail = (res.stderr or res.stdout or '').strip()
         raise RuntimeError(f'workflow-start.sh failed (exit {res.returncode}): {detail}')
-    raw = (res.stdout or '').strip()
-    lines = [ln.strip() for ln in raw.splitlines() if ln.strip().startswith('{')]
-    startup = json.loads(lines[-1] if lines else raw)
+    startup = _parse_trailing_json(res.stdout)
     run_id = str(startup.get('runId') or '').strip()
     require(len(run_id) >= 16, 'workflow-start.sh did not return a valid fresh runId')
     return startup, run_id

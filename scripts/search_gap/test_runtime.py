@@ -996,7 +996,7 @@ class SessionEndHookAndArchiveTests(unittest.TestCase):
         subprocess.run(['git', 'init', '-q', str(root)], check=True)
         ws = root / '.claude/tools/workflow-start.sh'
         ws.parent.mkdir(parents=True, exist_ok=True)
-        ws.write_text('#!/usr/bin/env bash\nif [ "${1:-}" = "--fail" ]; then exit 2; fi\necho \'{"status":"verified","runId":"wf-run-20261128-abcdef12"}\'\n')
+        ws.write_text('#!/usr/bin/env bash\nif [ "${1:-}" = "--fail" ]; then exit 2; fi\ncat <<\'EOF\'\n{\n  "status": "current",\n  "source": "origin/main",\n  "missing": [],\n  "runId": "wf-run-20261128-abcdef12"\n}\nEOF\n')
         ws.chmod(0o755)
 
         class EmptyStore:
