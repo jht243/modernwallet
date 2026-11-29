@@ -67,11 +67,17 @@ class Store:
 
 
 def intake(site, store, output):
+    import re
     rows = store.pending(site)
     groups = {}
+    spam_ids = []
     for row in rows:
         p = row['payload']
-        term = ' '.join(p['term'].lower().split())
+        raw_term = str(p.get('term') or '')
+        term = ' '.join(raw_term.lower().split())
+        if re.search(r'[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0400-\u04ff]', term) and not re.search(r'[a-z]', term):
+            spam_ids.append(row['event_id'])
+            continue
         kind = 'chat' if p.get('source') == 'chatbot' else 'search'
         key = hashlib.sha256((kind+'\0'+term).encode()).hexdigest()
         c = groups.setdefault(key, {'id': key, 'term': p['term'], 'kind': kind,
@@ -82,9 +88,14 @@ def intake(site, store, output):
         c['lastSeen'] = max(c['lastSeen'], p['created_at'])
         if p.get('path') and p['path'] not in c['paths']:
             c['paths'].append(p['path'])
+    if spam_ids and hasattr(store, 'resolve'):
+        store.resolve(site, spam_ids, {
+            'autoFiltered': 'non-latin-spam',
+            'decision': {'status': 'dropped', 'reason': 'Auto-dropped non-Latin bot/spam query with zero English characters.'},
+        })
     packet = {'ok': True, 'site': site, 'runId': uuid.uuid4().hex,
               'candidateCount': len(groups), 'candidates': list(groups.values()),
-              'bootstrapSince': '2026-11-01T00:00:00Z', 'pendingEventCount': len(rows)}
+              'bootstrapSince': '2026-11-01T00:00:00Z', 'pendingEventCount': len(rows) - len(spam_ids)}
     path = Path(output) if output else Path('reports/search-gap/intakes')/(packet['runId']+'.json')
     path.parent.mkdir(parents=True, exist_ok=True)
     path.write_text(json.dumps(packet, ensure_ascii=False, indent=2)+'\n')
@@ -206,7 +217,7 @@ def validate_render_groups(site, changed, rendered, check_render):
                 manifest.write_text(json.dumps(approved['manifest']))
                 fresh = str(Path(folder)/'live.json')
                 subprocess.run([sys.executable, helper, 'capture', '--manifest', str(manifest),
-                    '--base-url', approved['manifest']['canonicalBase'], '--out', fresh], check=True, capture_output=True)
+                    '--base-url', approved['manifest']['canonicalBase'], '--out', fresh, '--cache-bust'], check=True, capture_output=True)
                 subprocess.run([sys.executable, helper, 'compare', '--approved', artifacts['approved'],
                     '--live', fresh, '--review', artifacts['review']], check=True, capture_output=True)
     require({_norm_route(p) for p in changed} <= covered, 'Render does not cover published routes')
