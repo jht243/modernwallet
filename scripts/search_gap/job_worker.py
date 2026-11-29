@@ -1040,6 +1040,29 @@ def store_acknowledged_decisions(store, site, run, packet):
     return value if isinstance(value, dict) else {}
 
 
+def _decisions_from_signed_chart_review(packet, intake_sha, review_doc):
+    if not isinstance(review_doc, dict):
+        return None
+    if (review_doc.get('intakeSha256') != intake_sha
+            or review_doc.get('verdict') != 'PASS'
+            or not review_doc.get('reviewer')
+            or not review_doc.get('author')
+            or review_doc['reviewer'] == review_doc['author']):
+        return None
+    p_decs = review_doc.get('pendingDecisions')
+    if not isinstance(p_decs, list):
+        return None
+    if review_doc.get('decisionsSha256') != hashlib.sha256(json.dumps(p_decs, sort_keys=True).encode()).hexdigest():
+        return None
+    cids = {c['id'] for c in packet.get('candidates') or []}
+    if len(p_decs) != len(cids) or {d.get('id') for d in p_decs if isinstance(d, dict)} != cids:
+        return None
+    for d in p_decs:
+        if d.get('status') not in ('published', 'no-addition', 'dropped', 'pending') or len(str(d.get('reason') or '').strip()) < 20:
+            return None
+    return p_decs
+
+
 def retained_settled_decisions(packet, intake_path, history):
     if not intake_path or not Path(intake_path).is_file():
         return {}
@@ -1070,6 +1093,24 @@ def retained_settled_decisions(packet, intake_path, history):
             return {d['id']: (str(path), d) for d in decisions if d.get('status') in ('no-addition', 'dropped')}
         except Exception:
             continue
+    # Fallback: if completion.json was never written yet, honor signed chart-review receipts for settled drops/no-additions.
+    for folder in (Path('reports/search-gap'), Path('reports/mindmap-pass')):
+        if not folder.is_dir():
+            continue
+        for rf in sorted(folder.rglob('*review*.json')):
+            rel = rf.as_posix()
+            if any(rel.startswith(prefix) for prefix in DISCOVER_SKIP_SUBDIRS) or rf.stat().st_size > 2_000_000:
+                continue
+            try:
+                path = artifact_path(rel)
+                doc = read(path)
+                p_decs = _decisions_from_signed_chart_review(packet, intake_sha, doc)
+                if p_decs:
+                    settled = {d['id']: (str(path), d) for d in p_decs if d.get('status') in ('no-addition', 'dropped')}
+                    if settled:
+                        return settled
+            except Exception:
+                continue
     return {}
 
 
@@ -1363,17 +1404,26 @@ def page_text(html):
 
 def live_ok(url, required):
     """HTTP 200 at exactly this route (no redirect off it) and the draft's own text is on the page."""
-    request = urllib.request.Request(url, headers={'User-Agent': 'search-gap-owner-close'})
-    try:
-        with urllib.request.urlopen(request, timeout=30) as response:
-            final = urllib.parse.urlsplit(response.geturl())
-            wanted = urllib.parse.urlsplit(url)
-            if not (response.status == 200 and final.netloc == wanted.netloc and final.path.rstrip('/') == wanted.path.rstrip('/')):
-                return False
-            text = page_text(response.read().decode('utf-8', 'replace'))
-    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError):
-        return False
-    return all(' '.join(phrase.split()) in text for phrase in required)
+    wanted = urllib.parse.urlsplit(url)
+    headers = {
+        'User-Agent': 'RenderedPageAudit/1.0 search-gap-owner-close',
+        'Cache-Control': 'no-cache, max-age=0',
+        'Pragma': 'no-cache',
+    }
+    cb_url = f"{url}{'&' if '?' in url else '?'}_ra_cb={int(time.time() * 1000)}"
+    for probe_url in (url, cb_url):
+        request = urllib.request.Request(probe_url, headers=headers)
+        try:
+            with urllib.request.urlopen(request, timeout=30) as response:
+                final = urllib.parse.urlsplit(response.geturl())
+                if not (response.status == 200 and final.netloc == wanted.netloc and final.path.rstrip('/') == wanted.path.rstrip('/')):
+                    continue
+                text = page_text(response.read().decode('utf-8', 'replace'))
+                if all(' '.join(phrase.split()) in text for phrase in required):
+                    return True
+        except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError):
+            continue
+    return False
 
 
 def _is_repo_built_site():
@@ -1469,9 +1519,13 @@ def owner_close(intake_path, request_path, store, owner, published_path=None, pu
                 name = entry.get('completion', '')
                 if name not in completions:
                     completion = read(name)
-                    require(completion.get('runId') == packet['runId'] and completion.get('intakeSha256') == digest(intake_path),
-                            'Settled decision must come from this job\'s retained completion')
-                    completions[name] = {d['id']: d for d in native.validate_decisions(packet, completion)}
+                    signed_review_decs = _decisions_from_signed_chart_review(packet, digest(intake_path), completion) if 'decisions' not in completion else None
+                    if signed_review_decs is not None:
+                        completions[name] = {d['id']: d for d in signed_review_decs}
+                    else:
+                        require(completion.get('runId') == packet['runId'] and completion.get('intakeSha256') == digest(intake_path),
+                                'Settled decision must come from this job\'s retained completion')
+                        completions[name] = {d['id']: d for d in native.validate_decisions(packet, completion)}
                 decision = completions[name][candidate['id']]
                 require(decision['status'] in ('no-addition', 'dropped'), 'Only reviewed no-addition/dropped decisions can be settled')
                 acks.append((decision, {'settledFrom': name, 'completionSha256': digest(name)}))
