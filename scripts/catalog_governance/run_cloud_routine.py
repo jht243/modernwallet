@@ -549,9 +549,9 @@ def cmd_submit_report(args: argparse.Namespace) -> int:
     body = json.dumps({
         "skill": skill,
         "skill_label": skill_label,
-        "project": "Layer3Labs" if summary.get("site") == "layer3labs.io" else summary.get("project", ""),
-        "site": f"https://www.{summary['site']}" if not str(summary["site"]).startswith("http") else summary["site"],
-        "repo": summary.get("repo", "jht243/layer3labs"),
+        "project": site_cfg.get("display_name") or ("Layer3Labs" if summary.get("site") == "layer3labs.io" else summary.get("project", "")),
+        "site": site_cfg.get("base_url") or (f"https://www.{summary['site']}" if not str(summary["site"]).startswith("http") else summary["site"]),
+        "repo": summary.get("repo", site_cfg.get("repo", "jht243/layer3labs")),
         "branch": branch,
         "status": summary.get("status", "no-op"),
         "summary": _redact_secrets(summary.get("summary_line", "")),

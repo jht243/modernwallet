@@ -56,5 +56,6 @@
     "-roundup($|-)",
     "(^|-)(pricing|rates|cost-guide)($|-)"
   ],
-  "vendor_bait_files": []
+  "vendor_bait_files": [],
+  "display_name": "ModernWallet"
 }

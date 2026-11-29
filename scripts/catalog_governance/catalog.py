@@ -1342,6 +1342,9 @@ def sync_render_static_redirects(
         "min_rewrite_priority": min_rewrite_prio,
     }
     if verify_live and not dry_run and http_caller is None and managed_redirects:
+        if created > 0 or updated > 0:
+            import time
+            time.sleep(6.0)
         out["live_check"] = verify_live_redirects(str(site_cfg.get("base_url") or ""), managed_redirects)
     return out
 

@@ -798,6 +798,37 @@ class CatalogGovernanceStressTests(unittest.TestCase):
                 (root / "src" / "content" / "guides" / "medellin-esim-cost-guide.md").read_text(encoding="utf-8"),
             )
 
+    def test_12_entity_directory_and_slug_overlap_guardrails_plus_auto_reversal(self) -> None:
+        from engine import _passes_entity_and_slug_guardrail
+
+        # Distinct robotics companies MUST NEVER merge even if they share boilerplate title words!
+        self.assertFalse(
+            _passes_entity_and_slug_guardrail("/companies/1x/", "companies/1x", "/companies/agibot/", "companies/agibot")
+        )
+        # Distinct product types (`packing-cubes` vs `packing-shelves`) MUST NEVER merge in strict twin pass!
+        self.assertFalse(
+            _passes_entity_and_slug_guardrail("/gear/packing-cubes/", "packing-cubes", "/gear/packing-shelves/", "packing-shelves", strict_twin=True)
+        )
+        # True duplicate ASIN reviews & duplicate topic guides MUST STILL pass!
+        self.assertTrue(
+            _passes_entity_and_slug_guardrail(
+                "/gear/reviews/pocket-ai-voice-recorder-smart-ai-note-taker",
+                "pocket-ai-voice-recorder-smart-ai-note-taker",
+                "/gear/reviews/pocket-ai-voice-recorder-smart-ai-note-taker-b0gv1jft89",
+                "pocket-ai-voice-recorder-smart-ai-note-taker-b0gv1jft89",
+                strict_twin=True,
+            )
+        )
+        self.assertTrue(
+            _passes_entity_and_slug_guardrail(
+                "/guides/ai-video-design-guide",
+                "ai-video-design-guide",
+                "/guides/ai-monkey-video-design",
+                "ai-monkey-video-design",
+                strict_twin=False,
+            )
+        )
+
 
 if __name__ == "__main__":
     unittest.main()

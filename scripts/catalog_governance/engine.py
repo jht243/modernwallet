@@ -135,11 +135,21 @@ def list_vault_actions(root: Path) -> List[Dict[str, Any]]:
     if not vdir.exists():
         return []
     out: List[Dict[str, Any]] = []
-    for fp in sorted(vdir.glob("*.json")):
+    for fp in sorted(vdir.rglob("*.json")):
         data = _read_json(fp, None)
         if isinstance(data, dict) and data.get("action_id"):
+            data["_vault_rel"] = fp.relative_to(vdir).as_posix()
             out.append(data)
     return out
+
+
+def _vault_target_path(root: Path, action: Dict[str, Any]) -> Path:
+    vdir = state_paths(root)["vault_dir"]
+    rel = str(action.get("_vault_rel") or "")
+    if rel:
+        return vdir / rel
+    safe_id = re.sub(r"[^A-Za-z0-9_.-]+", "-", str(action["action_id"])).strip("-")
+    return vdir / f"{safe_id}.json"
 
 
 # --------------------------------------------------------- Planning & Matching
@@ -219,8 +229,62 @@ def _extract_version_numbers(slug: str) -> Set[str]:
     return set(re.findall(r"(?:^|-)(v?\d+(?:-\d+)?)(?=-|$)", cleaned))
 
 
+ENTITY_DIRECTORY_PREFIXES = (
+    "/companies/",
+    "/people/",
+    "/cities/",
+    "/countries/",
+    "/brands/",
+    "/aircraft/",
+    "/sports/",
+    "/powers/",
+)
+
+GENERIC_SLUG_FILLER = {
+    "guide", "guides", "review", "reviews", "explained", "overview", "breakdown",
+    "complete", "ultimate", "what", "how", "why", "the", "and", "for", "with", "from",
+}
+SLUG_SYNONYMS = {"cost": "pricing", "costs": "pricing", "rates": "pricing", "fees": "pricing"}
+
+
+def _slug_core_tokens(route: str, slug: str) -> Tuple[str, Set[str]]:
+    leaf = (slug or route.strip("/").split("/")[-1]).split("/")[-1].lower()
+    leaf = _clean_slug_for_comparison(leaf)
+    raw_toks = [SLUG_SYNONYMS.get(t, t) for t in leaf.split("-") if len(t) >= 2 and t not in GENERIC_SLUG_FILLER]
+    if not raw_toks:
+        raw_toks = [t for t in leaf.split("-") if t]
+    return leaf, set(raw_toks)
+
+
+def _passes_entity_and_slug_guardrail(
+    route_a: str, slug_a: str, route_b: str, slug_b: str, strict_twin: bool = False
+) -> bool:
+    """Prevent false merges between distinct entities (e.g. `/companies/agibot/` vs `/companies/1x/`)
+    or distinct product categories sharing boilerplate title words (e.g. `packing-cubes` vs `packing-shelves`)."""
+    leaf_a, toks_a = _slug_core_tokens(route_a, slug_a)
+    leaf_b, toks_b = _slug_core_tokens(route_b, slug_b)
+    if not toks_a or not toks_b:
+        return False
+
+    # Directory/entity profile hubs: NEVER merge two distinct entities unless slugs refer to the exact same entity!
+    if any(route_a.startswith(p) or route_b.startswith(p) for p in ENTITY_DIRECTORY_PREFIXES):
+        return leaf_a == leaf_b or toks_a == toks_b
+
+    slug_sim = jaccard(toks_a, toks_b)
+    if strict_twin:
+        return slug_sim >= 0.75
+
+    # Query-cannibalization pass: require >= 50% slug core overlap OR strict subset with >= 2 shared tokens
+    shared = len(toks_a & toks_b)
+    if slug_sim >= 0.50:
+        return True
+    if shared >= 2 and (toks_a <= toks_b or toks_b <= toks_a):
+        return True
+    return False
+
+
 def _extract_tier_tokens(slug: str) -> Set[str]:
-    cleaned = _clean_slug_for_comparison(slug)
+    cleaned = _clean_slug_for_comparison(slug.split("/")[-1])
     words = set(cleaned.split("-"))
     return words & TIER_TOKENS
 
@@ -321,6 +385,8 @@ def detect_duplicate_merge_candidates(
                 continue
             if not win_route.startswith("/gear/reviews/") and _extract_version_numbers(win_slug) != _extract_version_numbers(lose_slug):
                 continue
+            if not _passes_entity_and_slug_guardrail(win_route, win_slug, lose_route, lose_slug, strict_twin=False):
+                continue
             # Ensure genuine topic overlap (not two distinct tools ranking on a broad term)
             sim = jaccard(
                 topic_tokens(f"{catalog[win_route].slug} {catalog[win_route].title}"),
@@ -364,6 +430,8 @@ def detect_duplicate_merge_candidates(
                 if _extract_tier_tokens(s1) != _extract_tier_tokens(s2):
                     continue
                 if not r1.startswith("/gear/reviews/") and _extract_version_numbers(s1) != _extract_version_numbers(s2):
+                    continue
+                if not _passes_entity_and_slug_guardrail(r1, s1, r2, s2, strict_twin=True):
                     continue
                 if ("-vs-" in s1 and "-vs-" in s2) or ("-for-" in s1 and "-for-" in s2):
                     if s1 != s2:
@@ -505,7 +573,8 @@ def execute_cleanup_batch(
     for idx, m in enumerate(selected_merges, start=1):
         win_entry = catalog[m["winner"]]
         lose_entry = catalog[m["loser"]]
-        action_id = f"merge-{ref_day.isoformat()}-{idx:02d}-{lose_entry.slug[:32]}"
+        safe_lose_slug = re.sub(r"[^a-z0-9-]+", "-", lose_entry.slug.lower()).strip("-")[:32]
+        action_id = f"merge-{ref_day.isoformat()}-{idx:02d}-{safe_lose_slug}"
 
         win_fp = root / win_entry.rel_file
         lose_fp = root / lose_entry.rel_file
@@ -632,7 +701,8 @@ def execute_cleanup_batch(
     # 2. Process 60-Day Soft Quarantines (`draft: true` -> live 200 + `noindex` + sitemap removal + link rewiring)
     for idx, q in enumerate(selected_quarantines, start=1):
         q_entry = catalog[q["route"]]
-        action_id = f"quarantine-{ref_day.isoformat()}-{idx:03d}-{q_entry.slug[:32]}"
+        safe_q_slug = re.sub(r"[^a-z0-9-]+", "-", q_entry.slug.lower()).strip("-")[:32]
+        action_id = f"quarantine-{ref_day.isoformat()}-{idx:03d}-{safe_q_slug}"
         _backup_file(q_entry.rel_file)
 
         replacement_target = choose_best_replacement_link(q_entry, catalog, excluded_for_links_and_controls)
@@ -877,7 +947,8 @@ def reverse_vault_action(
     action["status"] = "reversed"
     action["reversed_at"] = dt.datetime.now(dt.timezone.utc).isoformat()
     action["reversal_reason"] = reason
-    _write_json(state_paths(root)["vault_dir"] / f"{action['action_id']}.json", action)
+    save_doc = {k: v for k, v in action.items() if k != "_vault_rel"}
+    _write_json(_vault_target_path(root, action), save_doc)
     return {
         "action_id": action["action_id"],
         "status": "reversed",
@@ -943,11 +1014,18 @@ def run_harm_watchdog(
             win_sig = evidence.signals_by_route.get(win, PageSignals())
             base = act.get("baseline") or {}
 
-            # 24h checks
+            # 24h checks + Autonomous Guardrail Self-Audit
+            w_slug = catalog[win].slug if win in catalog else win.strip("/").split("/")[-1]
+            l_slug = str(act.get("loser_slug") or lose.strip("/").split("/")[-1])
+            is_guardrail_audit = False
             if lose in evidence.paid_routes or lose in evidence.recent_inbound_reply_routes:
                 trigger_reason = f"Client payment or prospect inbox reply referenced retired URL {lose}"
             elif redir_map.get(lose) != win or win not in catalog or catalog[win].draft:
                 trigger_reason = f"Redirect {lose} -> {win} broke or destination became unavailable"
+            elif not _passes_entity_and_slug_guardrail(win, w_slug, lose, l_slug, strict_twin=False):
+                trigger_reason = f"Autonomous guardrail audit: distinct entities/topics ({lose} vs {win}) auto-unmerged"
+                is_guardrail_audit = True
+                act["guardrail_audit"] = True
 
             # 7 / 14 / 28d SEO & AI citation checks
             if not trigger_reason and age_days >= 7:
@@ -1007,7 +1085,8 @@ def run_harm_watchdog(
             act["graduated_at"] = dt.datetime.now(dt.timezone.utc).isoformat()
             act["final_relative_delta"] = round(rel_delta, 4)
             if not dry_run:
-                _write_json(state_paths(root)["vault_dir"] / f"{act['action_id']}.json", act)
+                save_doc = {k: v for k, v in act.items() if k != "_vault_rel"}
+                _write_json(_vault_target_path(root, act), save_doc)
             graduated.append(act["action_id"])
         else:
             in_testing.append({
@@ -1066,7 +1145,7 @@ def run_harm_watchdog(
         a for a in list_vault_actions(root)
         if dt.date.fromisoformat(str(a["created_date"])[:10]) >= cutoff_30d
     ]
-    rev_recent = [a for a in all_recent if a.get("status") == "reversed"]
+    rev_recent = [a for a in all_recent if a.get("status") == "reversed" and not a.get("guardrail_audit")]
     min_n = int(site_cfg.get("kill_switch_min_actions") or 5)
     max_rate = float(site_cfg.get("kill_switch_reversal_rate") or 0.20)
     rev_rate = (len(rev_recent) / float(len(all_recent))) if all_recent else 0.0
