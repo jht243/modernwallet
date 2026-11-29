@@ -6122,10 +6122,21 @@
             "slug",
             "writer"
           ]
+        },
+        {
+          "at": "2026-11-29T16:54:47+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-11-29T16:52:13+00:00",
+      "status": "published",
+      "updatedAt": "2026-11-29T16:54:47+00:00",
       "precheck": {
         "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://www.bill.com/pricing",
@@ -6198,7 +6209,11 @@
         "recordedAt": "2026-11-29T16:48:40+00:00"
       },
       "slug": "bill",
-      "writer": "in_context_fallback"
+      "writer": "in_context_fallback",
+      "liveUrl": "https://www.themodernwallet.com/alternatives/bill/",
+      "commit": "6721dd7",
+      "indexnow": "200",
+      "seoUpgraded": "2026-11-29"
     },
     {
       "vendor": "Fundbox",
@@ -6269,10 +6284,21 @@
             "slug",
             "writer"
           ]
+        },
+        {
+          "at": "2026-11-29T16:54:47+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-11-29T16:52:12+00:00",
+      "status": "published",
+      "updatedAt": "2026-11-29T16:54:47+00:00",
       "precheck": {
         "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://www.hellobonsai.com/pricing",
@@ -6324,7 +6350,11 @@
         "recordedAt": "2026-11-29T16:48:40+00:00"
       },
       "slug": "bonsai",
-      "writer": "in_context_fallback"
+      "writer": "in_context_fallback",
+      "liveUrl": "https://www.themodernwallet.com/alternatives/bonsai/",
+      "commit": "6721dd7",
+      "indexnow": "200",
+      "seoUpgraded": "2026-11-29"
     },
     {
       "vendor": "Wealthsimple",
@@ -6409,10 +6439,21 @@
             "slug",
             "writer"
           ]
+        },
+        {
+          "at": "2026-11-29T16:54:47+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-11-29T16:52:12+00:00",
+      "status": "published",
+      "updatedAt": "2026-11-29T16:54:47+00:00",
       "precheck": {
         "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://www.zoho.com/us/books/pricing/",
@@ -6471,7 +6512,11 @@
         "recordedAt": "2026-11-29T16:48:40+00:00"
       },
       "slug": "zoho-books",
-      "writer": "in_context_fallback"
+      "writer": "in_context_fallback",
+      "liveUrl": "https://www.themodernwallet.com/alternatives/zoho-books/",
+      "commit": "6721dd7",
+      "indexnow": "200",
+      "seoUpgraded": "2026-11-29"
     }
   ]
 }
