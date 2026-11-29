@@ -1,0 +1,26 @@
+{
+  "status": "all-live",
+  "attempts": 1,
+  "verifiedCount": 2,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/guides/dell-trump-account-250/",
+      "finalUrl": "https://www.themodernwallet.com/guides/dell-trump-account-250/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/dell-trump-account-250/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/property-tax-appeal/",
+      "finalUrl": "https://www.themodernwallet.com/guides/property-tax-appeal/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/property-tax-appeal/"
+    }
+  ]
+}
