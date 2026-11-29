@@ -2922,8 +2922,18 @@ def plan_batches(root, manifest_path, max_new_pages=3, max_routes=8, out=None):
             norm_fn = lambda r: mod_r.normalize_site_route(root, r)
 
     new_items = []
-    existing_routes = []
+    enrichment_items = []
+    link_only_routes = []
     seen_norms = set()
+    lightweight_buckets = {
+        'create new content',
+        'consolidation advisory',
+        'add internal links',
+        'internal linking',
+        'metadata only',
+        'update metadata',
+        'update title/meta',
+    }
 
     for act in (plan.get('actions') or []):
         if not isinstance(act, dict) or act.get('bucket') == 'consolidation advisory':
@@ -2936,10 +2946,13 @@ def plan_batches(root, manifest_path, max_new_pages=3, max_routes=8, out=None):
         if rn in seen_norms:
             continue
         seen_norms.add(rn)
-        if act.get('bucket') == 'create new content':
+        bucket_norm = str(act.get('bucket') or '').strip().lower()
+        if bucket_norm == 'create new content':
             new_items.append({'actionId': act.get('id'), 'route': rt, 'slug': _route_slug(rt)})
+        elif bucket_norm in lightweight_buckets:
+            link_only_routes.append(rt)
         else:
-            existing_routes.append(rt)
+            enrichment_items.append({'actionId': act.get('id'), 'route': rt, 'slug': _route_slug(rt)})
 
     for brief in (plan.get('newPageBriefs') or []) + (plan.get('scopeBriefs') or []):
         if not isinstance(brief, dict):
@@ -2955,27 +2968,28 @@ def plan_batches(root, manifest_path, max_new_pages=3, max_routes=8, out=None):
                             sn = _norm_route_path(st)
                             if sn not in seen_norms:
                                 seen_norms.add(sn)
-                                existing_routes.append(st)
+                                link_only_routes.append(st)
 
+    existing_routes = [x['route'] for x in enrichment_items] + link_only_routes
+    substantive_count = len(new_items) + len(enrichment_items)
     total_routes = [x['route'] for x in new_items] + existing_routes
-    needs_split = len(new_items) > max_new_pages or len(total_routes) > max_routes
+    needs_split = substantive_count > max_new_pages or len(total_routes) > max_routes
 
     batches = []
     if not needs_split:
         batches.append({
             'batchIndex': 1,
             'label': 'batch-1',
-            'actionIds': [x['actionId'] for x in new_items if x.get('actionId')],
+            'actionIds': [x['actionId'] for x in (new_items + enrichment_items) if x.get('actionId')],
             'newPageRoutes': [x['route'] for x in new_items],
             'existingRoutes': existing_routes,
             'routes': total_routes,
             'routeFlags': ' '.join(f'--route {r}' for r in total_routes),
         })
     else:
-        for i in range(0, max(1, len(new_items)), max_new_pages):
+        batch_sub_counts = []
+        for i in range(0, len(new_items), max_new_pages):
             chunk = new_items[i:i + max_new_pages]
-            if not chunk and i > 0:
-                break
             b_idx = len(batches) + 1
             batches.append({
                 'batchIndex': b_idx,
@@ -2986,18 +3000,47 @@ def plan_batches(root, manifest_path, max_new_pages=3, max_routes=8, out=None):
                 'routes': [x['route'] for x in chunk],
                 'routeFlags': '',
             })
-        # Attach existing-page enrichment & inbound-link routes AFTER all new pages exist, respecting max_routes
-        rem_existing = list(existing_routes)
-        if rem_existing and batches:
+            batch_sub_counts.append(len(chunk))
+
+        # Partition substantive body enrichments alongside new pages so WRITE/AUDIT stay <= max_new_pages substantive routes (<180K ctx)
+        rem_enrich = list(enrichment_items)
+        if rem_enrich and batches:
+            avail_sub = min(max(0, max_new_pages - batch_sub_counts[-1]), max(0, max_routes - len(batches[-1]['routes'])))
+            if avail_sub > 0:
+                take_enr = rem_enrich[:avail_sub]
+                rem_enrich = rem_enrich[avail_sub:]
+                batches[-1]['actionIds'].extend(x['actionId'] for x in take_enr if x.get('actionId'))
+                batches[-1]['existingRoutes'].extend(x['route'] for x in take_enr)
+                batches[-1]['routes'].extend(x['route'] for x in take_enr)
+                batch_sub_counts[-1] += len(take_enr)
+        enr_chunk_size = min(max_new_pages, max_routes)
+        while rem_enrich:
+            take_enr = rem_enrich[:enr_chunk_size]
+            rem_enrich = rem_enrich[enr_chunk_size:]
+            b_idx = len(batches) + 1
+            batches.append({
+                'batchIndex': b_idx,
+                'label': f'batch-{b_idx}',
+                'actionIds': [x['actionId'] for x in take_enr if x.get('actionId')],
+                'newPageRoutes': [],
+                'existingRoutes': [x['route'] for x in take_enr],
+                'routes': [x['route'] for x in take_enr],
+                'routeFlags': '',
+            })
+            batch_sub_counts.append(len(take_enr))
+
+        # Attach lightweight link/metadata routes AFTER all new pages & enrichments exist, respecting max_routes
+        rem_links = list(link_only_routes)
+        if rem_links and batches:
             avail_in_last = max(0, max_routes - len(batches[-1]['routes']))
             if avail_in_last > 0:
-                take = rem_existing[:avail_in_last]
-                rem_existing = rem_existing[avail_in_last:]
+                take = rem_links[:avail_in_last]
+                rem_links = rem_links[avail_in_last:]
                 batches[-1]['existingRoutes'].extend(take)
                 batches[-1]['routes'].extend(take)
-        while rem_existing:
-            take = rem_existing[:max_routes]
-            rem_existing = rem_existing[max_routes:]
+        while rem_links:
+            take = rem_links[:max_routes]
+            rem_links = rem_links[max_routes:]
             b_idx = len(batches) + 1
             batches.append({
                 'batchIndex': b_idx,
@@ -3017,6 +3060,8 @@ def plan_batches(root, manifest_path, max_new_pages=3, max_routes=8, out=None):
         'subBatchingRecommended': len(batches) > 1,
         'batchCount': len(batches),
         'totalNewPages': len(new_items),
+        'totalEnrichments': len(enrichment_items),
+        'totalSubstantiveRoutes': substantive_count,
         'totalRoutes': len(total_routes),
         'disjointPartition': True,
         'batches': batches,

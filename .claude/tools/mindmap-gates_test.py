@@ -1081,6 +1081,22 @@ class Gates(unittest.TestCase):
         self.assertEqual(len(seen), len(set(seen)))
         self.assertEqual(set(seen), {'/guides/new-1', '/guides/new-2', '/guides/new-3', '/guides/new-4', '/guides/new-5', '/guides/hub-a', '/guides/hub-b'})
 
+        enr_path = self.root / 'enrichment-manifest.json'
+        enr_path.write_text(json.dumps({
+            'jobId': 'job-enrich-5',
+            'actions': [
+                {'id': f'E{i}', 'bucket': 'add section to existing page', 'target': f'/guides/existing-{i}'}
+                for i in range(1, 6)
+            ],
+        }))
+        enr = g.plan_batches(self.root, manifest_path='enrichment-manifest.json', max_new_pages=3)
+        self.assertTrue(enr['subBatchingRecommended'])
+        self.assertEqual(enr['batchCount'], 2)
+        self.assertEqual(enr['totalNewPages'], 0)
+        self.assertEqual(enr['totalEnrichments'], 5)
+        self.assertEqual([len(b['routes']) for b in enr['batches']], [3, 2])
+        self.assertEqual([b['actionIds'] for b in enr['batches']], [['E1', 'E2', 'E3'], ['E4', 'E5']])
+
     def test_prune_failed_routes_quarantines_only_failed_page_and_preserves_valid_chart_for_survivors(self):
         shutil.copyfile(Path(__file__).with_name('quarantine.py'), self.root / '.claude/tools/quarantine.py')
         subprocess.run(['git', 'init', '-q'], cwd=self.root, check=True)

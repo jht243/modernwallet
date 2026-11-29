@@ -129,11 +129,16 @@ def render_runbook(root: Path, directory: Path = None, phase: str = None) -> str
             f'python3 .claude/tools/mindmap-gates.py cases-batch --manifest <RUN_DIR>/approval-manifest.json --publisher {canonical_base.replace("https://", "")} --out-dir <RUN_DIR>/evidence',
             '4. Chart Reviewer ONLY (never self-approve in BUILD; read `<RUN_DIR>/research/sources/*.txt` from disk FIRST before WebFetch): scaffold `<RUN_DIR>/chart-review.json` via `init-skeleton --kind chart-review`, populate real `verdict`, `evidence`, `requestCoverage`, `findings`, `resolvedFindingIds`, then on PASS run: '
             'python3 .claude/tools/mindmap-gates.py render-chart --manifest <RUN_DIR>/approval-manifest.json --review <RUN_DIR>/chart-review.json --out <CHART_PATH> '
-            '&& python3 .claude/tools/mindmap-gates.py validate-chart --manifest <RUN_DIR>/approval-manifest.json --review <RUN_DIR>/chart-review.json',
+            '&& python3 .claude/tools/mindmap-gates.py validate-chart --manifest <RUN_DIR>/approval-manifest.json --review <RUN_DIR>/chart-review.json'
+            + (
+                ' (on `search-gap-content-auto`, ALSO write `<RUN_DIR>/chart-decision-review.json` in 1 call via `python3 scripts/search_gap/job_worker.py init-decision-review --intake reports/search-gap/intake-current.json --chart <CHART_PATH> --author <BUILDER_ACTOR> --reviewer <REVIEWER_ACTOR> --decisions-file <DECISIONS_JSON> --out <RUN_DIR>/chart-decision-review.json` — never grep `test_runtime.py` for schema keys!)'
+                if (root / 'scripts/search_gap/job_worker.py').is_file()
+                else ''
+            ),
             '4b. MAIN Automatic Guardrail Carryover / Mechanical Rebind (on unattended `*-auto` Round-1 non-liability/non-duplicate FAIL, pass `--carry-round1-guardrails` so 100% of Round-1 findings carry into `reviewerGuardrails` for WRITE + Phase 4 AUDIT without a R2 chart loop; manual `/mindmap-pass` uses up to 2 chart-review rounds): '
             'python3 .claude/tools/mindmap-gates.py rebind-mechanical --manifest <RUN_DIR>/approval-manifest.json --review <RUN_DIR>/chart-review.json --out <CHART_PATH> [--carry-round1-guardrails] '
             '&& python3 .claude/tools/mindmap-gates.py validate-chart --manifest <RUN_DIR>/approval-manifest.json --review <RUN_DIR>/chart-review.json',
-            '5. MAIN sub-batch planner (>3 new pages or >8 routes -> disjoint 2-3 page WRITE/AUDIT sub-batches) & 1-command WRITE handoff seal: '
+            '5. MAIN sub-batch planner (>3 substantive new/enrichment pages or >8 routes -> disjoint 2-3 page WRITE/AUDIT sub-batches so worker ctx stays <180K) & 1-command WRITE handoff seal (**MUST run BEFORE spawning Agent(WRITE)**): '
             'python3 .claude/tools/mindmap-gates.py plan-batches --manifest <RUN_DIR>/approval-manifest.json --out <RUN_DIR>/batch-plan.json && '
             + (
                 'python3 .claude/tools/workflow-handoff.py auto-seal --phase write --manifest <RUN_DIR>/approval-manifest.json --producer <BUILDER_ACTOR> --out <RUN_DIR>/handoff-write.json --pack-out <RUN_DIR>/packet-write.json'
@@ -167,7 +172,7 @@ def render_runbook(root: Path, directory: Path = None, phase: str = None) -> str
             '3c. Track-sliced analysis packet, 1-command prompt/allowed-URL packet builder & pre-splice proof precheck (_decision-evidence.md + _mindmap-execution.md + _testing-labels.md + mindmap-tracks.py): '
             'populate <RUN_DIR>/evidence/<slug>/evidence.json (or convert Topic Scout specs in 1 command via `python3 .claude/tools/mindmap-tracks.py intake --spec <SCOUT_SPEC_JSON> --run-dir <RUN_DIR>`), '
             'run `python3 .claude/tools/mindmap-gates.py prepare-write-packets --manifest <RUN_DIR>/approval-manifest.json --evidence-dir <RUN_DIR>/evidence --out-dir <RUN_DIR>/prompts [--track <alternatives|comparison|roundup|guide|launch>]` (emits cache-aligned track-sliced `system.<track>.md`, `<slug>.prompt.md` with matched Layer3 experience + model outputs, and `<slug>.allowed-urls.txt` in 1 command), '
-            'invoke ALL `content_gen.py write` calls for the sub-batch as **parallel foreground `Bash` calls in a SINGLE turn** (`--system <RUN_DIR>/prompts/system.md --prompt <RUN_DIR>/prompts/<slug>.prompt.md --allowed-urls <RUN_DIR>/prompts/<slug>.allowed-urls.txt --mindmap-manifest <RUN_DIR>/approval-manifest.json --mindmap-review <RUN_DIR>/chart-review.json --analysis-packet <RUN_DIR>/evidence/<slug>/evidence.json`; NEVER run `content_gen.py fix` during Phase 3 before Phase 4 AUDIT runs — `meta.guards.flags` are informational notes for the Phase 4 auditor!), '
+            'invoke ALL `content_gen.py write` (new pages) or `content_gen.py section` (existing-page enrichments: `python3 scripts/lib/content_gen.py section --system <RUN_DIR>/prompts/system.md --prompt <RUN_DIR>/prompts/<slug>--<sec>.prompt.md --page <CURRENT_PAGE_TEXT_FILE> --out <RUN_DIR>/drafts/<slug>--<sec>.md --slug <slug>--<sec> --facts <FACTS_FILE> --allowed-urls <RUN_DIR>/prompts/<slug>.allowed-urls.txt [--floor <WORDS>]` — never sed `_content-generation.md` for flags!) calls for the sub-batch as **parallel foreground `Bash` calls in a SINGLE turn** (`write` args: `--system <RUN_DIR>/prompts/system.md --prompt <RUN_DIR>/prompts/<slug>.prompt.md --allowed-urls <RUN_DIR>/prompts/<slug>.allowed-urls.txt --mindmap-manifest <RUN_DIR>/approval-manifest.json --mindmap-review <RUN_DIR>/chart-review.json --analysis-packet <RUN_DIR>/evidence/<slug>/evidence.json`; NEVER run `content_gen.py fix` during Phase 3 before Phase 4 AUDIT runs — `meta.guards.flags` are informational notes for the Phase 4 auditor!), '
             'and run `python3 .claude/tools/mindmap-gates.py precheck-drafts --manifest <RUN_DIR>/approval-manifest.json --drafts-dir <RUN_DIR>/drafts --prompts-dir <RUN_DIR>/prompts --fix-pipe-tables --enforce-track-proof && python3 .claude/tools/mindmap-gates.py check-write-scope --manifest <RUN_DIR>/approval-manifest.json` BEFORE splicing/building (for `alternatives` track routes, splice idempotently via `python3 .claude/tools/mindmap-tracks.py splice-alternatives --draft <DRAFT_JSON> --official-url <SUBJECT_URL>`).'
         )
         if lint_cmd:
@@ -217,7 +222,7 @@ def render_runbook(root: Path, directory: Path = None, phase: str = None) -> str
                 + '--out-dir <RUN_DIR>/audit/admissions --skeleton <RUN_DIR>/audit/review.json',
                 '4. Populate real PASS/FAIL verdicts + >=40-char riskAssessment.rationale (and >=40-char reason on every incidentalMentions/consequentialClaims item; allowed `categories` values: `ordinary|product|pricing|capability|medical|legal|investment|financial|security-critical|safety-critical`) + >=40-char factualReview + >=20-char checks evidence in <RUN_DIR>/audit/review.json (plus verdict/evidence/findings in <RUN_DIR>/audit/analysis-reviews/<slug>.json when evidence packets exist; verifying _decision-evidence.md visible internal-testing, visible modeling assumptions + counterexample, anonymized/approved client caseUseReview, reader-survey attribution, intent Our Takeaway, and _testing-labels.md (Tested YYYY) year/coverage), then finalize, record, check & replay in 1 single turn (never grep mindmap-gates.py or content-review-policy.py, and never run `content-review-policy.py compose` or build `compose-spec.json` — `finish-audit` and `workflow-handoff.py auto-seal --review-pair` handle Round-1 `lockedReviewPair` + Round-2 `review-r2.json` automatically!): '
                 'python3 .claude/tools/audit-batch.py finish-audit --snapshot <SNAPSHOT_JSON> --review <RUN_DIR>/audit/review.json',
-                '5. (`audit-batch.py finish-audit` automatically runs `content-review-policy.py project` when a Round-1 subset PASSes alongside FAIL routes; only run `content-review-policy.py project` manually if you need a custom subset projection.)',
+                '5. **STOP & HANDBACK IMMEDIATELY ON `"status": "audit-recorded"`:** `audit-batch.py finish-audit` ALREADY runs `finalize-review`, `content-review-policy.py record`, `rendered-audit.py check`, mixed-batch `content-review-policy.py project`, and `mindmap-gates.py audit-analysis` internally! Once `finish-audit` returns `"status": "audit-recorded"` (exit 0), **STOP IMMEDIATELY and return your handback summary — NEVER manually re-run `mindmap-gates.py audit-analysis`, `content-review-policy.py project`, or `rendered-audit.py check` afterward!**',
             ])
     elif phase == 'publish':
         has_land = (root / '.github/workflows/land.yml').is_file() and (root / '.claude/scripts/land-run.sh').is_file()
@@ -237,6 +242,11 @@ def render_runbook(root: Path, directory: Path = None, phase: str = None) -> str
             '5. Live capture, compare & journal close (supports both single-pair handoffs and multi-pair `reviewPairs` from Round-2 pass-locking or sub-batching in 1 command): '
             'python3 .claude/tools/rendered-audit.py record-pairs --handoff <PUBLISH_HANDOFF_JSON> --base-url ' + canonical_base + ' --out-dir <RUN_DIR>/audit/live --commit <FULL_SHA> --deployment-evidence <RUN_DIR>/audit/host-proof.json --ledger <RUN_DIR>/audit/deployment-ledger.json',
         ])
+        if (root / '.claude/scripts/indexnow-submit.py').is_file():
+            lines.append(
+                f'6. IndexNow ping (1 call, auto-resolves pinned key & endpoints; never --help or raw curl): '
+                f'python3 .claude/scripts/indexnow-submit.py {canonical_base}/<changed-path-1> [{canonical_base}/<changed-path-2> ...]'
+            )
     lines.append('=== END STAGE CLI RUNBOOK ===')
     return '\n'.join(lines)
 

@@ -990,4 +990,75 @@ class SessionEndHookAndArchiveTests(unittest.TestCase):
             finally:
                 os.chdir(old_cwd)
 
+    def test_start_and_list_init_decision_review_and_inline_metadata(self):
+        import contextlib, io, sys
+        root = Path(self.tmp.name)
+        subprocess.run(['git', 'init', '-q', str(root)], check=True)
+        ws = root / '.claude/tools/workflow-start.sh'
+        ws.parent.mkdir(parents=True, exist_ok=True)
+        ws.write_text('#!/usr/bin/env bash\nif [ "${1:-}" = "--fail" ]; then exit 2; fi\necho \'{"status":"verified","runId":"wf-run-20261128-abcdef12"}\'\n')
+        ws.chmod(0o755)
+
+        class EmptyStore:
+            def pending(self, site): return []
+            def claim_job(self, site, owner_arg, packet_text):
+                self.last_owner = owner_arg
+                parsed = json.loads(packet_text)
+                return {'status': 'empty', 'runId': parsed['runId']}
+            def owner_policy(self, site): return True
+            def owner_request_sha(self, site, run): return None
+
+        empty_store = EmptyStore()
+        intake_out = root / 'reports/search-gap/intake-current.json'
+        with patch.object(worker, 'Store', return_value=empty_store), \
+             patch.object(worker, '_send_fast_noop', return_value=True) as mock_noop, \
+             patch.object(sys, 'argv', ['job_worker.py', 'start-and-list', '--site', 'one.test', '--cloud', '--fast-noop', '--out', str(intake_out)]):
+            buf = io.StringIO()
+            with contextlib.redirect_stdout(buf):
+                rc = worker.main()
+        self.assertEqual(rc, 0)
+        parsed = json.loads(buf.getvalue())
+        self.assertEqual(parsed['workflowRunId'], 'wf-run-20261128-abcdef12')
+        self.assertEqual(parsed['invocationOwner'], 'wf-run-20261128-abcdef12')
+        self.assertEqual(empty_store.last_owner, 'wf-run-20261128-abcdef12')
+        self.assertTrue(parsed['fastNoopReported'])
+        self.assertFalse(intake_out.exists())
+        mock_noop.assert_called_once_with('one.test')
+
+        # Failed workflow-start.sh must fail closed immediately
+        ws.write_text('#!/usr/bin/env bash\necho "stale checkout" >&2\nexit 3\n')
+        with self.assertRaisesRegex(RuntimeError, 'workflow-start.sh failed'):
+            worker.run_workflow_startup(cloud=True)
+
+        # init-decision-review produces receipt accepted by native.decisions_match_review
+        intake_file = root / 'reports/search-gap/intake-idr.json'
+        intake_file.parent.mkdir(parents=True, exist_ok=True)
+        intake_file.write_text(json.dumps({
+            'site': 'one.test',
+            'runId': 'sg-idr-1',
+            'candidates': [
+                {'id': 'c1', 'term': 'hoa reserve study', 'eventIds': ['e1']},
+                {'id': 'c2', 'term': 'random noise', 'eventIds': ['e2']},
+            ],
+        }))
+        chart_file = root / 'reports/mindmap-pass/chart-idr.md'
+        chart_file.parent.mkdir(parents=True, exist_ok=True)
+        chart_file.write_text('# Approved Chart\n')
+        review_out = root / 'reports/mindmap-pass/chart-decision-review.json'
+        pending_decs = [
+            {'id': 'c1', 'status': 'pending', 'paths': ['/guides/hoa-reserve-study'], 'reason': 'Approved enrichment section on existing reserve study guide.'},
+            {'id': 'c2', 'status': 'dropped', 'paths': [], 'reason': 'Gibberish search string with zero domain intent.'},
+        ]
+        idr = worker.init_decision_review(str(intake_file), str(chart_file), 'build-1', 'review-1', pending_decs, str(review_out))
+        self.assertTrue(idr['ok'])
+        final_decs = [
+            {'id': 'c1', 'status': 'published', 'paths': ['/guides/hoa-reserve-study'], 'reason': 'Approved enrichment section on existing reserve study guide.'},
+            {'id': 'c2', 'status': 'dropped', 'paths': [], 'reason': 'Gibberish search string with zero domain intent.'},
+        ]
+        self.assertTrue(worker.native.decisions_match_review(json.loads(review_out.read_text()), final_decs))
+
+        # Inline JSON passed to --metadata parses without FileNotFoundError
+        meta = worker._parse_metadata_arg('{"stage":"write-pass","canonicalJobs":{"c1":"j1"},"reviewCounters":{"r":1}}', None, None)
+        self.assertEqual(meta['stage'], 'write-pass')
+
 if __name__=='__main__':unittest.main()

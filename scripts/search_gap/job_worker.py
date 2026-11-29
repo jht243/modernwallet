@@ -1978,16 +1978,113 @@ def _send_fast_noop(site):
         return False
 
 
+def run_workflow_startup(cloud=False, source=None):
+    cmd = ['bash', '.claude/tools/workflow-start.sh']
+    if cloud:
+        cmd.append('--cloud')
+    if source:
+        cmd.extend(['--source', str(source)])
+    res = subprocess.run(cmd, capture_output=True, text=True)
+    if res.returncode != 0:
+        detail = (res.stderr or res.stdout or '').strip()
+        raise RuntimeError(f'workflow-start.sh failed (exit {res.returncode}): {detail}')
+    raw = (res.stdout or '').strip()
+    lines = [ln.strip() for ln in raw.splitlines() if ln.strip().startswith('{')]
+    startup = json.loads(lines[-1] if lines else raw)
+    run_id = str(startup.get('runId') or '').strip()
+    require(len(run_id) >= 16, 'workflow-start.sh did not return a valid fresh runId')
+    return startup, run_id
+
+
+def init_decision_review(intake_path, chart_path, author, reviewer, decisions_raw, out_path, verdict='PASS'):
+    require(author and reviewer and author != reviewer, 'Independent chart decision review requires distinct author and reviewer')
+    require(verdict in ('PASS', 'FAIL'), 'verdict must be PASS or FAIL')
+    packet = read(intake_path)
+    require(Path(chart_path).is_file(), f'Chart file does not exist: {chart_path}')
+    decisions = json.loads(decisions_raw) if isinstance(decisions_raw, str) else decisions_raw
+    require(isinstance(decisions, list), 'decisions must be a JSON array of candidate disposition objects')
+    candidates = {c['id']: c for c in packet.get('candidates', [])}
+    require(len(decisions) == len(candidates) and {d.get('id') for d in decisions if isinstance(d, dict)} == set(candidates),
+            'Every intake candidate needs exactly one decision in pendingDecisions')
+    normalized = []
+    for item in decisions:
+        require(isinstance(item, dict), 'Each decision must be an object')
+        status = item.get('status')
+        require(status in ('published', 'no-addition', 'dropped', 'pending'), f'Invalid decision status: {status}')
+        reason = str(item.get('reason') or '').strip()
+        require(len(reason) >= 20, f'Decision {item.get("id")} requires a concrete >=20-char reason')
+        entry = {'id': item['id'], 'status': status, 'reason': reason}
+        if 'paths' in item or status in ('published', 'pending'):
+            paths = item.get('paths') or []
+            require(isinstance(paths, list) and all(isinstance(p, str) and p.startswith('/') for p in paths),
+                    f'Decision {item.get("id")} paths must be local / routes')
+            require(status != 'published' or len(paths) >= 1, f'Published decision {item.get("id")} lacks routes')
+            if paths or 'paths' in item:
+                entry['paths'] = paths
+        normalized.append(entry)
+    chart_sha = digest(chart_path)
+    intake_sha = digest(intake_path)
+    decisions_sha = hashlib.sha256(json.dumps(normalized, sort_keys=True).encode()).hexdigest()
+    receipt = {
+        'author': author,
+        'reviewer': reviewer,
+        'verdict': verdict,
+        'chartSha256': chart_sha,
+        'intakeSha256': intake_sha,
+        'pendingDecisions': normalized,
+        'decisionsSha256': decisions_sha,
+    }
+    dest = Path(out_path)
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(json.dumps(receipt, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    return {
+        'ok': True,
+        'status': 'decision-review-written',
+        'out': str(out_path),
+        'verdict': verdict,
+        'chartSha256': chart_sha,
+        'intakeSha256': intake_sha,
+        'decisionsSha256': decisions_sha,
+        'decisionCount': len(normalized),
+    }
+
+
+def _parse_metadata_arg(metadata_arg, metadata_json_arg, stage_arg):
+    if metadata_json_arg:
+        return json.loads(metadata_json_arg)
+    if metadata_arg:
+        stripped = str(metadata_arg).strip()
+        if stripped.startswith('{'):
+            return json.loads(stripped)
+        return read(metadata_arg)
+    return {'stage': stage_arg, 'canonicalJobs': {}, 'reviewCounters': {}}
+
+
 def main():
     env_site = (os.environ.get('SEARCH_DIGEST_SITE') or os.environ.get('SEARCH_SITE') or '').strip() or None
-    p=argparse.ArgumentParser();p.add_argument('command',choices=['list-gaps','checkpoint','restore','adopt','finish','park','owner-close','end-run','heartbeat']);p.add_argument('--site',default=env_site,required=(env_site is None));p.add_argument('--owner',default=invocation_owner());p.add_argument('--out');p.add_argument('--intake');p.add_argument('--completion');p.add_argument('--metadata');p.add_argument('--metadata-json');p.add_argument('--stage');p.add_argument('--files',nargs='*',default=[]);p.add_argument('--end-invocation', action='store_true',help='Release only this owner after the checkpoint is safely retained');p.add_argument('--checkpoint-file');p.add_argument('--reason');p.add_argument('--holds');p.add_argument('--request');p.add_argument('--published');p.add_argument('--published-commit');p.add_argument('--check',action='store_true');p.add_argument('--auto',action='store_true');p.add_argument('--deploy',action='store_true');p.add_argument('--fast-noop',action='store_true');p.add_argument('--written');p.add_argument('--days');p.add_argument('--limit');p.add_argument('--min-count');a=p.parse_args()
-    terminal = terminal_record(a.site, a.owner) if a.command in ('list-gaps', 'finish', 'end-run') else None
-    if a.command == 'list-gaps' and terminal and terminal.is_file():
+    p=argparse.ArgumentParser();p.add_argument('command',choices=['start-and-list','list-gaps','init-decision-review','checkpoint','restore','adopt','finish','park','owner-close','end-run','heartbeat']);p.add_argument('--site',default=env_site,required=False);p.add_argument('--owner',default=invocation_owner());p.add_argument('--out');p.add_argument('--intake');p.add_argument('--completion');p.add_argument('--metadata');p.add_argument('--metadata-json');p.add_argument('--stage');p.add_argument('--files',nargs='*',default=[]);p.add_argument('--end-invocation', action='store_true',help='Release only this owner after the checkpoint is safely retained');p.add_argument('--checkpoint-file');p.add_argument('--reason');p.add_argument('--holds');p.add_argument('--request');p.add_argument('--published');p.add_argument('--published-commit');p.add_argument('--check',action='store_true');p.add_argument('--auto',action='store_true');p.add_argument('--deploy',action='store_true');p.add_argument('--fast-noop',action='store_true');p.add_argument('--cloud',action='store_true');p.add_argument('--source');p.add_argument('--chart');p.add_argument('--author');p.add_argument('--reviewer');p.add_argument('--decisions-file');p.add_argument('--decisions-json');p.add_argument('--verdict',default='PASS');p.add_argument('--written');p.add_argument('--days');p.add_argument('--limit');p.add_argument('--min-count');a=p.parse_args()
+    if a.command == 'init-decision-review':
+        require(a.intake and a.chart and a.author and a.reviewer and a.out and (a.decisions_json or a.decisions_file),
+                'init-decision-review requires --intake, --chart, --author, --reviewer, --decisions-file|--decisions-json, and --out')
+        raw_dec = a.decisions_json if a.decisions_json else read(a.decisions_file)
+        result = init_decision_review(a.intake, a.chart, a.author, a.reviewer, raw_dec, a.out, a.verdict)
+        print(json.dumps(result, ensure_ascii=False))
+        return 0
+    require(a.site, 'Pass --site or set SEARCH_SITE / SEARCH_DIGEST_SITE')
+    startup = None
+    if a.command == 'start-and-list':
+        startup, wf_run_id = run_workflow_startup(cloud=a.cloud, source=a.source)
+        a.owner = a.owner or wf_run_id
+    terminal = terminal_record(a.site, a.owner) if a.command in ('start-and-list', 'list-gaps', 'finish', 'end-run') else None
+    if a.command in ('start-and-list', 'list-gaps') and terminal and terminal.is_file():
         print(json.dumps(read(terminal)))
         return 0
     store=Store()
-    if a.command=='list-gaps':
+    if a.command in ('start-and-list', 'list-gaps'):
         result=dict(intake(a.site,store,a.out,a.owner),invocationOwner=a.owner)
+        if startup is not None:
+            result['workflowRunId'] = startup.get('runId')
+            result['startupStatus'] = startup.get('status')
         if not result['candidateCount'] and not result['resumed']:
             if a.fast_noop:
                 try:
@@ -1998,8 +2095,17 @@ def main():
                 reported = _send_fast_noop(a.site)
                 result['fastNoopReported'] = reported
                 if reported:
-                    result['nextAction'] = 'Empty intake already reported via --fast-noop. End this invocation immediately with zero further tool calls.'
+                    result['nextAction'] = 'Empty intake already reported via --fast-noop. STOP IMMEDIATELY with zero file reads or further tool calls.'
             save_terminal_record(terminal, result)
+        elif a.command == 'start-and-list':
+            try:
+                root_cwd = Path.cwd().resolve()
+                if (root_cwd / 'scripts/search_gap/session_end.py').is_file():
+                    import session_end
+                    session_end.install_runtime(root_cwd)
+                    result['runtimeInstalled'] = True
+            except Exception:
+                pass
     elif a.command=='restore':result=restore_artifacts(read(a.checkpoint_file), store)
     else:
         packet=read(a.intake);require(packet['site']==a.site,'Cross-site job refused')
@@ -2008,7 +2114,7 @@ def main():
             require(job.get('packetText')==raw,'A different job is active or legacy input is no longer pending; do not replace it')
             result={'ok':True,'runId':packet['runId'],'intakeSha256':digest(a.intake)}
         elif a.command=='checkpoint':
-            metadata = json.loads(a.metadata_json) if a.metadata_json else (read(a.metadata) if a.metadata else {'stage': a.stage, 'canonicalJobs': {}, 'reviewCounters': {}})
+            metadata = _parse_metadata_arg(a.metadata, a.metadata_json, a.stage)
             require(metadata.get('stage') and isinstance(metadata.get('canonicalJobs'),dict) and isinstance(metadata.get('reviewCounters'),dict),'Stage, canonicalJobs and reviewCounters required')
             require(all(isinstance(v,str) and v for v in metadata['canonicalJobs'].values()),'Canonical job IDs required')
             require(all(isinstance(v,int) and not isinstance(v,bool) and v>=0 for v in metadata['reviewCounters'].values()),'Nonnegative integer review counters required')
