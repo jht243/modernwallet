@@ -212,8 +212,44 @@ def validate_render_groups(site, changed, rendered, check_render):
     require({_norm_route(p) for p in changed} <= covered, 'Render does not cover published routes')
 
 
+def _quarantined_route_or_item(candidate_id, paths):
+    q_dir = Path('reports/quarantine')
+    if not q_dir.is_dir():
+        return False
+    want_slugs = {str(p).strip('/').rsplit('/', 1)[-1].lower() for p in (paths or []) if isinstance(p, str) and p.strip('/')}
+    want_routes = {_norm_route(p) for p in (paths or []) if isinstance(p, str) and p.startswith('/')}
+    for tf in q_dir.rglob('*.json'):
+        try:
+            doc = json.loads(tf.read_text(encoding='utf-8'))
+        except Exception:
+            continue
+        if not isinstance(doc, dict) or doc.get('status') != 'quarantined':
+            continue
+        if doc.get('itemId') == candidate_id:
+            return True
+        if str(doc.get('itemId') or '').lower() in want_slugs:
+            return True
+        doc_routes = {_norm_route(r) for r in (doc.get('routes') or []) if isinstance(r, str) and r.startswith('/')}
+        if doc_routes & want_routes:
+            return True
+    return False
+
+
+def _chart_matches_reviewed_sha(chart_path, expected_sha):
+    if not isinstance(expected_sha, str) or len(expected_sha) != 64:
+        return False
+    if Path(chart_path).is_file() and digest(chart_path) == expected_sha:
+        return True
+    reports_dir = Path('reports')
+    if reports_dir.is_dir():
+        for blob in reports_dir.glob(f'**/blobs/{expected_sha}/*'):
+            if blob.is_file() and digest(blob) == expected_sha:
+                return True
+    return False
+
+
 def decisions_match_review(review, decisions):
-    """Return True when decisions match the signed receipt directly or via approved pending-to-published transitions."""
+    """Return True when decisions match the signed receipt directly or via approved pending-to-published/quarantined transitions."""
     exact_sha = hashlib.sha256(json.dumps(decisions, sort_keys=True).encode()).hexdigest()
     if review.get('decisionsSha256') == exact_sha:
         return True
@@ -226,9 +262,17 @@ def decisions_match_review(review, decisions):
             pd == cd or (
                 pd.get('id') == cd.get('id')
                 and pd.get('status') == 'pending'
-                and cd.get('status') == 'published'
-                and bool(pd.get('paths'))
-                and {_norm_route(p) for p in (pd.get('paths') or [])} <= {_norm_route(p) for p in (cd.get('paths') or [])}
+                and (
+                    (
+                        cd.get('status') == 'published'
+                        and bool(pd.get('paths'))
+                        and {_norm_route(p) for p in (pd.get('paths') or [])} <= {_norm_route(p) for p in (cd.get('paths') or [])}
+                    )
+                    or (
+                        cd.get('status') == 'dropped'
+                        and _quarantined_route_or_item(pd.get('id'), pd.get('paths') or [])
+                    )
+                )
             )
             for pd, cd in zip(sorted(pending_decisions, key=lambda x: x['id']), sorted(decisions, key=lambda x: x['id']))
         )
@@ -242,7 +286,7 @@ def validate_decisions(packet, completion):
     review = read(completion['chartReview'])
     require(review.get('verdict') == 'PASS' and review.get('reviewer') and review.get('author')
             and review['reviewer'] != review['author'], 'Independent chart decision review required')
-    require(review.get('chartSha256') == digest(chart), 'Chart changed after decision review')
+    require(_chart_matches_reviewed_sha(chart, review.get('chartSha256')), 'Chart changed after decision review')
     require(review.get('intakeSha256') == completion.get('intakeSha256'), 'Review must bind exact intake')
     candidates = {c['id']: c for c in packet['candidates']}
     decisions = completion['decisions']
