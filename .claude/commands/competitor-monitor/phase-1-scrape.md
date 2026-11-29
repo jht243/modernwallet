@@ -40,6 +40,23 @@ This:
 
 Load `reports/competitor-monitor/candidates-$TODAY.json`. Each candidate has: `competitor`, `competitor_name`, `url`, `title`, `kind` (`page`|`comparison`|`tool`), `change` (`new`|`updated`|`pending-retry`), `lastmod`, `content_hash`, `outline` (H2/H3 = the **coverage floor**), `tool_io` (for tools).
 
+<!-- competitor-llms-intel-phase1-v1 -->
+## Also run `/llms.txt` & `/llms-full.txt` persistent queue scan (additive)
+
+Immediately after `scraper.py` finishes (even if `scraper.py` found 0 sitemap candidates), run:
+
+```bash
+TODAY="$(date +%Y-%m-%d)"
+python3 scripts/competitor_monitor/llms_intel.py scan --cap 20 \
+  --out "reports/competitor-monitor/llms-shifts-$TODAY.json" \
+  --enrich-candidates "reports/competitor-monitor/candidates-$TODAY.json"
+```
+
+- Unchanged already-processed items (`done` with matching `processed_fingerprint`) stay `done` and are skipped.
+- Brand-new `/llms.txt` links, remaining `pending` overflow from prior capped runs, and previously `done` links whose `/llms.txt` pitch or `/llms-full.txt` claims changed enter `pending` and emit up to `--cap 20` items in `selected_candidates` (remaining overflow stays safely `pending` in `reports/competitor-monitor/llms-ledger.json`).
+- Treat `no-changes` as true **only** when BOTH `scraper.py` candidates == 0 AND `llms_intel.py` `selected_count` == 0; otherwise carry `selected_candidates` forward alongside sitemap candidates into `/mindmap-pass`.
+<!-- /competitor-llms-intel-phase1-v1 -->
+
 ## Decision
 
 - **`candidate_count == 0`** (first run, or nothing new) → do NOT generate anything. Commit the ledger (and candidates file) and hand to the email phase as **`no-changes`** ("No new competitor content detected; ledger seeded/refreshed."). Exit the run after the email.

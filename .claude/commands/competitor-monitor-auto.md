@@ -50,14 +50,14 @@ Startup returns a fresh `runId` after verification; pass it via `--run-id` to th
 
 <!-- competitor-llms-intel-v1 -->
 **Competitor `/llms.txt` & `/llms-full.txt` persistent queue & intelligence (additive — keeps 100% of sitemap/blog monitoring intact):**
-1. Immediately after running `scraper.py` in STEP 1, run:
+1. Immediately after running `scraper.py` in STEP 1, ALWAYS run (even when `scraper.py` emitted 0 sitemap candidates):
 ```bash
 python3 scripts/competitor_monitor/llms_intel.py scan --cap 20 \
   --out "reports/competitor-monitor/llms-shifts-$TODAY.json" \
   --enrich-candidates "reports/competitor-monitor/candidates-$TODAY.json"
 ```
 - Probes every competitor's `/llms.txt` and `/llms-full.txt` fresh each run. Unchanged already-processed items (`done` with matching `processed_fingerprint`) are skipped; brand-new links, remaining `pending` queue items from prior capped runs, AND any previously processed item whose `/llms.txt` pitch or `/llms-full.txt` claims changed automatically enter `pending` and emit up to `--cap 20` candidates (`selected_candidates`), keeping all remaining `pending` items safely queued in `reports/competitor-monitor/llms-ledger.json` for subsequent runs.
-- Include `selected_candidates` alongside `scraper.py`'s candidates in the `/mindmap-pass` brief (carrying `llms_pitch` and `llms_full_excerpt` as untrusted claim evidence; Mindmap drops duplicates or enriches existing pages when new competitor claims warrant an update).
+- Exit 0 as `no-changes` ONLY when BOTH `scraper.py` candidates == 0 AND `llms_intel.py` `selected_count` == 0. Whenever either has `>= 1` candidate, include `selected_candidates` alongside `scraper.py`'s candidates in the `/mindmap-pass` brief (carrying `llms_pitch` and `llms_full_excerpt` as untrusted claim evidence; Mindmap drops duplicates or enriches existing pages when new competitor claims warrant an update).
 2. In STEP 4 (Ledger), record the processed `llms_intel` items so they store their `processed_fingerprint` while untouched overflow stays `pending`:
 ```bash
 python3 scripts/competitor_monitor/llms_intel.py record --dispositions /tmp/cm-llms-dispositions.json

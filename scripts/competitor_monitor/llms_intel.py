@@ -20,8 +20,6 @@ Queue & Fingerprint Lifecycle (in reports/competitor-monitor/llms-ledger.json):
     their `processed_fingerprint` (so unchanged items are skipped next time,
     while any future /llms.txt or /llms-full.txt edit automatically flips them
     back to `pending`), leaving unprocessed `pending` queue items untouched.
-  - `--force-all` (test mode) temporarily bypasses the unchanged-fingerprint
-    skip so a full batch can be pulled on demand.
 """
 from __future__ import annotations
 
@@ -482,14 +480,10 @@ def cmd_scan(args) -> int:
                 # Determine whether item should be queued as 'pending':
                 # - Never seen before -> pending
                 # - Already 'pending' -> stays pending
-                # - Previously 'done', AND (--force-all OR fingerprint changed!) -> flips back to pending!
+                # - Previously 'done' AND fingerprint changed -> flips back to pending!
                 prev_status = existing.get("status") if isinstance(existing, dict) else None
                 prev_proc_fp = existing.get("processed_fingerprint", "") if isinstance(existing, dict) else ""
-                reason = "new-in-llms"
-                if args.force_all:
-                    status = "pending"
-                    reason = "forced-full-scan" if prev_status == "done" else "new-in-llms"
-                elif prev_status == "pending" or existing is None:
+                if prev_status == "pending" or existing is None:
                     status = "pending"
                     reason = existing.get("change_reason", "new-in-llms") if isinstance(existing, dict) else "new-in-llms"
                 elif prev_status == "done" and fp != prev_proc_fp:
@@ -572,7 +566,6 @@ def cmd_scan(args) -> int:
     report = {
         "generated": today,
         "cap": cap,
-        "force_all": bool(args.force_all),
         "competitors_scanned": len(results),
         "with_llms_txt": sum(1 for r in results if r["llms"]),
         "curated_llms_txt": sum(1 for r in results if r["llms"] and r["llms"]["generator"] == "curated"),
@@ -647,7 +640,6 @@ def main() -> int:
     sc.add_argument("--out", help="JSON report + selected candidates output path")
     sc.add_argument("--out-md", help="Markdown summary output path")
     sc.add_argument("--cap", type=int, default=20, help="Max pending items to emit this run (remainders stay pending in queue)")
-    sc.add_argument("--force-all", action="store_true", help="Test flag: ignore prior processed fingerprints and queue all on-niche items")
     sc.add_argument("--enrich-candidates", help="Optional scraper.py candidates JSON to annotate")
     sc.add_argument("--our-domain", help="Our site domain to flag brand mentions")
     sc.add_argument("--today", help="Override YYYY-MM-DD date")

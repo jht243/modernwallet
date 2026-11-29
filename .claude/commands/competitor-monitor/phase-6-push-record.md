@@ -42,6 +42,19 @@ python3 scripts/competitor_monitor/scraper.py record --dispositions /tmp/cm-disp
 
 > Items left over by the per-run cap (overflow) get **no** disposition — they stay `pending` and re-surface next run. That is intended.
 
+<!-- competitor-llms-intel-phase6-v1 -->
+## Record `/llms.txt` queue dispositions (preserve pending overflow)
+
+For every `llms_intel.py` candidate processed by `/mindmap-pass` this run, write `/tmp/cm-llms-dispositions.json` (`{ "dispositions": { "<competitor_url>": { "disposition": "published|enriched|skipped-duplicate|skipped-low-value", "our_url": "<our route or ''>", "reason": "<brief reason>" } } }`) and record it so processed items store their `processed_fingerprint` while untouched overflow stays `pending` for the next run:
+
+```bash
+python3 scripts/competitor_monitor/llms_intel.py record --dispositions /tmp/cm-llms-dispositions.json
+rm -f /tmp/cm-llms-dispositions.json reports/competitor-monitor/llms-shifts-*.json reports/competitor-monitor/llms-shifts-*.md
+```
+
+Include `reports/competitor-monitor/llms-ledger.json` in the ledger commit (after capturing the shift summary from `llms-shifts-$TODAY.md` for Phase 7's `## AI Positioning Shifts (llms.txt)` section).
+<!-- /competitor-llms-intel-phase6-v1 -->
+
 ## 2b. Refresh the baseline chart (ALWAYS — this is the chart future runs diff against)
 
 Regenerate the snapshot chart so it reflects the current state, and so the NEXT run can spot the difference against it. The command auto-diffs against the previous chart and writes a "Changes since the previous chart" section.
