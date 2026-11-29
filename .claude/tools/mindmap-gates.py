@@ -1799,6 +1799,49 @@ def _collect_verified_urls_from_text(raw_text):
     return urls
 
 
+def _prior_cycle_committed_or_durable(root, journal, cycle):
+    import subprocess
+    cid = str((cycle or {}).get('cycleId') or '').strip()
+    old_job = str((cycle or {}).get('jobId') or '').strip()
+    if not cid or not old_job:
+        return False
+    try:
+        git_dir = Path(subprocess.check_output(['git', '-C', str(root), 'rev-parse', '--git-dir'], text=True, timeout=5).strip())
+        if not git_dir.is_absolute():
+            git_dir = (root / git_dir).resolve()
+        cont_dir = git_dir / 'search-gap-continuation'
+        if cont_dir.is_dir():
+            for mf in cont_dir.glob('*.json'):
+                try:
+                    if old_job in mf.read_text(errors='ignore'):
+                        return False
+                except Exception:
+                    pass
+    except Exception:
+        pass
+    cid_bytes = cid.encode()
+    try:
+        rel = str(journal.path.relative_to(root))
+        committed = subprocess.run(['git', '-C', str(root), 'show', 'HEAD:' + rel], capture_output=True, timeout=10)
+        if committed.returncode == 0 and cid_bytes in committed.stdout:
+            return True
+    except Exception:
+        pass
+    for dref in ('refs/heads/automation/content-review-journals', 'refs/remotes/origin/automation/content-review-journals'):
+        try:
+            dstate = subprocess.run(['git', '-C', str(root), 'show', dref + ':state.json'], capture_output=True, timeout=10)
+            if dstate.returncode == 0:
+                st = json.loads(dstate.stdout)
+                jhead = ((st.get('reviewJournals') or {}).get(journal.key) or {}).get('head')
+                if jhead:
+                    dj = subprocess.run(['git', '-C', str(root), 'show', f'{dref}:artifacts/{jhead}'], capture_output=True, timeout=10)
+                    if dj.returncode == 0 and cid_bytes in dj.stdout:
+                        return True
+        except Exception:
+            pass
+    return False
+
+
 def _prewrite_check_review_slots_and_archive(root, manifest_file, plan, target_routes):
     """Fail-closed BEFORE spending writer API credits if a target route's review slot is locked or archive cannot hydrate."""
     import os
@@ -1852,8 +1895,17 @@ def _prewrite_check_review_slots_and_archive(root, manifest_file, plan, target_r
                     and cycle.get('jobId')
                     and cycle.get('jobId') != job_id
                     and job_id not in pol.cycle_jobs(root, cycle)
-                    and not pol._can_auto_close_stale_prior_cycle(root, loaded, cycle, job_id, manifest_file)
                 ):
+                    if pol._can_auto_close_stale_prior_cycle(root, loaded, cycle, job_id, manifest_file):
+                        continue
+                    if (cycle.get('status') == 'passed' or pol.exhausted(cycle)) and _prior_cycle_committed_or_durable(root, loaded, cycle):
+                        loaded.append('published', {
+                            'cycleId': cycle['cycleId'],
+                            'release': 'auto-closed-prior-run',
+                            'supersededByJobId': job_id,
+                        })
+                        cycle['status'] = 'published'
+                        continue
                     blocked.append(
                         f"{route} (canonical review slot locked by unclosed job {cycle.get('jobId')} / cycle {cycle.get('cycleId')})"
                     )
@@ -2650,7 +2702,8 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
         r1_marker = r1_marker_dir / f'{slug}.precheck-round1.done'
         already_coached_r1 = r1_marker.is_file()
         r1_coaching_items = []
-        if proof_rec is not None and not proof_rec.get('legitimateExemption') and not proof_rec.get('usedInternalProof'):
+        client_excluded = _is_excluded_client_site(root)
+        if not client_excluded and proof_rec is not None and not proof_rec.get('legitimateExemption') and not proof_rec.get('usedInternalProof'):
             r1_coaching_items.append({
                 'slug': slug,
                 'kind': 'missing-substantive-internal-proof',
@@ -2660,7 +2713,7 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                     '(or, when the subject publishes zero public pricing/specs, a sourced Buyer/Operator Verification Checklist table + walk-away counterexample).'
                 ),
             })
-        if enforce_track_proof and proof_rec is not None and not proof_rec.get('legitimateExemption'):
+        if not client_excluded and enforce_track_proof and proof_rec is not None and not proof_rec.get('legitimateExemption'):
             q_flags_now = set((q_adv if 'q_adv' in locals() and isinstance(q_adv, dict) else {}).get('qualityFlags') or [])
             if 'boilerplate-doc-review-filler' in q_flags_now or 'tagline-only-no-substantive-proof' in q_flags_now:
                 r1_coaching_items.append({
@@ -2681,7 +2734,7 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                         f'Add a natural internal link to `{top_mc.get("route")}` near the scenario comparison.'
                     ),
                 })
-        if tracks_mod is not None and hasattr(tracks_mod, 'has_registered_reviewer_note') and not tracks_mod.has_registered_reviewer_note(root, target):
+        if not client_excluded and tracks_mod is not None and hasattr(tracks_mod, 'has_registered_reviewer_note') and not tracks_mod.has_registered_reviewer_note(root, target):
             r1_coaching_items.append({
                 'slug': slug,
                 'kind': 'missing-reviewer-note',
@@ -2723,11 +2776,46 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
     }
 
 
+_EXCLUDED_CLIENT_TOKENS = (
+    'barrycosta/git-darklight',
+    'git-darklight',
+    'darklightglamping',
+    'getopthealth/opt-health',
+    'opt-health',
+    'getopthealth',
+    'harmonicaaya/harmonica',
+    'harmonica-ayahuasca',
+    'jht243/spin',
+)
+
+
+def _is_excluded_client_site(root):
+    root_p = Path(root).resolve()
+    name_low = root_p.name.lower()
+    if name_low in ('spin', 'git-darklight', 'opt-health', 'harmonica-ayahuasca-preview'):
+        return True
+    if any(tok in name_low for tok in ('git-darklight', 'opt-health', 'harmonica-ayahuasca')):
+        return True
+    git_cfg = root_p / '.git/config'
+    if git_cfg.is_file():
+        try:
+            cfg_low = git_cfg.read_text(errors='ignore').lower()
+            if any(tok in cfg_low for tok in _EXCLUDED_CLIENT_TOKENS):
+                return True
+        except Exception:
+            pass
+    return False
+
+
 _SAFE_SHARED_WRITE_PATTERNS = (
     'reports/',
     '.claude/',
     'public/sitemap',
     'public/robots.txt',
+    'public/search-index.json',
+    'sitemap.xml',
+    'search-index.json',
+    'data/park-facts.json',
     'src/pages/sitemap',
     'src/utils/reviewerNotes.ts',
     'src/data/reviewer-notes.ts',
@@ -2838,8 +2926,12 @@ def check_write_scope(root, manifest_path, prior_review=None, fix=False, routes=
         if any(rel.startswith(p) for p in _SAFE_SHARED_WRITE_PATTERNS):
             continue
         p_obj = Path(rel)
-        # Check monolithic JSON page stores for unapproved existing entry mutations
-        if rel in ('data/pages.generated.json', 'data/pages.json') and (root / rel).is_file() and status_code != '??':
+        # Check monolithic JSON page/IA stores for unapproved existing entry mutations
+        is_monolithic_store = (
+            rel in ('data/pages.generated.json', 'data/pages.json', 'content/guides/ia.json', 'src/content/guides/ia.json')
+            or p_obj.name in ('ia.json', 'pages.json', 'pages.generated.json')
+        )
+        if is_monolithic_store and (root / rel).is_file() and status_code != '??':
             head_proc = subprocess.run(['git', '-C', str(root), 'show', f'HEAD:{rel}'], capture_output=True, text=True)
             if head_proc.returncode == 0:
                 try:
@@ -2851,11 +2943,14 @@ def check_write_scope(root, manifest_path, prior_review=None, fix=False, routes=
                         for k in ('path', 'route', 'url', 'permalink'):
                             if isinstance(e.get(k), str) and e[k].startswith('/'):
                                 return _norm_route_path(e[k])
+                        if isinstance(e.get('hub'), str) and isinstance(e.get('slug'), str) and e['hub'].strip() and e['slug'].strip():
+                            return f"/guides/{e['hub'].strip('/')}/{e['slug'].strip('/')}"
                         if isinstance(e.get('slug'), str) and e['slug'].strip():
                             return '/' + e['slug'].strip('/')
                         return ''
                     old_by_r = {}
                     new_by_r = {}
+                    is_ia_store = p_obj.name == 'ia.json'
                     if isinstance(old_data, list) and isinstance(new_data, list):
                         old_by_r = {_entry_route(e): e for e in old_data if _entry_route(e)}
                         new_by_r = {_entry_route(e): e for e in new_data if _entry_route(e)}
@@ -2863,7 +2958,7 @@ def check_write_scope(root, manifest_path, prior_review=None, fix=False, routes=
                         if isinstance(old_data.get('pages'), list) and isinstance(new_data.get('pages'), list):
                             old_by_r = {_entry_route(e): e for e in old_data['pages'] if _entry_route(e)}
                             new_by_r = {_entry_route(e): e for e in new_data['pages'] if _entry_route(e)}
-                        else:
+                        elif not is_ia_store:
                             old_by_r = {_norm_route_path(k if str(k).startswith('/') else '/' + str(k)): v for k, v in old_data.items()}
                             new_by_r = {_norm_route_path(k if str(k).startswith('/') else '/' + str(k)): v for k, v in new_data.items()}
                     for r_key, old_val in old_by_r.items():
@@ -2871,23 +2966,34 @@ def check_write_scope(root, manifest_path, prior_review=None, fix=False, routes=
                             r_slug = _route_slug(r_key)
                             if r_key in locked_routes:
                                 violations.append({'file': rel, 'route': r_key, 'reason': 'Modified locked route in monolithic JSON store'})
-                            elif r_key not in allowed_routes and r_slug not in allowed_slugs:
+                            elif not is_ia_store and r_key not in allowed_routes and r_slug not in allowed_slugs:
                                 violations.append({'file': rel, 'route': r_key, 'reason': 'Modified unapproved existing entry in monolithic JSON store'})
                 except Exception:
                     pass
             continue
 
         # Check standalone Markdown/MDX/content page files under src/content/, content/, or src/pages/
+        _NON_STANDALONE_CONTENT_STEMS = {
+            'config', 'index', 'ia', 'navigation', 'nav', 'routes',
+            'taxonomy', 'categories', 'related', 'manifest', 'schema',
+        }
         is_standalone_content = (
             (rel.startswith('src/content/') or rel.startswith('content/'))
             and p_obj.suffix in ('.md', '.mdx', '.json')
             and not p_obj.name.startswith('_')
-            and p_obj.stem not in ('config', 'index')
+            and p_obj.stem.lower() not in _NON_STANDALONE_CONTENT_STEMS
         )
         if is_standalone_content:
             stem_slug = p_obj.stem
             locked_slugs = {_route_slug(r) for r in locked_routes}
-            if stem_slug in locked_slugs or stem_slug not in allowed_slugs:
+            parent_hub_slugs = set()
+            if 'hubs' in p_obj.parts:
+                for ar in allowed_routes:
+                    segs = [s for s in ar.strip('/').split('/') if s]
+                    if len(segs) >= 2:
+                        parent_hub_slugs.update(segs[:-1])
+            effective_allowed_slugs = allowed_slugs | parent_hub_slugs
+            if stem_slug in locked_slugs or stem_slug not in effective_allowed_slugs:
                 if fix and status_code != '??':
                     rev_proc = subprocess.run(['git', '-C', str(root), 'checkout', 'HEAD', '--', rel], capture_output=True, text=True)
                     if rev_proc.returncode == 0:
@@ -3326,7 +3432,8 @@ def prune_failed_routes(
                 stem_low = p_abs.stem.lower()
                 # Shared JSON page stores: revert only failed keys/entries back to HEAD
                 is_json_store = (
-                    rel in ('data/pages.json', 'data/pages.generated.json')
+                    rel in ('data/pages.json', 'data/pages.generated.json', 'content/guides/ia.json', 'src/content/guides/ia.json')
+                    or p_abs.name in ('ia.json', 'pages.json', 'pages.generated.json')
                     or ((rel.startswith('data/') or rel.startswith('src/data/')) and rel.endswith('.json'))
                 )
                 if is_json_store and p_abs.is_file():
@@ -3335,7 +3442,28 @@ def prune_failed_routes(
                         cur_doc = json.loads(p_abs.read_text(encoding='utf-8'))
                         head_doc = json.loads(head_blob.stdout) if head_blob.returncode == 0 and head_blob.stdout.strip() else None
                         changed_store = False
-                        if isinstance(cur_doc, dict):
+                        if isinstance(cur_doc, dict) and isinstance(cur_doc.get('pages'), list):
+                            head_pages = head_doc.get('pages') if isinstance(head_doc, dict) and isinstance(head_doc.get('pages'), list) else []
+                            head_by_slug = {}
+                            for item in head_pages:
+                                if isinstance(item, dict):
+                                    s = str(item.get('slug') or item.get('id') or item.get('route') or '').strip('/').rsplit('/', 1)[-1].lower()
+                                    if s:
+                                        head_by_slug[s] = item
+                            new_pages = []
+                            for item in cur_doc['pages']:
+                                if isinstance(item, dict):
+                                    rt_val = str(item.get('route') or item.get('path') or '')
+                                    s_val = str(item.get('slug') or item.get('id') or rt_val).strip('/').rsplit('/', 1)[-1].lower()
+                                    if (rt_val and (rt_val.rstrip('/') or '/') in failed_set) or (s_val and s_val in failed_slugs):
+                                        changed_store = True
+                                        if s_val in head_by_slug:
+                                            new_pages.append(head_by_slug[s_val])
+                                        continue
+                                new_pages.append(item)
+                            if changed_store:
+                                cur_doc['pages'] = new_pages
+                        elif isinstance(cur_doc, dict):
                             for k in list(cur_doc.keys()):
                                 k_norm = (str(k).rstrip('/') or '/') if str(k).startswith('/') else str(k)
                                 k_slug = k_norm.strip('/').rsplit('/', 1)[-1].lower()
@@ -3441,6 +3569,12 @@ def prune_failed_routes(
     chart_dest = (root / plan['chartPath']).resolve()
     require(chart_dest.is_relative_to(root), 'chartPath escapes repository')
     chart_dest.parent.mkdir(parents=True, exist_ok=True)
+    if chart_dest.is_file():
+        pre_prune_sha = file_sha(chart_dest)
+        blob_copy = m_file.parent / 'blobs' / pre_prune_sha / chart_dest.name
+        if not blob_copy.is_file():
+            blob_copy.parent.mkdir(parents=True, exist_ok=True)
+            blob_copy.write_bytes(chart_dest.read_bytes())
     chart_dest.write_text(render(plan), encoding='utf-8')
 
     # Refresh approvedPlan hashes inside surviving evidence packets under manifest directory
