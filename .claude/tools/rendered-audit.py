@@ -1190,6 +1190,7 @@ def record_pairs(handoff_path, base_url, out_dir, commit, deployment_evidence_pa
         and urlsplit(target_base).scheme == 'https'
         and urlsplit(target_base).hostname not in ('127.0.0.1', 'localhost')
     )
+    failed_pairs = []
     for idx, pair in enumerate(raw_pairs, 1):
         s_ref = pair['snapshot']
         r_ref = pair['review']
@@ -1202,30 +1203,36 @@ def record_pairs(handoff_path, base_url, out_dir, commit, deployment_evidence_pa
             live_out = out_base / f'live-snapshot-pair-{idx}-{int(dt.datetime.now().timestamp())}.json'
         live_snap = capture(approved['manifest'], target_base, str(live_out), approved.get('domDir'))
         valid_snapshot(live_snap)
+        n = None
+        pair_err = None
         try:
             n = record(live_snap, approved, rev, commit, host, ledger_path)
         except ValueError as err:
             if not (can_cdn_retry and str(err).startswith('Rendered content differs:')):
-                raise
-            n = None
-            last_err = err
-            for attempt, delay in enumerate(_cdn_retry_delays(), 1):
-                print(f'rendered-audit: CDN edge cache lag suspected after verified deploy ({err}); retrying with cache-bust in {delay}s (attempt {attempt})...', file=sys.stderr)
-                if delay > 0:
-                    time.sleep(delay)
-                retry_out = out_base / f'live-snapshot-pair-{idx}-retry-{attempt}-{int(time.time()*1000)}.json'
-                live_snap = capture(approved['manifest'], target_base, str(retry_out), approved.get('domDir'), cache_bust=True)
-                valid_snapshot(live_snap)
-                try:
-                    n = record(live_snap, approved, rev, commit, host, ledger_path)
-                    live_out = retry_out
-                    break
-                except ValueError as retry_err:
-                    if not str(retry_err).startswith('Rendered content differs:'):
-                        raise
-                    last_err = retry_err
-            if n is None:
-                raise last_err
+                pair_err = err
+            else:
+                last_err = err
+                for attempt, delay in enumerate(_cdn_retry_delays(), 1):
+                    print(f'rendered-audit: CDN edge cache lag suspected after verified deploy ({err}); retrying with cache-bust in {delay}s (attempt {attempt})...', file=sys.stderr)
+                    if delay > 0:
+                        time.sleep(delay)
+                    retry_out = out_base / f'live-snapshot-pair-{idx}-retry-{attempt}-{int(time.time()*1000)}.json'
+                    live_snap = capture(approved['manifest'], target_base, str(retry_out), approved.get('domDir'), cache_bust=True)
+                    valid_snapshot(live_snap)
+                    try:
+                        n = record(live_snap, approved, rev, commit, host, ledger_path)
+                        live_out = retry_out
+                        break
+                    except ValueError as retry_err:
+                        if not str(retry_err).startswith('Rendered content differs:'):
+                            last_err = retry_err
+                            break
+                        last_err = retry_err
+                if n is None:
+                    pair_err = last_err
+        if pair_err is not None:
+            failed_pairs.append(f"pair-{idx} ({[r['path'] for r in approved.get('routes', [])]}): {pair_err}")
+            continue
         total += n
         results.append({
             'pairIndex': idx,
@@ -1233,6 +1240,11 @@ def record_pairs(handoff_path, base_url, out_dir, commit, deployment_evidence_pa
             'liveSnapshot': str(live_out),
             'recorded': n,
         })
+    if failed_pairs:
+        raise ValueError(
+            f"Recorded {len(results)}/{len(raw_pairs)} pair(s) ({total} route(s)); {len(failed_pairs)} pair(s) failed: "
+            + '; '.join(failed_pairs)
+        )
     return {'status': 'PASS', 'pairsVerified': len(results), 'recordsAppended': total, 'pairs': results}
 
 
