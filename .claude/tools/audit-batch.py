@@ -1010,7 +1010,7 @@ def finish_audit(root, snapshot_path, review_path, out_path=None, job=None,
             try:
                 crp_proj = _load('repo_crp_proj', root / '.claude/tools/content-review-policy.py')
                 if hasattr(crp_proj, 'project'):
-                    snap_doc_proj = crp_proj.read(root / snap_rel)
+                    snap_doc_proj = json.loads((root / snap_rel).read_text(encoding='utf-8'))
                     want_norm = (str(item['route'] or '').rstrip('/') or '/')
                     proj_route = next(
                         (

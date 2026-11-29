@@ -1130,4 +1130,100 @@ class SessionEndHookAndArchiveTests(unittest.TestCase):
         self.assertEqual(len(st.resolved), 1)
         self.assertEqual(st.resolved[0][1], ['ev-cjk'])
 
+    def test_job_worker_intake_resolves_non_latin_spam_after_claim_and_skips_when_busy(self):
+        class JobStore:
+            def __init__(self, claim_status='claimed'):
+                self.claim_status = claim_status
+                self.resolved = []
+            def pending(self, site):
+                return [
+                    {'event_id': 'ev-cjk-1', 'payload': {'term': '课堂工具', 'source': 'nav_search', 'path': '/', 'created_at': '2026-11-29T10:00:00Z'}},
+                    {'event_id': 'ev-en-1', 'payload': {'term': 'classroom timer', 'source': 'nav_search', 'path': '/tools/', 'created_at': '2026-11-29T10:01:00Z'}},
+                ]
+            def claim_job(self, site, owner, packet_text):
+                if self.claim_status == 'busy':
+                    return {'status': 'busy', 'runId': 'other-run', 'leaseUntil': '2099-01-01T00:00:00Z'}
+                if self.claim_status == 'empty':
+                    parsed = json.loads(packet_text)
+                    return {'status': 'empty', 'runId': parsed['runId']}
+                return {
+                    'status': 'claimed',
+                    'packetText': packet_text,
+                    'packetSha256': hashlib.sha256(packet_text.encode()).hexdigest(),
+                    'checkpoints': [],
+                }
+            def resolve(self, site, ids, receipt):
+                self.resolved.append((site, list(ids), receipt))
+            def owner_policy(self, site): return True
+            def heartbeat_job(self, site, run, owner): return {'ok': True}
+
+        busy_store = JobStore(claim_status='busy')
+        with tempfile.TemporaryDirectory() as td:
+            with self.assertRaises(worker.BusyJob):
+                worker.intake('chalkbox.org', busy_store, str(Path(td) / 'busy.json'), owner='owner-busy-12345678')
+        self.assertEqual(busy_store.resolved, [])
+
+        claimed_store = JobStore(claim_status='claimed')
+        with tempfile.TemporaryDirectory() as td:
+            res = worker.intake('chalkbox.org', claimed_store, str(Path(td) / 'claimed.json'), owner='owner-ok-12345678')
+        self.assertEqual(res['candidateCount'], 1)
+        self.assertEqual(res['candidates'][0]['term'], 'classroom timer')
+        self.assertEqual(len(claimed_store.resolved), 1)
+        self.assertEqual(claimed_store.resolved[0][1], ['ev-cjk-1'])
+
+    def test_discover_passing_written_prefers_newly_added_sentences_over_existing_intro(self):
+        root = Path(self.tmp.name)
+        (root / 'reports/content-review-journals').mkdir(parents=True, exist_ok=True)
+        (root / '.claude/tools').mkdir(parents=True, exist_ok=True)
+        (root / '.claude/tools/content-review-policy.py').write_text('# stub\n')
+        mm_dir = root / 'reports/mindmap-pass/2026-11-29-search-gap-diff'
+        mm_dir.mkdir(parents=True, exist_ok=True)
+        (mm_dir / 'approval-manifest.json').write_text(json.dumps({
+            'jobId': 'sg-20261129-diff',
+            'actions': [{
+                'id': 'A1',
+                'bucket': 'update existing body text',
+                'target': '/guides/existing-page',
+                'candidateIds': ['cand_diff'],
+            }],
+        }))
+        txt_file = mm_dir / 'existing-page.txt'
+        txt_bytes = (
+            b'Existing intro sentence already live on production before this run. '
+            b'Existing second sentence already on production before this run. '
+            b'Newly added Marine Corps wallet guidance section written in this run. '
+            b'Additional FAQ sentence explaining trademark licensing versus veteran ownership.'
+        )
+        txt_file.write_bytes(txt_bytes)
+        snap_file = mm_dir / 'snapshot.json'
+        snap_file.write_text(json.dumps({'routes': [{
+            'path': '/guides/existing-page',
+            'textFile': txt_file.relative_to(root).as_posix(),
+            'textSha256': hashlib.sha256(txt_bytes).hexdigest(),
+        }]}))
+        adm_file = mm_dir / 'admission.json'
+        adm_file.write_text(json.dumps({'snapshot': {
+            'path': snap_file.relative_to(root).as_posix(),
+            'sha256': worker.digest(snap_file),
+        }}))
+        now_utc = worker.native.dt.datetime.now(worker.native.dt.timezone.utc)
+        cycle = {
+            'jobId': 'sg-20261129-diff',
+            'status': 'complete',
+            'rounds': [{'status': 'complete', 'verdict': 'PASS', 'admission': {'path': adm_file.relative_to(root).as_posix()}}],
+        }
+        events = [{'kind': 'begin', 'recordedAt': (now_utc + worker.native.dt.timedelta(seconds=5)).isoformat()}]
+        packet = {'site': 'one.test', 'runId': 'run-diff', 'candidates': [{'id': 'cand_diff', 'eventIds': ['e1']}]}
+        stale_live = 'Existing intro sentence already live on production before this run. Existing second sentence already on production before this run.'
+        with patch.object(worker, 'native_tool', return_value=SimpleNamespace()), \
+             patch.object(worker, '_open_route_journal', return_value=(cycle, events)), \
+             patch.object(worker, '_live_page_text', return_value=stale_live):
+            found = worker.discover_passing_written(packet, 'https://one.test', 'Home boilerplate only', {'sg-20261129-diff'}, now_utc)
+        self.assertIn('cand_diff', found)
+        req = found['cand_diff'][0]['requiredText']
+        self.assertEqual(req, [
+            'Newly added Marine Corps wallet guidance section written in this run.',
+            'Additional FAQ sentence explaining trademark licensing versus veteran ownership.',
+        ])
+
 if __name__=='__main__':unittest.main()

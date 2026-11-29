@@ -205,9 +205,14 @@ def _archive_stale_intake(path, site, current_run_id):
 def intake(site,store,output,owner=None,refresh_attempt=0):
     rows=store.pending(site)
     class Rows:
+        def __init__(self):
+            self.deferred_resolves = []
         def pending(self,unused):return rows
+        def resolve(self, target_site, ids, receipt):
+            self.deferred_resolves.append((target_site, list(ids), receipt))
+    rows_proxy = Rows()
     with tempfile.TemporaryDirectory(prefix='search-gap-proposal-') as folder:
-        proposal=native.intake(site,Rows(),str(Path(folder)/'intake.json'))
+        proposal=native.intake(site,rows_proxy,str(Path(folder)/'intake.json'))
         raw=Path(proposal['intakeFile']).read_text(encoding='utf-8')
     job=store.claim_job(site,owner,raw)
     try:
@@ -216,6 +221,9 @@ def intake(site,store,output,owner=None,refresh_attempt=0):
             return intake(site,store,output,owner,refresh_attempt+1)
         if job['status'] == 'busy':
             raise BusyJob(job)
+        if hasattr(store, 'resolve'):
+            for target_site, ids, receipt in rows_proxy.deferred_resolves:
+                store.resolve(target_site, ids, receipt)
         checkpoints=[];resumed=False
         if job['status']=='claimed':
             raw=job['packetText'];require(hashlib.sha256(raw.encode()).hexdigest()==job['packetSha256'],'Saved intake bytes changed')
@@ -1210,6 +1218,27 @@ DISCOVER_SKIP_SUBDIRS = ('reports/search-gap/auto-close/', 'reports/search-gap/o
                          'reports/search-gap/park-requests/', 'reports/search-gap/intakes/')
 
 
+def _live_page_text(url):
+    """Best-effort fetch of current live page text to identify newly added draft sentences."""
+    sep = '&' if '?' in url else '?'
+    cb_url = f"{url}{sep}_ra_cb={int(time.time() * 1000)}"
+    req = urllib.request.Request(
+        cb_url,
+        headers={
+            'User-Agent': 'RenderedPageAudit/1.0 search-gap-diff',
+            'Cache-Control': 'no-cache, max-age=0',
+            'Pragma': 'no-cache',
+        },
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=_http_timeout(10)) as response:
+            if response.status != 200:
+                return ''
+            return page_text(response.read().decode('utf-8', 'replace'))
+    except Exception:
+        return ''
+
+
 def discover_passing_written(packet, base, boilerplate, canonical_jobs, created_at, explicit_written=None, intake_sha=None):
     """Supplement explicit written drafts with routes that passed independent Journal review in this job
     when a manifest or completion maps the route unambiguously to a candidate. Held/failed drafts are never added."""
@@ -1308,7 +1337,9 @@ def discover_passing_written(packet, base, boilerplate, canonical_jobs, created_
                 if not phrases:
                     ok = False
                     break
-                route_specs.append({'path': route, 'requiredText': phrases[:2]})
+                prod_text = _live_page_text(base + route)
+                diff_phrases = [p for p in phrases if p not in prod_text] if prod_text else []
+                route_specs.append({'path': route, 'requiredText': (diff_phrases or phrases)[:2]})
             except Exception:
                 ok = False
                 break
