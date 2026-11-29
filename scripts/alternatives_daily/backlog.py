@@ -339,6 +339,11 @@ def cmd_next(state, args):
                 with ThreadPoolExecutor(max_workers=min(6, len(has_url))) as pool:
                     for r, v in zip(has_url, pool.map(lambda row: probe_vendor_url(row.get('officialUrl') or ''), has_url)):
                         url_verdicts[r['id']] = v
+            published_products = {
+                str(x.get('product') or '').strip().lower()
+                for x in state['rows']
+                if x.get('status') in ('published', 'in_progress') and x.get('product')
+            }
             kept_pending = []
             for r in pending_rows:
                 v = url_verdicts.get(r['id'])
@@ -346,6 +351,18 @@ def cmd_next(state, args):
                     disp = v['disposition']
                     log(r, disp, f"zero-cost precheck: official site unreadable ({v['reason']})")
                     prechecked_out.append({'id': r['id'], 'status': disp, 'reason': v['reason']})
+                    state['_dirty'] = True
+                    continue
+                prod_low = str(r.get('product') or '').strip().lower()
+                if prod_low and prod_low in published_products:
+                    log(r, 'duplicate', 'zero-cost precheck: product already published/in_progress in backlog')
+                    prechecked_out.append({'id': r['id'], 'status': 'duplicate', 'reason': 'already_published'})
+                    state['_dirty'] = True
+                    continue
+                if v and v['ok'] and r.get('officialUrl') and r.get('product') and r.get('vendor') and len(fresh) < room:
+                    r['precheck'] = {'checkedAt': now(), 'checkedUrl': v['checkedUrl'], 'chars': v['chars']}
+                    log(r, 'eligible', f"zero-cost precheck: auto-qualified readable pending row ({v['checkedUrl']})")
+                    fresh.append(r)
                     state['_dirty'] = True
                     continue
                 kept_pending.append((r, v))
@@ -395,8 +412,10 @@ def cmd_claim(state, args):
         fail('daily cap of %d pages per America/Bogota day' % DAILY_CAP)
     for key in ids:
         row = find(state, key)
+        if row['status'] == 'pending' and row.get('officialUrl') and row.get('product') and row.get('vendor'):
+            log(row, 'eligible', 'auto-promoted qualified pending row on claim')
         if row['status'] != 'eligible':
-            fail(key + ' is ' + row['status'] + ', only eligible rows can be claimed')
+            fail(key + ' is ' + row['status'] + ', only eligible rows (or pending rows with officialUrl/product/vendor) can be claimed')
         row['claimedOn'] = today()
         row['attempts'] = int(row.get('attempts') or 0) + 1
         row['lastNextAt'] = now()
