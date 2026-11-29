@@ -74,6 +74,50 @@ def _sync_snapshot_path_if_mutable(root: Path, snapshot_path: Path, doc: dict) -
     _write_snapshot_preserving_order(resolved_snap, doc)
 
 
+def _cycle_is_committed_or_durable(root: Path, journal, cycle: dict) -> bool:
+    import subprocess as _sp
+    cid = str(cycle.get('cycleId') or '').strip()
+    old_job = str(cycle.get('jobId') or '').strip()
+    if not cid or not old_job:
+        return False
+    # Never auto-close a cycle bound to an active Search Gap continuation marker in this repo
+    try:
+        git_dir = Path(_sp.check_output(['git', '-C', str(root), 'rev-parse', '--git-dir'], text=True, timeout=5).strip())
+        if not git_dir.is_absolute():
+            git_dir = (root / git_dir).resolve()
+        cont_dir = git_dir / 'search-gap-continuation'
+        if cont_dir.is_dir():
+            for mf in cont_dir.glob('*.json'):
+                try:
+                    if old_job in mf.read_text(errors='ignore'):
+                        return False
+                except Exception:
+                    pass
+    except Exception:
+        pass
+    cid_bytes = cid.encode()
+    try:
+        rel = str(journal.path.relative_to(root))
+        committed = _sp.run(['git', '-C', str(root), 'show', 'HEAD:' + rel], capture_output=True, timeout=10)
+        if committed.returncode == 0 and cid_bytes in committed.stdout:
+            return True
+    except Exception:
+        pass
+    for dref in ('refs/heads/automation/content-review-journals', 'refs/remotes/origin/automation/content-review-journals'):
+        try:
+            dstate = _sp.run(['git', '-C', str(root), 'show', dref + ':state.json'], capture_output=True, timeout=10)
+            if dstate.returncode == 0:
+                st = json.loads(dstate.stdout)
+                jhead = ((st.get('reviewJournals') or {}).get(journal.key) or {}).get('head')
+                if jhead:
+                    dj = _sp.run(['git', '-C', str(root), 'show', f'{dref}:artifacts/{jhead}'], capture_output=True, timeout=10)
+                    if dj.returncode == 0 and cid_bytes in dj.stdout:
+                        return True
+        except Exception:
+            pass
+    return False
+
+
 def _reserve_or_repair_route(root, crp, snapshot, snapshot_path, page, job, reviewer, adm_path,
                              prior_reports, preflight, accepts_preflight, repair_pending_failure,
                              renderer=None, shared_cont_state=None):
@@ -170,6 +214,21 @@ def _reserve_or_repair_route(root, crp, snapshot, snapshot_path, page, job, revi
         return crp.repair_pending(
             root, repaired_snap or snapshot_path, page['path'], repair_job, reviewer, target_adm, failure_file,
         )
+    if (
+        cycle is not None
+        and cycle.get('status') != 'published'
+        and job not in crp.cycle_jobs(root, cycle)
+        and (cycle.get('status') == 'passed' or (hasattr(crp, 'exhausted') and crp.exhausted(cycle)))
+        and _cycle_is_committed_or_durable(root, journal, cycle)
+    ):
+        with crp.Journal(root, snapshot['manifest']['canonicalBase'], page['path']) as j_close:
+            if j_close.cycle and j_close.cycle.get('cycleId') == cycle.get('cycleId') and j_close.cycle.get('status') != 'published':
+                j_close.append('published', {
+                    'cycleId': cycle['cycleId'],
+                    'release': 'auto-closed-prior-run',
+                    'supersededByJobId': job,
+                })
+                j_close.cycle['status'] = 'published'
     target_adm = _unused_path(adm_path, 'r')
     if accepts_preflight:
         return crp.reserve(root, snapshot_path, page['path'], job, reviewer, target_adm, prior_reports, preflight)
@@ -951,9 +1010,18 @@ def finish_audit(root, snapshot_path, review_path, out_path=None, job=None,
             try:
                 crp_proj = _load('repo_crp_proj', root / '.claude/tools/content-review-policy.py')
                 if hasattr(crp_proj, 'project'):
+                    snap_doc_proj = crp_proj.read(root / snap_rel)
+                    want_norm = (str(item['route'] or '').rstrip('/') or '/')
+                    proj_route = next(
+                        (
+                            r['path'] for r in (snap_doc_proj.get('routes') or [])
+                            if isinstance(r, dict) and (str(r.get('path') or '').rstrip('/') or '/') == want_norm
+                        ),
+                        item['route'],
+                    )
                     proj_snap = _unused_path(ar_file.with_name(f'{ar_file.stem}.projected-snapshot.json'), 'v')
                     proj_rev = _unused_path(ar_file.with_name(f'{ar_file.stem}.projected-review.json'), 'v')
-                    crp_proj.project(root, root / snap_rel, root / rev_rel, [item['route']], proj_snap, proj_rev)
+                    crp_proj.project(root, root / snap_rel, root / rev_rel, [proj_route], proj_snap, proj_rev)
                     ar_doc['renderedSnapshot'] = crp_proj.reference(root, proj_snap)
                     ar_doc['renderedReview'] = crp_proj.reference(root, proj_rev)
                     ar_file.write_bytes(crp_proj.canonical(ar_doc) + b'\n')
