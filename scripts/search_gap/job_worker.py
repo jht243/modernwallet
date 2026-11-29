@@ -1044,10 +1044,21 @@ def retained_settled_decisions(packet, intake_path, history):
     if not intake_path or not Path(intake_path).is_file():
         return {}
     intake_sha = digest(intake_path)
+    candidate_files = []
     for cp in reversed(history or []):
         name = cp.get('completionFile')
-        if not isinstance(name, str) or not name:
+        if isinstance(name, str) and name:
+            candidate_files.append(name)
+    for folder in (Path('reports/search-gap'), Path('reports/mindmap-pass')):
+        if not folder.is_dir():
             continue
+        for cf in sorted(folder.rglob('*completion*.json')):
+            rel = cf.as_posix()
+            if any(rel.startswith(prefix) for prefix in DISCOVER_SKIP_SUBDIRS) or cf.stat().st_size > 2_000_000:
+                continue
+            if rel not in candidate_files:
+                candidate_files.append(rel)
+    for name in candidate_files:
         try:
             path = artifact_path(name)
             if not path.is_file():
