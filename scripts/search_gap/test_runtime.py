@@ -1062,4 +1062,42 @@ class SessionEndHookAndArchiveTests(unittest.TestCase):
         meta = worker._parse_metadata_arg('{"stage":"write-pass","canonicalJobs":{"c1":"j1"},"reviewCounters":{"r":1}}', None, None)
         self.assertEqual(meta['stage'], 'write-pass')
 
+        # Partial-batch prune: retained pre-prune chart blob + quarantined route keeps settled decisions valid
+        old_chart_sha = worker.digest(chart_file)
+        blob_copy = root / 'reports/mindmap-pass/blobs' / old_chart_sha / chart_file.name
+        blob_copy.parent.mkdir(parents=True, exist_ok=True)
+        blob_copy.write_bytes(chart_file.read_bytes())
+        chart_file.write_text('# Approved Chart (after pruning quarantined route)\n')
+        q_ticket = root / 'reports/quarantine/mindmap-pass/hoa-reserve-study.json'
+        q_ticket.parent.mkdir(parents=True, exist_ok=True)
+        q_ticket.write_text(json.dumps({
+            'itemId': 'hoa-reserve-study',
+            'routes': ['/guides/hoa-reserve-study'],
+            'status': 'quarantined',
+        }))
+        pruned_comp = root / 'reports/mindmap-pass/completion-pruned.json'
+        pruned_comp.write_text(json.dumps({
+            'site': 'one.test',
+            'runId': 'sg-idr-1',
+            'intakeSha256': worker.digest(intake_file),
+            'chart': str(chart_file.relative_to(root)),
+            'chartReview': str(review_out.relative_to(root)),
+            'decisions': [
+                {'id': 'c1', 'status': 'dropped', 'paths': ['/guides/hoa-reserve-study'], 'reason': 'Quarantined after route review budget exhaustion.'},
+                {'id': 'c2', 'status': 'dropped', 'paths': [], 'reason': 'Gibberish search string with zero domain intent.'},
+            ],
+        }))
+        prev_cwd = os.getcwd()
+        try:
+            os.chdir(str(root))
+            settled_after_prune = worker.retained_settled_decisions(
+                json.loads(intake_file.read_text()),
+                str(intake_file.relative_to(root)),
+                [],
+            )
+            self.assertIn('c2', settled_after_prune)
+            self.assertIn('c1', settled_after_prune)
+        finally:
+            os.chdir(prev_cwd)
+
 if __name__=='__main__':unittest.main()
