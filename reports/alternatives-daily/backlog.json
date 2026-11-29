@@ -6078,7 +6078,7 @@
       "status": "eligible",
       "updatedAt": "2026-11-28T16:39:29+00:00",
       "precheck": {
-        "checkedAt": "2026-11-28T16:39:29+00:00",
+        "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://current.com/",
         "chars": 29171
       }
@@ -6103,15 +6103,23 @@
           "at": "2026-11-28T16:39:29+00:00",
           "status": "eligible",
           "note": "added: discovery 2026-11-28"
+        },
+        {
+          "at": "2026-11-29T16:39:11+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-11-29"
         }
       ],
-      "status": "eligible",
-      "updatedAt": "2026-11-28T16:39:29+00:00",
+      "status": "in_progress",
+      "updatedAt": "2026-11-29T16:39:11+00:00",
       "precheck": {
-        "checkedAt": "2026-11-28T16:39:29+00:00",
+        "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://www.bill.com/pricing",
         "chars": 8443
-      }
+      },
+      "claimedOn": "2026-11-29",
+      "attempts": 1,
+      "lastNextAt": "2026-11-29T16:39:11+00:00"
     },
     {
       "vendor": "Fundbox",
@@ -6138,7 +6146,7 @@
       "status": "eligible",
       "updatedAt": "2026-11-28T16:39:29+00:00",
       "precheck": {
-        "checkedAt": "2026-11-28T16:39:29+00:00",
+        "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://fundbox.com/",
         "chars": 7029
       }
@@ -6163,15 +6171,23 @@
           "at": "2026-11-28T16:39:29+00:00",
           "status": "eligible",
           "note": "added: discovery 2026-11-28"
+        },
+        {
+          "at": "2026-11-29T16:39:03+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-11-29"
         }
       ],
-      "status": "eligible",
-      "updatedAt": "2026-11-28T16:39:29+00:00",
+      "status": "in_progress",
+      "updatedAt": "2026-11-29T16:39:03+00:00",
       "precheck": {
-        "checkedAt": "2026-11-28T16:39:29+00:00",
+        "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://www.hellobonsai.com/pricing",
         "chars": 16686
-      }
+      },
+      "claimedOn": "2026-11-29",
+      "attempts": 1,
+      "lastNextAt": "2026-11-29T16:39:03+00:00"
     },
     {
       "vendor": "Wealthsimple",
@@ -6193,15 +6209,29 @@
           "at": "2026-11-28T16:39:29+00:00",
           "status": "eligible",
           "note": "added: discovery 2026-11-28"
+        },
+        {
+          "at": "2026-11-29T16:39:03+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-11-29"
+        },
+        {
+          "at": "2026-11-29T16:39:11+00:00",
+          "status": "held",
+          "note": "official US site shows no published fees; Canadian-centric products",
+          "fields": []
         }
       ],
-      "status": "eligible",
-      "updatedAt": "2026-11-28T16:39:29+00:00",
+      "status": "held",
+      "updatedAt": "2026-11-29T16:39:11+00:00",
       "precheck": {
-        "checkedAt": "2026-11-28T16:39:29+00:00",
+        "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://www.wealthsimple.com/en-us",
         "chars": 131432
-      }
+      },
+      "claimedOn": "2026-11-29",
+      "attempts": 1,
+      "lastNextAt": "2026-11-29T16:39:03+00:00"
     },
     {
       "vendor": "Zoho Books",
@@ -6223,15 +6253,23 @@
           "at": "2026-11-28T16:39:29+00:00",
           "status": "eligible",
           "note": "added: discovery 2026-11-28"
+        },
+        {
+          "at": "2026-11-29T16:39:03+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-11-29"
         }
       ],
-      "status": "eligible",
-      "updatedAt": "2026-11-28T16:39:29+00:00",
+      "status": "in_progress",
+      "updatedAt": "2026-11-29T16:39:03+00:00",
       "precheck": {
-        "checkedAt": "2026-11-28T16:39:29+00:00",
+        "checkedAt": "2026-11-29T16:38:54+00:00",
         "checkedUrl": "https://www.zoho.com/us/books/pricing/",
         "chars": 17517
-      }
+      },
+      "claimedOn": "2026-11-29",
+      "attempts": 1,
+      "lastNextAt": "2026-11-29T16:39:03+00:00"
     }
   ]
 }

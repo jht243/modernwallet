@@ -327,6 +327,27 @@
       "officialHosts": [
         "www.expensify.com"
       ]
+    },
+    {
+      "route": "/alternatives/zoho-books/",
+      "vendorHost": "zoho.com",
+      "officialHosts": [
+        "www.zoho.com"
+      ]
+    },
+    {
+      "route": "/alternatives/bonsai/",
+      "vendorHost": "hellobonsai.com",
+      "officialHosts": [
+        "www.hellobonsai.com"
+      ]
+    },
+    {
+      "route": "/alternatives/bill/",
+      "vendorHost": "bill.com",
+      "officialHosts": [
+        "www.bill.com"
+      ]
     }
   ]
 }
