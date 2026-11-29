@@ -454,22 +454,101 @@ def _ensure_published_proof_receipt(row, live_url):
                     prior_match = rec
 
     raw_txt = ''
+    draft_obj = None
     for rel in (
         f'src/content/guides/{slug}.md',
         f'src/content/guides/{slug}.mdx',
         f'src/content/alternatives/{slug}.md',
         f'content/guides/{slug}.md',
         f'content/alternatives/{slug}.md',
+        f'data/alternatives/{slug}.json',
+        f'src/data/alternatives/{slug}.json',
         f'reports/alternatives-daily/{row.get("claimedOn") or today()}/drafts/{slug}.md',
         f'reports/alternatives-daily/{row.get("claimedOn") or today()}/drafts/{slug}.json',
     ):
         cand = repo_root / rel
         if cand.is_file():
             raw_txt = cand.read_text(encoding='utf-8', errors='ignore')
+            if cand.suffix == '.json':
+                try:
+                    parsed_cand = json.loads(raw_txt)
+                    if isinstance(parsed_cand, dict):
+                        draft_obj = parsed_cand
+                except Exception:
+                    pass
             break
 
+    if not raw_txt:
+        slug_variants = {slug, f'{slug}-alternatives', slug.removesuffix('-alternatives')}
+        for store_rel in (
+            'src/data/alternatives.json',
+            'data/alternatives.json',
+            'src/data/alternatives-daily.json',
+            'data/alternatives-daily.json',
+            'src/data/comparisons.json',
+            'data/comparisons.json',
+        ):
+            scand = repo_root / store_rel
+            if not scand.is_file():
+                continue
+            try:
+                sdata = json.loads(scand.read_text(encoding='utf-8', errors='ignore'))
+            except Exception:
+                continue
+            sitems = sdata if isinstance(sdata, list) else (
+                list(sdata.values()) if isinstance(sdata, dict) and all(isinstance(v, dict) for v in sdata.values())
+                else sdata.get('pages') or sdata.get('items') or sdata.get('entries') or []
+            )
+            for item in sitems:
+                if not isinstance(item, dict):
+                    continue
+                islug = str(item.get('slug') or '').strip().strip('/')
+                iroute = '/' + str(item.get('route') or '').strip('/')
+                if islug in slug_variants or iroute == route_path:
+                    draft_obj = item
+                    raw_txt = json.dumps(item, ensure_ascii=False)
+                    break
+            if raw_txt:
+                break
+
+    if not raw_txt:
+        for ts_glob in (
+            'data/comparisons-alternatives-*.ts',
+            'data/comparisons-new.ts',
+            'src/data/comparisons*.ts',
+            'src/alternatives_data.py',
+        ):
+            for tcand in sorted(repo_root.glob(ts_glob)):
+                if not tcand.is_file():
+                    continue
+                ttxt = tcand.read_text(encoding='utf-8', errors='ignore')
+                m = re.search(
+                    r'(?:["\']?slug["\']?\s*:\s*["\']' + re.escape(slug) + r'["\'])',
+                    ttxt,
+                )
+                if m:
+                    start = max(0, m.start() - 400)
+                    end = min(len(ttxt), m.end() + 24000)
+                    raw_txt = ttxt[start:end]
+                    break
+            if raw_txt:
+                break
+
+    pool_rec = None
+    for pr_rel in (
+        f'reports/alternatives-daily/{row.get("claimedOn") or today()}/prompts/{slug}.pool-receipt.json',
+        f'reports/alternatives-daily/{today()}/prompts/{slug}.pool-receipt.json',
+    ):
+        pr_cand = repo_root / pr_rel
+        if pr_cand.is_file():
+            try:
+                pool_rec = json.loads(pr_cand.read_text(encoding='utf-8', errors='ignore'))
+                break
+            except Exception:
+                pass
+
     tracks_path = repo_root / '.claude/tools/mindmap-tracks.py'
-    if tracks_path.is_file() and raw_txt and prior_match is None:
+    if tracks_path.is_file() and (raw_txt or draft_obj is not None) and prior_match is None:
         try:
             import importlib.util
             spec = importlib.util.spec_from_file_location('alt_backlog_tracks', tracks_path)
@@ -479,7 +558,9 @@ def _ensure_published_proof_receipt(row, live_url):
                 return mod.log_internal_proof_outcome(
                     repo_root,
                     route=route_path,
+                    draft_obj=draft_obj,
                     raw_text=raw_txt,
+                    pool_receipt=pool_rec,
                     routine='alternatives-daily',
                     job_id=f"alternatives-daily-{row.get('claimedOn') or today()}",
                     published_status='published',
@@ -522,6 +603,7 @@ def _ensure_published_proof_receipt(row, live_url):
 
 def cmd_set(state, args):
     row = find(state, args.id)
+    was_published = row['status'] == 'published'
     if args.status not in STATUSES:
         fail('unknown status ' + args.status)
     if row['status'] in TERMINAL and args.status != row['status'] and not (row['status'] == 'published' and args.status == 'held'):
@@ -552,7 +634,7 @@ def cmd_set(state, args):
         fields['ticketPath'] = t_path
     row.update(fields)
     log(row, args.status, args.note, fields=sorted(fields))
-    if args.status == 'published':
+    if args.status == 'published' and (not was_published or 'commit' in fields or 'upgradeCommit' in fields):
         _ensure_published_proof_receipt(row, row.get('liveUrl') or '')
     return {'id': args.id, 'status': args.status, **({'ticketPath': row['ticketPath']} if row.get('ticketPath') else {})}
 

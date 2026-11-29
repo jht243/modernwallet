@@ -2827,6 +2827,25 @@ def main() -> int:
                 parsed = json.loads(txt)
                 if isinstance(parsed, dict):
                     draft_obj = parsed
+                elif isinstance(parsed, list):
+                    req_slug = (args.route or '').strip('/').split('/')[-1]
+                    slug_vars = {req_slug, f'{req_slug}-alternatives', req_slug.removesuffix('-alternatives')}
+                    matched_item = next(
+                        (
+                            it for it in parsed
+                            if isinstance(it, dict)
+                            and (
+                                str(it.get('slug') or '').strip('/') in slug_vars
+                                or '/' + str(it.get('route') or '').strip('/') == '/' + (args.route or '').strip('/')
+                            )
+                        ),
+                        None,
+                    )
+                    if matched_item is not None:
+                        draft_obj = matched_item
+                        raw_text = json.dumps(matched_item, ensure_ascii=False)
+                    else:
+                        raw_text = txt
                 else:
                     raw_text = txt
             except Exception:

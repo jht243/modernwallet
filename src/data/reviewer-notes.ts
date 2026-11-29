@@ -100,6 +100,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "November 29, 2026",
     note: "The trap is showing up with \"my taxes are too high\", because Washington says that is not a ground and Texas wants more than saying the district is wrong. If your bill rose because a taxing unit raised its rate, walk away from the appeal, since the board can only touch the value.",
   },
+  "/alternatives/zoho-books/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 29, 2026",
+    note: "After month one, migrating historical bank feeds, chart-of-accounts mappings, and open invoices is where bookkeeping switches bog down, especially once a second or third team member needs seat access. Skip switching off a working free ledger unless user caps, accountant access, or multi-entity billing already force you onto a paid tier.",
+  },
+  "/alternatives/bonsai/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 29, 2026",
+    note: "After month one, per-seat pricing jumps quickly the moment you invite contractors or a bookkeeper who only need occasional invoice visibility rather than full client-portal workflows. Solo freelancers who send a handful of standard invoices should walk away from bundled client-suite tiers and stick with a zero-fee ledger until contract automation saves real weekly hours.",
+  },
+  "/alternatives/bill/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 29, 2026",
+    note: "After month one, per-approver seat charges and expedited ACH or international wire fees routinely eclipse the headline subscription line once finance teams route every department invoice through the queue. Teams without multi-step purchase-order matching or ERP sync requirements should walk away from per-seat AP suites and use a flat-fee or zero-subscription bill-pay tool.",
+  },
 
 };
 
