@@ -38,14 +38,12 @@ If live SEMRUSH and DataForSEO are both unavailable or out of credits, `dfs_keyw
 ## STEP 2 — Send 100% of opportunities (losslessly clustered by SERP intent)
 Never drop, cap, or filter out adjacent/long-tail keywords. Pass the complete lossless intent-clustered table (`reports/seo-research/keyword-gap.brief.md` + Lens 2 whitespace clusters) into the brief so **every single keyword** is represented while Mindmap `BUILD` and `CHART-REVIEW` evaluate **one row per SERP-intent cluster** (carrying **all** member `Supporting Variants` into the winning page's supporting keywords and `target-keywords.md`, and using `Pre-Matched Existing Route(s)` as starting coverage evidence instead of repeating duplicate file scans per spelling variant).
 
-## STEP 3 — Run /mindmap-pass with that brief
-Start the brief with these lines, verbatim, then the lossless clustered table:
+## STEP 3 — Execute Mindmap Pass in this same run (NEVER stop after Step 1 harvest)
+Do **NOT** commit and exit after Step 1 harvest, and do **NOT** treat `/mindmap-pass` as a literal CLI command or external post-run step. Continue immediately in **this same invocation** by creating `<RUN_DIR>` (`reports/mindmap-pass/<YYYY-MM-DD>-keyword-gap`), writing `<RUN_DIR>/brief.md` starting with these lines verbatim followed by the lossless clustered table, and dispatching the Mindmap stage workers per `mindmap-caller-thin-dispatch-v1` above (`.claude/commands/mindmap-pass.md`):
 
 > Source: weekly competitor keyword-gap pull for <BASE_URL> (competitors: <list>). Every cluster row preserves 100% of discovered keywords (`Primary Keyword` + all `Supporting Variants`) with measured volume/KD from the gap engine — use those figures, do not re-pull them, and never drop `adjacent` or supporting variants (carry every member keyword of an approved cluster into the page's supporting keywords). Evaluate dispositions at the SERP-intent cluster level rather than repeating duplicate prose per spelling inflection.
 > Unattended run: save the chart to `reports/mindmap-pass/<YYYY-MM-DD>-keyword-gap.md` (this exact name, so it never collides with another mindmap run today), treat the Phase 0 manifest as approved, and continue to Phase 9 without stopping.
 
-```
-/mindmap-pass <the brief>
-```
-
-Mindmap does everything from here — research, dedup, writing, audit, build, commit, push, 200-verify, IndexNow, report. Afterwards, add every keyword it shipped to `reports/seo-research/target-keywords.md` (Step E of `phase-build-keywords.md`), commit, and `.claude/scripts/deploy-run-to-main.sh push`.
+1. Spawn the foreground `BUILD` worker (`Agent` tool, `run_in_background: false`, `model: "sonnet"`, `layer3-mindmap-build` when `.claude/workflow-policy.local.json` exists else `mindmap-build`) to evaluate all clusters, perform source research + dedup, and save `reports/mindmap-pass/<YYYY-MM-DD>-keyword-gap.md` + `<RUN_DIR>/approval-manifest.json`.
+2. Spawn the foreground independent `CHART-REVIEW` worker (`layer3-mindmap-chart-review` or `mindmap-chart-review`). If `CHART-REVIEW` confirms `0` approved actions (`no-addition`), commit the refreshed gap + reviewed chart artifacts, push cleanly, send `send-routine-email.py --status no-op`, and exit 0.
+3. When `>= 1` action is approved, run `mindmap-gates.py plan-batches`, dispatch foreground `WRITE` → independent `AUDIT` worker(s), add every shipped keyword to `reports/seo-research/target-keywords.md` (or `target-keyword-inventory.md`, Step E of `phase-build-keywords.md`), run inline `PUBLISH` (`deploy-run-to-main.sh push` or `land-run.sh land`), `verify-live-urls.py`, `deployment-evidence.py`, `rendered-audit.py record-pairs`, IndexNow, and `send-routine-email.py --status success`.
