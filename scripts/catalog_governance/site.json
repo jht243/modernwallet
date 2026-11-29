@@ -1,0 +1,60 @@
+{
+  "site": "themodernwallet.com",
+  "site_key": "themodernwallet",
+  "base_url": "https://www.themodernwallet.com",
+  "gsc_property": "sc-domain:themodernwallet.com",
+  "repo": "jht243/modernwallet",
+  "storage_kind": "ts_entries",
+  "trailing_slash": true,
+  "is_client_site": false,
+  "regulated_vertical": true,
+  "min_catalog_for_quarantine": 150,
+  "min_age_days": 180,
+  "quarantine_days": 60,
+  "max_merges_per_week": 10,
+  "max_quarantine_pct_per_month": 0.02,
+  "harm_drop_threshold": -0.15,
+  "kill_switch_reversal_rate": 0.2,
+  "kill_switch_min_actions": 5,
+  "data_files": [
+    {
+      "kind": "ts_entries",
+      "glob": "src/data/*guides*.ts",
+      "route_prefix": "/guides"
+    },
+    {
+      "kind": "ts_entries",
+      "glob": "src/data/comparisons*.ts",
+      "route_prefix": "/compare"
+    }
+  ],
+  "link_scan_globs": [
+    "src/data/*.ts",
+    "src/pages/**/*.astro",
+    "src/components/**/*.astro"
+  ],
+  "sitemaps_glob": "public/sitemap*.xml",
+  "redirects_file": "data/catalog-cleanup-redirects.json",
+  "redirect_sync_mode": "direct_redirect",
+  "render_static_service_id": "srv-d901evv7f7vs739n02b0",
+  "core_route_prefixes": [
+    "/",
+    "/calculators",
+    "/alternatives",
+    "/roundup",
+    "/templates",
+    "/about",
+    "/contact",
+    "/methodology"
+  ],
+  "core_exact_only": [
+    "/"
+  ],
+  "vendor_bait_slug_patterns": [
+    "(^|-)alternatives($|-)",
+    "^best-",
+    "-roundup($|-)",
+    "(^|-)(pricing|rates|cost-guide)($|-)"
+  ],
+  "vendor_bait_files": []
+}
