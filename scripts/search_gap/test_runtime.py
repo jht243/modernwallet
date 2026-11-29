@@ -1010,7 +1010,8 @@ class SessionEndHookAndArchiveTests(unittest.TestCase):
 
         empty_store = EmptyStore()
         intake_out = root / 'reports/search-gap/intake-current.json'
-        with patch.object(worker, 'Store', return_value=empty_store), \
+        with patch.dict(os.environ, {'CLAUDE_CODE_REMOTE_SESSION_ID': 'cse_remote_test_123', 'WORKFLOW_RUN_ID': ''}), \
+             patch.object(worker, 'Store', return_value=empty_store), \
              patch.object(worker, '_send_fast_noop', return_value=True) as mock_noop, \
              patch.object(sys, 'argv', ['job_worker.py', 'start-and-list', '--site', 'one.test', '--cloud', '--fast-noop', '--out', str(intake_out)]):
             buf = io.StringIO()

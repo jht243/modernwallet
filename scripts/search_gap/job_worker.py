@@ -2083,7 +2083,7 @@ def _parse_metadata_arg(metadata_arg, metadata_json_arg, stage_arg):
 
 def main():
     env_site = (os.environ.get('SEARCH_DIGEST_SITE') or os.environ.get('SEARCH_SITE') or '').strip() or None
-    p=argparse.ArgumentParser();p.add_argument('command',choices=['start-and-list','list-gaps','init-decision-review','checkpoint','restore','adopt','finish','park','owner-close','end-run','heartbeat']);p.add_argument('--site',default=env_site,required=False);p.add_argument('--owner',default=invocation_owner());p.add_argument('--out');p.add_argument('--intake');p.add_argument('--completion');p.add_argument('--metadata');p.add_argument('--metadata-json');p.add_argument('--stage');p.add_argument('--files',nargs='*',default=[]);p.add_argument('--end-invocation', action='store_true',help='Release only this owner after the checkpoint is safely retained');p.add_argument('--checkpoint-file');p.add_argument('--reason');p.add_argument('--holds');p.add_argument('--request');p.add_argument('--published');p.add_argument('--published-commit');p.add_argument('--check',action='store_true');p.add_argument('--auto',action='store_true');p.add_argument('--deploy',action='store_true');p.add_argument('--fast-noop',action='store_true');p.add_argument('--cloud',action='store_true');p.add_argument('--source');p.add_argument('--chart');p.add_argument('--author');p.add_argument('--reviewer');p.add_argument('--decisions-file');p.add_argument('--decisions-json');p.add_argument('--verdict',default='PASS');p.add_argument('--written');p.add_argument('--days');p.add_argument('--limit');p.add_argument('--min-count');a=p.parse_args()
+    p=argparse.ArgumentParser();p.add_argument('command',choices=['start-and-list','list-gaps','init-decision-review','checkpoint','restore','adopt','finish','park','owner-close','end-run','heartbeat']);p.add_argument('--site',default=env_site,required=False);p.add_argument('--owner',default=None);p.add_argument('--out');p.add_argument('--intake');p.add_argument('--completion');p.add_argument('--metadata');p.add_argument('--metadata-json');p.add_argument('--stage');p.add_argument('--files',nargs='*',default=[]);p.add_argument('--end-invocation', action='store_true',help='Release only this owner after the checkpoint is safely retained');p.add_argument('--checkpoint-file');p.add_argument('--reason');p.add_argument('--holds');p.add_argument('--request');p.add_argument('--published');p.add_argument('--published-commit');p.add_argument('--check',action='store_true');p.add_argument('--auto',action='store_true');p.add_argument('--deploy',action='store_true');p.add_argument('--fast-noop',action='store_true');p.add_argument('--cloud',action='store_true');p.add_argument('--source');p.add_argument('--chart');p.add_argument('--author');p.add_argument('--reviewer');p.add_argument('--decisions-file');p.add_argument('--decisions-json');p.add_argument('--verdict',default='PASS');p.add_argument('--written');p.add_argument('--days');p.add_argument('--limit');p.add_argument('--min-count');a=p.parse_args()
     if a.command == 'init-decision-review':
         require(a.intake and a.chart and a.author and a.reviewer and a.out and (a.decisions_json or a.decisions_file),
                 'init-decision-review requires --intake, --chart, --author, --reviewer, --decisions-file|--decisions-json, and --out')
@@ -2095,7 +2095,9 @@ def main():
     startup = None
     if a.command == 'start-and-list':
         startup, wf_run_id = run_workflow_startup(cloud=a.cloud, source=a.source)
-        a.owner = a.owner or wf_run_id
+        a.owner = a.owner or os.environ.get('WORKFLOW_RUN_ID') or wf_run_id
+    else:
+        a.owner = a.owner or invocation_owner()
     terminal = terminal_record(a.site, a.owner) if a.command in ('start-and-list', 'list-gaps', 'finish', 'end-run') else None
     if a.command in ('start-and-list', 'list-gaps') and terminal and terminal.is_file():
         print(json.dumps(read(terminal)))
