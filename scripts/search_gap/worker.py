@@ -171,6 +171,11 @@ def metadata_coverage(completion):
     return covered
 
 
+def _norm_route(path):
+    s = str(path or '').strip()
+    return (s.rstrip('/') or '/') if s.startswith('/') else s
+
+
 def validate_render_groups(site, changed, rendered, check_render):
     # Each immutable projection retains its own admission, reviewer and exact live evidence.
     groups = rendered if isinstance(rendered, list) else [rendered]
@@ -186,7 +191,7 @@ def validate_render_groups(site, changed, rendered, check_render):
             require(artifacts.get('postPublicationRecovery'),
                     'Approved candidate must be rendered separately from production; two live captures cannot prove publication matches a reviewed preview')
             recovery_preview(artifacts,approved,check_render)
-        paths = {r['path'] for r in approved['routes']}
+        paths = {_norm_route(r['path']) for r in approved['routes']}
         require(paths and not covered.intersection(paths), 'Duplicate or empty approval subset')
         covered.update(paths)
         if check_render:
@@ -204,7 +209,7 @@ def validate_render_groups(site, changed, rendered, check_render):
                     '--base-url', approved['manifest']['canonicalBase'], '--out', fresh], check=True, capture_output=True)
                 subprocess.run([sys.executable, helper, 'compare', '--approved', artifacts['approved'],
                     '--live', fresh, '--review', artifacts['review']], check=True, capture_output=True)
-    require(changed <= covered, 'Render does not cover published routes')
+    require({_norm_route(p) for p in changed} <= covered, 'Render does not cover published routes')
 
 
 def decisions_match_review(review, decisions):
@@ -218,7 +223,13 @@ def decisions_match_review(review, decisions):
         and review.get('decisionsSha256') == hashlib.sha256(json.dumps(pending_decisions, sort_keys=True).encode()).hexdigest()
         and {d.get('id') for d in pending_decisions} == {d.get('id') for d in decisions}
         and all(
-            pd == cd or (pd.get('id') == cd.get('id') and pd.get('status') == 'pending' and cd.get('status') == 'published' and pd.get('paths') == cd.get('paths'))
+            pd == cd or (
+                pd.get('id') == cd.get('id')
+                and pd.get('status') == 'pending'
+                and cd.get('status') == 'published'
+                and bool(pd.get('paths'))
+                and {_norm_route(p) for p in (pd.get('paths') or [])} <= {_norm_route(p) for p in (cd.get('paths') or [])}
+            )
             for pd, cd in zip(sorted(pending_decisions, key=lambda x: x['id']), sorted(decisions, key=lambda x: x['id']))
         )
     )

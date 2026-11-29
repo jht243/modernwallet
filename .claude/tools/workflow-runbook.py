@@ -131,7 +131,7 @@ def render_runbook(root: Path, directory: Path = None, phase: str = None) -> str
             'python3 .claude/tools/mindmap-gates.py render-chart --manifest <RUN_DIR>/approval-manifest.json --review <RUN_DIR>/chart-review.json --out <CHART_PATH> '
             '&& python3 .claude/tools/mindmap-gates.py validate-chart --manifest <RUN_DIR>/approval-manifest.json --review <RUN_DIR>/chart-review.json'
             + (
-                ' (on `search-gap-content-auto`, ALSO write `<RUN_DIR>/chart-decision-review.json` in 1 call via `python3 scripts/search_gap/job_worker.py init-decision-review --intake reports/search-gap/intake-current.json --chart <CHART_PATH> --author <BUILDER_ACTOR> --reviewer <REVIEWER_ACTOR> --decisions-file <DECISIONS_JSON> --out <RUN_DIR>/chart-decision-review.json` — never grep `test_runtime.py` for schema keys!)'
+                ' (on `search-gap-content-auto`, ALSO write `<RUN_DIR>/chart-decision-review.json` in 1 standalone call — never pipe `job_worker.py` to `tail`/`head` — via `python3 scripts/search_gap/job_worker.py init-decision-review --intake reports/search-gap/intake-current.json --chart <CHART_PATH> --author <BUILDER_ACTOR> --reviewer <REVIEWER_ACTOR> --decisions-file <DECISIONS_JSON> --out <RUN_DIR>/chart-decision-review.json`)'
                 if (root / 'scripts/search_gap/job_worker.py').is_file()
                 else ''
             ),

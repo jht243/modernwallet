@@ -1053,7 +1053,7 @@ class SessionEndHookAndArchiveTests(unittest.TestCase):
         idr = worker.init_decision_review(str(intake_file), str(chart_file), 'build-1', 'review-1', pending_decs, str(review_out))
         self.assertTrue(idr['ok'])
         final_decs = [
-            {'id': 'c1', 'status': 'published', 'paths': ['/guides/hoa-reserve-study'], 'reason': 'Approved enrichment section on existing reserve study guide.'},
+            {'id': 'c1', 'status': 'published', 'paths': ['/guides/hoa-reserve-study/', '/guides/hoa-hub/'], 'reason': 'Published enrichment section plus inbound hub link.'},
             {'id': 'c2', 'status': 'dropped', 'paths': [], 'reason': 'Gibberish search string with zero domain intent.'},
         ]
         self.assertTrue(worker.native.decisions_match_review(json.loads(review_out.read_text()), final_decs))
