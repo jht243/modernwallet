@@ -1097,7 +1097,37 @@ class SessionEndHookAndArchiveTests(unittest.TestCase):
             )
             self.assertIn('c2', settled_after_prune)
             self.assertIn('c1', settled_after_prune)
+            # Even when completion.json was never written yet, signed chart-review.json settles dropped candidates.
+            pruned_comp.unlink()
+            settled_from_chart_review = worker.retained_settled_decisions(
+                json.loads(intake_file.read_text()),
+                str(intake_file.relative_to(root)),
+                [],
+            )
+            self.assertIn('c2', settled_from_chart_review)
+            self.assertEqual(settled_from_chart_review['c2'][1]['status'], 'dropped')
         finally:
             os.chdir(prev_cwd)
+
+    def test_intake_auto_filters_pure_cjk_spam_queries(self):
+        class FakeIntakeStore:
+            def __init__(self):
+                self.resolved = []
+            def pending(self, site):
+                return [
+                    {'event_id': 'ev-cjk', 'payload': {'term': '浏览社媒动态与视频直播', 'source': 'nav_search', 'path': '/military-ranks/', 'created_at': '2026-11-29T14:46:34Z'}},
+                    {'event_id': 'ev-en', 'payload': {'term': 'marines wallet', 'source': 'nav_search', 'path': '/explainers/wallets/', 'created_at': '2026-11-29T14:47:00Z'}},
+                ]
+            def resolve(self, site, ids, receipt):
+                self.resolved.append((site, list(ids), receipt))
+
+        st = FakeIntakeStore()
+        with tempfile.TemporaryDirectory() as td:
+            out_p = Path(td) / 'cjk-intake.json'
+            res = worker.native.intake('rankandpay.org', st, str(out_p))
+        self.assertEqual(res['candidateCount'], 1)
+        self.assertEqual(res['candidates'][0]['term'], 'marines wallet')
+        self.assertEqual(len(st.resolved), 1)
+        self.assertEqual(st.resolved[0][1], ['ev-cjk'])
 
 if __name__=='__main__':unittest.main()
