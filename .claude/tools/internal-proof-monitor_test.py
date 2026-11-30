@@ -42,6 +42,9 @@ class InternalProofMonitorTest(unittest.TestCase):
             "data/categories.json",
             "data/tested-methods.json",
             "data/alternatives-pages.json",
+            "data/va-conditions-seed.json",
+            "src/data/preview-seed.json",
+            "data/seed.json",
         ):
             self.assertIsNone(ipm.CONTENT_PATH_RE.match(non_article), f"should exclude {non_article}")
 

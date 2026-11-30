@@ -2305,7 +2305,7 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
                     '',
                     f"## Generate Fresh Page-Specific Reviewer Note (Required — {rev_name})",
                     f"- **Label:** `{default_label}` · **Angle:** {site_cred_angle}",
-                    '- **Verified Career Lines (use ONLY these facts; never invent anecdotes, never cite Dapper Labs, and never restate vendor sticker prices—name a post-month-1 friction point and who should walk away; numbers are optional):**',
+                    '- **Verified Career Lines (use ONLY these facts; never invent anecdotes, never cite Dapper Labs, and never restate vendor sticker prices—name a post-month-1 friction point or, on news/claim-ledger pages, which unverified claim or missing price/spec readers should wait on before acting; numbers are optional):**',
                     *career_lines,
                     '- **Voice Rules (enforced by automated lint; concrete numbers NOT required):**',
                     *rule_lines,

@@ -594,6 +594,7 @@ def _ensure_published_proof_receipt(row, live_url):
         'legitimateExemption': bool((prior_match or {}).get('legitimateExemption', False)),
         'whyNotUsed': None if has_proof else str((prior_match or {}).get('whyNotUsed') or 'No internal proof detected in published file.'),
         'publishedStatus': 'published',
+        **({k: prior_match[k] for k in ('poolOptionsOffered', 'qualityTier', 'qualityFlags', 'para1NumericHook', 'topHalfProof') if isinstance(prior_match, dict) and k in prior_match}),
     }
     log_path.parent.mkdir(parents=True, exist_ok=True)
     with log_path.open('a', encoding='utf-8') as fh:
