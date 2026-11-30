@@ -245,7 +245,7 @@ export const INVESTING_SPOKES: SpokeEntry[] = [
   {
     calculator: "investing",
     slug: "roth-ira-calculator",
-    updated: "2026-08-30",
+    updated: "2026-11-30",
     title: "Roth IRA Calculator: Project Tax-Free Growth",
     metaDescription:
       "Project your Roth IRA balance using 2026 contribution limits. See how post-tax contributions grow tax-free over decades. Includes income phase-out info.",
@@ -254,18 +254,24 @@ export const INVESTING_SPOKES: SpokeEntry[] = [
     estimatedKD: 60,
     h1: "Roth IRA Calculator",
     introText:
-      "A Roth IRA allows you to invest after-tax dollars today, with growth and qualified withdrawals in retirement completely tax-free. To project your balance, use the calculator above and enter your current savings, a monthly contribution up to the annual limit, your expected return, and your time horizon.\n\nAccording to IRS Publication 590-A, the 2026 IRS annual contribution limit is $7,000 (or $8,000 if you are age 50 or older) so contributing $583 per month gets you to the full limit. These results are estimates; actual growth depends on market performance and your individual tax situation.",
+      "A Roth IRA allows you to invest after-tax dollars today, with growth and qualified withdrawals in retirement completely tax-free. To project your balance, use the calculator above and enter your current savings, a monthly contribution up to the annual limit, your expected return, and your time horizon.\n\nAccording to the IRS, the 2026 annual IRA contribution limit is $7,500 (or $8,600 if you are age 50 or older), so contributing $625 per month gets you to the full limit. These results are estimates; actual growth depends on market performance and your individual tax situation.",
     howItWorks:
-      "A Roth IRA calculator applies compound growth to your after-tax contributions. Because contributions are not deducted from income now, qualified withdrawals in retirement — principal and earnings — are tax-free under current law (IRS Publication 590-B). The calculator above projects your balance using the standard future-value formula applied monthly.\n\nTwo rules determine how much you can contribute. First, the annual limit: $7,000 in 2026, or $8,000 if you are 50 or older (IRS Publication 590-A). Second, an income phase-out: for 2024, single filers begin losing the ability to contribute at $146,000 of modified adjusted gross income and lose it entirely at $161,000; married filing jointly phase-out runs $230,000–$240,000. The IRS adjusts these figures annually. If your income exceeds the limit, a backdoor Roth conversion — contributing to a traditional IRA then converting — is a legal workaround described in IRS Notice 2010-84. The real, non-obvious advantage of a Roth is tax-rate arbitrage: if you are in a lower bracket now than you expect to be in retirement, paying taxes today locks in that lower rate on all future growth. To compare with a taxable account, see the [investment growth calculator](/investing/investment-growth-calculator/). For broader ways to trim your annual bill alongside a Roth strategy, see our [tax tips guide](/guides/tax-tips/).\n\nRoth IRA vs Traditional IRA — the key differences at a glance: A Roth IRA uses after-tax contributions so qualified withdrawals are 100% tax-free, has no required minimum distributions (RMDs) during your lifetime, and has income limits ($161,000 single / $240,000 married for 2024). A Traditional IRA gives you a tax deduction on contributions now (if you meet income rules), but every withdrawal in retirement is taxed as ordinary income — and you must take RMDs starting at age 73 whether you need the money or not. Both share the $7,000 annual limit. The verdict: choose Roth IRA when you expect a higher tax rate in retirement than you pay today, or when you value flexibility and zero RMDs. Choose Traditional IRA when you need the upfront deduction to lower this year's tax bill and expect a lower bracket in retirement. Many savers do both.",
+      "A Roth IRA calculator applies compound growth to your after-tax contributions. Because contributions are not deducted from income now, qualified withdrawals in retirement — principal and earnings — are tax-free under current law (IRS Publication 590-B). The calculator above projects your balance using the standard future-value formula applied monthly.\n\nTwo rules determine how much you can contribute. First, the annual limit: $7,500 in 2026, or $8,600 if you are 50 or older (IRS, Retirement topics: IRA contribution limits). Second, an income phase-out: for 2026, single filers and heads of household begin losing the ability to contribute at $153,000 of modified adjusted gross income and lose it entirely at $168,000; married filing jointly phase-out runs $242,000–$252,000 (IRS, IR-2025-111). The IRS adjusts these figures annually. If your income exceeds the limit, a backdoor Roth conversion — contributing to a traditional IRA then converting — is a legal workaround described in IRS Notice 2010-84. The real, non-obvious advantage of a Roth is tax-rate arbitrage: if you are in a lower bracket now than you expect to be in retirement, paying taxes today locks in that lower rate on all future growth. To compare with a taxable account, see the [investment growth calculator](/investing/investment-growth-calculator/). For broader ways to trim your annual bill alongside a Roth strategy, see our [tax tips guide](/guides/tax-tips/).\n\nYes. According to the [IRS retirement topics page on IRA contribution limits](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits), there is no age limit on regular contributions to traditional or Roth IRAs for 2020 and later. For 2026, your combined total across all traditional and Roth IRAs cannot exceed $7,500, or $8,600 at age 50 or older, or your taxable compensation for the year if that is less. If you file a joint return and had no taxable compensation, you may still be able to contribute through a spousal IRA as long as your spouse had taxable compensation. The couple's combined contributions still cannot exceed the couple's combined taxable compensation. The IRS also says you can leave money in a Roth IRA as long as you live, and required minimum distribution (RMD) rules do not apply to a Roth IRA while the owner is alive. How to invest that balance later in life is a separate question, covered in our [asset allocation by age guide](/guides/asset-allocation-by-age/). If you have taxable compensation, or file jointly with a spouse who does, and your income is under the 2026 Roth income range, age alone does not stop you contributing. With no taxable compensation and no working joint-filing spouse, or with income above that range, the answer changes.\n\nRoth IRA vs Traditional IRA — the key differences at a glance: A Roth IRA uses after-tax contributions so qualified withdrawals are 100% tax-free, has no required minimum distributions (RMDs) during your lifetime, and has income limits (the phase-out ends at $168,000 single / $252,000 married filing jointly for 2026). A Traditional IRA gives you a tax deduction on contributions now (if you meet income rules), but every withdrawal in retirement is taxed as ordinary income — and you must take RMDs whether you need the money or not, starting at age 73 if you were born in 1951 through 1958 or age 75 if you were born in 1960 or later (the IRS regulations leave 1959 open, so check the IRS if that is your birth year). Both share the same $7,500 annual limit ($8,600 if you are 50 or older). The verdict: choose Roth IRA when you expect a higher tax rate in retirement than you pay today, or when you value flexibility and zero RMDs. Choose Traditional IRA when you need the upfront deduction to lower this year's tax bill and expect a lower bracket in retirement. Many savers do both.",
+    sectionHeadings: [
+      "How it's calculated",
+      "Roth IRA contribution limits and income ranges",
+      "Investing in a Roth IRA at 65, 70 and beyond",
+      "Roth IRA vs. traditional IRA",
+    ],
     commonMistakes: [
       "Contributing more than the annual limit. Excess contributions trigger a 6% excise tax per year until corrected, per IRS Publication 590-A.",
       "Ignoring the income phase-out. High earners who contribute directly may owe the excess-contribution penalty — check your MAGI before contributing.",
       "Assuming you can withdraw earnings at any time. Earnings are tax- and penalty-free only after age 59½ and a five-year holding period; early withdrawals of earnings may trigger taxes and a 10% penalty.",
-      "Forgetting that the limit applies across all IRAs combined. Your $7,000 cap is shared between traditional and Roth IRAs — you cannot put $7,000 into each.",
+      "Forgetting that the limit applies across all IRAs combined. Your $7,500 cap is shared between traditional and Roth IRAs — you cannot put $7,500 into each.",
       "Using a too-conservative return for a decades-long horizon. A Roth IRA held for 30+ years is typically invested in equities, so assuming a 4% savings-account rate understates likely growth.",
     ],
     workedExample:
-      "Suppose you open a Roth IRA at age 35 with $10,000 already saved and contribute $583 per month (roughly $7,000 per year, the 2026 limit) for 30 years, earning an average of 7% annually. By age 65 the calculator projects a balance of approximately $730,000. Your total out-of-pocket contributions over that period are about $219,800. The remaining $510,000-plus is tax-free compounded growth — income you will never owe federal tax on in retirement, unlike a traditional IRA or 401(k), where every dollar withdrawn is taxable.",
+      "Suppose you open a Roth IRA at age 35 with $10,000 already saved and contribute $625 per month ($7,500 per year, the 2026 limit) for 30 years, earning an average of 7% annually. By age 65 the calculator projects a balance of approximately $844,000. Your total out-of-pocket contributions over that period are about $235,000. The remaining $608,000-plus is tax-free compounded growth — income you will never owe federal tax on in retirement, unlike a traditional IRA or 401(k), where every dollar withdrawn is taxable.",
     faqs: [
       {
         question: "What is a Roth IRA?",
@@ -275,12 +281,17 @@ export const INVESTING_SPOKES: SpokeEntry[] = [
       {
         question: "What is the Roth IRA contribution limit for 2026?",
         answer:
-          "The 2026 Roth IRA contribution limit is $7,000, or $8,000 if you are age 50 or older — the same as 2024 and 2025 levels per IRS Publication 590-A. The IRS adjusts limits for inflation periodically, so check IRS.gov each year for the current figure.",
+          "The 2026 Roth IRA contribution limit is $7,500, or $8,600 if you are age 50 or older — up from $7,000 and $8,000 in 2024 and 2025, per the IRS. The IRS adjusts limits for inflation periodically, so check IRS.gov each year for the current figure.",
       },
       {
         question: "What is the Roth IRA income limit?",
         answer:
-          "For 2024, single filers start losing the ability to contribute at $146,000 of modified adjusted gross income and are fully phased out at $161,000. Married filing jointly phase-out runs $230,000–$240,000. The IRS updates these thresholds annually. If you exceed the limit, look into a backdoor Roth conversion.",
+          "For 2026, single filers and heads of household start losing the ability to contribute at $153,000 of modified adjusted gross income and are fully phased out at $168,000. Married filing jointly phase-out runs $242,000–$252,000, per the IRS. The IRS updates these thresholds annually. If you exceed the limit, look into a backdoor Roth conversion.",
+      },
+      {
+        question: "Can you contribute to a Roth IRA after age 70?",
+        answer:
+          "Yes, you can contribute to a Roth IRA after age 70. The IRS states on its [retirement topics page](https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits) that there has been no age limit on regular traditional or Roth IRA contributions since 2020. For 2026, the combined cap across your traditional and Roth IRAs is $8,600 at age 50 or older, or your taxable compensation for the year if that is less. If you have no taxable compensation, you may be able to contribute through a spousal IRA when you file jointly, as long as your spouse had taxable compensation. Income above the 2026 Roth phase-out range, which starts at $153,000 for singles and $242,000 for joint filers, can limit your contribution.",
       },
       {
         question: "What is a backdoor Roth IRA?",
@@ -300,17 +311,20 @@ export const INVESTING_SPOKES: SpokeEntry[] = [
       {
         question: "What are the biggest differences between a Roth IRA and a Traditional IRA?",
         answer:
-          "Four differences matter most. (1) Tax timing: Roth contributions are after-tax — no deduction now, but withdrawals are forever tax-free. Traditional contributions may be tax-deductible now, but every withdrawal is taxed as ordinary income. (2) Required minimum distributions: Roth IRAs have no RMDs during the owner's lifetime; Traditional IRAs require withdrawals starting at age 73. (3) Income limits: Roth IRA has income limits ($161,000 single / $240,000 married in 2024); Traditional IRA has no income limit to contribute, though the deduction phases out for high earners with a workplace plan. (4) Withdrawal flexibility: Roth contributions (not earnings) can be withdrawn anytime without penalty — Traditional IRA withdrawals before 59½ trigger a 10% penalty. For a full comparison, see [401(k) vs Roth IRA](/compare/401k-vs-roth-ira/).",
+          "Four differences matter most. (1) Tax timing: Roth contributions are after-tax — no deduction now, but withdrawals are forever tax-free. Traditional contributions may be tax-deductible now, but every withdrawal is taxed as ordinary income. (2) Required minimum distributions: Roth IRAs have no RMDs during the owner's lifetime; Traditional IRAs require withdrawals starting at age 73 if you were born in 1951 through 1958 or age 75 if you were born in 1960 or later (born in 1959, check the IRS). (3) Income limits: Roth IRA has income limits (phase-out ends at $168,000 single / $252,000 married filing jointly in 2026); Traditional IRA has no income limit to contribute, though the deduction phases out for high earners with a workplace plan. (4) Withdrawal flexibility: Roth contributions (not earnings) can be withdrawn anytime without penalty — Traditional IRA withdrawals before 59½ trigger a 10% penalty. For a full comparison, see [401(k) vs Roth IRA](/compare/401k-vs-roth-ira/).",
       },
     ],
     sources: [
       { label: "IRS — Publication 590-A (Contributions to IRAs)", url: "https://www.irs.gov/publications/p590a" },
       { label: "IRS — Roth IRAs", url: "https://www.irs.gov/retirement-plans/roth-iras" },
+      { label: "IRS — Retirement topics: IRA contribution limits", url: "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits" },
+      { label: "IRS — 2026 limit increases (IR-2025-111)", url: "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500" },
+      { label: "IRS — Required minimum distributions FAQs", url: "https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs" },
       { label: "IRS — Notice 2010-84 (Backdoor Roth)", url: "https://www.irs.gov/irb/2010-51_IRB#NOT-2010-84" },
     ],
     toolHeading: "Project your Roth IRA balance",
     toolSubheading: "See how tax-free compounding builds wealth over decades.",
-    preset: { currentBalance: 10000, monthlyContribution: 583, annualReturnPct: 7, years: 30 },
+    preset: { currentBalance: 10000, monthlyContribution: 625, annualReturnPct: 7, years: 30 },
     relatedSlugs: ["compound-interest-calculator", "dividend-calculator", "savings-goal-calculator"],
   },
 
