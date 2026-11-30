@@ -1,0 +1,3384 @@
+{
+  "capturedAt": "2026-11-30T15:26:24.188569+00:00",
+  "baseUrl": "http://127.0.0.1:59257",
+  "domDir": null,
+  "manifest": {
+    "workflowKind": "mindmap-pass",
+    "author": "mindmap-write-search-gap",
+    "canonicalBase": "https://www.themodernwallet.com",
+    "routes": [
+      {
+        "path": "/investing/roth-ira-calculator/",
+        "claimCategories": [
+          "ordinary"
+        ]
+      }
+    ],
+    "jobId": "search-gap-2026-11-30"
+  },
+  "routes": [
+    {
+      "path": "/investing/roth-ira-calculator/",
+      "status": 200,
+      "fingerprint": "4641a1c4f7866ee2e04f7b723920a700f4b355013af3b8118bf08b1d2dca29c0",
+      "semantic": {
+        "text": "ModernWallet Free Financial Calculators Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover × ModernWallet / Investing / Roth IRA Calculator Roth IRA Calculator By ModernWallet Research Desk · Reviewed by Jonathan Teplitsky, MBA · Updated November 30, 2026 · How we review A Roth IRA allows you to invest after-tax dollars today, with growth and qualified withdrawals in retirement completely tax-free. To project your balance, use the calculator above and enter your current savings, a monthly contribution up to the annual limit, your expected return, and your time horizon. According to the IRS, the 2026 annual IRA contribution limit is $7,500 (or $8,600 if you are age 50 or older), so contributing $625 per month gets you to the full limit. These results are estimates; actual growth depends on market performance and your individual tax situation. $843,647 future value $235,000 you put in $608,647 investment growth Share Interactive — edit any field How it's calculated A Roth IRA calculator applies compound growth to your after-tax contributions. Because contributions are not deducted from income now, qualified withdrawals in retirement — principal and earnings — are tax-free under current law (IRS Publication 590-B). The calculator above projects your balance using the standard future-value formula applied monthly. Roth IRA contribution limits and income ranges Two rules determine how much you can contribute. First, the annual limit: $7,500 in 2026, or $8,600 if you are 50 or older (IRS, Retirement topics: IRA contribution limits). Second, an income phase-out: for 2026, single filers and heads of household begin losing the ability to contribute at $153,000 of modified adjusted gross income and lose it entirely at $168,000; married filing jointly phase-out runs $242,000–$252,000 (IRS, IR-2025-111). The IRS adjusts these figures annually. If your income exceeds the limit, a backdoor Roth conversion — contributing to a traditional IRA then converting — is a legal workaround described in IRS Notice 2010-84. The real, non-obvious advantage of a Roth is tax-rate arbitrage: if you are in a lower bracket now than you expect to be in retirement, paying taxes today locks in that lower rate on all future growth. To compare with a taxable account, see the investment growth calculator . For broader ways to trim your annual bill alongside a Roth strategy, see our tax tips guide . Investing in a Roth IRA at 65, 70 and beyond Yes. According to the IRS retirement topics page on IRA contribution limits , there is no age limit on regular contributions to traditional or Roth IRAs for 2020 and later. For 2026, your combined total across all traditional and Roth IRAs cannot exceed $7,500, or $8,600 at age 50 or older, or your taxable compensation for the year if that is less. If you file a joint return and had no taxable compensation, you may still be able to contribute through a spousal IRA as long as your spouse had taxable compensation. The couple's combined contributions still cannot exceed the couple's combined taxable compensation. The IRS also says you can leave money in a Roth IRA as long as you live, and required minimum distribution (RMD) rules do not apply to a Roth IRA while the owner is alive. How to invest that balance later in life is a separate question, covered in our asset allocation by age guide . If you have taxable compensation, or file jointly with a spouse who does, and your income is under the 2026 Roth income range, age alone does not stop you contributing. With no taxable compensation and no working joint-filing spouse, or with income above that range, the answer changes. Roth IRA vs. traditional IRA Roth IRA vs Traditional IRA — the key differences at a glance: A Roth IRA uses after-tax contributions so qualified withdrawals are 100% tax-free, has no required minimum distributions (RMDs) during your lifetime, and has income limits (the phase-out ends at $168,000 single / $252,000 married filing jointly for 2026). A Traditional IRA gives you a tax deduction on contributions now (if you meet income rules), but every withdrawal in retirement is taxed as ordinary income — and you must take RMDs whether you need the money or not, starting at age 73 if you were born in 1951 through 1958 or age 75 if you were born in 1960 or later (the IRS regulations leave 1959 open, so check the IRS if that is your birth year). Both share the same $7,500 annual limit ($8,600 if you are 50 or older). The verdict: choose Roth IRA when you expect a higher tax rate in retirement than you pay today, or when you value flexibility and zero RMDs. Choose Traditional IRA when you need the upfront deduction to lower this year's tax bill and expect a lower bracket in retirement. Many savers do both. A worked example Suppose you open a Roth IRA at age 35 with $10,000 already saved and contribute $625 per month ($7,500 per year, the 2026 limit) for 30 years, earning an average of 7% annually. By age 65 the calculator projects a balance of approximately $844,000. Your total out-of-pocket contributions over that period are about $235,000. The remaining $608,000-plus is tax-free compounded growth — income you will never owe federal tax on in retirement, unlike a traditional IRA or 401(k), where every dollar withdrawn is taxable. Common mistakes to avoid Contributing more than the annual limit. Excess contributions trigger a 6% excise tax per year until corrected, per IRS Publication 590-A. Ignoring the income phase-out. High earners who contribute directly may owe the excess-contribution penalty — check your MAGI before contributing. Assuming you can withdraw earnings at any time. Earnings are tax- and penalty-free only after age 59½ and a five-year holding period; early withdrawals of earnings may trigger taxes and a 10% penalty. Forgetting that the limit applies across all IRAs combined. Your $7,500 cap is shared between traditional and Roth IRAs — you cannot put $7,500 into each. Using a too-conservative return for a decades-long horizon. A Roth IRA held for 30+ years is typically invested in equities, so assuming a 4% savings-account rate understates likely growth. Frequently asked questions What is a Roth IRA? A Roth IRA is a retirement account funded with after-tax dollars, so qualified withdrawals in retirement, both the money you put in and everything it earns, come out completely tax-free. You get no tax break the year you contribute. In exchange, IRS Publication 590-B exempts qualified distributions from tax entirely, unlike a 401(k) or traditional IRA, where every withdrawal is taxed as ordinary income. Indexed universal life insurance is often sold as a tax-free alternative to it, and our IUL vs Roth IRA comparison puts the same annual contribution through both. Run your own numbers in the calculator above to see how much that tax-free growth is worth over your own time horizon. What is the Roth IRA contribution limit for 2026? The 2026 Roth IRA contribution limit is $7,500, or $8,600 if you are age 50 or older — up from $7,000 and $8,000 in 2024 and 2025, per the IRS. The IRS adjusts limits for inflation periodically, so check IRS.gov each year for the current figure. What is the Roth IRA income limit? For 2026, single filers and heads of household start losing the ability to contribute at $153,000 of modified adjusted gross income and are fully phased out at $168,000. Married filing jointly phase-out runs $242,000–$252,000, per the IRS. The IRS updates these thresholds annually. If you exceed the limit, look into a backdoor Roth conversion. Can you contribute to a Roth IRA after age 70? Yes, you can contribute to a Roth IRA after age 70. The IRS states on its retirement topics page that there has been no age limit on regular traditional or Roth IRA contributions since 2020. For 2026, the combined cap across your traditional and Roth IRAs is $8,600 at age 50 or older, or your taxable compensation for the year if that is less. If you have no taxable compensation, you may be able to contribute through a spousal IRA when you file jointly, as long as your spouse had taxable compensation. Income above the 2026 Roth phase-out range, which starts at $153,000 for singles and $242,000 for joint filers, can limit your contribution. What is a backdoor Roth IRA? A backdoor Roth conversion lets high-income earners who exceed the income phase-out contribute to a non-deductible traditional IRA, then convert that balance to a Roth IRA. IRS Notice 2010-84 confirms this is permissible. If you have other pre-tax IRA balances, the pro-rata rule may create a taxable event — consult a tax advisor. When can I withdraw from a Roth IRA tax-free? Qualified distributions — meaning withdrawals of both contributions and earnings — are tax- and penalty-free once you are 59½ and have held the Roth for at least five years. You can always withdraw your original contributions (not earnings) at any age without tax or penalty, per IRS Publication 590-B. Roth IRA vs. traditional IRA: which is better? It depends on your current versus expected future tax rate. A Roth is advantageous if you are in a lower bracket now than you expect in retirement — you pay taxes today at the lower rate and never pay them again on growth. A traditional IRA gives an upfront deduction but all withdrawals are taxed. If your future tax rate is uncertain, contributing to both is a common hedge. What are the biggest differences between a Roth IRA and a Traditional IRA? Four differences matter most. (1) Tax timing: Roth contributions are after-tax — no deduction now, but withdrawals are forever tax-free. Traditional contributions may be tax-deductible now, but every withdrawal is taxed as ordinary income. (2) Required minimum distributions: Roth IRAs have no RMDs during the owner's lifetime; Traditional IRAs require withdrawals starting at age 73 if you were born in 1951 through 1958 or age 75 if you were born in 1960 or later (born in 1959, check the IRS). (3) Income limits: Roth IRA has income limits (phase-out ends at $168,000 single / $252,000 married filing jointly in 2026); Traditional IRA has no income limit to contribute, though the deduction phases out for high earners with a workplace plan. (4) Withdrawal flexibility: Roth contributions (not earnings) can be withdrawn anytime without penalty — Traditional IRA withdrawals before 59½ trigger a 10% penalty. For a full comparison, see 401(k) vs Roth IRA . Sources We prioritize primary sources for rules, formulas, rates, limits, and definitions. See our calculator methodology and editorial policy . IRS — Publication 590-A (Contributions to IRAs) IRS — Roth IRAs IRS — Retirement topics: IRA contribution limits IRS — 2026 limit increases (IR-2025-111) IRS — Required minimum distributions FAQs IRS — Notice 2010-84 (Backdoor Roth) Related investing calculators Compound Interest Calculator Free · instant Dividend Reinvestment Calculator Free · instant Savings Goal Calculator Free · instant See all investing calculators , or browse every ModernWallet calculator . Plan the bigger picture Selling stock? Estimate the tax on the gain → Compare to a CD: model the maturity value → Pitched an IUL? Run the numbers → Plan your retirement → Balance your portfolio → Track your net worth → Best brokers for Treasury bonds → Investing a lump sum? Start with $200k → How long $100k takes to reach $1M → ModernWallet Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results. 📣 Advertise With Us Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover Comparisons All comparisons 401(k) vs Roth IRA Roth vs Traditional 401(k) 529 vs Roth IRA ETF vs Mutual Fund HSA vs FSA VA Loan vs Conventional 15 vs 30-Year Mortgage Fixed vs ARM Mortgage HYSA vs Money Market Stocks vs Bonds Free Templates All templates Freelance Invoice Freelance Contract Statement of Work Retainer Agreement Mileage Log Expense Report S-Corp Tax Calculator QBI Deduction Explained LLC vs S Corp Guides & Best-of All best-of roundups First-Time Home Buyer How to Buy a Car Best 401(k) Providers Best Budgeting Apps Best Money Market Accounts Best Net Worth Trackers Best Retirement Accounts Best Mileage Tracker Apps Best Freelance Accounting Software Best Invoicing Apps © 2026 ModernWallet · For educational purposes — not financial advice. Guides · About · Contact · Editorial Policy · Methodology · Privacy Policy · Powered by Layer3Labs Some links on this site are referral or affiliate links, including our Robinhood and American Express referral links — we may earn a reward or commission at no cost to you. This never affects our rankings or editorial coverage.",
+        "h1": "Roth IRA Calculator",
+        "title": "Roth IRA Calculator: Project Tax-Free Growth",
+        "canonical": "https://www.themodernwallet.com/investing/roth-ira-calculator/",
+        "meta": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "generator": "Astro v4.16.19",
+          "description": "Project your Roth IRA balance using 2026 contribution limits. See how post-tax contributions grow tax-free over decades. Includes income phase-out info.",
+          "og:type": "website",
+          "og:site_name": "ModernWallet",
+          "og:title": "Roth IRA Calculator: Project Tax-Free Growth",
+          "og:description": "Project your Roth IRA balance using 2026 contribution limits. See how post-tax contributions grow tax-free over decades. Includes income phase-out info.",
+          "og:url": "https://www.themodernwallet.com/investing/roth-ira-calculator/",
+          "og:image": "https://www.themodernwallet.com/favicon-192.png",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Roth IRA Calculator: Project Tax-Free Growth",
+          "twitter:description": "Project your Roth IRA balance using 2026 contribution limits. See how post-tax contributions grow tax-free over decades. Includes income phase-out info.",
+          "twitter:image": "https://www.themodernwallet.com/favicon-192.png"
+        },
+        "links": [
+          "/",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/",
+          "/investing/",
+          "/editorial-policy/",
+          "/about/jonathan-teplitsky/",
+          "/editorial-policy/",
+          "/investing/investment-growth-calculator/",
+          "/guides/tax-tips/",
+          "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+          "/guides/asset-allocation-by-age/",
+          "/compare/iul-vs-roth-ira/",
+          "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+          "/compare/401k-vs-roth-ira/",
+          "/methodology/",
+          "/editorial-policy/",
+          "https://www.irs.gov/publications/p590a",
+          "https://www.irs.gov/retirement-plans/roth-iras",
+          "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+          "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+          "https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs",
+          "https://www.irs.gov/irb/2010-51_IRB#NOT-2010-84",
+          "/investing/compound-interest-calculator/",
+          "/investing/dividend-calculator/",
+          "/investing/savings-goal-calculator/",
+          "/investing/",
+          "/calculators/",
+          "/stock-capital-gains-tax-calculator/",
+          "/cd-calculator/",
+          "/iul-calculator/",
+          "/retirement/",
+          "/portfolio/",
+          "/net-worth/",
+          "/roundup/best-brokers-for-treasury-bonds/",
+          "/guides/how-to-invest-200k/",
+          "/guides/how-to-invest-100k-to-1-million/",
+          "/",
+          "/sponsor",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/compare/",
+          "/compare/401k-vs-roth-ira/",
+          "/compare/roth-401k-vs-traditional-401k/",
+          "/compare/529-vs-roth-ira/",
+          "/compare/etf-vs-mutual-fund/",
+          "/compare/hsa-vs-fsa/",
+          "/compare/va-loan-vs-conventional-loan/",
+          "/compare/15-year-vs-30-year-mortgage/",
+          "/compare/fixed-vs-arm-mortgage/",
+          "/compare/hysa-vs-money-market/",
+          "/compare/stocks-vs-bonds/",
+          "/templates/",
+          "/templates/freelance-invoice-template/",
+          "/templates/freelance-contract-template/",
+          "/templates/statement-of-work-template/",
+          "/templates/retainer-agreement-template/",
+          "/templates/mileage-log-template/",
+          "/templates/expense-report-template/",
+          "/s-corp-tax/",
+          "/guides/qbi-deduction-explained/",
+          "/compare/llc-vs-s-corp/",
+          "/roundup/",
+          "/guides/first-time-home-buyer-guide/",
+          "/guides/how-to-buy-a-car/",
+          "/roundup/best-401k-providers-for-small-business/",
+          "/roundup/best-budgeting-apps-for-couples/",
+          "/roundup/best-money-market-accounts/",
+          "/roundup/best-net-worth-tracker/",
+          "/roundup/best-retirement-accounts-for-self-employed/",
+          "/roundup/best-mileage-tracker-apps/",
+          "/roundup/best-accounting-software-for-freelancers/",
+          "/roundup/best-invoicing-apps-for-freelancers/",
+          "/guides/",
+          "/about/",
+          "/contact/",
+          "/editorial-policy/",
+          "/methodology/",
+          "/privacy-policy/",
+          "https://www.layer3labs.io"
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://www.themodernwallet.com/#organization",
+            "name": "ModernWallet",
+            "url": "https://www.themodernwallet.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon-192.png",
+              "width": 192,
+              "height": 192
+            },
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results.",
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://www.themodernwallet.com/#website",
+            "url": "https://www.themodernwallet.com/",
+            "name": "ModernWallet",
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results."
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What is a Roth IRA?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A Roth IRA is a retirement account funded with after-tax dollars, so qualified withdrawals in retirement, both the money you put in and everything it earns, come out completely tax-free. You get no tax break the year you contribute. In exchange, IRS Publication 590-B exempts qualified distributions from tax entirely, unlike a 401(k) or traditional IRA, where every withdrawal is taxed as ordinary income. Indexed universal life insurance is often sold as a tax-free alternative to it, and our IUL vs Roth IRA comparison puts the same annual contribution through both. Run your own numbers in the calculator above to see how much that tax-free growth is worth over your own time horizon."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the Roth IRA contribution limit for 2026?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The 2026 Roth IRA contribution limit is $7,500, or $8,600 if you are age 50 or older — up from $7,000 and $8,000 in 2024 and 2025, per the IRS. The IRS adjusts limits for inflation periodically, so check IRS.gov each year for the current figure."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the Roth IRA income limit?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "For 2026, single filers and heads of household start losing the ability to contribute at $153,000 of modified adjusted gross income and are fully phased out at $168,000. Married filing jointly phase-out runs $242,000–$252,000, per the IRS. The IRS updates these thresholds annually. If you exceed the limit, look into a backdoor Roth conversion."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can you contribute to a Roth IRA after age 70?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, you can contribute to a Roth IRA after age 70. The IRS states on its retirement topics page that there has been no age limit on regular traditional or Roth IRA contributions since 2020. For 2026, the combined cap across your traditional and Roth IRAs is $8,600 at age 50 or older, or your taxable compensation for the year if that is less. If you have no taxable compensation, you may be able to contribute through a spousal IRA when you file jointly, as long as your spouse had taxable compensation. Income above the 2026 Roth phase-out range, which starts at $153,000 for singles and $242,000 for joint filers, can limit your contribution."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is a backdoor Roth IRA?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A backdoor Roth conversion lets high-income earners who exceed the income phase-out contribute to a non-deductible traditional IRA, then convert that balance to a Roth IRA. IRS Notice 2010-84 confirms this is permissible. If you have other pre-tax IRA balances, the pro-rata rule may create a taxable event — consult a tax advisor."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "When can I withdraw from a Roth IRA tax-free?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Qualified distributions — meaning withdrawals of both contributions and earnings — are tax- and penalty-free once you are 59½ and have held the Roth for at least five years. You can always withdraw your original contributions (not earnings) at any age without tax or penalty, per IRS Publication 590-B."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Roth IRA vs. traditional IRA: which is better?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on your current versus expected future tax rate. A Roth is advantageous if you are in a lower bracket now than you expect in retirement — you pay taxes today at the lower rate and never pay them again on growth. A traditional IRA gives an upfront deduction but all withdrawals are taxed. If your future tax rate is uncertain, contributing to both is a common hedge."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are the biggest differences between a Roth IRA and a Traditional IRA?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Four differences matter most. (1) Tax timing: Roth contributions are after-tax — no deduction now, but withdrawals are forever tax-free. Traditional contributions may be tax-deductible now, but every withdrawal is taxed as ordinary income. (2) Required minimum distributions: Roth IRAs have no RMDs during the owner's lifetime; Traditional IRAs require withdrawals starting at age 73 if you were born in 1951 through 1958 or age 75 if you were born in 1960 or later (born in 1959, check the IRS). (3) Income limits: Roth IRA has income limits (phase-out ends at $168,000 single / $252,000 married filing jointly in 2026); Traditional IRA has no income limit to contribute, though the deduction phases out for high earners with a workplace plan. (4) Withdrawal flexibility: Roth contributions (not earnings) can be withdrawn anytime without penalty — Traditional IRA withdrawals before 59½ trigger a 10% penalty. For a full comparison, see 401(k) vs Roth IRA."
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ModernWallet",
+                "item": "https://www.themodernwallet.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Investing",
+                "item": "https://www.themodernwallet.com/investing/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Roth IRA calculator",
+                "item": "https://www.themodernwallet.com/investing/roth-ira-calculator/"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "Roth IRA Calculator: Project Tax-Free Growth",
+            "description": "Project your Roth IRA balance using 2026 contribution limits. See how post-tax contributions grow tax-free over decades. Includes income phase-out info.",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Any (web)",
+            "offers": {
+              "@type": "Offer",
+              "price": 0,
+              "priceCurrency": "USD"
+            },
+            "url": "https://www.themodernwallet.com/investing/roth-ira-calculator/"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "@id": "https://www.jonathanteplitsky.com/#person",
+            "name": "Jonathan Teplitsky",
+            "honorificSuffix": "MBA",
+            "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+            "image": "https://www.themodernwallet.com/images/jonathan-teplitsky.png",
+            "jobTitle": "Publisher & Editorial Reviewer",
+            "description": "Jonathan Teplitsky is the Publisher and Editorial Reviewer of ModernWallet and Founder & CEO of Layer3Labs. He holds an MBA from Harvard Business School (2014–2016), previously led marketing for a $200M+ business at Amazon and product launches at Uber, and served as a Former U.S. Army Captain (Military Intelligence). He oversees ModernWallet's editorial standards, formula verification rules, and primary-source review process.",
+            "sameAs": [
+              "https://www.jonathanteplitsky.com/",
+              "https://www.linkedin.com/in/jonathanteplitsky/"
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Harvard Business School",
+                "sameAs": "https://www.hbs.edu/"
+              }
+            ],
+            "hasCredential": {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "license",
+              "name": "Licensed Florida Real Estate Agent (#3440355)",
+              "recognizedBy": {
+                "@type": "GovernmentOrganization",
+                "name": "Florida Department of Business and Professional Regulation (DBPR)",
+                "url": "https://www.myfloridalicense.com/"
+              }
+            },
+            "knowsAbout": [
+              "Personal finance",
+              "Loan amortization",
+              "Interest rates and APR",
+              "Mortgage and auto financing",
+              "Retirement and investment math",
+              "Debt payoff strategies"
+            ],
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Roth IRA Calculator",
+            "description": "Project your Roth IRA balance using 2026 contribution limits. See how post-tax contributions grow tax-free over decades. Includes income phase-out info.",
+            "url": "https://www.themodernwallet.com/investing/roth-ira-calculator/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon.svg"
+            },
+            "datePublished": "2026-11-30",
+            "dateModified": "2026-11-30",
+            "author": {
+              "@type": "Organization",
+              "name": "ModernWallet Research Desk",
+              "url": "https://www.themodernwallet.com/editorial-policy/"
+            },
+            "editor": {
+              "@type": "Person",
+              "@id": "https://www.jonathanteplitsky.com/#person",
+              "name": "Jonathan Teplitsky",
+              "honorificSuffix": "MBA",
+              "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+              "sameAs": [
+                "https://www.jonathanteplitsky.com/",
+                "https://www.linkedin.com/in/jonathanteplitsky/"
+              ]
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "ModernWallet",
+              "url": "https://www.themodernwallet.com",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.themodernwallet.com/favicon.svg"
+              }
+            },
+            "citation": [
+              {
+                "@type": "CreativeWork",
+                "name": "IRS — Publication 590-A (Contributions to IRAs)",
+                "url": "https://www.irs.gov/publications/p590a"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "IRS — Roth IRAs",
+                "url": "https://www.irs.gov/retirement-plans/roth-iras"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "IRS — Retirement topics: IRA contribution limits",
+                "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "IRS — 2026 limit increases (IR-2025-111)",
+                "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "IRS — Required minimum distributions FAQs",
+                "url": "https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "IRS — Notice 2010-84 (Backdoor Roth)",
+                "url": "https://www.irs.gov/irb/2010-51_IRB#NOT-2010-84"
+              }
+            ]
+          }
+        ],
+        "structure": [
+          [
+            "html",
+            {}
+          ],
+          [
+            "body",
+            {}
+          ],
+          [
+            "header",
+            {
+              "class": "site-header"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "hdr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "brand-group"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "26",
+              "height": "26",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "19.8",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "22",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-name"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-divider",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-tagline"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "primary-nav",
+              "aria-label": "Primary"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-dd"
+            }
+          ],
+          [
+            "button",
+            {
+              "type": "button",
+              "class": "nav-trigger active"
+            }
+          ],
+          [
+            "svg",
+            {
+              "class": "chev",
+              "viewbox": "0 0 24 24",
+              "width": "16",
+              "height": "16",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "polyline",
+            {
+              "points": "6 9 12 15 18 9"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-menu",
+              "role": "menu"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "menu-all",
+              "href": "/calculators/",
+              "role": "menuitem"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "menu-cols"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/",
+              "role": "menuitem",
+              "class": "active"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__toggle",
+              "type": "button",
+              "aria-label": "Search"
+            }
+          ],
+          [
+            "svg",
+            {
+              "width": "18",
+              "height": "18",
+              "viewbox": "0 0 24 24",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "11",
+              "cy": "11",
+              "r": "7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "m20 20-3.5-3.5"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__panel",
+              "hidden": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__box"
+            }
+          ],
+          [
+            "input",
+            {
+              "class": "ns__input",
+              "type": "search",
+              "placeholder": "Search calculators, guides…",
+              "aria-label": "Search the site",
+              "role": "combobox"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__close",
+              "type": "button",
+              "aria-label": "Close search"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__results",
+              "role": "listbox"
+            }
+          ],
+          [
+            "main",
+            {
+              "class": "page"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "crumb",
+              "aria-label": "Breadcrumb"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "crumb-current"
+            }
+          ],
+          [
+            "header",
+            {
+              "class": "hero"
+            }
+          ],
+          [
+            "h1",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "byline-wrap"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "byline"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "by"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/jonathan-teplitsky/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "policy-link",
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "proof"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "proof-stat"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "proof-stat"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "proof-stat"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "tool-wrap"
+            }
+          ],
+          [
+            "button",
+            {
+              "type": "button",
+              "class": "share-btn",
+              "aria-label": "Share this tool"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "16",
+              "height": "16",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 3v12M7.5 7.5 12 3l4.5 4.5",
+              "fill": "none",
+              "stroke": "currentColor"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7",
+              "fill": "none",
+              "stroke": "currentColor"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "share-label"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "share-status",
+              "role": "status"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "tool-section",
+              "aria-label": "Interactive calculator"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "tool-badge"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "astro-island",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/investment-growth-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/tax-tips/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/asset-allocation-by-age/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "ul",
+            {
+              "class": "mistakes"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "faqs"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/iul-vs-roth-ira/"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/401k-vs-roth-ira/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section sources"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "source-note"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.irs.gov/publications/p590a",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.irs.gov/retirement-plans/roth-iras",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-ira-contribution-limits",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.irs.gov/retirement-plans/retirement-plan-and-ira-required-minimum-distributions-faqs",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.irs.gov/irb/2010-51_IRB#NOT-2010-84",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "related-grid"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/compound-interest-calculator/",
+              "class": "card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-icon",
+              "style": "background:linear-gradient(135deg, #EEEEFB, #DEDEF7)"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "icon-chip",
+              "style": "color:#5050CC"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "26",
+              "height": "26",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "7.5",
+              "cy": "7.5",
+              "r": "2.2"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16.5",
+              "cy": "16.5",
+              "r": "2.2"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M18 6 6 18"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-body"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-title"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-meta"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/dividend-calculator/",
+              "class": "card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-icon",
+              "style": "background:linear-gradient(135deg, #EEEEFB, #DEDEF7)"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "icon-chip",
+              "style": "color:#5050CC"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "26",
+              "height": "26",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M4 18h16"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5 15l4-5 4 3 6-8"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M15.5 5H19v3.5"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-body"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-title"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-meta"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/savings-goal-calculator/",
+              "class": "card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-icon",
+              "style": "background:linear-gradient(135deg, #EEEEFB, #DEDEF7)"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "icon-chip",
+              "style": "color:#5050CC"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "26",
+              "height": "26",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12",
+              "cy": "12",
+              "r": "8"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12",
+              "cy": "12",
+              "r": "4.4"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12",
+              "cy": "12",
+              "r": "1"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-body"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-title"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-meta"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "related-all"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/calculators/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "cross"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "pills"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/stock-capital-gains-tax-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/cd-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/iul-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/retirement/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/portfolio/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/net-worth/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/roundup/best-brokers-for-treasury-bonds/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/guides/how-to-invest-200k/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/guides/how-to-invest-100k-to-1-million/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "footer",
+            {
+              "class": "site-footer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-left"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "22",
+              "height": "22",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "tagline"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "sponsor-pill",
+              "href": "/sponsor",
+              "rel": "nofollow"
+            }
+          ],
+          [
+            "span",
+            {
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-navs"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer calculators"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/calculators/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer comparisons"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/401k-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/roth-401k-vs-traditional-401k/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/529-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/etf-vs-mutual-fund/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hsa-vs-fsa/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/va-loan-vs-conventional-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/15-year-vs-30-year-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/fixed-vs-arm-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hysa-vs-money-market/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/stocks-vs-bonds/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer templates"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-invoice-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-contract-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/statement-of-work-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/retainer-agreement-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/mileage-log-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/expense-report-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/qbi-deduction-explained/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/llc-vs-s-corp/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer guides"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/first-time-home-buyer-guide/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/how-to-buy-a-car/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-401k-providers-for-small-business/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-budgeting-apps-for-couples/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-money-market-accounts/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-net-worth-tracker/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-retirement-accounts-for-self-employed/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-mileage-tracker-apps/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-accounting-software-for-freelancers/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-invoicing-apps-for-freelancers/"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-legal"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "legal-left"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "legal-right"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/contact/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/privacy-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.layer3labs.io",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-disclosure"
+            }
+          ],
+          [
+            "p",
+            {}
+          ]
+        ]
+      },
+      "failures": [],
+      "htmlSha256": "5e7cf024062b2d76d93997c0d76a8da1a40706e11b77bc1a1f0338956defd78f",
+      "htmlFile": "reports/mindmap-pass/2026-11-30-search-gap-run/audit/preview-snapshot-r2/8fa3acf1b97a49a5bb37.html",
+      "textFile": "reports/mindmap-pass/2026-11-30-search-gap-run/audit/preview-snapshot-r2/8fa3acf1b97a49a5bb37.txt",
+      "textSha256": "3b4590ed612be45e464cc6eac1fff897fb6ee8838adc6d1d945e254e943df213"
+    }
+  ],
+  "previewProvenance": {
+    "runId": "b940c5a665214c8898c75fea5ecca536",
+    "baseUrl": "http://127.0.0.1:59257",
+    "framework": "astro",
+    "buildId": "01f40f53deab4ca4e4f81f5bc0c23a972f6d592939c04b696d845f0c87228732",
+    "sourceSha256": "6f8e53eeb73cbe35062d7fd440508e8262e69d098183639df3a2bed659d7125c",
+    "pid": 5470,
+    "processStart": "Mon Nov 30 15:26:23 2026"
+  },
+  "contentReviewPolicy": {
+    "version": "risk-review-budget-2026-11-08.1",
+    "sha256": "694bfc27b9a8b7e25263b6cc1a4d82f5d327cc4b50fcfd16426a1cf59ee32df2"
+  },
+  "correctionBoundary": {
+    "path": "reports/mindmap-pass/2026-11-30-search-gap-run/audit/preview-snapshot-r2/correction-boundary.json",
+    "sha256": "d7011277ba579ed914046c273f83dcbb1fe5a68a264993c3cd25a884c5dd2234",
+    "version": "targeted-corrections-2026-11-08.1"
+  },
+  "snapshotSha256": "11f9419fbabc2d45335971ada9c569aa9237339f13183249e21972a13084600d"
+}
