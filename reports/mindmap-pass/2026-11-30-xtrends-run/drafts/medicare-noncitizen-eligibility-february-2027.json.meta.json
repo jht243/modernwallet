@@ -1,0 +1,83 @@
+{
+ "slug": "medicare-noncitizen-eligibility-february-2027",
+ "schema": "guide",
+ "kind": "write",
+ "model": "claude-opus-5-5",
+ "provider": "anthropic",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_ANTHROPIC_KEY_2",
+ "finish_reason": "STOP",
+ "words": 3063,
+ "floor": 1800,
+ "input_tokens": 37303,
+ "output_tokens": 28075,
+ "thinking_tokens": null,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.7107,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 3063,
+  "numbers_not_in_facts": [
+   "0.107"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    2,
+    2
+   ],
+   "applied": [
+    {
+     "id": "faqItems[2].answer",
+     "quote": "Medicare.gov says the pink notice page does not explain how to submit documents.",
+     "replacement": "The Medicare.gov notice page does not explain how to submit documents.",
+     "type": "unsupported",
+     "why": "Medicare.gov does not say this; the summary only notes the page lacks submission steps"
+    },
+    {
+     "id": "faqItems[8].answer",
+     "quote": "The notice count is larger because the letters also go to people who need to confirm an eligible status.",
+     "replacement": "The CMS job aid says the letters go both to people who are no longer eligible and to people who need to confirm an eligible status.",
+     "type": "inference",
+     "why": "No source states why notice count exceeds coverage-loss estimates"
+    },
+    {
+     "id": "sections[0].content[4]",
+     "quote": "That gap fits what the CMS job aid says about the letters.",
+     "replacement": "",
+     "type": "inference",
+     "why": "Source does not link the gap to the letter recipients."
+    },
+    {
+     "id": "sections[6].content[2]",
+     "quote": "Our [ACA vs Medicaid eligibility by immigration status](/compare/aca-vs-medicaid/) comparison lays out how status affects each program.",
+     "replacement": "Our [ACA vs Medicaid eligibility by immigration status](/compare/aca-vs-medicaid/) comparison covers alternative coverage rules.",
+     "type": "unsupported",
+     "why": "Source says the page covers Medicaid/Marketplace status only, not both fully."
+    }
+   ],
+   "deleted_final": 2,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 3073
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 10856
+  }
+ },
+ "seconds": 293.0,
+ "response_id": "msg_011ChZTstbux9p2k9nSUMVEi",
+ "generated_at": "2026-11-30T17:00:41+0000"
+}

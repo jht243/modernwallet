@@ -1,0 +1,56 @@
+coverage_lookup: 3 candidate(s) vs 915 repo pages / 936 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1375 past-chart lines
+
+### Which noncitizens lose Medicare on Feb 1, 2027 immigration status  — row - · create new content
+keyword: 
+reader question (new page intent): (none recorded)
+lookup terms: noncitizen lose medicare feb v1 2027 immigration statu   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+- 2026-11-25-xtrends.md [table] | lookup: /guides/how-to-buy-anthropic-stock exact slug (updated 2026-10-27) says 'You cannot buy Anthropic stock today' and 'no shares trade'; stale since Nasdaq listing 2026-11-19 (424B4 filed). Does not cover post-IPO
+- 2026-11-25-xtrends.md [table] | lookup: no match. Site has only /compare/aca-vs-medicaid/ and /compare/medicare-vs-medicaid/ (different intent). Demand inferred - fresh news trend, no tool volume. | Create /guides/medicaid-work-requirements-2027-hold
+- 2026-11-25-xtrends.md [table] | lookup: no match; no loan-limit page on site (closest: /mortgage/home-affordability-calculator/, /mortgage/down-payment-calculator/, /guides/types-of-mortgage-loans/ - different intent). Demand inferred - fresh news tr
+- 2026-11-25-xtrends.md [table] | lookup: no match; no HUD/rental-assistance page on site (closest: /guides/how-much-should-i-spend-on-rent/). Demand inferred - fresh news trend, no tool volume. | Create /guides/hud-mixed-status-housing-rule/ [article 
+- 2026-11-26-xtrends.md [table] | lookup: no match (site has no insurance-company pages; coverage lookup found no home for 'allstate outage'). Lens 1 direct intent: 'allstate outage' 20/mo, 'allstate down' 30/mo (semrush measured), 'allstate payment ou
+Commits naming the topic: none
+Same run overlap: none
+
+### medicare noncitizen eligibility SSA notice  — row - · create new content
+keyword: 
+reader question (new page intent): (none recorded)
+lookup terms: medicare noncitizen eligibility ssa notice   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-04-aca-snap.md [exclusions] - Exclude state login/status/balance navigation, stale2025 shutdown/payment news, congressional predictions, political debates, and state-specific eligibility pages from this bounded first cluster. Current2027/fiscal2027
+- 2026-11-10-search-gap.md [table] | Lens 1 direct intent (visitor searches on /, 2026-11-09 19:20 UTC: 'differences between simple ira and' then 'differences between simple ira and 401k', same session). Autocomplete (9/9 question completions, not measure
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent. Cluster 'paycheck tax calculator' 18,100 (KD 65), salary take home calculator 6,600 (KD 62), after tax income calculator 9,900 (KD 70), post tax income calculator 8,100 (KD 34); measured 
+- 2026-11-25-tool-usage.md [table] | social-security-cola-calculator (241 people, 271 uses, 595 views; 48 days tracked). Persona walkthrough 2026-11-25 at 1366px + 390px: retiree, benefit $1,850, still told the 2027 Part B premium 'has not been announced'
+- 2026-11-25-tool-usage.md [table] | Same stale fact in the social-security-cola-calculator entry of calculators.ts: howItWorks (line ~2651) says the Part B field defaults to zero 'because the 2027 premium has not been announced' and the FAQ 'Does the cal
+- 2026-11-25-xtrends.md [table] | lookup: no match. Site has only /compare/aca-vs-medicaid/ and /compare/medicare-vs-medicaid/ (different intent). Demand inferred - fresh news trend, no tool volume. | Create /guides/medicaid-work-requirements-2027-hold
+Commits naming the topic: none
+Same run overlap: none
+
+### medicare citizenship requirement 2027 pink letter  — row - · create new content
+keyword: 
+reader question (new page intent): (none recorded)
+lookup terms: medicare citizenship requirement 2027 pink letter   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-tool-usage.md [table] | Same stale fact in the social-security-cola-calculator entry of calculators.ts: howItWorks (line ~2651) says the Part B field defaults to zero 'because the 2027 premium has not been announced' and the FAQ 'Does the cal
+- 2026-11-25-tool-usage.md [table] | Stale sentences on four live guides (this row: slug 2027-social-security-cola, ~L4926 'Medicare has not announced', ~L4942 and FAQ ~L4990 'Trustees Report projects $209.50'; sibling rows F5-F7 cover the other three slu
+- 2026-11-25-tool-usage.md [table] | Stale 2027 Part B sentence on a live guide (verified by grep 2026-11-25): slug 2027-ssdi-cola: body ~L4444 and FAQ ~L4496 say the 2027 Part B premium 'has not been announced'. Contradicts the CMS Nov 17 2026 announceme
+- 2026-11-25-tool-usage.md [table] | Stale 2027 Part B sentence on a live guide (verified by grep 2026-11-25): slug ssi-increase-2027: ~L4554 'The 2027 Medicare Part B premium has not been announced'. Contradicts the CMS Nov 17 2026 announcement ($209.40)
+- 2026-11-25-tool-usage.md [table] | Stale 2027 Part B sentence on a live guide (verified by grep 2026-11-25): slug social-security-changes-2027: ~L4632 'The 2027 Medicare Part B premium has not been announced'. Contradicts the CMS Nov 17 2026 announcemen
+- 2026-11-25-xtrends.md [table] | lookup: no match. Site has only /compare/aca-vs-medicaid/ and /compare/medicare-vs-medicaid/ (different intent). Demand inferred - fresh news trend, no tool volume. | Create /guides/medicaid-work-requirements-2027-hold
+Commits naming the topic: none
+Same run overlap: none
+

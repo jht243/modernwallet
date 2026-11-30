@@ -1,0 +1,90 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/guides/medicare-noncitizen-eligibility-february-2027/",
+  "readerQuestion": "Which noncitizens lose Medicare on Feb 1, 2027, and how do I prove I'm still eligible?",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/approval-manifest.json",
+      "sha256": "9f8ca730ef1d6b9fb6e9e9841bd45451fe433992268c19fb7eaf3c090bee6259"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/chart-review.json",
+      "sha256": "d85259fd221169d47fcd3e8afde10a717c156a1650ba4b8a24ec4ef62242f4c8"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured guide with comparison table",
+    "placement": "Above-the-fold opening answer followed by structured comparison table",
+    "reason": "A who-is-affected table and a dated timeline answer the eligibility and deadline questions fastest; no calculator because outcome depends on SSA status records, not reader inputs.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Eligibility is decided by SSA records and immigration status, not computable by reader inputs."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable layout answers faster without decorative motion"
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "Readers who got or expect a Social Security or RRB letter, or a pink CMS letter, cannot tell from news coverage which immigration statuses stay eligible for Medicare, which do not, and what a person who is still eligible should send before February 1, 2027.",
+  "finding": "Per CMS, Medicare eligibility is limited to U.S. citizens and nationals, lawful permanent residents, Cuban-Haitian entrants and people lawfully living in the U.S. under the Compacts of Free Association. Groups CMS names as no longer eligible (asylum seekers, refugees, temporary visa holders; KFF adds TPS) lose coverage on February 1, 2027. People in an eligible group who get a letter must follow it and send proof of status or coverage ends that day. SSA sends the letter in November 2026 (RRB for railroad beneficiaries), CMS mails a pink letter in December 2026, and the reader's own letter controls the steps.",
+  "conditions": "Holds for people with current Medicare who receive an SSA/RRB letter or pink CMS letter. Whether any one person is eligible depends on SSA records and their own status, which this page does not decide. Dates and procedures are as published by CMS, Medicare.gov, KFF and SSA search summaries as of 2026-11-30.",
+  "whatWouldChange": "A CMS or SSA change to the February 1, 2027 end date, to the list of eligible groups, to the document-submission routes in the letters, or a court or statutory change to the July 2025 law. A change in a reader's own status or a corrected SSA record would change that reader's outcome.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-11-30-xtrends-run/evidence/medicare-noncitizen-eligibility-february-2027/cases.json",
+    "sha256": "c20bd660eb86dc95c865a79fb1df8a8c5ea9fd3bf9af58360fb10146a7c87954"
+  },
+  "caseDecisions": "Reviewed the retrieved cases.json candidate (group-medical-practices, anonymous medical-practice operations). Not used: it licenses only operational office commentary, and this page gives no patient, clinical, legal or immigration advice and makes no testing or first-party outcome claim.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/cms-medicare-noncitizen-job-aid.txt",
+      "sha256": "6ca9cf3dd308e396025ff073a3605987c3d4456ed74d12b1b5557d5be2f94031"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/kff-300000.txt",
+      "sha256": "44c610a96bfc512fdd474cd8f38a5afeeab23ee10e7fadf2b46348e25e6fdb7c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/medicare-gov-warning-notice.txt",
+      "sha256": "3688f7b37623c25de8780ec879a85734d21511cf05303de5b174af264caf1753"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/ssa-medicare-eligibility.txt",
+      "sha256": "651c26b4d241d56cf1d8e0f8990640f65291a7fb040f2e9e87418359a821013d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "b478a86ed686a4ae902294a51aa2ba0d50bae81624b34b5788563944a6fbdaed"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "The answer is a rule boundary and a notice sequence published by CMS, Medicare.gov and SSA, not a computed outcome. No calculation or model was run. The only figures (32,000, under 50,000, about 300,000 notices) are attributed estimates from KFF, CMS and CBO, shown as reported and never converted into a page-owned finding.",
+  "reasoning": "The CMS job aid (verbatim PDF text) lists the four eligible groups, the Nov 2026 SSA/RRB letter, the Dec 2026 pink CMS letter, the Feb 1, 2027 end date and CMS's alternative-coverage list including the no-Marketplace-subsidy caveat. Medicare.gov confirms the pink-paper notice and that it refers readers to the SSA/RRB letter. KFF adds TPS, no payroll-tax refund, the later-status special enrollment note and the estimate ranges, and distinguishes about 300,000 notices from the smaller coverage-loss estimates. SSA submission routes come from search summaries only and are attributed as such. Takeaway: follow your own letter and send proof before February 1, 2027 if you hold an eligible status; if you do not, plan other coverage.",
+  "provenance": {
+    "basis": "reported",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Synthesis of CMS job aid (PDF text read in full 2026-11-30), Medicare.gov and KFF page summaries, and SSA search summaries (ssa.gov page text not reachable). Not testing, not legal or immigration advice, no individual status determinations.",
+    "publicMethod": "Visible attribution: 'Based on the CMS job aid, Medicare.gov and KFF as checked on 2026-11-30; SSA details per SSA's Medicare eligibility page'. No first-party testing or client claim.",
+    "placement": "Opening answer attribution line and Our Takeaway"
+  },
+  "sourceUrls": [
+    {
+      "url": "https://www.cms.gov/files/document/medicare-eligibility-rules-non-citizens.pdf",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "url": "https://www.kff.org/medicare/300000-medicare-beneficiaries-face-loss-of-coverage-under-new-citizenship-and-immigration-status-requirements/",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "url": "https://www.medicare.gov/medicare-disenrollment-warning-notice",
+      "checkedAt": "2026-11-30"
+    },
+    {
+      "url": "https://www.ssa.gov/benefits/medicare/eligibility/",
+      "checkedAt": "2026-11-30"
+    }
+  ]
+}

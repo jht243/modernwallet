@@ -1,0 +1,79 @@
+{
+  "jobId": "xtrends-2026-11-30-medicare-noncitizen",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "5269f120a66d942d57046ea2d77eca17cdfa9eb62e23fe4397d2423b180445fb",
+  "manifestFileSha256": "9f8ca730ef1d6b9fb6e9e9841bd45451fe433992268c19fb7eaf3c090bee6259",
+  "readinessSha256": "05bd11ad90fd2c86091e83d3d1f1de1fdf3c04663380c2fd972e915c779ee9fa",
+  "verdict": "PASS",
+  "evidence": "Independent chart review 2026-11-30. Disk sources read first (CMS job aid, medicare.gov notice, KFF, SSA snippet file, coverage-lookup, cases.json). Re-verified live: CMS job aid PDF text (pdftotext) matches saved verbatim file (four eligible groups; SSA/RRB letters Nov 2026; pink CMS letter Dec 2026; coverage ends Feb 1, 2027; alternatives incl. HealthCare.gov no-subsidy caveat; SSA 1-800-772-1213, 1-800-MEDICARE). medicare.gov warning notice re-fetched: pink paper, Dec 2026, follow notice, separate SSA/RRB letter, ends Feb 1, 2027, no response window stated. KFF re-fetched: Feb 1, 2027 only (no Jan 4 in article), ~300,000 notices, response time 'relatively short' with no day count, SEP on later eligible status, no payroll-tax refund, 32,000 CMS actuary / CBO <50,000 estimates. ssa.gov returned 403 to WebFetch; SSA content corroborated only via search summaries (limited, not page text): respond by the deadline printed on the notice; my Social Security Upload Documents; 1-844-507-7131 / 855-522-6939; local office; example documents; later-status application. Secondary corroboration (Center for Medicare Advocacy Aug 2026 explainer text read from PDF, about the PROPOSED rule 91 FR 43842, and CMA Nov 12 2026 final-rule post): a two-step sequence (preliminary notice, then termination notice ~late Dec 2026 acting as formal initial determination with appeal rights) exists for the grace-period population; termination Feb 1, 2027 for them. Jan 4, 2027 appears (LeadingAge) as a separate date for people who became Medicare-eligible on or after July 4, 2025; this plausibly reconciles the KFF snippet conflict but is secondary only. Final-rule Federal Register text and SSA pages not read directly. Duplicate check: repo anchors verified (guides.ts sha 4a3087e5..., comparisons.ts 0cf28fab..., benefits-comparisons.ts 733901b5... match manifest; headings 'Who Does Not Fit and Where the Limits Bend' in medicare-savings-programs and 'Comparing Medicare vs Medicaid on Eligibility Rules' in medicare-vs-medicaid exist; aca-vs-medicaid line 192 covers Medicaid/Marketplace immigration only); no Medicare noncitizen page exists. Demand honestly labelled as unmeasured autocomplete estimates; no tested label; HIGH profile; exclusions intact (no legal advice). Experience catalog candidate (medical-practices group) is operational-only and not needed; do not add patient/clinical advice. PASS conditional on the carried reviewerGuardrails below.",
+  "findings": [
+    {
+      "id": "G1",
+      "severity": "advisory",
+      "status": "open",
+      "summary": "Preliminary vs termination notice: BUILD found no source; independent search finds only secondary (Center for Medicare Advocacy, describing the proposed rule 91 FR 43842, plus a news recap). Final-rule text unverified.",
+      "fix": "WRITE may not state that every reader gets two SSA notices or give timing/appeal windows as fact. At most: 'advocates describe, based on the proposed rule, a preliminary notice followed by a termination notice with appeal rights; follow what YOUR letter says', attributed and labelled secondary. If the final rule is retrieved (Federal Register / CMS-1848-F), cite it instead. Never invent a response-day count, 30-day or 60-day window."
+    },
+    {
+      "id": "G2",
+      "severity": "advisory",
+      "status": "open",
+      "summary": "SSA page text unreachable (403). Submission routes/phone numbers/example documents come from search summaries.",
+      "fix": "Include upload via my Social Security 'Upload Documents', phones 1-844-507-7131 (U.S.) / 855-522-6939 (outside U.S.), local office, and example documents (passport, Certificate of Naturalization, I-551, I-94, I-766) only with attribution 'per SSA's Medicare eligibility page' and an instruction to confirm against the letter; if AUDIT can fetch ssa.gov text, replace. Add that SSA says respond by the deadline printed on the notice. Do not claim 'verified from SSA text'. Do not state never-mail-originals or receipt-not-accepted points unless retrieved from a primary SSA page."
+    },
+    {
+      "id": "G3",
+      "severity": "advisory",
+      "status": "open",
+      "summary": "Opening answer wording could imply status-affected groups can 'confirm' their way out. People in the losing groups (refugees, asylees, TPS etc.) are ineligible; confirmation helps only those who are actually eligible (e.g. LPR, CHE, COFA, citizens with missing records).",
+      "fix": "Phrase the answer as: groups named by CMS as no longer eligible lose Medicare Feb 1, 2027; others who got a letter must send proof of eligible status. Use CMS wording 'asylum seekers, refugees and temporary visa holders' attributed to CMS and TPS to KFF; do not assert complete lists or decide any individual's status. Note LPR 5-year residency nuance only if sourced (CMA proposed-rule summary); otherwise omit. Add that Social Security retirement/SSDI benefit rules are unchanged per SSA search summary only if SSA text is retrieved."
+    },
+    {
+      "id": "G4",
+      "severity": "advisory",
+      "status": "open",
+      "summary": "Date conflict Jan 4 vs Feb 1, 2027.",
+      "fix": "Lead with Feb 1, 2027 (CMS job aid, medicare.gov, KFF). Mention Jan 4, 2027 only as a secondary-sourced, narrower date reported for people who became Medicare-eligible on or after July 4, 2025 (LeadingAge) and say your own letter controls; or omit. Do not call the sources contradictory without this scope."
+    },
+    {
+      "id": "G5",
+      "severity": "advisory",
+      "status": "open",
+      "summary": "HIGH YMYL: no legal/immigration advice, no individual determinations, no predictions of SSA data errors, no clinical content; visible attribution and 'checked 2026-11-30' with a note that dates may change.",
+      "fix": "Include a short disclaimer pointing to SSA (1-800-772-1213, TTY 1-800-325-0778), 1-800-MEDICARE (1-800-633-4227, TTY 1-877-486-2048), and free legal aid for immigration questions. Emergency-care sentence only as CMS states it (federal law requires hospitals to provide emergency treatment regardless of insurance or immigration status). Do not use the anonymous medical-practice experience record for patient advice; no (Tested YYYY) label."
+    },
+    {
+      "id": "G6",
+      "severity": "advisory",
+      "status": "open",
+      "summary": "Cost of losing Medicare is qualitative only; no premium figures sourced. The site holds a CMS Nov 17 2026 2027 Part B figure ($209.40) per past charts but it was not verified here.",
+      "fix": "Keep cost qualitative (no payroll tax refund per KFF; Marketplace plans carry no subsidy for those ineligible due to status per CMS) or cite the 2027 Part B premium only after re-verifying on cms.gov and consistent with the site's other 2027 pages. Estimates (CMS actuary 32,000; CBO <50,000; 300,000 notices) must be attributed and not conflated: 300,000 notices is not 300,000 losing coverage."
+    },
+    {
+      "id": "G7",
+      "severity": "advisory",
+      "status": "open",
+      "summary": "Keyword/SERP evidence is unmeasured (autocomplete estimates only).",
+      "fix": "Keep the honest label; do not publish volume figures on the page; fresh-trend rationale only. Include 'pink letter' and 'Medicare immigration status' phrases naturally. Internal links: use only the four planned placements and their verified hashes; the aca-vs-medicaid outbound anchor should describe Medicaid/Marketplace immigration rules, not Medicare."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "Four eligible groups and affected examples (asylum seekers, refugees, temporary visa holders per CMS; TPS per KFF) verified against CMS PDF and KFF. Guardrail G3 on wording."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Sequence SSA/RRB Nov 2026 letter then pink CMS Dec 2026 letter verified (CMS, medicare.gov). Submission routes corroborated only via SSA search summaries; no response-day window in any primary source; reader told to follow own letter. Guardrails G1, G2, G4."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "CMS alternatives list verbatim-verified incl. no Marketplace subsidy for ineligible-by-status; KFF no payroll tax refund; internal link targets and hashes verified. Cost must stay qualitative or use a dated CMS figure (G6)."
+    }
+  ]
+}

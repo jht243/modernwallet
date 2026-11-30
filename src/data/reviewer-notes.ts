@@ -150,7 +150,11 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "November 30, 2026",
     note: "Every bonus rate here depends on a direct deposit, and Current's 4.00% stops at $6,000, so a larger balance earns less than it looks. Skip the paid subscription apps if the monthly fee outweighs the roughly $240 a year the Current Boost can pay.",
   },
-
+  "/guides/medicare-noncitizen-eligibility-february-2027/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 30, 2026",
+    note: "The pink CMS letter arriving in December isn't the one that explains how to send documents, so don't treat it as your to-do list. If you're a green card holder or COFA resident, the Social Security or RRB letter tells you how to send proof before February 1, 2027.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

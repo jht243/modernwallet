@@ -1,0 +1,6 @@
+URL: https://www.medicare.gov/medicare-disenrollment-warning-notice
+Retrieved: 2026-11-30T16:50:39Z via WebFetch (SUMMARY, not verbatim; direct curl blocked by proxy)
+- Pink-paper notice sent when Social Security or the Railroad Retirement Board (RRB) needs more information about U.S. citizenship or immigration status before confirming Medicare eligibility. Timing listed: December 2026. RRB beneficiaries get a separate version.
+- Action: follow notice instructions; look for a separate letter from Social Security or RRB explaining how to submit documents.
+- If eligibility is not confirmed, Medicare coverage will end February 1, 2027.
+- Page does not say how to submit documents; refers to SSA/RRB letter. Sample notices CMS Product No. 12238-PINK and 12238-RRB-PINK.

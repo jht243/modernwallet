@@ -1,0 +1,7 @@
+URL: https://www.ssa.gov/benefits/medicare/eligibility/ and https://www.ssa.gov/news/en/advocates/2026-11-10.html
+Retrieved: 2026-11-30T16:50:39Z via WebSearch snippet ONLY (ssa.gov returned HTTP 403 to WebFetch/curl). NOT verbatim; secondary summary, UNVERIFIED against page text.
+- Upload via my Social Security "Upload Documents"; phone 1-844-507-7131 (U.S.) or 855-522-6939 (outside U.S.); local Social Security office.
+- Citizenship proof e.g. U.S. passport, Certificate of Naturalization. Immigration proof e.g. Permanent Resident Card I-551, I-94, EAD I-766.
+- Coverage generally continues through Jan 31, 2027; termination Feb 1, 2027 for those found ineligible.
+- Later qualifying status: can apply for Medicare then, subject to other requirements.
+- Preliminary vs termination notice distinction and any response-day window: NOT confirmed in any source retrieved.

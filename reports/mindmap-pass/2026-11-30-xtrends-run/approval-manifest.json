@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 1,
+  "preparationMode": "full",
+  "jobId": "xtrends-2026-11-30-medicare-noncitizen",
+  "author": "mindmap-build",
+  "date": "2026-11-30",
+  "source": "reports/mindmap-pass/2026-11-30-xtrends-run/brief.txt",
+  "interpretedBrief": "One x-trends bullet: which noncitizens lose Medicare on Feb 1, 2027 and how to prove eligibility (SSA/RRB letter, CMS pink letter). New neutral explainer guide; no existing Medicare noncitizen coverage.",
+  "chartPath": "reports/mindmap-pass/2026-11-30-xtrends.md",
+  "request": {
+    "source": {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/brief.txt",
+      "sha256": "2a1e6b298529a7e075d7ef8bbc53befb299f5ee34787bda91b30c24acddeffb3"
+    },
+    "goal": "Publish a neutral, primary-sourced guide on who loses Medicare Feb 1, 2027, how to confirm eligibility with SSA, deadlines, notices and cost/alternatives.",
+    "requirements": [
+      {
+        "id": "REQ-1",
+        "description": "Explain who is and is not affected (eligible statuses vs groups losing Medicare) from CMS/KFF/Medicare.gov",
+        "acceptance": "Page lists the four eligible groups and affected examples with source attribution",
+        "actionIds": [
+          "A1"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "description": "Explain how to send documents to SSA, deadlines, and notice sequence (SSA/RRB letter, CMS pink letter) without inventing a preliminary/termination distinction unsupported by sources",
+        "acceptance": "Only source-verified steps and dates; reader told to follow their own letter",
+        "actionIds": [
+          "A1"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "description": "Explain cost of losing Medicare and alternatives neutrally; dedup against site",
+        "acceptance": "Alternatives per CMS job aid; no legal advice; links to existing Medicare/ACA pages",
+        "actionIds": [
+          "A1"
+        ]
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "problem": "Fresh news trend with consequential deadline; site has Medicare pages but nothing on immigration status (coverage_lookup: no possible home). Demand inferred - fresh trend, no tool volume (autocomplete est. only).",
+      "solution": "Create a new neutral guide with a who-is-affected table, document-submission steps, notice timeline and alternatives.",
+      "bucket": "create new content",
+      "target": "/guides/medicare-noncitizen-eligibility-february-2027/",
+      "format": "article",
+      "best_medium": "structured guide with comparison table",
+      "resolved_deliverable": "structured guide with comparison table",
+      "serp_verdict": "unverified - DataForSEO unavailable; inferred fresh-trend gap",
+      "serp_evidence": "SERP tool unavailable. Autocomplete estimates (NOT measured): 'medicare immigration status' 150-1500/mo, corroborated; 'medicare noncitizen eligibility' 20-200/mo; 'medicare pink letter' 0-50.",
+      "reader_question": "Which noncitizens lose Medicare on Feb 1, 2027, and how do I prove I'm still eligible?",
+      "answer": "Under the July 2025 law, Medicare is limited to U.S. citizens and nationals, lawful permanent residents, Cuban-Haitian entrants and people lawfully living in the U.S. under the Compacts of Free Association; people in other groups (for example refugees, asylum seekers, temporary visa holders) lose coverage Feb 1, 2027 unless they confirm eligible status. Follow the Social Security/RRB letter on how to submit documents.",
+      "answer_placement": "Section 1 (opening answer)",
+      "presentation": {
+        "medium": "structured guide with comparison table",
+        "placement": "Above-the-fold opening answer followed by structured comparison table",
+        "reason": "A who-is-affected table and a dated timeline answer the eligibility and deadline questions fastest; no calculator because outcome depends on SSA status records, not reader inputs.",
+        "readerInputs": [],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Eligibility is decided by SSA records and immigration status, not computable by reader inputs."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static scannable layout answers faster without decorative motion"
+        }
+      }
+    }
+  ],
+  "emergingClusters": [
+    "medicare immigration status (est. 150-1500/mo autocomplete, not measured)",
+    "medicare noncitizen eligibility (est. 20-200/mo)",
+    "medicare pink letter (est. 0-50/mo)",
+    "medicare coverage ends february 1 2027"
+  ],
+  "exclusions": [
+    "Medicaid/ACA immigration rules: already covered in /compare/aca-vs-medicaid/ (benefits-comparisons.ts); only linked",
+    "Legal or immigration advice, individual status determinations, and predictions about SSA data errors",
+    "Unverified claims: any 'preliminary vs termination notice' distinction, response-day windows and Jan 4, 2027 date, unless retrieved from a primary source",
+    "Health/treatment efficacy claims; no testing claims"
+  ],
+  "preparation": {
+    "status": "PASS",
+    "readiness": {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/readiness.md",
+      "sha256": "05bd11ad90fd2c86091e83d3d1f1de1fdf3c04663380c2fd972e915c779ee9fa"
+    }
+  },
+  "evidenceFiles": [
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/brief.txt",
+      "sha256": "2a1e6b298529a7e075d7ef8bbc53befb299f5ee34787bda91b30c24acddeffb3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/cms-medicare-noncitizen-job-aid.txt",
+      "sha256": "6ca9cf3dd308e396025ff073a3605987c3d4456ed74d12b1b5557d5be2f94031"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/kff-300000.txt",
+      "sha256": "44c610a96bfc512fdd474cd8f38a5afeeab23ee10e7fadf2b46348e25e6fdb7c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/medicare-gov-warning-notice.txt",
+      "sha256": "3688f7b37623c25de8780ec879a85734d21511cf05303de5b174af264caf1753"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/ssa-medicare-eligibility.txt",
+      "sha256": "651c26b4d241d56cf1d8e0f8990640f65291a7fb040f2e9e87418359a821013d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "b478a86ed686a4ae902294a51aa2ba0d50bae81624b34b5788563944a6fbdaed"
+    }
+  ],
+  "executionPlan": [
+    {
+      "phase": 1,
+      "action": "Record advisory cannibalization check (no destructive merges)."
+    },
+    {
+      "phase": 2,
+      "action": "Apply any approved metadata updates (or N/A when none in chart)."
+    },
+    {
+      "phase": 3,
+      "action": "Generate net-new approved routes with verified evidence packets."
+    },
+    {
+      "phase": 4,
+      "action": "Run independent Phase 4 rendered-page audit on all changed routes."
+    },
+    {
+      "phase": 5,
+      "action": "Apply any approved existing-page body enrichments (or N/A when none)."
+    },
+    {
+      "phase": 6,
+      "action": "Add approved inbound and outbound internal links across inspected routes."
+    },
+    {
+      "phase": 7,
+      "action": "Update sitemaps and prepare IndexNow URL list without pre-deploy ping."
+    },
+    {
+      "phase": 8,
+      "action": "Compile Phase 8 execution and cluster summary."
+    },
+    {
+      "phase": 9,
+      "action": "Commit, deploy to main, verify HTTP 200 live renders, and submit IndexNow."
+    }
+  ],
+  "publicationScope": {
+    "commit": true,
+    "push": true,
+    "liveVerification": true,
+    "indexNow": true
+  },
+  "newPageBriefs": [
+    {
+      "actionId": "A1",
+      "target": "/guides/medicare-noncitizen-eligibility-february-2027/",
+      "identity": {
+        "title": "Which Noncitizens Lose Medicare on Feb 1, 2027",
+        "pageType": "guide",
+        "format": "article",
+        "medium": "structured guide with comparison table"
+      },
+      "readerAndAnswer": {
+        "question": "Which noncitizens lose Medicare on Feb 1, 2027, and how do I prove I'm still eligible?",
+        "answer": "Under the July 2025 law, Medicare is limited to U.S. citizens and nationals, lawful permanent residents, Cuban-Haitian entrants and people lawfully living in the U.S. under the Compacts of Free Association; people in other groups (for example refugees, asylum seekers, temporary visa holders) lose coverage Feb 1, 2027 unless they confirm eligible status. Follow the Social Security/RRB letter on how to submit documents.",
+        "placement": "Section 1 (opening answer)"
+      },
+      "keywordEvidence": "No SEMRUSH/DataForSEO available 2026-11-30. Autocomplete estimates (NOT measured, low confidence): medicare immigration status 150-1500/mo (corroborated), medicare noncitizen eligibility 20-200/mo, medicare pink letter 0-50/mo. Demand inferred - fresh news trend, no tool volume.",
+      "serpAndQuestions": "SERP read unavailable (DataForSEO off). Primary-source pages (CMS job aid, Medicare.gov warning notice, KFF) exist; consumer explainer gap inferred. Questions: who loses Medicare, what is the pink letter, how to send documents to SSA, what if I can't confirm.",
+      "whyNewPage": "coverage_lookup: no home. Closest: /guides/medicare-savings-programs, /guides/medicare-part-d-2027-premiums, /compare/medicare-vs-medicaid (no immigration content), /compare/aca-vs-medicaid (Medicaid/Marketplace status only, line ~192). No recent commit covers it. Enrichment not viable because no page substantially covers the topic.",
+      "outline": [
+        {
+          "heading": "Who loses Medicare on February 1, 2027",
+          "purpose": "Direct answer plus eligible vs affected groups table"
+        },
+        {
+          "heading": "What the letters mean: SSA or RRB letter and the pink CMS letter",
+          "purpose": "Notice sequence and what each says, only source-verified"
+        },
+        {
+          "heading": "How to send documents to Social Security",
+          "purpose": "Submission routes and document types, verified from SSA text"
+        },
+        {
+          "heading": "Deadlines and what happens if eligibility is not confirmed",
+          "purpose": "Feb 1, 2027 end date, follow letter's date, later eligibility"
+        },
+        {
+          "heading": "What losing Medicare can cost and other coverage options",
+          "purpose": "Qualitative cost, no refund of payroll taxes (KFF), CMS alternatives and Marketplace no-savings caveat"
+        }
+      ],
+      "contributionAndEvidence": "Original synthesis: one decision table mapping immigration status to Medicare outcome and next action, built from CMS job aid (Nov 2026), Medicare.gov warning notice, KFF analysis (2026-11-30), SSA pages (to be retrieved). Checked 2026-11-30.",
+      "tablesToolsVisuals": "Table columns: Status group / Medicare after Feb 1, 2027 / What to do. Source-attributed; no calculator.",
+      "testingAndReview": "No testing claims; no (Tested YYYY) label. HIGH review profile (health coverage, immigration); neutral explainer, not legal advice.",
+      "takeaway": "If your letter says SSA could not confirm your status, send proof of an eligible status before Feb 1, 2027; if you hold a different status, plan alternative coverage. Changes if SSA/CMS update dates or your status changes.",
+      "inboundLinks": {
+        "required": 2,
+        "placements": [
+          {
+            "source": "/guides/medicare-savings-programs/",
+            "target": "/guides/medicare-noncitizen-eligibility-february-2027/",
+            "section": "Who Does Not Fit and Where the Limits Bend",
+            "anchor": "Medicare eligibility changes for noncitizens",
+            "purpose": "Readers whose Medicare may end need the notice guide",
+            "inspection": {
+              "path": "src/data/guides.ts",
+              "sha256": "4a3087e58cbeda13252fe77456a54a2a2e4baac1467ed031f516b68b76b1071f"
+            }
+          },
+          {
+            "source": "/compare/medicare-vs-medicaid/",
+            "target": "/guides/medicare-noncitizen-eligibility-february-2027/",
+            "section": "Comparing Medicare vs Medicaid on Eligibility Rules",
+            "anchor": "who loses Medicare on February 1, 2027",
+            "purpose": "Eligibility section lacks immigration-status rule",
+            "inspection": {
+              "path": "src/data/comparisons.ts",
+              "sha256": "0cf28fabfb9f5480f20fb82b8809429d57d895dac44dc8e0b6372e75d9f3b97b"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/guides/medicare-noncitizen-eligibility-february-2027/",
+            "target": "/guides/medicare-savings-programs/",
+            "section": "What losing Medicare can cost and other coverage options",
+            "anchor": "Medicare Savings Programs",
+            "purpose": "Help paying premiums for those who keep Medicare",
+            "inspection": {
+              "path": "src/data/guides.ts",
+              "sha256": "4a3087e58cbeda13252fe77456a54a2a2e4baac1467ed031f516b68b76b1071f"
+            }
+          },
+          {
+            "source": "/guides/medicare-noncitizen-eligibility-february-2027/",
+            "target": "/compare/aca-vs-medicaid/",
+            "section": "What losing Medicare can cost and other coverage options",
+            "anchor": "ACA vs Medicaid eligibility by immigration status",
+            "purpose": "Alternative coverage rules",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Add to guides data; canonical /guides/medicare-noncitizen-eligibility-february-2027/; sitemap/IndexNow; baseline none (new page, GSC unavailable recorded as unavailable).",
+      "evidenceFiles": [
+        {
+          "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/cms-medicare-noncitizen-job-aid.txt",
+          "sha256": "6ca9cf3dd308e396025ff073a3605987c3d4456ed74d12b1b5557d5be2f94031"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/kff-300000.txt",
+          "sha256": "44c610a96bfc512fdd474cd8f38a5afeeab23ee10e7fadf2b46348e25e6fdb7c"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/medicare-gov-warning-notice.txt",
+          "sha256": "3688f7b37623c25de8780ec879a85734d21511cf05303de5b174af264caf1753"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/ssa-medicare-eligibility.txt",
+          "sha256": "651c26b4d241d56cf1d8e0f8990640f65291a7fb040f2e9e87418359a821013d"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-11-30-xtrends-run/research/coverage-lookup.txt",
+          "sha256": "b478a86ed686a4ae902294a51aa2ba0d50bae81624b34b5788563944a6fbdaed"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+URL: https://www.kff.org/medicare/300000-medicare-beneficiaries-face-loss-of-coverage-under-new-citizenship-and-immigration-status-requirements/
+Retrieved: 2026-11-30T16:50:39Z via WebFetch (SUMMARY, not verbatim)
+- Law signed July 4, 2025. Eligibility limited to citizens, LPRs, Cuban and Haitian entrants, COFA residents. Current beneficiaries outside these groups (TPS, refugees, asylees) lose coverage Feb 1, 2027. First time Medicare beneficiaries lose coverage due to a change in law.
+- Status later changing to a qualifying one allows enrollment via special enrollment period (per KFF summary).
+- Most noncitizens paid Medicare payroll taxes; no refund provided in the law.
+- Estimates: CMS actuary 32,000 lose coverage in 2027; CBO <50,000 added uninsured per year 2027-2032.
+- CMS final rule: SSA sent notices in Nov 2026 to ~300,000 enrollees whose eligibility SSA could not confirm; must provide proof or coverage ends Feb 1, 2027.
+- Concerns: documents/process hard; language access (SSA Spanish required; CMS Dec notices English/Spanish only); SSA data accuracy (SAVE; 25M records updated; 8.5M more being corrected).
+- KFF search snippet elsewhere states termination "no later than January 4, 2027" (CONFLICT with Feb 1; unresolved - page must defer to the letter).

@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "jobId": "xtrends-2026-11-30-medicare-noncitizen",
+  "subBatchingRecommended": false,
+  "batchCount": 1,
+  "totalNewPages": 1,
+  "totalEnrichments": 0,
+  "totalSubstantiveRoutes": 1,
+  "totalRoutes": 3,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1"
+      ],
+      "newPageRoutes": [
+        "/guides/medicare-noncitizen-eligibility-february-2027/"
+      ],
+      "existingRoutes": [
+        "/guides/medicare-savings-programs/",
+        "/compare/medicare-vs-medicaid/"
+      ],
+      "routes": [
+        "/guides/medicare-noncitizen-eligibility-february-2027/",
+        "/guides/medicare-savings-programs/",
+        "/compare/medicare-vs-medicaid/"
+      ],
+      "routeFlags": "--route /guides/medicare-noncitizen-eligibility-february-2027/ --route /guides/medicare-savings-programs/ --route /compare/medicare-vs-medicaid/"
+    }
+  ]
+}

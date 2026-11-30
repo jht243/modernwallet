@@ -1,0 +1,139 @@
+[Source: reports/mindmap-pass/2026-11-30-xtrends-run/preflight-audit-r2/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-11-30-medicare-noncitizen",
+  "producer": "mindmap-write",
+  "routes": [
+    "/guides/medicare-noncitizen-eligibility-february-2027/",
+    "/guides/medicare-savings-programs/",
+    "/compare/medicare-vs-medicaid/"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/9f8ca730ef1d6b9fb6e9e9841bd45451fe433992268c19fb7eaf3c090bee6259/approval-manifest.json",
+      "sha256": "9f8ca730ef1d6b9fb6e9e9841bd45451fe433992268c19fb7eaf3c090bee6259",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/38e9dff0926ee3ed8563caa2d893c1b0ff3b41b6996be7531ce96e181344fad9/2026-11-30-xtrends.md",
+      "sha256": "38e9dff0926ee3ed8563caa2d893c1b0ff3b41b6996be7531ce96e181344fad9",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/bb43e560be6f3614276f048473b8238d6a051696f6f7e4946152af82c4595986/preview-snapshot-r2.json",
+      "sha256": "bb43e560be6f3614276f048473b8238d6a051696f6f7e4946152af82c4595986",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/audit/preview-snapshot-r2.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/05bd11ad90fd2c86091e83d3d1f1de1fdf3c04663380c2fd972e915c779ee9fa/readiness.md",
+      "sha256": "05bd11ad90fd2c86091e83d3d1f1de1fdf3c04663380c2fd972e915c779ee9fa",
+      "checkedAt": "2026-11-30T17:03:30.711452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/d85259fd221169d47fcd3e8afde10a717c156a1650ba4b8a24ec4ef62242f4c8/chart-review.json",
+      "sha256": "d85259fd221169d47fcd3e8afde10a717c156a1650ba4b8a24ec4ef62242f4c8",
+      "checkedAt": "2026-11-30T17:03:30.711452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/2a1e6b298529a7e075d7ef8bbc53befb299f5ee34787bda91b30c24acddeffb3/brief.txt",
+      "sha256": "2a1e6b298529a7e075d7ef8bbc53befb299f5ee34787bda91b30c24acddeffb3",
+      "checkedAt": "2026-11-30T17:03:30.711452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/6ca9cf3dd308e396025ff073a3605987c3d4456ed74d12b1b5557d5be2f94031/cms-medicare-noncitizen-job-aid.txt",
+      "sha256": "6ca9cf3dd308e396025ff073a3605987c3d4456ed74d12b1b5557d5be2f94031",
+      "checkedAt": "2026-11-30T17:03:30.711452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/cms-medicare-noncitizen-job-aid.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/44c610a96bfc512fdd474cd8f38a5afeeab23ee10e7fadf2b46348e25e6fdb7c/kff-300000.txt",
+      "sha256": "44c610a96bfc512fdd474cd8f38a5afeeab23ee10e7fadf2b46348e25e6fdb7c",
+      "checkedAt": "2026-11-30T17:03:30.711452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/kff-300000.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/3688f7b37623c25de8780ec879a85734d21511cf05303de5b174af264caf1753/medicare-gov-warning-notice.txt",
+      "sha256": "3688f7b37623c25de8780ec879a85734d21511cf05303de5b174af264caf1753",
+      "checkedAt": "2026-11-30T17:03:30.711452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/medicare-gov-warning-notice.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/651c26b4d241d56cf1d8e0f8990640f65291a7fb040f2e9e87418359a821013d/ssa-medicare-eligibility.txt",
+      "sha256": "651c26b4d241d56cf1d8e0f8990640f65291a7fb040f2e9e87418359a821013d",
+      "checkedAt": "2026-11-30T17:03:30.711452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/ssa-medicare-eligibility.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/b478a86ed686a4ae902294a51aa2ba0d50bae81624b34b5788563944a6fbdaed/coverage-lookup.txt",
+      "sha256": "b478a86ed686a4ae902294a51aa2ba0d50bae81624b34b5788563944a6fbdaed",
+      "checkedAt": "2026-11-30T17:03:30.711452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/05bd11ad90fd2c86091e83d3d1f1de1fdf3c04663380c2fd972e915c779ee9fa/readiness.md",
+      "sha256": "05bd11ad90fd2c86091e83d3d1f1de1fdf3c04663380c2fd972e915c779ee9fa",
+      "checkedAt": "2026-11-30T17:07:14.686324+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/d85259fd221169d47fcd3e8afde10a717c156a1650ba4b8a24ec4ef62242f4c8/chart-review.json",
+      "sha256": "d85259fd221169d47fcd3e8afde10a717c156a1650ba4b8a24ec4ef62242f4c8",
+      "checkedAt": "2026-11-30T17:07:14.686324+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/2a1e6b298529a7e075d7ef8bbc53befb299f5ee34787bda91b30c24acddeffb3/brief.txt",
+      "sha256": "2a1e6b298529a7e075d7ef8bbc53befb299f5ee34787bda91b30c24acddeffb3",
+      "checkedAt": "2026-11-30T17:07:14.686324+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/6ca9cf3dd308e396025ff073a3605987c3d4456ed74d12b1b5557d5be2f94031/cms-medicare-noncitizen-job-aid.txt",
+      "sha256": "6ca9cf3dd308e396025ff073a3605987c3d4456ed74d12b1b5557d5be2f94031",
+      "checkedAt": "2026-11-30T17:07:14.686324+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/cms-medicare-noncitizen-job-aid.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/44c610a96bfc512fdd474cd8f38a5afeeab23ee10e7fadf2b46348e25e6fdb7c/kff-300000.txt",
+      "sha256": "44c610a96bfc512fdd474cd8f38a5afeeab23ee10e7fadf2b46348e25e6fdb7c",
+      "checkedAt": "2026-11-30T17:07:14.686324+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-xtrends-run/research/sources/kff-300000.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-xtrends-run/blobs/3688f7b37623c25de8780ec879a85734d21511cf05303de5b174af264caf1753/medicare-gov-warning-notice.txt",
+      "sha256": "3688f7b37623c25de8780ec879a85734d21511cf05303de5b174af264caf1753",
+      "checkedAt": "2026-11-30T17:07:14.686324+00:00",
+      "refreshWhen": "Whenever primary

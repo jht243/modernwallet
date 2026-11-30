@@ -1,0 +1,266 @@
+{
+  "slug": "medicare-noncitizen-eligibility-february-2027",
+  "metaTitle": "Which Noncitizens Lose Medicare on February 1, 2027",
+  "metaDescription": "Refugees, asylees and temporary visa holders lose Medicare Feb 1, 2027. See which noncitizens stay eligible and how to send proof to Social Security.",
+  "h1": "Which Noncitizens Lose Medicare on Feb 1, 2027",
+  "subtitle": "The four immigration groups that keep Medicare under the July 2025 law and what the Social Security and pink Medicare letters ask you to do.",
+  "introText": [
+    "Refugees, asylum seekers, temporary visa holders and other noncitizens outside four eligible groups lose [Medicare](https://www.cms.gov/files/document/medicare-eligibility-rules-non-citizens.pdf) on February 1, 2027, under a law signed July 4, 2025. The groups that keep Medicare are U.S. citizens and nationals, lawful permanent residents (green card holders), Cuban-Haitian entrants and people lawfully living in the U.S. under the Compacts of Free Association (COFA). According to [KFF](https://www.kff.org/medicare/300000-medicare-beneficiaries-face-loss-of-coverage-under-new-citizenship-and-immigration-status-requirements/), the [Social Security Administration (SSA)](https://www.ssa.gov/benefits/medicare/eligibility/) sent notices in November 2026 to about 300,000 enrollees whose eligibility SSA could not confirm.",
+    "At The Modern Wallet, we built this guide from the Centers for Medicare & Medicaid Services (CMS) [job aid on noncitizen eligibility](https://www.cms.gov/files/document/medicare-eligibility-rules-non-citizens.pdf), the [Medicare.gov warning notice page](https://www.medicare.gov/medicare-disenrollment-warning-notice) and KFF, all checked on 2026-11-30. Social Security details come from search summaries of SSA's Medicare eligibility page, because that page's text would not load for us. Dates and steps may change, and the letter you receive controls what you do.",
+    "If you hold one of the four eligible statuses and got a letter from SSA or the Railroad Retirement Board (RRB), send proof of that status the way the letter explains before February 1, 2027. If your status is outside those four groups, sending documents will not restore eligibility under the law. For you, the next step is lining up other coverage."
+  ],
+  "inlineCta": {
+    "text": "Our ACA vs Medicaid comparison lays out how immigration status affects each program, for anyone planning coverage after losing Medicare on February 1, 2027.",
+    "buttonLabel": "Compare ACA and Medicaid",
+    "buttonHref": "/compare/aca-vs-medicaid/"
+  },
+  "sections": [
+    {
+      "id": "who-loses-medicare",
+      "heading": "Who Loses Medicare on February 1, 2027",
+      "content": [
+        "Under the July 2025 law, Medicare eligibility is limited to four groups, and current enrollees outside those groups lose coverage on February 1, 2027. The four groups are U.S. citizens or U.S. nationals, lawful permanent residents, Cuban-Haitian entrants, and people lawfully living in the U.S. under COFA.",
+        "The [CMS job aid](https://www.cms.gov/files/document/medicare-eligibility-rules-non-citizens.pdf) names asylum seekers, refugees and temporary visa holders as groups that are no longer eligible. [KFF](https://www.kff.org/medicare/300000-medicare-beneficiaries-face-loss-of-coverage-under-new-citizenship-and-immigration-status-requirements/) adds people with Temporary Protected Status (TPS). KFF reports that this is the first time Medicare beneficiaries have lost coverage because of a change in law.",
+        "KFF reports that SSA sent notices to about 300,000 enrollees. KFF also reports that the CMS actuary estimates 32,000 people lose coverage in 2027, and that the Congressional Budget Office (CBO) projects under 50,000 added uninsured people per year from 2027 to 2032.",
+        "CMS calls the law the Working Families Tax Cut law and says the change affects a limited number of people with Medicare. The table below sorts each status the sources name into one of two outcomes, with the next step for anyone who got a letter.",
+        "A green card holder who receives the SSA letter and does nothing ends up where an ineligible enrollee does, because CMS says people who get the letter must take action or their coverage ends February 1, 2027.",
+        "The 32,000 and under-50,000 figures are estimates from CMS and CBO as reported by KFF. This page does not produce its own count of affected people."
+      ],
+      "table": {
+        "caption": "Medicare eligibility by immigration status after February 1, 2027 (sources checked 2026-11-30)",
+        "headers": [
+          "Status",
+          "Medicare After Feb 1, 2027",
+          "Source",
+          "Next Step If You Got a Letter"
+        ],
+        "rows": [
+          [
+            "U.S. citizen or U.S. national",
+            "Eligible",
+            "CMS job aid",
+            "Send proof of citizenship as the letter explains"
+          ],
+          [
+            "Lawful permanent resident (green card holder)",
+            "Eligible",
+            "CMS job aid",
+            "Send proof of immigration status as the letter explains"
+          ],
+          [
+            "Cuban-Haitian entrant",
+            "Eligible",
+            "CMS job aid",
+            "Send proof of immigration status as the letter explains"
+          ],
+          [
+            "Lawfully living in the U.S. under COFA",
+            "Eligible",
+            "CMS job aid",
+            "Send proof of immigration status as the letter explains"
+          ],
+          [
+            "Refugee",
+            "Coverage ends",
+            "CMS job aid, KFF",
+            "Plan other coverage (see the coverage options section)"
+          ],
+          [
+            "Asylum seeker or asylee",
+            "Coverage ends",
+            "CMS job aid, KFF",
+            "Plan other coverage (see the coverage options section)"
+          ],
+          [
+            "Temporary visa holder",
+            "Coverage ends",
+            "CMS job aid",
+            "Plan other coverage (see the coverage options section)"
+          ],
+          [
+            "Temporary Protected Status (TPS) holder",
+            "Coverage ends",
+            "KFF",
+            "Plan other coverage (see the coverage options section)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-the-letters-mean",
+      "heading": "What the Social Security, RRB and Pink CMS Letters Mean",
+      "content": [
+        "Two letters go out in sequence: a letter from SSA in November 2026, or from the RRB for railroad beneficiaries, and a pink CMS letter in December 2026. The SSA or RRB letter explains how to submit documents. The pink CMS letter tells you to look for that letter and act on it.",
+        "According to the CMS job aid, SSA sends its November 2026 letter to people with Medicare who are no longer eligible under the new law or who need to confirm an eligible status. For people who might still be eligible, the letter explains how to submit documents to confirm their status. CMS states that people who get this letter must take action, or their Medicare coverage will end February 1, 2027.",
+        "CMS mails the second letter in December 2026 on pink paper to the same people who may need to confirm an eligible immigration status. The [Medicare.gov notice page](https://www.medicare.gov/medicare-disenrollment-warning-notice) says the pink notice goes out when SSA or RRB needs more information about U.S. citizenship or immigration status before confirming Medicare eligibility. RRB beneficiaries get a separate version of the pink notice.",
+        "The Medicare.gov page does not say how to submit documents. It refers readers to the separate SSA or RRB letter. Medicare.gov lists the sample notices as CMS Product No. 12238-PINK and 12238-RRB-PINK.",
+        "People who get the pink CMS letter can call 1-800-MEDICARE (1-800-633-4227) for free language assistance, according to CMS. Text telephone (TTY) users call 1-877-486-2048. KFF reports that the CMS December notices are in English and Spanish only.",
+        "None of the sources we relied on, checked 2026-11-30, confirm a separate preliminary notice and termination notice, or a response window counted in days. Work from the deadline printed in your SSA or RRB letter."
+      ],
+      "table": {
+        "caption": "The two Medicare eligibility letters, per the CMS job aid and Medicare.gov (checked 2026-11-30)",
+        "headers": [
+          "Letter",
+          "Sender",
+          "Timing",
+          "What It Says",
+          "What It Asks of You"
+        ],
+        "rows": [
+          [
+            "Social Security or RRB letter",
+            "SSA (RRB for railroad beneficiaries)",
+            "November 2026",
+            "You are no longer eligible, or you need to confirm an eligible status",
+            "Take action; if you may be eligible, submit documents as the letter explains"
+          ],
+          [
+            "Pink CMS notice",
+            "CMS",
+            "December 2026",
+            "SSA or RRB needs more information about citizenship or immigration status",
+            "Look for the SSA or RRB letter and follow it"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-to-send-proof",
+      "heading": "How to Send Proof of Eligible Status to Social Security",
+      "content": [
+        "Follow the submission steps printed in your SSA or RRB letter, because CMS says that letter explains how to submit documents. Search summaries of [SSA's Medicare eligibility page](https://www.ssa.gov/benefits/medicare/eligibility/) and [SSA's advocates news page](https://www.ssa.gov/news/en/advocates/2026-11-10.html) describe three routes and several document types. We could not load SSA's page text to confirm them, so treat the steps below as a guide and the letter as the rule."
+      ],
+      "bullets": [
+        "Find the SSA letter from November 2026, or the RRB letter if you get railroad benefits, and note the date it gives.",
+        "Gather proof of an eligible status. SSA search summaries give a U.S. passport or Certificate of Naturalization as citizenship proof, and a Permanent Resident Card (Form I-551), Form I-94 or Employment Authorization Document (EAD) Form I-766 as immigration proof.",
+        "Send the documents by a route SSA lists: Upload Documents in a my Social Security account, a call to 1-844-507-7131 in the U.S. or 855-522-6939 from outside the U.S., or a visit to a local Social Security office.",
+        "If your letter came from the RRB, use the steps in that letter, since the sources we checked do not publish RRB's submission routes.",
+        "Keep a copy of every document you send and write down the date you sent it.",
+        "Call Social Security at 1-800-772-1213 (TTY 1-800-325-0778) with questions about the letter, the number the CMS job aid lists."
+      ],
+      "orderedList": true
+    },
+    {
+      "id": "proof-who-it-helps",
+      "heading": "Who Sending Documents Helps",
+      "content": [
+        "Sending documents helps only people who hold one of the four eligible statuses. A refugee, asylee, temporary visa holder or TPS holder cannot confirm a status the law no longer covers. The coverage options section below lists what CMS names for that situation.",
+        "The SSA document examples include citizenship proof. A U.S. citizen who gets a letter follows the same steps with a U.S. passport or Certificate of Naturalization.",
+        "For general Medicare eligibility questions, CMS lists 1-800-MEDICARE (1-800-633-4227), and TTY users call 1-877-486-2048. For questions about the SSA letter itself, the CMS job aid points to SSA at 1-800-772-1213."
+      ]
+    },
+    {
+      "id": "deadlines-and-later-eligibility",
+      "heading": "Medicare Noncitizen Eligibility Deadlines and Later Enrollment",
+      "content": [
+        "February 1, 2027 is the end date that the CMS job aid, Medicare.gov and SSA search summaries all give for people whose eligibility is not confirmed. SSA search summaries add that coverage generally continues through January 31, 2027, with termination on February 1, 2027 for people found ineligible."
+      ],
+      "bullets": [
+        "July 4, 2025: the law limiting Medicare eligibility is signed (KFF).",
+        "November 2026: SSA, or the RRB for railroad beneficiaries, sends letters (CMS job aid).",
+        "December 2026: CMS mails the pink letter (CMS job aid, Medicare.gov).",
+        "January 31, 2027: coverage generally continues through this date (SSA search summary).",
+        "February 1, 2027: Medicare ends for people who are ineligible or whose eligible status is not confirmed (CMS job aid, Medicare.gov)."
+      ]
+    },
+    {
+      "id": "date-conflict-and-status-changes",
+      "heading": "Status Changes after February 1, 2027",
+      "content": [
+        "Losing Medicare on February 1, 2027 does not bar a later application if your status changes. KFF reports that a person whose status later changes to a qualifying one can enroll through a special enrollment period. SSA search summaries say the person can apply for Medicare at that point, subject to other requirements.",
+        "Neither KFF nor the SSA summaries we checked list those other requirements or the length of the special enrollment period. When your status changes, call SSA at 1-800-772-1213 and ask what applies to your application."
+      ]
+    },
+    {
+      "id": "cost-and-other-coverage",
+      "heading": "What Losing Medicare Can Cost and Other Coverage Options",
+      "content": [
+        "Losing Medicare because of immigration status does not come with a refund of Medicare payroll taxes. KFF reports that most affected noncitizens paid Medicare payroll taxes and that the law provides no refund.",
+        "Neither CMS nor KFF, in the pages we checked, publishes a dollar estimate of what losing coverage costs one person, and this page does not supply one. The [CMS job aid](https://www.cms.gov/files/document/medicare-eligibility-rules-non-citizens.pdf) lists five places to look for other coverage if you cannot confirm eligibility.",
+        "CMS's Marketplace caveat means an affected person who buys a HealthCare.gov plan pays for it without assistance. Our [ACA vs Medicaid eligibility by immigration status](/compare/aca-vs-medicaid/) comparison covers alternative coverage rules.",
+        "If you keep Medicare after sending proof, our guide to [Medicare Savings Programs](/guides/medicare-savings-programs/) covers help paying Medicare premiums."
+      ],
+      "bullets": [
+        "An employer health plan through your job or your spouse's job, if either of you is still working.",
+        "Your state's Social Services office, which can tell you whether you qualify for programs that help with health coverage costs.",
+        "HealthCare.gov, the official Affordable Care Act (ACA) Marketplace, for private health insurance. CMS notes that people who are not eligible for Medicare because of immigration status cannot get assistance to help pay for a Marketplace plan.",
+        "A community health center found through findahealthcenter.hrsa.gov, where you may get free or low-cost health or dental care.",
+        "A hospital, if you have a medical emergency. CMS says federal law requires U.S. hospitals to provide emergency medical treatment to anyone, regardless of insurance coverage or immigration status."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "If your letter says SSA could not confirm your status and you are a U.S. citizen or national, a green card holder, a Cuban-Haitian entrant or a COFA resident, send proof of that status the way your SSA or RRB letter explains before February 1, 2027. If you hold a different status, such as refugee, asylee, temporary visa holder or TPS, start planning other coverage with the options CMS lists.",
+      "This conclusion rests on the CMS job aid, Medicare.gov and KFF as checked on 2026-11-30, plus SSA search summaries. We did no testing, and we make no individual status determinations. This page addresses people enrolled in Medicare today and does not cover new Medicare applications.",
+      "Your next step on noncitizen Medicare eligibility: find your SSA or RRB letter, note its date and send the documents it asks for."
+    ],
+    "conditions": "Applies to people with current Medicare who receive an SSA or RRB letter or a pink CMS letter. Whether any one person keeps Medicare depends on SSA records and that person's own status, which this page does not decide. Dates and procedures are as published by CMS, Medicare.gov, KFF and SSA search summaries as of 2026-11-30.",
+    "whatWouldChange": "A CMS or SSA change to the February 1, 2027 end date, to the list of eligible groups or to the submission routes in the letters would change this answer, as would a court or statutory change to the July 2025 law. A change in your own status or a corrected SSA record would change your outcome."
+  },
+  "faqItems": [
+    {
+      "question": "Do green card holders lose Medicare on February 1, 2027?",
+      "answer": "No. Lawful permanent residents (green card holders) remain eligible for Medicare under the July 2025 law, according to the CMS job aid. A green card holder who gets an SSA or RRB letter has to send proof of status as the letter explains, or coverage ends February 1, 2027."
+    },
+    {
+      "question": "Do refugees and asylum seekers keep Medicare?",
+      "answer": "No. CMS names asylum seekers, refugees and temporary visa holders as groups no longer eligible, and KFF adds TPS holders. Current enrollees in those groups lose Medicare on February 1, 2027, and CMS lists employer coverage, state Social Services offices, the Marketplace, community health centers and emergency care as places to turn."
+    },
+    {
+      "question": "What is the pink Medicare letter?",
+      "answer": "It is a CMS notice printed on pink paper and mailed in December 2026 to people whose citizenship or immigration status SSA or RRB needs more information about. It tells you to look for the separate SSA or RRB letter and follow it. The Medicare.gov notice page does not explain how to submit documents."
+    },
+    {
+      "question": "What documents prove I'm eligible for Medicare?",
+      "answer": "Your SSA or RRB letter lists what to send. Search summaries of SSA's pages give examples: a U.S. passport or Certificate of Naturalization for citizenship, and a Permanent Resident Card (I-551), I-94 or EAD (I-766) for immigration status."
+    },
+    {
+      "question": "Will I get my Medicare payroll taxes back?",
+      "answer": "No. KFF reports that the law provides no refund of Medicare payroll taxes, and that most affected noncitizens paid them."
+    },
+    {
+      "question": "Can I get Medicare again if my immigration status changes?",
+      "answer": "Possibly. KFF reports that a person whose status later changes to a qualifying one can enroll through a special enrollment period. SSA search summaries say the person can apply for Medicare at that point, subject to other requirements."
+    },
+    {
+      "question": "Can I get help paying for a Marketplace plan after losing Medicare?",
+      "answer": "No, according to CMS. People who are not eligible for Medicare because of immigration status are not eligible for assistance to help pay for a Marketplace plan. CMS still lists HealthCare.gov as a place to explore private health insurance options."
+    },
+    {
+      "question": "How many people are affected by the Medicare noncitizen rule?",
+      "answer": "KFF reports that SSA sent notices to about 300,000 enrollees, while the CMS actuary estimates 32,000 people lose coverage in 2027. CBO projects under 50,000 added uninsured people per year from 2027 to 2032. The CMS job aid says the letters go both to people who are no longer eligible and to people who need to confirm an eligible status."
+    },
+    {
+      "question": "Who do I call about my Medicare eligibility letter?",
+      "answer": "Call Social Security at 1-800-772-1213 (TTY 1-800-325-0778) about an SSA letter. For Medicare eligibility rules and free language assistance with the pink letter, call 1-800-MEDICARE (1-800-633-4227), TTY 1-877-486-2048."
+    }
+  ],
+  "ctaTitle": "Plan Coverage If Medicare Ends February 1, 2027",
+  "ctaText": "Compare how immigration status affects ACA Marketplace and Medicaid eligibility before your Medicare end date.",
+  "ctaButton": "Compare ACA and Medicaid",
+  "relatedLinks": [
+    {
+      "title": "Medicare Savings Programs",
+      "description": "Help paying Medicare premiums if you keep your coverage.",
+      "href": "/guides/medicare-savings-programs/",
+      "category": "Medicare"
+    },
+    {
+      "title": "ACA vs Medicaid",
+      "description": "How immigration status affects Marketplace and Medicaid eligibility.",
+      "href": "/compare/aca-vs-medicaid/",
+      "category": "Health Coverage"
+    }
+  ],
+  "sourceNote": "Sources checked 2026-11-30: the CMS job aid 'NEW Medicare Eligibility Rules for Non-Citizens' (full PDF text), the Medicare.gov disenrollment warning notice page and KFF's analysis (page summaries), and SSA's Medicare eligibility page and advocates update (search summaries only, because ssa.gov page text was unavailable to us). Dates and procedures may change. This page is general information. It is not legal or immigration advice, and it does not determine anyone's Medicare eligibility.",
+  "pricingNote": "This page lists no premium or plan prices. No source we checked publishes a per-person cost of losing Medicare.",
+  "publishedDate": "2026-11-30",
+  "updatedDate": "2026-11-30",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-11-30",
+    "note": "The pink CMS letter arriving in December isn't the one that explains how to send documents, so don't treat it as your to-do list. If you're a green card holder or COFA resident, the Social Security or RRB letter tells you how to send proof before February 1, 2027."
+  }
+}
