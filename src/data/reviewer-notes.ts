@@ -140,6 +140,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "2026-11-30",
     note: "The $855,400 figure isn't your line if you're shopping in a high-cost county, where the 2027 limit can reach $1,283,100. Look up your county's number before you make an offer, because going over it puts you on whatever jumbo terms that lender sets.",
   },
+  "/alternatives/fundbox/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 30, 2026",
+    note: "Because Fundbox publishes no rate, the real cost of any of these lines only shows up after an application, so collect written quotes before comparing. Skip Fundbox if you need a published price up front, and skip the alternatives with a 12-month history rule if your business is newer.",
+  },
+  "/alternatives/current/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 30, 2026",
+    note: "Every bonus rate here depends on a direct deposit, and Current's 4.00% stops at $6,000, so a larger balance earns less than it looks. Skip the paid subscription apps if the monthly fee outweighs the roughly $240 a year the Current Boost can pay.",
+  },
 
 };
 

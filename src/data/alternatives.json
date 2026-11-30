@@ -6510,5 +6510,267 @@
         "href": "/compare/"
       }
     ]
+  },
+  {
+    "slug": "fundbox",
+    "product": "Fundbox",
+    "officialUrl": "https://fundbox.com/",
+    "title": "Fundbox Alternatives 2026: Pricing and Plans Compared",
+    "h1": "Fundbox Alternatives 2026: Pricing and Plans Compared",
+    "metaDescription": "Fundbox alternatives compared on published 2026 limits and fees, with draw-cost math for Bluevine, OnDeck, Headway, Amex, National Funding and Credibly.",
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "intro": "Bluevine, OnDeck, Headway Capital and American Express are the main alternatives to [Fundbox](https://fundbox.com/) with published limits and costs. Bluevine lists lines up to $250,000, OnDeck $6,000 to $200,000, Headway $5,000 to $100,000 and American Express $2,000 to $1,000,000. National Funding and Credibly list ranges too.\n\nFundbox publishes no rate or credit limit range. Its line-of-credit page lists no origination fees, so it is quote-based on price.\n\nAt The Modern Wallet, we checked each lender's own site on November 30, 2026. Three publish a usable cost: Headway assumes 3.3% monthly interest plus a 2% draw fee, OnDeck lists a 59.8% average APR, and American Express lists a monthly loan fee of 0.55% to 1.55%. We modeled all three below the table. Related reading includes our [Bluevine alternatives](/alternatives/bluevine/) page, the [business line of credit rates by lender](/roundup/business-line-of-credit-rates-by-lender/) roundup and the [business line of credit vs SBA loan](/compare/business-line-of-credit-vs-sba-loan/) comparison.\n\nRates and limits vary by applicant at every lender listed. Treat each figure as the vendor's own description, not an offer.",
+    "tableTitle": "Fundbox Alternatives by Published Terms",
+    "tableNote": "Limits and fees from each provider's own website, checked November 30, 2026. Amounts are in U.S. dollars. Rates vary by applicant.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Fundbox",
+        "pricing": "Quote-based; no public price. No origination fees; terms of 3 to 24 months chosen per draw. Soft credit pull at application, hard pull at first draw.",
+        "bestFit": "Businesses with a business checking account and 3+ months of transactions that accept a quote-based offer",
+        "subject": true
+      },
+      {
+        "product": "Bluevine",
+        "pricing": "Line of credit up to $250,000, weekly or monthly repayment. Rate not published. Business checking lists no monthly or maintenance fees.",
+        "bestFit": "Businesses with 12+ months of history and $10,000 in monthly revenue"
+      },
+      {
+        "product": "OnDeck",
+        "pricing": "Line of credit from $6,000 to $200,000, minimum $1,000 draw, 12, 18 or 24 month terms. No monthly, draw or origination fees. Average line-of-credit rate 59.8% APR (half-year to June 30, 2026); lowest rates only for the strongest applicants.",
+        "bestFit": "Businesses with 1 year in business and $100,000 in annual revenue"
+      },
+      {
+        "product": "Headway Capital",
+        "pricing": "Lines from $5,000 to $100,000. No annual or monthly fee; 2% draw fee in most states. Calculator assumes 3.3% monthly interest.",
+        "bestFit": "Newer businesses with 6 months of history and $50,000 in annual revenue"
+      },
+      {
+        "product": "American Express Business Line of Credit",
+        "pricing": "Lines from $2,000 to $1,000,000 (new lines limited to $250,000). Monthly loan fee 0.55% to 1.55%. No origination or annual fee. 6 to 24 month terms.",
+        "bestFit": "Businesses with $3,000 in monthly revenue that want a disclosed monthly fee"
+      },
+      {
+        "product": "National Funding",
+        "pricing": "Working capital loans from $6,000 to $500,000, 4 to 24 months. Equipment financing 2 to 5 years. Rates not published.",
+        "bestFit": "Businesses that need equipment financing or short working capital terms"
+      },
+      {
+        "product": "Credibly",
+        "pricing": "Funding from $5,000 to $600,000. Factor rates as low as 1.11, quoted per applicant; best rates for strong credit.",
+        "bestFit": "Businesses with $15,000+ in monthly revenue that accept factor-rate pricing"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose a Fundbox Alternative",
+      "body": "In our internal cost analysis, we modeled one month of cost on a draw at three sizes. Inputs: Headway's calculator assumptions of 3.3% monthly interest and a 2% draw fee, OnDeck's 59.8% average APR divided by 12 (4.98% a month, an average, not a quote), and American Express's 0.55% to 1.55% monthly loan fee. The model charges the rate on the full draw and ignores principal paydown.\n\n| Draw | Headway (interest + 2% fee) | OnDeck (average APR) | American Express (low to high) |\n| --- | --- | --- | --- |\n| $5,000 | $265 | $249.17 | $27.50 to $77.50 |\n| $15,000 | $795 | $747.50 | $82.50 to $232.50 |\n| $30,000 | $1,590 | $1,495 | $165 to $465 |\n\nAt $15,000, Headway's modeled month costs $562.50 more than American Express at the top of its range. Headway's 2% fee is not charged in Colorado, Georgia, Indiana, New Jersey or Oklahoma. Credibly's 1.11 factor rate on $50,000 repays $55,500, per its own example.\n\nBreak-even counterexample: over six months on a full-balance basis, Headway costs 6 times its monthly rate plus 2%, and American Express at 1.55% costs 9.3%. They match at a Headway monthly rate of about 1.22%. Any Headway quote below that beats the top of the American Express range on this model. A quote at the 3.3% assumption does not.\n\nFundbox, Bluevine and National Funding publish no rate, so ask each for a written quote. Fundbox, OnDeck and Headway all say applying uses a soft credit pull."
+    },
+    "alternatives": [
+      {
+        "heading": "Bluevine Pricing, Plans and Fit",
+        "body": "Bluevine lists a business line of credit up to $250,000 and says approved applicants are offered either a weekly or a monthly repayment plan. Eligibility on its page includes 12 or more months in business and about $10,000 in monthly revenue, or $120,000 a year. Bluevine says it verifies eligibility when you apply and each month after, and a connected bank account makes that easier than uploading three months of statements.\n\nBluevine's page says its rates are attractive but publishes no number, and it notes that additional fees apply and that rates, limits and terms vary with creditworthiness. Its business checking product lists no monthly or maintenance fees, which is a separate cost line from the credit line. Bluevine also lists a term loan up to $500,000 through lending partners.\n\nBluevine fits established businesses that want a larger published ceiling than Fundbox and can accept that the price is revealed only after an application. It falls short of Fundbox on one point: Bluevine's 12-month history requirement is longer than the 3 months of bank transactions Fundbox's FAQ asks for. See our [Bluevine alternatives](/alternatives/bluevine/) page for the reverse comparison."
+      },
+      {
+        "heading": "OnDeck Pricing, Plans and Fit",
+        "body": "OnDeck lists a business line of credit from $6,000 to $200,000, with every line requiring a minimum draw of $1,000 at origination. Repayment terms are 12, 18 or 24 months. Its stated minimums are 1 year in business, a business checking account, $100,000 in annual revenue and a 625 personal FICO score. OnDeck says applying uses a soft credit check and does not affect your score.\n\nOn cost, OnDeck says interest is charged only on the amount you draw, with no monthly, draw or origination fees. Late and returned-payment fees are set in the line agreement. OnDeck lists an average line-of-credit rate of 59.8% APR for the half-year ending June 30, 2026, and says the lowest rates go only to the strongest applicants. Your own rate can differ. OnDeck also lists Instant Funding for draws of $1,000 to $10,000, limited to one request a day.\n\nOnDeck fits businesses that clear the revenue and credit minimums and want a fixed 12 to 24 month schedule. It falls short of Fundbox for businesses under a year old or under $100,000 in annual revenue, since Fundbox lists only a business checking account with 3 months of transactions."
+      },
+      {
+        "heading": "Headway Capital Pricing, Plans and Fit",
+        "body": "Headway lists credit lines from $5,000 to $100,000 for businesses open at least six months with at least $50,000 in annual revenue, in a list of eligible states. It says interest does not compound and that there is no annual or monthly service fee. Draws may carry a 2% draw fee depending on the state, and you can repay your balance at any time without an additional fee.\n\nHeadway is also the one lender here with a worked cost example. Its calculator assumes a 3.3% monthly interest rate and a 2% draw fee, and says the actual rate and limit vary by application.\n\nHeadway fits newer businesses, since its 6 months in business and $50,000 annual revenue minimums are lower than OnDeck's and Bluevine's. It falls short on price transparency only in the sense that the 3.3% figure is a calculator assumption, not an offer, so a real quote may differ."
+      },
+      {
+        "heading": "American Express Business Line of Credit Pricing, Plans and Fit",
+        "body": "American Express lists Business Line of Credit sizes from $2,000 to $1,000,000, with new lines limited to $250,000 and increases of up to $1,000,000 available to eligible customers after the line is open. Each draw becomes its own installment loan with a 6, 12, 18 or 24 month term. Applicants need recent average monthly revenue of at least $3,000.\n\nThe fee structure is the clearest in this table. American Express says monthly loan fees range from 0.55% to 1.55% of principal, are disclosed before you accept a loan, and that there are no origination fees or annual fee. Each month you are billed a portion of principal plus the loan fee, and a first invoice can arrive as early as 21 days or as late as 51 days after disbursement.\n\nAmerican Express fits businesses that want to see a monthly fee percentage before borrowing. It falls short of Fundbox on speed if you need money in a day, since Fundbox's FAQ says funds should arrive within 2 business days of approval and the Amex page describes an invoice cycle rather than a funding time."
+      },
+      {
+        "heading": "National Funding Pricing, Plans and Fit",
+        "body": "National Funding lists funding from $6,000 to $500,000 across several products. Its equipment financing is remitted monthly with terms of 2 to 5 years, and its working capital loans can be remitted daily or weekly with terms from 4 months up to 24 months. The page also notes that some equipment and software purchases may qualify for the Section 179 deduction of up to $2,560,000, depending on circumstances.\n\nNational Funding publishes no rates or fees on the pages we read, so cost cannot be modeled. Daily or weekly remittance is a cash-flow factor to weigh: payments come out more often, in smaller amounts, than a single monthly bill.\n\nNational Funding fits businesses buying equipment or software that want a multi-year term the other lenders here do not list, and businesses comfortable with daily or weekly remittance. It falls short of Fundbox where a revolving line is the goal, since its headline products are loans and financing for specific purchases."
+      },
+      {
+        "heading": "Credibly Pricing, Plans and Fit",
+        "body": "Credibly lists funding from $5,000 to $600,000 and a minimum of about $15,000 in monthly revenue, based on a three-month average of deposits and the most recent month. Its page says factor rates are included in your daily estimate to simplify remittances and that the best factor rates go to merchants with excellent credit and financial strength.\n\nA factor rate is a fixed multiplier applied to the amount advanced, so a published number would show the total payback directly. Credibly lists factor rates as low as 1.11, and its own example shows $50,000 at a 1.11 factor rate repaying $55,500. Most applicants will be quoted a higher factor, and rates and terms can change without notice.\n\nCredibly fits businesses with steady deposits that want a high ceiling and accept a daily estimate. It falls short of Fundbox for businesses below $15,000 a month in deposits,."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Fundbox Is Still the Better Fit",
+      "body": "Fundbox lists a short entry requirement: a business checking account with at least 3 months of transactions, against 6 to 12 months of business history at Headway, OnDeck and Bluevine. Its FAQ says applicants generally know within minutes, and up to 24 hours in some cases, and that funds arrive within 2 business days of approval. It uses a soft credit pull at application and a hard pull only at the first draw.\n\nFundbox also says it reports to the Small Business Financial Exchange, which shares data with Experian, Equifax and Dun and Bradstreet. Businesses building a business credit file may value that. Fundbox lists a broad product range, including a line of credit, term loan, invoice financing and a business card.\n\nWhere a business is newer than the other lenders' stated minimums, Fundbox's published bar is lower. The trade is that no rate is published, so the cost is known only after approval. Fundbox does list no origination fees and a fee waiver on early payoff."
+    },
+    "verdict": "All six alternatives publish a limit range, and three publish a cost input: Headway's 3.3% monthly assumption with a 2% draw fee, OnDeck's 59.8% average APR and American Express's 0.55% to 1.55% monthly fee. Credibly lists factor rates as low as 1.11. Fundbox, Bluevine and National Funding publish no rate, so request written quotes. Fundbox lists a shorter history requirement than Bluevine, OnDeck or Headway. Compare the quotes against the table before moving.",
+    "faqs": [
+      {
+        "question": "What is the best alternative to Fundbox?",
+        "answer": "That depends on your history and revenue. All six alternatives publish a credit limit range, with minimums from $3,000 in monthly revenue to $100,000 in annual revenue. Headway, OnDeck, American Express and Credibly also publish a cost input. Request quotes from the ones you qualify for."
+      },
+      {
+        "question": "How much does Fundbox cost?",
+        "answer": "Fundbox publishes no rate or credit limit range, so it is quote-based. Its line-of-credit page lists no origination fees, and its FAQ says a hard credit pull happens at your first draw."
+      },
+      {
+        "question": "Does Headway charge a fee to draw funds?",
+        "answer": "Headway says draws may carry a 2% draw fee depending on the state, with no fee in Colorado, Georgia, Indiana, New Jersey and Oklahoma. It lists no annual or monthly service fee."
+      },
+      {
+        "question": "What does the American Express business line of credit cost?",
+        "answer": "American Express lists a monthly loan fee of 0.55% to 1.55% of principal, with no origination fee or annual fee. The fee is shown before you accept each loan."
+      },
+      {
+        "question": "Do these lenders pull my credit when I apply?",
+        "answer": "Fundbox, OnDeck and Headway each say applying uses a soft credit check that should not affect your score. Fundbox adds that a hard pull happens at the first draw. Check the other lenders' application terms before applying."
+      }
+    ],
+    "related": [
+      {
+        "label": "Bluevine Alternatives",
+        "href": "/alternatives/bluevine/"
+      },
+      {
+        "label": "Business Line of Credit Rates by Lender",
+        "href": "/roundup/business-line-of-credit-rates-by-lender/"
+      },
+      {
+        "label": "Business Line of Credit vs SBA Loan",
+        "href": "/compare/business-line-of-credit-vs-sba-loan/"
+      },
+      {
+        "label": "All Comparisons",
+        "href": "/compare/"
+      }
+    ]
+  },
+  {
+    "slug": "current",
+    "product": "Current",
+    "officialUrl": "https://current.com/",
+    "title": "Current Alternatives 2026: Pricing and Plans Compared",
+    "h1": "Current Alternatives 2026: Pricing and Plans Compared",
+    "metaDescription": "Current alternatives compared on published 2026 APYs, advance limits and fees for Varo, SoFi, Dave, MoneyLion, Cash App and Albert.",
+    "published": "2026-11-30",
+    "updated": "2026-11-30",
+    "intro": "Cash App, Varo and SoFi are the lowest-fee alternatives to [Current](https://current.com/) in this table. Cash App lists no monthly fees, and Varo and SoFi list none for their savings accounts on the pages we read.\n\nDave lists up to $5 a month plus a per-advance fee, MoneyLion $9.99 a month unless you receive $500 in eligible direct deposits, and Albert $19.99 to $39.99 a month for its subscription tiers. Current lists a Savings Pod Boost of 4.00% on the first $2,000 per pod, up to $6,000, with a qualifying $200 direct deposit, and a Paycheck Advance of up to $1,000.\n\nAt The Modern Wallet, we checked each app's own site on November 30, 2026 and modeled savings interest at three balances below the table. Related reading includes our [Dave alternatives](/alternatives/dave/) and [Albert alternatives](/alternatives/albert/) pages, the [checking vs savings account](/compare/checking-vs-savings-account/) comparison and our [comparisons hub](/compare/).\n\nRates are variable and most bonus rates need a direct deposit, so each is written as the vendor publishes it.",
+    "tableTitle": "Current Alternatives by Published Terms",
+    "tableNote": "Fees and rates from each provider's own website, checked November 30, 2026. Rates are variable and subject to change. Amounts are in U.S. dollars.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Current",
+        "pricing": "Savings Pod Boost: 4.00% with a qualifying $200+ direct deposit, 0.25% without, on the first $2,000 per pod up to $6,000 total; 0.00% above (rate as disclosed by Current, effective August 1, 2023, variable). Paycheck Advance up to $1,000. Out-of-network ATM $2.50, cash deposit $3.50. No minimum balance, annual or in-network ATM fees.",
+        "bestFit": "Direct deposit users who want a savings bonus and an advance in one app",
+        "subject": true
+      },
+      {
+        "product": "Varo",
+        "pricing": "Up to 3.75% APY on balances up to $5,000 with $800+ in direct deposits and a positive month-end balance; 1.00% on everything else (as of October 5, 2026). Line of Credit $600 to $2,000 with a flat fee of $60 to $400 per advance, no interest. No overdraft or minimum balance fees.",
+        "bestFit": "Direct deposit users who want a higher advance limit"
+      },
+      {
+        "product": "SoFi",
+        "pricing": "Up to 4.40% APY: 3.30% base plus a 1.10% boost for new members, up to six months, with eligible direct deposit or qualifying deposits (as of October 20, 2026). No minimum balance requirement.",
+        "bestFit": "Savers with larger balances who can set up direct deposit"
+      },
+      {
+        "product": "Dave",
+        "pricing": "ExtraCash advance up to $500 with an overdraft fee of the greater of $5 or 5%; no interest or late fees. Up to $5 monthly membership fee. Optional 1.5% fee for external debit card transfers.",
+        "bestFit": "Smaller advances at a published monthly fee"
+      },
+      {
+        "product": "MoneyLion",
+        "pricing": "Instacash up to $500. One membership $9.99 a month, or $0 with $500+ in eligible direct deposits in the prior 30 days. Expedited delivery requires a Turbo Fee.",
+        "bestFit": "Users who want advances, banking and investing under one membership"
+      },
+      {
+        "product": "Cash App",
+        "pricing": "No monthly fees. Up to 3.5% savings interest. Borrow up to $500 with no credit check. Free overdraft coverage up to $200. Free withdrawals at 40,000 in-network ATMs.",
+        "bestFit": "Users who want a no-monthly-fee app for payments and banking"
+      },
+      {
+        "product": "Albert",
+        "pricing": "Instant Advance $25 to $1,000, no subscription required, no late fees or interest. Instant Line of Credit with draw fees. Subscription plans $19.99 to $39.99 a month cover savings and Genius features; 30-day trial.",
+        "bestFit": "Users who want automated saving and budgeting at a monthly subscription"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose a Current Alternative",
+      "body": "In our internal cost analysis, we modeled one year of savings interest at three balances, with each direct-deposit requirement met. It is simple interest, rates are variable, and Current pays its Boost only on the first $2,000 of each of up to three pods, so $6,000 is its cap. Varo pays 3.75% on the first $5,000 and 1.00% on the rest. SoFi's 4.40% is for new members for up to six months, so its blended year is six months at 4.40% and six at 3.30%, or 3.85%.\n\n| Balance | Current | SoFi (3.30% base) | SoFi (blended 3.85%) | Varo |\n| --- | --- | --- | --- | --- |\n| $2,000 | $80 | $66 | $77 | $75 |\n| $6,000 | $240 | $198 | $231 | $197.50 |\n| $20,000 | $240 | $660 | $770 | $337.50 |\n\nAt $20,000, Current trails Varo by $97.50 and SoFi's base rate by $420. Cash App's 3.5% and Albert's savings rate depend on conditions we did not model.\n\nBreak-even counterexample: Current's 4.00% beats SoFi's 3.30% base rate at low balances, but its cap flips the order. SoFi's base rate passes Current's $240 maximum at about $7,273, and its blended rate at about $6,234. Fees move the answer too: Dave's membership is $60 a year, MoneyLion's is $119.88 unless waived, and Albert's tiers are $239.88 to $479.88, which can exceed the whole $240 Boost.\n\nConfirm your paycheck counts as a direct deposit at each app, since every bonus rate depends on one. Current says it is a financial technology company, not an FDIC-insured bank."
+    },
+    "alternatives": [
+      {
+        "heading": "Varo Pricing, Plans and Fit",
+        "body": "Varo lists up to 3.75% APY on balances up to $5,000 in its savings account. Qualifying means receiving direct deposits totaling $800 or more in a month and ending the month with a positive balance; and says everything above $5,000 earns 1.00% APY; without the deposit the page lists 1.00% APY, as of October 5, 2026. The page also lists no in-network ATM fees, no minimum balance fees, no overdraft fees and fee-free cash deposits at participating retail locations, with a $20 to $500 deposit range per transaction at CVS.\n\nVaro lists a Line of Credit of $600 to $2,000 with a flat fee of $60 to $400 per advance and no interest, the highest limit in this table, though the limit depends on the individual. Its smaller Varo Advance starts at $20 to $250 with its own fees. Its page notes a fee may apply when depositing cash at other retail locations.\n\nVaro fits direct deposit users who want a larger advance ceiling than Current's $1,000. It falls short of Current on advance cost, since a $60 to $400 flat fee applies, and for savers whose paycheck is under $800 a month, since Current's boost qualification is a $200 deposit over a 35-day period."
+      },
+      {
+        "heading": "SoFi Pricing, Plans and Fit",
+        "body": "SoFi lists a 3.30% APY on savings balances for members with eligible direct deposit, and says new members can earn up to 4.40% APY with a limited-time 1.10% APY boost lasting up to six months, with rates current as of October 20, 2026. The boost needs Eligible Direct Deposit or $5,000 in qualifying deposits every 31 days, and reverts to the standard rate if the condition lapses. SoFi lists no minimum balance requirement, and says fees may reduce earnings.\n\nUnlike Current, the SoFi page we read describes no balance cap on the rate, so on this model the interest scales with the balance. The boost is for new members only, so the 3.30% figure is the longer-term rate.\n\nSoFi fits savers with balances above $6,000, where Current's published cap leaves higher balances at 0.00%. It falls short of Current if you want an advance in the same app, since the SoFi banking page we read describes no paycheck advance."
+      },
+      {
+        "heading": "Dave Pricing, Plans and Fit",
+        "body": "Dave lists ExtraCash advances of up to $500, with no interest or late fees, and says few members qualify for the full $500. It also lists an overdraft fee equal to the greater of $5 or 5% of the advance, a monthly membership fee of up to $5, and an optional 1.5% fee for transfers to an external debit card. Dave Checking is FDIC-insured up to $250,000 through Coastal Community Bank, Member FDIC.\n\nAt $5 a month, Dave's membership is $60 a year, before the per-advance fee. Current lists a free Paycheck Advance within 3 days and a fee for instant delivery, shown in the app at the time of the request.\n\nDave fits users who want a smaller advance at a fixed published fee and want FDIC-insured checking through a partner bank. It falls short of Current on advance size, $500 against $1,000. See our [Dave alternatives](/alternatives/dave/) page for the reverse comparison."
+      },
+      {
+        "heading": "MoneyLion Pricing, Plans and Fit",
+        "body": "MoneyLion lists Instacash advances up to $500, with expedited delivery requiring a Turbo Fee. Its One membership costs $9.99 a month, or $0 a month if you receive at least $500 in eligible direct deposits into a MoneyLion Spend account during the previous 30 days. A separate WOW membership costs $9.99 a month, $54.90 for six months or $99.99 for a year.\n\nMoneyLion also lists cash back of $0.01 per dollar on qualified purchases, up to $30 a month, a variable-APY savings account, Credit Builder Plus and managed investing with a monthly fee of $1, $3 or $5 by balance tier. Borrowing of up to $100,000 is listed as a loan product.\n\nMoneyLion fits users who want banking, advances, credit building and investing under one membership and can meet the $500 direct deposit threshold. It falls short of Current for those who want a no-fee advance option, since MoneyLion's advance carries a Turbo Fee for fast delivery and a membership structure that Current's page does not list."
+      },
+      {
+        "heading": "Cash App Pricing, Plans and Fit",
+        "body": "Cash App lists no hidden or monthly fees, free sending of money, up to 3.5% savings interest, free overdraft coverage up to $200, and a Borrow feature up to $500 with no credit check. It also lists free withdrawals from 40,000 in-network ATMs, commission-free stock buying and free tax filing.\n\nCash App is a payments-first app, so its banking features sit alongside peer-to-peer transfers. Higher Borrow limits and the savings rate depend on account activity that the page describes only in general terms, so the headline numbers are maximums.\n\nCash App fits users who want a no-monthly-fee app for payments with some banking features. It falls short of Current on advance size, $500 against $1,000, and its overdraft coverage tops out at $200."
+      },
+      {
+        "heading": "Albert Pricing, Plans and Fit",
+        "body": "Albert lists Instant Advance of $25 to $1,000 with no late fees or interest, and says no subscription is required for it. It also lists an Instant Line of Credit with draw fees. Its subscription plans run $19.99 to $39.99 a month, with a 30-day trial before the first charge, auto-renewal until canceled and cancellation in the app. Its High Yield Savings account requires an eligible subscription tier, and its Genius feature moves small amounts into savings automatically. Albert's page also lists up to $1 million of identity theft insurance.\n\nAlbert's subscription is the highest recurring fee here, $239.88 to $479.88 a year, which can exceed the $240 maximum annual Current Boost. It pays for the savings and Genius features, not the advance. Its page states Genius is an AI-powered assistant, not a financial advisor, and may make mistakes.\n\nAlbert fits users who want automated saving and guidance and are willing to pay a monthly subscription for it. It falls short of Current for anyone choosing a savings account mainly on cost. See our [Albert alternatives](/alternatives/albert/) page for the reverse comparison."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Current Is Still the Better Fit",
+      "body": "Current's page lists a 4.00% Savings Pod rate, disclosed as effective August 1, 2023 and variable, on the first $2,000 of each of up to three pods, so a saver holding $6,000 or less earns $240 a year with a $200 direct deposit, against $198 at SoFi's 3.30% base rate. It lists no minimum balance, annual or in-network ATM fees, and 40,000 or more fee-free in-network ATMs.\n\nCurrent also lists fee-free overdraft once you receive a qualifying direct deposit of $200 or more, and a Paycheck Advance of up to $1,000 that is free within 3 days. Its qualification bar of $200 is lower than Varo's $800 or MoneyLion's $500.\n\nThe caveats are listed on Current's own pages: it is a financial technology company, not an FDIC-insured bank, with FDIC insurance through partner banks. Out-of-network ATM use costs $2.50 and cash deposits cost $3.50."
+    },
+    "verdict": "Current lists a 4.00% savings bonus on up to $6,000, a Paycheck Advance up to $1,000 and a $200 direct deposit bar. SoFi's base rate overtakes Current's $240 maximum at about $7,273, and Varo's remainder rate puts it ahead at $20,000. Dave charges a per-advance fee plus up to $5 a month, MoneyLion $9.99 unless waived, and Albert's subscription is separate from its advance. Check your direct deposit and balance against the table before moving.",
+    "faqs": [
+      {
+        "question": "What is the best alternative to Current?",
+        "answer": "It depends on balance and borrowing needs. SoFi lists up to 4.40% APY for new members for up to six months, Varo lists up to 3.75% APY on $5,000, and Cash App lists no monthly fees. Each bonus rate needs a direct deposit, so compare them to your own paycheck."
+      },
+      {
+        "question": "How much can I earn on Current's savings pods?",
+        "answer": "Current lists a 4.00% annual bonus on the first $2,000 in each of up to three Savings Pods, up to $6,000 total, with a qualifying direct deposit of $200 or more. Without it the rate is 0.25%. Balances above $6,000 earn 0.00%."
+      },
+      {
+        "question": "How big is Current's Paycheck Advance?",
+        "answer": "Current lists advances up to $1,000 for eligible customers who receive payroll deposits of $200 or more. The advance arrives within 3 days at no fee, or instantly for a fee shown in the app."
+      },
+      {
+        "question": "Do Dave and MoneyLion charge monthly fees?",
+        "answer": "Dave lists a membership fee of up to $5 a month plus an overdraft fee on each ExtraCash advance. MoneyLion lists $9.99 a month for its One membership, or $0 with at least $500 in eligible direct deposits in the previous 30 days."
+      },
+      {
+        "question": "Is Current an FDIC-insured bank?",
+        "answer": "No. Current says it is a financial technology company, not an FDIC-insured bank, and that FDIC insurance up to $250,000 is available through its partner banks."
+      }
+    ],
+    "related": [
+      {
+        "label": "Dave Alternatives",
+        "href": "/alternatives/dave/"
+      },
+      {
+        "label": "Albert Alternatives",
+        "href": "/alternatives/albert/"
+      },
+      {
+        "label": "Checking vs Savings Account",
+        "href": "/compare/checking-vs-savings-account/"
+      },
+      {
+        "label": "All Comparisons",
+        "href": "/compare/"
+      }
+    ]
   }
 ]

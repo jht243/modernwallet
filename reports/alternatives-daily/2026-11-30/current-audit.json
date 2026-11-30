@@ -1,0 +1,62 @@
+{
+  "reviewer": "audit-subagent",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "id": "F1",
+      "quote": "SoFi | Up to 4.40% APY: 3.30% base plus a limited-time 1.10% boost ... / SoFi $88 boosted or $66 base ... SoFi $880 boosted or $660 base ... During SoFi's 4.40% boost the crossover is about $5,455. / SoFi's boosted rate earns more than Current's at every balance modeled.",
+      "problem": "Model contradicts the source. sofi.com/banking promotion terms: the 1.10% boost is for NEW SoFi Checking and Savings members only, runs up to six months, needs Eligible Direct Deposit or $5,000 in qualifying deposits every 31 days, and applies to one savings account. The page models 4.40% for a full year, so the boosted figures ($88 / $264 / $880) and the $5,455 crossover overstate a 12-month result. The six-month limit and new-member condition are not stated anywhere on the page.",
+      "fix": "State 'new members only, up to six months' in the SoFi row, section, chooseSection and FAQ 1. Either label the boosted column 'first six months only' (half-year figures: $44 / $132 / $440) or model a blended year (6 months at 4.40% + 6 at 3.30% = 3.85%: $77 / $231 / $770; crossover with Current's $240 cap about $6,234). Rewrite the 'every balance modeled' sentence accordingly.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F2",
+      "quote": "Varo $75 ... Varo $187.50 on the first $5,000 ... Current $240 (balance above $6,000 earns 0.00%), SoFi $880 boosted or $660 base, Varo $187.50 on the first $5,000.",
+      "problem": "Math replay fails against the source. varomoney.com says 'qualify for up to 3.75% APY on up to $5,000 and earn 1.00% APY on everything else' (1.00% is also in the table row). The model drops the 1.00% on the remainder: Varo at $6,000 is $187.50 + $10 = $197.50 and at $20,000 is $187.50 + $150 = $337.50. At $20,000 Varo ($337.50) beats Current's $240 cap, which the page never says, while it states Current trails SoFi only.",
+      "fix": "Recompute Varo as $75 / $197.50 / $337.50, show the 1.00% remainder assumption, and add that at $20,000 Current trails Varo by $97.50. Check the Varo section's 'falls short' sentence for the same omission.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F3",
+      "quote": "Dave | ExtraCash advance up to $500; no interest or late fees. Up to $5 monthly membership fee. Optional fee on external debit card transfers.",
+      "problem": "Published fee omitted. dave.com footnote 1: ExtraCash is 'with an overdraft fee equal to the greater of $5 or 5%' and the optional external debit card transfer fee is 1.5%. The page states neither, and the comparison to Current's free advance and the $60 a year fee total ignore the per-advance fee.",
+      "fix": "Table cell and Dave section: 'ExtraCash $25 to $500; overdraft fee of the greater of $5 or 5% of the advance; up to $5 monthly membership; optional 1.5% fee for external debit card transfers; no interest or late fees.' Add the fee to the verdict's $60-a-year figure context.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F4",
+      "quote": "Albert | Subscription plans $19.99 to $39.99 a month ... / Dave, MoneyLion and Albert charge for their advance features. / Albert is the highest-fee app here: $239.88 to $479.88 a year",
+      "problem": "Wrong claim. albert.com footnotes: 'An Albert subscription is not required to use Instant Advance' (limits $25 to $1,000, no late fees or interest), and the Instant Line of Credit needs no subscription ('Draw fees apply'). Subscription tiers are for savings, Genius and other features. Tying Albert's advance to the $239.88-$479.88 yearly cost, and omitting that Albert advances reach $1,000, is incorrect for the advance comparison against Current.",
+      "fix": "Add Albert's $25-$1,000 Instant Advance (no subscription, no late fees or interest) and Instant Line of Credit (draw fees apply) to the row and section. Reword the 'Four checks' bullet to 'Dave and MoneyLion charge for their advance features' and the verdict/FAQ so the Albert subscription is described as a cost of its savings and Genius features, not of advances.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F5",
+      "quote": "Current lists a Savings Pod rate of up to 4.00% on the first $2,000 per pod ... / Current pays its Boost rate only on the first $2,000 of each of up to three Savings Pods",
+      "problem": "Dating omission. current.com's Savings Pods disclosure says 'The disclosed rate is effective as of August 1, 2023' and that the Boost rate is variable and may change at any time. The page presents 4.00% as current without that date while giving Varo and SoFi their October 2026 dates. Other Current numbers ($200 deposit, 35 days, $2.50 ATM, $3.50 cash deposit, up to $1,000 advance) match.",
+      "fix": "Add 'Boost rate as disclosed by Current, effective August 1, 2023, variable' to the Current row and the 'When Current Is Still the Better Fit' paragraph (rule: rates that change are written as the vendor publishes them with the date).",
+      "hard_blocker": false
+    },
+    {
+      "id": "F6",
+      "quote": "Varo lists a borrowing limit of up to $2,000, the highest advance limit in this table",
+      "problem": "Fee omitted next to a headline limit. varomoney.com: Varo Line of Credit loans $600 to $2,000 with 'a flat fee of $60 to $400' per advance, no interest; Varo Advance starts at $20-$250 with fees $1.60-$120. The row 'Borrow up to $2,000. No overdraft or minimum balance fees.' reads as fee-free borrowing.",
+      "fix": "Add 'Line of Credit $600 to $2,000 with a flat fee of $60 to $400 per advance, no interest; $3.50 out-of-network ATM fee' to the Varo row/section.",
+      "hard_blocker": false
+    },
+    {
+      "id": "F7",
+      "quote": "Varo, SoFi, Dave, MoneyLion, Cash App and Albert are six alternatives to Current, and they split on what they charge: ... (first sentence, 60 words)",
+      "problem": "weak-opener (hard gate): the first body sentence is a 60-word clause stack listing four fee amounts; the answer needs a second read.",
+      "fix": "Open with a short answer ('Cash App, Varo and SoFi are the lowest-fee alternatives to Current.' style, supported by the table) then put the fee list in the following sentence(s).",
+      "hard_blocker": true
+    },
+    {
+      "id": "F8",
+      "quote": "chooseSection: '- $2,000 saved: Current $80, SoFi $88 boosted or $66 base, Varo $75.' (bullet list; page has one <table>)",
+      "problem": "Page rule 5(b)/adapter require a Markdown scenario table below the comparison table; the three scenarios are bullets and the rendered page has only one <table>. The section is 389 words against the 180-250 target. Current's own figures replay correctly ($80 / $240 / $240; SoFi base crossover 240/0.033 = $7,273; boost crossover $5,455 is invalid per F1).",
+      "fix": "Convert the scenarios to a GFM pipe table (rows = $2,000 / $6,000 / $20,000; columns = Current, SoFi base, SoFi boost (6 months), Varo) after fixing F1 and F2, and cut the prose to about 250 words by moving the fee-total sentence to the verdict.",
+      "hard_blocker": true
+    }
+  ]
+}

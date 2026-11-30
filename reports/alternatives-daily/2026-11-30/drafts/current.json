@@ -1,0 +1,131 @@
+{
+ "slug": "current",
+ "product": "Current",
+ "officialUrl": "https://current.com/",
+ "title": "Current Alternatives 2026: Pricing and Plans Compared",
+ "h1": "Current Alternatives 2026: Pricing and Plans Compared",
+ "metaDescription": "Current alternatives compared on published 2026 APYs, advance limits and fees for Varo, SoFi, Dave, MoneyLion, Cash App and Albert.",
+ "published": "2026-11-30",
+ "updated": "2026-11-30",
+ "intro": "Varo, SoFi, Dave, MoneyLion, Cash App and Albert are six alternatives to [Current](https://current.com/), and they split on what they charge: Cash App lists no monthly fees, Dave lists up to $5 a month for its advance features, MoneyLion lists $9.99 a month unless you receive at least $500 in eligible direct deposits, and Albert lists $19.99 to $39.99 a month. Current lists a Savings Pod rate of up to 4.00% on the first $2,000 per pod, up to $6,000 in total, when you receive a qualifying direct deposit of $200 or more, and a Paycheck Advance of up to $1,000.\n\nAt The Modern Wallet, we checked each app's own site on November 30, 2026 and modeled savings interest at three balances in the section below the table. For related reading, see our [Dave alternatives](/alternatives/dave/) and [Albert alternatives](/alternatives/albert/) pages, the [checking vs savings account](/compare/checking-vs-savings-account/) comparison and the full list on our [comparisons hub](/compare/).\n\nRates are variable and most of the bonus rates below require a direct deposit, so each is written as the vendor publishes it.",
+ "tableTitle": "Current Alternatives by Published Terms",
+ "tableNote": "Fees and rates from each provider's own website, checked November 30, 2026. Rates are variable and subject to change. Amounts are in U.S. dollars.",
+ "tableColumns": [
+  "Product",
+  "Fees and pricing",
+  "Best fit"
+ ],
+ "rows": [
+  {
+   "product": "Current",
+   "pricing": "Savings Pod Boost: 4.00% with a qualifying $200+ direct deposit, 0.25% without, on the first $2,000 per pod up to $6,000 total; 0.00% above. Paycheck Advance up to $1,000. Out-of-network ATM $2.50, cash deposit $3.50. No minimum balance, annual or in-network ATM fees.",
+   "bestFit": "Direct deposit users who want a savings bonus and an advance in one app",
+   "subject": true
+  },
+  {
+   "product": "Varo",
+   "pricing": "Up to 3.75% APY on balances up to $5,000 with $800+ in direct deposits and a positive month-end balance; 1.00% otherwise (as of October 5, 2026). Borrow up to $2,000. No overdraft or minimum balance fees.",
+   "bestFit": "Direct deposit users who want a higher advance limit"
+  },
+  {
+   "product": "SoFi",
+   "pricing": "Up to 4.40% APY: 3.30% base plus a limited-time 1.10% boost with eligible direct deposit or qualifying deposits (as of October 20, 2026). No minimum balance requirement.",
+   "bestFit": "Savers with larger balances who can set up direct deposit"
+  },
+  {
+   "product": "Dave",
+   "pricing": "ExtraCash advance up to $500; no interest or late fees. Up to $5 monthly membership fee. Optional fee on external debit card transfers.",
+   "bestFit": "Smaller advances at a published monthly fee"
+  },
+  {
+   "product": "MoneyLion",
+   "pricing": "Instacash up to $500. One membership $9.99 a month, or $0 with $500+ in eligible direct deposits in the prior 30 days. Expedited delivery requires a Turbo Fee.",
+   "bestFit": "Users who want advances, banking and investing under one membership"
+  },
+  {
+   "product": "Cash App",
+   "pricing": "No monthly fees. Up to 3.5% savings interest. Borrow up to $500 with no credit check. Free overdraft coverage up to $200. Free withdrawals at 40,000 in-network ATMs.",
+   "bestFit": "Users who want a no-monthly-fee app for payments and banking"
+  },
+  {
+   "product": "Albert",
+   "pricing": "Subscription plans $19.99 to $39.99 a month, 30-day trial. High-yield savings requires an eligible subscription tier. Genius is an AI assistant, not a financial advisor.",
+   "bestFit": "Users who want automated saving and budgeting at a monthly subscription"
+  }
+ ],
+ "chooseSection": {
+  "heading": "How to Choose a Current Alternative",
+  "body": "In our internal cost analysis, we modeled one year of savings interest at three balances using each app's published rate with its direct-deposit requirement met. It is simple interest on a flat balance with no compounding, and rates are variable. Current pays its Boost rate only on the first $2,000 of each of up to three Savings Pods, so $6,000 is its cap. Varo's 3.75% applies to balances up to $5,000. SoFi's two rates are modeled separately: 4.40% during its limited-time boost and 3.30% after.\n\n- $2,000 saved: Current $80, SoFi $88 boosted or $66 base, Varo $75.\n- $6,000 saved: Current $240, SoFi $264 boosted or $198 base, Varo $187.50 on the first $5,000.\n- $20,000 saved: Current $240 (balance above $6,000 earns 0.00%), SoFi $880 boosted or $660 base, Varo $187.50 on the first $5,000.\n\nAt $20,000, Current's published cap leaves it $420 a year behind SoFi's base rate and $640 behind its boosted rate on this model. Cash App's 3.5% and Albert's savings rate are not modeled because their terms depend on conditions we did not model.\n\nBreak-even counterexample: Current's 4.00% beats SoFi's 3.30% base rate at low balances, but its cap makes the order flip. Current earns a maximum of $240 a year, and SoFi at 3.30% passes $240 once the balance reaches about $7,273. During SoFi's 4.40% boost the crossover is about $5,455. At $6,000 Current earns $240 against $198 at SoFi's base rate, and above about $7,273 SoFi's base rate earns more. SoFi's boosted rate earns more than Current's at every balance modeled. Monthly fees move the answer too: Dave's up-to-$5 membership is $60 a year, MoneyLion's $9.99 is $119.88 a year unless waived, and Albert's $19.99 to $39.99 is $239.88 to $479.88 a year, so a subscription can cost more than the whole $240 Current Boost.\n\nFour checks narrow the list:\n- Confirm your paycheck qualifies as a direct deposit at each app, since every bonus rate listed depends on one.\n- Compare the advance limits, which run from $200 of free overdraft coverage at Cash App to $2,000 at Varo.\n- Add up the monthly fee at your usage, because Dave, MoneyLion and Albert charge for their advance features.\n- Note whether the app is a bank or a financial technology company, since Current says it is not an FDIC-insured bank."
+ },
+ "alternatives": [
+  {
+   "heading": "Varo Pricing, Plans and Fit",
+   "body": "Varo lists up to 3.75% APY on balances up to $5,000 in its savings account. Qualifying means receiving direct deposits totaling $800 or more in a month and ending the month with a positive balance; otherwise the page lists 1.00% APY, as of October 5, 2026. The page also lists no in-network ATM fees, no minimum balance fees, no overdraft fees and fee-free cash deposits at participating retail locations, with a $20 to $500 deposit range per transaction at CVS.\n\nVaro lists a borrowing limit of up to $2,000, the highest advance limit in this table, though the limit depends on the individual. Its page notes a fee may apply when depositing cash at other retail locations.\n\nVaro fits direct deposit users who want a larger advance ceiling than Current's $1,000. It falls short of Current for savers whose paycheck is under $800 a month, since Current's boost qualification is a $200 deposit over a 35-day period."
+  },
+  {
+   "heading": "SoFi Pricing, Plans and Fit",
+   "body": "SoFi lists a 3.30% APY on savings balances for members with eligible direct deposit, and says new members can earn up to 4.40% APY with a limited-time 1.10% APY boost, with rates current as of October 20, 2026. The boost needs Eligible Direct Deposit or $5,000 in qualifying deposits every 31 days, and reverts to the standard rate if the condition lapses. SoFi lists no minimum balance requirement, and says fees may reduce earnings.\n\nUnlike Current, the SoFi page we read describes no balance cap on the rate, so on this model the interest scales with the balance. SoFi's page lists the boost as limited-time, so the 3.30% figure is the longer-term rate.\n\nSoFi fits savers with balances above $6,000, where Current's published cap leaves higher balances at 0.00%. It falls short of Current if you want an advance in the same app, since the SoFi banking page we read describes no paycheck advance."
+  },
+  {
+   "heading": "Dave Pricing, Plans and Fit",
+   "body": "Dave lists ExtraCash advances of up to $500, with no interest or late fees, and says few members qualify for the full $500. It lists a monthly membership fee of up to $5 for ExtraCash and its related services, and an optional fee for transfers to an external debit card. Dave Checking is FDIC-insured up to $250,000 through Coastal Community Bank, Member FDIC.\n\nAt $5 a month, Dave's membership is $60 a year. Current lists a free Paycheck Advance within 3 days and a fee for instant delivery, shown in the app at the time of the request.\n\nDave fits users who want a smaller advance at a fixed published fee and want FDIC-insured checking through a partner bank. It falls short of Current on advance size, $500 against $1,000. See our [Dave alternatives](/alternatives/dave/) page for the reverse comparison."
+  },
+  {
+   "heading": "MoneyLion Pricing, Plans and Fit",
+   "body": "MoneyLion lists Instacash advances up to $500, with expedited delivery requiring a Turbo Fee. Its One membership costs $9.99 a month, or $0 a month if you receive at least $500 in eligible direct deposits into a MoneyLion Spend account during the previous 30 days. A separate WOW membership costs $9.99 a month, $54.90 for six months or $99.99 for a year.\n\nMoneyLion also lists cash back of $0.01 per dollar on qualified purchases, up to $30 a month, a variable-APY savings account, Credit Builder Plus and managed investing with a monthly fee of $1, $3 or $5 by balance tier. Borrowing of up to $100,000 is listed as a loan product.\n\nMoneyLion fits users who want banking, advances, credit building and investing under one membership and can meet the $500 direct deposit threshold. It falls short of Current for those who want a no-fee advance option, since MoneyLion's advance carries a Turbo Fee for fast delivery and a membership structure that Current's page does not list."
+  },
+  {
+   "heading": "Cash App Pricing, Plans and Fit",
+   "body": "Cash App lists no hidden or monthly fees, free sending of money, up to 3.5% savings interest, free overdraft coverage up to $200, and a Borrow feature up to $500 with no credit check. It also lists free withdrawals from 40,000 in-network ATMs, commission-free stock buying and free tax filing.\n\nCash App is a payments-first app, so its banking features sit alongside peer-to-peer transfers. Higher Borrow limits and the savings rate depend on account activity that the page describes only in general terms, so the headline numbers are maximums.\n\nCash App fits users who want a no-monthly-fee app for payments with some banking features. It falls short of Current on advance size, $500 against $1,000, and its overdraft coverage tops out at $200."
+  },
+  {
+   "heading": "Albert Pricing, Plans and Fit",
+   "body": "Albert lists subscription plans from $19.99 to $39.99 a month, with a 30-day trial before the first charge, auto-renewal until canceled and cancellation in the app. Its High Yield Savings account requires an eligible subscription tier, and its Genius feature moves small amounts into savings automatically. Albert's page also lists up to $1 million of identity theft insurance.\n\nAlbert is the highest-fee app here: $239.88 to $479.88 a year, which exceeds the $240 maximum annual Current Boost on the model above. Its page states Genius is an AI-powered assistant, not a financial advisor, and may make mistakes.\n\nAlbert fits users who want automated saving and guidance and are willing to pay a monthly subscription for it. It falls short of Current for anyone choosing mainly on cost. See our [Albert alternatives](/alternatives/albert/) page for the reverse comparison."
+  }
+ ],
+ "stillBetterFit": {
+  "heading": "When Current Is Still the Better Fit",
+  "body": "Current lists a 4.00% Savings Pod rate on the first $2,000 of each of up to three pods, so a saver holding $6,000 or less earns $240 a year with a $200 direct deposit, against $198 at SoFi's 3.30% base rate. It lists no minimum balance, annual or in-network ATM fees, and 40,000 or more fee-free in-network ATMs.\n\nCurrent also lists fee-free overdraft once you receive a qualifying direct deposit of $200 or more, and a Paycheck Advance of up to $1,000 that is free within 3 days. Its qualification bar of $200 is lower than Varo's $800 or MoneyLion's $500.\n\nThe caveats are listed on Current's own pages: it is a financial technology company, not an FDIC-insured bank, with FDIC insurance through partner banks. Out-of-network ATM use costs $2.50 and cash deposits cost $3.50."
+ },
+ "verdict": "Current lists a 4.00% savings bonus on up to $6,000, a Paycheck Advance up to $1,000 and a $200 direct deposit bar. SoFi's base rate overtakes Current's $240 maximum at about $7,273, and Varo lists a $2,000 advance. Dave, MoneyLion and Albert charge $60, $119.88 or $239.88 to $479.88 a year in fees, and Cash App lists no monthly fees. Check your direct deposit and balance against the table before moving.",
+ "faqs": [
+  {
+   "question": "What is the best alternative to Current?",
+   "answer": "It depends on balance and borrowing needs. SoFi lists up to 4.40% APY, Varo lists up to 3.75% APY and a $2,000 advance limit, and Cash App lists no monthly fees. Each bonus rate needs a direct deposit, so compare them to your own paycheck."
+  },
+  {
+   "question": "How much can I earn on Current's savings pods?",
+   "answer": "Current lists a 4.00% annual bonus on the first $2,000 in each of up to three Savings Pods, up to $6,000 total, with a qualifying direct deposit of $200 or more. Without it the rate is 0.25%. Balances above $6,000 earn 0.00%."
+  },
+  {
+   "question": "How big is Current's Paycheck Advance?",
+   "answer": "Current lists advances up to $1,000 for eligible customers who receive payroll deposits of $200 or more. The advance arrives within 3 days at no fee, or instantly for a fee shown in the app."
+  },
+  {
+   "question": "Do Dave and MoneyLion charge monthly fees?",
+   "answer": "Dave lists a membership fee of up to $5 a month. MoneyLion lists $9.99 a month for its One membership, or $0 with at least $500 in eligible direct deposits in the previous 30 days."
+  },
+  {
+   "question": "Is Current an FDIC-insured bank?",
+   "answer": "No. Current says it is a financial technology company, not an FDIC-insured bank, and that FDIC insurance up to $250,000 is available through its partner banks."
+  }
+ ],
+ "related": [
+  {
+   "label": "Dave Alternatives",
+   "href": "/alternatives/dave/"
+  },
+  {
+   "label": "Albert Alternatives",
+   "href": "/alternatives/albert/"
+  },
+  {
+   "label": "Checking vs Savings Account",
+   "href": "/compare/checking-vs-savings-account/"
+  },
+  {
+   "label": "All Comparisons",
+   "href": "/compare/"
+  }
+ ]
+}

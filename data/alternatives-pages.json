@@ -348,6 +348,20 @@
       "officialHosts": [
         "www.bill.com"
       ]
+    },
+    {
+      "route": "/alternatives/fundbox/",
+      "vendorHost": "fundbox.com",
+      "officialHosts": [
+        "fundbox.com"
+      ]
+    },
+    {
+      "route": "/alternatives/current/",
+      "vendorHost": "current.com",
+      "officialHosts": [
+        "current.com"
+      ]
     }
   ]
 }

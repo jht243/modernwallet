@@ -1,0 +1,131 @@
+{
+ "slug": "fundbox",
+ "product": "Fundbox",
+ "officialUrl": "https://fundbox.com/",
+ "title": "Fundbox Alternatives 2026: Pricing and Plans Compared",
+ "h1": "Fundbox Alternatives 2026: Pricing and Plans Compared",
+ "metaDescription": "Fundbox alternatives compared on published 2026 limits and fees, with draw-cost math for Bluevine, OnDeck, Headway, Amex, National Funding and Credibly.",
+ "published": "2026-11-30",
+ "updated": "2026-11-30",
+ "intro": "Bluevine, OnDeck, Headway Capital, American Express, National Funding and Credibly are six alternatives to [Fundbox](https://fundbox.com/), and four of them publish a credit limit range on their own sites: Bluevine up to $250,000, OnDeck from $6,000 to $200,000, Headway from $5,000 to $100,000 and American Express from $2,000 to $1,000,000. Fundbox publishes no rate, fee or credit limit on the pages we read, so it appears here as quote-based.\n\nAt The Modern Wallet, we checked each lender's own site on November 30, 2026 and modeled what a draw costs where a fee is published. The clearest numbers come from Headway, whose loan calculator assumes a 3.3% monthly interest rate and a 2% draw fee, and from American Express, which lists a monthly loan fee of 0.55% to 1.55%. Those two are modeled in the section below the table. For related reading, see our [Bluevine alternatives](/alternatives/bluevine/) page, the [business line of credit rates by lender](/roundup/business-line-of-credit-rates-by-lender/) roundup and the [business line of credit vs SBA loan](/compare/business-line-of-credit-vs-sba-loan/) comparison.\n\nRates and limits vary by applicant at every lender listed, so treat the published ranges as the vendor's own description, not an offer.",
+ "tableTitle": "Fundbox Alternatives by Published Terms",
+ "tableNote": "Limits and fees from each provider's own website, checked November 30, 2026. Amounts are in U.S. dollars. Rates vary by applicant.",
+ "tableColumns": [
+  "Product",
+  "Fees and pricing",
+  "Best fit"
+ ],
+ "rows": [
+  {
+   "product": "Fundbox",
+   "pricing": "Quote-based; no public price. The FAQ lists a soft credit pull at application and a hard pull at the first draw.",
+   "bestFit": "Businesses with a business checking account and 3+ months of transactions that accept a quote-based offer",
+   "subject": true
+  },
+  {
+   "product": "Bluevine",
+   "pricing": "Line of credit up to $250,000, weekly or monthly repayment. Rate not published. Business checking lists no monthly or maintenance fees.",
+   "bestFit": "Businesses with 12+ months of history and $10,000 in monthly revenue"
+  },
+  {
+   "product": "OnDeck",
+   "pricing": "Line of credit from $6,000 to $200,000, minimum $1,000 draw, 12, 18 or 24 month terms. No annual fee; interest only on the drawn amount. Rate not published.",
+   "bestFit": "Businesses with 1 year in business and $100,000 in annual revenue"
+  },
+  {
+   "product": "Headway Capital",
+   "pricing": "Lines from $5,000 to $100,000. No annual or monthly fee; 2% draw fee in most states. Calculator assumes 3.3% monthly interest.",
+   "bestFit": "Newer businesses with 6 months of history and $50,000 in annual revenue"
+  },
+  {
+   "product": "American Express Business Line of Credit",
+   "pricing": "Lines from $2,000 to $1,000,000 (new lines limited to $250,000). Monthly loan fee 0.55% to 1.55%. No origination or annual fee. 6 to 24 month terms.",
+   "bestFit": "Businesses with $3,000 in monthly revenue that want a disclosed monthly fee"
+  },
+  {
+   "product": "National Funding",
+   "pricing": "Working capital loans from $6,000 to $500,000, 4 to 24 months. Equipment financing 2 to 5 years. Rates not published.",
+   "bestFit": "Businesses that need equipment financing or short working capital terms"
+  },
+  {
+   "product": "Credibly",
+   "pricing": "Funding from $5,000 to $600,000. Factor rates not published; quoted per applicant.",
+   "bestFit": "Businesses with $15,000+ in monthly revenue that accept factor-rate pricing"
+  }
+ ],
+ "chooseSection": {
+  "heading": "How to Choose a Fundbox Alternative",
+  "body": "In our internal cost analysis, we modeled a draw at three sizes using the only two published cost inputs we could find in this category: Headway's calculator assumptions of a 3.3% monthly interest rate and a 2% draw fee, and American Express's disclosed monthly loan fee of 0.55% to 1.55%. Fundbox, Bluevine, OnDeck, National Funding and Credibly publish no rate, so they cannot be totaled. The model is simplified: it charges the monthly rate on the full draw and ignores principal paydown, which overstates cost on an amortizing loan.\n\n- $5,000 draw, one month: Headway $165 interest plus $100 draw fee, $265 in total; American Express $27.50 to $77.50.\n- $15,000 draw, one month: Headway $495 plus $300 draw fee, $795; American Express $82.50 to $232.50.\n- $30,000 draw, one month: Headway $990 plus $600 draw fee, $1,590; American Express $165 to $465.\n\nAt a $15,000 draw, Headway's modeled first month costs $562.50 more than American Express at the top of its fee range. Headway's own page says the rate and limit vary by application, and the 2% draw fee is not charged in Colorado, Georgia, Indiana, New Jersey or Oklahoma.\n\nBreak-even counterexample: the draw fee makes short draws look worse than long ones, so the ranking can flip. Over six months on a full-balance basis, Headway costs 6 times its monthly rate plus 2%, and American Express at 1.55% costs 9.3%. They match when Headway's monthly rate is about 1.22%, because 6 times 1.22% plus 2% is 9.3%. Any Headway quote below that rate beats the top of American Express's range on this simplified model, and a draw in one of the five fee-free states lowers the break-even further. A quote at Headway's 3.3% assumption does not.\n\nFour checks narrow the list:\n- Compare the minimum history and revenue each lender lists, since they range from $3,000 a month to $15,000 a month.\n- Ask each lender for a written rate, fee and term quote, because Fundbox, Bluevine, OnDeck, National Funding and Credibly publish none.\n- Check whether the lender pulls credit softly at application, as Fundbox and OnDeck say they do.\n- Confirm repayment frequency, since Bluevine, Headway and National Funding list weekly or daily options that change cash flow."
+ },
+ "alternatives": [
+  {
+   "heading": "Bluevine Pricing, Plans and Fit",
+   "body": "Bluevine lists a business line of credit up to $250,000 and says approved applicants are offered either a weekly or a monthly repayment plan. Eligibility on its page includes 12 or more months in business and about $10,000 in monthly revenue, or $120,000 a year. Bluevine says it verifies eligibility when you apply and each month after, and a connected bank account makes that easier than uploading three months of statements.\n\nBluevine's page says its rates are attractive but publishes no number, and it notes that additional fees apply and that rates, limits and terms vary with creditworthiness. Its business checking product lists no monthly or maintenance fees, which is a separate cost line from the credit line. Bluevine also lists a term loan up to $500,000 through lending partners.\n\nBluevine fits established businesses that want a larger published ceiling than Fundbox and can accept that the price is revealed only after an application. It falls short of Fundbox on one point: Bluevine's 12-month history requirement is longer than the 3 months of bank transactions Fundbox's FAQ asks for. See our [Bluevine alternatives](/alternatives/bluevine/) page for the reverse comparison."
+  },
+  {
+   "heading": "OnDeck Pricing, Plans and Fit",
+   "body": "OnDeck lists a business line of credit from $6,000 to $200,000, with every line requiring a minimum draw of $1,000 at origination. Repayment terms are 12, 18 or 24 months. Its stated minimums are 1 year in business, a business checking account, $100,000 in annual revenue and a 625 personal FICO score. OnDeck says applying uses a soft credit check and does not affect your score.\n\nOn cost, OnDeck says interest is charged only on the portion of the limit you draw and that it does not charge an annual fee to keep the line open. Late fees and returned-payment fees are set in the line agreement, and the page notes the lowest rates go only to the strongest applicants. No rate is published for typical borrowers. OnDeck also lists Instant Funding for draws of $1,000 to $10,000, limited to one request a day.\n\nOnDeck fits businesses that clear the revenue and credit minimums and want a fixed 12 to 24 month schedule. It falls short of Fundbox for businesses under a year old or under $100,000 in annual revenue, since Fundbox lists only a business checking account with 3 months of transactions."
+  },
+  {
+   "heading": "Headway Capital Pricing, Plans and Fit",
+   "body": "Headway lists credit lines from $5,000 to $100,000 for businesses open at least six months with at least $50,000 in annual revenue, in a list of eligible states. It says interest does not compound and that there is no annual or monthly service fee. Draws may carry a 2% draw fee depending on the state, and you can repay your balance at any time without an additional fee.\n\nHeadway is also the one lender here with a worked cost example. Its calculator assumes a 3.3% monthly interest rate and a 2% draw fee, and says the actual rate and limit vary by application.\n\nHeadway fits newer businesses, since its 6 months in business and $50,000 annual revenue minimums are lower than OnDeck's and Bluevine's. It falls short on price transparency only in the sense that the 3.3% figure is a calculator assumption, not an offer, so a real quote may differ."
+  },
+  {
+   "heading": "American Express Business Line of Credit Pricing, Plans and Fit",
+   "body": "American Express lists Business Line of Credit sizes from $2,000 to $1,000,000, with new lines limited to $250,000 and increases of up to $1,000,000 available to eligible customers after the line is open. Each draw becomes its own installment loan with a 6, 12, 18 or 24 month term. Applicants need recent average monthly revenue of at least $3,000.\n\nThe fee structure is the clearest in this table. American Express says monthly loan fees range from 0.55% to 1.55% of principal, are disclosed before you accept a loan, and that there are no origination fees or annual fee. Each month you are billed a portion of principal plus the loan fee, and a first invoice can arrive as early as 21 days or as late as 51 days after disbursement.\n\nAmerican Express fits businesses that want to see a monthly fee percentage before borrowing. It falls short of Fundbox on speed if you need money in a day, since Fundbox's FAQ says funds should arrive within 2 business days of approval and the Amex page describes an invoice cycle rather than a funding time."
+  },
+  {
+   "heading": "National Funding Pricing, Plans and Fit",
+   "body": "National Funding lists funding from $6,000 to $500,000 across several products. Its equipment financing is remitted monthly with terms of 2 to 5 years, and its working capital loans can be remitted daily or weekly with terms from 4 months up to 24 months. The page also notes that some equipment and software purchases may qualify for the Section 179 deduction of up to $2,560,000, depending on circumstances.\n\nNational Funding publishes no rates or fees on the pages we read, so cost cannot be modeled. Daily or weekly remittance is a cash-flow factor to weigh: payments come out more often, in smaller amounts, than a single monthly bill.\n\nNational Funding fits businesses buying equipment or software that want a multi-year term the other lenders here do not list, and businesses comfortable with daily or weekly remittance. It falls short of Fundbox where a revolving line is the goal, since its headline products are loans and financing for specific purchases."
+  },
+  {
+   "heading": "Credibly Pricing, Plans and Fit",
+   "body": "Credibly lists funding from $5,000 to $600,000 and a minimum of about $15,000 in monthly revenue, based on a three-month average of deposits and the most recent month. Its page says factor rates are included in your daily estimate to simplify remittances and that the best factor rates go to merchants with excellent credit and financial strength.\n\nA factor rate is a fixed multiplier applied to the amount advanced, so a published number would show the total payback directly. Credibly publishes none, and rates, pricing and terms are subject to change without notice. That makes it quote-based, like Fundbox.\n\nCredibly fits businesses with steady deposits that want a high ceiling and accept a daily estimate. It falls short of Fundbox for businesses below $15,000 a month in deposits, and it offers less published detail on price than American Express or Headway."
+  }
+ ],
+ "stillBetterFit": {
+  "heading": "When Fundbox Is Still the Better Fit",
+  "body": "Fundbox lists a short entry requirement: a business checking account with at least 3 months of transactions, against 6 to 12 months of business history at Headway, OnDeck and Bluevine. Its FAQ says applicants generally know within minutes, and up to 24 hours in some cases, and that funds arrive within 2 business days of approval. It uses a soft credit pull at application and a hard pull only at the first draw.\n\nFundbox also says it reports to the Small Business Financial Exchange, which shares data with Experian, Equifax and Dun and Bradstreet. Businesses building a business credit file may value that. Fundbox lists a broad product range, including a line of credit, term loan, invoice financing and a business card.\n\nWhere a business is newer than the other lenders' stated minimums, Fundbox's published bar is lower. The trade is that no price is published, so the cost is known only after approval."
+ },
+ "verdict": "Four of the six alternatives publish a credit limit range, and only Headway and American Express publish a cost input: a 3.3% monthly rate assumption with a 2% draw fee, and a 0.55% to 1.55% monthly loan fee. Fundbox, Bluevine, OnDeck, National Funding and Credibly publish no price, so request written quotes. Fundbox lists a shorter history requirement than Bluevine, OnDeck or Headway. Compare the quotes against the table before moving.",
+ "faqs": [
+  {
+   "question": "What is the best alternative to Fundbox?",
+   "answer": "That depends on your history and revenue. Bluevine, OnDeck, Headway and American Express each publish credit limit ranges, and they list minimums from $3,000 in monthly revenue to $100,000 in annual revenue. Only Headway and American Express publish a cost input. Request quotes from the ones you qualify for."
+  },
+  {
+   "question": "How much does Fundbox cost?",
+   "answer": "Fundbox publishes no rate or fee on the pages we read, so it is quote-based. Its FAQ says pricing is kept transparent and that a hard credit pull happens at your first draw."
+  },
+  {
+   "question": "Does Headway charge a fee to draw funds?",
+   "answer": "Headway says draws may carry a 2% draw fee depending on the state, with no fee in Colorado, Georgia, Indiana, New Jersey and Oklahoma. It lists no annual or monthly service fee."
+  },
+  {
+   "question": "What does the American Express business line of credit cost?",
+   "answer": "American Express lists a monthly loan fee of 0.55% to 1.55% of principal, with no origination fee or annual fee. The fee is shown before you accept each loan."
+  },
+  {
+   "question": "Do these lenders pull my credit when I apply?",
+   "answer": "Fundbox and OnDeck both say applying uses a soft credit check that should not affect your score. Fundbox adds that a hard pull happens at the first draw. Check the other lenders' application terms before applying."
+  }
+ ],
+ "related": [
+  {
+   "label": "Bluevine Alternatives",
+   "href": "/alternatives/bluevine/"
+  },
+  {
+   "label": "Business Line of Credit Rates by Lender",
+   "href": "/roundup/business-line-of-credit-rates-by-lender/"
+  },
+  {
+   "label": "Business Line of Credit vs SBA Loan",
+   "href": "/compare/business-line-of-credit-vs-sba-loan/"
+  },
+  {
+   "label": "All Comparisons",
+   "href": "/compare/"
+  }
+ ]
+}

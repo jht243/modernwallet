@@ -44,6 +44,14 @@ export function altBlocks(input: string, allowedHosts: string[]): string {
       if (lines.length && lines.every((l) => l.startsWith("- "))) {
         return `<ul>${lines.map((l) => `<li>${altInline(l.slice(2), allowedHosts)}</li>`).join("")}</ul>`;
       }
+      if (lines.length >= 3 && lines.every((l) => l.startsWith("|") && l.endsWith("|"))) {
+        const cells = (l: string) => l.slice(1, -1).split("|").map((c) => c.trim());
+        const head = cells(lines[0]);
+        const body = lines.slice(2).map(cells);
+        const th = head.map((c) => `<th>${altInline(c, allowedHosts)}</th>`).join("");
+        const rows = body.map((r) => `<tr>${r.map((c) => `<td>${altInline(c, allowedHosts)}</td>`).join("")}</tr>`).join("");
+        return `<div class="table-wrap"><table class="alt-table"><thead><tr>${th}</tr></thead><tbody>${rows}</tbody></table></div>`;
+      }
       return `<p>${altInline(lines.join(" "), allowedHosts)}</p>`;
     })
     .join("");

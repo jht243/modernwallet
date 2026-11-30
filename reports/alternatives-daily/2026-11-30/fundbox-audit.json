@@ -1,0 +1,62 @@
+{
+  "reviewer": "audit-subagent",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "id": "F1",
+      "quote": "OnDeck | Line of credit from $6,000 to $200,000 ... No annual fee; interest only on the drawn amount. Rate not published. / No rate is published for typical borrowers.",
+      "problem": "Incorrect price fact. ondeck.com/line-of-credit publishes 'No monthly, draw or origination fees' and 'The average rate for lines of credit is 59.8% APR' (loans originated in the half-year ending June 30, 2026), with the lowest rates limited to the strongest applicants. The page says no rate is published and omits the no-draw/monthly/origination fee statement, so OnDeck is wrongly excluded from the cost model and the claim 'only Headway and American Express publish a cost input' (chooseSection, verdict, FAQ 1) is false.",
+      "fix": "Replace the OnDeck cell and section wording with the published facts: 'No origination, monthly or draw fees; average line-of-credit rate 59.8% APR (half-year to June 30, 2026), lowest rates only for the strongest applicants.' Update chooseSection, verdict and FAQ 1 so OnDeck is counted as publishing an average rate (state it is an average, not a quote), and optionally add it to the scenario math.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F2",
+      "quote": "Credibly | Funding from $5,000 to $600,000. Factor rates not published; quoted per applicant. / Credibly publishes none [factor rate]",
+      "problem": "Incorrect price fact. credibly.com publishes 'Factor rates as low as 1.11' (home page and FAQ) and a worked example on its working-capital page ($50,000 at a 1.11 factor rate = $55,500 payback). The page says Credibly publishes no factor rate, in the table, the Credibly section, chooseSection ('publish no rate') and verdict.",
+      "fix": "Table cell: 'Funding $5,000 to $600,000. Factor rates as low as 1.11, quoted per applicant; best rates for strong credit.' Rewrite the Credibly section's second paragraph (a 1.11 factor on $50,000 repays $55,500 per Credibly's own example; actual factor varies) and remove Credibly from the 'publish no price' lists in chooseSection and verdict.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F3",
+      "quote": "four of them publish a credit limit range on their own sites: Bluevine ..., OnDeck ..., Headway ... and American Express ... / Four of the six alternatives publish a credit limit range",
+      "problem": "Internal contradiction and wrong count. The table itself lists National Funding ($6,000 to $500,000) and Credibly ($5,000 to $600,000), both confirmed on their own sites, so six of six alternatives publish a limit range. Count appears in the opener, verdict and FAQ 1.",
+      "fix": "Change 'four of them' to 'all six' (or name the six ranges) in the intro, verdict and FAQ 1, and keep the cost-input statements consistent with F1 and F2.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F4",
+      "quote": "Bluevine, OnDeck, Headway Capital, American Express, National Funding and Credibly are six alternatives to Fundbox, and four of them publish ... (first sentence, 49 words)",
+      "problem": "weak-opener (hard gate): the first body sentence is a 49-word clause stack with a colon list of four limit ranges; the reader needs a second pass to find the answer.",
+      "fix": "Open with a short answer, e.g. 'Bluevine, OnDeck, Headway Capital and American Express are the main Fundbox alternatives with published limits.' then move the four limit ranges to the next sentence(s). Keep the single Fundbox link.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F5",
+      "quote": "(sentences 6-19) 'At The Modern Wallet, we checked each lender's own site ... Those two are modeled in the section below the table. ... Bluevine lists a business line of credit up to $250,000 ...'",
+      "problem": "monotone-rhythm (hard gate): measured 14 consecutive sentences (6-19) all in the 15+ word band. Overall 10 short / 16 medium / 72 long of 98 sentences.",
+      "fix": "Vary real sentences in intro paragraph 2, the chooseSection narrative and the first alternatives sections: turn two or three long sentences into 5-8 word statements and tighten others to 9-14 words. No padding.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F6",
+      "quote": "chooseSection: '- $5,000 draw, one month: Headway $165 interest plus $100 draw fee, $265 in total; American Express $27.50 to $77.50. ...' (bullet list; page has one <table>)",
+      "problem": "Page rule 5(b) and the adapter require a Markdown scenario table in the section below the comparison table. The three scenarios are bullets and the rendered page has only the comparison table. The section is also 372 words against the 180-250 word target. The math itself replays correctly: Headway $265 / $795 / $1,590; Amex $27.50-$77.50 / $82.50-$232.50 / $165-$465; $795 - $232.50 = $562.50; break-even 6r + 2 = 9.3 gives r = 1.22%.",
+      "fix": "Convert the three scenarios into a GFM pipe table (rows = $5,000 / $15,000 / $30,000 draw; columns = Headway total, Amex low, Amex high) with the same figures, and trim the prose to about 250 words (move 'Four checks' bullets or the state-fee sentence into the alternatives sections). Re-run the math if OnDeck's 59.8% average rate is added (F1).",
+      "hard_blocker": true
+    },
+    {
+      "id": "F7",
+      "quote": "Fundbox publishes no rate, fee or credit limit on the pages we read, so it appears here as quote-based.",
+      "problem": "Minor omission. fundbox.com/line-of-credit says 'No origination fees', 'Remaining fees are waived on early payoff', terms of 3, 6, 12, 18 or 24 months chosen per draw (some only through partners), and its examples show a $100,000 line. A published fee statement exists, so 'publishes no ... fee' is overstated. Also 'on the pages we read' is the generic filler Page rule 5 discourages.",
+      "fix": "Say 'Fundbox publishes no rate or credit limit range; its line-of-credit page lists no origination fees, per-draw terms of 3 to 24 months and fee waiver on early payoff.' Add 'No origination fees' to the Fundbox table cell.",
+      "hard_blocker": false
+    },
+    {
+      "id": "F8",
+      "quote": "Check whether the lender pulls credit softly at application, as Fundbox and OnDeck say they do.",
+      "problem": "Incomplete: Headway's FAQ and home page also say applying uses a soft pull and will not impact the score, and FAQ 5 says 'Check the other lenders' application terms' without a link or specific page.",
+      "fix": "Add Headway to the soft-pull sentence in chooseSection and FAQ 5.",
+      "hard_blocker": false
+    }
+  ]
+}

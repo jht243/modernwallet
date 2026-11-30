@@ -6073,14 +6073,90 @@
           "at": "2026-11-28T16:39:29+00:00",
           "status": "eligible",
           "note": "added: discovery 2026-11-28"
+        },
+        {
+          "at": "2026-11-30T16:39:31+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-11-30"
+        },
+        {
+          "at": "2026-11-30T16:47:35+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "eligible",
-      "updatedAt": "2026-11-28T16:39:29+00:00",
+      "status": "in_progress",
+      "updatedAt": "2026-11-30T16:39:31+00:00",
       "precheck": {
-        "checkedAt": "2026-11-29T16:38:54+00:00",
+        "checkedAt": "2026-11-30T16:39:23+00:00",
         "checkedUrl": "https://current.com/",
         "chars": 29171
+      },
+      "claimedOn": "2026-11-30",
+      "attempts": 1,
+      "lastNextAt": "2026-11-30T16:39:31+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "SoFi | Up to 4.40% APY: 3.30% base plus a limited-time 1.10% boost ... / SoFi $88 boosted or $66 base ... SoFi $880 boosted or $660 base ... During SoFi's 4.40% boost the crossover is about $5,455. / SoFi's boosted rate earns more than Current's at every balance modeled.",
+            "problem": "Model contradicts the source. sofi.com/banking promotion terms: the 1.10% boost is for NEW SoFi Checking and Savings members only, runs up to six months, needs Eligible Direct Deposit or $5,000 in qualifying deposits every 31 days, and applies to one savings account. The page models 4.40% for a full year, so the boosted figures ($88 / $264 / $880) and the $5,455 crossover overstate a 12-month result. The six-month limit and new-member condition are not stated anywhere on the page.",
+            "fix": "State 'new members only, up to six months' in the SoFi row, section, chooseSection and FAQ 1. Either label the boosted column 'first six months only' (half-year figures: $44 / $132 / $440) or model a blended year (6 months at 4.40% + 6 at 3.30% = 3.85%: $77 / $231 / $770; crossover with Current's $240 cap about $6,234). Rewrite the 'every balance modeled' sentence accordingly.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Varo $75 ... Varo $187.50 on the first $5,000 ... Current $240 (balance above $6,000 earns 0.00%), SoFi $880 boosted or $660 base, Varo $187.50 on the first $5,000.",
+            "problem": "Math replay fails against the source. varomoney.com says 'qualify for up to 3.75% APY on up to $5,000 and earn 1.00% APY on everything else' (1.00% is also in the table row). The model drops the 1.00% on the remainder: Varo at $6,000 is $187.50 + $10 = $197.50 and at $20,000 is $187.50 + $150 = $337.50. At $20,000 Varo ($337.50) beats Current's $240 cap, which the page never says, while it states Current trails SoFi only.",
+            "fix": "Recompute Varo as $75 / $197.50 / $337.50, show the 1.00% remainder assumption, and add that at $20,000 Current trails Varo by $97.50. Check the Varo section's 'falls short' sentence for the same omission.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Dave | ExtraCash advance up to $500; no interest or late fees. Up to $5 monthly membership fee. Optional fee on external debit card transfers.",
+            "problem": "Published fee omitted. dave.com footnote 1: ExtraCash is 'with an overdraft fee equal to the greater of $5 or 5%' and the optional external debit card transfer fee is 1.5%. The page states neither, and the comparison to Current's free advance and the $60 a year fee total ignore the per-advance fee.",
+            "fix": "Table cell and Dave section: 'ExtraCash $25 to $500; overdraft fee of the greater of $5 or 5% of the advance; up to $5 monthly membership; optional 1.5% fee for external debit card transfers; no interest or late fees.' Add the fee to the verdict's $60-a-year figure context.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Albert | Subscription plans $19.99 to $39.99 a month ... / Dave, MoneyLion and Albert charge for their advance features. / Albert is the highest-fee app here: $239.88 to $479.88 a year",
+            "problem": "Wrong claim. albert.com footnotes: 'An Albert subscription is not required to use Instant Advance' (limits $25 to $1,000, no late fees or interest), and the Instant Line of Credit needs no subscription ('Draw fees apply'). Subscription tiers are for savings, Genius and other features. Tying Albert's advance to the $239.88-$479.88 yearly cost, and omitting that Albert advances reach $1,000, is incorrect for the advance comparison against Current.",
+            "fix": "Add Albert's $25-$1,000 Instant Advance (no subscription, no late fees or interest) and Instant Line of Credit (draw fees apply) to the row and section. Reword the 'Four checks' bullet to 'Dave and MoneyLion charge for their advance features' and the verdict/FAQ so the Albert subscription is described as a cost of its savings and Genius features, not of advances.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Current lists a Savings Pod rate of up to 4.00% on the first $2,000 per pod ... / Current pays its Boost rate only on the first $2,000 of each of up to three Savings Pods",
+            "problem": "Dating omission. current.com's Savings Pods disclosure says 'The disclosed rate is effective as of August 1, 2023' and that the Boost rate is variable and may change at any time. The page presents 4.00% as current without that date while giving Varo and SoFi their October 2026 dates. Other Current numbers ($200 deposit, 35 days, $2.50 ATM, $3.50 cash deposit, up to $1,000 advance) match.",
+            "fix": "Add 'Boost rate as disclosed by Current, effective August 1, 2023, variable' to the Current row and the 'When Current Is Still the Better Fit' paragraph (rule: rates that change are written as the vendor publishes them with the date).",
+            "hard_blocker": false
+          },
+          {
+            "id": "F6",
+            "quote": "Varo lists a borrowing limit of up to $2,000, the highest advance limit in this table",
+            "problem": "Fee omitted next to a headline limit. varomoney.com: Varo Line of Credit loans $600 to $2,000 with 'a flat fee of $60 to $400' per advance, no interest; Varo Advance starts at $20-$250 with fees $1.60-$120. The row 'Borrow up to $2,000. No overdraft or minimum balance fees.' reads as fee-free borrowing.",
+            "fix": "Add 'Line of Credit $600 to $2,000 with a flat fee of $60 to $400 per advance, no interest; $3.50 out-of-network ATM fee' to the Varo row/section.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "Varo, SoFi, Dave, MoneyLion, Cash App and Albert are six alternatives to Current, and they split on what they charge: ... (first sentence, 60 words)",
+            "problem": "weak-opener (hard gate): the first body sentence is a 60-word clause stack listing four fee amounts; the answer needs a second read.",
+            "fix": "Open with a short answer ('Cash App, Varo and SoFi are the lowest-fee alternatives to Current.' style, supported by the table) then put the fee list in the following sentence(s).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F8",
+            "quote": "chooseSection: '- $2,000 saved: Current $80, SoFi $88 boosted or $66 base, Varo $75.' (bullet list; page has one <table>)",
+            "problem": "Page rule 5(b)/adapter require a Markdown scenario table below the comparison table; the three scenarios are bullets and the rendered page has only one <table>. The section is 389 words against the 180-250 target. Current's own figures replay correctly ($80 / $240 / $240; SoFi base crossover 240/0.033 = $7,273; boost crossover $5,455 is invalid per F1).",
+            "fix": "Convert the scenarios to a GFM pipe table (rows = $2,000 / $6,000 / $20,000; columns = Current, SoFi base, SoFi boost (6 months), Varo) after fixing F1 and F2, and cut the prose to about 250 words by moving the fee-total sentence to the verdict.",
+            "hard_blocker": true
+          }
+        ],
+        "recordedAt": "2026-11-30T16:47:35+00:00"
       }
     },
     {
@@ -6235,14 +6311,90 @@
           "at": "2026-11-28T16:39:29+00:00",
           "status": "eligible",
           "note": "added: discovery 2026-11-28"
+        },
+        {
+          "at": "2026-11-30T16:39:31+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-11-30"
+        },
+        {
+          "at": "2026-11-30T16:47:35+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "eligible",
-      "updatedAt": "2026-11-28T16:39:29+00:00",
+      "status": "in_progress",
+      "updatedAt": "2026-11-30T16:39:31+00:00",
       "precheck": {
-        "checkedAt": "2026-11-29T16:38:54+00:00",
+        "checkedAt": "2026-11-30T16:39:23+00:00",
         "checkedUrl": "https://fundbox.com/",
         "chars": 7029
+      },
+      "claimedOn": "2026-11-30",
+      "attempts": 1,
+      "lastNextAt": "2026-11-30T16:39:31+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "OnDeck | Line of credit from $6,000 to $200,000 ... No annual fee; interest only on the drawn amount. Rate not published. / No rate is published for typical borrowers.",
+            "problem": "Incorrect price fact. ondeck.com/line-of-credit publishes 'No monthly, draw or origination fees' and 'The average rate for lines of credit is 59.8% APR' (loans originated in the half-year ending June 30, 2026), with the lowest rates limited to the strongest applicants. The page says no rate is published and omits the no-draw/monthly/origination fee statement, so OnDeck is wrongly excluded from the cost model and the claim 'only Headway and American Express publish a cost input' (chooseSection, verdict, FAQ 1) is false.",
+            "fix": "Replace the OnDeck cell and section wording with the published facts: 'No origination, monthly or draw fees; average line-of-credit rate 59.8% APR (half-year to June 30, 2026), lowest rates only for the strongest applicants.' Update chooseSection, verdict and FAQ 1 so OnDeck is counted as publishing an average rate (state it is an average, not a quote), and optionally add it to the scenario math.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Credibly | Funding from $5,000 to $600,000. Factor rates not published; quoted per applicant. / Credibly publishes none [factor rate]",
+            "problem": "Incorrect price fact. credibly.com publishes 'Factor rates as low as 1.11' (home page and FAQ) and a worked example on its working-capital page ($50,000 at a 1.11 factor rate = $55,500 payback). The page says Credibly publishes no factor rate, in the table, the Credibly section, chooseSection ('publish no rate') and verdict.",
+            "fix": "Table cell: 'Funding $5,000 to $600,000. Factor rates as low as 1.11, quoted per applicant; best rates for strong credit.' Rewrite the Credibly section's second paragraph (a 1.11 factor on $50,000 repays $55,500 per Credibly's own example; actual factor varies) and remove Credibly from the 'publish no price' lists in chooseSection and verdict.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "four of them publish a credit limit range on their own sites: Bluevine ..., OnDeck ..., Headway ... and American Express ... / Four of the six alternatives publish a credit limit range",
+            "problem": "Internal contradiction and wrong count. The table itself lists National Funding ($6,000 to $500,000) and Credibly ($5,000 to $600,000), both confirmed on their own sites, so six of six alternatives publish a limit range. Count appears in the opener, verdict and FAQ 1.",
+            "fix": "Change 'four of them' to 'all six' (or name the six ranges) in the intro, verdict and FAQ 1, and keep the cost-input statements consistent with F1 and F2.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Bluevine, OnDeck, Headway Capital, American Express, National Funding and Credibly are six alternatives to Fundbox, and four of them publish ... (first sentence, 49 words)",
+            "problem": "weak-opener (hard gate): the first body sentence is a 49-word clause stack with a colon list of four limit ranges; the reader needs a second pass to find the answer.",
+            "fix": "Open with a short answer, e.g. 'Bluevine, OnDeck, Headway Capital and American Express are the main Fundbox alternatives with published limits.' then move the four limit ranges to the next sentence(s). Keep the single Fundbox link.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "(sentences 6-19) 'At The Modern Wallet, we checked each lender's own site ... Those two are modeled in the section below the table. ... Bluevine lists a business line of credit up to $250,000 ...'",
+            "problem": "monotone-rhythm (hard gate): measured 14 consecutive sentences (6-19) all in the 15+ word band. Overall 10 short / 16 medium / 72 long of 98 sentences.",
+            "fix": "Vary real sentences in intro paragraph 2, the chooseSection narrative and the first alternatives sections: turn two or three long sentences into 5-8 word statements and tighten others to 9-14 words. No padding.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "chooseSection: '- $5,000 draw, one month: Headway $165 interest plus $100 draw fee, $265 in total; American Express $27.50 to $77.50. ...' (bullet list; page has one <table>)",
+            "problem": "Page rule 5(b) and the adapter require a Markdown scenario table in the section below the comparison table. The three scenarios are bullets and the rendered page has only the comparison table. The section is also 372 words against the 180-250 word target. The math itself replays correctly: Headway $265 / $795 / $1,590; Amex $27.50-$77.50 / $82.50-$232.50 / $165-$465; $795 - $232.50 = $562.50; break-even 6r + 2 = 9.3 gives r = 1.22%.",
+            "fix": "Convert the three scenarios into a GFM pipe table (rows = $5,000 / $15,000 / $30,000 draw; columns = Headway total, Amex low, Amex high) with the same figures, and trim the prose to about 250 words (move 'Four checks' bullets or the state-fee sentence into the alternatives sections). Re-run the math if OnDeck's 59.8% average rate is added (F1).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F7",
+            "quote": "Fundbox publishes no rate, fee or credit limit on the pages we read, so it appears here as quote-based.",
+            "problem": "Minor omission. fundbox.com/line-of-credit says 'No origination fees', 'Remaining fees are waived on early payoff', terms of 3, 6, 12, 18 or 24 months chosen per draw (some only through partners), and its examples show a $100,000 line. A published fee statement exists, so 'publishes no ... fee' is overstated. Also 'on the pages we read' is the generic filler Page rule 5 discourages.",
+            "fix": "Say 'Fundbox publishes no rate or credit limit range; its line-of-credit page lists no origination fees, per-draw terms of 3 to 24 months and fee waiver on early payoff.' Add 'No origination fees' to the Fundbox table cell.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "Check whether the lender pulls credit softly at application, as Fundbox and OnDeck say they do.",
+            "problem": "Incomplete: Headway's FAQ and home page also say applying uses a soft pull and will not impact the score, and FAQ 5 says 'Check the other lenders' application terms' without a link or specific page.",
+            "fix": "Add Headway to the soft-pull sentence in chooseSection and FAQ 5.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-11-30T16:47:35+00:00"
       }
     },
     {
