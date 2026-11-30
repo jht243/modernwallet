@@ -1,0 +1,18 @@
+Source: comparison candidate miner for https://www.themodernwallet.com. Each item is an X-vs-Y, alternatives, successor-vs-predecessor or objective roundup candidate mined from entities this site already covers, and already checked against the site's pages: NEW = no page covers it; PARTIAL = an existing page covers it in passing (enrich that page, never a duplicate). Comparison rows use the `comparison table/database` format; roundups are objective and the business is never a ranked option (`.claude/commands/_roundup-blend.md` §3).
+Unattended run: save the chart to `reports/mindmap-pass/2026-11-30-comparison.md` (this exact name, so it never collides with another mindmap run today), treat the Phase 0 manifest as approved, and continue to Phase 9 without stopping.
+Topic-selection priority: relevant organic-click growth; commercial value only breaks close ties.
+
+Candidates (format=versus, segment=general):
+1. NEW | Jumbo loan vs conforming loan | kw "jumbo loan vs conforming loan" | slug jumbo-loan-vs-conforming-loan (jumbo loan covered in guides/spokes-mortgage only)
+2. NEW | Executor vs trustee | kw "executor vs trustee" | slug executor-vs-trustee (executor in guides/spokes-estate-planning only)
+3. NEW | Transfer-on-death deed vs living trust | kw "transfer on death deed vs living trust" | slug transfer-on-death-deed-vs-living-trust
+4. NEW | Payable-on-death account vs joint account | kw "pod account vs joint account" | slug payable-on-death-vs-joint-account
+5. NEW | Living will vs health care proxy (advance directive) | kw "living will vs health care proxy" | slug living-will-vs-health-care-proxy (PARTIAL: health care proxy in guides.ts only; living will in roundups/comparisons passing)
+6. NEW | Short sale vs foreclosure | kw "short sale vs foreclosure" | slug short-sale-vs-foreclosure (PARTIAL: short sale in guides.ts)
+7. NEW | Loan modification vs refinance | kw "loan modification vs refinance" | slug loan-modification-vs-refinance (PARTIAL: guides.ts)
+8. NEW | Short-term vs long-term disability insurance | kw "short term vs long term disability" | slug short-term-vs-long-term-disability-insurance (PARTIAL: guides.ts)
+9. NEW | Fixed indexed annuity vs immediate annuity | kw "fixed indexed annuity vs immediate annuity" | slug fixed-indexed-vs-immediate-annuity (PARTIAL: comparisons.ts passing)
+10. NEW | Cash-back vs travel rewards credit card | kw "cash back vs travel rewards credit card" | slug cash-back-vs-travel-rewards-credit-card (PARTIAL: wave2/3 amex comparisons)
+11. NEW | CD ladder vs bond ladder | kw "cd ladder vs bond ladder" | slug cd-ladder-vs-bond-ladder (PARTIAL: guides/comparisons passing)
+12. NEW | HSA vs IRA | kw "hsa vs ira" | slug hsa-vs-ira
+Dropped/cached and DUPLICATE candidates excluded (see reports/comparison-content-creator/cache.json).

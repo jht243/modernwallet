@@ -1,0 +1,163 @@
+{
+  "updated": "2026-11-30",
+  "slug": "executor-vs-trustee",
+  "title": "Executor vs Trustee Duties Compared for Wills and Trusts",
+  "metaDescription": "Executor vs trustee compared: who appoints each, what each one holds and owes, when one person can serve as both, and what happens if either cannot serve.",
+  "targetKeyword": "executor vs trustee",
+  "optionA": "Executor",
+  "optionB": "Trustee",
+  "segment": "Estate Planning",
+  "h1": "Executor vs Trustee",
+  "introText": "In the executor vs trustee split, the executor carries out a will and the trustee manages the assets held in a trust. The [Legal Information Institute (LII)](https://www.law.cornell.edu/wex/executor) legal dictionary, Wex, lists two typical executor tasks: paying outstanding taxes and debt, then distributing the remaining assets to heirs. Its [trustee entry](https://www.law.cornell.edu/wex/trustee) spells out seven separate duties, from following the trust document to keeping clear records of the trust's assets.\n\nOne person can hold both jobs when the will, the trust document and state law allow it. That person follows the will for estate assets and the trust document for trust assets.\n\nWhether a probate court supervises the executor, and how long either job lasts, depends on state law. The LII definitions this page relies on do not address either point, so our [probate process guide](/guides/probate-process-guide) handles the court side separately.",
+  "comparisonTable": {
+    "rows": [
+      {
+        "dimension": "Who appoints the person",
+        "a": "Named in the testator's will. If the will names no executor, the court appoints an administrator.",
+        "b": "Authorized by a settlor, who can also serve as trustee."
+      },
+      {
+        "dimension": "Document that sets the rules",
+        "a": "The will. The executor is legally bound to distribute assets in accordance with the testator's wishes.",
+        "b": "The trust instruments, with the trustee also guided by laws."
+      },
+      {
+        "dimension": "Typical duties named by LII",
+        "a": "Pay outstanding taxes and debt. Distribute the remaining assets among the heirs.",
+        "b": "Manage trust assets, invest prudently, keep trust assets in separate accounts and keep clear, accurate records."
+      },
+      {
+        "dimension": "Duties LII lists (our count)",
+        "a": "2 typical tasks plus 1 binding rule to follow the testator's wishes",
+        "b": "7 duties"
+      },
+      {
+        "dimension": "Title to assets",
+        "a": "As personal representative, the same power over estate title as an absolute owner (per LII), with the property held in trust for creditors and others interested in the estate.",
+        "b": "Holds the title of the trust assets."
+      },
+      {
+        "dimension": "Standard owed",
+        "a": "Distribute assets in accordance with the testator's wishes.",
+        "b": "Act solely in the beneficiaries' best interest, act impartially among multiple beneficiaries and never use trust assets for personal benefit."
+      },
+      {
+        "dimension": "Can also be a beneficiary",
+        "a": "Not addressed in LII's executor entry.",
+        "b": "Usually not, unless the trustee is not the sole beneficiary."
+      },
+      {
+        "dimension": "If the person cannot serve",
+        "a": "LII lists a successor to the executor, or a court-appointed administrator, as possible personal representatives.",
+        "b": "The trust still exists, and the court appoints a successor trustee."
+      },
+      {
+        "dimension": "Same person in both roles",
+        "a": "Possible where the will, the trust document and state law allow it.",
+        "b": "Possible where the will, the trust document and state law allow it."
+      },
+      {
+        "dimension": "Court supervision and how long the job lasts",
+        "a": "Not stated in LII's definition. Set by state law. See our probate process guide.",
+        "b": "Not stated in LII's definition. Set by state law."
+      },
+      {
+        "dimension": "Verdict",
+        "a": "The role to study when a will controls the property",
+        "b": "The role to study when a trust holds the property"
+      }
+    ]
+  },
+  "tableHeading": "Executor vs Trustee Side by Side",
+  "sections": [
+    {
+      "heading": "Executor vs Trustee at a Glance",
+      "content": "An executor is the person a will names to carry out the testator's formal wishes, and a trustee is a third party a settlor authorizes to manage trust assets. The testator is the person who made the will, and the settlor is the person who set up the trust. Both jobs involve handling property under a written document.\n\nWe read the three LII Wex entries for [personal representative](https://www.law.cornell.edu/wex/personal_representative), executor and trustee side by side, then sorted every duty each one states. The executor entry names two typical tasks: pay outstanding taxes and debt, then distribute what remains among the heirs. It adds one binding rule, that the executor must distribute assets in accordance with the testator's wishes.\n\nThe trustee entry lists seven duties. A trustee must follow the trust instruments, act solely in the beneficiaries' best interest and never use trust assets for personal benefit. With more than one beneficiary, the trustee must also act impartially instead of favoring anyone.\n\nThe last three duties cover money handling. A trustee who manages investments must invest prudently, keep trust assets in separate accounts and keep clear, accurate records of how the assets are managed.\n\nIn that count, the executor entry describes paying debts and handing assets out, while the trustee entry describes holding, investing and accounting for assets. \n\nTwo facts in the LII entries blur this split. When a will names no executor, the court appoints an administrator, and courts may use the titles personal representative, executor and administrator interchangeably. Under the [Uniform Probate Code (UPC)](https://www.law.cornell.edu/wex/personal_representative), as LII quotes it, a personal representative holds estate property in trust for the benefit of creditors and others interested in the estate.\n\n The governing document differs: the will for the executor, and the trust instruments for the trustee."
+    },
+    {
+      "heading": "What an Executor Does",
+      "content": "An executor administers a deceased person's estate under the will that names them. LII's executor entry lists paying outstanding taxes and debt, then distributing the remaining assets among the heirs, as the typical duties. The executor handles the distribution itself but is legally bound to follow the testator's wishes while doing it.\n\nExecutor is one of three titles for this job. LII's personal representative entry says a personal representative is appointed by will or by the court to administer the decedent's estate. That person may be the executor named in the will, a successor to the executor, or an administrator the court appoints when the decedent died without a will naming an executor.\n\nThe personal representative's powers reach the title to estate property. Under the UPC, as LII quotes it, a personal representative has the same power over the title to estate property that an absolute owner would have. LII's examples include acquiring or disposing of an asset and selling, mortgaging or leasing any real or personal property of the estate.\n\nThe UPC language LII quotes also says this power may be used without notice, a hearing or a court order. The power comes with a limit, because the personal representative holds the property in trust for the benefit of the creditors and others interested in the estate. State probate law decides how these powers apply to a specific estate.\n\n Then list the outstanding taxes and debts, since paying them is one of the two typical duties LII names. Our probate process guide covers the court side of the job."
+    },
+    {
+      "heading": "What a Trustee Does",
+      "content": "A trustee manages the assets held in a trust for its beneficiaries, under authority a settlor grants. LII describes the trustee as a third party authorized by a settlor to execute and manage trust assets, and the trustee holds the title of those assets. A trustee is one of four requirements for an express trust, along with trust property, trust intent and definite beneficiaries.\n\nThe trust instrument sets the trustee's rules. LII says trustees perform their duties from the trust instruments, are guided by laws and must act solely in the best interest of the beneficiary. Using trust assets for the trustee's own benefit is forbidden.\n\nSeveral of the listed duties involve money handling. A trustee cannot mix trust assets with personal assets, so the trust needs its own accounts for management and investment. A trustee who manages investments must invest prudently, and clear, accurate records of how the assets are managed are required.\n\nTwo LII rules govern who can take the job. The settlor can serve as trustee and continue to manage those assets. A trustee and beneficiary usually cannot be the same person, unless the trustee is not the sole beneficiary.\n\nThe trust also continues past any one trustee. LII says that if a trustee dies, resigns, refuses to act or is removed, the trust still exists and the court appoints a new trustee, called the successor trustee. For a plain-language look at one trust structure, read our guide on [what a family trust is](/guides/what-is-a-family-trust)."
+    },
+    {
+      "heading": "One Person as Executor and Trustee",
+      "content": "One person can serve as both executor and trustee when the will, the trust document and state law allow it. The two roles answer to different documents, so the person in both seats follows the will for estate property and the trust instruments for trust property.\n\nThe conflict points come from the trustee rules. A trustee must act solely in the beneficiaries' best interest, treat multiple beneficiaries impartially and never use trust assets for personal benefit. If the person holding both roles is also a beneficiary, LII's rule applies: a trustee and beneficiary usually cannot be the same person unless the trustee is not the sole beneficiary.\n\nThe money-handling rules matter here too. A trustee cannot mix trust assets with personal assets, and the executor entry ties every distribution to the testator's wishes. \n\nWith two people in the two roles, the work divides along the same line. The executor pays outstanding taxes and debt and distributes estate assets to heirs, while the trustee holds and manages what the trust owns. The backups also differ, because LII lists a successor to the executor or a court-appointed administrator as possible personal representatives, and the court appoints a successor trustee for the trust.\n\nWhen naming people in a plan, match each role to the job its document describes. LII's trustee definition calls for prudent investing and accurate records, so pick someone willing to handle accounts and paperwork. Have a licensed estate attorney in your state review the will and trust together, and see our [probate process guide](/guides/probate-process-guide)."
+    },
+    {
+      "heading": "Reading the Executor vs Trustee Table",
+      "content": "The executor vs trustee table on this page uses only what the three LII Wex definitions state, so each row traces to a source. Rows that LII does not address, such as court supervision and how long each job lasts, say so and point to state law.\n\nStart with the appointment row to see who chose the person. A will names the executor, and a settlor authorizes the trustee. If the will names no executor, a court-appointed administrator fills the role.\n\nThe duty and standard rows show what each person owes. The executor owes distribution in line with the testator's wishes. The trustee must act solely in the beneficiaries' best interest, stay impartial, invest prudently, keep separate accounts and keep clear records.\n\nThe title row is where the two roles come closest. Under the UPC as LII quotes it, a personal representative has an absolute owner's power over estate title while holding the property in trust for creditors and others interested in the estate. A trustee holds the title to trust assets for the beneficiaries."
+    },
+    {
+      "heading": "What Would Change Our Answer",
+      "content": "Our answer would change if a state's probate or trust statutes set different duties than the LII definitions describe. State law varies, and these general definitions do not replace the statute that governs a specific estate or trust.\n\nThe exact wording of the will or trust document can also change the answer. The executor is bound to the testator's wishes, and the trustee works from the trust instruments, so a document that grants or limits powers changes what each person can do.\n\nAn estate plan that names different people for each role changes the picture as well. One person in both seats follows the will for estate assets and the trust instruments for trust assets.\n\nThis comparison does not serve readers who need state-specific deadlines, fees or court steps for a probate case. Those readers should start with our probate process guide and a licensed attorney in their state. Readers deciding whether to set up a trust at all should read our guide on [whether a living trust is worth it](/guides/is-a-living-trust-worth-it) instead."
+    }
+  ],
+  "verdictHeading": "Our Takeaway on Executor vs Trustee",
+  "verdict": "Based on our side-by-side reading of the LII definitions, the executor is the person a will names to pay outstanding taxes and debt and distribute what remains to heirs. The trustee is the person who holds title to trust assets and owes seven listed duties to the beneficiaries. Study the executor role when a will controls the property, and the trustee role when a trust holds it.\n\nThe same person can do both where the documents and state law allow. State statutes, the document wording or a plan that names different people can change this answer. Before accepting either role, read the will or trust instrument that names you, then compare its instructions against the executor vs trustee table on this page.",
+  "disclaimerText": "This page is general information about legal terms and is not legal or financial advice. Rules for executors, personal representatives and trustees vary by state, and the exact wording of a will or trust controls each person's job. A licensed attorney in your state can apply these rules to a specific estate or trust.",
+  "faqs": [
+    {
+      "question": "What is the difference between an executor and a trustee?",
+      "answer": "An executor carries out a will, and a trustee manages the assets held in a trust. LII says the executor typically pays outstanding taxes and debt and distributes the remaining assets to heirs. The trustee holds title to trust assets and must follow the trust instruments, act solely in the beneficiaries' best interest, keep trust assets separate and keep clear records."
+    },
+    {
+      "question": "Can the executor and trustee be the same person?",
+      "answer": "Yes, one person can hold both roles when the will, the trust document and state law allow it. That person follows the will for estate assets and the trust instruments for trust assets."
+    },
+    {
+      "question": "Does the trustee get the money in a will?",
+      "answer": "A trustee holds title to the assets in a trust, but holds them for the beneficiaries. LII says a trustee may not use trust assets for personal benefit, and a trustee usually cannot also be the beneficiary unless the trustee is not the sole beneficiary."
+    },
+    {
+      "question": "Who has more power, an executor or a trustee?",
+      "answer": "Each person's power comes from a different document, so the answer depends on what the will and the trust grant. Under the Uniform Probate Code as LII quotes it, a personal representative has the same power over estate title as an absolute owner, including selling, mortgaging or leasing estate property. A trustee holds title to trust assets but must act within the trust instruments and solely for the beneficiaries."
+    },
+    {
+      "question": "What happens if a trustee dies or resigns?",
+      "answer": "The trust continues, and a court appoints a successor trustee. LII says this applies when a trustee dies, resigns, refuses to act or is removed."
+    },
+    {
+      "question": "Is a personal representative the same as an executor?",
+      "answer": "An executor is one kind of personal representative. LII says a personal representative is appointed by will or by the court and may be the executor named in the will, a successor to the executor, or a court-appointed administrator. Courts may use the three terms interchangeably."
+    },
+    {
+      "question": "What happens if a will does not name an executor?",
+      "answer": "A court appoints an administrator to act as the personal representative. LII describes the administrator as the person the court appoints where the decedent died without a will naming an executor."
+    },
+    {
+      "question": "Can the person who creates a trust also be its trustee?",
+      "answer": "Yes. LII says settlors can be trustees and continue to manage their assets. If that trustee later dies, resigns, refuses to act or is removed, the trust still exists and a court appoints a successor trustee."
+    }
+  ],
+  "sources": [
+    {
+      "title": "executor | Wex | LII / Legal Information Institute",
+      "url": "https://www.law.cornell.edu/wex/executor"
+    },
+    {
+      "title": "trustee | Wex | LII / Legal Information Institute",
+      "url": "https://www.law.cornell.edu/wex/trustee"
+    },
+    {
+      "title": "personal representative | Wex | LII / Legal Information Institute",
+      "url": "https://www.law.cornell.edu/wex/personal_representative"
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-11-30",
+    "note": "A trustee's job doesn't stop at signing papers, because LII's definition requires separate accounts, prudent investing and clear records for the trust's assets. If you're naming one person as both executor and trustee, pick someone who'll keep that bookkeeping clean, and have a local estate attorney read both documents first."
+  },
+  "metaTitle": "",
+  "subtitle": "",
+  "optionAName": "",
+  "optionBName": "",
+  "ctaTitle": "",
+  "ctaText": "",
+  "ctaButton": "",
+  "faqItems": [],
+  "relatedLinks": []
+}

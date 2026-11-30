@@ -1,0 +1,87 @@
+{
+  "status": "PASS",
+  "jobId": "mindmap-2026-11-30-comparison",
+  "subBatchingRecommended": true,
+  "batchCount": 3,
+  "totalNewPages": 6,
+  "totalEnrichments": 0,
+  "totalSubstantiveRoutes": 6,
+  "totalRoutes": 16,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "newPageRoutes": [
+        "/compare/short-sale-vs-foreclosure",
+        "/compare/short-term-vs-long-term-disability-insurance",
+        "/compare/executor-vs-trustee"
+      ],
+      "existingRoutes": [],
+      "routes": [
+        "/compare/short-sale-vs-foreclosure",
+        "/compare/short-term-vs-long-term-disability-insurance",
+        "/compare/executor-vs-trustee"
+      ],
+      "routeFlags": "--route /compare/short-sale-vs-foreclosure --route /compare/short-term-vs-long-term-disability-insurance --route /compare/executor-vs-trustee"
+    },
+    {
+      "batchIndex": 2,
+      "label": "batch-2",
+      "actionIds": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "newPageRoutes": [
+        "/compare/loan-modification-vs-refinance",
+        "/compare/living-will-vs-health-care-proxy",
+        "/compare/jumbo-loan-vs-conforming-loan"
+      ],
+      "existingRoutes": [
+        "/guides/can-i-retire-on-rental-income",
+        "/mortgage/refinance-calculator",
+        "/guides/is-military-disability-retirement-pay-taxable",
+        "/guides/elder-care-planning-checklist",
+        "/guides/probate-process-guide"
+      ],
+      "routes": [
+        "/compare/loan-modification-vs-refinance",
+        "/compare/living-will-vs-health-care-proxy",
+        "/compare/jumbo-loan-vs-conforming-loan",
+        "/guides/can-i-retire-on-rental-income",
+        "/mortgage/refinance-calculator",
+        "/guides/is-military-disability-retirement-pay-taxable",
+        "/guides/elder-care-planning-checklist",
+        "/guides/probate-process-guide"
+      ],
+      "routeFlags": "--route /compare/loan-modification-vs-refinance --route /compare/living-will-vs-health-care-proxy --route /compare/jumbo-loan-vs-conforming-loan --route /guides/can-i-retire-on-rental-income --route /mortgage/refinance-calculator --route /guides/is-military-disability-retirement-pay-taxable --route /guides/elder-care-planning-checklist --route /guides/probate-process-guide"
+    },
+    {
+      "batchIndex": 3,
+      "label": "batch-3",
+      "actionIds": [],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/guides/is-a-living-trust-worth-it",
+        "/guides/40-year-mortgage-explained",
+        "/guides/first-time-estate-planning",
+        "/guides/conforming-loan-limit-2027",
+        "/guides/portfolio-loan-mortgage-explained"
+      ],
+      "routes": [
+        "/guides/is-a-living-trust-worth-it",
+        "/guides/40-year-mortgage-explained",
+        "/guides/first-time-estate-planning",
+        "/guides/conforming-loan-limit-2027",
+        "/guides/portfolio-loan-mortgage-explained"
+      ],
+      "routeFlags": "--route /guides/is-a-living-trust-worth-it --route /guides/40-year-mortgage-explained --route /guides/first-time-estate-planning --route /guides/conforming-loan-limit-2027 --route /guides/portfolio-loan-mortgage-explained"
+    }
+  ]
+}

@@ -1,0 +1,5 @@
+URL: https://content.naic.org/article/consumer-insight-simplifying-complications-disability-insurance
+Retrieved: 2026-11-30T08:30:00Z
+CAPTURE TYPE: summary only, not verbatim; scraper blocked. WRITE/AUDIT must re-verify or hedge.
+
+NAIC 'Simplifying the Complications of Disability Insurance' May 2019 (WebFetch summary, NOT verbatim; origin blocks scraper). Short-term typically replaces part of salary for three to six months. Long-term generally starts six months after disability, can last years, sometimes until retirement age. Typical benefit about 60% of pre-disability income. Terms to compare: definition of disability, partial disability, conditions covered, residual benefits, benefit amount, waiting period, benefit length, inflation protection, waiver of premium, renewability, tax treatment. Social Security disability requires condition expected to last at least one year or be terminal, plus earnings requirements; processing can take months.

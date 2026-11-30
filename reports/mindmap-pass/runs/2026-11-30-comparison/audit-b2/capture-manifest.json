@@ -1,0 +1,56 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write-b1",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/compare/loan-modification-vs-refinance",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/compare/living-will-vs-health-care-proxy",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/compare/jumbo-loan-vs-conforming-loan",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/can-i-retire-on-rental-income",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/refinance-calculator",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/is-military-disability-retirement-pay-taxable",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/elder-care-planning-checklist",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/probate-process-guide",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "mindmap-2026-11-30-comparison"
+}

@@ -1,0 +1,190 @@
+{
+ "slug": "short-term-vs-long-term-disability-insurance",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "claude-opus-5-5",
+ "provider": "anthropic",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_ANTHROPIC_KEY_2",
+ "finish_reason": "STOP",
+ "words": 2286,
+ "floor": 1500,
+ "input_tokens": 40796,
+ "output_tokens": 20010,
+ "thinking_tokens": null,
+ "cached_tokens": 23793,
+ "est_cost_usd": 0.473,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2286,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    7,
+    11
+   ],
+   "applied": [
+    {
+     "id": "sections[3].content",
+     "quote": "For the short-term vs long-term disability choice, three terms decide the most: waiting period, benefit length and definition of disability.",
+     "replacement": "For the short-term vs long-term disability choice, start with three terms: waiting period, benefit length and definition of disability.",
+     "type": "unsupported",
+     "why": "SOURCE lists terms but never ranks which decide the most"
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "The definition of disability sets whether a claim pays at all.",
+     "replacement": "",
+     "type": "inference",
+     "why": "SOURCE only lists definition of disability as a term to compare"
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "A short-term plan and a long-term plan can define disability differently, and the long-term definition governs the longer stretch of pay.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE says nothing about differing definitions or which governs"
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "If you are filing or appealing a disability claim, take your policy to a licensed insurance professional or a licensed attorney, because the policy's definition of disability and covered conditions control the result.",
+     "replacement": "If you are filing or appealing a disability claim, take your policy to a licensed insurance professional or a licensed attorney.",
+     "type": "inference",
+     "why": "SOURCE lists these as terms to compare, not as controlling claim results"
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Disability insurance pays when you are alive but unable to work, which is a separate risk from what your family needs if you die.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE makes no claim comparing disability risk with death or family needs"
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "If you are reviewing workplace benefits this year, pair your disability review with our [estate planning basics](/guides/first-time-estate-planning) guide, which walks through a first estate plan.",
+     "replacement": "If you are reviewing workplace benefits this year, pair your disability review with our [estate planning basics](/guides/first-time-estate-planning) guide.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe the linked guide's contents"
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "The policy's definition of disability and its list of covered conditions decide whether a long-term claim pays, and NAIC names both as terms to compare.",
+     "replacement": "NAIC names the policy's definition of disability and its list of covered conditions as terms to compare.",
+     "type": "inference",
+     "why": "SOURCE only names them as terms to compare"
+    },
+    {
+     "id": "introText",
+     "quote": "Those two sources give different short-term lengths, because NAIC describes short-term coverage as replacing part of your salary for three to six months.",
+     "replacement": "Those two sources give different short-term lengths: NAIC describes short-term coverage as replacing part of your salary for three to six months.",
+     "type": "inference",
+     "why": "Causal 'because' framing not stated; just state NAIC range"
+    },
+    {
+     "id": "introText",
+     "quote": "If you have only one of the two plans, find out first whether your employer offers a long-term plan.",
+     "replacement": "If you have only one of the two plans, find out first whether a long-term plan exists.",
+     "type": "unsupported",
+     "why": "SOURCE says check whether the long-term plan exists; employer offering not stated"
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "At The Modern Wallet, we lined up the short-term lengths from BLS and NAIC against the NAIC long-term start of about six months.",
+     "replacement": "This section lines up the short-term lengths from BLS and NAIC against the NAIC long-term start of about six months.",
+     "type": "unsupported",
+     "why": "First-person analysis claim not in SITE SELF-DESCRIPTION; reframe neutrally"
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "We then subtracted one from the other to see when a person could go without disability insurance pay.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "First-person claim not supported; reframe neutrally"
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "BLS says long-term plans can start once other benefits end, so a plan built that way moves the long-term start to match the short-term end.",
+     "replacement": "BLS says long-term plans can start once other benefits end.",
+     "type": "inference",
+     "why": "BLS does not say the start matches short-term end specifically"
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Under that design the gap closes at any short-term length.",
+     "replacement": "",
+     "type": "inference",
+     "why": "Not stated by SOURCE"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "BLS reported access to short-term and long-term plans for civilian workers as of March 2020, and the lowest-wage group had less access to both plans than the highest-wage group.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Row constraints forbid stating access figures/comparisons as fact"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "BLS also reported that some workers paid part of the cost of these plans.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Contribution statistics forbidden by row constraints"
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "That second design ties the long-term start date to whatever benefit pays first.",
+     "replacement": "",
+     "type": "inference",
+     "why": "SOURCE does not describe this linkage"
+    },
+    {
+     "id": "verdict",
+     "quote": "Based on our source comparison, the gap appears at the low end of the published ranges, where a three-month short-term plan and a six-month long-term start leave about three months unpaid.",
+     "replacement": "At the low end of the published ranges, a three-month short-term plan and a six-month long-term start leave about three months unpaid.",
+     "type": "unsupported",
+     "why": "First-person framing unsupported; keep arithmetic"
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "A plan that starts long-term pay once other benefits end, which BLS describes, closes that gap.",
+     "replacement": "",
+     "type": "inference",
+     "why": "BLS does not say this closes the gap"
+    }
+   ],
+   "deleted_final": 11,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2500
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12577
+  }
+ },
+ "seconds": 245.4,
+ "response_id": "msg_011ChYnRiH3jDSoeSwxPPYDE",
+ "generated_at": "2026-11-30T08:22:33+0000"
+}

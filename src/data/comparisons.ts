@@ -21192,6 +21192,934 @@ export const COMPARISONS: ComparisonEntry[] = [
       "special-needs-trust-vs-able-account",
       "social-security-at-62-vs-70"
     ]
+  },
+  // ── mindmap-pass 2026-11-30-comparison: short-sale-vs-foreclosure ──
+  {
+    "updated": "2026-11-30",
+    "slug": "short-sale-vs-foreclosure",
+    "title": "Short Sale vs Foreclosure: Which Costs You Less?",
+    "metaDescription": "Short sale vs foreclosure compared: who controls the sale, servicer approval, deficiency waivers, credit impact and the options to try first.",
+    "targetKeyword": "short sale vs foreclosure",
+    "optionA": "Short Sale",
+    "optionB": "Foreclosure",
+    "segment": "Mortgage",
+    "h1": "Short Sale vs Foreclosure",
+    "introText": "In the short sale vs foreclosure choice, a short sale is usually the less damaging exit, as long as you can find a buyer and your servicer approves the sale. At The Modern Wallet, we build free calculators and plain-language money guides, and this comparison draws only on [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/what-is-a-short-sale-en-290/) guidance. CFPB [lists six options](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/) a mortgage servicer might offer when you can't pay, and a short sale is one of the two on that list that end with you moving out.\n\nYou can ask the lender to waive the deficiency before you go through with a short sale, and get the waiver in writing. Foreclosure is the lender's process and can be judicial or non-judicial depending on your state; the CFPB pages cited here do not say whether the lender can pursue a shortfall afterward, so ask an attorney in your state. A short sale is not available on demand, because your servicer and the servicer of any other mortgage on the home have to approve the sale.\n\nCFPB says a short sale, a deed-in-lieu of foreclosure and similar options are typically less expensive, take less time than foreclosure and can do less damage to credit. The CFPB pages cited here do not publish credit-score point figures or how long a foreclosure stays on a credit report. State law varies, so treat this page as general information and talk with a [U.S. Department of Housing and Urban Development (HUD)](https://www.hud.gov/)-approved housing counselor, whom [CFPB recommends](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/) for free help, before you sign anything.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "What it is",
+          "a": "A sale of your home for less than what you owe on your mortgage, which CFPB calls a type of loss mitigation",
+          "b": "The lender taking back the property"
+        },
+        {
+          "dimension": "Who runs the process",
+          "a": "You sell the home to a buyer you find, with servicer approval",
+          "b": "The lender, under your state's process"
+        },
+        {
+          "dimension": "Approval needed",
+          "a": "Your servicer, plus the servicer of any other mortgage on the home",
+          "b": "It is the lender's process"
+        },
+        {
+          "dimension": "Court involvement",
+          "a": "A sale arranged with your servicer",
+          "b": "Judicial or non-judicial, depending on your state"
+        },
+        {
+          "dimension": "Do you keep the home?",
+          "a": "No. Because it is a sale, you have to leave",
+          "b": "No. The lender takes the property back"
+        },
+        {
+          "dimension": "Deficiency (shortfall) risk",
+          "a": "In some states the lender could sue you for the deficiency after the sale; ask for a waiver before closing and get it in writing",
+          "b": "Not addressed in the cited CFPB pages; ask an attorney in your state whether a shortfall claim is possible"
+        },
+        {
+          "dimension": "Cost, time and credit per CFPB",
+          "a": "Typically less expensive, takes less time and can do less damage to credit than foreclosure",
+          "b": "The outcome CFPB compares the alternatives against"
+        },
+        {
+          "dimension": "Credit-score point figures",
+          "a": "Not published in the cited CFPB pages",
+          "b": "Not published in the cited CFPB pages, including how long it stays on a credit report"
+        },
+        {
+          "dimension": "Help CFPB points to",
+          "a": "HUD-approved housing counselor; ask about cash-for-keys relocation help",
+          "b": "HUD-approved housing counselor; an attorney if foreclosure is imminent or you've been served legal papers"
+        },
+        {
+          "dimension": "If your home is worth more than you owe",
+          "a": "CFPB says a regular sale is typically better for your money and credit",
+          "b": "CFPB says a regular sale is typically better for your money and credit"
+        },
+        {
+          "dimension": "Our pick",
+          "a": "Usually the less damaging exit when a buyer and servicer approval are in hand",
+          "b": "The exit to avoid when a short sale, a regular sale or a retention option is available"
+        }
+      ]
+    },
+    "tableHeading": "Short Sale vs Foreclosure Side by Side",
+    "verdict": "A short sale is usually the less damaging exit than foreclosure when you owe more than the home is worth, you need to leave, a buyer is ready and your servicer approves. You control the sale and can ask for a written deficiency waiver before closing, and CFPB says a short sale typically costs less, takes less time and can do less damage to credit than foreclosure.\n\nThe pick changes if your home is worth more than you owe, because CFPB says a regular sale is typically better. It also changes if a forbearance, modification or refinance keeps you in the home, or if your state's rules and your servicer's decision leave the deficiency in place.\n\nCall your servicer right away, then call the HOPE Hotline at (888) 995-HOPE (4673) to reach a HUD-approved housing counselor before you choose between a short sale vs foreclosure.",
+    "verdictHeading": "Our Takeaway",
+    "disclaimerText": "This page is general information. It is not legal or financial advice. Deficiency rules and foreclosure procedures vary by state, and your servicer and the owner of your loan decide which options to offer. For advice on your situation, speak with a HUD-approved housing counselor or a licensed attorney in your state, as CFPB recommends. Sources: the Consumer Financial Protection Bureau pages linked on this page, retrieved November 30, 2026.",
+    "sections": [
+      {
+        "heading": "Short Sale vs Foreclosure at a Glance",
+        "content": "A short sale is the better of the two exits when you owe more than the home is worth, you have to leave, and your servicer approves a sale to a buyer you found. [CFPB defines a short sale](https://www.consumerfinance.gov/ask-cfpb/what-is-a-short-sale-en-290/) as a type of loss mitigation: a sale of your home for less than what you owe on your mortgage. If your lender or servicer agrees, you may be able to sell the home to pay off the mortgage even when the sale proceeds come in below the remaining balance.\n\nA foreclosure is the lender taking back the property. [CFPB's mortgage glossary](https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/) notes that a foreclosure can be judicial or non-judicial, depending on your state. The CFPB pages cited here describe no step in a foreclosure where you ask for a deficiency waiver before the property changes hands.\n\nThe boundary on the short sale pick is approval. Your servicer must agree to the sale, and so must the servicer of any other mortgage on the home. If no buyer appears or a servicer says no, a short sale is off the table, and the retention options and a deed-in-lieu of foreclosure become the ones to raise with your servicer.\n\nA short sale is the wrong pick for two groups of homeowners. If your home is worth more than you owe, [CFPB says](https://www.consumerfinance.gov/housing/housing-insecurity/help-for-homeowners/avoid-foreclosure/) selling the home is typically better for your money situation and your credit than a short sale, a deed-in-lieu or a foreclosure. If you want to keep the home, skip the short sale and ask your servicer about a refinance, a loan modification, a repayment plan or forbearance first."
+      },
+      {
+        "heading": "How a Short Sale and a Foreclosure Work",
+        "content": "A short sale starts when you ask your servicer for approval, while a foreclosure is the lender taking back the property under your state's process. CFPB's first instruction for anyone struggling with a mortgage applies to both paths: call your mortgage servicer right away. [CFPB says](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/) the servicer's phone number is on your monthly mortgage statement, in your mortgage coupon book or on the servicer's website.\n\nThe short sale path follows these steps, drawn from CFPB's pages:\n\n1. Call your servicer and be ready to explain why you can't make your payment, whether the problem is temporary or permanent, and your income, expenses and other assets.\n2. Mention permanent change of station (PCS) orders if you are a servicemember, because CFPB says a military move could qualify you for loss mitigation options.\n3. Fill out the mortgage assistance application if your servicer gives you one, so the servicer can tell you which loss mitigation options, if any, it can offer.\n4. Find a buyer and get the sale approved by your servicer and by the servicer of any other mortgage on the home.\n5. Ask the lender to waive the deficiency before you close if your state holds you responsible for it, and get the waiver in writing.\n6. Ask about relocation help through private programs that CFPB says are sometimes called \"cash-for-keys.\"\n\nThe cited CFPB pages describe no borrower steps inside a foreclosure itself. Depending on your state, the lender's foreclosure is judicial or non-judicial. CFPB adds that if you face imminent foreclosure or have been served with legal papers, you might also need to [consult an attorney](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/).\n\nThe cited CFPB pages give no timeline in days or months for either path. CFPB says only that a short sale and similar options typically take less time than foreclosure. On timing, [CFPB's foreclosure-avoidance page](https://www.consumerfinance.gov/housing/housing-insecurity/help-for-homeowners/avoid-foreclosure/) says the most important thing you can do when you're having trouble paying your mortgage is to take action, and in most cases the worst thing you can do is nothing."
+      },
+      {
+        "heading": "Deficiency and Credit Consequences of a Short Sale vs Foreclosure",
+        "content": "State law decides whether you can owe the deficiency, which CFPB defines as the difference between the value of your property and the amount you still owe on your mortgage. [CFPB says](https://www.consumerfinance.gov/ask-cfpb/what-is-a-short-sale-en-290/) that in some states, after a short sale, your lender could sue you to collect the deficiency. A waiver of deficiency means the lender gave up the right to collect that amount, and CFPB says to get any waiver in writing and keep it for your records.\n\nThe cited CFPB pages do not say whether a lender can pursue a shortfall after a foreclosure, and they describe no moment in a foreclosure where you negotiate a waiver first, so ask a HUD-approved housing counselor or an attorney in your state.\n\n In a short sale, four steps sit with you: applying for loss mitigation, finding the buyer, asking for the deficiency waiver before closing and asking about cash-for-keys relocation help. Your servicer still decides on the sale and on the waiver, so control in a short sale means you get to ask at each step.\n\nIn a foreclosure, the cited pages describe the lender taking back the property under a judicial or non-judicial process set by state law. The borrower actions CFPB names for that stage involve outside help: a HUD-approved housing counselor and, if you've been served with legal papers, an attorney. That missing decision point, plus CFPB's statement on cost, time and credit, is why we rank the short sale ahead.\n\nThe ranking flips in three cases:\n\n- Your home is worth more than you owe. CFPB says a regular sale is typically better for your money situation and credit than a short sale or a foreclosure.\n- A retention option gets approved. A forbearance, loan modification or refinance that lets you stay removes the need for either exit.\n- Your state allows deficiency suits and the lender refuses a waiver. The short sale keeps CFPB's cost, time and credit edge but loses the waiver protection, so [talk with an attorney](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/) before you sign.\n\nCredit is the other half of the comparison. CFPB says a short sale, a deed-in-lieu and similar options can do less damage to credit than foreclosure. The CFPB pages cited here do not give credit-score point figures or say how long a foreclosure stays on a credit report.\n\nA HUD-approved housing counselor or your own credit reports can answer those credit questions for your file. Counselors are reachable through the HOPE Hotline at (888) 995-HOPE (4673), which CFPB says is open 24 hours a day, 7 days a week."
+      },
+      {
+        "heading": "Options to Try Before a Short Sale or Foreclosure",
+        "content": "CFPB lists four options that can keep you in the home, and each one is worth raising with your servicer before you request a short sale. [CFPB's foreclosure-avoidance page](https://www.consumerfinance.gov/housing/housing-insecurity/help-for-homeowners/avoid-foreclosure/) describes three of them in detail. The fourth, a repayment plan, appears on [CFPB's list of servicer options](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/) without terms.\n\n- Refinance. CFPB says to consider refinancing if new mortgage rates are lower than your current rate or a longer loan term would lower your monthly payment, and if you haven't missed any recent payments. You apply with a lender, qualify for the new loan and pay the associated fees, and the new mortgage pays off your existing one. Run the rate and term numbers in our [refinance calculator](/mortgage/refinance-calculator) before you call a lender.\n- Loan modification. CFPB says to consider a modification if you can no longer afford your regular mortgage payment. A modification changes the loan's terms and adds all or some missed payments to the amount you owe, and the monthly payment could drop while the loan takes longer to pay off.\n- Repayment plan. CFPB lists a repayment plan among the options a servicer might offer, and the cited pages do not describe its terms, so ask your servicer to explain the terms in writing.\n- Forbearance. CFPB says forbearance fits a temporary money setback such as a job loss, illness, disability or natural disaster. Payments are paused or reduced for a limited time, and CFPB says forbearance doesn't mean your payments are forgiven or erased. You repay the missed payments over time, or when you refinance or sell the home.\n\nA HUD-approved housing counselor can help you sort these options at little or no cost. CFPB says a counselor can discuss whether you qualify for programs, help you understand the loss mitigation options your servicer offers and guide you through the paperwork. Reach one through the HOPE Hotline at (888) 995-HOPE (4673).\n\nYou don't have to pay anyone to help you avoid foreclosure, according to CFPB. Help is available at no cost from your servicer or a HUD-approved housing counseling agency. CFPB lists a request to pay upfront for help as a scam warning sign, and warns that foreclosure scammers might say they'll save your home when they're only taking your money."
+      },
+      {
+        "heading": "Which One Fits Your Situation",
+        "content": "Your home's value, your ability to stay and your servicer's answer decide which CFPB option fits. Find the first row that matches your facts:\n\n- Home worth more than you owe: sell the home. CFPB says you don't need servicer approval to sell, though notifying the servicer can help, and you keep any funds left after paying off the mortgage and the costs of selling.\n- Temporary setback and you want to stay: ask your servicer about forbearance.\n- Can no longer afford the regular payment and you want to stay: ask your servicer about a loan modification.\n- New rates below your current rate and no recent missed payments: look at a refinance and run the numbers in the refinance calculator.\n- Owe more than the home is worth, need to leave, buyer found: request a short sale, and ask for a written deficiency waiver if your state allows deficiency suits.\n- Owe more than the home is worth and no short sale approval: ask your servicer and a HUD-approved counselor about a deed-in-lieu of foreclosure, which CFPB describes as giving your home back to your lender.\n- Served with legal papers or facing imminent foreclosure: CFPB says you might also need an attorney, in addition to a housing counselor.\n- Servicemember with PCS orders: tell your servicer, because CFPB says a military move could qualify you for loss mitigation options.\n\nKeep copies of every application, approval letter and waiver you receive. CFPB specifically says to keep a written deficiency waiver for your records."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "Our short sale pick depends on five facts, and a change in any one of them changes the answer:\n\n- Your state's deficiency rule. Where the lender can sue for a deficiency after a short sale, CFPB says to ask for a waiver and get it in writing.\n- Your servicer's or loan owner's decision. A refusal to approve the sale takes the short sale off the table.\n- The waiver itself. A written deficiency waiver strengthens the short sale case, and a refused waiver in a deficiency state weakens it.\n- Your home's value. If the home is worth more than you owe, CFPB says a regular sale is typically better than either option.\n- A retention option. An approved modification, forbearance, refinance or repayment plan lets you keep the home and avoid both exits.\n\nCFPB says it updates its consumer pages periodically. The CFPB short sale page used here was last reviewed on February 2, 2024, and the CFPB options page was last reviewed on August 28, 2026."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a short sale as bad as a foreclosure?",
+        "answer": "No. CFPB says a short sale, a deed-in-lieu and similar options are typically less expensive, take less time than foreclosure and can do less damage to credit. A short sale still means leaving your home, and in some states the lender could sue you for the deficiency unless it waives that amount."
+      },
+      {
+        "question": "How long does a foreclosure stay on your credit?",
+        "answer": "The CFPB pages cited on this page do not publish how long a foreclosure stays on a credit report. A HUD-approved housing counselor, reachable through the HOPE Hotline at (888) 995-HOPE (4673), or your own credit reports can answer that for your situation."
+      },
+      {
+        "question": "Does a short sale hurt your credit?",
+        "answer": "CFPB's pages do not give a credit-score figure for a short sale, but they place its credit effect between two other outcomes. CFPB says a short sale can do less damage to credit than foreclosure. CFPB also says a regular sale is typically better for your credit than a short sale when your home is worth more than you owe."
+      },
+      {
+        "question": "Who loses money in a short sale?",
+        "answer": "The lender accepts less than the mortgage balance in a short sale, because the home sells for less than you owe. That gap is the deficiency, and in some states the lender could sue you to collect it after the sale. A written deficiency waiver means the lender gave up the right to collect that amount."
+      },
+      {
+        "question": "Who pays closing costs in a short sale?",
+        "answer": "The CFPB pages cited here do not say who pays closing costs in a short sale. Raise the question with your servicer when you request short sale approval, and ask a HUD-approved housing counselor to go over the terms before you sign."
+      },
+      {
+        "question": "How much should you offer on a short sale?",
+        "answer": "The CFPB pages cited here give no pricing guidance for short sale offers. The servicer has to approve the sale, along with the servicer of any other mortgage on the home, so the servicer's approval decides whether a price works."
+      },
+      {
+        "question": "Do I have to pay a company to arrange a short sale or stop a foreclosure?",
+        "answer": "No. CFPB says you don't have to pay anyone to help you avoid foreclosure, because help is available at no cost from your servicer or a HUD-approved housing counseling agency. CFPB lists a request to pay upfront for help as a scam warning sign."
+      },
+      {
+        "question": "What is cash-for-keys in a short sale?",
+        "answer": "Cash-for-keys is a name CFPB says is sometimes used for private programs that help with relocation expenses. CFPB says borrowers seeking short sales should ask about this kind of help."
+      }
+    ],
+    "sources": [
+      {
+        "label": "What is a short sale? (Consumer Financial Protection Bureau)",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-short-sale-en-290/"
+      },
+      {
+        "label": "Avoid foreclosure (Consumer Financial Protection Bureau)",
+        "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-homeowners/avoid-foreclosure/"
+      },
+      {
+        "label": "If I can't pay my mortgage loan, what are my options? (Consumer Financial Protection Bureau)",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/"
+      },
+      {
+        "label": "Mortgages key terms (Consumer Financial Protection Bureau)",
+        "url": "https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+      }
+    ],
+    "calculatorLinks": [
+      {
+        "label": "Refinance calculator",
+        "href": "/mortgage/refinance-calculator"
+      }
+    ],
+    "relatedComparisons": []
+  },
+  // ── mindmap-pass 2026-11-30-comparison: short-term-vs-long-term-disability-insurance ──
+  {
+    "updated": "2026-11-30",
+    "slug": "short-term-vs-long-term-disability-insurance",
+    "title": "Short-Term vs Long-Term Disability Insurance Compared",
+    "metaDescription": "Short-term vs long-term disability insurance compared on how long each pays, when long-term starts, the coverage gap, and the policy terms to compare.",
+    "targetKeyword": "short term vs long term disability",
+    "optionA": "Short-Term Disability Insurance",
+    "optionB": "Long-Term Disability Insurance",
+    "segment": "Insurance",
+    "h1": "Short-Term vs Long-Term Disability Insurance",
+    "introText": "Short-term disability insurance replaces part of your pay for the first months of an illness or injury that keeps you off work. Long-term disability insurance starts after a waiting period and can pay for years. Consumer guidance from the [National Association of Insurance Commissioners (NAIC)](https://content.naic.org/article/consumer-insight-simplifying-complications-disability-insurance) says long-term coverage generally starts about six months after the disability begins. The [U.S. Bureau of Labor Statistics (BLS)](https://www.bls.gov/opub/ted/2020/short-term-and-long-term-disability-insurance-for-civilian-workers-in-2020.htm) describes short-term plans as typically paying for 6 to 12 months per disability.\n\nThose two sources give different short-term lengths: NAIC describes short-term coverage as replacing part of your salary for three to six months. Read the published range as three months to about a year. Your own plan terms set the length that applies to you.\n\nIf you have only one of the two plans, find out first whether a long-term plan exists. Short-term pay stops when its benefit period ends. Without a long-term plan, no disability insurance benefit picks up after that date.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "What it covers",
+          "a": "Illness or injury that is not work-related, per BLS",
+          "b": "Illness or injury that is not work-related, per BLS"
+        },
+        {
+          "dimension": "How long it pays",
+          "a": "Typically 6 to 12 months per disability (BLS); typically three to six months (NAIC)",
+          "b": "Can last years, sometimes until retirement age (NAIC)"
+        },
+        {
+          "dimension": "When it starts",
+          "a": "Set by the plan's waiting period; NAIC lists the waiting period as a term to compare",
+          "b": "After a waiting period or once other benefits end (BLS); generally about six months after the disability (NAIC)"
+        },
+        {
+          "dimension": "How it pays",
+          "a": "Pays per disability (BLS) and replaces part of your salary (NAIC)",
+          "b": "Monthly benefits for employees unable to work for an extended time (BLS)"
+        },
+        {
+          "dimension": "Benefit amount",
+          "a": "Replaces part of your salary (NAIC); the percentage and any cap are in your plan document",
+          "b": "Set by the plan; NAIC lists benefit amount as a term to compare, so ask HR for the percentage of pay and any cap"
+        },
+        {
+          "dimension": "Main job",
+          "a": "Bridge the first months off work",
+          "b": "Cover an extended absence after the waiting period"
+        },
+        {
+          "dimension": "Verdict",
+          "a": "Pick for the first months of lost pay",
+          "b": "Pick for an absence that runs past the waiting period; confirm the plan exists"
+        }
+      ]
+    },
+    "tableHeading": "Short-Term vs Long-Term Disability Side by Side",
+    "verdict": "Short-term disability insurance pays part of your salary for the first months of an off-work illness or injury: BLS says typically 6 to 12 months per disability, and NAIC says three to six months. Long-term disability starts after a waiting period that NAIC puts at about six months, and it can pay for years, sometimes until retirement age. At the low end of the published ranges, a three-month short-term plan and a six-month long-term start leave about three months unpaid. If you have only one plan, find out whether a long-term plan exists; if you have both, line up the short-term benefit length against the long-term waiting period. This comparison does not cover work-related injuries, and a specific policy, a state rule or your Social Security disability status can change the answer. For short term vs long term disability decisions on a real policy, bring both plan documents to your HR benefits office or a licensed insurance professional. If you are reviewing workplace benefits this year, also pair your disability review with our [estate planning basics](/guides/first-time-estate-planning) guide.",
+    "verdictHeading": "Our Takeaway",
+    "disclaimerText": "This page is general information, not legal, tax, insurance or financial advice. Disability plan terms and state rules vary; a licensed insurance professional or attorney can review a specific policy.",
+    "sections": [
+      {
+        "heading": "Short-Term vs Long-Term Disability at a Glance",
+        "content": "Short-term disability is the bridge for the first stretch of time off work, and long-term disability covers the extended absence that can follow. BLS describes both as benefits for illness or injury that is not work-related. The two plans differ on three plan facts: how long each pays, when each starts, and how each pays.\n\nOn the short-term side, BLS says plans pay per disability, typically for 6 to 12 months. NAIC describes short-term coverage as replacing part of your salary, typically for three to six months. Both descriptions put short-term coverage at a year or less.\n\nOn the long-term side, BLS says plans pay monthly benefits to employees who cannot work for an extended time. Those payments begin after a waiting period or once other benefits end. NAIC says long-term coverage generally starts six months after the disability and can last years, sometimes until retirement age.\n\nMatch the plan to the question you are asking. If you need to know how the first months off work get paid, read the short-term plan. If you are planning for an absence that lasts past half a year, read the long-term plan, and start with its waiting period, because that date tells you when long-term pay begins."
+      },
+      {
+        "heading": "How Long Each Pays and When It Starts",
+        "content": "How long each plan pays depends on the plan, and the two published short-term ranges do not match. This section lines up the short-term lengths from BLS and NAIC against the NAIC long-term start of about six months. \n\nThe math is subtraction in months. A three-month short-term plan, the low end of the NAIC range, leaves about three months without pay before a long-term plan that starts at month six (6 minus 3). A six-month short-term plan meets a six-month long-term start with no gap (6 minus 6).\n\nA 12-month short-term plan, the high end of the BLS range, runs about six months past a six-month long-term start (12 minus 6). Published endpoints: a 3-month short-term plan leaves about 3 months unpaid before a month-6 long-term start (6 minus 3); a 6-month plan leaves none (6 minus 6); a 12-month plan runs about 6 months past it (12 minus 6).\n\nThe answer can flip in the overlap case. BLS says long-term plans can start once other benefits end. \n\nThe six-month long-term start is a general description from NAIC. Your long-term plan's own waiting period replaces it in this math. Neither BLS nor NAIC, in the material cited here, gives a waiting period for short-term plans.\n\nThe second counterexample needs no subtraction at all. If you have a short-term plan and no long-term plan, disability insurance pay ends when the short-term period ends. That case carries the longest unpaid stretch of any case above."
+      },
+      {
+        "heading": "How Much It Pays and Who Has Access",
+        "content": "How much a disability plan pays is set by the plan's benefit amount, which NAIC lists as one of the terms to compare. NAIC describes short-term coverage as replacing part of your salary. No single replacement percentage fits every plan, because plan terms control the benefit amount.\n\nCompare how each plan treats partial work as well. NAIC lists partial disability and residual benefits as separate terms. Ask whether each plan pays anything when you return to work part time or earn less than before.\n\nAccess to either plan is not universal. \n\nFind out which plans your employer offers and whether you pay any of the premium. Ask your HR (human resources) benefits office for the plan documents for both plans. If your employer offers neither plan, raise that gap with a licensed insurance professional."
+      },
+      {
+        "heading": "Short-Term vs Long-Term Disability Policy Terms to Compare",
+        "content": "NAIC lists 11 terms to compare on a disability policy. Read each one in both your short-term and your long-term plan documents, and ask the question beside it. The 11 terms are definition of disability, partial disability, conditions covered, residual benefits, benefit amount, waiting period, benefit length, inflation protection, waiver of premium, renewability and tax treatment.\n\n- Definition of disability: What must you show to count as disabled under this plan?\n- Partial disability: Does the plan pay if you can work some hours?\n- Conditions covered: Which conditions does the plan cover, and which does it exclude?\n- Residual benefits: Does the plan pay a reduced benefit if you earn less after returning to work?\n- Benefit amount: What share or dollar amount of your pay does the plan replace?\n- Waiting period: How long after the disability starts does the first payment arrive?\n- Benefit length: How long do payments last for one disability?\n- Inflation protection: Does the benefit rise during a long claim?\n- Waiver of premium: Do you stop paying premiums while you collect benefits?\n- Renewability: Can the insurer cancel or change the policy at renewal?\n- Tax treatment: Will the benefits be taxed as income?\n\nFor the short-term vs long-term disability choice, start with three terms: waiting period, benefit length and definition of disability. The waiting period and benefit length set whether the two plans leave a gap, as the subtraction in the section above shows. \n\nWrite down the answers for both plans side by side. If an answer is missing from the plan documents, ask your HR benefits office for it in writing."
+      },
+      {
+        "heading": "Social Security and Other Income Interactions",
+        "content": "Social Security disability benefits follow their own rules, separate from any workplace or private disability plan. Qualifying under one set of rules is a separate question from qualifying under the other. Treat a Social Security claim as its own process with its own requirements.\n\nThe interaction BLS does describe sits inside workplace coverage. Long-term plans can begin paying after a waiting period or once other benefits end. \n\nAsk your HR benefits office whether the long-term plan starts on a fixed waiting period or when the short-term plan ends. Then ask whether other income, including Social Security disability benefits, changes the long-term benefit amount. NAIC also lists tax treatment as a policy term, so ask how each plan's benefits are taxed before you count on a net figure."
+      },
+      {
+        "heading": "Who This Comparison Does Not Fit",
+        "content": "This comparison does not fit a work-related injury, because BLS describes these plans as covering illness or injury that is not work-related. If you were hurt on the job, the plans described here may not be the coverage that applies to you.\n\nIt also does not settle an active claim. If you are filing or appealing a disability claim, take your policy to a licensed insurance professional or a licensed attorney. State rules can also differ from the general descriptions on this page."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "Our answer would change if updated BLS or NAIC guidance gives different durations from the ranges used here. It would also change for a specific policy whose waiting period or benefit length differs from those ranges, because plan terms replace the general figures.\n\nYour Social Security disability status, or a state rule that applies to your plan, can also change which coverage matters most for you. Any of those facts would move the gap math above."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Should I take short-term disability?",
+        "answer": "Short-term disability fits if your employer offers it and you want part of your pay replaced during the first months off work for an illness or injury that is not work-related. NAIC describes short-term coverage as replacing part of your salary, typically for three to six months, while BLS describes typical payment of 6 to 12 months per disability. Your plan terms set the actual length and benefit amount."
+      },
+      {
+        "question": "How does long-term disability insurance work?",
+        "answer": "Long-term disability insurance pays monthly benefits after you have been unable to work for an extended time. BLS says payments start after a waiting period or once other benefits end. NAIC says coverage generally starts about six months after the disability and can last years, sometimes until retirement age."
+      },
+      {
+        "question": "Is there a gap between short-term and long-term disability?",
+        "answer": "A gap appears when the short-term plan ends before the long-term plan starts. Using the NAIC figures, a three-month short-term plan and a long-term start at about six months leave about three months unpaid (6 minus 3)."
+      },
+      {
+        "question": "What disqualifies you from long-term disability?",
+        "answer": "NAIC names the policy's definition of disability and its list of covered conditions as terms to compare. Neither BLS nor NAIC publishes one list of disqualifying reasons that applies to every plan. A licensed insurance professional or attorney can read a denial against your specific policy."
+      },
+      {
+        "question": "What medical conditions qualify for long-term disability?",
+        "answer": "No single list of qualifying conditions applies to every long-term plan. Each policy's conditions-covered term and its definition of disability set the rules, and NAIC lists both as terms to compare. Ask your HR benefits office for the long-term plan document that states them."
+      },
+      {
+        "question": "Does Social Security disability replace long-term disability insurance?",
+        "answer": "Social Security disability follows its own rules, separate from a workplace or private long-term plan. Qualifying for one is a separate question from qualifying for the other. Ask your HR benefits office whether Social Security disability benefits change your long-term benefit amount."
+      }
+    ],
+    "sources": [
+      {
+        "label": "BLS, The Economics Daily: Short-term and long-term disability insurance for civilian workers in 2020 (December 31, 2020)",
+        "url": "https://www.bls.gov/opub/ted/2020/short-term-and-long-term-disability-insurance-for-civilian-workers-in-2020.htm"
+      },
+      {
+        "label": "NAIC Consumer Insight: Simplifying the Complications of Disability Insurance (May 2019)",
+        "url": "https://content.naic.org/article/consumer-insight-simplifying-complications-disability-insurance"
+      }
+    ],
+    "relatedComparisons": [],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "reviewedDate": "2026-11-30",
+      "note": "If your short-term plan runs three months and long-term doesn't start until about month six, that's a quarter of a year with no check coming in. Ask HR for both plan documents now, while you're healthy, and line up the waiting periods before you ever need them."
+    }
+  },
+  // ── mindmap-pass 2026-11-30-comparison: executor-vs-trustee ──
+  {
+    "updated": "2026-11-30",
+    "slug": "executor-vs-trustee",
+    "title": "Executor vs Trustee Duties Compared for Wills and Trusts",
+    "metaDescription": "Executor vs trustee compared: who appoints each, what each one holds and owes, when one person can serve as both, and what happens if either cannot serve.",
+    "targetKeyword": "executor vs trustee",
+    "optionA": "Executor",
+    "optionB": "Trustee",
+    "segment": "Estate Planning",
+    "h1": "Executor vs Trustee",
+    "introText": "In the executor vs trustee split, the executor carries out a will and the trustee manages the assets held in a trust. The [Legal Information Institute (LII)](https://www.law.cornell.edu/wex/executor) legal dictionary, Wex, lists two typical executor tasks: paying outstanding taxes and debt, then distributing the remaining assets to heirs. Its [trustee entry](https://www.law.cornell.edu/wex/trustee) spells out seven separate duties, from following the trust document to keeping clear records of the trust's assets.\n\nOne person can hold both jobs when the will, the trust document and state law allow it. That person follows the will for estate assets and the trust document for trust assets.\n\nWhether a probate court supervises the executor, and how long either job lasts, depends on state law. The LII definitions this page relies on do not address either point, so our [probate process guide](/guides/probate-process-guide) handles the court side separately.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Who appoints the person",
+          "a": "Named in the testator's will. If the will names no executor, the court appoints an administrator.",
+          "b": "Authorized by a settlor, who can also serve as trustee."
+        },
+        {
+          "dimension": "Document that sets the rules",
+          "a": "The will. The executor is legally bound to distribute assets in accordance with the testator's wishes.",
+          "b": "The trust instruments, with the trustee also guided by laws."
+        },
+        {
+          "dimension": "Typical duties named by LII",
+          "a": "Pay outstanding taxes and debt. Distribute the remaining assets among the heirs.",
+          "b": "Manage trust assets, invest prudently, keep trust assets in separate accounts and keep clear, accurate records."
+        },
+        {
+          "dimension": "Duties LII lists (our count)",
+          "a": "2 typical tasks plus 1 binding rule to follow the testator's wishes",
+          "b": "7 duties"
+        },
+        {
+          "dimension": "Title to assets",
+          "a": "As personal representative, the same power over estate title as an absolute owner (per LII), with the property held in trust for creditors and others interested in the estate.",
+          "b": "Holds the title of the trust assets."
+        },
+        {
+          "dimension": "Standard owed",
+          "a": "Distribute assets in accordance with the testator's wishes.",
+          "b": "Act solely in the beneficiaries' best interest, act impartially among multiple beneficiaries and never use trust assets for personal benefit."
+        },
+        {
+          "dimension": "Can also be a beneficiary",
+          "a": "Not addressed in LII's executor entry.",
+          "b": "Usually not, unless the trustee is not the sole beneficiary."
+        },
+        {
+          "dimension": "If the person cannot serve",
+          "a": "LII lists a successor to the executor, or a court-appointed administrator, as possible personal representatives.",
+          "b": "The trust still exists, and the court appoints a successor trustee."
+        },
+        {
+          "dimension": "Same person in both roles",
+          "a": "Possible where the will, the trust document and state law allow it.",
+          "b": "Possible where the will, the trust document and state law allow it."
+        },
+        {
+          "dimension": "Court supervision and how long the job lasts",
+          "a": "Not stated in LII's definition. Set by state law. See our probate process guide.",
+          "b": "Not stated in LII's definition. Set by state law."
+        },
+        {
+          "dimension": "Verdict",
+          "a": "The role to study when a will controls the property",
+          "b": "The role to study when a trust holds the property"
+        }
+      ]
+    },
+    "tableHeading": "Executor vs Trustee Side by Side",
+    "verdict": "Based on our side-by-side reading of the LII definitions, the executor is the person a will names to pay outstanding taxes and debt and distribute what remains to heirs. The trustee is the person who holds title to trust assets and owes seven listed duties to the beneficiaries. Study the executor role when a will controls the property, and the trustee role when a trust holds it.\n\nThe same person can do both where the documents and state law allow. State statutes, the document wording or a plan that names different people can change this answer. Before accepting either role, read the will or trust instrument that names you, then compare its instructions against the executor vs trustee table on this page.",
+    "verdictHeading": "Our Takeaway on Executor vs Trustee",
+    "disclaimerText": "This page is general information about legal terms and is not legal or financial advice. Rules for executors, personal representatives and trustees vary by state, and the exact wording of a will or trust controls each person's job. A licensed attorney in your state can apply these rules to a specific estate or trust.",
+    "sections": [
+      {
+        "heading": "Executor vs Trustee at a Glance",
+        "content": "An executor is the person a will names to carry out the testator's formal wishes, and a trustee is a third party a settlor authorizes to manage trust assets. The testator is the person who made the will, and the settlor is the person who set up the trust. Both jobs involve handling property under a written document.\n\nWe read the three LII Wex entries for [personal representative](https://www.law.cornell.edu/wex/personal_representative), executor and trustee side by side, then sorted every duty each one states. The executor entry names two typical tasks: pay outstanding taxes and debt, then distribute what remains among the heirs. It adds one binding rule, that the executor must distribute assets in accordance with the testator's wishes.\n\nThe trustee entry lists seven duties. A trustee must follow the trust instruments, act solely in the beneficiaries' best interest and never use trust assets for personal benefit. With more than one beneficiary, the trustee must also act impartially instead of favoring anyone.\n\nThe last three duties cover money handling. A trustee who manages investments must invest prudently, keep trust assets in separate accounts and keep clear, accurate records of how the assets are managed.\n\nIn that count, the executor entry describes paying debts and handing assets out, while the trustee entry describes holding, investing and accounting for assets. \n\nTwo facts in the LII entries blur this split. When a will names no executor, the court appoints an administrator, and courts may use the titles personal representative, executor and administrator interchangeably. Under the [Uniform Probate Code (UPC)](https://www.law.cornell.edu/wex/personal_representative), as LII quotes it, a personal representative holds estate property in trust for the benefit of creditors and others interested in the estate.\n\n The governing document differs: the will for the executor, and the trust instruments for the trustee."
+      },
+      {
+        "heading": "What an Executor Does",
+        "content": "An executor administers a deceased person's estate under the will that names them. LII's executor entry lists paying outstanding taxes and debt, then distributing the remaining assets among the heirs, as the typical duties. The executor handles the distribution itself but is legally bound to follow the testator's wishes while doing it.\n\nExecutor is one of three titles for this job. LII's personal representative entry says a personal representative is appointed by will or by the court to administer the decedent's estate. That person may be the executor named in the will, a successor to the executor, or an administrator the court appoints when the decedent died without a will naming an executor.\n\nThe personal representative's powers reach the title to estate property. Under the UPC, as LII quotes it, a personal representative has the same power over the title to estate property that an absolute owner would have. LII's examples include acquiring or disposing of an asset and selling, mortgaging or leasing any real or personal property of the estate.\n\nThe UPC language LII quotes also says this power may be used without notice, a hearing or a court order. The power comes with a limit, because the personal representative holds the property in trust for the benefit of the creditors and others interested in the estate. State probate law decides how these powers apply to a specific estate.\n\n Then list the outstanding taxes and debts, since paying them is one of the two typical duties LII names. Our probate process guide covers the court side of the job."
+      },
+      {
+        "heading": "What a Trustee Does",
+        "content": "A trustee manages the assets held in a trust for its beneficiaries, under authority a settlor grants. LII describes the trustee as a third party authorized by a settlor to execute and manage trust assets, and the trustee holds the title of those assets. A trustee is one of four requirements for an express trust, along with trust property, trust intent and definite beneficiaries.\n\nThe trust instrument sets the trustee's rules. LII says trustees perform their duties from the trust instruments, are guided by laws and must act solely in the best interest of the beneficiary. Using trust assets for the trustee's own benefit is forbidden.\n\nSeveral of the listed duties involve money handling. A trustee cannot mix trust assets with personal assets, so the trust needs its own accounts for management and investment. A trustee who manages investments must invest prudently, and clear, accurate records of how the assets are managed are required.\n\nTwo LII rules govern who can take the job. The settlor can serve as trustee and continue to manage those assets. A trustee and beneficiary usually cannot be the same person, unless the trustee is not the sole beneficiary.\n\nThe trust also continues past any one trustee. LII says that if a trustee dies, resigns, refuses to act or is removed, the trust still exists and the court appoints a new trustee, called the successor trustee. For a plain-language look at one trust structure, read our guide on [what a family trust is](/guides/what-is-a-family-trust)."
+      },
+      {
+        "heading": "One Person as Executor and Trustee",
+        "content": "One person can serve as both executor and trustee when the will, the trust document and state law allow it. The two roles answer to different documents, so the person in both seats follows the will for estate property and the trust instruments for trust property.\n\nThe conflict points come from the trustee rules. A trustee must act solely in the beneficiaries' best interest, treat multiple beneficiaries impartially and never use trust assets for personal benefit. If the person holding both roles is also a beneficiary, LII's rule applies: a trustee and beneficiary usually cannot be the same person unless the trustee is not the sole beneficiary.\n\nThe money-handling rules matter here too. A trustee cannot mix trust assets with personal assets, and the executor entry ties every distribution to the testator's wishes. \n\nWith two people in the two roles, the work divides along the same line. The executor pays outstanding taxes and debt and distributes estate assets to heirs, while the trustee holds and manages what the trust owns. The backups also differ, because LII lists a successor to the executor or a court-appointed administrator as possible personal representatives, and the court appoints a successor trustee for the trust.\n\nWhen naming people in a plan, match each role to the job its document describes. LII's trustee definition calls for prudent investing and accurate records, so pick someone willing to handle accounts and paperwork. Have a licensed estate attorney in your state review the will and trust together, and see our [probate process guide](/guides/probate-process-guide)."
+      },
+      {
+        "heading": "Reading the Executor vs Trustee Table",
+        "content": "The executor vs trustee table on this page uses only what the three LII Wex definitions state, so each row traces to a source. Rows that LII does not address, such as court supervision and how long each job lasts, say so and point to state law.\n\nStart with the appointment row to see who chose the person. A will names the executor, and a settlor authorizes the trustee. If the will names no executor, a court-appointed administrator fills the role.\n\nThe duty and standard rows show what each person owes. The executor owes distribution in line with the testator's wishes. The trustee must act solely in the beneficiaries' best interest, stay impartial, invest prudently, keep separate accounts and keep clear records.\n\nThe title row is where the two roles come closest. Under the UPC as LII quotes it, a personal representative has an absolute owner's power over estate title while holding the property in trust for creditors and others interested in the estate. A trustee holds the title to trust assets for the beneficiaries."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "Our answer would change if a state's probate or trust statutes set different duties than the LII definitions describe. State law varies, and these general definitions do not replace the statute that governs a specific estate or trust.\n\nThe exact wording of the will or trust document can also change the answer. The executor is bound to the testator's wishes, and the trustee works from the trust instruments, so a document that grants or limits powers changes what each person can do.\n\nAn estate plan that names different people for each role changes the picture as well. One person in both seats follows the will for estate assets and the trust instruments for trust assets.\n\nThis comparison does not serve readers who need state-specific deadlines, fees or court steps for a probate case. Those readers should start with our probate process guide and a licensed attorney in their state. Readers deciding whether to set up a trust at all should read our guide on [whether a living trust is worth it](/guides/is-a-living-trust-worth-it) instead."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between an executor and a trustee?",
+        "answer": "An executor carries out a will, and a trustee manages the assets held in a trust. LII says the executor typically pays outstanding taxes and debt and distributes the remaining assets to heirs. The trustee holds title to trust assets and must follow the trust instruments, act solely in the beneficiaries' best interest, keep trust assets separate and keep clear records."
+      },
+      {
+        "question": "Can the executor and trustee be the same person?",
+        "answer": "Yes, one person can hold both roles when the will, the trust document and state law allow it. That person follows the will for estate assets and the trust instruments for trust assets."
+      },
+      {
+        "question": "Does the trustee get the money in a will?",
+        "answer": "A trustee holds title to the assets in a trust, but holds them for the beneficiaries. LII says a trustee may not use trust assets for personal benefit, and a trustee usually cannot also be the beneficiary unless the trustee is not the sole beneficiary."
+      },
+      {
+        "question": "Who has more power, an executor or a trustee?",
+        "answer": "Each person's power comes from a different document, so the answer depends on what the will and the trust grant. Under the Uniform Probate Code as LII quotes it, a personal representative has the same power over estate title as an absolute owner, including selling, mortgaging or leasing estate property. A trustee holds title to trust assets but must act within the trust instruments and solely for the beneficiaries."
+      },
+      {
+        "question": "What happens if a trustee dies or resigns?",
+        "answer": "The trust continues, and a court appoints a successor trustee. LII says this applies when a trustee dies, resigns, refuses to act or is removed."
+      },
+      {
+        "question": "Is a personal representative the same as an executor?",
+        "answer": "An executor is one kind of personal representative. LII says a personal representative is appointed by will or by the court and may be the executor named in the will, a successor to the executor, or a court-appointed administrator. Courts may use the three terms interchangeably."
+      },
+      {
+        "question": "What happens if a will does not name an executor?",
+        "answer": "A court appoints an administrator to act as the personal representative. LII describes the administrator as the person the court appoints where the decedent died without a will naming an executor."
+      },
+      {
+        "question": "Can the person who creates a trust also be its trustee?",
+        "answer": "Yes. LII says settlors can be trustees and continue to manage their assets. If that trustee later dies, resigns, refuses to act or is removed, the trust still exists and a court appoints a successor trustee."
+      }
+    ],
+    "sources": [
+      {
+        "label": "executor | Wex | LII / Legal Information Institute",
+        "url": "https://www.law.cornell.edu/wex/executor"
+      },
+      {
+        "label": "trustee | Wex | LII / Legal Information Institute",
+        "url": "https://www.law.cornell.edu/wex/trustee"
+      },
+      {
+        "label": "personal representative | Wex | LII / Legal Information Institute",
+        "url": "https://www.law.cornell.edu/wex/personal_representative"
+      }
+    ],
+    "relatedComparisons": [
+      "probate-vs-trust",
+      "living-trust-vs-will",
+      "revocable-vs-irrevocable-trust"
+    ]
+  },
+  // ── mindmap-pass 2026-11-30-comparison: loan-modification-vs-refinance ──
+  {
+    "updated": "2026-11-30",
+    "slug": "loan-modification-vs-refinance",
+    "title": "Loan Modification vs Refinance for a Mortgage",
+    "metaDescription": "Loan modification vs refinance: refinance if you're current and a new loan lowers the payment; ask the servicer for a modification if you can't keep paying.",
+    "targetKeyword": "loan modification vs refinance",
+    "optionA": "Loan Modification",
+    "optionB": "Refinance",
+    "segment": "Mortgage",
+    "h1": "Loan Modification vs Refinance",
+    "introText": "In the loan modification vs refinance choice, refinance if you have not missed any recent payments and a new mortgage would lower your interest rate or monthly payment. Ask your mortgage servicer for a loan modification if you can no longer afford the regular payment. That dividing line comes from the [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/housing/housing-insecurity/help-for-homeowners/avoid-foreclosure/), which [lists six options](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/) a servicer might make available when you can't pay, with refinance and loan modification first on that list.\n\nA refinance is a new mortgage from a lender that pays off the old one, so you apply, qualify and pay the associated fees. A loan modification changes the terms of the loan you already have, and the CFPB says all or some of your missed payments are added to the amount you owe. Your monthly payment could drop under a modification, but the loan could take longer to pay off.\n\nIf you can't pay or are worried about missing a payment, the CFPB says to call your servicer right away and contact a [U.S. Department of Housing and Urban Development (HUD)-approved housing counseling agency](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/) for free, expert help. At The Modern Wallet, we build free mortgage calculators and plain-language guides, and this comparison sticks to what four CFPB consumer pages publish. Those pages give no rates, fee amounts or credit-score figures for either option, so this page doesn't either.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "What it is",
+          "a": "A change to the terms of the mortgage you already have",
+          "b": "A new mortgage that pays off your existing mortgage"
+        },
+        {
+          "dimension": "Who you work with",
+          "a": "Your mortgage servicer",
+          "b": "A lender you apply with"
+        },
+        {
+          "dimension": "CFPB says consider it when",
+          "a": "You can no longer afford your regular mortgage payment",
+          "b": "New mortgage rates are lower than yours or a longer term would lower payments, and you haven't missed any recent payments"
+        },
+        {
+          "dimension": "Missed payments",
+          "a": "All or some missed payments are added to the amount you owe",
+          "b": "CFPB guidance assumes no missed recent payments"
+        },
+        {
+          "dimension": "Monthly payment",
+          "a": "Could be lower",
+          "b": "The new lender may lower it with a new rate, a longer term, or both"
+        },
+        {
+          "dimension": "Time to pay off",
+          "a": "Could take longer",
+          "b": "Not published"
+        },
+        {
+          "dimension": "Approval",
+          "a": "Servicer assesses your application and says which options, if any, it can offer",
+          "b": "You must qualify for the new loan, and most lenders must determine you can repay"
+        },
+        {
+          "dimension": "Upfront costs",
+          "a": "No fee figures in the CFPB pages",
+          "b": "You pay the associated fees; the CFPB pages give no dollar amounts"
+        },
+        {
+          "dimension": "First step",
+          "a": "Call your servicer and a HUD-approved housing counselor",
+          "b": "Compare lender offers by annual percentage rate (APR) and run them through a refinance calculator"
+        }
+      ]
+    },
+    "tableHeading": "Loan Modification vs Refinance Side by Side",
+    "verdict": "Choose a refinance if you have not missed any recent payments, a lender will approve you, and a new rate or longer term lowers your monthly payment. Choose a loan modification if you can no longer afford the regular payment, and expect all or some missed payments to be added to the amount you owe and the payoff to take longer. That pick rests on four CFPB consumer pages. We ran no lender tests and used no rate data.\n\nIf your setback is temporary, such as a job loss, illness, disability or natural disaster, ask your servicer about forbearance. If you have been served with foreclosure papers, talk to a licensed attorney in your state. Our answer would change with a different state rule, different servicer terms, or a HUD-approved counselor's reading of your actual loan.\n\nIf you are current on payments, enter each lender's offer into our refinance calculator before you apply. If you are behind, call your servicer and a HUD-approved housing counselor today before you settle on loan modification vs refinance.",
+    "verdictHeading": "Our Takeaway",
+    "disclaimerText": "This page is general information drawn from Consumer Financial Protection Bureau consumer pages. It is not legal or financial advice. Mortgage and foreclosure rules can vary by state and by servicer. For help with your own loan, contact a HUD-approved housing counseling agency, and if you face foreclosure or have received legal papers, consult a licensed attorney in your state.",
+    "sections": [
+      {
+        "heading": "Loan Modification vs Refinance at a Glance",
+        "content": "The loan modification vs refinance decision turns on your payment record and whether you can keep paying. If you are current and new mortgage rates are lower than yours, or a longer term would lower your monthly payment, the CFPB says to consider refinancing. If you can no longer afford the regular payment, the CFPB says to contact your servicer about a modification.\n\nIn our side-by-side read of four CFPB pages, we mapped every condition the CFPB names to a borrower situation and to the option it points toward. The list below is the result. Each item restates CFPB guidance, and none of it comes from a lender quote, a rate survey or a credit model.\n\n- Current on payments, and new mortgage rates are lower than yours: Refinance. Consider refinancing if new rates are lower and you haven't missed any recent payments.\n- Current on payments, and a longer term would lower the monthly payment: Refinance. The new lender may lower the payment with a mortgage that takes longer to pay off.\n- Current, but a lender won't approve a new loan: Call your servicer and a HUD-approved counselor. A refinance requires applying and qualifying for the new loan.\n- Worried about missing a payment, not yet behind: Call your servicer right away. The CFPB says to contact the servicer whether you're worried or already behind.\n- Can no longer afford the regular payment: Loan modification. A modification changes the loan terms, and all or some missed payments are added to the amount owed.\n- Behind because of a temporary setback such as a job loss or illness: Forbearance. Payments are paused or reduced for a limited time, then repaid.\n- Can't afford the home, and it's worth more than you owe: Sell the home. Selling is typically better for your money and credit than foreclosure, a short sale or a deed-in-lieu.\n\nThe clearest counterexample is a borrower who is current but cannot qualify for a new loan. Being current looks like a refinance signal, yet the CFPB describes refinancing as applying with a lender and qualifying, and its glossary says most lenders must make a good faith determination that you can repay. If a lender turns you down, the refinance path closes despite a clean payment record, so your next calls go to your servicer and a HUD-approved counselor.\n\nA second flip comes from timing. A borrower who falls behind because of a temporary setback, such as a job loss, illness, disability or natural disaster, matches the CFPB's description of forbearance, which pauses or reduces payments for a limited time. A loan modification fits a payment you can no longer afford, so tell the servicer whether your problem is temporary or permanent."
+      },
+      {
+        "heading": "What a Refinance Does",
+        "content": "A refinance gives you a new mortgage that pays off your existing mortgage. The CFPB says you apply with a lender, qualify for the new loan and pay the associated fees. In return, the new lender may lower your monthly payment with a new interest rate, a mortgage that takes longer to pay off, or both.\n\nQualifying is the lender's decision. The CFPB's [mortgage terms glossary](https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/) describes the ability-to-repay rule as the reasonable and good faith determination most mortgage lenders are required to make that you can pay back the loan. A lender uses your annual income and your existing monthly debts to make that call, and it often depends on whether you can reasonably expect that income to continue.\n\nFees show up in the annual percentage rate (APR). The CFPB glossary says the APR reflects the interest rate, any points, mortgage broker fees and other charges, so the APR is usually higher than the interest rate. Compare APRs across offers instead of rates alone, then enter each offer into our [refinance calculator](/mortgage/refinance-calculator) to see how a new rate and term change your monthly payment.\n\nA refinance can also be how you repay forbearance. The CFPB says you can talk with your servicer about paying back missed forbearance payments over time, or when you refinance or sell your home."
+      },
+      {
+        "heading": "What a Loan Modification Does",
+        "content": "A loan modification changes the terms of the mortgage you already have, and you request it from your servicer. The CFPB says to consider one if you can no longer afford your regular mortgage payment. You ask your servicer for it instead of applying with a new lender.\n\nUnder the CFPB's description, all or some of your missed payments are added to the amount you owe. Your monthly payments could be lower after the change. The loan could also take longer to pay off.\n\nIf your servicer gives you a mortgage assistance application, fill it out. The servicer assesses it, considers the options that could be available, and tells you which loss mitigation options, if any, it can offer. Before you accept, ask the servicer to spell out the new amount owed, the new monthly payment and the new payoff date in writing.\n\nA modification and forbearance are separate steps. Forbearance pauses or reduces payments for a limited time, and the CFPB says the paused payments are not forgiven or erased. A modification changes the loan's terms instead of setting a temporary pause."
+      },
+      {
+        "heading": "Who Qualifies for a Loan Modification vs Refinance",
+        "content": "Refinancing is open to borrowers who are current and can qualify with a lender, and a modification is for borrowers who can no longer afford the regular payment. A refinance runs through a lender's approval, which looks at your annual income and existing monthly debts. A modification runs through your servicer, which decides what, if anything, it can offer.\n\nWhen you call your servicer, the CFPB says to be ready to explain why you can't make the payment and whether the problem is temporary or permanent. Have details ready about your income, expenses and other assets, such as cash in the bank. If you are a servicemember with permanent change of station (PCS) orders, say so, because the CFPB notes a military move could qualify you for loss mitigation options.\n\nYou can find your servicer's phone number on your monthly mortgage statement, in your mortgage coupon book, or on the servicer's website. If you don't know who your servicer is, a HUD-approved housing counseling agency can help you find out.\n\nThis guide does not fit every borrower. If you face imminent foreclosure or have been served with legal papers, the [CFPB notes](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/) you might also need to consult an attorney, and rules can vary by state, so contact a licensed attorney where you live. If you have a reverse mortgage, the [CFPB forbearance page](https://www.consumerfinance.gov/ask-cfpb/what-is-forbearance-en-289/) points you to a reverse mortgage housing counseling agency."
+      },
+      {
+        "heading": "Loan Modification vs Refinance Costs and Credit",
+        "content": "A refinance means paying the associated fees, while a modification can add missed payments to the amount you owe. The CFPB says refinancing means paying the associated fees for the new loan, and its glossary counts points, mortgage broker fees and other charges in the APR. A modification adds all or some missed payments to the amount owed and could stretch the payoff.\n\nThe CFPB pages behind this guide publish no dollar amounts for refinance fees, no rate comparisons and no credit-score effect for either option. We don't fill that gap with estimates. Get each lender's fees and APR in writing, and get the servicer's modified terms in writing, before you choose.\n\nForbearance carries its own cost. Interest on paused or reduced amounts could keep adding up until you repay them. If you repay the missed payments with a new loan, the CFPB says you have to pay that new loan back all at once at the end of your mortgage term.\n\nThe one credit comparison in these CFPB pages concerns leaving the home. If your home is worth more than you owe, the CFPB says selling is typically better for your money situation and your credit than foreclosure, a short sale or a deed-in-lieu of foreclosure. You don't need servicer approval to sell, though the CFPB says notifying the servicer of your plans can help."
+      },
+      {
+        "heading": "Other Options to Ask About First",
+        "content": "Refinance and loan modification are two of six options the CFPB says a servicer might make available. The others are a repayment plan, forbearance, a short sale and a deed-in-lieu of foreclosure, where you give the home back to your lender. The CFPB pages we used name a repayment plan without describing its terms, so ask your servicer how one would work for your loan.\n\n[Forbearance](https://www.consumerfinance.gov/ask-cfpb/what-is-forbearance-en-289/) is the temporary option on that list. Your servicer or lender lets you pause payments or make smaller ones for a while, and you still owe the full amount. The CFPB describes three ways the paused money comes due:\n\n- Paused payments, repaid after forbearance ends: The whole paused amount is due at once when payments restart. A big bill comes due at one time, and interest on paused amounts could keep adding up.\n- Paused payments, paid back at the end of the mortgage: More payments are added at the end of the loan, or you take out a new loan. The mortgage could run past its original term, and a new loan must be repaid all at once at the end of the term.\n- Payment reduction, repaid during the mortgage term: Your monthly payment rises for a set number of months afterward. Your payment increases during the repayment period, and interest on reduced amounts could add up.\n\nBefore you agree to forbearance, the CFPB says to keep asking questions until you understand how much you must pay and for how long, how interest accrues, and when and how you repay the paused amounts. Some servicers require you to request forbearance or hardship help within a set time after a disaster or other qualifying event. Call as soon as the setback happens.\n\nA HUD-approved housing counselor can walk you through every option on the list. The CFPB says a counselor can discuss whether you qualify for programs, explain your servicer's loss mitigation options, guide you through the paperwork, and help with budgeting or credit card debt at little or no cost. You can also call the [HOPE Hotline](https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/) 24 hours a day, seven days a week, at (888) 995-HOPE (4673).\n\nThe CFPB warns that foreclosure scammers might promise to save your home when they are only taking your money. You don't have to pay anyone to help you avoid foreclosure, because that help is free from your servicer or a HUD-approved counselor. Being asked to pay upfront for help is a warning sign, and so is a company that guarantees an outcome."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "Our answer changes when your payment record or income changes. Missed payments or lost income move the decision away from refinancing and toward a modification, forbearance or a repayment plan. Lower market rates combined with payments that are current move it toward a refinance.\n\nServicer terms can change the answer too. The CFPB says your servicer assesses your application and tells you which options, if any, it can offer, so a modification depends on servicer approval. Rules also vary by state and by servicer, so a HUD-approved counselor or a licensed attorney who reads your loan documents may reach a different answer than this general guide."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a loan modification better than refinancing?",
+        "answer": "Neither is better in every case. A refinance fits when you have not missed recent payments and a new mortgage lowers your rate or monthly payment. A loan modification fits when you can no longer afford the regular payment, according to the CFPB."
+      },
+      {
+        "question": "Can I refinance if I have missed mortgage payments?",
+        "answer": "The CFPB ties refinancing to not having missed any recent payments, so missed payments point you toward your servicer instead. Ask the servicer about a loan modification, forbearance or a repayment plan, and contact a HUD-approved housing counselor for free help."
+      },
+      {
+        "question": "Does a loan modification lower my monthly payment?",
+        "answer": "It could. The CFPB says monthly payments could be lower after a modification. The loan could also take longer to pay off, and all or some missed payments are added to the amount you owe."
+      },
+      {
+        "question": "Does a loan modification hurt my credit?",
+        "answer": "The CFPB pages used for this guide don't say how a modification or a refinance affects a credit score. They do say selling a home worth more than you owe is typically better for your credit than foreclosure, a short sale or a deed-in-lieu of foreclosure. A HUD-approved housing counselor can help with budgeting, credit card debt or other money problems at little or no cost."
+      },
+      {
+        "question": "Is forbearance the same as a loan modification?",
+        "answer": "No. Forbearance pauses or reduces your payments for a limited time, and you still owe the full amount. A loan modification changes the terms of your loan itself."
+      },
+      {
+        "question": "Can I use a refinance to pay back forbearance?",
+        "answer": "Yes, the CFPB lists that as one route. It says you can talk with your servicer about paying back missed forbearance payments over time, or when you refinance or sell your home."
+      },
+      {
+        "question": "Do I have to pay a company to get a loan modification?",
+        "answer": "No. The CFPB says you don't have to pay anyone to help you avoid foreclosure, because the help is free from your servicer or a HUD-approved housing counseling agency. Being asked to pay upfront for help is a scam warning sign."
+      },
+      {
+        "question": "Who should I call first if I can't pay my mortgage?",
+        "answer": "Call your mortgage servicer right away, then contact a HUD-approved housing counseling agency. You can also reach the HOPE Hotline 24 hours a day, seven days a week, at (888) 995-HOPE (4673)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Avoid foreclosure (Consumer Financial Protection Bureau)",
+        "url": "https://www.consumerfinance.gov/housing/housing-insecurity/help-for-homeowners/avoid-foreclosure/"
+      },
+      {
+        "label": "If I can't pay my mortgage loan, what are my options? (Consumer Financial Protection Bureau)",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/if-i-cant-pay-my-mortgage-loan-what-are-my-options-en-268/"
+      },
+      {
+        "label": "What is mortgage forbearance? (Consumer Financial Protection Bureau)",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-forbearance-en-289/"
+      },
+      {
+        "label": "Mortgages key terms (Consumer Financial Protection Bureau)",
+        "url": "https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+      }
+    ],
+    "calculatorLinks": [
+      {
+        "label": "Refinance calculator",
+        "href": "/mortgage/refinance-calculator"
+      }
+    ],
+    "relatedComparisons": []
+  },
+  // ── mindmap-pass 2026-11-30-comparison: living-will-vs-health-care-proxy ──
+  {
+    "updated": "2026-11-30",
+    "slug": "living-will-vs-health-care-proxy",
+    "title": "Living Will vs Health Care Proxy for Medical Decisions",
+    "metaDescription": "A living will lists treatments you want if you are dying or permanently unconscious. A health care proxy is a person who decides if you cannot. Compare both.",
+    "targetKeyword": "living will vs health care proxy",
+    "optionA": "Living Will",
+    "optionB": "Health Care Proxy",
+    "segment": "Estate Planning",
+    "h1": "Living Will vs Health Care Proxy",
+    "introText": "A living will states which treatments you want if you are dying or permanently unconscious, while a health care proxy is a person you name to make health decisions for you if you cannot. In the living will vs health care proxy choice, [MedlinePlus](https://medlineplus.gov/advancedirectives.html) suggests four instruction areas for the living will. Most plans use both, since a written list cannot foresee every situation and a proxy can interpret your wishes in real time.\n\nBoth are advance directives, which MedlinePlus describes as legal documents that let you spell out your decisions about end-of-life care ahead of time. Forms and legal effect vary by state, so the exact rules for your situation come from a licensed attorney in your state.\n\nWe drew both definitions from MedlinePlus. Every statement we credit to the [National Institute on Aging (NIA)](https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care) is marked as NIA's description, so you can tell the two sources apart.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "What it is",
+          "a": "A written statement of which treatments you want",
+          "b": "A person you name to make health decisions for you"
+        },
+        {
+          "dimension": "Document that creates it",
+          "a": "The living will itself",
+          "b": "A durable power of attorney for health care, which names the proxy"
+        },
+        {
+          "dimension": "When it applies (MedlinePlus wording)",
+          "a": "If you are dying or permanently unconscious",
+          "b": "If you are unable to make health decisions yourself"
+        },
+        {
+          "dimension": "Who decides",
+          "a": "You, in advance, through written instructions",
+          "b": "Your proxy, as each situation comes up"
+        },
+        {
+          "dimension": "What it can address",
+          "a": "MedlinePlus suggests dialysis and breathing machines, resuscitation, tube feeding, and organ or tissue donation",
+          "b": "Health decisions you cannot make yourself, including ones your written instructions never mention"
+        },
+        {
+          "dimension": "Main limit",
+          "a": "Cannot foresee every situation",
+          "b": "Needs someone you trust to serve"
+        },
+        {
+          "dimension": "Legal effect",
+          "a": "Varies by state; NIA materials describe advance directives as legally recognized but not legally binding in every circumstance",
+          "b": "Varies by state; the same NIA description applies"
+        },
+        {
+          "dimension": "Verdict",
+          "a": "Use it to record your treatment wishes in your own words, paired with a proxy",
+          "b": "Use it to cover decisions no written list anticipated, paired with a living will"
+        }
+      ]
+    },
+    "tableHeading": "Living Will vs Health Care Proxy Side by Side",
+    "verdict": "Use both if you can. A living will records which treatments you want if you are dying or permanently unconscious, and a health care proxy gives a person you trust the authority to make health decisions when you cannot. Based on our side-by-side reading of the MedlinePlus definitions, the proxy covers situations the written list never names, while the living will puts your own words in front of that person.\n\nThe answer flips if no one you trust can serve. In that case the living will alone still records your wishes, and NIA materials describe naming a proxy in addition to or instead of a living will, so either document can stand alone.\n\nForms and legal effect vary by state, so the next step is to ask a licensed attorney in your state which living will vs health care proxy forms your state uses.",
+    "verdictHeading": "Our Takeaway",
+    "disclaimerText": "This page is general information about advance directives and is not legal or medical advice. MedlinePlus states that its information is not a substitute for professional medical care or advice. Advance directive forms and legal effect vary by state. Ask a licensed attorney in your state about documents and your health care provider about medical questions.",
+    "sections": [
+      {
+        "heading": "Living Will vs Health Care Proxy at a Glance",
+        "content": "A living will is a set of written treatment instructions, and a health care proxy is a person with authority to make health decisions when you cannot. MedlinePlus says the living will applies if you are dying or permanently unconscious. It says the proxy steps in if you are unable to make health decisions yourself.\n\nThe pick flips in two cases. MedlinePlus describes the proxy as someone you trust, so if no such person can serve, the living will is the route left, and NIA materials describe naming a proxy in addition to or instead of a living will. It also flips by state: if your state's form defines either trigger differently, the wording on that form is the text that applies to you.",
+        "table": {
+          "headers": [
+            "Situation",
+            "Living will alone",
+            "Health care proxy alone",
+            "Both documents"
+          ],
+          "rows": [
+            [
+              "You are permanently unconscious, a breathing machine question comes up, and you wrote an instruction on it",
+              "Your written instruction speaks",
+              "Your proxy decides",
+              "Your proxy can apply your written wish"
+            ],
+            [
+              "You are dying and a treatment comes up that your living will does not mention",
+              "No written instruction exists",
+              "Your proxy decides",
+              "Your proxy decides, with your written wishes as context"
+            ],
+            [
+              "You cannot make health decisions but are not dying or permanently unconscious",
+              "Outside the MedlinePlus trigger; state forms may differ",
+              "Your proxy decides, per the MedlinePlus wording",
+              "Your proxy decides"
+            ],
+            [
+              "You want to record a choice about organ or tissue donation",
+              "MedlinePlus lists it as a living will topic",
+              "MedlinePlus does not list it for the proxy document",
+              "The living will records it"
+            ],
+            [
+              "You have no one you trust to name",
+              "The document works on its own",
+              "The proxy role cannot be filled as MedlinePlus describes it",
+              "Only the living will half can be completed"
+            ]
+          ]
+        }
+      },
+      {
+        "heading": "What a Living Will Covers",
+        "content": "A living will tells which treatments you want if you are dying or permanently unconscious, according to MedlinePlus. MedlinePlus adds that you can accept or refuse medical care in the document. It then suggests instructions on four areas:\n\n- The use of dialysis and breathing machines\n- Whether you want to be resuscitated if your breathing or heartbeat stops\n- Tube feeding\n- Organ or tissue donation\n\nThat list names the topics to think about. We give no guidance on which treatments to accept or refuse. Those are medical questions for your health care provider.\n\nNIA materials describe a living will as a legal document that tells doctors how you want to be treated if you cannot make your own decisions about emergency treatment. That description reads wider than the MedlinePlus trigger of dying or permanently unconscious. When two sources describe the trigger in different words, read the trigger wording on your state's form closely.\n\nThe written format puts your wishes in your own words. It also means the living will says nothing about a situation you left out, which is why a living will cannot foresee every situation."
+      },
+      {
+        "heading": "What a Health Care Proxy Does",
+        "content": "A health care proxy is a person you name to make health decisions for you if you are unable to do so, and MedlinePlus describes that person as someone you trust. The document that names the proxy is called a durable power of attorney for health care. The document is the paper, and the proxy is the person it names.\n\nNIA materials describe the proxy the same way, as a person who can make health care decisions if you cannot. Because the proxy is a person, the proxy can respond to a situation as it happens, including one your living will never mentions.\n\nFor help with the choice of person, MedlinePlus points readers to an NIA page titled \"Choosing A Health Care Proxy.\" Before you name someone, settle these questions:\n\n- Do you trust this person to make health decisions for you if you cannot?\n- Does this person know what your living will says, if you write one?\n- Does your state's form ask for anything beyond a name? A licensed attorney in your state can answer that.\n- Will your family, friends and health care professionals know who you chose?\n\nThe last question ties back to the purpose MedlinePlus gives advance directives: a way to tell your wishes to family, friends and health care professionals and to avoid confusion later on."
+      },
+      {
+        "heading": "Using a Living Will and Health Care Proxy Together",
+        "content": "Using both documents gives you written instructions for the situations you can foresee and a trusted person for the rest. NIA materials describe naming a proxy in addition to or instead of a living will, so either document can stand alone. Pairing them puts your written instructions in the hands of the person who decides.\n\nA proxy who has read your living will can apply it to a real decision. Give your proxy a copy, so the written wishes and the person deciding work from the same page.\n\nNIA materials also describe advance directives as legally recognized but not legally binding in every circumstance. That caveat applies to both documents, and its exact reach depends on state law. A licensed attorney in your state can tell you how your state treats each one.\n\nIf you sign neither, NIA materials describe state law deciding who makes health care decisions for you, typically a spouse, parents or adult children. That order may or may not match your wishes. Naming a proxy lets you choose the person yourself."
+      },
+      {
+        "heading": "Who This Comparison Is Not For",
+        "content": "Readers deciding which treatments to accept or refuse need their health care provider, because we give no treatment guidance. Readers who need a valid form for a specific state need a licensed attorney in that state, since forms and legal effect vary by state.\n\nReaders whose question is about psychiatric care should know that MedlinePlus lists psychiatric advance directives as a separate topic. The living will and proxy definitions above come from the general MedlinePlus advance directives page."
+      },
+      {
+        "heading": "Other Documents to Prepare",
+        "content": "A living will and a health care proxy are two documents in a longer planning list. Our [elder care planning checklist](/guides/elder-care-planning-checklist) also mentions the health care proxy. MedlinePlus also links to an NIA checklist titled \"Getting Your Affairs in Order Checklist: Documents to Prepare for the Future.\""
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "Our answer would change if your state's advance directive law or form defines either document differently from MedlinePlus. It would also change if an attorney or health care provider advising you on your own situation tells you otherwise.\n\nIf the full NIA page reads differently from the NIA description we used, the points we credit to NIA would change. The MedlinePlus definitions of each document would stay the same."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a living will and a health care proxy?",
+        "answer": "A living will states which treatments you want if you are dying or permanently unconscious, while a health care proxy is someone you trust who makes health decisions for you if you cannot, according to MedlinePlus. The living will speaks through written instructions. The proxy speaks as a person when a decision comes up."
+      },
+      {
+        "question": "Is a health care proxy the same as a durable power of attorney for health care?",
+        "answer": "They are two parts of one arrangement. MedlinePlus describes a durable power of attorney for health care as the document that names your health care proxy. The proxy is the person that document names."
+      },
+      {
+        "question": "Can you have both a living will and a health care proxy?",
+        "answer": "Yes. NIA materials describe naming a proxy in addition to or instead of a living will. Using both pairs your written instructions with a person who can decide on situations those instructions do not cover."
+      },
+      {
+        "question": "What can a living will include?",
+        "answer": "MedlinePlus suggests instructions on dialysis and breathing machines, whether you want to be resuscitated if your breathing or heartbeat stops, tube feeding, and organ or tissue donation. It also says you can accept or refuse medical care in the document. Which choices to make is a medical question for your health care provider."
+      },
+      {
+        "question": "Is a living will legally binding?",
+        "answer": "NIA materials describe advance directives as legally recognized but not legally binding in every circumstance. How far that goes depends on your state, because forms and legal effect vary by state. A licensed attorney in your state can explain how your state treats a living will."
+      },
+      {
+        "question": "What happens if you have neither a living will nor a health care proxy?",
+        "answer": "NIA materials describe state law deciding who makes health care decisions for you, typically a spouse, parents or adult children. Your state sets that order. Naming a proxy lets you pick the person yourself."
+      },
+      {
+        "question": "Who should you choose as a health care proxy?",
+        "answer": "MedlinePlus describes a health care proxy as someone you trust to make health decisions for you if you are unable to do so. For more on the choice, MedlinePlus points to an NIA page titled \"Choosing A Health Care Proxy.\" A licensed attorney in your state can tell you whether your state's form adds requirements."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Advance Directives (MedlinePlus)",
+        "url": "https://medlineplus.gov/advancedirectives.html"
+      },
+      {
+        "label": "Advance Care Planning: Advance Directives for Health Care (National Institute on Aging)",
+        "url": "https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care"
+      }
+    ],
+    "relatedComparisons": []
+  },
+  // ── mindmap-pass 2026-11-30-comparison: jumbo-loan-vs-conforming-loan ──
+  {
+    "updated": "2026-11-30",
+    "slug": "jumbo-loan-vs-conforming-loan",
+    "title": "Jumbo Loan vs Conforming Loan at the 2027 $855,400 Line",
+    "metaDescription": "Jumbo loan vs conforming loan: the 2027 limit is $855,400 in most of the U.S. and up to $1,283,100 in high-cost areas. Compare both sides.",
+    "targetKeyword": "jumbo loan vs conforming loan",
+    "optionA": "Jumbo Loan",
+    "optionB": "Conforming Loan",
+    "segment": "Mortgage",
+    "h1": "Jumbo Loan vs Conforming Loan",
+    "introText": "In the jumbo loan vs conforming loan choice, a conforming loan fits under the yearly limit on loans Fannie Mae and Freddie Mac can acquire, and a jumbo loan goes over that limit. For 2027, the [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/) set the limit at $855,400 for one-unit properties in most of the U.S., with a high-cost ceiling of $1,283,100.\n\nA loan above its county's limit falls outside what Fannie Mae and Freddie Mac can acquire, so the lender keeps its own underwriting standards. Jumbo loans can come with stricter qualification and a larger down payment, and each lender sets its own terms. None of the federal sources we used publish jumbo credit score, down payment or reserve figures, so ask each lender for its jumbo terms in writing.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "2027 loan size (one-unit, most of the U.S.)",
+          "a": "Above the county's conforming limit; every loan above $1,283,100 is jumbo",
+          "b": "At or below the county's limit: $855,400 baseline, up to $1,283,100 in high-cost areas"
+        },
+        {
+          "dimension": "Who can buy the loan",
+          "a": "Fannie Mae and Freddie Mac cannot acquire a loan above the limit",
+          "b": "Fannie Mae or Freddie Mac can acquire or guarantee it"
+        },
+        {
+          "dimension": "Underwriting",
+          "a": "Set by each lender",
+          "b": "Loan must fit within the limit Fannie Mae and Freddie Mac can acquire; the lender runs its ability-to-repay review"
+        },
+        {
+          "dimension": "Down payment",
+          "a": "Can be larger; no federal figure is published",
+          "b": "No figure in the FHFA or [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/) sources; a larger down payment can keep the loan under the limit"
+        },
+        {
+          "dimension": "Interest rate",
+          "a": "No rate published in our sources; compare offers by APR",
+          "b": "No rate published in our sources; compare offers by APR"
+        },
+        {
+          "dimension": "High-cost counties",
+          "a": "Starts above the county limit, which can reach $1,283,100 in 2027",
+          "b": "County limit can reach $1,283,100; the CFPB calls these conforming jumbo loans"
+        },
+        {
+          "dimension": "Best for",
+          "a": "Loan amounts above the county's limit",
+          "b": "Loan amounts at or below the county's limit"
+        }
+      ]
+    },
+    "tableHeading": "Jumbo Loan vs Conforming Loan Side by Side",
+    "verdict": "Choose a conforming loan when the amount you need fits under the county's 2027 limit, which is $855,400 for one-unit properties in most of the U.S. and up to $1,283,100 in high-cost areas. Move to a jumbo loan only when the amount goes over the county limit, and know that jumbo loans can come with stricter qualification and a larger down payment, set by each lender. A different county limit, a later FHFA announcement, lender-specific jumbo terms or a multi-unit purchase would change this answer. See our [2027 conforming loan limit](/guides/conforming-loan-limit-2027) guide before you compare jumbo loan vs conforming loan offers.",
+    "verdictHeading": "Our Takeaway",
+    "disclaimerText": "General information only, not legal or financial advice. State law, county limits and lender terms vary. A HUD-approved housing counselor or a licensed attorney can review a specific purchase or loan offer.",
+    "sections": [
+      {
+        "heading": "Jumbo Loan vs Conforming Loan at a Glance",
+        "content": "A conforming loan is a mortgage at or below its county's conforming loan limit, and a jumbo loan is a mortgage above that limit. The CFPB defines a conforming loan as one that can be guaranteed by Fannie Mae or Freddie Mac, also known as the government sponsored enterprises (GSEs). By law, the GSEs can only guarantee loans up to a certain amount, and FHFA sets that amount each year.\n\nPick a conforming loan when the amount you need to borrow fits under the county limit and you want the loan to stay eligible for Fannie Mae or Freddie Mac. Plan for a jumbo loan when the amount sits above the county limit. On the jumbo side, the lender sets its own underwriting standards, so qualification and down payment rules come from that lender.\n\nThe boundary moves with geography. In high-cost counties, the 2027 limit rises above the $855,400 baseline, up to $1,283,100 for a one-unit property, so the same loan amount can be conforming in one county and jumbo in another. Alaska, Hawaii, Guam and the U.S. Virgin Islands follow separate statutory limits."
+      },
+      {
+        "heading": "The 2027 Conforming Loan Limit and High-Cost Counties",
+        "content": "FHFA set the 2027 baseline conforming loan limit at $855,400 for one-unit properties in most of the U.S., an increase of $22,650 from the [2026 baseline of $832,750](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026). The Housing and Economic Recovery Act (HERA) requires FHFA to adjust the baseline each year to reflect the change in the average U.S. home price. The FHFA House Price Index (HPI) showed house prices rose 2.72 percent on average between the third quarters of 2025 and 2026, so the baseline rose by the same percentage.\n\nHigh-cost areas get a higher limit. Under FHFA's 2027 release, the limit rises above the baseline in areas where 115 percent of the local median home value exceeds the baseline. HERA sets the high-cost limit as a multiple of the area median home value and caps it at 150 percent of the baseline, which puts the 2027 one-unit ceiling at $1,283,100.\n\nAlaska, Hawaii, Guam and the U.S. Virgin Islands have separate statutory limits. FHFA lists a 2027 baseline of $1,283,100 and a ceiling of $1,924,650 for one-unit properties in those four areas. FHFA also reports that the 2027 limit is higher than the 2026 limit in all but 24 U.S. counties or county equivalents.\n\nFor high-cost caps and maximum home prices by down payment, see our [2027 conforming loan limit](/guides/conforming-loan-limit-2027) guide. FHFA's 2027 release links a county list, a map and FAQs, and its [conforming loan limit page](https://www.fhfa.gov/CLL) carries more detail."
+      },
+      {
+        "heading": "Where a 2027 Loan Amount Lands",
+        "content": "A 2027 loan amount for a one-unit property in most of the U.S. lands in one of three bands. At or below $855,400 it is conforming in most counties. Between $855,401 and $1,283,100 it is conforming only where the county limit covers it and jumbo elsewhere, so only this middle band depends on the county. Above $1,283,100 it is jumbo everywhere in most of the U.S.\n\nThe answer flips in two cases. A loan between $855,401 and $1,283,100 that would be jumbo in a baseline county stays conforming in a high-cost county whose limit covers it, and the CFPB calls that a \"conforming jumbo\" loan. The second case is the calendar: an amount above $832,750 and at or below $855,400 was over the 2026 baseline, yet it sits under the 2027 baseline.\n\nThese bands cover loan amounts only. Lender rules and the ability-to-repay determination most mortgage lenders must make still apply on either side of the line."
+      },
+      {
+        "heading": "How to Look Up a County's Conforming Limit",
+        "content": "The CFPB points borrowers to a lookup tool from the [Department of Housing and Urban Development (HUD)](https://www.hud.gov/) to find a county's conforming loan limit. The [CFPB loan-limit page](https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-the-loan-limit-for-a-conforming-loan-in-my-county-en-1961/) lists four steps:\n\n1. Choose your state from the drop-down menu.\n2. Type in your county and change the \"Limit Type\" drop-down to \"Fannie/Freddie\".\n3. Leave all of the other inputs alone and click \"send\".\n4. Read the number in the \"One-Family\" column, which is the conforming loan limit in that county.\n\nDo the lookup before you shop for homes and before you negotiate with a seller. The CFPB notes that knowing the limit tells you whether a particular home might require a higher down payment or a jumbo loan instead. The CFPB page was last reviewed January 12, 2024, and its dollar examples predate 2027, so take current figures from [FHFA's 2027 release](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027)."
+      },
+      {
+        "heading": "Multi-Unit Homes and Conforming Jumbo Loans",
+        "content": "Conforming loan limits are higher for a building with two to four units when you buy the entire building. The CFPB gives the example of a duplex where you live in one unit and rent out the other. Buying a single condo unit in a larger building does not qualify, so the regular one-unit limit applies.\n\nTo find a multi-unit limit, follow the same lookup steps and read the column that matches the number of units, which the table calls \"families\". FHFA's $855,400 baseline and $1,283,100 ceiling apply to one-unit properties only.\n\nThe CFPB uses the term \"conforming jumbo\" for loans in high-cost counties. Those loans sit above the baseline but stay inside the conforming program because the county limit is higher. For this comparison, a conforming jumbo loan counts as a conforming loan, even though its size would make it a jumbo loan in a baseline county."
+      },
+      {
+        "heading": "Jumbo Loan vs Conforming Loan Qualification and Down Payment",
+        "content": "The CFPB describes the ability-to-repay rule as the reasonable and good faith determination most mortgage lenders must make that you can pay back the loan. Lenders use your annual income and your existing monthly debts to make that call, according to the CFPB [mortgage terms page](https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/). Whether a lender counts a given income source often depends on whether you can reasonably expect that income to continue.\n\nAbove the conforming limit, each lender sets its own jumbo standards. None of the federal sources behind this comparison publish jumbo credit score minimums, down payment percentages or cash reserve requirements, so treat any figure you see as one lender's policy. Jumbo loans can come with stricter qualification and a larger down payment than conforming loans, so ask every lender you talk to for its jumbo minimums in writing.\n\nThe CFPB ties the down payment question to the limit: a particular home might require a higher down payment or a jumbo loan instead. A larger down payment lowers the amount you borrow, which can keep the loan at or under the county limit. Work out the loan amount as the purchase price minus your down payment, then compare that number to the county limit."
+      },
+      {
+        "heading": "Jumbo Loan vs Conforming Loan Rates and Who Buys the Loan",
+        "content": "A conforming loan can be acquired by Fannie Mae or Freddie Mac, and a jumbo loan is above the limit they can acquire. FHFA regulates Fannie Mae, Freddie Mac and the 11 Federal Home Loan Banks, and FHFA reports that these enterprises provide more than $8.7 trillion in funding for U.S. mortgage markets and financial institutions. Underwriting for a jumbo loan is set by each lender.\n\nNone of our sources publish jumbo or conforming interest rates, and we quote no rate here. Compare offers on annual percentage rate (APR) along with the interest rate. The CFPB describes APR as a broader measure of borrowing cost that reflects the interest rate, any points, mortgage broker fees and other charges, so APR is usually higher than the interest rate.\n\nIf a lender quotes an adjustable rate mortgage (ARM) on either loan, the CFPB notes the rate and monthly payment may start lower than on a fixed-rate mortgage but can increase substantially. Read the contract carefully and ask questions before you sign."
+      },
+      {
+        "heading": "Who Should Skip the Baseline Numbers",
+        "content": "Buyers in Alaska, Hawaii, Guam or the U.S. Virgin Islands should skip the $855,400 baseline entirely. Those areas use separate limits, with a 2027 one-unit baseline of $1,283,100 and a ceiling of $1,924,650, per FHFA.\n\nBuyers of a two to four unit building also need different numbers. Use the unit-count column in the county table described above.\n\nBorrowers whose loan amount is at or below their county limit face no jumbo decision. They can spend their time comparing conforming offers by APR."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "Our answer changes if any of these inputs change:\n\n- The county limit sits above the baseline, which can move a loan from jumbo to conforming.\n- FHFA announces new limits for a later year, which replace the 2027 figures for loans acquired in that year.\n- A lender offers jumbo terms that differ from the stricter qualification and larger down payment some lenders require.\n- The property has two to four units and you buy the whole building, which raises the limit.\n- A state rule affects the purchase, since state law varies.\n\nAny one of these can move a specific loan to the other side of the line."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between a jumbo loan and a conforming loan?",
+        "answer": "A conforming loan is at or below its county's conforming loan limit and can be acquired by Fannie Mae or Freddie Mac, while a jumbo loan is above that limit. For 2027, FHFA set the limit at $855,400 for one-unit properties in most of the U.S. and up to $1,283,100 in high-cost areas. Underwriting for a jumbo loan is set by each lender."
+      },
+      {
+        "question": "What is the conforming loan limit for 2027?",
+        "answer": "The 2027 baseline is $855,400 for one-unit properties in most of the U.S., according to FHFA. That is $22,650 more than the 2026 baseline of $832,750. The 2027 high-cost ceiling is $1,283,100, which is 150 percent of $855,400."
+      },
+      {
+        "question": "Is a jumbo loan harder to qualify for than a conforming loan?",
+        "answer": "A jumbo loan can come with stricter qualification; each lender sets its own jumbo standards. The FHFA and CFPB sources used here publish no jumbo credit score, down payment or reserve figures. Ask each lender for its jumbo minimums in writing."
+      },
+      {
+        "question": "What is a conforming jumbo loan?",
+        "answer": "A conforming jumbo loan is a loan in a high-cost county that sits above the baseline but within that county's higher limit. The CFPB says these loans are part of the conforming program even though the limit is higher. In 2027, a one-unit high-cost limit can reach $1,283,100."
+      },
+      {
+        "question": "How do I find the conforming loan limit in my county?",
+        "answer": "Use the HUD lookup tool the [CFPB loan-limit page](https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-the-loan-limit-for-a-conforming-loan-in-my-county-en-1961/) describes. Choose your state, type your county, set \"Limit Type\" to \"Fannie/Freddie\" and click \"send\". The \"One-Family\" column shows the conforming limit for that county."
+      },
+      {
+        "question": "Does the conforming loan limit change every year?",
+        "answer": "Yes, HERA requires FHFA to adjust the baseline each year to reflect the change in the average U.S. home price. For 2027, house prices rose 2.72 percent on the FHFA HPI, so the baseline rose by the same percentage. The 2026 baseline rose $26,250 from 2025."
+      },
+      {
+        "question": "Are conforming loan limits higher for multi-unit homes?",
+        "answer": "Yes, limits are higher for a building with no more than four units when you buy the entire building, per the CFPB. Buying a single condo unit in a larger building keeps you on the regular one-unit limit. Read the county table column that matches the number of units."
+      }
+    ],
+    "sources": [
+      {
+        "label": "FHFA Announces Conforming Loan Limit for 2027",
+        "url": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027"
+      },
+      {
+        "label": "FHFA Announces Conforming Loan Limit Values for 2026",
+        "url": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026"
+      },
+      {
+        "label": "FHFA Conforming Loan Limits",
+        "url": "https://www.fhfa.gov/CLL"
+      },
+      {
+        "label": "CFPB: How can I find the loan limit for a conforming loan in my county?",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-the-loan-limit-for-a-conforming-loan-in-my-county-en-1961/"
+      },
+      {
+        "label": "CFPB: Mortgage terms",
+        "url": "https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+      }
+    ],
+    "calculatorLinks": [
+      {
+        "label": "Down payment calculator",
+        "href": "/mortgage/down-payment-calculator/"
+      },
+      {
+        "label": "Home affordability calculator",
+        "href": "/mortgage/home-affordability-calculator/"
+      }
+    ],
+    "relatedComparisons": []
   }
 ];
 

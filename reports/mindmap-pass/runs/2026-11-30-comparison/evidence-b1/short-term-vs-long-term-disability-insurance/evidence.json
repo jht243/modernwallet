@@ -1,0 +1,73 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/compare/short-term-vs-long-term-disability-insurance",
+  "readerQuestion": "What is the difference between short-term and long-term disability insurance?",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/approval-manifest.json",
+      "sha256": "3f88760b43e2df8e4f520728220921027712f74b1c1dbd62090b26d692fd15f5"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/chart-review.json",
+      "sha256": "2527a2f85352e5d8fc5f1546655f8846ebe07bd9030c0d73c8b09b9ee69a328d"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Opening answer then side-by-side table",
+    "reason": "Finite rows of sourced attributes answer a head-to-head question faster than a calculator or widget; no reader inputs are needed.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The decision turns on a handful of facts the reader already knows; a static table is sufficient."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable layout answers faster without decorative motion"
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "Readers cannot tell how long each coverage pays, when long-term coverage starts, and whether a gap exists, because commonly cited ranges differ by source.",
+  "finding": "Two federal-adjacent consumer sources, captured only as summaries, describe short-term disability as the shorter bridge (BLS summary: typically up to 6 to 12 months of pay per disability; NAIC summary: typically three to six months of partial salary) and long-term disability as starting after a waiting period (NAIC summary: generally about six months after disability) and lasting years, sometimes to retirement age. The ranges differ, so the page presents them as varying by plan and attributes each to its source.",
+  "conditions": "Plan terms control duration, waiting period, definition of disability and benefit amount; both sources are summary captures, not verbatim, so figures are hedged and attributed; not every worker has either plan.",
+  "whatWouldChange": "Verbatim BLS or NAIC text with different figures, a specific employer or insurer policy, or Social Security disability eligibility rules for the reader's case.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/runs/2026-11-30-comparison/evidence-b1/short-term-vs-long-term-disability-insurance/cases.json",
+    "sha256": "1c68291b0c08eee2c2419276b82680cc752ca42eb5a834e82493f6f1ee150a6b"
+  },
+  "caseDecisions": "cases.json candidates list is empty; no client or experience record applied.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/brief.txt",
+      "sha256": "35d07064b9ea348e26ea635ec3655e4a2eb02fb7c3f9659cd2db6bb54348e3a7"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/coverage-lookup.txt",
+      "sha256": "0a25ed79e34205cb7060b315d755ba962af951eb5d7521048dba96c9602dd44a"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/keyword-volumes.json",
+      "sha256": "1c4dada2c11c304e76f773d340b3d20bdd083cce95367e5e8eb656a01266b8ea"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/keyword-notes.txt",
+      "sha256": "ee9d6928881479bb712672c451e2418700ee4db8859b93ebc62d318c18380189"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/serp.json",
+      "sha256": "54360ef27f08ff477f089cc75484582a853b03a5ac4c6516fcdedd4f2a9bd417"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/bls-ted-disability-summary.txt",
+      "sha256": "e80c5ac9b19f908e37b188f7cc3f22bf38dc075b1fde2009c9c467a8fe92942e"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/naic-disability-summary.txt",
+      "sha256": "0499b10af1a7cb1eed9407aefa2613b2a16ff399bae301fdeef573e9e73633bd"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "Primary-source descriptive facts answer the difference; the captures contain no sourced inputs for a calculation and the 60% replacement figure is not verified, so no modeling is performed.",
+  "reasoning": "bls-ted-disability-summary.txt and naic-disability-summary.txt are summary-only captures (flagged not verbatim). The page may state only what they say, attributed and hedged, present the 6-12 vs 3-6 month conflict as varying, omit access percentages and the 60% replacement, and tell readers to check plan documents and a licensed professional."
+}

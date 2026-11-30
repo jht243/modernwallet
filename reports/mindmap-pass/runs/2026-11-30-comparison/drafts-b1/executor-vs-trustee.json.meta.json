@@ -1,0 +1,169 @@
+{
+ "slug": "executor-vs-trustee",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "claude-opus-5-5",
+ "provider": "anthropic",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_ANTHROPIC_KEY_2",
+ "finish_reason": "STOP",
+ "words": 2627,
+ "floor": 1500,
+ "input_tokens": 40961,
+ "output_tokens": 24958,
+ "thinking_tokens": null,
+ "cached_tokens": 23793,
+ "est_cost_usd": 0.5726,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2627,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    7,
+    8
+   ],
+   "applied": [
+    {
+     "id": "comparisonTable.rows[9].b",
+     "quote": "Not stated in LII's definition. Set by state law and the trust document.",
+     "replacement": "Not stated in LII's definition. Set by state law.",
+     "type": "unsupported",
+     "why": "SOURCE forbids stating trust duration; trust document role in it unsourced"
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Both jobs involve handling someone else's property under a written document, which is why the two titles get mixed up.",
+     "replacement": "Both jobs involve handling property under a written document.",
+     "type": "inference",
+     "why": "Cause of reader confusion not stated in SOURCE"
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Each Wex entry is a single short page, so you can check our count against the executor and trustee definitions in a few minutes.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Page length and time to check not in SOURCE"
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "That UPC rule means an executor also holds property for other people's benefit, the same basic position a trustee is in.",
+     "replacement": "That UPC rule means an executor also holds property for other people's benefit.",
+     "type": "inference",
+     "why": "SOURCE makes no equivalence claim between executor and trustee positions"
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "The practical difference is the governing document: the will and state probate law for the executor, and the trust instruments for the trustee.",
+     "replacement": "The governing document differs: the will for the executor, and the trust instruments for the trustee.",
+     "type": "unsupported",
+     "why": "SOURCE does not tie executor to state probate law or rank differences"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "In practice, most of the listed duties involve money handling.",
+     "replacement": "Several of the listed duties involve money handling.",
+     "type": "contradicted",
+     "why": "Three of seven listed duties concern money handling, not most"
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Two separate people split the duties cleanly, while one person in both seats has to keep estate and trust assets apart.",
+     "replacement": "One person in both seats follows the will for estate assets and the trust instruments for trust assets.",
+     "type": "unsupported",
+     "why": "SOURCE says nothing about clean splits or separating estate from trust assets"
+    },
+    {
+     "id": "introText",
+     "quote": "That person follows the will for estate assets and the trust document for trust assets, and each document sets its own rules.",
+     "replacement": "That person follows the will for estate assets and the trust document for trust assets.",
+     "type": "inference",
+     "why": "Each document setting its own rules is not stated in SOURCE."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "That UPC rule means an executor also holds property for other people's benefit.",
+     "replacement": "",
+     "type": "inference",
+     "why": "Extends the personal representative rule to executors as an inference."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "If a will names you as executor, start by reading the will itself, because its instructions control the distribution.",
+     "replacement": "",
+     "type": "inference",
+     "why": "SOURCE says the executor must follow the testator's wishes, not that instructions 'control'."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Keep a separate account and a separate record for each role, so each asset can be traced to the document that controls it.",
+     "replacement": "",
+     "type": "inference",
+     "why": "SOURCE requires separate trust accounts only; it says nothing about per-role tracing."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Have a licensed estate attorney in your state review the will and trust together, and bring our [probate process guide](/guides/probate-process-guide) to that meeting as a list of questions.",
+     "replacement": "Have a licensed estate attorney in your state review the will and trust together, and see our [probate process guide](/guides/probate-process-guide).",
+     "type": "unsupported",
+     "why": "Using the guide as a list of questions is not supported."
+    },
+    {
+     "id": "verdict",
+     "quote": "The same person can do both where the documents and state law allow, and the trustee rules on impartiality, separate accounts and records still apply in full.",
+     "replacement": "The same person can do both where the documents and state law allow.",
+     "type": "inference",
+     "why": "'Still apply in full' to dual-role holders is not stated in SOURCE."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "The trustee rules still apply, including keeping trust assets apart from personal assets.",
+     "replacement": "",
+     "type": "inference",
+     "why": "SOURCE does not state how the rules apply to dual-role holders."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Whether a will sends property into a trust depends on the will's own wording.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not discuss wills transferring property into trusts."
+    }
+   ],
+   "deleted_final": 8,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2797
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12746
+  }
+ },
+ "seconds": 263.5,
+ "response_id": "msg_011ChYnjqHDcNaLFjAGdCrGH",
+ "generated_at": "2026-11-30T08:26:57+0000"
+}

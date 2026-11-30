@@ -1,0 +1,129 @@
+5367e5e8eb656a01266b8ea",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/ee9d6928881479bb712672c451e2418700ee4db8859b93ebc62d318c18380189/keyword-notes.txt",
+      "sha256": "ee9d6928881479bb712672c451e2418700ee4db8859b93ebc62d318c18380189",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/keyword-notes.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/54360ef27f08ff477f089cc75484582a853b03a5ac4c6516fcdedd4f2a9bd417/serp.json",
+      "sha256": "54360ef27f08ff477f089cc75484582a853b03a5ac4c6516fcdedd4f2a9bd417",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/e80c5ac9b19f908e37b188f7cc3f22bf38dc075b1fde2009c9c467a8fe92942e/bls-ted-disability-summary.txt",
+      "sha256": "e80c5ac9b19f908e37b188f7cc3f22bf38dc075b1fde2009c9c467a8fe92942e",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/bls-ted-disability-summary.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/822a18893e2bf8fbc8bde4518c079ed5c53cea923090f144c7cce0431502e3f7/cfpb-avoid-foreclosure.txt",
+      "sha256": "822a18893e2bf8fbc8bde4518c079ed5c53cea923090f144c7cce0431502e3f7",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-avoid-foreclosure.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/8fa4a6a4a25fc221a40b349b6fce1800f6a302240345743eb6196de15711b64b/cfpb-cant-pay-options.txt",
+      "sha256": "8fa4a6a4a25fc221a40b349b6fce1800f6a302240345743eb6196de15711b64b",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-cant-pay-options.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/f41dbc2f4918dfe08fc6bb8524362194ff5c184e8d646e719d28bdb9abb92da7/cfpb-conforming-limit.txt",
+      "sha256": "f41dbc2f4918dfe08fc6bb8524362194ff5c184e8d646e719d28bdb9abb92da7",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-conforming-limit.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/cb51bd68e146cdd71320f1fb44b05babb895aa9cc6f4e7c12e59beb16f12a806/cfpb-forbearance.txt",
+      "sha256": "cb51bd68e146cdd71320f1fb44b05babb895aa9cc6f4e7c12e59beb16f12a806",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-forbearance.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/22edfe61d83b82e3cc27cfb075a2aad317c8620e873bd7325c2580aede1662db/cfpb-key-terms.txt",
+      "sha256": "22edfe61d83b82e3cc27cfb075a2aad317c8620e873bd7325c2580aede1662db",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-key-terms.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/cba24dae69c8bf5d861d54731b5e173540176c76d8b909800d267ad10e829c04/cfpb-short-sale.txt",
+      "sha256": "cba24dae69c8bf5d861d54731b5e173540176c76d8b909800d267ad10e829c04",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-short-sale.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/eaf6d50bd0e3c464a88fdb2379a5a155f6acb048bd78d9c189579f58be7b96be/fhfa-conforming-2026.txt",
+      "sha256": "eaf6d50bd0e3c464a88fdb2379a5a155f6acb048bd78d9c189579f58be7b96be",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/fhfa-conforming-2026.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/1e8a67b2eea8bd89bc62ca3999613984860328b2f4bdddcf084c9ca7578a340a/lii-executor.txt",
+      "sha256": "1e8a67b2eea8bd89bc62ca3999613984860328b2f4bdddcf084c9ca7578a340a",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/lii-executor.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/2d0962e33f60a1c352242ee5f0b6e35291dd35a4c795930574918a0085e64fd3/lii-personal-representative.txt",
+      "sha256": "2d0962e33f60a1c352242ee5f0b6e35291dd35a4c795930574918a0085e64fd3",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/lii-personal-representative.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/24311c98e508ee34ccac26ec0d60163dbbb573175e3237385a31d6ed15b2890c/lii-trustee.txt",
+      "sha256": "24311c98e508ee34ccac26ec0d60163dbbb573175e3237385a31d6ed15b2890c",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/lii-trustee.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/42e59983f64eaaf44bcfd1443064e38ecf1ccddbdad34f781ab3f53c773e7813/medlineplus-advance-directives.txt",
+      "sha256": "42e59983f64eaaf44bcfd1443064e38ecf1ccddbdad34f781ab3f53c773e7813",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/medlineplus-advance-directives.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/0499b10af1a7cb1eed9407aefa2613b2a16ff399bae301fdeef573e9e73633bd/naic-disability-summary.txt",
+      "sha256": "0499b10af1a7cb1eed9407aefa2613b2a16ff399bae301fdeef573e9e73633bd",
+      "checkedAt": "2026-11-30T08:10:14.556312+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/naic-disability-summary.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/d65d11107f23626291fe9e3f647f8d3dea6e99c8b5c9ee2ccea4318d04a45646/nia-advance-directives-summary.txt",
+      "sha256": "d65d11107f23626291f

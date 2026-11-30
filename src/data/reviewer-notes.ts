@@ -115,6 +115,31 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "November 29, 2026",
     note: "After month one, per-approver seat charges and expedited ACH or international wire fees routinely eclipse the headline subscription line once finance teams route every department invoice through the queue. Teams without multi-step purchase-order matching or ERP sync requirements should walk away from per-seat AP suites and use a flat-fee or zero-subscription bill-pay tool.",
   },
+  "/compare/short-sale-vs-foreclosure/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "Don't close a short sale on a verbal promise from your servicer, because some states let the lender sue for the gap, so get any deficiency waiver in writing. If your home is worth more than you owe, skip both and sell it, since CFPB says that's typically better for your money and your credit.",
+  },
+  "/compare/executor-vs-trustee/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "A trustee's job doesn't stop at signing papers, because LII's definition requires separate accounts, prudent investing and clear records for the trust's assets. If you're naming one person as both executor and trustee, pick someone who'll keep that bookkeeping clean, and have a local estate attorney read both documents first.",
+  },
+  "/compare/loan-modification-vs-refinance/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "If you've missed a recent payment, don't start with a refinance application, since the CFPB ties refinancing to a clean recent payment record and a lender's approval. Call your servicer and a HUD-approved counselor first, and walk away from anyone who wants money upfront to save your home.",
+  },
+  "/compare/living-will-vs-health-care-proxy/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "A living will only covers what you wrote down, so the proxy you name is the person who handles the situations the paper doesn't name. Don't sign either form until you've asked a lawyer in your state which version it accepts, because forms and legal effect vary by state.",
+  },
+  "/compare/jumbo-loan-vs-conforming-loan/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "The $855,400 figure isn't your line if you're shopping in a high-cost county, where the 2027 limit can reach $1,283,100. Look up your county's number before you make an offer, because going over it puts you on whatever jumbo terms that lender sets.",
+  },
 
 };
 

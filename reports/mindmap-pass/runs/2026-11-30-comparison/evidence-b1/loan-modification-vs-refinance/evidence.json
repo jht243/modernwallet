@@ -1,0 +1,81 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/compare/loan-modification-vs-refinance",
+  "readerQuestion": "Should I get a loan modification or refinance my mortgage?",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/approval-manifest.json",
+      "sha256": "01d5d14125605c78b68a238d40494feedd173f831a8826321abbe3d38e6dd07e"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/chart-review.json",
+      "sha256": "9c536e092c35741f5dd7800f5892550d250e02026ead9cfcd956862908485738"
+    },
+    "actionId": "A4"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Opening answer then side-by-side table",
+    "reason": "Finite rows of sourced attributes answer a head-to-head question faster than a calculator or widget; no reader inputs are needed.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The decision turns on a handful of facts the reader already knows; a static table is sufficient."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable layout answers faster without decorative motion"
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "Readers do not know which fits their situation: refinancing replaces the loan and needs qualifying, while a modification changes the existing loan through the servicer when payments are no longer affordable.",
+  "finding": "Per CFPB, consider refinancing if new-mortgage rates are lower than yours or a longer term would lower payments and you have not missed recent payments; a refinance is a new mortgage with a lender, qualification and fees. Consider a modification if you can no longer afford the regular payment: it changes the terms of the existing loan, all or some missed payments are added to the amount owed, payments could be lower, and it could take longer to pay off. CFPB also lists forbearance, repayment plans and HUD-approved housing counselors as options and warns about foreclosure scams.",
+  "conditions": "Whether recent payments were missed, whether the borrower can qualify with a new lender, servicer approval for modification, state and servicer rules; no rate, fee or credit-score figures are in the CFPB captures.",
+  "whatWouldChange": "Missed payments or lost income (shifts toward modification, forbearance or repayment plan), lower market rates plus current payments (shifts toward refinance), servicer-specific terms, or a HUD counselor or attorney reading the actual loan.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/runs/2026-11-30-comparison/evidence-b1/loan-modification-vs-refinance/cases.json",
+    "sha256": "1d0f017c3f1d044f1c075e075a92799c15b9b8465d1023d4a8b274b99320f9b7"
+  },
+  "caseDecisions": "cases.json candidates list is empty; no client or experience record applied.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/brief.txt",
+      "sha256": "35d07064b9ea348e26ea635ec3655e4a2eb02fb7c3f9659cd2db6bb54348e3a7"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/coverage-lookup.txt",
+      "sha256": "0a25ed79e34205cb7060b315d755ba962af951eb5d7521048dba96c9602dd44a"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/keyword-volumes.json",
+      "sha256": "1c4dada2c11c304e76f773d340b3d20bdd083cce95367e5e8eb656a01266b8ea"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/keyword-notes.txt",
+      "sha256": "ee9d6928881479bb712672c451e2418700ee4db8859b93ebc62d318c18380189"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/serp.json",
+      "sha256": "54360ef27f08ff477f089cc75484582a853b03a5ac4c6516fcdedd4f2a9bd417"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-cant-pay-options.txt",
+      "sha256": "8fa4a6a4a25fc221a40b349b6fce1800f6a302240345743eb6196de15711b64b"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-avoid-foreclosure.txt",
+      "sha256": "822a18893e2bf8fbc8bde4518c079ed5c53cea923090f144c7cce0431502e3f7"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-forbearance.txt",
+      "sha256": "cb51bd68e146cdd71320f1fb44b05babb895aa9cc6f4e7c12e59beb16f12a806"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-key-terms.txt",
+      "sha256": "22edfe61d83b82e3cc27cfb075a2aad317c8620e873bd7325c2580aede1662db"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "Primary-source descriptive facts answer the question directly; no sourced numeric inputs support a model and none is invented.",
+  "reasoning": "cfpb-avoid-foreclosure.txt states when to consider refinance and modification and how each works; cfpb-key-terms.txt defines loan modification as a change in loan terms that may extend years, reduce rate or forbear or reduce principal; cfpb-forbearance.txt and cfpb-cant-pay-options.txt supply the alternatives and counselor/scam guidance. The takeaway conditions the pick on whether payments are current."
+}

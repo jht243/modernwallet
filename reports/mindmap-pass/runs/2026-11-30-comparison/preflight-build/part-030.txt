@@ -1,0 +1,66 @@
+MUST produce this single chart covering **ALL candidates** from Phase 1 — including the ones dropped as duplicate, flagged partial, or scored low. Never hide kicked-out or low-volume rows; the whole point is one auditable table of everything considered. Phase 1b fills the **Coverage** column; Phase 2 fills **Vol / KD / CPC / Verdict**. Print the assembled chart at the end of Phase 2 (and reprint it in the Phase 6 summary). Exact columns and order:
+
+```
+| # | Comparison | Vol | KD | CPC | Coverage | Verdict |
+```
+- **#** — rank by Verdict tier then Phase 2 composite score (highest first), reflecting realistic additional organic-click opportunity rather than raw volume alone.
+- **Comparison** — "X vs Y" (+ " for [segment]" if long-tail).
+- **Vol / KD / CPC** — live SEMrush (or DataForSEO / direct GSC) numbers; `no data` if the source returned none; `—` if not queried because it was blocked pre-scoring.
+- **Coverage** — `🟢 new` · `🟡 partial (existing-slug)` · `🔴 duplicate (existing-slug)`. Always name the conflicting slug for partial/duplicate.
+- **Verdict** — one of: `Build — Tier 1` (strongest realistic organic-click opportunity) · `Build — Tier 2` (next-best supported traffic opportunity) · `Tier 3` (lower-priority opportunity) · `Enrich — partial` (spot-edited in Phase 3b this run) · `Drop — duplicate` · `Validate (SEMrush/DFS/GSC)` for no-data long-tails.
+- Footer legend line: `🟢 new (build) · 🟡 partial (enrich in-place, Phase 3b) · 🔴 duplicate (dropped) · default run builds Tier 1–2 and enriches every partial.`
+- Keep it terse — a chart, not prose. Do not pad with paragraphs.
+
+## Phase Summary template (print after every phase, then immediately continue)
+```
+### Phase <n> — <name> — <PASS | FAIL | ESCALATED>
+- Candidates in / out: <n in> → <n out>   (new: <N>, enrich/partial → 3b: <P>, dropped: <cached X, duplicate Y>)
+- API calls this phase: <n> (or "0 — local only")
+- Files touched: <list, or "none">
+- Continuing to Phase <n+1>...   ← then DO it; do not stop or ask
+```
+The "Continuing to Phase <n+1>" line is a statement of fact, NOT a question. After printing it, start the next phase in the same turn.
+
+## Final report (after Phase 6)
+Candidates evaluated, top scores with the live keyword data behind them, pages created vs drafted, **pages enriched in place (PARTIAL overlaps — what was added to each)**, plus any partial skipped ("already covered") or reverted (failed audit), commit SHA, IndexNow status (new + enriched URLs), and the path to the updated `cache.json`.
+
+[Source: .claude/commands/_mindmap-chart-obligations.generated.md]
+# Mindmap Downstream Chart-Planning Obligations (Compiled Verbatim)
+
+These obligations are extracted verbatim from this repository's downstream writing, tool, audit, linking, sitemap, and publication contracts so BUILD and CHART-REVIEW enforce every planning constraint without loading execution-only procedures. Execution workers (WRITE, AUDIT, PUBLISH) still load their full phase and standard files.
+
+## [cs-tested-anchor-neutrality] (.claude/commands/_content-standard.md @ 944c2d85565a)
+
+**Applies to** operator-register pages whose `page type:` is a roundup ("best X", "X alternatives", any ranked list), a product or model review, or an "X vs Y" comparison. **Skip** pricing, how-to, explainer, definition, tool and news (reporter-register) pages. **Also skip** any page whose ranked or compared items fall outside what this site's `_experience.md` section G licenses as tested (for example medical treatments, clinics, drugs, legal or financial services). If the site's `_experience.md` has no section G, skip TESTED entirely. Only relevant executed runs, independently reviewed against the exact page, license first-person testing claims; calculations, modeling, client observations and external research use their own accurate labels.
+
+Plan an extra 3–5-row comparison table + "when to choose X" section (`COMPARISON` net-add) whenever a natural comparison axis exists; plan one honest proprietary `ANCHOR` from `_experience.md` / original analysis (max 2 named-client refs, or explicit `anchor-exempt:` justification — never force-fit); and never plan claims of vendor neutrality, "no paid placement", or self-undercutting disclaimers about what we have not tested or used (`NEUTRALITY`). Reuse this site's established author/publisher identity automatically without blocking on missing Person/reviewer profiles.
+
+## [cs-seo-and-elements] (.claude/commands/_content-standard.md @ 944c2d85565a)
+
+Every planned new page and substantive outline must budget for these required elements (in both `operator` and `reporter` registers unless noted):
+- **50–60 char SEO title** carrying the primary keyword; Title Case H1/H2/H3 headings; sentence-case FAQ questions; define every acronym on first use; link related hub/spoke/cluster pages; no `Conclusion` or `Summary` heading.
+- **Reader question & answer placement (INTENT):** decide `reader question: "<in the reader's words>"` with its PAA/autocomplete evidence tag (`[PAA n/m ...]` or `[verb-only ...]`), place the working answer in section 1 or 2 ahead of any scope/definition/history material, answer the top on-intent PAA in the opener, and place remaining on-topic PAA questions in the FAQ.
+- **Who this is not for** and **What would change our answer** on any page that recommends, ranks, or picks a winner; **concrete next action** as the final body sentence; **disclaimers at the bottom only** (required on YMYL sites per `_experience.md`, never in title/intro/section 1); and a subject-specific `inlineCta` where the repo's page record supports one.
+
+## [cs-medium-and-row-records] (.claude/commands/_content-standard.md @ 944c2d85565a)
+
+Choose the useful deliverable from the actual reader finding and verified capabilities, following `_decision-evidence.md` and `_mindmap-execution.md`. Prose, finite tables, SVG charts, genuine screenshots, images/illustrations, downloadable data and interactive tools are supported when this run can actually produce them. Generated illustrations never establish product testing. Videos remain outside the Mindmap evidence workflow.
+
+Record `medium: <picked> → <resolved>`, `register: operator|reporter`, and `page type: <type>` (from the DEPTH floor table: comparison 1,500 / review 1,500 / persona 1,400 / hub 1,200 / worth-it 1,200 / explainer 1,200 / cost-pricing 1,000 / editorial 600 body words; pick the higher floor when ambiguous, and merge topics too thin to clear their floor without filler). Assess inputs, logic, sources, implementation and feasibility before the approval chart. Prefer existing components and the smallest format that makes the answer useful. Keep the main answer readable without interaction.
+
+Build the approved asset and its framing page in Phase 3 and independently audit both in Phase 4. A spec, stub, placeholder or promise that a human will build it later is not completion. If a requested format cannot be produced with available authorized capabilities, narrow/exclude that asset before approval, or resolve to a useful complete supported format. Do not force a calculator or visual when it adds nothing. Preserve local scope, exclusions and publication permissions.
+
+## [cs-defend-lock] (.claude/commands/_content-standard.md @ 944c2d85565a)
+
+**Before editing, rewriting, or appending to ANY existing page, check `reports/ai-answer-citation-pass/defended-pages.json` (if it exists in this repo).** If the page's route is listed in `pages[].route`, the page is **AIO-defended**: Google's AI Overview currently cites it as the source for its query, and rewriting it risks losing that citation.
+
+- A defended route is **frozen** — do NOT rewrite, append to, or metadata-edit it. Skip it and log `skipped — AIO-defended` in your digest, exactly like a cooldown skip.
+- The ONE exception: correcting a genuine factual error (e.g. a YMYL fact went stale). Such an edit still runs the full audit, and you note it so the next `/ai-answer-citation-pass` run re-checks the citation survived.
+
+## [aal-outline-and-headline-bans] (.claude/commands/_anti-ai-language.md @ ed96c1f406eb)
+
+Planned titles, working H1s, subtitles, and section outlines in Mindmap charts and new-page briefs must obey headline rules: never plan `Conclusion`, `Summary`, or `Final Thoughts` headings; never use coy abstractions where the subject name belongs (`the Vendor`, `the Platform`, `this Tool`); never presuppose reader ownership (`before you switch`, `your current system`) or prior state (`still`, `now`, `no longer`); avoid two-clause spliced headlines (`X: What It Is and How to Choose`, `X, and Why It Matters`), tricolons, em-dashes, `"honest"`, or `"actually"`/`"really"`/`"truly"`. Full prose tell checks run in WRITE and Phase 4 AUDIT.
+
+## [rpa-prepare-answer-and-scope] (.claude/commands/_rendered-page-audit.md @ 5d3359c3235b)
+
+Finish research needed for the proposed answer, setup instructions, pricing, product availability, comparisons and takeaway before marking preparation Passed. “Fe

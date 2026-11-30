@@ -1,0 +1,34 @@
+URL: https://www.law.cornell.edu/wex/personal_representative
+Retrieved: 2026-11-30T08:05:02.424325Z
+HTTP: 200
+
+personal representative | Wex | US Law | LII / Legal Information Institute
+Please help us improve our site!
+×
+No thank you
+personal representative
+A personal representative is a person, appointed by will or the court, to
+administer
+the
+decedent's
+estate. The personal representative may be the
+executor
+, who is the person named as such in the decedent's
+will
+, or it may be the successor to the executor, or an
+administrator
+appointed by the court where the decedent died without a will naming an executor. The terms personal representative, executor, or administrator may be used by the court interchangeably.
+Under the
+Uniform Probate Code
+, “a personal representative has the same power over the title to property of the estate that an absolute owner would have.” Although, the personal representative holds the property of the estate in trust for “the benefit of the creditors and others interested in the estate.” This power may be exercised without notice, hearing, or order of court. For example, the personal representative has the power to
+acquire or dispose of an asset and sell, mortgage, or lease any real or personal property of the estate
+.
+[Last reviewed in July of 2020 by the
+Wex Definitions Team
+]
+Wex
+PROPERTY
+trusts
+inheritances & estates
+wex definitions
+Wex Toolbox

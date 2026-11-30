@@ -1,0 +1,19 @@
+{
+  "attempts": 1,
+  "createdAt": "2026-11-30T09:08:03Z",
+  "error": "",
+  "expiresAt": "2026-12-07T09:08:03Z",
+  "itemId": "short-sale-vs-foreclosure",
+  "maxRetries": 0,
+  "reason": "superseded by round-2 reworked and re-audited snapshot (not quarantined)",
+  "routes": [
+    "/compare/short-sale-vs-foreclosure"
+  ],
+  "savedBranch": null,
+  "savedCommit": "da47cfc2d77f6c383beaf9a2ec61ab0281dd3c2e",
+  "site": "",
+  "skill": "comparison-content-auto",
+  "status": "quarantined",
+  "updatedAt": "2026-11-30T09:08:03Z",
+  "version": 1
+}

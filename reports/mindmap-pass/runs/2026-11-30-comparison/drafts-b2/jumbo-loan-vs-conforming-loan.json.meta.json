@@ -1,0 +1,188 @@
+{
+ "slug": "jumbo-loan-vs-conforming-loan",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "claude-opus-5-5",
+ "provider": "anthropic",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_ANTHROPIC_KEY_2",
+ "finish_reason": "STOP",
+ "words": 2640,
+ "floor": 1500,
+ "input_tokens": 45687,
+ "output_tokens": 27826,
+ "thinking_tokens": null,
+ "cached_tokens": 23793,
+ "est_cost_usd": 0.6489,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2640,
+  "numbers_not_in_facts": [
+   "1.15",
+   "427700",
+   "743826",
+   "855401"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    7,
+    10
+   ],
+   "applied": [
+    {
+     "id": "introText",
+     "quote": "A loan above its county's limit falls outside what Fannie Mae and Freddie Mac can acquire, so the lender keeps that loan and applies its own underwriting standards.",
+     "replacement": "A loan above its county's limit falls outside what Fannie Mae and Freddie Mac can acquire, so the lender keeps its own underwriting standards.",
+     "type": "inference",
+     "why": "SOURCE says lender keeps its own underwriting standards, not that it keeps the loan"
+    },
+    {
+     "id": "comparisonTable.rows[1].a",
+     "quote": "The lender keeps it; Fannie Mae and Freddie Mac cannot acquire a loan above the limit",
+     "replacement": "Fannie Mae and Freddie Mac cannot acquire a loan above the limit",
+     "type": "inference",
+     "why": "No source says the lender holds the jumbo loan"
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "For county figures and maximum home prices at different down payments, see our [2027 conforming loan limit](/guides/conforming-loan-limit-2027) guide.",
+     "replacement": "For high-cost caps and maximum home prices by down payment, see our [2027 conforming loan limit](/guides/conforming-loan-limit-2027) guide.",
+     "type": "unsupported",
+     "why": "Guide description lists high-cost caps and max home prices, not county figures"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Lender rules and the ability-to-repay review apply to every loan on either side of the line.",
+     "replacement": "Lender rules and the ability-to-repay determination most mortgage lenders must make still apply on either side of the line.",
+     "type": "unsupported",
+     "why": "CFPB says most mortgage lenders must make the determination, not every loan"
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "A conforming loan can be acquired by Fannie Mae or Freddie Mac, and a jumbo loan stays with the lender that made it.",
+     "replacement": "A conforming loan can be acquired by Fannie Mae or Freddie Mac, and a jumbo loan is above the limit they can acquire.",
+     "type": "inference",
+     "why": "No source says jumbo loans stay with the originating lender"
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "A jumbo loan sits outside that purchase channel, so its pricing and terms are a decision for the lender.",
+     "replacement": "A jumbo loan sits outside that purchase channel, so its underwriting is set by each lender.",
+     "type": "inference",
+     "why": "SOURCE says jumbo underwriting is set by each lender; pricing not stated"
+    },
+    {
+     "id": "verdict",
+     "quote": "Move to a jumbo loan only when the amount goes over the county limit, and expect stricter qualification and a larger down payment set by the lender that keeps the loan.",
+     "replacement": "Move to a jumbo loan only when the amount goes over the county limit, and expect stricter qualification and a larger down payment set by each lender.",
+     "type": "inference",
+     "why": "No source says the lender keeps the jumbo loan"
+    },
+    {
+     "id": "introText",
+     "quote": "At The Modern Wallet, we built this comparison from the 2027 loan limit release by the [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027) and the county loan-limit guidance from the [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-the-loan-limit-for-a-conforming-loan-in-my-county-en-1961/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Self-description gives no 'At The Modern Wallet' build claim; restate as sources"
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Alaska, Hawaii, Guam and the U.S. Virgin Islands follow separate statutory limits that are higher than the mainland figures.",
+     "replacement": "Alaska, Hawaii, Guam and the U.S. Virgin Islands follow separate statutory limits.",
+     "type": "unsupported",
+     "why": "SOURCE says different limits, not 'mainland' comparison"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "In our analysis of FHFA's 2027 release, we turned the published thresholds into dollar bands.",
+     "replacement": "FHFA's 2027 thresholds can be turned into dollar bands.",
+     "type": "unsupported",
+     "why": "First-person analysis claim not licensed by self-description"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "That makes roughly $743,826 the local median home value above which an area qualifies for a higher limit, a figure we derived from FHFA's two published numbers.",
+     "replacement": "",
+     "type": "inference",
+     "why": "HERA limit is multiple of median; qualification threshold derivation not stated"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "The second case is the calendar: an amount above $832,750 and at or below $855,400 was over the 2026 baseline, yet it sits under the 2027 baseline, because FHFA sets limits for the loans Fannie Mae and Freddie Mac can acquire in each year.",
+     "replacement": "The second case is the calendar: an amount above $832,750 and at or below $855,400 was over the 2026 baseline, yet it sits under the 2027 baseline.",
+     "type": "inference",
+     "why": "'because' causal clause not stated by SOURCE"
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "A jumbo loan sits outside that purchase channel, so its underwriting is set by each lender.",
+     "replacement": "Underwriting for a jumbo loan is set by each lender.",
+     "type": "inference",
+     "why": "Causal link not stated; SOURCE says underwriting set by each lender"
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Borrowers whose loan amount sits well below $855,400 face no jumbo decision at all.",
+     "replacement": "Borrowers whose loan amount is at or below their county limit face no jumbo decision.",
+     "type": "unsupported",
+     "why": "SOURCE doesn't state 'well below' framing; keep at or below limit"
+    },
+    {
+     "id": "verdict",
+     "quote": "Based on our analysis of FHFA's 2027 release, the county decides the answer only for loan amounts from $855,401 to $1,283,100.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "First-person analysis claim not licensed"
+    },
+    {
+     "id": "verdict",
+     "quote": "Look up the county figure in our [2027 conforming loan limit](/guides/conforming-loan-limit-2027) guide before you compare jumbo loan vs conforming loan offers.",
+     "replacement": "See our [2027 conforming loan limit](/guides/conforming-loan-limit-2027) guide before you compare jumbo loan vs conforming loan offers.",
+     "type": "unsupported",
+     "why": "Guide described with figures and caps, not per-county lookup"
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Expect stricter qualification on a jumbo loan, because each lender sets its own jumbo standards.",
+     "replacement": "Expect stricter qualification on a jumbo loan; each lender sets its own jumbo standards.",
+     "type": "inference",
+     "why": "Causal link not stated in SOURCE"
+    }
+   ],
+   "deleted_final": 10,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2775
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 15574
+  }
+ },
+ "seconds": 299.1,
+ "response_id": "msg_011ChYp2vR8FyjKntmht5KP5",
+ "generated_at": "2026-11-30T08:44:31+0000"
+}

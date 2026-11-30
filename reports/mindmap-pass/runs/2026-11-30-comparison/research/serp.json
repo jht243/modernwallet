@@ -1,0 +1,277 @@
+[
+ {
+  "keyword": "short sale vs foreclosure",
+  "verdict": "winnable",
+  "forum_dominated": false,
+  "ai_overview_present": true,
+  "ai_overview_cited_domains": [
+   "www.rocketmortgage.com",
+   "www.reddit.com",
+   "www.experian.com",
+   "www.investopedia.com",
+   "www.redfin.com",
+   "www.nar.realtor",
+   "www.youtube.com"
+  ],
+  "featured_snippet": null,
+  "top10_domains": [
+   "www.roguehomefinder.com",
+   "www.propstream.com",
+   "www.homewithholst.com",
+   "www.facebook.com",
+   "randymicklin.com",
+   "ibuyer.com",
+   "www.trianglehousebuyers.com",
+   "www.thelexgrp.com",
+   "www.homebuyersofpittsburgh.com"
+  ],
+  "major_domains": [],
+  "forum_domains": [
+   "www.facebook.com"
+  ],
+  "serp_feature_mix": {
+   "ai_overview": 1,
+   "organic": 9,
+   "people_also_ask": 1
+  },
+  "paa": [
+   "How long does a foreclosure stay on your credit?",
+   "Does a short sale hurt your credit?",
+   "Who pays closing costs in a short sale?",
+   "Who loses money in a short sale?",
+   "Is a short sale as bad as a foreclosure?",
+   "How much should you offer on a short sale?"
+  ],
+  "related_searches": [],
+  "recommended_shape": "standard article/guide is viable",
+  "evidence": "AI Overview present, cites www.rocketmortgage.com, www.reddit.com, www.experian.com, www.investopedia.com",
+  "se_results_count": 96
+ },
+ {
+  "keyword": "short term vs long term disability",
+  "verdict": "winnable",
+  "forum_dominated": false,
+  "ai_overview_present": true,
+  "ai_overview_cited_domains": [
+   "www.uschamber.com",
+   "www.guardianlife.com",
+   "www.newyorklife.com",
+   "www.kantorlaw.net",
+   "www.thehartford.com",
+   "plus.hpso.com",
+   "www.indeed.com",
+   "www.mutualofomaha.com",
+   "www.youtube.com"
+  ],
+  "featured_snippet": null,
+  "top10_domains": [
+   "www.zippia.com",
+   "jgoldberglaw.ca",
+   "ssdisabilityaccess.com",
+   "www.instasureins.com",
+   "www.jareaney.com",
+   "mypip.org",
+   "www.employmentlawhandbook.com",
+   "www.mywelchinsurance.com"
+  ],
+  "major_domains": [],
+  "forum_domains": [],
+  "serp_feature_mix": {
+   "ai_overview": 1,
+   "images": 1,
+   "organic": 8,
+   "people_also_ask": 1
+  },
+  "paa": [
+   "What medical conditions qualify for long-term disability?",
+   "Should I take short-term disability?",
+   "Is it better to use short-term disability or FMLA?",
+   "How does long-term disability insurance work?",
+   "How much disability will I get if I make $50,000 a year?",
+   "What disqualifies you from long-term disability?"
+  ],
+  "related_searches": [],
+  "recommended_shape": "standard article/guide is viable",
+  "evidence": "AI Overview present, cites www.uschamber.com, www.guardianlife.com, www.newyorklife.com, www.kantorlaw.net",
+  "se_results_count": 92
+ },
+ {
+  "keyword": "executor vs trustee",
+  "verdict": "winnable",
+  "forum_dominated": false,
+  "ai_overview_present": true,
+  "ai_overview_cited_domains": [
+   "www.fidelity.com",
+   "www.experian.com",
+   "www.jerseyelderlawyers.com",
+   "vistaslawgroup.com",
+   "www.evansdavis.com"
+  ],
+  "featured_snippet": null,
+  "top10_domains": [
+   "www.ashworthlaw.com",
+   "knowledge.noblewills.com",
+   "www.facebook.com",
+   "carpenterlewis.com",
+   "premierlawyer.com",
+   "www.jacksonwhitelaw.com",
+   "www.instagram.com",
+   "www.nexuslegal.ca"
+  ],
+  "major_domains": [],
+  "forum_domains": [
+   "www.facebook.com"
+  ],
+  "serp_feature_mix": {
+   "ai_overview": 1,
+   "organic": 8,
+   "people_also_ask": 1,
+   "video": 1
+  },
+  "paa": [
+   "Does the trustee get the money in a will?",
+   "What is the meaning of the term \"executor\"?",
+   "Can an executor also be a beneficiary?",
+   "Can an executor withdraw money from a deceased bank account?",
+   "Can you use a deceased person's debit card to pay for their funeral?",
+   "Can an executor screw over a beneficiary?"
+  ],
+  "related_searches": [],
+  "recommended_shape": "text page with a how-to / step structure \u2014 video results present",
+  "evidence": "AI Overview present, cites www.fidelity.com, www.experian.com, www.jerseyelderlawyers.com, vistaslawgroup.com",
+  "se_results_count": 99
+ },
+ {
+  "keyword": "loan modification vs refinance",
+  "verdict": "winnable",
+  "forum_dominated": false,
+  "ai_overview_present": true,
+  "ai_overview_cited_domains": [
+   "www.bankrate.com",
+   "www.purduefed.com",
+   "www.lower.com",
+   "www.wellsfargo.com",
+   "www.consumerfinance.gov",
+   "www.sofi.com",
+   "nadiakilburn.com"
+  ],
+  "featured_snippet": null,
+  "top10_domains": [
+   "ipropunited.com",
+   "facingforeclosuretexas.com",
+   "lifehacker.com",
+   "www.youtube.com",
+   "azhomeandloan.com",
+   "rankkarneslaw.com",
+   "blog.amerihopealliance.com",
+   "www.businessinsider.com"
+  ],
+  "major_domains": [],
+  "forum_domains": [
+   "www.youtube.com"
+  ],
+  "serp_feature_mix": {
+   "ai_overview": 1,
+   "discussions_and_forums": 1,
+   "organic": 8,
+   "people_also_ask": 1
+  },
+  "paa": [
+   "What does a loan modification do?",
+   "What is the 2% rule for refinancing?",
+   "Is a 1% rate drop worth refinancing?",
+   "What disqualifies you from refinancing?",
+   "How many times can you do a home loan modification?",
+   "What should you not tell a mortgage lender?"
+  ],
+  "related_searches": [],
+  "recommended_shape": "standard article/guide is viable",
+  "evidence": "AI Overview present, cites www.bankrate.com, www.purduefed.com, www.lower.com, www.wellsfargo.com",
+  "se_results_count": 94
+ },
+ {
+  "keyword": "living will vs health care proxy",
+  "verdict": "winnable",
+  "forum_dominated": false,
+  "ai_overview_present": true,
+  "ai_overview_cited_domains": [],
+  "featured_snippet": null,
+  "top10_domains": [
+   "www.collinsfamilylaw.com",
+   "lamkinelderlaw.com",
+   "www.vollrath-law.com",
+   "www.brownhobkirk.com",
+   "bellomoassociates.com",
+   "eternalvault.app",
+   "www.attorneyratush.com",
+   "www.lawguru.com"
+  ],
+  "major_domains": [],
+  "forum_domains": [],
+  "serp_feature_mix": {
+   "ai_overview": 1,
+   "images": 1,
+   "organic": 8,
+   "people_also_ask": 1
+  },
+  "paa": [
+   "What's stronger than a power of attorney?",
+   "How much does an attorney charge for a living will?",
+   "What's the difference between a healthcare proxy and a POA?",
+   "What is the difference between a living will and a healthcare directive?",
+   "What is the downside of a living will?",
+   "Can a family member override a living will?"
+  ],
+  "related_searches": [],
+  "recommended_shape": "standard article/guide is viable",
+  "evidence": "AI Overview present",
+  "se_results_count": 88
+ },
+ {
+  "keyword": "jumbo loan vs conforming loan",
+  "verdict": "winnable",
+  "forum_dominated": false,
+  "ai_overview_present": true,
+  "ai_overview_cited_domains": [
+   "www.chase.com",
+   "www.bankrate.com",
+   "www.rocketmortgage.com",
+   "www.usbank.com",
+   "home.penfed.org"
+  ],
+  "featured_snippet": null,
+  "top10_domains": [
+   "lba4.weebly.com",
+   "blog.1stveteranmortgage.com",
+   "blog.loanfactory.com",
+   "www.houzeo.com",
+   "themortgagegenie.quora.com",
+   "blog.monarch-mortgage.com",
+   "www.facebook.com",
+   "www.mortgageresearch.com",
+   "www.goodnewslending.com"
+  ],
+  "major_domains": [],
+  "forum_domains": [
+   "themortgagegenie.quora.com",
+   "www.facebook.com"
+  ],
+  "serp_feature_mix": {
+   "ai_overview": 1,
+   "organic": 9,
+   "people_also_ask": 1
+  },
+  "paa": [
+   "What is the difference between a conventional loan and a conforming loan?",
+   "What not to tell a lender?",
+   "Can you get a 4% mortgage rate?",
+   "What is considered a jumbo loan for a mortgage?",
+   "What is the downside of a jumbo loan?",
+   "Is $400,000 considered a jumbo loan?"
+  ],
+  "related_searches": [],
+  "recommended_shape": "standard article/guide is viable",
+  "evidence": "AI Overview present, cites www.chase.com, www.bankrate.com, www.rocketmortgage.com, www.usbank.com",
+  "se_results_count": 91
+ }
+]

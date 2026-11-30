@@ -474,7 +474,7 @@ export const MORTGAGE_SPOKES: SpokeEntry[] = [
       {
         question: "When does it make sense to refinance a mortgage?",
         answer:
-          "Refinancing makes sense when your monthly savings from a lower rate exceed closing costs before you plan to move or refinance again. A common rule of thumb is that a rate drop of 1% or more is worth investigating, but the actual math depends on your break-even period and how long you plan to stay.",
+          "Refinancing makes sense when your monthly savings from a lower rate exceed closing costs before you plan to move or refinance again. A common rule of thumb is that a rate drop of 1% or more is worth investigating, but the actual math depends on your break-even period and how long you plan to stay. If you are behind on payments rather than looking for a lower rate, compare your options in our [loan modification vs refinance comparison](/compare/loan-modification-vs-refinance/), and if selling is the only way out, see our [short sale vs foreclosure comparison](/compare/short-sale-vs-foreclosure/).",
       },
       {
         question: "How much do refinance closing costs typically run?",

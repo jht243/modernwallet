@@ -1,0 +1,67 @@
+{
+  "jobId": "mindmap-2026-11-30-comparison",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "c014e10596e582334ba4e377cb09eccf199e4aa6f148c3ca2c58f1d481071578",
+  "manifestFileSha256": "3f88760b43e2df8e4f520728220921027712f74b1c1dbd62090b26d692fd15f5",
+  "readinessSha256": "1a58a046bce9db9a7418c198d4d2e30f7e305bd8ef0953382e9c51969a420348",
+  "verdict": "PASS",
+  "evidence": "Independent review, round 1. All 12 candidates have dispositions in candidateDispositions (6 create-new A1-A6, 6 dropped with reasons); drop claims spot-checked: hsa-vs-roth-ira, brokerage-vs-ira, living-trust-vs-lady-bird-deed exist in src/data/comparisons.ts; best-cash-back/best-travel roundups exist in roundups.ts; how-to-build-a-cd-ladder exists in guides.ts. Semrush volumes/KD in research/keyword-volumes.json match chart (1300/35, 1300/30, 590/7, 390/19, 260/9, 210/27); the two estimate-band phrases are correctly labelled source=estimate and dropped. Duplicate check: grep of src/data for the six slugs and head-to-head titles found no existing /compare/ route or guide with the same intent; guides mentioning terms in passing are used as inbound link sources (no cannibalization); jumbo A6 correctly separated from /guides/conforming-loan-limit-2027 (limit intent) with link-not-duplicate. No per-route duplicate collision. Link inspections: guides.ts and spokes-mortgage.ts sha256 match the manifest (0aed1c56..., 0b2f0487...); all inbound/outbound source slugs exist (guides.ts) and refinance-calculator exists in spokes-mortgage.ts. Primary sources: CFPB (short sale, avoid foreclosure, cant-pay, forbearance, conforming, key terms), FHFA 2026, MedlinePlus, LII x3 captured verbatim on disk; BLS, NAIC, NIA are summary-only and flagged in-file; A6 2027 limit uncaptured (site guide states $855,400, FHFA source on disk is 2026). No Tested labels or testing claims; HIGH profile appropriate (legal/financial/medical-legal); no liabilityBlock trigger. Non-blocking guardrails below must be carried into WRITE and AUDIT.",
+  "findings": [
+    {
+      "id": "CR1-A2-summary-only-sources",
+      "severity": "minor",
+      "summary": "A2 BLS and NAIC captures are summary-only (not verbatim).",
+      "fix": "WRITE must re-fetch BLS TED and NAIC pages verbatim or hedge every figure; AUDIT must reject any unhedged number from these summaries."
+    },
+    {
+      "id": "CR1-A2-duration-conflict",
+      "severity": "minor",
+      "summary": "A2: BLS summary says short-term typically 6 to 12 months while NAIC summary says three to six months; the chart answer states only the BLS range.",
+      "fix": "WRITE must attribute each range to its source or use a hedged 'weeks to about a year' statement; do not present one figure as universal; 60% replacement only if verified."
+    },
+    {
+      "id": "CR1-A5-nia-summary-only",
+      "severity": "minor",
+      "summary": "A5 NIA capture is summary-only.",
+      "fix": "WRITE must rely on verbatim MedlinePlus for definitions and re-fetch NIA or omit/hedge NIA-only claims; keep state-variation and not-medical-advice caveats; no treatment instructions."
+    },
+    {
+      "id": "CR1-A6-2027-limit-uncaptured",
+      "severity": "minor",
+      "summary": "A6 2027 conforming limit and high-cost cap are not captured from FHFA (only 2026 release on disk).",
+      "fix": "WRITE must fetch the FHFA 2027 announcement verbatim and save it before stating any 2027 dollar figure; otherwise link to the site guide without restating, and never present 2026 figures as 2027."
+    },
+    {
+      "id": "CR1-HIGH-professional-caveats",
+      "severity": "minor",
+      "summary": "HIGH-risk legal/financial pages (A1, A3, A4, A5, A6).",
+      "fix": "WRITE/AUDIT: state-law variation caveats, no credit-score point figures or rate numbers unless primary-sourced, HUD counselor/attorney referral, no Tested labels or testing claims, no ranked business option."
+    },
+    {
+      "id": "CR1-source-capture-hygiene",
+      "severity": "minor",
+      "summary": "LII executor capture is thin (897 bytes) and the CFPB key-terms capture is a 40KB multi-term page.",
+      "fix": "WRITE must cite only text actually present in the captures and retain exact quotes in evidence packets."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "12/12 candidateDispositions present; 6 create-new mapped to A1-A6, 6 dropped with specific reasons verified against repo."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Each kept row cites semrush measured volume/KD matching research/keyword-volumes.json; estimate-only and weak-demand rows dropped."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "All six targets are new /compare/ routes absent from src/data; comparison table format; business not a ranked option; coverage-lookup.txt saved."
+    }
+  ],
+  "atReviewLimit": true
+}

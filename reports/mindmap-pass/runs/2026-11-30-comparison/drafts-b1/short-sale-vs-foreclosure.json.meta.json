@@ -1,0 +1,99 @@
+{
+ "slug": "short-sale-vs-foreclosure",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "claude-opus-5-5",
+ "provider": "anthropic",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_ANTHROPIC_KEY_2",
+ "finish_reason": "STOP",
+ "words": 3226,
+ "floor": 1500,
+ "input_tokens": 45129,
+ "output_tokens": 28954,
+ "thinking_tokens": null,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.7596,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 3226,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    2,
+    3
+   ],
+   "applied": [
+    {
+     "id": "sections[3].content",
+     "quote": "[Forbearance](https://www.consumerfinance.gov/ask-cfpb/what-is-forbearance-en-289/)",
+     "replacement": "Forbearance",
+     "type": "unsupported",
+     "why": "Link target is not among the captured CFPB source pages"
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Where the lender can pursue a deficiency, the written waiver becomes the deciding document in a short sale.",
+     "replacement": "Where the lender can sue for a deficiency after a short sale, CFPB says to ask for a waiver and get it in writing.",
+     "type": "unsupported",
+     "why": "SOURCE never calls the waiver the deciding document"
+    },
+    {
+     "id": "introText",
+     "quote": "You control a short sale, and you can ask the lender to waive the deficiency in writing before you close.",
+     "replacement": "You can ask the lender to waive the deficiency before you go through with a short sale, and get the waiver in writing.",
+     "type": "unsupported",
+     "why": "CFPB says ask for waiver before short sale; 'you control' not stated"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "We read the four CFPB pages cited on this page side by side and sorted each step by who controls it.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "First-person review claim not supported for this page"
+    },
+    {
+     "id": "verdict",
+     "quote": "Based on our side-by-side reading of four CFPB pages, a short sale is usually the less damaging exit than foreclosure when you owe more than the home is worth, you need to leave, a buyer is ready and your servicer approves.",
+     "replacement": "A short sale is usually the less damaging exit than foreclosure when you owe more than the home is worth, you need to leave, a buyer is ready and your servicer approves.",
+     "type": "unsupported",
+     "why": "First-person reading claim not in SOURCE"
+    }
+   ],
+   "deleted_final": 3,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 3247
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 15775
+  }
+ },
+ "seconds": 293.6,
+ "response_id": "msg_011ChYn43hEgYDV7Ncu48NN3",
+ "generated_at": "2026-11-30T08:18:27+0000"
+}

@@ -1,0 +1,81 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/compare/jumbo-loan-vs-conforming-loan",
+  "readerQuestion": "What is the difference between a jumbo loan and a conforming loan?",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/approval-manifest.json",
+      "sha256": "01d5d14125605c78b68a238d40494feedd173f831a8826321abbe3d38e6dd07e"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/chart-review.json",
+      "sha256": "9c536e092c35741f5dd7800f5892550d250e02026ead9cfcd956862908485738"
+    },
+    "actionId": "A6"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Opening answer then side-by-side table",
+    "reason": "Finite rows of sourced attributes answer a head-to-head question faster than a calculator or widget; no reader inputs are needed.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The decision turns on a handful of facts the reader already knows; a static table is sufficient."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable layout answers faster without decorative motion"
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "Readers see a conforming limit that changes every year and cannot tell when a loan becomes jumbo and what that changes.",
+  "finding": "Per FHFA's 2027 release (captured verbatim 2026-11-30): the 2027 baseline conforming loan limit for one-unit properties in most of the U.S. is $855,400, up $22,650 from 2026, and the high-cost ceiling for one-unit properties is $1,283,100 (150 percent of the baseline); Alaska, Hawaii, Guam and the U.S. Virgin Islands have different limits. CFPB: a conforming loan can be guaranteed by Fannie Mae or Freddie Mac up to a limit; a loan above it is jumbo, and CFPB notes a jumbo loan may mean a higher down payment. The 2026 baseline was $832,750 (FHFA 2026 release) and must never be presented as 2027. The CFPB conforming-limit capture shows an older $766,550 figure and must not be stated as current.",
+  "conditions": "County limits vary; the limit applies to the loan amount for one-unit properties; lender underwriting for jumbo loans is set by each lender and no rate or credit-score figures are in the captures.",
+  "whatWouldChange": "A different county limit, a different year's FHFA announcement, lender-specific jumbo terms or a multi-unit property.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/runs/2026-11-30-comparison/evidence-b1/jumbo-loan-vs-conforming-loan/cases.json",
+    "sha256": "866a7e18fcbda88dea26bd914e0c7c104491c3970cbddf24b0f43b689b280254"
+  },
+  "caseDecisions": "cases.json candidates list is empty; no client or experience record applied.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/brief.txt",
+      "sha256": "35d07064b9ea348e26ea635ec3655e4a2eb02fb7c3f9659cd2db6bb54348e3a7"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/coverage-lookup.txt",
+      "sha256": "0a25ed79e34205cb7060b315d755ba962af951eb5d7521048dba96c9602dd44a"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/keyword-volumes.json",
+      "sha256": "1c4dada2c11c304e76f773d340b3d20bdd083cce95367e5e8eb656a01266b8ea"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/keyword-notes.txt",
+      "sha256": "ee9d6928881479bb712672c451e2418700ee4db8859b93ebc62d318c18380189"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/serp.json",
+      "sha256": "54360ef27f08ff477f089cc75484582a853b03a5ac4c6516fcdedd4f2a9bd417"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-conforming-limit.txt",
+      "sha256": "f41dbc2f4918dfe08fc6bb8524362194ff5c184e8d646e719d28bdb9abb92da7"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/fhfa-conforming-2026.txt",
+      "sha256": "eaf6d50bd0e3c464a88fdb2379a5a155f6acb048bd78d9c189579f58be7b96be"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/cfpb-key-terms.txt",
+      "sha256": "22edfe61d83b82e3cc27cfb075a2aad317c8620e873bd7325c2580aede1662db"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/fhfa-conforming-2027.txt",
+      "sha256": "5bc35eae992d56dfa8ba76245a88d769a68d073442a669126dbf71127a299f47"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "Primary-source descriptive facts answer the question directly; no sourced numeric inputs support a model and none is invented.",
+  "reasoning": "fhfa-conforming-2027.txt (new verbatim capture, retrieved after the chart because the 2027 release was not captured earlier) supplies the 2027 numbers; fhfa-conforming-2026.txt supplies the prior-year comparison; cfpb-conforming-limit.txt and cfpb-key-terms.txt supply the definitions of conforming and jumbo loans. The 2026 and 2027 figures are labeled by year."
+}

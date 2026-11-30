@@ -1,0 +1,61 @@
+{
+  "status": "PASS",
+  "prunedRoutes": [
+    "/compare/jumbo-loan-vs-conforming-loan",
+    "/compare/loan-modification-vs-refinance"
+  ],
+  "prunedActionIds": [
+    "A4",
+    "A6"
+  ],
+  "survivingActionIds": [
+    "A1",
+    "A2",
+    "A3",
+    "A5"
+  ],
+  "survivingSubstantiveRoutes": [
+    "/compare/executor-vs-trustee",
+    "/compare/living-will-vs-health-care-proxy",
+    "/compare/short-sale-vs-foreclosure",
+    "/compare/short-term-vs-long-term-disability-insurance"
+  ],
+  "revertedFiles": [],
+  "updatedEvidencePackets": [
+    "reports/mindmap-pass/runs/2026-11-30-comparison/evidence-b1/executor-vs-trustee/evidence.json",
+    "reports/mindmap-pass/runs/2026-11-30-comparison/evidence-b1/living-will-vs-health-care-proxy/evidence.json",
+    "reports/mindmap-pass/runs/2026-11-30-comparison/evidence-b1/short-sale-vs-foreclosure/evidence.json",
+    "reports/mindmap-pass/runs/2026-11-30-comparison/evidence-b1/short-term-vs-long-term-disability-insurance/evidence.json"
+  ],
+  "quarantineTickets": [
+    {
+      "route": "/compare/jumbo-loan-vs-conforming-loan",
+      "itemId": "jumbo-loan-vs-conforming-loan",
+      "ticketPath": null
+    },
+    {
+      "route": "/compare/loan-modification-vs-refinance",
+      "itemId": "loan-modification-vs-refinance",
+      "ticketPath": null
+    }
+  ],
+  "projectedAuditPair": {
+    "snapshot": "reports/mindmap-pass/runs/2026-11-30-comparison/audit-b2/pruned-snapshot.json",
+    "review": "reports/mindmap-pass/runs/2026-11-30-comparison/audit-b2/pruned-review.json",
+    "reviewPairFlag": "reports/mindmap-pass/runs/2026-11-30-comparison/audit-b2/pruned-snapshot.json:reports/mindmap-pass/runs/2026-11-30-comparison/audit-b2/pruned-review.json",
+    "reviewPairFlags": [
+      "reports/mindmap-pass/runs/2026-11-30-comparison/audit-b2/pruned-snapshot.json:reports/mindmap-pass/runs/2026-11-30-comparison/audit-b2/pruned-review.json"
+    ],
+    "routes": [
+      "/compare/living-will-vs-health-care-proxy",
+      "/guides/can-i-retire-on-rental-income",
+      "/mortgage/refinance-calculator",
+      "/guides/is-military-disability-retirement-pay-taxable",
+      "/guides/elder-care-planning-checklist",
+      "/guides/probate-process-guide"
+    ]
+  },
+  "manifest": "reports/mindmap-pass/runs/2026-11-30-comparison/approval-manifest.json",
+  "review": "reports/mindmap-pass/runs/2026-11-30-comparison/chart-review.json",
+  "chart": "reports/mindmap-pass/2026-11-30-comparison.md"
+}

@@ -1,0 +1,5 @@
+URL: https://www.bls.gov/opub/ted/2020/short-term-and-long-term-disability-insurance-for-civilian-workers-in-2020.htm
+Retrieved: 2026-11-30T08:30:00Z
+CAPTURE TYPE: summary only, not verbatim; scraper blocked. WRITE/AUDIT must re-verify or hedge.
+
+BLS Economics Daily 2020-12-31 (WebFetch summary, NOT verbatim; origin blocks scraper HTTP 403). Benefits for non-work-related illness/injury. Short-term plans pay per disability, typically 6 to 12 months. Long-term plans pay monthly benefits for employees unable to work for an extended time, after a waiting period or once other benefits end. March 2020 access: 40% of civilian workers short-term, 35% long-term. Short-term access 19% lowest wage quartile to 55% highest; long-term 9% to 59%. About 15% contributed to short-term plans, 6% to long-term. Source: BLS NCS Benefits.

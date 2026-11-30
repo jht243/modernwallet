@@ -1,0 +1,63 @@
+eshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/lii-executor.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/2d0962e33f60a1c352242ee5f0b6e35291dd35a4c795930574918a0085e64fd3/lii-personal-representative.txt",
+      "sha256": "2d0962e33f60a1c352242ee5f0b6e35291dd35a4c795930574918a0085e64fd3",
+      "checkedAt": "2026-11-30T08:51:19.321207+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/lii-personal-representative.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/24311c98e508ee34ccac26ec0d60163dbbb573175e3237385a31d6ed15b2890c/lii-trustee.txt",
+      "sha256": "24311c98e508ee34ccac26ec0d60163dbbb573175e3237385a31d6ed15b2890c",
+      "checkedAt": "2026-11-30T08:51:19.321207+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/lii-trustee.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/42e59983f64eaaf44bcfd1443064e38ecf1ccddbdad34f781ab3f53c773e7813/medlineplus-advance-directives.txt",
+      "sha256": "42e59983f64eaaf44bcfd1443064e38ecf1ccddbdad34f781ab3f53c773e7813",
+      "checkedAt": "2026-11-30T08:51:19.321207+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/medlineplus-advance-directives.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/0499b10af1a7cb1eed9407aefa2613b2a16ff399bae301fdeef573e9e73633bd/naic-disability-summary.txt",
+      "sha256": "0499b10af1a7cb1eed9407aefa2613b2a16ff399bae301fdeef573e9e73633bd",
+      "checkedAt": "2026-11-30T08:51:19.321207+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/naic-disability-summary.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/d65d11107f23626291fe9e3f647f8d3dea6e99c8b5c9ee2ccea4318d04a45646/nia-advance-directives-summary.txt",
+      "sha256": "d65d11107f23626291fe9e3f647f8d3dea6e99c8b5c9ee2ccea4318d04a45646",
+      "checkedAt": "2026-11-30T08:51:19.321207+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/research/sources/nia-advance-directives-summary.txt"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/runs/2026-11-30-comparison/blobs/01fc32e32d157c42e35bbb08479bcde9bc1139f383a5e21cab02f37b708fb70d/preview-snapshot.json",
+    "sha256": "01fc32e32d157c42e35bbb08479bcde9bc1139f383a5e21cab02f37b708fb70d",
+    "originPath": "reports/mindmap-pass/runs/2026-11-30-comparison/audit-b2/preview-snapshot.json"
+  },
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/runs/2026-11-30-comparison/handoff-audit-b2.json",
+    "sha256": "0199a9c2713830dd19ca12b2544c7bccad86a04fc4cb2c8bb3e9d506ab488253"
+  }
+}
+

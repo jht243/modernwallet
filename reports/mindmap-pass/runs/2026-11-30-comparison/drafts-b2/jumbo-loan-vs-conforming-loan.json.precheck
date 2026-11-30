@@ -1,0 +1,205 @@
+{
+  "updated": "2026-11-30",
+  "slug": "jumbo-loan-vs-conforming-loan",
+  "title": "Jumbo Loan vs Conforming Loan at the 2027 $855,400 Line",
+  "metaDescription": "Jumbo loan vs conforming loan: the 2027 limit is $855,400 in most of the U.S. and up to $1,283,100 in high-cost areas. Compare both sides.",
+  "targetKeyword": "jumbo loan vs conforming loan",
+  "optionA": "Jumbo Loan",
+  "optionB": "Conforming Loan",
+  "segment": "Mortgage",
+  "h1": "Jumbo Loan vs Conforming Loan",
+  "introText": "In the jumbo loan vs conforming loan choice, a conforming loan fits under the yearly limit on loans Fannie Mae and Freddie Mac can acquire, and a jumbo loan goes over that limit. At The Modern Wallet, we built this comparison from the 2027 loan limit release by the [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027) and the county loan-limit guidance from the [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-the-loan-limit-for-a-conforming-loan-in-my-county-en-1961/). For 2027, FHFA set the limit at $855,400 for one-unit properties in most of the U.S., with a high-cost ceiling of $1,283,100.\n\nA loan above its county's limit falls outside what Fannie Mae and Freddie Mac can acquire, so the lender keeps that loan and applies its own underwriting standards. Expect stricter qualification and a larger down payment on a jumbo loan. None of the federal sources we used publish jumbo credit score, down payment or reserve figures, so ask each lender for its jumbo terms in writing.",
+  "tableHeading": "Jumbo Loan vs Conforming Loan Side by Side",
+  "comparisonTable": {
+    "rows": [
+      {
+        "dimension": "2027 loan size (one-unit, most of the U.S.)",
+        "a": "Above the county's conforming limit; every loan above $1,283,100 is jumbo",
+        "b": "At or below the county's limit: $855,400 baseline, up to $1,283,100 in high-cost areas"
+      },
+      {
+        "dimension": "Who can buy the loan",
+        "a": "The lender keeps it; Fannie Mae and Freddie Mac cannot acquire a loan above the limit",
+        "b": "Fannie Mae or Freddie Mac can acquire or guarantee it"
+      },
+      {
+        "dimension": "Underwriting",
+        "a": "Set by each lender",
+        "b": "Loan must fit within the limit Fannie Mae and Freddie Mac can acquire; the lender runs its ability-to-repay review"
+      },
+      {
+        "dimension": "Down payment",
+        "a": "Expect a larger down payment; no federal figure is published",
+        "b": "No figure in the FHFA or CFPB sources; a larger down payment can keep the loan under the limit"
+      },
+      {
+        "dimension": "Interest rate",
+        "a": "No rate published in our sources; compare offers by APR",
+        "b": "No rate published in our sources; compare offers by APR"
+      },
+      {
+        "dimension": "High-cost counties",
+        "a": "Starts above the county limit, which can reach $1,283,100 in 2027",
+        "b": "County limit can reach $1,283,100; the CFPB calls these conforming jumbo loans"
+      },
+      {
+        "dimension": "Best for",
+        "a": "Loan amounts above the county's limit",
+        "b": "Loan amounts at or below the county's limit"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Jumbo Loan vs Conforming Loan at a Glance",
+      "content": "A conforming loan is a mortgage at or below its county's conforming loan limit, and a jumbo loan is a mortgage above that limit. The CFPB defines a conforming loan as one that can be guaranteed by Fannie Mae or Freddie Mac, also known as the government sponsored enterprises (GSEs). By law, the GSEs can only guarantee loans up to a certain amount, and FHFA sets that amount each year.\n\nPick a conforming loan when the amount you need to borrow fits under the county limit and you want the loan to stay eligible for Fannie Mae or Freddie Mac. Plan for a jumbo loan when the amount sits above the county limit. On the jumbo side, the lender sets its own underwriting standards, so qualification and down payment rules come from that lender.\n\nThe boundary moves with geography. In high-cost counties, the 2027 limit rises above the $855,400 baseline, up to $1,283,100 for a one-unit property, so the same loan amount can be conforming in one county and jumbo in another. Alaska, Hawaii, Guam and the U.S. Virgin Islands follow separate statutory limits that are higher than the mainland figures."
+    },
+    {
+      "heading": "The 2027 Conforming Loan Limit and High-Cost Counties",
+      "content": "FHFA set the 2027 baseline conforming loan limit at $855,400 for one-unit properties in most of the U.S., an increase of $22,650 from the [2026 baseline of $832,750](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026). The Housing and Economic Recovery Act (HERA) requires FHFA to adjust the baseline each year to reflect the change in the average U.S. home price. The FHFA House Price Index (HPI) showed house prices rose 2.72 percent on average between the third quarters of 2025 and 2026, so the baseline rose by the same percentage.\n\nHigh-cost areas get a higher limit. Under FHFA's 2027 release, the limit rises above the baseline in areas where 115 percent of the local median home value exceeds the baseline. HERA sets the high-cost limit as a multiple of the area median home value and caps it at 150 percent of the baseline, which puts the 2027 one-unit ceiling at $1,283,100.\n\nAlaska, Hawaii, Guam and the U.S. Virgin Islands have separate statutory limits. FHFA lists a 2027 baseline of $1,283,100 and a ceiling of $1,924,650 for one-unit properties in those four areas. FHFA also reports that the 2027 limit is higher than the 2026 limit in all but 24 U.S. counties or county equivalents.\n\nFor county figures and maximum home prices at different down payments, see our [2027 conforming loan limit](/guides/conforming-loan-limit-2027) guide. FHFA's 2027 release links a county list, a map and FAQs, and its [conforming loan limit page](https://www.fhfa.gov/CLL) carries more detail."
+    },
+    {
+      "heading": "Where a 2027 Loan Amount Lands",
+      "content": "A 2027 loan amount for a one-unit property in most of the U.S. lands in one of three bands, and only the middle band depends on the county. In our analysis of FHFA's 2027 release, we turned the published thresholds into dollar bands. The $1,283,100 ceiling minus the $855,400 baseline leaves a $427,700 band where the county limit decides whether a loan is conforming or jumbo.\n\nThe high-cost test also has a dollar meaning. FHFA raises the limit where 115 percent of the local median home value exceeds the baseline, and $855,400 divided by 1.15 is about $743,826. That makes roughly $743,826 the local median home value above which an area qualifies for a higher limit, a figure we derived from FHFA's two published numbers.\n\nThis recommendation flips in two cases. A loan between $855,401 and $1,283,100 that would be jumbo in a baseline county stays conforming in a high-cost county whose limit covers it, and the CFPB calls that a \"conforming jumbo\" loan. The second case is the calendar: an amount above $832,750 and at or below $855,400 was over the 2026 baseline, yet it sits under the 2027 baseline, because FHFA sets limits for the loans Fannie Mae and Freddie Mac can acquire in each year.\n\nThe table covers loan amounts only. Lender rules and the ability-to-repay review apply to every loan on either side of the line.",
+      "table": {
+        "headers": [
+          "2027 loan amount",
+          "Conforming or jumbo",
+          "What decides it"
+        ],
+        "rows": [
+          [
+            "$855,400 or less (one-unit, most of the U.S.)",
+            "Conforming by loan amount",
+            "Within the 2027 baseline"
+          ],
+          [
+            "$855,401 to $1,283,100 (one-unit, most of the U.S.)",
+            "Conforming only where the county limit covers it",
+            "The county's 2027 limit"
+          ],
+          [
+            "Above $1,283,100 (one-unit, most of the U.S.)",
+            "Jumbo",
+            "Above the 150 percent ceiling"
+          ],
+          [
+            "Alaska, Hawaii, Guam, U.S. Virgin Islands (one-unit)",
+            "Conforming up to the area limit, from $1,283,100 to $1,924,650",
+            "Separate statutory limits"
+          ],
+          [
+            "2 to 4 unit building bought whole",
+            "Higher limits apply",
+            "The unit-count column in the county table"
+          ]
+        ]
+      }
+    },
+    {
+      "heading": "How to Look Up a County's Conforming Limit",
+      "content": "The CFPB points borrowers to a lookup tool from the Department of Housing and Urban Development (HUD) to find a county's conforming loan limit. The [CFPB loan-limit page](https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-the-loan-limit-for-a-conforming-loan-in-my-county-en-1961/) lists four steps:\n\n1. Choose your state from the drop-down menu.\n2. Type in your county and change the \"Limit Type\" drop-down to \"Fannie/Freddie\".\n3. Leave all of the other inputs alone and click \"send\".\n4. Read the number in the \"One-Family\" column, which is the conforming loan limit in that county.\n\nDo the lookup before you shop for homes and before you negotiate with a seller. The CFPB notes that knowing the limit tells you whether a particular home might require a higher down payment or a jumbo loan instead. The CFPB page was last reviewed January 12, 2024, and its dollar examples predate 2027, so take current figures from [FHFA's 2027 release](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027)."
+    },
+    {
+      "heading": "Multi-Unit Homes and Conforming Jumbo Loans",
+      "content": "Conforming loan limits are higher for a building with two to four units when you buy the entire building. The CFPB gives the example of a duplex where you live in one unit and rent out the other. Buying a single condo unit in a larger building does not qualify, so the regular one-unit limit applies.\n\nTo find a multi-unit limit, follow the same lookup steps and read the column that matches the number of units, which the table calls \"families\". FHFA's $855,400 baseline and $1,283,100 ceiling apply to one-unit properties only.\n\nThe CFPB uses the term \"conforming jumbo\" for loans in high-cost counties. Those loans sit above the baseline but stay inside the conforming program because the county limit is higher. For this comparison, a conforming jumbo loan counts as a conforming loan, even though its size would make it a jumbo loan in a baseline county."
+    },
+    {
+      "heading": "Jumbo Loan vs Conforming Loan Qualification and Down Payment",
+      "content": "The CFPB describes the ability-to-repay rule as the reasonable and good faith determination most mortgage lenders must make that you can pay back the loan. Lenders use your annual income and your existing monthly debts to make that call, according to the CFPB [mortgage terms page](https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/). Whether a lender counts a given income source often depends on whether you can reasonably expect that income to continue.\n\nAbove the conforming limit, each lender sets its own jumbo standards. None of the federal sources behind this comparison publish jumbo credit score minimums, down payment percentages or cash reserve requirements, so treat any figure you see as one lender's policy. Expect stricter qualification and a larger down payment than on a conforming loan, and ask every lender you talk to for its jumbo minimums in writing.\n\nThe CFPB ties the down payment question to the limit: a particular home might require a higher down payment or a jumbo loan instead. A larger down payment lowers the amount you borrow, which can keep the loan at or under the county limit. Work out the loan amount as the purchase price minus your down payment, then compare that number to the county limit."
+    },
+    {
+      "heading": "Jumbo Loan vs Conforming Loan Rates and Who Buys the Loan",
+      "content": "A conforming loan can be acquired by Fannie Mae or Freddie Mac, and a jumbo loan stays with the lender that made it. FHFA regulates Fannie Mae, Freddie Mac and the 11 Federal Home Loan Banks, and FHFA reports that these enterprises provide more than $8.7 trillion in funding for U.S. mortgage markets and financial institutions. A jumbo loan sits outside that purchase channel, so its pricing and terms are a decision for the lender.\n\nNone of our sources publish jumbo or conforming interest rates, and we quote no rate here. Compare offers on annual percentage rate (APR) along with the interest rate. The CFPB describes APR as a broader measure of borrowing cost that reflects the interest rate, any points, mortgage broker fees and other charges, so APR is usually higher than the interest rate.\n\nIf a lender quotes an adjustable rate mortgage (ARM) on either loan, the CFPB notes the rate and monthly payment may start lower than on a fixed-rate mortgage but can increase substantially. Read the contract carefully and ask questions before you sign."
+    },
+    {
+      "heading": "Who Should Skip the Baseline Numbers",
+      "content": "Buyers in Alaska, Hawaii, Guam or the U.S. Virgin Islands should skip the $855,400 baseline entirely. Those areas use separate limits, with a 2027 one-unit baseline of $1,283,100 and a ceiling of $1,924,650, per FHFA.\n\nBuyers of a two to four unit building also need different numbers. Use the unit-count column in the county table described above.\n\nBorrowers whose loan amount sits well below $855,400 face no jumbo decision at all. They can spend their time comparing conforming offers by APR."
+    },
+    {
+      "heading": "What Would Change Our Answer",
+      "content": "Our answer changes if any of these inputs change:\n\n- The county limit sits above the baseline, which can move a loan from jumbo to conforming.\n- FHFA announces new limits for a later year, which replace the 2027 figures for loans acquired in that year.\n- A lender offers jumbo terms that differ from the stricter qualification and larger down payment we told you to expect.\n- The property has two to four units and you buy the whole building, which raises the limit.\n- A state rule affects the purchase, since state law varies.\n\nAny one of these can move a specific loan to the other side of the line."
+    }
+  ],
+  "verdictHeading": "Our Takeaway",
+  "verdict": "Choose a conforming loan when the amount you need fits under the county's 2027 limit, which is $855,400 for one-unit properties in most of the U.S. and up to $1,283,100 in high-cost areas. Move to a jumbo loan only when the amount goes over the county limit, and expect stricter qualification and a larger down payment set by the lender that keeps the loan. Based on our analysis of FHFA's 2027 release, the county decides the answer only for loan amounts from $855,401 to $1,283,100. A different county limit, a later FHFA announcement, lender-specific jumbo terms or a multi-unit purchase would change this answer. Look up the county figure in our [2027 conforming loan limit](/guides/conforming-loan-limit-2027) guide before you compare jumbo loan vs conforming loan offers.",
+  "faqs": [
+    {
+      "question": "What is the difference between a jumbo loan and a conforming loan?",
+      "answer": "A conforming loan is at or below its county's conforming loan limit and can be acquired by Fannie Mae or Freddie Mac, while a jumbo loan is above that limit. For 2027, FHFA set the limit at $855,400 for one-unit properties in most of the U.S. and up to $1,283,100 in high-cost areas. Underwriting for a jumbo loan is set by each lender."
+    },
+    {
+      "question": "What is the conforming loan limit for 2027?",
+      "answer": "The 2027 baseline is $855,400 for one-unit properties in most of the U.S., according to FHFA. That is $22,650 more than the 2026 baseline of $832,750. The 2027 high-cost ceiling is $1,283,100, which is 150 percent of $855,400."
+    },
+    {
+      "question": "Is a jumbo loan harder to qualify for than a conforming loan?",
+      "answer": "Expect stricter qualification on a jumbo loan, because each lender sets its own jumbo standards. The FHFA and CFPB sources used here publish no jumbo credit score, down payment or reserve figures. Ask each lender for its jumbo minimums in writing."
+    },
+    {
+      "question": "What is a conforming jumbo loan?",
+      "answer": "A conforming jumbo loan is a loan in a high-cost county that sits above the baseline but within that county's higher limit. The CFPB says these loans are part of the conforming program even though the limit is higher. In 2027, a one-unit high-cost limit can reach $1,283,100."
+    },
+    {
+      "question": "How do I find the conforming loan limit in my county?",
+      "answer": "Use the HUD lookup tool the [CFPB loan-limit page](https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-the-loan-limit-for-a-conforming-loan-in-my-county-en-1961/) describes. Choose your state, type your county, set \"Limit Type\" to \"Fannie/Freddie\" and click \"send\". The \"One-Family\" column shows the conforming limit for that county."
+    },
+    {
+      "question": "Does the conforming loan limit change every year?",
+      "answer": "Yes, HERA requires FHFA to adjust the baseline each year to reflect the change in the average U.S. home price. For 2027, house prices rose 2.72 percent on the FHFA HPI, so the baseline rose by the same percentage. The 2026 baseline rose $26,250 from 2025."
+    },
+    {
+      "question": "Are conforming loan limits higher for multi-unit homes?",
+      "answer": "Yes, limits are higher for a building with no more than four units when you buy the entire building, per the CFPB. Buying a single condo unit in a larger building keeps you on the regular one-unit limit. Read the county table column that matches the number of units."
+    }
+  ],
+  "sources": [
+    {
+      "title": "FHFA Announces Conforming Loan Limit for 2027",
+      "url": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027"
+    },
+    {
+      "title": "FHFA Announces Conforming Loan Limit Values for 2026",
+      "url": "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2026"
+    },
+    {
+      "title": "FHFA Conforming Loan Limits",
+      "url": "https://www.fhfa.gov/CLL"
+    },
+    {
+      "title": "CFPB: How can I find the loan limit for a conforming loan in my county?",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/how-can-i-find-the-loan-limit-for-a-conforming-loan-in-my-county-en-1961/"
+    },
+    {
+      "title": "CFPB: Mortgage terms",
+      "url": "https://www.consumerfinance.gov/consumer-tools/mortgages/answers/key-terms/"
+    }
+  ],
+  "calculatorLinks": [
+    {
+      "label": "Down payment calculator",
+      "href": "/mortgage/down-payment-calculator/"
+    },
+    {
+      "label": "Home affordability calculator",
+      "href": "/mortgage/home-affordability-calculator/"
+    }
+  ],
+  "sourceNote": "Loan limits come from FHFA's 2027 release dated 11/24/2026 and its 2026 release; loan definitions come from the CFPB. All sources were retrieved 2026-11-30. The 2026 figures are labeled by year and are not current limits.",
+  "pricingNote": "The sources used publish no interest rates, fees, credit score minimums or down payment percentages. Dollar figures shown are FHFA loan limits and arithmetic on those limits.",
+  "disclaimerText": "General information only, not legal or financial advice. State law, county limits and lender terms vary. A HUD-approved housing counselor or a licensed attorney can review a specific purchase or loan offer.",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-11-30",
+    "note": "The $855,400 figure isn't your line if you're shopping in a high-cost county, where the 2027 limit can reach $1,283,100. Look up your county's number before you make an offer, because going over it puts you on whatever jumbo terms that lender sets."
+  },
+  "metaTitle": "",
+  "subtitle": "",
+  "optionAName": "",
+  "optionBName": "",
+  "ctaTitle": "",
+  "ctaText": "",
+  "ctaButton": "",
+  "faqItems": [],
+  "relatedLinks": []
+}

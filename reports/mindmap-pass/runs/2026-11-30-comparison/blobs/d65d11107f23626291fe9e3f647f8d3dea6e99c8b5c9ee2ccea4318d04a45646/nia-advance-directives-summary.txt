@@ -1,0 +1,5 @@
+URL: https://www.nia.nih.gov/health/advance-care-planning/advance-care-planning-advance-directives-health-care
+Retrieved: 2026-11-30T08:30:00Z
+CAPTURE TYPE: summary only, not verbatim; scraper blocked. WRITE/AUDIT must re-verify or hedge.
+
+NIA 'Advance Care Planning: Advance Directives for Health Care' (search-result summary, NOT verbatim; origin returns HTTP 405/verification to scraper). Living will: legal document telling doctors how you want to be treated if you cannot make your own decisions about emergency treatment. Health care proxy: person named (durable power of attorney for health care) who can make health care decisions if you cannot. Can use both; proxy in addition to or instead of living will. Advance directives are legally recognized but not legally binding on every circumstance. Without either, state law decides (typically spouse, parents, adult children).

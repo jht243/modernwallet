@@ -1,0 +1,69 @@
+Chart and **STOPS for your explicit approval**; only after you approve does it push to main and ping IndexNow. The reviewer gate (Phase 4) is an automatic adversarial subagent, not a human checkpoint. Never print "Want me to proceed?" at any boundary **except** the Phase 6 gate. Also stop early on a **hard blocker** (no content system found, git not clean enough to stage safely, or zero connected SEO data sources — see below).
+
+This file is only the orchestrator: it owns **ordering, gates, and rules**. The work for each step lives in its instruction file under `.claude/commands/comparison-content-creator/` — read and follow it when you reach that step. Do not restate or improvise step instructions here; the instruction file is the single source of truth.
+
+## What this command does
+
+SEO comparison ("X vs Y") content is a top driver of Google traffic AND LLM/answer-engine citations: it's commercial-intent, entity-dense, and easy to extract. This command mines the project's own entity universe, decides which head-to-heads offer realistic relevant organic-click growth, and produces them — without ever duplicating content the site already has.
+
+`$ARGUMENTS` (optional): an integer = how many comparison pages to publish this run. Default **5**. (e.g. `/comparison-content-creator 3`.)
+
+## Hard blockers (the only reasons to STOP and ask the human)
+- **No content system discovered** in Phase 0 (can't find where/how content is stored) → STOP, report what you looked for.
+- **No SEO data source connected** (no SEMrush/DataForSEO keyword ladder, no direct GSC API, no SEMrush export) → STOP: scoring would be guesswork. Tell the user to connect a data source or pass `--heuristic` to score on internal signals only (then proceed without external calls).
+- **Working tree not safe to publish onto** (uncommitted unrelated changes that a commit/push would sweep up) → STOP, ask the user to stash/commit first.
+
+Everything else degrades gracefully and keeps going.
+
+## Execution graph (ordering)
+
+```
+Phase 0 — Discover project facts (content format, entities, publish path, connected SEO data)
+        ▼
+Phase 1 — Generate candidate "X vs Y [for segment]" pairs   (prune cross-run cache losers — FREE)
+        ▼
+Phase 1b — COVERAGE CHECK vs ALL existing content            (FREE, local only — anti-duplication)
+        │   tags each NEW / PARTIAL / DUPLICATE; NEW → score+build, PARTIAL → enrich (3b), DUPLICATE → drop
+        ▼   ‼️ HARD API-COST GATE: no keyword API call happens before this point
+Phase 2 — Score the NEW survivors on live SEO data → rank → select top N
+        ▼
+Phase 3 — Generate the selected NEW pages   (REUSES seo-gsc-pass phase-3-new-content prompt verbatim)
+Phase 3b — ENRICH existing pages for every PARTIAL (in-place spot-edits; REUSES keyword-gap-pass phase-5-body discipline; NO regeneration)
+        ▼
+Phase 4 — Adversarial audit (gates BOTH new + enriched pages; max 2 failed reworks → stop workflow and escalate)
+        ▼
+Phase 5 — STAGE: content store + inbound links + sitemap + typecheck + commit to working branch (NO push, NO IndexNow)
+        ▼
+Phase 6 — Summary + Candidate Chart → ‼️ HARD HUMAN GATE → on approval: push to main + IndexNow
+```
+
+## Non-negotiable global rules
+1. **Dedup BEFORE keyword research — to cap API spend.** Phases 1 and 1b are FREE local operations (file parsing + string/embedding similarity, zero external calls) and run FIRST. **No SEMrush / DataForSEO / Brand-Radar call is ever made for a pair that is cached, already published, or already covered.** Only `NEW` survivors of Phase 1b reach Phase 2.
+2. **Never duplicate or cannibalize existing content.** Phase 1b checks each suggestion against ALL content (comparisons, guides, verticals, landing pages, body text) three ways — exact/reverse-slug, entity-pair-covered-inside-a-page, and semantic keyword overlap. `DUPLICATE` is dropped; `PARTIAL` is **enriched in place by Phase 3b** (targeted spot-edits to the existing page), never turned into a new page.
+2b. **PARTIAL means ENRICH, and enrichment actually runs.** A PARTIAL is not a to-do for later — Phase 3b executes it the same run. It adds the missing head-to-head treatment (sub-section + comparison table + verdict, optional FAQ) to the existing page via **targeted `Edit` operations only**, reusing the keyword-gap-pass body-enrichment discipline verbatim: *keep the same page, update it where needed, never recreate the page via script.* Everything not called out stays byte-for-byte unchanged.
+3. **NET-NEW vs ENRICH are separate lanes.** Phase 3 creates brand-new routes — it must NEVER overwrite, regenerate, or replace an existing page. Editing existing pages is **Phase 3b's** job and is done only as in-place spot-edits (never a regeneration/script rebuild). If a pair selected as NEW turns out to map to an existing route, STOP that one in Phase 3 and route it to Phase 3b as an enrichment item instead.
+3a. **Verbatim prompts — Phase 3 + Phase 4.** The generation instruction (Phase 3) and the audit instruction (Phase 4) MUST be passed to any worker/subagent as the **exact, full text** from `.claude/commands/seo-gsc-pass/phase-3-new-content.md` and `phase-4-audit.md` — copied character-for-character, never paraphrased, summarized, or "captured in substance." The only permitted change is swapping the literal "{BUSINESS_NAME}" token for the discovered business name. Per-pair facts, link targets, and output-schema instructions are appended around the verbatim block, not spliced into it.
+4. **Data decides.** A pair ships only if connected SEO data (or, with `--heuristic`, internal signals) supports additional relevant organic clicks (or leads when the user explicitly requests lead generation). No invented volumes, KD, positions, or stats.
+5. **Reviewer authority + remediation ladder.** Phase 4 is a fresh adversarial subagent that did not write the pages. Use `_remediation-ladder.md` for the cheapest valid repair, then re-audit. Once max reworks (2) are exhausted, automatically publish the latest audited version (logging remaining non-liability findings honestly), blocking ONLY for direct legal/physical-harm liability (e.g. incorrect medical dosing or acute safety hazard — general medical pricing, locations, attribution wording, and SEO/style findings never block) or broken build/HTTP 404/500. Preserve unrelated work; no whole-file checkout for one page in shared data.
+6. **Reuse when present, generic when not.** If Phase 0 finds project generator/audit/publish scripts (e.g. `scripts/model_radar/` helpers: `existing_slugs`, `insert_comparisons`, `add_inbound_link`, `add_sitemap`, `tsc_check`, `git_commit_push`, `indexnow`), reuse them. Otherwise operate directly on the project's content files in the discovered format.
+7. **Match the discovered format exactly.** Emit pages in the project's own comparison shape (data-object array, MDX, CMS) with the same JsonLd/SEO scaffolding as existing pages. Hardcode nothing about any specific project.
+8. **Report after every phase, then AUTO-CONTINUE — except the one gate.** Print the phase summary, then immediately begin the next phase in the same turn. The ONLY planned stop is the **Phase 6 human summary gate** (approve before push to main + IndexNow). The only other stops are the hard blockers above.
+9. **Cross-run memory.** Phase 2 writes rejected/low-score pairs to `reports/comparison-content-creator/cache.json` so future runs explore fresh pairs and never re-score known losers.
+
+## Phase map — every phase is its own file; READ that file when you reach the phase
+Each phase's full instructions + reviewer checklist live in its own file. When you reach a phase, **read that file and follow it exactly.** No phase instructions are inline here — this table is the only index.
+
+| Phase | Instruction file (read when you reach it) | Gate |
+|---|---|---|
+| 0 — Discover project facts | `.claude/commands/comparison-content-creator/phase-0-discover.md` | hard-blocker checks |
+| 1 — Candidate generation | `.claude/commands/comparison-content-creator/phase-1-candidates.md` | — |
+| 1b — Coverage check (anti-duplication) | `.claude/commands/comparison-content-creator/phase-1b-coverage-check.md` | **API-cost gate** — only NEW pass |
+| 2 — Score on live data + select | `.claude/commands/comparison-content-creator/phase-2-score.md` | thresholds in file |
+| 3 — Generate NEW pages | `.claude/commands/comparison-content-creator/phase-3-generate.md` | gated by Phase 4 |
+| 3b — Enrich existing pages (PARTIAL) | `.claude/commands/comparison-content-creator/phase-3b-enrich.md` | gated by Phase 4 |
+| 4 — Adversarial audit | `.claude/commands/comparison-content-creator/phase-4-audit.md` | this IS the gate for Phase 3 **and** 3b |
+| 5 — Publish | `.claude/commands/comparison-content-creator/phase-5-publish.md` | typecheck/build must pass |
+| 6 — Summary | `.claude/commands/comparison-content-creator/phase-6-summary.md` | — |
+
+## ‼️ MANDATORY OUTPUT — the Candidate Chart (print EVERY run, no exceptions)
+Every run 

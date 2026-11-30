@@ -1,0 +1,271 @@
+coverage_lookup: 12 candidate(s) vs 909 repo pages / 930 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1363 past-chart lines
+
+### jumbo-loan-vs-conforming-loan  — row - · create new content
+keyword: jumbo loan vs conforming loan
+reader question (new page intent): difference jumbo conforming
+lookup terms: jumbo loan conforming   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/conforming-loan-limit-2027  [in sitemap · src/data/guides.ts · topic match 1.0 on jumbo loan conforming]
+    title: 2027 Conforming Loan Limit: $855,400 and the Jumbo Line
+    desc:  See the 2027 conforming loan limit of $855,400, high-cost caps up to $1,283,100, maximum home prices by down payment, and when jumbo loan rules apply.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-11-trend-lane-c.md [table] | Lens 2 (adjacent to "best home loan", 880/mo KD 34, PAA "What is the best type of home mortgage loan?"). `types of mortgage loans` 8,100/mo KD 15 (measured), `best type of mortgage loan` 260, `best type of home loan` 2
+- 2026-10-23-trend-lane-c.md [exclusions] - best mortgage lenders / best lenders for home loans: roundup/best-mortgage-lenders, trends.md row 8; jumbo / second-home / seniors / bad-credit lender roundups stay HELD (verified lender terms needed).
+- 2026-11-25-xtrends.md [table] | lookup: no match; no loan-limit page on site (closest: /mortgage/home-affordability-calculator/, /mortgage/down-payment-calculator/, /guides/types-of-mortgage-loans/ - different intent). Demand inferred - fresh news tr
+Commits naming the topic: none
+Same run overlap: none
+
+### executor-vs-trustee  — row - · create new content
+keyword: executor vs trustee
+reader question (new page intent): executor or trustee
+lookup terms: executor trustee   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /fee-calculator  [NOT IN SITEMAP (unreleased, or live but missing from the sitemap) · src/data/spokes-probate.ts · topic match 0.5 on executor]
+    title: Probate Fee Calculator: Attorney + Executor + Court Costs
+    desc:  Free probate fee calculator. See attorney fees (statutory in 9 states) plus executor commission and court costs by state, with living-trust savings.
+- /compare/trump-account-trustees  [in sitemap · src/data/comparisons.ts · topic match 0.5 on trustee · same format: vs]
+    title: Trump Account Trustees: Robinhood vs Fidelity, Vanguard
+    desc:  Compare Trump Account trustees: Robinhood holds initial accounts, while Fidelity, Vanguard, and Schwab await Treasury rules. Check current rollover status.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-21-tool-usage.md [table] | 7 | Lens 1 (tool usage, social-security-cola-calculator — same persona). The Part B field says the 2027 premium "has not been announced" and leaves the persona nothing to type. Quote: "What's my 2027 premium? It says i
+- 2026-11-04-tool-usage.md [table] | 12 | probate (2 people, 3 uses, 15 views; low-use lane; data_days 27). Walkthrough: intro says 'the calculator above' though it sits below; small-estate banner contradicts the big probate number; trust cost omits the $
+- 2026-11-05-trend-lane-c.md [table] | 1 | Lens 2 / top-10 (living trust services, best trust services). 'what is a living trust' 14,800/mo KD 40, 'revocable living trust' 22,200 KD 47, 'what is a revocable living trust' 4,400 KD 35 (SEMRUSH us, measured 20
+- 2026-11-06-trend-lane-c.md [table] | 1 | Lens 2 adjacent demand off top-10 "living trust services": "what is a living trust" 14,800 KD40, "how does a living trust work" 1,000 KD34. lookup: /guides/what-is-a-family-trust (exact-slug sibling; covers revocab
+- 2026-11-25-tool-usage.md [table] | social-security-cola-calculator (241 people, 271 uses, 595 views; 48 days tracked). Persona walkthrough 2026-11-25 at 1366px + 390px: retiree, benefit $1,850, still told the 2027 Part B premium 'has not been announced'
+- 2026-11-25-tool-usage.md [table] | Stale sentences on four live guides (this row: slug 2027-social-security-cola, ~L4926 'Medicare has not announced', ~L4942 and FAQ ~L4990 'Trustees Report projects $209.50'; sibling rows F5-F7 cover the other three slu
+Commits naming the topic: none
+Same run overlap: none
+
+### transfer-on-death-deed-vs-living-trust  — row - · create new content
+keyword: transfer on death deed vs living trust
+reader question (new page intent): TOD deed or trust
+lookup terms: transfer death deed living trust   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/living-trust-vs-lady-bird-deed  [in sitemap · src/data/comparisons.ts · topic match 0.6 on deed living trust · same format: vs]
+    title: Living Trust vs Lady Bird Deed: Which Is Cheaper?
+    desc:  Living trust vs lady bird deed: a lady bird deed costs a few hundred dollars and covers one house, while a living trust costs more but covers your estate.
+- /guides/is-a-living-trust-worth-it  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.4 on living trust]
+    title: Is a Living Trust Worth It? A Break-Even Look
+    desc:  Is a living trust worth it? Compare the $1,500-$5,000 setup cost to what probate would actually cost your estate, then run your own break-even math.
+- /living-trust-cost-calculator  [PARENT PAGE · NOT IN SITEMAP (unreleased, or live but missing from the sitemap) · src/data/spokes-estate-planning.ts · topic match 0.4 on living trust]
+    title: Living Trust Cost Calculator: RLT, ILIT & Dynasty Trusts
+    desc:  Free calculator: revocable living trust, ILIT, MAPT, and dynasty trust setup costs by state — plus attorney vs. online pricing.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-06-trend-lane-c.md [table] | 1 | Lens 2 adjacent demand off top-10 "living trust services": "what is a living trust" 14,800 KD40, "how does a living trust work" 1,000 KD34. lookup: /guides/what-is-a-family-trust (exact-slug sibling; covers revocab
+- 2026-11-06-trend-lane-c.md [exclusions] - best trust services, living trust services (and best online trust services): DROP, /roundup/best-living-trust-services/ exists (2026-11-03/04 charts, ledger rows).
+- 2026-11-06-trend-lane-c.md [exclusions] - trust and will vs legalzoom: HELD (LegalZoom living-trust price not groundable unattended; ledger 2026-11-03).
+- 2026-11-06-trend-lane-c.md [exclusions] - living trust vs will: exists /compare/living-trust-vs-will/.
+- 2026-11-09-competitor-9031ce2b2c89.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet fiduciary). Head 'what is a fiduciary / what is a fiduciary financial advisor': autocomplete estimate only, NOT measured (no provider keys). lookup: /guides/what-is-
+- 2026-11-23-trend-lane-c.md [exclusions] - living trust services: covered by roundup/best-living-trust-services.
+Commits naming the topic: none
+Same run overlap: none
+
+### payable-on-death-vs-joint-account  — row - · create new content
+keyword: pod account vs joint account
+reader question (new page intent): POD or joint
+lookup terms: payable death joint account pod   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-13-trend-lane-c.md [exclusions] - custodial account vs joint account (10/mo, forum-dominated, AIO) — DROP: weak demand; PAA (downsides, who owns the money, taxes) answered on /guides/utma-custodial-account-explained and /guides/custodial-account-taxes-
+- 2026-10-21-trend-lane-c.md [exclusions] - custodial account vs joint account for child (estimate 75 to 750/mo band, NOT measured; DataForSEO returned no volume): DROP (weak demand) — the duplicate-suppression reviewer found no page for this leg (nearest: /comp
+- 2026-10-21-trend-lane-c.md [exclusions] - custodial account vs roth ira for kids (estimate 250 to 2,500/mo band, NOT measured), custodial account vs joint account for child, custodial account vs 529 vs trump account (estimate): DROP — lookup: /compare/custodia
+- 2026-10-22-trend-lane-c.md [exclusions] - regular/roth/traditional 401k variants, will online / last will online / online will / can i get a will online, best mortgage lenders and lender variants, 529 vs 401k, deposit vs custodial account, etf mutual funds, +m
+- 2026-11-23-comparison.md [table] | Lens 1 direct intent (brief candidate). 'tenants in common vs joint tenancy': 9,900/mo KD 5 (DataForSEO 2026-11-23, us); variant 'tenants in common vs joint tenants' 9,900 KD 7. lookup: no same-intent page; No existing
+Commits naming the topic: none
+Same run overlap: none
+
+### living-will-vs-health-care-proxy  — row - · create new content
+keyword: living will vs health care proxy
+reader question (new page intent): living will or proxy
+lookup terms: living will health care proxy   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-29-trend-lane-c.md [exclusions] - free-online-will / are-online-wills-legal: DROP, 2026-10-28 disposition holds. will online, roth 401k variants, trump account vs brokerage, lenders, living trust: exist (ledger 2026-10-22 to 10-28).
+- 2026-11-04-tool-usage.md [table] | 10 | elder-care (1 person, 3 uses, 16 views; low-use lane; data_days 27). Walkthrough: result prints '$$180,000'; the total shortfall uses start-year prices while the total cost inflates ($256,068 vs $270,891 on the sa
+- 2026-11-05-trend-lane-c.md [exclusions] - best trust services, living trust services, trust and will reviews, nerdwallet/dave ramsey retirement calculator variants: DROP/HELD as 2026-11-03 and 2026-11-04 (covered by /roundup/best-living-trust-services/, /round
+- 2026-11-06-trend-lane-c.md [table] | 1 | Lens 2 adjacent demand off top-10 "living trust services": "what is a living trust" 14,800 KD40, "how does a living trust work" 1,000 KD34. lookup: /guides/what-is-a-family-trust (exact-slug sibling; covers revocab
+- 2026-11-06-trend-lane-c.md [exclusions] - trust and will vs legalzoom: HELD (LegalZoom living-trust price not groundable unattended; ledger 2026-11-03).
+- 2026-11-06-trend-lane-c.md [exclusions] - living trust vs will: exists /compare/living-trust-vs-will/.
+Commits naming the topic: none
+Same run overlap: none
+
+### short-sale-vs-foreclosure  — row - · create new content
+keyword: short sale vs foreclosure
+reader question (new page intent): short sale or foreclosure
+lookup terms: short sale foreclosure   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-09-21.md [table] | 8 | **Lens 2 — the GRAT's sibling tool the demand ladder surfaced: IDGT.** "idgt" 2,900/kd0/$8.08 CPC; "intentionally defective grantor trust" 2,900/kd0; SERP related: *Disadvantages of IDGT · IDGT step-up basis · IDGT
+- 2026-10-28-autocomplete.md [table] | 2 | Lens 1 (seed "capital gains tax calculator", 281 completions). `capital gains tax calculator stocks` 480/mo KD 18 CPC $7.02 and `stock capital gains tax calculator` 480/mo KD 18 (DataForSEO measured); completions "
+- 2026-11-04-podcast.md [table] | Lens 1 direct intent (podcast: How to Money 'capital gains harvesting', Ready For Retirement brokerage episode). 'tax loss harvesting' 12,100/mo KD 53 CPC $3.93 (SEMRUSH us 2026-11-04, measured); 'tax loss harvesting r
+- 2026-11-04-tool-usage.md [table] | 8 | stock-capital-gains-tax-calculator (19 people, 20 uses, 36 views (all 19 in the last 7 days); data_days 27). Walkthrough: '0% room left' is the room before the sale (MFJ $80,000 TI + $30,000 gain shows $18,900 thou
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+Commits naming the topic: none
+Same run overlap: none
+
+### loan-modification-vs-refinance  — row - · create new content
+keyword: loan modification vs refinance
+reader question (new page intent): modify or refinance
+lookup terms: loan modification refinance   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /auto-loan/refinance-calculator  [in sitemap · src/data/spokes-auto.ts · topic match 0.67 on loan refinance]
+    title: Auto Loan Refinance Calculator: New Payment & Savings
+    desc:  See your new monthly payment and total interest savings before you refinance your car loan. Free auto loan refinance calculator, updated for 2026.
+- /guides/should-you-refinance-student-loans  [in sitemap · src/data/guides.ts · topic match 0.67 on loan refinance]
+    title: Should You Refinance Your Student Loans?
+    desc:  Refinancing student loans can save money or cost you PSLF and income-driven repayment for good. See the math on when it's worth it.
+- /roundup/best-student-loan-refinance  [in sitemap · src/data/roundups.ts · topic match 0.67 on loan refinance]
+    title: Best Student Loan Refinance Companies of 2026: Compare Rates
+    desc:  Compare the best student loan refinance companies of 2026 by rate, fees, and requirements, and see what refinancing costs you if you have federal loans.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-10.md [table] | Lens 2 (adjacent — buying a car after bankruptcy). `buying a car after chapter 7` (390, KD 25), `car loan after bankruptcy` (est.); PAA "Does CarMax work with chapter 13?"; AIO cites reddit.com, creditacceptance.com, c
+- 2026-10-14-tool-usage.md [table] | 16 | Lens 1 (tool usage — found walking the mortgage persona, row 1, then confirmed by a browser sweep of every live calculator on the local build): typing "6.5" into a rate/percent field shows 65 on 15 more calculator
+- 2026-11-04-podcast.md [table] | Lens 1 direct intent (podcast: Rental Income Podcast, Catching Up to FI). 'brrrr method' 6,600/mo KD 41 CPC $0.97 (SEMRUSH us 2026-11-04, measured); 'brrrr strategy' 1,900; 'what is the brrrr method' 720; 'brrrr loans'
+Commits naming the topic: none
+Same run overlap: none
+
+### short-term-vs-long-term-disability-insurance  — row - · create new content
+keyword: short term vs long term disability
+reader question (new page intent): STD vs LTD
+lookup terms: short term long disability insurance   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-04-tool-usage.md [table] | 9 | stock-capital-gains-tax-calculator (19 people; data_days 27). Verdict fit (books only, YMYL). The visitor's next step after the result is reading on this topic; no data-tool-picks block ships today. Evidence: repor
+- 2026-11-04-tool-usage.md [table] | 10 | elder-care (1 person, 3 uses, 16 views; low-use lane; data_days 27). Walkthrough: result prints '$$180,000'; the total shortfall uses start-year prices while the total cost inflates ($256,068 vs $270,891 on the sa
+- 2026-11-04-tool-usage.md [table] | 11 | elder-care (1 person; data_days 27). Verdict fit (books only, YMYL). The visitor's next step after the result is reading on this topic; no data-tool-picks block ships today. Evidence: reports/tool-usage-pass/2026-
+- 2026-11-15-keyword-gap.md [exclusions] - Insurance (car, home, health, life, renters, travel, disability), credit cards, rates, Social Security, celebrity net worth, brand-navigational queries: adjacent-not-pursued or covered-partial per ledger; high KD, per-
+- 2026-11-23-trend-lane-c.md [table] | [coverage / top-10] Lane B: 'rule of 78 calculator' (0 clicks, 3 impr, pos 64.33) is UNCOVERED. Lens 1 direct intent; Lens 2 cluster 'Rule of 78 loan interest': rule of 78 1,000/mo; what is the rule of 78 210; rule of 
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+Commits naming the topic: none
+Same run overlap: none
+
+### fixed-indexed-vs-immediate-annuity  — row - · create new content
+keyword: fixed indexed annuity vs immediate annuity
+reader question (new page intent): FIA or SPIA
+lookup terms: fixed indexed immediate annuity   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-09-24.md [table] | 1 | **Search-gap brief, Lens 1 — literal query + demand-ladder expansion.** Zero-result nav search "is my annuity taxable" (30/mo, autocomplete-corroborated) from a visitor on `/guides/is-social-security-taxable/`. Bro
+Commits naming the topic: none
+Same run overlap: none
+
+### cash-back-vs-travel-rewards-credit-card  — row - · create new content
+keyword: cash back vs travel rewards credit card
+reader question (new page intent): cash back or travel
+lookup terms: cash back travel reward credit card   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /roundup/best-cash-back-credit-cards  [PARENT PAGE · in sitemap · src/data/roundups.ts · topic match 0.67 on cash back credit card]
+    title: Best Cash Back Credit Cards of 2026
+    desc:  We checked issuer terms on six top cash back cards, from flat 2% picks to rotating 5% categories, to find the one that fits how you spend.
+- /roundup/best-travel-credit-cards  [PARENT PAGE · in sitemap · src/data/roundups.ts · topic match 0.5 on travel credit card]
+    title: Best Travel Credit Cards in 2026
+    desc:  Compare 6 real travel credit cards, from no-fee starters to premium picks like Chase Sapphire Reserve, on earn rate, fees, and benefits that matter.
+- /guides/credit-card-cash-advance-guide  [in sitemap · src/data/guides.ts · topic match 0.5 on cash credit card]
+    title: Credit Card Cash Advances: Why They Cost So Much
+    desc:  A credit card cash advance skips the grace period and charges a higher APR plus an upfront fee. See what it really costs and cheaper ways to get cash fast.
+- /guides/credit-card-gamification  [in sitemap · src/data/guides.ts · topic match 0.5 on reward credit card]
+    title: Credit Card Gamification: Why Rewards Push You to Spend
+    desc:  Credit card rewards apps use game design to push spending. Learn the psychology behind bonus thresholds and streaks, plus a test to spot the trap.
+- /compare/amex-gold-vs-robinhood-gold-card  [in sitemap · src/data/comparisons-amex-wave1.ts · topic match 0.5 on cash back card · same format: vs]
+    title: Amex Gold vs Robinhood Gold Card (2026)
+    desc:  Compare the $325 Amex Gold (4X dining & groceries) vs the Robinhood Gold Card (3% flat cash back for $50/yr). See exact break-even spend.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-15-keyword-gap.md [exclusions] - Insurance (car, home, health, life, renters, travel, disability), credit cards, rates, Social Security, celebrity net worth, brand-navigational queries: adjacent-not-pursued or covered-partial per ledger; high KD, per-
+- 2026-11-16-comparison.md [table] | lookup: /roundup/best-cash-back-credit-cards - many-card list, not this pairing. Lens 1 direct intent (brief candidate 8). "chase freedom flex vs unlimited" 720/mo KD 36 SEMRUSH; no head-to-head page; SERP winnable. | 
+- 2026-11-16-xtrends.md [exclusions] - C2 Amex India Membership Rewards clawback: REJECTED. US-focused site with no India card coverage; only a secondary news source (Mint, Nov 11) was verified; Amex India said the deduction followed its terms then reversed
+- 2026-11-23-xtrends.md [table] | Lens 1 direct intent + news-driven (brief bullet 2). Autocomplete (estimate, NOT measured): 'credit card interest cap trump', 'credit card interest cap when does it start' (31 completions). lookup: EXACT SLUG /credit-c
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'debt payoff calculator' cluster, 181 completions + 65 template/planner variants (avalanche, snowball, multiple loans/cards, extra payments, biweekly, lump sum, how long, payoff date). Source: estimate (autoc
+- 2026-11-25-autocomplete.md [exclusions] - 659 covered completions: existing mortgage spokes, compound-interest/investing tools, 401k loan/early-withdrawal/RMD/Roth tools, /guides/pay-off-debt-or-invest/, /credit-card-payoff/ (see candidate-dispositions.csv for
+Commits naming the topic: none
+Same run overlap: none
+
+### cd-ladder-vs-bond-ladder  — row - · create new content
+keyword: cd ladder vs bond ladder
+reader question (new page intent): CD or bond ladder
+lookup terms: cd ladder bond   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-to-build-a-cd-ladder  [in sitemap · src/data/guides.ts · topic match 0.67 on cd ladder]
+    title: How to Build a CD Ladder With a Worked $10,000 Example
+    desc:  Build a certificate of deposit (CD) ladder in five steps: split your money, stagger the terms, and roll each maturing rung. Includes a $10,000 example.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-09-30.md [table] | Lens 2 (adjacent to winner #5). Cluster "T-bill taxes": `is treasury bills taxable`; `how treasury bills are taxed`; `is treasury bills interest taxable`; `when are t bills taxed`; `does treasury bills have tax`; `what
+- 2026-09-30.md [table] | Lens 3 (comparison, winner #5 entity family). `treasury bills vs notes vs bonds`; `what is t bill vs bond`; `what are treasury bills vs notes`; `is treasury bills and bonds the same`; `which is better treasury bills or
+- 2026-10-21-competitor.md [table] | 1 | /guides/how-to-build-a-cd-ladder | create new content | article | How do I build a CD ladder? |
+Commits naming the topic: none
+Same run overlap: none
+
+### hsa-vs-ira  — row - · create new content
+keyword: hsa vs ira
+reader question (new page intent): HSA or IRA
+lookup terms: hsa ira   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/hsa-vs-roth-ira  [in sitemap · src/data/comparisons.ts · topic match 1.0 on hsa ira · same format: vs]
+    title: HSA vs Roth IRA: Which Account Should You Fund First?
+    desc:  HSA vs Roth IRA compared on 2026 limits, tax perks, withdrawal rules, and retirement strategy so you know which account to fund first.
+- /compare/hsa-vs-hra  [in sitemap · src/data/comparisons.ts · topic match 0.5 on hsa · same format: vs]
+    title: HSA vs HRA: Who Owns It and Who Can Fund It
+    desc:  HSA vs HRA compared on ownership, contribution limits, and taxes so you know how each health benefit works under IRS rules.
+- /compare/brokerage-vs-ira  [in sitemap · src/data/comparisons.ts · topic match 0.5 on ira · same format: vs]
+    title: Brokerage Account vs IRA: Which Is Better for You?
+    desc:  Brokerage account vs IRA compared: contribution limits, tax treatment, withdrawal rules, and which account to prioritize for investing.
+- /compare/hsa-vs-fsa  [in sitemap · src/data/comparisons.ts · topic match 0.5 on hsa · same format: vs]
+    title: HSA vs FSA: Which Account Saves You More?
+    desc:  HSA vs FSA compared: contribution limits, rollover rules, investment options, and which pre-tax health savings account is right for you in 2025.
+- /guides/ira-contribution-limits-2026  [in sitemap · src/data/guides.ts · topic match 0.5 on ira]
+    title: IRA Contribution Limits for 2026: The Complete Guide
+    desc:  The 2026 IRA contribution limit is $7,500 ($8,600 if you're 50+). See Roth income limits, deduction rules, and what happens if you contribute too much.
+- /guides/spousal-ira  [in sitemap · src/data/guides.ts · topic match 0.5 on ira]
+    title: Spousal IRA Rules and 2026 Contribution Limits
+    desc:  Learn how spousal IRA rules work in 2026, including contribution limits, joint return rules, and traditional or Roth account options.
+- /roundup/best-ira-accounts  [in sitemap · src/data/roundups.ts · topic match 0.5 on ira]
+    title: Best IRA Accounts of 2026: Compared by Fees and Type
+    desc:  Compare the best IRA accounts of 2026 by fees, investment options, and ease of use. Top picks for hands-off, DIY, and robo-IRA investors.
+- /investing/roth-ira-calculator  [in sitemap · src/data/spokes-investing.ts · topic match 0.5 on ira]
+    title: Roth IRA Calculator: Project Tax-Free Growth
+    desc:  Project your Roth IRA balance using 2026 contribution limits. See how post-tax contributions grow tax-free over decades. Includes income phase-out info.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-13-trend-lane-c.md [exclusions] - roth or regular 401k: DROP, exists (/compare/roth-401k-vs-traditional-401k, /roth-vs-traditional-401k-calculator, /compare/401k-vs-roth-ira); wording-only gap.
+- 2026-11-15-trend-lane-c.md [exclusions] - 401k contribution roth vs traditional / roth or regular 401k: DROP, exist (/compare/roth-401k-vs-traditional-401k, /roth-vs-traditional-401k-calculator, /compare/401k-vs-roth-ira).
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent plus fresh news (IRS IR-2026-136, Nov 12 2026). lookup: /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 serve a 2026-limits reader, not a 2027 one; /compare/tsp-vs-40
+- 2026-11-16-xtrends.md [table] | Inbound path: /guides/ira-contribution-limits-2026 has no pointer to 2027 figures (IRA limit unchanged, phase-outs rose). | Add a one-sentence pointer with anchor to the 2027 guide in the 2026 IRA guide's limits sectio
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+- 2026-11-25-tool-usage.md [table] | Inbound links to the SEP/solo 401(k) calculator are missing (new route). | Add 'How much can you shelter in a SEP or solo 401(k)?' to the self-employment-tax and mileage-deduction cross-link lists and to the SEP-IRA vs
+Commits naming the topic: none
+Same run overlap: none
+
