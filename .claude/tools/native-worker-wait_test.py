@@ -96,4 +96,19 @@ class Tests(unittest.TestCase):
     self.assertIn('SendMessage',err.getvalue())
     # Resuming via Agent(resume=...) is allowed
     m.bind({'tool_name':'Agent','permission_mode':'auto','tool_input':{'subagent_type':'mindmap-write','description':'Batch 2 warm WRITE','resume':'agent-123','run_in_background':False}})
+ def test_cloud_denied_background_spawn_and_stale_preflight_never_false_block_first_audit(self):
+  import subprocess,time
+  with tempfile.TemporaryDirectory() as directory:
+   root=Path(directory);subprocess.run(['git','init','-q'],cwd=root,check=True)
+   stale=root/'reports/routine-control/preflight/old-run/manifest.json'
+   stale.parent.mkdir(parents=True,exist_ok=True);stale.write_text('{"phase":"audit"}')
+   old_ts=time.time()-3600
+   os.utime(stale,(old_ts,old_ts))
+   with patch.dict(os.environ,{'CLAUDE_PROJECT_DIR':str(root),'CLAUDE_CODE_REMOTE':'true'}):
+    # 1) Mistaken backgrounded Agent call (denied downstream by no-background-agents.sh) must NOT pollute registry
+    m.bind({'tool_name':'Agent','permission_mode':'auto','tool_input':{'subagent_type':'mindmap-audit','description':'Bg audit attempt'}})
+    # 2) Subsequent foreground Agent call must succeed even with stale preflight manifests from older runs
+    m.bind({'tool_name':'Agent','permission_mode':'auto','tool_input':{'subagent_type':'mindmap-audit','description':'Foreground audit','run_in_background':False}})
+    # 3) Even a second retry before a fresh audit preflight manifest is created is still allowed (stale manifest ignored)
+    m.bind({'tool_name':'Agent','permission_mode':'auto','tool_input':{'subagent_type':'mindmap-audit','description':'Foreground audit retry','run_in_background':False}})
 if __name__=='__main__':unittest.main()

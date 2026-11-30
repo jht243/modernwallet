@@ -59,6 +59,17 @@ def _normalize_mindmap_stage(subagent_type):
    return stage
  return None
 
+def _manifest_matches_stage(p,stage,min_mtime):
+ try:
+  if p.stat().st_mtime<min_mtime:return False
+  if f'preflight-{stage}' in p.as_posix():return True
+  doc=json.loads(p.read_text(errors='ignore'))
+  if not isinstance(doc,dict):return False
+  phase=' '.join(str(doc.get(k) or '') for k in ('phase','stage','role','subagentType','workerRole')).lower()
+  return stage in phase
+ except Exception:
+  return False
+
 def _find_prior_stage_worker(root,sid,stage):
  p=_registry_file(root,sid)
  if p is None or not p.is_file():return None
@@ -68,15 +79,16 @@ def _find_prior_stage_worker(root,sid,stage):
   if not isinstance(entries,list):return None
  except Exception:
   return None
- prior=None
- for e in entries:
-  if not isinstance(e,dict) or now-float(e.get('boundAt',0))>REGISTRY_TTL:continue
-  if _normalize_mindmap_stage(e.get('subagentType'))==stage:
-   prior=e
- if prior is None:return None
+ stage_entries=[e for e in entries if isinstance(e,dict) and now-float(e.get('boundAt',0))<=REGISTRY_TTL and _normalize_mindmap_stage(e.get('subagentType'))==stage]
+ if not stage_entries:return None
+ earliest_bound=min(float(e.get('boundAt',0)) for e in stage_entries)-2.0
+ prior=stage_entries[-1]
  reports_dir=root/'reports'
  if not reports_dir.is_dir():return None
- if any(reports_dir.glob(f'**/preflight-{stage}*/manifest.json')) or (stage=='audit' and any(reports_dir.glob('routine-control/preflight/**/manifest.json'))):
+ candidates=list(reports_dir.glob(f'**/preflight-{stage}*/manifest.json'))
+ if stage=='audit':
+  candidates.extend(reports_dir.glob('routine-control/preflight/**/manifest.json'))
+ if any(_manifest_matches_stage(mf,stage,earliest_bound) for mf in candidates):
   return prior
  return None
 
@@ -224,7 +236,12 @@ def bind(payload):
     )
     raise SystemExit(2)
  description=value.get('description')
- if isinstance(description,str) and description.strip():
+ cloud_bg_denied=(
+  (os.environ.get('CLAUDE_CODE_REMOTE','').lower() in ('1','true') or str(root).startswith('/home/user'))
+  and not inline
+  and value.get('run_in_background') is not False
+ )
+ if isinstance(description,str) and description.strip() and not cloud_bg_denied:
   _record_bound_worker(root,sid,description,value.get('subagent_type',''))
  pmode=str(payload.get('permission_mode') or '').lower()
  if pmode.startswith('auto') or pmode=='bypasspermissions':return
