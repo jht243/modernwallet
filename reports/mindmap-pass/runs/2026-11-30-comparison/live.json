@@ -1,0 +1,62 @@
+{
+  "status": "all-live",
+  "attempts": 1,
+  "verifiedCount": 6,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/compare/short-sale-vs-foreclosure",
+      "finalUrl": "https://www.themodernwallet.com/compare/short-sale-vs-foreclosure",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/short-sale-vs-foreclosure/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/short-term-vs-long-term-disability-insurance",
+      "finalUrl": "https://www.themodernwallet.com/compare/short-term-vs-long-term-disability-insurance",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/short-term-vs-long-term-disability-insurance/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/executor-vs-trustee",
+      "finalUrl": "https://www.themodernwallet.com/compare/executor-vs-trustee",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/executor-vs-trustee/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/loan-modification-vs-refinance",
+      "finalUrl": "https://www.themodernwallet.com/compare/loan-modification-vs-refinance",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/loan-modification-vs-refinance/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/living-will-vs-health-care-proxy",
+      "finalUrl": "https://www.themodernwallet.com/compare/living-will-vs-health-care-proxy",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/living-will-vs-health-care-proxy/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/jumbo-loan-vs-conforming-loan",
+      "finalUrl": "https://www.themodernwallet.com/compare/jumbo-loan-vs-conforming-loan",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/jumbo-loan-vs-conforming-loan/"
+    }
+  ]
+}
