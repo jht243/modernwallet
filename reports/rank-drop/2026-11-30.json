@@ -1,0 +1,63 @@
+{
+  "status": "OK",
+  "site": "sc-domain:themodernwallet.com",
+  "base_url": "https://www.themodernwallet.com",
+  "generated_at": "2026-11-30T15:33:12.992112+00:00",
+  "mode": "OBSERVE",
+  "mode_override": null,
+  "windows": {
+    "history": [
+      "2026-08-10",
+      "2026-11-08"
+    ],
+    "current": [
+      "2026-11-15",
+      "2026-11-28"
+    ],
+    "baseline_rule": "each page\u00d7query's BEST (lowest) 14-day position inside the history window"
+  },
+  "google_updates": {
+    "ongoing": [
+      {
+        "name": "December 2026 core update",
+        "begin": "2026-11-24",
+        "end": null
+      }
+    ],
+    "recent_60d": [
+      {
+        "name": "December 2026 core update",
+        "begin": "2026-11-24",
+        "end": null
+      },
+      {
+        "name": "November 2026 core update",
+        "begin": "2026-11-10",
+        "end": "2026-11-24"
+      }
+    ]
+  },
+  "pages": [],
+  "demand": [],
+  "unstable": [],
+  "stats": {
+    "pairs_baseline": 0,
+    "pairs_current": 35,
+    "gsc_week_cache_hits": 0,
+    "gsc_week_cache_misses": 26,
+    "pages_below_traffic_floor": 0
+  },
+  "provenance": {
+    "sources": [
+      "searchconsole.googleapis.com",
+      "analyticsdata.googleapis.com",
+      "status.search.google.com"
+    ],
+    "gsc_property": "sc-domain:themodernwallet.com",
+    "ga4_property": "543459487",
+    "service_account": "indexing-api-bot@caracas-research.iam.gserviceaccount.com",
+    "gsc_data_state": "final",
+    "third_party_sources": [],
+    "sha256": "4c22830eca641558b62b774fd5c8ea4e84802ad29d85b24873a336bd8fcf73a2"
+  }
+}
