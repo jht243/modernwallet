@@ -363,3 +363,13 @@
 | /guides/inherited-ira-taxes-explained/ | 2026-11-23 | 9 | 0/0/0/0/0 | 1 |
 | /guides/how-to-buy-treasury-bills/ | 2026-11-23 | 8 | 0/0/0/0/0 | 0 |
 | /guides/how-to-open-a-trump-account/ | 2026-11-23 | 6 | 0/0/0/0/0 | 0 |
+| /guides/trump-account-worth-it/ | 2026-11-30 | 191 | 0/0/0/0/0 | 0 |
+| /guides/how-to-open-a-trump-account/ | 2026-11-30 | 62 | 0/0/0/0/0 | 0 |
+| /guides/trump-account-scams/ | 2026-11-30 | 62 | 0/0/0/0/0 | 0 |
+| /guides/dell-trump-account-250/ | 2026-11-30 | 60 | 0/0/0/0/0 | 0 |
+| /guides/trump-account-rules/ | 2026-11-30 | 27 | 0/0/0/0/0 | 0 |
+| /guides/how-to-claim-a-trump-account/ | 2026-11-30 | 24 | 0/0/0/0/0 | 0 |
+| /guides/tax-deductions-checklist/ | 2026-11-30 | 18 | 0/0/0/0/0 | 0 |
+| /guides/trump-accounts/ | 2026-11-30 | 14 | 0/0/0/0/0 | 0 |
+| /trump-account/ | 2026-11-30 | 13 | 0/0/0/0/0 | 0 |
+| /guides/how-to-make-money-with-claude/ | 2026-11-30 | 12 | 0/0/0/0/0 | 0 |
