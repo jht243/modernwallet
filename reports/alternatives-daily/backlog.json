@@ -6083,10 +6083,22 @@
           "at": "2026-11-30T16:47:35+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-11-30T16:53:43+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-11-30T16:39:31+00:00",
+      "status": "published",
+      "updatedAt": "2026-11-30T16:53:43+00:00",
       "precheck": {
         "checkedAt": "2026-11-30T16:39:23+00:00",
         "checkedUrl": "https://current.com/",
@@ -6157,7 +6169,12 @@
           }
         ],
         "recordedAt": "2026-11-30T16:47:35+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/current/",
+      "commit": "f2fd13e",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-11-30",
+      "bodyWords": 1639
     },
     {
       "vendor": "Bill.com",
@@ -6321,10 +6338,22 @@
           "at": "2026-11-30T16:47:35+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-11-30T16:53:43+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-11-30T16:39:31+00:00",
+      "status": "published",
+      "updatedAt": "2026-11-30T16:53:43+00:00",
       "precheck": {
         "checkedAt": "2026-11-30T16:39:23+00:00",
         "checkedUrl": "https://fundbox.com/",
@@ -6395,7 +6424,12 @@
           }
         ],
         "recordedAt": "2026-11-30T16:47:35+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/fundbox/",
+      "commit": "f2fd13e",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-11-30",
+      "bodyWords": 1685
     },
     {
       "vendor": "Bonsai",
