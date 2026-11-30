@@ -202,7 +202,7 @@ def _archive_stale_intake(path, site, current_run_id):
     path.unlink(missing_ok=True)
 
 
-def intake(site,store,output,owner=None,refresh_attempt=0):
+def intake(site,store,output,owner=None,refresh_attempt=0,spam_flush_attempt=0):
     rows=store.pending(site)
     class Rows:
         def __init__(self):
@@ -217,8 +217,16 @@ def intake(site,store,output,owner=None,refresh_attempt=0):
     job=store.claim_job(site,owner,raw)
     try:
         if job['status']=='refresh':
+            if rows_proxy.deferred_resolves and hasattr(store, 'resolve') and spam_flush_attempt < 3:
+                # `search_gap_job_claim` returns `refresh` ONLY when no active job holds the lease
+                # and `search_gap_queue` still contains unresolved rows omitted from `candidates`
+                # (such as auto-filtered non-Latin spam). Flush deferred spam resolves now so the
+                # immediate re-claim sees an exact queue match without burning a refresh strike.
+                for target_site, ids, receipt in rows_proxy.deferred_resolves:
+                    store.resolve(target_site, ids, receipt)
+                return intake(site,store,output,owner,refresh_attempt,spam_flush_attempt+1)
             require(refresh_attempt<2,'Intake changed repeatedly; retain demand and retry')
-            return intake(site,store,output,owner,refresh_attempt+1)
+            return intake(site,store,output,owner,refresh_attempt+1,spam_flush_attempt)
         if job['status'] == 'busy':
             raise BusyJob(job)
         if hasattr(store, 'resolve'):

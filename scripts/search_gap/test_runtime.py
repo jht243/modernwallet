@@ -1171,6 +1171,44 @@ class SessionEndHookAndArchiveTests(unittest.TestCase):
         self.assertEqual(len(claimed_store.resolved), 1)
         self.assertEqual(claimed_store.resolved[0][1], ['ev-cjk-1'])
 
+        class StrictSqlStore:
+            """Mirrors Postgres search_gap_job_claim EXCEPT check when spam rows exist."""
+            def __init__(self):
+                self.rows = [
+                    {'event_id': 'ev-ar-1', 'payload': {'term': 'فيديوهات بالذكاء الاصطناعي', 'source': 'chatbot', 'path': '/', 'created_at': '2026-11-30T10:00:00Z'}},
+                    {'event_id': 'ev-cjk-2', 'payload': {'term': '课堂工具', 'source': 'nav_search', 'path': '/', 'created_at': '2026-11-30T10:00:05Z'}},
+                    {'event_id': 'ev-en-2', 'payload': {'term': 'rag coding', 'source': 'nav_search', 'path': '/guides/', 'created_at': '2026-11-30T10:01:00Z'}},
+                ]
+                self.resolved_ids = set()
+                self.claim_calls = 0
+            def pending(self, site):
+                return [r for r in self.rows if r['event_id'] not in self.resolved_ids]
+            def resolve(self, site, ids, receipt):
+                self.resolved_ids.update(ids)
+            def claim_job(self, site, owner, packet_text):
+                self.claim_calls += 1
+                parsed = json.loads(packet_text)
+                cand_eids = {eid for c in parsed.get('candidates', []) for eid in c.get('eventIds', [])}
+                unresolved_eids = {r['event_id'] for r in self.rows if r['event_id'] not in self.resolved_ids}
+                if cand_eids != unresolved_eids:
+                    return {'status': 'refresh'}
+                return {
+                    'status': 'claimed',
+                    'packetText': packet_text,
+                    'packetSha256': hashlib.sha256(packet_text.encode()).hexdigest(),
+                    'checkpoints': [],
+                }
+            def owner_policy(self, site): return True
+            def heartbeat_job(self, site, run, owner): return {'ok': True}
+
+        strict_store = StrictSqlStore()
+        with tempfile.TemporaryDirectory() as td:
+            res2 = worker.intake('layer3labs.io', strict_store, str(Path(td) / 'strict.json'), owner='owner-strict-12345678')
+        self.assertEqual(res2['candidateCount'], 1)
+        self.assertEqual(res2['candidates'][0]['term'], 'rag coding')
+        self.assertEqual(strict_store.resolved_ids, {'ev-ar-1', 'ev-cjk-2'})
+        self.assertEqual(strict_store.claim_calls, 2)
+
     def test_discover_passing_written_prefers_newly_added_sentences_over_existing_intro(self):
         root = Path(self.tmp.name)
         (root / 'reports/content-review-journals').mkdir(parents=True, exist_ok=True)

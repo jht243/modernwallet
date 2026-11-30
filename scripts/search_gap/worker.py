@@ -75,7 +75,7 @@ def intake(site, store, output):
         p = row['payload']
         raw_term = str(p.get('term') or '')
         term = ' '.join(raw_term.lower().split())
-        if re.search(r'[\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af\u0400-\u04ff]', term) and not re.search(r'[a-z]', term):
+        if re.search(r'[\u0400-\u04ff\u0590-\u08ff\u0900-\u0dff\u0e00-\u0eff\u3040-\u30ff\u3400-\u9fff\uac00-\ud7af]', term) and not re.search(r'[a-z]', term):
             spam_ids.append(row['event_id'])
             continue
         kind = 'chat' if p.get('source') == 'chatbot' else 'search'

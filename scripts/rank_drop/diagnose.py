@@ -320,7 +320,13 @@ def diagnose(pk: dict, src: str, rows) -> dict:
         ev["unanswered_share"] = round(share, 2)
         ranking = sum(q["base_impr_d"] for q in live_q if q["class"] == "RANKING_LOSS") / (live_impr or 1.0)
         if share >= 0.6 and ranking >= 0.5 and len(live_q) >= 3:
-            needs.add(5)
+            from revert_page import has_paid_protection
+            paid_guard = has_paid_protection(ROOT, pk.get("path") or ("/" + pk.get("slug", "")), src)
+            if paid_guard:
+                needs.add(4)
+                ev["paid_protection_cap"] = f"capped at L4 additive section ({paid_guard})"
+            else:
+                needs.add(5)
         else:
             needs.add(4)
 
