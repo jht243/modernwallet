@@ -81,7 +81,7 @@ export const SELF_EMPLOYED_ROUNDUPS: RoundupEntry[] = [
           "Bundled filing is only worth paying for if you would have paid to file anyway",
           "Two paid tiers means the cheaper one omits the expense automation many people are buying it for",
         ],
-        pricing: "Free for 30 auto-detected trips a month. Starter $69.99/year ($8.99/month). Professional $99.99/year.",
+        pricing: "Free for 30 auto-detected trips a month. Starter $89.99/year ($10.99/month). Professional $99.99/year.",
       },
       {
         name: "Hurdlr",
@@ -142,7 +142,7 @@ export const SELF_EMPLOYED_ROUNDUPS: RoundupEntry[] = [
       rows: [
         { name: "TripLog", values: ["Unlimited auto-tracking", "$59.99/yr", "Yes", "Expenses, tolls, fuel"] },
         { name: "MileIQ", values: ["40 drives/month", "$11.66–$13.99/mo", "Yes", "Mileage only"] },
-        { name: "Everlance", values: ["30 auto trips/month", "$69.99–$99.99/yr", "Yes", "Expenses, 1099 filing"] },
+        { name: "Everlance", values: ["30 auto trips/month", "$89.99/yr or $10.99/mo (Starter)", "Yes", "Expenses, 1099 filing"] },
         { name: "Hurdlr", values: ["Yes, limited", "Not published", "Yes", "Tax estimates, invoicing"] },
         { name: "QuickBooks Solopreneur", values: ["30-day trial", "$20/mo", "Yes", "Full bookkeeping"] },
         { name: "Stride", values: ["Entirely free", "None", "Yes", "Expenses"] },
