@@ -1,17 +1,4 @@
-{
- "slug": "best-independent-insurance-agencies-in-california",
- "rows": [
-  {
-   "name": "Aims Insurance",
-   "domain": "aims4insurance.com",
-   "url": "https://aims4insurance.com",
-   "values": [
-    "Multiple California offices; also serves AZ, WA, UT, NV, TX, OH",
-    "0F27205",
-    "Auto (incl. SR-22), home, renters, commercial, motorcycle",
-    "Drivers needing SR-22 filings and budget-focused auto shoppers"
-   ]
-  }
- ],
- "cut": []
-}
+{ "slug": "best-independent-insurance-agencies-in-california",
+  "rows": [ { "name": "Sun Pacific Insurance Brokers", "domain": "sunpacins.com", "url": "https://sunpacins.com/",
+    "values": ["Mission Viejo", "Not published", "Auto, home, business and personal/family coverage", "Families, homeowners and business owners comparing several carriers"] } ],
+  "cut": [] }
