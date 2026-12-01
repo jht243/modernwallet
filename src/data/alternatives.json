@@ -6772,5 +6772,407 @@
         "href": "/compare/"
       }
     ]
+  },
+  {
+    "slug": "zelle",
+    "product": "Zelle",
+    "officialUrl": "https://www.zellepay.com/",
+    "title": "Zelle Alternatives 2026 Compared on Instant Transfer Fees",
+    "h1": "Zelle Alternatives 2026 Compared on Instant Transfer Fees",
+    "metaDescription": "Zelle alternatives compared: Venmo, PayPal, Apple Cash, Ally Bank and Cash App fees, with instant cash-out costs modeled on a $200 payment.",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "intro": "Venmo, PayPal, Apple Cash, Cash App and an Automated Clearing House (ACH) bank transfer are five Zelle alternatives for sending money to someone. [Zelle](https://www.zellepay.com/) typically charges no fee to send or receive. Venmo, PayPal and Apple Cash charge 1.75%, 1.75% and 1.7% for an instant transfer out, which is $3.50, $3.50 and $3.40 on a $200 payment.\n\nThe instant fee gap closes when the money can wait. Venmo and Apple Cash move money to a bank for $0 in 1 to 3 business days. PayPal lists no fee for a standard transfer to a linked bank. Our pages on [Venmo alternatives](/alternatives/venmo/), [PayPal alternatives](/alternatives/paypal/) and [Ally Bank alternatives](/alternatives/ally-bank/) compare those products from the other direction.\n\nMoney sent with Zelle typically reaches an enrolled recipient in minutes. Both people need a U.S. bank account. Zelle says a payment cannot be reversed once the recipient is enrolled. In a first-quarter 2026 survey of banks cited by Zelle, 99.40% of linked consumer accounts charged no fee. Our [comparison hub](/compare/) lists related pages.",
+    "tableTitle": "Zelle Alternatives Compared on Published Fees",
+    "tableNote": "Fees and prices from each provider's own website, checked December 1, 2026. Prices are in U.S. dollars.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Zelle",
+        "pricing": "No fee from Zelle to send or receive; 99.40% of linked consumer accounts charge no fee (first-quarter 2026 survey of banks)",
+        "bestFit": "People who want money in a bank account in minutes; both people need U.S. bank accounts",
+        "subject": true
+      },
+      {
+        "product": "Venmo",
+        "pricing": "No fee to send from a Venmo balance, bank or debit card; 3.00% to send with a credit card; standard transfer to a bank $0 in 1 to 3 business days; Instant Transfer 1.75% ($0.25 minimum, $25 maximum)",
+        "bestFit": "Social payments"
+      },
+      {
+        "product": "PayPal",
+        "pricing": "No fee to send from a PayPal balance or bank account; no fee to receive; 2.90% + $0.30 to send with a credit or debit card; standard transfer to a linked bank free; instant transfer 1.75% ($0.25 minimum, $25 maximum)",
+        "bestFit": "People who need a wider checkout network"
+      },
+      {
+        "product": "Apple Cash",
+        "pricing": "No fee to send, receive or request; transfer to a bank account free in 1 to 3 business days; Instant Transfer to a debit card 1.7% ($0.25 minimum, $25 maximum)",
+        "bestFit": "iPhone users; sending capped at $10,000 per message and $10,000 in 7 days"
+      },
+      {
+        "product": "Ally Bank",
+        "pricing": "External ACH transfers to and from other institutions free (standard and expedited both listed as free); $20 per outgoing domestic wire",
+        "bestFit": "Scheduled bank-to-bank transfers"
+      },
+      {
+        "product": "Cash App",
+        "pricing": "Sending money free and no monthly fees (Cash App homepage); instant deposit fee not read from an official page",
+        "bestFit": "App-based payments"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose a Zelle Alternative",
+      "body": "In our internal cost analysis, we modeled one person receiving $200 payments and moving each one out instantly, at 2, 8 and 20 cash-outs a month. The inputs are each provider's published instant transfer fee: 1.75% for Venmo and PayPal, 1.7% for Apple Cash, and $0 for Zelle and an Ally Bank external ACH transfer. Ally Bank lists both standard and expedited external transfers as free, but its page gives no delivery time, so the model compares it on fee only.\n\n- Occasional, 2 instant cash-outs of $200 a month: Zelle $0.00, Venmo $7.00, PayPal $7.00, Apple Cash $6.80, Ally Bank $0.00\n- Regular, 8 instant cash-outs of $200 a month: Zelle $0.00, Venmo $28.00, PayPal $28.00, Apple Cash $27.20, Ally Bank $0.00\n- Heavy, 20 instant cash-outs of $200 a month: Zelle $0.00, Venmo $70.00, PayPal $70.00, Apple Cash $68.00, Ally Bank $0.00\n\nZelle and the Ally Bank external ACH transfer list the lowest modeled total, $0, in all three scenarios. At 20 cash-outs a month, instant fees reach $840 a year on Venmo or PayPal and $816 a year on Apple Cash. Apple Cash's 1.7% rate saves $0.10 per $200 payment against Venmo and PayPal.\n\nBreak-even counterexample: Zelle's fee advantage disappears when the money can wait. Venmo and Apple Cash charge $0 for a standard transfer to a bank, which takes 1 to 3 business days, and PayPal lists no fee for a standard transfer to a linked bank. The instant fee also stops at $25, reached at $1,428.58 on Venmo and PayPal and at $1,470.59 on Apple Cash, so one very large instant cash-out costs $25 on each.\n\nCash App is left out of the model because its instant deposit fee was not read from an official Cash App page. After the math, five checks narrow the list:\n\n- Timing: Zelle money typically reaches an enrolled recipient in minutes, while the free Venmo and Apple Cash transfers take 1 to 3 business days.\n- Funding source: sending with a credit card costs 3.00% on Venmo and 2.90% plus $0.30 on PayPal, while balance or bank funding is free on both.\n- Recipient's account: Zelle needs a U.S. bank account on both sides.\n- Reversal: Zelle says a payment cannot be reversed once the recipient is enrolled.\n- Payment size: Apple Cash caps sending at $10,000 per message and $10,000 in 7 days."
+    },
+    "alternatives": [
+      {
+        "heading": "Venmo Pricing, Plans and Fit",
+        "body": "Venmo charges no fee to send money from a Venmo balance, a linked bank account or a debit card. Sending with a credit card costs 3.00%, which is $6.00 on a $200 payment.\n\nMoving money from Venmo to a bank costs $0 on the standard option, which takes 1 to 3 business days. Instant Transfer costs 1.75% of the amount, with a $0.25 minimum and a $25 maximum. On a $200 payment, that is $3.50.\n\nVenmo fits people who use it for social payments and can wait for the free standard transfer. Against Zelle, Venmo falls short on fast money at no cost. Zelle money typically reaches an enrolled recipient in minutes with no Zelle fee, while Venmo charges 1.75% for the instant option.\n\nIn a worked example, a person who receives eight $200 payments a month and moves each one out instantly pays $28.00 a month on Venmo. That is $336 a year. Choosing the standard transfer for all eight brings the cost to $0."
+      },
+      {
+        "heading": "PayPal Pricing, Plans and Fit",
+        "body": "PayPal charges no fee to send money from a PayPal balance or a bank account, and no fee to receive it. Sending with a credit or debit card costs 2.90% plus $0.30, which is $6.10 on a $200 payment.\n\nA standard transfer from PayPal to a linked bank account is free. An instant transfer costs 1.75%, with a $0.25 minimum and a $25 maximum, so a $200 cash-out costs $3.50, the same as Venmo.\n\nPayPal fits people who need a wider checkout network. Against Zelle, PayPal falls short for people who send with a card. Zelle typically lists no fee to send, while PayPal adds $6.10 to every $200 sent from a credit or debit card. Venmo charges nothing for a debit card send, so PayPal's card fee is the higher of the two for debit card users.\n\nIn a worked example at 20 instant cash-outs of $200 a month, PayPal's instant fees total $70.00 a month. Over a year, that is $840. Zelle's total in the same scenario is $0."
+      },
+      {
+        "heading": "Apple Cash Pricing, Plans and Fit",
+        "body": "Apple Cash charges no fee to send, receive or request money. A transfer from Apple Cash to a bank account is free and takes 1 to 3 business days.\n\nInstant Transfer from Apple Cash goes to a debit card and costs 1.7%, with a $0.25 minimum and a $25 maximum. On a $200 payment, that is $3.40. That is $0.10 less than the $3.50 Venmo and PayPal charge on the same amount.\n\nApple Cash sets sending limits of $10,000 per message and $10,000 in 7 days. One $10,000 payment uses the whole 7-day sending limit.\n\nApple Cash fits iPhone users. The free Apple Cash option takes 1 to 3 business days, and the instant option lands on a debit card for a 1.7% fee.\n\nIn a worked example with two instant transfers of $200 a month, Apple Cash costs $6.80 a month. Over a year, that is $81.60, against $84.00 on Venmo or PayPal and $0 on Zelle."
+      },
+      {
+        "heading": "Ally Bank Pricing, Plans and Fit",
+        "body": "Ally Bank charges nothing for transfers between Ally accounts and accounts at other institutions.\n\nAn outgoing domestic wire from Ally Bank costs $20. On a $200 payment, that wire fee equals 10% of the amount, against $3.50 for a Venmo or PayPal instant transfer. On a $2,000 payment, the Ally Bank wire is still $20, while the Venmo or PayPal instant fee hits its $25 cap.\n\nAlly Bank fits scheduled bank-to-bank transfers. In our model, an Ally Bank external ACH transfer matches Zelle at $0 in every scenario.\n\nAgainst Zelle, Ally Bank publishes no delivery time. Zelle money typically reaches an enrolled recipient in minutes, while Ally Bank's page gives no delivery time for its external transfers."
+      },
+      {
+        "heading": "Cash App Pricing, Plans and Fit",
+        "body": "Cash App's homepage says sending money is free and lists no monthly fees. The Cash App instant deposit fee was not read from an official Cash App page for this comparison, so this page does not quote one.\n\nThat gap keeps Cash App outside the three-scenario model. Without an instant deposit rate read from an official page, the cost of moving $200 out of Cash App instantly cannot be set beside Zelle's $0 or Venmo's $3.50.\n\nCash App fits people who want app-based payments. Against Zelle, the free send matches, and the instant deposit cost stays unknown on this page. For an instant cost that can be modeled today, Venmo, PayPal and Apple Cash each publish a rate, and Zelle typically lists no fee."
+      },
+      {
+        "heading": "Who This Is Not For",
+        "body": "This comparison does not serve people whose recipient has no U.S. bank account. Zelle requires a U.S. bank account on both sides, and every fee on this page is a U.S. dollar price. The [comparison hub](/compare/) lists the other pages we publish.\n\nIt also does not serve people who plan to fund every payment with a credit card and expect no fee. Venmo charges 3.00% and PayPal charges 2.90% plus $0.30 for card-funded sends. Funding from a balance or a bank account is the zero-fee route on both.\n\nPeople looking for a Cash App instant deposit price will not find one here. That fee was not read from an official Cash App page, so the model covers Zelle, Venmo, PayPal, Apple Cash and Ally Bank only."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "body": "Five changes would flip parts of this comparison.\n\n- A Zelle fee from the linked bank: Zelle cites a survey in which 99.40% of linked consumer accounts charged no fee. For the remaining 0.60% of accounts, the Zelle row would carry a bank fee and no longer be $0.\n- A cut to instant transfer fees: if Venmo, PayPal or Apple Cash lowered its 1.75% or 1.7% rate, every scenario total in the model would fall with it.\n- A published Cash App instant deposit fee: once Cash App posts that rate on an official page, Cash App can join the model.\n- Payment size: the instant fee stops at $25, reached at $1,428.58 on Venmo and PayPal and at $1,470.59 on Apple Cash, so the dollar gap to Zelle stops growing above those amounts.\n- Timing: if the recipient can wait 1 to 3 business days, Venmo and Apple Cash cost $0 to cash out, and the case for Zelle rests on speed."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Zelle Is Still the Better Fit",
+      "body": "Zelle is the better fit when a payment has to reach a bank account within minutes at no Zelle fee. In our internal cost analysis, Zelle and the Ally Bank external ACH transfer list the lowest modeled total, $0, in all three scenarios. The instant gap reached $70.00 a month against Venmo and PayPal at 20 cash-outs of $200.\n\nAlly Bank's external ACH transfer also costs $0, and Ally lists its expedited option as free, but its page gives no delivery time, so Zelle is the only $0 option in the model with a published minutes-level delivery.\n\nTwo conditions limit that fit. Both people need U.S. bank accounts, and Zelle says a payment to an enrolled recipient cannot be reversed."
+    },
+    "verdict": "Zelle typically lists no fee, while Venmo and PayPal charge $3.50 and Apple Cash charges $3.40 to move a $200 payment out instantly. Switching fits people who can wait 1 to 3 business days for the free Venmo or Apple Cash transfer, iPhone users who want Apple Cash, and people who need PayPal's wider checkout network. Ally Bank's free external ACH transfer fits scheduled bank-to-bank moves. Count the instant cash-outs in a typical month and multiply by $3.50 per $200 payment for Venmo or PayPal, or $3.40 for Apple Cash.",
+    "faqs": [
+      {
+        "question": "What can I use instead of Zelle to send money?",
+        "answer": "Venmo, PayPal, Apple Cash, Cash App and a bank ACH transfer such as Ally Bank's are five options. Venmo and PayPal charge no fee to send from a balance or bank account, and Apple Cash charges no fee to send. Cash App's homepage says sending is free, and Ally Bank charges nothing for external ACH transfers, which Ally lists as free with no delivery time stated."
+      },
+      {
+        "question": "How much does Venmo charge for an instant transfer?",
+        "answer": "Venmo charges 1.75% for Instant Transfer, with a $0.25 minimum and a $25 maximum. That is $3.50 on a $200 payment. The standard transfer to a bank costs $0 and takes 1 to 3 business days."
+      },
+      {
+        "question": "Can a Zelle payment be reversed?",
+        "answer": "No. Zelle says a payment cannot be reversed once the recipient is enrolled. Both the sender and the recipient also need U.S. bank accounts, so double-check the recipient's details before sending."
+      },
+      {
+        "question": "Does Apple Cash have a sending limit?",
+        "answer": "Yes. Apple Cash limits sending to $10,000 per message and $10,000 in 7 days. Apple Cash charges no fee to send, receive or request money, and an Instant Transfer to a debit card costs 1.7%."
+      },
+      {
+        "question": "What does it cost to send money with a credit card on Venmo or PayPal?",
+        "answer": "Venmo charges 3.00% and PayPal charges 2.90% plus $0.30 to send with a credit card. On a $200 payment, that is $6.00 on Venmo and $6.10 on PayPal. PayPal applies the same 2.90% plus $0.30 to debit card sends, while Venmo charges nothing for debit card sends."
+      }
+    ],
+    "related": [
+      {
+        "label": "Venmo Alternatives",
+        "href": "/alternatives/venmo/"
+      },
+      {
+        "label": "PayPal Alternatives",
+        "href": "/alternatives/paypal/"
+      },
+      {
+        "label": "Ally Bank Alternatives",
+        "href": "/alternatives/ally-bank/"
+      },
+      {
+        "label": "Wise Alternatives",
+        "href": "/alternatives/wise/"
+      },
+      {
+        "label": "All Comparisons",
+        "href": "/compare/"
+      }
+    ]
+  },
+  {
+    "slug": "earnin",
+    "product": "EarnIn",
+    "officialUrl": "https://www.earnin.com/",
+    "title": "EarnIn Alternatives 2026: Advance Fees and Limits Compared",
+    "h1": "EarnIn Alternatives 2026: Advance Fees and Limits Compared",
+    "metaDescription": "EarnIn alternatives compared: Dave, MoneyLion, Albert, Varo and Cash App advance fees, caps and modeled costs for expedited $100 advances.",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "intro": "Dave, MoneyLion, Albert, Varo and Cash App are five [EarnIn](https://www.earnin.com/) alternatives for a paycheck advance. Neither Dave nor MoneyLion beats EarnIn on an expedited $100 advance in our model. EarnIn's expedited transfer starts at $3.99, MoneyLion's Turbo delivery costs $7.50, and Dave costs $10.00 once its $5 fee and up to $5 monthly membership are counted.\n\nEarnIn stayed lowest in all three scenarios at its $3.99 starting price, but Dave and MoneyLion list up to $500 against EarnIn's $200 daily Cash Out cap. Albert, Varo and Cash App appear in the table without a modeled total, because the facts we read do not give each one's fee for an expedited $100 advance.\n\nWe also keep separate pages on [Dave alternatives](/alternatives/dave/) and [Albert alternatives](/alternatives/albert/). Our [comparison hub](/compare/) lists the rest of our head-to-head fee pages.",
+    "tableTitle": "EarnIn vs. Five Alternatives: Advance Fees and Limits",
+    "tableNote": "Fees and prices from each provider's own website, checked December 1, 2026. Prices are in U.S. dollars.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "EarnIn",
+        "pricing": "No mandatory fees or interest on standard transfers (1 to 3 business days; EarnIn's FAQ says 1 to 2); optional tips; expedited transfer starting at $3.99; Early Pay $2.99; Cash Out up to $200 a day and $1,000 a pay period; Live Pay up to $1,500 a pay period",
+        "bestFit": "People who want no required fee and a tip they can set to zero",
+        "subject": true
+      },
+      {
+        "product": "Dave",
+        "pricing": "ExtraCash up to $500; fee equal to the greater of $5 or 5% of the advance; membership up to $5 a month; optional 1.5% fee for external debit card transfers; no interest or late fees",
+        "bestFit": "People who want smaller advances with a published monthly fee"
+      },
+      {
+        "product": "MoneyLion",
+        "pricing": "Instacash up to $500, or up to $1,000 with qualifying direct deposit; standard delivery $0; Turbo delivery 7.5% of the advance, capped at $14.99 (9% to an external debit card); no monthly fee, no interest",
+        "bestFit": "People who want free standard delivery and higher limits"
+      },
+      {
+        "product": "Albert",
+        "pricing": "Instant Advance $25 to $1,000, subject to eligibility; no subscription required; no late fees or interest; subscription plans $19.99 to $39.99 a month for other features; delivery fee not read from Albert's page",
+        "bestFit": "People who want budgeting tools"
+      },
+      {
+        "product": "Varo",
+        "pricing": "Cash Advance initial limits $20 to $250, up to $1,000 over time; flat fee from $1.60 by amount (Varo's own notes give a ceiling of $100 in one place and $120 in another); no interest",
+        "bestFit": "Varo banking customers"
+      },
+      {
+        "product": "Cash App",
+        "pricing": "Borrow up to $500 with no credit check; no monthly fees (homepage); borrow fee not read from an official Cash App page",
+        "bestFit": "Cash App users"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose an EarnIn Alternative",
+      "body": "In our internal cost analysis, we modeled one person taking one, two or four expedited $100 advances a month. EarnIn is set at its $3.99 starting expedited fee with no tip, since EarnIn tips are optional. Dave carries a $5 fee per advance plus its $5 maximum monthly membership, and MoneyLion carries its 7.5% Turbo fee.\n\n- Light, 1 advance a month: EarnIn $3.99, MoneyLion $7.50, Dave $10.00 ($47.88, $90.00 and $120.00 a year).\n- Moderate, 2 advances a month: EarnIn $7.98, MoneyLion $15.00, Dave $15.00 ($95.76, $180.00 and $180.00 a year).\n- Frequent, 4 advances a month: EarnIn $15.96, Dave $25.00, MoneyLion $30.00 ($191.52, $300.00 and $360.00 a year).\n\nEarnIn has the lowest modeled total in every scenario, and the gap widens with use. At four advances, EarnIn costs $9.04 less a month than Dave and $14.04 less than MoneyLion.\n\nBreak-even counterexample: EarnIn's $3.99 is a starting price, so EarnIn beats MoneyLion on one advance only while its expedited fee stays below $7.50, and beats Dave over four advances only while its fee stays below $6.25. With standard delivery, EarnIn and MoneyLion tie at $0, because both list $0 for standard delivery while Dave charges its $5 minimum fee plus the membership either way.\n\nLimits can flip the pick too. EarnIn's Cash Out stops at $200 a day, so a person who needs $400 in one day cannot get it from EarnIn, while Dave and MoneyLion list up to $500.\n\nBeyond the model, four published terms separate these apps:\n\n- Delivery price: EarnIn and MoneyLion list $0 for standard delivery. Expedited delivery starts at $3.99 at EarnIn and costs 7.5% of the advance at MoneyLion.\n- Daily and per-period caps: EarnIn's Cash Out allows $200 a day and $1,000 a pay period. Dave and MoneyLion list up to $500, and MoneyLion reaches $1,000 with qualifying direct deposit.\n- Monthly charges: Dave's membership runs up to $5 a month, and Albert's optional subscriptions run $19.99 to $39.99 a month. MoneyLion lists no monthly fee, and EarnIn lists no mandatory fees on standard transfers.\n- External debit card fees: Dave lists an optional 1.5% fee, and MoneyLion's Turbo rate rises to 9%. On a $100 advance, that adds $1.50 at Dave and costs $9.00 at MoneyLion."
+    },
+    "alternatives": [
+      {
+        "heading": "Dave Pricing, Plans and Fit",
+        "body": "Dave's ExtraCash advance goes up to $500 with no interest or late fees. Dave lists the fee as an overdraft fee equal to the greater of $5 or 5% of the advance, plus a monthly membership fee of up to $5. Moving the money to an external debit card adds an optional 1.5% fee.\n\nThe 5% rate takes over above $100, because 5% of $100 is exactly $5. A $200 advance carries a $10 fee and a $500 advance carries $25, so a $500 month with the full membership costs $30 in Dave fees. Sending that $500 to an external debit card adds 1.5%, or $7.50.\n\nDave fits people who want smaller advances with a published monthly fee, or a single amount above EarnIn's $200 daily Cash Out cap. Dave cost more than EarnIn in every scenario we modeled, from $10.00 against $3.99 at one advance to $25.00 against $15.96 at four. The $5 minimum fee and the membership apply even when delivery is not expedited, so waiting for standard delivery does not lower Dave's cost the way it does at EarnIn."
+      },
+      {
+        "heading": "MoneyLion Pricing, Plans and Fit",
+        "body": "MoneyLion's Instacash advance goes up to $500, or up to $1,000 with qualifying direct deposit, with no monthly fee and no interest. Standard delivery costs $0. Turbo delivery costs 7.5% of the advance, capped at $14.99, and 9% when the money goes to an external debit card.\n\nThe $14.99 cap lowers the Turbo cost on larger advances. A $100 Turbo advance costs $7.50, but a $200 Turbo advance hits the cap because 7.5% of $200 is $15.00. On a $500 advance, Turbo costs $14.99, against $25 in Dave's fee before its membership.\n\nMoneyLion fits people who want free standard delivery and higher limits. On a single $100 advance, MoneyLion's Turbo fee is $3.51 more than EarnIn's $3.99 starting price, and at four advances a month the gap reaches $14.04. MoneyLion's $500 limit exceeds EarnIn's $200 daily Cash Out cap, and its $1,000 ceiling with qualifying direct deposit equals EarnIn's $1,000 per pay period."
+      },
+      {
+        "heading": "Albert Pricing, Plans and Fit",
+        "body": "Albert's Instant Advance ranges from $25 to $1,000, subject to eligibility, with no late fees or interest. Albert lists no subscription as required for the advance, and its subscription plans cost $19.99 to $39.99 a month for other features. Albert's delivery fee was not read from Albert's official page, so Albert is not in our cost model.\n\nAlbert fits people who want budgeting tools alongside an advance. Albert's $1,000 top amount is five times EarnIn's $200 daily Cash Out cap and equal to EarnIn's $1,000 per pay period.\n\nThe tradeoff against EarnIn is fee visibility. EarnIn publishes a $3.99 expedited starting price and $0 standard transfers, while Albert's delivery fee is missing from the facts we read. Albert's lowest subscription, at $19.99 a month, is $4.03 more than EarnIn's modeled four-advance month of $15.96, although that subscription is not required for the advance."
+      },
+      {
+        "heading": "Varo Pricing, Plans and Fit",
+        "body": "Varo's Cash Advance starts with limits of $20 to $250 and can grow to $1,000 over time. Varo charges a flat fee starting at $1.60 depending on the amount, with no interest; its own notes give a ceiling of $100 in one place and $120 in another. The facts we read give that range without the fee for a $100 advance, so Varo is not in our cost model.\n\nVaro fits Varo banking customers. Varo's starting limit is $20 to $250, against EarnIn's $200 daily Cash Out cap, and EarnIn's Cash Out allows up to $1,000 a pay period.\n\nVaro's lowest listed fee, $1.60, is $2.39 below EarnIn's $3.99 expedited starting price. The published range does not say which advance amount carries the $1.60 fee, so the two prices cannot be matched advance for advance."
+      },
+      {
+        "heading": "Cash App Pricing, Plans and Fit",
+        "body": "Cash App's Borrow feature lists up to $500 with no credit check, and Cash App's homepage lists no monthly fees. The borrow fee was not read from an official Cash App page, so Cash App is not in our cost model.\n\nCash App fits Cash App users. Cash App's $500 figure is $300 above EarnIn's $200 daily Cash Out cap and half of EarnIn's $1,000 per pay period. Without a published borrow fee in our facts, Cash App's cost cannot be set against EarnIn's $3.99 expedited starting price or its $0 standard transfers."
+      },
+      {
+        "heading": "Who This Is Not For",
+        "body": "People who need more than $1,000 in a single pay period are outside most of these limits. Only EarnIn's Live Pay lists more, at up to $1,500 a pay period.\n\nPeople looking for a recommendation on whether to take a cash advance at all will not find one. We list published fees and caps for short-term advance products and give no advice on borrowing."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "body": "Five published changes would change which app costs least for an expedited $100 advance:\n\n- EarnIn's expedited fee: above $7.50, MoneyLion's Turbo wins the one-advance scenario. At four advances, any EarnIn fee above $6.25 per advance puts EarnIn's total above Dave's $25.00.\n- Tips: our model sets EarnIn tips at zero. A tip above $3.51 on one $100 advance lifts EarnIn past MoneyLion's $7.50.\n- Dave's membership: without the $5 membership, Dave's one-advance month would cost $5.00, which is still $1.01 above EarnIn's $3.99.\n- Missing fees: a published Albert delivery fee, Cash App borrow fee or Varo fee for a $100 advance below $3.99 would put that app ahead of EarnIn in the light scenario.\n- Caps: a higher EarnIn daily Cash Out limit would remove the $400-in-one-day case where Dave and MoneyLion come out ahead."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When EarnIn Is Still the Better Fit",
+      "body": "EarnIn had the lowest modeled cost in all three scenarios at its $3.99 starting price, from $3.99 for one expedited $100 advance a month to $15.96 for four. EarnIn lists no mandatory fees or interest on standard transfers, which EarnIn lists as 1 to 3 business days (1 to 2 in its FAQ), and tips are optional.\n\nEarnIn also lists Early Pay at $2.99 and Live Pay at up to $1,500 a pay period, the highest limit in the facts we read. EarnIn fits people who want no required fee and a tip they can set to zero, with Cash Out advances that stay within $200 a day and $1,000 a pay period.\n\nTwo conditions reverse that order. Dave and MoneyLion both list up to $500, which covers a need above EarnIn's $200 daily cap, and a tip above $3.51 on a $100 advance puts EarnIn above MoneyLion's $7.50 Turbo fee."
+    },
+    "verdict": "Based on our internal cost modeling, EarnIn is the lowest-cost option among the three apps we priced for expedited $100 advances at its $3.99 starting price, from $3.99 for one a month to $15.96 for four. An alternative fits people who need more than EarnIn's $200 daily Cash Out cap, since Dave and MoneyLion list up to $500, or who would tip more than $3.51 on a $100 advance. EarnIn fits small advances where its $0 standard transfer or $3.99 starting fee applies. Write down the amount and delivery speed needed, then match them against the fees and caps in the EarnIn alternatives table above.",
+    "faqs": [
+      {
+        "question": "What can I use instead of EarnIn for a paycheck advance?",
+        "answer": "Dave, MoneyLion, Albert, Varo and Cash App all list cash advances. Dave and Cash App list up to $500, and MoneyLion lists up to $500, or $1,000 with qualifying direct deposit. Albert lists $25 to $1,000, and Varo starts at $20 to $250 and can reach $1,000 over time.\n\nIn our model, neither Dave nor MoneyLion beat EarnIn's $3.99 starting fee on an expedited $100 advance."
+      },
+      {
+        "question": "Is EarnIn cheaper than Dave for a cash advance?",
+        "answer": "EarnIn cost less than Dave in all three scenarios in our internal cost analysis. One expedited $100 advance a month costs $3.99 at EarnIn's starting price and $10.00 at Dave, counting Dave's $5 fee and $5 maximum membership. At four advances a month, the totals are $15.96 and $25.00."
+      },
+      {
+        "question": "How much does MoneyLion charge for Turbo delivery?",
+        "answer": "MoneyLion charges 7.5% of the advance for Turbo delivery, capped at $14.99. That is $7.50 on a $100 advance, and the rate is 9% when the money goes to an external debit card. Standard delivery costs $0."
+      },
+      {
+        "question": "Does EarnIn charge a fee for a cash advance?",
+        "answer": "EarnIn lists no mandatory fees or interest on standard transfers, which EarnIn lists as 1 to 3 business days (1 to 2 in its FAQ). Tips are optional and can be set to zero. Expedited transfers start at $3.99, and Early Pay costs $2.99."
+      },
+      {
+        "question": "Which EarnIn alternative has the highest advance limit?",
+        "answer": "Albert, MoneyLion and Varo each list up to $1,000, under different conditions. Albert lists $25 to $1,000 subject to eligibility, MoneyLion reaches $1,000 with qualifying direct deposit, and Varo reaches $1,000 over time from an initial $20 to $250. EarnIn's own Live Pay lists up to $1,500 a pay period, the highest figure in the facts we read."
+      }
+    ],
+    "related": [
+      {
+        "label": "Dave Alternatives",
+        "href": "/alternatives/dave/"
+      },
+      {
+        "label": "Albert Alternatives",
+        "href": "/alternatives/albert/"
+      },
+      {
+        "label": "Current Alternatives",
+        "href": "/alternatives/current/"
+      },
+      {
+        "label": "PayPal Alternatives",
+        "href": "/alternatives/paypal/"
+      },
+      {
+        "label": "All Comparisons",
+        "href": "/compare/"
+      }
+    ]
+  },
+  {
+    "slug": "interactive-brokers",
+    "product": "Interactive Brokers",
+    "officialUrl": "https://www.interactivebrokers.com/",
+    "title": "Interactive Brokers Alternatives 2026: Fees Compared",
+    "h1": "Interactive Brokers Alternatives 2026: Fees Compared",
+    "metaDescription": "Compare Interactive Brokers alternatives including Charles Schwab, Fidelity, Webull, Firstrade, and tastytrade on published trading commissions.",
+    "published": "2026-12-01",
+    "updated": "2026-12-01",
+    "intro": "Charles Schwab, Fidelity, Webull, Firstrade, and tastytrade are five Interactive Brokers alternatives for trading accounts. [Interactive Brokers](https://www.interactivebrokers.com/) lists $0.00 for online United States (U.S.) stocks and exchange-traded funds (ETFs) on IBKR Lite, but charges $0.65 per options contract on IBKR Pro Fixed, while Webull and Firstrade list $0.00 contract fees on options trades.\n\nAt The Modern Wallet, we evaluate self-directed trading costs strictly from published pricing schedules. For people comparing [Webull alternatives](/alternatives/webull/), [Charles Schwab alternatives](/alternatives/charles-schwab/), or [Fidelity alternatives](/alternatives/fidelity/), published commission schedules determine whether an alternative costs more or less per trade than Interactive Brokers.\n\nCommission structures diverge sharply depending on whether an order contains equities or derivatives. While Interactive Brokers offers zero-commission equity trading exclusively on IBKR Lite for U.S. residents, its IBKR Pro Fixed plan imposes share-based equity commissions alongside contract fees on options. Comparing fee schedules across self-directed brokerages allows traders to evaluate baseline costs before placing orders.",
+    "tableTitle": "Interactive Brokers and Published Alternative Fee Schedules",
+    "tableNote": "Fees and prices from each provider's own website, checked December 1, 2026. Prices are in U.S. dollars.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Interactive Brokers",
+        "pricing": "IBKR Lite: $0.00 for U.S. stocks and ETFs. IBKR Pro Fixed: $0.005 per share (minimum $1.00, maximum 1% of trade value); options $0.65 per contract. IBKR Pro Tiered: $0.0005 to $0.0035 per share (minimum $0.35 per order); options $0.15 to $0.65 per contract plus exchange, clearing, and regulatory fees.",
+        "bestFit": "people who trade options",
+        "subject": true
+      },
+      {
+        "product": "Charles Schwab",
+        "pricing": "$0.00 online stock and ETF commissions; $0.65 per options contract; $0.00 brokerage account opening fee and minimum.",
+        "bestFit": "one-account investors"
+      },
+      {
+        "product": "Webull",
+        "pricing": "$0.00 commissions on U.S.-listed stocks, ETFs, and options; $0.50 per contract fee on certain index options; $75.00 per outgoing stock transfer; no deposit minimums.",
+        "bestFit": "options traders who want no contract fee"
+      },
+      {
+        "product": "Firstrade",
+        "pricing": "$0.00 commission and $0.00 options contract fees; no minimums, no inactivity fees.",
+        "bestFit": "low-fee options trading"
+      },
+      {
+        "product": "Fidelity",
+        "pricing": "$0.00 online U.S. stock and ETF commissions; $0.65 per options contract online, with a $0.00 contract fee on buy-to-close orders of $0.65 or less; residual balance maintenance fee up to $5.00 a quarter below $100.00.",
+        "bestFit": "long-term accounts at one firm"
+      },
+      {
+        "product": "tastytrade",
+        "pricing": "$0.00 stocks and ETFs; stock and ETF options $1.00 per contract to open ($10.00 maximum per leg) and $0.00 to close; futures from $0.75 per contract.",
+        "bestFit": "options traders using capped commissions"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose an Interactive Brokers Alternative",
+      "body": "In our internal cost analysis, we modeled three monthly trading scenarios focusing on equity options volume. We compared Interactive Brokers on IBKR Pro Fixed at $0.65 per contract against Charles Schwab at $0.65 per contract, Webull at $0.00 per contract, and Firstrade at $0.00 per contract. Contracts are counted once, on opening, and per-order options minimums are not modeled. Fidelity lists the same $0.65 per options contract as Charles Schwab, so its totals match Schwab's. All modeled platforms charge $0.00 in monthly base fees and $0.00 per user.\n\n- Occasional trading (10 options contracts a month): Interactive Brokers costs $6.50 a month ($78.00 a year); Charles Schwab costs $6.50 a month ($78.00 a year); Webull and Firstrade tie at $0.00 a month ($0.00 a year).\n- Active trading (100 options contracts a month): Interactive Brokers costs $65.00 a month ($780.00 a year); Charles Schwab costs $65.00 a month ($780.00 a year); Webull and Firstrade tie at $0.00 a month ($0.00 a year).\n- Heavy trading (1,000 options contracts a month): Interactive Brokers costs $650.00 a month ($7,800.00 a year); Charles Schwab costs $650.00 a month ($7,800.00 a year); Webull and Firstrade tie at $0.00 a month ($0.00 a year).\n\nThese scenario totals show that Webull and Firstrade eliminate contract commission expenses entirely for U.S.-listed equity options, producing $65.00 in monthly savings over Interactive Brokers and Charles Schwab at 100 contracts, and $650.00 in monthly savings at 1,000 contracts.\n\nBreak-even counterexample: IBKR Pro Fixed charges $0.005 a share with a $1.00 minimum per order, so a 100-share stock order costs $1.00 and a 1,000-share stock order costs $5.00. In contrast, Charles Schwab, Fidelity, Webull, and Firstrade list $0.00 online stock commissions. The pricing gap between Interactive Brokers and per-contract brokers reverses only on volume: IBKR Pro Tiered lists $0.15 to $0.65 per options contract as monthly volume rises, but the pricing page read does not publish the exact volume breakpoints, so the lower rate cannot be assumed. In addition, exchange, clearing, and regulatory fees apply on IBKR Pro Tiered and are not included in the baseline commission rate.\n\nPeople who place mostly stock orders see $0.00 online commissions at Charles Schwab, Fidelity, Webull, Firstrade, tastytrade and IBKR Lite, while people who place options contracts see the per-contract rates above. Webull lists $0.50 on certain index options, and IBKR Pro Fixed lists a $1.00 minimum per stock order."
+    },
+    "alternatives": [
+      {
+        "heading": "Charles Schwab Pricing, Plans and Fit",
+        "body": "Charles Schwab provides self-directed online equity and options accounts with a $0 brokerage account opening fee and no minimum. Online U.S. stock and ETF trades incur a $0.00 commission, while options transactions are billed at $0.65 per contract. Charles Schwab lists no trade minimums and no account opening fees.\n\nCharles Schwab fits one-account investors. Charles Schwab lists $0.65 per contract, the same as IBKR Pro Fixed, while IBKR Pro Tiered lists $0.15 to $0.65 per contract as volume rises.\n\nWorked cost example: An investor trading 100 options contracts a month pays $65.00 at Charles Schwab, matching the $65.00 fee on Interactive Brokers IBKR Pro Fixed. On a 1,000-contract monthly volume, Charles Schwab costs $650.00, which equals IBKR Pro Fixed but exceeds IBKR Pro Tiered if volume qualifies for rates below $0.65."
+      },
+      {
+        "heading": "Webull Pricing, Plans and Fit",
+        "body": "Webull is a self-directed brokerage platform listing $0.00 commissions on U.S.-listed stocks, ETFs, and options contracts. Webull publishes no deposit minimums. An outgoing stock transfer incurs a published fee of $75.00 per transfer, and certain index options carry a $0.50 per contract fee.\n\nWebull fits options traders who want no contract fee on standard U.S.-listed equity options. Where Webull falls short versus Interactive Brokers is specific transfer charges: Webull charges $0.50 per contract on certain index options, and its $75.00 outgoing stock transfer fee applies to full or partial asset transfers out of Webull.\n\nWorked cost example: A trader executing 100 U.S. equity options contracts a month pays $0.00 on Webull, saving $65.00 each month compared to the $65.00 charged by Interactive Brokers IBKR Pro Fixed. At 1,000 contracts a month, Webull costs $0.00 in contract commissions, compared to $650.00 on Interactive Brokers IBKR Pro Fixed."
+      },
+      {
+        "heading": "Firstrade Pricing, Plans and Fit",
+        "body": "Firstrade offers self-directed trading accounts with $0.00 stock commissions, $0.00 ETF commissions, and $0.00 options contract fees. Firstrade publishes no account minimums and no inactivity fees for retail accounts.\n\nFirstrade fits low-fee options trading for individuals prioritizing zero baseline transaction expenses across both equities and options. Firstrade lists a single $0.00 options contract fee, while Interactive Brokers lists separate Pro Fixed and Pro Tiered fee schedules.\n\nWorked cost example: Placing 10 options contracts a month on Firstrade incurs $0.00 in commissions, compared to $6.50 on Interactive Brokers IBKR Pro Fixed. Placing 1,000 options contracts a month incurs $0.00 on Firstrade, compared to $650.00 on Interactive Brokers IBKR Pro Fixed."
+      },
+      {
+        "heading": "Fidelity Pricing, Plans and Fit",
+        "body": "Fidelity provides self-directed online accounts featuring $0.00 commissions on online U.S. stock and ETF trades and $0.65 per options contract online. Fidelity lists a $0.00 contract fee on buy-to-close orders priced at $0.65 or less. Accounts with residual balances under $100.00 may be subject to a maintenance fee of up to $5.00 per calendar quarter.\n\nFidelity fits long-term accounts at one firm. Its $0.65 per options contract equals IBKR Pro Fixed and Charles Schwab, so at 100 contracts a month Fidelity costs $65.00, the same as IBKR Pro Fixed, while IBKR Pro Tiered lists $0.15 to $0.65.\n\nWorked cost example: For equity trades, an order of 1,000 shares of a U.S. stock costs $0.00 in online commissions at Fidelity. The same 1,000-share equity order on Interactive Brokers IBKR Pro Fixed costs $5.00 ($0.005 per share), a $5.00 commission difference per trade."
+      },
+      {
+        "heading": "tastytrade Pricing, Plans and Fit",
+        "body": "tastytrade operates a derivatives-focused brokerage charging $0.00 on stocks and ETFs. For stock and ETF options, tastytrade charges $1.00 per contract to open, capped at a maximum of $10.00 per leg, and $0.00 to close. Futures contracts start at $0.75 per contract.\n\ntastytrade fits options traders using capped commissions who place large contract quantities per leg. Opening one contract costs $1.00 at tastytrade against $0.65 on Interactive Brokers IBKR Pro Fixed, but closing costs $0.00 at tastytrade against $0.65 at IBKR, so a one-contract round trip costs $1.00 at tastytrade and $1.30 at IBKR Pro Fixed.\n\nWorked cost example: Opening 15 contracts costs $10.00 at tastytrade ($10.00 cap) and $9.75 on IBKR Pro Fixed ($0.65 times 15). At 16 contracts per leg, opening costs $10.00 at tastytrade and $10.40 on IBKR Pro Fixed. Counting both opening and closing, 10 contracts cost $10.00 at tastytrade and $13.00 on IBKR Pro Fixed."
+      },
+      {
+        "heading": "Who This Is Not For",
+        "body": "This commission comparison is not for investors seeking personalized financial planning or individual portfolio advice. It does not evaluate stock-only investors who pay $0.00 commissions across standard domestic brokerages. It also excludes individuals comparing margin interest rates, cash yield rates on uninvested balances, or complex bond and futures fee structures. Traders who require detailed execution speed metrics or proprietary charting software analysis should consult dedicated brokerage guides such as [Charles Schwab alternatives](/alternatives/charles-schwab/) or [Fidelity alternatives](/alternatives/fidelity/)."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "body": "Four concrete pricing shifts would alter our comparative findings:\n\n- Webull or Firstrade adding a mandatory per-contract commission fee on standard U.S.-listed equity options.\n- Charles Schwab raising or lowering its published $0.65 per-contract options fee.\n- Interactive Brokers publishing exact monthly volume thresholds and clearing fee schedules for its IBKR Pro Tiered options pricing.\n- Fidelity changing its published $0.65 per-contract options fee."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Interactive Brokers Is Still the Better Fit",
+      "body": "Interactive Brokers fits people who trade options at volume. IBKR Lite lists $0 for US stocks and ETFs for US residents with no minimums per order and no inactivity fees. IBKR Pro Tiered lists $0.15 to $0.65 per options contract as monthly volume rises, though the page read does not publish volume breakpoints. Exchange, clearing, and regulatory fees apply on IBKR Pro Tiered."
+    },
+    "verdict": "Webull and Firstrade list $0.00 per-contract fees, saving $65.00 a month on 100 contracts compared to Interactive Brokers IBKR Pro Fixed. Interactive Brokers fits people who place options contracts at volume and qualify for IBKR Pro Tiered rates down to $0.15 per contract. People who place only stock orders see $0.00 online commissions at most listed brokers, so the commission gap shows up mainly in options volume.",
+    "faqs": [
+      {
+        "question": "What can I use instead of Interactive Brokers to trade options?",
+        "answer": "You can use Charles Schwab, Webull, Firstrade, or tastytrade. Webull and Firstrade charge $0.00 per options contract, Charles Schwab charges $0.65 per contract, and tastytrade charges $1.00 per contract to open capped at $10.00 per leg and $0.00 to close."
+      },
+      {
+        "question": "Does Interactive Brokers charge fees for stock trades?",
+        "answer": "Interactive Brokers offers $0.00 commissions for U.S. stocks and ETFs on IBKR Lite for U.S. residents. On IBKR Pro Fixed, stock trades cost $0.005 per share with a $1.00 minimum and a 1% trade value maximum. On IBKR Pro Tiered, rates range from $0.0005 to $0.0035 per share with a $0.35 order minimum."
+      },
+      {
+        "question": "Which Interactive Brokers alternative has no options contract fees?",
+        "answer": "Webull and Firstrade both list $0.00 commissions and $0.00 per-contract fees on standard U.S.-listed equity options trades. Note that Webull charges a $0.50 per contract fee on certain index options."
+      },
+      {
+        "question": "How do tastytrade options fees compare to Interactive Brokers?",
+        "answer": "tastytrade charges $1.00 per contract to open with a $10.00 cap per leg and $0.00 to close, whereas Interactive Brokers IBKR Pro Fixed charges $0.65 per contract each way. To open, a leg of 16 or more contracts costs less at tastytrade ($10.00 against $10.40). Counting open and close, tastytrade costs $1.00 per contract against $1.30 at IBKR Pro Fixed."
+      },
+      {
+        "question": "Does Charles Schwab have account minimums compared to Interactive Brokers?",
+        "answer": "Charles Schwab publishes a $0.00 account opening fee and $0.00 minimum deposit for online brokerage accounts. Interactive Brokers also lists no minimums and no inactivity fees on IBKR Lite."
+      }
+    ],
+    "related": [
+      {
+        "label": "Webull Alternatives",
+        "href": "/alternatives/webull/"
+      },
+      {
+        "label": "Charles Schwab Alternatives",
+        "href": "/alternatives/charles-schwab/"
+      },
+      {
+        "label": "Fidelity Alternatives",
+        "href": "/alternatives/fidelity/"
+      },
+      {
+        "label": "Robinhood Alternatives",
+        "href": "/alternatives/robinhood/"
+      },
+      {
+        "label": "Brokerage Comparisons",
+        "href": "/compare/"
+      }
+    ]
   }
 ]

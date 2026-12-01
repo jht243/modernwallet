@@ -1,0 +1,34 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "PASS",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Ally Bank's transfer runs on standard timing / the Ally Bank external transfer moves at standard speed",
+   "problem": "Ally's transfers page gives no timing; it says standard and expedited transfers are both free, so the 'standard timing' claim is unsourced and the page leaves out the free expedited option.",
+   "fix": "Drop the timing claim or say 'Ally lists both standard and expedited external transfers as free'; keep the Zelle speed comparison to Zelle's own 'within minutes' wording.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F2",
+   "quote": "Zelle lists no fee to send or receive",
+   "problem": "Zelle's FAQ says 'Typically, there are no fees' and tells users to confirm with their bank. The unqualified wording in the intro, verdict and finding is slightly stronger than the source (the 99.40% survey caveat appears only elsewhere).",
+   "fix": "Use 'Zelle typically charges no fee; 99.40% of linked consumer accounts charge none' in the intro and verdict.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F3",
+   "quote": "Every head-to-head page we publish is listed on the comparison hub",
+   "problem": "Unverifiable site-wide claim.",
+   "fix": "Say 'Our comparison hub lists related pages'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F4",
+   "quote": "Publisher's Take (reviewer-notes.ts)",
+   "problem": "Conditional and non-directive; no advice issue. Does not name a post-month-1 friction beyond fee repetition (fine).",
+   "fix": "None required.",
+   "hard_blocker": false
+  }
+ ]
+}

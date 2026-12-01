@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-01T16:44:30Z",
+  "route": "/alternatives/earnin/",
+  "subject": "EarnIn",
+  "officialUrl": "https://www.earnin.com/",
+  "vendors": [
+    {
+      "name": "EarnIn",
+      "planName": "Cash Out expedited delivery",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 3.99,
+      "bestFit": "people who want no required fee and a tip they can set to zero",
+      "notes": "No mandatory fees or interest on standard transfers (1 to 3 business days); optional tips; expedited transfer starting at $3.99; Early Pay $2.99; Cash Out up to $200 a day and $1,000 a pay period; Live Pay up to $1,500 a pay period",
+      "limits": "",
+      "sourceUrl": "https://www.earnin.com/",
+      "modeled": true
+    },
+    {
+      "name": "Dave",
+      "planName": "ExtraCash",
+      "baseMonthlyUsd": 5,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 5,
+      "bestFit": "smaller advances with a published monthly fee",
+      "notes": "Up to $500; overdraft fee equal to the greater of $5 or 5%; up to $5 monthly membership fee; optional 1.5% fee for external debit card transfers; no interest or late fees",
+      "limits": "",
+      "sourceUrl": "https://dave.com/",
+      "modeled": true
+    },
+    {
+      "name": "MoneyLion",
+      "planName": "Instacash Turbo delivery",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 7.5,
+      "bestFit": "people who want free standard delivery and higher limits",
+      "notes": "Up to $500, up to $1,000 with qualifying direct deposit; standard delivery $0; Turbo delivery 7.5% of the advance capped at $14.99 (9% to an external debit card); no monthly fee, no interest",
+      "limits": "",
+      "sourceUrl": "https://www.moneylion.com/instacash/",
+      "modeled": true
+    },
+    {
+      "name": "Albert",
+      "planName": "Instant Advance",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want budgeting tools",
+      "notes": "$25 to $1,000, subject to eligibility; no subscription required; no late fees or interest; subscription plans $19.99 to $39.99 a month for other features; delivery fee not read from the page",
+      "limits": "",
+      "sourceUrl": "https://albert.com/",
+      "modeled": false
+    },
+    {
+      "name": "Varo",
+      "planName": "Cash Advance",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "Varo banking customers",
+      "notes": "Initial limits $20 to $250, up to $1,000 over time; flat fee from $1.60 to $100 by amount; no interest",
+      "limits": "",
+      "sourceUrl": "https://www.varomoney.com/",
+      "modeled": false
+    },
+    {
+      "name": "Cash App",
+      "planName": "Borrow",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "Cash App users",
+      "notes": "Borrow up to $500 with no credit check; no monthly fees (homepage); borrow fee not read from an official page",
+      "limits": "",
+      "sourceUrl": "https://cash.app/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Light: 1 expedited $100 advance a month",
+      "seats": 1,
+      "monthlyVolume": 1
+    },
+    {
+      "name": "Moderate: 2 expedited $100 advances a month",
+      "seats": 1,
+      "monthlyVolume": 2
+    },
+    {
+      "name": "Frequent: 4 expedited $100 advances a month",
+      "seats": 1,
+      "monthlyVolume": 4
+    }
+  ]
+}

@@ -155,6 +155,22 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "November 30, 2026",
     note: "The pink CMS letter arriving in December isn't the one that explains how to send documents, so don't treat it as your to-do list. If you're a green card holder or COFA resident, the Social Security or RRB letter tells you how to send proof before February 1, 2027.",
   },
+  "/alternatives/zelle/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 1, 2026",
+    note: "The fee on one instant cash-out is easy to ignore, but it repeats every time money lands in Venmo or PayPal and it adds up by year end. People paid by senders who can wait 1 to 3 business days can use the free standard transfer and skip paying for speed.",
+  },
+  "/alternatives/earnin/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 1, 2026",
+    note: "EarnIn's $3.99 is a starting price, so a second expedited advance may carry a different fee than the first. At that $3.99 floor, a tip above $3.51 on a $100 advance would put EarnIn above MoneyLion's $7.50 Turbo fee, though MoneyLion lists optional tips too.",
+  },
+  "/alternatives/interactive-brokers/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 1, 2026",
+    note: "Moving a brokerage account out can cost a flat fee, such as the $75.00 per outgoing stock transfer Webull lists, which a $0.00 commission headline does not show. People who place only a few stock orders a month pay little under any listed schedule, so the commission gap between these brokers shows up mainly in options volume.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

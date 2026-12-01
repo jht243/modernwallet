@@ -1,0 +1,142 @@
+[
+ {
+  "vendor": "Zelle",
+  "product": "Zelle",
+  "officialUrl": "https://www.zellepay.com/",
+  "targetQuery": "zelle alternatives",
+  "demand": {
+   "volume": 320,
+   "kd": "23",
+   "source": "semrush"
+  },
+  "category": "payments",
+  "priority": 1,
+  "source": "discovery 2026-12-01"
+ },
+ {
+  "vendor": "EarnIn",
+  "product": "EarnIn",
+  "officialUrl": "https://www.earnin.com/",
+  "targetQuery": "earnin alternatives",
+  "demand": {
+   "volume": 110,
+   "kd": "33",
+   "source": "semrush"
+  },
+  "category": "cash advance",
+  "priority": 2,
+  "source": "discovery 2026-12-01"
+ },
+ {
+  "vendor": "Interactive Brokers",
+  "product": "Interactive Brokers",
+  "officialUrl": "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
+  "targetQuery": "interactive brokers alternatives",
+  "demand": {
+   "volume": 70,
+   "kd": "22",
+   "source": "semrush"
+  },
+  "category": "investing",
+  "priority": 3,
+  "source": "discovery 2026-12-01"
+ },
+ {
+  "vendor": "Paychex",
+  "product": "Paychex",
+  "officialUrl": "https://www.paychex.com/",
+  "targetQuery": "paychex alternatives",
+  "demand": {
+   "volume": 110,
+   "kd": "13",
+   "source": "semrush"
+  },
+  "category": "small-business",
+  "priority": 4,
+  "source": "discovery 2026-12-01"
+ },
+ {
+  "vendor": "Justworks",
+  "product": "Justworks",
+  "officialUrl": "https://www.justworks.com/pricing",
+  "targetQuery": "justworks alternatives",
+  "demand": {
+   "volume": 70,
+   "kd": "24",
+   "source": "semrush"
+  },
+  "category": "small-business",
+  "priority": 5,
+  "source": "discovery 2026-12-01"
+ },
+ {
+  "vendor": "eToro",
+  "product": "eToro",
+  "officialUrl": "https://www.etoro.com/trading/fees/",
+  "targetQuery": "etoro alternatives",
+  "demand": {
+   "volume": 70,
+   "kd": "20",
+   "source": "semrush"
+  },
+  "category": "investing",
+  "priority": 6,
+  "source": "discovery 2026-12-01"
+ },
+ {
+  "vendor": "Rocket Lawyer",
+  "product": "Rocket Lawyer",
+  "officialUrl": "https://www.rocketlawyer.com/pricing",
+  "targetQuery": "rocket lawyer alternatives",
+  "demand": {
+   "volume": 50,
+   "kd": "31",
+   "source": "semrush"
+  },
+  "category": "estate planning",
+  "priority": 7,
+  "source": "discovery 2026-12-01"
+ },
+ {
+  "vendor": "Brigit",
+  "product": "Brigit",
+  "officialUrl": "https://www.hellobrigit.com/",
+  "targetQuery": "brigit alternatives",
+  "demand": {
+   "volume": 50,
+   "kd": "29",
+   "source": "semrush"
+  },
+  "category": "cash advance",
+  "priority": 8,
+  "source": "discovery 2026-12-01"
+ },
+ {
+  "vendor": "Zenefits",
+  "product": "Zenefits",
+  "officialUrl": "https://www.zenefits.com/pricing/",
+  "targetQuery": "zenefits alternatives",
+  "demand": {
+   "volume": 50,
+   "kd": "6",
+   "source": "semrush"
+  },
+  "category": "small-business",
+  "priority": 9,
+  "source": "discovery 2026-12-01"
+ },
+ {
+  "vendor": "MoneyLion",
+  "product": "MoneyLion",
+  "officialUrl": "https://www.moneylion.com/",
+  "targetQuery": "moneylion alternatives",
+  "demand": {
+   "volume": 30,
+   "kd": "19",
+   "source": "semrush"
+  },
+  "category": "banking",
+  "priority": 10,
+  "source": "discovery 2026-12-01"
+ }
+]

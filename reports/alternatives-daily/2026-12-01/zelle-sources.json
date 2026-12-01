@@ -1,0 +1,15 @@
+{
+  "checked": "2026-12-01",
+  "method": "scripts/alternatives_daily/fetch_page.py",
+  "notes": "PayPal fee page read via WebFetch (fetch_page returned 403); Apple Cash fee figures read from Apple support pages; Cash App fee page returned 404 and only homepage facts used; Chime and Bank of America returned 403 and were not used; Wise is international-only and not used.",
+  "sources": [
+    "https://www.zellepay.com/",
+    "https://www.zellepay.com/faq",
+    "https://venmo.com/about/fees/",
+    "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees",
+    "https://support.apple.com/en-us/120401",
+    "https://support.apple.com/en-us/109305",
+    "https://www.ally.com/help/bank/transfers/",
+    "https://cash.app/"
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-01T16:44:30Z",
+  "route": "/alternatives/interactive-brokers/",
+  "subject": "Interactive Brokers",
+  "officialUrl": "https://www.interactivebrokers.com/",
+  "vendors": [
+    {
+      "name": "Interactive Brokers",
+      "planName": "IBKR Pro Fixed",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.65,
+      "bestFit": "people who trade options or global markets",
+      "notes": "US stocks and ETFs $0 on IBKR Lite for US residents, no minimums, no inactivity fees; IBKR Pro Fixed $0.005 a share (minimum $1.00, maximum 1% of trade value); options $0.65 a contract on Fixed, $0.15 to $0.65 on Tiered; IBKR Pro Tiered $0.0005 to $0.0035 a share, minimum $0.35 an order",
+      "limits": "",
+      "sourceUrl": "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
+      "modeled": true
+    },
+    {
+      "name": "Charles Schwab",
+      "planName": "Online equity and options",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.65,
+      "bestFit": "one-account investors",
+      "notes": "$0 online stock and ETF commissions; $0.65 per options contract; no account or trade minimums; $0 brokerage account opening fee and minimum",
+      "limits": "",
+      "sourceUrl": "https://www.schwab.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Webull",
+      "planName": "Webull self-directed",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "options traders who want no contract fee",
+      "notes": "$0 commissions on US-listed stocks, ETFs and options; $0.50 per contract fee on certain index options; $75 per outgoing stock transfer; no deposit minimums",
+      "limits": "",
+      "sourceUrl": "https://www.webull.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Firstrade",
+      "planName": "Firstrade",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "low-fee options trading",
+      "notes": "$0 commission and $0 options contract fees; no minimums, no inactivity fees",
+      "limits": "",
+      "sourceUrl": "https://www.firstrade.com/content/en-us/trading/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Fidelity",
+      "planName": "Fidelity online trades",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "long-term accounts at one firm",
+      "notes": "$0 online US stock, ETF and options commissions with option contract fees applying; $0 contract fee on buy-to-close orders of $0.65 or less; residual balance maintenance fee up to $5 a quarter below $100",
+      "limits": "",
+      "sourceUrl": "https://www.fidelity.com/trading/commissions-margin-rates",
+      "modeled": false
+    },
+    {
+      "name": "tastytrade",
+      "planName": "tastytrade",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "options traders using capped commissions",
+      "notes": "$0 stocks and ETFs; stock and ETF options $1 per contract to open ($10 maximum per leg) and $0 to close; futures from $0.75 per contract",
+      "limits": "",
+      "sourceUrl": "https://tastytrade.com/pricing/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Occasional: 10 options contracts a month",
+      "seats": 1,
+      "monthlyVolume": 10
+    },
+    {
+      "name": "Active: 100 options contracts a month",
+      "seats": 1,
+      "monthlyVolume": 100
+    },
+    {
+      "name": "Heavy: 1,000 options contracts a month",
+      "seats": 1,
+      "monthlyVolume": 1000
+    }
+  ]
+}

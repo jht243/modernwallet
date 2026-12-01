@@ -1,0 +1,93 @@
+{
+ "slug": "earnin",
+ "schema": "none",
+ "kind": "write",
+ "model": "claude-opus-5-5",
+ "provider": "anthropic",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_ANTHROPIC_KEY_2",
+ "finish_reason": "STOP",
+ "words": 2340,
+ "floor": 1500,
+ "input_tokens": 44092,
+ "output_tokens": 24810,
+ "thinking_tokens": null,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.6726,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2340,
+  "numbers_not_in_facts": [
+   "1.01",
+   "2.39",
+   "4.03",
+   "6.25"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    1,
+    4
+   ],
+   "applied": [
+    {
+     "id": "alternatives[3].body",
+     "quote": "A starting limit of $20 to $250 sits close to EarnIn's $200 daily Cash Out cap, and EarnIn's Cash Out allows up to $1,000 a pay period.",
+     "replacement": "Varo's starting limit is $20 to $250, against EarnIn's $200 daily Cash Out cap, and EarnIn's Cash Out allows up to $1,000 a pay period.",
+     "type": "inference",
+     "why": "SOURCE gives both figures but no 'close' comparison."
+    },
+    {
+     "id": "intro",
+     "quote": "At The Modern Wallet, we put each app's published fees and caps in one table and modeled one, two and four expedited $100 advances a month.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Site self-description does not license this; modeled basis only in evidence"
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "On a $100 advance, that adds $1.50 at Dave and costs $9.00 at MoneyLion.",
+     "replacement": "On a $100 advance, that adds $1.50 at Dave and costs $9.00 at MoneyLion.",
+     "type": "inference",
+     "why": "Arithmetic correct; MoneyLion 9% applies to Turbo; acceptable"
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "People who want to send money to another person can compare payment apps on our [PayPal alternatives](/alternatives/paypal/) page.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "PayPal page not in SOURCE; payment-app claim unsupported"
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Other money-app fee comparisons sit on our [Current alternatives](/alternatives/current/) page.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Current alternatives page not in SOURCE"
+    }
+   ],
+   "deleted_final": 4,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2396
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12157
+  }
+ },
+ "seconds": 236.6,
+ "response_id": "msg_011ChbLsgAWGa2ZmqW2sfQmh",
+ "generated_at": "2026-12-01T16:49:04+0000"
+}

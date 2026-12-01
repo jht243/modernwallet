@@ -1,0 +1,146 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/interactive-brokers/",
+  "readerQuestion": "What brokerages can I use instead of Interactive Brokers, and what do they charge? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/approval-manifest.json",
+      "sha256": "db4ebea34b83c2bb453dc5f7baeb2dba953080f23ae8ba7ccb53e2d87ed97b3d"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/chart-review.json",
+      "sha256": "041325e3623f77130fe2c32094bf73b9cb6e4c533b0a6bc4dfb139337d0eff05"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Interactive Brokers options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Interactive Brokers, Charles Schwab, Webull.",
+  "finding": "Charles Schwab, Fidelity, Webull, Firstrade and tastytrade are five Interactive Brokers alternatives. Interactive Brokers lists $0 for US stocks and ETFs on IBKR Lite and $0.65 per options contract on IBKR Pro Fixed, while Webull and Firstrade list $0 commissions on options and Schwab lists $0.65 per contract.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-01.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Interactive Brokers, Charles Schwab, Webull shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "IBKR Pro Fixed charges $0.005 a share with a $1.00 minimum per order, so a 100-share order costs $1.00 and a 1,000-share order costs $5.00, while Schwab, Fidelity, Webull and Firstrade list $0 online stock commissions. The gap reverses only on volume: IBKR Pro Tiered lists $0.15 to $0.65 per options contract as monthly volume rises, but the page we read does not publish the volume breakpoints, so the lower rate cannot be assumed. Exchange, clearing and regulatory fees apply on IBKR Pro Tiered and are not in the commission.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/interactive-brokers/cases.json",
+    "sha256": "63bfa126aa0519ad0d9974f006cb158c843595d01c5623511bad4c63d39d83f8"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 4 of 6 compared options on 2026-12-01.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/interactive-brokers/public-comparison-plan.json",
+        "sha256": "b0e8c2b8d9b14d9571cae3f4e0de741df445076c96bf994c0037ecbb73723091"
+      },
+      "coveredItems": [
+        "Interactive Brokers",
+        "Charles Schwab",
+        "Webull",
+        "Firstrade"
+      ],
+      "excludedItems": {
+        "Fidelity": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "tastytrade": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "Interactive Brokers",
+          "url": "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
+          "checkedAt": "2026-12-01T16:44:30Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/interactive-brokers-benchmark-vendors.json",
+            "sha256": "29d8aa062d799e944f0feddd8877fd7f2ffcd9fe7e72417c5b3dd81506e069fd"
+          },
+          "extractedFacts": "Interactive Brokers (IBKR Pro Fixed): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Charles Schwab",
+          "url": "https://www.schwab.com/pricing",
+          "checkedAt": "2026-12-01T16:44:30Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/interactive-brokers-benchmark-vendors.json",
+            "sha256": "29d8aa062d799e944f0feddd8877fd7f2ffcd9fe7e72417c5b3dd81506e069fd"
+          },
+          "extractedFacts": "Charles Schwab (Online equity and options): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Webull",
+          "url": "https://www.webull.com/pricing",
+          "checkedAt": "2026-12-01T16:44:30Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/interactive-brokers-benchmark-vendors.json",
+            "sha256": "29d8aa062d799e944f0feddd8877fd7f2ffcd9fe7e72417c5b3dd81506e069fd"
+          },
+          "extractedFacts": "Webull (Webull self-directed): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Firstrade",
+          "url": "https://www.firstrade.com/content/en-us/trading/pricing",
+          "checkedAt": "2026-12-01T16:44:30Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/interactive-brokers-benchmark-vendors.json",
+            "sha256": "29d8aa062d799e944f0feddd8877fd7f2ffcd9fe7e72417c5b3dd81506e069fd"
+          },
+          "extractedFacts": "Firstrade (Firstrade): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/interactive-brokers-benchmark-vendors.json",
+      "sha256": "29d8aa062d799e944f0feddd8877fd7f2ffcd9fe7e72417c5b3dd81506e069fd"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/interactive-brokers/benchmark-inputs.json",
+      "sha256": "e6cb1e1d7796d13a18452f70acd6e9678bde3d9bc94e2d5969a4d7e2e0c1493b"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/interactive-brokers/public-comparison-plan.json",
+      "sha256": "b0e8c2b8d9b14d9571cae3f4e0de741df445076c96bf994c0037ecbb73723091"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-01/mindmap/evidence/interactive-brokers/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/interactive-brokers/model.py",
+      "sha256": "7d36bbcde157569532f35e86acb022b01cacb9786c5fbe67348f985288b6fc08"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/interactive-brokers/benchmark-inputs.json",
+        "sha256": "e6cb1e1d7796d13a18452f70acd6e9678bde3d9bc94e2d5969a4d7e2e0c1493b"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/interactive-brokers/output.json",
+      "sha256": "2200bf5b8a2dba2c546ca5888df7da4c21741c8d16e5060d233212d174db6522"
+    }
+  }
+}

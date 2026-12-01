@@ -1,0 +1,152 @@
+{
+  "mode": "saas-tco",
+  "subject": "Interactive Brokers",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Webull"
+  ],
+  "scenarios": [
+    {
+      "scenario": "Occasional: 10 options contracts a month",
+      "lowestCostVendor": "Webull",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Interactive Brokers": {
+          "monthlyUsd": 6.5,
+          "annualUsd": 78.0,
+          "plan": "IBKR Pro Fixed",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Charles Schwab": {
+          "monthlyUsd": 6.5,
+          "annualUsd": 78.0,
+          "plan": "Online equity and options",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull self-directed",
+          "savingsVsSubjectMonthlyUsd": 6.5,
+          "savingsVsSubjectAnnualUsd": 78.0
+        },
+        "Firstrade": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Firstrade",
+          "savingsVsSubjectMonthlyUsd": 6.5,
+          "savingsVsSubjectAnnualUsd": 78.0
+        }
+      }
+    },
+    {
+      "scenario": "Active: 100 options contracts a month",
+      "lowestCostVendor": "Webull",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Interactive Brokers": {
+          "monthlyUsd": 65.0,
+          "annualUsd": 780.0,
+          "plan": "IBKR Pro Fixed",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Charles Schwab": {
+          "monthlyUsd": 65.0,
+          "annualUsd": 780.0,
+          "plan": "Online equity and options",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull self-directed",
+          "savingsVsSubjectMonthlyUsd": 65.0,
+          "savingsVsSubjectAnnualUsd": 780.0
+        },
+        "Firstrade": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Firstrade",
+          "savingsVsSubjectMonthlyUsd": 65.0,
+          "savingsVsSubjectAnnualUsd": 780.0
+        }
+      }
+    },
+    {
+      "scenario": "Heavy: 1,000 options contracts a month",
+      "lowestCostVendor": "Webull",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Interactive Brokers": {
+          "monthlyUsd": 650.0,
+          "annualUsd": 7800.0,
+          "plan": "IBKR Pro Fixed",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Charles Schwab": {
+          "monthlyUsd": 650.0,
+          "annualUsd": 7800.0,
+          "plan": "Online equity and options",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull self-directed",
+          "savingsVsSubjectMonthlyUsd": 650.0,
+          "savingsVsSubjectAnnualUsd": 7800.0
+        },
+        "Firstrade": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Firstrade",
+          "savingsVsSubjectMonthlyUsd": 650.0,
+          "savingsVsSubjectAnnualUsd": 7800.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Interactive Brokers",
+      "Charles Schwab",
+      "Webull",
+      "Firstrade",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "Occasional: 10 options contracts a month",
+        "$6.50/mo",
+        "$6.50/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Webull ($0.00/mo)"
+      ],
+      [
+        "Active: 100 options contracts a month",
+        "$65.00/mo",
+        "$65.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Webull ($0.00/mo)"
+      ],
+      [
+        "Heavy: 1,000 options contracts a month",
+        "$650.00/mo",
+        "$650.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Webull ($0.00/mo)"
+      ]
+    ]
+  }
+}

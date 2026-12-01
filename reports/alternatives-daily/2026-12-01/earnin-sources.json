@@ -1,0 +1,13 @@
+{
+  "checked": "2026-12-01",
+  "method": "scripts/alternatives_daily/fetch_page.py",
+  "notes": "Brigit and Chime returned 403 and were not used; Klover homepage lists conflicting limits ($200 and $750) and was not used; Albert, Varo and Cash App delivery fees are not published on the pages read and are stated as such.",
+  "sources": [
+    "https://www.earnin.com/",
+    "https://dave.com/",
+    "https://www.moneylion.com/instacash/",
+    "https://albert.com/",
+    "https://www.varomoney.com/",
+    "https://cash.app/"
+  ]
+}

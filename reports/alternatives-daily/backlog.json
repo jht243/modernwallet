@@ -6703,6 +6703,521 @@
       "commit": "6721dd7",
       "indexnow": "200",
       "seoUpgraded": "2026-11-29"
+    },
+    {
+      "vendor": "Zelle",
+      "product": "Zelle",
+      "officialUrl": "https://www.zellepay.com/",
+      "targetQuery": "zelle alternatives",
+      "demand": {
+        "volume": 320,
+        "kd": "23",
+        "source": "semrush"
+      },
+      "category": "payments",
+      "priority": 1,
+      "source": "discovery 2026-12-01",
+      "id": "alt-zellepay-com",
+      "createdAt": "2026-12-01T16:40:09+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T16:40:09+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-01"
+        },
+        {
+          "at": "2026-12-01T16:40:11+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.zellepay.com/)"
+        },
+        {
+          "at": "2026-12-01T16:40:15+00:00",
+          "status": "eligible",
+          "note": "qualified",
+          "fields": [
+            "officialUrl"
+          ]
+        },
+        {
+          "at": "2026-12-01T16:40:16+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-01"
+        },
+        {
+          "at": "2026-12-01T16:56:50+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-01T16:59:38+00:00",
+          "status": "in_progress",
+          "note": "audit PASS"
+        }
+      ],
+      "status": "in_progress",
+      "updatedAt": "2026-12-01T16:56:50+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-01T16:40:11+00:00",
+        "checkedUrl": "https://www.zellepay.com/",
+        "chars": 4288
+      },
+      "claimedOn": "2026-12-01",
+      "attempts": 1,
+      "lastNextAt": "2026-12-01T16:40:16+00:00",
+      "writer": "content_gen",
+      "slug": "zelle",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "PASS",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Ally Bank's transfer runs on standard timing / the Ally Bank external transfer moves at standard speed",
+            "problem": "Ally's transfers page gives no timing; it says standard and expedited transfers are both free, so the 'standard timing' claim is unsourced and the page leaves out the free expedited option.",
+            "fix": "Drop the timing claim or say 'Ally lists both standard and expedited external transfers as free'; keep the Zelle speed comparison to Zelle's own 'within minutes' wording.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F2",
+            "quote": "Zelle lists no fee to send or receive",
+            "problem": "Zelle's FAQ says 'Typically, there are no fees' and tells users to confirm with their bank. The unqualified wording in the intro, verdict and finding is slightly stronger than the source (the 99.40% survey caveat appears only elsewhere).",
+            "fix": "Use 'Zelle typically charges no fee; 99.40% of linked consumer accounts charge none' in the intro and verdict.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F3",
+            "quote": "Every head-to-head page we publish is listed on the comparison hub",
+            "problem": "Unverifiable site-wide claim.",
+            "fix": "Say 'Our comparison hub lists related pages'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F4",
+            "quote": "Publisher's Take (reviewer-notes.ts)",
+            "problem": "Conditional and non-directive; no advice issue. Does not name a post-month-1 friction beyond fee repetition (fine).",
+            "fix": "None required.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-01T16:59:38+00:00"
+      }
+    },
+    {
+      "vendor": "EarnIn",
+      "product": "EarnIn",
+      "officialUrl": "https://www.earnin.com/",
+      "targetQuery": "earnin alternatives",
+      "demand": {
+        "volume": 110,
+        "kd": "33",
+        "source": "semrush"
+      },
+      "category": "cash advance",
+      "priority": 2,
+      "source": "discovery 2026-12-01",
+      "id": "alt-earnin-com",
+      "createdAt": "2026-12-01T16:40:09+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T16:40:09+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-01"
+        },
+        {
+          "at": "2026-12-01T16:40:11+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.earnin.com/)"
+        },
+        {
+          "at": "2026-12-01T16:40:15+00:00",
+          "status": "eligible",
+          "note": "qualified",
+          "fields": []
+        },
+        {
+          "at": "2026-12-01T16:40:16+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-01"
+        },
+        {
+          "at": "2026-12-01T16:56:50+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-01T16:59:38+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        }
+      ],
+      "status": "in_progress",
+      "updatedAt": "2026-12-01T16:56:50+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-01T16:40:11+00:00",
+        "checkedUrl": "https://www.earnin.com/",
+        "chars": 12795
+      },
+      "claimedOn": "2026-12-01",
+      "attempts": 1,
+      "lastNextAt": "2026-12-01T16:40:16+00:00",
+      "writer": "content_gen",
+      "slug": "earnin",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Varo charges a flat fee from $1.60 to $100 depending on the amount",
+            "problem": "Varo's own page gives two ceilings: homepage note says $1.60-$100, the Varo Advance footnote says $1.60-$120. The page asserts only $100 in the table row, section and sources.",
+            "fix": "State the range as $1.60 to $100 or $120 depending on which Varo note, or use '$1.60 up' and name the conflict.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "EarnIn is the lowest-cost option among the three apps we priced ... from $3.99",
+            "problem": "$3.99 is EarnIn's 'starting at' price while MoneyLion and Dave are priced at their actual $100 fees, so 'lowest' is a floor-versus-actual comparison. Verdict and intro state it without that qualifier.",
+            "fix": "Add 'at EarnIn's $3.99 starting price' to the verdict and intro claim.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F3",
+            "quote": "EarnIn only wins while its expedited fee stays below MoneyLion's $7.50 ... Waiting changes the order, because EarnIn and MoneyLion both list $0",
+            "problem": "At four advances EarnIn's break-even against Dave is $6.25, not $7.50; and waiting makes EarnIn and MoneyLion tie at $0, it does not reorder them. Arithmetic elsewhere (3.99/7.98/15.96, 7.50/15/30, 10/15/25, annuals, $9.04, $14.04, $3.51, $6.25) replays correctly.",
+            "fix": "Reword: 'EarnIn wins one advance only below $7.50 and four advances only below $6.25; with standard delivery EarnIn and MoneyLion tie at $0.'",
+            "hard_blocker": false
+          },
+          {
+            "id": "F4",
+            "quote": "Publisher's Take: look at the fee each time before you tap ... a tip over $3.51 ... already makes EarnIn pricier than MoneyLion's Turbo",
+            "problem": "Imperative wording and one-sided: MoneyLion tips are optional too (its page says so), and $3.51 is only true for the $3.99 floor fee. Math itself is correct.",
+            "fix": "Rewrite as conditional: 'At the $3.99 floor, a tip above $3.51 on $100 puts EarnIn above MoneyLion's $7.50 Turbo fee; MoneyLion also lists optional tips.' Keep a walk-away clause.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F5",
+            "quote": "standard transfers (1 to 3 business days)",
+            "problem": "EarnIn's page says 1-2 business days in its FAQ and 1-3 elsewhere.",
+            "fix": "Say '1 to 3 business days' only if both are noted, or '1 to 2 (FAQ) or 1 to 3'.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-01T16:59:38+00:00"
+      }
+    },
+    {
+      "vendor": "Interactive Brokers",
+      "product": "Interactive Brokers",
+      "officialUrl": "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
+      "targetQuery": "interactive brokers alternatives",
+      "demand": {
+        "volume": 70,
+        "kd": "22",
+        "source": "semrush"
+      },
+      "category": "investing",
+      "priority": 3,
+      "source": "discovery 2026-12-01",
+      "id": "alt-interactivebrokers-com-en-pricing-commissions-home-php",
+      "createdAt": "2026-12-01T16:40:09+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T16:40:09+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-01"
+        },
+        {
+          "at": "2026-12-01T16:40:11+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.interactivebrokers.com/en/pricing/commissions-home.php)"
+        },
+        {
+          "at": "2026-12-01T16:40:15+00:00",
+          "status": "eligible",
+          "note": "qualified",
+          "fields": []
+        },
+        {
+          "at": "2026-12-01T16:40:16+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-01"
+        },
+        {
+          "at": "2026-12-01T16:56:50+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-01T16:59:38+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        }
+      ],
+      "status": "in_progress",
+      "updatedAt": "2026-12-01T16:56:50+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-01T16:40:11+00:00",
+        "checkedUrl": "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
+        "chars": 35695
+      },
+      "claimedOn": "2026-12-01",
+      "attempts": 1,
+      "lastNextAt": "2026-12-01T16:40:16+00:00",
+      "writer": "content_gen",
+      "slug": "interactive-brokers",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Fidelity's specific per-contract fee schedule was not read from the official page, meaning total options fees cannot be modeled precisely",
+            "problem": "False against the cached fidelity.com page, whose footnote states 'Online options trades are subject to a fee of $0.65 per contract'. This turns a research gap into a claim that Fidelity lacks fee transparency, and it appears again in What Would Change Our Answer and the Fidelity row ('with option contract fees applying').",
+            "fix": "Replace with Fidelity's published $0.00 stock/ETF commission and $0.65 per options contract; remove the transparency criticism and the matching bullet in What Would Change Our Answer; add Fidelity at $0.65 to the model or note it equals Schwab.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "At 16 contracts per leg, opening at tastytrade still costs $10.00 ... whereas opening on Interactive Brokers IBKR Pro Fixed costs $10.40 / opening one options contract on tastytrade costs $1.00, compared to $0.65",
+            "problem": "The section sets up a round trip (IBKR $1.30 per contract) and then compares only opening cost. tastytrade closes at $0, so a round trip is cheaper at tastytrade from 1 contract ($1.00 vs $1.30). The 'falls short on single-contract orders' claim and the FAQ crossover at 16 contracts are misleading.",
+            "fix": "Compare like with like: opening only ($1.00 vs $0.65 per contract, $10 cap reached at 10 contracts, IBKR passes $10 at 16) and round trip separately ($1.00 vs $1.30 per contract); fix the FAQ answer to say 'to open'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Publisher's Take (reviewer-notes.ts): don't look only at zero-commission marketing banners. Check the contract caps and share minimums on your specific monthly order size before transferring assets.",
+            "problem": "Directive instruction to the reader to act ('Check ... before transferring assets'), which the site adapter forbids ('fits people who', never 'you should'); IBKR publishes no contract cap; names no real post-month-1 friction. Webull's published $75 outgoing transfer fee is a sourced example.",
+            "fix": "Rewrite as 2 non-directive sentences, e.g. 'Moving a brokerage account out can cost a flat fee, such as the $75 per outgoing stock transfer Webull lists, which a $0.00 commission headline hides. People who place only a few stock orders a month pay little under any listed schedule and gain little from switching.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "To evaluate an alternative, identify ... If you trade options, verify contract caps and index surcharges. / To find the right fit for your trading volume, evaluate ...",
+            "problem": "Second-person instructions on investing behavior in the chooseSection and verdict read as advice on a brokerage choice.",
+            "fix": "Rewrite as conditional fit statements: 'People who place mostly stock orders see $0.00 at every listed broker; people who place options contracts see the per-contract rates above.'",
+            "hard_blocker": false
+          },
+          {
+            "id": "F5",
+            "quote": "Firstrade ... focuses on standard domestic trading / Interactive Brokers publishes specific commission tiers for global markets",
+            "problem": "Neither the Firstrade scope claim nor IBKR's global-market commission figures are on the pages read (IBKR page lists only US stock, option and futures rates; Firstrade page shows an International Accounts link).",
+            "fix": "Delete the Firstrade scope claim and the 'global markets' commission claims in the row bestFit, stillBetterFit, verdict and Webull/Firstrade sections.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F6",
+            "quote": "Modeled totals: Interactive Brokers costs $6.50 a month for 10 options contracts",
+            "problem": "Model counts $0.65 per contract with no per-order minimum or close side; IBKR Pro Fixed per-order options minimums are not on the page read. Scenario math replays ($6.50/$65/$650, annuals) but 'monthly contracts' is not defined as opens or round trips.",
+            "fix": "State the assumption: 'contracts counted once, on opening'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "Charles Schwab maintains a flat $0.65 fee per contract regardless of volume",
+            "problem": "The page read shows $0.65 per contract; no statement about volume discounts either way.",
+            "fix": "Say 'Schwab lists $0.65 per contract' without the volume claim.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-01T16:59:38+00:00"
+      }
+    },
+    {
+      "vendor": "Paychex",
+      "product": "Paychex",
+      "officialUrl": "https://www.paychex.com/",
+      "targetQuery": "paychex alternatives",
+      "demand": {
+        "volume": 110,
+        "kd": "13",
+        "source": "semrush"
+      },
+      "category": "small-business",
+      "priority": 4,
+      "source": "discovery 2026-12-01",
+      "id": "alt-paychex-com",
+      "createdAt": "2026-12-01T16:40:09+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T16:40:09+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-01"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-01T16:40:09+00:00"
+    },
+    {
+      "vendor": "Justworks",
+      "product": "Justworks",
+      "officialUrl": "https://www.justworks.com/pricing",
+      "targetQuery": "justworks alternatives",
+      "demand": {
+        "volume": 70,
+        "kd": "24",
+        "source": "semrush"
+      },
+      "category": "small-business",
+      "priority": 5,
+      "source": "discovery 2026-12-01",
+      "id": "alt-justworks-com-pricing",
+      "createdAt": "2026-12-01T16:40:09+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T16:40:09+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-01"
+        },
+        {
+          "at": "2026-12-01T16:40:11+00:00",
+          "status": "excluded",
+          "note": "zero-cost precheck: official site unreadable (anti_bot_gate)"
+        }
+      ],
+      "status": "excluded",
+      "updatedAt": "2026-12-01T16:40:11+00:00"
+    },
+    {
+      "vendor": "eToro",
+      "product": "eToro",
+      "officialUrl": "https://www.etoro.com/trading/fees/",
+      "targetQuery": "etoro alternatives",
+      "demand": {
+        "volume": 70,
+        "kd": "20",
+        "source": "semrush"
+      },
+      "category": "investing",
+      "priority": 6,
+      "source": "discovery 2026-12-01",
+      "id": "alt-etoro-com-trading-fees",
+      "createdAt": "2026-12-01T16:40:09+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T16:40:09+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-01"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-01T16:40:09+00:00"
+    },
+    {
+      "vendor": "Rocket Lawyer",
+      "product": "Rocket Lawyer",
+      "officialUrl": "https://www.rocketlawyer.com/pricing",
+      "targetQuery": "rocket lawyer alternatives",
+      "demand": {
+        "volume": 50,
+        "kd": "31",
+        "source": "semrush"
+      },
+      "category": "estate planning",
+      "priority": 7,
+      "source": "discovery 2026-12-01",
+      "id": "alt-rocketlawyer-com-pricing",
+      "createdAt": "2026-12-01T16:40:09+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T16:40:09+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-01"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-01T16:40:09+00:00"
+    },
+    {
+      "vendor": "Brigit",
+      "product": "Brigit",
+      "officialUrl": "https://www.hellobrigit.com/",
+      "targetQuery": "brigit alternatives",
+      "demand": {
+        "volume": 50,
+        "kd": "29",
+        "source": "semrush"
+      },
+      "category": "cash advance",
+      "priority": 8,
+      "source": "discovery 2026-12-01",
+      "id": "alt-hellobrigit-com",
+      "createdAt": "2026-12-01T16:40:09+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T16:40:09+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-01"
+        },
+        {
+          "at": "2026-12-01T16:40:11+00:00",
+          "status": "held",
+          "note": "zero-cost precheck: official site unreadable (http_403)"
+        }
+      ],
+      "status": "held",
+      "updatedAt": "2026-12-01T16:40:11+00:00"
+    },
+    {
+      "vendor": "Zenefits",
+      "product": "Zenefits",
+      "officialUrl": "https://www.zenefits.com/pricing/",
+      "targetQuery": "zenefits alternatives",
+      "demand": {
+        "volume": 50,
+        "kd": "6",
+        "source": "semrush"
+      },
+      "category": "small-business",
+      "priority": 9,
+      "source": "discovery 2026-12-01",
+      "id": "alt-zenefits-com-pricing",
+      "createdAt": "2026-12-01T16:40:09+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T16:40:09+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-01"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-01T16:40:09+00:00"
+    },
+    {
+      "vendor": "MoneyLion",
+      "product": "MoneyLion",
+      "officialUrl": "https://www.moneylion.com/",
+      "targetQuery": "moneylion alternatives",
+      "demand": {
+        "volume": 30,
+        "kd": "19",
+        "source": "semrush"
+      },
+      "category": "banking",
+      "priority": 10,
+      "source": "discovery 2026-12-01",
+      "id": "alt-moneylion-com",
+      "createdAt": "2026-12-01T16:40:09+00:00",
+      "history": [
+        {
+          "at": "2026-12-01T16:40:09+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-01"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-01T16:40:09+00:00"
     }
   ]
 }

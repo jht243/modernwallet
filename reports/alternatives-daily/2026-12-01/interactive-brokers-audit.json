@@ -1,0 +1,55 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Fidelity's specific per-contract fee schedule was not read from the official page, meaning total options fees cannot be modeled precisely",
+   "problem": "False against the cached fidelity.com page, whose footnote states 'Online options trades are subject to a fee of $0.65 per contract'. This turns a research gap into a claim that Fidelity lacks fee transparency, and it appears again in What Would Change Our Answer and the Fidelity row ('with option contract fees applying').",
+   "fix": "Replace with Fidelity's published $0.00 stock/ETF commission and $0.65 per options contract; remove the transparency criticism and the matching bullet in What Would Change Our Answer; add Fidelity at $0.65 to the model or note it equals Schwab.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "At 16 contracts per leg, opening at tastytrade still costs $10.00 ... whereas opening on Interactive Brokers IBKR Pro Fixed costs $10.40 / opening one options contract on tastytrade costs $1.00, compared to $0.65",
+   "problem": "The section sets up a round trip (IBKR $1.30 per contract) and then compares only opening cost. tastytrade closes at $0, so a round trip is cheaper at tastytrade from 1 contract ($1.00 vs $1.30). The 'falls short on single-contract orders' claim and the FAQ crossover at 16 contracts are misleading.",
+   "fix": "Compare like with like: opening only ($1.00 vs $0.65 per contract, $10 cap reached at 10 contracts, IBKR passes $10 at 16) and round trip separately ($1.00 vs $1.30 per contract); fix the FAQ answer to say 'to open'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Publisher's Take (reviewer-notes.ts): don't look only at zero-commission marketing banners. Check the contract caps and share minimums on your specific monthly order size before transferring assets.",
+   "problem": "Directive instruction to the reader to act ('Check ... before transferring assets'), which the site adapter forbids ('fits people who', never 'you should'); IBKR publishes no contract cap; names no real post-month-1 friction. Webull's published $75 outgoing transfer fee is a sourced example.",
+   "fix": "Rewrite as 2 non-directive sentences, e.g. 'Moving a brokerage account out can cost a flat fee, such as the $75 per outgoing stock transfer Webull lists, which a $0.00 commission headline hides. People who place only a few stock orders a month pay little under any listed schedule and gain little from switching.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "To evaluate an alternative, identify ... If you trade options, verify contract caps and index surcharges. / To find the right fit for your trading volume, evaluate ...",
+   "problem": "Second-person instructions on investing behavior in the chooseSection and verdict read as advice on a brokerage choice.",
+   "fix": "Rewrite as conditional fit statements: 'People who place mostly stock orders see $0.00 at every listed broker; people who place options contracts see the per-contract rates above.'",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "Firstrade ... focuses on standard domestic trading / Interactive Brokers publishes specific commission tiers for global markets",
+   "problem": "Neither the Firstrade scope claim nor IBKR's global-market commission figures are on the pages read (IBKR page lists only US stock, option and futures rates; Firstrade page shows an International Accounts link).",
+   "fix": "Delete the Firstrade scope claim and the 'global markets' commission claims in the row bestFit, stillBetterFit, verdict and Webull/Firstrade sections.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F6",
+   "quote": "Modeled totals: Interactive Brokers costs $6.50 a month for 10 options contracts",
+   "problem": "Model counts $0.65 per contract with no per-order minimum or close side; IBKR Pro Fixed per-order options minimums are not on the page read. Scenario math replays ($6.50/$65/$650, annuals) but 'monthly contracts' is not defined as opens or round trips.",
+   "fix": "State the assumption: 'contracts counted once, on opening'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "Charles Schwab maintains a flat $0.65 fee per contract regardless of volume",
+   "problem": "The page read shows $0.65 per contract; no statement about volume discounts either way.",
+   "fix": "Say 'Schwab lists $0.65 per contract' without the volume claim.",
+   "hard_blocker": false
+  }
+ ]
+}

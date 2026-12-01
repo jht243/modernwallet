@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "query": "What brokerages can I use instead of Interactive Brokers, and what do they charge? [verb-only — no PAA, no completions]",
+  "searchQuery": "What brokerages can I use instead of Interactive Brokers, and what do they charge?",
+  "contextQueries": [],
+  "publisher": "themodernwallet.com",
+  "bankSha256": "844e3387ef4c23f3bd1907dd3f62af8592ee2341f93d4842edd1c49687c262b4",
+  "experienceSha256": "f434b01c0528011425795dd52369f64413f6794de89191130c700c632f9ca90a",
+  "localExperience": "Read .claude/commands/_experience.md as internal permission context; its named client examples are private and superseded by the local anonymity rule.",
+  "experienceCatalog": {
+    "path": ".claude/commands/_experience-catalog.json",
+    "sha256": "c30a58024d315337815abe52a4065e486d1c0b95869c03ecd91cd934ad743ac6",
+    "recordsSearched": 95
+  },
+  "candidates": [
+    {
+      "record": {
+        "id": "app-snake-game",
+        "publicDescription": "Snake Game / Neon Arcade",
+        "relationship": "Owned apps",
+        "topic": "Games",
+        "workSummary": "Interactive arcade game and ChatGPT integration project.",
+        "possibleUses": "Reusable implementation experience in app interfaces, tool integration and the specific calculation or workflow.",
+        "evidenceStatus": "Local application project",
+        "limits": "Local files establish a project, not current app-store approval, distribution or measured user outcomes. Inspect the current implementation before using claims from old prototype READMEs.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "interactive"
+      ],
+      "matchSources": {
+        "question": [
+          "interactive"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "fleet-party",
+        "publicDescription": "PartyGameKit",
+        "relationship": "Fleet sites",
+        "topic": "Games & events",
+        "workSummary": "Gift-exchange organizers, questionnaires, printables and party tools.",
+        "possibleUses": "Group coordination, questionnaires and shareable interactive tools.",
+        "evidenceStatus": "Public portfolio + local project",
+        "limits": "This supports experience building and operating the site, not a claim that we personally tested every product or performed the professional service it describes.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "interactive"
+      ],
+      "matchSources": {
+        "question": [
+          "interactive"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    }
+  ],
+  "privateClientContext": [],
+  "instruction": "This catalog is one optional source, not the sole source or a source-count target. Combine as many relevant sources as needed: experience, internal modeling/calculations, actual survey records, primary documents, external research and executed tasks. Verify each claim, retain its own evidence basis and record actual sources in sourceArtifacts. No relevant case means use other supported sources, not force a case or stop. Never publish client identities or searchable testimonial text; preserve local exclusions and the terminal no-addition branch."
+}

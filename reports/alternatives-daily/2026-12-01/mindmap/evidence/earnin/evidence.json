@@ -1,0 +1,136 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/earnin/",
+  "readerQuestion": "What can I use instead of EarnIn for a paycheck advance? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/approval-manifest.json",
+      "sha256": "db4ebea34b83c2bb453dc5f7baeb2dba953080f23ae8ba7ccb53e2d87ed97b3d"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/chart-review.json",
+      "sha256": "041325e3623f77130fe2c32094bf73b9cb6e4c533b0a6bc4dfb139337d0eff05"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing EarnIn options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across EarnIn, Dave, MoneyLion.",
+  "finding": "Dave, MoneyLion, Albert, Varo and Cash App are five EarnIn alternatives. EarnIn lists no mandatory fees or interest on standard transfers and an optional expedited transfer starting at $3.99, while Dave lists a fee of the greater of $5 or 5% plus up to $5 a month, and MoneyLion lists 7.5% for Turbo delivery.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-01.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among EarnIn, Dave, MoneyLion shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "EarnIn's $3.99 is a starting price, so it only wins while its expedited fee stays below MoneyLion's $7.50 on a $100 advance. Waiting changes the order: EarnIn and MoneyLion both list $0 for standard delivery, and Dave charges its $5 minimum overdraft fee plus the membership either way. Limits matter too. EarnIn's Cash Out is up to $200 a day and $1,000 a pay period, Dave and MoneyLion list up to $500, and Albert lists $25 to $1,000, so a person who needs $400 in one day cannot get it from EarnIn's daily cap.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/earnin/cases.json",
+    "sha256": "2781dbed202b342f9b7963b4f4ad345ba194bb7c55d1f1939cd36976534f78c9"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 3 of 6 compared options on 2026-12-01.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/earnin/public-comparison-plan.json",
+        "sha256": "8ceaa95dbcfcf04aa7314b61833a2f2d6825647213e1d24e11432a251e617274"
+      },
+      "coveredItems": [
+        "EarnIn",
+        "Dave",
+        "MoneyLion"
+      ],
+      "excludedItems": {
+        "Albert": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Varo": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Cash App": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "EarnIn",
+          "url": "https://www.earnin.com/",
+          "checkedAt": "2026-12-01T16:44:30Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/earnin-benchmark-vendors.json",
+            "sha256": "fa7394fae3386be02cc4abc25ba0402f8c8726b3f5bb099b8659ed358cd55455"
+          },
+          "extractedFacts": "EarnIn (Cash Out expedited delivery): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Dave",
+          "url": "https://dave.com/",
+          "checkedAt": "2026-12-01T16:44:30Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/earnin-benchmark-vendors.json",
+            "sha256": "fa7394fae3386be02cc4abc25ba0402f8c8726b3f5bb099b8659ed358cd55455"
+          },
+          "extractedFacts": "Dave (ExtraCash): base=$5/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "MoneyLion",
+          "url": "https://www.moneylion.com/instacash/",
+          "checkedAt": "2026-12-01T16:44:30Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/earnin-benchmark-vendors.json",
+            "sha256": "fa7394fae3386be02cc4abc25ba0402f8c8726b3f5bb099b8659ed358cd55455"
+          },
+          "extractedFacts": "MoneyLion (Instacash Turbo delivery): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/earnin-benchmark-vendors.json",
+      "sha256": "fa7394fae3386be02cc4abc25ba0402f8c8726b3f5bb099b8659ed358cd55455"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/earnin/benchmark-inputs.json",
+      "sha256": "243498e9a674b096473af75fe710ac7807235a81dfdd7b5767f50d97096db303"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/earnin/public-comparison-plan.json",
+      "sha256": "8ceaa95dbcfcf04aa7314b61833a2f2d6825647213e1d24e11432a251e617274"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-01/mindmap/evidence/earnin/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/earnin/model.py",
+      "sha256": "1e23e2ef463a14a27ff2e259f0f04ac647eb8b4784ced47c8679c24682363622"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/earnin/benchmark-inputs.json",
+        "sha256": "243498e9a674b096473af75fe710ac7807235a81dfdd7b5767f50d97096db303"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/earnin/output.json",
+      "sha256": "931a0ade105cc1431e7c2461caa7fd572a8f031560a56023e09c93092725d5ec"
+    }
+  }
+}

@@ -362,6 +362,27 @@
       "officialHosts": [
         "current.com"
       ]
+    },
+    {
+      "route": "/alternatives/zelle/",
+      "vendorHost": "zellepay.com",
+      "officialHosts": [
+        "www.zellepay.com"
+      ]
+    },
+    {
+      "route": "/alternatives/earnin/",
+      "vendorHost": "earnin.com",
+      "officialHosts": [
+        "www.earnin.com"
+      ]
+    },
+    {
+      "route": "/alternatives/interactive-brokers/",
+      "vendorHost": "interactivebrokers.com",
+      "officialHosts": [
+        "www.interactivebrokers.com"
+      ]
     }
   ]
 }

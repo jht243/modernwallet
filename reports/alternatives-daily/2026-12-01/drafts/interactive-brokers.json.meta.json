@@ -1,0 +1,203 @@
+{
+ "slug": "interactive-brokers",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2213,
+ "floor": 1500,
+ "input_tokens": 32168,
+ "output_tokens": 4530,
+ "thinking_tokens": null,
+ "cached_tokens": 18534,
+ "est_cost_usd": 0.0286,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "claim check: 2 claim(s) still unsupported after 1 pass(es) \u2014 auditor must cut or source: 'Where Charles Schwab falls short versus Interactive Brokers is derivatives flexi'; 'Where Webull falls short versus Interactive Brokers is product scope and specifi'"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2189,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    6,
+    6
+   ],
+   "applied": [
+    {
+     "id": "alternatives[0].body",
+     "quote": "Charles Schwab fits one-account investors seeking equity and options trading alongside full banking integration under a single financial institution.",
+     "replacement": "Charles Schwab fits one-account investors.",
+     "type": "unsupported",
+     "why": "SOURCE bestFit is 'one-account investors'; full banking integration is not in SOURCE."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Interactive Brokers also lists separate Pro Fixed and Pro Tiered fee schedules tailored to high-volume institutional and retail workflows.",
+     "replacement": "Interactive Brokers also lists separate Pro Fixed and Pro Tiered fee schedules.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention 'institutional and retail workflows'."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Fidelity fits long-term accounts at one firm where an investor holds mutual funds, stocks, and retirement balances under a single provider.",
+     "replacement": "Fidelity fits long-term accounts at one firm.",
+     "type": "unsupported",
+     "why": "SOURCE bestFit is 'long-term accounts at one firm'; mutual funds and retirement balances unmentioned."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Interactive Brokers is still the better fit for individuals trading options or global markets who can access tiered pricing.",
+     "replacement": "Interactive Brokers fits people who trade options or global markets who can access tiered pricing.",
+     "type": "contradicted",
+     "why": "WRITING CONSTRAINTS forbid 'better fit'; write 'fits people who trade X' only about fee structure."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Investors requiring direct market access across international exchanges or seeking scaled derivative pricing retain specialized fee structures through Interactive Brokers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention 'direct market access across international exchanges'."
+    },
+    {
+     "id": "verdict",
+     "quote": "However, Interactive Brokers is the better fit for high-volume derivatives traders who utilize IBKR Pro Tiered scaling down to $0.15 per contract, or traders needing published commissions across international exchanges.",
+     "replacement": "However, Interactive Brokers fits people who trade options or global markets who utilize IBKR Pro Tiered scaling down to $0.15 per contract, or traders needing published commissions across international exchanges.",
+     "type": "contradicted",
+     "why": "WRITING CONSTRAINTS forbid 'better fit'; write 'fits people who trade X' only about fees."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Interactive Brokers fits people who trade options or global markets who can access tiered pricing.",
+     "replacement": "Interactive Brokers fits people who trade options or global markets.",
+     "type": "unsupported",
+     "why": "SOURCE defines best fit as 'people who trade options or global markets', not tiered pricing access."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "On IBKR Pro Tiered, contract commissions decrease from $0.65 down to $0.15 as monthly trading volume escalates, giving high-frequency options traders access to lower baseline rates than flat-fee platforms like Charles Schwab.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention high-frequency options traders."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "across multiple international exchanges.",
+     "replacement": "for global markets.",
+     "type": "unsupported",
+     "why": "SOURCE states global markets, not multiple international exchanges."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Most domestic retail alternatives, including Webull and Firstrade, focus primarily on U.S.-listed equities and options.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not characterize competitors as domestic retail alternatives."
+    },
+    {
+     "id": "verdict",
+     "quote": "Switching to an alternative makes financial sense if you trade options contracts and want to avoid per-contract commissions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Writing constraints forbid recommendations like 'makes financial sense'."
+    },
+    {
+     "id": "verdict",
+     "quote": "across international exchanges.",
+     "replacement": "for global markets.",
+     "type": "unsupported",
+     "why": "SOURCE states global markets, not international exchanges."
+    }
+   ],
+   "deleted_final": 6,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2319
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 13591
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-01T16:56:23+0000",
+    "findings_file": "reports/alternatives-daily/2026-12-01/audit/interactive-brokers.findings.txt",
+    "applied": [
+     {
+      "id": "stillBetterFit.body",
+      "quote": "Interactive Brokers fits people who trade options or global markets. \n\nAdditionally, Interactive Brokers lists published commission schedules for global markets for global markets. \n\nFinally, for U.S. residents trading standard domestic equities without derivatives, Interactive Brokers offers IBKR Lite with $0.00 stock and ETF commissions, no minimum balance requirements, and no inactivity fees.",
+      "replacement": "Interactive Brokers fits people who trade options or global markets. IBKR Lite lists $0 for US stocks and ETFs for US residents with no minimums per order and no inactivity fees. IBKR Pro Tiered lists $0.15 to $0.65 per options contract as monthly volume rises, though the page read does not publish volume breakpoints. Exchange, clearing, and regulatory fees apply on IBKR Pro Tiered, and Interactive Brokers lists commissions for global markets.",
+      "type": "duplicated phrase, disconnected fragments, recommendation tone",
+      "why": "Rewrite body to 3-4 plain factual sentences without duplicates or recommendation language."
+     },
+     {
+      "id": "verdict",
+      "quote": "Webull and Firstrade list $0.00 per-contract fees, saving $65.00 a month on 100 contracts compared to Interactive Brokers IBKR Pro Fixed. However, Interactive Brokers fits people who trade options or global markets who utilize IBKR Pro Tiered scaling down to $0.15 per contract, or traders needing published commissions for global markets. Review your monthly trade confirmations and order types before choosing among Interactive Brokers alternatives.",
+      "replacement": "Webull and Firstrade list $0.00 per-contract fees, saving $65.00 a month on 100 contracts compared to Interactive Brokers IBKR Pro Fixed. Interactive Brokers fits people who trade options or global markets when using IBKR Pro Tiered rates down to $0.15 per contract, or when trading global markets with published commission schedules. To find the right fit for your trading volume, evaluate Interactive Brokers alternatives by comparing published commission schedules across your typical monthly orders.",
+      "type": "garbled sentence, 'utilize', missing clear next action",
+      "why": "Rewrite under 110 words, conditional, no advice, ending with comparing published commission schedules for alternatives."
+     },
+     {
+      "id": "alternatives[0].body",
+      "quote": "no opening deposit minimum and no account maintenance fees",
+      "replacement": "a $0 brokerage account opening fee and no minimum",
+      "type": "account maintenance fees not in source",
+      "why": "Remove unsupported account maintenance claim, keeping only verified opening fee and deposit minimum."
+     },
+     {
+      "id": "alternatives[1].body",
+      "quote": "no deposit minimums and no account maintenance charges",
+      "replacement": "no deposit minimums",
+      "type": "account maintenance charges not in source",
+      "why": "Remove unsupported account maintenance claim, keeping only verified deposit minimums."
+     }
+    ],
+    "not_fixable_in_place": [],
+    "claim_check": {
+     "passes": 1,
+     "found": [
+      2
+     ],
+     "applied": [],
+     "unapplied": [],
+     "remaining": [
+      {
+       "id": "alternatives[0].body",
+       "quote": "Where Charles Schwab falls short versus Interactive Brokers is derivatives flexibility: Interactive Brokers offers a Tiered commission structure on IBKR Pro that scales down from $0.65 to $0.15 per contract as volume increases, whereas Charles Schwab maintains a flat $0.65 fee per contract regardless of volume.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "alternatives[1].body",
+       "quote": "Where Webull falls short versus Interactive Brokers is product scope and specific transfer charges: Webull charges $0.50 per contract on certain index options, and its $75.00 outgoing stock transfer fee applies to full or partial asset transfers out of the platform.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      }
+     ]
+    },
+    "words": 2213,
+    "flags": [
+     "claim check: 2 claim(s) still unsupported after 1 pass(es) \u2014 auditor must cut or source: 'Where Charles Schwab falls short versus Interactive Brokers is derivatives flexi'; 'Where Webull falls short versus Interactive Brokers is product scope and specifi'"
+    ]
+   }
+  ]
+ },
+ "seconds": 57.5,
+ "response_id": "4_sOa-TeJrego_UPlpq4qQM",
+ "generated_at": "2026-12-01T16:55:55+0000"
+}

@@ -1,0 +1,13 @@
+{
+  "checked": "2026-12-01",
+  "method": "scripts/alternatives_daily/fetch_page.py",
+  "notes": "E*TRADE and Robinhood pricing URLs returned 404 and were not used; Fidelity options contract fee is in a PDF not read, so it is not modeled.",
+  "sources": [
+    "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
+    "https://www.schwab.com/pricing",
+    "https://www.fidelity.com/trading/commissions-margin-rates",
+    "https://www.webull.com/pricing",
+    "https://www.firstrade.com/content/en-us/trading/pricing",
+    "https://tastytrade.com/pricing/"
+  ]
+}

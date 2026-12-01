@@ -1,0 +1,29 @@
+{
+  "jobId": "mindmap-alternatives-2026-12-01",
+  "reviewer": "mindmap-scout-intake-chart-reviewer",
+  "round": 1,
+  "manifestSha256": "7cb6508975adb8401a037d119cba1fc2f9d5a354a34774f969b6f8585b0ac422",
+  "manifestFileSha256": "db4ebea34b83c2bb453dc5f7baeb2dba953080f23ae8ba7ccb53e2d87ed97b3d",
+  "readinessSha256": "0caa931c97494ae224a9c8960610c038ff32959df12307e12923ca0edcdabcaa",
+  "verdict": "PASS",
+  "evidence": "Independently verified primary vendor source files in reports/alternatives-daily/2026-12-01/mindmap/research/sources, non-duplication, internal link inspections, and `alternatives` track eligibility.",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "Verified REQ-1 brief, primary vendor pricing inputs, and scenario model specification."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Verified REQ-2 brief, primary vendor pricing inputs, and scenario model specification."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "Verified REQ-3 brief, primary vendor pricing inputs, and scenario model specification."
+    }
+  ]
+}

@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-01T16:44:29Z",
+  "route": "/alternatives/zelle/",
+  "subject": "Zelle",
+  "officialUrl": "https://www.zellepay.com/",
+  "vendors": [
+    {
+      "name": "Zelle",
+      "planName": "Bank-linked Zelle",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want money in a bank account in minutes",
+      "notes": "No fee from Zelle to send or receive; 99.40% of linked consumer accounts charge no fee (Q1 2026 survey of banks); money typically available in minutes for enrolled recipients; payments cannot be reversed; both parties need U.S. bank accounts",
+      "limits": "",
+      "sourceUrl": "https://www.zellepay.com/faq",
+      "modeled": true
+    },
+    {
+      "name": "Venmo",
+      "planName": "Venmo balance, bank or debit funded",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 3.5,
+      "bestFit": "social payments",
+      "notes": "No fee to send from balance, bank or debit card; 3.00% to send with a credit card; standard transfer to bank $0 in 1 to 3 business days; Instant Transfer 1.75% (minimum $0.25, maximum $25)",
+      "limits": "",
+      "sourceUrl": "https://venmo.com/about/fees/",
+      "modeled": true
+    },
+    {
+      "name": "PayPal",
+      "planName": "Friends and family, balance or bank funded",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 3.5,
+      "bestFit": "people who need a wider checkout network",
+      "notes": "No fee to send from PayPal balance or bank account; 2.90% + $0.30 to send with a credit or debit card; no fee to receive; instant transfer 1.75% (minimum $0.25, maximum $25); standard transfer to linked bank free",
+      "limits": "",
+      "sourceUrl": "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees",
+      "modeled": true
+    },
+    {
+      "name": "Apple Cash",
+      "planName": "Apple Cash",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 3.4,
+      "bestFit": "iPhone users",
+      "notes": "No fee to send, receive or request; Instant Transfer to debit card 1.7% (minimum $0.25, maximum $25); transfer to bank account free in 1 to 3 business days; $10,000 per message and $10,000 in 7 days for sending",
+      "limits": "",
+      "sourceUrl": "https://support.apple.com/en-us/120401",
+      "modeled": true
+    },
+    {
+      "name": "Ally Bank",
+      "planName": "External ACH transfer",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "scheduled bank-to-bank transfers",
+      "notes": "Transfers between Ally accounts and accounts at other institutions are free; $20 fee per outgoing domestic wire; standard (not instant) timing",
+      "limits": "",
+      "sourceUrl": "https://www.ally.com/help/bank/transfers/",
+      "modeled": true
+    },
+    {
+      "name": "Cash App",
+      "planName": "Cash App",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "app-based payments",
+      "notes": "Send money for free (homepage); no monthly fees; instant deposit fee not read from an official page",
+      "limits": "",
+      "sourceUrl": "https://cash.app/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Occasional: 2 instant cash-outs of $200 a month",
+      "seats": 1,
+      "monthlyVolume": 2
+    },
+    {
+      "name": "Regular: 8 instant cash-outs of $200 a month",
+      "seats": 1,
+      "monthlyVolume": 8
+    },
+    {
+      "name": "Heavy: 20 instant cash-outs of $200 a month",
+      "seats": 1,
+      "monthlyVolume": 20
+    }
+  ]
+}

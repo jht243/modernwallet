@@ -1,0 +1,141 @@
+{
+ "slug": "zelle",
+ "schema": "none",
+ "kind": "write",
+ "model": "claude-opus-5-5",
+ "provider": "anthropic",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_ANTHROPIC_KEY_2",
+ "finish_reason": "STOP",
+ "words": 2423,
+ "floor": 1500,
+ "input_tokens": 45060,
+ "output_tokens": 21015,
+ "thinking_tokens": null,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.6005,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2423,
+  "numbers_not_in_facts": [
+   "0.1",
+   "2000",
+   "6.1"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    4,
+    8
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Zelle is available in more than 2,400 banking apps, and money typically reaches an enrolled recipient in minutes.",
+     "replacement": "Money sent with Zelle typically reaches an enrolled recipient in minutes.",
+     "type": "unsupported",
+     "why": "SOURCE gives no count of banking apps offering Zelle."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "For a payment with a deadline today, the free Ally Bank route does not reach the recipient in time, and the $20 wire is the faster Ally Bank option.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE gives no wire timing or same-day arrival facts."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Without a published instant deposit rate, the cost of moving $200 out of Cash App instantly cannot be set beside Zelle's $0 or Venmo's $3.50.",
+     "replacement": "Without an instant deposit rate read from an official page, the cost of moving $200 out of Cash App instantly cannot be set beside Zelle's $0 or Venmo's $3.50.",
+     "type": "inference",
+     "why": "SOURCE says fee not read from official page, not that it is unpublished."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Zelle is available in more than 2,400 banking apps.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE gives no count of banking apps offering Zelle."
+    },
+    {
+     "id": "intro",
+     "quote": "At The Modern Wallet, we list each provider's published fees and model what those fees add up to across a month of payments.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Site self-description does not support this specific first-person workflow claim"
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Against Zelle, Apple Cash falls short when money has to reach a bank account fast.",
+     "replacement": "",
+     "type": "inference",
+     "why": "SOURCE gives timings only, no 'falls short' judgment"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Those external ACH transfers run on standard timing, so Ally Bank offers no instant option on this route.",
+     "replacement": "",
+     "type": "inference",
+     "why": "SOURCE says standard timing only; no claim about instant options"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Ally Bank fits people who schedule bank-to-bank transfers ahead of time.",
+     "replacement": "Ally Bank fits scheduled bank-to-bank transfers.",
+     "type": "unsupported",
+     "why": "SOURCE says scheduled bank-to-bank transfers; 'ahead of time' added"
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Zelle cites a survey in which 99.40% of linked consumer accounts charged no fee, which leaves 0.60% that did.",
+     "replacement": "Zelle cites a survey in which 99.40% of linked consumer accounts charged no fee.",
+     "type": "inference",
+     "why": "SOURCE gives 99.40% only; the 0.60% fee claim is inferred"
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Confirm the recipient's name and contact details before sending, because a Zelle payment to the wrong enrolled recipient cannot be pulled back.",
+     "replacement": "",
+     "type": "inference",
+     "why": "SOURCE says payments cannot be reversed; wrong-recipient scenario not stated"
+    },
+    {
+     "id": "verdict",
+     "quote": "Zelle is the lower-cost choice for instant payments between two people with U.S. bank accounts.",
+     "replacement": "",
+     "type": "inference",
+     "why": "SOURCE models cash-outs, not 'instant payments' generally"
+    },
+    {
+     "id": "verdict",
+     "quote": "Count the instant cash-outs in a typical month and multiply by $3.50 per $200 payment to price the Zelle alternatives on this page.",
+     "replacement": "Count the instant cash-outs in a typical month and multiply by $3.50 per $200 payment for Venmo or PayPal, or $3.40 for Apple Cash.",
+     "type": "contradicted",
+     "why": "Apple Cash is $3.40 per $200, not $3.50"
+    }
+   ],
+   "deleted_final": 8,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2566
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12513
+  }
+ },
+ "seconds": 207.2,
+ "response_id": "msg_011ChbLsgEyCAN4GP9W5aMoQ",
+ "generated_at": "2026-12-01T16:48:35+0000"
+}

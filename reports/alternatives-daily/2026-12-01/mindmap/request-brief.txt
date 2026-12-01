@@ -1,0 +1,5 @@
+# Unified Mindmap Scout Intake (alternatives) — mindmap-alternatives-2026-12-01
+
+1. Target `/alternatives/zelle/` — Zelle Alternatives 2026: Fees and Transfer Limits Compared: What can I use instead of Zelle to send money to someone? [verb-only — no PAA, no completions]
+2. Target `/alternatives/earnin/` — EarnIn Alternatives 2026: Advance Fees and Limits Compared: What can I use instead of EarnIn for a paycheck advance? [verb-only — no PAA, no completions]
+3. Target `/alternatives/interactive-brokers/` — Interactive Brokers Alternatives 2026: Commissions Compared: What brokerages can I use instead of Interactive Brokers, and what do they charge? [verb-only — no PAA, no completions]

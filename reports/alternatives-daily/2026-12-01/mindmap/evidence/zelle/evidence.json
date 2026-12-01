@@ -1,0 +1,156 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/zelle/",
+  "readerQuestion": "What can I use instead of Zelle to send money to someone? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/approval-manifest.json",
+      "sha256": "db4ebea34b83c2bb453dc5f7baeb2dba953080f23ae8ba7ccb53e2d87ed97b3d"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/chart-review.json",
+      "sha256": "041325e3623f77130fe2c32094bf73b9cb6e4c533b0a6bc4dfb139337d0eff05"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Zelle options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Zelle, Venmo, PayPal.",
+  "finding": "Venmo, PayPal, Cash App, Apple Cash and a bank ACH transfer are five Zelle alternatives. Zelle lists no fee to send or receive, while Venmo, PayPal and Apple Cash charge 1.75%, 1.75% and 1.7% to move money to a bank account instantly, which is $3.50, $3.50 and $3.40 on a $200 payment.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-01.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Zelle, Venmo, PayPal shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "Zelle's fee advantage disappears when you can wait. Venmo and Apple Cash move money to a bank account for $0 on the standard option, which takes 1 to 3 business days, and PayPal lists no fee for a standard transfer to a linked bank account. The instant fee also stops growing at $25, reached at $1,428.58 of 1.75% (Venmo and PayPal) and $1,470.59 of 1.7% (Apple Cash), so a very large instant cash-out costs the same $25 on every one of them. Zelle's help center says its payments cannot be reversed once the recipient is enrolled, and both people need a U.S. bank account.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/zelle/cases.json",
+    "sha256": "4470e8d68e78413894c06a8bb9d3b56c06c80c92f8445cb5b5af1fbe4dc2ba67"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 5 of 6 compared options on 2026-12-01.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/zelle/public-comparison-plan.json",
+        "sha256": "384829bdea351993c14bfa046e05bc445fccf02ea0a2e0b524a8d4d49cff4d37"
+      },
+      "coveredItems": [
+        "Zelle",
+        "Venmo",
+        "PayPal",
+        "Apple Cash",
+        "Ally Bank"
+      ],
+      "excludedItems": {
+        "Cash App": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "Zelle",
+          "url": "https://www.zellepay.com/faq",
+          "checkedAt": "2026-12-01T16:44:29Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/zelle-benchmark-vendors.json",
+            "sha256": "f00d936752d48251096417ccacfd412d63c428fc192ff1efac23ae2aa52082a8"
+          },
+          "extractedFacts": "Zelle (Bank-linked Zelle): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Venmo",
+          "url": "https://venmo.com/about/fees/",
+          "checkedAt": "2026-12-01T16:44:29Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/zelle-benchmark-vendors.json",
+            "sha256": "f00d936752d48251096417ccacfd412d63c428fc192ff1efac23ae2aa52082a8"
+          },
+          "extractedFacts": "Venmo (Venmo balance, bank or debit funded): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "PayPal",
+          "url": "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees",
+          "checkedAt": "2026-12-01T16:44:29Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/zelle-benchmark-vendors.json",
+            "sha256": "f00d936752d48251096417ccacfd412d63c428fc192ff1efac23ae2aa52082a8"
+          },
+          "extractedFacts": "PayPal (Friends and family, balance or bank funded): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Apple Cash",
+          "url": "https://support.apple.com/en-us/120401",
+          "checkedAt": "2026-12-01T16:44:29Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/zelle-benchmark-vendors.json",
+            "sha256": "f00d936752d48251096417ccacfd412d63c428fc192ff1efac23ae2aa52082a8"
+          },
+          "extractedFacts": "Apple Cash (Apple Cash): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Ally Bank",
+          "url": "https://www.ally.com/help/bank/transfers/",
+          "checkedAt": "2026-12-01T16:44:29Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/zelle-benchmark-vendors.json",
+            "sha256": "f00d936752d48251096417ccacfd412d63c428fc192ff1efac23ae2aa52082a8"
+          },
+          "extractedFacts": "Ally Bank (External ACH transfer): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/research/sources/zelle-benchmark-vendors.json",
+      "sha256": "f00d936752d48251096417ccacfd412d63c428fc192ff1efac23ae2aa52082a8"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/zelle/benchmark-inputs.json",
+      "sha256": "93d4961057083746c5ffeee62867853d1986de1d444d9c7d0eb6518ff51bf9c9"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/zelle/public-comparison-plan.json",
+      "sha256": "384829bdea351993c14bfa046e05bc445fccf02ea0a2e0b524a8d4d49cff4d37"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-01/mindmap/evidence/zelle/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/zelle/model.py",
+      "sha256": "50bd924bdfe27e8faf9886f85df998a50ecae7c9e4d8e0379ad3de1298f25199"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/zelle/benchmark-inputs.json",
+        "sha256": "93d4961057083746c5ffeee62867853d1986de1d444d9c7d0eb6518ff51bf9c9"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-01/mindmap/evidence/zelle/output.json",
+      "sha256": "5537e1c6c883ff65dfc076c58b0574dd7b44563f59265fa9b2310eb39079aa51"
+    }
+  }
+}

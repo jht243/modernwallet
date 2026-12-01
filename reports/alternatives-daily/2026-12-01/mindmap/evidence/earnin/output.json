@@ -1,0 +1,127 @@
+{
+  "mode": "saas-tco",
+  "subject": "EarnIn",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "EarnIn"
+  ],
+  "scenarios": [
+    {
+      "scenario": "Light: 1 expedited $100 advance a month",
+      "lowestCostVendor": "EarnIn",
+      "lowestMonthlyUsd": 3.99,
+      "quotes": {
+        "EarnIn": {
+          "monthlyUsd": 3.99,
+          "annualUsd": 47.88,
+          "plan": "Cash Out expedited delivery",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Dave": {
+          "monthlyUsd": 10.0,
+          "annualUsd": 120.0,
+          "plan": "ExtraCash",
+          "savingsVsSubjectMonthlyUsd": -6.01,
+          "savingsVsSubjectAnnualUsd": -72.12
+        },
+        "MoneyLion": {
+          "monthlyUsd": 7.5,
+          "annualUsd": 90.0,
+          "plan": "Instacash Turbo delivery",
+          "savingsVsSubjectMonthlyUsd": -3.51,
+          "savingsVsSubjectAnnualUsd": -42.12
+        }
+      }
+    },
+    {
+      "scenario": "Moderate: 2 expedited $100 advances a month",
+      "lowestCostVendor": "EarnIn",
+      "lowestMonthlyUsd": 7.98,
+      "quotes": {
+        "EarnIn": {
+          "monthlyUsd": 7.98,
+          "annualUsd": 95.76,
+          "plan": "Cash Out expedited delivery",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Dave": {
+          "monthlyUsd": 15.0,
+          "annualUsd": 180.0,
+          "plan": "ExtraCash",
+          "savingsVsSubjectMonthlyUsd": -7.02,
+          "savingsVsSubjectAnnualUsd": -84.24
+        },
+        "MoneyLion": {
+          "monthlyUsd": 15.0,
+          "annualUsd": 180.0,
+          "plan": "Instacash Turbo delivery",
+          "savingsVsSubjectMonthlyUsd": -7.02,
+          "savingsVsSubjectAnnualUsd": -84.24
+        }
+      }
+    },
+    {
+      "scenario": "Frequent: 4 expedited $100 advances a month",
+      "lowestCostVendor": "EarnIn",
+      "lowestMonthlyUsd": 15.96,
+      "quotes": {
+        "EarnIn": {
+          "monthlyUsd": 15.96,
+          "annualUsd": 191.52,
+          "plan": "Cash Out expedited delivery",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Dave": {
+          "monthlyUsd": 25.0,
+          "annualUsd": 300.0,
+          "plan": "ExtraCash",
+          "savingsVsSubjectMonthlyUsd": -9.04,
+          "savingsVsSubjectAnnualUsd": -108.48
+        },
+        "MoneyLion": {
+          "monthlyUsd": 30.0,
+          "annualUsd": 360.0,
+          "plan": "Instacash Turbo delivery",
+          "savingsVsSubjectMonthlyUsd": -14.04,
+          "savingsVsSubjectAnnualUsd": -168.48
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "EarnIn",
+      "Dave",
+      "MoneyLion",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "Light: 1 expedited $100 advance a month",
+        "$3.99/mo",
+        "$10.00/mo",
+        "$7.50/mo",
+        "EarnIn ($3.99/mo)"
+      ],
+      [
+        "Moderate: 2 expedited $100 advances a month",
+        "$7.98/mo",
+        "$15.00/mo",
+        "$15.00/mo",
+        "EarnIn ($7.98/mo)"
+      ],
+      [
+        "Frequent: 4 expedited $100 advances a month",
+        "$15.96/mo",
+        "$25.00/mo",
+        "$30.00/mo",
+        "EarnIn ($15.96/mo)"
+      ]
+    ]
+  }
+}

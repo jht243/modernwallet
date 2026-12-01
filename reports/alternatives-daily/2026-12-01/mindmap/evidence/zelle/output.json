@@ -1,0 +1,177 @@
+{
+  "mode": "saas-tco",
+  "subject": "Zelle",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Zelle"
+  ],
+  "scenarios": [
+    {
+      "scenario": "Occasional: 2 instant cash-outs of $200 a month",
+      "lowestCostVendor": "Zelle",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Zelle": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Bank-linked Zelle",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Venmo": {
+          "monthlyUsd": 7.0,
+          "annualUsd": 84.0,
+          "plan": "Venmo balance, bank or debit funded",
+          "savingsVsSubjectMonthlyUsd": -7.0,
+          "savingsVsSubjectAnnualUsd": -84.0
+        },
+        "PayPal": {
+          "monthlyUsd": 7.0,
+          "annualUsd": 84.0,
+          "plan": "Friends and family, balance or bank funded",
+          "savingsVsSubjectMonthlyUsd": -7.0,
+          "savingsVsSubjectAnnualUsd": -84.0
+        },
+        "Apple Cash": {
+          "monthlyUsd": 6.8,
+          "annualUsd": 81.6,
+          "plan": "Apple Cash",
+          "savingsVsSubjectMonthlyUsd": -6.8,
+          "savingsVsSubjectAnnualUsd": -81.6
+        },
+        "Ally Bank": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "External ACH transfer",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "Regular: 8 instant cash-outs of $200 a month",
+      "lowestCostVendor": "Zelle",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Zelle": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Bank-linked Zelle",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Venmo": {
+          "monthlyUsd": 28.0,
+          "annualUsd": 336.0,
+          "plan": "Venmo balance, bank or debit funded",
+          "savingsVsSubjectMonthlyUsd": -28.0,
+          "savingsVsSubjectAnnualUsd": -336.0
+        },
+        "PayPal": {
+          "monthlyUsd": 28.0,
+          "annualUsd": 336.0,
+          "plan": "Friends and family, balance or bank funded",
+          "savingsVsSubjectMonthlyUsd": -28.0,
+          "savingsVsSubjectAnnualUsd": -336.0
+        },
+        "Apple Cash": {
+          "monthlyUsd": 27.2,
+          "annualUsd": 326.4,
+          "plan": "Apple Cash",
+          "savingsVsSubjectMonthlyUsd": -27.2,
+          "savingsVsSubjectAnnualUsd": -326.4
+        },
+        "Ally Bank": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "External ACH transfer",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "Heavy: 20 instant cash-outs of $200 a month",
+      "lowestCostVendor": "Zelle",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Zelle": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Bank-linked Zelle",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Venmo": {
+          "monthlyUsd": 70.0,
+          "annualUsd": 840.0,
+          "plan": "Venmo balance, bank or debit funded",
+          "savingsVsSubjectMonthlyUsd": -70.0,
+          "savingsVsSubjectAnnualUsd": -840.0
+        },
+        "PayPal": {
+          "monthlyUsd": 70.0,
+          "annualUsd": 840.0,
+          "plan": "Friends and family, balance or bank funded",
+          "savingsVsSubjectMonthlyUsd": -70.0,
+          "savingsVsSubjectAnnualUsd": -840.0
+        },
+        "Apple Cash": {
+          "monthlyUsd": 68.0,
+          "annualUsd": 816.0,
+          "plan": "Apple Cash",
+          "savingsVsSubjectMonthlyUsd": -68.0,
+          "savingsVsSubjectAnnualUsd": -816.0
+        },
+        "Ally Bank": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "External ACH transfer",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Zelle",
+      "Venmo",
+      "PayPal",
+      "Apple Cash",
+      "Ally Bank",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "Occasional: 2 instant cash-outs of $200 a month",
+        "$0.00/mo",
+        "$7.00/mo",
+        "$7.00/mo",
+        "$6.80/mo",
+        "$0.00/mo",
+        "Zelle ($0.00/mo)"
+      ],
+      [
+        "Regular: 8 instant cash-outs of $200 a month",
+        "$0.00/mo",
+        "$28.00/mo",
+        "$28.00/mo",
+        "$27.20/mo",
+        "$0.00/mo",
+        "Zelle ($0.00/mo)"
+      ],
+      [
+        "Heavy: 20 instant cash-outs of $200 a month",
+        "$0.00/mo",
+        "$70.00/mo",
+        "$70.00/mo",
+        "$68.00/mo",
+        "$0.00/mo",
+        "Zelle ($0.00/mo)"
+      ]
+    ]
+  }
+}

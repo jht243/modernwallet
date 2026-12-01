@@ -1,0 +1,355 @@
+{
+ "track": "alternatives",
+ "jobId": "mindmap-alternatives-2026-12-01",
+ "canonicalBase": "https://www.themodernwallet.com",
+ "candidates": [
+  {
+   "target": "/alternatives/zelle/",
+   "subject": "Zelle",
+   "title": "Zelle Alternatives 2026: Fees and Transfer Limits Compared",
+   "officialUrl": "https://www.zellepay.com/",
+   "officialHosts": [
+    "www.zellepay.com"
+   ],
+   "primaryKeyword": "zelle alternatives",
+   "readerQuestion": "What can I use instead of Zelle to send money to someone? [verb-only — no PAA, no completions]",
+   "workingAnswer": "Venmo, PayPal, Cash App, Apple Cash and a bank ACH transfer are five Zelle alternatives. Zelle lists no fee to send or receive, while Venmo, PayPal and Apple Cash charge 1.75%, 1.75% and 1.7% to move money to a bank account instantly, which is $3.50, $3.50 and $3.40 on a $200 payment.",
+   "counterexample": "Zelle's fee advantage disappears when you can wait. Venmo and Apple Cash move money to a bank account for $0 on the standard option, which takes 1 to 3 business days, and PayPal lists no fee for a standard transfer to a linked bank account. The instant fee also stops growing at $25, reached at $1,428.58 of 1.75% (Venmo and PayPal) and $1,470.59 of 1.7% (Apple Cash), so a very large instant cash-out costs the same $25 on every one of them. Zelle's help center says its payments cannot be reversed once the recipient is enrolled, and both people need a U.S. bank account.",
+   "scenarios": [
+    {
+     "name": "Occasional: 2 instant cash-outs of $200 a month",
+     "seats": 1,
+     "monthlyVolume": 2
+    },
+    {
+     "name": "Regular: 8 instant cash-outs of $200 a month",
+     "seats": 1,
+     "monthlyVolume": 8
+    },
+    {
+     "name": "Heavy: 20 instant cash-outs of $200 a month",
+     "seats": 1,
+     "monthlyVolume": 20
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Zelle",
+     "planName": "Bank-linked Zelle",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want money in a bank account in minutes",
+     "notes": "No fee from Zelle to send or receive; 99.40% of linked consumer accounts charge no fee (Q1 2026 survey of banks); money typically available in minutes for enrolled recipients; payments cannot be reversed; both parties need U.S. bank accounts",
+     "limits": "",
+     "sourceUrl": "https://www.zellepay.com/faq",
+     "modeled": true
+    },
+    {
+     "name": "Venmo",
+     "planName": "Venmo balance, bank or debit funded",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 3.5,
+     "bestFit": "social payments",
+     "notes": "No fee to send from balance, bank or debit card; 3.00% to send with a credit card; standard transfer to bank $0 in 1 to 3 business days; Instant Transfer 1.75% (minimum $0.25, maximum $25)",
+     "limits": "",
+     "sourceUrl": "https://venmo.com/about/fees/",
+     "modeled": true
+    },
+    {
+     "name": "PayPal",
+     "planName": "Friends and family, balance or bank funded",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 3.5,
+     "bestFit": "people who need a wider checkout network",
+     "notes": "No fee to send from PayPal balance or bank account; 2.90% + $0.30 to send with a credit or debit card; no fee to receive; instant transfer 1.75% (minimum $0.25, maximum $25); standard transfer to linked bank free",
+     "limits": "",
+     "sourceUrl": "https://www.paypal.com/us/digital-wallet/paypal-consumer-fees",
+     "modeled": true
+    },
+    {
+     "name": "Apple Cash",
+     "planName": "Apple Cash",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 3.4,
+     "bestFit": "iPhone users",
+     "notes": "No fee to send, receive or request; Instant Transfer to debit card 1.7% (minimum $0.25, maximum $25); transfer to bank account free in 1 to 3 business days; $10,000 per message and $10,000 in 7 days for sending",
+     "limits": "",
+     "sourceUrl": "https://support.apple.com/en-us/120401",
+     "modeled": true
+    },
+    {
+     "name": "Ally Bank",
+     "planName": "External ACH transfer",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "scheduled bank-to-bank transfers",
+     "notes": "Transfers between Ally accounts and accounts at other institutions are free; $20 fee per outgoing domestic wire; standard (not instant) timing",
+     "limits": "",
+     "sourceUrl": "https://www.ally.com/help/bank/transfers/",
+     "modeled": true
+    },
+    {
+     "name": "Cash App",
+     "planName": "Cash App",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "app-based payments",
+     "notes": "Send money for free (homepage); no monthly fees; instant deposit fee not read from an official page",
+     "limits": "",
+     "sourceUrl": "https://cash.app/",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/earnin/",
+   "subject": "EarnIn",
+   "title": "EarnIn Alternatives 2026: Advance Fees and Limits Compared",
+   "officialUrl": "https://www.earnin.com/",
+   "officialHosts": [
+    "www.earnin.com"
+   ],
+   "primaryKeyword": "earnin alternatives",
+   "readerQuestion": "What can I use instead of EarnIn for a paycheck advance? [verb-only — no PAA, no completions]",
+   "workingAnswer": "Dave, MoneyLion, Albert, Varo and Cash App are five EarnIn alternatives. EarnIn lists no mandatory fees or interest on standard transfers and an optional expedited transfer starting at $3.99, while Dave lists a fee of the greater of $5 or 5% plus up to $5 a month, and MoneyLion lists 7.5% for Turbo delivery.",
+   "counterexample": "EarnIn's $3.99 is a starting price, so it only wins while its expedited fee stays below MoneyLion's $7.50 on a $100 advance. Waiting changes the order: EarnIn and MoneyLion both list $0 for standard delivery, and Dave charges its $5 minimum overdraft fee plus the membership either way. Limits matter too. EarnIn's Cash Out is up to $200 a day and $1,000 a pay period, Dave and MoneyLion list up to $500, and Albert lists $25 to $1,000, so a person who needs $400 in one day cannot get it from EarnIn's daily cap.",
+   "scenarios": [
+    {
+     "name": "Light: 1 expedited $100 advance a month",
+     "seats": 1,
+     "monthlyVolume": 1
+    },
+    {
+     "name": "Moderate: 2 expedited $100 advances a month",
+     "seats": 1,
+     "monthlyVolume": 2
+    },
+    {
+     "name": "Frequent: 4 expedited $100 advances a month",
+     "seats": 1,
+     "monthlyVolume": 4
+    }
+   ],
+   "vendors": [
+    {
+     "name": "EarnIn",
+     "planName": "Cash Out expedited delivery",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 3.99,
+     "bestFit": "people who want no required fee and a tip they can set to zero",
+     "notes": "No mandatory fees or interest on standard transfers (1 to 3 business days); optional tips; expedited transfer starting at $3.99; Early Pay $2.99; Cash Out up to $200 a day and $1,000 a pay period; Live Pay up to $1,500 a pay period",
+     "limits": "",
+     "sourceUrl": "https://www.earnin.com/",
+     "modeled": true
+    },
+    {
+     "name": "Dave",
+     "planName": "ExtraCash",
+     "baseMonthlyUsd": 5,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 5,
+     "bestFit": "smaller advances with a published monthly fee",
+     "notes": "Up to $500; overdraft fee equal to the greater of $5 or 5%; up to $5 monthly membership fee; optional 1.5% fee for external debit card transfers; no interest or late fees",
+     "limits": "",
+     "sourceUrl": "https://dave.com/",
+     "modeled": true
+    },
+    {
+     "name": "MoneyLion",
+     "planName": "Instacash Turbo delivery",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 7.5,
+     "bestFit": "people who want free standard delivery and higher limits",
+     "notes": "Up to $500, up to $1,000 with qualifying direct deposit; standard delivery $0; Turbo delivery 7.5% of the advance capped at $14.99 (9% to an external debit card); no monthly fee, no interest",
+     "limits": "",
+     "sourceUrl": "https://www.moneylion.com/instacash/",
+     "modeled": true
+    },
+    {
+     "name": "Albert",
+     "planName": "Instant Advance",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want budgeting tools",
+     "notes": "$25 to $1,000, subject to eligibility; no subscription required; no late fees or interest; subscription plans $19.99 to $39.99 a month for other features; delivery fee not read from the page",
+     "limits": "",
+     "sourceUrl": "https://albert.com/",
+     "modeled": false
+    },
+    {
+     "name": "Varo",
+     "planName": "Cash Advance",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "Varo banking customers",
+     "notes": "Initial limits $20 to $250, up to $1,000 over time; flat fee from $1.60 to $100 by amount; no interest",
+     "limits": "",
+     "sourceUrl": "https://www.varomoney.com/",
+     "modeled": false
+    },
+    {
+     "name": "Cash App",
+     "planName": "Borrow",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "Cash App users",
+     "notes": "Borrow up to $500 with no credit check; no monthly fees (homepage); borrow fee not read from an official page",
+     "limits": "",
+     "sourceUrl": "https://cash.app/",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/interactive-brokers/",
+   "subject": "Interactive Brokers",
+   "title": "Interactive Brokers Alternatives 2026: Commissions Compared",
+   "officialUrl": "https://www.interactivebrokers.com/",
+   "officialHosts": [
+    "www.interactivebrokers.com"
+   ],
+   "primaryKeyword": "interactive brokers alternatives",
+   "readerQuestion": "What brokerages can I use instead of Interactive Brokers, and what do they charge? [verb-only — no PAA, no completions]",
+   "workingAnswer": "Charles Schwab, Fidelity, Webull, Firstrade and tastytrade are five Interactive Brokers alternatives. Interactive Brokers lists $0 for US stocks and ETFs on IBKR Lite and $0.65 per options contract on IBKR Pro Fixed, while Webull and Firstrade list $0 commissions on options and Schwab lists $0.65 per contract.",
+   "counterexample": "IBKR Pro Fixed charges $0.005 a share with a $1.00 minimum per order, so a 100-share order costs $1.00 and a 1,000-share order costs $5.00, while Schwab, Fidelity, Webull and Firstrade list $0 online stock commissions. The gap reverses only on volume: IBKR Pro Tiered lists $0.15 to $0.65 per options contract as monthly volume rises, but the page we read does not publish the volume breakpoints, so the lower rate cannot be assumed. Exchange, clearing and regulatory fees apply on IBKR Pro Tiered and are not in the commission.",
+   "scenarios": [
+    {
+     "name": "Occasional: 10 options contracts a month",
+     "seats": 1,
+     "monthlyVolume": 10
+    },
+    {
+     "name": "Active: 100 options contracts a month",
+     "seats": 1,
+     "monthlyVolume": 100
+    },
+    {
+     "name": "Heavy: 1,000 options contracts a month",
+     "seats": 1,
+     "monthlyVolume": 1000
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Interactive Brokers",
+     "planName": "IBKR Pro Fixed",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.65,
+     "bestFit": "people who trade options or global markets",
+     "notes": "US stocks and ETFs $0 on IBKR Lite for US residents, no minimums, no inactivity fees; IBKR Pro Fixed $0.005 a share (minimum $1.00, maximum 1% of trade value); options $0.65 a contract on Fixed, $0.15 to $0.65 on Tiered; IBKR Pro Tiered $0.0005 to $0.0035 a share, minimum $0.35 an order",
+     "limits": "",
+     "sourceUrl": "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
+     "modeled": true
+    },
+    {
+     "name": "Charles Schwab",
+     "planName": "Online equity and options",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.65,
+     "bestFit": "one-account investors",
+     "notes": "$0 online stock and ETF commissions; $0.65 per options contract; no account or trade minimums; $0 brokerage account opening fee and minimum",
+     "limits": "",
+     "sourceUrl": "https://www.schwab.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Webull",
+     "planName": "Webull self-directed",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "options traders who want no contract fee",
+     "notes": "$0 commissions on US-listed stocks, ETFs and options; $0.50 per contract fee on certain index options; $75 per outgoing stock transfer; no deposit minimums",
+     "limits": "",
+     "sourceUrl": "https://www.webull.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Firstrade",
+     "planName": "Firstrade",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "low-fee options trading",
+     "notes": "$0 commission and $0 options contract fees; no minimums, no inactivity fees",
+     "limits": "",
+     "sourceUrl": "https://www.firstrade.com/content/en-us/trading/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Fidelity",
+     "planName": "Fidelity online trades",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "long-term accounts at one firm",
+     "notes": "$0 online US stock, ETF and options commissions with option contract fees applying; $0 contract fee on buy-to-close orders of $0.65 or less; residual balance maintenance fee up to $5 a quarter below $100",
+     "limits": "",
+     "sourceUrl": "https://www.fidelity.com/trading/commissions-margin-rates",
+     "modeled": false
+    },
+    {
+     "name": "tastytrade",
+     "planName": "tastytrade",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "options traders using capped commissions",
+     "notes": "$0 stocks and ETFs; stock and ETF options $1 per contract to open ($10 maximum per leg) and $0 to close; futures from $0.75 per contract",
+     "limits": "",
+     "sourceUrl": "https://tastytrade.com/pricing/",
+     "modeled": false
+    }
+   ]
+  }
+ ]
+}
