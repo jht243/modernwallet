@@ -1700,27 +1700,46 @@ def _find_route_commit_after(created_at, routes):
 
 def _harvest_canonical_jobs(swept_paths, created_at):
     harvested = {}
+    manifest_jobs = set()
     created_epoch = created_at.timestamp() - 5
     for p_str in (swept_paths or ()):
         p = Path(p_str)
-        if not p.is_file() or p.suffix not in ('.json', '.jsonl'):
+        if not p.is_file() or p.suffix != '.json':
             continue
         try:
             if p.stat().st_mtime < created_epoch:
                 continue
-            if p.suffix == '.jsonl':
-                for line in p.read_text(encoding='utf-8', errors='replace').splitlines():
-                    if not line.strip():
-                        continue
-                    ev = json.loads(line)
+            doc = json.loads(p.read_bytes())
+            if isinstance(doc, dict) and isinstance(doc.get('jobId'), str) and len(doc['jobId']) >= 4:
+                if isinstance(doc.get('actions'), list) or isinstance(doc.get('generated'), list):
+                    harvested[f'swept:{p.stem}'] = doc['jobId']
+                    manifest_jobs.add(doc['jobId'])
+        except Exception:
+            continue
+    for p_str in (swept_paths or ()):
+        p = Path(p_str)
+        if not p.is_file() or p.suffix != '.jsonl':
+            continue
+        try:
+            if p.stat().st_mtime < created_epoch:
+                continue
+            last_begin_jid = None
+            for line in p.read_text(encoding='utf-8', errors='replace').splitlines():
+                if not line.strip():
+                    continue
+                ev = json.loads(line)
+                if ev.get('kind') == 'begin':
                     jid = (ev.get('data') or {}).get('jobId')
                     if isinstance(jid, str) and len(jid) >= 4:
-                        harvested[f'journal:{p.stem}'] = jid
-            else:
-                doc = json.loads(p.read_bytes())
-                if isinstance(doc, dict) and isinstance(doc.get('jobId'), str) and len(doc['jobId']) >= 4:
-                    if isinstance(doc.get('actions'), list) or isinstance(doc.get('generated'), list):
-                        harvested[f'swept:{p.stem}'] = doc['jobId']
+                        last_begin_jid = jid
+                elif ev.get('kind') == 'published':
+                    last_begin_jid = None
+            if last_begin_jid and (
+                last_begin_jid in manifest_jobs
+                or last_begin_jid.startswith(('search-gap-', 'sg-'))
+                or 'search-gap' in last_begin_jid.lower()
+            ):
+                harvested[f'journal:{p.stem}'] = last_begin_jid
         except Exception:
             continue
     return harvested

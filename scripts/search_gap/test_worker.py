@@ -63,6 +63,32 @@ class Reliability(unittest.TestCase):
         with patch.object(worker.subprocess,'run') as native:
             worker.validate_completion(p,c)
             self.assertEqual([x.args[0][2] for x in native.call_args_list],['check','compare','capture','compare'])
+            capture_args = native.call_args_list[2].args[0]
+            if not worker._helper_supports_cli_cache_bust('.claude/tools/rendered-audit.py'):
+                self.assertNotIn('--cache-bust', capture_args)
+    def test_cdn_lag_falls_back_to_module_cache_bust(self):
+        import subprocess
+        from types import SimpleNamespace
+        p,c=self.fixture();c['decisions'][0].update(status='published',paths=['/new'])
+        r=worker.read(c['chartReview']);r['decisionsSha256']=hashlib.sha256(json.dumps(c['decisions'],sort_keys=True).encode()).hexdigest();Path(c['chartReview']).write_text(json.dumps(r))
+        c['rendered']={'approved':self.write('render.json',{'baseUrl':'http://127.0.0.1:8123','manifest':{'canonicalBase':'https://one.test'},'routes':[{'path':'/new'}]}),'live':'live.json','review':'audit.json'}
+        calls=[];cb_calls=[]
+        def fake_run(cmd,**kw):
+            calls.append(cmd)
+            if cmd[2]=='compare' and sum(1 for x in calls if x[2]=='compare')==2:
+                raise subprocess.CalledProcessError(1,cmd,stderr=b"BLOCKED: Rendered content differs: ['/new']\n")
+            return SimpleNamespace(returncode=0,stdout=b'',stderr=b'')
+        fake_renderer=SimpleNamespace(
+            capture=lambda manifest,base,out,dom_dir=None,cache_bust=False:(cb_calls.append(cache_bust) or {'routes':[{'path':'/new'}]}),
+            valid_snapshot=lambda snap:None,
+        )
+        with patch.object(worker,'_helper_supports_cli_cache_bust',return_value=False), \
+             patch.object(worker.subprocess,'run',side_effect=fake_run), \
+             patch('importlib.util.spec_from_file_location',return_value=SimpleNamespace(loader=SimpleNamespace(exec_module=lambda m:m.__dict__.update(fake_renderer.__dict__)))), \
+             patch('importlib.util.module_from_spec',return_value=SimpleNamespace()):
+            worker.validate_completion(p,c)
+        self.assertEqual(cb_calls,[True])
+        self.assertEqual([x[2] for x in calls],['check','compare','capture','compare','compare'])
     def test_pending_decisions_transition_allowed_and_arbitrary_change_blocked(self):
         p,c=self.fixture()
         pending=[{'id':'a','status':'pending','paths':['/new'],'reason':'Draft planned for publication and pending live verification.'}]

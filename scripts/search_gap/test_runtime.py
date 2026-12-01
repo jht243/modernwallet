@@ -562,6 +562,23 @@ class FreshRuleAccountingAndEndRunTests(unittest.TestCase):
         lease_files=list((Path('.git/search-gap-recovery/leases')).glob('*.json'))
         self.assertTrue(lease_files and json.loads(lease_files[0].read_text()).get('closed') is True)
 
+    def test_harvest_canonical_jobs_ignores_foreign_concurrent_journals(self):
+        now = worker.native.dt.datetime.now(worker.native.dt.timezone.utc)
+        manifest = Path('reports/mindmap-pass/approval-manifest.json')
+        manifest.parent.mkdir(parents=True, exist_ok=True)
+        manifest.write_text(json.dumps({'jobId': 'search-gap-2026-12-01-dell', 'actions': []}))
+        jdir = Path('reports/content-review-journals')
+        jdir.mkdir(parents=True, exist_ok=True)
+        foreign = jdir / 'foreign.jsonl'
+        foreign.write_text(json.dumps({'kind': 'begin', 'data': {'jobId': 'mindmap-2026-11-30-musk-child-share'}}) + '\n')
+        own = jdir / 'own.jsonl'
+        own.write_text(json.dumps({'kind': 'begin', 'data': {'jobId': 'search-gap-2026-12-01-dell'}}) + '\n')
+        harvested = worker._harvest_canonical_jobs([str(manifest), str(foreign), str(own)], now)
+        self.assertEqual(harvested, {
+            'swept:approval-manifest': 'search-gap-2026-12-01-dell',
+            'journal:own': 'search-gap-2026-12-01-dell',
+        })
+
 class SessionEndHookAndArchiveTests(unittest.TestCase):
     def setUp(self):
         self.tmp=tempfile.TemporaryDirectory();self.addCleanup(self.tmp.cleanup)

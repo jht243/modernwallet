@@ -187,6 +187,11 @@ def _norm_route(path):
     return (s.rstrip('/') or '/') if s.startswith('/') else s
 
 
+def _helper_supports_cli_cache_bust(helper):
+    p = Path(helper)
+    return p.is_file() and '--cache-bust' in p.read_text(encoding='utf-8', errors='ignore')
+
+
 def validate_render_groups(site, changed, rendered, check_render):
     # Each immutable projection retains its own admission, reviewer and exact live evidence.
     groups = rendered if isinstance(rendered, list) else [rendered]
@@ -216,10 +221,30 @@ def validate_render_groups(site, changed, rendered, check_render):
                 manifest = Path(folder)/'manifest.json'
                 manifest.write_text(json.dumps(approved['manifest']))
                 fresh = str(Path(folder)/'live.json')
-                subprocess.run([sys.executable, helper, 'capture', '--manifest', str(manifest),
-                    '--base-url', approved['manifest']['canonicalBase'], '--out', fresh, '--cache-bust'], check=True, capture_output=True)
-                subprocess.run([sys.executable, helper, 'compare', '--approved', artifacts['approved'],
-                    '--live', fresh, '--review', artifacts['review']], check=True, capture_output=True)
+                cli_cb = _helper_supports_cli_cache_bust(helper)
+                capture_cmd = [sys.executable, helper, 'capture', '--manifest', str(manifest),
+                               '--base-url', approved['manifest']['canonicalBase'], '--out', fresh]
+                if cli_cb:
+                    capture_cmd.append('--cache-bust')
+                subprocess.run(capture_cmd, check=True, capture_output=True)
+                try:
+                    subprocess.run([sys.executable, helper, 'compare', '--approved', artifacts['approved'],
+                        '--live', fresh, '--review', artifacts['review']], check=True, capture_output=True)
+                except subprocess.CalledProcessError as err:
+                    stderr_txt = (err.stderr.decode('utf-8', errors='ignore')
+                                  if isinstance(err.stderr, (bytes, bytearray)) else str(err.stderr or ''))
+                    if cli_cb or 'Rendered content differs:' not in stderr_txt or not Path(helper).is_file():
+                        raise
+                    import importlib.util
+                    spec = importlib.util.spec_from_file_location('search_live_renderer', Path(helper).resolve())
+                    renderer = importlib.util.module_from_spec(spec)
+                    spec.loader.exec_module(renderer)
+                    fresh_cb = str(Path(folder)/'live-cb.json')
+                    snap = renderer.capture(approved['manifest'], approved['manifest']['canonicalBase'], fresh_cb,
+                                            approved.get('domDir'), cache_bust=True)
+                    renderer.valid_snapshot(snap)
+                    subprocess.run([sys.executable, helper, 'compare', '--approved', artifacts['approved'],
+                        '--live', fresh_cb, '--review', artifacts['review']], check=True, capture_output=True)
     require({_norm_route(p) for p in changed} <= covered, 'Render does not cover published routes')
 
 
