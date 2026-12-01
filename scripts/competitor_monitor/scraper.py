@@ -369,10 +369,11 @@ def discover_sitemaps(domain: str, override: str | None) -> list[str]:
         for line in robots.splitlines():
             m = re.match(r"(?i)\s*sitemap:\s*(\S+)", line)
             if m:
-                found.append(m.group(1).strip())
-    # common fallbacks
-    for path in ("/sitemap.xml", "/sitemap_index.xml", "/sitemap-index.xml"):
-        found.append(base + path)
+                found.append(urllib.parse.urljoin(base + "/", m.group(1).strip()))
+    # Only probe fallback paths when robots.txt declared 0 sitemaps (avoids 404 spam)
+    if not found:
+        for path in ("/sitemap.xml", "/sitemap_index.xml", "/sitemap-index.xml"):
+            found.append(base + path)
     # dedupe preserve order
     seen: set[str] = set()
     out: list[str] = []
@@ -400,7 +401,7 @@ def parse_sitemap(url: str, depth: int = 0) -> dict[str, str]:
         for sm in root.findall(f"{SM_NS}sitemap"):
             loc = sm.findtext(f"{SM_NS}loc") or sm.findtext("loc")
             if loc:
-                loc_clean = loc.strip()
+                loc_clean = urllib.parse.urljoin(url, loc.strip())
                 if _NON_ARTICLE_SITEMAP_RE.search(loc_clean):
                     continue
                 out.update(parse_sitemap(loc_clean, depth + 1))
@@ -412,7 +413,7 @@ def parse_sitemap(url: str, depth: int = 0) -> dict[str, str]:
             loc = u.findtext(f"{SM_NS}loc") or u.findtext("loc")
             if not loc:
                 continue
-            canon = canonical_url(loc.strip())
+            canon = canonical_url(urllib.parse.urljoin(url, loc.strip()))
             if _is_non_article_url(canon):
                 continue
             lastmod = (u.findtext(f"{SM_NS}lastmod") or u.findtext("lastmod") or "").strip()

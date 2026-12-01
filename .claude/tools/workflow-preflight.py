@@ -568,7 +568,7 @@ def main():
                         inside(ROOT, args.reuse_application) if args.reuse_application else None, args.context_packet, args.source,
                         args.publication_preparation)
             total_parts = len(m['parts'])
-            batch_plan = [f'{s}..{min(s + 5, total_parts)}' for s in range(1, total_parts + 1, 6)]
+            batch_plan = [f'{s}..{min(s + 2, total_parts)}' for s in range(1, total_parts + 1, 3)]
             if total_parts <= 2 and len(m['reused']) > 0:
                 next_hint = (
                     f"Warm reuse active ({len(m['reused'])} unchanged rule files retained, only {total_parts} task-packet part(s)): "
@@ -579,7 +579,7 @@ def main():
                     )
                 )
             else:
-                next_hint = 'Issue 4-6 SEPARATE 6-part range Bash tool calls in ONE turn: python3 .claude/tools/workflow-delivery-serial.local.py --run-dir ' + str(args.run_dir) + ' --part <S> --through <E> following batchPlan (up to 24-36 parts per turn, <=54KB per call, zero output truncation; never use a shell for-loop in one Bash call) until every part is read, then run check.'
+                next_hint = 'Issue SEPARATE parallel 3-part range Bash tool calls in ONE turn: python3 .claude/tools/workflow-delivery-serial.local.py --run-dir ' + str(args.run_dir) + ' --part <S> --through <E> following batchPlan (<=27KB per call, strictly under tool truncation limits; never batch >3 parts per call and never use a shell for-loop) until every part is read, then run check.'
             print(json.dumps({
                 'status': 'prepared-not-read',
                 'runDir': args.run_dir,

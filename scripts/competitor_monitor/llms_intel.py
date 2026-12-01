@@ -591,6 +591,12 @@ def cmd_scan(args) -> int:
         f"queue_total={len(all_pending)} selected={len(selected)} "
         f"queued_for_next_run={len(overflow)}"
     )
+    if selected:
+        print("llms_intel_selected (standalone llms-ledger.json queue — do NOT use competitor-handoff.py for these):")
+        for idx, item in enumerate(selected, 1):
+            pitch = (item.get("llms_pitch") or "").replace("\n", " ").strip()[:130]
+            title = (item.get("title") or "").replace("\n", " ").strip()[:100]
+            print(f"  {idx:2d}. [{item['kind']}|#{item['llms_rank']}|{item['change']}] {item['competitor_name']}: {title} -> {item['url']}" + (f" :: {pitch}" if pitch else ""))
 
     if args.dry_run:
         return 0
