@@ -23,6 +23,12 @@ class Tests(unittest.TestCase):
         self.review.write_text('{"jobId":"renamed"}')
         with patch.object(b,'current_cycle',return_value=None):
             with self.assertRaises(ValueError):b.reserve(self.root,self.args,'write')
+    def test_auto_close_harvested_foreign_job_never_matches_closed_search_gap_row(self):
+        row={'run_id':'85392491963b4000','status':'owner-closed','checkpoints':[{'stage':'run-blocked','canonicalJobs':{
+            'swept:approval-manifest':'search-gap-2026-12-01-dell-guide','journal:bc515502a692':'mindmap-2026-11-30-foreign','swept:x':'mindmap-2026-11-30-foreign'}}]}
+        self.assertFalse(b._job_matches_row('mindmap-2026-11-30-foreign',row))
+        self.assertTrue(b._job_matches_row('search-gap-2026-12-01-dell-guide',row))
+        self.assertTrue(b._job_matches_row('mindmap-delegated',{'run_id':'x','checkpoints':[{'canonicalJobs':{'01ccda5624ec':'mindmap-delegated'}}]}))
     def test_actual_remaining_independent_failure_can_authorize_one_repair(self):
         b.reserve(self.root,self.args,'write')
         cycle={'jobId':'original','status':'needs-fix','profile':'standard','rounds':[{'status':'complete','verdict':'FAIL','number':1,'reportObjectSha256':'real-fixture-report'}]}

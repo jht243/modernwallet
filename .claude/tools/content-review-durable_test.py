@@ -71,6 +71,30 @@ class Tests(unittest.TestCase):
    wcs=importlib.util.module_from_spec(spec_s);spec_s.loader.exec_module(wcs)
    _,remote_state=wcs.Store(fresh_ok,ref='refs/heads/automation/content-review-journals').read()
    self.assertEqual(len(remote_state.get('retiredSearchGapJournals',{})),1)
+ def test_closed_search_gap_job_never_retires_foreign_journal_harvested_by_auto_close_sweep(self):
+  import os
+  from unittest.mock import patch
+  admission=p.reserve(self.root,self.fixture.snapshot_path,'/guide','mindmap-2026-11-30-foreign','independent',self.root/'reports/mm-adm1.json')
+  harvested=[{'run_id':'85392491963b4000','status':'owner-closed','packet_text':json.dumps({'candidates':[{'id':'dellcandidate0000'}]}),'parked':{'published':{},'restart':[]},
+   'checkpoints':[{'stage':'run-blocked','canonicalJobs':{'swept:approval-manifest':'search-gap-2026-12-01-dell-guide','journal:bc515502a692':'mindmap-2026-11-30-foreign','swept:other-manifest':'mindmap-2026-11-30-foreign'}}]}]
+  class Resp:
+   def __enter__(s):return s
+   def __exit__(s,*a):return False
+   def read(s):return json.dumps(harvested).encode()
+  with patch.dict(os.environ,{'SUPABASE_URL':'https://example.supabase.co','SUPABASE_SERVICE_ROLE_KEY':'srv-key'}),patch('urllib.request.urlopen',side_effect=lambda *a,**k:Resp()):
+   fresh=self.fresh('foreign-harvest');snapshot=fresh/'reports/current.json';snapshot.parent.mkdir(exist_ok=True);snapshot.write_bytes(self.fixture.snapshot_path.read_bytes())
+   resumed=p.reserve(fresh,snapshot,'/guide','mindmap-2026-11-30-foreign','independent',fresh/'reports/mm-adm2.json')
+   self.assertEqual(resumed['number'],1);self.assertEqual(resumed['admissionArtifact'],admission['admissionArtifact'])
+   spec_s=importlib.util.spec_from_file_location('wcs_foreign',fresh/'.claude/tools/workflow-control-store.py')
+   wcs=importlib.util.module_from_spec(spec_s);spec_s.loader.exec_module(wcs)
+   _,remote_state=wcs.Store(fresh,ref='refs/heads/automation/content-review-journals').read()
+   self.assertEqual(remote_state.get('retiredSearchGapJournals',{}),{})
+  sys_mod=importlib.util.spec_from_file_location('durable_unit',Path(__file__).with_name('content-review-durable.py'))
+  d=importlib.util.module_from_spec(sys_mod);sys_mod.loader.exec_module(d)
+  self.assertFalse(d._job_matches_search_gap_row('mindmap-2026-11-30-foreign',harvested[0]))
+  self.assertTrue(d._job_matches_search_gap_row('search-gap-2026-12-01-dell-guide',harvested[0]))
+  explicit={'run_id':'x','checkpoints':[{'canonicalJobs':{'01ccda5624ec':'mindmap-delegated-by-search-gap'}}]}
+  self.assertTrue(d._job_matches_search_gap_row('mindmap-delegated-by-search-gap',explicit))
  def test_closed_search_gap_env_resolves_from_claude_secrets_and_public_url(self):
   import os
   from unittest.mock import patch

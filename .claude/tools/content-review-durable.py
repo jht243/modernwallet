@@ -32,13 +32,21 @@ def backend(root):
  require(path.is_file(),'Restore the existing durable review backend before reserving another audit')
  spec=importlib.util.spec_from_file_location('durable_review_store',path);m=importlib.util.module_from_spec(spec);spec.loader.exec_module(m)
  return m,m.Store(root,ref=REF)
+def _is_search_gap_job_id(job_id):
+ return isinstance(job_id,str) and (job_id.startswith(('search-gap-','sg-')) or 'search-gap' in job_id.lower())
+
 def _job_matches_search_gap_row(old_job_id,row):
  run_id=str(row.get('run_id') or '')
  if old_job_id==run_id:return True
+ # Entries keyed 'journal:'/'swept:' were harvested by an auto-close evidence sweep of the
+ # shared checkout and can name a concurrent foreign job; they never prove Search Gap
+ # ownership of a non-Search-Gap job (2026-12-01: a closed Search Gap job retired an
+ # active Mindmap job's journals this way).
  recorded={v for cp in (row.get('checkpoints') or []) if isinstance(cp,dict)
-           for v in (cp.get('canonicalJobs') or {}).values() if isinstance(v,str)}
+           for k,v in (cp.get('canonicalJobs') or {}).items() if isinstance(v,str)
+           and (not str(k).startswith(('journal:','swept:')) or _is_search_gap_job_id(v))}
  if old_job_id in recorded:return True
- if old_job_id.startswith(('search-gap-','sg-')) or 'search-gap' in old_job_id.lower():
+ if _is_search_gap_job_id(old_job_id):
   if len(run_id)>=8 and run_id[:8] in old_job_id:return True
   try:cids=[str(c.get('id') or '') for c in (json.loads(row.get('packet_text') or '{}').get('candidates') or [])]
   except Exception:cids=[]

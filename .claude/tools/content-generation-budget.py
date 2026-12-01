@@ -104,11 +104,15 @@ def _job_matches_row(old_job_id, row):
     run_id = str(row.get('run_id') or '')
     if old_job_id == run_id:
         return True
+    is_sg = lambda j: isinstance(j, str) and (j.startswith(('search-gap-', 'sg-')) or 'search-gap' in j.lower())
+    # 'journal:'/'swept:' entries come from an auto-close evidence sweep and can name a
+    # concurrent foreign job; they never prove Search Gap ownership of a non-Search-Gap job.
     recorded = {v for cp in (row.get('checkpoints') or []) if isinstance(cp, dict)
-                for v in (cp.get('canonicalJobs') or {}).values() if isinstance(v, str)}
+                for k, v in (cp.get('canonicalJobs') or {}).items() if isinstance(v, str)
+                and (not str(k).startswith(('journal:', 'swept:')) or is_sg(v))}
     if old_job_id in recorded:
         return True
-    if old_job_id.startswith(('search-gap-', 'sg-')) or 'search-gap' in old_job_id.lower():
+    if is_sg(old_job_id):
         if len(run_id) >= 8 and run_id[:8] in old_job_id:
             return True
         try:
