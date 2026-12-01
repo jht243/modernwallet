@@ -1,0 +1,6 @@
+URL: https://www.bls.gov/news.release/cesan.nr0.htm
+Retrieved: 2026-12-01T13:10:13Z
+HTTP 403 (1325 bytes, no text); retirement-budget remains deferred
+
+URL: https://www.ssa.gov/oact/quickcalc/
+HTTP 403 (386 bytes)

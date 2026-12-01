@@ -1,0 +1,190 @@
+{
+ "rows": [
+  {
+   "keyword": "safe withdrawal rate",
+   "volume": 720,
+   "volume_low": 720,
+   "volume_high": 720,
+   "kd": "62",
+   "cpc": "1.62",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "how much can i spend in retirement",
+   "volume": 170,
+   "volume_low": 170,
+   "volume_high": 170,
+   "kd": "33",
+   "cpc": "1.63",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "retirement spending by age",
+   "volume": 50,
+   "volume_low": 50,
+   "volume_high": 50,
+   "kd": "39",
+   "cpc": "1.56",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 8,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "average retirement spending",
+   "volume": 70,
+   "volume_low": 70,
+   "volume_high": 70,
+   "kd": "30",
+   "cpc": "0.85",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "retirement spending smile",
+   "volume": 90,
+   "volume_low": 90,
+   "volume_high": 90,
+   "kd": "21",
+   "cpc": "3.3",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 8,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "how much do retirees spend per month",
+   "volume": 40,
+   "volume_low": 40,
+   "volume_high": 40,
+   "kd": "28",
+   "cpc": "0",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "tax free retirement income",
+   "volume": 390,
+   "volume_low": 390,
+   "volume_high": 390,
+   "kd": "39",
+   "cpc": "2.23",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "retirement budget",
+   "volume": 1300,
+   "volume_low": 1300,
+   "volume_high": 1300,
+   "kd": "36",
+   "cpc": "1.82",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "4% rule",
+   "volume": 2900,
+   "volume_low": 2900,
+   "volume_high": 2900,
+   "kd": "15",
+   "cpc": "1.1",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": false
+   }
+  },
+  {
+   "keyword": "how to spend down retirement savings",
+   "volume": 0,
+   "volume_low": 0,
+   "volume_high": 0,
+   "kd": "0",
+   "cpc": "0",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 3,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "dynamic withdrawal strategy retirement",
+   "volume": 20,
+   "volume_low": 20,
+   "volume_high": 20,
+   "kd": "0",
+   "cpc": "0",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 2,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "guardrails withdrawal strategy",
+   "volume": 40,
+   "volume_low": 40,
+   "volume_high": 40,
+   "kd": "25",
+   "cpc": "3.62",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  }
+ ],
+ "notes": [
+  "volume: using semrush (quality order semrush > dataforseo)",
+  "semrush returned volume for 12/12 phrases",
+  "kd: using semrush (quality order semrush > dataforseo)",
+  "Autocomplete: 11/12 rows corroborated live"
+ ]
+}

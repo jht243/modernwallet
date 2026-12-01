@@ -1,0 +1,209 @@
+coverage_lookup: 6 candidate(s) vs 918 repo pages / 939 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1382 past-chart lines
+
+### /guides/safe-withdrawal-rate  — row - · create new content
+keyword: safe withdrawal rate; 4% rule
+reader question (new page intent): how much can I spend from my portfolio in retirement
+lookup terms: safe withdrawal rate v4 rule   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/retirement-withdrawal-strategies  [in sitemap · src/data/guides.ts · topic match 0.6 on safe withdrawal rate]
+    title: Retirement Withdrawal Strategies: Safe Rates and Account Order
+    desc:  Compare retirement withdrawal strategies, from the 4% rule to bucket plans, and see the exact account order to preserve savings and manage taxes.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-04-tool-usage.md [table] | 4 | social-security-taxable-benefits-calculator (46 people, 51 uses, 109 views; data_days 27). Walkthrough: married-filing-separately-living-together prints 'above $0'; no hint on what counts as other income (Roth with
+- 2026-11-10-search-gap.md [table] | Lens 1 direct intent (visitor searches on /, 2026-11-09 19:20 UTC: 'differences between simple ira and' then 'differences between simple ira and 401k', same session). Autocomplete (9/9 question completions, not measure
+- 2026-11-12-xtrends.md [table] | Lens 1 direct intent + news-driven (DOL promoted the final rule on X Nov 10 during open enrollment; Federal Register 2026-22306 published 2026-11-02). 'pbm fee disclosure' 500-5000/mo, 'dol pbm rule' 500-5000/mo, 'pbm 
+- 2026-11-23-trend-lane-c.md [table] | [coverage / top-10] Lane B: 'rule of 78 calculator' (0 clicks, 3 impr, pos 64.33) is UNCOVERED. Lens 1 direct intent; Lens 2 cluster 'Rule of 78 loan interest': rule of 78 1,000/mo; what is the rule of 78 210; rule of 
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+- 2026-11-29-xtrends.md [table] | Readers whose property tax bill jumped have no appeal guide on the site; property-tax-by-state and rental deductions pages cover rates and deductions, not contesting the assessed value. Earlier chart 2026-11-04-podcast
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/how-much-can-i-spend-in-retirement  — row - · create new content
+keyword: how much can I spend in retirement
+reader question (new page intent): how much can I spend from my portfolio
+lookup terms: spend retirement   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /retirement  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on retirement]
+    title: Retirement Calculator: Are You On Track to Retire?
+    desc:  Use our free retirement calculator to project your investment growth, see how much you
+- /guides/phases-of-retirement  [in sitemap · src/data/guides.ts · topic match 0.5 on retirement]
+    title: Phases of Retirement: Three Stages and Money Decisions
+    desc:  What are the phases of retirement? Compare the go-go, slow-go, and no-go stages, fixed IRS milestones, and how inflation shifts spending across each phase.
+- /guides/retirement-calculator-spreadsheet-template  [in sitemap · src/data/guides.ts · topic match 0.5 on retirement]
+    title: Retirement Calculator Spreadsheet Template (Google Sheets)
+    desc:  Build a retirement calculator spreadsheet template in Google Sheets or Excel. Copy the compound growth and safe withdrawal rate formulas step by step.
+- /guides/how-much-should-i-spend-on-rent  [in sitemap · src/data/guides.ts · topic match 0.5 on spend]
+    title: What Percentage of Income Should You Spend on Rent?
+    desc:  Rent should stay at or under 28% of gross income, less with debt. See the formula and two worked income examples.
+- /roundup/best-retirement-calculators  [in sitemap · src/data/roundups.ts · topic match 0.5 on retirement]
+    title: Best Retirement Calculators of 2026: Compared by Method
+    desc:  The best retirement calculators of 2026, compared by methodology — Monte Carlo vs simple projection, Social Security, taxes, and cost.
+- /investing/how-much-can-i-withdraw-calculator  [in sitemap · src/data/spokes-investing.ts · topic match 0.5 on retirement]
+    title: How Much Can I Withdraw in Retirement? Calculator
+    desc:  Enter your balance, expected return, and years, and this calculator solves for the most you can withdraw each month before your money runs out.
+- /retirement/401k-calculator  [in sitemap · src/data/spokes-retirement.ts · topic match 0.5 on retirement]
+    title: 401k Calculator: How Much You'll Have at Retirement
+    desc:  See how much your 401(k) could be worth at retirement. Enter your balance, contributions, employer match, and expected return for a free projection.
+- /retirement/retirement-savings-calculator  [in sitemap · src/data/spokes-retirement.ts · topic match 0.5 on retirement]
+    title: Retirement Savings Calculator: Saving Enough?
+    desc:  Use our retirement savings calculator to project how much your nest egg will grow and estimate your future monthly income from those savings.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-23-trend-lane-c.md [exclusions] - am i on track to retire: covered by /retirement/ calculators.
+- 2026-11-23-xtrends.md [table] | Lens 1 direct intent + news-driven (brief bullet 1; X posts about 401(k) drops rose after the Nov 20 market close, per brief, unverified). Autocomplete (estimate, NOT measured, no provider keys): 'should i sell my 401k
+- 2026-11-25-autocomplete.md [table] | lens 2: '401k calculator if i stop contributing / adjusted for inflation / no match / how long will it last / increasing contributions' 21 completions. Source: estimate (autocomplete) NOT measured. lookup: /retirement/
+- 2026-11-25-tool-usage.md [table] | retirement (188 people, 228 uses, 495 views). Persona walkthrough 2026-11-25: married couple, phone, got 'On track' and found no next step; no data-tool-picks block renders although the 2026-10-14 ledger says it shippe
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+- 2026-11-25-xtrends.md [table] | lookup: no match; no HUD/rental-assistance page on site (closest: /guides/how-much-should-i-spend-on-rent/). Demand inferred - fresh news trend, no tool volume. | Create /guides/hud-mixed-status-housing-rule/ [article 
+Commits naming the topic: none
+Same run overlap: row - /guides/retirement-spending-by-age (0.5); row - /guides/roth-vs-traditional-in-retirement (0.5); row - /guides/retirement-withdrawal-taxes (0.5)
+
+### /guides/retirement-spending-by-age  — row - · create new content
+keyword: retirement spending by age
+reader question (new page intent): how much do retirees spend
+lookup terms: retirement spending by age   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/average-retirement-savings-by-age  [in sitemap · src/data/guides.ts · topic match 0.75 on retirement by age]
+    title: Average Retirement Savings by Age for Families in 2025
+    desc:  Average retirement savings by age runs from $48,400 under 35 to $670,200 at 55 to 64, per the Federal Reserve. All-ages median: $106,000.
+- /roundup/best-retirement-calculators  [in sitemap · src/data/roundups.ts · topic match 0.5 on retirement by]
+    title: Best Retirement Calculators of 2026: Compared by Method
+    desc:  The best retirement calculators of 2026, compared by methodology — Monte Carlo vs simple projection, Social Security, taxes, and cost.
+- /net-worth/net-worth-by-age-calculator  [in sitemap · src/data/spokes-net-worth.ts · topic match 0.5 on by age]
+    title: Net Worth by Age Calculator: Compare to U.S. Median
+    desc:  Free net worth by age calculator. Compare your assets minus debts to the 2022 Federal Reserve median net worth for your age bracket.
+- /guides/how-much-do-i-need-to-retire-by-age  [in sitemap · src/data/guides.ts · topic match 0.5 on by age]
+    title: How Much Do I Need to Retire? By Age and Income
+    desc:  How much you need to retire depends on spending, not age alone. See what changes at 50, 55, 60, 62, and 65, plus Fidelity's income-based savings multiples.
+- /guides/asset-allocation-by-age  [in sitemap · src/data/guides.ts · topic match 0.5 on by age]
+    title: Asset Allocation by Age: A Decade-by-Decade Guide
+    desc:  Asset allocation by age: how a typical stock/bond/cash split shifts from your 20s through retirement, with the \"110 minus age\" rule and real caveats.
+- /guides/ideal-retirement-age-for-your-health  [in sitemap · src/data/guides.ts · topic match 0.5 on retirement age]
+    title: Ideal Retirement Age for Your Health: What Research Shows
+    desc:  Retirement age affects your health in real, researched ways. See what studies on retirement and longevity show, and how to find your own ideal age.
+- /guides/college-savings-by-age  [in sitemap · src/data/guides.ts · topic match 0.5 on by age]
+    title: How Much You Should Save for College by Your Child's Age
+    desc:  See how much to have in a college savings account by age 5, 10, 15, and 18, for both in-state public and private targets, plus what to do if you're behind.
+- /guides/tax-free-retirement-account  [in sitemap · src/data/guides.ts · topic match 0.5 on retirement by]
+    title: Tax Free Retirement Account Choices Ranked for 2026
+    desc:  No US account is named a tax free retirement account. Four vehicles qualify: the 2026 IRS limits, who each fits, and the insurance pitch using the name.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent plus fresh news (IRS IR-2026-136, Nov 12 2026). lookup: /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 serve a 2026-limits reader, not a 2027 one; /compare/tsp-vs-40
+- 2026-11-23-trend-lane-c.md [exclusions] - am i on track to retire: covered by /retirement/ calculators.
+- 2026-11-25-autocomplete.md [table] | lens 2: '401k calculator if i stop contributing / adjusted for inflation / no match / how long will it last / increasing contributions' 21 completions. Source: estimate (autocomplete) NOT measured. lookup: /retirement/
+- 2026-11-25-autocomplete.md [exclusions] - Social Security cluster (280 deferred completions: benefit formula/AIME/PIA, earnings test, spousal and divorced benefits, claiming age): DEFERRED - ssa.gov returned HTTP 403 Access Denied to curl and WebFetch on every
+- 2026-11-25-tool-usage.md [table] | retirement (188 people, 228 uses, 495 views). Persona walkthrough 2026-11-25: married couple, phone, got 'On track' and found no next step; no data-tool-picks block renders although the 2026-10-14 ledger says it shippe
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/roth-vs-traditional-in-retirement  — row - · create new content
+keyword: roth vs traditional retirement income
+reader question (new page intent): how much do I need if all my money is in tax-free accounts
+lookup terms: roth traditional retirement income   format cues: free vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/iul-vs-roth-ira  [in sitemap · src/data/comparisons.ts · topic match 0.75 on roth retirement income · same format: free vs]
+    title: IUL vs Roth IRA Turns on Income and Contribution Caps
+    desc:  IUL vs Roth IRA compared on 2026 IRS limits, income phase-outs, fees, and withdrawal access, plus when an indexed universal life policy earns its premium.
+- /retirement/retirement-income-calculator  [PARENT PAGE · in sitemap · src/data/spokes-retirement.ts · topic match 0.5 on retirement income]
+    title: Retirement Income Calculator: How Long Savings Last
+    desc:  Our retirement income calculator shows how long your savings will last in retirement, models withdrawal rates, and flags sequence-of-returns risk.
+- /compare/roth-401k-vs-traditional-401k  [in sitemap · src/data/comparisons.ts · topic match 0.5 on roth traditional · same format: vs]
+    title: Roth 401(k) vs Traditional 401(k): Which Saves More?
+    desc:  Roth 401(k) vs Traditional 401(k): taxes, contribution limits, employer match, and which version saves more based on your tax rate.
+- /compare/roth-ira-vs-traditional-ira  [in sitemap · src/data/comparisons.ts · topic match 0.5 on roth traditional · same format: vs]
+    title: Roth IRA vs Traditional IRA: 2025 Comparison
+    desc:  Roth IRA vs Traditional IRA: compare tax treatment, contribution limits, income rules, RMDs, and early withdrawals to pick the right retirement account.
+- /roth-vs-traditional-401k-calculator  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on roth traditional · same format: vs]
+    title: Roth vs Traditional 401(k) Calculator: Taxes & Balance
+    desc:  Free Roth vs Traditional 401(k) calculator. See which account leaves more after tax, find your break-even tax rate, and compare balances.
+- /compare/annuity-vs-roth-ira  [in sitemap · src/data/comparisons.ts · topic match 0.5 on roth retirement · same format: vs]
+    title: Annuity vs Roth IRA: How to Choose for Retirement
+    desc:  Compare an annuity vs Roth IRA on tax rules, contribution caps, income guarantees, and withdrawal flexibility to see which belongs in your retirement plan.
+- /compare/401k-vs-roth-ira  [in sitemap · src/data/comparisons.ts · topic match 0.5 on roth retirement · same format: vs]
+    title: 401(k) vs Roth IRA: Which Retirement Account Wins?
+    desc:  401(k) vs Roth IRA compared: contribution limits, tax rules, employer match, and which account saves you more in retirement.
+- /compare/custodial-roth-ira-vs-traditional-ira  [in sitemap · src/data/comparisons.ts · topic match 0.5 on roth traditional · same format: vs]
+    title: Custodial Roth IRA vs Traditional IRA for Kids
+    desc:  Custodial Roth IRA vs Traditional IRA: both need earned income, but a minor's deduction is often worth $0 while the Roth's growth is tax-free forever.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-13-trend-lane-c.md [exclusions] - Lens 3 vs/alternatives/pricing: no uncovered comparison; Roth/traditional 401k and UTMA vs pages exist; no branded competitor query this run.
+- 2026-11-15-trend-lane-c.md [exclusions] - 401k contribution roth vs traditional / roth or regular 401k: DROP, exist (/compare/roth-401k-vs-traditional-401k, /roth-vs-traditional-401k-calculator, /compare/401k-vs-roth-ira).
+- 2026-11-15-trend-lane-c.md [exclusions] - Lens 3 vs/alternatives/pricing: no uncovered comparison with measurable demand; Roth/traditional 401k and UTMA vs pages exist; no branded competitor query this run.
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent plus fresh news (IRS IR-2026-136, Nov 12 2026). lookup: /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 serve a 2026-limits reader, not a 2027 one; /compare/tsp-vs-40
+- 2026-11-23-trend-lane-c.md [exclusions] - 401k roth traditional: covered by compare/roth-401k-vs-traditional-401k.
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/retirement-withdrawal-taxes  — row - · create new content
+keyword: retirement withdrawal taxes
+reader question (new page intent): which accounts to withdraw from first
+lookup terms: retirement withdrawal taxe   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/retirement-withdrawal-strategies  [in sitemap · src/data/guides.ts · topic match 0.67 on retirement withdrawal]
+    title: Retirement Withdrawal Strategies: Safe Rates and Account Order
+    desc:  Compare retirement withdrawal strategies, from the 4% rule to bucket plans, and see the exact account order to preserve savings and manage taxes.
+- /compare/rule-of-55-vs-72t  [in sitemap · src/data/comparisons.ts · topic match 0.67 on retirement withdrawal]
+    title: Rule of 55 vs 72(t): Early Retirement Withdrawals
+    desc:  Rule of 55 vs 72(t) compared: eligibility, eligible accounts, payment flexibility, tax treatment, and how to avoid the 10% early withdrawal penalty.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-27-trend-lane-c.md [table] | How long will $1 million last | how long will 1 million last in retirement (1,000); how long will a million dollars last in retirement (480); can i retire on 1 million dollars (320, answered by /guides/how-to-retire-wi
+- 2026-10-27-trend-lane-c.md [exclusions] - how long will my money last / how long will my savings last / how long will my retirement savings last (14,800 / 14,800 / 6,600 per month, KD 0 to 5, DataForSEO measured): the intent is a calculator and /investing/with
+- 2026-10-27-trend-lane-c.md [exclusions] - how long will 800000 last in retirement (260/mo), how long will 1.5 million last in retirement (390/mo, no KD), 600000 (110/mo), 500000 (90/mo), 3 million (390/mo, FAQ exists on the withdrawal calculator): single-balan
+- 2026-11-04-podcast.md [table] | Lens 1 direct intent (podcast: How to Money 'capital gains harvesting', Ready For Retirement brokerage episode). 'tax loss harvesting' 12,100/mo KD 53 CPC $3.93 (SEMRUSH us 2026-11-04, measured); 'tax loss harvesting r
+- 2026-11-04-tool-usage.md [table] | 6 | self-employment-tax (40 people, 42 uses, 117 views; data_days 27). Walkthrough: $420 profit shows $59 SE tax though net earnings $387.87 < $400 owe none (Schedule SE line 4c); QBI phase-in warning tests gross incom
+- 2026-11-25-tool-usage.md [table] | retirement (188 people, 228 uses, 495 views). Persona walkthrough 2026-11-25: married couple, phone, got 'On track' and found no next step; no data-tool-picks block renders although the 2026-10-14 ledger says it shippe
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/house-hacking  — row - · create new content
+keyword: house hacking
+reader question (new page intent): how does house hacking work
+lookup terms: house hacking   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /checklists/house-viewing-checklist  [in sitemap · src/data/spokes-checklists.ts · topic match 0.5 on house]
+    title: Questions to Ask When Viewing a House: Checklist
+    desc:  A printable house viewing checklist with the questions to ask the agent and the things to check in person, plus a one-page sheet to compare showings.
+- /mortgage/affordability-calculator  [in sitemap · src/data/spokes-mortgage.ts · topic match 0.5 on house]
+    title: Mortgage Affordability Calculator: How Much House?
+    desc:  Find out how much house you can afford based on your income, debts, and down payment. Uses the 28/36 DTI rules lenders actually apply.
+- /mortgage/home-affordability-calculator  [in sitemap · src/data/spokes-mortgage.ts · topic match 0.5 on house]
+    title: Home Affordability Calculator: How Much House Can I Afford
+    desc:  Use our free home affordability calculator to see how much house you can afford. The 28/36 rule, your debt, and down payment all shape your budget.
+- /guides/buying-a-house-after-bankruptcy  [in sitemap · src/data/guides.ts · topic match 0.5 on house]
+    title: How Long After Bankruptcy Can I Buy a House?
+    desc:  FHA and VA loans need two years after a Chapter 7 discharge, conventional loans four. See the Chapter 13 rules and how USDA reviews a recent discharge.
+- /guides/buy-a-house-with-no-money-down  [in sitemap · src/data/guides.ts · topic match 0.5 on house]
+    title: How to Buy a House with No Money Down Using Zero-Down Loans
+    desc:  Buy a house with no money down through Veterans Affairs (VA) or Agriculture Department (USDA) loans, plus closing costs, credit, and 3% to 3.5% options.
+- /guides/how-to-buy-and-sell-a-house-at-the-same-time  [in sitemap · src/data/guides.ts · topic match 0.5 on house]
+    title: How to Buy and Sell a House at the Same Time: 4 Ways
+    desc:  Learn how to buy and sell a house at the same time without double mortgages or sudden moves. Compare bridge loans, rent-backs, and contingent offers.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-26-house-viewing.md [table] | 1 | **Lens 1 (direct intent — the user's first-visit checklist).** `questions to ask when buying a house` **1,200/KD 2** (broad; viewing questions are its on-page core), `open house checklist` 450/KD 2, `questions to a
+- 2026-10-26-house-viewing.md [exclusions] - Lens 2 adjacent: `questions to ask when buying a house` is folded into this row (its page-one results are viewing/agent question lists). Affordability PAA (salary for a $400k house) is served by /mortgage/home-affordab
+- 2026-10-26-house-viewing.md [exclusions] - Agent-side "open house checklist" (hosting an open house) is a different reader; not targeted.
+- 2026-10-26-moving.md [table] | 1 | **Lens 1 (direct intent — the brief).** `moving checklist` **12,100/mo, KD 32** (dataforseo; close variants merged — "checklist for moving", "moving to do checklist", "moving list checklist" KD 16). Folded secondar
+- 2026-10-27-podcast.md [exclusions] - Deferred-row topics already in the ledger (Social Security timing, Medicare, house hacking): not re-attempted; ssa.gov still returns 403 to this routine.
+- 2026-11-04-podcast.md [exclusions] - Deferred, not rejected: house-hacking (4,400/mo) - only the 2019 HUD Handbook 4000.1 PDF was retrievable, not the current online handbook; next step: fetch current HUD online handbook and CFPB owner-occupancy pages.
+Commits naming the topic: none
+Same run overlap: none
+
