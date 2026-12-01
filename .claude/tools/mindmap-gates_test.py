@@ -1454,5 +1454,86 @@ class Gates(unittest.TestCase):
             self.assertIn('/guides/locked-route/', str(ctx.exception))
 
 
+    def test_prepare_write_packets_and_precheck_enforce_publishers_take_and_flag_tagline_boilerplate(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            for rel, body in (
+                ('.claude/commands/_experience.md', 'B2B AI implementation publisher.'),
+                ('.claude/commands/_approved-cases.json', '{"records":[]}'),
+                ('src/utils/reviewerNotes.ts', 'export const REVIEWER_NOTES: Record<string, any> = {}\n'),
+                ('reports/run/research/sources/doc.txt', 'URL: https://vendor.example/pricing\nPro costs $20/mo.\n'),
+            ):
+                p = repo / rel
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text(body)
+            tools = repo / '.claude/tools'
+            tools.mkdir(parents=True, exist_ok=True)
+            for fn in ('mindmap-tracks.py', 'rendered-audit.py'):
+                src_f = Path(__file__).with_name(fn)
+                if src_f.is_file():
+                    (tools / fn).write_bytes(src_f.read_bytes())
+
+            manifest = {
+                'schemaVersion': 1,
+                'jobId': 'test-xtrends-1',
+                'source': 'x-trends-mindmap-auto',
+                'actions': [
+                    {'id': 'A1', 'bucket': 'create new content', 'target': '/guides/tool-explained', 'solution': 'Explain Tool'},
+                    {'id': 'A2', 'bucket': 'create new content', 'target': '/people/jane-founder', 'solution': 'Profile Jane'},
+                ],
+                'newPageBriefs': [
+                    {
+                        'actionId': 'A1',
+                        'target': '/guides/tool-explained',
+                        'identity': {'title': 'Tool Explained', 'pageType': 'guide'},
+                        'readerAndAnswer': {'question': 'What does Tool cost?', 'answer': '$20/mo', 'placement': 'Section 1'},
+                        'sources': [{'url': 'https://vendor.example/pricing', 'title': 'Pricing'}],
+                    },
+                    {
+                        'actionId': 'A2',
+                        'target': '/people/jane-founder',
+                        'identity': {'title': 'Jane Founder', 'pageType': 'guide'},
+                        'readerAndAnswer': {'question': 'Who is Jane?', 'answer': 'Founder', 'placement': 'Section 1'},
+                        'sources': [{'url': 'https://vendor.example/pricing', 'title': 'Bio'}],
+                    },
+                ],
+            }
+            (repo / 'reports/run/approval-manifest.json').write_text(json.dumps(manifest))
+
+            # Even without .claude/reviewer-voice-profile.json, prepare_write_packets emits Reviewer Note + register-reviewer-note when store exists
+            pkt = g.prepare_write_packets(repo, 'reports/run/approval-manifest.json', 'reports/run/prompts')
+            self.assertEqual(pkt['status'], 'PASS')
+            prompt_txt = (repo / 'reports/run/prompts/tool-explained.prompt.md').read_text()
+            self.assertIn('Generate Fresh Page-Specific Reviewer Note', prompt_txt)
+            self.assertIn('register-reviewer-note --route "/guides/tool-explained"', prompt_txt)
+
+            # Draft with ONLY generic tagline + missing reviewerNote is flagged on Round 1 (even without mindmapTrack), while /people/ bio stays exempt
+            drafts = repo / 'reports/run/drafts'
+            drafts.mkdir(parents=True, exist_ok=True)
+            tagline_words = (
+                'At Layer3Labs, we build custom artificial intelligence (AI) agents for small businesses. '
+                'In our review of the primary documentation, we read the official pricing pages carefully. '
+                + ('Plain factual sentence from vendor documentation. ' * 150)
+            )
+            for slug_name in ('tool-explained', 'jane-founder'):
+                (drafts / f'{slug_name}.json').write_text(json.dumps({
+                    'slug': slug_name,
+                    'sections': [{'heading': 'Overview', 'paragraphs': [tagline_words]}],
+                }))
+                (drafts / f'{slug_name}.meta.json').write_text(json.dumps({'provider': 'anthropic', 'model': 'claude-opus-4-7'}))
+
+            r1 = g.precheck_drafts(repo, 'reports/run/approval-manifest.json', 'reports/run/drafts', prompts_dir='reports/run/prompts')
+            self.assertEqual(r1['status'], 'FAIL')
+            by_slug_kinds = [(i['slug'], i['kind']) for i in r1['issues']]
+            self.assertIn(('tool-explained', 'missing-substantive-internal-proof'), by_slug_kinds)
+            self.assertIn(('tool-explained', 'boilerplate-doc-review-filler'), by_slug_kinds)
+            self.assertIn(('tool-explained', 'missing-reviewer-note'), by_slug_kinds)
+            self.assertFalse(any(s == 'jane-founder' for s, _ in by_slug_kinds))
+
+            # Round 2 honors Zero-Block (does not stall auto-publish)
+            r2 = g.precheck_drafts(repo, 'reports/run/approval-manifest.json', 'reports/run/drafts', prompts_dir='reports/run/prompts')
+            self.assertEqual(r2['status'], 'PASS')
+
+
 if __name__ == '__main__':
     unittest.main()

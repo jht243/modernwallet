@@ -690,7 +690,10 @@ def log_internal_proof_outcome(
 
     _generic_doc_boilerplate_re = re.compile(
         r'at\s+layer3\s*labs,\s+we\s+(?:build|run|design|help|implement|operate|advise|map|audit|inspect)[^.!?\n]*[.!?]?|'
-        r'in\s+our\s+review\s+of\s+(?:the\s+)?(?:primary|published|official|vendor)\s+(?:program\s+)?(?:docs|documentation|documents|pricing|sources)[^.!?\n]*[.!?]?|'
+        r'we\s+build\s+and\s+(?:run|operate)\s+(?:ai\s+)?systems\s+inside\s+(?:other\s+people\'?s|client)\s+businesses[^.!?\n]*[.!?]?|'
+        r'we\s+build\s+(?:custom\s+)?(?:artificial\s+intelligence\s+\(ai\)\s+|ai\s+)?(?:agents|workflow\s+automations?|integrations)[^.!?\n]*[.!?]?|'
+        r'we\s+(?:audit|inspect)\s+(?:workflow\s+security|software\s+architectures|site\s+requirements|operational\s+security)[^.!?\n]*[.!?]?|'
+        r'in\s+our\s+(?:review|read)\s+of\s+(?:the\s+)?(?:full\s+)?(?:primary|published|official|vendor|policy)\s+(?:program\s+)?(?:docs|documentation|documents|pricing|sources|text)[^.!?\n]*[.!?]?|'
         r'based\s+on\s+our\s+reading\s+of\s+(?:the\s+)?[a-z0-9\'\s,&-]{0,45}(?:published|official|primary)\s+(?:pricing\s+)?(?:pages|docs|documentation)[^.!?\n]*[.!?]?|'
         r'we\s+(?:read|reviewed|checked|inspected)\s+(?:each\s+product\'?s\s+own\s+|the\s+)?(?:official\s+|published\s+|primary\s+|vendor\s+)?(?:documentation|docs|pricing\s+pages?|terms|sources)[^.!?\n]*[.!?]?|'
         r'(?:on|in)\s+the\s+(?:pages?|sources?|docs?)\s+we\s+(?:could\s+read|read|reviewed|checked|saved)|'

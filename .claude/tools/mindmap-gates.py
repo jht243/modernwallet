@@ -2274,45 +2274,57 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
                 str(ra.get('answer') or row.get('answer') or ''),
                 str(row.get('problem') or ''),
             ])
-            if isinstance(voice_prof, dict) and voice_prof.get('verifiedCareerHistory'):
-                samples = [
-                    f'  - "{q.get("note") if isinstance(q, dict) else q}"'
-                    for q in (voice_prof.get('sampleQuotes') or [])[:2]
-                ]
-                all_careers = [
-                    str(c) for c in (voice_prof.get('verifiedCareerHistory') or [])
-                    if 'dapper labs' not in str(c).lower()
-                ]
-                q_toks = set(re.findall(r'[a-z0-9]{3,}', row_query_blob.lower()))
-                scored_c = sorted(
-                    enumerate(all_careers),
-                    key=lambda ic: (
-                        1 if ic[0] in (0, 2) else 0,
-                        len(q_toks & set(re.findall(r'[a-z0-9]{3,}', ic[1].lower()))),
-                        -ic[0],
-                    ),
-                    reverse=True,
-                )
-                career_lines = [f'  - {c}' for _, c in sorted(scored_c[:4], key=lambda x: x[0])]
-                rule_lines = [
-                    f'  - {r}' for r in (voice_prof.get('voiceRules') or [])[:4]
-                    if 'concrete number' not in str(r).lower()
-                ]
-                default_label = voice_prof.get('defaultLabel') or "Publisher's Take"
-                rev_name = voice_prof.get('reviewer', 'Jonathan Teplitsky')
-                site_cred_angle = voice_prof.get('siteCredentialAngle', '')
-                prompt_lines.extend([
-                    '',
-                    f"## Generate Fresh Page-Specific Reviewer Note (Required — {rev_name})",
-                    f"- **Label:** `{default_label}` · **Angle:** {site_cred_angle}",
-                    '- **Verified Career Lines (use ONLY these facts; never invent anecdotes, never cite Dapper Labs, and never restate vendor sticker prices—name a post-month-1 friction point or, on news/claim-ledger pages, which unverified claim or missing price/spec readers should wait on before acting; numbers are optional):**',
-                    *career_lines,
-                    '- **Voice Rules (enforced by automated lint; concrete numbers NOT required):**',
-                    *rule_lines,
-                    '- **Style Reference Only (NEVER copy verbatim):**',
-                    *samples,
-                    f'- **Publish Registration:** Include `"reviewerNote": {{"label": "{default_label}", "note": "<fresh 2-sentence plain-English quote; numbers optional>"}}` AND run `python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<fresh 2-sentence quote>"`.',
-                ])
+            if pool_info.get('requiresPublishersTake'):
+                if isinstance(voice_prof, dict) and voice_prof.get('verifiedCareerHistory'):
+                    samples = [
+                        f'  - "{q.get("note") if isinstance(q, dict) else q}"'
+                        for q in (voice_prof.get('sampleQuotes') or [])[:2]
+                    ]
+                    all_careers = [
+                        str(c) for c in (voice_prof.get('verifiedCareerHistory') or [])
+                        if 'dapper labs' not in str(c).lower()
+                    ]
+                    q_toks = set(re.findall(r'[a-z0-9]{3,}', row_query_blob.lower()))
+                    scored_c = sorted(
+                        enumerate(all_careers),
+                        key=lambda ic: (
+                            1 if ic[0] in (0, 2) else 0,
+                            len(q_toks & set(re.findall(r'[a-z0-9]{3,}', ic[1].lower()))),
+                            -ic[0],
+                        ),
+                        reverse=True,
+                    )
+                    career_lines = [f'  - {c}' for _, c in sorted(scored_c[:4], key=lambda x: x[0])]
+                    rule_lines = [
+                        f'  - {r}' for r in (voice_prof.get('voiceRules') or [])[:4]
+                        if 'concrete number' not in str(r).lower()
+                    ]
+                    default_label = voice_prof.get('defaultLabel') or "Publisher's Take"
+                    rev_name = voice_prof.get('reviewer', 'Jonathan Teplitsky')
+                    site_cred_angle = voice_prof.get('siteCredentialAngle', '')
+                    prompt_lines.extend([
+                        '',
+                        f"## Generate Fresh Page-Specific Reviewer Note (Required — {rev_name})",
+                        f"- **Label:** `{default_label}` · **Angle:** {site_cred_angle}",
+                        '- **Verified Career Lines (use ONLY these facts; never invent anecdotes, never cite Dapper Labs, and never restate vendor sticker prices—name a post-month-1 friction point or, on news/claim-ledger pages, which unverified claim or missing price/spec readers should wait on before acting; numbers are optional):**',
+                        *career_lines,
+                        '- **Voice Rules (enforced by automated lint; concrete numbers NOT required):**',
+                        *rule_lines,
+                        '- **Style Reference Only (NEVER copy verbatim):**',
+                        *samples,
+                        f'- **Publish Registration:** Include `"reviewerNote": {{"label": "{default_label}", "note": "<fresh 2-sentence plain-English quote; numbers optional>"}}` AND run `python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<fresh 2-sentence quote>"`.',
+                    ])
+                else:
+                    default_label = (voice_prof.get('defaultLabel') if isinstance(voice_prof, dict) else None) or "Publisher's Take"
+                    prompt_lines.extend([
+                        '',
+                        '## Generate Fresh Page-Specific Reviewer Note (Required on Non-Medical Sites)',
+                        f'- **Label:** `{default_label}`',
+                        '- **Voice Rules (enforced by automated lint; concrete numbers NOT required):**',
+                        '  - Write 2 crisp plain-English sentences (20-65 words total) naming concrete post-month-1 operational friction and when to walk away or what to do first, grounded strictly in THIS page\'s verified facts.',
+                        '  - NEVER restate vendor sticker prices verbatim, NEVER invent personal anecdotes, and NEVER use em-dashes, en-dashes, spaced hyphens, "not X, but Y", or banned AI buzzwords.',
+                        f'- **Publish Registration:** Include `"reviewerNote": {{"label": "{default_label}", "note": "<fresh 2-sentence plain-English quote; numbers optional>"}}` AND run `python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<fresh 2-sentence quote>"`.',
+                    ])
             if hasattr(tracks_mod, 'match_operator_benchmarks'):
                 op_benches = tracks_mod.match_operator_benchmarks(
                     root, row_query_blob, page_category=str(pool_info.get('pageCategory') or ''), limit=2,
@@ -2661,6 +2673,7 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                 rn_fm = re.search(r'(?m)^reviewerNote:\s*["\']?([^\n"\']{20,500})["\']?\s*$', fm_m.group(1))
                 if rn_fm:
                     rn_text = rn_fm.group(1).strip()
+        rn_reg_error = None
         if rn_text and tracks_mod is not None and hasattr(tracks_mod, 'register_reviewer_note'):
             try:
                 tracks_mod.register_reviewer_note(
@@ -2670,8 +2683,8 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                     label=(str(rn_obj.get('label') or '').strip() or None) if isinstance(rn_obj, dict) else None,
                     reviewed_date=(str(rn_obj.get('reviewedDate') or rn_obj.get('reviewed_date') or '').strip() or None) if isinstance(rn_obj, dict) else None,
                 )
-            except Exception:
-                pass
+            except Exception as exc:
+                rn_reg_error = str(exc)
         proof_rec = None
         if tracks_mod is not None and hasattr(tracks_mod, 'log_internal_proof_outcome'):
             proof_rec = tracks_mod.log_internal_proof_outcome(
@@ -2692,6 +2705,7 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                     raw_text=raw_txt,
                     used_types=proof_rec.get('proofTypesUsed') or [],
                     legit_exempt=bool(proof_rec.get('legitimateExemption')),
+                    has_generic_tagline_only=('tagline-only-no-substantive-proof' in (proof_rec.get('qualityFlags') or [])),
                     matched_calculators=m_calcs,
                 )
                 if q_adv.get('qualityFlags'):
@@ -2703,7 +2717,9 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
         already_coached_r1 = r1_marker.is_file()
         r1_coaching_items = []
         client_excluded = _is_excluded_client_site(root)
-        if not client_excluded and proof_rec is not None and not proof_rec.get('legitimateExemption') and not proof_rec.get('usedInternalProof'):
+        is_bio_route = bool(re.search(r'(?:^|/)(?:people|profiles)/', target)) or 'people-radar' in str(plan.get('source') or '').lower()
+        is_exempt_page = bool((proof_rec or {}).get('legitimateExemption')) or is_bio_route
+        if not client_excluded and proof_rec is not None and not is_exempt_page and not proof_rec.get('usedInternalProof'):
             r1_coaching_items.append({
                 'slug': slug,
                 'kind': 'missing-substantive-internal-proof',
@@ -2713,18 +2729,18 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                     '(or, when the subject publishes zero public pricing/specs, a sourced Buyer/Operator Verification Checklist table + walk-away counterexample).'
                 ),
             })
-        if not client_excluded and enforce_track_proof and proof_rec is not None and not proof_rec.get('legitimateExemption'):
+        if not client_excluded and proof_rec is not None and not is_exempt_page:
             q_flags_now = set((q_adv if 'q_adv' in locals() and isinstance(q_adv, dict) else {}).get('qualityFlags') or [])
             if 'boilerplate-doc-review-filler' in q_flags_now or 'tagline-only-no-substantive-proof' in q_flags_now:
                 r1_coaching_items.append({
                     'slug': slug,
                     'kind': 'boilerplate-doc-review-filler',
                     'detail': (
-                        f'Draft {target} falls back on repetitive "in our review of primary documentation" / "on the pages we read" boilerplate. '
+                        f'Draft {target} falls back on generic "in our review of primary documentation" / "on the pages we read" / company-tagline boilerplate. '
                         'Replace generic doc-reading filler with direct verified numbers (or "Quote-based; no public price") and a concrete 3-scenario cost/break-even comparison in the top half.'
                     ),
                 })
-            if 'missed-matching-site-calculator' in q_flags_now and m_calcs:
+            if enforce_track_proof and 'missed-matching-site-calculator' in q_flags_now and m_calcs:
                 top_mc = m_calcs[0]
                 r1_coaching_items.append({
                     'slug': slug,
@@ -2734,17 +2750,41 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                         f'Add a natural internal link to `{top_mc.get("route")}` near the scenario comparison.'
                     ),
                 })
-        if not client_excluded and tracks_mod is not None and hasattr(tracks_mod, 'has_registered_reviewer_note') and not tracks_mod.has_registered_reviewer_note(root, target):
+        requires_take = False
+        if isinstance(pool_rec, dict) and 'requiresPublishersTake' in pool_rec:
+            requires_take = bool(pool_rec.get('requiresPublishersTake'))
+        elif tracks_mod is not None and hasattr(tracks_mod, 'resolve_page_type_and_evidence_pool'):
+            try:
+                requires_take = bool(tracks_mod.resolve_page_type_and_evidence_pool(root, target, 'explainer').get('requiresPublishersTake'))
+            except Exception:
+                requires_take = False
+        if (
+            not client_excluded
+            and not is_exempt_page
+            and requires_take
+            and tracks_mod is not None
+            and hasattr(tracks_mod, 'has_registered_reviewer_note')
+            and not tracks_mod.has_registered_reviewer_note(root, target)
+        ):
+            lint_hint = f' (inline reviewerNote registration failed: {rn_reg_error})' if rn_reg_error else ''
             r1_coaching_items.append({
                 'slug': slug,
                 'kind': 'missing-reviewer-note',
                 'detail': (
-                    f'Missing Publisher\'s Take / Editor\'s Note for {target}. '
+                    f'Missing Publisher\'s Take / Editor\'s Note in site reviewer-notes store for {target}{lint_hint}. '
                     f'Register a fresh 2-sentence plain-English note (numbers optional, zero em-dashes) via: '
                     f'python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<2 sentences naming post-month-1 friction and who should walk away>"'
                 ),
             })
         if r1_coaching_items:
+            if not already_coached_r1:
+                issues.extend(r1_coaching_items)
+                try:
+                    r1_marker.write_text('round1-coached\n')
+                except Exception:
+                    pass
+            else:
+                advisories.append({'slug': slug, 'route': target, 'round2ZeroBlockPass': True, 'deferredRound1Coaching': r1_coaching_items})
             if not already_coached_r1:
                 issues.extend(r1_coaching_items)
                 try:
