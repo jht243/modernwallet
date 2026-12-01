@@ -1,0 +1,66 @@
+[
+ {
+  "old": "On November 30, 2026, Apple logged an operational event affecting its payment network. According to Apple's",
+  "new": "According to Apple's"
+ },
+ {
+  "old": "check the official [Apple System Status](https://www.apple.com/support/systemstatus/) dashboard directly. The system monitors core developer and consumer services in real time, though historical event logs in the feed reflect past incidents rather than real-time guarantees for individual account balances.",
+  "new": "check the official [Apple System Status](https://www.apple.com/support/systemstatus/) page directly. The feed copy used for this guide is a snapshot retrieved on December 1, 2026, so it does not show today's status."
+ },
+ {
+  "old": "Consumers frequently conflate Apple Cash with Apple Pay, but the two represent distinct products governed by different legal entities and operating agreements. Apple Cash functions as a stored-value account that can hold funds, receive transfers from friends and family, or spend down via a virtual Visa account number. Apple Pay is the contactless payment technology and software interface that allows your device to transmit card credentials securely to merchants.",
+  "new": "Apple Cash and Apple Pay are related but different. Apple's support page says you can spend your Apple Cash balance using Apple Pay or an Apple Cash virtual card number at merchants that accept Visa. Apple Pay is a service provided by Apple Payments Services LLC, and any card used in Apple Pay is offered by the card issuer."
+ },
+ {
+  "old": "Understanding which entity manages the underlying balance determines who holds legal responsibility for investigating errors, processing refunds, or replacing funds.",
+  "new": "Apple's page names Green Dot Bank for Apple Cash problems and the card issuer for cards used in Apple Pay."
+ },
+ {
+  "old": "Stored-value balance and digital card for peer transfers and merchant purchases",
+  "new": "A balance in Wallet for person-to-person payments and purchases, spent using Apple Pay or a virtual card number"
+ },
+ {
+  "old": "Payment software interface that facilitates tokenized contactless payments",
+  "new": "A service from Apple Payments Services LLC; the card you use is offered by its card issuer"
+ },
+ {
+  "old": "Apple Inc. and Apple Payments Services LLC provide technology services, not banking accounts",
+  "new": "Neither Apple Inc. nor Apple Payments Services LLC is a bank"
+ },
+ {
+  "old": "Accepted where Apple Pay is supported and by merchants accepting Visa virtual cards",
+  "new": "Spent using Apple Pay or an Apple Cash virtual card number at merchants that accept Visa"
+ },
+ {
+  "old": "Accepted at any contactless merchant terminal supporting your linked card network",
+  "new": "Not covered on Apple's support page"
+ },
+ {
+  "old": "Depends on participating card issuers and regional availability",
+  "new": "Not covered on Apple's support page"
+ },
+ {
+  "old": "Determined by your underlying bank card credit limit or daily debit limits",
+  "new": "Not covered on Apple's support page"
+ },
+ {
+  "old": "Apple provides no mechanism to cancel or recall the funds from within the Wallet app.",
+  "new": "Apple's page says you cannot cancel it."
+ },
+ {
+  "old": "For digital purchases originating within Apple's own ecosystem, such as mobile apps, in-app currency, or recurring subscription fees, billing adjustments do not run through general customer service phone lines. You must sign in",
+  "new": "For apps, in-app purchases, subscriptions or other content billed by Apple, you request a refund online. Sign in"
+ },
+ {
+  "old": "you must address that portion with your bank under their specific deposit account agreement.",
+  "new": "contact your bank about that portion."
+ },
+ {
+  "old": "as temporary holds at places like gas stations and restaurants routinely change before posting.",
+  "new": "because the final charge can differ from the initial amount, for example on gas purchases and restaurant tips."
+ },
+ {
+  "old": "For merchant transactions, a pending status indicates that the merchant placed an initial authorization hold that may take up to 4 business days to clear into a final settled amount.",
+  "new": "For a pending incorrect merchant charge, Apple says to wait 4 business days for it to clear."
+ }
+]

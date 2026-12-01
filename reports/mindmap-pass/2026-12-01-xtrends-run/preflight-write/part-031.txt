@@ -1,0 +1,116 @@
+33697487e0e8f72c3795b2f30c7d65b234eecffeeca9b687237",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/x-trends/2026-12-01.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/62669693f672d0c1acf40c1378e504c229031ec1e727c8058cd72cd27413b662/apple-support-117946.txt",
+      "sha256": "62669693f672d0c1acf40c1378e504c229031ec1e727c8058cd72cd27413b662",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/apple-support-117946.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/7fc0fc592484015aa25f93737ee49fcc53fb6582edfe6bcbe2455793241d09dc/apple-systemstatus-feed.txt",
+      "sha256": "7fc0fc592484015aa25f93737ee49fcc53fb6582edfe6bcbe2455793241d09dc",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/apple-systemstatus-feed.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/0f1addfa6517f423b55b9f480ae486531dbec878885c225b155f3ee235cef659/hr5284-enrolled.txt",
+      "sha256": "0f1addfa6517f423b55b9f480ae486531dbec878885c225b155f3ee235cef659",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/hr5284-enrolled.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/f561f3a6449c3edfe2bf79859bdcb0a9ad15bfa8b4dd298e3629120f33d26831/smucker-press.txt",
+      "sha256": "f561f3a6449c3edfe2bf79859bdcb0a9ad15bfa8b4dd298e3629120f33d26831",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/smucker-press.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/6a347ed91284b0065a63997a4acf898a062e8a066d9d03a1e7a50437669ca2d5/aarp.txt",
+      "sha256": "6a347ed91284b0065a63997a4acf898a062e8a066d9d03a1e7a50437669ca2d5",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/aarp.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/3253d542681bb6c261f9f2ec84ac1b16a14e74124fd5eb0739d83e517dc0873a/coverage-lookup.txt",
+      "sha256": "3253d542681bb6c261f9f2ec84ac1b16a14e74124fd5eb0739d83e517dc0873a",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-01-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/109e3845848ac7a48fd5a2a294ef72dd4f9cc3e6599e028398c4454b51eeb78a/keyword-volumes.json",
+      "sha256": "109e3845848ac7a48fd5a2a294ef72dd4f9cc3e6599e028398c4454b51eeb78a",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-01-xtrends-run/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/f8c160d7facf8e3472fedc9430665e692fd519317dbea21480f0bb2eee84fbc7/serp.json",
+      "sha256": "f8c160d7facf8e3472fedc9430665e692fd519317dbea21480f0bb2eee84fbc7",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-01-xtrends-run/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/633e26689c8798905c2883a9eef42713afe9c97f41a33bafff70adbebbc2da04/autocomplete-apple-cash.csv",
+      "sha256": "633e26689c8798905c2883a9eef42713afe9c97f41a33bafff70adbebbc2da04",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-01-xtrends-run/research/autocomplete-apple-cash.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/db1d00828208ccbac11d5bd3cec875e4d3af55b87ddee9511a94f8820c15c6a6/comparisons.ts",
+      "sha256": "db1d00828208ccbac11d5bd3cec875e4d3af55b87ddee9511a94f8820c15c6a6",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "src/data/comparisons.ts"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/1238257ad0297965fa3943888c6c99d42d65781c8d81895f23d758ed969c5668/alternatives.json",
+      "sha256": "1238257ad0297965fa3943888c6c99d42d65781c8d81895f23d758ed969c5668",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "src/data/alternatives.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/blobs/f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220/guides.ts",
+      "sha256": "f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220",
+      "checkedAt": "2026-12-01T16:55:35.564755+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "src/data/guides.ts"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-01-xtrends-run/write-handoff.json",
+    "sha256": "d0bcbfd74214c2011a3f2bba169c110161dc54d57ce66d2d752312ac849c0631"
+  }
+}
+

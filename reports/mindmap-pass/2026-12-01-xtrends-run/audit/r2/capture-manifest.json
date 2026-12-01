@@ -1,0 +1,20 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/guides/apple-cash-not-working/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/alternatives/venmo/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "xtrends-2026-12-01"
+}

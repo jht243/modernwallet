@@ -1,0 +1,675 @@
+URL: https://www.aarp.org/social-security/retirement-age-clarity-act/
+RETRIEVED: 2026-12-01T16:51:21Z (curl, HTML stripped to text)
+-----
+
+ Can New Social Security Wording Lead to Bigger Checks?
+ Our website is experiencing technical issues.
+We're working to resolve them quickly. Thank you for your patience.
+-->
+ MENU
+ -->
+ Join
+ Renew
+ Enroll: Automatic Renewal
+ Rejoin
+ Membership & Benefits
+ AARP Fraud Protection
+ AARP Smart Picks
+ AARP Rewards %{points}%
+ Help
+ Register
+ Login
+ Hi, %{firstName}%
+ Refer A Friend 
+ My Account 
+ Account Details 
+ Communication Preferences 
+ Newsletters 
+ My Inbox 
+ Customize Your Membership 
+ Community 
+ Staying Sharp 
+ Logout 
+-->
+ Refer A Friend 
+ My Account 
+ Account Details 
+ Communication Preferences 
+ Newsletters 
+ My Inbox 
+ Customize Your Membership 
+ Community 
+ Staying Sharp 
+ Logout 
+-->
+ Content starts here
+ CLOSE 
+ Search
+ option text
+ -->
+ {"dropDownLabel":"All Topics","dropDownValue":"everywhere"},{"dropDownLabel":"Entertainment","dropDownValue":"entertainment"},{"dropDownLabel":"Health","dropDownValue":"health"},{"dropDownLabel":"Money","dropDownValue":"money"},{"dropDownLabel":"Policy & Research","dropDownValue":"research"},{"dropDownLabel":"Travel","dropDownValue":"travel"},{"dropDownLabel":"Work","dropDownValue":"work"},{"dropDownLabel":"Member Benefits","dropDownValue":"member benefits"},{"dropDownLabel":"Caregiving","dropDownValue":"caregiving"},{"dropDownLabel":"Games","dropDownValue":"games"},{"dropDownLabel":"Rewards","dropDownValue":"rewards"},{"dropDownLabel":"Videos","dropDownValue":"videos"}
+ Search
+ Popular Searches
+ Games
+ Car rental
+ AARP daily Crossword Puzzle
+ Hotels with AARP discounts
+ Life Insurance
+ AARP Dental Insurance Plans
+ Travel
+ Suggested Links
+ Help
+ Show me my account info
+ Change my Address
+ How do I contact AARP?
+ Where is my membership card?
+ How do I get a digital card?
+ right_container
+ Health
+ Money
+ Work & Jobs
+ Advocacy
+ Social Security
+ Medicare
+ Caregiving
+ Games
+ Travel
+ More...
+ AARP en español
+ Help
+ Back 
+ Health
+ Close Menu
+ Healthy Living
+ Conditions & Treatments
+ Drugs & Supplements
+ Health Care & Coverage
+ Health Benefits
+ AARP Hearing Center
+ Advice on Tinnitus and Hearing Loss
+-->
+ Your Health
+ What to Know About Vaccines
+-->
+ Brain Health Resources
+ Tools and Explainers on Brain Health
+-->
+ MEMBERS ONLY
+ Fitness
+ 30-Day Couch-to-Fit Challenge
+-->
+ MEMBERS ONLY
+ Back 
+ Money
+ Close Menu
+ Scams & Fraud
+ Personal Finance
+ Taxes
+ Retirement
+ Money Benefits
+ Scams & Fraud
+ View and Report Scams in Your Area
+-->
+ Giving Back
+ Take the Charitable Giving Quiz
+-->
+ Retirement
+ AARP Retirement Calculator: Are You Ready?
+-->
+ MEMBERS ONLY
+ Your Money
+ 25 Ways to Save at the Grocery Store
+-->
+ MEMBERS ONLY
+ Back 
+ Work & Jobs
+ Close Menu
+ Job Search
+ Careers
+ Small Business
+ Employers
+ Member Benefits
+ Age Discrimination
+ Flexible Work
+ Job Search Help from AARP and Indeed
+-->
+ AARP Skills Builder
+ Online Courses to Boost Your Career
+-->
+ Flexible Work
+ Part-Time Jobs (No Degree Required!)
+-->
+ ON-DEMAND WEBINARS
+ Tips to Enhance Your Job Search
+-->
+ Back 
+ Advocacy
+ Close Menu
+ Drug Prices
+ Saving You RX Dollars
+-->
+ Social Security
+ Fighting to Protect Social Security
+-->
+ Medicare & Medicaid
+ Advocating for Strong Programs
+-->
+ Caregiving
+ Supporting Family Caregivers
+-->
+ Back 
+ Social Security
+ Close Menu
+ Webinars
+ Navigating important Social Security decisions? We Can Help.
+-->
+ Tool
+ Ask AARP: AI-powered Tool to Get the Most Out of Social Security
+-->
+ Basics
+ 10 Things You Need to Know About Social Security
+-->
+ Tools
+ Social Security Benefits Calculator: Maximize Your Benefits
+-->
+ Back 
+ Medicare
+ Close Menu
+ Approaching Medicare
+ Enrolling in Medicare
+ Managing Costs & Coverage
+ Getting Help
+ Latest News
+ Tool
+ Ask AARP: AI-powered Tool to Get the Most Out of Medicare 
+-->
+ AARP Navigator
+ Take This Course to Feel Prepared About Enrolling in Medicare 
+-->
+ On-Demand Webinars
+ Get Answers to Medicare Questions With Our On-demand Webinars 
+-->
+ Advocacy
+ Learn How AARP is Fighting for Better Medicare
+-->
+ Back 
+ Caregiving
+ Close Menu
+ Basics
+ Care at Home
+ Medical
+ Financial & Legal
+ Life Balance
+ Member Benefits
+ Local
+ LONG-TERM CARE
+ ​Understanding Basics of LTC Insurance​
+-->
+ State Guides
+ Assistance and Services in Your Area
+-->
+ Prepare to Care Guides
+ How to Develop a Caregiving Plan
+-->
+ End of Life
+ How to Cope With Grief, Loss
+-->
+ Back 
+ Games
+ Close Menu
+ All
+ Recently Played
+ Word & Trivia
+ Rewards
+ Atari® & Retro
+ Mahjongg
+ Members Only
+ Staying Sharp
+ Solitare
+ New Games
+ Strategy
+ Arcade
+ Puzzles
+ Card
+ Juegos
+ Daily
+ Multiplayer
+ Game Shows
+ More About Games
+ Right Again! Trivia
+-->
+ Right Again! Trivia – Sports
+-->
+ Atari® Video Games
+-->
+ Throwback Thursday Crossword
+-->
+ Back 
+ Travel
+ Close Menu
+ Travel Tips
+ Vacation Ideas
+ Destinations
+ Travel Benefits
+ MEMBERS ONLY
+ WELCOMING LOCATIONS
+ International Travel for First Timers
+-->
+ MEMBERS ONLY
+ AIR TRAVEL
+ Remember When Flying Was Glamorous?
+-->
+ NATIVE AMERICAN CUISINE
+ Indigenous Restaurants to Try
+-->
+ MEMBERS ONLY
+ FLYING RULES
+ Top Tips From a Flight Attendant
+-->
+ MEMBERS ONLY
+ Entertainment & Style
+ Family & Relationships
+ Personal Tech
+ AARP Smart Picks
+ Home & Living
+ Auto
+ Members Edition
+ Staying Sharp
+ Podcasts
+ Videos
+ Events
+ AARP Near You
+ Back 
+ Entertainment & Style
+ Close Menu
+ Movies
+ TV
+ Music
+ Celebrities
+ Beauty & Style
+ Member Benefits
+ Books
+ MOVIES FOR GROWNUPS
+ 2026 Fall Movie Preview
+-->
+ MEMBERS ONLY
+ CELEBRITY STYLE
+ Dupe Oprah's Denim Look
+-->
+ MEMBERS ONLY
+ MEMBERS ONLY
+ GEN X TUNES IN
+ The Most Unforgettable MTV Moments
+-->
+ MEMBERS ONLY
+ Back 
+ Family & Relationships
+ Close Menu
+ Sex & Dating
+ Your Questions Answered
+-->
+ Grandparenting
+ Everything You Need to Know
+-->
+ MEMBERS ONLY
+ Pets
+ Great Ways to Bond With Your Dog
+-->
+ MEMBERS ONLY
+ Back 
+ Personal Tech
+ Close Menu
+ Home Technology
+ Caregiver’s Guide to Smart Home Tech
+-->
+ Get Happier
+ Creating Social Connections
+-->
+ POSSIBILITIES OF AI
+ Weighing the Perils and Positives
+-->
+ Back 
+ AARP Smart Picks
+ Close Menu
+ Sleep
+ 10 Best Mattresses of 2026: Expert Tested
+-->
+ Healthy Living
+ The Best Meal Delivery Services
+-->
+ Family Caregiving
+ Best Medical Alert Systems with Fall Detection
+-->
+ Back 
+ Home & Living
+ Close Menu
+ Aging in Place
+ Is a 55+ Community Right for You?
+-->
+ SAFE AT HOME
+ Tips to Prevent Dangerous Falls
+-->
+ MEMBERS ONLY
+ Declutter
+ What to Do With Your Unwanted Stuff
+-->
+ MEMBERS ONLY
+ Back 
+ Auto
+ Close Menu
+ Car Buying
+ Driver Safety
+ Maintenance & Safety
+ Member Benefits
+ Trends & Technology
+ MEMBERS ONLY
+ CAR BUYING
+ Beware of Subscription Fees
+-->
+ MEMBERS ONLY
+ We Need To Talk
+ Assess Your Loved One's Driving Skills
+-->
+ Driver Safety
+ AARP Smart Driver Course
+-->
+ Back 
+ Members Edition
+ Close Menu
+ MEMBERS ONLY
+ Retirement
+ Reality Check: Coping With FORO
+-->
+ MEMBERS ONLY
+ MEMBERS ONLY
+ Health
+ COVID Hit Hard After Years Without a Vaccine
+-->
+ MEMBERS ONLY
+ MEMBERS ONLY
+ Beauty & Style
+ Insider Secrets of a Top Makeup Artist
+-->
+ MEMBERS ONLY
+ Back 
+ Staying Sharp
+ Close Menu
+ Assessment
+ Challenges
+ Articles
+ Videos
+ Recipes
+ Building Resilience in Difficult Times
+-->
+ Tips for Finding Your Calm
+-->
+ Weight Loss After 50 Challenge
+-->
+ Back 
+ Podcasts
+ Close Menu
+ Cautionary Tales of Today's Biggest Scams
+-->
+ 7 Top Podcasts for Armchair Travelers
+-->
+ MEMBERS ONLY
+ Jean Chatzky: ‘Closing the Savings Gap’ 
+-->
+ MEMBERS ONLY
+ Back 
+ Videos
+ Close Menu
+ AARP Things to Know This Week
+-->
+ AARP Top Tips for Navigating Life
+-->
+ Get Moving With Our Workout Series
+-->
+ Back 
+ Events
+ Close Menu
+ All Events
+ In-Person Events
+ Online Events
+ Back 
+ AARP Near You
+ Close Menu
+ AARP Near You
+ Find My City
+-->
+ STATE OFFICE
+ Events, News and Resources in Your State
+-->
+ AARP en Español 
+ Membership & Benefits 
+ AARP Fraud Protection 
+ AARP Smart Picks 
+ AARP Rewards 
+ AARP en Español 
+ Membership & Benefits 
+ AARP Fraud Protection 
+ AARP Smart Picks 
+ AARP Rewards %{points}%
+ Leaving AARP.org Website
+ You are now leaving AARP.org and going to a website that is not operated by AARP. A different privacy policy and terms of service will apply.
+ Cancel
+ Continue
+ What is BrandAmp by AARP?
+ BrandAmp by AARP
+ provides the opportunity for our highly vetted marketing partners to share their expert knowledge,
+ insights and storytelling with loyal and engaged readers like you. Each piece of paid content is created
+ in collaboration with the disclosed advertiser and AARP Media Sales’ content development team.
+ BrandAmp by AARP content is designed to uphold AARP
+ standards of excellence and inspire conversation. Only advertisers who have gone through the strictest
+ reviews are cleared to bring their message directly to members using all of AARP media properties
+ (AARP.org, social media, email newsletters and our print publications). Our pledge to members is work
+ with brands whose products and services are of value to the 50+ audience; and are committed to the type
+ of compelling, informative, entertaining and useful content members are accustomed to seeing within AARP
+ media properties. 
+ Leaving AARP.org Website
+ You are now leaving AARP.org and going to a website that is not operated by AARP. A different privacy policy and terms of service will apply.
+ Cancel
+ Continue
+ Social Security
+ AARP-Backed Law Aims to Help Clarify Social Security Choices
+ Measure mandates new SSA terminology to highlight long-term financial impact of starting benefits at different ages
+ 5-minute read
+ By
+ Deirdre Shesgreen,
+ Updated
+ November 23, 2026
+ AARP
+ En español
+ Updated
+ November 23, 2026
+ Rob Dobi
+ Facebook
+ Twitter
+ LinkedIn
+ Add AARP as a preferred source on Google
+ A new law could help older Americans make better-informed decisions about when to claim Social Security ﻿— and potentially get a bigger lifetime payment﻿.
+ The bipartisan Claiming Age Clarity Act﻿, which President Trump signed Nov. 20, directs the Social Security Administration (SSA) to tweak the language on its website and in other communications to help prospective beneficiaries decide when to apply for retirement benefits. AARP endorsed the measure, which won congressional approval in September.
+ More Ways to Benefit
+ View All
+MEMBERS ONLY
+ View Benefit
+MEMBERS ONLY
+ View Benefit
+MEMBERS ONLY
+ View Benefit
+MEMBERS ONLY
+ View Benefit
+MEMBERS ONLY
+ View Benefit
+ Previous
+ Next
+ Related Benefit 1
+Related Benefit 2
+Related Benefit 3
+Related Benefit 4
+Related Benefit 5
+ AARP and other supporters sa﻿y these small changes could make a big difference for soon-to-be beneficiaries by clarifying the pros and cons of claiming Social Security at various ages.
+ For example, the earliest age people can claim retirement benefits is 62, but that results in monthly payments up to 30 percent lower than what you’d get by waiting until full retirement age, which is 6﻿7﻿.﻿ The SSA labels 62 as the “early eligibility age,” but under the Claiming Age Clarity Act, the agency will ﻿change that to “minimum monthly benefit age” to more clearly convey the financial impact.
+ Join Our Fight to Protect Social Security​​
+You’ve worked hard and paid into Social Security with every paycheck. Here’s what you can do to help keep Social Security strong:
+Sign our petition urging members of Congress to protect and strengthen Social Security without cuts.
+Find out how AARP is fighting to keep Social Security strong.
+Get expert advice on Social Security benefits and answers to common questions.
+AARP is your fierce defender on the issues that matter to people 50-plus. Become a member or renew your membership today. ​ ​
+ Similarly, the term “full retirement age,” when you can claim 100 percent of the benefit calculated from your lifetime earnings history, will now be called the “standard monthly benefit age.” Age 70, when you can claim your biggest possible monthly payment thanks to Social Security’s “delayed retirement credits,” would be labeled “maximum monthly benefit age.” ﻿
+ “Deciding when to apply for Social Security is one of the most important financial decisions people can make, but confusing language means many are making that choice without the full picture,” says Bill Sweeney, AARP’s senior vice president of government affairs.  
+ “Especially for those who are financially squeezed, making sure people understand what it means for their check to claim at age 62, 67 or even 70 is vital,” he says. “Clearer wording is a small change that will make a big difference in helping people make knowledgeable, informed decisions about their own financial futures.”  
+ The law gives the SSA 12 months from the date of enactment, until Nov. 20, 2027, to amend its online guidance and other materials with the new terminology.
+ Small changes, ‘measurable effects’﻿
+ Another AARP-backed Social Security bill, the Improving Social Security’s Service to Victims of Identity Theft Act, won congressional passage in September and was signed into law on Oct.7. It require﻿s the SSA to appoint a single point of contact for anyone whose Social Security number has been stolen by identity thieves or otherwise misused — or to anyone whose Social Security card has been lost after SSA sent it to the individual. The SSA contact must then track the case from beginning to end and work with others at the agency to resolve it as quickly as possible. ﻿
+ “It means victims get faster answers and a quicker path to putting their lives back together,” says Chad Mullen, AARP’s director of financial security for government affairs.
+ The sponsors of the Claiming Age Clarity Act say its passage is a victory for older workers navigating retirement decisions. ﻿
+ Most Popular
+ ARTICLE CONTINUES AFTER ADVERTISEMENT
+ “The need for clarity on these issues gets more salient every year as Americans live longer and financial choices become more complex,” Beyer said in a statement after the bill passed.
+ Smucker said the law “replaces confusing government terminology with language that better explains how the age at which someone claims Social Security affects their monthly benefit.”
+ Get More From AARP
+MEMBERS ONLY
+ View
+MEMBERS ONLY
+ View
+MEMBERS ONLY
+ View
+ A 2023 study cofunded by the SSA indicated that “micro-changes in information policy can have measurable effects on people’s retirement decision-making.”
+ That analysis, led by the University of Southern California (USC) and cowritten by an SSA researcher, found that the claiming-age terminology in use at the time (and now slated to be dropped) “does not help people to understand their options adequately and may be leading some people to claim Social Security retirement benefits earlier than optimal.”
+ As part of the study, about 3,500 participants were presented with information about claiming Social Security; some viewed the SSA’s terms, and others saw terms like those enshrined by the Claiming Age Clarity Act.
+ The researchers concluded that “slight modifications of a few keywords” could improve people’s understanding of the issue and “change their intended claiming and retirement ages.”
+ Francisco Perez-Arce, a USC economist who led the study, says the effects were particularly pronounced among participants with lower levels of education.
+ Trust fund fears fuel early claims
+ A sizable majority of older adults still file for Social Security early, although the share has declined in recent years. About 62 percent of workers who started Social Security in 2025 claimed early and received reduced benefits, according to SSA data. Twenty-six percent started at 62.
+ Recent research suggests factors beyond benefit amounts are at work.
+ For example, a June AARP poll found that among Americans age 50-plus who claimed Social Security earlier than planned or have moved up their intended claiming date, fear about the program’s financial future was the biggest motivating factor.
+ AARP NEWSLETTERS
+ %{ newsLetterPromoText  }%
+ %{ description }%
+ Subscribe
+ See All Newsletters
+ Privacy Hub
+ ARTICLE CONTINUES AFTER ADVERTISEMENT
+ In their 202﻿6﻿ annual report, Social Security’s trustees project that the surplus in the program’s combined trust funds will be depleted by 2034. Even if that happens, benefits would continue being paid, although they would be reduced if Congress does not act to shore up Social Security’s finances.
+ Deb Boyden, a retirement specialist with Schroders, says the Claiming Age Clarity Act should be part of a broader effort to educate Americans about retirement planning in general and Social Security in particular.
+ You May Also Like
+MEMBERS ONLY
+ View
+MEMBERS ONLY
+ View
+MEMBERS ONLY
+ View
+MEMBERS ONLY
+ View
+MEMBERS ONLY
+ View
+ Previous
+ Next
+ Experience 1
+Experience 2
+Experience 3
+Experience 4
+Experience 5
+ Clarifying the language around claiming age could have a modest impact on changing behavior, she says, but policymakers and the financial industry also need to address misinformation about Social Security’s finances and “the fear of Social Security not being there.”﻿
+ Beyer, in a 2025 Ways and Means Committee report on the bill, acknowledged that the Claiming Age Clarity Act “doesn’t solve the big picture on Social Security” but said it could boost financial literacy for a significant segment of the older population.
+ “Those who are able to postpone claiming their benefits are almost always better off when they do,” he said. “It not only increases the expected payout over their lifetime but also provides better protection against outliving one’s savings.”
+ Deirdre Shesgreen is an AARP writer and editor covering Social Security. She previously worked as a state news editor for the AARP Bulletin and as a reporter and editor at USA Today, the St. Louis Post-Dispatch and other publications. 
+ Our website is experiencing technical issues.
+ We're working to resolve them quickly. Thank you for your patience.
+ Today From AARP
+ More From AARP
+ How Income Inequality Affects Social Security
+-->
+ Rapid earnings growth at the top of the scale has undercut the program, AARP study finds
+ Social Security Changes Taking Effect in 2027
+-->
+ Benefits will rise as tax and earnings limits increase
+ The Social Security COLA is Set at 3.6% for 2027
+-->
+ Social Security’s cost-of-living adjustment will be the biggest in four years
+ {
+ "maxItems":3,
+ "itemsPerRow":"3",
+ "rows":"4",
+ "loadMore":"6",
+ "adsNum":"0",
+ "resultsLength":"3"
+ }
+ Most Popular
+ AARP NEWSLETTERS
+ %{ newsLetterPromoText  }%
+ %{ description }%
+ Subscribe
+ See All Newsletters
+ Privacy Hub
+ Recommended For You
+MEMBERS ONLY
+MEMBERS ONLY
+MEMBERS ONLY
+MEMBERS ONLY
+ ARTICLE CONTINUES AFTER ADVERTISEMENT
+ {
+ "articlePagePath" :"/content/aarpe/en/home/social-security/retirement-age-clarity-act",
+ "aarpId" : "ada511bd50c8a65dd2e6a7d8bb9e5824"
+ "customContainerId" : ""
+ "limit" : "5"
+ "paginationLimit" : "5"
+ "replyLimit" : "2"
+ "paginationReplyLimit" : "5"
+ "sort" : ""
+ "featuredTabActiveThreshold" : "5"
+ }
+ Benefits Recommended For You
+ See All Member Benefits
+MEMBERS ONLY
+MEMBERS ONLY
+MEMBERS ONLY
+MEMBERS ONLY
+MEMBERS ONLY
+ See All Member Benefits
+ HOT DEALS
+ SAVE MONEY WITH THESE LIMITED-TIME OFFERS 
+ See All Hot Deals
+ Unlock Access to AARP Members Edition
+ Join AARP to Continue
+ Already a Member? Login
+ -->
+ AARP is a nonprofit, nonpartisan organization that empowers people to choose how they live as they age.
+ About Us
+ Donate
+ Volunteer
+ Membership
+ AARP Rewards
+ AARP Smart Picks
+ AARP Near You
+ Contact Us
+ AARP En Español
+ Newsletters
+ Refer A Friend
+ Advertise with AARP
+ Careers at AARP
+ Policy & Research
+ Press Room
+ AARP Services Inc.
+ AARP Foundation
+ Wish of a Lifetime
+ Senior Planet
+ AgeTech Collaborative™
+ Legal Counsel for the Elderly
+ Longevity Economy®
+ Sitemap
+AARP Privacy Hub
+Terms of Service
+Accessibility Statement
+AARP Rewards Terms & Conditions
+Copyright Information
+Vulnerability Disclosure Program
+Ad Choices
+Your Privacy Choices
+Cobrowse
+ Facebook
+ Twitter
+ Instagram
+ LinkedIn
+

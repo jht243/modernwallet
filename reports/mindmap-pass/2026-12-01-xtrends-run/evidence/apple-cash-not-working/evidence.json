@@ -1,0 +1,110 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/guides/apple-cash-not-working/",
+  "readerQuestion": "What should I do if Apple Cash fails, is pending or charges me wrongly? [verb-only - no PAA (SERP unread); ac 11/85 question completions on-topic: why not working, says pending, declined, is down, refunded]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/approval-manifest.json",
+      "sha256": "0b208d742defefb955a31e0d7a52a3cc76ef7985cca293f9445a08c4d1287f54"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/chart-review.json",
+      "sha256": "eaa17aa96d20dd5556fc98e1b37e839eac8ecfcbc2465fb112522a22b379fe2b"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured guide with comparison table",
+    "placement": "Opening answer in section 1, situation-to-step table directly after, Apple Cash vs Apple Pay table in section 4",
+    "reason": "Reader has one of a finite set of situations; a finite table lets them find theirs without reading the whole guide. No inputs change the answer, so a calculator adds nothing.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The cases are finite and fixed by Apple's rules; a static situation table answers faster than a widget and works without interaction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "No changing values or sequence that motion would explain."
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "A reader whose Apple Cash payment is pending, failed or charged wrongly cannot tell whether to cancel, wait for 4 business days, contact the merchant, or escalate to Green Dot Bank. Apple's support page states the rules by transaction type, but no page on this site maps what the reader sees in Wallet to the next step.",
+  "finding": "Apple Support (article 117946, published June 17, 2026, retrieved 2026-12-01) sets the rules. A person-to-person payment marked Pending can be canceled from Wallet (Apple Cash card, tap the transaction twice, Cancel Payment). A payment marked Sent with status Completed cannot be canceled. A pending incorrect merchant charge should be given 4 business days to clear, and a cleared wrong amount goes to the merchant. An unrecognized charge goes to an Apple Cash Specialist at Green Dot Bank after the reader secures their Apple Account. Apple Services refunds are requested at reportaproblem.apple.com (up to 48 hours for an update). Apple's System Status feed, retrieved 2026-12-01, lists one resolved Apple Cash issue on 11/30/2026 from 4:00 p.m. to 7:12 p.m. Pacific, worded 'Some users may have been experiencing issues with Apple Cash.'",
+  "conditions": "US only (50 states, DC, Puerto Rico), age 18 and over for sending and receiving. Rules are Apple's page as of the June 17, 2026 publication date and can change. The status feed is a snapshot retrieved 2026-12-01, not live status. Charges on a debit card in Wallet or a bank card statement follow that card issuer's rules, which Apple's page does not describe.",
+  "whatWouldChange": "Apple revising article 117946 (a different cancel or wait rule), a new Apple Cash event in the System Status feed, or a charge that appears only on a bank card statement rather than in Apple Cash history (the card issuer's rules then apply).",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-01-xtrends-run/evidence/apple-cash-not-working/cases.json",
+    "sha256": "7f702a0d0f25ff427fe019e6dcef4a3e2ef896d8fe8d7fc723bdf79ba8e164ca"
+  },
+  "caseDecisions": "Retrieved candidates in cases.json are app-project and small-business operator records with no overlap with Apple Cash payment troubleshooting. None used; no client or first-person experience claim appears on this page.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/x-trends/2026-12-01.md",
+      "sha256": "f218a4322bde633697487e0e8f72c3795b2f30c7d65b234eecffeeca9b687237"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/apple-support-117946.txt",
+      "sha256": "62669693f672d0c1acf40c1378e504c229031ec1e727c8058cd72cd27413b662"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/apple-systemstatus-feed.txt",
+      "sha256": "7fc0fc592484015aa25f93737ee49fcc53fb6582edfe6bcbe2455793241d09dc"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "3253d542681bb6c261f9f2ec84ac1b16a14e74124fd5eb0739d83e517dc0873a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/keyword-volumes.json",
+      "sha256": "109e3845848ac7a48fd5a2a294ef72dd4f9cc3e6599e028398c4454b51eeb78a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/serp.json",
+      "sha256": "f8c160d7facf8e3472fedc9430665e692fd519317dbea21480f0bb2eee84fbc7"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/autocomplete-apple-cash.csv",
+      "sha256": "633e26689c8798905c2883a9eef42713afe9c97f41a33bafff70adbebbc2da04"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/readiness.md",
+      "sha256": "6ee8dff24fc5b617091e5cebb9003677accd0222e2a9b2a162df263ef5956e3c"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "The answer is a set of fixed procedural rules published by Apple. No inputs change the outcome, so arithmetic or modeling would add nothing; a source-to-step mapping is the contribution.",
+  "reasoning": "Each step in the situation table maps one-to-one to a statement in apple-support-117946.txt: cancel only while Pending (Cancel Payment path); Completed cannot be canceled; wait 4 business days for a pending incorrect merchant charge; contact the merchant after a cleared wrong amount; secure Apple Account then contact Green Dot Bank for unrecognized charges; reportaproblem.apple.com for Apple Services refunds; Apple Store transaction issues to Green Dot Bank. Provider facts (Green Dot Bank, Member FDIC; Apple Payments Services LLC is a service provider and not a bank; Apple Pay cards offered by the card issuer) come from the same page. The outage section restates only the System Status feed event in apple-systemstatus-feed.txt. The takeaway follows Apple's order: read Wallet status, cancel only while Pending, wait out the 4 business days, escalate unrecognized charges.",
+  "method": "Source-to-conclusion synthesis of two primary Apple documents; no calculation, test or client record.",
+  "limitations": "Apple's page does not say what happens after a Completed payment is sent by mistake, how long Green Dot Bank investigations take, or any fee or limit beyond those stated; the guide says so and does not fill the gap. SERP and search volume unread or estimated.",
+  "counterexample": "The cancel rule does not help once a payment is Completed, and it does not apply to a merchant charge. Apple's page gives no recipient-return rule, so none is stated.",
+  "exclusions": [
+    "Public Law, issuer dispute rules, Regulation E coverage of Apple Cash balances, fee and limit schedules, outage cause, double charges or declines: not sourced, not stated.",
+    "Testing, first-person experience and client claims: none; financial service excluded from tested format."
+  ],
+  "provenance": {
+    "basis": "reported",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Attributed to Apple Support article 117946 and Apple System Status feed; not our testing or modeling.",
+    "publicMethod": "Visible attribution beside each rule: 'Apple's support page says...', 'Apple's System Status feed listed...'",
+    "placement": "Section 1 and every table row"
+  },
+  "sources": [
+    {
+      "label": "Apple Support, If you have an issue with an Apple Cash transaction",
+      "url": "https://support.apple.com/en-us/117946",
+      "checked": "2026-12-01"
+    },
+    {
+      "label": "Apple System Status data feed",
+      "url": "https://www.apple.com/support/systemstatus/data/system_status_en_US.js",
+      "checked": "2026-12-01"
+    }
+  ],
+  "selectedMedium": "structured guide with two static tables; static answer is sufficient because no input changes the outcome",
+  "takeaway": {
+    "conclusion": "Read the status in Wallet first, cancel only while a person-to-person payment is Pending, wait 4 business days on a pending merchant charge, and send unrecognized or unresolved charges to Green Dot Bank as Apple directs.",
+    "appliesTo": "US Apple Cash users",
+    "evidenceBasis": "reported (Apple Support 117946)",
+    "changesIf": "Apple changes its page or the charge sits on a bank card statement"
+  }
+}

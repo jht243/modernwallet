@@ -20254,7 +20254,7 @@ export const COMPARISONS: ComparisonEntry[] = [
     ]
   },
   {
-    "updated": "2026-10-19",
+    "updated": "2026-12-01",
     "slug": "social-security-at-62-vs-70",
     "title": "Social Security at 62 vs 70: How Claiming Age Shapes Checks",
     "metaDescription": "Comparing Social Security at 62 vs 70 shows how monthly checks, delayed retirement credits, and your lifespan determine the right claiming age.",
@@ -20310,6 +20310,10 @@ export const COMPARISONS: ComparisonEntry[] = [
         "content": "For workers born in 1960 or later, claiming at age 62 permanently cuts the monthly benefit to 70 percent of the full-retirement-age amount, whereas waiting until age 70 permanently raises it to 124 percent. For anyone born in 1960 or later, full retirement age is 67. If you decide to claim benefits early at age 62, the federal formula permanently reduces the check.\n\nAccording to the rules detailed on the [SSA age reduction page](https://www.ssa.gov/benefits/retirement/planner/agereduction.html), benefits are reduced by 30 percent for a person retiring at 62 whose full retirement age is 67. This reduction is permanent and remains attached to your monthly check for the rest of your life. The reduction is smaller for individuals with an earlier full retirement age. For instance, workers born between 1943 and 1954 have a full retirement age of 66, and their reduction at age 62 is 25 percent. Regardless of the birth cohort, starting at 62 locks in the minimum possible base payment.\n\nIn contrast, workers who choose to delay receiving benefits past their full retirement age earn delayed retirement credits. The SSA adds 8 percent to your benefit for each full year you delay receiving payments past full retirement age, up to age 70. For workers born after 1943, this credit accumulates at a rate of 2/3 of 1 percent for each individual month of delay, as outlined in the [SSA delayed retirement credit fact sheet](https://www.ssa.gov/pressoffice/DlyRetCrdtFactSheet.html).\n\nIf your full retirement age is 67, waiting until age 70 represents 36 months of delay. Those 36 months yield an extra 24 percent in delayed retirement credits, resulting in a monthly check equal to 124 percent of your full-retirement-age entitlement. Once you reach age 70, the monthly benefit stops increasing, as documented on the [SSA delayed retirement page](https://www.ssa.gov/benefits/retirement/planner/delayret.html). There is no incentive or financial benefit to waiting past age 70. You can test these exact percentages against your own earnings using our [Social Security Retirement Calculator](/retirement/social-security-retirement-calculator/) to see how monthly amounts adjust across each year."
       },
       {
+        "heading": "What SSA's New Claiming Age Names Mean",
+        "content": "The Claiming Age Clarity Act changes terminology only, replacing three [Social Security Administration (SSA)](https://www.ssa.gov/) labels: early eligibility age at 62 becomes minimum monthly benefit age, full retirement age (67 for anyone born in 1960 or later) becomes standard monthly benefit age, and age 70 becomes maximum monthly benefit age.\n\n| Age | SSA's Older Term | New Term Under the Act |\n| --- | --- | --- |\n| 62 | Early eligibility age | Minimum monthly benefit age |\n| 67 for anyone born in 1960 or later (full retirement age) | Full retirement age (or normal retirement age) | Standard monthly benefit age |\n| 70 | Age 70 delayed retirement credits cap | Maximum monthly benefit age |\n\nThe enrolled text of [H.R. 5284](https://www.congress.gov/119/bills/hr5284/BILLS-119hr5284enr.htm) says the Commissioner of Social Security must update these names across agency rules, regulations, guidance, and materials. The Act's Section 2 text changes terminology only.\n\n[AARP reports](https://www.aarp.org/social-security/retirement-age-clarity-act/) that President Trump signed the Act on November 20, 2026, and that the law gives SSA 12 months from enactment to update its materials. Because SSA has until November 20, 2027, according to AARP, official pages on [ssa.gov](https://www.ssa.gov/) may still display older terms while revisions proceed.\n\nFor your claiming decision, the 62-versus-70 financial trade-off on this page remains unchanged. Claiming at 62 still cuts your check to 70 percent of the full-retirement-age amount, while delaying until age 70 raises it to 124 percent."
+      },
+      {
         "heading": "Why There Is No Single Break-Even Age",
         "content": "A universal break-even age between claiming at 62 and waiting until 70 does not exist because the financial crossover depends entirely on individual longevity. The crossover age depends on how long you live, which nobody can know in advance.\n\nThe underlying arithmetic of the comparison is straightforward. An individual who starts at age 62 collects 96 monthly payments before someone who waits until age 70 receives a single check. That 62-year-old claimant establishes an eight-year head start in total dollars collected. When the delayed claimant reaches age 70, their monthly check is 124 percent of the baseline amount compared to the 70 percent received by the early claimant.\n\nIf you live a shorter life, starting at 62 produces higher total lifetime cash because you collect checks for years that the delayed claimant missed completely. If you live long enough, the 124 percent payment eventually overtakes the total lifetime sum of the smaller checks, generating more cumulative income over your life. If you want to evaluate how lifetime income timelines compare alongside traditional employer pensions, review our [Pension Calculator](/retirement/pension-calculator/)."
       },
@@ -20360,6 +20364,14 @@ export const COMPARISONS: ComparisonEntry[] = [
       {
         "label": "SSA, Delayed Retirement Credits Fact Sheet",
         "url": "https://www.ssa.gov/pressoffice/DlyRetCrdtFactSheet.html"
+      },
+      {
+        "label": "Congress.gov, H.R. 5284 (Claiming Age Clarity Act), enrolled bill text",
+        "url": "https://www.congress.gov/119/bills/hr5284/BILLS-119hr5284enr.htm"
+      },
+      {
+        "label": "AARP, Claiming Age Clarity Act explainer",
+        "url": "https://www.aarp.org/social-security/retirement-age-clarity-act/"
       }
     ],
     "relatedComparisons": [

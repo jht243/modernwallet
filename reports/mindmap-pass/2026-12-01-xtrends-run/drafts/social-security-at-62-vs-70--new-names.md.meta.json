@@ -1,0 +1,74 @@
+{
+ "slug": "social-security-at-62-vs-70--new-names",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 246,
+ "floor": 0,
+ "input_tokens": 18092,
+ "output_tokens": 453,
+ "thinking_tokens": 3261,
+ "cached_tokens": 16205,
+ "est_cost_usd": 0.0166,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 246,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    3,
+    0
+   ],
+   "applied": [
+    {
+     "id": "L3",
+     "quote": "The Claiming Age Clarity Act changes terminology only, replacing three traditional [Social Security Administration (SSA)](https://www.ssa.gov/) labels: early eligibility age at 62 becomes minimum monthly benefit age, full retirement age (67 for anyone born in 1960 or later) becomes standard monthly benefit age, and age 70 becomes maximum monthly benefit age.",
+     "replacement": "The Claiming Age Clarity Act changes terminology only, replacing three [Social Security Administration (SSA)](https://www.ssa.gov/) labels: early eligibility age at 62 becomes minimum monthly benefit age, full retirement age (67 for anyone born in 1960 or later) becomes standard monthly benefit age, and age 70 becomes maximum monthly benefit age.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe SSA's labels as traditional."
+    },
+    {
+     "id": "L11",
+     "quote": "That statutory text changes terminology only, leaving benefit calculations, eligibility ages, reduction percentages, and delayed retirement credit rates completely intact.",
+     "replacement": "The Act's Section 2 text changes terminology only.",
+     "type": "unsupported",
+     "why": "SOURCE does not state benefit calculations or that anything is left completely intact."
+    },
+    {
+     "id": "L15",
+     "quote": "Claiming at 62 still permanently reduces your check to 70 percent of your standard benefit, while delaying until age 70 still pays 124 percent.",
+     "replacement": "Claiming at 62 still cuts your check to 70 percent of the full-retirement-age amount, while delaying until age 70 raises it to 124 percent.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that the reduction at age 62 is permanent."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 259
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 4025
+  }
+ },
+ "seconds": 65.5,
+ "response_id": "D_0Oa7yKNvCF1sgPib702AQ",
+ "generated_at": "2026-12-01T17:01:04+0000"
+}

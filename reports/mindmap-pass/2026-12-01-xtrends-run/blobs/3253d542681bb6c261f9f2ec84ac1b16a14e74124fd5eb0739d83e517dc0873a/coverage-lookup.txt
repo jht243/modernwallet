@@ -1,0 +1,41 @@
+coverage_lookup: 2 candidate(s) vs 918 repo pages / 939 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1382 past-chart lines
+
+### /guides/apple-cash-not-working  — row - · create new content
+keyword: apple cash not working; apple cash outage; apple cash failed transfer; apple cash double charge
+reader question (new page intent): What should I do if Apple Cash fails or charges me twice?
+lookup terms: apple cash not working outage failed transfer double charge   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-17-xtrends.md [table] | Lens 1 direct intent plus news-driven (Chase outage Nov 16 2026; NBC News and Fortune). lookup: no match. Autocomplete bands (estimate, NOT measured): chase late fee refund 500-5000/mo, chase overdraft fee refund 500-5
+- 2026-11-25-search-gap.md [table] | Direct intent (6 search events from /investing/, one visitor refining one question). Cluster: dividend stock vs S&P 500 index stock; members 'dividend stocks vs s&p 500', 'dividend stock vs index fund', 'are dividend s
+- 2026-11-26-xtrends.md [table] | lookup: no match (site has no insurance-company pages; coverage lookup found no home for 'allstate outage'). Lens 1 direct intent: 'allstate outage' 20/mo, 'allstate down' 30/mo (semrush measured), 'allstate payment ou
+- 2026-11-26-xtrends.md [exclusions] - Claim that SpaceX's share transfers in December: not supported by CNBC (December is tied to Shotwell's gift); stated as unconfirmed.
+- 2026-11-27-xtrends.md [exclusions] - Candidate 3 Lloyds/Halifax/BoS outage: dropped as covered/no-addition, reader decision already answered for US readers by /guides/chase-outage-fee-reversal; The Register confirms only access problems and an apology, Bl
+- 2026-11-28-xtrends.md [table] | Direct intent plus news-driven demand (intake bullet, viral thread). Existing coverage: lookup /guides/how-to-deal-with-medical-debt (one paragraph on the Act inside a medical-debt payment-plan guide; reader goal: redu
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/social-security-at-62-vs-70/  — row - · create new content
+keyword: minimum monthly benefit age; standard monthly benefit age; claiming age clarity act
+reader question (new page intent): What are the new names for Social Security claiming ages?
+lookup terms: social security at v62 v70 minimum monthly benefit age standard claiming clarity act   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/social-security-at-62-vs-70  [EXACT SLUG · in sitemap · src/data/comparisons.ts · topic match 0.62 on social security at v62 v70 benefit age claiming · same format: vs]
+    title: Social Security at 62 vs 70: How Claiming Age Shapes Checks
+    desc:  Comparing Social Security at 62 vs 70 shows how monthly checks, delayed retirement credits, and your lifespan determine the right claiming age.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-tool-usage.md [exclusions] - Monetization for social-security-cola-calculator, mileage-deduction, investing and portfolio: already shipped books, no change (persona verdicts).
+- 2026-11-25-tool-usage.md [exclusions] - 2027 Social Security wage base: not retrieved from a primary source in this environment; no 2027 SE-tax base is asserted in any brief.
+- 2026-11-28-xtrends.md [table] | Direct intent plus news-driven demand (intake bullet, viral thread). Existing coverage: lookup /guides/how-to-deal-with-medical-debt (one paragraph on the Act inside a medical-debt payment-plan guide; reader goal: redu
+- 2026-11-30-comparison.md [table] | No page answers 'short term vs long term disability' (1,300/mo KD 30, semrush, 2026-11-30); Only an unrelated military disability pay tax guide and benefits pages; coverage lookup returned no matching page. | Create a 
+- 2026-11-30-comparison.md [table] | No page answers 'executor vs trustee' (590/mo KD 7, semrush, 2026-11-30); /guides/probate-process-guide and /guides/is-a-living-trust-worth-it cover executor and trust in passing; no page on the role difference. | Crea
+- 2026-11-30-xtrends.md [table] | Fresh news trend with consequential deadline; site has Medicare pages but nothing on immigration status (coverage_lookup: no possible home). Demand inferred - fresh trend, no tool volume (autocomplete est. only). | Cre
+Commits naming the topic: none
+Same run overlap: none
+

@@ -170,7 +170,11 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 1, 2026",
     note: "Moving a brokerage account out can cost a flat fee, such as the $75.00 per outgoing stock transfer Webull lists, which a $0.00 commission headline does not show. People who place only a few stock orders a month pay little under any listed schedule, so the commission gap between these brokers shows up mainly in options volume.",
   },
-
+  "/guides/apple-cash-not-working/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 1, 2026",
+    note: "A payment marked Pending in Wallet means the recipient has not accepted it yet, so check that status before you send the money a second time. Apple lets you cancel a Pending payment but not one marked Sent and Completed.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

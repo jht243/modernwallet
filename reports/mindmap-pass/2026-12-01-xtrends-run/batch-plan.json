@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "jobId": "xtrends-2026-12-01",
+  "subBatchingRecommended": false,
+  "batchCount": 1,
+  "totalNewPages": 1,
+  "totalEnrichments": 1,
+  "totalSubstantiveRoutes": 2,
+  "totalRoutes": 4,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2"
+      ],
+      "newPageRoutes": [
+        "/guides/apple-cash-not-working/"
+      ],
+      "existingRoutes": [
+        "/compare/social-security-at-62-vs-70/",
+        "/alternatives/venmo/",
+        "/guides/chase-outage-fee-reversal/"
+      ],
+      "routes": [
+        "/guides/apple-cash-not-working/",
+        "/compare/social-security-at-62-vs-70/",
+        "/alternatives/venmo/",
+        "/guides/chase-outage-fee-reversal/"
+      ],
+      "routeFlags": "--route /guides/apple-cash-not-working/ --route /compare/social-security-at-62-vs-70/ --route /alternatives/venmo/ --route /guides/chase-outage-fee-reversal/"
+    }
+  ]
+}

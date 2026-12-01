@@ -1,0 +1,131 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/compare/social-security-at-62-vs-70/",
+  "readerQuestion": "What do Social Security's new names for claiming ages mean? [verb-only - no PAA (SERP unread), no completions run]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/approval-manifest.json",
+      "sha256": "0b208d742defefb955a31e0d7a52a3cc76ef7985cca293f9445a08c4d1287f54"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/chart-review.json",
+      "sha256": "eaa17aa96d20dd5556fc98e1b37e839eac8ecfcbc2465fb112522a22b379fe2b"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured guide with comparison table",
+    "placement": "New section 2 after 'How The Monthly Check Changes By Claiming Age'",
+    "reason": "A finite three-row mapping is clearer as a table than as prose and stays readable without interaction.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Finite three-row term mapping; no inputs change it."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "No changing values."
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "Readers comparing claiming at 62 and 70 will meet 'minimum monthly benefit age', 'standard monthly benefit age' and 'maximum monthly benefit age' on SSA materials and press coverage. The page uses only the older names, so a reader cannot tell the new names are the same ages.",
+  "finding": "The enrolled text of H.R. 5284, the Claiming Age Clarity Act, Section 2, replaces 'early eligibility age' with 'minimum monthly benefit age', replaces 'full retirement age' and 'normal retirement age' with 'standard monthly benefit age', and replaces references to age 70 as the maximum age for delayed retirement credits with 'maximum monthly benefit age' (the term 'delayed retirement credit' is not to be used). Section 2 changes the terms SSA uses and sets a deadline of the later of 12 months after enactment or January 1, 2027. AARP reports the Act was signed Nov. 20 and that SSA has until Nov. 20, 2027. The Section 2 text contains no change to eligibility ages, reductions or credits.",
+  "conditions": "The new names label the same ages the page already discusses: 62, full retirement age (67 for anyone born in 1960 or later) and 70. Until SSA updates its materials, SSA pages may still use the older terms. The signing date rests on AARP, a secondary source; the deadline is derived from that date plus the Act's 12-month clause.",
+  "whatWouldChange": "A later law that changes ages, reductions or credits, SSA publishing a different effective date for its terminology, or a primary source (Public Law text or Federal Register) giving a different enactment date.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-01-xtrends-run/evidence/social-security-at-62-vs-70/cases.json",
+    "sha256": "640936793f876f995de1e9d244df94be4631915661f22e345c6f3a12b2440a32"
+  },
+  "caseDecisions": "Retrieved candidates in cases.json are app-project and operator records with no overlap with Social Security terminology. None used.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/x-trends/2026-12-01.md",
+      "sha256": "f218a4322bde633697487e0e8f72c3795b2f30c7d65b234eecffeeca9b687237"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/apple-support-117946.txt",
+      "sha256": "62669693f672d0c1acf40c1378e504c229031ec1e727c8058cd72cd27413b662"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/apple-systemstatus-feed.txt",
+      "sha256": "7fc0fc592484015aa25f93737ee49fcc53fb6582edfe6bcbe2455793241d09dc"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/hr5284-enrolled.txt",
+      "sha256": "0f1addfa6517f423b55b9f480ae486531dbec878885c225b155f3ee235cef659"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/smucker-press.txt",
+      "sha256": "f561f3a6449c3edfe2bf79859bdcb0a9ad15bfa8b4dd298e3629120f33d26831"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/sources/aarp.txt",
+      "sha256": "6a347ed91284b0065a63997a4acf898a062e8a066d9d03a1e7a50437669ca2d5"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "3253d542681bb6c261f9f2ec84ac1b16a14e74124fd5eb0739d83e517dc0873a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/keyword-volumes.json",
+      "sha256": "109e3845848ac7a48fd5a2a294ef72dd4f9cc3e6599e028398c4454b51eeb78a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/serp.json",
+      "sha256": "f8c160d7facf8e3472fedc9430665e692fd519317dbea21480f0bb2eee84fbc7"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-01-xtrends-run/research/autocomplete-apple-cash.csv",
+      "sha256": "633e26689c8798905c2883a9eef42713afe9c97f41a33bafff70adbebbc2da04"
+    },
+    {
+      "path": "src/data/comparisons.ts",
+      "sha256": "db1d00828208ccbac11d5bd3cec875e4d3af55b87ddee9511a94f8820c15c6a6"
+    },
+    {
+      "path": "src/data/alternatives.json",
+      "sha256": "1238257ad0297965fa3943888c6c99d42d65781c8d81895f23d758ed969c5668"
+    },
+    {
+      "path": "src/data/guides.ts",
+      "sha256": "f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "The addition is a finite three-row terminology mapping drawn from statute text. The page's existing figures (70, 100 and 124 percent) are not recalculated or changed.",
+  "reasoning": "hr5284-enrolled.txt Sec. 2(1) to (3) gives the three replacements. The ages come from the page's existing sourced sections (62, 67, 70). AARP (aarp.txt) confirms the mapping in plain language and gives the Nov. 20 signing and Nov. 20, 2027 deadline. The Smucker release paraphrases looser wording and is not used for the term mapping. No Public Law number appears in any retrieved source and none is stated.",
+  "method": "Source-to-conclusion synthesis of enrolled statute text with secondary confirmation; no calculation, test or client record.",
+  "limitations": "Public Law number not verified. Enactment date from AARP only. SSA's own updated pages not checked.",
+  "counterexample": "A reader who assumes the rename changes when or how much they can claim is wrong: the Act's Section 2 text changes terminology only.",
+  "exclusions": [
+    "Public Law number",
+    "Any claim of change to eligibility, reduction or credit amounts",
+    "Effect on benefit amounts or tax"
+  ],
+  "provenance": {
+    "basis": "reported",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Attributed to the enrolled text of H.R. 5284 and AARP; not our testing or modeling.",
+    "publicMethod": "Visible attribution: 'The enrolled text of H.R. 5284 says...', 'AARP reports...'",
+    "placement": "New section 2 and table notes"
+  },
+  "sources": [
+    {
+      "label": "Congress.gov, H.R. 5284 Enrolled Bill",
+      "url": "https://www.congress.gov/119/bills/hr5284/BILLS-119hr5284enr.htm",
+      "checked": "2026-12-01"
+    },
+    {
+      "label": "AARP, Social Security retirement age clarity act",
+      "url": "https://www.aarp.org/social-security/retirement-age-clarity-act/",
+      "checked": "2026-12-01"
+    }
+  ],
+  "selectedMedium": "finite three-row table plus short note",
+  "takeaway": {
+    "conclusion": "The new names relabel 62, full retirement age and 70; they do not change who qualifies or how much the check is, so the page's verdict stands unchanged.",
+    "appliesTo": "Readers comparing claiming ages",
+    "evidenceBasis": "reported (enrolled statute text, AARP)",
+    "changesIf": "Congress changes ages or amounts, or SSA announces a different effective date"
+  }
+}
