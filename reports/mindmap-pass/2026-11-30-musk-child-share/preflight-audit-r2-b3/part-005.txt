@@ -1,0 +1,107 @@
+arch/sources/treasury-sb0642.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/616325943c4506afc19dea3a624dfe58f7adf8e985c20288a0b1a897e3b64730/trumpaccounts-gov.txt",
+      "sha256": "616325943c4506afc19dea3a624dfe58f7adf8e985c20288a0b1a897e3b64730",
+      "checkedAt": "2026-12-01T15:25:22.414262+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/trumpaccounts-gov.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/38ffc573b0440b0a3027829d7fd1a27ca263de1b0a968b50cbb85683a63439a3/web-search-2026-11-30-overview.txt",
+      "sha256": "38ffc573b0440b0a3027829d7fd1a27ca263de1b0a968b50cbb85683a63439a3",
+      "checkedAt": "2026-12-01T15:25:22.414262+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/web-search-2026-11-30-overview.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/3d1b1c39134615f494c5136cadbb65d352767adf36dbea86568c0a0e8bfd06dd/yahoo-247wallst-2026-11-27-annual-share.txt",
+      "sha256": "3d1b1c39134615f494c5136cadbb65d352767adf36dbea86568c0a0e8bfd06dd",
+      "checkedAt": "2026-12-01T15:25:22.414262+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/yahoo-247wallst-2026-11-27-annual-share.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/9fa77eb19bd590bb0510753d9fd8ea36f1bf06398131ffef896940382afd9bc0/yahoo-barchart-2026-11-30-claim-rates.txt",
+      "sha256": "9fa77eb19bd590bb0510753d9fd8ea36f1bf06398131ffef896940382afd9bc0",
+      "checkedAt": "2026-12-01T15:25:22.414262+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/yahoo-barchart-2026-11-30-claim-rates.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/b554291a39fe8428fbf1183adda8e048ea9e44f6f48727f3c5971f917c0672c6/spacex-release-verbatim-2026-11-25.txt",
+      "sha256": "b554291a39fe8428fbf1183adda8e048ea9e44f6f48727f3c5971f917c0672c6",
+      "checkedAt": "2026-12-01T15:25:22.414262+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/chart-review-evidence/spacex-release-verbatim-2026-11-25.txt"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/0df28c02c3dd08701afc8db798e20d56b9f2cf65afe51a641fd689f9cee5823f/preview-snapshot.json",
+    "sha256": "0df28c02c3dd08701afc8db798e20d56b9f2cf65afe51a641fd689f9cee5823f",
+    "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/audit-rework-b3/preview-snapshot.json"
+  },
+  "findings": [
+    {
+      "id": "A6-F1",
+      "status": "open",
+      "evidence": "Use 'a median family income of $117,300 or less (the final cutoff, per Invest America)' and keep the $150,000 December 2025 history sentence."
+    },
+    {
+      "id": "A6-F2",
+      "status": "open",
+      "evidence": "Write: 'Initial activation emails come only from no-reply@TrumpAccounts.Treasury.gov, per trumpaccounts.gov; later messages can also come from addresses ending @trumpaccount.com.'"
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Recorded as finding A6-F1, A6-F2: the changed passage sits beside an inherited stale or conflicting statement; exact quote and fix are in the findings list."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Inherited items conflict with the corrected facts; see findings A6-F1, A6-F2."
+    },
+    {
+      "id": "R1-1-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "Recorded as finding A6-F1, A6-F2: the changed passage sits beside an inherited stale or conflicting statement; exact quote and fix are in the findings list."
+    },
+    {
+      "id": "A9-F1",
+      "status": "open",
+      "evidence": "Date the total ('at the October 16 close of $146.03, about $10.5 billion; at the $127.44 Nov 25 close, about $9.2 billion') or drop it, and date the 52-week range."
+    },
+    {
+      "id": "R1-3-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Recorded as finding A9-F1: the changed passage sits beside an inherited stale or conflicting statement; exact quote and fix are in the findings list."
+    },
+    {
+      "id": "R1-3-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Inherited items conflict with the corrected facts; see findings A9-F1."
+    },
+    {
+      "id": "R1-3-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "Recorded as finding A9-F1: the changed passage sits beside an inherited stale or conflicting statement; exact quote and fix are in the findings list."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-11-30-musk-child-share/handoff-audit-b3-r2.json",
+    "sha256": "da3b0cdbbb67f9c572027ae1d44adacfe2e58be3a6a7550997694397a5675479"
+  }
+}
+

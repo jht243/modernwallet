@@ -1,0 +1,54 @@
+{
+  "at": "2026-12-01",
+  "entries": [
+    {
+      "route": "/guides/elon-musk-spacex-share-for-kids",
+      "key": "c49f5088275bad0c8710f145c4c03ef411f36e2fbbf733d6c518cc7908c2abfe",
+      "restoredFrom": "reports/content-review-evidence/2e1310e92b5c58910d3cfb94c28d2887aa47e3b1cc26394ea02d1a27a1f73294.jsonl",
+      "restoredHead": "d0ae23508e8f3c6d14960fd73a4a93409b7a099ed2d4951ec24750ddae5801fb",
+      "previousAnchor": "b6eb8c99ac80bdef2551b2e55167d031f19917271451e624bd82feacb536e9fa"
+    },
+    {
+      "route": "/guides/trump-account-donations",
+      "key": "f0da5c7ef3518fa314ee648bfe9c01dd41e8b12e52e344060b9690d1a1f99303",
+      "restoredFrom": "reports/content-review-evidence/5e1ff124ed22573fa18de79f987e845a4c60fec8400e177388620ad0cc317509.jsonl",
+      "restoredHead": "2a90725519cd4b614ebbbe52541b7f59c1638be95f81a8ff9e5f8b36ae94e371"
+    },
+    {
+      "route": "/guides/trump-account-scams",
+      "key": "d339171e62e636526a62003eaf7b8efb1c73ea0dfce22062f49ae4d8e689f2bc",
+      "restoredFrom": "reports/content-review-evidence/8c56a54e639f7eaafee1a339775e7e522453b236f912894081bb1243f10361ff.jsonl",
+      "restoredHead": "43a857bce839511c790926e0063d993a1f0ec2b975ebe312c6c3e376efeea706",
+      "displaced": true,
+      "previousAnchor": "fa0befa498e980d43c68182da4923075e72744a8c820bfeaebeb091c2d59d4ca"
+    },
+    {
+      "route": "/guides/how-to-buy-spacex-stock",
+      "key": "ddb97367939ee30f21fc3bc216730256add62ca220c9a7cbd1bd41b5227a9cc7",
+      "restoredFrom": "reports/content-review-evidence/924e031bf35367c42b2aed4082de60fd834f5070c46504b8441bed24c7543b1a.jsonl",
+      "restoredHead": "78cbc0187d3ca67f3633dd55f225c457d4f1d834444f4cac83123e15a6f1ec1a",
+      "displaced": true,
+      "previousAnchor": "680a53dab1ea0db3902bb0149911af61128271cccfd4fd08b3fd84613a949e64"
+    },
+    {
+      "route": "/guides/space-etfs-with-spacex-exposure",
+      "key": "7a062289385aad0f127f4a3880517f4536e7da580145d05fcae95d3f79335f97",
+      "restoredFrom": "reports/content-review-evidence/79c8b3db157b764bfa5ba69d0219a51e84223942411bb6c49dcb643998e8343c.jsonl",
+      "restoredHead": "f8fcde28cab6bf56be041245b60767138d41f095deb99c451e1bdeb4fb9f3dd1",
+      "displaced": true,
+      "previousAnchor": "d5f3e5f551701cbb128dce6755440dfc46a14f79fa5ab14db65b83a0289c4938"
+    },
+    {
+      "route": "/guides/how-to-claim-a-trump-account",
+      "key": "6d8eea06a96f0ae0bba2b5e2795d68bfd87ff72f8359d3624f65f5d2e7420200",
+      "restoredFrom": "reports/content-review-evidence/ae2f8cb3c13420de5a53152760f034947ff9b085f3e8a9a9e091bbc30aa9f49b.jsonl",
+      "restoredHead": "efb4f8230fcf08c845c27196ebd963610e0a8bbf086692d8aed88e2babb4cdc3"
+    },
+    {
+      "route": "/guides/how-to-open-a-custodial-brokerage-account-for-kids",
+      "key": "331eabd69d35d823b0fe452b716470a1235168a2397d00ca1993bf4a8789c362",
+      "restoredFrom": "reports/content-review-evidence/19d4b063e279281ccc3c5606ac8ea41e03f572f4f7904cba02e103c4a5476a7b.jsonl",
+      "restoredHead": "b45550738c16ab5673441c2e0d1a06a6f31c8a1313fd83ef437cb1144c4c2f94"
+    }
+  ]
+}

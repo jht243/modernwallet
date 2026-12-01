@@ -1,0 +1,12 @@
+Link inspection: /guides/when-will-trump-account-be-funded
+Inspected: 2026-12-01T14:40:53Z UTC (read-only, BUILD stage, post-Phase-0 expansion)
+Source file: src/data/guides.ts, entry begins line 8357, ends line 8445
+Git HEAD: b44b80c30352456bf99e648a2612939232367156; guides.ts sha256 at inspection: f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220; working tree clean for src/
+Route exists: yes (slug match in guides.ts; served by src/pages/guides/[slug].astro)
+Already links to /guides/trump-account-donations: no
+Section headings: When the $1,000 Seed and Dell $250 Arrive | Why Your Trump Account Is Not Funded Yet | Checking Your Deposit and Application Status | Missing Deposits and Protection Against Scams | How the Money Is Invested After It Arrives
+Existing internal links: /guides/dell-trump-account-250, /guides/form-4547, /guides/how-to-claim-a-trump-account, /guides/trump-account-app, /guides/trump-account-scams, /trump-account
+
+--- Planned insertion section: "When the $1,000 Seed and Dell $250 Arrive" (first 700 chars of existing body) ---
+The $1,000 seed could begin as early as July 4, 2026, but the date for each child depends on which deposit applies and whether the account has been claimed. The U.S. Department of the Treasury completed automatic enrollment for over 60 million children on October 1, 2026, according to [Treasury press release SB-0642](https://home.treasury.gov/news/press-releases/sb0642). On October 2, 2026, IRS CEO Frank Bisignano told [CNBC](https://www.cnbc.com/2026/10/02/trump-accounts-funding.html) that up to 25 million accounts could be funded by mid-October. CNBC noted it was unclear whether that count meant the $1,000 seed, the Dell $250, or family and employer money.\n\n| Date | Milestone | Program D
+

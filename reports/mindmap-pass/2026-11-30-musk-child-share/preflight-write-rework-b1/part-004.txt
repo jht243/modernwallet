@@ -1,0 +1,128 @@
+
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/keyword-volumes-2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/58c269f59244a2d676a2fbcc3b5570d3cf4293da37e1a25c70a7e13ff7e9a45d/keyword-volumes.err",
+      "sha256": "58c269f59244a2d676a2fbcc3b5570d3cf4293da37e1a25c70a7e13ff7e9a45d",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/keyword-volumes.err"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/58c9fb3d8ba02d8d195b2b0c41e2e2dbd54cfa542c7ec34db6cdcd6cb66b9e58/keyword-volumes.json",
+      "sha256": "58c9fb3d8ba02d8d195b2b0c41e2e2dbd54cfa542c7ec34db6cdcd6cb66b9e58",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/5cffe9f49fe0f0f69a1f0412c577c6d1063291864e09f135059933854f64ea89/serp-heads.txt",
+      "sha256": "5cffe9f49fe0f0f69a1f0412c577c6d1063291864e09f135059933854f64ea89",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/serp-heads.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/3947c4cf8fe8c6c9a43b73d8b91928782320f6bc1e8f724850c90e3b63654695/serp-heads2.txt",
+      "sha256": "3947c4cf8fe8c6c9a43b73d8b91928782320f6bc1e8f724850c90e3b63654695",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/serp-heads2.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/fed9df4611cdee443dae8e185633d295120662a9233e008322df6eaf756a85a2/serp.json",
+      "sha256": "fed9df4611cdee443dae8e185633d295120662a9233e008322df6eaf756a85a2",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/25f2a81fa9d5b8c7af2131a8759f914b55f44c499d7f22eca6eb65d201a0d8ff/serp2.json",
+      "sha256": "25f2a81fa9d5b8c7af2131a8759f914b55f44c499d7f22eca6eb65d201a0d8ff",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/serp2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/6fb9eb87cd85a04ff79c32a556eeb94789fc93bc1611760cef2a10ef9ebc5f2c/aljazeera-reuters-2026-11-26-two-shares.txt",
+      "sha256": "6fb9eb87cd85a04ff79c32a556eeb94789fc93bc1611760cef2a10ef9ebc5f2c",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/aljazeera-reuters-2026-11-26-two-shares.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/32f785949d0a2ffaf993d200ea8d8a96cc91a9967abbbdd529f7c13cdf40c947/cbs-news-2026-11-26-two-shares.txt",
+      "sha256": "32f785949d0a2ffaf993d200ea8d8a96cc91a9967abbbdd529f7c13cdf40c947",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/cbs-news-2026-11-26-two-shares.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/a95bd40e84c0d8e909312309bec9b1819167d8707caeae6916fcdc024f136b55/cnbc-2026-10-19-musk-pledge.txt",
+      "sha256": "a95bd40e84c0d8e909312309bec9b1819167d8707caeae6916fcdc024f136b55",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/cnbc-2026-10-19-musk-pledge.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/66aaec34802da03ef53b881a0da23cea5ff4face08e5a8ad43f8f8a03a04b597/cnbc-2026-11-25-spacex-musk-trump-account.txt",
+      "sha256": "66aaec34802da03ef53b881a0da23cea5ff4face08e5a8ad43f8f8a03a04b597",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/cnbc-2026-11-25-spacex-musk-trump-account.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/55a591d61c21b25c5bd534f94df6421baaffe1204da3a6621c1080697d8e36e0/federal-register-td-10056.txt",
+      "sha256": "55a591d61c21b25c5bd534f94df6421baaffe1204da3a6621c1080697d8e36e0",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/federal-register-td-10056.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/ac656874c77e18482df46d7aa45b1cf1a15bb16fcbcde54552de36b32c4d698d/fortune-2026-11-28-dilution.txt",
+      "sha256": "ac656874c77e18482df46d7aa45b1cf1a15bb16fcbcde54552de36b32c4d698d",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/fortune-2026-11-28-dilution.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/bc4f28f1942a19922ff34d9601daa5688d610c6bbc8896e81e839b5239b98530/irs-about-form-4547.txt",
+      "sha256": "bc4f28f1942a19922ff34d9601daa5688d610c6bbc8896e81e839b5239b98530",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/irs-about-form-4547.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/c7c10759841f8ae16939c15afc78bc59a6805bbefc6c758b054041e158e6b766/irs-form-4547-instructions-raw.txt",
+      "sha256": "c7c10759841f8ae16939c15afc78bc59a6805bbefc6c758b054041e158e6b766",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/irs-form-4547-instructions-raw.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/a8f718e568261d14165f42821fec9bfc415da9dc98de8884cc2aaf3b96d1918e/treasury-sb0642.txt",
+      "sha256": "a8f718e568261d14165f42821fec9bfc415da9dc98de8884cc2aaf3b96d1918e",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/treasury-sb0642.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/616325943c4506afc19dea3a624dfe58f7adf8e985c20288a0b1a897e3b64730/trumpaccounts-gov.txt",
+      "sha256": "616325943c4506afc19dea3a624dfe58f7adf8e985c20288a0b1a897e3b64730",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or 

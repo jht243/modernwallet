@@ -1,0 +1,105 @@
+{
+  "jobId": "mindmap-2026-11-30-musk-child-share",
+  "reviewer": "mindmap-chart-review-1",
+  "round": 1,
+  "manifestSha256": "46a9473821852793ecb9d1d9530268c38b52963d050e1754ea7b9cb13db074d0",
+  "manifestFileSha256": "1006512e46cf106c040b49c079ad0159bb9be31c945ccaef5582750a57ccbbcb",
+  "readinessSha256": "7080a3a9625d571c924502eabf08fe309c70416b14a722fd0cf4716c32ef340c",
+  "verdict": "FAIL",
+  "evidence": "Independent Round-1 chart review 2026-11-30, disk sources first (readiness.md, draft-chart.md, brief.txt, research/sources/*.txt incl. verbatim T.D. 10056 text, keyword/serp/coverage files), then live checks. (1) Nov 25 SpaceX release: opened https://ir.spacex.com/... in the Browser pane and saved verbatim text at chart-review-evidence/spacex-release-verbatim-2026-11-25.txt (sha256 b554291a39fe8428fbf1183adda8e048ea9e44f6f48727f3c5971f917c0672c6). It confirms one newly issued Class A share to 'every currently active Trump Account'; Musk 'will personally match the number of shares'; Shotwell separate personal gift of over 2 million shares (no Trump Account tie in the release); no timeline, no definition of active, no yearly gift, 'third-party and government approvals' caveat. The builder's tool extraction matched; central release claims are adequately supported and BUILD limitation 1 is closed. (2) News texts are tool summaries; their claims are cross-corroborated (CNBC, Reuters/Al Jazeera, CBS, Fortune, 24/7 via Yahoo) and correctly tagged reported/calculated. Musk X-post claims (two shares, December, June 2027, yearly share) are only reported (no X post fetched) and are labelled reported/unreconciled. Barchart claim-rate numbers are correctly labelled author estimates. (3) T.D. 10056 inference verified against saved verbatim text: eligible donor = 170(c)(1) government, tribal or 501(c)(3); qualified stock = publicly traded, domestic issuer, no pre-existing transfer restrictions such as Rule 144 restricted securities; 5-year/growth-period hold with trustee repurchase; section II.E covers donor-side deductions only. The inference that SpaceX and Musk are not themselves eligible donors, and that lockup shares may fail the no-pre-existing-restriction test, is reasonable and labelled our reading; it must stay labelled and never become a statement that SpaceX cannot. (4) Duplicates: A1 body-only on the existing guide is correct (headings checked; 127.44, two-share framing, December and yearly claim are absent from the current source). A7 independent review: no existing page compares funders (checked dell-trump-account-250, when-will-trump-account-be-funded, trump-account-employer-contributions, trump-accounts, trump-account-rules, trump-account-alternatives, elon-musk-spacex-share-for-kids in src/data/guides.ts); no duplicateCollision, but see F3/F4. (5) A2-A6: each quoted stale sentence exists in src/data/guides.ts (verified for invested-in, scams, how-to-buy, space-etfs, how-to-claim); all are stale as present-tense context after Nov 25, though the Oct 19 statements are historically true (F5). (6) Keyword provenance matches research/keyword-volumes*.json and expand-spacex-trump-account.json (SEMRUSH measured: trump account donations 260/KD26, spacex trump account 140/KD38, philanthropic shares 390/KD0, shotwell 50/KD22, musk 50/KD26; autocomplete bands labelled estimate, NOT measured). SERP/PAA claims match serp.json/serp2.json. HIGH risk, testing exclusion and exclusions are appropriate; table rows A1-A7 reconcile one-to-one with manifest actions and the single A7 scopeBrief. FAIL because of F1 (HIGH-risk accuracy of the active/claim statements in the plan text) and F2 (inconsistent treatment of identical stale sentences); both are narrow manifest text fixes.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "high",
+      "status": "open",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "Active is described as undefined by every source and A6 answers that no source says claiming earns the stock. Treasury's own site (research/sources/trumpaccounts-gov.txt: auto-enrolled children 'do not already have an active Trump Account'; the app lets people 'activate the account') and CBS (cbs-news-2026-11-26-two-shares.txt: parent 'must claim the account for it to become active') use active for an account the parent has activated or claimed. SpaceX's release (verbatim) does not define it. As written in A1, A6 and A7 the plan understates evidence that claiming likely matters and could lead readers to skip claiming.",
+      "fix": "Reword in A1 (reader answer/solution), A6 (answer and problem), A7 (answer) and readiness: SpaceX has not defined active; Treasury and CBS use active for accounts a parent has claimed/activated, so claiming is the safest reading, but SpaceX has not confirmed that unclaimed auto-enrolled accounts are excluded (Fortune: SpaceX has not said whether unclaimed accounts qualify). Keep the advice to claim for the seed and contributions. Delete 'no source says claiming earns the stock' or qualify it as 'SpaceX has not said'."
+    },
+    {
+      "id": "F2",
+      "severity": "medium",
+      "status": "open",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "A2-A6 correct Oct 19 no-claim-process / no-Trump-Account sentences, but the exclusions keep two near-identical sentences as 'not contradicted': dell-trump-account-250 ('Musk's SpaceX share pledge has no claim process either ... can't be claimed yet ... no sign-up exists') and how-to-open-a-custodial-brokerage-account-for-kids ('Musk did not set up a claim website ... delivery rules', Oct 19 $10.5B framing). A6 treats the same sentence as stale, so the site stays internally inconsistent and the Dell page is a high-intent sibling.",
+      "fix": "Either add Dell and custodial one-sentence corrections as A8/A9 (same targeted-correction pattern, link to the updated guide) or rewrite the exclusion with a source-based reason why those sentences differ from A6/A4. Do not keep the current 'not contradicted' rationale."
+    },
+    {
+      "id": "F3",
+      "severity": "medium",
+      "status": "open",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "readiness.md section 4 and A7 whyNewPage say coverage-lookup.txt reports no possible home for A7. research/coverage-lookup.txt holds three rows (/guides/spacex-trump-account-shares, /guides/trump-accounts, /guides/spacex-stock-for-kids); none is /guides/trump-account-donations, so the cited lookup result does not exist. (My independent review found no collision.)",
+      "fix": "Run coverage_lookup for the A7 row (reader question plus 'trump account donations') and save it, or rewrite whyNewPage and readiness to cite the actual rows and this chart review's independent duplicate review. Evidence-accuracy fix."
+    },
+    {
+      "id": "F4",
+      "severity": "medium",
+      "status": "open",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "A7 scope constraints (no duplicateCollision, but collision risk if written as drafted): (a) the head term PAA 'How much can I donate to my Trump Account?' and AI Overview citing cof.org and investamerica.org show mixed how-do-I-donate intent, yet the outline never answers it; (b) outline sections on what SpaceX and Musk announced and on share value under different account counts would duplicate A1's status table and value section on the existing guide.",
+      "fix": "Add to the A7 brief: one short answer on how an individual or employer contributes ($5,000 annual cap; link /guides/trump-account-rules and /guides/trump-account-employer-contributions) and the eligible-donor stock route labelled our reading of T.D. 10056; limit SpaceX/Musk to a summary row plus link to A1; keep at most one hypothetical-count scenario or drop the scenario table and let A1 own valuation; state that A7 must not repeat A1's status table."
+    },
+    {
+      "id": "F5",
+      "severity": "low",
+      "status": "open",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "A2 problem says the Oct 19 sentence is false as written; A5 treats 'Musk did not confirm' as stale. The sentences describe the Oct 19 post accurately; they are stale as present-tense context, not false.",
+      "fix": "Reword the problem to accurate for Oct 19 but now incomplete; the corrected sentence should date the Oct 19 statement and add the Nov 25 SpaceX release, keeping the true historical fact."
+    },
+    {
+      "id": "F6",
+      "severity": "advisory",
+      "status": "open",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "T.D. 10056 reading must stay labelled our reading. Cautions: the 5,000-beneficiary minimum applies to an approved class only; equal amount per beneficiary within a qualified class sits uneasily with active as a selector, another reason not to assert a route. Existing pages (scams, space-etfs, invested-in) already state flatly that stock gifts must route through an eligible 501(c)(3); supported by the regulation text, but corrected A3/A5 paragraphs must not now say SpaceX will use that route.",
+      "fix": "Use: the regulation provides a route for eligible donors; SpaceX has not said which route it will use, in A1, A3, A5, A7. No child-tax-treatment claim anywhere; point to a tax professional."
+    },
+    {
+      "id": "F7",
+      "severity": "advisory",
+      "status": "open",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "Secondary-only figures: the $135 IPO price and $225.64 52-week high come from one 24/7 Wall St/Yahoo summary; Shotwell wording differs (over 2 million shares in the release vs one share each to about 2 million children on older pages); Musk's two-share, December, June 2027 and yearly statements are reported, not read at the X source.",
+      "fix": "Attribute these to the outlet, keep the reported label, and describe Shotwell's gift as over 2 million shares per SpaceX's release, tied to Trump Accounts only per CNBC."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "FAIL",
+      "evidence": "F1: release verified verbatim and status table is sound, but the plan text that no source says what active means or whether claiming matters conflicts with Treasury site text and CBS; must be reworded."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Existing guide is the right home (headings and absent facts checked in src/data/guides.ts); no duplicate URL. Apply F1 wording to the claim answer."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "A7 has no existing home (independent review of Dell, when-funded, employer, trump-accounts, rules, alternatives pages); no duplicateCollision. Scope constraints F4, lookup evidence fix F3."
+    },
+    {
+      "requirementId": "REQ-4",
+      "status": "FAIL",
+      "evidence": "A2-A6 stale sentences exist and are stale as present-tense context, but F2: Dell and custodial siblings carry the same Oct 19 sentences and are excluded on a rationale that conflicts with A6."
+    },
+    {
+      "requirementId": "REQ-5",
+      "status": "PASS",
+      "evidence": "HIGH risk, no personalized advice, T.D. 10056 inference labelled our reading, child tax treatment declared unknown, testing excluded. Keep F6/F7 cautions."
+    }
+  ],
+  "liabilityBlock": false,
+  "duplicateCollision": false
+}

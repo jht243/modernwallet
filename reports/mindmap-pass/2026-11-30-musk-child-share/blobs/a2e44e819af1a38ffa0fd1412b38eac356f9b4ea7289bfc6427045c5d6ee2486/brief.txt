@@ -1,0 +1,6 @@
+Original user request (verbatim, 2026-11-30, manual /mindmap-pass run):
+run a mindmappass on "elon musk plans to give one share to every child in america" (i think it's spacex)
+
+Notes from MAIN (not research — must be verified by BUILD):
+- The user is unsure which company's share is involved ("i think it's spacex"). Verify the actual announcement from primary/credible sources (who, which company's stock, which children are eligible, how/when delivered, any link to existing federal child investment accounts such as "Trump Accounts"), and record what is confirmed vs. reported vs. speculative. Do not assume SpaceX if sources say otherwise.
+- Site: modernwallet (personal finance). Run type: manual interactive /mindmap-pass (Phase 0 human approval gate applies; not an unattended *-auto caller).

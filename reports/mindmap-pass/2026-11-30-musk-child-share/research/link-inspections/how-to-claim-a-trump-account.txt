@@ -1,0 +1,12 @@
+Link inspection: /guides/how-to-claim-a-trump-account
+Inspected: 2026-12-01T14:40:53Z UTC (read-only, BUILD stage, post-Phase-0 expansion)
+Source file: src/data/guides.ts, entry begins line 7965, ends line 8065
+Git HEAD: b44b80c30352456bf99e648a2612939232367156; guides.ts sha256 at inspection: f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220; working tree clean for src/
+Route exists: yes (slug match in guides.ts; served by src/pages/guides/[slug].astro)
+Already links to /guides/trump-account-donations: no
+Section headings: How to Claim an Auto-Enrolled Trump Account, Step by Step | What You Need Before Starting the Claim Process | What Automatic Enrollment Accomplished on October 1, 2026 | What Happens to an Account Nobody Claims | Why Claiming Now Makes Sense | The $1,000 Federal Seed and the Form 4547 Election Wrinkle | Private Donations and the Dell $250 Deposit | Account Structure After Claiming | Avoiding Fraudulent Messages During Account Activation
+Existing internal links: /compare/trump-account-trustees, /guides/dell-trump-account-250, /guides/elon-musk-spacex-share-for-kids, /guides/form-4547, /guides/how-to-open-a-trump-account, /guides/trump-account-app, /guides/trump-account-employer-contributions, /guides/trump-account-rules, /guides/trump-account-scams, /guides/what-are-trump-accounts-invested-in, /guides/when-will-trump-account-be-funded, /trump-account
+
+--- Planned insertion section: "Private Donations and the Dell $250 Deposit" (first 700 chars of existing body) ---
+Michael and Susan Dell pledged $6.25 billion to put $250 into the accounts of 25 million children born 2016 through 2024, in ZIP codes with a median family income of about $118,000 or less. The cutoff was $150,000 in the December 2025 announcement and fell because auto-enrollment added far more eligible children. There is no separate application; you can look up your ZIP's median family income in [Census Reporter table B19113](https://censusreporter.org/tables/B19113/), and our [Dell Trump Account $250](/guides/dell-trump-account-250/) guide covers the rest. Elon Musk's October 19, 2026 pledge of one SpaceX share per child has no claim process yet; our guide on [whether you can claim Musk's 
+

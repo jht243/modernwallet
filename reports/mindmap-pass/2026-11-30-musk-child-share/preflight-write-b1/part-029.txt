@@ -1,0 +1,94 @@
+lifying paid-client/upsell exceptions and all their real evidence. Use workflow-handoff.py reconcile-findings only with an actual independent preparation PASS explicitly resolving those finding IDs. Never infer that a generic PASS resolves unrelated findings. No extra planned human gate is introduced.
+
+Canonical identity: the chart manifest and its actual independently authored preparation review must carry the same stable jobId as the canonical handoff. Retain that identity across retries; do not create a date-based replacement job or edit another reviewer’s findings/verdict to fill a missing field.
+
+Owner preparation/continuation correction 2026-11-09: Every preflight prepare needs the worker's actual context-id and context-epoch, including its first reading. Keep those identities across ordinary handoff or artifact revisions; change epoch after real context loss. On a missing-identity error, supply the correct actual flags and retain --reuse when access and understanding are still current. Prepare a new current-task bundle with --reuse OLD_READING and the NEW handoff, rather than rereading unchanged rules or using the old task as the current handoff. Same actor/context/epoch can retain unchanged source hashes across stages; new/changed applicable rules and the current task are delivered completely. Distinct authors/reviewers, native understanding/application receipts, full first readings and all existing review/release requirements remain.
+
+Before dispatching a writer, run the existing render-chart/validate-chart preparation checks. They check already-referenced current analysis packets, exact reader-question/case identities and the installed writer's canonical job scope together, without reserving paid generation. Keep the original jobId in both manifest and the actual independent review. Use the exact approved reader_question string, including internal evidence annotations, for packet.readerQuestion and deterministic case lookup; when it changes, regenerate that lookup and refresh its references in the same preparation correction. Keep these internal annotations out of public copy. Historical chart receipts retain their original structural validation scope.
+
+Join each native worker's terminal handback, including blocked/failure handbacks, before the next phase. Workers retain a current internal result on every exit through the existing handoff path. A dispatcher must not wait only for a successful content diff that will never appear after a blocked handback, or add fixed sleeps after completion. Use native completion or an artifact-aware blocking wait for the current terminal result; keep genuine deployment/readiness checks. No new human gate.
+
+<!-- credential-free-deployment-proof-20261110 -->
+Before paid content production, use the installed `deployment-evidence.py --check --timeout 0` to confirm the native public host-source proof is available. Its endpoint contains only the actual provider-bound commit/repository metadata; no keys are needed. During publication, run `python3 .claude/tools/deployment-evidence.py --expected-commit FULL_CONTENT_COMMIT --out NEW_INTERNAL_HOST_PROOF.json` as one foreground command with the existing long Bash timeout. This waits boundedly for the actual deployed source to include the intended commit and verifies repository ancestry. Use the proof’s actual `commit` in `rendered-audit.py record-deployment`, together with exact live comparison and genuine retained reviews. Do not replace it with a URL/200 assertion or fabricate host evidence; genuine required customer/professional holds and platform protections remain. Competitor publication recovery begins with `competitor-handoff.py publication-plan --out NEW_INTERNAL_DIRECTORY/plan.json`, which selects the actual last per-route journal records and projects existing decisions without adding reviews. A remaining original content round is distinct from an exhausted budget. Native clients retain their scoped release rules.
+<!-- /credential-free-deployment-proof-20261110 -->
+
+For new scheduled editorial runs, use this repository’s checked-in land-run.sh mark and land commands from the start. Continue to build and compare the exact approved content live. An explicit production denial remains pending at its original boundary; never try a different release path after a denial.
+
+[Source: reports/mindmap-pass/2026-11-30-musk-child-share/preflight-write-b1/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "mindmap-2026-11-30-musk-child-share",
+  "producer": "main-dispatcher",
+  "routes": [
+    "/guides/elon-musk-spacex-share-for-kids",
+    "/guides/what-are-trump-accounts-invested-in",
+    "/guides/trump-account-scams",
+    "/guides/how-to-buy-spacex-stock",
+    "/guides/space-etfs-with-spacex-exposure",
+    "/guides/how-to-claim-a-trump-account",
+    "/guides/dell-trump-account-250",
+    "/guides/how-to-open-a-custodial-brokerage-account-for-kids",
+    "/guides/trump-account-donations",
+    "/guides/when-will-trump-account-be-funded",
+    "/guides/trump-account-employer-contributions",
+    "/guides/trump-accounts"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/3f4fb95c7f47b47e9be1a35840f06572b71f04702f6e41458b640b15b1b17a3a/approval-manifest.json",
+      "sha256": "3f4fb95c7f47b47e9be1a35840f06572b71f04702f6e41458b640b15b1b17a3a",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/fe50073a04d220f4dd1204d8e754536f152b6b271d276aaeadd1e6c55e8f6bb4/2026-11-30-musk-child-share.md",
+      "sha256": "fe50073a04d220f4dd1204d8e754536f152b6b271d276aaeadd1e6c55e8f6bb4",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/392db7a879ac8bb05b8d3d8ffe333fa5bfc4e33f5229709e5c616a0620528b04/readiness.md",
+      "sha256": "392db7a879ac8bb05b8d3d8ffe333fa5bfc4e33f5229709e5c616a0620528b04",
+      "checkedAt": "2026-12-01T14:45:15.324256+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/bad00d860f66c153c7eb13b57970bd57355ed9025bfed748a9511c2c46fc03f3/chart-review.json",
+      "sha256": "bad00d860f66c153c7eb13b57970bd57355ed9025bfed748a9511c2c46fc03f3",
+      "checkedAt": "2026-12-01T14:45:15.324256+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/a2e44e819af1a38ffa0fd1412b38eac356f9b4ea7289bfc6427045c5d6ee2486/brief.txt",
+      "sha256": "a2e44e819af1a38ffa0fd1412b38eac356f9b4ea7289bfc6427045c5d6ee2486",
+      "checkedAt": "2026-12-01T14:45:15.324256+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/aaedaa334685fb0ab15c3aabe60725abb96a7e8cba3e8d15fa68c73d59ab720b/ac-spacex-shares-for-kids.csv",
+      "sha256": "aaedaa334685fb0ab15c3aabe60725abb96a7e8cba3e8d15fa68c73d59ab720b",
+      "checkedAt": "2026-12-01T14:45:15.324256+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/ac-spacex-shares-for-kids.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/a8771cd45f9d6e3c05d7fc0460f9fff756f2c3af58831d3a4cd502f5c01588a1/ac-spacex-stock-for-child.csv",
+      "sha256": "a8771cd45f9d6e3c05d7fc0460f9fff756f2c3af58831d3a4cd502f5c01588a1",
+      "checkedAt": "2026-12-01T14:45:15.324256+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/ac-spacex-stock-for-child.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/f23041ab1dd1823c7ef0b3b47be421dadf2067ccb84d2ede4eaa9b074b0b498f/ac-spacex-trump-account.csv",
+      "sha256": "f23041ab1dd1823c7ef0b3b47be421dadf2067ccb84d2ede4eaa9b074b0b498f",
+      "checkedAt": "2026-12-

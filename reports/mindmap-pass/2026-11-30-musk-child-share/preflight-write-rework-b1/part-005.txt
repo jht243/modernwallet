@@ -1,0 +1,143 @@
+approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/trumpaccounts-gov.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/38ffc573b0440b0a3027829d7fd1a27ca263de1b0a968b50cbb85683a63439a3/web-search-2026-11-30-overview.txt",
+      "sha256": "38ffc573b0440b0a3027829d7fd1a27ca263de1b0a968b50cbb85683a63439a3",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/web-search-2026-11-30-overview.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/3d1b1c39134615f494c5136cadbb65d352767adf36dbea86568c0a0e8bfd06dd/yahoo-247wallst-2026-11-27-annual-share.txt",
+      "sha256": "3d1b1c39134615f494c5136cadbb65d352767adf36dbea86568c0a0e8bfd06dd",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/yahoo-247wallst-2026-11-27-annual-share.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/9fa77eb19bd590bb0510753d9fd8ea36f1bf06398131ffef896940382afd9bc0/yahoo-barchart-2026-11-30-claim-rates.txt",
+      "sha256": "9fa77eb19bd590bb0510753d9fd8ea36f1bf06398131ffef896940382afd9bc0",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/yahoo-barchart-2026-11-30-claim-rates.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/b554291a39fe8428fbf1183adda8e048ea9e44f6f48727f3c5971f917c0672c6/spacex-release-verbatim-2026-11-25.txt",
+      "sha256": "b554291a39fe8428fbf1183adda8e048ea9e44f6f48727f3c5971f917c0672c6",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/chart-review-evidence/spacex-release-verbatim-2026-11-25.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/de0cb5e5a02a3d27eae01d96cf147b249e63bce982638c9060cf94a4ce87f60d/review.json",
+      "sha256": "de0cb5e5a02a3d27eae01d96cf147b249e63bce982638c9060cf94a4ce87f60d",
+      "checkedAt": "2026-12-01T15:10:42.779607+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/audit/review.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/0c655cbf3c9ba9fca1efdac525c39bcc8241f37f9a65e56acbf4cb98ebdf685c/preview-snapshot.json",
+    "sha256": "0c655cbf3c9ba9fca1efdac525c39bcc8241f37f9a65e56acbf4cb98ebdf685c",
+    "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/audit/preview-snapshot.json"
+  },
+  "findings": [
+    {
+      "id": "A7-F1",
+      "status": "open",
+      "evidence": "Replace with: 'The $5,000 limit and the $2,500 employer figure are both adjusted for inflation for taxable years after 2027.' Optionally add 'for 2026 and 2027' to the step that says to keep deposits at or under $5,000."
+    },
+    {
+      "id": "A7-F2",
+      "status": "open",
+      "evidence": "Change the cell to 'An employee or an employee's dependent, if the employer offers it' (keep the claim-first column as is)."
+    },
+    {
+      "id": "A7-F3",
+      "status": "open",
+      "evidence": "Cite T.D. 10056 only for this sentence."
+    },
+    {
+      "id": "A7-F4",
+      "status": "open",
+      "evidence": "Rewrite without the page as subject, e.g. 'SpaceX's release does not say whether its share counts toward the $5,000 limit.', 'How donated shares are taxed for the child or donor is a question for a tax professional.', 'To hold SpaceX stock for a child today, use a custodial brokerage account: families cannot buy individual stocks inside a Trump Account.' Remove the disclaimer sentence from Our Takeaway (the end-of-page disclaimer stays)."
+    },
+    {
+      "id": "A7-F5",
+      "status": "open",
+      "evidence": "Convert to a three-item list or plain statements without ordinal openers, e.g. 'No child can collect both published deposits.', 'The SpaceX money depends on a word SpaceX has not defined.', 'Most SpaceX timing comes from Musk's X posts, which we did not read at the source.'"
+    },
+    {
+      "id": "A7-F6",
+      "status": "open",
+      "evidence": "Link CNBC in the Shotwell row and add an inline link to /guides/elon-musk-spacex-share-for-kids/ inside the SpaceX and Elon Musk row (for example 'see our SpaceX share guide' in the status cell)."
+    },
+    {
+      "id": "R1-1-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "Canonical /guides/trump-account-donations/ is self-referencing and the meta robots does not noindex. All internal links (employer-contributions, trump-account-rules, A1, Dell, form-4547, eligibility, scams, how-to-claim) are present. First-mention gate: CNBC is unlinked in a table cell and the SpaceX row does not link A1 (A7-F6)."
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Verified against saved sources: seed, Dell terms (site Dell guide), SpaceX release wording, Shotwell 'over 2 million shares' per release with the Trump Account tie and December per CNBC only, two-share/December/June 2027/yearly share labelled reported, $5,000 combined cap with $2,500 inside (G1), exclusions from the cap (G2). Defects: inflation adjustment stated for the employer figure only (A7-F1), employers 'Who qualifies' cell wrong (A7-F2), Form 4547 instructions cited for text they do not contain (A7-F3)."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Answer, table, FAQ and takeaway agree on facts. Style hard-fails remain in the prose: page self-reference in several places, an ordinal 'first/second/third finding' paragraph run, a disclaimer sentence inside Our Takeaway (A7-F4, A7-F5)."
+    },
+    {
+      "id": "R1-1-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "Details are current to Nov 25-30 except the omission of the inflation adjustment on the $5,000 limit after 2027 (A7-F1), which G2 requires."
+    },
+    {
+      "id": "R1-1-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title, meta description and H1 are specific and match the query; FAQ answers PAA questions. Style and AI-language fails remain (page self-reference, first/second/third run) per A7-F4 and A7-F5."
+    },
+    {
+      "id": "A1-F1",
+      "status": "open",
+      "evidence": "Remove the ** markers from all five list items in the 'When Can the SpaceX Share Be Sold and What Is Still Unknown' section source (plain lead-in words followed by a period)."
+    },
+    {
+      "id": "A1-F2",
+      "status": "open",
+      "evidence": "Date it: 'At the October 16 close of $146.03, one share for each of about 72 million children would have been roughly $10.5 billion.' Add that at the $127.44 Nov 25 close the same count is about $9.2 billion, or drop the figure. Relabel the table cell as Oct 19 context."
+    },
+    {
+      "id": "A1-F3",
+      "status": "open",
+      "evidence": "Relabel: 'Two shares per active account (one SpaceX plus Musk's match), as arithmetic' with the same Confirmed status and source."
+    },
+    {
+      "id": "A1-F4",
+      "status": "open",
+      "evidence": "Say: 'SpaceX has not published a transfer date, valuation or claim requirement for its share; the December and June 2027 timing is reported from Musk's X posts.' Use 'SpaceX's release' instead of 'release summary we reviewed'."
+    },
+    {
+      "id": "A1-F5",
+      "status": "open",
+      "evidence": "Refer to 'the status table in the first section' or restate the fact directly. Date the low ('as of October 16') in the Takeaway or drop the range."
+    },
+    {
+      "id": "R1-2-checks-renderedLayout",
+      "status": "open",
+      "evidence": "Five-item 'still unknown' list renders raw '**' markdown bold markers in the HTML (A1-F1); the status table and the second Musk table render correctly; no scenario or valuation tables beyond the pre-existing ones."
+    },
+    {
+      "id": "R

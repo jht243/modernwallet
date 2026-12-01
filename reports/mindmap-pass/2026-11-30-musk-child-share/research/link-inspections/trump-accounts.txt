@@ -1,0 +1,12 @@
+Link inspection: /guides/trump-accounts
+Inspected: 2026-12-01T14:40:53Z UTC (read-only, BUILD stage, post-Phase-0 expansion)
+Source file: src/data/guides.ts, entry begins line 12055, ends line 12099
+Git HEAD: b44b80c30352456bf99e648a2612939232367156; guides.ts sha256 at inspection: f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220; working tree clean for src/
+Route exists: yes (slug match in guides.ts; served by src/pages/guides/[slug].astro)
+Already links to /guides/trump-account-donations: no
+Section headings: What a Trump Account is | Other names for the Trump Account | Who is eligible and the $1,000 seed | Contribution limits and how the money is invested | How Trump Accounts are taxed | How to open a Trump Account | The timeline to age 18 and what happens after | Kids born before 2025 and other edge cases
+Existing internal links: /compare/trump-account-trustees, /compare/trump-account-vs-529, /compare/trump-account-vs-custodial-account, /guides/dell-trump-account-250, /guides/how-to-claim-a-trump-account, /guides/how-to-open-a-trump-account, /guides/trump-account-alternatives, /guides/trump-account-eligibility, /guides/trump-account-employer-contributions, /guides/trump-account-for-newborns, /guides/trump-account-rules, /guides/trump-account-taxes, /guides/trump-account-worth-it, /guides/trump-savings-account, /guides/what-are-trump-accounts-invested-in, /guides/when-will-trump-account-be-funded, /investing, /trump-account
+
+--- Planned insertion section: "Contribution limits and how the money is invested" (first 700 chars of existing body) ---
+Families and friends can add up to $5,000 per year, combined, to a child's Trump Account. That cap is indexed to inflation starting after 2027, so it will rise over time. The $1,000 federal seed does not count toward this cap.\n\nEmployers can chip in too. An employer may contribute up to $2,500 a year for an employee's child. But that money counts inside the $5,000 limit, not on top of it. So if an employer adds $2,500, the family can add $2,500 more that year.\n\nRemember: no contributions were allowed before July 4, 2026.\n\n**How the money is invested:** Every Trump Account must hold a low-cost mutual fund or ETF that tracks the S&P 500 or a similar U.S.-equity index. There is no menu of
+

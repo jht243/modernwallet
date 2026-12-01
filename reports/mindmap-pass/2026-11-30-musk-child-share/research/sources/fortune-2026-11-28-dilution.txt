@@ -1,0 +1,12 @@
+CANONICAL URL: https://fortune.com/2026/11/28/elon-musk-spacex-shares-trump-accounts-dilution/
+RETRIEVED UTC: 2026-12-01 (approx 03:50-04:10Z)
+CAPTURE: LABEL = WebFetch-returned structured summary. The publisher's full article text could not be returned verbatim by the fetch tool (copyright), so this file stores the retrieval tool's factual extraction, NOT verbatim page text. Treat as reported/secondary.
+
+Fortune Nov 28, 2026.
+- ~70M new shares would dilute existing holders ~0.5%; voting power falls ~0.1%; Musk keeps ~82% of votes (article estimates).
+- Two shares per account at $127.44 = nearly $18B / ~$255 per child; one share per account yearly ~ $8.9B.
+- SpaceX transfers in December; Musk contributes June 2027 on lockup expiry.
+- Temporary Treasury/IRS rules: donated stock generally stays 5 years or until growth period ends, whichever first.
+- SpaceX has not said whether unclaimed accounts qualify or how many are eligible. Parents must verify identity and claim via app/website.
+- Annual gift: Musk said on Thanksgiving; neither Musk nor SpaceX explained; not a formal program.
+- Dilution/cost figures are article estimates.

@@ -1,0 +1,88 @@
+{
+  "jobId": "mindmap-2026-11-30-musk-child-share",
+  "reviewer": "mindmap-chart-review-2",
+  "round": 1,
+  "manifestSha256": "7fbee82aa71620cf106bb0f316718a50e0f3adc06a5d032264312a904e106375",
+  "manifestFileSha256": "43755bce614f2f4a1df8cad266a87cd6c3fdfa64bc24b44e2592d92b81081612",
+  "readinessSha256": "392db7a879ac8bb05b8d3d8ffe333fa5bfc4e33f5229709e5c616a0620528b04",
+  "verdict": "PASS",
+  "evidence": "Independent post-Phase-0 full-expansion review 2026-12-01 (mindmap-chart-review-2, context musk-child-share-chart-review-full, epoch 2). Preflight: workflow-preflight.py prepare selected WARM REUSE of preflight-build-full (12 unchanged rule files, 0 parts newly delivered); check -> delivery-complete-sources-current. Delivery is not proof of understanding; I applied the rules to artifacts below. Read from disk: approval-manifest.json (file sha 3f4fb95c..., manifestSha 539b18e7...), readiness.md incl. new section 8, draft-chart.md, saved approved fast-scope chart, chart-review-round2.json, research/sources/*.txt, coverage-lookup-A7.txt, link-inspections/*, evidence/*/cases.json, chart-review-evidence verbatim release. (1) Scope fidelity: A1-A9 (9 actions, ids A1-A6, A8, A9, A7) problem/solution/target/bucket/format/answer match the approved saved chart text for every row (programmatic substring comparison); all 8 exclusions, HIGH risk with 2-audit maximum, request/REQ-1..5, publicationScope {commit,push,liveVerification,indexNow all true} and the 9-phase executionPlan unchanged; no route added or removed. Only changes: preparationMode fast-scope->full, scopeBrief->13-field newPageBriefs entry, link-inspection evidence, reviewerGuardrails (restrictive only). The old fast-scope manifest file was not retained, so unchanged-ness rests on the saved approved chart plus R2 report text; I could not byte-diff manifests. (2) A7 newPageBriefs: answer, outline (5 headings) and takeaway are character-identical to the R2-PASSED scope brief in the saved chart. Source map maps each claim to saved primaries: Treasury seed/cap/claim -> trumpaccounts-gov.txt, treasury-sb0642, irs-form-4547 files; SpaceX release/active/Musk match/no timeline/approvals -> verbatim release file (sha b554291a...); two shares, December, June 2027, yearly -> reported via cnbc, aljazeera-reuters, cbs, fortune, yahoo-247 and labelled REPORTED/unreconciled; Shotwell 'over 2 million shares' per release (line 8 of verbatim file) with Trump Account tie and December only per CNBC; T.D. 10056 route/hold -> federal-register-td-10056.txt labelled our reading; Dell $250 -> existing site guide only (no new Dell claim). No TESTED label (testingAndReview excludes it; financial topic outside section G; no first-person test claim). Visible attribution line and intent-based takeaway present per _decision-evidence.md. (3) G1 verified against primaries, not just site guides: IRS Instructions for Form 4547 (irs-form-4547-instructions-raw.txt ~lines 245-301) say section 128 employer contributions are limited to $2,500 and that employer plus other-source contributions together are subject to the $5,000 annual limit; trumpaccounts.gov says corporations can contribute up to $2,500; the site's /guides/trump-account-employer-contributions states the employer share counts inside the $5,000 cap. G1 is correct and binding. Same IRS text adds a precision (G2 below): pilot-program, qualified general and rollover contributions are NOT subject to the annual limit, and the limit is inflation-adjusted after 2027. F1-F7 and the never-claim list are present verbatim in reviewerGuardrails (which T.D. route, unclaimed active/inactive, child tax treatment, claim counts, yearly share as confirmed, price predictions, personalised advice, TESTED label). (4) Link inspections: all 10 inspection files exist; each target route exists in src/data/guides.ts at HEAD b44b80c3 (guides.ts sha f31e44d4..., tree clean); none already links to A7. The new route correctly shows as absent. Inbound ruling in finding L1. (5) cases-batch: nine cases.json files are retrieved-not-approved, privateClientContext empty, matches are generic stop-word hits ('into', 'accounts', 'get') on unrelated businesses; A7/A1 manifests explicitly use no case; no client case is misused and none should be used for a financial/government topic. Duplicate/cannibalization: coverage-lookup-A7.txt shows two partial homes only (Dell, SpaceX guide), A7 constrained to one SpaceX summary row linking to A1; no duplicateCollision. HIGH risk classification is correct; no liabilityBlock.",
+  "findings": [
+    {
+      "id": "G1",
+      "severity": "advisory",
+      "status": "carried-binding",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "Verified correct against IRS Form 4547 instructions and trumpaccounts.gov: the $5,000 annual limit is one combined cap for individual and employer money, with the employer share (up to $2,500) inside it. A7 action-row answer and outline purpose still use the loose phrasing 'Individuals and employers can add up to $5,000 per child per year'.",
+      "fix": "WRITE/AUDIT: copy must read 'up to $5,000 per year in total, of which an employer may contribute up to $2,500', never $5,000 each; link /guides/trump-account-employer-contributions and /guides/trump-account-rules. No manifest change."
+    },
+    {
+      "id": "G2",
+      "severity": "advisory",
+      "status": "open",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "IRS Form 4547 instructions state pilot-program ($1,000 seed), qualified general (government/nonprofit class) and rollover contributions are not subject to the annual limit, and the $5,000 figure is inflation-adjusted after 2027. A7 must not imply $5,000 caps every dollar entering an account or that the seed or a donor stock gift counts against it.",
+      "fix": "A7 section 3 states the cap as applying to individual and employer contributions (the 'other sources' bucket), notes the $1,000 Treasury seed is separate, and adds 'the limit is adjusted for inflation after 2027'. Do not assert whether any SpaceX/Musk share would or would not count (route unknown, F6)."
+    },
+    {
+      "id": "G3",
+      "severity": "mechanical",
+      "status": "resolved",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "A7 action-row presentation.placement still says 'scenario table in section 3', contradicting F4 and the full brief tablesToolsVisuals (no scenario/count-based table). Carried unchanged from the approved scope row, so not edited here.",
+      "fix": "WRITE builds no scenario or count-based table (tablesToolsVisuals and F4 control); if the manifest is ever re-rendered, correct the presentation.placement string to 'Section 1 table above the fold' without changing scope."
+    },
+    {
+      "id": "L1",
+      "severity": "advisory",
+      "status": "ruling",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "Ruling on link-only inbound placements to A7 on non-action routes (when-will-trump-account-be-funded, trump-account-employer-contributions, trump-accounts). They are inside the approved Phase 6 scope: the approved chart execution plan row 6 reads 'Add approved inbound and outbound internal links across inspected routes', phase-6-internal-linking.md (p6-inbound-links-and-nav) requires inbound links to every Phase-3 page from relevant existing pages (target about 3, relevance wins), and each of the three routes has a saved read-only inspection with a planned insertion section. Not dropped. All five placements (Dell A8, A1, when-funded, employer, hub) are contextually relevant; required 3 is met even if one is later judged forced.",
+      "fix": "No drop. Conditions: edits are link-only and must preserve updated/expectedUpdatedDate per the Phase 2/4/5/6 link-only date rule; the three non-action routes are not content-audited as changed pages, so WRITE must not alter any other sentence there; anchors must read naturally (the employer-page anchor 'how employer money compares with Treasury, Dell and SpaceX' is acceptable but should not repeat claims). If check-write-scope refuses a non-A-row route, fall back to Dell A8, A1 and the hub /guides/trump-accounts (all already covered), keeping required 3, rather than widening scope."
+    }
+  ],
+  "resolvedFindingIds": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7",
+    "G3"
+  ],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "A1 claim statuses unchanged and matched to verbatim release, Treasury, CBS, Fortune; confirmed/reported/speculative separation retained."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "A1 remains the single home; no new duplicate URL."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "A7 full brief (13 fields) present; comparison table spec, source map, coverage-lookup-A7 duplicate evidence, constrained SpaceX row; G1/G2 cap wording binding."
+    },
+    {
+      "requirementId": "REQ-4",
+      "status": "PASS",
+      "evidence": "A2-A6, A8, A9 rows unchanged from approved chart; stale sentences handled consistently."
+    },
+    {
+      "requirementId": "REQ-5",
+      "status": "PASS",
+      "evidence": "HIGH risk, no personalised advice, T.D. 10056 reading labelled ours, child tax unknown, TESTED excluded, never-claim list present."
+    }
+  ],
+  "liabilityBlock": false,
+  "duplicateCollision": false,
+  "atReviewLimit": true
+}

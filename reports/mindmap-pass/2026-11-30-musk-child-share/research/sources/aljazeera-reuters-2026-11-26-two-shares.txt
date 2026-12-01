@@ -1,0 +1,11 @@
+CANONICAL URL: https://www.aljazeera.com/economy/2026/11/26/musk-pledges-two-spacex-shares-for-every-us-child
+RETRIEVED UTC: 2026-12-01 (approx 03:50-04:10Z)
+CAPTURE: LABEL = WebFetch-returned structured summary. The publisher's full article text could not be returned verbatim by the fetch tool (copyright), so this file stores the retrieval tool's factual extraction, NOT verbatim page text. Treat as reported/secondary.
+
+Reuters via Al Jazeera, Nov 26, 2026.
+- Each child would get one share from SpaceX and one from Musk personally, about $18bn total.
+- Announced hours after SpaceX won US approval to deploy 1 million satellites for space-based data centres.
+- SpaceX said it would contribute one new Class A share to every active Trump Account; Musk matches. Musk said his personal share transfers when lockup expires next June.
+- SPCX closed $127.44 on announcement day, valuing the pledge at nearly $18bn. Musk net worth ~$824bn. Oct post: 'Next year, I will give one of my SpaceX shares to every kid in America.'
+- Shotwell and husband pledged shares for more than 2 million children under same initiative.
+- Analysts: could build retail shareholder base / engage younger investors.

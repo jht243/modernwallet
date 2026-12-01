@@ -1,0 +1,26 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write-b1",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/guides/trump-account-scams",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/how-to-buy-spacex-stock",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/space-etfs-with-spacex-exposure",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "mindmap-2026-11-30-musk-child-share"
+}

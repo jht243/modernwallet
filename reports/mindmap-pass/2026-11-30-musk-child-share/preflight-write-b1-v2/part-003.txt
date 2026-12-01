@@ -1,0 +1,40 @@
+b-search-2026-11-30-overview.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/3d1b1c39134615f494c5136cadbb65d352767adf36dbea86568c0a0e8bfd06dd/yahoo-247wallst-2026-11-27-annual-share.txt",
+      "sha256": "3d1b1c39134615f494c5136cadbb65d352767adf36dbea86568c0a0e8bfd06dd",
+      "checkedAt": "2026-12-01T14:52:10.907393+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/yahoo-247wallst-2026-11-27-annual-share.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/9fa77eb19bd590bb0510753d9fd8ea36f1bf06398131ffef896940382afd9bc0/yahoo-barchart-2026-11-30-claim-rates.txt",
+      "sha256": "9fa77eb19bd590bb0510753d9fd8ea36f1bf06398131ffef896940382afd9bc0",
+      "checkedAt": "2026-12-01T14:52:10.907393+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/yahoo-barchart-2026-11-30-claim-rates.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/b554291a39fe8428fbf1183adda8e048ea9e44f6f48727f3c5971f917c0672c6/spacex-release-verbatim-2026-11-25.txt",
+      "sha256": "b554291a39fe8428fbf1183adda8e048ea9e44f6f48727f3c5971f917c0672c6",
+      "checkedAt": "2026-12-01T14:52:10.907393+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/chart-review-evidence/spacex-release-verbatim-2026-11-25.txt"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-11-30-musk-child-share/handoff-write-v2.json",
+    "sha256": "2cfe4d5c7536acda24fa27477c6c127bc9db20f5d35ca47cb6e5fcec686663d8"
+  }
+}
+

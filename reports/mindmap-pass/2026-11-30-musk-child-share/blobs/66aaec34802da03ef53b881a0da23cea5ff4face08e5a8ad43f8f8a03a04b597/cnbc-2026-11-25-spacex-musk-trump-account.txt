@@ -1,0 +1,12 @@
+CANONICAL URL: https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html
+RETRIEVED UTC: 2026-12-01 (approx 03:50-04:10Z)
+CAPTURE: LABEL = WebFetch-returned structured summary. The publisher's full article text could not be returned verbatim by the fetch tool (copyright), so this file stores the retrieval tool's factual extraction, NOT verbatim page text. Treat as reported/secondary.
+
+CNBC Nov 25, 2026.
+- SpaceX will donate one share of class A stock to every active Trump Account; Musk personally matches. Company statement: ownership 'should extend to the next generation.'
+- No total share count; unclear how many accounts are active. White House said in Oct nearly 70M created incl. >60M auto-enrolled.
+- Musk X: SpaceX share transferred next month; his personal share 'when my lockup expires in June next year.'
+- Conditions: children must claim account to enable family/friend/employer contributions and receive the $1,000 seed. Auto-enrolled children can receive philanthropic contributions without a claim.
+- Shotwell: July pledge of >2M shares to Trump Accounts; expected December.
+- Trump Account mechanics: under 18 + SSN; up to $5,000/child/yr after-tax; $1,000 Treasury seed for births 2025-2028; contributions >$1B since July 4 launch, total deposits >$9B; Treasury temp regs (late Sept) allow donated stock; families cannot refuse stock gifts and generally cannot sell until earlier of 5 years or end of calendar year beneficiary turns 17; donors avoid capital gains on appreciated stock.
+- Context: SpaceX shares under pricing pressure while negotiating possible merger with Tesla; two special committees.

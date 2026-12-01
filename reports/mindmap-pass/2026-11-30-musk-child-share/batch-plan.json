@@ -1,0 +1,83 @@
+{
+  "status": "PASS",
+  "jobId": "mindmap-2026-11-30-musk-child-share",
+  "subBatchingRecommended": true,
+  "batchCount": 3,
+  "totalNewPages": 1,
+  "totalEnrichments": 8,
+  "totalSubstantiveRoutes": 9,
+  "totalRoutes": 12,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A7",
+        "A1",
+        "A2"
+      ],
+      "newPageRoutes": [
+        "/guides/trump-account-donations"
+      ],
+      "existingRoutes": [
+        "/guides/elon-musk-spacex-share-for-kids",
+        "/guides/what-are-trump-accounts-invested-in"
+      ],
+      "routes": [
+        "/guides/trump-account-donations",
+        "/guides/elon-musk-spacex-share-for-kids",
+        "/guides/what-are-trump-accounts-invested-in"
+      ],
+      "routeFlags": "--route /guides/trump-account-donations --route /guides/elon-musk-spacex-share-for-kids --route /guides/what-are-trump-accounts-invested-in"
+    },
+    {
+      "batchIndex": 2,
+      "label": "batch-2",
+      "actionIds": [
+        "A3",
+        "A4",
+        "A5"
+      ],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/guides/trump-account-scams",
+        "/guides/how-to-buy-spacex-stock",
+        "/guides/space-etfs-with-spacex-exposure"
+      ],
+      "routes": [
+        "/guides/trump-account-scams",
+        "/guides/how-to-buy-spacex-stock",
+        "/guides/space-etfs-with-spacex-exposure"
+      ],
+      "routeFlags": "--route /guides/trump-account-scams --route /guides/how-to-buy-spacex-stock --route /guides/space-etfs-with-spacex-exposure"
+    },
+    {
+      "batchIndex": 3,
+      "label": "batch-3",
+      "actionIds": [
+        "A6",
+        "A8",
+        "A9"
+      ],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/guides/how-to-claim-a-trump-account",
+        "/guides/dell-trump-account-250",
+        "/guides/how-to-open-a-custodial-brokerage-account-for-kids",
+        "/guides/when-will-trump-account-be-funded",
+        "/guides/trump-account-employer-contributions",
+        "/guides/trump-accounts"
+      ],
+      "routes": [
+        "/guides/how-to-claim-a-trump-account",
+        "/guides/dell-trump-account-250",
+        "/guides/how-to-open-a-custodial-brokerage-account-for-kids",
+        "/guides/when-will-trump-account-be-funded",
+        "/guides/trump-account-employer-contributions",
+        "/guides/trump-accounts"
+      ],
+      "routeFlags": "--route /guides/how-to-claim-a-trump-account --route /guides/dell-trump-account-250 --route /guides/how-to-open-a-custodial-brokerage-account-for-kids --route /guides/when-will-trump-account-be-funded --route /guides/trump-account-employer-contributions --route /guides/trump-accounts"
+    }
+  ]
+}

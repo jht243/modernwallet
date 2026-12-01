@@ -1,0 +1,9 @@
+Link inspection: /guides/form-4547
+Inspected: 2026-12-01T14:40:53Z UTC (read-only, BUILD stage, post-Phase-0 expansion)
+Source file: src/data/guides.ts, entry begins line 8264, ends line 8356
+Git HEAD: b44b80c30352456bf99e648a2612939232367156; guides.ts sha256 at inspection: f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220; working tree clean for src/
+Route exists: yes (slug match in guides.ts; served by src/pages/guides/[slug].astro)
+Already links to /guides/trump-account-donations: no
+Section headings: What Form 4547 Does and Who Needs to File It | Who Can File Form 4547 and in What Order | Line-by-Line Guide to Completing Form 4547 | Filing Methods and Deadlines for Form 4547 | Filing Form 4547 With TurboTax | Form 4547 Election vs Claiming in the App | Next Steps After Submitting Form 4547
+Existing internal links: /guides/dell-trump-account-250, /guides/how-to-claim-a-trump-account, /guides/how-to-open-a-trump-account, /guides/trump-account-eligibility, /guides/trump-account-rules, /guides/when-will-trump-account-be-funded
+

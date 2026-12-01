@@ -1,0 +1,180 @@
+{
+ "slug": "trump-account-donations",
+ "schema": "guide",
+ "kind": "write",
+ "model": "claude-opus-5-5",
+ "provider": "anthropic",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_ANTHROPIC_KEY_2",
+ "finish_reason": "STOP",
+ "words": 2629,
+ "floor": 1500,
+ "input_tokens": 84711,
+ "output_tokens": 25370,
+ "thinking_tokens": null,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.8462,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2629,
+  "numbers_not_in_facts": [
+   "6000"
+  ],
+  "fact_budget": {
+   "fact_words": 1136,
+   "floor": 1500,
+   "ratio": 0.76,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    2,
+    15
+   ],
+   "applied": [
+    {
+     "id": "introText[2]",
+     "quote": "At The Modern Wallet, we sorted every announced funder by what its own documents say and labeled each one confirmed, announced or reported.",
+     "replacement": "At The Modern Wallet, we sorted every announced funder and labeled each one confirmed, announced or reported.",
+     "type": "unsupported",
+     "why": "Family, friends and employers have no documents; Dell and Musk items come from press reports"
+    },
+    {
+     "id": "sections[0].content[1]",
+     "quote": "In our review, we read each funder's own announcement and checked it against T.D. 10056 and trumpaccounts.gov.",
+     "replacement": "In our review, we checked each funder against T.D. 10056 and trumpaccounts.gov.",
+     "type": "contradicted",
+     "why": "Musk's X posts were not read at source; Dell terms come from reports"
+    },
+    {
+     "id": "introText[0]",
+     "quote": "The [U.S. Treasury](https://home.treasury.gov/news/press-releases/sb0642) puts $1,000 into [Trump Accounts](https://trumpaccounts.gov) for children born 2025 to 2028.",
+     "replacement": "The [U.S. Treasury](https://home.treasury.gov/news/press-releases/sb0642) puts $1,000 into [Trump Accounts](https://trumpaccounts.gov) for U.S. citizens born 2025 to 2028 with an SSN, after the account is claimed.",
+     "type": "unsupported",
+     "why": "SOURCE limits the seed to U.S. citizens with an SSN, after the account is claimed"
+    },
+    {
+     "id": "introText[1]",
+     "quote": "[SpaceX](https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx) and [Elon Musk](https://x.com/elonmusk) have announced a share for every currently active account, but SpaceX has not defined active or set a date.",
+     "replacement": "[SpaceX](https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx) has announced one share for every currently active account, with [Elon Musk](https://x.com/elonmusk) personally matching, but SpaceX has not defined active or set a date.",
+     "type": "contradicted",
+     "why": "SpaceX gives one share per active account and Musk matches the count"
+    },
+    {
+     "id": "introText[2]",
+     "quote": "At The Modern Wallet, we sorted every announced funder and labeled each one confirmed, announced or reported.",
+     "replacement": "Each announced funder below is labeled confirmed, announced or reported.",
+     "type": "unsupported",
+     "why": "Site self-description does not license this first-person work claim"
+    },
+    {
+     "id": "sections[0].content[1]",
+     "quote": "In our review, we checked each funder against T.D. 10056 and trumpaccounts.gov.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "First-person review claim not supported by site self-description"
+    },
+    {
+     "id": "sections[0].content[5]",
+     "quote": "One case runs against the claim-first rule.",
+     "replacement": "",
+     "type": "inference",
+     "why": "SOURCE states no general claim-first rule"
+    },
+    {
+     "id": "sections[0].table.rows[5][2]",
+     "quote": "Children whose parent's employer contributes",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not specify which children receive employer money"
+    },
+    {
+     "id": "sections[1].content[1]",
+     "quote": "Our [Form 4547 election](/guides/form-4547/) guide walks through that form line by line.",
+     "replacement": "Our [Form 4547 election](/guides/form-4547/) guide covers that form.",
+     "type": "unsupported",
+     "why": "Line-by-line coverage not stated in SOURCE facts"
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "Our guide to the [Dell $250 eligibility and ZIP income test](/guides/dell-trump-account-250/) shows how to check a ZIP code.",
+     "replacement": "Our guide to the [Dell $250 eligibility and ZIP income test](/guides/dell-trump-account-250/) covers the rest.",
+     "type": "unsupported",
+     "why": "SOURCE only says the Dell guide covers it"
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "If a grandparent gives $3,000 and no employer contributes, $2,000 of room remains for everyone else.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Example not in closed fact list"
+    },
+    {
+     "id": "sections[2].content[3]",
+     "quote": "The $5,000 figure is adjusted for inflation after 2027.",
+     "replacement": "The $2,500 employer figure is adjusted for inflation for taxable years after 2027.",
+     "type": "contradicted",
+     "why": "Closed list says the $2,500 employer figure is inflation-adjusted after 2027"
+    },
+    {
+     "id": "sections[2].content[4]",
+     "quote": "Trumpaccounts.gov says the official Trump Accounts app lets you add money and set repeating contributions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "App feature not in closed fact list"
+    },
+    {
+     "id": "sections[2].content[4]",
+     "quote": "The full rules are in our [Trump Account contribution rules](/guides/trump-account-rules/), and our guide to [employer contributions](/guides/trump-account-employer-contributions/) lists companies that have pledged money.",
+     "replacement": "The full rules are in our [Trump Account contribution rules](/guides/trump-account-rules/) and our guide to [employer contributions](/guides/trump-account-employer-contributions/).",
+     "type": "unsupported",
+     "why": "Employer guide contents not stated in fact list"
+    },
+    {
+     "id": "sections[4].bullets[3]",
+     "quote": "Keep each year's family and employer deposits at or under $5,000 combined, counting any employer money first.",
+     "replacement": "Keep each year's family and employer deposits at or under $5,000 combined.",
+     "type": "unsupported",
+     "why": "SOURCE gives no ordering rule for counting employer money"
+    },
+    {
+     "id": "faqItems[2].answer",
+     "quote": "Musk's posts on X, as reported by CBS News and others, describe two shares per child and a yearly share.",
+     "replacement": "Musk's posts on X, as reported by CBS News and others, describe two shares per child, and 24/7 Wall St reports a yearly share.",
+     "type": "unsupported",
+     "why": "Yearly share is reported by 24/7 Wall St, not CBS"
+    },
+    {
+     "id": "pricingNote",
+     "quote": "Dollar amounts on this page are the figures published by Treasury, the Dells and T.D. 10056.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Dell figures come via reports; T.D. 10056 not sole limit source"
+    }
+   ],
+   "deleted_final": 15,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2716
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 38958
+  }
+ },
+ "seconds": 285.5,
+ "response_id": "msg_011ChbCKFuud833oLKaVHsfB",
+ "generated_at": "2026-12-01T09:57:40-0500"
+}

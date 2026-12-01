@@ -1,0 +1,9 @@
+Link inspection: /guides/trump-account-scams
+Inspected: 2026-12-01T14:40:53Z UTC (read-only, BUILD stage, post-Phase-0 expansion)
+Source file: src/data/guides.ts, entry begins line 18349, ends line 18408
+Git HEAD: b44b80c30352456bf99e648a2612939232367156; guides.ts sha256 at inspection: f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220; working tree clean for src/
+Route exists: yes (slug match in guides.ts; served by src/pages/guides/[slug].astro)
+Already links to /guides/trump-account-donations: no
+Section headings: Is TrumpAccounts.gov the Real Site? | Common Trump Account Scam Tactics | Fake \ | Fake Trump Account Emails and Texts | Fake Trump Account Apps | What a Legitimate Contact Never Asks For | What to Do If You Already Shared Information
+Existing internal links: /guides/elon-musk-spacex-share-for-kids, /guides/how-to-open-a-trump-account, /guides/trump-account-app
+

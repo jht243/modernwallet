@@ -1,0 +1,9 @@
+Link inspection: /guides/trump-account-eligibility
+Inspected: 2026-12-01T14:40:53Z UTC (read-only, BUILD stage, post-Phase-0 expansion)
+Source file: src/data/guides.ts, entry begins line 12263, ends line 12299
+Git HEAD: b44b80c30352456bf99e648a2612939232367156; guides.ts sha256 at inspection: f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220; working tree clean for src/
+Route exists: yes (slug match in guides.ts; served by src/pages/guides/[slug].astro)
+Already links to /guides/trump-account-donations: no
+Section headings: Trump Account Eligibility: The Two Rules That Matter | Who Qualifies to Open an Account? | Trump Account Eligibility for the $1,000 Seed | Trump Account Eligibility for Older Kids and Adults | Is There a Trump Account Income Limit? | Your Trump Account Eligibility Checklist
+Existing internal links: /guides/dell-trump-account-250, /guides/how-to-open-a-trump-account, /guides/trump-account-for-newborns, /guides/trump-account-rules, /guides/trump-account-worth-it, /guides/trump-accounts, /trump-account
+

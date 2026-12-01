@@ -1,0 +1,13 @@
+CANONICAL URL: https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-american-kids-135301609.html
+RETRIEVED UTC: 2026-12-01 (approx 03:50-04:10Z)
+CAPTURE: LABEL = WebFetch-returned structured summary. The publisher's full article text could not be returned verbatim by the fetch tool (copyright), so this file stores the retrieval tool's factual extraction, NOT verbatim page text. Treat as reported/secondary.
+
+24/7 Wall St via Yahoo Finance, Nov 27, 2026.
+- Nov 26 (Thanksgiving) Musk replied to an X follower: 'I will be donating another share of SpaceX to all kids in America every year.' ~2.8M views.
+- Nov 25 SpaceX release: 'one newly issued share of its Class A common stock' to 'every currently active Trump Account', Musk matching. Release set no timeline; subject to 'third-party and government approvals'. Did not mention yearly gift.
+- Musk later: company shares move in December; his personal share 'will be transferred when my lockup expires in June next year.'
+- Mechanics of yearly gift unexplained. If Musk gives own shares: ~1.1% of ~6.42B shares/yr. If SpaceX issues: dilution every year. Article estimate ~$8.9B/yr for one share per account.
+- White House: nearly 70M accounts created, >60M via auto-enrollment; nobody has said how many are 'active'. Families/friends >$1B since July launch; total deposits >$9B.
+- Families cannot refuse gifted stock; generally cannot sell until earlier of five years or end of year child turns 17.
+- SPCX closed Wed at $127.44, below $135 IPO price (June 12). 52-wk high $225.64. Market value ~$1.68T. Overnight +7.47% on Blue Ocean ATS (thin).
+- Caveats: yearly claim is single X reply; two statements not reconciled; no SEC filing names start date, share source or mechanism.

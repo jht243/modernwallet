@@ -1,0 +1,15 @@
+Link inspection: /guides/trump-account-employer-contributions
+Inspected: 2026-12-01T14:40:53Z UTC (read-only, BUILD stage, post-Phase-0 expansion)
+Source file: src/data/guides.ts, entry begins line 8446, ends line 8526
+Git HEAD: b44b80c30352456bf99e648a2612939232367156; guides.ts sha256 at inspection: f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220; working tree clean for src/
+Route exists: yes (slug match in guides.ts; served by src/pages/guides/[slug].astro)
+Already links to /guides/trump-account-donations: no
+Section headings: Companies That Have Pledged Trump Account Contributions | How Employer Contributions Work Under Section 128 | Steps to Receive an Employer Match | Employer Plan Rules and Compliance Requirements | Workplace Adoption Rates Across Employers | Options When Your Employer Does Not Match
+Existing internal links: /guides/dell-trump-account-250, /guides/how-to-claim-a-trump-account, /guides/trump-account-eligibility, /guides/trump-account-rules, /trump-account
+
+--- Planned insertion section: "Options When Your Employer Does Not Match" (first 700 chars of existing body) ---
+Families working for employers without a matching plan retain full access to standard funding methods. Parents, relatives, and external donors can contribute up to the full $5,000 annual limit directly. Learn about eligibility baselines in our [guide to account qualification](/guides/trump-account-eligibility/).\n\nU.S.-citizen children with a valid Social Security number born from January 1, 2025, through December 31, 2028, qualify for the $1,000 federal seed whether or not an employer contributes. Some children born 2016 through 2024 also get the Dells' separate $250 deposit; see [who qualifies for the Dell $250](/guides/dell-trump-account-250/). Evaluate prospective investment outcomes us
+
+--- Planned insertion section: "Companies That Have Pledged Trump Account Contributions" (first 700 chars of existing body) ---
+Dozens of major corporations have publicly announced pledges to fund Trump Accounts for their employees' children, most often offering to match the government's initial $1,000 seed deposit. These pledges are as publicly reported, with the date and source for each, as of October 2026; confirm with your HR department before counting on a deposit.\n\n| Company | What was pledged | Announced | Source |\n|---|---|---|---|\n| Robinhood | Match the $1,000 for eligible employees' children | Dec 24, 2025 | [InvestmentNews](https://www.investmentnews.com/retirement-planning/robinhood-schwab-to-match-1000-contribution-for-employees-trump-accounts/263687) |\n| Charles Schwab | Match the $1,000 | Dec 24,
+

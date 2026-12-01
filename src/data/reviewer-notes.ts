@@ -175,6 +175,12 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 1, 2026",
     note: "A payment marked Pending in Wallet means the recipient has not accepted it yet, so check that status before you send the money a second time. Apple lets you cancel a Pending payment but not one marked Sent and Completed.",
   },
+  "/guides/trump-account-donations/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "Donation headlines move faster than deposits, and SpaceX's own release still doesn't say what makes an account active or when shares show up. Claim the account so the federal seed and family money can land, and don't build a plan around a share that hasn't got a date.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

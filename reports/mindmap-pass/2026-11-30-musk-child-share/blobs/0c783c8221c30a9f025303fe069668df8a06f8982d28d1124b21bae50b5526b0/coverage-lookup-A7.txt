@@ -1,0 +1,26 @@
+coverage_lookup: 1 candidate(s) vs 918 repo pages / 939 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1382 past-chart lines
+
+### /guides/trump-account-donations  — row - · create new content
+keyword: trump account donations; who is funding trump accounts; trump account dell spacex
+reader question (new page intent): Who is putting money into Trump Accounts, and what might my child get?
+lookup terms: trump account donation funding dell spacex   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/dell-trump-account-250  [in sitemap · src/data/guides.ts · topic match 0.5 on trump account dell]
+    title: Dell Trump Account: Who Gets the $250 Deposit?
+    desc:  Check if your child qualifies for the $250 Dell Trump Account deposit: birth years 2016 to 2024, ZIP code median family income limits, and funding details.
+- /guides/elon-musk-spacex-share-for-kids  [in sitemap · src/data/guides.ts · topic match 0.5 on trump account spacex]
+    title: SpaceX Share and Trump Accounts: What Is Confirmed So Far
+    desc:  SpaceX says it will give one share to every active Trump Account. No source defines active or sets a date. See the claim steps and what is confirmed.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-29-trend-lane-c.md [exclusions] - free-online-will / are-online-wills-legal: DROP, 2026-10-28 disposition holds. will online, roth 401k variants, trump account vs brokerage, lenders, living trust: exist (ledger 2026-10-22 to 10-28).
+- 2026-11-10-trend-lane-c.md [exclusions] - standalone utma page: DROP, exists (guides/utma-custodial-account-explained, compare/utma-vs-ugma, 529-vs-utma, custodial-roth-ira-vs-utma, trump-account-vs-custodial-account, how-to-open-a-custodial-brokerage-account-
+- 2026-11-12-trend-lane-c.md [exclusions] - Lens 3 vs/alternatives/pricing: no uncovered comparison; nerdwallet is branded on a locked SERP and UTMA comparisons (ugma, 529, roth, trump account) already exist.
+- 2026-11-26-xtrends.md [table] | lookup: /guides/elon-musk-spacex-share-for-kids - reader wants to know whether the Oct 19 pledge is claimable; page is stale (Oct 19) and says nothing can be claimed after Nov 25 SpaceX commitment to every active Trump
+- 2026-11-26-xtrends.md [exclusions] - Any definition of 'active' Trump Account: no source defines it; page says so.
+- 2026-11-29-xtrends.md [table] | The page (updated 2026-10-19) explains who qualifies but not why many parents see no $250: it says no application is needed yet gives no checklist for a missing deposit. It also rounds the income cutoff to 'about $118,
+Commits naming the topic: none
+Same run overlap: none
+

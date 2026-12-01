@@ -1,0 +1,15 @@
+Link inspection: /guides/trump-account-rules
+Inspected: 2026-12-01T14:40:53Z UTC (read-only, BUILD stage, post-Phase-0 expansion)
+Source file: src/data/guides.ts, entry begins line 12300, ends line 12338
+Git HEAD: b44b80c30352456bf99e648a2612939232367156; guides.ts sha256 at inspection: f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220; working tree clean for src/
+Route exists: yes (slug match in guides.ts; served by src/pages/guides/[slug].astro)
+Already links to /guides/trump-account-donations: no
+Section headings: Trump account rules at a glance | Trump account contribution limits | The $1,000 seed money rules | Who can contribute, including employers | The S&P 500 investment restriction | Trump account withdrawal rules and access
+Existing internal links: /guides/trump-account-eligibility, /guides/trump-account-employer-contributions, /guides/trump-account-taxes, /guides/trump-account-worth-it, /guides/trump-accounts, /guides/what-are-trump-accounts-invested-in, /guides/when-will-trump-account-be-funded, /investing, /trump-account
+
+--- Planned insertion section: "Who can contribute, including employers" (first 700 chars of existing body) ---
+Anyone can contribute to a child's Trump account, including family, relatives, and friends. All of their deposits share the same $5,000 annual cap.\n\nEmployers can contribute too, up to $2,500 per year. That employer money is counted inside the $5,000 cap, not on top of it.\n\nHere is what that means in practice:\n\n- An employer adds $2,500, leaving $2,500 of room for everyone else.\n- Family and friends fill the rest, up to the shared $5,000 total.\n- The $1,000 federal seed stays separate from all of it.\n\nSo the most an account can receive in one year is $5,000 in contributions, plus the one-time $1,000 seed if the child qualifies ([when will the $1,000 be deposited](/guides/when-will-
+
+--- Planned insertion section: "Trump account contribution limits" (first 700 chars of existing body) ---
+The Trump account contribution limit is $5,000 per year, combined across everyone who pays in. That single cap covers deposits from family, relatives, and friends together.\n\nThe $5,000 limit is indexed to inflation after 2027, so it should rise over time. Before then, it stays fixed at $5,000. No single person gets their own separate cap.\n\nEvery deposit counts toward the same annual total. If one grandparent adds $3,000, only $2,000 of room is left for the year. Deposits must wait until the program opens on July 4, 2026.
+

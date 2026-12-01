@@ -1,0 +1,5 @@
+CANONICAL URL: (WebSearch aggregation) CTV, Washington Post, Axios, Yahoo, CBS results
+RETRIEVED UTC: 2026-12-01 (approx 03:50-04:10Z)
+CAPTURE: LABEL = WebFetch-returned structured summary. The publisher's full article text could not be returned verbatim by the fetch tool (copyright), so this file stores the retrieval tool's factual extraction, NOT verbatim page text. Treat as reported/secondary.
+
+WebSearch result list for 'Elon Musk one share every child in America SpaceX' shows headlines confirming: Axios Oct 19 'Musk pledges 1 SpaceX share for every child in America'; WaPo Oct 19; CNBC Oct 19; Al Jazeera Nov 26 'two SpaceX shares'; CBS Nov 26; Yahoo/Barchart Nov 30; Yahoo/24-7 Nov 27 'another share every year'. Company is SpaceX (Class A, Nasdaq: SPCX). Confirms user's guess.

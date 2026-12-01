@@ -1,0 +1,297 @@
+{
+  "reviewer": "mindmap-audit-b1",
+  "snapshotSha256": "b17a5097c4bc851e665d08240c3cad6e6033338e903f458567130c9051ccfbe0",
+  "routes": [
+    {
+      "path": "/guides/trump-account-scams",
+      "fingerprint": "6e461161a904375555322ae0a2d3f3b6c2aadfbd9c450f42ff7a88670492041e",
+      "reviewProfile": "high",
+      "reviewBudget": {
+        "path": "reports/mindmap-pass/2026-11-30-musk-child-share/audit-r2-b2/admissions/admission-1.json",
+        "sha256": "af0908854aed41bf1048c474f4bae9ef290fad778a59c65958a013344dc98360"
+      },
+      "verdict": "UNREVIEWED",
+      "riskAssessment": {
+        "textSha256": "4c14e1647619a23d850303868ee2fe07fe5d520163cedf2870b3c0f585d913e3",
+        "rationale": "",
+        "consequentialClaims": [],
+        "incidentalMentions": [
+          {
+            "quote": "application over an inbound phone call. Fake \"Free SpaceX Share\" Claim Messages Treat any message asking for a fee, cryptocurrency or a Social Security number to res",
+            "reason": ""
+          },
+          {
+            "quote": "rumpAccounts.gov. Is a text or email asking me to verify my Trump Account real? Treat it as fake if it asks you to click a link and re-enter your child's Social Secu",
+            "reason": ""
+          }
+        ]
+      },
+      "checks": {
+        "datesAndSchema": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "linksAndIndexability": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "renderedLayout": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "scopeAndExclusions": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "sourceSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "testingAndAttribution": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "wholePageCoherence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "factualReview": {
+        "centralFacts": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "truthfulEvidence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "currentDetails": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "recommendationSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "primarySources": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "consequentialClaims": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "limitationsAndJurisdiction": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "professionalReview": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "riskClassification": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "seoQuality": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "findings": []
+    },
+    {
+      "path": "/guides/how-to-buy-spacex-stock",
+      "fingerprint": "e67b6db4ac174dd6aca73745b91c0b3358632279e11e3b3ab1905401ae7e83ef",
+      "reviewProfile": "high",
+      "reviewBudget": {
+        "path": "reports/mindmap-pass/2026-11-30-musk-child-share/audit-r2-b2/admissions/admission-2.json",
+        "sha256": "71fea2bcddf5849d9a981c7c101f23be89d8aed195d7a22c226dbd9700778309"
+      },
+      "verdict": "UNREVIEWED",
+      "riskAssessment": {
+        "textSha256": "5a64a0dd291e265e3c77fc454be7fae2df8ca196be47aae2686d6fcb74710a3b",
+        "rationale": "",
+        "consequentialClaims": [],
+        "incidentalMentions": [
+          {
+            "quote": "rs claiming to sell private placement shares or pre-IPO allocations for SpaceX, treat those claims as outdated. Custodial Accounts and Rules for Minors A minor gener",
+            "reason": ""
+          },
+          {
+            "quote": "limit order then caps the price you pay. This guide is general information, not investment advice, and it does not say whether to buy SPCX. Frequently asked questions When can I",
+            "reason": ""
+          }
+        ]
+      },
+      "checks": {
+        "datesAndSchema": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "linksAndIndexability": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "renderedLayout": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "scopeAndExclusions": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "sourceSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "testingAndAttribution": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "wholePageCoherence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "factualReview": {
+        "centralFacts": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "truthfulEvidence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "currentDetails": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "recommendationSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "primarySources": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "consequentialClaims": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "limitationsAndJurisdiction": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "professionalReview": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "riskClassification": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "seoQuality": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "findings": []
+    },
+    {
+      "path": "/guides/space-etfs-with-spacex-exposure",
+      "fingerprint": "bcd4af46ee64c3a084786f2cd911ea0fa3758f2b1dc1d3aeeed32ddb494c9ad2",
+      "reviewProfile": "high",
+      "reviewBudget": {
+        "path": "reports/mindmap-pass/2026-11-30-musk-child-share/audit-r2-b2/admissions/admission-3.json",
+        "sha256": "66018966317ceb4727754e00d676e665ff243b1124776913cb266c76d267dc17"
+      },
+      "verdict": "UNREVIEWED",
+      "riskAssessment": {
+        "textSha256": "2c1f1664558c4994a9266b32e07e1623252146a901c4e20dc2178e59ffd62521",
+        "rationale": "",
+        "consequentialClaims": [],
+        "incidentalMentions": [
+          {
+            "quote": "a price higher than your stated maximum. This guide is general information, not investment advice. Frequently asked questions Which is the best space ETF? No single fund is the ",
+            "reason": ""
+          }
+        ]
+      },
+      "checks": {
+        "datesAndSchema": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "linksAndIndexability": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "renderedLayout": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "scopeAndExclusions": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "sourceSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "testingAndAttribution": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "wholePageCoherence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "factualReview": {
+        "centralFacts": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "truthfulEvidence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "currentDetails": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "recommendationSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "primarySources": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "consequentialClaims": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "limitationsAndJurisdiction": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "professionalReview": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "riskClassification": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "seoQuality": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "findings": []
+    }
+  ],
+  "jobId": "mindmap-2026-11-30-musk-child-share"
+}

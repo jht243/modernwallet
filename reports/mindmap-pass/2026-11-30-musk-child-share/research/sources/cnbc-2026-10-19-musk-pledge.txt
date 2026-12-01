@@ -1,0 +1,11 @@
+CANONICAL URL: https://www.cnbc.com/2026/10/19/elon-musk-spacex-shares-giveaway-kids.html
+RETRIEVED UTC: 2026-12-01 (approx 03:50-04:10Z)
+CAPTURE: LABEL = WebFetch-returned structured summary. The publisher's full article text could not be returned verbatim by the fetch tool (copyright), so this file stores the retrieval tool's factual extraction, NOT verbatim page text. Treat as reported/secondary.
+
+Published Oct 19, 2026.
+- Musk said on X he'll give every child in the U.S. one of his SpaceX shares next year, 'the first of many'. Did not say how.
+- ~72 million American children under 18; SpaceX closed $146.03 the prior Friday; gift worth roughly $10.5 billion.
+- Musk owns ~4.8 billion SpaceX shares (~6.4 billion incl. unvested awards/options), 48.4% beneficial stake.
+- Brad Gerstner (Altimeter) suggested distribution through Trump accounts.
+- Context: followed Anthropic announcement of 5% shares to a public benefit fund. Article notes Musk's mixed record on philanthropic pledges (partial OpenAI donations, unfulfilled $6B WFP pledge, foundation donations below legal minimums).
+- CNBC asked SpaceX and Musk's family office for details.

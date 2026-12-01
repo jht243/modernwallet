@@ -1,0 +1,16 @@
+open",
+      "evidence": "Consequential reading and safety statements conflict with the labelled reading or the primary source; see findings."
+    },
+    {
+      "id": "R1-3-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "Stale or undated inherited figures sit beside Nov 25 facts; see findings."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-11-30-musk-child-share/handoff-rework-b2.json",
+    "sha256": "d622fe833d9771a014b8cb7a09e25b69220f2bae2a87ac5581042b5159dd688a"
+  }
+}
+

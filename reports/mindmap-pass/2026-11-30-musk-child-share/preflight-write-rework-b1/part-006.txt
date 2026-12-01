@@ -1,0 +1,27 @@
+1-2-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Confirmed vs reported labelling matches the saved sources and the verbatim release: release facts confirmed, Musk X-post claims (two shares, December, June 2027, yearly share) reported, $127.44 close with price-moves caveat, $135 IPO and $225.64 high attributed to 24/7 Wall St via Yahoo, T.D. 10056 reading labelled ours with the required wording. Defects: status row 'Two shares per child' (A1-F3), stale undated $10.5-11 billion total (A1-F2)."
+    },
+    {
+      "id": "R1-2-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Claim/active answer is consistent across intro, sections, takeaway and FAQ (heavy repetition but not contradictory). Inconsistencies: the per-child status row and stale $10.5-11 billion total versus the Nov 25 $127.44 valuation and the per-active-account framing; residual 'none of the sources we reviewed' lines and 'top of this page' self-reference (A1-F2, A1-F3, A1-F4, A1-F5)."
+    },
+    {
+      "id": "R1-2-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "The $10.5-11 billion total is an Oct 16 price-based figure presented without date next to Nov 25 data, and the 52-week range mixes a Nov 27 high with an Oct 16 low (A1-F2, A1-F5)."
+    },
+    {
+      "id": "R1-2-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "H1/title/meta unchanged and sound; first-section answer is direct. Style items (self-reference, residual 'sources we reviewed', rendering asterisks) per A1-F1, A1-F4, A1-F5."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-11-30-musk-child-share/handoff-rework-b1.json",
+    "sha256": "674caa46f5daae7ba5a8a0fd68ef47e4466a0d5b500dec479b629f2d049d7db0"
+  }
+}
+

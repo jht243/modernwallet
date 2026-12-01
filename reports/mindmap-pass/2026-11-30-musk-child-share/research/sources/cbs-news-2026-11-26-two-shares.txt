@@ -1,0 +1,10 @@
+CANONICAL URL: https://www.cbsnews.com/news/elon-musk-spacex-shares-trump-accounts/
+RETRIEVED UTC: 2026-12-01 (approx 03:50-04:10Z)
+CAPTURE: LABEL = WebFetch-returned structured summary. The publisher's full article text could not be returned verbatim by the fetch tool (copyright), so this file stores the retrieval tool's factual extraction, NOT verbatim page text. Treat as reported/secondary.
+
+Byline: Megan Cerullo, CBS MoneyWatch, published November 26, 2026.
+- Elon Musk and SpaceX will give every U.S. child two shares of SpaceX stock; doubles Musk's October pledge, which he called the 'first of many'.
+- SpaceX will issue a new Class A share for each child and contribute it to that child's Trump Account; Musk will match the number of shares SpaceX donates.
+- SpaceX President Gwynne Shotwell will donate more than 2 million shares to U.S. children. Total about $18 billion at SpaceX's most recent stock price.
+- Roughly 70 million U.S. children eligible. Under-18 with valid SSN auto-enrolled, but parent/guardian must claim the account for it to become active.
+- Treasury Secretary Scott Bessent: friends and family contributed over $1 billion; philanthropists incl. Michael and Susan Dell; total deposits above $9 billion.

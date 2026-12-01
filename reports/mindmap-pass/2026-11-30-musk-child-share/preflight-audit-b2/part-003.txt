@@ -1,0 +1,129 @@
+t",
+      "sha256": "38ffc573b0440b0a3027829d7fd1a27ca263de1b0a968b50cbb85683a63439a3",
+      "checkedAt": "2026-12-01T14:52:10.907393+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/web-search-2026-11-30-overview.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/3d1b1c39134615f494c5136cadbb65d352767adf36dbea86568c0a0e8bfd06dd/yahoo-247wallst-2026-11-27-annual-share.txt",
+      "sha256": "3d1b1c39134615f494c5136cadbb65d352767adf36dbea86568c0a0e8bfd06dd",
+      "checkedAt": "2026-12-01T14:52:10.907393+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/yahoo-247wallst-2026-11-27-annual-share.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/9fa77eb19bd590bb0510753d9fd8ea36f1bf06398131ffef896940382afd9bc0/yahoo-barchart-2026-11-30-claim-rates.txt",
+      "sha256": "9fa77eb19bd590bb0510753d9fd8ea36f1bf06398131ffef896940382afd9bc0",
+      "checkedAt": "2026-12-01T14:52:10.907393+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/yahoo-barchart-2026-11-30-claim-rates.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/b554291a39fe8428fbf1183adda8e048ea9e44f6f48727f3c5971f917c0672c6/spacex-release-verbatim-2026-11-25.txt",
+      "sha256": "b554291a39fe8428fbf1183adda8e048ea9e44f6f48727f3c5971f917c0672c6",
+      "checkedAt": "2026-12-01T14:52:10.907393+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/chart-review-evidence/spacex-release-verbatim-2026-11-25.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/392db7a879ac8bb05b8d3d8ffe333fa5bfc4e33f5229709e5c616a0620528b04/readiness.md",
+      "sha256": "392db7a879ac8bb05b8d3d8ffe333fa5bfc4e33f5229709e5c616a0620528b04",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/bad00d860f66c153c7eb13b57970bd57355ed9025bfed748a9511c2c46fc03f3/chart-review.json",
+      "sha256": "bad00d860f66c153c7eb13b57970bd57355ed9025bfed748a9511c2c46fc03f3",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/a2e44e819af1a38ffa0fd1412b38eac356f9b4ea7289bfc6427045c5d6ee2486/brief.txt",
+      "sha256": "a2e44e819af1a38ffa0fd1412b38eac356f9b4ea7289bfc6427045c5d6ee2486",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/aaedaa334685fb0ab15c3aabe60725abb96a7e8cba3e8d15fa68c73d59ab720b/ac-spacex-shares-for-kids.csv",
+      "sha256": "aaedaa334685fb0ab15c3aabe60725abb96a7e8cba3e8d15fa68c73d59ab720b",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/ac-spacex-shares-for-kids.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/a8771cd45f9d6e3c05d7fc0460f9fff756f2c3af58831d3a4cd502f5c01588a1/ac-spacex-stock-for-child.csv",
+      "sha256": "a8771cd45f9d6e3c05d7fc0460f9fff756f2c3af58831d3a4cd502f5c01588a1",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/ac-spacex-stock-for-child.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/f23041ab1dd1823c7ef0b3b47be421dadf2067ccb84d2ede4eaa9b074b0b498f/ac-spacex-trump-account.csv",
+      "sha256": "f23041ab1dd1823c7ef0b3b47be421dadf2067ccb84d2ede4eaa9b074b0b498f",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/ac-spacex-trump-account.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/0c783c8221c30a9f025303fe069668df8a06f8982d28d1124b21bae50b5526b0/coverage-lookup-A7.txt",
+      "sha256": "0c783c8221c30a9f025303fe069668df8a06f8982d28d1124b21bae50b5526b0",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/coverage-lookup-A7.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/7cd29d9ae86fedf52a10de60c12b433ae46b5eb60797164f4f2ba22f1d9fa497/coverage-lookup.txt",
+      "sha256": "7cd29d9ae86fedf52a10de60c12b433ae46b5eb60797164f4f2ba22f1d9fa497",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/d49d1759c2b621bd6a720ef99bab6995ec162189d42cb6af1aef063427ff5864/expand-elon-musk-spacex-shares-kids.json",
+      "sha256": "d49d1759c2b621bd6a720ef99bab6995ec162189d42cb6af1aef063427ff5864",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/expand-elon-musk-spacex-shares-kids.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/46c4fce0f677e2e63aa0dca1a59404230bc2c498960dc527ff00e0f80ad58454/expand-spacex-stock.json",
+      "sha256": "46c4fce0f677e2e63aa0dca1a59404230bc2c498960dc527ff00e0f80ad58454",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/expand-spacex-stock.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/273bfc21813c7dd7d0d4943c86b3b6da2c1f41a32c13c8f2d0780a7996423c9c/expand-spacex-trump-account.json",
+      "sha256": "273bfc21813c7dd7d0d4943c86b3b6da2c1f41a32c13c8f2d0780a7996423c9c",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/expand-spacex-trump-account.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/bcaccb614484e33e77ded767e2112fe1fb545372230d5eb8d6a3ec87df3946bb/keyword-volumes-2.json",
+      "sha256": "bcaccb614484e33e77ded767e2112fe1fb545372230d5eb8d6a3ec87df3946bb",
+      "checkedAt": "2026-12-01T15:07:10.150368+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/keyword-volumes-2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/202

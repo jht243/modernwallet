@@ -1,0 +1,12 @@
+Link inspection: /guides/dell-trump-account-250
+Inspected: 2026-12-01T14:40:53Z UTC (read-only, BUILD stage, post-Phase-0 expansion)
+Source file: src/data/guides.ts, entry begins line 8159, ends line 8263
+Git HEAD: b44b80c30352456bf99e648a2612939232367156; guides.ts sha256 at inspection: f31e44d4658af830ff7f2a87b58bca5bc76ef74c7994846b1b7b375bcca6e220; working tree clean for src/
+Route exists: yes (slug match in guides.ts; served by src/pages/guides/[slug].astro)
+Already links to /guides/trump-account-donations: no
+Section headings: Why You May Not See the $250 in Your Child's Account | Who Qualifies for the Dell $250 | How to Check Your ZIP Code Income | Why the Threshold Moved from $150,000 to $117,300 | Do You Need to Apply or Claim the Deposit? | When the $250 Arrives and How to Track It | Dell $250 vs. the $1,000 Treasury Seed | Special Eligibility Cases and Long-Term Growth
+Existing internal links: /guides/elon-musk-spacex-share-for-kids, /guides/form-4547, /guides/how-to-claim-a-trump-account, /guides/trump-account-eligibility, /guides/trump-account-for-newborns, /guides/trump-account-rules, /guides/trump-account-scams, /guides/trump-accounts, /guides/when-will-trump-account-be-funded, /trump-account
+
+--- Planned insertion section: "Dell $250 vs. the $1,000 Treasury Seed" (first 700 chars of existing body) ---
+The Dell deposit and the federal seed payment are completely separate programs created for different age groups. The federal government funds a one-time $1,000 seed strictly for infants born between 2025 and 2028. The Dell philanthropic gift provides $250 to children born between 2016 and 2024 who missed the newborn window.\n\n| Program Feature | Dell $250 Deposit | Treasury $1,000 Seed |\n| --- | --- | --- |\n| Funding Source | Private donation ($6.25B pledge) | Federal government |\n| Eligible Birth Years | 2016 through 2024 | 2025 through 2028 |\n| Geographic Limits | ZIP median family income $117,300 or less | None |\n| Child Capacity | 25 million children | All eligible newborns in wind
+

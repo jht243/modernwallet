@@ -1,0 +1,172 @@
+h/sources/trumpaccounts-gov.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/38ffc573b0440b0a3027829d7fd1a27ca263de1b0a968b50cbb85683a63439a3/web-search-2026-11-30-overview.txt",
+      "sha256": "38ffc573b0440b0a3027829d7fd1a27ca263de1b0a968b50cbb85683a63439a3",
+      "checkedAt": "2026-12-01T15:14:39.580452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/web-search-2026-11-30-overview.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/3d1b1c39134615f494c5136cadbb65d352767adf36dbea86568c0a0e8bfd06dd/yahoo-247wallst-2026-11-27-annual-share.txt",
+      "sha256": "3d1b1c39134615f494c5136cadbb65d352767adf36dbea86568c0a0e8bfd06dd",
+      "checkedAt": "2026-12-01T15:14:39.580452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/yahoo-247wallst-2026-11-27-annual-share.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/9fa77eb19bd590bb0510753d9fd8ea36f1bf06398131ffef896940382afd9bc0/yahoo-barchart-2026-11-30-claim-rates.txt",
+      "sha256": "9fa77eb19bd590bb0510753d9fd8ea36f1bf06398131ffef896940382afd9bc0",
+      "checkedAt": "2026-12-01T15:14:39.580452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/research/sources/yahoo-barchart-2026-11-30-claim-rates.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/b554291a39fe8428fbf1183adda8e048ea9e44f6f48727f3c5971f917c0672c6/spacex-release-verbatim-2026-11-25.txt",
+      "sha256": "b554291a39fe8428fbf1183adda8e048ea9e44f6f48727f3c5971f917c0672c6",
+      "checkedAt": "2026-12-01T15:14:39.580452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/chart-review-evidence/spacex-release-verbatim-2026-11-25.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/d9288a3a2cc68e070fd8bcee7af145bb26657fc64fee54d3d66259449c68e330/review.json",
+      "sha256": "d9288a3a2cc68e070fd8bcee7af145bb26657fc64fee54d3d66259449c68e330",
+      "checkedAt": "2026-12-01T15:14:39.580452+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/audit-b2/review.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-11-30-musk-child-share/blobs/8e02a436b0d648d9381c454c718bb7fa882e5a5585c940c3d53db11740383820/preview-snapshot.json",
+    "sha256": "8e02a436b0d648d9381c454c718bb7fa882e5a5585c940c3d53db11740383820",
+    "originPath": "reports/mindmap-pass/2026-11-30-musk-child-share/audit-b2/preview-snapshot.json"
+  },
+  "findings": [
+    {
+      "id": "A3-F1",
+      "status": "open",
+      "evidence": "Write: 'Initial activation emails come only from no-reply@TrumpAccounts.Treasury.gov, per trumpaccounts.gov; later messages can also come from addresses ending @trumpaccount.com.' Cite trumpaccounts.gov, not SB-0642."
+    },
+    {
+      "id": "A3-F2",
+      "status": "open",
+      "evidence": "Delete the second copy; keep one sender sentence, one claim-channel sentence and one phone instruction (call centre number per trumpaccounts.gov is 866-USA-4547)."
+    },
+    {
+      "id": "A3-F3",
+      "status": "open",
+      "evidence": "Reword to: legitimate contact about activation can arrive by email, text or call, but it never asks for a fee, password, one-time code or Social Security number, and you should open the app or type trumpaccounts.gov yourself rather than tap a link."
+    },
+    {
+      "id": "A3-F4",
+      "status": "open",
+      "evidence": "Say 'set by law (the $5,000 limit is inflation-adjusted after 2027)'."
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "See findings: A3-F1, A3-F2, A3-F3, A3-F4."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Inherited passages contradict the corrected SpaceX paragraph or the newest price; see findings A3-F1, A3-F2, A3-F3, A3-F4."
+    },
+    {
+      "id": "R1-1-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Consequential reading and safety statements conflict with the labelled reading or the primary source; see findings."
+    },
+    {
+      "id": "R1-1-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "Stale or undated inherited figures sit beside Nov 25 facts; see findings."
+    },
+    {
+      "id": "R1-1-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title and meta unchanged; the duplicated sender/phone block hurts clarity (A3-F2)."
+    },
+    {
+      "id": "A4-F1",
+      "status": "open",
+      "evidence": "Lead each price answer with the $127.44 Nov 25 close (per 24/7 Wall St via Yahoo Finance or Reuters via Al Jazeera), keep $146.03 only as a dated historical line, recompute or drop the high/low percentages, and date the 52-week low."
+    },
+    {
+      "id": "A4-F2",
+      "status": "open",
+      "evidence": "Rewrite as the labelled reading: 'In our reading, T.D. 10056 provides a route for eligible donors (a Treasury-run qualified general contribution funded by governments or 501(c)(3) organizations); SpaceX has not said which route it will use.' Remove 'must route' and 'cannot give directly' language."
+    },
+    {
+      "id": "A4-F3",
+      "status": "open",
+      "evidence": "Replace with: 'SpaceX's Nov 25 release says Shotwell announced a personal gift of over 2 million SpaceX shares and does not tie it to Trump Accounts. CNBC ties it to Trump Accounts and reports December delivery.' Drop the $162 and $320 million figures or date and attribute them."
+    },
+    {
+      "id": "A4-F4",
+      "status": "open",
+      "evidence": "Cut the filler sentence; keep one attribution line adjacent to the SpaceX paragraph it describes."
+    },
+    {
+      "id": "R1-2-checks-sourceSupport",
+      "status": "open",
+      "evidence": "See findings: A4-F1, A4-F2, A4-F3, A4-F4."
+    },
+    {
+      "id": "R1-2-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Inherited passages contradict the corrected SpaceX paragraph or the newest price; see findings A4-F1, A4-F2, A4-F3, A4-F4."
+    },
+    {
+      "id": "R1-2-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Consequential reading and safety statements conflict with the labelled reading or the primary source; see findings."
+    },
+    {
+      "id": "R1-2-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "Stale or undated inherited figures sit beside Nov 25 facts; see findings."
+    },
+    {
+      "id": "A5-F1",
+      "status": "open",
+      "evidence": "Delete or rewrite the 'Federal rules published... state that individuals cannot donate stock directly... must route through an eligible 501(c)(3) charity' sentences to the labelled reading: eligible donors give through Treasury as a qualified general contribution; SpaceX has not said which route it will use."
+    },
+    {
+      "id": "A5-F2",
+      "status": "open",
+      "evidence": "Date it ('at the October 16 close of $146.03') and add the $127.44 equivalent, or drop it."
+    },
+    {
+      "id": "A5-F3",
+      "status": "open",
+      "evidence": "Use the $127.44 Nov 25 close in the intro (dated, with the price-moves caveat) or label $146.03 as the Oct 16 close used for the ETF weights snapshot."
+    },
+    {
+      "id": "A5-F4",
+      "status": "open",
+      "evidence": "Rebuild the sentence from the table: UFO top ten 55.82% (Trimble, Garmin, EchoStar, Sirius XM, Rocket Lab); ARKX 57.16% (L3Harris, Deere, Kratos, NVIDIA, Rocket Lab, Amazon); NASA 67.45%; ROKT 38.10%. Make the ARKX holdings lists consistent (Amazon, not Alphabet)."
+    },
+    {
+      "id": "R1-3-checks-sourceSupport",
+      "status": "open",
+      "evidence": "See findings: A5-F1, A5-F2, A5-F3, A5-F4."
+    },
+    {
+      "id": "R1-3-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Inherited passages contradict the corrected SpaceX paragraph or the newest price; see findings A5-F1, A5-F2, A5-F3, A5-F4."
+    },
+    {
+      "id": "R1-3-factualReview-consequentialClaims",
+      "status": "

@@ -1,0 +1,230 @@
+{
+  "slug": "trump-account-donations",
+  "metaTitle": "Who Is Funding Trump Accounts? Treasury, Dell, SpaceX",
+  "metaDescription": "Only Treasury's $1,000 seed and Dell's $250 have published eligibility rules. Compare Trump Account donation sources, the $5,000 limit and SpaceX's pledge.",
+  "h1": "Trump Account Donations by Funder and Amount per Child",
+  "subtitle": "A side-by-side table of every announced funder, with each one labeled confirmed, announced or reported.",
+  "introText": [
+    "Trump Account donations with published eligibility rules come from two funders. The [U.S. Treasury](https://home.treasury.gov/news/press-releases/sb0642) puts $1,000 into [Trump Accounts](https://trumpaccounts.gov) for children born 2025 to 2028. [Michael and Susan Dell](/guides/dell-trump-account-250/) give $250 to children born 2016 to 2024 who live in qualifying ZIP codes.",
+    "[SpaceX](https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Invest-in-the-Next-Generation-of-Americans-2026-r_LYQ5cH94/default.aspx) and [Elon Musk](https://x.com/elonmusk) have announced a share for every currently active account, but SpaceX has not defined active or set a date. Family, friends and employers can add up to $5,000 per child per year in total, of which an employer may contribute up to $2,500.",
+    "At The Modern Wallet, we sorted every announced funder by what its own documents say and labeled each one confirmed, announced or reported. The table below draws on SpaceX's November 25 release, trumpaccounts.gov and [Treasury Decision (T.D.) 10056](https://www.federalregister.gov/documents/2026/09/30/2026-20026/trump-accounts)."
+  ],
+  "inlineCta": {
+    "text": "Trump Account donations from family and employers can start only after a parent or guardian claims the account. Our claim guide walks through each step in the app and on the website.",
+    "buttonLabel": "Read Claim Guide",
+    "buttonHref": "/guides/how-to-claim-a-trump-account/"
+  },
+  "sections": [
+    {
+      "id": "who-is-funding",
+      "heading": "Who Is Putting Money in Trump Accounts Right Now?",
+      "content": [
+        "The table below lists six announced sources of Trump Account money, and only two of them publish rules on which children qualify. Trump Accounts are for children under 18 with a Social Security number (SSN).",
+        "In our review, we read each funder's own announcement and checked it against T.D. 10056 and trumpaccounts.gov. The first finding is that no child can collect both published deposits. The Treasury seed covers births in 2025 through 2028, and the Dell deposit covers births in 2016 through 2024, so the birth-year windows never overlap.",
+        "The second finding is that the SpaceX money depends on a word SpaceX has not defined. The release commits to \"every currently active Trump Account,\" while Musk's [October 19 post](https://www.cnbc.com/2026/10/19/elon-musk-spacex-shares-giveaway-kids.html) said \"Next year, I will give one of my SpaceX shares to every kid in America\" and did not name Trump Accounts. [CBS News](https://www.cbsnews.com/news/elon-musk-spacex-shares-trump-accounts/) says a parent or guardian must claim the account for it to become active, and [Fortune](https://fortune.com/2026/11/28/elon-musk-spacex-shares-trump-accounts-dilution/) says SpaceX has not said whether unclaimed accounts qualify.",
+        "The third finding is that most of the SpaceX timing comes from Musk's posts on X, which we did not read at the source. The two-share figure is reported by [Barchart via Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-every-child-153610320.html) and [Reuters via Al Jazeera](https://www.aljazeera.com/economy/2026/11/26/musk-pledges-two-spacex-shares-for-every-us-child). The December and June 2027 transfer dates come from [CNBC](https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html) and [24/7 Wall St via Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-american-kids-135301609.html), and 24/7 Wall St also reports the yearly share.",
+        "SpaceX's release says its President Gwynne Shotwell has separately announced a personal gift of over 2 million SpaceX shares. The release does not tie that gift to Trump Accounts. CNBC does, and says the gift is expected in December.",
+        "One case runs against the claim-first rule. The Dell $250 needs no application, and CNBC reports that auto-enrolled children can receive philanthropic contributions without a claim. The Treasury seed works differently, because a child born in 2026 gets the $1,000 only after the account is claimed.",
+        "For the SpaceX status, timing and share value, see our [SpaceX and Musk share details](/guides/elon-musk-spacex-share-for-kids/)."
+      ],
+      "table": {
+        "caption": "Trump Account funders as of November 30, 2026, by amount, eligibility and status",
+        "headers": [
+          "Source",
+          "Amount per child",
+          "Who qualifies",
+          "Must a parent act?",
+          "Status"
+        ],
+        "rows": [
+          [
+            "U.S. Treasury pilot deposit",
+            "$1,000, one time",
+            "U.S. citizens born 2025 to 2028 with an SSN",
+            "Yes, the account must be claimed",
+            "Confirmed by Treasury and T.D. 10056"
+          ],
+          [
+            "Michael and Susan Dell",
+            "$250",
+            "Born 2016 to 2024 in a ZIP code with median family income of about $118,000 or less",
+            "No application",
+            "Announced by the Dells as a $6.25 billion pledge for 25 million children"
+          ],
+          [
+            "SpaceX and Elon Musk",
+            "One newly issued SpaceX Class A share per account, plus a matching share from Musk",
+            "Every currently active Trump Account, and SpaceX has not defined active",
+            "SpaceX has not said. Claiming is the safest reading",
+            "Announced by SpaceX on November 25. Two shares, December and June 2027 timing, and a yearly share are reported from Musk's X posts"
+          ],
+          [
+            "Gwynne Shotwell",
+            "Over 2 million SpaceX shares in total, with no per-child amount stated",
+            "SpaceX's release names no recipients. CNBC ties the gift to Trump Accounts",
+            "SpaceX's release lists no parent step",
+            "Announced by SpaceX. Trump Account tie and December timing reported by CNBC"
+          ],
+          [
+            "Family and friends",
+            "Up to $5,000 per year, shared with employer money",
+            "Children under 18 with an SSN whose account is claimed",
+            "Yes, claim the account first",
+            "Confirmed by T.D. 10056 and trumpaccounts.gov"
+          ],
+          [
+            "Employers",
+            "Up to $2,500 per year, counted inside the $5,000",
+            "Children whose parent's employer contributes",
+            "Yes, claim the account first",
+            "Confirmed by T.D. 10056 and trumpaccounts.gov"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "treasury-and-dell",
+      "heading": "What Each Child Gets From Treasury and Dell",
+      "content": [
+        "Treasury pays a one-time $1,000 pilot deposit to U.S. citizens born in 2025, 2026, 2027 or 2028 who have an SSN, after the account is claimed. Treasury finished automatically enrolling eligible children under 18 with a valid SSN on October 1, 2026, according to Treasury press release SB-0642.",
+        "The Internal Revenue Service (IRS) uses [Form 4547](https://www.irs.gov/forms-pubs/about-form-4547) for the election to receive the $1,000 pilot program contribution. Our [Form 4547 election](/guides/form-4547/) guide walks through that form line by line. For the age and SSN rules, read our guide on [who is eligible](/guides/trump-account-eligibility/).",
+        "The Dells pledged $6.25 billion to deposit $250 into the accounts of 25 million children born 2016 through 2024. The child must live in a ZIP code with a median family income of about $118,000 or less, and there is no application. Our guide to the [Dell $250 eligibility and ZIP income test](/guides/dell-trump-account-250/) shows how to check a ZIP code.",
+        "Neither deposit lets a family pick the investment. Trump Account money can go only into an S&P 500 or similar broad U.S. stock index fund, as our guide to [what Trump Accounts are invested in](/guides/what-are-trump-accounts-invested-in/) explains. For deposit timing, see our guide on [when deposits arrive](/guides/when-will-trump-account-be-funded/).",
+        "A child's birth year decides which published deposit applies, if any:"
+      ],
+      "bullets": [
+        "Born 2025 to 2028: the $1,000 Treasury pilot deposit, after the account is claimed.",
+        "Born 2016 to 2024 in a ZIP code with median family income of about $118,000 or less: the $250 Dell deposit.",
+        "Born 2016 to 2024 in a higher-income ZIP code: neither published deposit.",
+        "Under 18 and born before 2016: neither published deposit."
+      ],
+      "orderedList": false
+    },
+    {
+      "id": "how-much-you-can-add",
+      "heading": "How Much Can You or an Employer Add?",
+      "content": [
+        "You can add up to $5,000 per year in total from individuals and employers combined, of which an employer may contribute up to $2,500. The employer amount counts inside the $5,000 limit, and contributions can start only after the account is claimed.",
+        "Children who get neither published deposit can still receive that $5,000 a year once a parent claims the account. If an employer puts in $2,500, family and friends have $2,500 of room left that year. If a grandparent gives $3,000 and no employer contributes, $2,000 of room remains for everyone else.",
+        "Some money sits outside the $5,000 limit. The $1,000 Treasury pilot deposit, qualified general contributions funded by governments or nonprofits through Treasury, and qualified rollover contributions do not count against it, according to T.D. 10056 and the Form 4547 instructions. A claimed account for a child born in 2026 could therefore take the $1,000 seed plus $5,000 of family and employer money in one year, or $6,000 from those two sources.",
+        "The $5,000 figure is adjusted for inflation after 2027. SpaceX's release does not say whether its share counts toward the $5,000 limit, so this page makes no claim either way.",
+        "To add money, a parent first claims the account. Trumpaccounts.gov says the official Trump Accounts app lets you add money and set repeating contributions. The full rules are in our [Trump Account contribution rules](/guides/trump-account-rules/), and our guide to [employer contributions](/guides/trump-account-employer-contributions/) lists companies that have pledged money."
+      ]
+    },
+    {
+      "id": "stock-gifts",
+      "heading": "Can Anyone Give a Child Stock, and Who Can't Sell It?",
+      "content": [
+        "T.D. 10056 lets eligible donors give stock to Trump Accounts through Treasury, and families generally cannot sell those shares until the earlier of five years or the end of the year the child turns 17. The rules below come from the regulation text, with our reading labeled.",
+        "Under the regulation, a qualified general contribution is made by the Treasury Secretary and funded by a general funding contribution. The eligible funders are a State or political subdivision, the United States, the District of Columbia, an Indian Tribal government or a section 501(c)(3) organization. The money goes in equal amounts to every account beneficiary in a qualified class.",
+        "A general funding contribution may consist of qualified stock. That means publicly traded stock issued by a domestic corporation, with no pre-existing transfer restrictions when it is contributed. Qualified stock must generally be held for five years, with exceptions such as liquidation at the end of the growth period or the issuer being acquired.",
+        "Families cannot refuse stock gifts, according to CNBC's reading of the temporary regulations. CNBC and 24/7 Wall St both report that the shares generally cannot be sold until the earlier of five years or the end of the calendar year in which the child turns 17.",
+        "Our reading: the regulation provides a route for eligible donors; SpaceX has not said which route it will use. This page does not cover how donated shares are taxed for the child or the donor. Ask a tax professional before you make plans around a stock gift.",
+        "This page will not help a family that wants SpaceX stock in a child's name today. Families cannot buy individual stocks such as SpaceX inside a Trump Account. Read [how to buy SpaceX stock](/guides/how-to-buy-spacex-stock/) and [how to open a custodial brokerage account for kids](/guides/how-to-open-a-custodial-brokerage-account-for-kids/) instead."
+      ]
+    },
+    {
+      "id": "what-parents-should-do",
+      "heading": "What Parents Should Do Now",
+      "content": [
+        "Claiming the account is the safest step, because it opens the account to family and employer money and to the $1,000 seed for children born 2025 to 2028. Claiming also fits the most cautious reading of SpaceX's \"currently active\" wording.",
+        "SpaceX has not defined \"active.\" Trumpaccounts.gov says automatic enrollment lets eligible children receive qualifying philanthropic contributions without a parent first opening an account, while CBS News says a parent or guardian must claim the account for it to become active. SpaceX has not confirmed whether unclaimed auto-enrolled accounts are included or excluded.",
+        "SpaceX's November 25 release lists no form, fee or sign-up step for parents. Treat any text, email or post offering a free SpaceX share as suspect, and read our [Trump Account scam warnings](/guides/trump-account-scams/) before you click a link.",
+        "This advice changes if SpaceX or Treasury defines active, if SpaceX names a delivery route or date, or if a donor changes its terms. Until then, five steps cover the money with published terms:"
+      ],
+      "bullets": [
+        "[Claim the account](/guides/how-to-claim-a-trump-account/) through trumpaccounts.gov or the official Trump Accounts app.",
+        "For a child born 2025 to 2028, make the $1,000 pilot election using the Form 4547 guide.",
+        "For a child born 2016 to 2024, check the ZIP code against the Dell limit of about $118,000 in median family income.",
+        "Keep each year's family and employer deposits at or under $5,000 combined, counting any employer money first.",
+        "Count any SpaceX or Musk share as a possible bonus until SpaceX defines active and names a date."
+      ],
+      "orderedList": true
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "Based on our reading of SpaceX's release, trumpaccounts.gov and T.D. 10056, only the Treasury $1,000 seed and the Dell $250 have published eligibility rules. SpaceX and Musk shares are an announced gift to currently active accounts, and SpaceX has not defined active.",
+      "Claiming the account is the safest reading of the SpaceX gift, and claiming also unlocks the seed and family or employer contributions. Treat any share as a possible bonus and build the plan on money with published terms. This page is educational and does not give investment or tax advice."
+    ],
+    "conditions": "Applies to parents and guardians of children under 18 with a Social Security number. The $1,000 seed covers births 2025 to 2028 after a claim, and the Dell $250 covers births 2016 to 2024 in ZIP codes with median family income of about $118,000 or less.",
+    "whatWouldChange": "SpaceX or Treasury defining \"active\", SpaceX naming a delivery route or date, an official statement on the yearly share, a new funder publishing terms, or a change to the annual limit or pilot rules."
+  },
+  "faqItems": [
+    {
+      "question": "Who all is donating to the Trump Account?",
+      "answer": "Six sources have announced money for Trump Accounts: the U.S. Treasury, Michael and Susan Dell, SpaceX with a match from Elon Musk, SpaceX President Gwynne Shotwell, family and friends, and employers. Only the Treasury $1,000 seed and the Dell $250 publish which children qualify. The SpaceX share goes to currently active accounts, a term SpaceX has not defined."
+    },
+    {
+      "question": "How much can I donate to my Trump Account?",
+      "answer": "You can add up to $5,000 per year in total from individuals and employers combined, of which an employer may contribute up to $2,500. That limit covers every family member and friend together, and the account must be claimed first. The $1,000 Treasury pilot deposit, qualified general contributions and qualified rollovers do not count against it."
+    },
+    {
+      "question": "Is Elon Musk giving every kid a share of SpaceX?",
+      "answer": "SpaceX says it will contribute one newly issued Class A share to every currently active Trump Account, and Musk will personally match those shares. Musk's posts on X, as reported by CBS News and others, describe two shares per child and a yearly share. SpaceX's release does not mention a yearly gift and sets no timeline."
+    },
+    {
+      "question": "Does my child need a claimed account to get the SpaceX share?",
+      "answer": "SpaceX has not said. CBS News says a parent must claim the account for it to become active, while Fortune says SpaceX has not said whether unclaimed accounts qualify. Claiming is the safest reading, and it also unlocks the seed and family contributions."
+    },
+    {
+      "question": "Can my child get both the $1,000 seed and the Dell $250?",
+      "answer": "No child can get both, because the birth-year windows do not overlap. The Treasury seed covers births 2025 to 2028, and the Dell deposit covers births 2016 to 2024 in qualifying ZIP codes."
+    },
+    {
+      "question": "Can a family sell donated stock right away?",
+      "answer": "Generally no. CNBC and 24/7 Wall St report that donated shares generally cannot be sold until the earlier of five years or the end of the calendar year the child turns 17, and families cannot refuse stock gifts. For how the shares are taxed, ask a tax professional."
+    }
+  ],
+  "ctaTitle": "Claim a Child's Trump Account",
+  "ctaText": "Claiming opens the account to family and employer contributions and to the $1,000 seed for children born 2025 to 2028. Our step-by-step guide covers the app and the website.",
+  "ctaButton": "See Claim Steps",
+  "relatedLinks": [
+    {
+      "title": "SpaceX Share and Trump Accounts",
+      "description": "Status, timing and share value for the SpaceX and Musk pledge.",
+      "href": "/guides/elon-musk-spacex-share-for-kids/",
+      "category": "Trump Accounts"
+    },
+    {
+      "title": "Dell Trump Account $250",
+      "description": "Birth years, the ZIP code income test and how to check it.",
+      "href": "/guides/dell-trump-account-250/",
+      "category": "Trump Accounts"
+    },
+    {
+      "title": "How to Claim a Trump Account",
+      "description": "Step-by-step claim instructions for auto-enrolled accounts.",
+      "href": "/guides/how-to-claim-a-trump-account/",
+      "category": "Trump Accounts"
+    },
+    {
+      "title": "Trump Account Rules",
+      "description": "The $5,000 combined limit, seed rules and who can contribute.",
+      "href": "/guides/trump-account-rules/",
+      "category": "Trump Accounts"
+    },
+    {
+      "title": "Trump Account Employer Contributions",
+      "description": "How the $2,500 employer amount fits inside the yearly limit.",
+      "href": "/guides/trump-account-employer-contributions/",
+      "category": "Trump Accounts"
+    },
+    {
+      "title": "Trump Account Scams",
+      "description": "How to spot fake messages and apps tied to Trump Accounts.",
+      "href": "/guides/trump-account-scams/",
+      "category": "Trump Accounts"
+    }
+  ],
+  "sourceNote": "Sources: SpaceX's November 25, 2026 release; trumpaccounts.gov; Treasury press release SB-0642; T.D. 10056 in the Federal Register (September 30, 2026); IRS Form 4547 instructions; and dated reports from CNBC, CBS News, Fortune, Reuters via Al Jazeera, 24/7 Wall St via Yahoo Finance and Barchart via Yahoo Finance. Musk's X posts were not read at the source and are labeled reported. Checked November 30, 2026.",
+  "pricingNote": "Dollar amounts on this page are the figures published by Treasury, the Dells and T.D. 10056. This page does not value SpaceX shares; our SpaceX share guide covers that.",
+  "publishedDate": "2026-11-30",
+  "updatedDate": "2026-11-30",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-11-30",
+    "note": "Donation headlines move faster than deposits, and SpaceX's own release still doesn't say what makes an account active or when shares show up. Claim the account so the federal seed and family money can land, and don't build a plan around a share that hasn't got a date."
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "jobId": "mindmap-2026-11-30-musk-child-share",
+  "reviewer": "mindmap-chart-review-1",
+  "round": 2,
+  "manifestSha256": "c85a0c2cf12df2680739ccdc222d641cff986ef679c22b371759fe7e5c60aa67",
+  "manifestFileSha256": "ec5bf4eac86f9a5590247d45f257e539e73deb7a4f9d789a70e9aec04371abd8",
+  "readinessSha256": "a491889a9921f70e967d60d086d26bb858055e275b399334db1634b2642cf466",
+  "verdict": "PASS",
+  "evidence": "Independent Round 2 (final) chart review 2026-11-30. Re-read manifest (file sha ec5bf4ea..., manifestSha c85a0c2c...), readiness.md, draft-chart.md and research/coverage-lookup-A7.txt from disk, and re-checked current src/data/guides.ts. F1 resolved: A1, A6, A7 (answer, outline, takeaway) and exclusions now say SpaceX has not defined active, Treasury (trumpaccounts.gov) and CBS use it for claimed/activated accounts, and SpaceX has not confirmed unclaimed accounts are excluded (Fortune); the 'no source says claiming earns the stock' line is gone and the advice stays to claim. These match the saved sources. F2 resolved: A8 (/guides/dell-trump-account-250) and A9 (/guides/how-to-open-a-custodial-brokerage-account-for-kids) added; the quoted stale sentences exist in the current source (Dell: 'Musk's October 19, 2026 SpaceX share pledge has no claim process either ... no sign-up exists'; custodial: 'Musk did not set up a claim website, application form, or delivery rules' with the Oct 19 $10.5B framing). Both are framed as accurate for Oct 19 but incomplete, keep the dated fact, add the Nov 25 release, link the updated guide, and match A4/A6 handling. REQ-4 now lists A2-A6, A8, A9. F3 resolved: research/coverage-lookup-A7.txt is a real lookup for /guides/trump-account-donations (two partial homes: Dell, SpaceX guide); whyNewPage cites it accurately and states earlier rows did not cover the route. I re-confirmed no existing page compares funders: no duplicateCollision. F4 resolved: A7 outline adds 'How Much Can You or an Employer Add?' linking /guides/trump-account-rules and /guides/trump-account-employer-contributions; SpaceX is one summary row linking to A1 with no separate status table or valuation; scenario table dropped. F5-F7 resolved: A2/A5 reworded to accurate-but-incomplete with the dated Oct 19 fact kept; T.D. 10056 wording is 'the regulation provides a route for eligible donors; SpaceX has not said which', labelled our reading, and exclusions forbid asserting either route; $135 IPO and $225.64 attributed to 24/7 Wall St via Yahoo; Shotwell stated per the release with the Trump Account tie only per CNBC. The verbatim release receipt is now in evidenceFiles. Remaining advisory only (G1): A7 answer says individuals and employers can add up to $5,000 per child per year; the site's own guides state the employer share is up to $2,500 inside the same $5,000 cap, so WRITE must state it as one combined cap. No blocking issue; HIGH risk, exclusions, testing exclusion and keyword provenance unchanged and sound.",
+  "findings": [
+    {
+      "id": "G1",
+      "severity": "advisory",
+      "status": "open",
+      "liabilityBlock": false,
+      "duplicateCollision": false,
+      "summary": "A7 answer says individuals and employers can each add up to $5,000 per child per year; the cap is $5,000 combined and the employer portion is up to $2,500 inside it (per the site's own employer guide).",
+      "fix": "In A7 copy state: up to $5,000 per year in total, of which an employer may contribute up to $2,500; link the employer guide. No manifest change required."
+    }
+  ],
+  "resolvedFindingIds": [
+    "F1",
+    "F2",
+    "F3",
+    "F4",
+    "F5",
+    "F6",
+    "F7"
+  ],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "F1 resolved: active wording matches Treasury, CBS, Fortune and the verbatim release; confirmed/reported/speculative separation retained."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Existing guide is the home; no duplicate URL; claim answer uses corrected wording."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "A7 has a real lookup (coverage-lookup-A7.txt) and independent duplicate review; no collision; scope constrained to avoid duplicating A1."
+    },
+    {
+      "requirementId": "REQ-4",
+      "status": "PASS",
+      "evidence": "A2-A6, A8, A9 stale sentences verified in current source; all handled consistently (dated Oct 19 fact kept, Nov 25 added, link to updated guide)."
+    },
+    {
+      "requirementId": "REQ-5",
+      "status": "PASS",
+      "evidence": "HIGH risk, no personalized advice, T.D. 10056 reading labelled ours, child tax treatment unknown, testing excluded."
+    }
+  ],
+  "atReviewLimit": true,
+  "liabilityBlock": false,
+  "duplicateCollision": false
+}

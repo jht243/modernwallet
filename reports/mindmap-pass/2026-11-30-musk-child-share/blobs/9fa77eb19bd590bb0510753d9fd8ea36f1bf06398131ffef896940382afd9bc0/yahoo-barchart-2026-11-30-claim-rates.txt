@@ -1,0 +1,10 @@
+CANONICAL URL: https://finance.yahoo.com/markets/stocks/articles/elon-musk-says-every-child-153610320.html
+RETRIEVED UTC: 2026-12-01 (approx 03:50-04:10Z)
+CAPTURE: LABEL = WebFetch-returned structured summary. The publisher's full article text could not be returned verbatim by the fetch tool (copyright), so this file stores the retrieval tool's factual extraction, NOT verbatim page text. Treat as reported/secondary.
+
+Barchart via Yahoo Finance, Nov 30, 2026.
+- Nov 25 Musk on X: 'Every child in America will receive two SpaceX shares, one from the company and one from me personally.' Two shares at $127.44 = $254.88.
+- Release committed shares to 'every currently active Trump Account', not every child. About 70M accounts established; far fewer claimed.
+- Author's estimates (NOT official): 2 shares x 70M = ~$17.8B; ~10M claimed = ~$2.5B; 164,000 claimed in first week = ~$42M. (Treat claim counts as author estimates; unverified.)
+- SpaceX plans to transfer its shares in December; Musk's in June 2027 when restrictions expire (per article).
+- Shotwell pledged >2M shares. Dells committed $6.25B in Dec 2025: $250 into accounts of 25M children.

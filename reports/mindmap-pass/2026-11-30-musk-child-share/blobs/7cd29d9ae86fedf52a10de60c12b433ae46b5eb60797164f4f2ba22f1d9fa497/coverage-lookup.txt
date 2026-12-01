@@ -1,0 +1,85 @@
+coverage_lookup: 3 candidate(s) vs 918 repo pages / 939 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1382 past-chart lines
+
+### /guides/spacex-trump-account-shares  — row - · create new content
+keyword: musk spacex shares every child trump account; how to claim trump account
+reader question (new page intent): What is the SpaceX share Elon Musk is giving every child and how do I claim it?
+lookup terms: spacex trump account share musk child claim   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/elon-musk-spacex-share-for-kids  [in sitemap · src/data/guides.ts · topic match 0.86 on spacex trump account share musk claim]
+    title: SpaceX Share and Trump Accounts: What Is Confirmed So Far
+    desc:  SpaceX says it will give one share to every active Trump Account. No source defines active or sets a date. See the claim steps and what is confirmed.
+- /guides/how-to-claim-a-trump-account  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.43 on trump account claim]
+    title: How to Claim a Trump Account After Auto-Enrollment
+    desc:  Step-by-step instructions to claim your child's auto-enrolled Trump Account through the official app or website, unblock deposits, and verify the $1,000 seed.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-search-gap.md [exclusions] - Claims not supportable from saved primary sources and excluded from the brief: share of S&P 500 companies that pay dividends, Dividend Aristocrat rules, any historical dividend-stock vs S&P 500 return comparison (S&P D
+- 2026-11-26-xtrends.md [table] | lookup: /guides/elon-musk-spacex-share-for-kids - reader wants to know whether the Oct 19 pledge is claimable; page is stale (Oct 19) and says nothing can be claimed after Nov 25 SpaceX commitment to every active Trump
+- 2026-11-26-xtrends.md [table] | lookup: same route. Title and meta description ('Can't Be Claimed Yet', 'nothing to claim yet') contradict the Nov 25 SpaceX announcement and the claim path; search-result promise is stale. | Rewrite metaTitle/descript
+- 2026-11-26-xtrends.md [exclusions] - Claim that SpaceX's share transfers in December: not supported by CNBC (December is tied to Shotwell's gift); stated as unconfirmed.
+- 2026-11-26-xtrends.md [exclusions] - Any definition of 'active' Trump Account: no source defines it; page says so.
+- 2026-11-29-xtrends.md [table] | The page (updated 2026-10-19) explains who qualifies but not why many parents see no $250: it says no application is needed yet gives no checklist for a missing deposit. It also rounds the income cutoff to 'about $118,
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/trump-accounts  — row - · create new content
+keyword: trump account explained rules contribution limit
+reader question (new page intent): How do Trump Accounts work?
+lookup terms: trump account rule contribution   format cues: explained limits
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/trump-accounts  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.75 on trump account rule]
+    title: What Is a Trump Account? Rules & How to Open
+    desc:  What is a Trump Account? A tax-advantaged account for kids with a $1,000 federal seed. See eligibility, contribution limits, taxes, and how to open one.
+- /guides/trump-account-employer-contributions  [in sitemap · src/data/guides.ts · topic match 1.0 on trump account rule contribution]
+    title: Trump Account Employer Contribution: Matches and Rules
+    desc:  See which companies match Trump Accounts and how a Trump Account employer contribution works under IRC Section 128, including caps, tax rules, and steps.
+- /guides/trump-account-rules  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.75 on trump account rule · same format: limits]
+    title: Trump Account Rules: Limits, Deposits & Access
+    desc:  Trump account rules explained: the $5,000 annual cap, $1,000 seed, employer limits, S&P 500-only investing, and the lock-until-18 withdrawal rule.
+- /guides/trump-account-worth-it  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.5 on trump account]
+    title: Are Trump Accounts Worth It? An Honest Look
+    desc:  Are Trump Accounts worth it? An honest, balanced guide to the free $1,000 seed, the tax and lock-up catches, and whether to open one for your child.
+- /guides/trump-account-alternatives  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.5 on trump account]
+    title: Trump Account Alternatives: 6 Options by Goal
+    desc:  Alternatives to Trump Accounts: 529, custodial Roth IRA, UTMA, Coverdell, savings, I bonds. See which fits your goal, plus who else can fund an account.
+- /trump-account  [in sitemap · (sitemap only) · topic match 0.5 on trump account]
+    title: Trump Account Calculator
+- /guides/ira-contribution-limits-2026  [in sitemap · src/data/guides.ts · topic match 0.5 on rule contribution · same format: limits]
+    title: IRA Contribution Limits for 2026: The Complete Guide
+    desc:  The 2026 IRA contribution limit is $7,500 ($8,600 if you're 50+). See Roth income limits, deduction rules, and what happens if you contribute too much.
+- /compare/trump-account-trustees  [in sitemap · src/data/comparisons.ts · topic match 0.5 on trump account]
+    title: Trump Account Trustees: Robinhood vs Fidelity, Vanguard
+    desc:  Compare Trump Account trustees: Robinhood holds initial accounts, while Fidelity, Vanguard, and Schwab await Treasury rules. Check current rollover status.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-12-trend-lane-c.md [exclusions] - Lens 3 vs/alternatives/pricing: no uncovered comparison; nerdwallet is branded on a locked SERP and UTMA comparisons (ugma, 529, roth, trump account) already exist.
+- 2026-11-12-xtrends.md [table] | Lens 1 direct intent + news-driven (DOL promoted the final rule on X Nov 10 during open enrollment; Federal Register 2026-22306 published 2026-11-02). 'pbm fee disclosure' 500-5000/mo, 'dol pbm rule' 500-5000/mo, 'pbm 
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent plus fresh news (IRS IR-2026-136, Nov 12 2026). lookup: /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 serve a 2026-limits reader, not a 2027 one; /compare/tsp-vs-40
+- 2026-11-26-xtrends.md [table] | lookup: /guides/elon-musk-spacex-share-for-kids - reader wants to know whether the Oct 19 pledge is claimable; page is stale (Oct 19) and says nothing can be claimed after Nov 25 SpaceX commitment to every active Trump
+- 2026-11-26-xtrends.md [exclusions] - Any definition of 'active' Trump Account: no source defines it; page says so.
+- 2026-11-29-xtrends.md [table] | The page (updated 2026-10-19) explains who qualifies but not why many parents see no $250: it says no application is needed yet gives no checklist for a missing deposit. It also rounds the income cutoff to 'about $118,
+Commits naming the topic: 3b2cf786 Mindmap pass: 0 consolidations, 0 metadata, 3 new pages, 3 body, 4 link passes (chart: reports/mindmap-pass/2026-10-19.md); d6f31e42 page-quality: add claim-guide link to trump-accounts intro; 03bda92b Mindmap pass: 0 consolidations, 0 metadata, 8 new pages, 5 body, 11 link passes (chart: reports/mindmap-pass/2026-10-08.md); f5221c71 page-1-2-no-clicks-pass 2026-10-08: AUDIT FIX /guides/trump-account-alternatives; 76aa8367 ga4-top-pages-pass 2026-09-23: 1 new page, 3 enrichments across 4 audited winners; 622b8e86 trend-pass-auto: 2026-09-05 weekly pull — no-changes (both lanes covered)
+Same run overlap: row - /guides/spacex-trump-account-shares (0.5)
+
+### /guides/spacex-stock-for-kids  — row - · create new content
+keyword: can i sell spacex shares gift tax custodial
+reader question (new page intent): Can I sell the SpaceX shares my child gets?
+lookup terms: spacex stock kid sell share gift tax custodial   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+- 2026-11-25-tool-usage.md [table] | Inbound links to the capital loss carryover calculator are missing (new route). | Add 'Have a loss? See what carries forward' to the stock-capital-gains-tax-calculator cross-link list and to the tax-loss-harvesting gui
+- 2026-11-25-xtrends.md [table] | lookup: /guides/how-to-buy-anthropic-stock exact slug (updated 2026-10-27) says 'You cannot buy Anthropic stock today' and 'no shares trade'; stale since Nasdaq listing 2026-11-19 (424B4 filed). Does not cover post-IPO
+- 2026-11-26-xtrends.md [table] | lookup: /guides/elon-musk-spacex-share-for-kids - reader wants to know whether the Oct 19 pledge is claimable; page is stale (Oct 19) and says nothing can be claimed after Nov 25 SpaceX commitment to every active Trump
+- 2026-11-26-xtrends.md [table] | lookup: same route. Title and meta description ('Can't Be Claimed Yet', 'nothing to claim yet') contradict the Nov 25 SpaceX announcement and the claim path; search-result promise is stale. | Rewrite metaTitle/descript
+- 2026-11-26-xtrends.md [exclusions] - Claim that SpaceX's share transfers in December: not supported by CNBC (December is tied to Shotwell's gift); stated as unconfirmed.
+Commits naming the topic: none
+Same run overlap: none
+

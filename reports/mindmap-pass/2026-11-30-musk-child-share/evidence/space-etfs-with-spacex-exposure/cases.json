@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 1,
+  "query": "Did SpaceX actually put Trump Accounts in its giveaway, and what should I do? [PAA 4/6 on-topic (2 off-topic); ac 4/10 prefixes]",
+  "searchQuery": "Did SpaceX actually put Trump Accounts in its giveaway, and what should I do?",
+  "contextQueries": [],
+  "publisher": "www.themodernwallet.com",
+  "bankSha256": "844e3387ef4c23f3bd1907dd3f62af8592ee2341f93d4842edd1c49687c262b4",
+  "experienceSha256": "f434b01c0528011425795dd52369f64413f6794de89191130c700c632f9ca90a",
+  "localExperience": "Read .claude/commands/_experience.md as internal permission context; its named client examples are private and superseded by the local anonymity rule.",
+  "experienceCatalog": {
+    "path": ".claude/commands/_experience-catalog.json",
+    "sha256": "c30a58024d315337815abe52a4065e486d1c0b95869c03ecd91cd934ad743ac6",
+    "recordsSearched": 95
+  },
+  "candidates": [
+    {
+      "record": {
+        "id": "example-041",
+        "publicDescription": "An executive managing several businesses",
+        "relationship": "Client projects",
+        "topic": "Executive operations",
+        "workSummary": "An executive dashboard that connects email accounts, sorts messages by business and turns relevant mail into tasks.",
+        "possibleUses": "Multi-business inbox routing, task extraction, separating user accounts and reducing cross-client mix-ups.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "accounts"
+      ],
+      "matchSources": {
+        "question": [
+          "accounts"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-047",
+        "publicDescription": "A CRM consultancy building its own AI writing system",
+        "relationship": "Client projects",
+        "topic": "CRM & branded AI writing",
+        "workSummary": "A writing system using the business’s existing articles to produce drafts in its own style, with a local search-quality checker.",
+        "possibleUses": "Using a business’s past articles to draft in its own style, with repeatable content checks.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "its"
+      ],
+      "matchSources": {
+        "question": [
+          "its"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-050",
+        "publicDescription": "A private-equity firm evaluating its portfolio companies’ websites",
+        "relationship": "Client projects",
+        "topic": "Private-equity portfolio research",
+        "workSummary": "SEO snapshots, meeting notes and supporting growth case-study material. The inspected notes discuss evaluation and planning; a wider implementation contract was not verified.",
+        "possibleUses": "Portfolio-company search audits, translating findings into business opportunities and evaluating a site-growth program.",
+        "evidenceStatus": "Research delivered; implementation not established",
+        "limits": "Research and sales/discovery work is documented. Do not describe a portfolio-wide implementation as completed.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "its"
+      ],
+      "matchSources": {
+        "question": [
+          "its"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-052",
+        "publicDescription": "A media and entertainment company",
+        "relationship": "Client projects",
+        "topic": "Media",
+        "workSummary": "Approved record identifies a media engagement; its detailed work and outcomes are not specified.",
+        "possibleUses": "Media project experience, limited to the approved engagement description.",
+        "evidenceStatus": "Existing approved engagement or testimonial",
+        "limits": "Approved description and exact quotes only. Do not add new measurements, dates, performance results or a current operating scale.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "its"
+      ],
+      "matchSources": {
+        "question": [
+          "its"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-086",
+        "publicDescription": "An amusement-industry technology business reviewed for a portfolio investor",
+        "relationship": "Research subjects",
+        "topic": "the private-equity firm portfolio research",
+        "workSummary": "A local SEO snapshot report exists as part of the private-equity firm portfolio-company research.",
+        "possibleUses": "A sourced audit example once its specific findings are extracted and checked.",
+        "evidenceStatus": "Research report found; not a verified direct client",
+        "limits": "Do not present the company as an implementation client or claim our work improved its performance.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "its"
+      ],
+      "matchSources": {
+        "question": [
+          "its"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-087",
+        "publicDescription": "A healthcare business reviewed for a portfolio investor",
+        "relationship": "Research subjects",
+        "topic": "the private-equity firm portfolio research",
+        "workSummary": "A local SEO snapshot report exists as part of the private-equity firm portfolio-company research.",
+        "possibleUses": "A sourced audit example once its specific findings are extracted and checked.",
+        "evidenceStatus": "Research report found; not a verified direct client",
+        "limits": "Do not present the company as an implementation client or claim our work improved its performance.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "its"
+      ],
+      "matchSources": {
+        "question": [
+          "its"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-088",
+        "publicDescription": "A mobile-technology services business reviewed for a portfolio investor",
+        "relationship": "Research subjects",
+        "topic": "the private-equity firm portfolio research",
+        "workSummary": "A local SEO snapshot report exists as part of the private-equity firm portfolio-company research.",
+        "possibleUses": "A sourced audit example once its specific findings are extracted and checked.",
+        "evidenceStatus": "Research report found; not a verified direct client",
+        "limits": "Do not present the company as an implementation client or claim our work improved its performance.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "its"
+      ],
+      "matchSources": {
+        "question": [
+          "its"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-089",
+        "publicDescription": "A medical-staffing business reviewed for a portfolio investor",
+        "relationship": "Research subjects",
+        "topic": "the private-equity firm portfolio research",
+        "workSummary": "A local SEO snapshot report exists as part of the private-equity firm portfolio-company research.",
+        "possibleUses": "A sourced audit example once its specific findings are extracted and checked.",
+        "evidenceStatus": "Research report found; not a verified direct client",
+        "limits": "Do not present the company as an implementation client or claim our work improved its performance.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "its"
+      ],
+      "matchSources": {
+        "question": [
+          "its"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    }
+  ],
+  "privateClientContext": [],
+  "instruction": "This catalog is one optional source, not the sole source or a source-count target. Combine as many relevant sources as needed: experience, internal modeling/calculations, actual survey records, primary documents, external research and executed tasks. Verify each claim, retain its own evidence basis and record actual sources in sourceArtifacts. No relevant case means use other supported sources, not force a case or stop. Never publish client identities or searchable testimonial text; preserve local exclusions and the terminal no-addition branch."
+}
