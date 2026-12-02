@@ -20,6 +20,7 @@ import { iconForSpoke } from "../../data/icons";
 import CrossLinks from "../../components/CrossLinks.astro";
 import ChecklistFullList from "../../components/ChecklistFullList.astro";
 import LeadForm from "../../components/LeadForm.astro";
+import VendorPillBar from "../../components/VendorPillBar.astro";
 import { BUSINESS_CALC_IDS } from "../../data/business-financing";
 import { NOINDEX_PILLARS } from "../../data/noindex";
 
@@ -165,6 +166,17 @@ const jsonLdApp = {
       />
     </section>
     </div>
+
+    {!isChecklist && !isSubscriptionCancellationPlanner && (
+      <VendorPillBar
+        variant="compact"
+        prompt="Financial provider or lender?"
+        actions={[
+          { label: "Update your rates", href: "/update-listing/", tone: "outline", src: "tool_update_rates_pill" },
+          { label: "Sponsor this tool", href: "/sponsor/?intent=sponsor", tone: "primary", src: "tool_sponsor_pill" },
+        ]}
+      />
+    )}
 
     {isChecklist && <ChecklistFullList id={(entry.preset as { checklist: any }).checklist} />}
 

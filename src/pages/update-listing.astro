@@ -1,9 +1,7 @@
 ---
-// "Update your listing" form, linked under every roundup comparison table. Posts to the
-// SHARED fleet vendor intake on Layer3Labs (/api/listing-update, no intent = a listing
-// update), which sends the site-branded reply (corrections are free; paid options listed),
-// the 48h follow-up and the team email. Clone of sponsor.astro; the site is identified
-// server-side from this page's Origin.
+// "Update your listing" form, linked under roundup/comparison tables & VendorPillBar.
+// Posts to https://api.layer3labs.io/api/listing-update with full ctaSource + sourceUrl tracking
+// and optional sponsorship slot opt-in checkbox.
 import BaseLayout from "../layouts/BaseLayout.astro";
 import { SITE } from "../data/site";
 ---
@@ -20,7 +18,7 @@ import { SITE } from "../data/site";
 
     <header class="hero">
       <h1>Update Your Listing</h1>
-      <p class="lede" id="sponsor-intro">Listed in one of our comparisons? Tell us what's wrong or out of date, like rates, fees or features. Factual corrections are free.</p>
+      <p class="lede" id="sponsor-intro">Listed in one of our comparisons? Tell us what's wrong or out of date, like rates, fees or features. Factual corrections are always free.</p>
     </header>
 
     <section class="section">
@@ -49,11 +47,22 @@ import { SITE } from "../data/site";
           </div>
         </div>
         <div class="field">
+          <label for="sp-phone">Phone number <span class="opt">(optional)</span></label>
+          <input id="sp-phone" name="phone" type="tel" autocomplete="tel" maxlength="40" placeholder="(555) 123-4567" />
+        </div>
+        <div class="field">
           <label for="sp-message">What should we update? <span class="req">*</span></label>
           <textarea id="sp-message" name="change" rows="5" required placeholder="E.g. our savings APY is 4.10%, not 3.90%"></textarea>
         </div>
 
-        <!-- Honeypot: real visitors never see or fill this -->
+        <label class="sp-check">
+          <input id="sp-also-sponsor" name="alsoSponsor" type="checkbox" />
+          <span>
+            <strong>Also send me information on clearly labeled sponsorship slots for this page</strong>
+            <small>(optional — factual listing updates are always free)</small>
+          </span>
+        </label>
+
         <div class="hp" aria-hidden="true">
           <label for="sp-company_url">Company URL</label>
           <input id="sp-company_url" name="company_url" type="text" tabindex="-1" autocomplete="off" />
@@ -71,13 +80,20 @@ import { SITE } from "../data/site";
       var success = document.getElementById('sponsor-success');
       var intro = document.getElementById('sponsor-intro');
       var errorMsg = document.getElementById('sponsor-error');
+      var alsoCheck = document.getElementById('sp-also-sponsor');
+      var btn = document.getElementById('sponsor-submit');
       if (!form) return;
       var renderedAt = Date.now();
-      var btn = document.getElementById('sponsor-submit');
 
-      // The page the vendor clicked from (?from=/compare/...), else this page. Same-site paths only.
+      var params = new URLSearchParams(window.location.search);
+      function sanitizeSrc(raw) {
+        var s = (raw || '').trim().toLowerCase();
+        return /^[a-z0-9_>-]{1,100}$/.test(s) ? s : '';
+      }
+      var ctaSource = sanitizeSrc(params.get('src')) || 'update_listing_page_form';
+
       function sourcePage() {
-        var from = new URLSearchParams(window.location.search).get('from') || '';
+        var from = params.get('from') || '';
         return /^\/[a-z0-9\/-]*$/i.test(from) ? window.location.origin + from : window.location.href;
       }
       function val(name) { return ((form.querySelector('[name="' + name + '"]') || {}).value || '').trim(); }
@@ -88,16 +104,25 @@ import { SITE } from "../data/site";
         btn.textContent = 'Sending…';
         errorMsg.hidden = true;
 
-        fetch('https://layer3labs-web.onrender.com/api/listing-update', {
+        var alsoSponsor = !!(alsoCheck && alsoCheck.checked);
+        var changeText = val('change');
+        if (alsoSponsor) {
+          changeText += '\n\n[Also interested in clearly labeled sponsorship slots for this page.]';
+        }
+
+        fetch('https://api.layer3labs.io/api/listing-update', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify({
             name: val('name'),
             email: val('email'),
+            phone: val('phone'),
             companyName: val('companyName'),
             companyUrl: val('companyUrl'),
-            change: val('change'),
+            change: changeText,
+            intent: alsoSponsor ? 'sponsor' : 'update',
             sourceUrl: sourcePage(),
+            ctaSource: ctaSource,
             company_url: val('company_url'),
             formRenderedAt: renderedAt
           })
@@ -139,12 +164,20 @@ import { SITE } from "../data/site";
     .field label { font-weight: 700; font-size: 0.9rem; color: #333; }
     .req { color: #b3261e; }
     .opt { font-weight: 400; color: var(--muted); }
-    .sp-form input, .sp-form textarea {
+    .sp-form input[type="text"], .sp-form input[type="email"], .sp-form input[type="tel"], .sp-form textarea {
       font: inherit; font-size: 16px; padding: 11px 13px;
       border: 1px solid #D6DEDA; border-radius: 8px; background: #fff; color: #1a1a1a; width: 100%;
     }
     .sp-form input:focus, .sp-form textarea:focus { outline: none; border-color: var(--primary); }
     .sp-form textarea { resize: vertical; }
+    .sp-check {
+      display: flex; align-items: flex-start; gap: 10px;
+      margin: 0 0 18px; padding: 12px 14px; border-radius: 10px;
+      background: #F4FAF8; border: 1px solid #D8EEE6;
+      font-size: 0.9rem; line-height: 1.45; color: #1a3a30; cursor: pointer;
+    }
+    .sp-check input { width: 16px; height: 16px; margin-top: 3px; flex-shrink: 0; accent-color: var(--primary); }
+    .sp-check small { display: block; color: var(--muted); margin-top: 2px; font-size: 0.82rem; }
     .submit-btn {
       display: inline-flex; align-items: center; justify-content: center;
       background: var(--primary); color: #fff; border: 1px solid var(--primary);

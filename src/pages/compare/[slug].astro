@@ -10,6 +10,7 @@ import { linkify, linkifyInline, plain, paragraphs, richBody } from "../../lib/r
 import { personSchema, articleSchema } from "../../lib/jsonld";
 import LeadForm from "../../components/LeadForm.astro";
 import SponsorSlot from "../../components/SponsorSlot.astro";
+import VendorPillBar from "../../components/VendorPillBar.astro";
 import { BUSINESS_COMPARISON_SLUGS } from "../../data/business-financing";
 
 export function getStaticPaths() {
@@ -110,8 +111,15 @@ const relatedEntries = entry.relatedComparisons
       </div>
     </section>
 
-    {/* Advertise With Us (under the side-by-side table) */}
-    <SponsorSlot path={`/compare/${entry.slug}/`} />
+    {/* Vendor pill bar cleanly under the side-by-side table */}
+    <VendorPillBar
+      prompt="Are you one of these providers?"
+      subtext="Keep your rates and terms accurate or request to be included."
+      actions={[
+        { label: "Update your listing", href: "/update-listing/", tone: "outline", src: "comparison_update_listing" },
+        { label: "Get added to this list", href: "/sponsor/?intent=feature", tone: "primary", src: "comparison_get_added" },
+      ]}
+    />
 
     {!entry.disclaimerText && <section id={entry.disclaimerText ? "benefits-next-step" : undefined} class="section verdict-section">
       <h2>{entry.verdictHeading ?? "Which should you choose?"}</h2>
@@ -131,6 +139,8 @@ const relatedEntries = entry.relatedComparisons
       <h2>{entry.verdictHeading}</h2>
       <div class="verdict-box">{(entry.disclaimerText ? benefitParagraphs(entry.verdict) : paragraphs(entry.verdict)).map((para) => <p set:html={linkify(para)} />)}</div>
     </section>}
+
+    <SponsorSlot path={`/compare/${entry.slug}/`} />
 
     {entry.faqs.length > 0 && (
       <section class="section">

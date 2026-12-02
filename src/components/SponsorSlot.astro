@@ -1,40 +1,128 @@
 ---
 /**
- * "Advertise With Us" box for pages vendors read: comparisons, best-of
- * roundups, alternatives and (non-paid) reviews. Sits under the comparison
- * table / ranked list and never changes it. Links to /sponsor with the page
- * path so the team email says which page the vendor came from.
- * Keep off pages that are already paid (partner) content.
+ * "Sponsored Placement" box for pages vendors read: comparisons, best-of
+ * roundups, and non-paid reviews. Separated by full editorial sections from
+ * VendorPillBar so two CTAs are never stacked directly on top of each other.
  */
 export interface Props {
   path: string;
 }
 const { path } = Astro.props;
+const href = `/sponsor/?from=${encodeURIComponent(path)}&src=sponsored_projects_box`;
 ---
-<aside class="sponsor-slot" aria-label="Advertise with us">
-  <span class="sponsor-slot__icon" aria-hidden="true">📣</span>
-  <div class="sponsor-slot__copy">
-    <p class="sponsor-slot__title">Building in finance?</p>
-    <p class="sponsor-slot__text">Put your product in front of readers comparing options on this page.</p>
+<aside class="sponsor-slot" aria-label="Sponsored placement available" data-sponsor-slot="" data-no-entity-link="">
+  <span class="sponsor-slot__label">Sponsored Placement</span>
+  <div class="sponsor-slot__body">
+    <div class="sponsor-slot__copy">
+      <p class="sponsor-slot__title">Building in finance?</p>
+      <p class="sponsor-slot__text">Put your product in front of readers comparing options on this page.</p>
+    </div>
+    <a
+      class="sponsor-slot__btn"
+      href={href}
+      rel="nofollow"
+      data-vpb-src="sponsored_projects_box"
+      data-vpb-arm="sponsored_slot"
+    >
+      Get featured →
+    </a>
   </div>
-  <a class="sponsor-slot__btn" href={`/sponsor?from=${encodeURIComponent(path)}`} rel="nofollow">Advertise With Us →</a>
 </aside>
+
+<script is:inline>
+  (function () {
+    if (window.__vpbBeaconBound) return;
+    window.__vpbBeaconBound = true;
+    document.addEventListener("click", function (e) {
+      var el = e.target && e.target.closest ? e.target.closest("[data-vpb-src]") : null;
+      if (!el) return;
+      try {
+        fetch("https://api.layer3labs.io/api/cta-click", {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            arm: el.getAttribute("data-vpb-arm") || "sponsored_slot",
+            experimentId: el.getAttribute("data-vpb-src") || "",
+            path: window.location.pathname + window.location.search,
+            title: document.title,
+            site: window.location.hostname.replace(/^www\./, "") || "themodernwallet.com",
+          }),
+          keepalive: true,
+        }).catch(function () {});
+      } catch (_) {}
+    });
+  })();
+</script>
 
 <style>
   .sponsor-slot {
-    display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
-    margin: 4px 0 20px; padding: 16px 18px;
-    border: 1px dashed #A9D6C8; background: #F4FAF8; border-radius: 14px;
+    margin: 28px 0;
+    padding: 18px 22px;
+    border: 1px dashed #A9D6C8;
+    background: #F4FAF8;
+    border-radius: 14px;
   }
-  .sponsor-slot__icon { font-size: 24px; line-height: 1; }
-  .sponsor-slot__copy { flex: 1; min-width: 180px; }
-  .sponsor-slot .sponsor-slot__title { margin: 0; font-size: 1rem; font-weight: 700; color: #1a3a30; line-height: 1.4; }
-  .sponsor-slot .sponsor-slot__text { margin: 2px 0 0; font-size: 0.9rem; color: var(--muted); line-height: 1.5; }
+  .sponsor-slot__label {
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.7rem;
+    font-weight: 700;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--primary-dark);
+  }
+  .sponsor-slot__body {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 20px;
+    flex-wrap: wrap;
+  }
+  .sponsor-slot__copy {
+    flex: 1 1 220px;
+    min-width: 0;
+  }
+  .sponsor-slot .sponsor-slot__title {
+    margin: 0;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #1a3a30;
+    line-height: 1.4;
+  }
+  .sponsor-slot .sponsor-slot__text {
+    margin: 4px 0 0;
+    font-size: 0.9rem;
+    color: var(--muted);
+    line-height: 1.5;
+  }
   .sponsor-slot__btn {
-    display: inline-flex; align-items: center; padding: 8px 16px; border-radius: 999px;
-    border: 1px solid #A9D6C8; background: #fff; color: var(--primary-dark);
-    font-size: 0.88rem; font-weight: 700; text-decoration: none; white-space: nowrap;
+    display: inline-flex;
+    align-items: center;
+    flex-shrink: 0;
+    padding: 10px 18px;
+    border-radius: 999px;
+    border: 1px solid var(--primary);
+    background: var(--primary);
+    color: #fff !important;
+    font-size: 0.88rem;
+    font-weight: 700;
+    text-decoration: none !important;
+    white-space: nowrap;
     transition: background 120ms ease, border-color 120ms ease;
   }
-  .sponsor-slot__btn:hover { background: #E4F4EF; border-color: var(--primary); }
+  .sponsor-slot__btn:hover {
+    background: var(--primary-dark);
+    border-color: var(--primary-dark);
+  }
+  @media (max-width: 640px) {
+    .sponsor-slot__body {
+      flex-direction: column;
+      align-items: flex-start;
+      gap: 12px;
+    }
+    .sponsor-slot__copy {
+      flex: 0 0 auto;
+      width: 100%;
+    }
+  }
 </style>

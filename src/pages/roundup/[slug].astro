@@ -9,6 +9,7 @@ import { personSchema, articleSchema } from "../../lib/jsonld";
 import { COMPARISONS } from "../../data/comparisons";
 import LeadForm from "../../components/LeadForm.astro";
 import SponsorSlot from "../../components/SponsorSlot.astro";
+import VendorPillBar from "../../components/VendorPillBar.astro";
 import { BUSINESS_ROUNDUP_SLUGS } from "../../data/business-financing";
 import { vendorRows, vendorTopic } from "../../lib/vendorTable";
 import { buildProsConsReview, testedInfo } from "../../lib/testedPage";
@@ -170,7 +171,7 @@ const relatedEntries = entry.relatedComparisons
                 <td colspan={entry.comparisonTable.headers.length + 1}>
                   <div class="vt-promo">
                     <span class="vt-promo-text"><span class="vt-tag">Featured</span>Your company here, pinned above every listing</span>
-                    <a class="vt-promo-cta" href={`/sponsor/?from=${encodeURIComponent(`/roundup/${entry.slug}/`)}`} rel="nofollow">Get featured →</a>
+                    <a class="vt-promo-cta" href={`/sponsor/?from=${encodeURIComponent(`/roundup/${entry.slug}/`)}&src=vendor_table_featured`} rel="nofollow">Get featured →</a>
                   </div>
                 </td>
               </tr>
@@ -197,13 +198,20 @@ const relatedEntries = entry.relatedComparisons
       {isVendorPage && (
         <p class="vt-note">
           Rates, fees and terms are as each company publishes them. Confirm current details before you apply.
-          Listed here? <a href={`/update-listing/?from=${encodeURIComponent(`/roundup/${entry.slug}/`)}`} rel="nofollow">Update your listing</a>.
+          Listed here? <a href={`/update-listing/?from=${encodeURIComponent(`/roundup/${entry.slug}/`)}&src=vendor_table_update`} rel="nofollow">Update your listing</a>.
         </p>
       )}
     </section>
 
-    {/* Advertise With Us (under the ranked list + comparison table) */}
-    <SponsorSlot path={`/roundup/${entry.slug}/`} />
+    {/* Vendor pill bar cleanly under the comparison table */}
+    <VendorPillBar
+      prompt="Are you on this list?"
+      subtext="Submit a free rate/fee correction or request to be evaluated."
+      actions={[
+        { label: "Update your listing", href: "/update-listing/", tone: "outline", src: "are_you_on_this_list_guide" },
+        { label: "Get added to this list", href: "/sponsor/?intent=feature", tone: "primary", src: "get_added_to_list_guide" },
+      ]}
+    />
 
     <section class="section verdict-section">
       <h2>Our verdict: which should you choose?</h2>
@@ -218,6 +226,8 @@ const relatedEntries = entry.relatedComparisons
         <Fragment set:html={richBody(s.content)} />
       </section>
     ))}
+
+    <SponsorSlot path={`/roundup/${entry.slug}/`} />
 
     {entry.faqs.length > 0 && (
       <section class="section">

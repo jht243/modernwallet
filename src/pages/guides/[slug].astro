@@ -10,6 +10,7 @@ import { linkify, plain, paragraphs, richBody } from "../../lib/richtext";
 import { personSchema, articleSchema } from "../../lib/jsonld";
 import LeadForm from "../../components/LeadForm.astro";
 import SponsorSlot from "../../components/SponsorSlot.astro";
+import VendorPillBar from "../../components/VendorPillBar.astro";
 import { BUSINESS_GUIDE_SLUGS } from "../../data/business-financing";
 
 export function getStaticPaths() {
@@ -39,9 +40,11 @@ const preserveRobinhoodSourceLinks = guide.slug === "is-robinhood-gold-worth-it"
 const richTextOptions = { preserveSourceUrls: preserveRobinhoodSourceLinks ? (guide.sources ?? []).map((source) => source.url) : [] };
 const renderedSections = guide.sections.map((s) => ({ ...s, html: guide.disclaimerText ? benefitBody(s.body) : richBody(s.body, richTextOptions) }));
 const firstTableIdx = renderedSections.findIndex((s) => s.html.includes("<table"));
-const sponsorAfterIdx = showSponsor
-  ? (firstTableIdx >= 0 ? firstTableIdx : renderedSections.length - 1)
+const lastSecIdx = renderedSections.length - 1;
+const pillAfterIdx = showSponsor
+  ? (firstTableIdx >= 0 && firstTableIdx <= lastSecIdx - 1 ? firstTableIdx : (renderedSections.length >= 3 ? 0 : -1))
   : -1;
+const sponsorAfterIdx = showSponsor ? lastSecIdx : -1;
 
 const jsonLdBreadcrumb = {
   "@context": "https://schema.org",
@@ -108,6 +111,16 @@ const jsonLdArticle = articleSchema({
           <h2 id={guide.disclaimerText ? `benefits-section-${i + 1}` : APPROVED_SECTION_ANCHORS[guide.slug]?.[s.heading]}>{s.heading}</h2>
           <Fragment set:html={s.html} />
         </section>
+        {i === pillAfterIdx && (
+          <VendorPillBar
+            prompt="Are you one of these brands?"
+            subtext="Keep your listing accurate or request to be evaluated."
+            actions={[
+              { label: "Update your listing", href: "/update-listing/", tone: "outline", src: "are_you_on_this_list_guide" },
+              { label: "Get added to this list", href: "/sponsor/?intent=feature", tone: "primary", src: "get_added_to_list_guide" },
+            ]}
+          />
+        )}
         {i === sponsorAfterIdx && <SponsorSlot path={`/guides/${guide.slug}/`} />}
       </>
     ))}

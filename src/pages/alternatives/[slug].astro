@@ -102,7 +102,7 @@ const jsonLdArticle = articleSchema({
           </tbody>
         </table>
       </div>
-      <p class="alt-update" data-alternatives-update-cta>Are you one of these vendors? <a rel="nofollow" href={`/update-listing/?from=${from}`}>Update your listing</a></p>
+      <p class="alt-update" data-alternatives-update-cta>Are you one of these vendors? <a rel="nofollow" href={`/update-listing/?from=${from}&src=alternatives_update_listing`}>Update your listing</a></p>
     </section>
 
     <section class="section" id="choose">
@@ -110,7 +110,7 @@ const jsonLdArticle = articleSchema({
       <Fragment set:html={altBlocks(entry.chooseSection.body, hosts)} />
       <div class="alt-add-cta" data-alternatives-add-cta>
         <p>Want to be added to this alternatives page?</p>
-        <a rel="nofollow" href={`/sponsor/?from=${from}`}>Contact us</a>
+        <a rel="nofollow" href={`/sponsor/?from=${from}&src=alternatives_add_banner`}>Contact us</a>
       </div>
     </section>
 
