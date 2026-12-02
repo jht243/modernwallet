@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-30T16:09:43.913Z",
+  "generated": "2026-12-02T16:09:09.472Z",
   "rows": [
     {
       "vertical": "dataannotation-alternatives",
@@ -409,10 +409,21 @@
       "vertical": "invoice-factoring-companies",
       "label": "invoice factoring companies",
       "roundupSlug": "best-invoice-factoring-companies",
-      "route": "ACCRUE",
-      "qualified": 33,
+      "route": "ENRICH",
+      "qualified": 34,
       "listed": 33,
-      "missing": []
+      "missing": [
+        {
+          "domain": "nexapilot.xyz",
+          "name": "Free browser-only overdue invoice reminder generator (no signup)",
+          "site_url": "https://nexapilot.xyz/tools/payment-reminder-generator",
+          "one_liner": "Show HN: Free browser-only overdue invoice reminder generator (no signup)",
+          "site_kind": "vendor",
+          "has_pricing": true,
+          "serp_rank": null,
+          "primary_email": "support@nexapilot.xyz"
+        }
+      ]
     },
     {
       "vertical": "business-line-of-credit-rates-by-lender",
@@ -530,21 +541,10 @@
       "vertical": "california-independent-insurance-agencies",
       "label": "independent insurance agencies in California",
       "roundupSlug": "best-independent-insurance-agencies-in-california",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 17,
-      "listed": 16,
-      "missing": [
-        {
-          "domain": "sunpacins.com",
-          "name": "Sun Pacific Insurance Brokers",
-          "site_url": "https://sunpacins.com",
-          "one_liner": "assistance to California residents since 1984. As a local, independent agency, affordable coverage. Please contact us today at (949) 582-5220 or service@spib. ...",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 4,
-          "primary_email": "service@spib.com"
-        }
-      ]
+      "listed": 17,
+      "missing": []
     },
     {
       "vertical": "massachusetts-restaurant-hr-services",
