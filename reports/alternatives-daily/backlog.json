@@ -7202,10 +7202,21 @@
           "at": "2026-12-02T16:44:22+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-02T16:48:50+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-02T16:42:54+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-02T16:48:50+00:00",
       "precheck": {
         "checkedAt": "2026-12-02T16:39:31+00:00",
         "checkedUrl": "https://www.etoro.com/trading/fees/",
@@ -7264,7 +7275,11 @@
           "cta_note": "CTAs rendered by template; not checked pre-build"
         },
         "recordedAt": "2026-12-02T16:44:22+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/etoro/",
+      "commit": "83435e12",
+      "seoUpgraded": "2026-12-02",
+      "bodyWords": 1700
     },
     {
       "vendor": "Rocket Lawyer",
