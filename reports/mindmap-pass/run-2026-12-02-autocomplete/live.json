@@ -1,0 +1,53 @@
+{
+  "status": "all-live",
+  "attempts": 13,
+  "verifiedCount": 5,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/fers-retirement-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/fers-retirement-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/fers-retirement-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/monte-carlo-retirement-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/monte-carlo-retirement-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/monte-carlo-retirement-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/retirement-countdown-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/retirement-countdown-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/retirement-countdown-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/wedding-budget-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/wedding-budget-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/wedding-budget-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/retirement/",
+      "finalUrl": "https://www.themodernwallet.com/retirement/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/retirement/"
+    }
+  ]
+}
