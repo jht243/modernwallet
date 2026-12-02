@@ -664,6 +664,48 @@ def _matches_ignoring_related_cards(approved, live, path):
                 return ''
             new_b_sec = li_re.sub(_strip_added_li, mb.group(1)) + mb.group(2)
             b_html = b_html[:mb.start()] + new_b_sec + b_html[mb.end():]
+        rel_reading_re = re.compile(r'(<section[^>]*>\s*<h2[^>]*>\s*Related Reading\s*</h2>.*?)(</section>)', re.S | re.I)
+        ra = rel_reading_re.search(a_html)
+        rb = rel_reading_re.search(b_html)
+        if ra and rb:
+            a_items = li_re.findall(ra.group(1))
+            b_items = li_re.findall(rb.group(1))
+            a_set = set(a_items)
+            b_set = set(b_items)
+            def _is_safe_related_li(item):
+                if re.search(r'\b(?:reader-?survey|affiliate|tested|testing|byline)\b', item, re.I):
+                    return None
+                tags = re.findall(r'<\s*/?\s*([a-z0-9]+)\b', item, re.I)
+                if any(t.lower() not in {'li', 'a', 'p', 'span', 'strong', 'em', 'b', 'i', 'small', 'time', 'br'} for t in tags):
+                    return None
+                links = re.findall(r'href=["\']([^"\']+)["\']', item, re.I)
+                if not links or any(not (l.startswith('/') and not l.startswith('//') and '..' not in l) for l in links):
+                    return None
+                return {'text': clean(re.sub(r'<[^>]+>', ' ', item)), 'links': links}
+            a_stripped = []
+            def _filter_a_li(m_li):
+                item = m_li.group(0)
+                if item in b_set:
+                    return item
+                entry = _is_safe_related_li(item)
+                if entry is None:
+                    return item
+                a_stripped.append(entry)
+                return ''
+            def _filter_b_li(m_li):
+                item = m_li.group(0)
+                if item in a_set:
+                    return item
+                entry = _is_safe_related_li(item)
+                if entry is None:
+                    return item
+                extra_b.append(entry)
+                return ''
+            new_a_rel = li_re.sub(_filter_a_li, ra.group(1)) + ra.group(2)
+            new_b_rel = li_re.sub(_filter_b_li, rb.group(1)) + rb.group(2)
+            if a_stripped or len(extra_b) > 0:
+                a_html = a_html[:ra.start()] + new_a_rel + a_html[ra.end():]
+                b_html = b_html[:rb.start()] + new_b_rel + b_html[rb.end():]
         read_next_re = re.compile(
             r'(<section[^>]*>\s*<div[^>]*>\s*<h2[^>]*>\s*Read next\s*</h2>\s*<div class=["\']cards["\']>\s*)(.*?)(\s*</div>)',
             re.S | re.I,
@@ -708,7 +750,164 @@ def _matches_ignoring_related_cards(approved, live, path):
     return digest(publication_semantic(a_sem)) == digest(publication_semantic(b_sem))
 
 
-def compare(approved, live, review, require_live=True):
+# ---------------------------------------------------------------------------
+# Reviewed shared-template drift (owner fix, 2026-12-02).
+# A shared layout commit from ANOTHER job can land on the default branch after
+# a page's independent approval and before its deployment. The page copy is
+# unchanged but its live fingerprint differs, and a capped page has no audit
+# round left to re-approve it. This narrow path accepts such a difference only
+# when ALL of the following hold, without consuming a content-review round:
+#   * the SAME independent reviewer (never the manifest author) signs a
+#     `template-drift-acceptance-v1` artifact bound to the approved snapshot,
+#     the exact review and each route's approved/live semantic digests;
+#   * every named commit is a real template/style-only commit (allowlisted
+#     paths), is an ancestor of the deployed commit, is not the publication
+#     commit, shares no files with it, and was committed after approval capture;
+#   * mechanically, title, H1, canonical, metadata, links and JSON-LD are
+#     identical, the visible word multiset is identical (copy may only move),
+#     and the live render hides nothing new.
+# Content, data, schema, link or route-logic changes can never pass here.
+# ---------------------------------------------------------------------------
+TEMPLATE_DRIFT_KIND = 'template-drift-acceptance-v1'
+TEMPLATE_DRIFT_PATHS = (
+    re.compile(r'^src/components/.+\.(?:tsx|jsx|ts|js|scss|css)$'),
+    re.compile(r'^src/layouts/.+\.(?:tsx|jsx|ts|js|scss|css)$'),
+    re.compile(r'^src/styles/.+\.(?:scss|css)$'),
+    re.compile(r'^(?!data/|src/data/|src/utils/|src/pages/|src/lib/|public/|content/).+\.(?:scss|css)$'),
+)
+TEMPLATE_DRIFT_IDENTICAL = ('title', 'h1', 'canonical', 'meta', 'links', 'schema')
+_HIDING_CLASS = re.compile(r'^(?:hidden|sr-only|visually-hidden|invisible|d-none)$', re.I)
+_HIDING_STYLE = re.compile(r'display\s*:\s*none|visibility\s*:\s*hidden', re.I)
+
+
+def _git(root, *args):
+    return subprocess.run(['git', '-C', str(root), *args], capture_output=True, text=True, timeout=60)
+
+
+def _git_commit_files(root, sha):
+    out = _git(root, 'diff-tree', '--no-commit-id', '--name-only', '-r', '--root', sha)
+    require(out.returncode == 0, f'Template commit {sha} is not available in this repository')
+    return [line for line in out.stdout.splitlines() if line.strip()]
+
+
+def _git_is_ancestor(root, ancestor, descendant):
+    return _git(root, 'merge-base', '--is-ancestor', ancestor, descendant).returncode == 0
+
+
+def _git_commit_time(root, sha):
+    out = _git(root, 'show', '-s', '--format=%cI', sha)
+    require(out.returncode == 0 and out.stdout.strip(), f'Cannot read commit time for {sha}')
+    return dt.datetime.fromisoformat(out.stdout.strip().replace('Z', '+00:00'))
+
+
+def _hidden_count(structure):
+    n = 0
+    for _tag, attributes in structure or []:
+        attributes = attributes or {}
+        if 'hidden' in attributes or str(attributes.get('aria-hidden', '')).lower() == 'true':
+            n += 1
+        elif any(_HIDING_CLASS.fullmatch(tok) for tok in str(attributes.get('class', '')).split()):
+            n += 1
+        elif _HIDING_STYLE.search(str(attributes.get('style', ''))):
+            n += 1
+    return n
+
+
+def template_drift_invariants(approved_semantic, live_semantic):
+    """Mechanical copy-preservation checks. Returns a list of failures (empty = holds)."""
+    from collections import Counter
+    a = publication_semantic(approved_semantic)
+    b = publication_semantic(live_semantic)
+    failures = [f'{key} changed' for key in TEMPLATE_DRIFT_IDENTICAL if digest(a.get(key)) != digest(b.get(key))]
+    if Counter(str(a.get('text', '')).split()) != Counter(str(b.get('text', '')).split()):
+        failures.append('visible words changed (only reordering is allowed)')
+    if _hidden_count(b.get('structure')) > _hidden_count(a.get('structure')):
+        failures.append('live render hides elements the approved render did not')
+    return failures
+
+
+def _verify_template_commits(root, commits, deployed_commit, approved_captured_at):
+    require(isinstance(commits, list) and commits, 'Template drift needs at least one templateCommits entry')
+    require(re.fullmatch('[0-9a-f]{40}', str(deployed_commit or '')) is not None,
+            'Template drift needs the full deployed publication commit')
+    captured = dt.datetime.fromisoformat(str(approved_captured_at).replace('Z', '+00:00'))
+    publication_files = set(_git_commit_files(root, deployed_commit))
+    for sha in commits:
+        require(re.fullmatch('[0-9a-f]{40}', str(sha)) is not None, f'Template commit must be a full SHA: {sha}')
+        require(sha != deployed_commit, 'The publication commit itself cannot be accepted as template drift')
+        files = _git_commit_files(root, sha)
+        require(files, f'Template commit {sha} changes no files')
+        bad = [f for f in files if not any(p.fullmatch(f) for p in TEMPLATE_DRIFT_PATHS)]
+        require(not bad, f'Template commit {sha} touches non-template files: {bad}')
+        overlap = sorted(publication_files & set(files))
+        require(not overlap, f'Template commit {sha} shares files with the publication commit: {overlap}')
+        require(_git_is_ancestor(root, sha, deployed_commit),
+                f'Template commit {sha} is not contained in deployed commit {deployed_commit}')
+        require(_git_commit_time(root, sha) > captured,
+                f'Template commit {sha} predates the approved capture; the approved render should already include it')
+
+
+def template_drift_skeleton(approved, live, review, template_commits, deployed_commit, root=None):
+    """Mechanical facts for the independent reviewer. Never fills a verdict or evidence."""
+    root = Path(root or Path(__file__).resolve().parents[2]).resolve()
+    review_check(approved, review); valid_snapshot(live)
+    require(approved['manifest'] == live['manifest'], 'Live manifest differs from approved scope')
+    _verify_template_commits(root, template_commits, deployed_commit, approved['capturedAt'])
+    live_rows = {r['path']: r for r in live['routes']}
+    routes = []
+    for row in approved['routes']:
+        live_row = live_rows.get(row['path'])
+        require(live_row is not None, f"Live capture lacks {row['path']}")
+        a_digest = digest(publication_semantic(row['semantic']))
+        b_digest = digest(publication_semantic(live_row['semantic']))
+        if a_digest == b_digest:
+            continue
+        failures = template_drift_invariants(row['semantic'], live_row['semantic'])
+        require(not failures, f"{row['path']} is not a template-only difference: {failures}")
+        routes.append({'path': row['path'], 'approvedSemanticDigest': a_digest, 'liveSemanticDigest': b_digest,
+                       'verdict': '', 'evidence': ''})
+    require(routes, 'No route differs; template drift acceptance is unnecessary')
+    return {'kind': TEMPLATE_DRIFT_KIND, 'reviewer': '', 'approvedSnapshotSha256': approved['snapshotSha256'],
+            'reviewSha256': digest(review), 'templateCommits': list(template_commits),
+            'deployedCommit': deployed_commit, 'routes': routes}
+
+
+def verify_template_drift(approved, live, review, acceptance, paths, deployed_commit, root=None):
+    """Return the paths accepted as reviewed template-only drift, or raise."""
+    root = Path(root or Path(__file__).resolve().parents[2]).resolve()
+    require(acceptance.get('kind') == TEMPLATE_DRIFT_KIND, 'Unknown template drift acceptance kind')
+    reviewer = acceptance.get('reviewer')
+    require(reviewer and reviewer == review.get('reviewer'),
+            'Template drift must be accepted by the same independent reviewer who approved the page')
+    require(reviewer != approved['manifest'].get('author'), 'The page author cannot accept template drift')
+    require(acceptance.get('approvedSnapshotSha256') == approved['snapshotSha256'],
+            'Template drift acceptance is bound to a different approved snapshot')
+    require(acceptance.get('reviewSha256') == digest(review), 'Template drift acceptance is bound to a different review')
+    require(acceptance.get('deployedCommit') in (None, deployed_commit),
+            'Template drift acceptance names a different deployed commit')
+    _verify_template_commits(root, acceptance.get('templateCommits'), deployed_commit, approved['capturedAt'])
+    accepted_rows = {r.get('path'): r for r in acceptance.get('routes') or []}
+    a_rows = {r['path']: r for r in approved['routes']}
+    b_rows = {r['path']: r for r in live['routes']}
+    accepted = []
+    for path in paths:
+        row = accepted_rows.get(path)
+        if row is None or path not in a_rows or path not in b_rows:
+            continue
+        require(row.get('verdict') == 'ACCEPT', f'{path}: template drift verdict must be ACCEPT')
+        require(len(str(row.get('evidence') or '').strip()) >= 40, f'{path}: template drift evidence must be >=40 characters')
+        require(row.get('approvedSemanticDigest') == digest(publication_semantic(a_rows[path]['semantic'])),
+                f'{path}: acceptance does not match the approved render')
+        require(row.get('liveSemanticDigest') == digest(publication_semantic(b_rows[path]['semantic'])),
+                f'{path}: live render differs from the accepted live render')
+        failures = template_drift_invariants(a_rows[path]['semantic'], b_rows[path]['semantic'])
+        require(not failures, f'{path}: not a template-only difference: {failures}')
+        accepted.append(path)
+    return accepted
+
+
+def compare(approved, live, review, require_live=True, template_drift=None, deployed_commit=None, root=None):
+    """Raise unless live matches approval. Returns paths accepted as reviewed template drift."""
     review_check(approved,review); valid_snapshot(live)
     if require_live:
         require(urlsplit(live['baseUrl']).scheme=='https' and live['baseUrl'].rstrip('/')==live['manifest']['canonicalBase'].rstrip('/'),'Live verification requires canonical production origin')
@@ -717,11 +916,17 @@ def compare(approved, live, review, require_live=True):
     mismatched=[p for p in sorted(set(a)|set(b)) if a.get(p)!=b.get(p)]
     if mismatched:
         mismatched=[p for p in mismatched if not _matches_ignoring_related_cards(approved,live,p)]
+    accepted=[]
+    if mismatched and template_drift:
+        accepted=verify_template_drift(approved,live,review,template_drift,mismatched,deployed_commit,root)
+        mismatched=[p for p in mismatched if p not in accepted]
     require(not mismatched,'Rendered content differs: '+str(mismatched))
+    return accepted
 
-def record(s, approved, review, commit, host, ledger):
-    compare(approved,s,review)
+def record(s, approved, review, commit, host, ledger, template_drift=None):
     require(re.fullmatch('[0-9a-f]{40}',commit) is not None and host.get('commit')==commit and host.get('status')=='live' and host.get('evidenceUrl') and host.get('verifiedAt'),'Verified host deployment evidence required')
+    drift_paths=compare(approved,s,review,template_drift=template_drift,deployed_commit=commit)
+    drift_record={'acceptanceSha256':digest(template_drift),'templateCommits':template_drift.get('templateCommits'),'reviewer':template_drift.get('reviewer')} if drift_paths else None
     if (review.get('jobId','').startswith('competitor-') and
             urlsplit(s['manifest']['canonicalBase']).hostname in ('layer3labs.io','www.layer3labs.io')):
         from importlib.util import module_from_spec,spec_from_file_location
@@ -746,6 +951,7 @@ def record(s, approved, review, commit, host, ledger):
         if not isinstance(baseline,dict) or not baseline.get('status'):
             baseline={'status':'unavailable','reason':'No verified pre-change GSC extract in the run evidence; retry historical date-filtered extraction during the existing measurement routine.','priorSpecification':baseline}
         entry={'path':route['path'],'contributionId':contribution,'growthFile':route['growthFile'],'evidenceFile':route.get('evidenceFile'),'commit':commit,'status':'live-verified','firstVerifiedLiveAt':first,'verifiedAt':s['capturedAt'],'snapshotSha256':s['snapshotSha256'],'deployment':host,'baseline':baseline,'windows':{'days1to28':{'start':str(day),'end':str(day+dt.timedelta(days=27))},'days29to56':{'start':str(day+dt.timedelta(days=28)),'end':str(day+dt.timedelta(days=55))}}}
+        if drift_record and route['path'] in drift_paths: entry['templateDrift']=drift_record
         growth.update(entry); save(growth_path,growth)
         if not any(p.get('path')==entry['path'] and p.get('contributionId')==contribution and p.get('snapshotSha256')==entry['snapshotSha256'] for p in prior): output.append(entry)
     path.parent.mkdir(parents=True,exist_ok=True)
@@ -1174,11 +1380,15 @@ def _cdn_retry_delays():
     return out[:5]
 
 
-def record_pairs(handoff_path, base_url, out_dir, commit, deployment_evidence_path, ledger_path, root=None):
+def record_pairs(handoff_path, base_url, out_dir, commit, deployment_evidence_path, ledger_path, root=None, template_drift_paths=()):
     """Capture live, compare, and record deployment across single-pair OR multi-pair (reviewPairs) handoffs in 1 command."""
     root = Path(root or Path(__file__).resolve().parents[2]).resolve()
     h = read(handoff_path)
     host = read(deployment_evidence_path)
+    drift_by_snapshot = {}
+    for drift_path in template_drift_paths or ():
+        drift = read(drift_path)
+        drift_by_snapshot[drift.get('approvedSnapshotSha256')] = drift
     out_base = Path(out_dir)
     out_base.mkdir(parents=True, exist_ok=True)
     raw_pairs = h.get('reviewPairs') or [{'snapshot': h['snapshot'], 'review': h['review']}]
@@ -1198,6 +1408,7 @@ def record_pairs(handoff_path, base_url, out_dir, commit, deployment_evidence_pa
         r_path = (root / r_ref['path']).resolve() if isinstance(r_ref, dict) else Path(r_ref).resolve()
         approved = read(s_path)
         rev = read(r_path)
+        drift = drift_by_snapshot.get(approved.get('snapshotSha256'))
         live_out = out_base / f'live-snapshot-pair-{idx}.json'
         if live_out.exists() or live_out.with_suffix('').exists():
             live_out = out_base / f'live-snapshot-pair-{idx}-{int(dt.datetime.now().timestamp())}.json'
@@ -1206,7 +1417,7 @@ def record_pairs(handoff_path, base_url, out_dir, commit, deployment_evidence_pa
         n = None
         pair_err = None
         try:
-            n = record(live_snap, approved, rev, commit, host, ledger_path)
+            n = record(live_snap, approved, rev, commit, host, ledger_path, *([drift] if drift else []))
         except ValueError as err:
             if not (can_cdn_retry and str(err).startswith('Rendered content differs:')):
                 pair_err = err
@@ -1220,7 +1431,7 @@ def record_pairs(handoff_path, base_url, out_dir, commit, deployment_evidence_pa
                     live_snap = capture(approved['manifest'], target_base, str(retry_out), approved.get('domDir'), cache_bust=True)
                     valid_snapshot(live_snap)
                     try:
-                        n = record(live_snap, approved, rev, commit, host, ledger_path)
+                        n = record(live_snap, approved, rev, commit, host, ledger_path, *([drift] if drift else []))
                         live_out = retry_out
                         break
                     except ValueError as retry_err:
@@ -1251,22 +1462,26 @@ def record_pairs(handoff_path, base_url, out_dir, commit, deployment_evidence_pa
 def main(argv=None):
     parser=argparse.ArgumentParser(); sub=parser.add_subparsers(dest='command',required=True)
     p=sub.add_parser('init-manifest'); p.add_argument('--approval-manifest',required=True); p.add_argument('--author',required=True); p.add_argument('--out',required=True); p.add_argument('--route',action='append',default=[]); p.add_argument('--claim-category',action='append',default=[]); p.add_argument('--canonical-base'); p.add_argument('--volatile-ads'); p.add_argument('--volatile-region',action='append',default=[],help='Opt every route into a known first-party rolling-feed region, e.g. latest-briefings'); p.add_argument('--only-rework-from',help='Prior review JSON path to emit ONLY rework-eligible FAIL routes')
-    p=sub.add_parser('capture'); p.add_argument('--manifest',required=True); p.add_argument('--base-url',required=True); p.add_argument('--out',required=True); p.add_argument('--dom-dir',help='Existing hydrated DOM input by route; not an output directory. Omit for complete server-rendered HTTP HTML.')
+    p=sub.add_parser('capture'); p.add_argument('--manifest',required=True); p.add_argument('--base-url',required=True); p.add_argument('--out',required=True); p.add_argument('--dom-dir',help='Existing hydrated DOM input by route; not an output directory. Omit for complete server-rendered HTTP HTML.'); p.add_argument('--cache-bust',action='store_true',help='Append cache-busting query token on non-local HTTPS fetches')
     p=sub.add_parser('capture-local'); p.add_argument('--manifest',required=True); p.add_argument('--run-id',required=True); p.add_argument('--out',required=True); p.add_argument('--dom-dir'); p.add_argument('--build',action='store_true'); p.add_argument('--auto-manifest',help='Optional approval-manifest.json to auto-generate --manifest'); p.add_argument('--author',help='Writer actor identity when using --auto-manifest'); p.add_argument('--route',action='append',default=[]); p.add_argument('--claim-category',action='append',default=[]); p.add_argument('--only-rework-from',help='Prior review JSON path to capture ONLY rework-eligible FAIL routes'); p.add_argument('--skip-scope-check',action='store_true')
     p=sub.add_parser('inspect-pack'); p.add_argument('--snapshot',required=True); p.add_argument('--route',action='append',default=[]); p.add_argument('--out')
     p=sub.add_parser('check'); p.add_argument('--snapshot',required=True); p.add_argument('--review',required=True); p.add_argument('--recapture',action='store_true'); p.add_argument('--base-url')
-    p=sub.add_parser('compare'); p.add_argument('--approved',required=True); p.add_argument('--live',required=True); p.add_argument('--review',required=True)
+    p=sub.add_parser('compare'); p.add_argument('--approved',required=True); p.add_argument('--live',required=True); p.add_argument('--review',required=True); p.add_argument('--template-drift',help='Independent reviewer template-drift-acceptance-v1 JSON'); p.add_argument('--commit',help='Deployed publication commit (required with --template-drift)')
+    p=sub.add_parser('template-drift-prepare',help='Emit mechanical facts for a reviewer-signed shared-template drift acceptance; never fills a verdict')
+    for name in ['approved','live','review','commit','out']: p.add_argument('--'+name,required=True)
+    p.add_argument('--template-commit',action='append',required=True)
     p=sub.add_parser('record-deployment')
     for name in ['snapshot','approved','review','commit','deployment-evidence','ledger']: p.add_argument('--'+name,required=True)
+    p.add_argument('--template-drift')
     p=sub.add_parser('record-pairs')
     for name in ['handoff','out-dir','commit','deployment-evidence','ledger']: p.add_argument('--'+name,required=True)
-    p.add_argument('--base-url')
+    p.add_argument('--base-url'); p.add_argument('--template-drift',action='append',default=[])
     a=parser.parse_args(argv)
     if a.command=='init-manifest':
         m=init_manifest(a.approval_manifest,a.author,a.out,explicit_routes=a.route,claim_categories=a.claim_category or ['ordinary'],canonical_base=a.canonical_base,volatile_ads=a.volatile_ads,volatile_regions=a.volatile_region,only_rework_from=a.only_rework_from)
         print(json.dumps({'status':'manifest-initialized','out':a.out,'routes':[r['path'] for r in m['routes']],'canonicalBase':m['canonicalBase']}))
     elif a.command=='capture':
-        s=capture(read(a.manifest),a.base_url,a.out,a.dom_dir); valid_snapshot(s); print(f"Captured {len(s['routes'])} complete routes")
+        s=capture(read(a.manifest),a.base_url,a.out,a.dom_dir,cache_bust=a.cache_bust); valid_snapshot(s); print(f"Captured {len(s['routes'])} complete routes")
     elif a.command=='capture-local':
         s=capture_local(a.manifest,a.run_id,a.out,a.dom_dir,a.build,auto_manifest=a.auto_manifest,author=a.author,explicit_routes=a.route,claim_categories=a.claim_category or ['ordinary'],only_rework_from=a.only_rework_from,skip_scope_check=a.skip_scope_check)
         print(json.dumps({'status':'captured','routes':len(s['routes']),'snapshot':a.out,'snapshotSha256':s['snapshotSha256']}))
@@ -1308,10 +1523,17 @@ def main(argv=None):
                 kwargs['recapture_path']=Path(recap_out)
             archive.save_checked_pair(Path(__file__).resolve().parents[2],Path(a.snapshot),Path(a.review),**kwargs)
         print('Rendered review evidence verified')
-    elif a.command=='compare': compare(read(a.approved),read(a.live),read(a.review)); print('Live render matches approved render')
+    elif a.command=='compare':
+        require(not a.template_drift or a.commit,'--template-drift requires --commit')
+        accepted=compare(read(a.approved),read(a.live),read(a.review),template_drift=read(a.template_drift) if a.template_drift else None,deployed_commit=a.commit)
+        print('Live render matches approved render'+(' (reviewed template drift accepted: '+str(accepted)+')' if accepted else ''))
+    elif a.command=='template-drift-prepare':
+        out=Path(a.out); require(not out.exists(),'Refusing to overwrite '+a.out)
+        skeleton=template_drift_skeleton(read(a.approved),read(a.live),read(a.review),a.template_commit,a.commit)
+        save(out,skeleton); print(json.dumps({'status':'skeleton-written','out':a.out,'routes':[r['path'] for r in skeleton['routes']],'next':'The independent reviewer sets reviewer, each verdict=ACCEPT and >=40-char evidence after inspecting the live difference.'}))
     elif a.command=='record-pairs':
-        print(json.dumps(record_pairs(a.handoff,a.base_url,a.out_dir,a.commit,a.deployment_evidence,a.ledger),indent=2))
-    else: print('Deployment records:',record(read(a.snapshot),read(a.approved),read(a.review),a.commit,read(a.deployment_evidence),a.ledger))
+        print(json.dumps(record_pairs(a.handoff,a.base_url,a.out_dir,a.commit,a.deployment_evidence,a.ledger,template_drift_paths=a.template_drift),indent=2))
+    else: print('Deployment records:',record(read(a.snapshot),read(a.approved),read(a.review),a.commit,read(a.deployment_evidence),a.ledger,read(a.template_drift) if a.template_drift else None))
 if __name__=='__main__':
     try: main()
     except (ValueError,KeyError,OSError) as e: print('BLOCKED:',e,file=sys.stderr); sys.exit(1)

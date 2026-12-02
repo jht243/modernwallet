@@ -235,6 +235,24 @@ def _reserve_or_repair_route(root, crp, snapshot, snapshot_path, page, job, revi
     return crp.reserve(root, snapshot_path, page['path'], job, reviewer, target_adm, prior_reports)
 
 
+def _resolve_local_layer(root: Path, crp, snapshot: dict):
+    """Return the local workflow policy module for Layer3 or any explicitly activated pilot site."""
+    layer = crp.local_module(root, snapshot) if hasattr(crp, 'local_module') else None
+    if layer is not None:
+        return layer
+    local_cfg = root / '.claude/workflow-policy.local.json'
+    local_mod = root / '.claude/tools/workflow-local.py'
+    if not (local_cfg.is_file() and local_mod.is_file()):
+        return None
+    try:
+        cfg_doc = crp.read(local_cfg)
+    except Exception:
+        return None
+    if cfg_doc.get('site') == 'layer3labs':
+        return None
+    return _load('repo_local_policy', local_mod)
+
+
 def _route_already_high(root: Path, crp, cfg: dict, text: str, spec: dict) -> bool:
     cats = spec.get('claimCategories') or []
     if isinstance(cats, list) and (set(cats) & set(getattr(crp, 'CONSEQUENTIAL', ()))):
@@ -288,11 +306,7 @@ def _reserve_batch_in_root(root, snapshot_path, job, reviewer, out_dir, skeleton
     crp.require(bool(selected_pages), 'No matching routes in snapshot for reserve-batch')
     out_dir.mkdir(parents=True, exist_ok=True)
 
-    layer = None
-    if hasattr(crp, 'local_module'):
-        layer = crp.local_module(root, snapshot)
-    elif (root / '.claude/workflow-policy.local.json').is_file() and (root / '.claude/tools/workflow-local.py').is_file():
-        layer = _load('repo_local', root / '.claude/tools/workflow-local.py')
+    layer = _resolve_local_layer(root, crp, snapshot)
     has_local = layer is not None or (root / '.claude/workflow-policy.local.json').is_file()
 
     accepts_preflight = 'preflight' in inspect.signature(crp.reserve).parameters
@@ -553,7 +567,7 @@ def prepare_skeleton(root, snapshot_path, skeleton_path, routes=()):
             if wanted is None or (p['path'].rstrip('/') or '/') in wanted
         ]
         crp.require(bool(selected_pages), 'No matching routes in snapshot for prepare-skeleton')
-        layer = crp.local_module(root, snapshot) if hasattr(crp, 'local_module') else None
+        layer = _resolve_local_layer(root, crp, snapshot)
         has_local = layer is not None or (root / '.claude/workflow-policy.local.json').is_file()
         checks_keys = sorted(renderer.CHECKS)
         skeleton_routes = []
@@ -650,7 +664,7 @@ def _finalize_review_in_root(root, snapshot_path, review_path, target_path, job=
     renderer.valid_snapshot(snapshot)
     report = copy.deepcopy(crp.read(review_path))
 
-    layer = crp.local_module(root, snapshot) if hasattr(crp, 'local_module') else None
+    layer = _resolve_local_layer(root, crp, snapshot)
     has_local = layer is not None or (root / '.claude/workflow-policy.local.json').is_file()
 
     routes = report.get('routes')
@@ -938,6 +952,14 @@ def _finalize_review_in_root(root, snapshot_path, review_path, target_path, job=
     if layer is not None and any(r.get('verdict') == 'PASS' for r in routes):
         if not report.get('workflowPolicySha256'):
             report['workflowPolicySha256'] = layer.policy_hash(root)
+        if not report.get('instructionApplications') and (writer_preflight is not None or preflight is not None):
+            apps = []
+            if writer_preflight is not None:
+                apps.append(crp.reference(root, writer_preflight / 'manifest.json'))
+            if preflight is not None:
+                apps.append(crp.reference(root, preflight / 'manifest.json'))
+            if apps:
+                report['instructionApplications'] = apps
         try:
             crp.verify_current_applications(root, snapshot, report.get('reviewer'), report, layer)
         except ValueError as exc:

@@ -318,6 +318,25 @@ class AuditBatchPendingResumeTests(unittest.TestCase):
         mod.prepare_skeleton(fx.root, snap_std_file, sk_std_file)
         self.assertGreater(len(json.loads(sk_std_file.read_text())['routes'][0]['riskAssessment']['incidentalMentions']), 0)
 
+    def test_resolve_local_layer_loads_non_layer3_pilot_policy(self):
+        mod = load_audit_batch()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            (root / '.claude/tools').mkdir(parents=True, exist_ok=True)
+            (root / '.claude/workflow-policy.local.json').write_text(json.dumps({
+                'version': 1, 'site': 'medicalfrontier', 'canonicalBase': 'https://www.medicalfrontier.org',
+            }))
+            (root / '.claude/tools/workflow-local.py').write_text(
+                "def policy_hash(root):\n    return 'pilot-policy-sha'\n"
+            )
+            crp = types.SimpleNamespace(
+                local_module=lambda r, s: None,
+                read=lambda p: json.loads(Path(p).read_text()),
+            )
+            layer = mod._resolve_local_layer(root, crp, {'manifest': {'canonicalBase': 'https://www.medicalfrontier.org'}})
+            self.assertIsNotNone(layer)
+            self.assertEqual(layer.policy_hash(root), 'pilot-policy-sha')
+
 
 if __name__ == '__main__':
     unittest.main()

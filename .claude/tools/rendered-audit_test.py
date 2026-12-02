@@ -190,6 +190,75 @@ class Tests(_UnconfiguredRootTestCase):
    self.assertEqual(rows[:3],[legacy,old_same_path,previous]); self.assertEqual(len(rows),4)
    self.assertEqual(rows[-1]['firstVerifiedLiveAt'],previous['firstVerifiedLiveAt']); self.assertEqual(rows[-1]['windows']['days1to28'],{'start':'2026-10-27','end':'2026-11-23'})
    saved=ledger.read_bytes(); self.assertEqual(a.record(s,s,self.review(s),'a'*40,host,ledger),0); self.assertEqual(ledger.read_bytes(),saved)
+TPL_SHA='a'*40
+PUB_SHA='b'*40
+BYLINE='<p class="byline">By Research Desk</p>'
+BASE_HTML=HTML.replace('<h1>Model guide</h1>','<h1>Model guide</h1>'+BYLINE+'<p class="sub">Subtitle line</p>')
+MOVED_HTML=HTML.replace('<h1>Model guide</h1>','<h1>Model guide</h1><p class="sub">Subtitle line</p>'+BYLINE)
+class TemplateDrift(_UnconfiguredRootTestCase):
+ """Reviewed shared-template drift: copy may only move; content changes never pass."""
+ def setUp(self):
+  super().setUp()
+  self.files={TPL_SHA:['src/components/seo/SeoHero/index.tsx','src/components/seo/SeoHero/SeoHero.module.scss'],PUB_SHA:['data/comparisons-new.ts']}
+  for name,fn in [('_git_commit_files',lambda root,sha:self.files[sha]),('_git_is_ancestor',lambda root,x,y:True),
+                  ('_git_commit_time',lambda root,sha:a.dt.datetime(2026,10,28,tzinfo=a.dt.timezone.utc))]:
+   pt=patch.object(a,name,side_effect=fn);pt.start();self.addCleanup(pt.stop)
+ snapshot=Tests.snapshot
+ review=Tests.review
+ def prepared(self,live_html=MOVED_HTML,reviewer='independent'):
+  approved=self.snapshot(BASE_HTML);live=self.snapshot(live_html);rev=self.review(approved)
+  acc=a.template_drift_skeleton(approved,live,rev,[TPL_SHA],PUB_SHA)
+  acc['reviewer']=reviewer
+  for row in acc['routes']:row.update(verdict='ACCEPT',evidence='Byline moved below subtitle by shared SeoHero commit; copy, links, schema identical.')
+  return approved,live,rev,acc
+ def test_reviewed_byline_move_is_accepted(self):
+  approved,live,rev,acc=self.prepared()
+  with self.assertRaisesRegex(ValueError,'Rendered content differs'):a.compare(approved,live,rev)
+  self.assertEqual(a.compare(approved,live,rev,template_drift=acc,deployed_commit=PUB_SHA),['/guide'])
+ def test_changed_copy_is_never_template_drift(self):
+  approved=self.snapshot(BASE_HTML);live=self.snapshot(MOVED_HTML.replace('Subtitle line','Different claim'))
+  with self.assertRaisesRegex(ValueError,'not a template-only difference'):a.template_drift_skeleton(approved,live,self.review(approved),[TPL_SHA],PUB_SHA)
+  _,_,rev,acc=self.prepared()
+  with self.assertRaisesRegex(ValueError,'live render differs from the accepted'):a.compare(approved,live,rev,template_drift=acc,deployed_commit=PUB_SHA)
+ def test_changed_link_or_schema_is_rejected(self):
+  approved=self.snapshot(BASE_HTML)
+  for live_html in [MOVED_HTML.replace('https://example.com/other','https://example.com/elsewhere'),MOVED_HTML.replace('"@type":"Article"','"@type":"NewsArticle"')]:
+   live=self.snapshot(live_html)
+   with self.assertRaisesRegex(ValueError,'not a template-only difference'):a.template_drift_skeleton(approved,live,self.review(approved),[TPL_SHA],PUB_SHA)
+ def test_newly_hidden_content_is_rejected(self):
+  approved=self.snapshot(BASE_HTML);live=self.snapshot(MOVED_HTML.replace('<p class="sub">','<p class="sub hidden">'))
+  with self.assertRaisesRegex(ValueError,'hides elements'):a.template_drift_skeleton(approved,live,self.review(approved),[TPL_SHA],PUB_SHA)
+ def test_author_or_other_reviewer_cannot_accept(self):
+  for who in ['writer','someone-else','']:
+   approved,live,rev,acc=self.prepared(reviewer=who)
+   with self.assertRaisesRegex(ValueError,'same independent reviewer|author'):a.compare(approved,live,rev,template_drift=acc,deployed_commit=PUB_SHA)
+ def test_missing_verdict_or_evidence_is_rejected(self):
+  approved,live,rev,acc=self.prepared();acc['routes'][0]['verdict']=''
+  with self.assertRaisesRegex(ValueError,'ACCEPT'):a.compare(approved,live,rev,template_drift=acc,deployed_commit=PUB_SHA)
+  approved,live,rev,acc=self.prepared();acc['routes'][0]['evidence']='ok'
+  with self.assertRaisesRegex(ValueError,'40'):a.compare(approved,live,rev,template_drift=acc,deployed_commit=PUB_SHA)
+ def test_publication_commit_or_content_files_cannot_be_template(self):
+  approved,live,rev,acc=self.prepared()
+  with self.assertRaisesRegex(ValueError,'publication commit itself'):a.template_drift_skeleton(approved,live,rev,[PUB_SHA],PUB_SHA)
+  for files in [['data/guides-new.ts'],['src/utils/affiliate.ts'],['src/pages/guides/[slug].tsx'],['src/components/x.tsx','data/comparisons-new.ts']]:
+   self.files[TPL_SHA]=files
+   with self.assertRaisesRegex(ValueError,'non-template files|shares files'):a.compare(approved,live,rev,template_drift=acc,deployed_commit=PUB_SHA)
+ def test_commit_must_be_deployed_and_after_approval(self):
+  approved,live,rev,acc=self.prepared()
+  with patch.object(a,'_git_is_ancestor',return_value=False):
+   with self.assertRaisesRegex(ValueError,'not contained'):a.compare(approved,live,rev,template_drift=acc,deployed_commit=PUB_SHA)
+  with patch.object(a,'_git_commit_time',return_value=a.dt.datetime(2026,10,1,tzinfo=a.dt.timezone.utc)):
+   with self.assertRaisesRegex(ValueError,'predates'):a.compare(approved,live,rev,template_drift=acc,deployed_commit=PUB_SHA)
+ def test_acceptance_bound_to_snapshot_and_review(self):
+  approved,live,rev,acc=self.prepared()
+  bad=copy.deepcopy(acc);bad['approvedSnapshotSha256']='0'*64
+  with self.assertRaisesRegex(ValueError,'different approved snapshot'):a.compare(approved,live,rev,template_drift=bad,deployed_commit=PUB_SHA)
+  bad=copy.deepcopy(acc);bad['reviewSha256']='0'*64
+  with self.assertRaisesRegex(ValueError,'different review'):a.compare(approved,live,rev,template_drift=bad,deployed_commit=PUB_SHA)
+ def test_skeleton_never_fills_verdict(self):
+  approved=self.snapshot(BASE_HTML);live=self.snapshot(MOVED_HTML)
+  sk=a.template_drift_skeleton(approved,live,self.review(approved),[TPL_SHA],PUB_SHA)
+  self.assertEqual((sk['reviewer'],sk['routes'][0]['verdict'],sk['routes'][0]['evidence']),('','',''))
 class Ads(_UnconfiguredRootTestCase):
  def setUp(self):
   super().setUp()
@@ -660,6 +729,53 @@ class RelatedCardsLiveCompareTests(_UnconfiguredRootTestCase):
   self.assertEqual(norm_base['schema'][0]['datePublished'], norm_live['schema'][0]['datePublished'])
   self.assertEqual(norm_base['schema'][0]['@graph'][0]['dateModified'], norm_live['schema'][0]['@graph'][0]['dateModified'])
   self.assertNotEqual(norm_base['schema'][0]['dateModified'], norm_live['schema'][0]['dateModified'])
+
+ def test_capture_cli_accepts_cache_bust_flag(self):
+  import json, tempfile
+  from pathlib import Path
+  from unittest.mock import patch
+  with tempfile.TemporaryDirectory() as td:
+   root = Path(td)
+   m_path = root / 'manifest.json'
+   m_path.write_text(json.dumps({
+    'workflowKind': 'mindmap-pass',
+    'author': 'writer-1',
+    'canonicalBase': 'https://example.com',
+    'routes': [{'path': '/guide', 'claimCategories': ['ordinary']}],
+   }))
+   out_path = root / 'live.json'
+   called = []
+   def fake_capture(manifest, base, out, dom_dir=None, comparison_only=False, cache_bust=False):
+    called.append((base, cache_bust))
+    return {'manifest': manifest, 'baseUrl': base, 'routes': [{'path': '/guide'}]}
+   with patch.object(a, 'capture', side_effect=fake_capture), patch.object(a, 'valid_snapshot'):
+    a.main(['capture', '--manifest', str(m_path), '--base-url', 'https://example.com', '--out', str(out_path), '--cache-bust'])
+   self.assertEqual(called, [('https://example.com', True)])
+
+ def test_related_reading_inline_styled_card_swap_passes_compare(self):
+  import tempfile
+  card_a = '<li style="padding:8px;"><a href="/labs/lipid-panel">Lipid Panel</a><p>Normal adult values.</p></li>'
+  card_b = '<li style="padding:8px;"><a href="/labs/calcium-score">Calcium Score</a><p>Coronary scan guide.</p></li>'
+  card_c = '<li style="padding:8px;"><a href="/labs/ccta-scan">CCTA Scan</a><p>Coronary CT angiography.</p></li>'
+  wrap = '<section style="margin:40px 0;"><h2>Related Reading</h2><p><a href="/lab-testing">Back</a></p><ul>{cards}</ul></section>'
+  with tempfile.TemporaryDirectory() as td:
+   approved = self._build_snap(td, 'rel_app', HTML.replace('</main>', '</main>' + wrap.format(cards=card_a + card_b)))
+   live = self._build_snap(td, 'rel_live', HTML.replace('</main>', '</main>' + wrap.format(cards=card_a + card_c)))
+   review = {
+    'reviewer': 'independent-auditor',
+    'snapshotSha256': approved['snapshotSha256'],
+    'routes': [{
+     'path': '/guide',
+     'fingerprint': approved['routes'][0]['fingerprint'],
+     'verdict': 'PASS',
+     'checks': {k: {'status': 'PASS', 'evidence': 'Verified full-page audit evidence.'} for k in a.CHECKS},
+    }],
+   }
+   a.compare(approved, live, review)
+   ext_card = '<li style="padding:8px;"><a href="https://partner.example/ccta">CCTA Scan</a><p>Sponsor pitch.</p></li>'
+   live_ext = self._build_snap(td, 'rel_ext', HTML.replace('</main>', '</main>' + wrap.format(cards=card_a + ext_card)))
+   with self.assertRaisesRegex(ValueError, 'Rendered content differs'):
+    a.compare(approved, live_ext, review)
 
 
 if __name__=='__main__': unittest.main()
