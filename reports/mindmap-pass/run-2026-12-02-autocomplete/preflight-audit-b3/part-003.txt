@@ -1,0 +1,23 @@
+,
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-types-of-retirement.txt"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/34f4b70028a88ec68ef827211cccc261350ca6a574b7845df9421b93e86cbbe4/preview-snapshot-b3.json",
+    "sha256": "34f4b70028a88ec68ef827211cccc261350ca6a574b7845df9421b93e86cbbe4",
+    "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit/preview-snapshot-b3.json"
+  },
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit-handoff-b3.json",
+    "sha256": "ab00edfe552705e97382f73cda7add40e16d70423486073b4557bd120209cc3f"
+  }
+}
+

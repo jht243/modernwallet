@@ -1,0 +1,705 @@
+coverage_lookup: 31 candidate(s) vs 923 repo pages / 944 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1410 past-chart lines
+
+### /retirement/monte-carlo-retirement-calculator  — row - · create new content
+keyword: retirement calculator monte carlo
+reader question (new page intent): how likely is my retirement money to last across market scenarios
+lookup terms: monte carlo retirement   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-28-autocomplete.md [exclusions] - FIRE variants (`fire calculator with social security` 50, `fire calculator monte carlo` 50, `can i fire calculator` est.): DROP, /retirement/fire-calculator/ exists, volume is negligible. Completions about fire hoses, 
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/are-retirement-calculators-accurate  — row - · create new content
+keyword: why retirement calculators are wrong; do retirement calculators account for inflation taxes social security
+reader question (new page intent): are retirement calculators accurate
+lookup terms: retirement calculator accurate wrong account inflation taxe social security   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-30-musk-child-share.md [table] | Dell page (updated 2026-11-29) ends with: Musk's Oct 19 pledge 'has no claim process either'. Accurate for Oct 19, now incomplete: SpaceX's Nov 25 release ties the gift to currently active Trump Accounts, and claiming 
+- 2026-11-30-musk-child-share.md [table] | Custodial page (2026-10-19) says Musk 'did not set up a claim website, application form, or delivery rules' and frames the pledge as $10.5-11B at the Oct 16 close. Accurate for Oct 19, now incomplete after the Nov 25 r
+- 2026-11-30-musk-child-share.md [exclusions] - Metadata rewrite of /guides/elon-musk-spacex-share-for-kids deferred: last rewritten 2026-11-26 (ea4950ac), under the 7-day cooldown; current meta ('one share to every active Trump Account') is not factually wrong. Rev
+- 2026-11-30-musk-child-share.md [exclusions] - 'trump account taxes' (260/mo KD50) dropped: covered by /guides/trump-accounts and /guides/trump-account-rules; SERP held by irs.gov, schwab, fidelity, turbotax.
+- 2026-11-30-xtrends.md [table] | Fresh news trend with consequential deadline; site has Medicare pages but nothing on immigration status (coverage_lookup: no possible home). Demand inferred - fresh trend, no tool volume (autocomplete est. only). | Cre
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+Commits naming the topic: none
+Same run overlap: none
+
+### /retirement/retirement-countdown-calculator  — row - · create new content
+keyword: retirement calculator countdown days left
+reader question (new page intent): how many days until I retire
+lookup terms: retirement countdown day left   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-26-moving.md [table] | 1 | **Lens 1 (direct intent — the brief).** `moving checklist` **12,100/mo, KD 32** (dataforseo; close variants merged — "checklist for moving", "moving to do checklist", "moving list checklist" KD 16). Folded secondar
+- 2026-10-27-podcast.md [table] | 2 | Direct intent (podcast: Ready For Retirement "What Should You Do With Your 401k When You Retire?"). Cluster: what to do with your 401k when you retire 260/mo KD 7 (DataForSEO measured); ac: what can you do with you
+- 2026-11-04-podcast.md [table] | Lens 1 direct intent (podcast: How to Money 'capital gains harvesting', Ready For Retirement brokerage episode). 'tax loss harvesting' 12,100/mo KD 53 CPC $3.93 (SEMRUSH us 2026-11-04, measured); 'tax loss harvesting r
+- 2026-11-04-tool-usage.md [table] | 6 | self-employment-tax (40 people, 42 uses, 117 views; data_days 27). Walkthrough: $420 profit shows $59 SE tax though net earnings $387.87 < $400 owe none (Schedule SE line 4c); QBI phase-in warning tests gross incom
+- 2026-11-04-tool-usage.md [table] | 8 | stock-capital-gains-tax-calculator (19 people, 20 uses, 36 views (all 19 in the last 7 days); data_days 27). Walkthrough: '0% room left' is the room before the sale (MFJ $80,000 TI + $30,000 gain shows $18,900 thou
+- 2026-11-10-competitor-18b9b55e45cc.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet when and how to switch advisors). Head 'switch financial advisors': autocomplete estimate 75-750/mo, NOT measured. lookup: /guides/financial-advisor-conflicts-of-int
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/is-the-4-percent-rule-still-relevant  — row - · create new content
+keyword: is the 4 percent rule still relevant
+reader question (new page intent): is the 4 percent rule still safe
+lookup terms: v4 percent rule still relevant   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-04-podcast.md [table] | Lens 1 direct intent (podcast: Rental Income Podcast, Catching Up to FI). 'brrrr method' 6,600/mo KD 41 CPC $0.97 (SEMRUSH us 2026-11-04, measured); 'brrrr strategy' 1,900; 'what is the brrrr method' 720; 'brrrr loans'
+- 2026-11-10-search-gap.md [table] | Lens 1 direct intent (visitor searches on /, 2026-11-09 19:20 UTC: 'differences between simple ira and' then 'differences between simple ira and 401k', same session). Autocomplete (9/9 question completions, not measure
+- 2026-11-12-xtrends.md [table] | Lens 1 direct intent + news-driven (DOL promoted the final rule on X Nov 10 during open enrollment; Federal Register 2026-22306 published 2026-11-02). 'pbm fee disclosure' 500-5000/mo, 'dol pbm rule' 500-5000/mo, 'pbm 
+- 2026-11-25-xtrends.md [table] | lookup: no match. Site has only /compare/aca-vs-medicaid/ and /compare/medicare-vs-medicaid/ (different intent). Demand inferred - fresh news trend, no tool volume. | Create /guides/medicaid-work-requirements-2027-hold
+- 2026-11-30-musk-child-share.md [table] | Section 'Will SpaceX Shares Show Up in Trump Accounts?' says Musk 'did not mention Trump Accounts' and gave no distribution vehicle (3b2cf786, 2026-10-19). That is accurate for the Oct 19 post but now incomplete: Space
+- 2026-12-01-xtrends.md [table] | Reader gap, news-driven plus evergreen: Apple Cash had an Apple-listed issue Nov 30 4:00-7:12 p.m. PST (resolved) and readers search 'apple cash not working', 'apple cash pending', 'cancel apple cash payment' (autocomp
+Commits naming the topic: none
+Same run overlap: row - /guides/4-percent-rule-calculator (0.6)
+
+### /retirement/stop-contributing-retirement-calculator  — row - · create new content
+keyword: retirement calculator if i stop contributing; no more contributions
+reader question (new page intent): what happens if I stop contributing to retirement
+lookup terms: stop contributing retirement if no more contribution   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-30-musk-child-share.md [table] | Scam page says Musk 'published no claim form' and frames a stock gift as hypothetical ('If a stock gift ever reaches Trump Accounts'). After Nov 25 the gift is announced, so readers now get real-looking messages about 
+- 2026-11-30-musk-child-share.md [table] | Page says Musk's Oct 19 SpaceX pledge has 'no claim process' and tracks nothing after that. Page text is accurate for Oct 19 but now incomplete. Nov 25 sources: claiming enables contributions and the $1,000 seed; Space
+- 2026-11-30-musk-child-share.md [table] | Dell page (updated 2026-11-29) ends with: Musk's Oct 19 pledge 'has no claim process either'. Accurate for Oct 19, now incomplete: SpaceX's Nov 25 release ties the gift to currently active Trump Accounts, and claiming 
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+- 2026-12-01-xtrends.md [table] | Reader gap, news-driven plus evergreen: Apple Cash had an Apple-listed issue Nov 30 4:00-7:12 p.m. PST (resolved) and readers search 'apple cash not working', 'apple cash pending', 'cancel apple cash payment' (autocomp
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+Commits naming the topic: none
+Same run overlap: none
+
+### /retirement/retirement-age-calculator  — row - · create new content
+keyword: retirement age calculator; when can i retire calculator
+reader question (new page intent): when can I retire
+lookup terms: retirement age retire   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /retirement/early-retirement-calculator  [in sitemap · src/data/spokes-retirement.ts · topic match 0.67 on retirement retire · same format: calculator]
+    title: Early Retirement Calculator: Can You Retire Now?
+    desc:  Our early retirement calculator projects your savings gap, models a bridge to Social Security at 62, and shows IRS options for accessing funds before age 59½.
+- /guides/am-i-ready-to-retire  [in sitemap · src/data/guides.ts · topic match 0.67 on retirement retire]
+    title: Am I Ready to Retire? Your Retirement Readiness Guide
+    desc:  Am I ready to retire? Walk through five steps to test your retirement readiness, from savings projections to RMDs and Social Security timing.
+- /guides/how-much-do-i-need-to-retire-by-age  [in sitemap · src/data/guides.ts · topic match 0.67 on age retire]
+    title: How Much Do I Need to Retire? By Age and Income
+    desc:  How much you need to retire depends on spending, not age alone. See what changes at 50, 55, 60, 62, and 65, plus Fidelity's income-based savings multiples.
+- /guides/ideal-retirement-age-for-your-health  [in sitemap · src/data/guides.ts · topic match 0.67 on retirement age]
+    title: Ideal Retirement Age for Your Health: What Research Shows
+    desc:  Retirement age affects your health in real, researched ways. See what studies on retirement and longevity show, and how to find your own ideal age.
+- /guides/average-retirement-savings-by-age  [in sitemap · src/data/guides.ts · topic match 0.67 on retirement age]
+    title: Average Retirement Savings by Age for Families in 2025
+    desc:  Average retirement savings by age runs from $48,400 under 35 to $670,200 at 55 to 64, per the Federal Reserve. All-ages median: $106,000.
+- /guides/retirement-planning-mistakes-to-avoid  [in sitemap · src/data/guides.ts · topic match 0.67 on retirement retire]
+    title: Retirement Planning Mistakes to Avoid Before You Retire
+    desc:  Review the most frequent retirement planning mistakes, from delaying savings to miscalculating withdrawals, and learn the practical steps to correct them.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-28-competitor.md [table] | Retirement savings benchmarks | average retirement savings by age; median retirement savings by age; average 401k savings by age | new Fed 2025 data (2026-10-09) not on site | none | create new content | /guides/averag
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent plus fresh news (IRS IR-2026-136, Nov 12 2026). lookup: /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 serve a 2026-limits reader, not a 2027 one; /compare/tsp-vs-40
+- 2026-11-23-trend-lane-c.md [exclusions] - am i on track to retire: covered by /retirement/ calculators.
+- 2026-11-25-autocomplete.md [table] | lens 2: '401k calculator if i stop contributing / adjusted for inflation / no match / how long will it last / increasing contributions' 21 completions. Source: estimate (autocomplete) NOT measured. lookup: /retirement/
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+Commits naming the topic: none
+Same run overlap: none
+
+### /retirement/retirement-calculator-with-employer-match  — row - · create new content
+keyword: retirement calculator employer match
+reader question (new page intent): what does employer match add
+lookup terms: retirement employer match   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/iul-vs-401k  [in sitemap · src/data/comparisons.ts · topic match 1.0 on retirement employer match]
+    title: IUL vs 401k Comes Down to the Employer Match
+    desc:  IUL vs 401k compared on employer match, 2026 IRS limits, cost of insurance, fees, and taxes, plus when an indexed universal life policy earns its price.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-10-search-gap.md [table] | Lens 1 direct intent (visitor searches on /, 2026-11-09 19:20 UTC: 'differences between simple ira and' then 'differences between simple ira and 401k', same session). Autocomplete (9/9 question completions, not measure
+- 2026-11-12-xtrends.md [table] | Lens 1 direct intent + news-driven (DOL promoted the final rule on X Nov 10 during open enrollment; Federal Register 2026-22306 published 2026-11-02). 'pbm fee disclosure' 500-5000/mo, 'dol pbm rule' 500-5000/mo, 'pbm 
+- 2026-11-16-comparison.md [table] | lookup: /compare/annuity-vs-cd and /compare/pension-vs-annuity - different pairings. Lens 1 direct intent (brief candidate 6). "annuity vs 401k" 1,600/mo KD 24 SEMRUSH; no page compares the two; SERP winnable. | Create
+- 2026-11-25-autocomplete.md [table] | lens 2: '401k calculator if i stop contributing / adjusted for inflation / no match / how long will it last / increasing contributions' 21 completions. Source: estimate (autocomplete) NOT measured. lookup: /retirement/
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+Commits naming the topic: none
+Same run overlap: none
+
+### /retirement/will-my-money-last-calculator  — row - · create new content
+keyword: will my retirement last calculator; retirement calculator how long will my money last
+reader question (new page intent): will my retirement savings last
+lookup terms: will money last retirement long   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /investing/withdrawal-calculator  [in sitemap · src/data/spokes-investing.ts · topic match 0.8 on will money last long · same format: calculator]
+    title: Withdrawal Calculator: How Long Will Your Money Last?
+    desc:  See how long your withdrawals last (also called a drawdown calculator) based on your balance, withdrawal amount, and expected return. Includes the 4% rule.
+- /retirement/retirement-income-calculator  [in sitemap · src/data/spokes-retirement.ts · topic match 0.8 on will last retirement long · same format: calculator]
+    title: Retirement Income Calculator: How Long Savings Last
+    desc:  Our retirement income calculator shows how long your savings will last in retirement, models withdrawal rates, and flags sequence-of-returns risk.
+- /guides/how-long-will-150k-last-in-retirement  [in sitemap · src/data/guides.ts · topic match 0.8 on will last retirement long]
+    title: How Long Will $150,000 Last in Retirement? Exact Scenarios
+    desc:  How long will $150,000 last in retirement? See exact years across cash and invested scenarios, Social Security pairings, and withdrawal strategies.
+- /guides/how-long-will-1-million-last-in-retirement  [in sitemap · src/data/guides.ts · topic match 0.8 on will last retirement long]
+    title: How Long Will $1 Million Last in Retirement? Exact Years
+    desc:  How long will $1 million last in retirement? See exact years by monthly spending and real return, the 30-year spending ceiling and when it never runs out.
+- /guides/how-long-will-my-pension-last  [in sitemap · src/data/guides.ts · topic match 0.6 on will last long]
+    title: How Long Will My Pension Last? Timelines by Balance
+    desc:  How long will my pension last? See exact depletion timelines across balances, monthly withdrawals, and return rates, plus tax and lump sum rules.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-autocomplete.md [table] | lens 2: '401k calculator if i stop contributing / adjusted for inflation / no match / how long will it last / increasing contributions' 21 completions. Source: estimate (autocomplete) NOT measured. lookup: /retirement/
+- 2026-11-25-tool-usage.md [table] | retirement (188 people, 228 uses, 495 views). Persona walkthrough 2026-11-25: married couple, phone, got 'On track' and found no next step; no data-tool-picks block renders although the 2026-10-14 ledger says it shippe
+- 2026-11-30-comparison.md [table] | No page answers 'short term vs long term disability' (1,300/mo KD 30, semrush, 2026-11-30); Only an unrelated military disability pay tax guide and benefits pages; coverage lookup returned no matching page. | Create a 
+- 2026-11-30-comparison.md [table] | No page answers 'executor vs trustee' (590/mo KD 7, semrush, 2026-11-30); /guides/probate-process-guide and /guides/is-a-living-trust-worth-it cover executor and trust in passing; no page on the role difference. | Crea
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+Commits naming the topic: none
+Same run overlap: none
+
+### /net-worth/net-worth-projection-calculator  — row - · create new content
+keyword: net worth calculator future; net worth projection; net worth in 10 years
+reader question (new page intent): what will my net worth be
+lookup terms: net projection future v10 year   format cues: calculator review
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /net-worth/net-worth-projection-calculator  [EXACT SLUG · in sitemap · src/data/spokes-net-worth.ts · topic match 0.6 on net projection future · same format: calculator review]
+    title: Net Worth Projection Calculator: Future Net Worth Predictor
+    desc:  Project your net worth by year, 10-20 years out, with compound growth from your investments. See when you'll hit $1M and how savings rate changes the timeline.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-23-xtrends.md [table] | Lens 1 direct intent + news-driven (brief bullet 1; X posts about 401(k) drops rose after the Nov 20 market close, per brief, unverified). Autocomplete (estimate, NOT measured, no provider keys): 'should i sell my 401k
+- 2026-11-25-tool-usage.md [table] | social-security-cola-calculator (241 people, 271 uses, 595 views; 48 days tracked). Persona walkthrough 2026-11-25 at 1366px + 390px: retiree, benefit $1,850, still told the 2027 Part B premium 'has not been announced'
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+- 2026-11-30-musk-child-share.md [table] | Lens 1 direct intent plus news-driven (Nov 25-30). Cluster: spacex trump account 140/mo KD38 (semrush 2026-11-30); spacex shares trump accounts 10; elon musk trump accounts 50; spacex shares for kids est 500-5000 (auto
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/what-to-include-in-net-worth  — row - · create new content
+keyword: net worth calculator things to include and exclude; does net worth include 401k house
+reader question (new page intent): what counts in net worth
+lookup terms: include net thing exclude 401k house   format cues: calculator review
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-26-house-viewing.md [table] | 1 | **Lens 1 (direct intent — the user's first-visit checklist).** `questions to ask when buying a house` **1,200/KD 2** (broad; viewing questions are its on-page core), `open house checklist` 450/KD 2, `questions to a
+- 2026-10-26-moving.md [table] | 1 | **Lens 1 (direct intent — the brief).** `moving checklist` **12,100/mo, KD 32** (dataforseo; close variants merged — "checklist for moving", "moving to do checklist", "moving list checklist" KD 16). Folded secondar
+- 2026-11-04-aca-snap.md [table] | Direct/adjacent demand: snap benefits calculator, 2,900/month, KD30 (SEMrushUS2026-11-04). lookup: /compare/1099-vs-w2/ — compensation/tax comparison, not food allotments. Dedicated reader-intent gap; no prior exact-sl
+- 2026-11-04-aca-snap.md [table] | Comparison discovery: aca vs medicaid, 390/month, KD37 (SEMrushUS2026-11-04). lookup: /compare/medicare-vs-medicaid/ — Medicare versus Medicaid, not Marketplace coverage. Dedicated reader-intent gap; no prior exact-slu
+- 2026-11-16-comparison.md [table] | lookup: /compare/annuity-vs-cd and /compare/pension-vs-annuity - different pairings. Lens 1 direct intent (brief candidate 6). "annuity vs 401k" 1,600/mo KD 24 SEMRUSH; no page compares the two; SERP winnable. | Create
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/is-a-net-worth-calculator-accurate  — row - · create new content
+keyword: net worth calculator accurate wrong
+reader question (new page intent): is my net worth calculation right
+lookup terms: net accurate wrong   format cues: calculator review
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-09-05.md [exclusions] - **A "Solo 401(k) vs SEP IRA" subsection on `/roundup/best-retirement-accounts-for-self-employed/`** — DROPPED: already shipped (`src/data/roundups.ts:2094`), including the ~$130k net-income crossover verdict and a seco
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent. Cluster 'paycheck tax calculator' 18,100 (KD 65), salary take home calculator 6,600 (KD 62), after tax income calculator 9,900 (KD 70), post tax income calculator 8,100 (KD 34); measured 
+Commits naming the topic: none
+Same run overlap: row - /guides/are-retirement-calculators-accurate (0.67)
+
+### /budget/budget-calculator-by-income  — row - · create new content
+keyword: budget calculator based on income; based on salary
+reader question (new page intent): how should I budget my income
+lookup terms: budget by income based salary   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-to-budget-with-irregular-income  [in sitemap · src/data/guides.ts · topic match 0.6 on budget by income]
+    title: How to Budget With Irregular Income (Step by Step)
+    desc:  Learn how to budget with irregular income using a real baseline month, a variability-based buffer fund, and quarterly estimated tax planning.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-search-gap.md [table] | Direct intent (6 search events from /investing/, one visitor refining one question). Cluster: dividend stock vs S&P 500 index stock; members 'dividend stocks vs s&p 500', 'dividend stock vs index fund', 'are dividend s
+- 2026-11-25-tool-usage.md [table] | social-security-cola-calculator (241 people, 271 uses, 595 views; 48 days tracked). Persona walkthrough 2026-11-25 at 1366px + 390px: retiree, benefit $1,850, still told the 2027 Part B premium 'has not been announced'
+- 2026-11-25-tool-usage.md [table] | Same stale fact in the social-security-cola-calculator entry of calculators.ts: howItWorks (line ~2651) says the Part B field defaults to zero 'because the 2027 premium has not been announced' and the FAQ 'Does the cal
+- 2026-11-25-tool-usage.md [table] | lookup: no same-intent page; nearest /social-security-taxable-benefits-calculator/ (how much of benefits is taxable, existing tool, no W-4V step; its 2026-11-04 persona flagged 'no withholding next step') and /guides/s
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+- 2026-11-30-comparison.md [table] | No page answers 'short sale vs foreclosure' (1,300/mo KD 35, semrush, 2026-11-30); /guides/can-i-retire-on-rental-income mentions short sale in passing only; no page on the choice. Coverage lookup returned no matching 
+Commits naming the topic: none
+Same run overlap: row - /emergency-fund/emergency-fund-based-on-income (0.6)
+
+### /budget/rent-affordability-budget-calculator  — row - · create new content
+keyword: budget calculator how much rent can i afford
+reader question (new page intent): how much rent can I afford
+lookup terms: rent affordability budget afford   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /auto-loan/car-affordability-calculator  [in sitemap · src/data/spokes-auto.ts · topic match 0.5 on affordability afford · same format: calculator]
+    title: Car Affordability Calculator: How Much Car Can I Afford?
+    desc:  Turn your monthly payment budget into a real price with our car affordability calculator. See how much car you can afford, plus the 20/4/10 rule.
+- /mortgage/home-affordability-calculator  [in sitemap · src/data/spokes-mortgage.ts · topic match 0.5 on affordability afford · same format: calculator]
+    title: Home Affordability Calculator: How Much House Can I Afford
+    desc:  Use our free home affordability calculator to see how much house you can afford. The 28/36 rule, your debt, and down payment all shape your budget.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-21-tool-usage.md [exclusions] - **`car affordability calculator` (18,100/mo) / `how much car can i afford calculator` (1,300):** already covered by `/auto-loan/car-affordability-calculator` (EXACT SLUG, same reader goal) — not a row.
+- 2026-10-25.md [table] | 2 | **Lens 1 (direct intent — brief item 1, house buying).** `home buying checklist` **1,600/KD 5** (primary), `home buying process checklist` 1,000/KD 7, `what to look for when buying a house` 1,700/KD 0 (secondary on
+- 2026-10-25.md [table] | 3 | **Lens 2 (adjacent — the largest renter-side cluster; a money question the site can answer).** `first apartment checklist` **4,500/KD 2**, `apartment checklist` **2,600/KD 2** (its SERP is movers/insurers + PAA "Is
+- 2026-10-25.md [table] | 5 | **Lens 1 (direct intent — brief item 4, renting out as owner/landlord).** `tenant screening checklist` 250/KD 5 ($2.00 CPC), `first time landlord checklist` 200/KD 1, `landlord checklist` 150/KD 0, `rental property
+- 2026-10-26-moving.md [table] | 1 | **Lens 1 (direct intent — the brief).** `moving checklist` **12,100/mo, KD 32** (dataforseo; close variants merged — "checklist for moving", "moving to do checklist", "moving list checklist" KD 16). Folded secondar
+- 2026-10-28-autocomplete.md [table] | 1 | Lens 1 (seed "rent vs buy calculator", 158 completions). `rent vs buy calculator` 14,800/mo KD 49 CPC $1.06 and `rent or buy calculator` 14,800/mo KD 49 (DataForSEO measured, US, 2026-10-28); `rent vs buy calculato
+Commits naming the topic: none
+Same run overlap: none
+
+### /budget/weekly-budget-calculator  — row - · create new content
+keyword: budget calculator weekly; biweekly pay
+reader question (new page intent): how to budget weekly or biweekly pay
+lookup terms: weekly budget biweekly pay   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-04-tool-usage.md [table] | 14 | Lens 1 (queued spec from tool-usage 2026-10-14 and 2026-10-21, seed tool mortgage /mortgage/payoff-calculator/). 'biweekly mortgage calculator' 1,900/mo KD 29, 'bi weekly mortgage calculator' 720, 'biweekly mortga
+- 2026-11-04-tool-usage.md [table] | Mortgage prepayment schedules | biweekly mortgage calculator; bi weekly mortgage calculator; biweekly mortgage payment calculator | coverage gap (no biweekly tool) | none | create new content | /biweekly-mortgage-calcu
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent. Cluster 'salary calculator' 339,600 combined vol (primary 246,000), KD 29, 2 competitors (calculator.net, smartasset.com; measured, SEMRUSH/DataForSEO intake 2026-11-15) plus annual salar
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent. Cluster 'paycheck tax calculator' 18,100 (KD 65), salary take home calculator 6,600 (KD 62), after tax income calculator 9,900 (KD 70), post tax income calculator 8,100 (KD 34); measured 
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent (ENRICH requested by brief). lookup: /budget/aca-subsidy-calculator exact route exists, title 'ACA Subsidy Calculator for 2027 Marketplace Premiums'; gap: 0 mentions of bronze, enhanced subsidies, 
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'debt payoff calculator' cluster, 181 completions + 65 template/planner variants (avalanche, snowball, multiple loans/cards, extra payments, biweekly, lump sum, how long, payoff date). Source: estimate (autoc
+Commits naming the topic: none
+Same run overlap: row - /budget/debt-payoff-budget-calculator (0.5)
+
+### /budget/couples-budget-calculator  — row - · create new content
+keyword: budget calculator couple; dual income
+reader question (new page intent): how should couples budget
+lookup terms: couple budget dual income   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /budget/student-budget-calculator  [in sitemap · src/data/spokes-budget.ts · topic match 0.5 on budget income · same format: calculator]
+    title: Student Budget Calculator: Budget on a Student Income
+    desc:  Free student budget calculator. Enter your part-time job income and college costs to see if your plan balances, built for irregular student income.
+- /guides/how-to-budget-with-irregular-income  [in sitemap · src/data/guides.ts · topic match 0.5 on budget income]
+    title: How to Budget With Irregular Income (Step by Step)
+    desc:  Learn how to budget with irregular income using a real baseline month, a variability-based buffer fund, and quarterly estimated tax planning.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-04-aca-snap.md [table] | Direct/adjacent demand: aca subsidy calculator, 1,900/month, KD54 (SEMrushUS2026-11-04). lookup: no match. Dedicated reader-intent gap; no prior exact-slug commits at local/pinned published revisions. | Create /budget/
+- 2026-11-04-aca-snap.md [table] | New benefit pages need contextual discovery from inspected existing budgeting content. | Add one health-insurance sentence linking to the ACA calculator and ACA/Medicaid comparison, with no other body/metadata rewrite.
+- 2026-11-04-aca-snap.md [table] | New benefit pages need contextual discovery from inspected existing budgeting content. | Add contextual food-benefit links to the SNAP calculator and SNAP/WIC comparison; explicitly keep restricted food benefits separa
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent. Cluster 'paycheck tax calculator' 18,100 (KD 65), salary take home calculator 6,600 (KD 62), after tax income calculator 9,900 (KD 70), post tax income calculator 8,100 (KD 34); measured 
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent (ENRICH requested by brief). lookup: /budget/aca-subsidy-calculator exact route exists, title 'ACA Subsidy Calculator for 2027 Marketplace Premiums'; gap: 0 mentions of bronze, enhanced subsidies, 
+- 2026-11-23-comparison.md [table] | Lens 1 direct intent (brief candidate). 'ssdi vs ssi': 18,100/mo KD 6 (DataForSEO 2026-11-23, us); variant 'difference between ssdi and ssi' 4,400 KD 14. lookup: no same-intent page; Coverage lookup found only ssi-and-
+Commits naming the topic: none
+Same run overlap: row - /budget/budget-calculator-by-income (0.5)
+
+### /budget/vacation-budget-calculator  — row - · create new content
+keyword: budget calculator vacation; travel
+reader question (new page intent): how much to budget for vacation
+lookup terms: vacation budget travel   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-26-moving.md [table] | 1 | **Lens 1 (direct intent — the brief).** `moving checklist` **12,100/mo, KD 32** (dataforseo; close variants merged — "checklist for moving", "moving to do checklist", "moving list checklist" KD 16). Folded secondar
+Commits naming the topic: none
+Same run overlap: none
+
+### /budget/wedding-budget-calculator  — row - · create new content
+keyword: budget calculator wedding
+reader question (new page intent): wedding budget
+lookup terms: wedding budget   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-to-make-a-budget  [in sitemap · src/data/guides.ts · topic match 0.5 on budget]
+    title: How to Make a Budget in Four Steps (Beginner Guide)
+    desc:  How to make a budget in four steps: list income, track a month of spending, map bill due dates, then build a 50/30/20 or zero-based plan.
+- /budget  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on budget]
+    title: Budget Calculator: Plan Your Monthly Spending
+    desc:  Free budget calculator using the 50/30/20 rule or zero-based method. Enter your take-home pay and expenses to see exactly where your money should go.
+- /budget/50-30-20-budget-calculator  [in sitemap · src/data/spokes-budget.ts · topic match 0.5 on budget · same format: calculator]
+    title: 50/30/20 Budget Calculator: Split Your Paycheck
+    desc:  Free 50/30/20 budget calculator. Enter your take-home pay to split it into 50% needs, 30% wants, and 20% savings — with targets and over/under flags.
+- /budget/monthly-budget-calculator  [in sitemap · src/data/spokes-budget.ts · topic match 0.5 on budget · same format: calculator]
+    title: Monthly Budget Calculator: Plan Every Dollar
+    desc:  Free monthly budget calculator. Enter your income and expenses to see what's left, your savings rate, and how spending compares to the 50/30/20 rule.
+- /budget/household-budget-calculator  [in sitemap · src/data/spokes-budget.ts · topic match 0.5 on budget · same format: calculator]
+    title: Household Budget Calculator: Plan Family Spending
+    desc:  Free household budget calculator. Combine your family's income and expenses to see needs, wants, and savings targets using the 50/30/20 rule.
+- /budget/student-budget-calculator  [in sitemap · src/data/spokes-budget.ts · topic match 0.5 on budget · same format: calculator]
+    title: Student Budget Calculator: Budget on a Student Income
+    desc:  Free student budget calculator. Enter your part-time job income and college costs to see if your plan balances, built for irregular student income.
+- /budget/snap-benefits-calculator  [in sitemap · src/data/benefits-spokes.ts · topic match 0.5 on budget · same format: calculator]
+    title: SNAP Benefits Calculator for a Monthly Food Budget
+    desc:  Estimate a full-month SNAP food benefit from household income and allowed deductions. See the federal math, current limits, and state-rule exceptions.
+- /budget/zero-based-budget-calculator  [in sitemap · src/data/spokes-budget.ts · topic match 0.5 on budget · same format: calculator]
+    title: Zero-Based Budget Calculator: Every Dollar a Job
+    desc:  Free zero-based budget calculator. Assign every dollar of income until income minus expenses equals zero — the method behind EveryDollar.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-04-aca-snap.md [exclusions] - Budget hub/listing changes are generated by the two new spokes; header/nav remains unchanged. No global author, date, disclaimer, CTA or monetization rewrite.
+- 2026-11-04-podcast.md [exclusions] - Deferred, not rejected: retirement-budget (1,300/mo) - BLS returned Access Denied and ssa.gov 403; next step: obtain BLS Consumer Expenditure tables or another primary source.
+- 2026-11-09-competitor-9031ce2b2c89.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet what-does-a-financial-advisor-do). Head 'what does a financial advisor do / financial counselor / financial coach': autocomplete estimate only, NOT measured (no prov
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent. Cluster 'paycheck tax calculator' 18,100 (KD 65), salary take home calculator 6,600 (KD 62), after tax income calculator 9,900 (KD 70), post tax income calculator 8,100 (KD 34); measured 
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent (ENRICH requested by brief). lookup: /budget/aca-subsidy-calculator exact route exists, title 'ACA Subsidy Calculator for 2027 Marketplace Premiums'; gap: 0 mentions of bronze, enhanced subsidies, 
+- 2026-11-16-xtrends.md [table] | Inbound path: /budget/monthly-budget-calculator has no pointer to bank-linked or AI budgeting tools or their privacy trade-offs. | Add an inbound link to the Gemini guide in the calculator's related guides (link-only) 
+Commits naming the topic: none
+Same run overlap: row - /budget/budget-calculator-by-income (0.5); row - /budget/rent-affordability-budget-calculator (0.5); row - /budget/weekly-budget-calculator (0.5); row - /budget/couples-budget-calculator (0.5); row - /budget/vacation-budget-calculator (0.5); row - /budget/debt-payoff-budget-calculator (0.5); row - /guides/is-a-budget-calculator-accurate (0.5)
+
+### /budget/debt-payoff-budget-calculator  — row - · create new content
+keyword: budget calculator to pay off debt
+reader question (new page intent): budget to pay off debt
+lookup terms: debt payoff budget pay off   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-to-pay-off-debt  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.6 on debt pay off]
+    title: How to Pay Off Debt the Fastest Way for Your Situation
+    desc:  Learn how to pay off debt step by step, compare snowball vs. avalanche strategies, avoid minimum payment traps, and explore consolidation or relief.
+- /auto-loan/early-payoff-calculator  [in sitemap · src/data/spokes-auto.ts · topic match 0.6 on payoff pay off · same format: calculator]
+    title: Pay Off Car Loan Early Calculator: Interest & Time Saved
+    desc:  Use our auto loan early payoff calculator to see how extra payments cut your interest, shorten your payoff date, and save you money. Free instant results.
+- /guides/pay-off-debt-or-invest  [in sitemap · src/data/guides.ts · topic match 0.6 on debt pay off]
+    title: Pay Off Debt or Invest? A Simple Decision Framework
+    desc:  Deciding to pay off debt or invest? Compare your debt's interest rate to your expected return. Grab the 401(k) match, then kill high-rate debt first.
+- /compare/debt-snowball-vs-avalanche  [in sitemap · src/data/comparisons.ts · topic match 0.6 on debt pay off]
+    title: Debt Snowball vs Avalanche: Which Pays Off Faster?
+    desc:  Debt snowball vs avalanche compared: the snowball clears your smallest balance first, the avalanche targets your highest APR to pay less interest.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'debt payoff calculator' cluster, 181 completions + 65 template/planner variants (avalanche, snowball, multiple loans/cards, extra payments, biweekly, lump sum, how long, payoff date). Source: estimate (autoc
+- 2026-11-25-autocomplete.md [exclusions] - 659 covered completions: existing mortgage spokes, compound-interest/investing tools, 401k loan/early-withdrawal/RMD/Roth tools, /guides/pay-off-debt-or-invest/, /credit-card-payoff/ (see candidate-dispositions.csv for
+- 2026-11-25-autocomplete.md [exclusions] - 65 debt payoff spreadsheet/planner/printable completions folded into A1 FAQ; standalone planner-app roundup excluded (would need vendor pricing sources and tested claims not permitted for financial tools).
+- 2026-11-26-xtrends.md [table] | lookup: no match (site has no insurance-company pages; coverage lookup found no home for 'allstate outage'). Lens 1 direct intent: 'allstate outage' 20/mo, 'allstate down' 30/mo (semrush measured), 'allstate payment ou
+- 2026-11-28-xtrends.md [table] | Direct intent plus news-driven demand (intake bullet, viral thread). Existing coverage: lookup /guides/how-to-deal-with-medical-debt (one paragraph on the Act inside a medical-debt payment-plan guide; reader goal: redu
+- 2026-11-30-comparison.md [table] | No page answers 'short term vs long term disability' (1,300/mo KD 30, semrush, 2026-11-30); Only an unrelated military disability pay tax guide and benefits pages; coverage lookup returned no matching page. | Create a 
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/is-a-budget-calculator-accurate  — row - · create new content
+keyword: is budget calculator accurate legit; why budget calculator not working
+reader question (new page intent): are budget calculators accurate
+lookup terms: budget accurate legit not working   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-28-xtrends.md [table] | Direct intent plus news-driven demand (intake bullet, viral thread). Existing coverage: lookup /guides/how-to-deal-with-medical-debt (one paragraph on the Act inside a medical-debt payment-plan guide; reader goal: redu
+- 2026-11-30-musk-child-share.md [table] | Section 'Will SpaceX Shares Show Up in Trump Accounts?' says Musk 'did not mention Trump Accounts' and gave no distribution vehicle (3b2cf786, 2026-10-19). That is accurate for the Oct 19 post but now incomplete: Space
+- 2026-11-30-musk-child-share.md [table] | Page says Musk did not confirm whether Trump Accounts would serve as the distribution vehicle (2026-10-19): accurate for Oct 19 but now incomplete, because SpaceX's Nov 25 release names them. | Keep the dated Oct 19 se
+- 2026-11-30-musk-child-share.md [table] | Page says Musk's Oct 19 SpaceX pledge has 'no claim process' and tracks nothing after that. Page text is accurate for Oct 19 but now incomplete. Nov 25 sources: claiming enables contributions and the $1,000 seed; Space
+- 2026-11-30-musk-child-share.md [table] | Custodial page (2026-10-19) says Musk 'did not set up a claim website, application form, or delivery rules' and frames the pledge as $10.5-11B at the Oct 16 close. Accurate for Oct 19, now incomplete after the Nov 25 r
+- 2026-12-01-xtrends.md [table] | Reader gap, news-driven plus evergreen: Apple Cash had an Apple-listed issue Nov 30 4:00-7:12 p.m. PST (resolved) and readers search 'apple cash not working', 'apple cash pending', 'cancel apple cash payment' (autocomp
+Commits naming the topic: none
+Same run overlap: none
+
+### /emergency-fund/emergency-fund-by-age-calculator  — row - · create new content
+keyword: emergency fund amount by age
+reader question (new page intent): how big emergency fund by age
+lookup terms: emergency fund by age amount   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-much-emergency-fund  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.4 on emergency fund]
+    title: How Much Emergency Fund Do I Need? (3-6 Months Rule)
+    desc:  How much emergency fund do you need? A common rule is 3 to 6 months of essential expenses -- not income. See a worked example and where to keep it.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-autocomplete.md [exclusions] - Social Security cluster (280 deferred completions: benefit formula/AIME/PIA, earnings test, spousal and divorced benefits, claiming age): DEFERRED - ssa.gov returned HTTP 403 Access Denied to curl and WebFetch on every
+- 2026-11-25-search-gap.md [table] | Direct intent (6 search events from /investing/, one visitor refining one question). Cluster: dividend stock vs S&P 500 index stock; members 'dividend stocks vs s&p 500', 'dividend stock vs index fund', 'are dividend s
+- 2026-11-25-tool-usage.md [table] | social-security-cola-calculator (241 people, 271 uses, 595 views; 48 days tracked). Persona walkthrough 2026-11-25 at 1366px + 390px: retiree, benefit $1,850, still told the 2027 Part B premium 'has not been announced'
+- 2026-11-25-tool-usage.md [table] | lookup: no same-intent page; nearest /social-security-taxable-benefits-calculator/ (how much of benefits is taxable, existing tool, no W-4V step; its 2026-11-04 persona flagged 'no withholding next step') and /guides/s
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+Commits naming the topic: none
+Same run overlap: row - /emergency-fund/emergency-fund-single-person (0.6)
+
+### /emergency-fund/self-employed-emergency-fund-calculator  — row - · create new content
+keyword: emergency fund calculator irregular income
+reader question (new page intent): how big should self employed emergency fund be
+lookup terms: self employed emergency fund irregular income   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-05-trend-lane-c.md [table] | 1 | Lens 2 / top-10 (living trust services, best trust services). 'what is a living trust' 14,800/mo KD 40, 'revocable living trust' 22,200 KD 47, 'what is a revocable living trust' 4,400 KD 35 (SEMRUSH us, measured 20
+- 2026-11-09-competitor-9031ce2b2c89.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet what-is-a-financial-plan). Head 'how to make a financial plan': autocomplete estimate only, NOT measured (no provider keys). lookup: /guides/financial-planning-calcu
+- 2026-11-25-search-gap.md [table] | Direct intent (6 search events from /investing/, one visitor refining one question). Cluster: dividend stock vs S&P 500 index stock; members 'dividend stocks vs s&p 500', 'dividend stock vs index fund', 'are dividend s
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+- 2026-11-29-xtrends.md [table] | The page (updated 2026-10-19) explains who qualifies but not why many parents see no $250: it says no application is needed yet gives no checklist for a missing deposit. It also rounds the income cutoff to 'about $118,
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+Commits naming the topic: none
+Same run overlap: row - /emergency-fund/emergency-fund-based-on-income (0.5)
+
+### /guides/3-month-vs-6-month-emergency-fund  — row - · create new content
+keyword: 3 month emergency fund calculator; 6 month emergency fund calculator
+reader question (new page intent): 3 or 6 months
+lookup terms: v3 month v6 emergency fund   format cues: calculator vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-much-emergency-fund  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.6 on month emergency fund]
+    title: How Much Emergency Fund Do I Need? (3-6 Months Rule)
+    desc:  How much emergency fund do you need? A common rule is 3 to 6 months of essential expenses -- not income. See a worked example and where to keep it.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-16-comparison.md [table] | lookup: /alternatives/quickbooks - reader wants a list of alternatives, not this pairing. Lens 1 direct intent (brief candidate 2). "quickbooks vs freshbooks" 2,400/mo KD 28 SEMRUSH; no dedicated page on the site; SERP
+- 2026-11-23-comparison.md [table] | Lens 1 direct intent (brief candidate). 'bonds vs bond funds': 480/mo KD 6 (DataForSEO 2026-11-23, us). lookup: no same-intent page; Closest existing: /compare/stocks-vs-bonds (asset-class question), /compare/i-bonds-v
+- 2026-11-23-trend-lane-c.md [table] | [coverage / top-10] Lane B: 'rule of 78 calculator' (0 clicks, 3 impr, pos 64.33) is UNCOVERED. Lens 1 direct intent; Lens 2 cluster 'Rule of 78 loan interest': rule of 78 1,000/mo; what is the rule of 78 210; rule of 
+- 2026-11-25-search-gap.md [table] | Direct intent (6 search events from /investing/, one visitor refining one question). Cluster: dividend stock vs S&P 500 index stock; members 'dividend stocks vs s&p 500', 'dividend stock vs index fund', 'are dividend s
+- 2026-11-30-comparison.md [table] | No page answers 'short term vs long term disability' (1,300/mo KD 30, semrush, 2026-11-30); Only an unrelated military disability pay tax guide and benefits pages; coverage lookup returned no matching page. | Create a 
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+Commits naming the topic: none
+Same run overlap: row - /emergency-fund/emergency-fund-monthly-contribution-calculator (0.6)
+
+### /emergency-fund/emergency-fund-single-person  — row - · create new content
+keyword: emergency fund amount for single person
+reader question (new page intent): how much emergency fund single
+lookup terms: emergency fund single person amount   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-much-emergency-fund  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.4 on emergency fund]
+    title: How Much Emergency Fund Do I Need? (3-6 Months Rule)
+    desc:  How much emergency fund do you need? A common rule is 3 to 6 months of essential expenses -- not income. See a worked example and where to keep it.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-19.md [table] | Lens 2 (adjacent). Cluster "parent buys SpaceX stock for a child": `how to buy spacex stock for my child` (est.), `buy spacex stock for kids` (est. 10); PAA "Can a parent buy stocks for their child?", "How much will on
+- 2026-10-26-house-viewing.md [table] | 1 | **Lens 1 (direct intent — the user's first-visit checklist).** `questions to ask when buying a house` **1,200/KD 2** (broad; viewing questions are its on-page core), `open house checklist` 450/KD 2, `questions to a
+- 2026-10-27-trend-lane-c.md [exclusions] - best lenders for home loans / most trusted living trust company for real estate owners / coast fire amount / index investment funds: /roundup/best-mortgage-lenders, /roundup/best-living-trust-services, /guides/coast-fi
+- 2026-11-09-competitor-9031ce2b2c89.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet what-is-a-financial-plan). Head 'how to make a financial plan': autocomplete estimate only, NOT measured (no provider keys). lookup: /guides/financial-planning-calcu
+- 2026-11-23-comparison.md [table] | Lens 1 direct intent (brief candidate). 'ssdi vs ssi': 18,100/mo KD 6 (DataForSEO 2026-11-23, us); variant 'difference between ssdi and ssi' 4,400 KD 14. lookup: no same-intent page; Coverage lookup found only ssi-and-
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+Commits naming the topic: none
+Same run overlap: row - /emergency-fund/emergency-fund-by-age-calculator (0.6)
+
+### /emergency-fund/emergency-fund-based-on-income  — row - · create new content
+keyword: emergency fund calculator based on income salary
+reader question (new page intent): how much emergency fund on my income
+lookup terms: emergency fund based income salary   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-much-emergency-fund  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.4 on emergency fund]
+    title: How Much Emergency Fund Do I Need? (3-6 Months Rule)
+    desc:  How much emergency fund do you need? A common rule is 3 to 6 months of essential expenses -- not income. See a worked example and where to keep it.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent. Cluster 'paycheck tax calculator' 18,100 (KD 65), salary take home calculator 6,600 (KD 62), after tax income calculator 9,900 (KD 70), post tax income calculator 8,100 (KD 34); measured 
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent (ENRICH requested by brief). lookup: /budget/aca-subsidy-calculator exact route exists, title 'ACA Subsidy Calculator for 2027 Marketplace Premiums'; gap: 0 mentions of bronze, enhanced subsidies, 
+- 2026-11-23-comparison.md [table] | Lens 1 direct intent (brief candidate). 'ssdi vs ssi': 18,100/mo KD 6 (DataForSEO 2026-11-23, us); variant 'difference between ssdi and ssi' 4,400 KD 14. lookup: no same-intent page; Coverage lookup found only ssi-and-
+- 2026-11-25-search-gap.md [table] | Direct intent (6 search events from /investing/, one visitor refining one question). Cluster: dividend stock vs S&P 500 index stock; members 'dividend stocks vs s&p 500', 'dividend stock vs index fund', 'are dividend s
+- 2026-11-29-xtrends.md [table] | The page (updated 2026-10-19) explains who qualifies but not why many parents see no $250: it says no application is needed yet gives no checklist for a missing deposit. It also rounds the income cutoff to 'about $118,
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+Commits naming the topic: none
+Same run overlap: row - /budget/budget-calculator-by-income (0.6); row - /emergency-fund/self-employed-emergency-fund-calculator (0.6)
+
+### /emergency-fund/emergency-fund-monthly-contribution-calculator  — row - · create new content
+keyword: how much should i put in emergency fund per month; how long to build
+reader question (new page intent): how long to build emergency fund
+lookup terms: emergency fund monthly contribution put per month long build   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+- 2026-11-30-comparison.md [table] | No page answers 'short term vs long term disability' (1,300/mo KD 30, semrush, 2026-11-30); Only an unrelated military disability pay tax guide and benefits pages; coverage lookup returned no matching page. | Create a 
+- 2026-11-30-musk-child-share.md [table] | Page says Musk's Oct 19 SpaceX pledge has 'no claim process' and tracks nothing after that. Page text is accurate for Oct 19 but now incomplete. Nov 25 sources: claiming enables contributions and the $1,000 seed; Space
+- 2026-11-30-musk-child-share.md [table] | Dell page (updated 2026-11-29) ends with: Musk's Oct 19 pledge 'has no claim process either'. Accurate for Oct 19, now incomplete: SpaceX's Nov 25 release ties the gift to currently active Trump Accounts, and claiming 
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+Commits naming the topic: none
+Same run overlap: none
+
+### /investing/savings-goals-by-age  — row - · create new content
+keyword: savings goals by age calculator
+reader question (new page intent): how much should I have saved by age
+lookup terms: saving goal by age   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/college-savings-by-age  [in sitemap · src/data/guides.ts · topic match 0.75 on saving by age]
+    title: How Much You Should Save for College by Your Child's Age
+    desc:  See how much to have in a college savings account by age 5, 10, 15, and 18, for both in-state public and private targets, plus what to do if you're behind.
+- /guides/average-retirement-savings-by-age  [in sitemap · src/data/guides.ts · topic match 0.75 on saving by age]
+    title: Average Retirement Savings by Age for Families in 2025
+    desc:  Average retirement savings by age runs from $48,400 under 35 to $670,200 at 55 to 64, per the Federal Reserve. All-ages median: $106,000.
+- /compare/traditional-bank-vs-online-bank  [in sitemap · src/data/comparisons.ts · topic match 0.75 on saving goal by]
+    title: Traditional Bank vs Online Bank for Your Cash and Savings
+    desc:  Traditional bank vs online bank compared on deposit insurance, cash deposits, branches, savings yields, fees, and how to spot a fake online bank.
+- /investing/savings-goal-calculator  [PARENT PAGE · in sitemap · src/data/spokes-investing.ts · topic match 0.5 on saving goal · same format: calculator]
+    title: Savings Goal Calculator: How Much to Save Monthly
+    desc:  Use this savings goal calculator to find the monthly amount you need to save to hit a target by your deadline. See a worked example and avoid mistakes.
+- /net-worth/net-worth-by-age-calculator  [in sitemap · src/data/spokes-net-worth.ts · topic match 0.5 on by age · same format: calculator]
+    title: Net Worth by Age Calculator: Compare to U.S. Median
+    desc:  Free net worth by age calculator. Compare your assets minus debts to the 2022 Federal Reserve median net worth for your age bracket.
+- /alternatives/ally-bank  [in sitemap · src/data/alternatives.json · topic match 0.5 on saving by]
+    title: Ally Bank Alternatives Compared by Savings Rate and Fees
+    desc:  Ally Bank alternatives compared: Capital One 360, Marcus, SoFi, Axos, Chase and Wells Fargo by savings rate, monthly fees and branch access.
+- /compare/bonds-vs-bond-funds  [in sitemap · src/data/comparisons.ts · topic match 0.5 on saving goal]
+    title: Bonds vs Bond Funds for Your Savings and Income Goals
+    desc:  Compare individual bonds vs bond funds using Investor.gov and FINRA guidance. Learn how maturity dates, rising interest rates, and fees affect each option.
+- /guides/trump-account-alternatives  [in sitemap · src/data/guides.ts · topic match 0.5 on goal by]
+    title: Trump Account Alternatives: 6 Options by Goal
+    desc:  Alternatives to Trump Accounts: 529, custodial Roth IRA, UTMA, Coverdell, savings, I bonds. See which fits your goal, plus who else can fund an account.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-autocomplete.md [exclusions] - Social Security cluster (280 deferred completions: benefit formula/AIME/PIA, earnings test, spousal and divorced benefits, claiming age): DEFERRED - ssa.gov returned HTTP 403 Access Denied to curl and WebFetch on every
+- 2026-11-25-search-gap.md [table] | Direct intent (6 search events from /investing/, one visitor refining one question). Cluster: dividend stock vs S&P 500 index stock; members 'dividend stocks vs s&p 500', 'dividend stock vs index fund', 'are dividend s
+- 2026-11-25-search-gap.md [exclusions] - Separate 'dividend stock vs etf', 'high dividend yield vs s&p 500' and dividend ETF picks pages: same reader goal or served by /roundup/best-dividend-etfs/; no second URL for the same intent.
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+- 2026-12-01-xtrends.md [table] | Reader gap, news-driven plus evergreen: Apple Cash had an Apple-listed issue Nov 30 4:00-7:12 p.m. PST (resolved) and readers search 'apple cash not working', 'apple cash pending', 'cancel apple cash payment' (autocomp
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+Commits naming the topic: none
+Same run overlap: row - /emergency-fund/emergency-fund-by-age-calculator (0.5); row - /investing/down-payment-savings-goal-calculator (0.5); row - /investing/vacation-savings-goal-calculator (0.5); row - /investing/savings-goal-calculator-by-date (0.75); row - /investing/savings-goal-calculator-with-inflation (0.5)
+
+### /investing/down-payment-savings-goal-calculator  — row - · create new content
+keyword: savings goal calculator house down payment
+reader question (new page intent): how long to save for down payment
+lookup terms: down payment saving goal house   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /investing/savings-goal-calculator  [PARENT PAGE · in sitemap · src/data/spokes-investing.ts · topic match 0.4 on saving goal · same format: calculator]
+    title: Savings Goal Calculator: How Much to Save Monthly
+    desc:  Use this savings goal calculator to find the monthly amount you need to save to hit a target by your deadline. See a worked example and avoid mistakes.
+- /mortgage/down-payment-calculator  [PARENT PAGE · in sitemap · src/data/spokes-mortgage.ts · topic match 0.4 on down payment · same format: calculator]
+    title: Down Payment Calculator: How Much You Need (+ PMI)
+    desc:  Use our down payment calculator to see how much cash you need, your loan amount, and whether putting under 20% down triggers PMI.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-09-competitor-9031ce2b2c89.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet what-is-a-financial-plan). Head 'how to make a financial plan': autocomplete estimate only, NOT measured (no provider keys). lookup: /guides/financial-planning-calcu
+- 2026-11-23-xtrends.md [table] | Lens 1 direct intent + news-driven (brief bullet 1; X posts about 401(k) drops rose after the Nov 20 market close, per brief, unverified). Autocomplete (estimate, NOT measured, no provider keys): 'should i sell my 401k
+- 2026-11-25-xtrends.md [table] | lookup: no match; no loan-limit page on site (closest: /mortgage/home-affordability-calculator/, /mortgage/down-payment-calculator/, /guides/types-of-mortgage-loans/ - different intent). Demand inferred - fresh news tr
+- 2026-11-26-xtrends.md [table] | lookup: no match (site has no insurance-company pages; coverage lookup found no home for 'allstate outage'). Lens 1 direct intent: 'allstate outage' 20/mo, 'allstate down' 30/mo (semrush measured), 'allstate payment ou
+- 2026-11-28-xtrends.md [table] | Direct intent plus news-driven demand (intake bullet, viral thread). Existing coverage: lookup /guides/how-to-deal-with-medical-debt (one paragraph on the Act inside a medical-debt payment-plan guide; reader goal: redu
+- 2026-12-01-xtrends.md [table] | Reader gap, news-driven plus evergreen: Apple Cash had an Apple-listed issue Nov 30 4:00-7:12 p.m. PST (resolved) and readers search 'apple cash not working', 'apple cash pending', 'cancel apple cash payment' (autocomp
+Commits naming the topic: none
+Same run overlap: none
+
+### /investing/vacation-savings-goal-calculator  — row - · create new content
+keyword: vacation savings goal calculator
+reader question (new page intent): how to save for vacation
+lookup terms: vacation saving goal   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /investing/savings-goal-calculator  [PARENT PAGE · in sitemap · src/data/spokes-investing.ts · topic match 0.67 on saving goal · same format: calculator]
+    title: Savings Goal Calculator: How Much to Save Monthly
+    desc:  Use this savings goal calculator to find the monthly amount you need to save to hit a target by your deadline. See a worked example and avoid mistakes.
+- /compare/bonds-vs-bond-funds  [in sitemap · src/data/comparisons.ts · topic match 0.67 on saving goal]
+    title: Bonds vs Bond Funds for Your Savings and Income Goals
+    desc:  Compare individual bonds vs bond funds using Investor.gov and FINRA guidance. Learn how maturity dates, rising interest rates, and fees affect each option.
+- /compare/traditional-bank-vs-online-bank  [in sitemap · src/data/comparisons.ts · topic match 0.67 on saving goal]
+    title: Traditional Bank vs Online Bank for Your Cash and Savings
+    desc:  Traditional bank vs online bank compared on deposit insurance, cash deposits, branches, savings yields, fees, and how to spot a fake online bank.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-21-autocomplete.md [table] | 4 | Lens 1 direct (seed "savings interest calculator"). Cluster: how is savings account interest calculated 1,600/mo KD 7; savings interest calculator 18,100 KD 34; how is savings interest calculated monthly; is saving
+- 2026-10-23-search-gap.md [table] | Lens 1 (the asker's own page). The visitor was on /guides/what-to-do-with-an-inheritance/ when they searched; the guide never mentions charitable giving or DAFs as an inheritance option. lookup: that page itself — what
+- 2026-11-02-xtrends.draft-notes.md [table] | A1 | Lens 1 direct intent + fresh news. 'medicare part d 2027' 260/mo KD 0 (measured, SEMRUSH us), 'medicare open enrollment 2027' 140/mo KD 45, 'medicare part d premiums 2027' 20/mo; 'part d premium increase 2027' and
+- 2026-11-02-xtrends.md [table] | Lens 1 direct intent + fresh news. 'medicare part d 2027' 260/mo KD 0 (measured, SEMRUSH us 2026-11-02), 'medicare open enrollment 2027' 140/mo KD 45, 'medicare part d premiums 2027' 20/mo; 'part d premium increase 202
+- 2026-11-04-tool-usage.md [table] | 14 | Lens 1 (queued spec from tool-usage 2026-10-14 and 2026-10-21, seed tool mortgage /mortgage/payoff-calculator/). 'biweekly mortgage calculator' 1,900/mo KD 29, 'bi weekly mortgage calculator' 720, 'biweekly mortga
+- 2026-11-09-competitor-9031ce2b2c89.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet what-is-a-financial-plan). Head 'how to make a financial plan': autocomplete estimate only, NOT measured (no provider keys). lookup: /guides/financial-planning-calcu
+Commits naming the topic: none
+Same run overlap: row - /investing/savings-goals-by-age (0.67); row - /investing/down-payment-savings-goal-calculator (0.67); row - /investing/savings-goal-calculator-by-date (0.67); row - /investing/savings-goal-calculator-with-inflation (0.67)
+
+### /investing/savings-goal-calculator-by-date  — row - · create new content
+keyword: savings goal calculator by date; monthly savings to reach goal
+reader question (new page intent): how much to save each month to hit goal by date
+lookup terms: saving goal by monthly reach   format cues: calculator release
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /investing/savings-goal-calculator  [PARENT PAGE · in sitemap · src/data/spokes-investing.ts · topic match 0.6 on saving goal monthly · same format: calculator]
+    title: Savings Goal Calculator: How Much to Save Monthly
+    desc:  Use this savings goal calculator to find the monthly amount you need to save to hit a target by your deadline. See a worked example and avoid mistakes.
+- /compare/traditional-bank-vs-online-bank  [in sitemap · src/data/comparisons.ts · topic match 0.6 on saving goal by]
+    title: Traditional Bank vs Online Bank for Your Cash and Savings
+    desc:  Traditional bank vs online bank compared on deposit insurance, cash deposits, branches, savings yields, fees, and how to spot a fake online bank.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'mortgage calculator <state> / with taxes and insurance / property tax / escrow' 90 completions across ~45 states. Source: estimate (autocomplete) NOT measured. lookup: /mortgage/piti-calculator generic; no s
+- 2026-11-25-search-gap.md [table] | Direct intent (6 search events from /investing/, one visitor refining one question). Cluster: dividend stock vs S&P 500 index stock; members 'dividend stocks vs s&p 500', 'dividend stock vs index fund', 'are dividend s
+- 2026-11-25-search-gap.md [exclusions] - Separate 'dividend stock vs etf', 'high dividend yield vs s&p 500' and dividend ETF picks pages: same reader goal or served by /roundup/best-dividend-etfs/; no second URL for the same intent.
+- 2026-11-25-tool-usage.md [table] | lookup: no same-intent page; nearest /social-security-taxable-benefits-calculator/ (how much of benefits is taxable, existing tool, no W-4V step; its 2026-11-04 persona flagged 'no withholding next step') and /guides/s
+- 2026-12-01-xtrends.md [table] | Reader gap, news-driven plus evergreen: Apple Cash had an Apple-listed issue Nov 30 4:00-7:12 p.m. PST (resolved) and readers search 'apple cash not working', 'apple cash pending', 'cancel apple cash payment' (autocomp
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+Commits naming the topic: none
+Same run overlap: row - /investing/savings-goals-by-age (0.6)
+
+### /investing/savings-goal-calculator-with-inflation  — row - · create new content
+keyword: savings goal calculator with inflation
+reader question (new page intent): goal in future dollars
+lookup terms: saving goal inflation   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /investing/savings-goal-calculator  [PARENT PAGE · in sitemap · src/data/spokes-investing.ts · topic match 0.67 on saving goal · same format: calculator]
+    title: Savings Goal Calculator: How Much to Save Monthly
+    desc:  Use this savings goal calculator to find the monthly amount you need to save to hit a target by your deadline. See a worked example and avoid mistakes.
+- /compare/bonds-vs-bond-funds  [in sitemap · src/data/comparisons.ts · topic match 0.67 on saving goal]
+    title: Bonds vs Bond Funds for Your Savings and Income Goals
+    desc:  Compare individual bonds vs bond funds using Investor.gov and FINRA guidance. Learn how maturity dates, rising interest rates, and fees affect each option.
+- /compare/traditional-bank-vs-online-bank  [in sitemap · src/data/comparisons.ts · topic match 0.67 on saving goal]
+    title: Traditional Bank vs Online Bank for Your Cash and Savings
+    desc:  Traditional bank vs online bank compared on deposit insurance, cash deposits, branches, savings yields, fees, and how to spot a fake online bank.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-27-podcast.md [table] | 1 | Direct intent (podcast: Ready For Retirement, Catching Up to FI "4 Phases of Retirement"). Cluster: phases of retirement 480/mo KD 9 (DataForSEO measured); go-go slow-go no-go retirement ~20/mo (estimate band, NOT 
+- 2026-10-27-trend-lane-c.md [table] | 1 | source: coverage (Lens 2, adjacent to top-20 query "how long will my money last calculator nerdwallet"). Cluster: how long will my money last 14,800/mo KD 0 (head, owned by /investing/withdrawal-calculator and /ret
+- 2026-11-02-xtrends.draft-notes.md [table] | A1 | Lens 1 direct intent + fresh news. 'medicare part d 2027' 260/mo KD 0 (measured, SEMRUSH us), 'medicare open enrollment 2027' 140/mo KD 45, 'medicare part d premiums 2027' 20/mo; 'part d premium increase 2027' and
+- 2026-11-02-xtrends.md [table] | Lens 1 direct intent + fresh news. 'medicare part d 2027' 260/mo KD 0 (measured, SEMRUSH us 2026-11-02), 'medicare open enrollment 2027' 140/mo KD 45, 'medicare part d premiums 2027' 20/mo; 'part d premium increase 202
+- 2026-11-04-tool-usage.md [table] | 14 | Lens 1 (queued spec from tool-usage 2026-10-14 and 2026-10-21, seed tool mortgage /mortgage/payoff-calculator/). 'biweekly mortgage calculator' 1,900/mo KD 29, 'bi weekly mortgage calculator' 720, 'biweekly mortga
+- 2026-11-09-competitor-9031ce2b2c89.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet what-is-a-financial-plan). Head 'how to make a financial plan': autocomplete estimate only, NOT measured (no provider keys). lookup: /guides/financial-planning-calcu
+Commits naming the topic: none
+Same run overlap: row - /investing/savings-goals-by-age (0.67); row - /investing/down-payment-savings-goal-calculator (0.67); row - /investing/vacation-savings-goal-calculator (0.67); row - /investing/savings-goal-calculator-by-date (0.67)
+
+### /guides/4-percent-rule-calculator  — row - · create new content
+keyword: retirement calculator withdrawal rate
+reader question (new page intent): safe withdrawal
+lookup terms: v4 percent rule retirement withdrawal rate   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/retirement-withdrawal-strategies  [in sitemap · src/data/guides.ts · topic match 0.5 on retirement withdrawal rate]
+    title: Retirement Withdrawal Strategies: Safe Rates and Account Order
+    desc:  Compare retirement withdrawal strategies, from the 4% rule to bucket plans, and see the exact account order to preserve savings and manage taxes.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-tool-usage.md [table] | retirement (188 people, 228 uses, 495 views). Persona walkthrough 2026-11-25: married couple, phone, got 'On track' and found no next step; no data-tool-picks block renders although the 2026-10-14 ledger says it shippe
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+- 2026-11-29-xtrends.md [table] | Readers whose property tax bill jumped have no appeal guide on the site; property-tax-by-state and rental deductions pages cover rates and deductions, not contesting the assessed value. Earlier chart 2026-11-04-podcast
+- 2026-12-01-xtrends.md [table] | Reader gap, news-driven plus evergreen: Apple Cash had an Apple-listed issue Nov 30 4:00-7:12 p.m. PST (resolved) and readers search 'apple cash not working', 'apple cash pending', 'cancel apple cash payment' (autocomp
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+Commits naming the topic: none
+Same run overlap: row - /guides/is-the-4-percent-rule-still-relevant (0.5)
+

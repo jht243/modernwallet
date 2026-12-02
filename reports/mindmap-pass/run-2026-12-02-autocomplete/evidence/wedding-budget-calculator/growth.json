@@ -1,0 +1,10 @@
+{
+  "origin": "mindmap-pass",
+  "queryFamily": "wedding-budget-calculator",
+  "hypothesis": "A working calculator earns incremental clicks for its head term",
+  "primaryMetric": "Google clicks",
+  "baseline": "unavailable (new route, no GSC history; never zero)",
+  "comparator": "age-matched new calculator routes",
+  "status": "not-yet-published",
+  "sourceRefreshTrigger": "none"
+}

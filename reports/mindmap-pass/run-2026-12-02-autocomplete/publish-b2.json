@@ -1,0 +1,388 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "mindmap-2026-12-02-autocomplete",
+  "producer": "main-dispatcher",
+  "routes": [
+    "/wedding-budget-calculator/",
+    "/retirement/",
+    "/retirement/military-retirement-calculator/",
+    "/guides/2027-cola-federal-military-retirees/",
+    "/investing/withdrawal-calculator/",
+    "/guides/am-i-ready-to-retire/",
+    "/retirement/early-retirement-calculator/",
+    "/guides/how-to-make-a-budget/"
+  ],
+  "nextAction": "Publish exact independently reviewed Mindmap output to main and verify live.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/9d79d5434c9f10688322aef100fc6caec8cec178909d8b3f1479a8a20258ca24/approval-manifest.json",
+      "sha256": "9d79d5434c9f10688322aef100fc6caec8cec178909d8b3f1479a8a20258ca24",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/e50c1fbd708136497788fc6c9e38a5e45a2a927368dc4a3517edf9a6f6a886b3/2026-12-02-autocomplete.md",
+      "sha256": "e50c1fbd708136497788fc6c9e38a5e45a2a927368dc4a3517edf9a6f6a886b3",
+      "originPath": "reports/mindmap-pass/2026-12-02-autocomplete.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/58d4a0632203fd0c8876edc1ee220c9a67824e5edb01995c6f36e76135b3be3d/preview-snapshot-rw2.json",
+      "sha256": "58d4a0632203fd0c8876edc1ee220c9a67824e5edb01995c6f36e76135b3be3d",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit/preview-snapshot-rw2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/bbf4b9aca670b37e91f67f5dce91959338854d0882c761feb318ac0b25208016/prior-1-snapshot-v2.json",
+      "sha256": "bbf4b9aca670b37e91f67f5dce91959338854d0882c761feb318ac0b25208016",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/auto-publish-pairs/prior-1-snapshot-v2.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/256f290c5411dad6978d7af3f35b6e940cd75876223ed5e39ae8cc47b0ce5ee5/readiness.md",
+      "sha256": "256f290c5411dad6978d7af3f35b6e940cd75876223ed5e39ae8cc47b0ce5ee5",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/4d64ff4995ada23fa241ebb5f60c70b4644aa207e406011c2cb842c262576c07/chart-review.json",
+      "sha256": "4d64ff4995ada23fa241ebb5f60c70b4644aa207e406011c2cb842c262576c07",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56/brief.txt",
+      "sha256": "07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/4d64feb5e13bcf45e488f708464728d3cfa23e0f556c0aad41834f894fd44549/candidate-dispositions.csv",
+      "sha256": "4d64feb5e13bcf45e488f708464728d3cfa23e0f556c0aad41834f894fd44549",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/candidate-dispositions.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/3b6368abe8e0f1bc6752583b30e69f75d6d7849d8c486793afc9b423726ef84c/coverage-lookup.txt",
+      "sha256": "3b6368abe8e0f1bc6752583b30e69f75d6d7849d8c486793afc9b423726ef84c",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/065861f05fdad222098c5fee0a2826ed175cfc203c6cd56b63423ddd252e115b/volumes.json",
+      "sha256": "065861f05fdad222098c5fee0a2826ed175cfc203c6cd56b63423ddd252e115b",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/9f701a98d0ae24cdeed0f8da0aa6995d0408cd45745f627835c17ab2374c9599/volumes2.json",
+      "sha256": "9f701a98d0ae24cdeed0f8da0aa6995d0408cd45745f627835c17ab2374c9599",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/volumes2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/1a765f7eceaa78c812b11528fd4f467252799ecee24525a7b8771f61f300de7c/serp.json",
+      "sha256": "1a765f7eceaa78c812b11528fd4f467252799ecee24525a7b8771f61f300de7c",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/d0357aa9374288795556b3b324e1a164656d927cb3adfd3788521599f5d67eae/2026-12-02.autocomplete.retirement-calculator.csv",
+      "sha256": "d0357aa9374288795556b3b324e1a164656d927cb3adfd3788521599f5d67eae",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/keyword-pass/2026-12-02.autocomplete.retirement-calculator.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/0fe84e034ecd96ad7236051c48794ac30891cb130da377fc1da9cee9b1de508f/2026-12-02.autocomplete.savings-goal-calculator.csv",
+      "sha256": "0fe84e034ecd96ad7236051c48794ac30891cb130da377fc1da9cee9b1de508f",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/keyword-pass/2026-12-02.autocomplete.savings-goal-calculator.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/068547f02b181e91f538ad33874ce4fdb93293c9143ebea77ca7b4a3cab13a4f/2026-12-02.autocomplete.emergency-fund-calculator.csv",
+      "sha256": "068547f02b181e91f538ad33874ce4fdb93293c9143ebea77ca7b4a3cab13a4f",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/keyword-pass/2026-12-02.autocomplete.emergency-fund-calculator.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/0e08eaf64f2c4c6147765e730e7bf165a804068804200c3ea5baaa6d62d32e93/2026-12-02.autocomplete.net-worth-calculator.csv",
+      "sha256": "0e08eaf64f2c4c6147765e730e7bf165a804068804200c3ea5baaa6d62d32e93",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/keyword-pass/2026-12-02.autocomplete.net-worth-calculator.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/e3fcdc5d45e104098dc5ec89c00a546dfcfd0a011bf7d41c11835bf12620900a/2026-12-02.autocomplete.budget-calculator.csv",
+      "sha256": "e3fcdc5d45e104098dc5ec89c00a546dfcfd0a011bf7d41c11835bf12620900a",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/keyword-pass/2026-12-02.autocomplete.budget-calculator.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/ba464fae6f67108bc2ef6ea91b479906a2bafce933d4494d086cde15562e634f/opm-fers-computation.txt",
+      "sha256": "ba464fae6f67108bc2ef6ea91b479906a2bafce933d4494d086cde15562e634f",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-computation.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/40f17019943e484c662fb15ce5cd110218afceae96ccbe7750f7e274a323c3da/opm-fers-types-of-retirement.txt",
+      "sha256": "40f17019943e484c662fb15ce5cd110218afceae96ccbe7750f7e274a323c3da",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-types-of-retirement.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/f1aebdd33c6fb9b6931fca8ac2c8204cfbddfe712409f1964be90f500e24833b/review-b2.json",
+      "sha256": "f1aebdd33c6fb9b6931fca8ac2c8204cfbddfe712409f1964be90f500e24833b",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit/review-b2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/256f290c5411dad6978d7af3f35b6e940cd75876223ed5e39ae8cc47b0ce5ee5/readiness.md",
+      "sha256": "256f290c5411dad6978d7af3f35b6e940cd75876223ed5e39ae8cc47b0ce5ee5",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/4d64ff4995ada23fa241ebb5f60c70b4644aa207e406011c2cb842c262576c07/chart-review.json",
+      "sha256": "4d64ff4995ada23fa241ebb5f60c70b4644aa207e406011c2cb842c262576c07",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56/brief.txt",
+      "sha256": "07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/4d64feb5e13bcf45e488f708464728d3cfa23e0f556c0aad41834f894fd44549/candidate-dispositions.csv",
+      "sha256": "4d64feb5e13bcf45e488f708464728d3cfa23e0f556c0aad41834f894fd44549",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/candidate-dispositions.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/3b6368abe8e0f1bc6752583b30e69f75d6d7849d8c486793afc9b423726ef84c/coverage-lookup.txt",
+      "sha256": "3b6368abe8e0f1bc6752583b30e69f75d6d7849d8c486793afc9b423726ef84c",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/065861f05fdad222098c5fee0a2826ed175cfc203c6cd56b63423ddd252e115b/volumes.json",
+      "sha256": "065861f05fdad222098c5fee0a2826ed175cfc203c6cd56b63423ddd252e115b",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/9f701a98d0ae24cdeed0f8da0aa6995d0408cd45745f627835c17ab2374c9599/volumes2.json",
+      "sha256": "9f701a98d0ae24cdeed0f8da0aa6995d0408cd45745f627835c17ab2374c9599",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/volumes2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/1a765f7eceaa78c812b11528fd4f467252799ecee24525a7b8771f61f300de7c/serp.json",
+      "sha256": "1a765f7eceaa78c812b11528fd4f467252799ecee24525a7b8771f61f300de7c",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/d0357aa9374288795556b3b324e1a164656d927cb3adfd3788521599f5d67eae/2026-12-02.autocomplete.retirement-calculator.csv",
+      "sha256": "d0357aa9374288795556b3b324e1a164656d927cb3adfd3788521599f5d67eae",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/keyword-pass/2026-12-02.autocomplete.retirement-calculator.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/0fe84e034ecd96ad7236051c48794ac30891cb130da377fc1da9cee9b1de508f/2026-12-02.autocomplete.savings-goal-calculator.csv",
+      "sha256": "0fe84e034ecd96ad7236051c48794ac30891cb130da377fc1da9cee9b1de508f",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/keyword-pass/2026-12-02.autocomplete.savings-goal-calculator.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/068547f02b181e91f538ad33874ce4fdb93293c9143ebea77ca7b4a3cab13a4f/2026-12-02.autocomplete.emergency-fund-calculator.csv",
+      "sha256": "068547f02b181e91f538ad33874ce4fdb93293c9143ebea77ca7b4a3cab13a4f",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/keyword-pass/2026-12-02.autocomplete.emergency-fund-calculator.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/0e08eaf64f2c4c6147765e730e7bf165a804068804200c3ea5baaa6d62d32e93/2026-12-02.autocomplete.net-worth-calculator.csv",
+      "sha256": "0e08eaf64f2c4c6147765e730e7bf165a804068804200c3ea5baaa6d62d32e93",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/keyword-pass/2026-12-02.autocomplete.net-worth-calculator.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/e3fcdc5d45e104098dc5ec89c00a546dfcfd0a011bf7d41c11835bf12620900a/2026-12-02.autocomplete.budget-calculator.csv",
+      "sha256": "e3fcdc5d45e104098dc5ec89c00a546dfcfd0a011bf7d41c11835bf12620900a",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/keyword-pass/2026-12-02.autocomplete.budget-calculator.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/ba464fae6f67108bc2ef6ea91b479906a2bafce933d4494d086cde15562e634f/opm-fers-computation.txt",
+      "sha256": "ba464fae6f67108bc2ef6ea91b479906a2bafce933d4494d086cde15562e634f",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-computation.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/40f17019943e484c662fb15ce5cd110218afceae96ccbe7750f7e274a323c3da/opm-fers-types-of-retirement.txt",
+      "sha256": "40f17019943e484c662fb15ce5cd110218afceae96ccbe7750f7e274a323c3da",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-types-of-retirement.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/0bfb5588daee6d0e4648b0a4173be069da33e44de950fa114032b50cb8dcee7f/review-rw2.json",
+      "sha256": "0bfb5588daee6d0e4648b0a4173be069da33e44de950fa114032b50cb8dcee7f",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit/review-rw2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/e5bf96ea69b11909a3feef66c620fc9eb5b93c13021850fd6008e953f1732764/prior-1-review-v2.json",
+      "sha256": "e5bf96ea69b11909a3feef66c620fc9eb5b93c13021850fd6008e953f1732764",
+      "checkedAt": "2026-12-02T09:20:20.188992+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Projected independent Phase 4 rendered-page audit report (reviewPair)",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/auto-publish-pairs/prior-1-review-v2.json"
+    }
+  ],
+  "findings": [
+    {
+      "id": "A4-F1",
+      "status": "open",
+      "evidence": "Prefix each with 'As an illustration with made-up amounts, not market prices:' or reuse the modeled $157.50/guest from the table."
+    },
+    {
+      "id": "A4-F2",
+      "status": "open",
+      "evidence": "The biggest single lever is guest count reduction."
+    },
+    {
+      "id": "A4-F3",
+      "status": "open",
+      "evidence": "Keep once in the intro; delete from the takeaway repeat."
+    },
+    {
+      "id": "A4-A1",
+      "status": "open",
+      "evidence": "Route /wedding-budget-calculator/ audit finding: None required. (requires targeted fix)"
+    },
+    {
+      "id": "A4-A2",
+      "status": "open",
+      "evidence": "Route /wedding-budget-calculator/ audit finding: Later run. (requires targeted fix)"
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "$140 per attendee (120 vs 80 guests, $16,800 vs $11,200), $160 per person (20 guests, $3,200) and the $30,000/15-month/$1,200 monthly example are invented example amounts; only the $140 case is in model.py, $160 is untraceable, and none is marked as an illustrative example rather than a market figure. Category weights are labeled planning placeholders, not averages, which is correct."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Three different per-guest reception figures ($157.50 modeled, $140, $160) appear without telling the reader which are illustrative; 'drive every line' repeated three times; 'The most powerful single rebalancing lever' is a banned inflated adjective."
+    },
+    {
+      "id": "R1-1-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Single-instance tell: 'The most powerful single rebalancing lever' (inflated adjective). Title 50 chars, one H1, Title Case H2s, FAQ present; redundant sentence 'Fix the total and guest count first because they drive every line' repeats the earlier sentence."
+    },
+    {
+      "id": "R1-1-factualReview-truthfulEvidence",
+      "status": "open",
+      "evidence": "Attribution 'In our internal cost analysis, we modeled ... $15,000/$35,000/$65,000, 100 guests, 18 months' is accurate to the calculated packet (model.py replayed, output identical, tiers/per-guest/monthly figures recomputed correct). But the example 'removing 20 guests from a 120-person list at a $160 per-person reception cost extracts $3,200' is not in model.py or evidence.json and is not labeled illustrative."
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 2,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "previous": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/6f000392d5d2044aee0f5a4f694b61d0d874bc92773b0f5737db9e7ef8a13979/audit-handoff-rw2.json",
+    "sha256": "6f000392d5d2044aee0f5a4f694b61d0d874bc92773b0f5737db9e7ef8a13979",
+    "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit-handoff-rw2.json"
+  },
+  "reviewPairs": [
+    {
+      "snapshot": {
+        "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/58d4a0632203fd0c8876edc1ee220c9a67824e5edb01995c6f36e76135b3be3d/preview-snapshot-rw2.json",
+        "sha256": "58d4a0632203fd0c8876edc1ee220c9a67824e5edb01995c6f36e76135b3be3d",
+        "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit/preview-snapshot-rw2.json"
+      },
+      "review": {
+        "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/0bfb5588daee6d0e4648b0a4173be069da33e44de950fa114032b50cb8dcee7f/review-rw2.json",
+        "sha256": "0bfb5588daee6d0e4648b0a4173be069da33e44de950fa114032b50cb8dcee7f",
+        "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit/review-rw2.json"
+      }
+    },
+    {
+      "snapshot": {
+        "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/bbf4b9aca670b37e91f67f5dce91959338854d0882c761feb318ac0b25208016/prior-1-snapshot-v2.json",
+        "sha256": "bbf4b9aca670b37e91f67f5dce91959338854d0882c761feb318ac0b25208016",
+        "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/auto-publish-pairs/prior-1-snapshot-v2.json"
+      },
+      "review": {
+        "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/e5bf96ea69b11909a3feef66c620fc9eb5b93c13021850fd6008e953f1732764/prior-1-review-v2.json",
+        "sha256": "e5bf96ea69b11909a3feef66c620fc9eb5b93c13021850fd6008e953f1732764",
+        "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/auto-publish-pairs/prior-1-review-v2.json"
+      }
+    }
+  ]
+}

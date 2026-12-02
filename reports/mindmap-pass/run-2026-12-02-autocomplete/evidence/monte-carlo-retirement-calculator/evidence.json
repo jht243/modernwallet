@@ -1,0 +1,109 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "write-b1",
+  "route": "/monte-carlo-retirement-calculator/",
+  "readerQuestion": "How likely is my retirement money to last across many market scenarios? [PAA 0/0 returned; ac 1/4 what-is (monte carlo retirement calculator)]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/approval-manifest.json",
+      "sha256": "9d79d5434c9f10688322aef100fc6caec8cec178909d8b3f1479a8a20258ca24"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/chart-review.json",
+      "sha256": "4d64ff4995ada23fa241ebb5f60c70b4644aa207e406011c2cb842c262576c07"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Opening section, above the method",
+    "reason": "Sequence-of-returns risk only appears when many paths are run; a single straight-line number hides it.",
+    "readerInputs": [
+      "Starting balance",
+      "Annual withdrawal",
+      "Expected return",
+      "Volatility (standard deviation)",
+      "Inflation",
+      "Years in retirement"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Reader inputs change the answer, so a static table cannot give their own number."
+    },
+    "animation": {
+      "decision": "use",
+      "reason": "A fan of percentile paths redraws as volatility changes; reduced-motion shows the final chart."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "The site's retirement hub and withdrawal calculator give one straight-line number. A reader cannot see that a plan that survives at a steady 6% can fail in many random sequences, and the hub says it is not a Monte Carlo tool.",
+  "finding": "With $1,000,000, a $40,000 first-year withdrawal rising 3% a year, a 6% expected return and 30 years, the straight-line result leaves $1,056,555 but 2,000 seeded simulated paths at 12% volatility last 30 years in 62.0% of paths (median ending balance $399,172, 10th percentile $0). At 8% volatility the share rises to 76.9% and at 18% it falls to 48.4%. With 0% volatility the simulation reproduces the straight-line result exactly.",
+  "conditions": "Fixed seed 20261202 and 2,000 trials; annual log-normal returns matching the entered mean and standard deviation; withdrawals at the start of each year grown by inflation; success means the balance stays above zero through the last year; nominal ending balances; no taxes, fees, changing spending or fat-tailed returns.",
+  "whatWouldChange": "Different return, volatility, inflation, withdrawal or horizon inputs; real-world return distributions with fat tails; flexible spending rules; taxes and fees.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/monte-carlo-retirement-calculator/cases.json",
+    "sha256": "73b43c71d1cc067a501987b1547e548a5466f35f8fa4fdd88a19f07b7cffbbea"
+  },
+  "caseDecisions": "cases.json returned generic Layer3Labs/fleet records (e.g. the retirement calculator app) that do not document Monte Carlo analysis; none used. caseUses is empty.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/brief.txt",
+      "sha256": "07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/candidate-dispositions.csv",
+      "sha256": "4d64feb5e13bcf45e488f708464728d3cfa23e0f556c0aad41834f894fd44549"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/volumes.json",
+      "sha256": "065861f05fdad222098c5fee0a2826ed175cfc203c6cd56b63423ddd252e115b"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/serp.json",
+      "sha256": "1a765f7eceaa78c812b11528fd4f467252799ecee24525a7b8771f61f300de7c"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/MonteCarloRetirementCalculator.tsx",
+      "sha256": "e1881e5ac4b08ec243981594122e9ef1302718b4a0ab68550eb8d31dd4c7419a"
+    },
+    {
+      "path": "src/lib/monte-carlo-retirement.ts",
+      "sha256": "507db4c8172cc2adc3c57bc29ff1c5b56ac08013b4d01b6c214859e9d259a622"
+    }
+  ],
+  "method": "Seeded mulberry32 PRNG, Box-Muller normal draws, log-normal annual returns with arithmetic mean and standard deviation from the reader, inflation-indexed start-of-year withdrawals, 2,000 trials, success if balance > 0 after the final year. Python model replicates the TypeScript calculator.",
+  "units": "USD (nominal), percent of paths",
+  "limitations": "Not a forecast; assumes constant spending, independent annual returns, no taxes or fees; the percentile balances are for the modeled distribution only.",
+  "counterexample": "Volatility 0 gives 100% success and the straight-line balance; a favorable 7% average with 20% volatility and a $60,000 withdrawal still succeeds in only about 25% of paths while the straight line runs out in year 26.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/monte-carlo-retirement-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/monte-carlo-retirement-calculator/model.py",
+      "sha256": "45f9116cf1078b9a8786761545aa4dda7886dac930a01af0eef4dea12fc78195"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/brief.txt",
+        "sha256": "07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/monte-carlo-retirement-calculator/output.json",
+      "sha256": "e922bc19affb48803bb657bcf41eb7b0c6dfe3fee793d7497f546138db0b3fc8"
+    }
+  },
+  "caseUses": [],
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Not a forecast; assumes constant spending, independent annual returns, no taxes or fees; the percentile balances are for the modeled distribution only.",
+    "publicMethod": "In our internal modeling, we ran 2,000 simulated paths using your inputs",
+    "placement": "Section 1 opener and the method section beside the worked table"
+  },
+  "sourceUrls": []
+}

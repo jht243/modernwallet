@@ -306,6 +306,28 @@ export const CROSS_LINKS: Record<string, CrossLink[]> = {
     { href: "/investing/", label: "Model an investment return" },
     { href: "/retirement/", label: "Project retirement savings" },
   ],
+  "wedding-budget-calculator": [
+    { href: "/budget/50-30-20-budget-calculator/", label: "50/30/20 Budget Calculator" },
+    { href: "/emergency-fund-calculator/", label: "Emergency Fund Calculator" },
+    { href: "/guides/how-to-make-a-budget/", label: "How to Make a Budget Guide" },
+  ],
+  // Autocomplete pass (2026-12-02), batch 1.
+  "fers-retirement-calculator": [
+    { href: "/retirement/social-security-retirement-calculator/", label: "Social Security Retirement Calculator" },
+    { href: "/guides/2027-social-security-cola/", label: "2027 Social Security COLA Projection" },
+    { href: "/investing/tsp-calculator/", label: "Thrift Savings Plan (TSP) Calculator" },
+    { href: "/retirement/military-retirement-calculator/", label: "Military Retirement Calculator" },
+  ],
+  "monte-carlo-retirement-calculator": [
+    { href: "/retirement/", label: "Retirement Planning Hub" },
+    { href: "/investing/withdrawal-calculator/", label: "Portfolio Withdrawal Calculator" },
+    { href: "/guides/how-long-will-1-million-last-in-retirement/", label: "How Long Will $1 Million Last in Retirement?" },
+  ],
+  "retirement-countdown-calculator": [
+    { href: "/retirement/", label: "Retirement Calculator" },
+    { href: "/guides/am-i-ready-to-retire/", label: "Am I Ready to Retire?" },
+    { href: "/investing/tsp-calculator/", label: "TSP Calculator" },
+  ],
   // Autocomplete pass (2026-11-25).
   "debt-payoff-calculator": [
     { href: "/debt-consolidation-calculator/", label: "Would one consolidation loan cost less?" },

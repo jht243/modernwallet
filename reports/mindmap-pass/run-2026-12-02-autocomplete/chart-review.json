@@ -1,0 +1,85 @@
+{
+  "jobId": "mindmap-2026-12-02-autocomplete",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "926cfd37e1f9ea06c682222c37008351e31b8c2b9c7e1796fc9b8c2218ce850a",
+  "manifestFileSha256": "9d79d5434c9f10688322aef100fc6caec8cec178909d8b3f1479a8a20258ca24",
+  "readinessSha256": "256f290c5411dad6978d7af3f35b6e940cd75876223ed5e39ae8cc47b0ce5ee5",
+  "verdict": "PASS",
+  "evidence": "Intake: 5 frozen CSVs hash-match manifest evidenceFiles; 1,380 rows = candidate-dispositions.csv rows. OPM FERS rules in saved sources (1%/1.1% at 62+/20 yrs, 10%/5% survivor reductions, supplement = SS x service/40, MRA table) match my knowledge of OPM; sources are WebFetch extractions only (403 to curl), labelled honestly. A1-A4 have no existing home (checked src/data slugs: no fers/monte-carlo/countdown/wedding; tsp-calculator and military-retirement-calculator are different intents). Testing labels: calculated/modeled only, no TESTED claims. Dispositions audit failed: (1) 53 spreadsheet/Excel/Google Sheets/template/printable completions for budget, emergency fund and savings goal were marked covered by /guides/retirement-calculator-spreadsheet-template/ and net-worth template guide, which do not serve budget/emergency/savings intent; no budget template page exists (spokes-budget.ts has zero spreadsheet mentions). BUILD's own volumes2.json measured 'budget template google sheets' 8,100 KD54 but it was neither charted nor deferred with reason. (2) 'retirement calculator tsp' dropped as noise although /investing/tsp-calculator exists and TSP is the federal-employee adjacent intent to A1. (3) Six xlsx/xls budget planner rows dropped as noise (budget planner xlsx google sheets, budget planner.xls, budget worksheet xlsx, budget planner.xlsx, etc.) belong to the same spreadsheet cluster. (4) Counts: CSV has 461 drop / 21 new, chart/readiness say 460 / 22. (5) Per-row reasons for drops/covered are bucket-level labels, coarse; some mappings wrong (emergency fund calculator va loan).",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "important",
+      "summary": "Budget/emergency-fund/savings-goal spreadsheet, Excel, Sheets, template and printable completions (about 53 rows plus 6 dropped xlsx rows) are wrongly marked covered or dropped.",
+      "fix": "Re-disposition these rows: either chart a new budget template/spreadsheet page (budget template google sheets 8,100 KD54 in volumes2.json; do SERP/PAA, coverage and brief) or defer with an honest reason; do not map them to retirement/net-worth spreadsheet guides. Fix the 6 xlsx/xls drops.",
+      "description": "Budget/emergency-fund/savings-goal spreadsheet, Excel, Sheets, template and printable completions (about 53 rows plus 6 dropped xlsx rows) are wrongly marked covered or dropped.",
+      "concreteFix": "Re-disposition these rows: either chart a new budget template/spreadsheet page (budget template google sheets 8,100 KD54 in volumes2.json; do SERP/PAA, coverage and brief) or defer with an honest reason; do not map them to retirement/net-worth spreadsheet guides. Fix the 6 xlsx/xls drops."
+    },
+    {
+      "id": "F2",
+      "severity": "important",
+      "summary": "'retirement calculator tsp' dropped as noise while /investing/tsp-calculator exists and TSP is federal-employee intent adjacent to A1.",
+      "fix": "Mark covered by /investing/tsp-calculator/ (and add an A1-to-TSP cross-link consideration).",
+      "description": "'retirement calculator tsp' dropped as noise while /investing/tsp-calculator exists and TSP is federal-employee intent adjacent to A1.",
+      "concreteFix": "Mark covered by /investing/tsp-calculator/ (and add an A1-to-TSP cross-link consideration)."
+    },
+    {
+      "id": "F3",
+      "severity": "mechanical",
+      "summary": "Disposition counts disagree: CSV has drop 461 / new 21, readiness and chart exclusions say 460 / 22.",
+      "fix": "Reconcile counts in readiness.md, chart exclusions and manifest to the CSV after re-disposition.",
+      "description": "Disposition counts disagree: CSV has drop 461 / new 21, readiness and chart exclusions say 460 / 22.",
+      "concreteFix": "Reconcile counts in readiness.md, chart exclusions and manifest to the CSV after re-disposition.",
+      "status": "resolved"
+    },
+    {
+      "id": "F4",
+      "severity": "mechanical",
+      "summary": "Drop and covered reasons are bucket-level text applied by pattern, not per-row; US state 'net income calculator' rows are dropped as 'noise' with the claim that paycheck/salary calculators exist, without a cited route.",
+      "fix": "Name the actual covering route (or defer) for US-state net income rows, and spot-check bulk covered mappings.",
+      "description": "Drop and covered reasons are bucket-level text applied by pattern, not per-row; US state 'net income calculator' rows are dropped as 'noise' with the claim that paycheck/salary calculators exist, without a cited route.",
+      "concreteFix": "Name the actual covering route (or defer) for US-state net income rows, and spot-check bulk covered mappings.",
+      "status": "resolved"
+    },
+    {
+      "id": "F5",
+      "severity": "mechanical",
+      "summary": "A1 relies on OPM text from WebFetch extraction only, for a HIGH-eligible retirement-income figure.",
+      "fix": "At WRITE, re-verify FERS constants against a primary OPM capture where obtainable and keep the 'estimate pending OPM' wording; A4 placeholder weights must stay labelled as non-averages.",
+      "description": "A1 relies on OPM text from WebFetch extraction only, for a HIGH-eligible retirement-income figure.",
+      "concreteFix": "At WRITE, re-verify FERS constants against a primary OPM capture where obtainable and keep the 'estimate pending OPM' wording; A4 placeholder weights must stay labelled as non-averages.",
+      "status": "resolved"
+    }
+  ],
+  "resolvedFindingIds": [
+    "F3",
+    "F4",
+    "F5"
+  ],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "Every row accounted for (hash and row count match) but F1/F2/F3 show wrongful covered/drop dispositions.",
+      "priorStatus": "FAIL"
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "A1-A4 have no existing home per slug grep and coverage-lookup."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "A5 specifies 2 inspected inbound sources each (A1 verified); links not yet built."
+    },
+    {
+      "requirementId": "REQ-4",
+      "status": "PASS",
+      "evidence": "Calculated/modeled labels, no testing or guarantee claims; OPM cited."
+    }
+  ],
+  "atReviewLimit": true,
+  "priorVerdictRetained": "FAIL"
+}

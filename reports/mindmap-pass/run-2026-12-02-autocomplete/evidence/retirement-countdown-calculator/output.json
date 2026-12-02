@@ -1,0 +1,48 @@
+{
+ "age65_born_1975-06-15": {
+  "days": 4944,
+  "extra_days": 2,
+  "passed": false,
+  "target": "2040-06-15",
+  "weekdays": 3532,
+  "weeks": 706
+ },
+ "feb29_birthday_age_62_born_1968-02-29_target_rolls_to_2030-03-01": {
+  "days": 1185,
+  "extra_days": 2,
+  "passed": false,
+  "target": "2030-03-01",
+  "weekdays": 847,
+  "weeks": 169
+ },
+ "leap_day_target_2028-02-29": {
+  "days": 454,
+  "extra_days": 6,
+  "passed": false,
+  "target": "2028-02-29",
+  "weekdays": 324,
+  "weeks": 64
+ },
+ "one_week_ahead": {
+  "days": 7,
+  "extra_days": 0,
+  "passed": false,
+  "target": "2026-12-09",
+  "weekdays": 5,
+  "weeks": 1
+ },
+ "past_date_shows_zero_not_negative": {
+  "days": 0,
+  "passed": true,
+  "target": "2020-01-01",
+  "weekdays": 0,
+  "weeks": 0
+ },
+ "target_is_today": {
+  "days": 0,
+  "passed": true,
+  "target": "2026-12-02",
+  "weekdays": 0,
+  "weeks": 0
+ }
+}

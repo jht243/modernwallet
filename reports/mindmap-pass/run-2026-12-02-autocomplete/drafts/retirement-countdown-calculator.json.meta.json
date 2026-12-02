@@ -1,0 +1,462 @@
+{
+ "slug": "retirement-countdown-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1560,
+ "floor": 1200,
+ "input_tokens": 26993,
+ "output_tokens": 4348,
+ "thinking_tokens": 1423,
+ "cached_tokens": 16115,
+ "est_cost_usd": 0.031,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "emptied by the claim check (nothing in the fact list could carry it): ['Federal and Civil Service Departure Timelines', 'Practical Milestones as Your Countdown Shrinks'] \u2014 source facts for it and regenerate, or drop the section; never refill it unsourced",
+   "claim check: 2 claim(s) still unsupported after 3 pass(es) \u2014 auditor must cut or source: 'Federal and Civil Service Departure Timelines'; 'Practical Milestones as Your Countdown Shrinks'"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1560,
+  "numbers_not_in_facts": [
+   "1412",
+   "1964",
+   "366"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    33,
+    17,
+    5
+   ],
+   "applied": [
+    {
+     "id": "sections[0].content[0]",
+     "quote": "Knowing your exact number of weekdays helps clarify how many times you will actually commute or log in before leaving your job.",
+     "replacement": "",
+     "type": "contradicted",
+     "why": "SOURCE explicitly notes weekdays are not working days because holidays and leave are excluded."
+    },
+    {
+     "id": "sections[2].content[0]",
+     "quote": "Others target age 67, which serves as the full retirement age for workers born in 1960 or later under current statutory guidelines.",
+     "replacement": "Others target age 67 or their full retirement age.",
+     "type": "unsupported",
+     "why": "SOURCE forbids SSA specifics beyond what is cited; 1960 birth rule is uncited."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "From December 2, 2026, that specific milestone sits in the past, yielding 0 remaining days.",
+     "replacement": "",
+     "type": "contradicted",
+     "why": "SOURCE output.json and table model this scenario with 59 days remaining, not 0."
+    },
+    {
+     "id": "sections[2].bullets[0]",
+     "quote": "Age 62 serves as the statutory minimum age for claiming early Social Security retirement benefits at a reduced monthly rate.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE forbids SSA specifics beyond what is cited."
+    },
+    {
+     "id": "sections[2].bullets[1]",
+     "quote": "Age 65 remains the standard entry point for federal Medicare health insurance coverage enrollment windows.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Medicare health insurance enrollment rules."
+    },
+    {
+     "id": "sections[2].bullets[2]",
+     "quote": "Age 67 represents the statutory Full Retirement Age (FRA) for all American workers born in 1960 or later.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE forbids SSA specifics beyond what is cited."
+    },
+    {
+     "id": "sections[2].bullets[3]",
+     "quote": "Employer plan years often dictate whether retiring mid-year forfeits unvested company matching contributions or annual profit-sharing allocations.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state employer plan vesting or forfeiture rules."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "Public sector and civil service employees face specific calendar rules that make retirement date selection critical.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state civil service calendar rules."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "For federal employees covered under the Federal Employees Retirement System (FERS), the exact day of the month you separate directly influences when your retirement annuity begins.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state FERS separation or annuity timing rules."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "According to official guidelines published by the United States Office of Personnel Management ([OPM](https://www.opm.gov/retirement-center/fers-information/types-of-retirement/)), a FERS voluntary retirement annuity begins on the first day of the month following your separation.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not cite OPM guidelines or FERS voluntary retirement rules."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "If a civil servant retires on December 31, their annuity starts accruing on January 1, minimizing any income gap between their final paycheck and their first interim retirement disbursement.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state civil service annuity accrual dates."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "If that employee instead retires on January 2, their annuity does not begin accruing until February 1, leaving nearly an entire month without salary or pension accrual.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state civil service annuity accrual delays."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "The computation rules outlined by [OPM FERS Computation](https://www.opm.gov/retirement-center/fers-information/computation/) show that total creditable service is calculated in full years and months, with uncredited remaining days discarded rather than rounded up.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not cite OPM FERS creditable service computation rules."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "Federal workers managing Thrift Savings Plan accounts should review our dedicated [TSP calculator](/investing/tsp-calculator/) to project account balances alongside their pension dates.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve outbound links to TSP calculator on this page."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "Converting accumulated unused sick leave into additional service credit also requires careful calendar tracking.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state sick leave service credit rules."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "Every 174 hours of certified unused sick leave adds an entire month of creditable service to your retirement calculation, making your chosen calendar date an active financial variable.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state 174 hours sick leave conversion figures."
+    },
+    {
+     "id": "sections[5].content[0]",
+     "quote": "Treating your retirement countdown as a sequential checklist keeps administrative tasks manageable.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state checklist procedures for retirement countdowns."
+    },
+    {
+     "id": "sections[5].content[0]",
+     "quote": "As your remaining days decline from thousands to hundreds, the focus of your preparation changes from asset accumulation to distribution logistics and operational handoffs.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state preparation phases as days decline."
+    },
+    {
+     "id": "sections[5].content[0]",
+     "quote": "Segmenting your countdown into defined timeline phases ensures critical notice periods and paperwork deadlines are met on time.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state countdown timeline segmentation rules."
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "When your counter shows 1,000 days or more, your primary focus should remain on maximizing tax-advantaged account contributions, eliminating lingering high-interest debt, and evaluating future living locations.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state a 1,000-day milestone focus."
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "At this stage, your date can remain flexible based on career satisfaction and market performance.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state 1,000-day milestone flexibility rules."
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "You are building financial flexibility rather than finalizing paperwork.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state 1,000-day stage guidance."
+    },
+    {
+     "id": "sections[5].content[2]",
+     "quote": "When your counter drops below 365 days, schedule a formal meeting with your human resources department to request an updated pension estimate and audit your health benefit transition options.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state a 365-day HR meeting milestone."
+    },
+    {
+     "id": "sections[5].content[2]",
+     "quote": "Between 90 and 180 days before your exit, submit your formal retirement paperwork, initiate Social Security and Medicare enrollment applications if eligible, and finalize your post-retirement budget.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state 90-to-180-day paperwork or application windows."
+    },
+    {
+     "id": "sections[5].content[2]",
+     "quote": "In your final 30 days, complete knowledge transfer documents with your team and confirm the distribution date of your final paycheck and accumulated leave balances.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state 30-day final transition milestones."
+    },
+    {
+     "id": "sections[5].bullets[0]",
+     "quote": "1,000 Days Remaining: Stress-test your portfolio withdrawal rate, assess mortgage payoffs, and consolidate scattered retirement accounts.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a 1,000-day milestone."
+    },
+    {
+     "id": "sections[5].bullets[1]",
+     "quote": "500 Days Remaining: Finalize your expected post-retirement spending baseline and audit your medical insurance bridge options.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a 500-day milestone."
+    },
+    {
+     "id": "sections[5].bullets[2]",
+     "quote": "365 Days Remaining: Request formal pension estimates from plan administrators and review accumulated leave balance policies.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a 365-day milestone."
+    },
+    {
+     "id": "sections[5].bullets[3]",
+     "quote": "180 Days Remaining: Decide on the exact day of separation to optimize payroll cutoffs, bonus vesting, and annuity start dates.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a 180-day milestone."
+    },
+    {
+     "id": "sections[5].bullets[4]",
+     "quote": "90 Days Remaining: File primary retirement paperwork with human resources and submit public benefit claims if applicable.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a 90-day milestone."
+    },
+    {
+     "id": "sections[5].bullets[5]",
+     "quote": "30 Days Remaining: Complete institutional knowledge transfer and confirm tax withholding elections on future retirement distributions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a 30-day milestone."
+    },
+    {
+     "id": "faqItems[3].answer",
+     "quote": "Civil servants often target the final calendar day of a month so their pension annuity begins accruing immediately on the first day of the subsequent month.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state civil service annuity accrual timing."
+    },
+    {
+     "id": "sourceNote",
+     "quote": "Civil service retirement timing referenced from the United States Office of Personnel Management retirement and computation guidelines.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not cite Office of Personnel Management guidelines."
+    },
+    {
+     "id": "introText[1]",
+     "quote": "At The Modern Wallet, we build tools that strip out marketing noise so you can plan your exit with clean, dependable numbers.",
+     "replacement": "At The Modern Wallet, we show the math, name what moves it, and explain the tradeoffs.",
+     "type": "unsupported",
+     "why": "Site self-description does not state tools strip out marketing noise."
+    },
+    {
+     "id": "introText[2]",
+     "quote": "Tracking your timeline across distinct units like calendar days, full work weeks, and working weekdays gives you practical milestones to schedule key administrative decisions, benefits enrollment windows, and career transitions.",
+     "replacement": "Tracking your timeline across distinct units like calendar days, full work weeks, and weekdays gives you an exact count of the time remaining until your chosen date.",
+     "type": "unsupported",
+     "why": "SOURCE does not state this purpose, benefits enrollment windows, or career transitions."
+    },
+    {
+     "id": "sections[0].content[2]",
+     "quote": "This boundary check prevents distorted schedule assumptions if a prior target date lapses.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this cause or purpose for the past-date boundary check."
+    },
+    {
+     "id": "sections[1].content[1]",
+     "quote": "For a professional working a standard five-day business week, this metric reflects remaining work shifts much better than total calendar days.",
+     "replacement": "Weekdays represent Monday through Friday dates over the interval.",
+     "type": "contradicted",
+     "why": "SOURCE explicitly states limitations: weekdays are not working days."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "Because paid leave schedules vary widely between private employers, civil service systems, and self-employed operators, deducting an arbitrary holiday calendar would skew your working totals.",
+     "replacement": "Employer holiday and leave schedules are not subtracted by the model.",
+     "type": "unsupported",
+     "why": "SOURCE does not state this explanation or comparison across employment systems."
+    },
+    {
+     "id": "sections[1].bullets[2]",
+     "quote": "Statutory holidays like Labor Day or Thanksgiving remain included in weekday counts unless manually subtracted.",
+     "replacement": "Holidays and employer leave remain included in weekday counts unless manually subtracted.",
+     "type": "unsupported",
+     "why": "SOURCE does not cite Labor Day or Thanksgiving."
+    },
+    {
+     "id": "sections[2].content[0]",
+     "quote": "Many individuals align their departure with specific milestone ages, such as reaching age 62 for early public benefits or age 65 for traditional healthcare eligibility programs.",
+     "replacement": "Many individuals align their departure conditionally with age-based milestone dates, such as age 62 or age 65.",
+     "type": "unsupported",
+     "why": "SOURCE forbids SSA specifics beyond what is cited; healthcare programs not cited."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "Business owners and corporate professionals often pick a round calendar year without checking how payroll cycles, tax years, or annual bonus distribution schedules align with their final working month.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention payroll cycles, tax years, or annual bonus distribution schedules."
+    },
+    {
+     "id": "sections[4].content[0]",
+     "quote": "Setting a firm date without running portfolio survival math creates severe financial vulnerabilities.",
+     "replacement": "The count answers how long, not whether you are financially ready, so pair it with a savings readiness check before fixing a date.",
+     "type": "unsupported",
+     "why": "SOURCE states to pair the countdown with a savings readiness check before fixing a date."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "If the math reveals a shortfall, moving your date out by 12 or 24 months can dramatically reduce the savings gap by allowing your principal to compound longer while eliminating a full year of portfolio withdrawals.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state compounding or eliminating portfolio withdrawals by moving dates."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "Next, run through our comprehensive operational guide [Am I ready to retire](/guides/am-i-ready-to-retire/) to review insurance bridge plans, outstanding consumer debt, and psychological readiness.",
+     "replacement": "Next, run through our readiness guide [Am I ready to retire](/guides/am-i-ready-to-retire/) to review your readiness steps.",
+     "type": "unsupported",
+     "why": "SOURCE lists /guides/am-i-ready-to-retire/ as readiness steps, without mentioning debt or psychological readiness."
+    },
+    {
+     "id": "sections[4].bullets[0]",
+     "quote": "Confirm that your anticipated liquid non-retirement cash covers at least one to two years of living expenses to avoid selling equities in a market downturn.",
+     "replacement": "Pair your target date with a savings readiness check before fixing your date.",
+     "type": "unsupported",
+     "why": "SOURCE does not state covering one to two years of expenses or market downturn equity sales."
+    },
+    {
+     "id": "sections[4].bullets[1]",
+     "quote": "Verify your healthcare coverage continuity if you plan to retire before reaching traditional Medicare eligibility at age 65.",
+     "replacement": "Review your age-based milestones before choosing a final retirement date.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Medicare eligibility."
+    },
+    {
+     "id": "sections[4].bullets[2]",
+     "quote": "Audit employer vesting schedules for equity grants, deferred compensation balances, and pension minimum service thresholds.",
+     "replacement": "Check your readiness steps using a readiness guide before fixing a date.",
+     "type": "unsupported",
+     "why": "SOURCE does not state equity grants, deferred compensation, or pension service thresholds."
+    },
+    {
+     "id": "sections[4].bullets[3]",
+     "quote": "Check that your spouse or partner shares your retirement target timeline to prevent household scheduling conflicts.",
+     "replacement": "Recalculate your countdown whenever your target retirement date changes.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention spousal alignment or household scheduling conflicts."
+    },
+    {
+     "id": "takeaway.paragraphs[0]",
+     "quote": "Use the countdown to establish clear operational milestones, but verify your portfolio survival numbers before formally submitting irrevocable retirement paperwork.",
+     "replacement": "Pair the countdown with a savings readiness check before fixing a date.",
+     "type": "unsupported",
+     "why": "SOURCE does not state operational milestones or irrevocable retirement paperwork."
+    },
+    {
+     "id": "faqItems[3].answer",
+     "quote": "Many workers choose age 62 for early public retirement benefits, age 65 for traditional healthcare coverage eligibility, or age 67 for statutory full retirement benefits.",
+     "replacement": "You can choose your date around age-based milestones, such as age 62, age 65, age 67, or your full retirement age.",
+     "type": "unsupported",
+     "why": "SOURCE forbids SSA specifics beyond what is cited; healthcare coverage eligibility not cited."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "Choosing a date like December 31 versus January 15 can alter tax brackets, annual leave payouts, and healthcare transition timelines.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state effects of choosing December 31 versus January 15."
+    },
+    {
+     "id": "takeaway.whatWouldChange",
+     "quote": "The countdown results will adjust immediately if you alter your target departure date, change your retirement age objective, or alter your personal working schedule to part-time hours.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE specifies employer holiday and leave schedules, not changing schedule to part-time hours."
+    },
+    {
+     "id": "faqItems[3].answer",
+     "quote": "Choose your retirement date by coordinating age-based milestone benefits with your employer payroll cycle.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state coordinating benefits with employer payroll cycle."
+    }
+   ],
+   "deleted_final": 3,
+   "unapplied": [
+    {
+     "quote": "Federal and Civil Service Departure Timelines",
+     "type": "unsupported",
+     "why": "SOURCE outline does not approve this heading or topic.",
+     "replacement": "",
+     "id": "sections[3].heading",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "quote": "Practical Milestones as Your Countdown Shrinks",
+     "type": "unsupported",
+     "why": "SOURCE outline does not approve this heading or topic.",
+     "replacement": "",
+     "id": "sections[5].heading",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "sections[3].heading",
+     "quote": "Federal and Civil Service Departure Timelines",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "id": "sections[5].heading",
+     "quote": "Practical Milestones as Your Countdown Shrinks",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2455
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11075
+  }
+ },
+ "seconds": 253.6,
+ "response_id": "jtoPa5_1FP3hytMP_u_MoQs",
+ "generated_at": "2026-12-02T08:49:15+0000"
+}

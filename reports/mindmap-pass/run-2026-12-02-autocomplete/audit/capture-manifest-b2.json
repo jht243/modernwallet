@@ -1,0 +1,56 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "write-b1",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/wedding-budget-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/retirement/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/retirement/military-retirement-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/2027-cola-federal-military-retirees/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/investing/withdrawal-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/am-i-ready-to-retire/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/retirement/early-retirement-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/how-to-make-a-budget/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "mindmap-2026-12-02-autocomplete"
+}

@@ -1,0 +1,26 @@
+9943e484c662fb15ce5cd110218afceae96ccbe7750f7e274a323c3da/opm-fers-types-of-retirement.txt",
+      "sha256": "40f17019943e484c662fb15ce5cd110218afceae96ccbe7750f7e274a323c3da",
+      "checkedAt": "2026-12-02T09:05:47.505627+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-types-of-retirement.txt"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/00d9615be01ddf7b76d2391da9d5492b6c7ddb70070d176f598c434cd4816a3e/preview-snapshot-b2.json",
+    "sha256": "00d9615be01ddf7b76d2391da9d5492b6c7ddb70070d176f598c434cd4816a3e",
+    "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit/preview-snapshot-b2.json"
+  },
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit-handoff-b2.json",
+    "sha256": "ed87e3d837e73fcfabee061f9766a4d37c771c062e9dbd6adccb3d4749ac4454"
+  }
+}
+

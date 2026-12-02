@@ -1,0 +1,103 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "write-b1",
+  "route": "/wedding-budget-calculator/",
+  "readerQuestion": "How should I split my wedding budget? [verb-only - no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/approval-manifest.json",
+      "sha256": "9d79d5434c9f10688322aef100fc6caec8cec178909d8b3f1479a8a20258ca24"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/chart-review.json",
+      "sha256": "4d64ff4995ada23fa241ebb5f60c70b4644aa207e406011c2cb842c262576c07"
+    },
+    "actionId": "A4"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Opening section",
+    "reason": "Totals, guest count and priorities differ per couple; editable weights change every line.",
+    "readerInputs": [
+      "Total budget",
+      "Guest count",
+      "Category weights",
+      "Months until the wedding"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Reader inputs change the answer, so a static table cannot give their own number."
+    },
+    "animation": {
+      "decision": "use",
+      "reason": "Bars rescale as weights move so trade-offs are visible; reduced-motion shows static bars."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Generic monthly budget pages (the budget hub, 50/30/20, how to make a budget) do not split a one-time event budget, and they cannot show that cutting guests saves less than the headline percentage because venue, photo and music costs do not scale with headcount.",
+  "finding": "For $35,000 and 100 guests, the placeholder split (45% reception venue and catering, 12% photography and video, 10% attire, 8% music, 8% flowers, 7% rings, 5% stationery and favors, 5% contingency) gives $15,750 to the reception ($157.50 a guest) and $350 a guest overall; over 18 months with nothing saved it takes $1,944.44 a month, versus $833.33 at $15,000 and $3,611.11 at $65,000. Moving the same $35,000 reception to 150 guests drops the reception allowance to $105 a guest. At $30,000 and 100 guests, cutting guests 20% saves $3,000 rather than $6,000 because half the budget does not scale with guests, and cost per guest rises to $337.50.",
+  "conditions": "User-entered total, guest count, months and weights; the starting weights are planning placeholders, not industry averages; weights are normalized to 100%; the guest-cut estimate assumes only the categories marked as growing with guests (venue and catering, invitations and favors) shrink in proportion; no vendor pricing, taxes, tips or fees.",
+  "whatWouldChange": "Different weights, a different split between fixed and per-guest categories, costs paid by others, or real vendor quotes that differ from the placeholders.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/wedding-budget-calculator/cases.json",
+    "sha256": "2f357b3c2f5b4fb151363f7af9daff7fcf28f9c169ef794452a064f509701037"
+  },
+  "caseDecisions": "cases.json returned no relevant wedding or event budgeting records; none used. caseUses is empty.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/brief.txt",
+      "sha256": "07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/volumes.json",
+      "sha256": "065861f05fdad222098c5fee0a2826ed175cfc203c6cd56b63423ddd252e115b"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/serp.json",
+      "sha256": "1a765f7eceaa78c812b11528fd4f467252799ecee24525a7b8771f61f300de7c"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/WeddingBudgetCalculator.tsx",
+      "sha256": "f4a4099f8fc40cf65aac3c6489bfdfe08e0603c36e2fcf19257405801ac88738"
+    },
+    {
+      "path": "src/lib/wedding-budget.ts",
+      "sha256": "08a21261d9cc8e8adff072310d9d3952ee321e21929ab203e1343a8ad4ffdd13"
+    }
+  ],
+  "method": "Dollars per category = total x weight / sum of weights; per-guest cost = total / guests; monthly saving = (total - saved) / months; guest cut: per-guest categories scale with the new guest count, fixed categories do not. Python model replicates the TypeScript calculator.",
+  "units": "USD, USD per guest, USD per month",
+  "limitations": "No regional vendor prices, taxes, tips or fees; the placeholder weights are not averages from any survey; per-guest versus fixed flags are simplifications the reader can reason about but not edit in this version.",
+  "counterexample": "With every category fixed, cutting guests 20% saves $0 and raises cost per guest from $300 to $375; with the placeholder split it saves $3,000, half of a proportional 20% cut ($6,000).",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/wedding-budget-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/wedding-budget-calculator/model.py",
+      "sha256": "946fa388f9484ba3cd493fd950c12beba5c8d1b413bd28695289ddb169001e02"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/brief.txt",
+        "sha256": "07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/wedding-budget-calculator/output.json",
+      "sha256": "f3a1ebb7abb05957bf2007e24649a1491786a8c6a955d50c6f54e1f8a5d5c3b8"
+    }
+  },
+  "caseUses": [],
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "No regional vendor prices, taxes, tips or fees; the placeholder weights are not averages from any survey; per-guest versus fixed flags are simplifications the reader can reason about but not edit in this version.",
+    "publicMethod": "In our internal calculation, we split the total you enter using weights you can change",
+    "placement": "Section 1 opener and the method section"
+  },
+  "sourceUrls": []
+}

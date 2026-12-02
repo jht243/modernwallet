@@ -1,0 +1,50 @@
+{
+ "counterexample_favorable_average_still_fails_in_many_paths_vol_20_withdraw_60k": {
+  "p10": 0,
+  "p50": 0,
+  "p90": 3425316.6,
+  "straight_line_end": 0,
+  "straight_line_runs_out_year": 26,
+  "success_rate": 0.2545
+ },
+ "default_1m_40k_6mean_12vol_3infl_30y": {
+  "p10": 0,
+  "p50": 399171.54,
+  "p90": 3938731.91,
+  "straight_line_end": 1056554.61,
+  "straight_line_runs_out_year": null,
+  "success_rate": 0.62
+ },
+ "vol_0_reproduces_straight_line": {
+  "p10": 1056554.61,
+  "p50": 1056554.61,
+  "p90": 1056554.61,
+  "straight_line_end": 1056554.61,
+  "straight_line_runs_out_year": null,
+  "success_rate": 1.0
+ },
+ "vol_12": {
+  "p10": 0,
+  "p50": 399171.54,
+  "p90": 3938731.91,
+  "straight_line_end": 1056554.61,
+  "straight_line_runs_out_year": null,
+  "success_rate": 0.62
+ },
+ "vol_18": {
+  "p10": 0,
+  "p50": 0,
+  "p90": 4862807.27,
+  "straight_line_end": 1056554.61,
+  "straight_line_runs_out_year": null,
+  "success_rate": 0.484
+ },
+ "vol_8": {
+  "p10": 0,
+  "p50": 773447.94,
+  "p90": 2966548.19,
+  "straight_line_end": 1056554.61,
+  "straight_line_runs_out_year": null,
+  "success_rate": 0.769
+ }
+}

@@ -1,0 +1,448 @@
+{
+ "rows": [
+  {
+   "keyword": "fers retirement calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.opm.gov",
+    "www.youtube.com",
+    "www.myfeba.org"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "financialfreaks.com",
+    "govmoneybenefits.com",
+    "www.calcengine.org",
+    "wealthynickel.com",
+    "www.myfederalretirement.com",
+    "fers-calculator.lovable.app",
+    "fedcalculator.com",
+    "ferspensioncalculator.org",
+    "ffcalcs.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "How much Social Security will I get at age 62?",
+    "What is the formula for federal pension?",
+    "What is the average Fers retirement?",
+    "How much money do you need to retire with $100,000 a year income at age 55?",
+    "What percentage of Americans retire with $1,000,000?",
+    "How much do you have to make to get $3,000 a month in Social Security?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present, cites www.opm.gov, www.youtube.com, www.myfeba.org",
+   "se_results_count": 82
+  },
+  {
+   "keyword": "monte carlo retirement calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.portfoliovisualizer.com",
+    "indexlongrun.com",
+    "www.troweprice.com",
+    "truthifi.com",
+    "www.investopedia.com",
+    "www.portfoliolab.app",
+    "content.sharefc.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "fc.wealthmsi.com",
+    "www.investors.com",
+    "evernest-retirement.com",
+    "freefincal.com",
+    "cambridgeisb.com",
+    "www.investglass.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9
+   },
+   "paa": [],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present, cites www.portfoliovisualizer.com, indexlongrun.com, www.troweprice.com, truthifi.com",
+   "se_results_count": 59
+  },
+  {
+   "keyword": "retirement age calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.ssa.gov",
+    "www.youtube.com",
+    "www.aarp.org",
+    "www.richify.ai"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "secure.ssa.gov",
+    "www.calcularize.com",
+    "earlyretirementcalculator.com",
+    "jscalc-blog.com",
+    "retireagewiz.com",
+    "www.toolerz.com",
+    "www.calcxml.com",
+    "www.oldcalculator.com",
+    "www.nymeo.org"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9,
+    "related_searches": 1
+   },
+   "paa": [],
+   "related_searches": [
+    "Class of age calculator",
+    "Age calculator university",
+    "High school graduation age calculator",
+    "Age Wizard",
+    "Class of 2021 age",
+    "Class of 2017 age",
+    "2032 graduation year age"
+   ],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present, cites www.ssa.gov, www.youtube.com, www.aarp.org, www.richify.ai",
+   "se_results_count": 72
+  },
+  {
+   "keyword": "wedding budget calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.credello.com",
+    "tools.fileion.com",
+    "myweddingbudgeter.com",
+    "vowfly.com",
+    "weddingguestbudget.online",
+    "tools.globrides.com",
+    "www.weddingengage.com",
+    "thefadedlens.com",
+    "www.smartweddingguide.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9
+   },
+   "paa": [],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present",
+   "se_results_count": 56
+  },
+  {
+   "keyword": "retirement countdown calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "earlyretirementcalculator.com",
+    "www.tickcounter.com",
+    "www.runrate.ai",
+    "play.google.com",
+    "whencanistopworking.com",
+    "whenretire.com",
+    "www.countdown.date",
+    "www.inchcalculator.com",
+    "www.countdown.date"
+   ],
+   "major_domains": [
+    "play.google.com"
+   ],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9
+   },
+   "paa": [],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "1/10 major platforms (play.google.com); AI Overview present",
+   "se_results_count": 70
+  },
+  {
+   "keyword": "savings rate calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.bankrate.com",
+    "www.youtube.com",
+    "www.nerdwallet.com",
+    "www.calculator.net"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "compute-beta.qa.bankrate.com",
+    "www.nhimoney.com",
+    "www.msn.com",
+    "calcrates.com",
+    "www.raisin.com",
+    "calcscribe.com",
+    "tools.en.softonic.com",
+    "wealthwise.certihomes.com",
+    "www.monitorbankrates.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9
+   },
+   "paa": [],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present, cites www.bankrate.com, www.youtube.com, www.nerdwallet.com, www.calculator.net",
+   "se_results_count": 79
+  },
+  {
+   "keyword": "dave ramsey retirement calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.ramseysolutions.com",
+    "www.boldin.com",
+    "pocketguides.animaldiversity.org",
+    "www.youtube.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "cambridgeisb.com",
+    "cambridgeisb.com",
+    "cms.ncwc.edu",
+    "davearamsey.com",
+    "www.aol.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 8,
+    "people_also_ask": 1,
+    "perspectives": 1
+   },
+   "paa": [
+    "What percent of income should go to retirement Dave Ramsey?",
+    "What is the safest investment for retired seniors?",
+    "How much to retire on $100,000 per year?",
+    "What does Suze Orman recommend for retirement?",
+    "Why does Suze Orman say you need $5 million to retire?",
+    "Is it better to have your house paid off when you retire?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present, cites www.ramseysolutions.com, www.boldin.com, pocketguides.animaldiversity.org, www.youtube.com",
+   "se_results_count": 42
+  },
+  {
+   "keyword": "vacation budget calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.moneyfit.org",
+    "www.fnbo.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "calculate2travel.com",
+    "travelbudgetcalc.com",
+    "chasingwhereabouts.com",
+    "www.skyscanner.net",
+    "www.travelwithsimina.com",
+    "www.maumcalc.com",
+    "app.tripbudgetcalculator.com",
+    "travelbudgetcalculator.com",
+    "tripmemo.app"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9
+   },
+   "paa": [],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present, cites www.moneyfit.org, www.fnbo.com",
+   "se_results_count": 62
+  },
+  {
+   "keyword": "savings goals by age",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.reddit.com",
+    "www.fidelity.com",
+    "www.americancentury.com",
+    "www.oneazcu.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "investedwallet.com",
+    "wealthynickel.com",
+    "lifehacker.com",
+    "themillennialbudget.com",
+    "lifewealthtracker.com",
+    "noblegoldinvestments.com",
+    "m.economictimes.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 8,
+    "people_also_ask": 1,
+    "video": 1
+   },
+   "paa": [
+    "What should a 21 year old have in savings?",
+    "What percent of Americans have $1,000,000 in 401k?",
+    "What's the 50/30/20 saving rule?",
+    "How much money should a 60 year old have in the bank?",
+    "Can I retire comfortably at 60 with $2 million dollars?",
+    "Can I retire at 60 with 300k?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "text page with a how-to / step structure \u2014 video results present",
+   "evidence": "AI Overview present, cites www.reddit.com, www.fidelity.com, www.americancentury.com, www.oneazcu.com",
+   "se_results_count": 67
+  },
+  {
+   "keyword": "6 month emergency fund calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.navyfederal.org",
+    "www.nerdwallet.com",
+    "www.pnc.com",
+    "www.getsmarteraboutmoney.ca",
+    "www.empower.com",
+    "greenville.apollonfinancial.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.adultingfinances.com",
+    "tools.xposio.com",
+    "www.stilest.com",
+    "calccottage.com",
+    "www.financecalculatorhub.org",
+    "vestcalc.com",
+    "www.cliczeo.com",
+    "wealthmutant.com",
+    "thecalcmenu.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9
+   },
+   "paa": [],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present, cites www.navyfederal.org, www.nerdwallet.com, www.pnc.com, www.getsmarteraboutmoney.ca",
+   "se_results_count": 45
+  },
+  {
+   "keyword": "retirement withdrawal calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.key.com",
+    "www.umcu.org",
+    "www.tiaa.org",
+    "www.cnbankpa.com",
+    "www.westernsouthern.com",
+    "investor.vanguard.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "personalstakes.com",
+    "dashcalculator.com",
+    "www.youtube.com",
+    "gleefund.com",
+    "www.vantacalc.com",
+    "www.westernsouthern.com",
+    "wealthypot.com",
+    "www.toolssewa.com",
+    "calk-usa.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [
+    "www.youtube.com"
+   ],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "What is the average withdrawal rate in retirement?",
+    "How much will I retire with a calculator?",
+    "How much will my pension be when I retire?",
+    "How much do you have to make to get $4000 a month in social security?",
+    "How much SS will I get if I make $35,000 a year?",
+    "Can a retired person live on $3,000 a month?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present, cites www.key.com, www.umcu.org, www.tiaa.org, www.cnbankpa.com",
+   "se_results_count": 81
+  },
+  {
+   "keyword": "budget template google sheets",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "thegoodocs.com",
+    "www.completo.cloud",
+    "googlesheetstyle.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "images": 1,
+    "organic": 7,
+    "video": 1
+   },
+   "paa": [],
+   "related_searches": [],
+   "recommended_shape": "text page with a how-to / step structure \u2014 video results present",
+   "evidence": "AI Overview present",
+   "se_results_count": 59
+  }
+ ],
+ "cost": "DataForSEO: 12 calls, $0.02460 of $2.00 budget"
+}

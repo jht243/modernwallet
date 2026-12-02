@@ -1,0 +1,77 @@
+{
+  "status": "PASS",
+  "jobId": "mindmap-2026-12-02-autocomplete",
+  "subBatchingRecommended": true,
+  "batchCount": 3,
+  "totalNewPages": 4,
+  "totalEnrichments": 0,
+  "totalSubstantiveRoutes": 4,
+  "totalRoutes": 12,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "newPageRoutes": [
+        "/fers-retirement-calculator/",
+        "/monte-carlo-retirement-calculator/",
+        "/retirement-countdown-calculator/"
+      ],
+      "existingRoutes": [],
+      "routes": [
+        "/fers-retirement-calculator/",
+        "/monte-carlo-retirement-calculator/",
+        "/retirement-countdown-calculator/"
+      ],
+      "routeFlags": "--route /fers-retirement-calculator/ --route /monte-carlo-retirement-calculator/ --route /retirement-countdown-calculator/"
+    },
+    {
+      "batchIndex": 2,
+      "label": "batch-2",
+      "actionIds": [
+        "A4"
+      ],
+      "newPageRoutes": [
+        "/wedding-budget-calculator/"
+      ],
+      "existingRoutes": [
+        "/retirement/",
+        "/retirement/military-retirement-calculator/",
+        "/guides/2027-cola-federal-military-retirees/",
+        "/investing/withdrawal-calculator/",
+        "/guides/am-i-ready-to-retire/",
+        "/retirement/early-retirement-calculator/",
+        "/guides/how-to-make-a-budget/"
+      ],
+      "routes": [
+        "/wedding-budget-calculator/",
+        "/retirement/",
+        "/retirement/military-retirement-calculator/",
+        "/guides/2027-cola-federal-military-retirees/",
+        "/investing/withdrawal-calculator/",
+        "/guides/am-i-ready-to-retire/",
+        "/retirement/early-retirement-calculator/",
+        "/guides/how-to-make-a-budget/"
+      ],
+      "routeFlags": "--route /wedding-budget-calculator/ --route /retirement/ --route /retirement/military-retirement-calculator/ --route /guides/2027-cola-federal-military-retirees/ --route /investing/withdrawal-calculator/ --route /guides/am-i-ready-to-retire/ --route /retirement/early-retirement-calculator/ --route /guides/how-to-make-a-budget/"
+    },
+    {
+      "batchIndex": 3,
+      "label": "batch-3",
+      "actionIds": [],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/budget/"
+      ],
+      "routes": [
+        "/budget/"
+      ],
+      "routeFlags": "--route /budget/"
+    }
+  ]
+}

@@ -1,0 +1,162 @@
+{
+ "counterexample_all_fixed_costs_cutting_guests_saves_nothing": {
+  "cut_guests": 80,
+  "cut_per_guest": 375.0,
+  "cut_saving": 0.0,
+  "cut_total": 30000.0,
+  "fixed": 30000,
+  "lines": {
+   "Attire, hair and makeup": 3000.0,
+   "Contingency buffer": 1500.0,
+   "Flowers and decor": 2400.0,
+   "Music and entertainment": 2400.0,
+   "Photography and video": 3600.0,
+   "Reception venue and catering": 13500.0,
+   "Stationery, favors and gifts": 1500.0,
+   "Wedding rings": 2100.0
+  },
+  "monthly": 2500.0,
+  "per_guest": 300.0,
+  "per_guest_driven": 0,
+  "weight_sum": 100
+ },
+ "default_30000_100guests_12mo": {
+  "cut_guests": 80,
+  "cut_per_guest": 337.5,
+  "cut_saving": 3000.0,
+  "cut_total": 27000.0,
+  "fixed": 15000.0,
+  "lines": {
+   "Attire, hair and makeup": 3000.0,
+   "Contingency buffer": 1500.0,
+   "Flowers and decor": 2400.0,
+   "Music and entertainment": 2400.0,
+   "Photography and video": 3600.0,
+   "Reception venue and catering": 13500.0,
+   "Stationery, favors and gifts": 1500.0,
+   "Wedding rings": 2100.0
+  },
+  "monthly": 2500.0,
+  "per_guest": 300.0,
+  "per_guest_driven": 15000.0,
+  "weight_sum": 100
+ },
+ "guests_150_on_35000_reception_per_guest": 105.0,
+ "illustrative_30000_over_15_months": [
+  2000.0,
+  18000
+ ],
+ "illustrative_reception_140_per_guest_120_vs_80_guests": [
+  16800,
+  11200,
+  5600
+ ],
+ "saved_5000_of_30000_10mo": {
+  "cut_guests": 80,
+  "cut_per_guest": 337.5,
+  "cut_saving": 3000.0,
+  "cut_total": 27000.0,
+  "fixed": 15000.0,
+  "lines": {
+   "Attire, hair and makeup": 3000.0,
+   "Contingency buffer": 1500.0,
+   "Flowers and decor": 2400.0,
+   "Music and entertainment": 2400.0,
+   "Photography and video": 3600.0,
+   "Reception venue and catering": 13500.0,
+   "Stationery, favors and gifts": 1500.0,
+   "Wedding rings": 2100.0
+  },
+  "monthly": 2500.0,
+  "per_guest": 300.0,
+  "per_guest_driven": 15000.0,
+  "weight_sum": 100
+ },
+ "tiers_100_guests_18_months": {
+  "15000": {
+   "cut_guests": 80,
+   "cut_per_guest": 168.75,
+   "cut_saving": 1500.0,
+   "cut_total": 13500.0,
+   "fixed": 7500.0,
+   "lines": {
+    "Attire, hair and makeup": 1500.0,
+    "Contingency buffer": 750.0,
+    "Flowers and decor": 1200.0,
+    "Music and entertainment": 1200.0,
+    "Photography and video": 1800.0,
+    "Reception venue and catering": 6750.0,
+    "Stationery, favors and gifts": 750.0,
+    "Wedding rings": 1050.0
+   },
+   "monthly": 833.33,
+   "per_guest": 150.0,
+   "per_guest_driven": 7500.0,
+   "weight_sum": 100
+  },
+  "35000": {
+   "cut_guests": 80,
+   "cut_per_guest": 393.75,
+   "cut_saving": 3500.0,
+   "cut_total": 31500.0,
+   "fixed": 17500.0,
+   "lines": {
+    "Attire, hair and makeup": 3500.0,
+    "Contingency buffer": 1750.0,
+    "Flowers and decor": 2800.0,
+    "Music and entertainment": 2800.0,
+    "Photography and video": 4200.0,
+    "Reception venue and catering": 15750.0,
+    "Stationery, favors and gifts": 1750.0,
+    "Wedding rings": 2450.0
+   },
+   "monthly": 1944.44,
+   "per_guest": 350.0,
+   "per_guest_driven": 17500.0,
+   "weight_sum": 100
+  },
+  "65000": {
+   "cut_guests": 80,
+   "cut_per_guest": 731.25,
+   "cut_saving": 6500.0,
+   "cut_total": 58500.0,
+   "fixed": 32500.0,
+   "lines": {
+    "Attire, hair and makeup": 6500.0,
+    "Contingency buffer": 3250.0,
+    "Flowers and decor": 5200.0,
+    "Music and entertainment": 5200.0,
+    "Photography and video": 7800.0,
+    "Reception venue and catering": 29250.0,
+    "Stationery, favors and gifts": 3250.0,
+    "Wedding rings": 4550.0
+   },
+   "monthly": 3611.11,
+   "per_guest": 650.0,
+   "per_guest_driven": 32500.0,
+   "weight_sum": 100
+  }
+ },
+ "weights_sum_120_normalized": {
+  "cut_guests": 80,
+  "cut_per_guest": 337.5,
+  "cut_saving": 3000.0,
+  "cut_total": 27000.0,
+  "fixed": 15000.0,
+  "lines": {
+   "Attire, hair and makeup": 3000.0,
+   "Contingency buffer": 1500.0,
+   "Flowers and decor": 2400.0,
+   "Music and entertainment": 2400.0,
+   "Photography and video": 3600.0,
+   "Reception venue and catering": 13500.0,
+   "Stationery, favors and gifts": 1500.0,
+   "Wedding rings": 2100.0
+  },
+  "monthly": 2500.0,
+  "per_guest": 300.0,
+  "per_guest_driven": 15000.0,
+  "weight_sum": 120.0
+ },
+ "zero_guests_guarded_in_tool": "per-guest figures show 'Enter guests' instead of dividing by zero"
+}

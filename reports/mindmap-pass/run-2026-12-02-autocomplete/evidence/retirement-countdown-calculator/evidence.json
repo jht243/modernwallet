@@ -1,0 +1,105 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "write-b1",
+  "route": "/retirement-countdown-calculator/",
+  "readerQuestion": "How many days until I retire? [verb-only - no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/approval-manifest.json",
+      "sha256": "9d79d5434c9f10688322aef100fc6caec8cec178909d8b3f1479a8a20258ca24"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/chart-review.json",
+      "sha256": "4d64ff4995ada23fa241ebb5f60c70b4644aa207e406011c2cb842c262576c07"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Opening section",
+    "reason": "The reader only needs their own dates; the answer is a live count.",
+    "readerInputs": [
+      "Date of birth",
+      "Target retirement age or date"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Reader inputs change the answer, so a static table cannot give their own number."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "The day count updates as dates change; reduced-motion shows a static count."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers who ask how many days until they retire want a live count; existing pages answer readiness (money), not the count of days, weeks, months and weekdays to a chosen date.",
+  "finding": "From 2026-12-02, a retirement date of 2040-06-15 (age 65 for a 1975-06-15 birth date) is 4,944 calendar days away, 706 weeks and 2 days, and 3,532 weekdays. A date of 2028-02-29 is 454 days and 324 weekdays away. A date already passed shows 0 days.",
+  "conditions": "Calendar days run from the start of today to the start of the target date; weekdays are Monday to Friday; holidays, leave and employer calendars are not subtracted; a Feb 29 birth date reaches an age on March 1 in non-leap years.",
+  "whatWouldChange": "Choosing a different retirement date or age; employer holiday and leave schedules that change working days.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/retirement-countdown-calculator/cases.json",
+    "sha256": "5ae07b1ac807f68db1266e6432f23fd43dc1619626f79173f30d7654e5022529"
+  },
+  "caseDecisions": "cases.json returned no candidate records; none used. caseUses is empty.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/brief.txt",
+      "sha256": "07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/coverage-lookup.txt",
+      "sha256": "3b6368abe8e0f1bc6752583b30e69f75d6d7849d8c486793afc9b423726ef84c"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/volumes.json",
+      "sha256": "065861f05fdad222098c5fee0a2826ed175cfc203c6cd56b63423ddd252e115b"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/serp.json",
+      "sha256": "1a765f7eceaa78c812b11528fd4f467252799ecee24525a7b8771f61f300de7c"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/RetirementCountdownCalculator.tsx",
+      "sha256": "fb83a86515b4540e464a5e6c37aedcfd8ccf26f6bd06c0809a0d65c42bed7486"
+    },
+    {
+      "path": "src/lib/retirement-countdown.ts",
+      "sha256": "57053a428096ad2b1c2ddc69d7cbce58f1dcdb7e0bf909d59f5011ac05312a04"
+    }
+  ],
+  "method": "Day difference between UTC dates, whole-month difference with leftover days, and Monday-to-Friday count over the interval. Python model replicates the TypeScript calculator for fixed boundary dates.",
+  "units": "days, weeks, months, weekdays",
+  "limitations": "No financial readiness assessment; weekdays are not working days; no time zone beyond the reader's local calendar date.",
+  "counterexample": "A target date already passed (2020-01-01) shows 0 days rather than a negative count; a date equal to today also shows 0.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/retirement-countdown-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/retirement-countdown-calculator/model.py",
+      "sha256": "7a87600bfbc9fb415403c2d3633aedb0eb19bca9b6d021820ff5c3c4074f1e91"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/brief.txt",
+        "sha256": "07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/retirement-countdown-calculator/output.json",
+      "sha256": "54e4b8296966325b9f7c2cc34fff8f4fb838adb7e6f1042e95274abc7ece44fb"
+    }
+  },
+  "caseUses": [],
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "No financial readiness assessment; weekdays are not working days; no time zone beyond the reader's local calendar date.",
+    "publicMethod": "In our internal calculation, we applied date arithmetic to your dates",
+    "placement": "Section 1 opener and the method section beside the worked table"
+  },
+  "sourceUrls": []
+}

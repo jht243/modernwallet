@@ -1,0 +1,25 @@
+ "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-computation.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/40f17019943e484c662fb15ce5cd110218afceae96ccbe7750f7e274a323c3da/opm-fers-types-of-retirement.txt",
+      "sha256": "40f17019943e484c662fb15ce5cd110218afceae96ccbe7750f7e274a323c3da",
+      "checkedAt": "2026-12-02T08:53:54.227230+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-types-of-retirement.txt"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/write-handoff-b2.json",
+    "sha256": "8d3417b07a7d874bd1f8bb14d13b99526e236ab04785c44f534edc35bc1a01f3"
+  }
+}
+

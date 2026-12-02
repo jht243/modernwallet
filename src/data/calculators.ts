@@ -232,7 +232,7 @@ export const CALCULATORS: CalculatorDef[] = [
       { question: "What is the 4% rule?", answer: "The 4% rule is a guideline that says you can withdraw about 4% of your savings in your first year of retirement. It is an assumption built into this calculator, not a promise. Market returns, inflation, and how long you live can all change the outcome." },
       { question: "When do I have to start withdrawing from my retirement accounts?", answer: "Age 73 for most accounts. The IRS requires minimum distributions (RMDs) from traditional IRAs and 401(k)s starting at age 73. Roth IRAs are exempt while you are alive. Use our [RMD calculator](/retirement/rmd-calculator/) to estimate your required amount." },
       { question: "What if I withdraw from my 401(k) early?", answer: "Early 401(k) withdrawals before age 59½ usually trigger a 10% IRS penalty plus income tax. This shrinks your retirement balance and its future growth. Estimate the cost first with our [401k early withdrawal calculator](/retirement/401k-early-withdrawal-calculator/), and see our [tax tips guide](/guides/tax-tips/) for legal ways to reduce the bracket that penalty stacks on top of." },
-      { question: "Is this a Monte Carlo retirement calculator?", answer: "No — this calculator uses a straight-line projection with one fixed annual return, not a Monte Carlo simulation. A Monte Carlo retirement calculator runs thousands of randomized market-return sequences and reports a probability, such as an 85% chance your money lasts to age 95, instead of one number. This calculator's simpler approach is faster for testing 'what if I contribute more' or 'what if I retire later' scenarios, but unlike Monte Carlo tools it can't show how a bad market in your first few retirement years (sequence-of-returns risk) would hurt more than the same loss arriving later, even with an identical average return." },
+      { question: "Is this a Monte Carlo retirement calculator?", answer: "No — this calculator uses a straight-line projection with one fixed annual return, not a Monte Carlo simulation. A [Monte Carlo retirement calculator](/monte-carlo-retirement-calculator/) runs thousands of randomized market-return sequences and reports a probability, such as an 85% chance your money lasts to age 95, instead of one number. This calculator's simpler approach is faster for testing 'what if I contribute more' or 'what if I retire later' scenarios, but unlike Monte Carlo tools it can't show how a bad market in your first few retirement years (sequence-of-returns risk) would hurt more than the same loss arriving later, even with an identical average return." },
       { question: "Why do retirement calculators give different results for the same numbers?", answer: "Retirement calculators disagree mainly because of different built-in assumptions, not because the math is wrong. Feed identical age, savings, and contribution figures into two tools and you can still get very different projected balances if one assumes a 7% return and the other 6%, if one strips out inflation and the other doesn't, or if one models taxes on withdrawals while the other shows a pre-tax balance. This calculator shows both a nominal balance and a real (inflation-adjusted) balance, and its 4%-rule withdrawal figure is pre-tax — check what return, inflation, and tax assumptions any other calculator uses before treating one number as more 'right' than another. See our [roundup of the best retirement calculators](/roundup/best-retirement-calculators/) for how several popular tools compare on methodology." },
       { question: "How do I use this retirement calculator?", answer: "Enter your current age, the age you plan to retire, how much you've already saved, your monthly contribution, and an expected annual return. The calculator above compounds those numbers forward to your retirement age, then applies the 4% rule to estimate a year-one withdrawal. Try changing one input at a time — a later retirement age or a higher monthly contribution — to see which lever moves your projected balance the most." },
       { question: "What is the formula behind this retirement calculator?", answer: "The saving side compounds your contributions forward in plain English: each year, the calculator adds your contributions for that year, then grows the running balance by your annual return — the standard compound-growth formula applied to both your existing savings and everything you keep adding. The spending side then applies the 4% rule, multiplying your projected balance at retirement by 4% to estimate your first-year withdrawal." },
@@ -404,7 +404,7 @@ export const CALCULATORS: CalculatorDef[] = [
       { question: "Should I use gross or take-home income for a budget?", answer: "Use take-home (after-tax) income — the amount that actually lands in your account. The 50/30/20 rule is built on after-tax pay. If you save for retirement through payroll deductions, you can add that back in and count it inside your 20% savings bucket." },
       { question: "What is zero-based budgeting?", answer: "Zero-based budgeting assigns every dollar of income a specific job until income minus expenses equals zero. It doesn't mean spending everything — money sent to savings or debt counts as a job. This is the method behind Dave Ramsey's EveryDollar app, and you can switch to it with the toggle in the calculator above." },
       { question: "Do minimum debt payments count as a need or savings?", answer: "Minimum required debt payments are needs — they're non-negotiable, so they belong in the 50% bucket. Any extra you pay above the minimum to get out of debt faster counts in the 20% savings and debt-payoff bucket. Keeping the two separate is the most common 50/30/20 mistake. If credit card debt is the target, see what [credit score a 0% APR card typically needs](/guides/credit-score-for-0-apr-credit-card/) before assuming a balance transfer is an option." },
-      { question: "How much of my income should I save?", answer: "The 50/30/20 rule targets 20% of take-home pay for savings and debt payoff combined. If you have high-interest debt, focus that 20% on eliminating it first, then redirect it to an emergency fund and investing. See the [savings goal calculator](/investing/savings-goal-calculator/) to plan a target, or read [how to use a financial planning calculator](/guides/financial-planning-calculator/) to see how your savings rate connects to net worth and retirement readiness." },
+      { question: "How much of my income should I save?", answer: "The 50/30/20 rule targets 20% of take-home pay for savings and debt payoff combined. If you have high-interest debt, focus that 20% on eliminating it first, then redirect it to an emergency fund and investing. See the [savings goal calculator](/investing/savings-goal-calculator/) to plan a target, or read [how to use a financial planning calculator](/guides/financial-planning-calculator/) to see how your savings rate connects to net worth and retirement readiness. If you are saving toward one event, such as a wedding, the [wedding budget calculator](/wedding-budget-calculator/) turns a total into category amounts and a monthly savings figure." },
       { question: "Can selling unused PTO help me hit a savings goal faster?", answer: "It can, if your employer offers a leave sell-back or PTO buyback option. Use the [PTO cash-out calculator](/pto-cashout/) to see the gross and estimated net payout from selling a specific number of days, then route that lump sum straight into the savings or debt-payoff bucket above." },
     ],
     sources: [
@@ -3760,6 +3760,281 @@ export const CALCULATORS: CalculatorDef[] = [
       ],
       "extraMonthly": 200,
       "lumpSum": 0
+    }
+  },
+  // fers-retirement-calculator, autocomplete pass (2026-12-02). Prose generated via scripts/lib/content_gen.py (meta beside the draft in reports/mindmap-pass/run-2026-12-02-autocomplete/drafts/).
+  {
+    "id": "fers-retirement-calculator",
+    "islandId": "fers-retirement-calculator",
+    "label": "FERS Retirement",
+    "navOrder": 80,
+    "metaTitle": "FERS Retirement Calculator: Estimate Your Pension",
+    "metaDescription": "Calculate your FERS basic annuity pension, high-3 average salary, survivor reductions, and the FERS annuity supplement using official OPM rules.",
+    "targetKeyword": "fers retirement calculator",
+    "h1": "FERS Retirement Calculator: Estimate Your Pension",
+    "introText": "Your Federal Employees Retirement System (FERS) basic annuity equals 1 percent of your high-3 average salary for each year of creditable service, rising to 1.1 percent if you retire at age 62 or older with at least 20 years of service. On a $90,000 high-3 average salary with 30 years of creditable service, the change from 1% to 1.1% increases the modeled annual gross pension from $27,000 at age 61 to $29,700 at age 62, a $2,700 annual difference.\n\nIn our internal calculation, we applied the Office of Personnel Management (OPM) FERS formula to the modeled scenarios. Your modeled FERS income can also change with a survivor election or, if eligible before age 62, an annuity supplement.\n\nThe 1.1 percent multiplier applies only when you retire at age 62 or older with at least 20 years of service. Retiring at age 61 with 30 years of service, or at age 62 with 19 years and 11 months, leaves the multiplier at 1 percent.",
+    "howItWorks": "Our internal calculation shows how the age 62 threshold changes the modeled annual FERS annuity. With the same high-3 and service years, the 1.1 percent multiplier at age 62 with at least 20 years yields a basic annuity 10 percent higher than the 1 percent calculation at age 61. If you retire before age 62, check whether you meet immediate, voluntary, age-unreduced criteria, such as MRA with 30 years or age 60 with 20 years, for supplement eligibility.\n\nThis guidance applies specifically to civilian FERS employees considering immediate voluntary retirement, excluding disability cases, special law enforcement provisions, and CSRS personnel. The calculator result is an estimate; the official figure comes from OPM.\n\nCivilian FERS non-disability immediate voluntary retirement under standard statutory provisions.\n\nOPM revisions to the multiplier, age or service thresholds, survivor reductions, or supplement formula.",
+    "howItWorksHeading": "Our Takeaway on Timing Your FERS Retirement",
+    "sectionsFirst": true,
+    "sections": [
+      {
+        "heading": "Your FERS Pension Estimate and Scenarios",
+        "body": "Your FERS basic annuity is calculated from high-3 average basic pay, creditable service, and the applicable multiplier. In our internal calculation, we applied the OPM FERS formula to modeled high-3, service, age, and survivor-election inputs to calculate gross annuities. For the modeled $90,000 high-3, the multiplier changes from 1 percent to 1.1 percent at age 62 if the employee has at least 20 years of service.\n\nConsider an employee retiring with 30 years of creditable service and a $90,000 high-3 average salary. Retiring at age 60 or age 61 yields an unreduced gross pension of $27,000 annually, or $2,250 per month, calculated at the standard 1 percent rate. Waiting until age 62 shifts the calculation to 1.1 percent, raising the gross pension to $29,700 annually, or $2,475 per month. That is a $2,700 difference in modeled annual annuity. With a 50 percent survivor election, the modeled annuity drops by 10 percent to $26,730 annually ($2,227.50 per month). A partial 25 percent survivor annuity reduces the payout by 5 percent to $28,215 annually ($2,351.25 per month).\n\nThe following counterexample shows the effect of the age and service thresholds. An employee who separates at age 62 with 19 years and 11 months of service receives a 1 percent multiplier, producing a gross pension of $17,925 per year ($1,493.75 monthly) on a $90,000 high-3. At the same $90,000 high-3, reaching exactly 20 years of service at age 62 applies the 1.1 percent multiplier and yields $19,800 per year ($1,650 monthly). That single month of additional service produces an ongoing pension increase of $1,875 per year. If an employee separates under an immediate MRA+10 provision at age 57 with 10 years of service, the gross pension of $9,000 is reduced by 5 percent for every year the employee is under age 62 (a 25 percent total reduction of $2,250), leaving an annual pension of $6,750 ($562.50 monthly).\n\nModeled FERS Basic Annuity Scenarios ($90,000 High-3 Salary)\n\n| Retirement Scenario | Retirement Age | Service Length | Applicable Multiplier | Gross Annual Pension | Gross Monthly Pension | Monthly Supplement |\n| --- | --- | --- | --- | --- | --- | --- |\n| Standard Unreduced | Age 60 | 30 Years | 1.0 Percent | $27,000 | $2,250.00 | $1,800.00 (assuming $2,400 Social Security estimate) |\n| Pre-62 Benchmark | Age 61 | 30 Years | 1.0 Percent | $27,000 | $2,250.00 | $1,800.00 (assuming $2,400 Social Security estimate) |\n| Enhanced Multiplier | Age 62 | 30 Years | 1.1 Percent | $29,700 | $2,475.00 | $0.00 |\n| Survivor Option (25%) | Age 62 | 30 Years | 1.1 Percent (5% Red.) | $28,215 | $2,351.25 | $0.00 |\n| Survivor Option (50%) | Age 62 | 30 Years | 1.1 Percent (10% Red.) | $26,730 | $2,227.50 | $0.00 |\n| Threshold Miss (19y 11m) | Age 62 | 19y 11m | 1.0 Percent | $17,925 | $1,493.75 | $0.00 |\n| Threshold Hit (20y Exact) | Age 62 | 20 Years | 1.1 Percent | $19,800 | $1,650.00 | $0.00 |\n| Early MRA+10 (Age 57) | Age 57 | 10 Years | 1.0% (25% Early Red.) | $6,750 | $562.50 | $0.00 |\n| No Immediate Annuity | Age 55 | 20 Years | 1.0 Percent (No Immediate Annuity) | $0 (no immediate annuity at 55) | $0.00 | $0.00 |"
+      },
+      {
+        "heading": "How the FERS Basic Annuity Is Calculated",
+        "body": "The [Office of Personnel Management](https://www.opm.gov/retirement-center/fers-information/computation/) gives the formula for non-disability FERS basic annuities. The formula multiplies your high-3 average salary by your creditable service years and by your statutory pension multiplier. OPM defines high-3 as the highest average basic pay earned during any 3 consecutive years of service.\n\nYour high-3 average pay represents the highest average basic pay earned during any 3 consecutive years of service. OPM says the high-3 period is usually the final three years of service.\n\nOPM adds periods of creditable service to determine service length. When OPM computes your total service time, it tallies total years and months, dropping any remaining fractional month from the final calculation.\n\n- Standard Multiplier: 1.0 percent per year of service for employees retiring before age 62, or at age 62 and older with less than 20 years of service.\n- Enhanced Multiplier: 1.1 percent per year of service for employees who retire at age 62 or older with at least 20 full years of creditable service.\n- High-3 Base: The highest average basic pay earned during any 3 consecutive years of service.\n- Service Rounding: Add creditable service periods and drop any remaining fractional month."
+      },
+      {
+        "heading": "Survivor Elections and Annuity Reductions",
+        "body": "Selecting a survivor annuity reduces your FERS basic annuity. OPM lists a 10 percent annuity reduction for the 50 percent survivor option and a 5 percent reduction for the 25 percent option.\n\nUnder the maximum 50 percent survivor annuity election, your gross annual pension is reduced by exactly 10 percent. For a retiree with a $29,700 unreduced pension, the 10 percent reduction equals $2,970 per year, yielding a net gross annuity of $26,730.\n\nUnder the partial 25 percent survivor annuity election, your gross annual pension is reduced by exactly 5 percent. For that same $29,700 pension, the 5 percent reduction equals $1,485 per year, resulting in a modeled annual annuity of $28,215."
+      },
+      {
+        "heading": "FERS Annuity Supplement Before 62",
+        "body": "The FERS annuity supplement is calculated using a Social Security benefit estimate and FERS service. The supplement ends at the earlier of the month before Social Security entitlement or the month you turn 62. The supplement is available only to employees who retire under immediate, voluntary, age-unreduced provisions, such as reaching your Minimum Retirement Age (MRA) with 30 years of service, or retiring at age 60 with 20 years of service.\n\nOPM calculates the supplement by estimating what your full Social Security benefit would be at age 62 based on a 40-year career, and then multiplying that estimate by your actual FERS service divided by 40. For example, if your calculated [Social Security estimate](/retirement/social-security-retirement-calculator/) at age 62 is $2,400 per month, and you completed 30 years of creditable civilian service under FERS, your monthly supplement equals $2,400 multiplied by 30/40 (0.75), yielding $1,800 per month. If you completed 20 years of service, the supplement equals $2,400 multiplied by 20/40 (0.50), or $1,200 per month.\n\nThe FERS annuity supplement is subject to the Social Security earnings test. The supplement is reduced by $1 for every $2 of earnings above the annual limit. The supplement ends at the earlier of the month before Social Security entitlement or the month you turn 62. Deferred, disability, and MRA+10 retirees are not eligible for the supplement."
+      },
+      {
+        "heading": "Minimum Retirement Age by Birth Year and Immediate Retirement Rules",
+        "body": "Some immediate FERS retirement combinations depend on the Minimum Retirement Age (MRA), which varies by birth year. An immediate annuity begins within 30 days after you separate from federal service. The listed FERS MRA thresholds range from age 55 to age 57.\n\nWorkers born between 1953 and 1964 have an MRA of 56. The age requirements then step up by two months for each subsequent birth year from 1965 through 1969. Anyone born in 1970 or later reaches their MRA at age 57. At MRA, the listed immediate retirement pathways also require qualifying years of service.\n\nOPM lists age and service combinations for immediate retirement, including unreduced and MRA+10 reduced annuities.\n\n- MRA with 30 Years: Immediate, unreduced basic annuity plus eligibility for the FERS annuity supplement.\n- Age 60 with 20 Years: Immediate, unreduced basic annuity plus eligibility for the FERS annuity supplement.\n- Age 62 with 5 Years: Immediate, unreduced basic annuity. If service reaches 20 years, the 1.1 percent multiplier applies.\n- MRA with 10 Years (MRA+10): Immediate annuity subject to a 5 percent reduction per year under age 62. You can postpone receipt to reduce or eliminate the penalty.\n- Other listed immediate-retirement combinations include age 50 with 20 years for early optional or discontinued-service retirement, and any age with 25 years for listed special groups.\n\nOPM Minimum Retirement Age (MRA) Schedule by Birth Year\n\n| Year of Birth | Minimum Retirement Age (MRA) |\n| --- | --- |\n| Before 1948 | 55 Years |\n| 1948 | 55 Years, 2 Months |\n| 1949 | 55 Years, 4 Months |\n| 1950 | 55 Years, 6 Months |\n| 1951 | 55 Years, 8 Months |\n| 1952 | 55 Years, 10 Months |\n| 1953 to 1964 | 56 Years |\n| 1965 | 56 Years, 2 Months |\n| 1966 | 56 Years, 4 Months |\n| 1967 | 56 Years, 6 Months |\n| 1968 | 56 Years, 8 Months |\n| 1969 | 56 Years, 10 Months |\n| 1970 or Later | 57 Years |"
+      },
+      {
+        "heading": "Common Mistakes in Federal Retirement Planning",
+        "body": "FERS, CSRS, and military retirement use different pension rules. The standard civilian FERS rates are 1.0 percent and, when age and service thresholds are met, 1.1 percent. Use the civilian FERS multiplier when estimating a civilian FERS annuity.\n\nAnother distinction involves cost-of-living adjustments (COLAs). Under standard FERS rules, regular retirees do not receive annual COLAs on their basic annuity until they turn age 62. A standard FERS retiree at age 57 under MRA+30 is not eligible for a FERS annuity COLA until age 62. For related context, see [Social Security COLA](/guides/2027-social-security-cola/); OPM states that standard FERS retirees under 62 are not eligible for annuity COLAs.\n\nHaving 10 or 20 years of service alone does not establish eligibility for the FERS annuity supplement. Deferred retirees are not eligible for the FERS annuity supplement. A deferred retiree is not eligible for the FERS annuity supplement."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the formula for a federal FERS pension?",
+        "answer": "The basic annuity formula multiplies your high-3 average salary by your years of creditable service, multiplied by your statutory multiplier. The multiplier is 1.0 percent for most retirees, but increases to 1.1 percent if you retire at age 62 or older with 20 or more years of service."
+      },
+      {
+        "question": "What counts toward my high-3 average salary?",
+        "answer": "Your high-3 average salary is the highest average basic pay earned during any 3 consecutive years of service. OPM describes the measure as average basic pay."
+      },
+      {
+        "question": "Do FERS retirees receive annual COLAs before age 62?",
+        "answer": "Standard FERS retirees do not receive annual cost-of-living adjustments on their basic annuity until they reach age 62. OPM lists exceptions for certain special-provision retirees, qualifying disability retirees, and annuities with a CSRS-computed portion."
+      },
+      {
+        "question": "How much does a survivor annuity reduce my FERS pension?",
+        "answer": "Electing a full 50 percent survivor annuity reduces your gross pension by 10 percent. Electing a partial 25 percent survivor annuity reduces your gross pension by 5 percent."
+      },
+      {
+        "question": "Who qualifies for the FERS annuity supplement?",
+        "answer": "You qualify for the supplement if you retire under an immediate, unreduced voluntary retirement provision before age 62, such as MRA with 30 years of service or age 60 with 20 years of service. Retirees taking deferred retirement, disability retirement, or MRA+10 early retirement are not eligible."
+      },
+      {
+        "question": "How does FERS differ from a military retirement pension?",
+        "answer": "Standard FERS civilian calculations use a 1.0 percent or 1.1 percent multiplier per year of service; military retirement pay uses a different formula, covered by the [military retirement calculator](/retirement/military-retirement-calculator/). For eligible retirees, the FERS annuity supplement is calculated using a Social Security benefit estimate and FERS service."
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Office of Personnel Management: FERS computation",
+        "url": "https://www.opm.gov/retirement-center/fers-information/computation/"
+      },
+      {
+        "label": "U.S. Office of Personnel Management: FERS types of retirement and annuity supplement",
+        "url": "https://www.opm.gov/retirement-center/fers-information/types-of-retirement/"
+      }
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "defaultPreset": {
+      "high3": 90000,
+      "serviceYears": 30,
+      "serviceMonths": 0,
+      "retireAge": 60,
+      "birthYear": 1966,
+      "survivor": 0,
+      "ssEstimateAt62": 2400
+    }
+  },
+  // monte-carlo-retirement-calculator, autocomplete pass (2026-12-02). Prose generated via scripts/lib/content_gen.py (meta beside the draft in reports/mindmap-pass/run-2026-12-02-autocomplete/drafts/).
+  {
+    "id": "monte-carlo-retirement-calculator",
+    "islandId": "monte-carlo-retirement-calculator",
+    "label": "Monte Carlo Retirement",
+    "navOrder": 81,
+    "metaTitle": "Monte Carlo Retirement Calculator: Chance Your Money Lasts",
+    "metaDescription": "Test your retirement plan across 2,000 simulated market paths. See how sequence risk and volatility affect your portfolio beyond straight-line math.",
+    "targetKeyword": "monte carlo retirement calculator",
+    "h1": "Monte Carlo Retirement Calculator: Chance Your Money Lasts",
+    "introText": "A Monte Carlo retirement calculator shows the share of simulated market paths where your portfolio balance stays above zero, which drops to 62.0% in our internal modeling of a 30-year plan with $1,000,000 and 12% volatility even though a straight-line 6% return leaves $1,056,555.\n\nAt The Modern Wallet, we show the math, name what moves it, and explain the tradeoff across retirement horizons.\n\nTesting your savings against thousands of volatile paths reveals whether a single bad run of early market years will drain your nest egg before you finish spending.",
+    "howItWorks": "Based on our internal modeling across 2,000 simulated paths, a plan that succeeds under a fixed 6% return can still fail nearly 40% of the time once 12% portfolio volatility is introduced. Relying entirely on a straight-line projection leaves your retirement exposed to sequence-of-returns risk, where bad market timing early in retirement permanently exhausts your capital.\n\nUse simulated success rates as a stress-testing gauge rather than an absolute guarantee. If your plan falls below an acceptable survival threshold, adjust your initial withdrawal downward, reduce equity volatility, or establish a cash reserve before entering retirement.\n\nResults apply to a $1,000,000 starting portfolio, $40,000 initial withdrawal indexed to 3% annual inflation, 6% mean return, 12% volatility, and a 30-year horizon using seed 20261202 across 2,000 trials.\n\nThe verdict and survival rate would shift significantly with altered asset allocation volatility, dynamic spending cutbacks during bear markets, lower initial withdrawal rates, or the inclusion of investment fees and taxes.",
+    "howItWorksHeading": "Our Takeaway",
+    "sectionsFirst": true,
+    "sections": [
+      {
+        "heading": "Your Simulated Chance the Money Lasts",
+        "body": "Your simulated success rate represents the exact proportion of tested return sequences where your balance remains positive through your final year of retirement.\n\nIn our internal modeling, we ran 2,000 simulated paths using seed 20261202, a $1,000,000 starting balance, a $40,000 initial withdrawal grown annually by 3% inflation, a 6% arithmetic mean return, and 30 retirement years. The straight-line projection leaves a balance of $1,056,555, but testing the exact same average return under market volatility paints a completely different picture.\n\nAt 12% annual volatility, the modeled success rate reaches only 62.0%, leaving a median 50th percentile ending balance of $399,172 and a 10th percentile balance of $0. When we lowered volatility to 8%, the success rate climbed to 76.9% with a median ending balance of $773,448. Conversely, increasing volatility to 18% caused the success rate to plummet to 48.4%, where more than half of the simulated paths ran out of money before year 30.\n\nOur modeling also produced a stark counterexample: if you increase your first-year withdrawal to $60,000 under a higher 7% average return with 20% volatility, the plan succeeds in only 25.45% of paths. Meanwhile, the straight-line model shows your money running out in year 26.\n\nModeled Success Rates and Ending Balances Across Volatility Scenarios ($1M Starting, $40k Starting Withdrawal, 6% Return, 3% Inflation, 30 Years)\n\n| Annual Volatility | Success Rate | 10th Percentile Balance | Median (50th) Balance | 90th Percentile Balance | Straight-Line Ending Balance |\n| --- | --- | --- | --- | --- | --- |\n| 0% (Fixed Return) | 100.0% | $1,056,555 | $1,056,555 | $1,056,555 | $1,056,555 |\n| 8% Volatility | 76.9% | $0 | $773,448 | $2,966,548 | $1,056,555 |\n| 12% Volatility | 62.0% | $0 | $399,172 | $3,938,732 | $1,056,555 |\n| 18% Volatility | 48.4% | $0 | $0 | $4,862,807 | $1,056,555 |\n| 20% Vol ($60k withdraw, 7% return) | 25.5% | $0 | $0 | $3,425,317 | $0 (depleted yr 26) |"
+      },
+      {
+        "heading": "What a Monte Carlo Simulation Does",
+        "body": "A Monte Carlo simulation tests thousands of possible financial futures by applying randomized annual returns rather than assuming markets produce identical gains each year.\n\nTraditional financial tools calculate growth by compounding a constant percentage year after year. A randomized engine samples returns based on your targeted mean return and standard deviation, assembling thousands of distinct multi-decade sequences.\n\nOur simulation runs 2,000 distinct trials using a seeded pseudo-random number generator and Box-Muller normal transforms to generate annual log-normal returns. Each trial begins with your starting capital, subtracts your inflation-adjusted spending at the start of the year, applies that specific year's randomized market performance, and carries the remaining balance into the next cycle.\n\nSuccess is defined strictly as maintaining a portfolio balance greater than zero at the conclusion of your final retirement year. If a path reaches zero in year 18 or year 29, that trial counts as a failure. Examining the distribution of ending balances reveals not just whether you survive, but the wide dispersion between worst-case and best-case outcomes.\n\n- Generates 2,000 independent return sequences based on chosen mean return and volatility parameters.\n- Applies withdrawals at the start of each year and indexes them annually to inflation.\n- Calculates the exact percentage of completed paths that finish with positive net capital.\n- Ranks ending portfolio balances into percentiles to demonstrate the full range of potential outcomes."
+      },
+      {
+        "heading": "Assumptions You Control",
+        "body": "The accuracy of your simulation depends heavily on selecting realistic inputs for portfolio volatility, inflation, spending rates, and retirement duration.\n\nYour expected annual return represents the long-term arithmetic mean you anticipate earning across your entire asset base before adjusting for inflation. Volatility, measured as annual standard deviation, reflects how widely your returns scatter around that average.\n\nYour withdrawal rate dictates the starting dollar amount pulled from savings during your first year of retirement. Pairing our simulation with a dedicated [withdrawal calculator](/investing/withdrawal-calculator/) lets you examine how fixed spending schedules interact with fluctuating returns. Setting your annual inflation rate ensures each subsequent withdrawal increases in nominal terms, matching the rising cost of living.\n\nRetirement horizon is the final critical lever. A shorter retirement horizon requires enduring fewer market cycles than an extended retirement."
+      },
+      {
+        "heading": "Monte Carlo Versus a Straight-Line Projection",
+        "body": "Sequence-of-returns risk explains why two retirees with identical average returns can experience entirely opposite financial outcomes.\n\nWhen you make regular withdrawals from an investment portfolio, the timing of market downturns matters just as much as the overall average rate of return.\n\nStraight-line retirement calculations completely ignore sequence risk by assuming returns arrive smoothly every twelve months. A straight-line benchmark shows [how long $1 million lasts](/guides/how-long-will-1-million-last-in-retirement/) under a fixed return, but early downturns can shorten portfolio longevity.\n\nIn our modeled scenarios, paths sharing the same 6% expected return end with vastly different balances depending on return order. When negative returns hit early during withdrawals, the portfolio depletes much faster than when downturns occur later in retirement."
+      },
+      {
+        "heading": "Limits of the Model",
+        "body": "While Monte Carlo modeling provides critical perspective on volatility, it relies on theoretical assumptions that do not fully capture real-world financial conditions.\n\nOur mathematical engine models returns using log-normal distributions with independent annual draws, but real financial markets exhibit fat tails. Additionally, the model assumes independent annual returns.\n\nThe model also assumes constant, mechanical spending that blindly adjusts for inflation regardless of market performance. In practice, flexible spending rules during downturns would change the modeled results.\n\nFinally, this baseline model does not deduct taxes or fees.\n\n- Assumes standard log-normal distributions that understate real-world fat-tail market crashes.\n- Treats annual returns as independent events.\n- Assumes rigid inflation-adjusted withdrawals rather than dynamic real-world spending cuts.\n- Excludes taxes and fees."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a good success rate on a Monte Carlo retirement calculator?",
+        "answer": "There is no universal success rate threshold that fits every retirement plan. The simulated rate is a tool to see sequence risk rather than a prediction, and plans that only succeed under fixed returns may warrant a lower withdrawal or an added buffer."
+      },
+      {
+        "question": "Why does my result change every time I run a simulation?",
+        "answer": "Unless a simulation uses a fixed random seed, each run draws a fresh sequence of randomized annual returns, causing the success rate to vary by a few percentage points. Our internal modeling locks in seed 20261202 across 2,000 trials to guarantee repeatable and testable figures."
+      },
+      {
+        "question": "How does this differ from the standard retirement hub calculator?",
+        "answer": "The standard calculator on our retirement hub uses a straight-line deterministic formula that assumes an identical return every single year. This Monte Carlo model injects annual standard deviation to simulate real market volatility, revealing the sequence risk that fixed-rate calculators overlook."
+      },
+      {
+        "question": "Does this Monte Carlo calculator factor in taxes and investment fees?",
+        "answer": "No, the baseline simulation operates on gross nominal returns and does not deduct taxes or fees. To account for fees and taxes, you can manually lower your expected return input or increase your annual withdrawal figure."
+      }
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "defaultPreset": {
+      "balance": 1000000,
+      "withdrawal": 40000,
+      "meanPct": 6,
+      "volPct": 12,
+      "inflationPct": 3,
+      "years": 30
+    }
+  },
+  // retirement-countdown-calculator, autocomplete pass (2026-12-02). Prose generated via scripts/lib/content_gen.py (meta beside the draft in reports/mindmap-pass/run-2026-12-02-autocomplete/drafts/).
+  {
+    "id": "retirement-countdown-calculator",
+    "islandId": "retirement-countdown-calculator",
+    "label": "Retirement Countdown",
+    "navOrder": 82,
+    "metaTitle": "Retirement Countdown Calculator: Days Until You Retire",
+    "metaDescription": "Calculate the exact days, weeks, months, and weekdays until your retirement date. Free retirement countdown calculator with no signup or financial assumptions.",
+    "targetKeyword": "retirement countdown calculator",
+    "h1": "Retirement Countdown Calculator: Days Until You Retire",
+    "introText": "From December 2, 2026, a target retirement date of June 15, 2040 is exactly 4,944 calendar days away, which equals 706 weeks and 2 days, or 3,532 weekdays.\n\nAt The Modern Wallet, we show the math, name what moves it, and explain the tradeoffs.\n\nA retirement countdown calculator measures pure calendar duration without forcing assumptions about investment returns, inflation rates, or market swings. When you set a target date, you need an exact measure of the time remaining on the clock. Tracking your timeline across distinct units like calendar days, full work weeks, and weekdays gives you an exact count of the time remaining until your chosen date.",
+    "howItWorks": "A retirement countdown calculator answers the logistical question of how much time remains on your working calendar, but it cannot answer whether your savings are sufficient to support you. Knowing that you have 4,944 days or 3,532 working weekdays left gives you a structured timeline to plan your career exit and complete necessary administrative filings. Pair the countdown with a savings readiness check before fixing a date.\n\nCalendar calculations assume standard seven-day weeks and five-day Monday through Friday working weeks without subtracting employer holidays or accrued personal leave balances.",
+    "howItWorksHeading": "Our Takeaway",
+    "sectionsFirst": true,
+    "sections": [
+      {
+        "heading": "Days Until Your Retirement Date",
+        "body": "Your retirement countdown depends on precise calendar math between today and your planned separation date. Date arithmetic calculates the difference in elapsed Coordinated Universal Time (UTC) days, splits that span into full calendar weeks, and isolates working weekdays from Monday through Friday.\n\nIn our internal calculation, we applied date arithmetic across multiple retirement target dates starting from a baseline date of December 2, 2026. For an individual born on June 15, 1975 who plans to retire at age 65 on June 15, 2040, the countdown stands at 4,944 calendar days. That total breaks down into 706 full weeks plus 2 extra days, representing 3,532 Monday through Friday weekdays. For a nearer milestone like a leap day retirement on February 29, 2028, the span is 454 calendar days, 64 weeks and 6 days, or 324 weekdays.\n\nThe counterexample to standard forward counting occurs when a user enters a target date that has already passed or matches the current day. If you enter January 1, 2020 or December 2, 2026, our calculator shows 0 days, 0 weeks, and 0 weekdays rather than displaying negative digits or throwing a processing error.\n\nModeled Retirement Countdown Scenarios from December 2, 2026\n\n| Scenario Description | Target Date | Calendar Days | Full Weeks | Extra Days | Weekdays |\n| --- | --- | --- | --- | --- | --- |\n| Age 65 Target (Born June 15, 1975) | 2040-06-15 | 4,944 | 706 | 2 | 3,532 |\n| Leap Day Milestone Target | 2028-02-29 | 454 | 64 | 6 | 324 |\n| Age 62 Target (Born February 29, 1968; Rolls to Non-Leap) | 2030-03-01 | 1,185 | 169 | 2 | 847 |\n| Short-Horizon Target (One Week Ahead) | 2026-12-09 | 7 | 1 | 0 | 5 |\n| Same Day Target (Today) | 2026-12-02 | 0 | 0 | 0 | 0 |\n| Past Milestone Boundary Check | 2020-01-01 | 0 | 0 | 0 | 0 |"
+      },
+      {
+        "heading": "How the Countdown Is Counted",
+        "body": "Calendar duration counts the total elapsed days from the start of the current date to the start of your retirement date. This calculation provides the total span of life days remaining before your planned retirement begins. It treats every calendar day equally, including weekends, statutory federal holidays, and personal vacation days.\n\nWeekday counts filter that continuous calendar timeline to isolate Monday through Friday blocks. Weekdays represent Monday through Friday dates over the interval. Over a 4,944-day span, exactly 1,412 days fall on Saturdays and Sundays, leaving 3,532 working weekdays. This distinction helps you separate non-working weekend rest periods from the days you must dedicate to professional responsibilities.\n\nOur calculation does not automatically subtract public holidays, accrued sick leave, or floating personal paid time off. Employer holiday and leave schedules are not subtracted by the model. You can mentally subtract your accumulated paid leave days from the weekday figure to find your final day on the job.\n\n- Calendar days count every midnight that passes between today and the target retirement morning.\n- Weekdays include only Monday, Tuesday, Wednesday, Thursday, and Friday intervals.\n- Holidays and employer leave remain included in weekday counts unless manually subtracted.\n- Leap years add a 366th day to the calendar count during February cycles, which the algorithm accounts for automatically."
+      },
+      {
+        "heading": "Choosing Your Retirement Date",
+        "body": "Selecting a retirement date involves balancing personal career goals, benefits timing, and institutional vesting rules. Many individuals align their departure conditionally with age-based milestone dates, such as age 62 or age 65. Others target age 67 or their full retirement age.\n\nLeap day birth dates introduce unique edge cases in date arithmetic. For someone born on February 29, 1968 reaching age 62 in a non-leap year like 2030, the anniversary date automatically rolls forward to March 1, 2030. When modeling an upcoming leap year target, such as February 29, 2028, the 454-day count incorporates the quadrennial leap day seamlessly."
+      },
+      {
+        "heading": "What to Check Before the Date",
+        "body": "A countdown clock tells you how much time remains, but it cannot evaluate whether your capital can sustain your lifestyle. Before anchoring your identity to a fixed departure day, you must evaluate whether your accumulated wealth covers your anticipated expenses across decades. The count answers how long, not whether you are financially ready, so pair it with a savings readiness check before fixing a date.\n\nStart by stress-testing your savings against inflation, expected medical costs, and withdrawal rates. Our main [retirement calculator](/retirement/) lets you model investment growth, expected annual spending, and portfolio longevity under multiple market return assumptions.\n\nNext, run through our readiness guide [Am I ready to retire](/guides/am-i-ready-to-retire/) to review your readiness steps. Transitioning from daily work to retirement requires structural lifestyle planning alongside balance sheet verification. Establishing your target date on a countdown calendar is the final administrative step after your income engine is verified.\n\n- Pair your target date with a savings readiness check before fixing your date.\n- Review your age-based milestones before choosing a final retirement date.\n- Check your readiness steps using a readiness guide before fixing a date.\n- Recalculate your countdown whenever your target retirement date changes."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does the retirement countdown calculator subtract holidays and vacation time?",
+        "answer": "No, the calculator does not subtract paid holidays or personal leave. The weekday calculation measures all Monday through Friday calendar dates occurring between today and your retirement date. Because paid time off and statutory holiday schedules differ across companies and government entities, you should subtract your known accumulated leave days from the weekday total to estimate your actual remaining shifts on the job."
+      },
+      {
+        "question": "How does the countdown handle leap years?",
+        "answer": "The calculator includes leap days automatically in its date arithmetic. A target retirement date that spans a leap year like 2028 adds the 366th calendar day to the overall count. For birth dates falling on February 29, the calculator advances the annual age milestone to March 1 during non-leap years to ensure the calendar arithmetic remains continuous."
+      },
+      {
+        "question": "What is the difference between calendar days and weekdays in the countdown?",
+        "answer": "Calendar days measure the total continuous time elapsed between today and your retirement date, including Saturdays and Sundays. Weekdays isolate only the Monday through Friday dates within that same period. For a target date of June 15, 2040 calculated from December 2, 2026, the 4,944 total calendar days contain exactly 3,532 weekdays and 1,412 weekend days."
+      },
+      {
+        "question": "How should I choose my target retirement date?",
+        "answer": "You can choose your date around age-based milestones, such as age 62, age 65, age 67, or your full retirement age."
+      },
+      {
+        "question": "Does this countdown calculator measure financial readiness to retire?",
+        "answer": "No, this calculator measures only calendar duration and date arithmetic. It does not factor in your savings balance, expected investment returns, inflation rates, Social Security benefits, or monthly spending requirements. To evaluate whether your wealth can support your departure timeline, run your portfolio figures through our dedicated retirement calculator before locking in your date."
+      }
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "defaultPreset": {
+      "dob": "1975-06-15",
+      "mode": "age",
+      "targetAge": 65,
+      "targetDate": ""
+    }
+  },
+  // wedding-budget-calculator, autocomplete pass (2026-12-02). Prose generated via scripts/lib/content_gen.py; one generated paragraph (a force-fit client reference) and one emptied FAQ were dropped at splice.
+  {
+    "id": "wedding-budget-calculator",
+    "islandId": "wedding-budget-calculator",
+    "label": "Wedding Budget",
+    "navOrder": 83,
+    "metaTitle": "Wedding Budget Calculator: How to Split Your Total",
+    "metaDescription": "Calculate how to split your wedding budget by category, per-guest cost, and monthly savings timeline without taking on event debt.",
+    "targetKeyword": "wedding budget calculator",
+    "h1": "Wedding Budget Calculator: Split Your Total",
+    "introText": "To split your wedding budget, allocate 100 percent of your total dollar cap across key categories using planning placeholders such as 45 percent for reception and catering, 12 percent for photography and video, 10 percent for attire and beauty, 8 percent for music and entertainment, 8 percent for flowers and decor, 7 percent for wedding rings, 5 percent for stationery and gifts, and 5 percent for a cash contingency buffer.\n\nAt ModernWallet, our guides evaluate one-time milestone expenses alongside long-term cash flow goals so you avoid draining your foundational liquid reserves for a single weekend. Your total dollar amount and your guest count establish the arithmetic boundary for every line item.\n\nThis calculator translates your headline total into category allocations, calculates your true cost per attending guest, and maps your required monthly savings timeline against your chosen wedding date.",
+    "howItWorks": "Based on our internal cost modeling across multiple spending thresholds, fixing your total dollar ceiling and your maximum guest list size before contacting vendors prevents mid-planning budget inflation. Fix the total and guest count first, since every category amount is a share of that total.\n\nTrack your required monthly savings against real calendar deadlines. If your planned date requires saving more than your monthly savings timeline allows, either the wedding date or the total budget must move.\n\nApplies to couples planning a wedding of any size.\n\nThis recommendation changes if costs are partly paid by others.",
+    "howItWorksHeading": "Our Takeaway on Wedding Budget Allocations",
+    "sectionsFirst": true,
+    "sections": [
+      {
+        "heading": "Split Your Wedding Budget",
+        "body": "A practical wedding budget allocation splits your total available cash into distinct operational buckets while tying per-person costs directly to your guest count. In our internal cost analysis, we modeled how standard planning placeholder weights perform across three distinct budget levels ($15,000, $35,000, and $65,000) for a benchmark celebration of 100 guests over an 18-month engagement window.\n\nWhen you divide total venue and catering spending by guest count, small shifts in attendance alter per-guest financial headroom faster than trimming minor decorative items. In our modeled $35,000 scenario with 100 guests, the 45 percent reception allocation yields $15,750, which provides exactly $157.50 per guest for venue rental, food service, beverages, tables, chairs, and staffing fees. A couple attempting to host 150 guests on that same $35,000 total compresses their per-guest reception allowance down to $105.00 per person, demonstrating that headcount changes the math far more aggressively than negotiating attire or stationery.\n\nThe following baseline allocation model shows how a 100 percent distributed budget maps across core event lines, provides the per-guest unit cost, and defines the monthly savings required assuming zero initial seed savings at the start of an 18-month timeline.\n\nModeled Wedding Budget Allocations Across Three Spending Tiers (100 Guests, 18-Month Timeline)\n\n| Category | Baseline Weight | Modest Tier ($15,000) | Core Tier ($35,000) | Expanded Tier ($65,000) |\n| --- | --- | --- | --- | --- |\n| Reception, Venue & Catering | 45% | $6,750 ($67.50/guest) | $15,750 ($157.50/guest) | $29,250 ($292.50/guest) |\n| Photography & Videography | 12% | $1,800 | $4,200 | $7,800 |\n| Attire, Hair & Makeup | 10% | $1,500 | $3,500 | $6,500 |\n| Music & Entertainment | 8% | $1,200 | $2,800 | $5,200 |\n| Flowers & Decor | 8% | $1,200 | $2,800 | $5,200 |\n| Wedding Rings & Bands | 7% | $1,050 | $2,450 | $4,550 |\n| Stationery, Favors & Gifts | 5% | $750 | $1,750 | $3,250 |\n| Contingency Buffer Fund | 5% | $750 | $1,750 | $3,250 |\n| Total Sum | 100% | $15,000 ($150.00/guest) | $35,000 ($350.00/guest) | $65,000 ($650.00/guest) |\n| Monthly Savings (18 Months) | N/A | $833.33/month | $1,944.44/month | $3,611.11/month |"
+      },
+      {
+        "heading": "How the Split Is Calculated",
+        "body": "Every line item in a balanced wedding budget is a mathematical derivative of three primary inputs: your total spending cap, your target guest list count, and the number of calendar months remaining until your event. The category percentages function as planning placeholders rather than rigid rules, ensuring that your individual assignments sum exactly to 100 percent without leaving unallocated financial leaks.\n\nPer-guest costs separate your variable expenses from your fixed commitments. Variable expenses scale in direct proportion to your headcount, including passed appetizers, plated entrees, bar packages, cake servings, chair rentals, place settings, and printed menu cards. As an illustrative example, not market data, suppose a reception contract costs $140 per attendee. Inviting 120 guests then requires $16,800, whereas inviting 80 guests drops that to $11,200, releasing $5,600 for other categories.\n\nFixed expenses do not change whether 20 people or 200 people attend your reception. Your photographer's standard eight-hour coverage fee, the ceremony officiant fee, the reception disc jockey, your marriage license, and your wedding attire remain identical regardless of room density.\n\nYour monthly savings timeline translates the gross budget into an ongoing operational requirement. As an illustrative example, not data, a $30,000 target with 15 months until your final vendor balance due date means saving $2,000 a month after basic living expenses. If your free cash flow allows only $1,200 a month over those 15 months, your debt-free funding capacity is $18,000, signaling that either your total budget must contract or your wedding date must move further out.\n\n- Formula for variable cost per attendee: Total Variable Allocation divided by Confirmed Guest Count.\n- Formula for monthly savings contribution: (Total Event Budget minus Existing Dedicated Cash) divided by Months Remaining.\n- Mathematical check: Sum of all category weights must equal exactly 100.0 percent."
+      },
+      {
+        "heading": "Ways to Rebalance the Budget",
+        "body": "Rebalancing becomes mandatory the moment real vendor quotes collide with your preliminary percentage placeholders. If local venue pricing demands 55 percent of your total budget rather than the suggested 45 percent baseline, you must intentionally subtract 10 percentage points from other categories rather than allowing your gross total to inflate unchecked.\n\nTo offset an expanded venue or catering commitment, you can reduce entertainment from 8 percent to 4 percent to rebalance the categories. Similarly, trimming the floral and decorative allocation from 8 percent to 4 percent frees capital for other categories.\n\nGuest count changes the budget more than any other single input. Because food, alcohol, table rentals, linens, and favors scale per capita, cutting 20 percent of the guests from the calculator's default $30,000 budget with 100 guests lowers the total by $3,000, not $6,000, because the fixed categories do not shrink. This targeted cut resolves a deficit without requiring you to eliminate professional photography or compromise on wardrobe quality.\n\n- Prioritize vendor quality over quantity by funding two non-negotiable categories at full market rate while discounting secondary decor lines.\n- Audit vendor proposals for additional service charges and taxes before locking your category percentages."
+      },
+      {
+        "heading": "Paying for the Wedding Without Debt",
+        "body": "Funding a major life event requires strict separation between everyday living expenses, dedicated event savings, and your core financial security safety net. You should never deplete your baseline emergency reserves to cover deposit schedules, floral retainers, or final catering balances.\n\nBefore allocating cash toward wedding deposits, confirm that your liquid emergency safety net remains fully intact inside a separate high-yield account. You can verify your required reserve size using an [emergency fund calculator](/emergency-fund-calculator/) to keep your safety net separate.\n\nEvaluate your monthly disposable surplus by structuring your regular paychecks through a structured framework like the [50/30/20 budget](/budget/50-30-20-budget-calculator/).\n\nVendor deposit schedules create lumpy cash flow hurdles across the engagement calendar. Stashing dedicated wedding funds in a separate liquid savings vehicle protects your capital from accidental spending."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What categories should be included in a wedding budget?",
+        "answer": "A standard wedding budget includes reception venue rental, catering and bar services, photography and videography, attire and personal grooming, music and entertainment, floral arrangements and decor, wedding bands, stationery and postage, officiant fees, transportation, and a dedicated cash contingency buffer."
+      },
+      {
+        "question": "Why is a contingency buffer necessary in a wedding budget?",
+        "answer": "A contingency line protects your wedding budget against unexpected expenses and costs that exceed initial estimates."
+      },
+      {
+        "question": "How does guest count affect total wedding costs?",
+        "answer": "Guest count directly dictates variable catering, beverage, tableware, favor, and printed paper costs."
+      },
+      {
+        "question": "When are wedding vendor payments typically due?",
+        "answer": "Vendor deposit schedules typically require an initial deposit upon signing, followed by scheduled installments leading up to the event date."
+      }
+    ],
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "defaultPreset": {
+      "total": 30000,
+      "guests": 100,
+      "monthsToWedding": 12,
+      "alreadySaved": 0
     }
   },
 ];

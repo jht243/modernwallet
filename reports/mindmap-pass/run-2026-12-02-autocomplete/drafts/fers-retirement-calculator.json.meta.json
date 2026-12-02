@@ -1,0 +1,531 @@
+{
+ "slug": "fers-retirement-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2318,
+ "floor": 1200,
+ "input_tokens": 29262,
+ "output_tokens": 5630,
+ "thinking_tokens": 814,
+ "cached_tokens": 16115,
+ "est_cost_usd": 0.0352,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2318,
+  "numbers_not_in_facts": [
+   "0.5",
+   "0.75",
+   "1200",
+   "1485",
+   "1875",
+   "2970",
+   "36"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    65,
+    2,
+    0
+   ],
+   "applied": [
+    {
+     "id": "introText[0]",
+     "quote": "On a $90,000 high-3 average salary with 30 years of creditable service, that single percentage point shift increases your annual gross pension from $27,000 to $29,700, giving you an extra $2,700 every year for retiring at age 62 instead of age 61.",
+     "replacement": "On a $90,000 high-3 average salary with 30 years of creditable service, the change from 1% to 1.1% increases the modeled annual gross pension from $27,000 at age 61 to $29,700 at age 62, a $2,700 annual difference.",
+     "type": "contradicted",
+     "why": "The multiplier changes by 0.1 percentage point, not one percentage point."
+    },
+    {
+     "id": "introText[1]",
+     "quote": "At The Modern Wallet, we evaluate federal retirement mechanics using primary guidelines from the United States Office of Personnel Management (OPM) so civil service employees can plan around exact statutory formulas.",
+     "replacement": "In our internal calculation, we applied the Office of Personnel Management (OPM) FERS formula to the modeled scenarios.",
+     "type": "unsupported",
+     "why": "The source supports an internal calculation, not this purpose or statutory characterization."
+    },
+    {
+     "id": "introText[1]",
+     "quote": "Your total retirement income also depends on whether you elect a survivor annuity, qualify for the temporary FERS annuity supplement before age 62, and how your Thrift Savings Plan (TSP) balance coordinates with your defined benefit pension.",
+     "replacement": "Your modeled FERS income can also change with a survivor election or, if eligible before age 62, an annuity supplement.",
+     "type": "unsupported",
+     "why": "The source gives no rule connecting TSP balances with total retirement income."
+    },
+    {
+     "id": "introText[2]",
+     "quote": "Retirement timing alters your monthly cash flow because the 1.1 percent enhanced multiplier requires meeting both age and service thresholds simultaneously.",
+     "replacement": "The 1.1 percent multiplier applies only when you retire at age 62 or older with at least 20 years of service.",
+     "type": "unsupported",
+     "why": "The source supports the multiplier thresholds, not a claim about monthly cash flow."
+    },
+    {
+     "id": "introText[2]",
+     "quote": "Leaving federal service one month shy of your 62nd birthday or one month short of 20 years keeps your basic annuity locked at the standard 1 percent rate, reducing your lifetime defined benefit payout.",
+     "replacement": "Retiring at age 61 with 30 years of service, or at age 62 with 19 years and 11 months, leaves the multiplier at 1 percent.",
+     "type": "unsupported",
+     "why": "The source models annual amounts, not lifetime payouts."
+    },
+    {
+     "id": "sections[0].content[0]",
+     "quote": "Your FERS basic annuity provides a guaranteed monthly pension based on your career earnings and federal tenure.",
+     "replacement": "Your FERS basic annuity is calculated from high-3 average basic pay, creditable service, and the applicable multiplier.",
+     "type": "unsupported",
+     "why": "The source does not characterize the annuity as guaranteed."
+    },
+    {
+     "id": "sections[0].content[0]",
+     "quote": "In our internal calculation, we applied the OPM FERS formula to standard career benchmarks to evaluate how age, tenure, and survivor choices alter take-home retirement cash flow.",
+     "replacement": "In our internal calculation, we applied the OPM FERS formula to modeled high-3, service, age, and survivor-election inputs to calculate gross annuities.",
+     "type": "unsupported",
+     "why": "The model calculates gross annuities, not take-home cash flow."
+    },
+    {
+     "id": "sections[0].content[0]",
+     "quote": "For a federal employee with a $90,000 high-3 average salary, the gross annual payout scales directly with total creditable years, but the multiplier steps up sharply at age 62 for veterans of civil service who have 20 or more years on the books.",
+     "replacement": "For the modeled $90,000 high-3, the multiplier changes from 1 percent to 1.1 percent at age 62 if the employee has at least 20 years of service.",
+     "type": "unsupported",
+     "why": "The source does not describe the multiplier change as sharp or call employees veterans."
+    },
+    {
+     "id": "sections[0].content[1]",
+     "quote": "That represents an immediate $2,700 annual gain.",
+     "replacement": "That is a $2,700 difference in modeled annual annuity.",
+     "type": "inference",
+     "why": "The model shows an annual difference, not when a gain is received."
+    },
+    {
+     "id": "sections[0].content[1]",
+     "quote": "If that retiree selects a full 50 percent survivor annuity for a spouse, the pension drops by 10 percent to $26,730 annually ($2,227.50 per month).",
+     "replacement": "With a 50 percent survivor election, the modeled annuity drops by 10 percent to $26,730 annually ($2,227.50 per month).",
+     "type": "unsupported",
+     "why": "The modeled election specifies a 50 percent survivor option, not its recipient."
+    },
+    {
+     "id": "sections[0].content[2]",
+     "quote": "The following counterexample highlights how strict these OPM cutoffs are in practice.",
+     "replacement": "The following counterexample shows the effect of the age and service thresholds.",
+     "type": "unsupported",
+     "why": "The source supplies thresholds but does not evaluate them as strict in practice."
+    },
+    {
+     "id": "sections[0].content[2]",
+     "quote": "Reaching exactly 20 years of service at age 62 unlocks the 1.1 percent multiplier, boosting the pension to $19,800 per year ($1,650 monthly).",
+     "replacement": "At the same $90,000 high-3, reaching exactly 20 years of service at age 62 applies the 1.1 percent multiplier and yields $19,800 per year ($1,650 monthly).",
+     "type": "unsupported",
+     "why": "The amount also depends on the modeled $90,000 high-3."
+    },
+    {
+     "id": "sections[0].table.rows[0][6]",
+     "quote": "$1,800.00",
+     "replacement": "$1,800.00 (assuming $2,400 Social Security estimate)",
+     "type": "unsupported",
+     "why": "The supplement requires a $2,400 Social Security estimate, absent from the table."
+    },
+    {
+     "id": "sections[0].table.rows[1][6]",
+     "quote": "$1,800.00",
+     "replacement": "$1,800.00 (assuming $2,400 Social Security estimate)",
+     "type": "unsupported",
+     "why": "The supplement requires a $2,400 Social Security estimate, absent from the table."
+    },
+    {
+     "id": "sections[0].table.rows[8][0]",
+     "quote": "Deferred Separation",
+     "replacement": "No Immediate Annuity",
+     "type": "unsupported",
+     "why": "The model labels this case \u2018none\u2019; it does not establish a deferred retirement."
+    },
+    {
+     "id": "sections[0].table.rows[8][3]",
+     "quote": "1.0 Percent (Deferred)",
+     "replacement": "1.0 Percent (No Immediate Annuity)",
+     "type": "unsupported",
+     "why": "The model assigns a 1 percent rate but does not establish deferred eligibility."
+    },
+    {
+     "id": "sections[1].content[0]",
+     "quote": "The United States [Office of Personnel Management](https://www.opm.gov/retirement-center/fers-information/computation/) establishes the exact mathematical formula used to calculate every non-disability FERS basic annuity.",
+     "replacement": "The [Office of Personnel Management](https://www.opm.gov/retirement-center/fers-information/computation/) gives the formula for non-disability FERS basic annuities.",
+     "type": "unsupported",
+     "why": "The excerpt states a non-disability formula, not that it covers every case exactly."
+    },
+    {
+     "id": "sections[1].content[0]",
+     "quote": "Basic pay includes base salary, locality pay, and standard shift differentials, but excludes overtime, bonuses, travel allowances, and lump-sum annual leave payments.",
+     "replacement": "OPM defines high-3 as the highest average basic pay earned during any 3 consecutive years of service.",
+     "type": "unsupported",
+     "why": "The source defines high-3 as average basic pay but lists none of these components."
+    },
+    {
+     "id": "sections[1].content[1]",
+     "quote": "For the vast majority of federal employees, these correspond to the final 36 months of employment before separation, reflecting peak grade and step levels.",
+     "replacement": "OPM says the high-3 period is usually the final three years of service.",
+     "type": "unsupported",
+     "why": "The source says \u2018usually\u2019 final three years; it gives no prevalence or reason."
+    },
+    {
+     "id": "sections[1].content[1]",
+     "quote": "OPM measures high-3 pay across continuous calendar days rather than calendar years, accounting for any step increases or statutory cost-of-living pay raises that took effect during that 36-month window.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "The source does not describe day-level measurement, step increases, or pay raises."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "Creditable service length combines all qualifying civilian service periods and eligible military service buybacks.",
+     "replacement": "OPM adds periods of creditable service to determine service length.",
+     "type": "unsupported",
+     "why": "The source says to add creditable service periods but does not specify buybacks."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "An employee retiring with 24 years, 7 months, and 28 days of creditable service receives retirement credit for exactly 24 years and 7 months.",
+     "replacement": "For example, dropping a remaining fractional month from 24 years, 7 months, and 28 days leaves 24 years and 7 months of service.",
+     "type": "inference",
+     "why": "The rule supports dropping fractional months, but the scenario is not sourced."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "That total converts to 24.5833 years in the annuity calculation.",
+     "replacement": "That is 24 plus 7/12 years in the modeled calculation.",
+     "type": "unsupported",
+     "why": "The source does not specify this four-decimal conversion convention."
+    },
+    {
+     "id": "sections[1].bullets[2]",
+     "quote": "High-3 Base: The consecutive 36-month period yielding the highest average rate of basic pay, including locality adjustments.",
+     "replacement": "High-3 Base: The highest average basic pay earned during any 3 consecutive years of service.",
+     "type": "unsupported",
+     "why": "The source does not specify locality adjustments."
+    },
+    {
+     "id": "sections[1].bullets[3]",
+     "quote": "Service Rounding: Total creditable service combines days and months, dropping any odd fractional days remaining beyond full months.",
+     "replacement": "Service Rounding: Add creditable service periods and drop any remaining fractional month.",
+     "type": "unsupported",
+     "why": "The source says to drop fractional months, not how to combine days."
+    },
+    {
+     "id": "sections[2].content[0]",
+     "quote": "Selecting a survivor annuity provides your spouse or qualified dependent with ongoing financial support if you die, but doing so permanently reduces your monthly pension payment.",
+     "replacement": "Selecting a survivor annuity reduces your FERS basic annuity.",
+     "type": "unsupported",
+     "why": "The source gives survivor percentages, not recipients, permanence, or dependent eligibility."
+    },
+    {
+     "id": "sections[2].content[0]",
+     "quote": "OPM sets fixed reduction percentages for survivor benefits on non-disability retirements, deducting the cost directly from your gross annuity before tax withholdings.",
+     "replacement": "OPM lists a 10 percent annuity reduction for the 50 percent survivor option and a 5 percent reduction for the 25 percent option.",
+     "type": "unsupported",
+     "why": "The source gives reductions but says nothing about tax-withholding order."
+    },
+    {
+     "id": "sections[2].content[0]",
+     "quote": "If you are married at retirement, federal law requires a full 50 percent survivor annuity unless your spouse signs a notarized waiver consenting to a partial election or no survivor benefit.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "The source does not state a marital default, waiver requirement, or notarization rule."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "In exchange, your surviving spouse receives 50 percent of your unreduced gross basic annuity for the remainder of their lifetime following your death.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "The source does not specify recipient, calculation base, or benefit duration."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "If the retiree passes away, the surviving spouse receives $14,850 per year.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "The source does not establish a spouse\u2019s payable benefit or its calculation base."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "In exchange, your surviving spouse receives 25 percent of your unreduced gross basic annuity after your death.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "The source does not specify recipient or calculation base."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "For that same $29,700 pension, the 5 percent reduction equals $1,485 per year, resulting in an annual payout of $28,215, with a survivor benefit of $7,425 annually.",
+     "replacement": "For that same $29,700 pension, the 5 percent reduction equals $1,485 per year, resulting in a modeled annual annuity of $28,215.",
+     "type": "unsupported",
+     "why": "The modeled $28,215 annuity is supported; the $7,425 payable survivor benefit is not."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "If your spouse dies before you, or if you divorce, notify OPM to cancel the reduction and restore your annuity to its full unreduced rate.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "The source does not state cancellation or restoration rules."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "The FERS annuity supplement bridges the income gap for federal civil servants who retire before age 62, replicating a portion of their future Social Security benefit.",
+     "replacement": "The FERS annuity supplement is calculated using a Social Security benefit estimate and FERS service.",
+     "type": "unsupported",
+     "why": "The source gives an eligibility rule and formula, not a guaranteed income-gap function."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "OPM pays this benefit directly until you reach age 62, at which point you become eligible to claim actual Social Security retirement benefits.",
+     "replacement": "The supplement ends at the earlier of the month before Social Security entitlement or the month you turn 62.",
+     "type": "unsupported",
+     "why": "The source does not identify the payer or establish Social Security claiming eligibility."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "If you work in the private sector or earn wages from self-employment while receiving the supplement, OPM reduces your supplement by $1 for every $2 of earnings above the annual exempt limit.",
+     "replacement": "The supplement is reduced by $1 for every $2 of earnings above the annual limit.",
+     "type": "unsupported",
+     "why": "The source states an earnings reduction but does not specify employment types or an \u2018exempt\u2019 limit."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "The supplement ends permanently at the earlier of the month before you become entitled to Social Security or the month you reach age 62.",
+     "replacement": "The supplement ends at the earlier of the month before Social Security entitlement or the month you turn 62.",
+     "type": "unsupported",
+     "why": "The source gives the end date but does not characterize it as permanent."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "In addition, employees who retire under deferred retirement, disability retirement, or early voluntary MRA+10 provisions are statutorily ineligible for the supplement.",
+     "replacement": "Deferred, disability, and MRA+10 retirees are not eligible for the supplement.",
+     "type": "unsupported",
+     "why": "The source lists those exclusions but does not call MRA+10 \u2018early voluntary\u2019 or cite a statute."
+    },
+    {
+     "id": "sections[4].content[0]",
+     "quote": "Your eligibility for an immediate FERS annuity depends on your Minimum Retirement Age (MRA), which OPM sets based on your year of birth.",
+     "replacement": "Some immediate FERS retirement combinations depend on the Minimum Retirement Age (MRA), which varies by birth year.",
+     "type": "unsupported",
+     "why": "The source also lists immediate retirement combinations independent of MRA."
+    },
+    {
+     "id": "sections[4].content[0]",
+     "quote": "Unlike CSRS employees who retired under older civil service statutes, FERS workers face stepped MRA thresholds ranging from age 55 to age 57.",
+     "replacement": "The listed FERS MRA thresholds range from age 55 to age 57.",
+     "type": "unsupported",
+     "why": "The source gives FERS MRA ages but no comparison with CSRS statutes."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "Meeting your MRA allows you to retire under several distinct statutory retirement pathways.",
+     "replacement": "At MRA, the listed immediate retirement pathways also require qualifying years of service.",
+     "type": "unsupported",
+     "why": "MRA alone does not establish eligibility; the source also requires service thresholds."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "OPM outlines specific age and service combinations required to qualify for an immediate, unreduced pension versus an immediate reduced pension under federal guidelines.",
+     "replacement": "OPM lists age and service combinations for immediate retirement, including unreduced and MRA+10 reduced annuities.",
+     "type": "unsupported",
+     "why": "The source supports the combinations but not a claim about \u2018federal guidelines.\u2019"
+    },
+    {
+     "id": "sections[4].bullets[3]",
+     "quote": "MRA with 10 Years (MRA+10): Immediate annuity subject to a permanent reduction of 5 percent per year (5/12 of 1 percent per month) for each year you are under age 62.",
+     "replacement": "MRA with 10 Years (MRA+10): Immediate annuity subject to a 5 percent reduction per year under age 62.",
+     "type": "unsupported",
+     "why": "The source states 5 percent per year but not the monthly rate or permanence."
+    },
+    {
+     "id": "sections[4].bullets[4]",
+     "quote": "Discontinued Service or VERA: Immediate annuity available at age 50 with 20 years of service, or at any age with 25 years of service during agency restructurings.",
+     "replacement": "Other listed immediate-retirement combinations include age 50 with 20 years for early optional or discontinued-service retirement, and any age with 25 years for listed special groups.",
+     "type": "unsupported",
+     "why": "The excerpt does not assign both age combinations to these pathways or mention restructurings."
+    },
+    {
+     "id": "sections[5].content[0]",
+     "quote": "Federal employees frequently confuse FERS rules with the legacy Civil Service Retirement System (CSRS) or military pension calculations.",
+     "replacement": "FERS, CSRS, and military retirement use different pension rules.",
+     "type": "unsupported",
+     "why": "The source does not establish employee behavior or characterize CSRS as legacy."
+    },
+    {
+     "id": "sections[5].content[0]",
+     "quote": "Military retirement formulas typically use a 2.0 percent or 2.5 percent multiplier per year of service, whereas civilian FERS uses 1.0 percent or 1.1 percent.",
+     "replacement": "The listed military High-3 formula uses a 2.0 percent multiplier; the standard civilian FERS rates are 1.0 percent and, when age and service thresholds are met, 1.1 percent.",
+     "type": "unsupported",
+     "why": "The source lists a military 2.0 percent multiplier, not 2.5 percent or \u2018typically.\u2019"
+    },
+    {
+     "id": "sections[5].content[0]",
+     "quote": "Expecting military multiplier levels on federal civilian service severely overstates projected retirement income.",
+     "replacement": "Use the civilian FERS multiplier when estimating a civilian FERS annuity.",
+     "type": "unsupported",
+     "why": "The source does not quantify or characterize the extent of an overstatement."
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "Another frequent pitfall involves cost-of-living adjustments (COLAs).",
+     "replacement": "Another distinction involves cost-of-living adjustments (COLAs).",
+     "type": "unsupported",
+     "why": "The source does not establish how frequently readers make this mistake."
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "If you retire at age 57 under MRA+30, your pension remains completely flat for five years, receiving no inflation increases until your 62nd birthday.",
+     "replacement": "A standard FERS retiree at age 57 under MRA+30 is not eligible for a FERS annuity COLA until age 62.",
+     "type": "unsupported",
+     "why": "The source excludes standard FERS COLAs before 62, not every possible annuity change."
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "Tracking [Social Security COLA](/guides/2027-social-security-cola/) trends helps clarify how inflation protections activate once you cross the age 62 threshold.",
+     "replacement": "For related context, see [Social Security COLA](/guides/2027-social-security-cola/); OPM states that standard FERS retirees under 62 are not eligible for annuity COLAs.",
+     "type": "unsupported",
+     "why": "The source does not connect Social Security COLA trends to FERS COLA activation."
+    },
+    {
+     "id": "sections[5].content[2]",
+     "quote": "Employees also frequently assume that leaving federal service with 10 or 20 years of service guarantees the FERS annuity supplement later in life.",
+     "replacement": "Having 10 or 20 years of service alone does not establish eligibility for the FERS annuity supplement.",
+     "type": "unsupported",
+     "why": "The source does not establish what employees frequently assume."
+    },
+    {
+     "id": "sections[5].content[2]",
+     "quote": "Deferred retirements never qualify for the annuity supplement under any circumstance.",
+     "replacement": "Deferred retirees are not eligible for the FERS annuity supplement.",
+     "type": "unsupported",
+     "why": "The source excludes deferred retirees but does not support \u2018under any circumstance.\u2019"
+    },
+    {
+     "id": "sections[5].content[2]",
+     "quote": "If you resign from federal service before your MRA and apply for a deferred pension at age 60 or 62, you receive only your basic annuity without any supplement, and you lose eligibility to maintain Federal Employees Health Benefits (FEHB) coverage into retirement.",
+     "replacement": "A deferred retiree is not eligible for the FERS annuity supplement.",
+     "type": "unsupported",
+     "why": "The source gives no FEHB rule or outcome for this specific resignation scenario."
+    },
+    {
+     "id": "takeaway.paragraphs[0]",
+     "quote": "Based on our internal cost modeling of OPM pension formulas, federal employees maximize lifetime pension value by carefully evaluating the age 62 threshold.",
+     "replacement": "Our internal calculation shows how the age 62 threshold changes the modeled annual FERS annuity.",
+     "type": "unsupported",
+     "why": "The model compares annual amounts, not lifetime pension value or an optimal strategy."
+    },
+    {
+     "id": "takeaway.paragraphs[0]",
+     "quote": "Retiring at age 62 with at least 20 years of creditable service unlocks the enhanced 1.1 percent multiplier, boosting your annual gross defined benefit payout by 10 percent compared to separating at age 61.",
+     "replacement": "With the same high-3 and service years, the 1.1 percent multiplier at age 62 with at least 20 years yields a basic annuity 10 percent higher than the 1 percent calculation at age 61.",
+     "type": "unsupported",
+     "why": "A 10 percent payout comparison requires holding high-3 and service years constant."
+    },
+    {
+     "id": "takeaway.paragraphs[0]",
+     "quote": "If you retire prior to age 62, ensure that you meet immediate unreduced criteria (such as MRA with 30 years or age 60 with 20 years) so you collect the FERS annuity supplement to bridge your monthly income until Social Security eligibility.",
+     "replacement": "If you retire before age 62, check whether you meet immediate, voluntary, age-unreduced criteria, such as MRA with 30 years or age 60 with 20 years, for supplement eligibility.",
+     "type": "unsupported",
+     "why": "The source ties the supplement\u2019s end to age 62 or earlier entitlement, not claiming eligibility."
+    },
+    {
+     "id": "takeaway.paragraphs[1]",
+     "quote": "Official final determinations are computed exclusively by OPM during retirement application adjudication.",
+     "replacement": "The calculator result is an estimate; the official figure comes from OPM.",
+     "type": "unsupported",
+     "why": "The source says the official figure comes from OPM, not when or exclusively how."
+    },
+    {
+     "id": "takeaway.whatWouldChange",
+     "quote": "Congressional or OPM adjustments to federal retirement multipliers, changing statutory MRA brackets, or revising survivor reduction formulas.",
+     "replacement": "OPM revisions to the multiplier, age or service thresholds, survivor reductions, or supplement formula.",
+     "type": "unsupported",
+     "why": "The source identifies possible OPM revisions, not congressional action or statutory brackets."
+    },
+    {
+     "id": "faqItems[1].answer",
+     "quote": "It includes your base pay, locality pay adjustments, and regular shift differentials, but excludes overtime, performance bonuses, awards, travel pay, and unused annual leave cash-outs.",
+     "replacement": "OPM describes the measure as average basic pay.",
+     "type": "unsupported",
+     "why": "The source does not list included or excluded basic-pay components."
+    },
+    {
+     "id": "faqItems[2].answer",
+     "quote": "Only special categories, such as law enforcement officers, firefighters, air traffic controllers, and disability retirees, receive COLAs prior to age 62.",
+     "replacement": "OPM lists exceptions for certain special-provision retirees, qualifying disability retirees, and annuities with a CSRS-computed portion.",
+     "type": "contradicted",
+     "why": "The source also lists a CSRS-computed portion and qualifies disability eligibility."
+    },
+    {
+     "id": "faqItems[3].answer",
+     "quote": "If your spouse predeceases you, OPM restores your annuity to its unreduced amount once notified.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "The source does not state a restoration rule."
+    },
+    {
+     "id": "faqItems[5].answer",
+     "quote": "FERS civilian retirement uses a 1.0 percent or 1.1 percent multiplier per year of service, whereas military retirement systems generally use a 2.0 percent or 2.5 percent multiplier per year.",
+     "replacement": "Standard FERS civilian calculations use a 1.0 percent or 1.1 percent multiplier per year of service; the listed military High-3 calculation uses a 2.0 percent multiplier.",
+     "type": "unsupported",
+     "why": "The source identifies a military High-3 2.0 percent multiplier, not a general 2.5 percent rate."
+    },
+    {
+     "id": "faqItems[5].answer",
+     "quote": "In addition, FERS integrates directly with Social Security and the Thrift Savings Plan.",
+     "replacement": "For eligible retirees, the FERS annuity supplement is calculated using a Social Security benefit estimate and FERS service.",
+     "type": "unsupported",
+     "why": "The source discusses a Social Security-based supplement but no direct TSP integration."
+    },
+    {
+     "id": "sourceNote",
+     "quote": "Source: U.S. Office of Personnel Management (OPM) FERS computation guidelines and retirement eligibility schedules (5 U.S.C. Chapter 84).",
+     "replacement": "Source: U.S. Office of Personnel Management (OPM) FERS computation and types-of-retirement pages.",
+     "type": "unsupported",
+     "why": "The source does not cite 5 U.S.C. Chapter 84."
+    },
+    {
+     "id": "pricingNote",
+     "quote": "FERS defined benefit estimates are based on statutory formulas; final annuity payments are computed exclusively by the Office of Personnel Management upon formal retirement application.",
+     "replacement": "This calculator estimates a FERS basic annuity using the OPM formula; the official figure comes from OPM.",
+     "type": "unsupported",
+     "why": "The source gives OPM\u2019s formula and official role, not exclusive timing or process."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "For example, dropping a remaining fractional month from 24 years, 7 months, and 28 days leaves 24 years and 7 months of service.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not include a 24-year 7-month 28-day example."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "That is 24 plus 7/12 years in the modeled calculation.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not include this example calculation."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2807
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12959
+  }
+ },
+ "seconds": 441.3,
+ "response_id": "N9cPa-u0AYnExdIP-56DyAk",
+ "generated_at": "2026-12-02T08:38:07+0000"
+}

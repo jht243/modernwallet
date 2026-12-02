@@ -1,0 +1,213 @@
+{
+  "slug": "wedding-budget-calculator",
+  "metaTitle": "Wedding Budget Calculator: How to Split Your Total",
+  "metaDescription": "Calculate how to split your wedding budget by category, per-guest cost, and monthly savings timeline without taking on event debt.",
+  "h1": "Wedding Budget Calculator: Split Your Total",
+  "subtitle": "Allocate your total spending across categories, calculate per-guest costs, and set a monthly savings target before signing vendor contracts.",
+  "introText": [
+    "To split your wedding budget, allocate 100 percent of your total dollar cap across key categories using planning placeholders such as 45 percent for reception and catering, 12 percent for photography and video, 10 percent for attire and beauty, 8 percent for music and entertainment, 8 percent for flowers and decor, 7 percent for wedding rings, 5 percent for stationery and gifts, and 5 percent for a cash contingency buffer.",
+    "At ModernWallet, our guides evaluate one-time milestone expenses alongside long-term cash flow goals so you avoid draining your foundational liquid reserves for a single weekend. Your total dollar amount and your guest count establish the arithmetic boundary for every line item, which means guest count alone dictates more than half of your overall outlay.",
+    "This calculator translates your headline total into category allocations, calculates your true cost per attending guest, and maps your required monthly savings timeline against your chosen wedding date."
+  ],
+  "inlineCta": {
+    "text": "Plan your monthly wedding savings alongside your essential living costs before booking non-refundable venues.",
+    "buttonLabel": "Open 50/30/20 Budget Tool",
+    "buttonHref": "/budget/50-30-20-budget-calculator/"
+  },
+  "sections": [
+    {
+      "id": "split-your-wedding-budget",
+      "heading": "Split Your Wedding Budget",
+      "content": [
+        "A practical wedding budget allocation splits your total available cash into distinct operational buckets while tying per-person costs directly to your guest count. In our internal cost analysis, we modeled how standard planning placeholder weights perform across three distinct budget levels ($15,000, $35,000, and $65,000) for a benchmark celebration of 100 guests over an 18-month engagement window.",
+        "When you divide total venue and catering spending by guest count, small shifts in attendance alter per-guest financial headroom faster than trimming minor decorative items. In our modeled $35,000 scenario with 100 guests, the 45 percent reception allocation yields $15,750, which provides exactly $157.50 per guest for venue rental, food service, beverages, tables, chairs, and staffing fees. A couple attempting to host 150 guests on that same $35,000 total compresses their per-guest reception allowance down to $105.00 per person, demonstrating that headcount changes the math far more aggressively than negotiating attire or stationery.",
+        "The following baseline allocation model shows how a 100 percent distributed budget maps across core event lines, provides the per-guest unit cost, and defines the monthly savings required assuming zero initial seed savings at the start of an 18-month timeline."
+      ],
+      "table": {
+        "caption": "Modeled Wedding Budget Allocations Across Three Spending Tiers (100 Guests, 18-Month Timeline)",
+        "headers": [
+          "Category",
+          "Baseline Weight",
+          "Modest Tier ($15,000)",
+          "Core Tier ($35,000)",
+          "Expanded Tier ($65,000)"
+        ],
+        "rows": [
+          [
+            "Reception, Venue & Catering",
+            "45%",
+            "$6,750 ($67.50/guest)",
+            "$15,750 ($157.50/guest)",
+            "$29,250 ($292.50/guest)"
+          ],
+          [
+            "Photography & Videography",
+            "12%",
+            "$1,800",
+            "$4,200",
+            "$7,800"
+          ],
+          [
+            "Attire, Hair & Makeup",
+            "10%",
+            "$1,500",
+            "$3,500",
+            "$6,500"
+          ],
+          [
+            "Music & Entertainment",
+            "8%",
+            "$1,200",
+            "$2,800",
+            "$5,200"
+          ],
+          [
+            "Flowers & Decor",
+            "8%",
+            "$1,200",
+            "$2,800",
+            "$5,200"
+          ],
+          [
+            "Wedding Rings & Bands",
+            "7%",
+            "$1,050",
+            "$2,450",
+            "$4,550"
+          ],
+          [
+            "Stationery, Favors & Gifts",
+            "5%",
+            "$750",
+            "$1,750",
+            "$3,250"
+          ],
+          [
+            "Contingency Buffer Fund",
+            "5%",
+            "$750",
+            "$1,750",
+            "$3,250"
+          ],
+          [
+            "Total Sum",
+            "100%",
+            "$15,000 ($150.00/guest)",
+            "$35,000 ($350.00/guest)",
+            "$65,000 ($650.00/guest)"
+          ],
+          [
+            "Monthly Savings (18 Months)",
+            "N/A",
+            "$833.33/month",
+            "$1,944.44/month",
+            "$3,611.11/month"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-the-split-is-calculated",
+      "heading": "How the Split Is Calculated",
+      "content": [
+        "Every line item in a balanced wedding budget is a mathematical derivative of three primary inputs: your total spending cap, your target guest list count, and the number of calendar months remaining until your event. The category percentages function as planning placeholders rather than rigid rules, ensuring that your individual assignments sum exactly to 100 percent without leaving unallocated financial leaks.",
+        "Per-guest costs separate your variable expenses from your fixed commitments. Variable expenses scale in direct proportion to your headcount, including passed appetizers, plated entrees, bar packages, cake servings, chair rentals, place settings, and printed menu cards. If your reception contract costs $140 per attendee for food, beverage, service charges, and local sales tax, inviting 120 guests requires $16,800, whereas inviting 80 guests drops that obligation to $11,200, instantly releasing $5,600 of room for other categories.",
+        "Fixed expenses do not change whether 20 people or 200 people attend your reception. Your photographer's standard eight-hour coverage fee, the ceremony officiant fee, the reception disc jockey, your marriage license, and your wedding attire remain identical regardless of room density. Recognizing the boundary between fixed and variable outlays stops couples from expecting a photographer discount simply because their guest list is small.",
+        "Your monthly savings timeline translates the gross budget into an ongoing operational requirement. If you establish a $30,000 target with 15 months until your final vendor balance due date, your household must generate $2,000 in monthly net surplus after meeting all basic living expenses. If your combined free cash flow allows only $1,200 in monthly savings over those 15 months, your debt-free funding capacity sits at $18,000, signaling that either your total budget must contract or your wedding date must move further out."
+      ],
+      "bullets": [
+        "Formula for variable cost per attendee: Total Variable Allocation divided by Confirmed Guest Count.",
+        "Formula for monthly savings contribution: (Total Event Budget minus Existing Dedicated Cash) divided by Months Remaining.",
+        "Mathematical check: Sum of all category weights must equal exactly 100.0 percent."
+      ]
+    },
+    {
+      "id": "ways-to-rebalance-the-budget",
+      "heading": "Ways to Rebalance the Budget",
+      "content": [
+        "Rebalancing becomes mandatory the moment real vendor quotes collide with your preliminary percentage placeholders. If local venue pricing demands 55 percent of your total budget rather than the suggested 45 percent baseline, you must intentionally subtract 10 percentage points from other categories rather than allowing your gross total to inflate unchecked.",
+        "Working with over 50 small business founders and operators across medical, legal, finance, hospitality, real estate, retail, and tech, we saw this exact workflow bottleneck around cash-flow tradeoffs and milestone budgeting where teams fail to set hard ceilings before signing vendor agreements. When an initial quote comes in over budget, people often treat it as an unavoidable necessity instead of adjusting discretionary levers elsewhere.",
+        "To offset an expanded venue or catering commitment, couples frequently reduce entertainment from 8 percent to 4 percent by hiring an independent disc jockey rather than a nine-piece live band, saving thousands of dollars instantly. Similarly, trimming the floral and decorative allocation from 8 percent to 4 percent by selecting in-season greenery, repurposed ceremony arrangements, and candle centerpieces frees substantial capital for dining quality without degrading guest experience.",
+        "The most powerful single rebalancing lever remains guest count reduction. Because food, alcohol, table rentals, linens, and favors scale per capita, removing 20 guests from a 120-person guest list at a $160 per-person reception cost extracts $3,200 of immediate pressure from your budget. This targeted cut resolves a deficit without requiring you to eliminate professional photography or compromise on wardrobe quality."
+      ],
+      "orderedList": false,
+      "bullets": [
+        "Prioritize vendor quality over quantity by funding two non-negotiable categories at full market rate while discounting secondary decor lines.",
+        "Audit vendor proposals for mandatory 20 to 25 percent service charges and local venue taxes before locking your category percentages.",
+        "Convert printed paper suites to digital RSVP portals to capture an immediate $800 to $1,500 reduction in stationery and postage outlays."
+      ]
+    },
+    {
+      "id": "paying-for-the-wedding-without-debt",
+      "heading": "Paying for the Wedding Without Debt",
+      "content": [
+        "Funding a major life event requires strict separation between everyday living expenses, dedicated event savings, and your core financial security safety net. You should never deplete your baseline emergency reserves to cover deposit schedules, floral retainers, or final catering balances.",
+        "Before allocating cash toward wedding deposits, confirm that your liquid emergency safety net remains fully intact inside a separate high-yield account. You can verify your required reserve size using an [emergency fund calculator](/emergency-fund-calculator/) to preserve three to six months of vital living expenses against unexpected health events, vehicle repairs, or career interruptions.",
+        "Evaluate your monthly disposable surplus by structuring your regular paychecks through a structured framework like the [50/30/20 budget](/budget/50-30-20-budget-calculator/). Under this cash allocation structure, 50 percent of net income covers mandatory needs, 30 percent addresses discretionary wants, and 20 percent funds debt paydown and long-term wealth accumulation. Wedding savings should draw strictly from the 30 percent discretionary bucket rather than cannibalizing retirement contributions or essential housing payments.",
+        "Vendor deposit schedules create lumpy cash flow hurdles across the engagement calendar. Most venues and coordinators demand 25 to 50 percent upfront upon contract execution, an intermediate progress payment at six months, and the final certified balance 14 to 30 days prior to the wedding date. Stashing dedicated wedding funds in a separate liquid savings vehicle protects your capital from accidental spending while earning interest up until the date disbursements are due."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway on Wedding Budget Allocations",
+    "paragraphs": [
+      "Based on our internal cost modeling across multiple spending thresholds, fixing your total dollar ceiling and your maximum guest list size before contacting vendors prevents mid-planning budget inflation. Because reception food, beverages, and service staff account for nearly half of your entire outlay, controlling attendance provides greater financial protection than negotiating piecemeal discounts across secondary lines.",
+      "Track your required monthly savings against real calendar deadlines. If your planned date requires saving more than your monthly discretionary income allows, extending your engagement by four to six months eliminates the pressure to finance vendor charges on high-interest credit cards."
+    ],
+    "conditions": "Applies to couples funding their wedding ceremonies and receptions through personal savings or defined cash gifts across any venue format.",
+    "whatWouldChange": "This recommendation flips toward a flexible budget if external family members contribute non-conditional lump-sum cash gifts, or if you opt for an intimate micro-wedding where fixed venue overhead drops below 25 percent of total outlays."
+  },
+  "faqItems": [
+    {
+      "question": "What categories should be included in a wedding budget?",
+      "answer": "A standard wedding budget includes reception venue rental, catering and bar services, photography and videography, attire and personal grooming, music and entertainment, floral arrangements and decor, wedding bands, stationery and postage, officiant fees, transportation, and a dedicated cash contingency buffer."
+    },
+    {
+      "question": "Why is a contingency buffer necessary in a wedding budget?",
+      "answer": "A contingency buffer of 5 to 10 percent protects your household against hidden line items such as mandatory service gratuities, setup and teardown fees, delivery charges, local sales taxes, alteration surcharges, and weather-related tent rentals that rarely appear in initial headline quotes."
+    },
+    {
+      "question": "How does guest count affect total wedding costs?",
+      "answer": "Guest count directly dictates variable catering, beverage, tableware, favor, and printed paper costs. In a typical wedding, every additional attendee adds between $80 and $250 in direct variable expenses depending on regional venue rates, meal complexity, and bar packages."
+    },
+    {
+      "question": "When are wedding vendor payments typically due?",
+      "answer": "Wedding vendors generally require an initial booking retainer of 20 to 50 percent upon contract signing, with intermediate payments due mid-engagement and final settled balances due between two and four weeks before the event date."
+    },
+    {
+      "question": "Should we use credit cards to fund wedding expenses?",
+      "answer": "You should only charge wedding expenses to credit cards if you possess the cash in a dedicated savings account to pay the statement balance in full each month. Carrying an unpaid balance incurs double-digit annual interest charges that rapidly inflate your total celebration cost."
+    }
+  ],
+  "ctaTitle": "Calculate Your Personal Monthly Budget",
+  "ctaText": "Align your wedding savings timeline with your daily living expenses using our interactive household budgeting tools.",
+  "ctaButton": "Explore Budget Calculators",
+  "relatedLinks": [
+    {
+      "title": "50/30/20 Budget Calculator",
+      "description": "Divide your net take-home pay into needs, wants, and savings goals.",
+      "href": "/budget/50-30-20-budget-calculator/",
+      "category": "budget"
+    },
+    {
+      "title": "Emergency Fund Calculator",
+      "description": "Calculate how many months of living expenses you need in liquid reserve.",
+      "href": "/emergency-fund-calculator/",
+      "category": "savings"
+    },
+    {
+      "title": "How to Make a Budget Guide",
+      "description": "Step-by-step instructions for establishing a realistic household spending plan.",
+      "href": "/guides/how-to-make-a-budget/",
+      "category": "guides"
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Don't let vendor deposit schedules force you into taking on high-interest credit card debt for a single day. Lock your guest list count before you tour venues, because catering and bar minimums dictate whether your savings plan stays realistic."
+  },
+  "sourceNote": "Calculated model based on standard category weighting distributions, guest headcount scaling dynamics, and compound savings timelines.",
+  "pricingNote": "Vendor prices and service fees vary widely by geographic market, venue tier, and seasonality.",
+  "publishedDate": "2026-12-02",
+  "updatedDate": "2026-12-02"
+}

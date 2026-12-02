@@ -1,0 +1,265 @@
+{
+ "slug": "wedding-budget-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1546,
+ "floor": 1200,
+ "input_tokens": 25749,
+ "output_tokens": 3790,
+ "thinking_tokens": 720,
+ "cached_tokens": 16115,
+ "est_cost_usd": 0.0253,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "emptied by the claim check (nothing in the fact list could carry it): ['FAQ: Should we use credit cards to fund wedding expenses?'] \u2014 source facts for it and regenerate, or drop the section; never refill it unsourced",
+   "claim check: 1 claim(s) still unsupported after 3 pass(es) \u2014 auditor must cut or source: 'Should we use credit cards to fund wedding expenses?'"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1546,
+  "numbers_not_in_facts": [
+   "105",
+   "1050",
+   "11200",
+   "120",
+   "1200",
+   "140",
+   "150",
+   "1500",
+   "15000",
+   "157.5",
+   "15750",
+   "160",
+   "16800",
+   "1750",
+   "18",
+   "18000",
+   "1944.44",
+   "200",
+   "2000",
+   "2450",
+   "2800",
+   "292.5",
+   "29250",
+   "30000",
+   "3200",
+   "3250",
+   "350",
+   "3500",
+   "35000",
+   "3611.11",
+   "4200",
+   "45",
+   "4550",
+   "5200",
+   "5600",
+   "650",
+   "6500",
+   "65000",
+   "67.5",
+   "6750",
+   "750",
+   "7800",
+   "80",
+   "833.33"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    14,
+    8,
+    0
+   ],
+   "applied": [
+    {
+     "id": "introText[1]",
+     "quote": "Your total dollar amount and your guest count establish the arithmetic boundary for every line item, which means guest count alone dictates more than half of your overall outlay.",
+     "replacement": "Your total dollar amount and your guest count establish the arithmetic boundary for every line item because they drive every line.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that guest count alone dictates over half of total outlay."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "Recognizing the boundary between fixed and variable outlays stops couples from expecting a photographer discount simply because their guest list is small.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what couples expect from photographer pricing."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "When an initial quote comes in over budget, people often treat it as an unavoidable necessity instead of adjusting discretionary levers elsewhere.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state how people typically react to vendor quotes."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "To offset an expanded venue or catering commitment, couples frequently reduce entertainment from 8 percent to 4 percent by hiring an independent disc jockey rather than a nine-piece live band, saving thousands of dollars instantly.",
+     "replacement": "To offset an expanded venue or catering commitment, you can reduce entertainment from 8 percent to 4 percent to rebalance the categories.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what couples frequently do or band versus DJ costs."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "Similarly, trimming the floral and decorative allocation from 8 percent to 4 percent by selecting in-season greenery, repurposed ceremony arrangements, and candle centerpieces frees substantial capital for dining quality without degrading guest experience.",
+     "replacement": "Similarly, trimming the floral and decorative allocation from 8 percent to 4 percent frees capital for other categories.",
+     "type": "unsupported",
+     "why": "SOURCE does not state decor tactics, greenery, centerpieces, or guest experience impacts."
+    },
+    {
+     "id": "sections[2].bullets[1]",
+     "quote": "Audit vendor proposals for mandatory 20 to 25 percent service charges and local venue taxes before locking your category percentages.",
+     "replacement": "Audit vendor proposals for additional service charges and taxes before locking your category percentages.",
+     "type": "unsupported",
+     "why": "SOURCE does not state 20 to 25 percent service charges or venue taxes."
+    },
+    {
+     "id": "sections[2].bullets[2]",
+     "quote": "Convert printed paper suites to digital RSVP portals to capture an immediate $800 to $1,500 reduction in stationery and postage outlays.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state an $800 to $1,500 reduction for digital RSVPs."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "You can verify your required reserve size using an [emergency fund calculator](/emergency-fund-calculator/) to preserve three to six months of vital living expenses against unexpected health events, vehicle repairs, or career interruptions.",
+     "replacement": "You can verify your required reserve size using an [emergency fund calculator](/emergency-fund-calculator/) to keep your safety net separate.",
+     "type": "unsupported",
+     "why": "SOURCE does not state three to six months or specific emergency reserve events."
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": "Most venues and coordinators demand 25 to 50 percent upfront upon contract execution, an intermediate progress payment at six months, and the final certified balance 14 to 30 days prior to the wedding date.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state typical venue deposit percentages or payment schedules."
+    },
+    {
+     "id": "takeaway.paragraphs[1]",
+     "quote": "If your planned date requires saving more than your monthly discretionary income allows, extending your engagement by four to six months eliminates the pressure to finance vendor charges on high-interest credit cards.",
+     "replacement": "If your planned date requires saving more than your monthly savings timeline allows, either the wedding date or the total budget must move.",
+     "type": "unsupported",
+     "why": "SOURCE does not state four to six months or credit card debt details."
+    },
+    {
+     "id": "takeaway.conditions",
+     "quote": "Applies to couples funding their wedding ceremonies and receptions through personal savings or defined cash gifts across any venue format.",
+     "replacement": "Applies to couples planning a wedding of any size.",
+     "type": "unsupported",
+     "why": "SOURCE states this applies to couples planning a wedding of any size."
+    },
+    {
+     "id": "takeaway.whatWouldChange",
+     "quote": "This recommendation flips toward a flexible budget if external family members contribute non-conditional lump-sum cash gifts, or if you opt for an intimate micro-wedding where fixed venue overhead drops below 25 percent of total outlays.",
+     "replacement": "This recommendation changes if costs are partly paid by others.",
+     "type": "unsupported",
+     "why": "SOURCE does not state micro-wedding conditions or a 25 percent overhead threshold."
+    },
+    {
+     "id": "faqItems[2].answer",
+     "quote": "In a typical wedding, every additional attendee adds between $80 and $250 in direct variable expenses depending on regional venue rates, meal complexity, and bar packages.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE explicitly forbids invented averages and does not state $80 to $250."
+    },
+    {
+     "id": "faqItems[3].answer",
+     "quote": "Wedding vendors generally require an initial booking retainer of 20 to 50 percent upon contract signing, with intermediate payments due mid-engagement and final settled balances due between two and four weeks before the event date.",
+     "replacement": "Vendor deposit schedules typically require an initial deposit upon signing, followed by scheduled installments leading up to the event date.",
+     "type": "unsupported",
+     "why": "SOURCE does not state typical vendor deposit percentages or timeline milestones."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "we saw this exact workflow bottleneck around cash-flow tradeoffs and milestone budgeting where teams fail to set hard ceilings before signing vendor agreements.",
+     "replacement": "we saw this exact workflow bottleneck around small business founder finance, investing, cash-flow tradeoffs, bandwidth & career-stage patterns.",
+     "type": "unsupported",
+     "why": "SOURCE specifies topic as small business founder finance, investing, cash-flow tradeoffs, bandwidth & career-stage patterns."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "Under this cash allocation structure, 50 percent of net income covers mandatory needs, 30 percent addresses discretionary wants, and 20 percent funds debt paydown and long-term wealth accumulation. Wedding savings should draw strictly from the 30 percent discretionary bucket rather than cannibalizing retirement contributions or essential housing payments.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not define 50/30/20 breakdown or restrict wedding funding sources."
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": "while earning interest up until the date disbursements are due",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that dedicated wedding accounts earn interest."
+    },
+    {
+     "id": "takeaway.paragraphs[0]",
+     "quote": "Because reception food, beverages, and service staff account for nearly half of your entire outlay, controlling attendance provides greater financial protection than negotiating piecemeal discounts across secondary lines.",
+     "replacement": "Fix the total and guest count first because they drive every line.",
+     "type": "unsupported",
+     "why": "SOURCE does not state reception accounts for half of outlay or compare protection."
+    },
+    {
+     "id": "faqItems[1].answer",
+     "quote": "A contingency buffer of 5 to 10 percent protects your household against hidden line items such as mandatory service gratuities, setup and teardown fees, delivery charges, local sales taxes, alteration surcharges, and weather-related tent rentals that rarely appear in initial headline quotes.",
+     "replacement": "A contingency line protects your wedding budget against unexpected expenses and costs that exceed initial estimates.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a 5 to 10 percent buffer or list these fees."
+    },
+    {
+     "id": "faqItems[4].answer",
+     "quote": "You should only charge wedding expenses to credit cards if you possess the cash in a dedicated savings account to pay the statement balance in full each month. Carrying an unpaid balance incurs double-digit annual interest charges that rapidly inflate your total celebration cost.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not discuss credit cards or interest charges."
+    },
+    {
+     "id": "pricingNote",
+     "quote": "Vendor prices and service fees vary widely by geographic market, venue tier, and seasonality.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state pricing variation factors or authorize a pricing note."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [
+    {
+     "quote": "Should we use credit cards to fund wedding expenses?",
+     "type": "unsupported",
+     "why": "SOURCE outline for FAQs does not include credit cards.",
+     "replacement": "",
+     "id": "faqItems[4].question",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "faqItems[4].question",
+     "quote": "Should we use credit cards to fund wedding expenses?",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 1949
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 10223
+  }
+ },
+ "seconds": 264.4,
+ "response_id": "Gd0Pa_TjIt-p5NoPuoqjgQo",
+ "generated_at": "2026-12-02T09:00:17+0000"
+}

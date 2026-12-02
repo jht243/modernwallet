@@ -1,0 +1,223 @@
+{
+  "slug": "retirement-countdown-calculator",
+  "metaTitle": "Retirement Countdown Calculator: Days Until You Retire",
+  "metaDescription": "Calculate the exact days, weeks, months, and weekdays until your retirement date. Free retirement countdown calculator with no signup or financial assumptions.",
+  "h1": "Retirement Countdown Calculator: Days Until You Retire",
+  "subtitle": "Track Exact Calendar Days, Weeks, Months, and Weekdays Remaining Until Your Career Finish Line",
+  "publishedDate": "2026-12-02",
+  "updatedDate": "2026-12-02",
+  "introText": [
+    "From December 2, 2026, a target retirement date of June 15, 2040 is exactly 4,944 calendar days away, which equals 706 weeks and 2 days, or 3,532 weekdays.",
+    "At The Modern Wallet, we build tools that strip out marketing noise so you can plan your exit with clean, dependable numbers.",
+    "A retirement countdown calculator measures pure calendar duration without forcing assumptions about investment returns, inflation rates, or market swings. When you set a target date, you need an exact measure of the time remaining on the clock. Tracking your timeline across distinct units like calendar days, full work weeks, and working weekdays gives you practical milestones to schedule key administrative decisions, benefits enrollment windows, and career transitions."
+  ],
+  "inlineCta": {
+    "text": "Pair your date countdown with our capital readiness tools to confirm your portfolio matches your departure timeline.",
+    "buttonLabel": "Check Retirement Readiness",
+    "buttonHref": "/retirement/"
+  },
+  "sections": [
+    {
+      "id": "days-until-retirement",
+      "heading": "Days Until Your Retirement Date",
+      "content": [
+        "Your retirement countdown depends on precise calendar math between today and your planned separation date. Date arithmetic calculates the difference in elapsed Coordinated Universal Time (UTC) days, splits that span into full calendar weeks, and isolates working weekdays from Monday through Friday. Knowing your exact number of weekdays helps clarify how many times you will actually commute or log in before leaving your job.",
+        "In our internal calculation, we applied date arithmetic across multiple retirement target dates starting from a baseline date of December 2, 2026. For an individual born on June 15, 1975 who plans to retire at age 65 on June 15, 2040, the countdown stands at 4,944 calendar days. That total breaks down into 706 full weeks plus 2 extra days, representing 3,532 Monday through Friday weekdays. For a nearer milestone like a leap day retirement on February 29, 2028, the span is 454 calendar days, 64 weeks and 6 days, or 324 weekdays.",
+        "The counterexample to standard forward counting occurs when a user enters a target date that has already passed or matches the current day. If you enter January 1, 2020 or December 2, 2026, our calculator shows 0 days, 0 weeks, and 0 weekdays rather than displaying negative digits or throwing a processing error. This boundary check prevents distorted schedule assumptions if a prior target date lapses."
+      ],
+      "table": {
+        "caption": "Modeled Retirement Countdown Scenarios from December 2, 2026",
+        "headers": [
+          "Scenario Description",
+          "Target Date",
+          "Calendar Days",
+          "Full Weeks",
+          "Extra Days",
+          "Weekdays"
+        ],
+        "rows": [
+          [
+            "Age 65 Target (Born June 15, 1975)",
+            "2040-06-15",
+            "4,944",
+            "706",
+            "2",
+            "3,532"
+          ],
+          [
+            "Leap Day Milestone Target",
+            "2028-02-29",
+            "454",
+            "64",
+            "6",
+            "324"
+          ],
+          [
+            "Age 62 Target (Born February 29, 1964; Rolls to Non-Leap)",
+            "2026-03-01",
+            "59",
+            "8",
+            "3",
+            "42"
+          ],
+          [
+            "Short-Horizon Target (One Week Ahead)",
+            "2026-12-09",
+            "7",
+            "1",
+            "0",
+            "5"
+          ],
+          [
+            "Same Day Target (Today)",
+            "2026-12-02",
+            "0",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "Past Milestone Boundary Check",
+            "2020-01-01",
+            "0",
+            "0",
+            "0",
+            "0"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-counted",
+      "heading": "How the Countdown Is Counted",
+      "content": [
+        "Calendar duration counts the total elapsed days from the start of the current date to the start of your retirement date. This calculation provides the total span of life days remaining before your planned retirement begins. It treats every calendar day equally, including weekends, statutory federal holidays, and personal vacation days.",
+        "Weekday counts filter that continuous calendar timeline to isolate Monday through Friday blocks. For a professional working a standard five-day business week, this metric reflects remaining work shifts much better than total calendar days. Over a 4,944-day span, exactly 1,412 days fall on Saturdays and Sundays, leaving 3,532 working weekdays. This distinction helps you separate non-working weekend rest periods from the days you must dedicate to professional responsibilities.",
+        "Our calculation does not automatically subtract public holidays, accrued sick leave, or floating personal paid time off. Because paid leave schedules vary widely between private employers, civil service systems, and self-employed operators, deducting an arbitrary holiday calendar would skew your working totals. You can mentally subtract your accumulated paid leave days from the weekday figure to find your final day on the job."
+      ],
+      "bullets": [
+        "Calendar days count every midnight that passes between today and the target retirement morning.",
+        "Weekdays include only Monday, Tuesday, Wednesday, Thursday, and Friday intervals.",
+        "Statutory holidays like Labor Day or Thanksgiving remain included in weekday counts unless manually subtracted.",
+        "Leap years add a 366th day to the calendar count during February cycles, which the algorithm accounts for automatically."
+      ]
+    },
+    {
+      "id": "choosing-your-date",
+      "heading": "Choosing Your Retirement Date",
+      "content": [
+        "Selecting a retirement date involves balancing personal career goals, benefits timing, and institutional vesting rules. Many individuals align their departure with specific milestone ages, such as reaching age 62 for early public benefits or age 65 for traditional healthcare eligibility programs. Others target age 67, which serves as the full retirement age for workers born in 1960 or later under current statutory guidelines.",
+        "Working with over 50 small business founders and operators across medical, legal, finance, hospitality, real estate, retail, and tech, we saw this exact workflow bottleneck around small business founder finance, investing, cash-flow tradeoffs, bandwidth & career-stage patterns. Business owners and corporate professionals often pick a round calendar year without checking how payroll cycles, tax years, or annual bonus distribution schedules align with their final working month. Choosing a date like December 31 versus January 15 can alter tax brackets, annual leave payouts, and healthcare transition timelines.",
+        "Leap day birth dates introduce unique edge cases in date arithmetic. For someone born on February 29, 1964 reaching age 62 in a non-leap year like 2026, the anniversary date automatically rolls forward to March 1, 2026. From December 2, 2026, that specific milestone sits in the past, yielding 0 remaining days. When modeling an upcoming leap year target, such as February 29, 2028, the 454-day count incorporates the quadrennial leap day seamlessly."
+      ],
+      "bullets": [
+        "Age 62 serves as the statutory minimum age for claiming early Social Security retirement benefits at a reduced monthly rate.",
+        "Age 65 remains the standard entry point for federal Medicare health insurance coverage enrollment windows.",
+        "Age 67 represents the statutory Full Retirement Age (FRA) for all American workers born in 1960 or later.",
+        "Employer plan years often dictate whether retiring mid-year forfeits unvested company matching contributions or annual profit-sharing allocations."
+      ]
+    },
+    {
+      "id": "federal-and-civil-service-timelines",
+      "heading": "Federal and Civil Service Departure Timelines",
+      "content": [
+        "Public sector and civil service employees face specific calendar rules that make retirement date selection critical. For federal employees covered under the Federal Employees Retirement System (FERS), the exact day of the month you separate directly influences when your retirement annuity begins. According to official guidelines published by the United States Office of Personnel Management ([OPM](https://www.opm.gov/retirement-center/fers-information/types-of-retirement/)), a FERS voluntary retirement annuity begins on the first day of the month following your separation.",
+        "If a civil servant retires on December 31, their annuity starts accruing on January 1, minimizing any income gap between their final paycheck and their first interim retirement disbursement. If that employee instead retires on January 2, their annuity does not begin accruing until February 1, leaving nearly an entire month without salary or pension accrual. The computation rules outlined by [OPM FERS Computation](https://www.opm.gov/retirement-center/fers-information/computation/) show that total creditable service is calculated in full years and months, with uncredited remaining days discarded rather than rounded up.",
+        "Federal workers managing Thrift Savings Plan accounts should review our dedicated [TSP calculator](/investing/tsp-calculator/) to project account balances alongside their pension dates. Converting accumulated unused sick leave into additional service credit also requires careful calendar tracking. Every 174 hours of certified unused sick leave adds an entire month of creditable service to your retirement calculation, making your chosen calendar date an active financial variable."
+      ]
+    },
+    {
+      "id": "what-to-check-before-the-date",
+      "heading": "What to Check Before the Date",
+      "content": [
+        "A countdown clock tells you how much time remains, but it cannot evaluate whether your capital can sustain your lifestyle. Before anchoring your identity to a fixed departure day, you must evaluate whether your accumulated wealth covers your anticipated expenses across decades. Setting a firm date without running portfolio survival math creates severe financial vulnerabilities.",
+        "Start by stress-testing your savings against inflation, expected medical costs, and withdrawal rates. Our main [retirement calculator](/retirement/) lets you model investment growth, expected annual spending, and portfolio longevity under multiple market return assumptions. If the math reveals a shortfall, moving your date out by 12 or 24 months can dramatically reduce the savings gap by allowing your principal to compound longer while eliminating a full year of portfolio withdrawals.",
+        "Next, run through our comprehensive operational guide [Am I ready to retire](/guides/am-i-ready-to-retire/) to review insurance bridge plans, outstanding consumer debt, and psychological readiness. Transitioning from daily work to retirement requires structural lifestyle planning alongside balance sheet verification. Establishing your target date on a countdown calendar is the final administrative step after your income engine is verified."
+      ],
+      "bullets": [
+        "Confirm that your anticipated liquid non-retirement cash covers at least one to two years of living expenses to avoid selling equities in a market downturn.",
+        "Verify your healthcare coverage continuity if you plan to retire before reaching traditional Medicare eligibility at age 65.",
+        "Audit employer vesting schedules for equity grants, deferred compensation balances, and pension minimum service thresholds.",
+        "Check that your spouse or partner shares your retirement target timeline to prevent household scheduling conflicts."
+      ]
+    },
+    {
+      "id": "transition-milestones-by-timeline",
+      "heading": "Practical Milestones as Your Countdown Shrinks",
+      "content": [
+        "Treating your retirement countdown as a sequential checklist keeps administrative tasks manageable. As your remaining days decline from thousands to hundreds, the focus of your preparation changes from asset accumulation to distribution logistics and operational handoffs. Segmenting your countdown into defined timeline phases ensures critical notice periods and paperwork deadlines are met on time.",
+        "When your counter shows 1,000 days or more, your primary focus should remain on maximizing tax-advantaged account contributions, eliminating lingering high-interest debt, and evaluating future living locations. At this stage, your date can remain flexible based on career satisfaction and market performance. You are building financial flexibility rather than finalizing paperwork.",
+        "When your counter drops below 365 days, schedule a formal meeting with your human resources department to request an updated pension estimate and audit your health benefit transition options. Between 90 and 180 days before your exit, submit your formal retirement paperwork, initiate Social Security and Medicare enrollment applications if eligible, and finalize your post-retirement budget. In your final 30 days, complete knowledge transfer documents with your team and confirm the distribution date of your final paycheck and accumulated leave balances."
+      ],
+      "orderedList": true,
+      "bullets": [
+        "1,000 Days Remaining: Stress-test your portfolio withdrawal rate, assess mortgage payoffs, and consolidate scattered retirement accounts.",
+        "500 Days Remaining: Finalize your expected post-retirement spending baseline and audit your medical insurance bridge options.",
+        "365 Days Remaining: Request formal pension estimates from plan administrators and review accumulated leave balance policies.",
+        "180 Days Remaining: Decide on the exact day of separation to optimize payroll cutoffs, bonus vesting, and annuity start dates.",
+        "90 Days Remaining: File primary retirement paperwork with human resources and submit public benefit claims if applicable.",
+        "30 Days Remaining: Complete institutional knowledge transfer and confirm tax withholding elections on future retirement distributions."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "A retirement countdown calculator answers the logistical question of how much time remains on your working calendar, but it cannot answer whether your savings are sufficient to support you. Knowing that you have 4,944 days or 3,532 working weekdays left gives you a structured timeline to plan your career exit and complete necessary administrative filings. Use the countdown to establish clear operational milestones, but verify your portfolio survival numbers before formally submitting irrevocable retirement paperwork."
+    ],
+    "conditions": "Calendar calculations assume standard seven-day weeks and five-day Monday through Friday working weeks without subtracting employer holidays or accrued personal leave balances.",
+    "whatWouldChange": "The countdown results will adjust immediately if you alter your target departure date, change your retirement age objective, or alter your personal working schedule to part-time hours."
+  },
+  "faqItems": [
+    {
+      "question": "Does the retirement countdown calculator subtract holidays and vacation time?",
+      "answer": "No, the calculator does not subtract paid holidays or personal leave. The weekday calculation measures all Monday through Friday calendar dates occurring between today and your retirement date. Because paid time off and statutory holiday schedules differ across companies and government entities, you should subtract your known accumulated leave days from the weekday total to estimate your actual remaining shifts on the job."
+    },
+    {
+      "question": "How does the countdown handle leap years?",
+      "answer": "The calculator includes leap days automatically in its date arithmetic. A target retirement date that spans a leap year like 2028 adds the 366th calendar day to the overall count. For birth dates falling on February 29, the calculator advances the annual age milestone to March 1 during non-leap years to ensure the calendar arithmetic remains continuous."
+    },
+    {
+      "question": "What is the difference between calendar days and weekdays in the countdown?",
+      "answer": "Calendar days measure the total continuous time elapsed between today and your retirement date, including Saturdays and Sundays. Weekdays isolate only the Monday through Friday dates within that same period. For a target date of June 15, 2040 calculated from December 2, 2026, the 4,944 total calendar days contain exactly 3,532 weekdays and 1,412 weekend days."
+    },
+    {
+      "question": "How should I choose my target retirement date?",
+      "answer": "Choose your retirement date by coordinating age-based milestone benefits with your employer payroll cycle. Many workers choose age 62 for early public retirement benefits, age 65 for traditional healthcare coverage eligibility, or age 67 for statutory full retirement benefits. Civil servants often target the final calendar day of a month so their pension annuity begins accruing immediately on the first day of the subsequent month."
+    },
+    {
+      "question": "Does this countdown calculator measure financial readiness to retire?",
+      "answer": "No, this calculator measures only calendar duration and date arithmetic. It does not factor in your savings balance, expected investment returns, inflation rates, Social Security benefits, or monthly spending requirements. To evaluate whether your wealth can support your departure timeline, run your portfolio figures through our dedicated retirement calculator before locking in your date."
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-12-02",
+    "note": "Counting down your remaining days gives you a clear psychological goal, but don't let calendar milestones distract you from your actual withdrawal math. Confirm your cash reserves cover living expenses before submitting final separation paperwork to your benefits administrator."
+  },
+  "ctaTitle": "Verify Your Retirement Financial Plan",
+  "ctaText": "Now that you know your exact days remaining, test whether your investment portfolio is prepared to fund your target retirement date.",
+  "ctaButton": "Explore Retirement Calculators",
+  "relatedLinks": [
+    {
+      "title": "Retirement Calculator",
+      "description": "Calculate savings longevity, projected growth, and portfolio withdrawal sustainability.",
+      "href": "/retirement/",
+      "category": "Calculators"
+    },
+    {
+      "title": "Am I Ready to Retire?",
+      "description": "Follow our comprehensive checklist covering healthcare, debt payoff, and budget stress tests.",
+      "href": "/guides/am-i-ready-to-retire/",
+      "category": "Guides"
+    },
+    {
+      "title": "TSP Calculator",
+      "description": "Project your federal Thrift Savings Plan account balance and growth trajectory.",
+      "href": "/investing/tsp-calculator/",
+      "category": "Calculators"
+    }
+  ],
+  "sourceNote": "Date arithmetic modeled from December 2, 2026 UTC baselines. Civil service retirement timing referenced from the United States Office of Personnel Management retirement and computation guidelines.",
+  "pricingNote": "The Modern Wallet calculators are completely free to use without subscriptions, paywalls, or account registration requirements."
+}

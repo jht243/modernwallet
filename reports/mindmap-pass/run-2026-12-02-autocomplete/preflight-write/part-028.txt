@@ -1,0 +1,103 @@
+s. On a missing-identity error, supply the correct actual flags and retain --reuse when access and understanding are still current. Prepare a new current-task bundle with --reuse OLD_READING and the NEW handoff, rather than rereading unchanged rules or using the old task as the current handoff. Same actor/context/epoch can retain unchanged source hashes across stages; new/changed applicable rules and the current task are delivered completely. Distinct authors/reviewers, native understanding/application receipts, full first readings and all existing review/release requirements remain.
+
+Before dispatching a writer, run the existing render-chart/validate-chart preparation checks. They check already-referenced current analysis packets, exact reader-question/case identities and the installed writer's canonical job scope together, without reserving paid generation. Keep the original jobId in both manifest and the actual independent review. Use the exact approved reader_question string, including internal evidence annotations, for packet.readerQuestion and deterministic case lookup; when it changes, regenerate that lookup and refresh its references in the same preparation correction. Keep these internal annotations out of public copy. Historical chart receipts retain their original structural validation scope.
+
+Join each native worker's terminal handback, including blocked/failure handbacks, before the next phase. Workers retain a current internal result on every exit through the existing handoff path. A dispatcher must not wait only for a successful content diff that will never appear after a blocked handback, or add fixed sleeps after completion. Use native completion or an artifact-aware blocking wait for the current terminal result; keep genuine deployment/readiness checks. No new human gate.
+
+<!-- credential-free-deployment-proof-20261110 -->
+Before paid content production, use the installed `deployment-evidence.py --check --timeout 0` to confirm the native public host-source proof is available. Its endpoint contains only the actual provider-bound commit/repository metadata; no keys are needed. During publication, run `python3 .claude/tools/deployment-evidence.py --expected-commit FULL_CONTENT_COMMIT --out NEW_INTERNAL_HOST_PROOF.json` as one foreground command with the existing long Bash timeout. This waits boundedly for the actual deployed source to include the intended commit and verifies repository ancestry. Use the proof’s actual `commit` in `rendered-audit.py record-deployment`, together with exact live comparison and genuine retained reviews. Do not replace it with a URL/200 assertion or fabricate host evidence; genuine required customer/professional holds and platform protections remain. Competitor publication recovery begins with `competitor-handoff.py publication-plan --out NEW_INTERNAL_DIRECTORY/plan.json`, which selects the actual last per-route journal records and projects existing decisions without adding reviews. A remaining original content round is distinct from an exhausted budget. Native clients retain their scoped release rules.
+<!-- /credential-free-deployment-proof-20261110 -->
+
+For new scheduled editorial runs, use this repository’s checked-in land-run.sh mark and land commands from the start. Continue to build and compare the exact approved content live. An explicit production denial remains pending at its original boundary; never try a different release path after a denial.
+
+[Source: reports/mindmap-pass/run-2026-12-02-autocomplete/preflight-write/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "mindmap-2026-12-02-autocomplete",
+  "producer": "main-dispatcher",
+  "routes": [
+    "/fers-retirement-calculator/",
+    "/monte-carlo-retirement-calculator/",
+    "/retirement-countdown-calculator/"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/9d79d5434c9f10688322aef100fc6caec8cec178909d8b3f1479a8a20258ca24/approval-manifest.json",
+      "sha256": "9d79d5434c9f10688322aef100fc6caec8cec178909d8b3f1479a8a20258ca24",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/e50c1fbd708136497788fc6c9e38a5e45a2a927368dc4a3517edf9a6f6a886b3/2026-12-02-autocomplete.md",
+      "sha256": "e50c1fbd708136497788fc6c9e38a5e45a2a927368dc4a3517edf9a6f6a886b3",
+      "originPath": "reports/mindmap-pass/2026-12-02-autocomplete.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/256f290c5411dad6978d7af3f35b6e940cd75876223ed5e39ae8cc47b0ce5ee5/readiness.md",
+      "sha256": "256f290c5411dad6978d7af3f35b6e940cd75876223ed5e39ae8cc47b0ce5ee5",
+      "checkedAt": "2026-12-02T08:24:40.232461+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/4d64ff4995ada23fa241ebb5f60c70b4644aa207e406011c2cb842c262576c07/chart-review.json",
+      "sha256": "4d64ff4995ada23fa241ebb5f60c70b4644aa207e406011c2cb842c262576c07",
+      "checkedAt": "2026-12-02T08:24:40.232461+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56/brief.txt",
+      "sha256": "07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56",
+      "checkedAt": "2026-12-02T08:24:40.232461+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/4d64feb5e13bcf45e488f708464728d3cfa23e0f556c0aad41834f894fd44549/candidate-dispositions.csv",
+      "sha256": "4d64feb5e13bcf45e488f708464728d3cfa23e0f556c0aad41834f894fd44549",
+      "checkedAt": "2026-12-02T08:24:40.232461+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/candidate-dispositions.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/3b6368abe8e0f1bc6752583b30e69f75d6d7849d8c486793afc9b423726ef84c/coverage-lookup.txt",
+      "sha256": "3b6368abe8e0f1bc6752583b30e69f75d6d7849d8c486793afc9b423726ef84c",
+      "checkedAt": "2026-12-02T08:24:40.232461+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/065861f05fdad222098c5fee0a2826ed175cfc203c6cd56b63423ddd252e115b/volumes.json",
+      "sha256": "065861f05fdad222098c5fee0a2826ed175cfc203c6cd56b63423ddd252e115b",
+      "checkedAt": "2026-12-02T08:24:40.232461+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/9f701a98d0ae24cdeed0f8da0aa6995d0408cd45745f627835c17ab2374c9599/volumes2.json",
+      "sha256": "9f701a98d0ae24cdeed0f8da0aa6995d0408cd45745f627835c17ab2374c9599",
+      "checkedAt": "2026-12-02T08:24:40.232461+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/volumes2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/1a765f7eceaa78c812b11528fd4f467252799ecee24525a7b8771f61f300de7c/serp.json",
+      "sha256": "1a765f7eceaa78c812b11528fd4f467252799ecee24525a7b8771f61f300de7c",
+      "checkedAt": "2026-12-02T08:24:40.232461+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/serp.json"
+    },
+    {
+      "pat

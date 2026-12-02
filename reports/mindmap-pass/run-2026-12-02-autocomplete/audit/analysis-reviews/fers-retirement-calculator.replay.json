@@ -1,0 +1,84 @@
+{
+ "age55_20yrs_not_immediate": {
+  "annuity": 0,
+  "gross": 18000.0,
+  "kind": "none",
+  "monthly": 0.0,
+  "mra_reduction": 0,
+  "rate": 0.01,
+  "supplement_monthly": 0
+ },
+ "age60_30yrs_high3_90000": {
+  "annuity": 27000.0,
+  "gross": 27000.0,
+  "kind": "60/20",
+  "monthly": 2250.0,
+  "mra_reduction": 0,
+  "rate": 0.01,
+  "supplement_monthly": 1800.0
+ },
+ "age61_30yrs_high3_90000_counterexample_1pct_not_1.1": {
+  "annuity": 27000.0,
+  "gross": 27000.0,
+  "kind": "60/20",
+  "monthly": 2250.0,
+  "mra_reduction": 0,
+  "rate": 0.01,
+  "supplement_monthly": 1800.0
+ },
+ "age62_19yrs_11mo_high3_90000": {
+  "annuity": 17925.0,
+  "gross": 17925.0,
+  "kind": "62",
+  "monthly": 1493.75,
+  "mra_reduction": 0,
+  "rate": 0.01,
+  "supplement_monthly": 0
+ },
+ "age62_20yrs_exact_high3_90000": {
+  "annuity": 19800.0,
+  "gross": 19800.0,
+  "kind": "62",
+  "monthly": 1650.0,
+  "mra_reduction": 0,
+  "rate": 0.011,
+  "supplement_monthly": 0
+ },
+ "age62_30yrs_high3_90000": {
+  "annuity": 29700.0,
+  "gross": 29700.0,
+  "kind": "62",
+  "monthly": 2475.0,
+  "mra_reduction": 0,
+  "rate": 0.011,
+  "supplement_monthly": 0
+ },
+ "age62_30yrs_survivor25": {
+  "annuity": 28215.0,
+  "gross": 29700.0,
+  "kind": "62",
+  "monthly": 2351.25,
+  "mra_reduction": 0,
+  "rate": 0.011,
+  "supplement_monthly": 0
+ },
+ "age62_30yrs_survivor50": {
+  "annuity": 26730.0,
+  "gross": 29700.0,
+  "kind": "62",
+  "monthly": 2227.5,
+  "mra_reduction": 0,
+  "rate": 0.011,
+  "supplement_monthly": 0
+ },
+ "delta_30yrs_age61_vs_62": 2700.0,
+ "mra10_age57_10yrs_born1970": {
+  "annuity": 6750.0,
+  "gross": 9000.0,
+  "kind": "mra10",
+  "monthly": 562.5,
+  "mra_reduction": 2250.0,
+  "rate": 0.01,
+  "supplement_monthly": 0
+ }
+}

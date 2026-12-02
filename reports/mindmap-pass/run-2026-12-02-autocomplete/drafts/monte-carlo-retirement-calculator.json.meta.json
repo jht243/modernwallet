@@ -1,0 +1,275 @@
+{
+ "slug": "monte-carlo-retirement-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1610,
+ "floor": 1200,
+ "input_tokens": 27513,
+ "output_tokens": 3685,
+ "thinking_tokens": null,
+ "cached_tokens": 16115,
+ "est_cost_usd": 0.0236,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 1610,
+  "numbers_not_in_facts": [
+   "25.45",
+   "25.5",
+   "29",
+   "2966548",
+   "3425317",
+   "3938732",
+   "4862807",
+   "60",
+   "773448",
+   "90"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    14,
+    16,
+    0
+   ],
+   "applied": [
+    {
+     "id": "introText[1]",
+     "quote": "At The Modern Wallet, we build tools that cut through misleading average figures so you can protect your actual spending power across real retirement horizons.",
+     "replacement": "At The Modern Wallet, we show the math, name what moves it, and explain the tradeoff across retirement horizons.",
+     "type": "unsupported",
+     "why": "SITE SELF-DESCRIPTION does not support building tools to protect spending power."
+    },
+    {
+     "id": "sections[0].content[2]",
+     "quote": "When we lowered volatility to 8%, representing a more conservative portfolio mix, the success rate climbed to 76.9% with a median ending balance of $773,448.",
+     "replacement": "When we lowered volatility to 8%, the success rate climbed to 76.9% with a median ending balance of $773,448.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that 8% represents a conservative portfolio mix."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "A portfolio holding 100% broad equities typically exhibits volatility near 15% to 20%, whereas a diversified mix of stocks and fixed-income assets dampens volatility closer to 8% to 12%.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list equity or fixed-income volatility ranges."
+    },
+    {
+     "id": "sections[2].content[3]",
+     "quote": "A traditional 30-year retirement requires enduring far fewer market cycles than an early retirement spanning 40 or 45 years.",
+     "replacement": "A shorter retirement horizon requires enduring fewer market cycles than an extended retirement.",
+     "type": "unsupported",
+     "why": "SOURCE does not list 40 or 45-year retirement horizons."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "Many savers rely on general benchmarks for [how long $1 million lasts](/guides/how-long-will-1-million-last-in-retirement/) without realizing that early downturns can slash portfolio longevity by more than a decade.",
+     "replacement": "Many savers rely on general benchmarks for [how long $1 million lasts](/guides/how-long-will-1-million-last-in-retirement/) without realizing that early downturns can shorten portfolio longevity.",
+     "type": "unsupported",
+     "why": "SOURCE does not state early downturns slash longevity by more than a decade."
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": "Consider two investors who both experience an average annualized return of 6% over five years.",
+     "replacement": "In our modeled scenarios, paths sharing the same 6% expected return end with vastly different balances depending on return order.",
+     "type": "unsupported",
+     "why": "SOURCE does not list this 5-year investor comparison or these return numbers."
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": "Investor A suffers losses of 15% and 10% in years one and two, followed by strong rebounds of 18%, 16%, and 15%.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list these return percentages and the arithmetic is incorrect."
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": "Investor B experiences the reverse sequence, banking the double-digit gains first before taking the losses.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list this investor sequence."
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": "Even though their compound average growth rate is identical, Investor A's starting balance is gutted by early withdrawals at market bottoms, leaving them with significantly less capital to generate future gains.",
+     "replacement": "When negative returns hit early during withdrawals, the portfolio depletes much faster than when downturns occur later in retirement.",
+     "type": "unsupported",
+     "why": "SOURCE does not support this specific investor scenario."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "In practice, retirees tend to cut discretionary travel, delay vehicle purchases, or reduce lifestyle expenses when asset values tumble, substantially improving real-world survival odds.",
+     "replacement": "In practice, flexible spending rules during downturns would change the modeled results.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what retirees tend to do or cut."
+    },
+    {
+     "id": "sections[4].content[3]",
+     "quote": "Because tax drag depends heavily on whether withdrawals originate from taxable brokerage accounts, traditional tax-deferred accounts, or Roth IRAs, your net spending capacity may differ from gross projections.",
+     "replacement": "Because taxes and fees are excluded, your net spending capacity may differ from gross projections.",
+     "type": "unsupported",
+     "why": "SOURCE does not list brokerage, tax-deferred, or Roth IRA account types."
+    },
+    {
+     "id": "takeaway.paragraphs[0]",
+     "quote": "Based on our internal cost modeling across 2,000 simulated paths, a plan that succeeds under a fixed 6% return can still fail nearly 40% of the time once realistic 12% portfolio volatility is introduced.",
+     "replacement": "Based on our internal modeling across 2,000 simulated paths, a plan that succeeds under a fixed 6% return can still fail nearly 40% of the time once 12% portfolio volatility is introduced.",
+     "type": "unsupported",
+     "why": "SOURCE describes this as internal modeling, not cost modeling."
+    },
+    {
+     "id": "faqItems[0].answer",
+     "quote": "Most financial planners look for a modeled success rate between 80% and 90% rather than requiring 100%.",
+     "replacement": "There is no universal success rate threshold that fits every retirement plan.",
+     "type": "contradicted",
+     "why": "SOURCE states no universal threshold is claimed and does not mention planner targets."
+    },
+    {
+     "id": "faqItems[0].answer",
+     "quote": "Aiming for a 100% success rate often forces excessive frugality during your healthiest retirement years, while anything below 75% carries excessive sequence risk that may require severe lifestyle cuts later.",
+     "replacement": "The simulated rate is a tool to see sequence risk rather than a prediction, and plans that only succeed under fixed returns may warrant a lower withdrawal or an added buffer.",
+     "type": "contradicted",
+     "why": "SOURCE states no universal threshold is claimed."
+    },
+    {
+     "id": "sections[0].content[1]",
+     "quote": "The straight-line projection leaves a surplus balance of $1,056,555 and projects zero chance of failure, but testing the exact same average return under market volatility paints a completely different picture.",
+     "replacement": "The straight-line projection leaves a balance of $1,056,555, but testing the exact same average return under market volatility paints a completely different picture.",
+     "type": "unsupported",
+     "why": "SOURCE does not state straight-line projections model or project chances of failure."
+    },
+    {
+     "id": "sections[0].content[3]",
+     "quote": "Meanwhile, the straight-line model shows your money surviving for 26 years before depleting, masking the reality that three out of four volatile paths fail far earlier.",
+     "replacement": "Meanwhile, the straight-line model shows your money running out in year 26.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that volatile paths fail far earlier than year 26."
+    },
+    {
+     "id": "sections[1].content[1]",
+     "quote": "Traditional financial tools calculate growth by compounding a constant percentage year after year, which creates an artificial sense of financial security.",
+     "replacement": "Traditional financial tools calculate growth by compounding a constant percentage year after year.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that constant compounding creates artificial financial security."
+    },
+    {
+     "id": "sections[1].content[1]",
+     "quote": "In reality, equity and fixed-income markets fluctuate dramatically, producing strong gains in some periods and steep contractions in others.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state equity and fixed-income market fluctuations."
+    },
+    {
+     "id": "sections[2].content[3]",
+     "quote": "Extending the horizon compounds the likelihood of encountering an extended market slump during the critical early withdrawal years.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state extending horizon increases early slump likelihood."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "Experiencing severe losses during the initial years of retirement forces you to liquidate a larger share of assets at depressed prices to cover fixed expenses.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state liquidating assets at depressed prices."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "This permanent capital destruction prevents the portfolio from recovering even if markets subsequently surge.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state permanent capital destruction preventing portfolio recovery."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "Many savers rely on general benchmarks for [how long $1 million lasts](/guides/how-long-will-1-million-last-in-retirement/) without realizing that early downturns can shorten portfolio longevity.",
+     "replacement": "A straight-line benchmark shows [how long $1 million lasts](/guides/how-long-will-1-million-last-in-retirement/) under a fixed return, but early downturns can shorten portfolio longevity.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what savers rely on or realize."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "Our mathematical engine models returns using log-normal distributions with independent annual draws, but real financial markets exhibit fat tails and clustered volatility.",
+     "replacement": "Our mathematical engine models returns using log-normal distributions with independent annual draws, but real financial markets exhibit fat tails.",
+     "type": "unsupported",
+     "why": "SOURCE does not state clustered volatility."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "Extreme events, prolonged recessions, and sudden market crashes occur more frequently in historical data than standard bell-curve modeling predicts.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention historical data, recessions, or bell-curve predictions."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "Additionally, actual market years are not completely independent; deep bear markets often follow periods of extended asset overvaluation.",
+     "replacement": "Additionally, the model assumes independent annual returns.",
+     "type": "unsupported",
+     "why": "SOURCE does not state bear markets follow asset overvaluation."
+    },
+    {
+     "id": "sections[4].content[3]",
+     "quote": "Finally, this baseline model does not deduct investment advisory fees, custodial expenses, or federal and state income taxes.",
+     "replacement": "Finally, this baseline model does not deduct taxes or fees.",
+     "type": "unsupported",
+     "why": "SOURCE states no taxes and no fees without specifying types."
+    },
+    {
+     "id": "sections[4].content[3]",
+     "quote": "Because taxes and fees are excluded, your net spending capacity may differ from gross projections.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state consequences on net spending capacity."
+    },
+    {
+     "id": "sections[4].bullets[1]",
+     "quote": "Treats annual returns as independent events without modeling valuation-driven mean reversion.",
+     "replacement": "Treats annual returns as independent events.",
+     "type": "unsupported",
+     "why": "SOURCE does not state valuation-driven mean reversion."
+    },
+    {
+     "id": "sections[4].bullets[3]",
+     "quote": "Excludes the drag of fund expense ratios, management fees, and ordinary income taxes.",
+     "replacement": "Excludes taxes and fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not list expense ratios, management fees, or income taxes."
+    },
+    {
+     "id": "faqItems[3].answer",
+     "quote": "No, the baseline simulation operates on gross nominal returns and does not deduct advisory fees, fund expense ratios, or income taxes.",
+     "replacement": "No, the baseline simulation operates on gross nominal returns and does not deduct taxes or fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not list advisory fees, fund expense ratios, or income taxes."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 1918
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11368
+  }
+ },
+ "seconds": 414.5,
+ "response_id": "79gPa7XnIdjDxdIP-Pav6Qc",
+ "generated_at": "2026-12-02T08:45:01+0000"
+}

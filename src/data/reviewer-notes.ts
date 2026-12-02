@@ -180,6 +180,26 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "2026-11-30",
     note: "Donation headlines move faster than deposits, and SpaceX's own release still doesn't say what makes an account active or when shares show up. Claim the account so the federal seed and family money can land, and don't build a plan around a share that hasn't got a date.",
   },
+  "/monte-carlo-retirement-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-02",
+    note: "Most retirement tools lull savers into false confidence by assuming steady annual gains, but real market volatility creates sequence risk that can break an otherwise sound nest egg. Don't rely on a single average return when planning thirty years of withdrawals; stress-test your spending against wide volatility bands before you quit your day job.",
+  },
+  "/retirement-countdown-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-02",
+    note: "Counting down your remaining days gives you a clear psychological goal, but don't let calendar milestones distract you from your actual withdrawal math. Confirm your cash reserves cover living expenses before submitting final separation paperwork to your benefits administrator.",
+  },
+  "/fers-retirement-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-02",
+    note: "The trap with FERS timing is the calendar. Separating a few weeks before your 62nd birthday, or one month short of 20 years of service, means an immediate annuity is figured at 1 percent. If your dates sit that close to either line, confirm them against OPM's creditable service rules before you file, and ask OPM whether postponing the annuity changes the multiplier.",
+  },
+  "/wedding-budget-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-02",
+    note: "The trap with wedding budgets is the deposit schedule. Venue and catering contracts often lock in a guest minimum, so a guest list you trim after signing may save nothing. Lock your headcount before you tour venues, and skip a card-funded balance if the monthly figure above looks out of reach.",
+  },
 
 };
 

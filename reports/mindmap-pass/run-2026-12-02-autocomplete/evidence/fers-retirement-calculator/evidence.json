@@ -1,0 +1,125 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "write-b1",
+  "route": "/fers-retirement-calculator/",
+  "readerQuestion": "What will my FERS pension be? [PAA 2/5 on-topic (federal pension formula, average FERS); 3/5 off-topic: general retirement benchmarks; ac 7/7 fers/opm/federal-employee variants]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/approval-manifest.json",
+      "sha256": "9d79d5434c9f10688322aef100fc6caec8cec178909d8b3f1479a8a20258ca24"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/chart-review.json",
+      "sha256": "4d64ff4995ada23fa241ebb5f60c70b4644aa207e406011c2cb842c262576c07"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Opening section, above the explanation",
+    "reason": "Federal employees need their own high-3, service and age; the 1% versus 1.1% threshold flips on one input.",
+    "readerInputs": [
+      "High-3 average salary",
+      "Years and months of service",
+      "Retirement age",
+      "Survivor election (none/25%/50%)",
+      "Estimated Social Security at 62 (for supplement)"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Reader inputs change the answer, so a static table cannot give their own number."
+    },
+    "animation": {
+      "decision": "use",
+      "reason": "Annuity bars update as age crosses 62 so the 1.1% step is visible; reduced-motion shows static values."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Generic FERS pages and OPM text give the formula but do not show a federal civilian reader that retiring at 61 instead of 62 with 30 years drops the multiplier from 1.1% to 1% (about $2,700 a year on a $90,000 high-3), or that the supplement bridges to Social Security only for immediate unreduced retirees. Existing site pages cover military and generic pensions, not FERS.",
+  "finding": "For a $90,000 high-3 and 30 years of service, FERS pays $27,000 a year at 60 or 61 (1% multiplier) and $29,700 a year at 62 (1.1% multiplier), a $2,700 difference from one year of age. At 20 years exactly, 62 pays $19,800 versus $18,000 at 1%. A 50% survivor election lowers the age-62 annuity to $26,730 and a 25% election to $28,215. A retiree at 60 with 30 years also qualifies for a modeled supplement of $1,800 a month (Social Security estimate $2,400 x 30/40) until 62. A MRA+10 retirement at 57 with 10 years takes 5% per year under 62 off the annuity.",
+  "conditions": "Civilian FERS, non-disability, immediate retirement; basic annuity only; no COLA, sick leave credit, deposits, part-time service or special-category rules; supplement assumes the reader's own Social Security estimate and ignores the earnings test.",
+  "whatWouldChange": "OPM revising the multiplier, age or service thresholds, survivor reduction percentages or supplement formula; special-category (law enforcement, firefighter, air traffic controller) or disability retirement; additional service credit (sick leave, deposits).",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/fers-retirement-calculator/cases.json",
+    "sha256": "c145e5aced394b5acf4e7409c8414ef5a44080055406235925a64e8c369a956f"
+  },
+  "caseDecisions": "cases.json returned no candidate records for the FERS question; no client or fleet case is used. caseUses is empty.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/brief.txt",
+      "sha256": "07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/candidate-dispositions.csv",
+      "sha256": "4d64feb5e13bcf45e488f708464728d3cfa23e0f556c0aad41834f894fd44549"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/coverage-lookup.txt",
+      "sha256": "3b6368abe8e0f1bc6752583b30e69f75d6d7849d8c486793afc9b423726ef84c"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-computation.txt",
+      "sha256": "ba464fae6f67108bc2ef6ea91b479906a2bafce933d4494d086cde15562e634f"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-types-of-retirement.txt",
+      "sha256": "40f17019943e484c662fb15ce5cd110218afceae96ccbe7750f7e274a323c3da"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/serp.json",
+      "sha256": "1a765f7eceaa78c812b11528fd4f467252799ecee24525a7b8771f61f300de7c"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/FersRetirementCalculator.tsx",
+      "sha256": "e5cd64025fa1f195a64a059991ba06fb50a41ad550d09561209c564989fb4274"
+    },
+    {
+      "path": "src/lib/fers.ts",
+      "sha256": "1d409c1034895a2088bb6f37a2a33cde2e2f0ef70b8b3d409bbe58cfbf513a23"
+    }
+  ],
+  "method": "Annuity = rate x high-3 x creditable years (fractional months dropped); rate 1% or 1.1% (age 62+ with 20+ years); MRA+10 reduction 5% per year under 62; survivor reduction 5% or 10%; supplement = Social Security estimate at 62 x FERS years / 40 for immediate unreduced retirement before 62. Python model replicates the TypeScript calculator.",
+  "units": "USD per year and USD per month",
+  "limitations": "No COLA, sick leave, deposits, part-time proration, disability or special-category retirements; high-3 and Social Security estimates are reader inputs; official figure comes from OPM.",
+  "counterexample": "Retiring at 61 instead of 62 with 30 years keeps the 1% multiplier and gives $27,000 instead of $29,700; a reader with 19 years 11 months at 62 stays at 1% ($17,925) while 20 years exactly gets 1.1% ($19,800).",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/fers-retirement-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/fers-retirement-calculator/model.py",
+      "sha256": "044094f3f671b3d142537fac58e2f4ff2c49a43b95221bac14b99af42ad838a8"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/brief.txt",
+        "sha256": "07d0ef971929596e4b2d9df70695fccba926267346bb28cedec18c48460edf56"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/evidence/fers-retirement-calculator/output.json",
+      "sha256": "60c7dc6529828ddd36b4396c453df93c99f0459ba7a16f160fd3f803ed044ee3"
+    }
+  },
+  "caseUses": [],
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "No COLA, sick leave, deposits, part-time proration, disability or special-category retirements; high-3 and Social Security estimates are reader inputs; official figure comes from OPM.",
+    "publicMethod": "In our internal calculation, we applied the OPM FERS formula to your inputs",
+    "placement": "Section 1 opener and the method section beside the worked table"
+  },
+  "sourceUrls": [
+    {
+      "url": "https://www.opm.gov/retirement-center/fers-information/computation/",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.opm.gov/retirement-center/fers-information/types-of-retirement/",
+      "checked": "2026-12-02"
+    }
+  ]
+}

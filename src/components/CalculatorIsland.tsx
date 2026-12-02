@@ -79,6 +79,10 @@ import MortgageRecastCalculator from "./MortgageRecastCalculator";
 import BiweeklyMortgageCalculator from "./BiweeklyMortgageCalculator";
 import PayoffVsInvestCalculator from "./PayoffVsInvestCalculator";
 import DebtPayoffCalculator from "./DebtPayoffCalculator";
+import FersRetirementCalculator from "./FersRetirementCalculator";
+import MonteCarloRetirementCalculator from "./MonteCarloRetirementCalculator";
+import RetirementCountdownCalculator from "./RetirementCountdownCalculator";
+import WeddingBudgetCalculator from "./WeddingBudgetCalculator";
 import Rule78Calculator from "./Rule78Calculator";
 import DebtToIncomeCalculator from "./DebtToIncomeCalculator";
 import SocialSecurityTaxableCalculator from "./SocialSecurityTaxableCalculator";
@@ -173,6 +177,11 @@ const ISLANDS: Record<string, React.ComponentType<any>> = {
   "debt-consolidation-calculator": DebtConsolidationCalculator,
   // Autocomplete pass (2026-11-25): several debts, avalanche vs snowball vs minimums-only payoff date, interest and order.
   "debt-payoff-calculator": DebtPayoffCalculator,
+  // Autocomplete pass (2026-12-02), batch 1: FERS pension, Monte Carlo success rate, days until retirement.
+  "fers-retirement-calculator": FersRetirementCalculator,
+  "monte-carlo-retirement-calculator": MonteCarloRetirementCalculator,
+  "retirement-countdown-calculator": RetirementCountdownCalculator,
+  "wedding-budget-calculator": WeddingBudgetCalculator,
   // keyword-gap-pass (2026-10-11): purchasing power / future cost, and fund fee drag.
   "inflation-calculator": InflationCalculator,
   "expense-ratio-calculator": ExpenseRatioCalculator,

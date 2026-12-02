@@ -1,0 +1,88 @@
+906a2bafce933d4494d086cde15562e634f/opm-fers-computation.txt",
+      "sha256": "ba464fae6f67108bc2ef6ea91b479906a2bafce933d4494d086cde15562e634f",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-computation.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/40f17019943e484c662fb15ce5cd110218afceae96ccbe7750f7e274a323c3da/opm-fers-types-of-retirement.txt",
+      "sha256": "40f17019943e484c662fb15ce5cd110218afceae96ccbe7750f7e274a323c3da",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/research/sources/opm-fers-types-of-retirement.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/f1aebdd33c6fb9b6931fca8ac2c8204cfbddfe712409f1964be90f500e24833b/review-b2.json",
+      "sha256": "f1aebdd33c6fb9b6931fca8ac2c8204cfbddfe712409f1964be90f500e24833b",
+      "checkedAt": "2026-12-02T09:17:27.369522+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit/review-b2.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/blobs/58d4a0632203fd0c8876edc1ee220c9a67824e5edb01995c6f36e76135b3be3d/preview-snapshot-rw2.json",
+    "sha256": "58d4a0632203fd0c8876edc1ee220c9a67824e5edb01995c6f36e76135b3be3d",
+    "originPath": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit/preview-snapshot-rw2.json"
+  },
+  "findings": [
+    {
+      "id": "A4-F1",
+      "status": "open",
+      "evidence": "Prefix each with 'As an illustration with made-up amounts, not market prices:' or reuse the modeled $157.50/guest from the table."
+    },
+    {
+      "id": "A4-F2",
+      "status": "open",
+      "evidence": "The biggest single lever is guest count reduction."
+    },
+    {
+      "id": "A4-F3",
+      "status": "open",
+      "evidence": "Keep once in the intro; delete from the takeaway repeat."
+    },
+    {
+      "id": "A4-A1",
+      "status": "open",
+      "evidence": "Route /wedding-budget-calculator/ audit finding: None required. (requires targeted fix)"
+    },
+    {
+      "id": "A4-A2",
+      "status": "open",
+      "evidence": "Route /wedding-budget-calculator/ audit finding: Later run. (requires targeted fix)"
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "$140 per attendee (120 vs 80 guests, $16,800 vs $11,200), $160 per person (20 guests, $3,200) and the $30,000/15-month/$1,200 monthly example are invented example amounts; only the $140 case is in model.py, $160 is untraceable, and none is marked as an illustrative example rather than a market figure. Category weights are labeled planning placeholders, not averages, which is correct."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Three different per-guest reception figures ($157.50 modeled, $140, $160) appear without telling the reader which are illustrative; 'drive every line' repeated three times; 'The most powerful single rebalancing lever' is a banned inflated adjective."
+    },
+    {
+      "id": "R1-1-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Single-instance tell: 'The most powerful single rebalancing lever' (inflated adjective). Title 50 chars, one H1, Title Case H2s, FAQ present; redundant sentence 'Fix the total and guest count first because they drive every line' repeats the earlier sentence."
+    },
+    {
+      "id": "R1-1-factualReview-truthfulEvidence",
+      "status": "open",
+      "evidence": "Attribution 'In our internal cost analysis, we modeled ... $15,000/$35,000/$65,000, 100 guests, 18 months' is accurate to the calculated packet (model.py replayed, output identical, tiers/per-guest/monthly figures recomputed correct). But the example 'removing 20 guests from a 120-person list at a $160 per-person reception cost extracts $3,200' is not in model.py or evidence.json and is not labeled illustrative."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/run-2026-12-02-autocomplete/audit-handoff-rw2.json",
+    "sha256": "6f000392d5d2044aee0f5a4f694b61d0d874bc92773b0f5737db9e7ef8a13979"
+  }
+}
+

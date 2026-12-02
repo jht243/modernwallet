@@ -1,0 +1,314 @@
+{
+  "slug": "fers-retirement-calculator",
+  "metaTitle": "FERS Retirement Calculator: Estimate Your Pension",
+  "metaDescription": "Calculate your FERS basic annuity pension, high-3 average salary, survivor reductions, and the FERS annuity supplement using official OPM rules.",
+  "h1": "FERS Retirement Calculator: Estimate Your Pension",
+  "subtitle": "Calculate your Federal Employees Retirement System basic annuity using your high-3 salary, creditable service, and retirement age.",
+  "introText": [
+    "Your Federal Employees Retirement System (FERS) basic annuity equals 1 percent of your high-3 average salary for each year of creditable service, rising to 1.1 percent if you retire at age 62 or older with at least 20 years of service. On a $90,000 high-3 average salary with 30 years of creditable service, that single percentage point shift increases your annual gross pension from $27,000 to $29,700, giving you an extra $2,700 every year for retiring at age 62 instead of age 61.",
+    "At The Modern Wallet, we evaluate federal retirement mechanics using primary guidelines from the United States Office of Personnel Management (OPM) so civil service employees can plan around exact statutory formulas. Your total retirement income also depends on whether you elect a survivor annuity, qualify for the temporary FERS annuity supplement before age 62, and how your Thrift Savings Plan (TSP) balance coordinates with your defined benefit pension.",
+    "Retirement timing alters your monthly cash flow because the 1.1 percent enhanced multiplier requires meeting both age and service thresholds simultaneously. Leaving federal service one month shy of your 62nd birthday or one month short of 20 years keeps your basic annuity locked at the standard 1 percent rate, reducing your lifetime defined benefit payout."
+  ],
+  "inlineCta": {
+    "text": "Planning your federal retirement exit requires balancing your FERS pension timeline with Social Security and TSP distributions.",
+    "buttonLabel": "Explore Social Security",
+    "buttonHref": "/retirement/social-security-retirement-calculator/"
+  },
+  "sections": [
+    {
+      "id": "your-fers-pension-estimate",
+      "heading": "Your FERS Pension Estimate and Scenarios",
+      "content": [
+        "Your FERS basic annuity provides a guaranteed monthly pension based on your career earnings and federal tenure. In our internal calculation, we applied the OPM FERS formula to standard career benchmarks to evaluate how age, tenure, and survivor choices alter take-home retirement cash flow. For a federal employee with a $90,000 high-3 average salary, the gross annual payout scales directly with total creditable years, but the multiplier steps up sharply at age 62 for veterans of civil service who have 20 or more years on the books.",
+        "Consider an employee retiring with 30 years of creditable service and a $90,000 high-3 average salary. Retiring at age 60 or age 61 yields an unreduced gross pension of $27,000 annually, or $2,250 per month, calculated at the standard 1 percent rate. Waiting until age 62 shifts the calculation to 1.1 percent, raising the gross pension to $29,700 annually, or $2,475 per month. That represents an immediate $2,700 annual gain. If that retiree selects a full 50 percent survivor annuity for a spouse, the pension drops by 10 percent to $26,730 annually ($2,227.50 per month). A partial 25 percent survivor annuity reduces the payout by 5 percent to $28,215 annually ($2,351.25 per month).",
+        "The following counterexample highlights how strict these OPM cutoffs are in practice. An employee who separates at age 62 with 19 years and 11 months of service receives a 1 percent multiplier, producing a gross pension of $17,925 per year ($1,493.75 monthly) on a $90,000 high-3. Reaching exactly 20 years of service at age 62 unlocks the 1.1 percent multiplier, boosting the pension to $19,800 per year ($1,650 monthly). That single month of additional service produces an ongoing pension increase of $1,875 per year. If an employee separates under an immediate MRA+10 provision at age 57 with 10 years of service, the gross pension of $9,000 is reduced by 5 percent for every year the employee is under age 62 (a 25 percent total reduction of $2,250), leaving an annual pension of $6,750 ($562.50 monthly)."
+      ],
+      "table": {
+        "caption": "Modeled FERS Basic Annuity Scenarios ($90,000 High-3 Salary)",
+        "headers": [
+          "Retirement Scenario",
+          "Retirement Age",
+          "Service Length",
+          "Applicable Multiplier",
+          "Gross Annual Pension",
+          "Gross Monthly Pension",
+          "Monthly Supplement"
+        ],
+        "rows": [
+          [
+            "Standard Unreduced",
+            "Age 60",
+            "30 Years",
+            "1.0 Percent",
+            "$27,000",
+            "$2,250.00",
+            "$1,800.00"
+          ],
+          [
+            "Pre-62 Benchmark",
+            "Age 61",
+            "30 Years",
+            "1.0 Percent",
+            "$27,000",
+            "$2,250.00",
+            "$1,800.00"
+          ],
+          [
+            "Enhanced Multiplier",
+            "Age 62",
+            "30 Years",
+            "1.1 Percent",
+            "$29,700",
+            "$2,475.00",
+            "$0.00"
+          ],
+          [
+            "Survivor Option (25%)",
+            "Age 62",
+            "30 Years",
+            "1.1 Percent (5% Red.)",
+            "$28,215",
+            "$2,351.25",
+            "$0.00"
+          ],
+          [
+            "Survivor Option (50%)",
+            "Age 62",
+            "30 Years",
+            "1.1 Percent (10% Red.)",
+            "$26,730",
+            "$2,227.50",
+            "$0.00"
+          ],
+          [
+            "Threshold Miss (19y 11m)",
+            "Age 62",
+            "19y 11m",
+            "1.0 Percent",
+            "$17,925",
+            "$1,493.75",
+            "$0.00"
+          ],
+          [
+            "Threshold Hit (20y Exact)",
+            "Age 62",
+            "20 Years",
+            "1.1 Percent",
+            "$19,800",
+            "$1,650.00",
+            "$0.00"
+          ],
+          [
+            "Early MRA+10 (Age 57)",
+            "Age 57",
+            "10 Years",
+            "1.0% (25% Early Red.)",
+            "$6,750",
+            "$562.50",
+            "$0.00"
+          ],
+          [
+            "Deferred Separation",
+            "Age 55",
+            "20 Years",
+            "1.0 Percent (Deferred)",
+            "$0 (At Sep.)",
+            "$0.00",
+            "$0.00"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-the-fers-basic-annuity-is-calculated",
+      "heading": "How the FERS Basic Annuity Is Calculated",
+      "content": [
+        "The United States [Office of Personnel Management](https://www.opm.gov/retirement-center/fers-information/computation/) establishes the exact mathematical formula used to calculate every non-disability FERS basic annuity. The formula multiplies your high-3 average salary by your creditable service years and by your statutory pension multiplier. Basic pay includes base salary, locality pay, and standard shift differentials, but excludes overtime, bonuses, travel allowances, and lump-sum annual leave payments.",
+        "Your high-3 average pay represents the highest average basic pay earned during any 3 consecutive years of service. For the vast majority of federal employees, these correspond to the final 36 months of employment before separation, reflecting peak grade and step levels. OPM measures high-3 pay across continuous calendar days rather than calendar years, accounting for any step increases or statutory cost-of-living pay raises that took effect during that 36-month window.",
+        "Creditable service length combines all qualifying civilian service periods and eligible military service buybacks. When OPM computes your total service time, it tallies total years and months, dropping any remaining fractional month from the final calculation. An employee retiring with 24 years, 7 months, and 28 days of creditable service receives retirement credit for exactly 24 years and 7 months. That total converts to 24.5833 years in the annuity calculation."
+      ],
+      "bullets": [
+        "Standard Multiplier: 1.0 percent per year of service for employees retiring before age 62, or at age 62 and older with less than 20 years of service.",
+        "Enhanced Multiplier: 1.1 percent per year of service for employees who retire at age 62 or older with at least 20 full years of creditable service.",
+        "High-3 Base: The consecutive 36-month period yielding the highest average rate of basic pay, including locality adjustments.",
+        "Service Rounding: Total creditable service combines days and months, dropping any odd fractional days remaining beyond full months."
+      ]
+    },
+    {
+      "id": "survivor-elections-and-annuity-reductions",
+      "heading": "Survivor Elections and Annuity Reductions",
+      "content": [
+        "Selecting a survivor annuity provides your spouse or qualified dependent with ongoing financial support if you die, but doing so permanently reduces your monthly pension payment. OPM sets fixed reduction percentages for survivor benefits on non-disability retirements, deducting the cost directly from your gross annuity before tax withholdings. If you are married at retirement, federal law requires a full 50 percent survivor annuity unless your spouse signs a notarized waiver consenting to a partial election or no survivor benefit.",
+        "Under the maximum 50 percent survivor annuity election, your gross annual pension is reduced by exactly 10 percent. In exchange, your surviving spouse receives 50 percent of your unreduced gross basic annuity for the remainder of their lifetime following your death. For a retiree with a $29,700 unreduced pension, the 10 percent reduction equals $2,970 per year, yielding a net gross annuity of $26,730. If the retiree passes away, the surviving spouse receives $14,850 per year.",
+        "Under the partial 25 percent survivor annuity election, your gross annual pension is reduced by exactly 5 percent. In exchange, your surviving spouse receives 25 percent of your unreduced gross basic annuity after your death. For that same $29,700 pension, the 5 percent reduction equals $1,485 per year, resulting in an annual payout of $28,215, with a survivor benefit of $7,425 annually. If your spouse dies before you, or if you divorce, notify OPM to cancel the reduction and restore your annuity to its full unreduced rate."
+      ]
+    },
+    {
+      "id": "fers-annuity-supplement-before-62",
+      "heading": "FERS Annuity Supplement Before 62",
+      "content": [
+        "The FERS annuity supplement bridges the income gap for federal civil servants who retire before age 62, replicating a portion of their future Social Security benefit. OPM pays this benefit directly until you reach age 62, at which point you become eligible to claim actual Social Security retirement benefits. The supplement is available only to employees who retire under immediate, voluntary, age-unreduced provisions, such as reaching your Minimum Retirement Age (MRA) with 30 years of service, or retiring at age 60 with 20 years of service.",
+        "OPM calculates the supplement by estimating what your full Social Security benefit would be at age 62 based on a 40-year career, and then multiplying that estimate by your actual FERS service divided by 40. For example, if your calculated [Social Security estimate](/retirement/social-security-retirement-calculator/) at age 62 is $2,400 per month, and you completed 30 years of creditable civilian service under FERS, your monthly supplement equals $2,400 multiplied by 30/40 (0.75), yielding $1,800 per month. If you completed 20 years of service, the supplement equals $2,400 multiplied by 20/40 (0.50), or $1,200 per month.",
+        "The FERS annuity supplement is subject to the Social Security earnings test. If you work in the private sector or earn wages from self-employment while receiving the supplement, OPM reduces your supplement by $1 for every $2 of earnings above the annual exempt limit. The supplement ends permanently at the earlier of the month before you become entitled to Social Security or the month you reach age 62. In addition, employees who retire under deferred retirement, disability retirement, or early voluntary MRA+10 provisions are statutorily ineligible for the supplement."
+      ]
+    },
+    {
+      "id": "minimum-retirement-age-by-birth-year",
+      "heading": "Minimum Retirement Age by Birth Year and Immediate Retirement Rules",
+      "content": [
+        "Your eligibility for an immediate FERS annuity depends on your Minimum Retirement Age (MRA), which OPM sets based on your year of birth. An immediate annuity begins within 30 days after you separate from federal service. Unlike CSRS employees who retired under older civil service statutes, FERS workers face stepped MRA thresholds ranging from age 55 to age 57.",
+        "Workers born between 1953 and 1964 have an MRA of 56. The age requirements then step up by two months for each subsequent birth year from 1965 through 1969. Anyone born in 1970 or later reaches their MRA at age 57. Meeting your MRA allows you to retire under several distinct statutory retirement pathways.",
+        "OPM outlines specific age and service combinations required to qualify for an immediate, unreduced pension versus an immediate reduced pension under federal guidelines."
+      ],
+      "bullets": [
+        "MRA with 30 Years: Immediate, unreduced basic annuity plus eligibility for the FERS annuity supplement.",
+        "Age 60 with 20 Years: Immediate, unreduced basic annuity plus eligibility for the FERS annuity supplement.",
+        "Age 62 with 5 Years: Immediate, unreduced basic annuity. If service reaches 20 years, the 1.1 percent multiplier applies.",
+        "MRA with 10 Years (MRA+10): Immediate annuity subject to a permanent reduction of 5 percent per year (5/12 of 1 percent per month) for each year you are under age 62. You can postpone receipt to reduce or eliminate the penalty.",
+        "Discontinued Service or VERA: Immediate annuity available at age 50 with 20 years of service, or at any age with 25 years of service during agency restructurings."
+      ],
+      "table": {
+        "caption": "OPM Minimum Retirement Age (MRA) Schedule by Birth Year",
+        "headers": [
+          "Year of Birth",
+          "Minimum Retirement Age (MRA)"
+        ],
+        "rows": [
+          [
+            "Before 1948",
+            "55 Years"
+          ],
+          [
+            "1948",
+            "55 Years, 2 Months"
+          ],
+          [
+            "1949",
+            "55 Years, 4 Months"
+          ],
+          [
+            "1950",
+            "55 Years, 6 Months"
+          ],
+          [
+            "1951",
+            "55 Years, 8 Months"
+          ],
+          [
+            "1952",
+            "55 Years, 10 Months"
+          ],
+          [
+            "1953 to 1964",
+            "56 Years"
+          ],
+          [
+            "1965",
+            "56 Years, 2 Months"
+          ],
+          [
+            "1966",
+            "56 Years, 4 Months"
+          ],
+          [
+            "1967",
+            "56 Years, 6 Months"
+          ],
+          [
+            "1968",
+            "56 Years, 8 Months"
+          ],
+          [
+            "1969",
+            "56 Years, 10 Months"
+          ],
+          [
+            "1970 or Later",
+            "57 Years"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "common-mistakes-in-federal-retirement-planning",
+      "heading": "Common Mistakes in Federal Retirement Planning",
+      "content": [
+        "Federal employees frequently confuse FERS rules with the legacy Civil Service Retirement System (CSRS) or military pension calculations. Military retirement formulas typically use a 2.0 percent or 2.5 percent multiplier per year of service, whereas civilian FERS uses 1.0 percent or 1.1 percent. Expecting military multiplier levels on federal civilian service severely overstates projected retirement income.",
+        "Another frequent pitfall involves cost-of-living adjustments (COLAs). Under standard FERS rules, regular retirees do not receive annual COLAs on their basic annuity until they turn age 62. If you retire at age 57 under MRA+30, your pension remains completely flat for five years, receiving no inflation increases until your 62nd birthday. Tracking [Social Security COLA](/guides/2027-social-security-cola/) trends helps clarify how inflation protections activate once you cross the age 62 threshold.",
+        "Employees also frequently assume that leaving federal service with 10 or 20 years of service guarantees the FERS annuity supplement later in life. Deferred retirements never qualify for the annuity supplement under any circumstance. If you resign from federal service before your MRA and apply for a deferred pension at age 60 or 62, you receive only your basic annuity without any supplement, and you lose eligibility to maintain Federal Employees Health Benefits (FEHB) coverage into retirement."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway on Timing Your FERS Retirement",
+    "paragraphs": [
+      "Based on our internal cost modeling of OPM pension formulas, federal employees maximize lifetime pension value by carefully evaluating the age 62 threshold. Retiring at age 62 with at least 20 years of creditable service unlocks the enhanced 1.1 percent multiplier, boosting your annual gross defined benefit payout by 10 percent compared to separating at age 61. If you retire prior to age 62, ensure that you meet immediate unreduced criteria (such as MRA with 30 years or age 60 with 20 years) so you collect the FERS annuity supplement to bridge your monthly income until Social Security eligibility.",
+      "This guidance applies specifically to civilian FERS employees considering immediate voluntary retirement, excluding disability cases, special law enforcement provisions, and CSRS personnel. Official final determinations are computed exclusively by OPM during retirement application adjudication."
+    ],
+    "conditions": "Civilian FERS non-disability immediate voluntary retirement under standard statutory provisions.",
+    "whatWouldChange": "Congressional or OPM adjustments to federal retirement multipliers, changing statutory MRA brackets, or revising survivor reduction formulas."
+  },
+  "faqItems": [
+    {
+      "question": "What is the formula for a federal FERS pension?",
+      "answer": "The basic annuity formula multiplies your high-3 average salary by your years of creditable service, multiplied by your statutory multiplier. The multiplier is 1.0 percent for most retirees, but increases to 1.1 percent if you retire at age 62 or older with 20 or more years of service."
+    },
+    {
+      "question": "What counts toward my high-3 average salary?",
+      "answer": "Your high-3 average salary is the highest average basic pay earned during any 3 consecutive years of service. It includes your base pay, locality pay adjustments, and regular shift differentials, but excludes overtime, performance bonuses, awards, travel pay, and unused annual leave cash-outs."
+    },
+    {
+      "question": "Do FERS retirees receive annual COLAs before age 62?",
+      "answer": "Standard FERS retirees do not receive annual cost-of-living adjustments on their basic annuity until they reach age 62. Only special categories, such as law enforcement officers, firefighters, air traffic controllers, and disability retirees, receive COLAs prior to age 62."
+    },
+    {
+      "question": "How much does a survivor annuity reduce my FERS pension?",
+      "answer": "Electing a full 50 percent survivor annuity reduces your gross pension by 10 percent. Electing a partial 25 percent survivor annuity reduces your gross pension by 5 percent. If your spouse predeceases you, OPM restores your annuity to its unreduced amount once notified."
+    },
+    {
+      "question": "Who qualifies for the FERS annuity supplement?",
+      "answer": "You qualify for the supplement if you retire under an immediate, unreduced voluntary retirement provision before age 62, such as MRA with 30 years of service or age 60 with 20 years of service. Retirees taking deferred retirement, disability retirement, or MRA+10 early retirement are not eligible."
+    },
+    {
+      "question": "How does FERS differ from a military retirement pension?",
+      "answer": "FERS civilian retirement uses a 1.0 percent or 1.1 percent multiplier per year of service, whereas military retirement systems generally use a 2.0 percent or 2.5 percent multiplier per year. In addition, FERS integrates directly with Social Security and the Thrift Savings Plan."
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Leaving federal service even a few weeks before age 62 with 20 years of tenure costs you the 1.1 percent pension multiplier for the rest of your life. Run your service dates against OPM creditable time rules before submitting your retirement paperwork."
+  },
+  "ctaTitle": "Calculate Your Total Retirement Picture",
+  "ctaText": "Combine your FERS defined benefit pension with accurate Social Security projections and Thrift Savings Plan growth models.",
+  "ctaButton": "Use the Social Security Calculator",
+  "relatedLinks": [
+    {
+      "title": "Social Security Retirement Calculator",
+      "description": "Estimate your monthly Social Security benefit at age 62, full retirement age, or age 70.",
+      "href": "/retirement/social-security-retirement-calculator/",
+      "category": "Retirement"
+    },
+    {
+      "title": "2027 Social Security COLA Projection",
+      "description": "Learn how federal inflation adjustments and annual COLAs impact your long-term retirement benefits.",
+      "href": "/guides/2027-social-security-cola/",
+      "category": "Guides"
+    },
+    {
+      "title": "Thrift Savings Plan (TSP) Calculator",
+      "description": "Model your TSP account accumulation and distribution strategies alongside your civil service pension.",
+      "href": "/investing/tsp-calculator/",
+      "category": "Investing"
+    },
+    {
+      "title": "Military Retirement Calculator",
+      "description": "Compare defined benefit formulas across active duty military high-36 and legacy systems.",
+      "href": "/retirement/military-retirement-calculator/",
+      "category": "Retirement"
+    }
+  ],
+  "sourceNote": "Source: U.S. Office of Personnel Management (OPM) FERS computation guidelines and retirement eligibility schedules (5 U.S.C. Chapter 84).",
+  "pricingNote": "FERS defined benefit estimates are based on statutory formulas; final annuity payments are computed exclusively by the Office of Personnel Management upon formal retirement application.",
+  "publishedDate": "2026-12-02",
+  "updatedDate": "2026-12-02"
+}
