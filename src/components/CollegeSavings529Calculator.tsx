@@ -1,5 +1,6 @@
 import { useMemo, useState } from "react";
 import { useDraft } from "./calc-ui";
+import ToolPicks, { book } from "./ToolPicks";
 import { computeCollegeSavings, type CollegeSavingsInput } from "../lib/college-savings";
 import { fmtUSD } from "../lib/format";
 
@@ -102,6 +103,15 @@ export default function CollegeSavings529Calculator({ initialData, heading, subh
               {showSchedule ? "Hide" : "Show"} year-by-year growth
             </button>
           )}
+          <ToolPicks
+            tool="529-savings-calculator"
+            heading="Further reading on paying for college"
+            picks={[
+              book("payingForCollege2026", "How financial aid, the FAFSA and 529 balances interact when your child applies."),
+              book("kidMoneyGenius", "Age-by-age money lessons so your child can manage college costs and loans."),
+              book("bogleheads", "The low-cost index-fund approach many 529 portfolios are built on."),
+            ]}
+          />
           <div style={S.disclaimer}>
             Estimate only. Assumes a fixed return compounded monthly and a fixed cost-inflation rate; real
             returns and college costs vary. 529 growth is tax-free when used for qualified education.

@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { computeCharitable, STANDARD_DEDUCTION, NON_ITEMIZER_CAP, type CdInput, type CdStatus } from "../lib/charitable-deduction";
 import { fmtUSD } from "../lib/format";
 import { Field, MoneyInput, PctInput, Stat, S } from "./calc-ui";
+import ToolPicks, { book } from "./ToolPicks";
 
 // Charitable donation tax deduction island (GA4 top-pages pass 2026-10-26). Cash gifts to a church or other
 // public charity, 2026 federal rules: itemize vs standard, the 0.5% AGI floor, the 60% AGI limit, the
@@ -77,6 +78,21 @@ export default function CharitableDeductionCalculator({ initialData, heading, su
               ? `Bunching two years of gifts into one adds ${fmtUSD(r.bunchingGain)} of deductions, about ${fmtUSD(r.bunchingTaxGain)} of tax at your rate.`
               : "Bunching does not add deductions with these numbers."}
           </p>
+          <ToolPicks
+            tool="charitable-donation-tax-deduction-calculator"
+            heading="Further reading on deducting your gifts"
+            picks={
+              r.itemizes
+                ? [
+                    book("lasser2027", "Line-by-line help for Schedule A and the charitable-gift rules on your 2026 return."),
+                    book("taxesMadeSimple", "Short guide to itemizing versus the standard deduction."),
+                  ]
+                : [
+                    book("taxesMadeSimple", "Short guide to why the standard deduction wins and what else can lower your tax."),
+                    book("lasser2027", "Line-by-line help for filing your 2026 return."),
+                  ]
+            }
+          />
           <div style={S.disclaimer}>
             Estimate only, for cash gifts to a church or other public charity on a 2026 federal return. The 60% of AGI limit (cash, {fmtUSD(r.capAmount)} here) is applied before the 0.5% of AGI floor ({fmtUSD(r.floorAmount)} here); the IRS has not published a worksheet for that ordering. Leaves out non-cash gifts, appreciated stock, carryovers, the extra standard deduction for age 65 or older, the senior deduction and gifts to donor-advised funds (which do not qualify for the non-itemizer deduction). Tax saved is added deductions times the rate you enter; state tax is not included.
           </div>

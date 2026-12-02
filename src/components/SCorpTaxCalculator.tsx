@@ -1,4 +1,5 @@
 import { useMemo, useState } from "react";
+import ToolPicks, { book } from "./ToolPicks";
 import { useDraft } from "./calc-ui";
 import {
   calculateSCorp,
@@ -161,6 +162,23 @@ export default function SCorpTaxCalculator({ initialData, heading, subheading }:
             </div>
           )}
 
+          <ToolPicks
+            tool="s-corp-tax"
+            heading="Further reading on the S-corp election"
+            picks={
+              saves
+                ? [
+                    book("piperLlcScorp", "Plain-English comparison of LLC, S-corp and C-corp taxes before you file the election."),
+                    book("taxSavvy", "Plans the payroll, deduction and entity choices that decide whether the saving holds."),
+                    book("lasserSmallBiz2027", "Line-by-line help for the owner payroll and business return side."),
+                  ]
+                : [
+                    book("piperLlcScorp", "Shows why the election often does not pay at this profit, and what else to compare."),
+                    book("piperContractorTaxes", "Covers sole-proprietor and single-member LLC taxes if you stay as you are."),
+                    book("taxSavvy", "Plans the rest of the year's small-business taxes."),
+                  ]
+            }
+          />
           <div style={S.disclaimer}>
             Estimate only, using 2026 federal figures. It excludes state income tax, state franchise
             or S-corp taxes (several states tax S-corps directly), health insurance and retirement

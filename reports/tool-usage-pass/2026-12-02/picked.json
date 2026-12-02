@@ -1,0 +1,57 @@
+[
+ {
+  "tool": "trump-account",
+  "path": "/trump-account/",
+  "people": 102,
+  "uses": 106,
+  "views": 194,
+  "use_rate": 0.546,
+  "people_7d": 81,
+  "lane": "persona",
+  "mindmapEligible": true
+ },
+ {
+  "tool": "s-corp-tax",
+  "path": "/s-corp-tax/s-corp-reasonable-salary-calculator/",
+  "people": 14,
+  "uses": 15,
+  "views": 28,
+  "use_rate": 0.536,
+  "people_7d": 1,
+  "lane": "persona",
+  "mindmapEligible": false
+ },
+ {
+  "tool": "529-savings-calculator",
+  "path": "/529-savings-calculator/",
+  "people": 12,
+  "uses": 16,
+  "views": 25,
+  "use_rate": 0.64,
+  "people_7d": 4,
+  "lane": "persona",
+  "mindmapEligible": false
+ },
+ {
+  "tool": "estate-planning",
+  "path": "/estate-planning/",
+  "people": 10,
+  "uses": 13,
+  "views": 48,
+  "use_rate": 0.271,
+  "people_7d": 1,
+  "lane": "persona",
+  "mindmapEligible": false
+ },
+ {
+  "tool": "charitable-donation-tax-deduction-calculator",
+  "path": "/charitable-donation-tax-deduction-calculator/",
+  "people": 10,
+  "uses": 10,
+  "views": 24,
+  "use_rate": 0.417,
+  "people_7d": 5,
+  "lane": "persona",
+  "mindmapEligible": false
+ }
+]

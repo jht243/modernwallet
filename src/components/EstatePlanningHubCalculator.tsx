@@ -2,6 +2,7 @@ import { useMemo, useState } from "react";
 import { recommendEstatePlan, FEDERAL_ESTATE_EXEMPTION_2026 } from "../lib/estate-planning-hub";
 import { fmtUSD } from "../lib/format";
 import { STATES } from "../data/states";
+import ToolPicks, { book, type Pick } from "./ToolPicks";
 
 // Estate Planning hub island. Six inputs → recommended plan + documents + attorney/DIY cost bands.
 
@@ -108,6 +109,8 @@ export default function EstatePlanningHubCalculator({ initialData, heading, subh
           <div style={S.note}>
             The 2026 federal estate tax exemption is <strong>{fmtUSD(FEDERAL_ESTATE_EXEMPTION_2026)}</strong> per individual (permanent under OBBBA, indexed). Married couples can shield up to $30M via portability. This calculator provides estimates only — attorney advice is recommended for anything above simple facts.
           </div>
+
+          <ToolPicks tool="estate-planning" heading="Further reading on estate planning" picks={estatePicks(r.plan)} />
         </div>
       </div>
     </div>
@@ -165,3 +168,27 @@ const S: Record<string, React.CSSProperties> = {
 
   note: { fontSize: "0.8rem", color: "#5a6b66", background: "#F1F8F5", border: "1px solid #DCECE6", borderRadius: 8, padding: "10px 12px", lineHeight: 1.5 },
 };
+
+function estatePicks(plan: string): Pick[] {
+  switch (plan) {
+    case "simple-will":
+    case "moderate-will":
+      return [
+        book("noloEstateBasics", "Explains wills, powers of attorney and healthcare directives in plain English."),
+        book("noloPlanEstate", "A fuller walk through the documents a family like yours needs."),
+        book("noloAvoidProbate", "Shows the low-cost ways to keep assets out of probate."),
+      ];
+    case "complex-will":
+    case "living-trust":
+      return [
+        book("noloLivingTrust", "Background on a revocable living trust before you meet an attorney."),
+        book("noloPlanEstate", "Covers wills, trusts and taxes together."),
+        book("noloAvoidProbate", "Compares trusts with the other ways to avoid probate."),
+      ];
+    default:
+      return [
+        book("noloPlanEstate", "Background on trusts and estate taxes to bring to your attorney."),
+        book("noloExecutorGuide", "What the person you name will have to do, so you can plan for it."),
+      ];
+  }
+}

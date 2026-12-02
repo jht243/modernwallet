@@ -55,6 +55,9 @@ export const BOOKS = {
   noloCaliforniaEstate: { asin: "1413333192", title: "Every Californian's Guide to Estate Planning (Nolo)" },
   noloLivingTrust: { asin: "1413330576", title: "Make Your Own Living Trust by Denis Clifford (Nolo)" },
   noloPlanEstate: { asin: "1413329810", title: "Plan Your Estate by Denis Clifford (Nolo)" },
+  // Tool-usage pass 2026-12-02 (ASINs returned by scripts/tool_usage/amazon_pick.py --index Books this run).
+  piperLlcScorp: { asin: "1950967182", title: "LLC vs. S-Corp vs. C-Corp: Explained in 100 Pages or Less by Mike Piper" },
+  payingForCollege2026: { asin: "0593518780", title: "Paying for College, 2026 (Princeton Review)" },
   noloExecutorGuide: { asin: "1413331742", title: "The Executor's Guide by Mary Randolph (Nolo)" },
 } as const;
 
