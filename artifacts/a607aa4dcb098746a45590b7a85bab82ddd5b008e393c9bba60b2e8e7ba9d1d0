@@ -1,0 +1,4484 @@
+{
+  "capturedAt": "2026-12-02T15:21:44.814188+00:00",
+  "baseUrl": "http://127.0.0.1:34965",
+  "domDir": null,
+  "manifest": {
+    "workflowKind": "mindmap-pass",
+    "author": "mindmap-write-b1",
+    "canonicalBase": "https://www.themodernwallet.com",
+    "routes": [
+      {
+        "path": "/roundup/best-dividend-etfs/",
+        "claimCategories": [
+          "ordinary"
+        ]
+      }
+    ],
+    "jobId": "search-gap-themodernwallet-1fe2858b0b6342ca9d0989654c3c7d8d"
+  },
+  "routes": [
+    {
+      "path": "/roundup/best-dividend-etfs/",
+      "status": 200,
+      "fingerprint": "e3f201db8cc06ade87c4e1b65cec4945646a7d5e89656b2d66bad0ed56ee3527",
+      "semantic": {
+        "text": "ModernWallet Free Financial Calculators Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover FERS Retirement Monte Carlo Retirement Retirement Countdown Wedding Budget × ModernWallet / Roundups / 8 Best Dividend ETFs of 2026: Compared by Expense Ratio Best Dividend ETFs of 2026 By ModernWallet Research Desk · Reviewed by Jonathan Teplitsky, MBA · Updated December 2, 2026 · How we review The best dividend ETFs combine a low expense ratio with a published, repeatable rule for choosing which dividend payers to hold. Among widely held U.S. funds, annual costs range from 0.04% for VIG and VYM to 0.38% for DVY, according to each fund's own SEC filing or fact sheet. We reviewed eight dividend-focused ETFs from Vanguard, Schwab, iShares, State Street, and JPMorgan. Every fee listed below comes from the issuer's summary prospectus or published fact sheet. No fund company reviewed this page. Dividend ETFs aren't all the same. Some chase the highest current yield, while others screen for companies that keep raising payouts. A few generate income from options rather than dividends. These designs behave very differently, and they're taxed differently too. How we ranked these dividend ETFs The order below is set by one number: total annual expense ratio, cheapest first. That is the only figure every fund here discloses on the same basis, and it is the one cost you control. Two pairs tie on cost. When two funds charge the same, we place the one with the lower published portfolio turnover first, because turnover drives trading costs and taxable events. If only one of the two publishes turnover, we place the rules-based index fund ahead of the actively managed one. We deliberately did not rank on yield. Yield moves inversely with price, so ranking by it rewards funds whose share prices have fallen. Only five of these eight funds publish a 30-day SEC yield, and they publish it as of different dates, so a cross-fund yield ranking would rest on partial, non-comparable data. Where we cite a yield, we give the figure with the date the issuer published it and leave the comparison to you. Read the order as a cost ladder, not a fitness ranking. A cheaper fund is not automatically the better fit. What each fund is built to do sits in its Best For line and in the comparison table, and that is where the real decision gets made. #1 Vanguard Dividend Appreciation ETF (VIG) Best for: A rising payout over time rather than the biggest payout today VIG tracks the S&P U.S. Dividend Growers Index, a modified market-cap-weighted index of U.S. companies with a record of increasing their dividends over time. The index excludes REITs. The design deliberately trades current income for growth of income. Because the screen favors companies that can afford to keep raising payouts, the current yield tends to sit below a pure high-yield fund. Recent portfolio turnover was 8%, the lowest of the eight funds reviewed here. Strengths 0.04% total annual fund operating expenses, tied for the lowest fee here Targets dividend growth, which tends to favor financially healthier firms 8% turnover is very low, which helps after-tax results Market-cap weighting keeps it closer to the broad market's sector mix Limitations Current yield is usually lower than a high-yield fund, by design Vanguard's summary prospectus does not publish a 30-day SEC yield A long dividend-increase record does not guarantee future increases Excludes REITs, so it is not a full income solution on its own Pricing: 0.04% total annual fund operating expenses (0.03% management fee plus 0.01% other expenses), restated to reflect current fees in the summary prospectus dated May 28, 2026. About $4 in year one per $10,000, per the prospectus example. #2 Vanguard High Dividend Yield ETF (VYM) Best for: Broad exposure to above-average yielders at the lowest published fee VYM tracks the FTSE High Dividend Yield Index, which holds common stocks whose dividends are generally higher than average. The index excludes REITs. The fund invests at least 80% of net assets in index stocks and tries to replicate the index rather than sample it. This is the plainest design on the list. There is no quality overlay and no dividend-streak requirement. You get a wide slice of higher-yielding U.S. companies for a published total expense ratio of 0.04%. Recent portfolio turnover was 11%. Strengths 0.04% total annual fund operating expenses, tied for the lowest fee here Simple, transparent rule that is easy to explain and audit Low 11% turnover keeps trading costs and taxable events down Full replication, so tracking is tight Limitations No quality screen, so weak companies can enter on yield alone Excludes REITs, which caps how much income the fund can produce Value-heavy sector mix means it trails in growth-led markets Pricing: 0.04% total annual fund operating expenses (0.03% management fee plus 0.01% other expenses), restated to reflect current fees in the summary prospectus dated February 27, 2026. The prospectus example shows about $4 in year one per $10,000. #3 Schwab U.S. Dividend Equity ETF (SCHD) Best for: A quality screen layered on top of yield, at a very low cost SCHD tracks the Dow Jones U.S. Dividend 100 Index. A stock must have paid dividends for at least 10 straight years to be eligible. Eligible names are then ranked on cash flow to total debt, return on equity, dividend yield, and five-year dividend growth. The index holds 100 stocks and excludes REITs, master limited partnerships, preferred stock, and convertibles. No single stock may exceed 4% of the index, and no sector may exceed 25% at construction or rebalance. The fund's summary prospectus reports total annual fund operating expenses of 0.06% and a recent portfolio turnover rate of 30%. Strengths 0.06% total annual fund operating expenses Requires 10 consecutive years of dividend payments before a stock qualifies Screens on balance-sheet quality, not yield alone 4% single-stock cap and 25% sector cap limit concentration Limitations Excludes REITs, so it skips a large slice of high-yield equity income Only 100 holdings, which is narrow next to a total-market fund The quality-and-value tilt can lag badly when growth stocks lead Pricing: 0.06% total annual fund operating expenses, per the summary prospectus dated February 27, 2026. The prospectus example puts that at about $6 in year one on a $10,000 investment. #4 SPDR Portfolio S&P 500 High Dividend ETF (SPYD) Best for: Current income from the highest-yielding corner of the S&P 500 SPYD tracks the S&P 500 High Dividend Index, which holds the 80 highest dividend-yielding companies in the S&P 500. That is a pure yield rank with no quality or streak requirement. Because it screens on yield alone, real estate has become the fund's largest sector at 24.86% as of July 31, 2026. The fund launched October 21, 2015 and held about $8.7 billion as of July 31, 2026. State Street published a 30-day SEC yield of 4.08% as of July 30, 2026, which is a dated snapshot that moves with prices, not a rate the fund promises. Strengths 0.07% gross expense ratio, very cheap for a high-yield strategy Simple, fully transparent rule: the 80 top yielders in the S&P 500 Draws only from S&P 500 members, so holdings are large and liquid State Street publishes a dated 30-day SEC yield, so income is easy to track Limitations Only 80 holdings, and roughly a quarter sat in real estate REIT payouts are generally not qualified dividends, which raises the tax bill A pure yield rank can pull in companies whose share price has just dropped Pricing: 0.07% gross expense ratio, per State Street's SPYD fund page (fund information as of August 3, 2026). #5 iShares Core Dividend Growth ETF (DGRO) Best for: Dividend growth with a wider net than VIG casts DGRO tracks the Morningstar US Dividend Growth Index, which selects U.S. stocks with a history of growing their dividends. BlackRock's fact sheet dated June 30, 2026 lists 389 holdings and net assets of about $41.2 billion. That holdings count is far broader than SCHD's 100 or DVY's 99. The fund launched on June 10, 2014. The same fact sheet lists its distribution frequency as quarterly and a 30-day SEC yield of 1.98%, which is a dated snapshot rather than a fixed rate. Strengths 389 holdings, the broadest diversification in this group 0.08% expense ratio is still very low for a screened index fund Large asset base of about $41.2 billion supports tight trading spreads Dividend-growth screen tends to avoid stretched payout ratios Limitations 0.08% costs twice what VIG or VYM charge Its published 30-day SEC yield of 1.98% is low for an income sleeve Broad holdings mean the dividend screen has less impact on returns Pricing: 0.08% expense ratio (0.08% management fee, 0.00% other expenses), per the iShares fact sheet dated June 30, 2026. #6 SPDR S&P Dividend ETF (SDY) Best for: The strictest dividend-increase streak requirement on this list SDY tracks the S&P High Yield Dividend Aristocrats Index. To qualify, a company must be in the S&P Composite 1500 and have increased its dividend every year for at least 20 consecutive years. Holdings are then weighted by yield and re-weighted quarterly. That 20-year rule is the toughest screen here. It filters out companies that cut payouts in 2008 or 2020. State Street lists 155 holdings, about $23.5 billion in assets as of July 31, 2026, and a 30-day SEC yield of 2.36% as of July 30, 2026. The fund launched November 8, 2005. Strengths 20 consecutive years of dividend increases is the strictest screen reviewed 155 holdings spread across large, mid, and small caps Long live track record dating to November 2005 Yield weighting tilts toward the higher payers within a quality pool Limitations 0.35% expense ratio is roughly nine times VIG's 0.04% The 20-year rule excludes younger companies that pay well today Yield weighting can concentrate the fund in a few defensive sectors Pricing: 0.35% gross expense ratio, per State Street's SDY fund page (fund information as of August 3, 2026). #7 JPMorgan Equity Premium Income ETF (JEPI) Best for: Monthly income from options premiums rather than from dividends JEPI is not a dividend fund in the usual sense. It is actively managed and can put up to 20% of net assets into equity-linked notes that sell call options on the S&P 500 Total Return Index. Its prospectus states plainly that securities are not selected based on anticipated dividend payments. The fund is managed to produce monthly distributions at a relatively stable level. JPMorgan 's fact sheet dated June 30, 2026 published a 30-day SEC yield of 8.20% and lists 129 holdings and about $44.75 billion in investments. That payout is largely option premium rather than corporate dividends, and JPMorgan flags the tax consequence directly in the fund's SEC filings. Strengths Monthly distributions managed toward a relatively stable level Income does not depend on companies choosing to raise dividends Actively managed with a stated goal of lower volatility than large-cap stocks Publishes a dated 30-day SEC yield, which was 8.20% as of June 30, 2026 Limitations 0.35% expense ratio, versus 0.04% for VIG or VYM Portfolio turnover was 172% in the most recent fiscal year JPMorgan warns its derivatives may produce more ordinary income and short-term gain taxed at ordinary rates Selling calls caps how much the fund gains in a strong rally Pricing: 0.35% total annual fund operating expenses, per the summary prospectus dated November 1, 2025. The prospectus example shows about $36 in year one per $10,000. #8 iShares Select Dividend ETF (DVY) Best for: A concentrated, higher-yielding portfolio with a long history DVY tracks the Dow Jones U.S. Select Dividend Index, a group of relatively high-yielding U.S. stocks. BlackRock's fact sheet dated June 30, 2026 lists 99 holdings and about $22.9 billion in net assets. The fund launched November 3, 2003, making it one of the oldest dividend ETFs available. The same fact sheet lists its distribution frequency as quarterly and a 30-day SEC yield of 3.56%. The trade-off is cost: at 0.38%, it is the most expensive fund reviewed here. Strengths Live record going back to November 2003, across multiple market cycles 99 concentrated holdings give the screen real influence on returns About $22.9 billion in assets supports steady liquidity Its published 30-day SEC yield of 3.56% is well above the dividend-growth funds here Limitations 0.38% expense ratio, the highest of the eight funds reviewed That fee is roughly $38 a year per $10,000 versus $4 for VIG Only 99 holdings, so single-name and sector risk are meaningful Pricing: 0.38% expense ratio (0.38% management fee, 0.00% other expenses), per the iShares fact sheet dated June 30, 2026. Comparison: 8 dividend ETFs at a glance Option Index or Strategy Expense Ratio Selection Rule Best For VIG (Vanguard) S&P U.S. Dividend Growers 0.04% Record of increasing dividends over time Growing income over years VYM (Vanguard) FTSE High Dividend Yield 0.04% Above-average yielders, REITs excluded Cheapest broad yield SCHD (Schwab) Dow Jones U.S. Dividend 100 0.06% 10-year dividend record plus quality screens Yield with a quality filter SPYD (SPDR) S&P 500 High Dividend 0.07% Top 80 yielders in the S&P 500 Current income from large caps DGRO (iShares) Morningstar US Dividend Growth 0.08% History of dividend growth, 389 holdings Broadest diversification SDY (SPDR) S&P High Yield Dividend Aristocrats 0.35% 20 straight years of dividend increases Strictest streak screen JEPI (JPMorgan) Active equity plus S&P 500 call options 0.35% Not selected for dividends; income from option premiums Monthly options income DVY (iShares) Dow Jones U.S. Select Dividend 0.38% Relatively high-yielding U.S. stocks, 99 holdings Concentrated higher yield 📣 Building in finance? Put your product in front of readers comparing options on this page. Advertise With Us → Our verdict: which should you choose? On cost alone, VIG and VYM lead at 0.04%. They answer two different questions. VYM holds above-average yielders today. VIG holds companies with a record of raising payouts, so its current yield is usually lower. SCHD sits just above them at 0.06% and is the only fund here that pairs a dividend record with balance-sheet screens. That combination fits investors who want income without buying whatever happens to yield the most. For a closer look at how SCHD and VYM's index rules diverge, see our SCHD vs VYM comparison; if you're weighing the two dividend-growth funds specifically, see DGRO vs VIG . SPYD charges 0.07% and takes the most direct route to current income: it simply holds the 80 highest-yielding companies in the S&P 500. That directness is also its risk. It holds only 80 stocks, and roughly a quarter of the fund sat in real estate, whose payouts are generally not qualified dividends and are therefore taxed at higher ordinary rates. SDY and DVY charge 0.35% and 0.38%. Both are defensible for their screens, but the gap versus 0.04% compounds. On $50,000 held for 20 years, that fee difference alone is thousands of dollars. JEPI also charges 0.35% and is a different product entirely: its payout comes mostly from option premiums rather than dividends, so it belongs in an income sleeve, not a dividend sleeve. Model what any of these payouts could look like over time with our dividend calculator , and see how reinvested income compounds with the compound interest calculator . Growth ETFs vs Dividend ETFs: Which Fits You? No single fund is the best growth ETF for every investor. A low-cost broad growth index fund fits an investor who is accumulating wealth and does not need cash payouts today, while a dividend fund fits an investor who uses portfolio income to cover current living expenses. That balance flips as soon as you need regular distributions, because broad growth index funds pay very little cash yield. As a concrete example of a broad growth fund, the iShares Russell 1000 Growth ETF (IWF) tracks the Russell 1000 Growth Index. iShares describes this benchmark as an index of U.S. large- and mid-cap stocks selected by metrics such as growth forecasts and sales growth. Per iShares reports, IWF charges a 0.18% expense ratio, held 372 positions as of December 01, 2026, and distributes income quarterly. As of October 31, 2026, iShares reported a 30-day SEC yield of 0.30% and a 12-month trailing yield of 0.92% for the fund. A reader should check the current fund fact sheet at iShares, as investing involves risk, including possible loss of principal. What to compare Growth index fund (IWF, per iShares) Dividend funds on this page Expense ratio 0.18% 0.04% (VIG, VYM) to 0.38% (DVY) How holdings are chosen Russell 1000 Growth Index rules based on growth forecasts and sales growth Dividend screens (dividend growth, yield screens, or financial quality) 30-day SEC yield 0.30% (as of October 31, 2026) 1.98% (DGRO, June 30, 2026) to 8.20% (JEPI, June 30, 2026) Distribution schedule Quarterly Quarterly for most funds; monthly for JEPI Who it fits Investors reinvesting distributions who do not need current cash Investors who spend distributions to cover current living expenses What each choice means in practice comes down to how you extract money from your portfolio. The 0.30% 30-day SEC yield reported for IWF sits well below the dated yields of the dividend funds listed here, which ranged from 1.98% for DGRO to 8.20% for JEPI as of June 30, 2026. If you live on fund distributions, holding a growth fund means you must sell shares periodically to generate spending money. If you reinvest all cash payouts, receiving large distributions matters much less, and you may prefer the lower cash yield of a growth index fund. Neither option eliminates equity risk, and neither guarantees superior future returns. **Our takeaway:** A broad growth fund like IWF fits an investor who reinvests distributions and avoids liquidating principal for spending money. If you need regular cash flow today, the dividend funds compared on this page offer higher stated distribution rates to support current expenses. This choice flips if your income needs change, or if fund issuers alter their fee structures, index rules, or distribution rates. You can test your assumptions using our dividend calculator , and you should check the fund's current prospectus and fact sheet. What makes a dividend ETF different from a broad index fund? A dividend ETF applies a screen before it buys anything, while a broad index fund buys the market as it is. That screen is the entire product. Everything else, including the fee and the yield, follows from it. The screens fall into three families. Yield screens rank companies by how much they pay right now, which is what SPYD and DVY do. Growth screens select companies that keep raising payouts, which is what VIG, DGRO, and SDY do. Quality screens add balance-sheet tests on top, which is SCHD's approach. Those choices change what you own. VYM, VIG, and SCHD all exclude REITs by index rule. SPYD does not, and real estate was its largest sector at 24.86% as of July 31, 2026. Same category, very different portfolios. If you are still deciding between the fund wrappers themselves, see our index fund vs. ETF comparison and our ETF vs. mutual fund comparison . For plain broad-market options, see the best index funds roundup . Qualified vs. ordinary dividends: the tax gap most lists skip Two dividend ETFs paying the same 4% can leave you with different amounts of cash after tax. The reason is the split between qualified and ordinary dividends, and almost no roundup mentions it. The IRS taxes qualified dividends at the same 0%, 15%, or 20% maximum rate that applies to net capital gain. Ordinary dividends are taxed as ordinary income, at your regular bracket. For a high earner that difference can exceed 15 percentage points on every dollar of income. Two things push a fund's income toward the ordinary side. REIT payouts are one. The IRS defines a qualified REIT dividend as a REIT dividend that is not a capital gain dividend and not a qualified dividend, which places ordinary REIT income outside the lower rates. Options income is the other. JPMorgan's own SEC filing warns that JEPI's derivative transactions may cause the fund to realize more ordinary income and short-term capital gain taxed at ordinary income rates. There is also a holding-period rule people miss. To get the qualified rate, you must hold the stock more than 60 days during the 121-day period that starts 60 days before the ex-dividend date. Funds handle this at the portfolio level, but it is why a high-turnover fund can produce less qualified income than a low-turnover one. VIG turned over 8% of its portfolio in its most recent fiscal year. JEPI turned over 172%. Why a high trailing yield can signal a falling price Dividend yield is annual dividends per share divided by share price. Price sits in the denominator. That means a yield can rise for a good reason or a bad one, and the number alone does not tell you which. Here is the arithmetic. If a fund pays $3 a year on a $100 share, the yield is 3%. If the payout stays at $3 but the price falls to $75, the yield becomes 4%. Nothing improved. The fund simply lost 25% of its value, and the yield went up by a third because of it. This is why screening purely on current yield is risky. A rule that ranks companies by yield and buys the top names will systematically pick up companies whose share prices just dropped, some of which are about to cut the dividend. Quality screens exist to filter those cases. SCHD's index requires 10 consecutive years of dividend payments and ranks on cash flow to total debt and return on equity. SDY requires 20 straight years of dividend increases. Neither rule is a guarantee, but both make a yield trap less likely than a raw yield rank does. One practical habit: compare a fund's 30-day SEC yield to its own history, not to another fund's. A yield that jumped sharply usually means the price fell, not that the income improved. Which of these funds publish a 30-day SEC yield? Five of the eight funds here publish a 30-day SEC yield on the issuer's own fact sheet or fund page. Three do not publish one in the documents we checked, so any table that ranks all eight by yield is filling gaps with estimates. The five, each with the date the issuer published the figure: JEPI at 8.20% as of June 30, 2026; SPYD at 4.08% as of July 30, 2026; DVY at 3.56% as of June 30, 2026; SDY at 2.36% as of July 30, 2026; and DGRO at 1.98% as of June 30, 2026. Vanguard's summary prospectuses for VIG and VYM do not carry the figure, and neither does Schwab's for SCHD. Those five numbers do not line up cleanly, for two reasons. First, the as-of dates differ by a month, and a month of price moves changes every yield. Second, they measure different things. JEPI's figure is driven mainly by option premiums rather than dividends, which is why it sits so far above the equity funds and why its tax treatment differs. Use a yield as a starting point for one fund, checked against that fund's own history. Then look at the expense ratio and the index rule, which are stable and directly comparable. Cost is a fact you can lock in. Yield is a snapshot you cannot. How expense ratios compound in a dividend portfolio The fee gap in this group is wider than it looks. VIG and VYM charge 0.04%. DVY charges 0.38%. That is a 0.34-point spread, and it is charged every year on your entire balance, whether the fund gains or loses. In dollar terms, the prospectus examples make it concrete. VYM's example shows about $4 in year one on a $10,000 investment. JEPI's shows about $36 and SCHD's about $6 on the same amount. Those examples all assume a 5% annual return and unchanged expenses. Fees matter more in a dividend strategy than people expect, because dividend investors often reinvest. Every dollar taken by fees is a dollar that never buys more shares, and those shares never pay their own dividends. The drag compounds on the compounding. A fee is not the only thing to weigh. A 0.35% fund with a screen you actually want is a reasonable choice. But the fee is certain and the screen's edge is not, so the burden of proof sits with the expensive fund. Run the numbers with our compound interest calculator before paying up. Where dividend ETFs fit alongside a core portfolio Dividend ETFs are a slice of the U.S. stock market, not a separate asset class. Every fund here holds ordinary U.S. equities, so they carry full stock-market risk. A dividend screen reduces neither. That matters for overlap. If you already hold a total-market or S&P 500 fund, a dividend ETF layered on top does not add new companies. It changes the weights, tilting toward value, income, and defensive sectors, and away from high-growth names that pay little or nothing. The practical question is what job you want the sleeve to do. Current spending needs point toward funds built for yield today. A longer horizon points toward dividend growth, where a lower starting yield can rise over decades. Neither is universally better. Dividend stocks are also not a substitute for bonds. They fall with the stock market, and payouts can be cut in a downturn. See our stocks vs. bonds comparison for how the two behave differently, and the investing hub for the full set of tools. Frequently asked questions What are the best dividend ETFs? By published cost, the cheapest options are VIG and VYM from Vanguard at 0.04%, SCHD from Schwab at 0.06%, SPYD from State Street at 0.07%, and DGRO from iShares at 0.08%. SCHD stands out because its index requires 10 consecutive years of dividend payments and then screens on cash flow to debt and return on equity. SPYD takes the most direct route to current income by holding the 80 highest-yielding S&P 500 companies, though it holds only 80 stocks. SDY (0.35%), JEPI (0.35%), and DVY (0.38%) charge more and suit narrower needs. Which one fits you depends on whether you want income now or income that grows. Which dividend ETF has the lowest expense ratio? VIG and VYM tie at 0.04% total annual fund operating expenses, per Vanguard's summary prospectuses filed with the SEC in May and February 2026. SCHD is next at 0.06%, then SPYD at 0.07% and DGRO at 0.08%. At the other end, SDY and JEPI charge 0.35% and DVY charges 0.38%. On a $10,000 position, that is roughly $4 a year versus $38 a year. Expense ratios are far more stable than yields, which is why they make a better basis for comparison. Is a higher dividend yield always better? No. Yield is dividends divided by price, so a falling share price pushes the yield up without any improvement in income. A fund paying $3 on a $100 share yields 3%; if the price drops to $75 and the payout holds, the yield reads 4%. Funds that rank purely on current yield can therefore pick up companies whose prices just fell, some of which later cut the dividend. A high number can also reflect a different income source entirely: JEPI published a 30-day SEC yield of 8.20% as of June 30, 2026, and that comes largely from selling options rather than from dividends. How are dividend ETF payouts taxed? It depends on whether the payout is a qualified or an ordinary dividend. The IRS taxes qualified dividends at the same 0%, 15%, or 20% maximum rate that applies to net capital gain, while ordinary dividends are taxed as ordinary income at your regular bracket. To reach the qualified rate you generally must hold the shares more than 60 days during the 121-day period beginning 60 days before the ex-dividend date. Funds heavy in REITs or options income tend to distribute more ordinary income, since a REIT dividend that is not a capital gain dividend is by IRS definition not a qualified dividend. How often do dividend ETFs pay? Most pay quarterly. The iShares fact sheets for DGRO and DVY both list Distribution Frequency as Quarterly, and quarterly is the standard schedule across the equity dividend funds in this group. JEPI is the exception here: its prospectus states the fund is managed to provide monthly distributions at a relatively stable level. Payment frequency does not change how much income a fund produces over a year, only the timing. Monthly payers are mainly useful if you are spending the income rather than reinvesting it. What is the difference between a dividend ETF and a dividend growth ETF? A dividend ETF usually screens on how much a company pays today, while a dividend growth ETF screens on whether the company keeps raising its payout. SPYD takes the yield approach, holding the 80 highest-yielding S&P 500 companies. VIG and DGRO take the growth approach, selecting firms with a record of increasing dividends. The trade-off is direct: yield funds start with more income, growth funds start with less but target a rising stream. SDY blends both, requiring 20 straight years of increases and then weighting holdings by yield. Free calculators to help you decide Dividend Calculator → Compound Interest Calculator → Sources We prioritize primary sources for rules, formulas, rates, limits, and definitions. See our calculator methodology and editorial policy . IRS Publication 550 - Qualified Dividends and Holding Periods IRS - Instructions for Form 1099-DIV (Qualified REIT Dividends) SEC EDGAR - Schwab U.S. Dividend Equity ETF Summary Prospectus Related comparisons Index Fund vs ETF Index Fund vs ETF: Key Differences (2026) ETF (Exchange-Traded Fund) vs Mutual Fund ETF vs Mutual Fund: Which Is the Better Investment? Stocks vs Bonds Stocks vs Bonds: Which Is Better Right Now? ModernWallet Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results. 📣 Advertise With Us Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover FERS Retirement Monte Carlo Retirement Retirement Countdown Wedding Budget Comparisons All comparisons 401(k) vs Roth IRA Roth vs Traditional 401(k) 529 vs Roth IRA ETF vs Mutual Fund HSA vs FSA VA Loan vs Conventional 15 vs 30-Year Mortgage Fixed vs ARM Mortgage HYSA vs Money Market Stocks vs Bonds Free Templates All templates Freelance Invoice Freelance Contract Statement of Work Retainer Agreement Mileage Log Expense Report S-Corp Tax Calculator QBI Deduction Explained LLC vs S Corp Guides & Best-of All best-of roundups First-Time Home Buyer How to Buy a Car Best 401(k) Providers Best Budgeting Apps Best Money Market Accounts Best Net Worth Trackers Best Retirement Accounts Best Mileage Tracker Apps Best Freelance Accounting Software Best Invoicing Apps © 2026 ModernWallet · For educational purposes — not financial advice. Guides · About · Contact · Editorial Policy · Methodology · Privacy Policy · Powered by Layer3Labs Some links on this site are referral or affiliate links, including our Robinhood and American Express referral links — we may earn a reward or commission at no cost to you. This never affects our rankings or editorial coverage.",
+        "h1": "Best Dividend ETFs of 2026",
+        "title": "8 Best Dividend ETFs of 2026: Compared by Expense Ratio",
+        "canonical": "https://www.themodernwallet.com/roundup/best-dividend-etfs/",
+        "meta": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "generator": "Astro v4.16.19",
+          "description": "8 dividend ETFs ranked by expense ratio, from 0.04% (VIG, VYM) to 0.38% (DVY), plus each fund's index rule, REIT exposure, and dividend tax treatment.",
+          "og:type": "website",
+          "og:site_name": "ModernWallet",
+          "og:title": "8 Best Dividend ETFs of 2026: Compared by Expense Ratio",
+          "og:description": "8 dividend ETFs ranked by expense ratio, from 0.04% (VIG, VYM) to 0.38% (DVY), plus each fund's index rule, REIT exposure, and dividend tax treatment.",
+          "og:url": "https://www.themodernwallet.com/roundup/best-dividend-etfs/",
+          "og:image": "https://www.themodernwallet.com/favicon-192.png",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "8 Best Dividend ETFs of 2026: Compared by Expense Ratio",
+          "twitter:description": "8 dividend ETFs ranked by expense ratio, from 0.04% (VIG, VYM) to 0.38% (DVY), plus each fund's index rule, REIT exposure, and dividend tax treatment.",
+          "twitter:image": "https://www.themodernwallet.com/favicon-192.png"
+        },
+        "links": [
+          "/",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/fers-retirement-calculator/",
+          "/monte-carlo-retirement-calculator/",
+          "/retirement-countdown-calculator/",
+          "/wedding-budget-calculator/",
+          "/",
+          "/roundup/",
+          "/editorial-policy/",
+          "/about/jonathan-teplitsky/",
+          "/editorial-policy/",
+          "https://www.ssga.com/",
+          "https://www.morningstar.com/",
+          "https://www.jpmorgan.com/",
+          "/sponsor?from=%2Froundup%2Fbest-dividend-etfs%2F",
+          "/compare/schd-vs-vym/",
+          "/compare/dgro-vs-vig/",
+          "/investing/dividend-calculator/",
+          "/investing/compound-interest-calculator/",
+          "https://www.ishares.com/us/products/239706/ishares-russell-1000-growth-etf",
+          "/investing/dividend-calculator/",
+          "/compare/index-fund-vs-etf/",
+          "/compare/etf-vs-mutual-fund/",
+          "/roundup/best-index-funds/",
+          "/investing/compound-interest-calculator/",
+          "/compare/stocks-vs-bonds/",
+          "/investing/",
+          "/investing/dividend-calculator/",
+          "/investing/compound-interest-calculator/",
+          "/methodology/",
+          "/editorial-policy/",
+          "https://www.irs.gov/publications/p550",
+          "https://www.irs.gov/instructions/i1099div",
+          "https://www.sec.gov/Archives/edgar/data/1454889/000110465926020681/tm266454-15_497k.htm",
+          "/compare/index-fund-vs-etf/",
+          "/compare/etf-vs-mutual-fund/",
+          "/compare/stocks-vs-bonds/",
+          "/",
+          "/sponsor",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/fers-retirement-calculator/",
+          "/monte-carlo-retirement-calculator/",
+          "/retirement-countdown-calculator/",
+          "/wedding-budget-calculator/",
+          "/compare/",
+          "/compare/401k-vs-roth-ira/",
+          "/compare/roth-401k-vs-traditional-401k/",
+          "/compare/529-vs-roth-ira/",
+          "/compare/etf-vs-mutual-fund/",
+          "/compare/hsa-vs-fsa/",
+          "/compare/va-loan-vs-conventional-loan/",
+          "/compare/15-year-vs-30-year-mortgage/",
+          "/compare/fixed-vs-arm-mortgage/",
+          "/compare/hysa-vs-money-market/",
+          "/compare/stocks-vs-bonds/",
+          "/templates/",
+          "/templates/freelance-invoice-template/",
+          "/templates/freelance-contract-template/",
+          "/templates/statement-of-work-template/",
+          "/templates/retainer-agreement-template/",
+          "/templates/mileage-log-template/",
+          "/templates/expense-report-template/",
+          "/s-corp-tax/",
+          "/guides/qbi-deduction-explained/",
+          "/compare/llc-vs-s-corp/",
+          "/roundup/",
+          "/guides/first-time-home-buyer-guide/",
+          "/guides/how-to-buy-a-car/",
+          "/roundup/best-401k-providers-for-small-business/",
+          "/roundup/best-budgeting-apps-for-couples/",
+          "/roundup/best-money-market-accounts/",
+          "/roundup/best-net-worth-tracker/",
+          "/roundup/best-retirement-accounts-for-self-employed/",
+          "/roundup/best-mileage-tracker-apps/",
+          "/roundup/best-accounting-software-for-freelancers/",
+          "/roundup/best-invoicing-apps-for-freelancers/",
+          "/guides/",
+          "/about/",
+          "/contact/",
+          "/editorial-policy/",
+          "/methodology/",
+          "/privacy-policy/",
+          "https://www.layer3labs.io"
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://www.themodernwallet.com/#organization",
+            "name": "ModernWallet",
+            "url": "https://www.themodernwallet.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon-192.png",
+              "width": 192,
+              "height": 192
+            },
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results.",
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://www.themodernwallet.com/#website",
+            "url": "https://www.themodernwallet.com/",
+            "name": "ModernWallet",
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results."
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ModernWallet",
+                "item": "https://www.themodernwallet.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Roundups",
+                "item": "https://www.themodernwallet.com/roundup/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "8 Best Dividend ETFs of 2026: Compared by Expense Ratio",
+                "item": "https://www.themodernwallet.com/roundup/best-dividend-etfs/"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "ItemList",
+            "name": "Best Dividend ETFs of 2026",
+            "description": "8 dividend ETFs ranked by expense ratio, from 0.04% (VIG, VYM) to 0.38% (DVY), plus each fund's index rule, REIT exposure, and dividend tax treatment.",
+            "url": "https://www.themodernwallet.com/roundup/best-dividend-etfs/",
+            "numberOfItems": 8,
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Vanguard Dividend Appreciation ETF (VIG)",
+                "description": "A rising payout over time rather than the biggest payout today"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Vanguard High Dividend Yield ETF (VYM)",
+                "description": "Broad exposure to above-average yielders at the lowest published fee"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Schwab U.S. Dividend Equity ETF (SCHD)",
+                "description": "A quality screen layered on top of yield, at a very low cost"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "SPDR Portfolio S&P 500 High Dividend ETF (SPYD)",
+                "description": "Current income from the highest-yielding corner of the S&P 500"
+              },
+              {
+                "@type": "ListItem",
+                "position": 5,
+                "name": "iShares Core Dividend Growth ETF (DGRO)",
+                "description": "Dividend growth with a wider net than VIG casts"
+              },
+              {
+                "@type": "ListItem",
+                "position": 6,
+                "name": "SPDR S&P Dividend ETF (SDY)",
+                "description": "The strictest dividend-increase streak requirement on this list"
+              },
+              {
+                "@type": "ListItem",
+                "position": 7,
+                "name": "JPMorgan Equity Premium Income ETF (JEPI)",
+                "description": "Monthly income from options premiums rather than from dividends"
+              },
+              {
+                "@type": "ListItem",
+                "position": 8,
+                "name": "iShares Select Dividend ETF (DVY)",
+                "description": "A concentrated, higher-yielding portfolio with a long history"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What are the best dividend ETFs?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "By published cost, the cheapest options are VIG and VYM from Vanguard at 0.04%, SCHD from Schwab at 0.06%, SPYD from State Street at 0.07%, and DGRO from iShares at 0.08%. SCHD stands out because its index requires 10 consecutive years of dividend payments and then screens on cash flow to debt and return on equity. SPYD takes the most direct route to current income by holding the 80 highest-yielding S&P 500 companies, though it holds only 80 stocks. SDY (0.35%), JEPI (0.35%), and DVY (0.38%) charge more and suit narrower needs. Which one fits you depends on whether you want income now or income that grows."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Which dividend ETF has the lowest expense ratio?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "VIG and VYM tie at 0.04% total annual fund operating expenses, per Vanguard's summary prospectuses filed with the SEC in May and February 2026. SCHD is next at 0.06%, then SPYD at 0.07% and DGRO at 0.08%. At the other end, SDY and JEPI charge 0.35% and DVY charges 0.38%. On a $10,000 position, that is roughly $4 a year versus $38 a year. Expense ratios are far more stable than yields, which is why they make a better basis for comparison."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is a higher dividend yield always better?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Yield is dividends divided by price, so a falling share price pushes the yield up without any improvement in income. A fund paying $3 on a $100 share yields 3%; if the price drops to $75 and the payout holds, the yield reads 4%. Funds that rank purely on current yield can therefore pick up companies whose prices just fell, some of which later cut the dividend. A high number can also reflect a different income source entirely: JEPI published a 30-day SEC yield of 8.20% as of June 30, 2026, and that comes largely from selling options rather than from dividends."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How are dividend ETF payouts taxed?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It depends on whether the payout is a qualified or an ordinary dividend. The IRS taxes qualified dividends at the same 0%, 15%, or 20% maximum rate that applies to net capital gain, while ordinary dividends are taxed as ordinary income at your regular bracket. To reach the qualified rate you generally must hold the shares more than 60 days during the 121-day period beginning 60 days before the ex-dividend date. Funds heavy in REITs or options income tend to distribute more ordinary income, since a REIT dividend that is not a capital gain dividend is by IRS definition not a qualified dividend."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How often do dividend ETFs pay?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Most pay quarterly. The iShares fact sheets for DGRO and DVY both list Distribution Frequency as Quarterly, and quarterly is the standard schedule across the equity dividend funds in this group. JEPI is the exception here: its prospectus states the fund is managed to provide monthly distributions at a relatively stable level. Payment frequency does not change how much income a fund produces over a year, only the timing. Monthly payers are mainly useful if you are spending the income rather than reinvesting it."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What is the difference between a dividend ETF and a dividend growth ETF?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A dividend ETF usually screens on how much a company pays today, while a dividend growth ETF screens on whether the company keeps raising its payout. SPYD takes the yield approach, holding the 80 highest-yielding S&P 500 companies. VIG and DGRO take the growth approach, selecting firms with a record of increasing dividends. The trade-off is direct: yield funds start with more income, growth funds start with less but target a rising stream. SDY blends both, requiring 20 straight years of increases and then weighting holdings by yield."
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "@id": "https://www.jonathanteplitsky.com/#person",
+            "name": "Jonathan Teplitsky",
+            "honorificSuffix": "MBA",
+            "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+            "image": "https://www.themodernwallet.com/images/jonathan-teplitsky.png",
+            "jobTitle": "Publisher & Editorial Reviewer",
+            "description": "Jonathan Teplitsky is the Publisher and Editorial Reviewer of ModernWallet and Founder & CEO of Layer3Labs. He holds an MBA from Harvard Business School (2014–2016), previously led marketing for a $200M+ business at Amazon and product launches at Uber, and served as a Former U.S. Army Captain (Military Intelligence). He oversees ModernWallet's editorial standards, formula verification rules, and primary-source review process.",
+            "sameAs": [
+              "https://www.jonathanteplitsky.com/",
+              "https://www.linkedin.com/in/jonathanteplitsky/"
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Harvard Business School",
+                "sameAs": "https://www.hbs.edu/"
+              }
+            ],
+            "hasCredential": {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "license",
+              "name": "Licensed Florida Real Estate Agent (#3440355)",
+              "recognizedBy": {
+                "@type": "GovernmentOrganization",
+                "name": "Florida Department of Business and Professional Regulation (DBPR)",
+                "url": "https://www.myfloridalicense.com/"
+              }
+            },
+            "knowsAbout": [
+              "Personal finance",
+              "Loan amortization",
+              "Interest rates and APR",
+              "Mortgage and auto financing",
+              "Retirement and investment math",
+              "Debt payoff strategies"
+            ],
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Best Dividend ETFs of 2026",
+            "description": "8 dividend ETFs ranked by expense ratio, from 0.04% (VIG, VYM) to 0.38% (DVY), plus each fund's index rule, REIT exposure, and dividend tax treatment.",
+            "url": "https://www.themodernwallet.com/roundup/best-dividend-etfs/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon.svg"
+            },
+            "datePublished": "2026-12-02",
+            "dateModified": "2026-12-02",
+            "author": {
+              "@type": "Organization",
+              "name": "ModernWallet Research Desk",
+              "url": "https://www.themodernwallet.com/editorial-policy/"
+            },
+            "editor": {
+              "@type": "Person",
+              "@id": "https://www.jonathanteplitsky.com/#person",
+              "name": "Jonathan Teplitsky",
+              "honorificSuffix": "MBA",
+              "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+              "sameAs": [
+                "https://www.jonathanteplitsky.com/",
+                "https://www.linkedin.com/in/jonathanteplitsky/"
+              ]
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "ModernWallet",
+              "url": "https://www.themodernwallet.com",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.themodernwallet.com/favicon.svg"
+              }
+            },
+            "citation": [
+              {
+                "@type": "CreativeWork",
+                "name": "IRS Publication 550 - Qualified Dividends and Holding Periods",
+                "url": "https://www.irs.gov/publications/p550"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "IRS - Instructions for Form 1099-DIV (Qualified REIT Dividends)",
+                "url": "https://www.irs.gov/instructions/i1099div"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "SEC EDGAR - Schwab U.S. Dividend Equity ETF Summary Prospectus",
+                "url": "https://www.sec.gov/Archives/edgar/data/1454889/000110465926020681/tm266454-15_497k.htm"
+              }
+            ]
+          }
+        ],
+        "structure": [
+          [
+            "html",
+            {}
+          ],
+          [
+            "body",
+            {}
+          ],
+          [
+            "header",
+            {
+              "class": "site-header"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "hdr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "brand-group"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "26",
+              "height": "26",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "19.8",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "22",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-name"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-divider",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-tagline"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "primary-nav",
+              "aria-label": "Primary"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-dd"
+            }
+          ],
+          [
+            "button",
+            {
+              "type": "button",
+              "class": "nav-trigger"
+            }
+          ],
+          [
+            "svg",
+            {
+              "class": "chev",
+              "viewbox": "0 0 24 24",
+              "width": "16",
+              "height": "16",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "polyline",
+            {
+              "points": "6 9 12 15 18 9"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-menu",
+              "role": "menu"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "menu-all",
+              "href": "/calculators/",
+              "role": "menuitem"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "menu-cols"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/fers-retirement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/monte-carlo-retirement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement-countdown-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/wedding-budget-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__toggle",
+              "type": "button",
+              "aria-label": "Search"
+            }
+          ],
+          [
+            "svg",
+            {
+              "width": "18",
+              "height": "18",
+              "viewbox": "0 0 24 24",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "11",
+              "cy": "11",
+              "r": "7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "m20 20-3.5-3.5"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__panel",
+              "hidden": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__box"
+            }
+          ],
+          [
+            "input",
+            {
+              "class": "ns__input",
+              "type": "search",
+              "placeholder": "Search calculators, guides…",
+              "aria-label": "Search the site",
+              "role": "combobox"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__close",
+              "type": "button",
+              "aria-label": "Close search"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__results",
+              "role": "listbox"
+            }
+          ],
+          [
+            "main",
+            {
+              "class": "page"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "crumb",
+              "aria-label": "Breadcrumb"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "crumb-current"
+            }
+          ],
+          [
+            "header",
+            {
+              "class": "hero"
+            }
+          ],
+          [
+            "h1",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "byline-wrap"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "byline"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "by"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/jonathan-teplitsky/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "policy-link",
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section criteria-section",
+              "aria-label": "How we ranked"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section option-section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "opt-rank"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "opt-bestfor"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "pros-cons"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "pros"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "cons"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "opt-pricing"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section option-section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "opt-rank"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "opt-bestfor"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "pros-cons"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "pros"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "cons"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "opt-pricing"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section option-section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "opt-rank"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "opt-bestfor"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "pros-cons"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "pros"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "cons"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "opt-pricing"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section option-section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "opt-rank"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "opt-bestfor"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.ssga.com/",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "pros-cons"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "pros"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "cons"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "opt-pricing"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section option-section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "opt-rank"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "opt-bestfor"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.morningstar.com/",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "pros-cons"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "pros"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "cons"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "opt-pricing"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section option-section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "opt-rank"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "opt-bestfor"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "pros-cons"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "pros"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "cons"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "opt-pricing"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section option-section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "opt-rank"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "opt-bestfor"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.jpmorgan.com/",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "pros-cons"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "pros"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "cons"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "opt-pricing"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section option-section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "opt-rank"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "opt-bestfor"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "pros-cons"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "pros"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "cons"
+            }
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "opt-pricing"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section table-section",
+              "aria-label": "Side-by-side comparison"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "table-wrap"
+            }
+          ],
+          [
+            "table",
+            {
+              "class": "cmp-table"
+            }
+          ],
+          [
+            "thead",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "tbody",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {
+              "class": "astro-nx7ly24l"
+            }
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {
+              "class": "astro-nx7ly24l"
+            }
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {
+              "class": "astro-nx7ly24l"
+            }
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {
+              "class": "astro-nx7ly24l"
+            }
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {
+              "class": "astro-nx7ly24l"
+            }
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {
+              "class": "astro-nx7ly24l"
+            }
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {
+              "class": "astro-nx7ly24l"
+            }
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {
+              "class": "astro-nx7ly24l"
+            }
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "aside",
+            {
+              "class": "sponsor-slot",
+              "aria-label": "Advertise with us"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sponsor-slot__icon",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "sponsor-slot__copy"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "sponsor-slot__title"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "sponsor-slot__text"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "sponsor-slot__btn",
+              "href": "/sponsor?from=%2Froundup%2Fbest-dividend-etfs%2F",
+              "rel": "nofollow"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section verdict-section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "verdict-box"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/schd-vs-vym/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/dgro-vs-vig/"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/dividend-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/compound-interest-calculator/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.ishares.com/us/products/239706/ishares-russell-1000-growth-etf",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "table-wrap"
+            }
+          ],
+          [
+            "table",
+            {
+              "class": "prose-table"
+            }
+          ],
+          [
+            "thead",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "tbody",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/dividend-calculator/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/index-fund-vs-etf/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/etf-vs-mutual-fund/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-index-funds/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/compound-interest-calculator/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/stocks-vs-bonds/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "faqs"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section cta-section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "cta-grid"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/dividend-calculator/",
+              "class": "cta-card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "cta-label"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "cta-arrow"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/compound-interest-calculator/",
+              "class": "cta-card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "cta-label"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "cta-arrow"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section sources"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "source-note"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.irs.gov/publications/p550",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.irs.gov/instructions/i1099div",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.sec.gov/Archives/edgar/data/1454889/000110465926020681/tm266454-15_497k.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "related-grid"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/index-fund-vs-etf/",
+              "class": "related-card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "related-vs"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "related-title"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/etf-vs-mutual-fund/",
+              "class": "related-card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "related-vs"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "related-title"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/stocks-vs-bonds/",
+              "class": "related-card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "related-vs"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "related-title"
+            }
+          ],
+          [
+            "footer",
+            {
+              "class": "site-footer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-left"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "22",
+              "height": "22",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "tagline"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "sponsor-pill",
+              "href": "/sponsor",
+              "rel": "nofollow"
+            }
+          ],
+          [
+            "span",
+            {
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-navs"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer calculators"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/calculators/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/fers-retirement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/monte-carlo-retirement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement-countdown-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/wedding-budget-calculator/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer comparisons"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/401k-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/roth-401k-vs-traditional-401k/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/529-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/etf-vs-mutual-fund/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hsa-vs-fsa/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/va-loan-vs-conventional-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/15-year-vs-30-year-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/fixed-vs-arm-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hysa-vs-money-market/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/stocks-vs-bonds/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer templates"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-invoice-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-contract-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/statement-of-work-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/retainer-agreement-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/mileage-log-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/expense-report-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/qbi-deduction-explained/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/llc-vs-s-corp/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer guides"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/first-time-home-buyer-guide/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/how-to-buy-a-car/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-401k-providers-for-small-business/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-budgeting-apps-for-couples/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-money-market-accounts/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-net-worth-tracker/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-retirement-accounts-for-self-employed/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-mileage-tracker-apps/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-accounting-software-for-freelancers/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-invoicing-apps-for-freelancers/"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-legal"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "legal-left"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "legal-right"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/contact/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/privacy-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.layer3labs.io",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-disclosure"
+            }
+          ],
+          [
+            "p",
+            {}
+          ]
+        ]
+      },
+      "failures": [],
+      "htmlSha256": "e0a97b117051b8a1119a2c361731c86f0c4c8a51eb4ee295247cd523ebeb761b",
+      "htmlFile": "reports/mindmap-pass/runs/2026-12-02-search-gap/audit/preview-snapshot/421352aac5f1ac60fd04.html",
+      "textFile": "reports/mindmap-pass/runs/2026-12-02-search-gap/audit/preview-snapshot/421352aac5f1ac60fd04.txt",
+      "textSha256": "6f6e0d7a2095d9b8ddc49a1a9ba71b52a867fbd6d0fcc008f8e29c49121895b2"
+    }
+  ],
+  "previewProvenance": {
+    "runId": "c1bf7e74f77b44b88743ed751008e0ca",
+    "baseUrl": "http://127.0.0.1:34965",
+    "framework": "astro",
+    "buildId": "f8454773f77be997d5339106f6665d91d9db144405ac2f45687526d8681ed947",
+    "sourceSha256": "c5ce77dccb8d6244c180f3078ea85f87a82513a9cba41a9c3f1e493574494df8",
+    "pid": 3362,
+    "processStart": "Wed Dec  2 15:21:43 2026"
+  },
+  "contentReviewPolicy": {
+    "version": "risk-review-budget-2026-11-08.1",
+    "sha256": "694bfc27b9a8b7e25263b6cc1a4d82f5d327cc4b50fcfd16426a1cf59ee32df2"
+  },
+  "correctionBoundary": {
+    "path": "reports/mindmap-pass/runs/2026-12-02-search-gap/audit/preview-snapshot/correction-boundary.json",
+    "sha256": "817088124642bd33fe260bd8cf9c6e340f3e801ffbdedcf285939a021c783d3a",
+    "version": "targeted-corrections-2026-11-08.1"
+  },
+  "snapshotSha256": "56617234449768e5e065225347f01d5ed7122c0ef9b33be973f7095d087c83df"
+}
