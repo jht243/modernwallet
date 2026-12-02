@@ -1,0 +1,257 @@
+{
+  "site_url": "sc-domain:themodernwallet.com",
+  "window": {
+    "start": "2026-11-25",
+    "end": "2026-12-02",
+    "days": 7
+  },
+  "top_queries": [
+    {
+      "query": "trump account for kids a scam",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 13
+    },
+    {
+      "query": "trump accounts legit",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 59
+    },
+    {
+      "query": "401k vs 529",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 80.83
+    },
+    {
+      "query": "401k vs 529 plan",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 90.17
+    },
+    {
+      "query": "tax deferred calculator",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 86
+    },
+    {
+      "query": "20000 for 72 months",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "query": "529 vs 401k",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 80
+    },
+    {
+      "query": "72t calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 70
+    },
+    {
+      "query": "compound interest calculator nerdwallet",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 100
+    },
+    {
+      "query": "nerdwallet compound interest",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 97
+    }
+  ],
+  "coverage_queries": [
+    {
+      "query": "trump account for kids a scam",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 13
+    },
+    {
+      "query": "trump accounts legit",
+      "clicks": 1,
+      "impressions": 1,
+      "ctr": 1,
+      "position": 59
+    },
+    {
+      "query": "401k vs 529",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 80.83
+    },
+    {
+      "query": "401k vs 529 plan",
+      "clicks": 0,
+      "impressions": 6,
+      "ctr": 0,
+      "position": 90.17
+    },
+    {
+      "query": "tax deferred calculator",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 86
+    },
+    {
+      "query": "20000 for 72 months",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 2
+    },
+    {
+      "query": "529 vs 401k",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 80
+    },
+    {
+      "query": "72t calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 70
+    },
+    {
+      "query": "compound interest calculator nerdwallet",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 100
+    },
+    {
+      "query": "nerdwallet compound interest",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 97
+    },
+    {
+      "query": "simplified method calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 68
+    },
+    {
+      "query": "wealthability cost",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 98
+    },
+    {
+      "query": "windfall elimination calculator",
+      "clicks": 0,
+      "impressions": 1,
+      "ctr": 0,
+      "position": 97
+    }
+  ],
+  "top_pages": [
+    {
+      "page": "https://www.themodernwallet.com/guides/trump-account-worth-it/",
+      "clicks": 3,
+      "impressions": 5,
+      "ctr": 0.6,
+      "position": 37
+    },
+    {
+      "page": "https://www.themodernwallet.com/",
+      "clicks": 2,
+      "impressions": 7,
+      "ctr": 0.2857,
+      "position": 35.14
+    },
+    {
+      "page": "https://www.themodernwallet.com/compare/529-vs-roth-ira/",
+      "clicks": 0,
+      "impressions": 13,
+      "ctr": 0,
+      "position": 85.08
+    },
+    {
+      "page": "https://www.themodernwallet.com/guides/",
+      "clicks": 0,
+      "impressions": 5,
+      "ctr": 0,
+      "position": 25.4
+    },
+    {
+      "page": "https://www.themodernwallet.com/about/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 4
+    },
+    {
+      "page": "https://www.themodernwallet.com/calculators/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 5.5
+    },
+    {
+      "page": "https://www.themodernwallet.com/compare/custodial-roth-ira-vs-utma/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 50
+    },
+    {
+      "page": "https://www.themodernwallet.com/editorial-policy/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 6
+    },
+    {
+      "page": "https://www.themodernwallet.com/investing/compound-interest-calculator/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 98.5
+    },
+    {
+      "page": "https://www.themodernwallet.com/methodology/",
+      "clicks": 0,
+      "impressions": 2,
+      "ctr": 0,
+      "position": 3.5
+    }
+  ],
+  "top10_pages_total_clicks": 5,
+  "top10_queries_total_clicks": 2,
+  "baseline_window": {
+    "start": "2026-11-17",
+    "end": "2026-11-24",
+    "days": 7,
+    "comparison": "prior_window_equal_span"
+  },
+  "total_queries_in_window": 13,
+  "rising_queries": [],
+  "spillover_queries": [],
+  "modifier_patterns": []
+}
