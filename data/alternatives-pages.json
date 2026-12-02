@@ -383,6 +383,13 @@
       "officialHosts": [
         "www.interactivebrokers.com"
       ]
+    },
+    {
+      "route": "/alternatives/etoro/",
+      "vendorHost": "etoro.com",
+      "officialHosts": [
+        "www.etoro.com"
+      ]
     }
   ]
 }

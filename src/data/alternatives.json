@@ -7174,5 +7174,131 @@
         "href": "/compare/"
       }
     ]
+  },
+  {
+    "slug": "etoro",
+    "product": "eToro",
+    "officialUrl": "https://www.etoro.com/trading/fees/",
+    "title": "eToro Alternatives 2026: Fees and Pricing Compared",
+    "h1": "eToro Alternatives 2026: Fees and Pricing Compared",
+    "metaDescription": "eToro alternatives compared on published fees: Charles Schwab, Fidelity, Webull, Firstrade and Kraken, with crypto and stock costs side by side.",
+    "published": "2026-12-02",
+    "updated": "2026-12-02",
+    "intro": "Charles Schwab, Fidelity, Webull, Firstrade and Kraken are five eToro alternatives, and the cheapest one depends on what you trade. [eToro](https://www.etoro.com/trading/fees/) lists a $5.00 USD withdrawal fee, free account opening and a 1.00% crypto fee for its Bronze, Silver and Gold Club tiers, while Charles Schwab lists 0.75% for crypto and Fidelity, Webull and Firstrade list $0.00 online stock commissions.\n\nAt The Modern Wallet, we read each provider's published fee schedule and compare only what the pages state. For people also weighing [Webull alternatives](/alternatives/webull/), [Charles Schwab alternatives](/alternatives/charles-schwab/) or [Fidelity alternatives](/alternatives/fidelity/), the question comes down to asset type, since a stock-only account and a crypto account face different schedules.\n\nThe comparison covers fees and published terms only. It does not say which product suits a particular reader, and rates, spreads and country rules can change. Check the provider's own fee page before opening an account.",
+    "tableTitle": "eToro and Published Alternative Fee Schedules",
+    "tableNote": "Fees and prices from each provider's own website, checked December 2, 2026. Prices are in U.S. dollars.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "eToro",
+        "pricing": "Free account opening, management and inactivity; $5.00 withdrawal fee from a USD account ($30.00 minimum); crypto positions 1.00% per position for Bronze, Silver and Gold Club tiers; a $1.00 or $2.00 stock commission may apply by country and exchange.",
+        "bestFit": "people who want stocks, crypto and copy trading in one app",
+        "subject": true
+      },
+      {
+        "product": "Charles Schwab",
+        "pricing": "$0.00 online stock and ETF commissions; $0.65 per options contract; Schwab Crypto 0.75% of trade value.",
+        "bestFit": "people who want stocks and crypto at one broker"
+      },
+      {
+        "product": "Fidelity",
+        "pricing": "$0.00 commissions for online U.S. stock, ETF and option trades (option contract fees apply); $49.95 transaction fee on some non-Fidelity funds.",
+        "bestFit": "long-term stock and fund accounts"
+      },
+      {
+        "product": "Webull",
+        "pricing": "$0.00 commissions on U.S.-listed stocks, ETFs and options; $0.50 per contract on certain index options; $75.00 per outgoing stock transfer.",
+        "bestFit": "people who trade options without contract fees"
+      },
+      {
+        "product": "Firstrade",
+        "pricing": "$0.00 commissions and $0.00 options contract fees; no minimums, no inactivity fees.",
+        "bestFit": "low-fee stock and options trading"
+      },
+      {
+        "product": "Kraken",
+        "pricing": "1% fee on instant and recurring crypto trades, 1.5% on custom orders; up to $2.00 on small instant trades; payment-method fees and spreads may also apply.",
+        "bestFit": "crypto-only buyers"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose an eToro Alternative",
+      "body": "In our internal cost model we priced three monthly crypto-buying scenarios from the fee schedules each provider publishes. The model counts one opening trade a month and ignores spreads, payment-method fees, withdrawals and any Club-tier discount, because those depend on the account. eToro's schedule lists 1.00% per crypto position for its Bronze, Silver and Gold Club tiers. Charles Schwab Crypto lists 0.75% of trade value, and Kraken lists 1% on instant trades.\n\n| Monthly crypto buy (one trade) | eToro at 1.00% | Charles Schwab Crypto at 0.75% | Kraken instant trade at 1.00% |\n|---|---|---|---|\n| $500.00 | $5.00 ($60.00 a year) | $3.75 ($45.00 a year) | $5.00 ($60.00 a year) |\n| $5,000.00 | $50.00 ($600.00 a year) | $37.50 ($450.00 a year) | $50.00 ($600.00 a year) |\n| $10,000.00 | $100.00 ($1,200.00 a year) | $75.00 ($900.00 a year) | $100.00 ($1,200.00 a year) |\n\nAt a $5,000 monthly buy, eToro's listed 1.00% costs $50.00, which is $12.50 more than Schwab Crypto's 0.75%. At $10,000 the gap is $25.00 a month, or $300.00 a year. Kraken matches eToro's percentage on instant trades, so the two tie in this model.\n\nBreak-even counterexample: the percentage gap does not decide every account. eToro lists free account opening, management and inactivity fees, while a USD withdrawal costs a flat $5.00. Someone who withdraws the $30.00 minimum pays $5.00, about 16.7% of the withdrawal, and that flat fee outweighs a 0.25-point percentage difference on a small trade: on a $500 buy, the gap between 1.00% and 0.75% is only $1.25. The Club tiers also matter, since eToro lists lower crypto rates for Platinum, Platinum+ and Diamond members, so a high-volume account can price below the table above. A person who buys only stocks sees a different comparison, because Fidelity, Webull and Firstrade list $0.00 online stock commissions while eToro lists a $1.00 or $2.00 commission that may apply depending on country and exchange."
+    },
+    "alternatives": [
+      {
+        "heading": "Charles Schwab Pricing, Plans and Fit",
+        "body": "Charles Schwab lists $0.00 online stock and ETF commissions and $0.65 per options contract. Its crypto line lists 0.75% of trade value, which sits 0.25 percentage points below eToro's 1.00% for Bronze, Silver and Gold members. Charles Schwab's pricing page reads as a single brokerage schedule rather than a social trading product, so it fits people who want crypto next to retirement and brokerage accounts at one firm.\n\nWhere it falls short versus eToro: Charles Schwab's schedule does not describe copy trading, so someone who joined eToro to mirror other investors will not find the same feature in these fee pages. Other Schwab charges apply, for example a $25 service charge on broker-assisted trades and $6.95 on over-the-counter equity and Canadian security trades.\n\nWorked cost example: a $5,000 crypto purchase costs $37.50 at Charles Schwab and $50.00 at eToro's 1.00% rate, a $12.50 difference on that single trade. Over twelve such purchases the difference is $150.00. See the [Charles Schwab alternatives](/alternatives/charles-schwab/) page for that provider's own comparison."
+      },
+      {
+        "heading": "Fidelity as an eToro Alternative: Pricing and Fit",
+        "body": "Fidelity lists $0 commissions for online U.S. stock, ETF and option trades, though option contract fees apply, and its fee page lists a $49.95 transaction fee on some non-Fidelity funds bought outside the no-transaction-fee list. The page we read does not publish a crypto trading rate, so a crypto comparison against eToro is not possible from it.\n\nFidelity fits people who mainly buy U.S. stocks, ETFs and funds and hold them for years. Where it falls short versus eToro: the fee page does not describe copy trading or a crypto schedule, so someone who came to eToro for those features has no like-for-like match here.\n\nWorked cost example: a person who places ten online stock trades a month pays $0.00 in commissions at Fidelity. At eToro the same ten stock trades could carry $1.00 or $2.00 each depending on country and exchange (not on ETFs, copy trading or Smart Portfolios), which would be $10.00 to $20.00 a month if the commission applies. Read the [Fidelity alternatives](/alternatives/fidelity/) page for the reverse comparison."
+      },
+      {
+        "heading": "Webull Pricing, Plans and Fit",
+        "body": "Webull lists $0.00 commissions on U.S.-listed stocks, ETFs and options, with a $0.50 per contract charge on certain index options and $75.00 for each outgoing stock transfer. Its pricing page also lists regulatory pass-through fees, such as an SEC fee of $0.0000206 times total trade volume. The page does not state a crypto rate in the text we read, so it is compared here on stocks and options only.\n\nWebull fits people who trade U.S. options without contract fees. Where it falls short versus eToro: Webull's page lists no copy-trading feature, and the $75.00 outgoing transfer fee is a cost to weigh before moving an account.\n\nWorked cost example: someone who closes a Webull account and transfers out two stock positions pays $150.00 in transfer fees, while leaving eToro through a USD withdrawal of cash costs $5.00. The two are not the same type of exit, since one moves shares and the other moves cash. See [Webull alternatives](/alternatives/webull/)."
+      },
+      {
+        "heading": "Firstrade Pricing, Plans and Fit",
+        "body": "Firstrade lists $0 commission trades, $0 options contract fees and no minimums or inactivity fees. Its pricing page describes online trades as $0 for stocks, ETFs, options and mutual funds and notes that other fees may apply.\n\nFirstrade fits people who want stock and options trading with no per-trade charge. Where it falls short versus eToro: the page does not list a crypto schedule, and it lists no social or copy-trading product.\n\nWorked cost example: a person who places 20 stock trades a month pays $0.00 in commission at Firstrade. At eToro, if the $1.00 to $2.00 stock commission applied (it does not apply to ETFs) to each trade, 20 trades would cost $20.00 to $40.00 a month. The listing says the commission depends on country and exchange, so the real figure is whatever the eToro trade ticket shows before confirmation."
+      },
+      {
+        "heading": "Kraken Pricing, Plans and Fit",
+        "body": "Kraken's fee schedule lists a 1% trading fee on instant and recurring crypto trades and 1.5% on custom orders, with small instant trades charged up to $2.00 instead of 1%. Payment fees depend on the chosen method, and Kraken may keep an excess spread. Kraken+ members see trading fees waived on up to $10,000 a month in volume on major currencies; the membership price is not stated in the text we read, so it is left out of the cost model.\n\nKraken fits people who only want crypto and no stock or copy-trading product. Where it falls short versus eToro: it lists no stock commission schedule, so it covers fewer asset types.\n\nWorked cost example: a $5,000 instant crypto buy costs $50.00 at Kraken and $50.00 at eToro's 1.00% rate, so the headline percentages tie. A $5,000 custom order at Kraken's 1.5% would cost $75.00, which is $25.00 more."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When eToro Is Still the Better Fit",
+      "body": "eToro fits people who want stocks, crypto and copy trading in one app and who value its lack of account opening, management and inactivity fees. Its fee page also lists lower crypto rates for Platinum, Platinum+ and Diamond Club members, so higher-volume accounts can pay less than the 1.00% Bronze, Silver and Gold rate. None of the alternatives above list a copy-trading product on the fee pages we read, so a person who wants to mirror other investors will find that feature at eToro.\n\nThe stock commission is where eToro can cost more. Its page lists a $1.00 or $2.00 commission that may apply depending on country and exchange, and says it does not apply to ETFs, copy trading or Smart Portfolios, while Fidelity, Webull and Firstrade list $0.00. Which applies to a given account shows on the trade ticket before confirmation.\n\nWho this is not for: a reader who only buys U.S. stocks and ETFs and never touches crypto gains nothing from eToro's crypto schedule, and the alternatives list $0.00 online commissions. A reader who needs a crypto-only exchange may also prefer a provider that lists only that product.\n\nWhat would change our answer: a published eToro crypto rate below Charles Schwab's 0.75% for an account's Club tier would remove the crypto cost gap. A published Schwab, Fidelity, Webull or Firstrade copy-trading product would remove eToro's feature edge. A stock commission that eToro lists as $0.00 for a reader's country would end the stock-cost gap."
+    },
+    "verdict": "Charles Schwab's 0.75% crypto line undercuts eToro's 1.00% Bronze, Silver and Gold rate by $12.50 on a $5,000 purchase, and Fidelity, Webull and Firstrade list $0.00 online stock commissions where eToro lists $1.00 or $2.00 that may apply. eToro lists free account opening, management and inactivity fees and a copy-trading product that the alternatives' fee pages do not describe. Kraken ties eToro at 1.00% on instant crypto trades. Before opening an account, read the trade ticket's fee line at eToro and compare it with the provider's own fee page.",
+    "faqs": [
+      {
+        "question": "What can I use instead of eToro?",
+        "answer": "Charles Schwab, Fidelity, Webull, Firstrade and Kraken are published alternatives. Charles Schwab lists 0.75% for crypto, Fidelity, Webull and Firstrade list $0.00 online stock commissions, and Kraken lists 1% on instant crypto trades."
+      },
+      {
+        "question": "Does eToro charge fees to open or keep an account?",
+        "answer": "eToro's fee page lists free account opening, management and inactivity fees. It charges a $5.00 fixed fee on withdrawals from a USD account, with a $30.00 minimum withdrawal."
+      },
+      {
+        "question": "How much does eToro charge for crypto trades?",
+        "answer": "eToro lists a flat 1.00% fee per crypto position for Bronze, Silver and Gold Club tiers, and reduced rates for Platinum, Platinum+ and Diamond tiers. The fee applies to manual crypto trades and is calculated at the end of each calendar month."
+      },
+      {
+        "question": "Does eToro charge commissions on stocks?",
+        "answer": "eToro's page says a $1.00 or $2.00 commission may apply when opening and closing a stock position, depending on country of residence and the exchange, and it does not apply to ETFs, copy trading or Smart Portfolios. Fidelity, Webull and Firstrade list $0.00 online stock commissions."
+      },
+      {
+        "question": "Is Kraken cheaper than eToro for crypto?",
+        "answer": "On instant trades the two tie at 1%. Kraken lists 1.5% on custom orders, so custom orders cost more than eToro's 1.00% Bronze, Silver and Gold rate, and Kraken+ members have trading fees waived on up to $10,000 a month."
+      }
+    ],
+    "related": [
+      {
+        "label": "Webull Alternatives",
+        "href": "/alternatives/webull/"
+      },
+      {
+        "label": "Charles Schwab Alternatives",
+        "href": "/alternatives/charles-schwab/"
+      },
+      {
+        "label": "Fidelity Alternatives",
+        "href": "/alternatives/fidelity/"
+      },
+      {
+        "label": "Interactive Brokers Alternatives",
+        "href": "/alternatives/interactive-brokers/"
+      },
+      {
+        "label": "Brokerage Comparisons",
+        "href": "/compare/"
+      }
+    ]
   }
 ]

@@ -200,6 +200,11 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "2026-12-02",
     note: "The trap with wedding budgets is the deposit schedule. Venue and catering contracts often lock in a guest minimum, so a guest list you trim after signing may save nothing. Lock your headcount before you tour venues, and skip a card-funded balance if the monthly figure above looks out of reach.",
   },
+  "/alternatives/etoro/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 2, 2026",
+    note: "A 1.00% crypto fee looks small until a $5.00 USD withdrawal fee lands on a small cash-out, and the stock commission that may apply is set by country and exchange, so check the trade ticket before confirming. People who only buy U.S. stocks and ETFs can skip eToro's crypto schedule, since the listed alternatives show $0.00 online commissions.",
+  },
 
 };
 
