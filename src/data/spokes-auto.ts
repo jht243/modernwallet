@@ -202,6 +202,11 @@ export const AUTO_SPOKES: SpokeEntry[] = [
         answer:
           "Direct extra money to your principal. The CFPB explains that paying down principal faster lowers the interest you owe. Tell your lender or servicer to apply the extra amount to principal, not toward your next scheduled payment.",
       },
+      {
+        question: "Does this auto loan early payoff calculator require a signup or show lead-gen popups?",
+        answer:
+          "No. The Modern Wallet's early payoff calculator runs 100% in your browser with zero email gates, credit-score forms, or refinance lead-gen popups. Enter your remaining auto loan balance, APR, months left, and extra monthly payment to see your exact interest saved and months shaved instantly, or compare bank and credit union tools directly in our [auto loan calculators roundup](/roundup/best-auto-loan-calculators-by-bank-and-credit-union/).",
+      },
     ],
     sources: [
       { label: "CFPB — Can I prepay my loan at any time without penalty?", url: "https://www.consumerfinance.gov/ask-cfpb/can-i-prepay-my-loan-at-any-time-without-penalty-en-843/" },

@@ -82,7 +82,19 @@ export const SELF_EMPLOYMENT_TAX_HUB: CalculatorDef = {
     {
       question: "Can I lower my self-employment tax?",
       answer:
-        "Only by lowering net profit, since the tax is charged on profit rather than revenue. Every legitimate business deduction — mileage, home office, software, equipment, supplies — cuts self-employment tax and income tax at the same time, which is why a deduction is worth far more to a 1099 earner than to an employee. Retirement contributions to a SEP-IRA or solo 401(k) reduce income tax but not self-employment tax. At higher profit levels, electing S-corporation treatment can reduce the base the 15.3% applies to, at the cost of running payroll.",
+        "Only by lowering net profit, since the tax is charged on profit rather than revenue. Every legitimate business deduction — mileage, home office, software, equipment, supplies — cuts self-employment tax and income tax at the same time, which is why a deduction is worth far more to a 1099 earner than to an employee. Retirement contributions to a SEP-IRA or solo 401(k) reduce income tax but not self-employment tax. At higher profit levels, electing S-corporation treatment can reduce the base the 15.3% applies to, at the cost of running payroll — test your exact numbers in our [S-Corp tax calculator](/s-corp-tax/) and read our [LLC vs S-Corp comparison](/compare/llc-vs-s-corp/).",
+    },
+    {
+      question: "Is this self-employment tax calculator free with no login or email required?",
+      answer:
+        "Yes. Both this 2026 Schedule SE calculator and our companion [S-Corp tax calculator](/s-corp-tax/) run directly in your browser with no account, email address, or software trial required. You can test 1099 net profit alongside W-2 wages, §199A QBI deductions, and quarterly Form 1040-ES set-aside shares instantaneously.",
+    },
+  ],
+
+  sections: [
+    {
+      heading: "Sole Proprietor / Single-Member LLC vs. S-Corp Tax Comparison (2026)",
+      body: "A default LLC or sole proprietorship pays the 14.13% effective Schedule SE rate across net profit (up to the $184,500 Social Security cap, plus uncapped Medicare), whereas an S-corporation splits profit into reasonable W-2 wages and distributions while trading away part of the §199A QBI deduction and adding annual payroll costs.\n\n| Annual Net Profit | Default LLC / Sole Prop SE Tax | S-Corp (50% Reasonable Salary) Net Tax Change | Best Fit & Next Step |\n| --- | --- | --- | --- |\n| $60,000 | $8,478 | Saves ~$2,283 net after $1,200 payroll & QBI offset | Borderline once state franchise fees are included; stay default LLC if admin simplicity matters |\n| $120,000 | $16,955 | Saves ~$4,171 net ($7,775 payroll tax avoided minus QBI & payroll offsets) | Strong S-Corp candidate if a $60,000 salary is defensible for your role |\n| $180,000 | $25,433 | Saves ~$5,800+ net depending on reasonable compensation | High-value window to model in our [S-Corp tax calculator](/s-corp-tax/) and [LLC vs S-Corp guide](/compare/llc-vs-s-corp/) |",
     },
   ],
 

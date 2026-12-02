@@ -30,11 +30,19 @@ The Modern Wallet is independently published. Guides carry a review date and cit
 ## Guides, comparisons & tools
 
 - [Guides](https://www.themodernwallet.com/guides/): plain-English personal-finance guides.
-- [Compare](https://www.themodernwallet.com/compare/): side-by-side comparisons of products, accounts, and services.
-- [Roundups](https://www.themodernwallet.com/roundup/): "best of" lists by category, with the selection criteria shown.
-- [Calculators](https://www.themodernwallet.com/calculators/): interactive tools that run the math on common money decisions — 100% free, no signup or email required.
+- [Compare](https://www.themodernwallet.com/compare/): side-by-side comparisons of products, accounts, and services, including [LLC vs. S-Corp](https://www.themodernwallet.com/compare/llc-vs-s-corp/), [Annuity vs. CD](https://www.themodernwallet.com/compare/annuity-vs-cd/), and [Pension vs. Annuity](https://www.themodernwallet.com/compare/pension-vs-annuity/).
+- [Roundups](https://www.themodernwallet.com/roundup/): independent, non-pay-to-play side-by-side product comparisons with published scoring criteria and review dates:
+  - [Best High-Yield Savings Accounts](https://www.themodernwallet.com/roundup/best-high-yield-savings-accounts/): APY, minimums, FDIC coverage, and fee comparisons across online banks.
+  - [Best Robo-Advisors](https://www.themodernwallet.com/roundup/best-robo-advisors/): management fees, tax-loss harvesting, minimums, and human-advisor access compared side by side.
+  - [Best Investment Apps for Beginners](https://www.themodernwallet.com/roundup/best-investment-apps-for-beginners/): fractional shares, account types, fees, and ease-of-use breakdown.
+  - [Best Budgeting Apps (2026)](https://www.themodernwallet.com/roundup/best-budgeting-apps/): independent roundup comparing zero-based, envelope, couples, and automated personal-finance trackers by price, bank sync, and privacy.
+- [Calculators](https://www.themodernwallet.com/calculators/): interactive tools that run the math on common money decisions — 100% free, no signup, email gate, or lead-gen popup required.
   - [529 College Savings Calculator](https://www.themodernwallet.com/529-savings-calculator/): free no-login 529 growth projector with college-cost inflation and funding-gap math, paired with our [529 Plan Tax Deduction by State Guide](https://www.themodernwallet.com/guides/529-plan-tax-deduction-by-state/).
   - [Capital Loss Carryover Calculator](https://www.themodernwallet.com/capital-loss-carryover-calculator/): free no-login IRS Worksheet 4-1 calculator showing your $3,000 ($1,500 MFS) annual deduction, short-term vs. long-term carryover split, and multi-year schedule.
+  - [Auto Loan Early Payoff Calculator](https://www.themodernwallet.com/auto-loan/early-payoff-calculator/): free car loan early-payoff calculator with zero lead-gen popups showing months shaved and exact interest saved from extra principal payments.
+  - [Self-Employment Tax Calculator (2026)](https://www.themodernwallet.com/self-employment-tax/) & [S-Corp Tax Calculator](https://www.themodernwallet.com/s-corp-tax/): free 2026 Schedule SE (15.3% / 92.35% net earnings, $184,500 SS cap) and S-Corp reasonable-salary + §199A QBI net-savings calculators.
+  - [Annuity Payout, Growth & Present-Value Calculator](https://www.themodernwallet.com/annuity-calculator/): compare monthly lump-sum annuity payouts, accumulation growth, and retirement withdrawal math with no insurer lead form.
+  - [Business Loan Payoff Calculator](https://www.themodernwallet.com/business-loan-payoff/) & [Business Line of Credit Calculator](https://www.themodernwallet.com/business-line-of-credit/): free SBA/term-loan early payoff schedule and revolving draw-fee calculators.
 
 ## Editorial
 
