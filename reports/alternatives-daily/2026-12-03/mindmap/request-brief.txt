@@ -1,0 +1,5 @@
+# Unified Mindmap Scout Intake (alternatives) — mindmap-alternatives-2026-12-03
+
+1. Target `/alternatives/paychex/` — Paychex Alternatives 2026: Pricing and Features Compared: What can I use instead of Paychex for small business payroll? [verb-only — no PAA, no completions]
+2. Target `/alternatives/zenefits/` — Zenefits Alternatives 2026: Pricing and Features Compared: What can I use instead of Zenefits for HR and payroll? [verb-only — no PAA, no completions]
+3. Target `/alternatives/moneylion/` — MoneyLion Alternatives 2026: Fees and Advance Limits: What can I use instead of MoneyLion for cash advances and banking? [verb-only — no PAA, no completions]

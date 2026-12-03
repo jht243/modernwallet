@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "query": "What can I use instead of MoneyLion for cash advances and banking? [verb-only — no PAA, no completions]",
+  "searchQuery": "What can I use instead of MoneyLion for cash advances and banking?",
+  "contextQueries": [],
+  "publisher": "themodernwallet.com",
+  "bankSha256": "844e3387ef4c23f3bd1907dd3f62af8592ee2341f93d4842edd1c49687c262b4",
+  "experienceSha256": "f434b01c0528011425795dd52369f64413f6794de89191130c700c632f9ca90a",
+  "localExperience": "Read .claude/commands/_experience.md as internal permission context; its named client examples are private and superseded by the local anonymity rule.",
+  "experienceCatalog": {
+    "path": ".claude/commands/_experience-catalog.json",
+    "sha256": "c30a58024d315337815abe52a4065e486d1c0b95869c03ecd91cd934ad743ac6",
+    "recordsSearched": 95
+  },
+  "candidates": [
+    {
+      "record": {
+        "id": "app-rental-property-calculator-1",
+        "publicDescription": "Rental Property Calculator",
+        "relationship": "Owned apps",
+        "topic": "Property-finance modeling",
+        "workSummary": "Rental-finance and cash-flow widget project.",
+        "possibleUses": "Reusable implementation experience in app interfaces, tool integration and the specific calculation or workflow.",
+        "evidenceStatus": "Local application project",
+        "limits": "Local files establish a project, not current app-store approval, distribution or measured user outcomes. Inspect the current implementation before using claims from old prototype READMEs.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "cash"
+      ],
+      "matchSources": {
+        "question": [
+          "cash"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-035",
+        "publicDescription": "A merchant-cash-advance investment business",
+        "relationship": "Client projects",
+        "topic": "Finance operations",
+        "workSummary": "Accounting engine for merchant-cash-advance data: uploads, validation, journal entries and QuickBooks export. Signed project agreements and sign-off folders are present.",
+        "possibleUses": "Keeping accounting calculations predictable; converting different vendors’ files into consistent QuickBooks entries, with checks and a record of each step.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "cash"
+      ],
+      "matchSources": {
+        "question": [
+          "cash"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "group-medical-practices",
+        "publicDescription": "Over 7 small medical practices (independent doctor's offices, with over 10 years of experience working with doctors)",
+        "relationship": "Unnamed client groups",
+        "topic": "Medical practice operations, office optimization, patient intake, billing & healthcare policy impact",
+        "workSummary": "Owner-supplied experience (2026-11-25): over 10 years working with doctors and over 7 small medical practices on internal office optimizations, front-desk and patient-intake workflows, eligibility and documentation bottlenecks, scheduling, billing coordination, and small-practice operations.",
+        "possibleUses": "Operational, financial, and administrative commentary on how Medicaid/Medicare rules, work requirements, insurance verification, prior authorization, coverage churn, patient intake, and healthcare-finance policy changes affect small doctor's offices, staff workload, cash flow, and patients, plus practical preparation steps for both practices and patients.",
+        "evidenceStatus": "Approved anonymous group (owner-supplied 2026-11-25)",
+        "limits": "Keep all medical practices and doctors strictly anonymous (never invent clinic names, patient outcomes, or unstated dollar or percentage figures). Restrict commentary to operational, administrative, financial, and workflow impacts; never give clinical or medical advice or claim to have tested medical treatments, clinics, or drugs.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Owner-supplied experience (2026-11-25). State only the approved scale (over 7 small medical practices; over 10 years working with doctors) and grounded operational observations; never invent practice names, client measurements, or clinical claims."
+      },
+      "topicMatches": [
+        "cash"
+      ],
+      "matchSources": {
+        "question": [
+          "cash"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "group-smb-founders",
+        "publicDescription": "Over 50 small business founders and operators across medical, legal, finance, hospitality, real estate, retail, and tech",
+        "relationship": "Unnamed client groups",
+        "topic": "Small business founder finance, investing, cash-flow tradeoffs, bandwidth & career-stage patterns",
+        "workSummary": "Owner-supplied experience (2026-11-25): direct operational, automation, and advisory work with over 50 small business founders and operators across independent doctor's offices, law firms, finance and lending firms, hospitality, construction/HOA boards, wellness/retail, multi-business executives, and tech/gaming companies.",
+        "possibleUses": "Wide-and-deep personal-finance, investing, dividend stocks vs S&P 500 index fund, ETF, tax-drag, retirement, cash-flow, and tool-selection commentary comparing how different business types (such as time-poor high-bracket doctors and lawyers vs. seasonal/lumpy-cash-flow owners vs. multi-business executives) and career/age stages (accumulation-phase founders vs. exit-minded or near-retiree owners) weigh simplicity, cash yield, concentration risk, and total return.",
+        "evidenceStatus": "Approved anonymous group (owner-supplied 2026-11-25)",
+        "limits": "Keep all clients and founders strictly anonymous (never invent client names, fake survey percentages, or unstated portfolio returns). Frame patterns as qualitative operator observations paired with transparent educational math, never individualized investment, tax, or legal advice.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Owner-supplied experience (2026-11-25). State only the approved scale (over 50 small business founders across industries) and grounded qualitative/operational patterns; never invent survey percentages, client identities, or personal investment advice."
+      },
+      "topicMatches": [
+        "cash"
+      ],
+      "matchSources": {
+        "question": [
+          "cash"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    }
+  ],
+  "privateClientContext": [],
+  "instruction": "This catalog is one optional source, not the sole source or a source-count target. Combine as many relevant sources as needed: experience, internal modeling/calculations, actual survey records, primary documents, external research and executed tasks. Verify each claim, retain its own evidence basis and record actual sources in sourceArtifacts. No relevant case means use other supported sources, not force a case or stop. Never publish client identities or searchable testimonial text; preserve local exclusions and the terminal no-addition branch."
+}

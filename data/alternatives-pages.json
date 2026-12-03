@@ -390,6 +390,27 @@
       "officialHosts": [
         "www.etoro.com"
       ]
+    },
+    {
+      "route": "/alternatives/paychex/",
+      "vendorHost": "paychex.com",
+      "officialHosts": [
+        "www.paychex.com"
+      ]
+    },
+    {
+      "route": "/alternatives/zenefits/",
+      "vendorHost": "zenefits.com",
+      "officialHosts": [
+        "www.zenefits.com"
+      ]
+    },
+    {
+      "route": "/alternatives/moneylion/",
+      "vendorHost": "moneylion.com",
+      "officialHosts": [
+        "www.moneylion.com"
+      ]
     }
   ]
 }

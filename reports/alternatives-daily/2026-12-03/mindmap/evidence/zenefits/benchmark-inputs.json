@@ -1,0 +1,121 @@
+{
+  "mode": "saas-tco",
+  "subject": "Zenefits",
+  "items": [
+    {
+      "name": "Zenefits",
+      "planName": "HR Platform / HR Plus / PEO (quote)",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "businesses that want HR, benefits and payroll services through one provider",
+      "notes": "TriNet Zenefits HR Platform, HR Plus and PEO; Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://www.zenefits.com/pricing/",
+      "modeled": false
+    },
+    {
+      "name": "Justworks",
+      "planName": "Payroll",
+      "baseMonthlyUsd": 50,
+      "perSeatMonthlyUsd": 8,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "teams that want listed payroll prices with an upgrade path to PEO",
+      "notes": "Payroll $8 per employee per month plus $50 monthly base fee",
+      "limits": "",
+      "sourceUrl": "https://justworks.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Justworks PEO",
+      "planName": "PEO Basic",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 79,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "teams that want payroll, compliance and HR support bundled",
+      "notes": "PEO Basic $79 per employee per month with no base fee; PEO Plus $124 per employee per month adds medical, dental and vision administration",
+      "limits": "",
+      "sourceUrl": "https://justworks.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Patriot Software",
+      "planName": "Basic Payroll",
+      "baseMonthlyUsd": 17,
+      "perSeatMonthlyUsd": 4,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small teams that need payroll only",
+      "notes": "Basic Payroll $17/mo plus $4 per worker paid (list price); HR Software add-on $6 a month plus $2 per employee list price",
+      "limits": "",
+      "sourceUrl": "https://www.patriotsoftware.com/payroll/pricing/",
+      "modeled": true
+    },
+    {
+      "name": "OnPay",
+      "planName": "OnPay payroll",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "businesses that want payroll with optional HR and benefits",
+      "notes": "Pricing starts at $55 per month",
+      "limits": "",
+      "sourceUrl": "https://onpay.com/pricing",
+      "modeled": false
+    },
+    {
+      "name": "Rippling",
+      "planName": "Rippling (custom quote)",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "companies that want HR, IT and payroll in one platform",
+      "notes": "Free custom quote based on services needed. Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://www.rippling.com/pricing",
+      "modeled": false
+    },
+    {
+      "name": "Paychex",
+      "planName": "Paychex Flex (custom quote)",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "businesses that want a payroll rep",
+      "notes": "Custom quote. Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://www.paychex.com/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "5 employees, payroll only",
+      "seats": 5,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "15 employees, payroll only",
+      "seats": 15,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "50 employees, payroll only",
+      "seats": 50,
+      "monthlyVolume": 0
+    }
+  ]
+}

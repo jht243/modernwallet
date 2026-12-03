@@ -1,0 +1,109 @@
+{
+  "mode": "saas-tco",
+  "subject": "Zenefits",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Patriot Software"
+  ],
+  "scenarios": [
+    {
+      "scenario": "5 employees, payroll only",
+      "lowestCostVendor": "Patriot Software",
+      "lowestMonthlyUsd": 37.0,
+      "quotes": {
+        "Justworks": {
+          "monthlyUsd": 90.0,
+          "annualUsd": 1080.0,
+          "plan": "Payroll"
+        },
+        "Justworks PEO": {
+          "monthlyUsd": 395.0,
+          "annualUsd": 4740.0,
+          "plan": "PEO Basic"
+        },
+        "Patriot Software": {
+          "monthlyUsd": 37.0,
+          "annualUsd": 444.0,
+          "plan": "Basic Payroll"
+        }
+      }
+    },
+    {
+      "scenario": "15 employees, payroll only",
+      "lowestCostVendor": "Patriot Software",
+      "lowestMonthlyUsd": 77.0,
+      "quotes": {
+        "Justworks": {
+          "monthlyUsd": 170.0,
+          "annualUsd": 2040.0,
+          "plan": "Payroll"
+        },
+        "Justworks PEO": {
+          "monthlyUsd": 1185.0,
+          "annualUsd": 14220.0,
+          "plan": "PEO Basic"
+        },
+        "Patriot Software": {
+          "monthlyUsd": 77.0,
+          "annualUsd": 924.0,
+          "plan": "Basic Payroll"
+        }
+      }
+    },
+    {
+      "scenario": "50 employees, payroll only",
+      "lowestCostVendor": "Patriot Software",
+      "lowestMonthlyUsd": 217.0,
+      "quotes": {
+        "Justworks": {
+          "monthlyUsd": 450.0,
+          "annualUsd": 5400.0,
+          "plan": "Payroll"
+        },
+        "Justworks PEO": {
+          "monthlyUsd": 3950.0,
+          "annualUsd": 47400.0,
+          "plan": "PEO Basic"
+        },
+        "Patriot Software": {
+          "monthlyUsd": 217.0,
+          "annualUsd": 2604.0,
+          "plan": "Basic Payroll"
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Justworks",
+      "Justworks PEO",
+      "Patriot Software",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "5 employees, payroll only",
+        "$90.00/mo",
+        "$395.00/mo",
+        "$37.00/mo",
+        "Patriot Software ($37.00/mo)"
+      ],
+      [
+        "15 employees, payroll only",
+        "$170.00/mo",
+        "$1,185.00/mo",
+        "$77.00/mo",
+        "Patriot Software ($77.00/mo)"
+      ],
+      [
+        "50 employees, payroll only",
+        "$450.00/mo",
+        "$3,950.00/mo",
+        "$217.00/mo",
+        "Patriot Software ($217.00/mo)"
+      ]
+    ]
+  }
+}

@@ -205,6 +205,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 2, 2026",
     note: "A 1.00% crypto fee looks small until a $5.00 USD withdrawal fee lands on a small cash-out, and the stock commission that may apply is set by country and exchange, so check the trade ticket before confirming. People who only buy U.S. stocks and ETFs can skip eToro's crypto schedule, since the listed alternatives show $0.00 online commissions.",
   },
+  "/alternatives/paychex/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 3, 2026",
+    note: "A quote-only payroll provider can look cheaper or dearer than a listed price depending on what the quote bundles, and Patriot's $17 base plus $4 per worker leaves tax filing to the $37 plan. Teams that need benefits administration or multi-state compliance support will find this payroll-only table understates what they are comparing.",
+  },
+  "/alternatives/zenefits/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 3, 2026",
+    note: "Zenefits no longer posts a price, so the only like-for-like numbers here are Justworks and Patriot, and a $79 per employee PEO plan is a different product from an $8 per employee payroll plan. Anyone who only needs payroll will find the PEO rows beside the point.",
+  },
+  "/alternatives/moneylion/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 3, 2026",
+    note: "The Turbo fee is optional and standard delivery is $0, so the instant-fee table only matters to someone who regularly needs money within minutes, where 7.5% adds up faster than a $5 minimum. Anyone who can wait one to two business days pays nothing on any of these apps' standard options.",
+  },
 
 };
 

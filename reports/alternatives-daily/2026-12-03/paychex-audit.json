@@ -1,0 +1,41 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "This page lists products and their published prices. It does not tell any reader which provider to pick, and prices, promotions and plan names can change. Check each provider's pricing page before you sign up.",
+   "problem": "Intro paragraph 3 is page self-reference (meta-narration), a not-advice disclaimer sitting in the intro (disclaimer-at-top), and an unlinked-directive ('Check each provider's pricing page'); with the owner external-link override it cannot be fixed by adding links.",
+   "fix": "Delete intro paragraph 3. If a not-advice line is wanted, put it as the final element of the page, and state the date-bound fact instead of a directive.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "What a given headcount costs is something to confirm on OnPay's own pricing page or with its sales team.",
+   "problem": "Pseudo-cleft frame plus unlinked-directive to check a source. Same pattern in the Paychex quote advice ('ask Paychex for a quote').",
+   "fix": "Write: 'OnPay does not post a per-worker rate, so its total for your headcount is not published.' Drop the verify directive.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Paychex says its Paychex Flex pricing depends on employee count and business needs and sends buyers to a custom quote, while Patriot Software lists Basic Payroll at $17 a month plus $4 per worker paid and Justworks lists Payroll at $8 per employee plus a $50 monthly base fee.",
+   "problem": "Overloaded / run-on sentences past 30 words with 3+ clauses. 16 sentences exceed 30 words, e.g. the opener (31 words, name-list clause stack), 'At 15 employees the gap between Patriot Basic and Justworks Payroll is $93 a month...' (38), the verdict opener (43), 'Among the providers that publish per-worker prices...' (38).",
+   "fix": "Split each into two sentences (price delta in its own sentence); shorten the opener to 'Patriot Software and Justworks are the Paychex alternatives with prices you can total in advance.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Paychex Flex pricing depends on employee count and business needs (source line, paychex.com home page)",
+   "problem": "Provenance: paychex-sources.json lists only https://www.paychex.com/payroll-services, but the 'pricing depends on employee count and business needs' claim and the 'app mirroring your desktop experience' claim come from https://www.paychex.com/ (cache p_4009d4.txt); Rippling's 'HR, IT' platform wording comes from rippling.com/payroll, also not listed. Facts themselves verified true.",
+   "fix": "Add https://www.paychex.com/ and https://www.rippling.com/payroll to paychex-sources.json.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "words: 1,565 incl. scenario table; 1,479 excluding the markdown table",
+   "problem": "Advisory: depth clears the 1,500 floor only because the scenario table is counted; any trimming of F1-F3 fixes may drop it under 1,500.",
+   "fix": "Re-measure after fixes; add real sub-question content (not padding) if under.",
+   "hard_blocker": false
+  }
+ ]
+}

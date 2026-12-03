@@ -1,0 +1,129 @@
+{"url": "https://justworks.com/pricing", "method": "browser", "status": 200, "chars": 7849, "errors": [], "grep_matches": 0}
+[no lines matched --grep; showing page preview]
+Skip To Content
+Platform
+Pricing
+Solutions
+Why Justworks?
+Resources
+Log In
+Pricing
+PRICING
+Transparent & Simple Pricing
+
+Get access to modern payroll software and HR services. Or pair it with rich, nationwide employee health insurance from top carriers.
+
+US Teams
+Payroll
+Payroll & HR Tools with access to Time Tracking
+$8
+/month/employee
++ $50/month base fee
+Get Started
+Key Features
+Payroll for all employees
+HR tools
+Expert support
+Access to Time Tracking
+See all features
+US Teams
+PEO Basic
+Payroll, HR Essentials, Support & Compliance
+$79
+/month/employee
+No base fee
+Get Started
+Key Features
+Payroll for all employees
+Compliance simplified
+HR Consulting & Tools
+24/7 Support
+401(k)
+Access to Time Tracking
+Applicant Tracking System
+See all features
+Popular
+US Teams
+PEO Plus
+Comprehensive HR, Modern Benefits & Expert Support
+$124
+/month/employee
+No base fee
+Get Started
+Key Features
+Everything in PEO Basic
+Medical, Dental, Vision Administration
+HSA/FSA Accounts
+Mental Health Benefits
+Fertility Benefits
+See all features
+Global
+EOR
+Designed for Teams Looking to Expand Globally
+$599
+/month/employee
+No base fee
+Get Started
+Key Features
+Hiring Globally
+Global HR Support
+Global Compliance Support
+PLANS
+Features by plan
+
+Find the right plan for you and your team
+
+Payroll
+$8/month per employee
+
++ $50/month base fee
+
+Get Started
+PEO Basic
+$79/month per employee
+
+‎‎Compliance, Support, HR tools
+
+Get Started
+PEO Plus
+Popular
+$124/month per employee
+
+Complete HR + Benefits Solutions
+
+Get Started
+Paying Your Team
+
+Payroll for all employees
+			
+Multi-State Payroll
+			
+Vendor Payments
+	—		
+Multiple Pay Rates
+			
+Custom Payroll Periods
+			
+Contractor Payments
+			
+Off-Cycle Payments
+			
+Tips Processing
+			
+Digital Pay Stubs
+			
+Staying Compliant
+
+Employer Payroll Tax Filings
+			
+W-2 & 1099 Filings
+			
+Payroll Reporting
+			
+Employment Practices Liability Insurance (EPLI)
+	—		
+State Unemployment Insurance Administration
+			
+Access to Workers’ Comp (Required for PEO)
+			
+Federal and State Com

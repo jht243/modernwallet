@@ -1,0 +1,617 @@
+{
+  "schemaVersion": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "mindmapTrack": "alternatives",
+  "preparationMode": "full",
+  "jobId": "mindmap-alternatives-2026-12-03",
+  "author": "mindmap-scout-intake",
+  "date": "2026-12-03",
+  "source": "reports/alternatives-daily/2026-12-03/mindmap/request-brief.txt",
+  "interpretedBrief": "Unified Mindmap `alternatives` batch (3 page(s)) with pre-computed scenario modeling and first-party experience matching.",
+  "chartPath": "reports/alternatives-daily/2026-12-03/mindmap/chart.md",
+  "request": {
+    "source": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/request-brief.txt",
+      "sha256": "18294766a789ccd3f9db7cda1c05da92139600889de4e00630a7194ab34b5236"
+    },
+    "goal": "Publish 3 `alternatives` page(s) meeting full evidence, modeling, and link standards.",
+    "requirements": [
+      {
+        "id": "REQ-1",
+        "description": "Publish /alternatives/paychex/ on the alternatives track with verified primary vendor rates, scenario break-even modeling, and actionable takeaway.",
+        "acceptance": "/alternatives/paychex/ passes track proof precheck, calculation replay, and link policy.",
+        "actionIds": [
+          "A1"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "description": "Publish /alternatives/zenefits/ on the alternatives track with verified primary vendor rates, scenario break-even modeling, and actionable takeaway.",
+        "acceptance": "/alternatives/zenefits/ passes track proof precheck, calculation replay, and link policy.",
+        "actionIds": [
+          "A2"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "description": "Publish /alternatives/moneylion/ on the alternatives track with verified primary vendor rates, scenario break-even modeling, and actionable takeaway.",
+        "acceptance": "/alternatives/moneylion/ passes track proof precheck, calculation replay, and link policy.",
+        "actionIds": [
+          "A3"
+        ]
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "track": "alternatives",
+      "problem": "Readers searching \"paychex alternatives\" lack verified 2026 plan caps and switching break-even math.",
+      "solution": "Paychex Alternatives 2026: Pricing and Features Compared",
+      "bucket": "create new content",
+      "target": "/alternatives/paychex/",
+      "format": "comparison",
+      "best_medium": "structured comparison table with scenario cost model",
+      "resolved_deliverable": "structured comparison table with scenario cost model",
+      "serp_verdict": "GAP_CONFIRMED: existing SERP lists omit multi-seat/usage break-even counterexamples",
+      "serp_evidence": "Primary keyword \"paychex alternatives\" verified from backlog/SERP.",
+      "reader_question": "What can I use instead of Paychex for small business payroll? [verb-only — no PAA, no completions]",
+      "answer": "Patriot Software, Justworks, OnPay, Rippling and ADP are five Paychex alternatives. Paychex publishes no price and sends buyers to a custom quote, while Patriot lists Basic Payroll at $17 a month plus $4 per worker paid and Justworks lists Payroll at $8 per employee plus a $50 monthly base fee.",
+      "answer_placement": "Section 1 (opening sentence)",
+      "presentation": {
+        "medium": "structured comparison table with scenario cost model",
+        "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+        "reason": "Buyers comparing Paychex options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+        "readerInputs": [],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static scannable tables communicate pricing thresholds immediately."
+        }
+      }
+    },
+    {
+      "id": "A2",
+      "track": "alternatives",
+      "problem": "Readers searching \"zenefits alternatives\" lack verified 2026 plan caps and switching break-even math.",
+      "solution": "Zenefits Alternatives 2026: Pricing and Features Compared",
+      "bucket": "create new content",
+      "target": "/alternatives/zenefits/",
+      "format": "comparison",
+      "best_medium": "structured comparison table with scenario cost model",
+      "resolved_deliverable": "structured comparison table with scenario cost model",
+      "serp_verdict": "GAP_CONFIRMED: existing SERP lists omit multi-seat/usage break-even counterexamples",
+      "serp_evidence": "Primary keyword \"zenefits alternatives\" verified from backlog/SERP.",
+      "reader_question": "What can I use instead of Zenefits for HR and payroll? [verb-only — no PAA, no completions]",
+      "answer": "Justworks, Rippling, OnPay, Patriot Software and Paychex are five Zenefits alternatives. Zenefits, now presented as TriNet HR Platform, publishes no price, while Justworks lists payroll at $8 per employee a month plus a $50 base fee and PEO Basic at $79 per employee, and Patriot lists Basic Payroll at $17 plus $4 per worker.",
+      "answer_placement": "Section 1 (opening sentence)",
+      "presentation": {
+        "medium": "structured comparison table with scenario cost model",
+        "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+        "reason": "Buyers comparing Zenefits options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+        "readerInputs": [],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static scannable tables communicate pricing thresholds immediately."
+        }
+      }
+    },
+    {
+      "id": "A3",
+      "track": "alternatives",
+      "problem": "Readers searching \"moneylion alternatives\" lack verified 2026 plan caps and switching break-even math.",
+      "solution": "MoneyLion Alternatives 2026: Fees and Advance Limits",
+      "bucket": "create new content",
+      "target": "/alternatives/moneylion/",
+      "format": "comparison",
+      "best_medium": "structured comparison table with scenario cost model",
+      "resolved_deliverable": "structured comparison table with scenario cost model",
+      "serp_verdict": "GAP_CONFIRMED: existing SERP lists omit multi-seat/usage break-even counterexamples",
+      "serp_evidence": "Primary keyword \"moneylion alternatives\" verified from backlog/SERP.",
+      "reader_question": "What can I use instead of MoneyLion for cash advances and banking? [verb-only — no PAA, no completions]",
+      "answer": "Dave, EarnIn, Varo, Albert and Current are five MoneyLion alternatives. MoneyLion lists Instacash up to $500 with no interest and a $0 standard delivery, while its optional Turbo delivery costs 7.5% of the advance (capped at $14.99), so $7.50 on $100. Dave lists an overdraft-style fee of the greater of $5 or 5%, and EarnIn's Lightning Speed starts at $3.99.",
+      "answer_placement": "Section 1 (opening sentence)",
+      "presentation": {
+        "medium": "structured comparison table with scenario cost model",
+        "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+        "reason": "Buyers comparing MoneyLion options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+        "readerInputs": [],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static scannable tables communicate pricing thresholds immediately."
+        }
+      }
+    }
+  ],
+  "newPageBriefs": [
+    {
+      "actionId": "A1",
+      "track": "alternatives",
+      "target": "/alternatives/paychex/",
+      "subjectOfficialUrl": "https://www.paychex.com/",
+      "subjectOfficialHosts": [
+        "www.paychex.com"
+      ],
+      "identity": {
+        "title": "Paychex Alternatives 2026: Pricing and Features Compared",
+        "pageType": "comparison",
+        "format": "comparison",
+        "medium": "structured comparison table with scenario cost model"
+      },
+      "readerAndAnswer": {
+        "question": "What can I use instead of Paychex for small business payroll? [verb-only — no PAA, no completions]",
+        "answer": "Patriot Software, Justworks, OnPay, Rippling and ADP are five Paychex alternatives. Paychex publishes no price and sends buyers to a custom quote, while Patriot lists Basic Payroll at $17 a month plus $4 per worker paid and Justworks lists Payroll at $8 per employee plus a $50 monthly base fee.",
+        "placement": "Section 1 (opening sentence)"
+      },
+      "keywordEvidence": "Validated backlog query \"paychex alternatives\" checked 2026-12-03.",
+      "serpAndQuestions": "Competitor lists repeat marketing bullets without multi-scenario seat/volume math or counterexamples.",
+      "whyNewPage": "No existing Layer3Labs route covers /alternatives/paychex/; verified deduplication against data/comparisons*.ts and sitemap.",
+      "outline": [
+        {
+          "heading": "Best Paychex Alternatives by Team Workload",
+          "purpose": "Direct switching map + 3-scenario monthly/annual break-even cost model and counterexample"
+        },
+        {
+          "heading": "Patriot Software: Pricing, Caps, and Tradeoffs vs. Paychex",
+          "purpose": "Verified Patriot Software tiers, hard limits, ideal fit, and where Paychex still wins"
+        },
+        {
+          "heading": "Justworks: Pricing, Caps, and Tradeoffs vs. Paychex",
+          "purpose": "Verified Justworks tiers, hard limits, ideal fit, and where Paychex still wins"
+        },
+        {
+          "heading": "OnPay: Pricing, Caps, and Tradeoffs vs. Paychex",
+          "purpose": "Verified OnPay tiers, hard limits, ideal fit, and where Paychex still wins"
+        },
+        {
+          "heading": "Rippling: Pricing, Caps, and Tradeoffs vs. Paychex",
+          "purpose": "Verified Rippling tiers, hard limits, ideal fit, and where Paychex still wins"
+        },
+        {
+          "heading": "ADP: Pricing, Caps, and Tradeoffs vs. Paychex",
+          "purpose": "Verified ADP tiers, hard limits, ideal fit, and where Paychex still wins"
+        },
+        {
+          "heading": "How to Choose a Paychex Alternative",
+          "purpose": "Concrete buyer decision criteria and hidden overage traps"
+        },
+        {
+          "heading": "When Paychex Is Still the Better Fit",
+          "purpose": "Explicit counterexample and retention scenarios"
+        },
+        {
+          "heading": "Who This Is Not For",
+          "purpose": "Clear scope boundaries"
+        },
+        {
+          "heading": "What Would Change Our Answer",
+          "purpose": "Specific vendor price or cap changes that would flip the verdict"
+        }
+      ],
+      "contributionAndEvidence": "Deterministic 3-scenario switching cost model + break-even counterexample over 6 verified vendor pricing pages (2026-12-03).",
+      "tablesToolsVisuals": "Comparison matrix (billing unit, entry price, plan limits, best fit) + 3-scenario workload cost & break-even table.",
+      "testingAndReview": "testedEligible=False (exclusion=type: guide is not a best-of/alternatives roundup or single-item review); basis=modeled; Standard review profile.",
+      "takeaway": "Patriot Software, Justworks, OnPay, Rippling and ADP are five Paychex alternatives. Paychex publishes no price and sends buyers to a custom quote, while Patriot lists Basic Payroll at $17 a month plus $4 per worker paid and Justworks lists Payroll at $8 per employee plus a $50 monthly base fee.",
+      "inboundLinks": {
+        "required": 2,
+        "placements": [
+          {
+            "source": "/alternatives",
+            "target": "/alternatives/paychex/",
+            "section": "Overview",
+            "anchor": "Paychex alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Paychex options.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/benefits-comparisons",
+            "target": "/alternatives/paychex/",
+            "section": "Overview",
+            "anchor": "Paychex alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Paychex options.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/alternatives/paychex/",
+            "target": "/alternatives",
+            "section": "How to Choose",
+            "anchor": "alternatives",
+            "purpose": "Connect readers to broader Layer3Labs pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/alternatives/paychex/",
+            "target": "/benefits-comparisons",
+            "section": "How to Choose",
+            "anchor": "benefits comparisons",
+            "purpose": "Connect readers to broader Layer3Labs pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Canonical https://www.themodernwallet.com/alternatives/paychex/, structured schema + FAQPage, sitemap.",
+      "evidenceFiles": [
+        {
+          "path": "reports/alternatives-daily/2026-12-03/mindmap/request-brief.txt",
+          "sha256": "18294766a789ccd3f9db7cda1c05da92139600889de4e00630a7194ab34b5236"
+        },
+        {
+          "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/paychex-vendors.json",
+          "sha256": "502530f42a6c44ccc95ed7178ba5586c4930493828071e89cceb09bec4e81f8b"
+        }
+      ]
+    },
+    {
+      "actionId": "A2",
+      "track": "alternatives",
+      "target": "/alternatives/zenefits/",
+      "subjectOfficialUrl": "https://www.zenefits.com/pricing/",
+      "subjectOfficialHosts": [
+        "www.zenefits.com"
+      ],
+      "identity": {
+        "title": "Zenefits Alternatives 2026: Pricing and Features Compared",
+        "pageType": "comparison",
+        "format": "comparison",
+        "medium": "structured comparison table with scenario cost model"
+      },
+      "readerAndAnswer": {
+        "question": "What can I use instead of Zenefits for HR and payroll? [verb-only — no PAA, no completions]",
+        "answer": "Justworks, Rippling, OnPay, Patriot Software and Paychex are five Zenefits alternatives. Zenefits, now presented as TriNet HR Platform, publishes no price, while Justworks lists payroll at $8 per employee a month plus a $50 base fee and PEO Basic at $79 per employee, and Patriot lists Basic Payroll at $17 plus $4 per worker.",
+        "placement": "Section 1 (opening sentence)"
+      },
+      "keywordEvidence": "Validated backlog query \"zenefits alternatives\" checked 2026-12-03.",
+      "serpAndQuestions": "Competitor lists repeat marketing bullets without multi-scenario seat/volume math or counterexamples.",
+      "whyNewPage": "No existing Layer3Labs route covers /alternatives/zenefits/; verified deduplication against data/comparisons*.ts and sitemap.",
+      "outline": [
+        {
+          "heading": "Best Zenefits Alternatives by Team Workload",
+          "purpose": "Direct switching map + 3-scenario monthly/annual break-even cost model and counterexample"
+        },
+        {
+          "heading": "Justworks: Pricing, Caps, and Tradeoffs vs. Zenefits",
+          "purpose": "Verified Justworks tiers, hard limits, ideal fit, and where Zenefits still wins"
+        },
+        {
+          "heading": "Justworks PEO: Pricing, Caps, and Tradeoffs vs. Zenefits",
+          "purpose": "Verified Justworks PEO tiers, hard limits, ideal fit, and where Zenefits still wins"
+        },
+        {
+          "heading": "Patriot Software: Pricing, Caps, and Tradeoffs vs. Zenefits",
+          "purpose": "Verified Patriot Software tiers, hard limits, ideal fit, and where Zenefits still wins"
+        },
+        {
+          "heading": "OnPay: Pricing, Caps, and Tradeoffs vs. Zenefits",
+          "purpose": "Verified OnPay tiers, hard limits, ideal fit, and where Zenefits still wins"
+        },
+        {
+          "heading": "Rippling: Pricing, Caps, and Tradeoffs vs. Zenefits",
+          "purpose": "Verified Rippling tiers, hard limits, ideal fit, and where Zenefits still wins"
+        },
+        {
+          "heading": "Paychex: Pricing, Caps, and Tradeoffs vs. Zenefits",
+          "purpose": "Verified Paychex tiers, hard limits, ideal fit, and where Zenefits still wins"
+        },
+        {
+          "heading": "How to Choose a Zenefits Alternative",
+          "purpose": "Concrete buyer decision criteria and hidden overage traps"
+        },
+        {
+          "heading": "When Zenefits Is Still the Better Fit",
+          "purpose": "Explicit counterexample and retention scenarios"
+        },
+        {
+          "heading": "Who This Is Not For",
+          "purpose": "Clear scope boundaries"
+        },
+        {
+          "heading": "What Would Change Our Answer",
+          "purpose": "Specific vendor price or cap changes that would flip the verdict"
+        }
+      ],
+      "contributionAndEvidence": "Deterministic 3-scenario switching cost model + break-even counterexample over 7 verified vendor pricing pages (2026-12-03).",
+      "tablesToolsVisuals": "Comparison matrix (billing unit, entry price, plan limits, best fit) + 3-scenario workload cost & break-even table.",
+      "testingAndReview": "testedEligible=False (exclusion=type: guide is not a best-of/alternatives roundup or single-item review); basis=modeled; Standard review profile.",
+      "takeaway": "Justworks, Rippling, OnPay, Patriot Software and Paychex are five Zenefits alternatives. Zenefits, now presented as TriNet HR Platform, publishes no price, while Justworks lists payroll at $8 per employee a month plus a $50 base fee and PEO Basic at $79 per employee, and Patriot lists Basic Payroll at $17 plus $4 per worker.",
+      "inboundLinks": {
+        "required": 2,
+        "placements": [
+          {
+            "source": "/alternatives",
+            "target": "/alternatives/zenefits/",
+            "section": "Overview",
+            "anchor": "Zenefits alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Zenefits options.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/benefits-comparisons",
+            "target": "/alternatives/zenefits/",
+            "section": "Overview",
+            "anchor": "Zenefits alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Zenefits options.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/alternatives/zenefits/",
+            "target": "/alternatives",
+            "section": "How to Choose",
+            "anchor": "alternatives",
+            "purpose": "Connect readers to broader Layer3Labs pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/alternatives/zenefits/",
+            "target": "/benefits-comparisons",
+            "section": "How to Choose",
+            "anchor": "benefits comparisons",
+            "purpose": "Connect readers to broader Layer3Labs pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Canonical https://www.themodernwallet.com/alternatives/zenefits/, structured schema + FAQPage, sitemap.",
+      "evidenceFiles": [
+        {
+          "path": "reports/alternatives-daily/2026-12-03/mindmap/request-brief.txt",
+          "sha256": "18294766a789ccd3f9db7cda1c05da92139600889de4e00630a7194ab34b5236"
+        },
+        {
+          "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/zenefits-vendors.json",
+          "sha256": "bb27ecf4b30ccd2ac28f1f93c5d9385cf823a05bbc9c631f5f2a00333b395ab4"
+        }
+      ]
+    },
+    {
+      "actionId": "A3",
+      "track": "alternatives",
+      "target": "/alternatives/moneylion/",
+      "subjectOfficialUrl": "https://www.moneylion.com/",
+      "subjectOfficialHosts": [
+        "www.moneylion.com"
+      ],
+      "identity": {
+        "title": "MoneyLion Alternatives 2026: Fees and Advance Limits",
+        "pageType": "comparison",
+        "format": "comparison",
+        "medium": "structured comparison table with scenario cost model"
+      },
+      "readerAndAnswer": {
+        "question": "What can I use instead of MoneyLion for cash advances and banking? [verb-only — no PAA, no completions]",
+        "answer": "Dave, EarnIn, Varo, Albert and Current are five MoneyLion alternatives. MoneyLion lists Instacash up to $500 with no interest and a $0 standard delivery, while its optional Turbo delivery costs 7.5% of the advance (capped at $14.99), so $7.50 on $100. Dave lists an overdraft-style fee of the greater of $5 or 5%, and EarnIn's Lightning Speed starts at $3.99.",
+        "placement": "Section 1 (opening sentence)"
+      },
+      "keywordEvidence": "Validated backlog query \"moneylion alternatives\" checked 2026-12-03.",
+      "serpAndQuestions": "Competitor lists repeat marketing bullets without multi-scenario seat/volume math or counterexamples.",
+      "whyNewPage": "No existing Layer3Labs route covers /alternatives/moneylion/; verified deduplication against data/comparisons*.ts and sitemap.",
+      "outline": [
+        {
+          "heading": "Best MoneyLion Alternatives by Team Workload",
+          "purpose": "Direct switching map + 3-scenario monthly/annual break-even cost model and counterexample"
+        },
+        {
+          "heading": "Dave: Pricing, Caps, and Tradeoffs vs. MoneyLion",
+          "purpose": "Verified Dave tiers, hard limits, ideal fit, and where MoneyLion still wins"
+        },
+        {
+          "heading": "EarnIn: Pricing, Caps, and Tradeoffs vs. MoneyLion",
+          "purpose": "Verified EarnIn tiers, hard limits, ideal fit, and where MoneyLion still wins"
+        },
+        {
+          "heading": "Varo: Pricing, Caps, and Tradeoffs vs. MoneyLion",
+          "purpose": "Verified Varo tiers, hard limits, ideal fit, and where MoneyLion still wins"
+        },
+        {
+          "heading": "Albert: Pricing, Caps, and Tradeoffs vs. MoneyLion",
+          "purpose": "Verified Albert tiers, hard limits, ideal fit, and where MoneyLion still wins"
+        },
+        {
+          "heading": "Current: Pricing, Caps, and Tradeoffs vs. MoneyLion",
+          "purpose": "Verified Current tiers, hard limits, ideal fit, and where MoneyLion still wins"
+        },
+        {
+          "heading": "How to Choose a MoneyLion Alternative",
+          "purpose": "Concrete buyer decision criteria and hidden overage traps"
+        },
+        {
+          "heading": "When MoneyLion Is Still the Better Fit",
+          "purpose": "Explicit counterexample and retention scenarios"
+        },
+        {
+          "heading": "Who This Is Not For",
+          "purpose": "Clear scope boundaries"
+        },
+        {
+          "heading": "What Would Change Our Answer",
+          "purpose": "Specific vendor price or cap changes that would flip the verdict"
+        }
+      ],
+      "contributionAndEvidence": "Deterministic 3-scenario switching cost model + break-even counterexample over 6 verified vendor pricing pages (2026-12-03).",
+      "tablesToolsVisuals": "Comparison matrix (billing unit, entry price, plan limits, best fit) + 3-scenario workload cost & break-even table.",
+      "testingAndReview": "testedEligible=False (exclusion=type: guide is not a best-of/alternatives roundup or single-item review); basis=modeled; Standard review profile.",
+      "takeaway": "Dave, EarnIn, Varo, Albert and Current are five MoneyLion alternatives. MoneyLion lists Instacash up to $500 with no interest and a $0 standard delivery, while its optional Turbo delivery costs 7.5% of the advance (capped at $14.99), so $7.50 on $100. Dave lists an overdraft-style fee of the greater of $5 or 5%, and EarnIn's Lightning Speed starts at $3.99.",
+      "inboundLinks": {
+        "required": 2,
+        "placements": [
+          {
+            "source": "/alternatives",
+            "target": "/alternatives/moneylion/",
+            "section": "Overview",
+            "anchor": "MoneyLion alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare MoneyLion options.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/benefits-comparisons",
+            "target": "/alternatives/moneylion/",
+            "section": "Overview",
+            "anchor": "MoneyLion alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare MoneyLion options.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/alternatives/moneylion/",
+            "target": "/alternatives",
+            "section": "How to Choose",
+            "anchor": "alternatives",
+            "purpose": "Connect readers to broader Layer3Labs pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/alternatives/moneylion/",
+            "target": "/benefits-comparisons",
+            "section": "How to Choose",
+            "anchor": "benefits comparisons",
+            "purpose": "Connect readers to broader Layer3Labs pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Canonical https://www.themodernwallet.com/alternatives/moneylion/, structured schema + FAQPage, sitemap.",
+      "evidenceFiles": [
+        {
+          "path": "reports/alternatives-daily/2026-12-03/mindmap/request-brief.txt",
+          "sha256": "18294766a789ccd3f9db7cda1c05da92139600889de4e00630a7194ab34b5236"
+        },
+        {
+          "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/moneylion-vendors.json",
+          "sha256": "4c02e347ae31823043040f936eefebcdb77b7e734825a7a964a463710a04467c"
+        }
+      ]
+    }
+  ],
+  "emergingClusters": [
+    "alternatives high-intent software switching cluster (2026-12-03)"
+  ],
+  "exclusions": [
+    "Excluded unreadable/defunct vendors and duplicate covered slugs prior to intake."
+  ],
+  "preparation": {
+    "status": "PASS",
+    "readiness": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/readiness.md",
+      "sha256": "8f6798682330dd0316b70027e5f7715eeff0d39ed5be08b7298bafc3cac64f29"
+    }
+  },
+  "evidenceFiles": [
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/request-brief.txt",
+      "sha256": "18294766a789ccd3f9db7cda1c05da92139600889de4e00630a7194ab34b5236"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/paychex-vendors.json",
+      "sha256": "502530f42a6c44ccc95ed7178ba5586c4930493828071e89cceb09bec4e81f8b"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/zenefits-vendors.json",
+      "sha256": "bb27ecf4b30ccd2ac28f1f93c5d9385cf823a05bbc9c631f5f2a00333b395ab4"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/moneylion-vendors.json",
+      "sha256": "4c02e347ae31823043040f936eefebcdb77b7e734825a7a964a463710a04467c"
+    }
+  ],
+  "executionPlan": [
+    {
+      "phase": 1,
+      "action": "Advisory overlap check completed during scout intake (no destructive merges)."
+    },
+    {
+      "phase": 2,
+      "action": "N/A — no existing metadata-only updates in this scout batch."
+    },
+    {
+      "phase": 3,
+      "action": "Generate `alternatives` route(s) via track-sliced system.alternatives.md and pre-hashed evidence packets."
+    },
+    {
+      "phase": 4,
+      "action": "Run independent rendered-page + calculation-replay verification."
+    },
+    {
+      "phase": 5,
+      "action": "N/A — no existing-page body-only enrichments in this scout batch."
+    },
+    {
+      "phase": 6,
+      "action": "Apply approved inbound and outbound internal links across inspected routes."
+    },
+    {
+      "phase": 7,
+      "action": "Update sitemap and IndexNow list without pre-deploy ping."
+    },
+    {
+      "phase": 8,
+      "action": "Compile execution and cluster summary."
+    },
+    {
+      "phase": 9,
+      "action": "Land to main, verify live HTTP 200 output, and submit IndexNow."
+    }
+  ],
+  "publicationScope": {
+    "commit": true,
+    "push": true,
+    "liveVerification": true,
+    "indexNow": true
+  }
+}

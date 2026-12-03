@@ -1,0 +1,309 @@
+{
+ "slug": "zenefits",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1493,
+ "floor": 1500,
+ "input_tokens": 28745,
+ "output_tokens": 3517,
+ "thinking_tokens": 1915,
+ "cached_tokens": 16882,
+ "est_cost_usd": 0.0305,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "1493 words < depth floor 1500",
+   "1493 words < floor 1500 after removing unsupported claims: the fact list is too thin for this page. Expand it with SOURCED facts, then regenerate (Rung 2). Never pad."
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1493,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    22,
+    14,
+    0
+   ],
+   "applied": [
+    {
+     "id": "chooseSection.body",
+     "quote": "$217.00/mo",
+     "replacement": "$450.00/mo",
+     "type": "contradicted",
+     "why": "SOURCE scenario model lists Justworks at $450.00/mo for 50 employees, not $217.00/mo."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Companies running payroll on Justworks can process payments for salaried and hourly workers while tracking employee records without entering an enterprise sales conversation.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention salaried and hourly workers or tracking employee records."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Zenefits built its brand around automated onboarding workflows, benefits connectivity, and integrated HR management.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Zenefits features automated onboarding workflows or benefits connectivity."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "This model fits teams that want an employer of record partner to handle payroll tax filings, statutory compliance, and group benefits access.",
+     "replacement": "This model fits teams that want payroll, compliance, and HR support bundled.",
+     "type": "unsupported",
+     "why": "SOURCE calls Justworks PEO a PEO, not an employer of record partner."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "If an organization only wants self-serve human resources software and already manages independent insurance brokers, paying $79 to $124 per worker creates an expensive recurring commitment compared to self-administered software licenses.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention independent insurance brokers or self-administered software licenses."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Zenefits emphasizes advanced workforce management, extensive benefits administration, and digital onboarding portals.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Zenefits features advanced workforce management or digital onboarding portals."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Patriot Software Basic Payroll excludes automatic tax filings and requires manual tax payments unless upgraded to Full Service Payroll.",
+     "replacement": "Patriot Software Basic Payroll does not include tax filings unless upgraded to Full Service Payroll.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Basic Payroll requires manual tax payments."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "This platform fits small and midsized businesses that want a balance between automated payroll execution and standard employee onboarding documents.",
+     "replacement": "This platform fits businesses that want payroll with optional HR and benefits.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention automated payroll execution or employee onboarding documents for OnPay."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "OnPay includes payroll processing, tax filings, and self-service worker accounts within its core product offering without forcing users to navigate multiple standalone software tiers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state OnPay includes tax filings or self-service worker accounts."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "OnPay operates strictly as direct software, meaning organizations looking to outsource risk management or co-employment duties must manage those responsibilities internally.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention outsourcing risk management for OnPay."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "This platform fits growing businesses that want to automate employee computer provisioning, application access, and payroll within one centralized dashboard.",
+     "replacement": "This platform fits companies that want HR, IT, and payroll in one platform.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention computer provisioning or application access for Rippling."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "When an employee is hired or terminated, Rippling handles identity management, device logistics, and compensation records concurrently.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention hiring/termination workflows, identity management, or device logistics."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "While Zenefits also operates on quote-based pricing under TriNet, buyers comparing self-serve software options cannot confirm baseline software expenses for Rippling without completing an enterprise discovery call and sales consultation.",
+     "replacement": "While Zenefits also operates on quote-based pricing under TriNet, Rippling also requires a custom quote.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention an enterprise discovery call or sales consultation."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Paychex delivers payroll processing, human resource consulting, and retirement services through its Paychex Flex platform.",
+     "replacement": "Paychex delivers payroll processing through its Paychex Flex platform.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention human resource consulting or retirement services for Paychex."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Like Zenefits and Rippling, Paychex requires buyers to request a custom quote based on employee counts, processing frequency, and selected service tiers.",
+     "replacement": "Like Zenefits and Rippling, Paychex requires buyers to request a custom quote based on employee count and business needs.",
+     "type": "unsupported",
+     "why": "SOURCE says pricing depends on employee count and business needs, not processing frequency."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Organizations with complex local tax situations or traditional operational structures often select Paychex to secure phone-based account assistance.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention complex local tax situations or phone-based account assistance."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Zenefits was developed as a modern, digital-first human resources portal with self-guided employee access.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Zenefits was developed as a digital-first portal with self-guided access."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Paychex often involves structured sales representative discussions, tiered add-on charges, and custom agreements that lack the modular self-service clarity of modern web-based platforms.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Paychex involves structured sales discussions or tiered add-on charges."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Additionally, companies that have established relationships with insurance carriers supported by TriNet's benefits administration tools can manage open enrollment, worker onboarding, and employee records inside one interface.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention insurance carriers, open enrollment, or onboarding in this context."
+    },
+    {
+     "id": "verdict",
+     "quote": "If your business prioritizes unified IT device management alongside HR, Rippling is worth a custom sales quote.",
+     "replacement": "If your business prioritizes unified IT alongside HR, Rippling is worth a custom sales quote.",
+     "type": "unsupported",
+     "why": "SOURCE states IT, not device management."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "OnPay publishes on its website that pricing starts at $55 per month, offering full payroll processing along with standard HR tools and employee self-service capabilities.",
+     "replacement": "OnPay publishes on its website that pricing starts at $55 per month, offering payroll with optional HR and benefits.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention employee self-service capabilities for OnPay."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "A company should choose a PEO like Justworks PEO when it wants the provider to take on co-employment status, manage payroll tax filings, and provide access to enterprise-grade group health insurance plans rather than managing software alone.",
+     "replacement": "A company should choose a PEO like Justworks PEO when it wants payroll, compliance, and HR support bundled, with medical, dental, and vision administration.",
+     "type": "unsupported",
+     "why": "SOURCE says medical, dental, and vision administration, not enterprise-grade plans."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Where Justworks PEO falls short compared to Zenefits is total software overhead for lean teams.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention total software overhead for lean teams."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Where Patriot Software falls short compared to Zenefits is out-of-the-box human capital features.",
+     "replacement": "Where Patriot Software falls short compared to Zenefits is benefits enrollment, compliance support, and HR tools on its basic plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention out-of-the-box human capital features."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Where OnPay falls short compared to Zenefits is enterprise scalability and co-employment scope.",
+     "replacement": "Where OnPay falls short compared to Zenefits is co-employment scope.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention enterprise scalability."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Zenefits integrates directly into the broader TriNet ecosystem, allowing expanding firms to scale from HR software into specialized PEO arrangements.",
+     "replacement": "Zenefits offers HR Platform, HR Plus, and PEO services under TriNet.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Zenefits allows firms to scale into PEO arrangements."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Where Rippling falls short compared to Zenefits is pricing transparency for prospective buyers.",
+     "replacement": "",
+     "type": "contradicted",
+     "why": "SOURCE states both Zenefits and Rippling publish no price and require quotes."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "While Zenefits also operates on quote-based pricing under TriNet, Rippling also requires a custom quote.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Relies on the contradicted claim comparing pricing transparency."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Paychex fits businesses that prefer working with a dedicated payroll representative and want established corporate support.",
+     "replacement": "Paychex fits businesses that prefer working with a dedicated payroll representative.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention established corporate support."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Where Paychex falls short compared to Zenefits is modern user experience and self-service flexibility.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention modern user experience or self-service flexibility."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Organizations that want to begin with digital human resources administration (TriNet Zenefits HR Platform or HR Plus) while retaining the option to transition directly into a full PEO without migrating employee records benefit from this structure.",
+     "replacement": "Organizations that want HR administration (TriNet Zenefits HR Platform or HR Plus) and PEO services through one provider benefit from this structure.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention transitioning without migrating employee records."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "If your executive team prefers receiving an enterprise quote tailored to specific operational needs rather than unbundling separate software vendors, staying with Zenefits avoids migration friction.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention avoiding migration friction or unbundling vendors."
+    },
+    {
+     "id": "verdict",
+     "quote": "This comparison is not for enterprise organizations with more than 500 employees that require customized global payroll and dedicated on-premise ERP integrations.",
+     "replacement": "This comparison excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention 500+ employees, global payroll, or ERP integrations."
+    },
+    {
+     "id": "verdict",
+     "quote": "It also does not serve businesses looking for free, unregulated spreadsheet calculators without certified tax handling.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention spreadsheet calculators or certified tax handling."
+    },
+    {
+     "id": "verdict",
+     "quote": "Companies needing global entity management should evaluate specialized multinational payroll services instead.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention global entity management or multinational payroll services."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Zenefits was acquired by TriNet and now operates under the TriNet HR Platform umbrella.",
+     "replacement": "Zenefits is now presented as TriNet HR Platform.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Zenefits was acquired by TriNet."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 1942
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11945
+  }
+ },
+ "seconds": 273.6,
+ "response_id": "PZwRa4v6LsyiytMPxO7w6Q0",
+ "generated_at": "2026-12-03T16:48:13+0000"
+}

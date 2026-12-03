@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-03T16:43:28Z",
+  "route": "/alternatives/moneylion/",
+  "subject": "MoneyLion",
+  "officialUrl": "https://www.moneylion.com/",
+  "vendors": [
+    {
+      "name": "MoneyLion",
+      "planName": "Instacash (Turbo delivery)",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 7.5,
+      "bestFit": "people who want advances plus banking in one app",
+      "notes": "Instacash up to $500, up to $1,000 with qualifying direct deposit to MoneyLion Spend; no interest, no credit check, no monthly fee; standard delivery 1-2 business days $0; optional Turbo delivery 7.5% of advance, capped at $14.99; maximum $100 per disbursement",
+      "limits": "",
+      "sourceUrl": "https://www.moneylion.com/instacash/",
+      "modeled": true
+    },
+    {
+      "name": "Dave",
+      "planName": "ExtraCash",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 5,
+      "bestFit": "people who want a no-interest advance with FDIC-insured checking",
+      "notes": "ExtraCash $25-$500; no credit check, interest or late fees; overdraft fee equal to the greater of $5 or 5% (multiple overdrafts may be required)",
+      "limits": "",
+      "sourceUrl": "https://www.dave.com/",
+      "modeled": true
+    },
+    {
+      "name": "EarnIn",
+      "planName": "Cash Out with Lightning Speed",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 3.99,
+      "bestFit": "people who want an advance on hours already worked",
+      "notes": "Up to $200 a day and $1,000 per pay period; no mandatory fees or interest on standard 1-2 business day transfers; optional Lightning Speed starting at $3.99; tips optional; Live Pay up to $1,500 per pay period with direct deposit",
+      "limits": "",
+      "sourceUrl": "https://www.earnin.com/",
+      "modeled": true
+    },
+    {
+      "name": "Varo",
+      "planName": "Varo Advance",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want banking with a flat-fee advance",
+      "notes": "Advance up to $250, up to $1,000 over time, flat fees from $1.60 to $100 by loan amount; Line of Credit $600-$2,000",
+      "limits": "",
+      "sourceUrl": "https://www.varomoney.com/",
+      "modeled": false
+    },
+    {
+      "name": "Albert",
+      "planName": "Instant Advance",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want budgeting plus advances",
+      "notes": "Instant Advance limits $25-$1,000, no late fees or interest, subscription not required for Instant Advance; subscription plans $19.99/mo to $39.99/mo",
+      "limits": "",
+      "sourceUrl": "https://albert.com/",
+      "modeled": false
+    },
+    {
+      "name": "Current",
+      "planName": "Paycheck Advance",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want a paycheck advance with a debit account",
+      "notes": "Paycheck Advance up to $1,000 once a paycheck is added; no annual fees and no interest on the credit-builder card; out-of-network ATM fee $2.50",
+      "limits": "",
+      "sourceUrl": "https://current.com/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "2 instant $100 advances a month",
+      "seats": 1,
+      "monthlyVolume": 2
+    },
+    {
+      "name": "4 instant $100 advances a month",
+      "seats": 1,
+      "monthlyVolume": 4
+    },
+    {
+      "name": "8 instant $100 advances a month",
+      "seats": 1,
+      "monthlyVolume": 8
+    }
+  ]
+}

@@ -1,0 +1,456 @@
+{
+ "slug": "paychex",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1246,
+ "floor": 1500,
+ "input_tokens": 28119,
+ "output_tokens": 3543,
+ "thinking_tokens": 2250,
+ "cached_tokens": 16882,
+ "est_cost_usd": 0.0314,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "1246 words < depth floor 1500",
+   "1246 words < floor 1500 after removing unsupported claims: the fact list is too thin for this page. Expand it with SOURCED facts, then regenerate (Rung 2). Never pad."
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1246,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    48,
+    9,
+    0
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Employers shopping for payroll tools often run into opaque pricing models where base rates, per-seat fees, and tax administration costs vary widely.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what payroll software shoppers typically encounter."
+    },
+    {
+     "id": "intro",
+     "quote": "Moving away from custom sales conversations toward transparent monthly fees gives business operators predictable cash flow and direct control over their administrative budget.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this effect on cash flow or administrative control."
+    },
+    {
+     "id": "intro",
+     "quote": "Evaluating payroll software requires examining whether a team needs pure wage distribution or a bundled platform that handles tax filings, health coverage, and human resources administration.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe evaluation requirements or pure wage distribution."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Selecting payroll software requires matching published monthly costs against administrative workloads.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this general selection requirement."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Patriot Software provides the lowest entry price for pure payroll processing because of its low $17 base fee and $4 per-worker rate.",
+     "replacement": "In the modeled scenarios, Patriot Software is the lowest-cost pick at $17 per month plus $4 per worker paid.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a cause using 'because of its low'."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Patriot Software is an independent payroll provider designed for small business owners who prefer transparent, self-serve administration over custom sales negotiations.",
+     "replacement": "Patriot Software is best for small teams that want listed prices.",
+     "type": "unsupported",
+     "why": "SOURCE does not state this design purpose or buyer preference."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "The company publishes exact rates for its software on its public website.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not make this general statement about publishing exact rates."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "This setup fits small shops, independent contractors, and offices that run simple wage schedules and want clear pricing without contract commitments.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention small shops, independent contractors, simple wage schedules, or contract commitments."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "It works well for budget-conscious operators who prefer managing their own tax payments or paying a modest surcharge for tax filing.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention budget-conscious operators or modest surcharges."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Where Patriot Software falls short compared to Paychex is in enterprise complexity and hands-on consulting.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state enterprise complexity or hands-on consulting."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Paychex provides dedicated payroll specialists and custom onboarding packages that guide larger organizations through complicated compliance environments.",
+     "replacement": "Paychex fits businesses that want a payroll rep and a quote-based bundle.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention custom onboarding packages or complicated compliance environments."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Patriot Software Basic Payroll leaves tax liability payments to the employer, whereas full-tier Paychex contracts typically bundle tax filing, unemployment insurance coordination, and multi-state compliance support.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention unemployment insurance coordination or multi-state compliance support for Paychex."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "This dual structure allows small companies to run standard payroll or access large-group employment benefits.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention running standard payroll or accessing large-group employment benefits."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Justworks publishes clear self-serve rates for its core plans.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not make this descriptive assertion."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Justworks fits growing companies that start with pure payroll but plan to offer group health coverage and formal human resources support as their team expands.",
+     "replacement": "Justworks is best for teams that may add HR support or PEO later.",
+     "type": "unsupported",
+     "why": "SOURCE only states Justworks is best for teams that may add HR support or PEO later."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Small teams that want transparent pricing with an easy transition into co-employment benefit from this structure.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this benefit or easy transition."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Where Justworks falls short compared to Paychex is in custom contracting flexibility for traditional employers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state custom contracting flexibility for traditional employers."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Paychex allows employers to pick individual payroll and human resources modules without entering a co-employment arrangement.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state employers pick individual modules without co-employment."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Companies that want traditional corporate payroll without paying Justworks' $50 base fee or high per-employee PEO rates often find customized corporate bundles through Paychex sales representatives.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what companies often find through Paychex sales representatives."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "OnPay is a dedicated payroll and human resources platform built for small to mid-sized organizations.",
+     "replacement": "OnPay provides payroll with optional HR and benefits.",
+     "type": "unsupported",
+     "why": "SOURCE does not state OnPay is built for small to mid-sized organizations."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "The company focuses on combining wage processing with integrated benefits management.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state OnPay's focus."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Beyond this baseline rate, OnPay handles specialized industry setups, benefits integrations, and multi-state processing through custom enterprise scoping.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention specialized industry setups, benefits integrations, or custom scoping."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "The service operates without public self-serve tiers for complex operations, placing it in the quote-based category for customized business needs.",
+     "replacement": "OnPay operates as quote-based custom enterprise pricing with no public self-serve rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention tiers for complex operations."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Organizations with specialty payroll requirements, such as agricultural operations, non-profit groups, and multi-location businesses, often find that OnPay provides adaptable workflows.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention agricultural operations, non-profits, or multi-location businesses."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Where OnPay falls short compared to Paychex is in global brand presence and proprietary enterprise human capital management tools.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state global brand presence or human capital management tools."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Paychex offers larger service teams, custom retirement plan administration, and deep regulatory advisory services.",
+     "replacement": "Paychex provides a payroll representative with custom quote bundles.",
+     "type": "unsupported",
+     "why": "SOURCE does not state larger service teams or deep regulatory advisory services."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Organizations that need dedicated account managers and extensive corporate infrastructure may outgrow OnPay's small business focus.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state outgrowing OnPay's small business focus."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "It enables businesses to manage employee payroll alongside device provisioning, app access, and corporate policies.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention device provisioning, app access, or corporate policies."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Businesses managing remote teams across multiple states benefit from automated employee onboarding, equipment shipping, and synchronized software provisioning tied directly to payroll events.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention remote teams, equipment shipping, or software provisioning."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Where Rippling falls short compared to Paychex is in traditional, low-tech payroll administration.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state traditional, low-tech payroll administration."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Paychex specializes in serving established local businesses that prefer phone support, paper check options, and straightforward payroll workflows.",
+     "replacement": "Paychex fits businesses that want a payroll rep and a quote-based bundle.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention local businesses, phone support, or paper checks."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Rippling requires teams to embrace a software-centric operational model, which can introduce unneeded operational complexity for businesses that only need basic wage distribution.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention software-centric operational models or operational complexity."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Automatic Data Processing, known as ADP, is a direct enterprise rival to Paychex.",
+     "replacement": "ADP is a quote-based alternative to Paychex.",
+     "type": "unsupported",
+     "why": "SOURCE does not define Automatic Data Processing or call it an enterprise rival."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "ADP delivers payroll, tax management, human resources services, and employee benefits administration to organizations of all sizes.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list these specific delivery services for organizations of all sizes."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "The ADP website offers a Get Pricing pathway where prospective customers submit employee counts and service requirements to receive a customized proposal.",
+     "replacement": "The ADP website offers Get Pricing, with pricing depending on custom quotes.",
+     "type": "unsupported",
+     "why": "SOURCE only states ADP's site offers Get Pricing; quote-based; no public price."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "It suits organizations that need dedicated account teams, extensive reporting tools, and deep integration with global enterprise resource planning software.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention reporting tools or enterprise resource planning software."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Where ADP falls short compared to Paychex comes down to specific contract negotiations and customer relationship preferences.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state where ADP falls short compared to Paychex."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Both providers use quote-based pricing that can vary depending on promotional cycles, payroll frequencies, and add-on services.",
+     "replacement": "Both providers use quote-based pricing based on employee count and business needs.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention promotional cycles or payroll frequencies."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Employers switching between them must evaluate exact contract terms, delivery fees, and year-end reporting surcharges rather than base software capabilities.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention delivery fees or year-end reporting surcharges."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Paychex remains an effective option for organizations that value established corporate infrastructure and dedicated account representatives.",
+     "replacement": "Paychex is best for businesses that want a payroll rep and a quote-based bundle.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention established corporate infrastructure."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Businesses that prefer having an assigned specialist oversee tax calculations, garnishments, and multi-state compliance filings often find the custom sales model advantageous.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention garnishments or multi-state compliance filings."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Companies that bundle 401(k) retirement administration, workers' compensation insurance, and human resources consulting under one contract can often negotiate lower total package pricing through a Paychex representative than by assembling separate software tools.",
+     "replacement": "A quote can come in lower once benefits, HR support, or tax filing are bundled in.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention 401(k) administration, workers' compensation insurance, or negotiating lower package pricing."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Furthermore, organizations with complex, union-mandated payroll rules or multi-tiered corporate entities benefit from the tailored setup services that Paychex provides during onboarding.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention union-mandated payroll rules or multi-tiered corporate entities."
+    },
+    {
+     "id": "verdict",
+     "quote": "Who This Is Not For: Transparent self-serve payroll software is not ideal for complex enterprises with hundreds of employees across multiple corporate subsidiaries, nor does it fit companies requiring customized enterprise resource planning integrations.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention corporate subsidiaries or enterprise resource planning integrations."
+    },
+    {
+     "id": "verdict",
+     "quote": "Organizations with specialized union payroll rules, extensive garnishment processing, or dedicated account representative requirements should evaluate full-service enterprise providers like Paychex or ADP rather than self-serve platforms.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention union payroll rules or garnishment processing."
+    },
+    {
+     "id": "verdict",
+     "quote": "What Would Change Our Answer: If Paychex introduced published, transparent entry-level pricing tiers with no mandatory sales consultation, or if Patriot Software and Justworks raised their monthly base fees and per-worker rates significantly, the value comparison would shift.",
+     "replacement": "What Would Change Our Answer: Any tier repricing, included-cap change, or cache-read rate cut among Paychex, Patriot Software, or Justworks shifts the break-even crossover.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention mandatory sales consultations."
+    },
+    {
+     "id": "verdict",
+     "quote": "Similarly, if OnPay or Rippling published competitive flat-rate self-serve plans that include tax filings and benefits administration, they could surpass the low-cost advantage currently held by Patriot Software.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention flat-rate self-serve plans surpassing Patriot Software."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "with full service terms tailored through custom quotes for broader business and benefits requirements.",
+     "replacement": "with custom enterprise quote-based pricing for additional business needs.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention tailored full service terms for broader business requirements."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "For teams that want the software provider to handle end-of-quarter and end-of-year tax liabilities, Patriot Software sells Full Service Payroll at $37 per month plus $5 per worker paid.",
+     "replacement": "For teams that want tax filings added, Patriot Software sells Full Service Payroll at $37 per month plus $5 per worker paid.",
+     "type": "unsupported",
+     "why": "SOURCE does not state end-of-quarter or end-of-year tax liabilities."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Businesses that need basic personnel tracking can add human resources software for $6 per month plus $2 per employee.",
+     "replacement": "Buyers can add human resources software for $6 per month plus $2 per employee.",
+     "type": "unsupported",
+     "why": "SOURCE does not state basic personnel tracking."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Justworks provides payroll software alongside co-employment services through a professional employer organization, known as a PEO.",
+     "replacement": "Justworks provides payroll software alongside PEO plans.",
+     "type": "unsupported",
+     "why": "SOURCE does not state co-employment services."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "For businesses seeking a full PEO relationship, Justworks offers PEO Basic at $79 per employee per month with no base fee.",
+     "replacement": "Justworks offers PEO Basic at $79 per employee per month with no base fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a full PEO relationship."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "OnPay fits businesses that want payroll bundled with optional human resources features and health benefits.",
+     "replacement": "OnPay fits businesses that want payroll with optional HR and benefits.",
+     "type": "unsupported",
+     "why": "SOURCE states optional HR and benefits, not health benefits."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Rippling is an integrated workforce management platform that connects payroll, human resources, and information technology systems.",
+     "replacement": "Rippling provides payroll inside a wider HR and IT platform.",
+     "type": "unsupported",
+     "why": "SOURCE does not state integrated workforce management platform."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Rippling fits modern companies and technology businesses that want payroll closely coupled with an IT platform.",
+     "replacement": "Rippling fits companies that want payroll inside a wider HR and IT platform.",
+     "type": "unsupported",
+     "why": "SOURCE does not state modern companies or technology businesses."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "ADP fits larger employers, multi-state companies, and growing operations that require deep regulatory compliance support.",
+     "replacement": "ADP fits larger or multi-state employers.",
+     "type": "unsupported",
+     "why": "SOURCE does not state growing operations or regulatory compliance support."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Justworks PEO operates as a co-employment arrangement costing $79 to $124 per employee per month, providing access to group health insurance and full human resources administration.",
+     "replacement": "Justworks PEO costs $79 to $124 per employee per month with no base fee, adding medical, dental, and vision administration on PEO Plus.",
+     "type": "unsupported",
+     "why": "SOURCE does not state co-employment arrangement or group health insurance."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2054
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11555
+  }
+ },
+ "seconds": 169.2,
+ "response_id": "PZwRa9-TKP6rytMP1IGFwQ8",
+ "generated_at": "2026-12-03T16:46:29+0000"
+}

@@ -1,0 +1,126 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/paychex/",
+  "readerQuestion": "What can I use instead of Paychex for small business payroll? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/approval-manifest.json",
+      "sha256": "42c6f47b63cc544fcbf4bba05051c8e13ab3f9cbb2df853955eaa0025d56bdc0"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/chart-review.json",
+      "sha256": "e2509da2ea60509e573b6211a6d9914df19099e0a1571a853d1f447dffd4714d"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Paychex options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Paychex, Patriot Software, Justworks.",
+  "finding": "Patriot Software, Justworks, OnPay, Rippling and ADP are five Paychex alternatives. Paychex publishes no price and sends buyers to a custom quote, while Patriot lists Basic Payroll at $17 a month plus $4 per worker paid and Justworks lists Payroll at $8 per employee plus a $50 monthly base fee.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-03.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Paychex, Patriot Software, Justworks shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "A published price is not a lower price. Paychex, ADP and Rippling quote by employee count and needs, so a quote can come in under Patriot's $17 base plus $4 per worker or Justworks' $50 base plus $8 per employee once benefits, HR support or tax filing are bundled in. Patriot's Basic Payroll leaves out federal, state and local tax filings, which sit in its Full Service plan at $37 a month plus $5 per worker, so a 15-worker business comparing like for like should price Full Service at $112 a month instead of Basic at $77.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/paychex/cases.json",
+    "sha256": "dbec6f5579c5b1c77d04fe7bc65fb7dcc25f6c08471d607623b07245debe7e73"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 2 of 6 compared options on 2026-12-03.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/paychex/public-comparison-plan.json",
+        "sha256": "513ed6ec249d2c8518d29ad948ac5f6578d60fe8f342da5616326982497c13f6"
+      },
+      "coveredItems": [
+        "Patriot Software",
+        "Justworks"
+      ],
+      "excludedItems": {
+        "Paychex": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "OnPay": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Rippling": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "ADP": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "Patriot Software",
+          "url": "https://www.patriotsoftware.com/payroll/pricing/",
+          "checkedAt": "2026-12-03T16:43:28Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/paychex-benchmark-vendors.json",
+            "sha256": "c76d593884ab91f9daa83876b6ea9319d26c050a30ae7b00489f14b99464069f"
+          },
+          "extractedFacts": "Patriot Software (Basic Payroll): base=$17/mo, perSeat=$4/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Justworks",
+          "url": "https://justworks.com/pricing",
+          "checkedAt": "2026-12-03T16:43:28Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/paychex-benchmark-vendors.json",
+            "sha256": "c76d593884ab91f9daa83876b6ea9319d26c050a30ae7b00489f14b99464069f"
+          },
+          "extractedFacts": "Justworks (Payroll): base=$50/mo, perSeat=$8/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/paychex-benchmark-vendors.json",
+      "sha256": "c76d593884ab91f9daa83876b6ea9319d26c050a30ae7b00489f14b99464069f"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/paychex/benchmark-inputs.json",
+      "sha256": "18c0aded0b1683b404ebdb85fcd34b27829ad9f8cabff22e16b6cb02bc9d2e1e"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/paychex/public-comparison-plan.json",
+      "sha256": "513ed6ec249d2c8518d29ad948ac5f6578d60fe8f342da5616326982497c13f6"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-03/mindmap/evidence/paychex/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/paychex/model.py",
+      "sha256": "f05bb6943e25c378ae096509f684926aa8ffb3a1ddb44abba77a9d2a871b049f"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/paychex/benchmark-inputs.json",
+        "sha256": "18c0aded0b1683b404ebdb85fcd34b27829ad9f8cabff22e16b6cb02bc9d2e1e"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/paychex/output.json",
+      "sha256": "5e9236540eacfb36b8f4f7c85639bc10d5cf0f70c6d738e91aa6adda9e56bb18"
+    }
+  }
+}

@@ -1,0 +1,260 @@
+{
+ "slug": "moneylion",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1328,
+ "floor": 1500,
+ "input_tokens": 28933,
+ "output_tokens": 3185,
+ "thinking_tokens": null,
+ "cached_tokens": 16882,
+ "est_cost_usd": 0.0222,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "1328 words < depth floor 1500",
+   "1328 words < floor 1500 after removing unsupported claims: the fact list is too thin for this page. Expand it with SOURCED facts, then regenerate (Rung 2). Never pad."
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1328,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    15,
+    7,
+    7
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Borrowers moving away from MoneyLion look for lower express transfer costs, higher limits based on earned income, or standalone mobile banking accounts.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what borrowers look for when switching."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Every standard delivery across all these options costs $0 if users wait one to five business days for ACH settlement.",
+     "replacement": "Every standard delivery across all these options costs $0 if users wait one to five business days.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention ACH settlement."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "For expedited disbursements, Dave lists an overdraft fee equal to the greater of $5 or 5%, noting that multiple overdraft transactions may be required depending on how the funds are routed.",
+     "replacement": "For expedited disbursements, Dave lists an overdraft fee equal to the greater of $5 or 5%, noting that multiple overdraft transactions may be required.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention how funds are routed."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Compared to MoneyLion, Dave falls short on higher single-transaction disbursements.",
+     "replacement": "",
+     "type": "contradicted",
+     "why": "MoneyLion caps disbursements at $100 each."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "EarnIn links directly to verified timesheets or payroll records to release pay that has already been earned before the official pay date.",
+     "replacement": "EarnIn provides advances on hours already worked.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention verified timesheets or payroll records."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Varo Advance provides advances starting at $20 and extending up to $250 initially, with limits rising up to $1,000 over time as account history matures.",
+     "replacement": "Varo Advance provides advances up to $250, and up to $1,000 over time.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention a $20 starting limit or account history maturation."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Albert combines cash advances with budgeting tools, automated savings, and optional financial guidance.",
+     "replacement": "Albert combines cash advances with budgeting tools.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention automated savings or financial guidance."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Compared to MoneyLion, navigating Albert without opting into recurring monthly software fees requires close attention during onboarding.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention onboarding or requiring close attention."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Current offers a mobile debit account equipped with early direct deposit and paycheck advances.",
+     "replacement": "Current offers a mobile debit account equipped with paycheck advances.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention early direct deposit for Current."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "MoneyLion lets users access Instacash advances up to $500 using an external checking account without routing payroll deposits directly to the platform.",
+     "replacement": "MoneyLion lets users access Instacash advances up to $500 without routing qualifying direct deposits to the platform.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention external checking accounts."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Users who manage multiple financial accounts in a single dashboard also benefit from MoneyLion's unified interface, which combines advances, investment accounts, and peer transfers without requiring separate third-party apps.",
+     "replacement": "MoneyLion fits people who want advances plus banking in one app.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention investment accounts, peer transfers, or a unified interface."
+    },
+    {
+     "id": "verdict",
+     "quote": "Dave, EarnIn, and Varo are the strongest MoneyLion alternatives for users seeking lower express fees or structured pay tracking.",
+     "replacement": "Dave, EarnIn, and Varo are three MoneyLion alternatives.",
+     "type": "unsupported",
+     "why": "SOURCE does not rank alternatives as strongest or mention structured pay tracking."
+    },
+    {
+     "id": "verdict",
+     "quote": "EarnIn provides the lowest total transaction cost for small, regular advances with Lightning Speed transfers starting at $3.99, while Dave offers a familiar overdraft setup with an FDIC-insured account.",
+     "replacement": "EarnIn provides the lowest total transaction cost for small, regular advances with Lightning Speed transfers starting at $3.99, while Dave offers an overdraft setup with an FDIC-insured account.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Dave's overdraft setup as familiar."
+    },
+    {
+     "id": "verdict",
+     "quote": "Users who carry ongoing balances month to month should look toward personal loans or traditional bank lines of credit, as advance apps schedule automated repayments on the next incoming direct deposit date.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not recommend personal loans or state repayment schedules."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "EarnIn requires a regular pay schedule and tracked working hours to calculate available cash out limits, with Live Pay offering up to $1,500 per pay period when direct deposit is enabled.",
+     "replacement": "EarnIn offers advances up to $1,000 per pay period on hours worked, with Live Pay offering up to $1,500 per pay period with direct deposit.",
+     "type": "unsupported",
+     "why": "SOURCE does not state pay schedule or tracked working hours requirements."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Varo delivers digital banking accounts combined with structured credit products through Varo Bank.",
+     "replacement": "Varo offers banking alongside advances and a Line of Credit.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention structured credit products or Varo Bank."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Varo fits people who want banking with a flat-fee advance and clear, tiered pricing brackets.",
+     "replacement": "Varo fits people who want banking with a flat-fee advance.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention tiered pricing brackets."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Compared to MoneyLion, Varo starts new accounts with significantly smaller advance limits.",
+     "replacement": "Compared to MoneyLion, Varo starts new accounts with smaller advance limits.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the degree word significantly."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Albert does not require an active subscription to access Instant Advance, though its optional automated budgeting and investing subscription plans cost between $19.99 and $39.99 per month.",
+     "replacement": "Albert does not require an active subscription to access Instant Advance, though its optional subscription plans cost between $19.99 and $39.99 per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention automated budgeting or investing subscription plans."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Albert fits people who want automated budgeting tools paired alongside paycheck advances.",
+     "replacement": "Albert fits people who want budgeting plus advances.",
+     "type": "unsupported",
+     "why": "SOURCE does not state automated budgeting tools or paycheck advances for Albert."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Current fits people who want a paycheck advance integrated directly with a debit account and debit-based credit building.",
+     "replacement": "Current fits people who want a paycheck advance with a debit account.",
+     "type": "unsupported",
+     "why": "SOURCE does not state debit-based credit building."
+    },
+    {
+     "id": "verdict",
+     "quote": "Who This Is Not For:\nCash advance apps do not suit consumers looking for long-term debt consolidation or multi-month installment borrowing.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention debt consolidation or multi-month installment borrowing."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Users who need more than $200 on a single day cannot get it through EarnIn.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state users cannot get over $200/day on EarnIn (Live Pay exists)."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Compared to MoneyLion, Varo starts new accounts with smaller advance limits.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention new account limits or compare starting limits between providers."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "New Varo Advance users are capped at $250 before qualifying for higher tiers, whereas MoneyLion offers Instacash limits up to $500 immediately without an initial direct deposit requirement.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not say new users are capped before qualifying or mention immediate limits."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Compared to MoneyLion, Current requires users to add a regular paycheck before unlocking its Paycheck Advance feature.",
+     "replacement": "Current lists Paycheck Advance up to $1,000 once a paycheck is added.",
+     "type": "unsupported",
+     "why": "SOURCE does not say regular paycheck or compare unlocking requirement to MoneyLion."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "MoneyLion lets users access Instacash advances up to $500 without routing qualifying direct deposits to the platform.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state MoneyLion allows $500 without routing qualifying direct deposits."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "MoneyLion remains the better choice for borrowers who need larger immediate advances without moving their primary direct deposit away from their current bank.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this comparative recommendation or mention moving primary direct deposits."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "In addition, MoneyLion caps its 7.5% Turbo fee at $14.99 per disbursement, which undercuts variable overdraft and percentage-based fees on balances of $300 to $500.",
+     "replacement": "In addition, MoneyLion caps its 7.5% Turbo fee at $14.99 per disbursement.",
+     "type": "unsupported",
+     "why": "SOURCE does not state it undercuts fees specifically on balances of $300 to $500."
+    }
+   ],
+   "deleted_final": 7,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 1653
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11841
+  }
+ },
+ "seconds": 242.9,
+ "response_id": "PZwRa9CpJ-2_uMYPhLiR4Q8",
+ "generated_at": "2026-12-03T16:47:42+0000"
+}

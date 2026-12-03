@@ -1,0 +1,62 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "the question usually comes down to delivery speed, since every product below lists a slower option that costs less.",
+   "problem": "False/unsupported and contradicted by the page: the Dave section says 'Dave lists no free standard delivery option', and Varo's and Current's rows list no delivery-speed tiers at all. The intro conflicts with the body (inherited contradiction affecting the answer).",
+   "fix": "Replace with a supported statement, e.g. 'MoneyLion and EarnIn list a free standard delivery option; Dave, Varo, Albert and Current publish fees that are not tied to delivery speed.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "MoneyLion lists standard delivery in 1 to 2 business days at $0, so a borrower who waits pays nothing in any row of the table.",
+   "problem": "Misstates MoneyLion's own page (m_366c94.txt lines 136-142): $0 standard delivery and the 7.5% capped-at-$14.99 Turbo fee apply only to a MoneyLion Spend account. For an external checking account, 'Standard delivery - Not available' and Turbo is '9% of the advance amount'. The page's table, row cell, FAQ ('Standard delivery in 1 to 2 business days is $0') and 'Both list a free standard option' omit this, so a reader with an external bank account would be told the wrong cost.",
+   "fix": "State both delivery paths in the MoneyLion row, break-even paragraph and FAQ: Spend account standard $0 / Turbo 7.5% capped at $14.99; external account standard not available / Turbo 9% ($9.00 on $100). Optionally add a 9% column.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Dave's fee is the greater of $5 or 5%, which is $5.00 on $100.",
+   "problem": "Dave's own page (m_5b4012.txt lines 174-176) calls this an 'overdraft fee equal to the greater of $5 or 5%' and does not tie it to instant delivery, yet the model and verdict ('lowest published instant-delivery fee ... then Dave's $5 minimum') treat it as an instant-delivery fee. The same footnote lists 'Up to $5 monthly membership fee' and 'Optional 1.5% fee for external debit card transfers', both missing from the Dave row and section.",
+   "fix": "Label Dave's amount as the ExtraCash overdraft fee, add the up-to-$5 monthly membership fee and the 1.5% external debit-card transfer fee to the Dave row/section, and rework the model column heading and verdict so Dave is not ranked as an instant-delivery fee.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "words: 1,382 (intro + sections + FAQ answers + verdict, raw wc -w); 1,519 counting table cells",
+   "problem": "GATE Depth: comparison floor is 1,500 body words; content_gen log warned '1328 words < floor 1500'.",
+   "fix": "Add real content (external-account fee path, Dave membership fee, Varo Line of Credit flat fee, repayment-failure mechanics). Do not pad.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "MoneyLion's cash advance page lists no interest, no credit check and no monthly fee, with standard delivery in 1 to 2 business days at $0, and its home page lists banking, credit building, investing and personal loan products of up to $100,000 in the same app.",
+   "problem": "GATE Sentence rhythm: sentences 20-31 are 12 consecutive sentences in the long band (15+ words), lengths 46,25,22,16,26,24,34,28,22,23,33,17. This sentence is also a 46-word run-on. 9 sentences exceed 30 words overall.",
+   "fix": "Vary rhythm with real short sentences stating facts; split the 46-word sentence.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "This page lists products and their published fees. It does not tell any reader which product to use or whether to borrow, and fees, limits and eligibility can change. Check each provider's own page before you sign up.",
+   "problem": "Page self-reference (meta-narration), not-advice disclaimer in the intro (disclaimer-at-top), and unlinked-directive. Also 'read the fee line in each app's advance screen before confirming' in the verdict.",
+   "fix": "Delete intro paragraph 3; keep any not-advice line as the final element only.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F7",
+   "quote": "Varo Advance up to $250, building to $1,000, with flat fees from $1.60 to $100 by amount; Line of Credit $600 to $2,000.",
+   "problem": "Varo's page (m_84e5f4.txt) says Advance fees range $1.60-$100 at line 60 but $1.60-$120 at line 150, and states the Line of Credit carries 'a flat fee of $60 to $400' per advance (line 146); the Line of Credit fee is omitted from a fees column.",
+   "fix": "Add 'Line of Credit flat fee $60 to $400 per advance' and note Varo's own pages show both $100 and $120 as the Advance maximum fee, or state the range as 'up to $120' with the conflict named.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "Current's site lists a Paycheck Advance of up to $1,000 once a paycheck is added ... Its fee disclosures include a $2.50 out-of-network ATM fee, a $3.50 cash deposit fee, a 3% foreign transaction fee and card reorder fees of $5 or $30.",
+   "problem": "Advisory: the listed fees are account fees, not advance fees, so the row in a 'Fees and Limits' comparison states no advance fee or says nothing about whether one applies; the table cell for Current is not comparable to the other rows.",
+   "fix": "State that Current's page publishes no fee for the Paycheck Advance itself (if true on re-read) as the cell's fact.",
+   "hard_blocker": false
+  }
+ ]
+}

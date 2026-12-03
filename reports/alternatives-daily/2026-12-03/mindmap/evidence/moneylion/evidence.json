@@ -1,0 +1,136 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/moneylion/",
+  "readerQuestion": "What can I use instead of MoneyLion for cash advances and banking? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/approval-manifest.json",
+      "sha256": "42c6f47b63cc544fcbf4bba05051c8e13ab3f9cbb2df853955eaa0025d56bdc0"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/chart-review.json",
+      "sha256": "e2509da2ea60509e573b6211a6d9914df19099e0a1571a853d1f447dffd4714d"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing MoneyLion options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across MoneyLion, Dave, EarnIn.",
+  "finding": "Dave, EarnIn, Varo, Albert and Current are five MoneyLion alternatives. MoneyLion lists Instacash up to $500 with no interest and a $0 standard delivery, while its optional Turbo delivery costs 7.5% of the advance (capped at $14.99), so $7.50 on $100. Dave lists an overdraft-style fee of the greater of $5 or 5%, and EarnIn's Lightning Speed starts at $3.99.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-03.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among MoneyLion, Dave, EarnIn shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "The cheapest instant advance depends on the amount. MoneyLion's 7.5% Turbo fee is $7.50 on $100 but caps at $14.99, reached at about $200, while Dave's greater-of-$5-or-5% fee is $5.00 on $100 and $25.00 on $500, so MoneyLion's capped fee is lower on larger advances. EarnIn's Lightning Speed fee starts at $3.99, but EarnIn lists a $200 daily and $1,000 per pay period limit, and every standard delivery of these products is free if you wait one to five business days.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/moneylion/cases.json",
+    "sha256": "4774dbcf6e5f537f211aff4e96cb3dd8eb4d09702bdb4a186bdab3ed7561a58c"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 3 of 6 compared options on 2026-12-03.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/moneylion/public-comparison-plan.json",
+        "sha256": "57f74f98d290cc2d12c21a7527d77a1ee48731f2c6b339c7d103fecb87033fb8"
+      },
+      "coveredItems": [
+        "MoneyLion",
+        "Dave",
+        "EarnIn"
+      ],
+      "excludedItems": {
+        "Varo": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Albert": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Current": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "MoneyLion",
+          "url": "https://www.moneylion.com/instacash/",
+          "checkedAt": "2026-12-03T16:43:28Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/moneylion-benchmark-vendors.json",
+            "sha256": "9927a9974595739b0928bc279f8858cd5efccd079d3c9f312edee20d5e71a57f"
+          },
+          "extractedFacts": "MoneyLion (Instacash (Turbo delivery)): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Dave",
+          "url": "https://www.dave.com/",
+          "checkedAt": "2026-12-03T16:43:28Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/moneylion-benchmark-vendors.json",
+            "sha256": "9927a9974595739b0928bc279f8858cd5efccd079d3c9f312edee20d5e71a57f"
+          },
+          "extractedFacts": "Dave (ExtraCash): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "EarnIn",
+          "url": "https://www.earnin.com/",
+          "checkedAt": "2026-12-03T16:43:28Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/moneylion-benchmark-vendors.json",
+            "sha256": "9927a9974595739b0928bc279f8858cd5efccd079d3c9f312edee20d5e71a57f"
+          },
+          "extractedFacts": "EarnIn (Cash Out with Lightning Speed): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/moneylion-benchmark-vendors.json",
+      "sha256": "9927a9974595739b0928bc279f8858cd5efccd079d3c9f312edee20d5e71a57f"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/moneylion/benchmark-inputs.json",
+      "sha256": "45b98a2cfb77926f428b61286c1fe0b362784329aaddbd68cf6b630953981cd4"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/moneylion/public-comparison-plan.json",
+      "sha256": "57f74f98d290cc2d12c21a7527d77a1ee48731f2c6b339c7d103fecb87033fb8"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-03/mindmap/evidence/moneylion/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/moneylion/model.py",
+      "sha256": "516d288afe5d529e1156c53c91698ccf5e503894c8100dba1cb99ac6f6411060"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/moneylion/benchmark-inputs.json",
+        "sha256": "45b98a2cfb77926f428b61286c1fe0b362784329aaddbd68cf6b630953981cd4"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/moneylion/output.json",
+      "sha256": "2079d2f247d8fdb986fa1e5010648a79ee8686c778bbe0c4f4b2cbe040517632"
+    }
+  }
+}

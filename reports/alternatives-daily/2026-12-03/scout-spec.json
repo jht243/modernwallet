@@ -1,0 +1,369 @@
+{
+ "track": "alternatives",
+ "jobId": "mindmap-alternatives-2026-12-03",
+ "canonicalBase": "https://www.themodernwallet.com",
+ "candidates": [
+  {
+   "target": "/alternatives/paychex/",
+   "subject": "Paychex",
+   "title": "Paychex Alternatives 2026: Pricing and Features Compared",
+   "officialUrl": "https://www.paychex.com/",
+   "officialHosts": [
+    "www.paychex.com"
+   ],
+   "primaryKeyword": "paychex alternatives",
+   "readerQuestion": "What can I use instead of Paychex for small business payroll? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Patriot Software, Justworks, OnPay, Rippling and ADP are five Paychex alternatives. Paychex publishes no price and sends buyers to a custom quote, while Patriot lists Basic Payroll at $17 a month plus $4 per worker paid and Justworks lists Payroll at $8 per employee plus a $50 monthly base fee.",
+   "counterexample": "A published price is not a lower price. Paychex, ADP and Rippling quote by employee count and needs, so a quote can come in under Patriot's $17 base plus $4 per worker or Justworks' $50 base plus $8 per employee once benefits, HR support or tax filing are bundled in. Patriot's Basic Payroll leaves out federal, state and local tax filings, which sit in its Full Service plan at $37 a month plus $5 per worker, so a 15-worker business comparing like for like should price Full Service at $112 a month instead of Basic at $77.",
+   "scenarios": [
+    {
+     "name": "5 employees, payroll only",
+     "seats": 5,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "15 employees, payroll only",
+     "seats": 15,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "50 employees, payroll only",
+     "seats": 50,
+     "monthlyVolume": 0
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Paychex",
+     "planName": "Paychex Flex (custom quote)",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "businesses that want a payroll rep and a quote-based bundle",
+     "notes": "Pricing depends on employee count and business needs; contact sales for a custom quote. Quote-based; no public price",
+     "limits": "",
+     "sourceUrl": "https://www.paychex.com/",
+     "modeled": false
+    },
+    {
+     "name": "Patriot Software",
+     "planName": "Basic Payroll",
+     "baseMonthlyUsd": 17,
+     "perSeatMonthlyUsd": 4,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "small teams that want listed prices",
+     "notes": "Basic Payroll $17/mo plus $4 per worker paid (list price; promotional 50% off for 3 months and 30-day free trial); Full Service Payroll $37/mo plus $5 per worker adds tax filings; free direct deposit; unlimited payrolls",
+     "limits": "",
+     "sourceUrl": "https://www.patriotsoftware.com/payroll/pricing/",
+     "modeled": true
+    },
+    {
+     "name": "Justworks",
+     "planName": "Payroll",
+     "baseMonthlyUsd": 50,
+     "perSeatMonthlyUsd": 8,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "teams that may add HR support or PEO later",
+     "notes": "Payroll $8 per employee per month plus $50 monthly base fee; PEO Basic $79 and PEO Plus $124 per employee per month with no base fee",
+     "limits": "",
+     "sourceUrl": "https://justworks.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "OnPay",
+     "planName": "OnPay payroll",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "businesses that want payroll with optional HR and benefits",
+     "notes": "OnPay's pricing page says pricing starts at $55 per month",
+     "limits": "",
+     "sourceUrl": "https://onpay.com/pricing",
+     "modeled": false
+    },
+    {
+     "name": "Rippling",
+     "planName": "Rippling payroll (custom quote)",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "companies that want payroll inside a wider HR and IT platform",
+     "notes": "Rippling's pricing page asks buyers for a free custom quote based on services needed. Quote-based; no public price",
+     "limits": "",
+     "sourceUrl": "https://www.rippling.com/pricing",
+     "modeled": false
+    },
+    {
+     "name": "ADP",
+     "planName": "ADP payroll (get pricing)",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "larger or multi-state employers",
+     "notes": "ADP's site offers Get Pricing; Quote-based; no public price",
+     "limits": "",
+     "sourceUrl": "https://www.adp.com/",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/zenefits/",
+   "subject": "Zenefits",
+   "title": "Zenefits Alternatives 2026: Pricing and Features Compared",
+   "officialUrl": "https://www.zenefits.com/pricing/",
+   "officialHosts": [
+    "www.zenefits.com"
+   ],
+   "primaryKeyword": "zenefits alternatives",
+   "readerQuestion": "What can I use instead of Zenefits for HR and payroll? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Justworks, Rippling, OnPay, Patriot Software and Paychex are five Zenefits alternatives. Zenefits, now presented as TriNet HR Platform, publishes no price, while Justworks lists payroll at $8 per employee a month plus a $50 base fee and PEO Basic at $79 per employee, and Patriot lists Basic Payroll at $17 plus $4 per worker.",
+   "counterexample": "A listed price does not beat a quote when the quote bundles benefits administration. Zenefits' site points buyers to HR Platform, HR Plus and PEO services without a posted price, so its quote could land below Justworks' PEO Basic at $79 per employee, which is $1,185 a month for 15 people. A payroll-only comparison also leaves out benefits enrollment, compliance support and HR tools, which Patriot's $17 base plus $4 per worker does not include in its Basic plan.",
+   "scenarios": [
+    {
+     "name": "5 employees, payroll only",
+     "seats": 5,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "15 employees, payroll only",
+     "seats": 15,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "50 employees, payroll only",
+     "seats": 50,
+     "monthlyVolume": 0
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Zenefits",
+     "planName": "HR Platform / HR Plus / PEO (quote)",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "businesses that want HR, benefits and payroll services through one provider",
+     "notes": "TriNet Zenefits HR Platform, HR Plus and PEO; Quote-based; no public price",
+     "limits": "",
+     "sourceUrl": "https://www.zenefits.com/pricing/",
+     "modeled": false
+    },
+    {
+     "name": "Justworks",
+     "planName": "Payroll",
+     "baseMonthlyUsd": 50,
+     "perSeatMonthlyUsd": 8,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "teams that want listed payroll prices with an upgrade path to PEO",
+     "notes": "Payroll $8 per employee per month plus $50 monthly base fee",
+     "limits": "",
+     "sourceUrl": "https://justworks.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Justworks PEO",
+     "planName": "PEO Basic",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 79,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "teams that want payroll, compliance and HR support bundled",
+     "notes": "PEO Basic $79 per employee per month with no base fee; PEO Plus $124 per employee per month adds medical, dental and vision administration",
+     "limits": "",
+     "sourceUrl": "https://justworks.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Patriot Software",
+     "planName": "Basic Payroll",
+     "baseMonthlyUsd": 17,
+     "perSeatMonthlyUsd": 4,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "small teams that need payroll only",
+     "notes": "Basic Payroll $17/mo plus $4 per worker paid (list price); HR Software add-on $6 a month plus $2 per employee list price",
+     "limits": "",
+     "sourceUrl": "https://www.patriotsoftware.com/payroll/pricing/",
+     "modeled": true
+    },
+    {
+     "name": "OnPay",
+     "planName": "OnPay payroll",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "businesses that want payroll with optional HR and benefits",
+     "notes": "Pricing starts at $55 per month",
+     "limits": "",
+     "sourceUrl": "https://onpay.com/pricing",
+     "modeled": false
+    },
+    {
+     "name": "Rippling",
+     "planName": "Rippling (custom quote)",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "companies that want HR, IT and payroll in one platform",
+     "notes": "Free custom quote based on services needed. Quote-based; no public price",
+     "limits": "",
+     "sourceUrl": "https://www.rippling.com/pricing",
+     "modeled": false
+    },
+    {
+     "name": "Paychex",
+     "planName": "Paychex Flex (custom quote)",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "businesses that want a payroll rep",
+     "notes": "Custom quote. Quote-based; no public price",
+     "limits": "",
+     "sourceUrl": "https://www.paychex.com/",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/moneylion/",
+   "subject": "MoneyLion",
+   "title": "MoneyLion Alternatives 2026: Fees and Advance Limits",
+   "officialUrl": "https://www.moneylion.com/",
+   "officialHosts": [
+    "www.moneylion.com"
+   ],
+   "primaryKeyword": "moneylion alternatives",
+   "readerQuestion": "What can I use instead of MoneyLion for cash advances and banking? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Dave, EarnIn, Varo, Albert and Current are five MoneyLion alternatives. MoneyLion lists Instacash up to $500 with no interest and a $0 standard delivery, while its optional Turbo delivery costs 7.5% of the advance (capped at $14.99), so $7.50 on $100. Dave lists an overdraft-style fee of the greater of $5 or 5%, and EarnIn's Lightning Speed starts at $3.99.",
+   "counterexample": "The cheapest instant advance depends on the amount. MoneyLion's 7.5% Turbo fee is $7.50 on $100 but caps at $14.99, reached at about $200, while Dave's greater-of-$5-or-5% fee is $5.00 on $100 and $25.00 on $500, so MoneyLion's capped fee is lower on larger advances. EarnIn's Lightning Speed fee starts at $3.99, but EarnIn lists a $200 daily and $1,000 per pay period limit, and every standard delivery of these products is free if you wait one to five business days.",
+   "scenarios": [
+    {
+     "name": "2 instant $100 advances a month",
+     "seats": 1,
+     "monthlyVolume": 2
+    },
+    {
+     "name": "4 instant $100 advances a month",
+     "seats": 1,
+     "monthlyVolume": 4
+    },
+    {
+     "name": "8 instant $100 advances a month",
+     "seats": 1,
+     "monthlyVolume": 8
+    }
+   ],
+   "vendors": [
+    {
+     "name": "MoneyLion",
+     "planName": "Instacash (Turbo delivery)",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 7.5,
+     "bestFit": "people who want advances plus banking in one app",
+     "notes": "Instacash up to $500, up to $1,000 with qualifying direct deposit to MoneyLion Spend; no interest, no credit check, no monthly fee; standard delivery 1-2 business days $0; optional Turbo delivery 7.5% of advance, capped at $14.99; maximum $100 per disbursement",
+     "limits": "",
+     "sourceUrl": "https://www.moneylion.com/instacash/",
+     "modeled": true
+    },
+    {
+     "name": "Dave",
+     "planName": "ExtraCash",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 5,
+     "bestFit": "people who want a no-interest advance with FDIC-insured checking",
+     "notes": "ExtraCash $25-$500; no credit check, interest or late fees; overdraft fee equal to the greater of $5 or 5% (multiple overdrafts may be required)",
+     "limits": "",
+     "sourceUrl": "https://www.dave.com/",
+     "modeled": true
+    },
+    {
+     "name": "EarnIn",
+     "planName": "Cash Out with Lightning Speed",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 3.99,
+     "bestFit": "people who want an advance on hours already worked",
+     "notes": "Up to $200 a day and $1,000 per pay period; no mandatory fees or interest on standard 1-2 business day transfers; optional Lightning Speed starting at $3.99; tips optional; Live Pay up to $1,500 per pay period with direct deposit",
+     "limits": "",
+     "sourceUrl": "https://www.earnin.com/",
+     "modeled": true
+    },
+    {
+     "name": "Varo",
+     "planName": "Varo Advance",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want banking with a flat-fee advance",
+     "notes": "Advance up to $250, up to $1,000 over time, flat fees from $1.60 to $100 by loan amount; Line of Credit $600-$2,000",
+     "limits": "",
+     "sourceUrl": "https://www.varomoney.com/",
+     "modeled": false
+    },
+    {
+     "name": "Albert",
+     "planName": "Instant Advance",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want budgeting plus advances",
+     "notes": "Instant Advance limits $25-$1,000, no late fees or interest, subscription not required for Instant Advance; subscription plans $19.99/mo to $39.99/mo",
+     "limits": "",
+     "sourceUrl": "https://albert.com/",
+     "modeled": false
+    },
+    {
+     "name": "Current",
+     "planName": "Paycheck Advance",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want a paycheck advance with a debit account",
+     "notes": "Paycheck Advance up to $1,000 once a paycheck is added; no annual fees and no interest on the credit-builder card; out-of-network ATM fee $2.50",
+     "limits": "",
+     "sourceUrl": "https://current.com/",
+     "modeled": false
+    }
+   ]
+  }
+ ]
+}

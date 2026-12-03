@@ -1,0 +1,137 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/zenefits/",
+  "readerQuestion": "What can I use instead of Zenefits for HR and payroll? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/approval-manifest.json",
+      "sha256": "42c6f47b63cc544fcbf4bba05051c8e13ab3f9cbb2df853955eaa0025d56bdc0"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/chart-review.json",
+      "sha256": "e2509da2ea60509e573b6211a6d9914df19099e0a1571a853d1f447dffd4714d"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Zenefits options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Zenefits, Justworks, Justworks PEO.",
+  "finding": "Justworks, Rippling, OnPay, Patriot Software and Paychex are five Zenefits alternatives. Zenefits, now presented as TriNet HR Platform, publishes no price, while Justworks lists payroll at $8 per employee a month plus a $50 base fee and PEO Basic at $79 per employee, and Patriot lists Basic Payroll at $17 plus $4 per worker.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-03.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Zenefits, Justworks, Justworks PEO shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "A listed price does not beat a quote when the quote bundles benefits administration. Zenefits' site points buyers to HR Platform, HR Plus and PEO services without a posted price, so its quote could land below Justworks' PEO Basic at $79 per employee, which is $1,185 a month for 15 people. A payroll-only comparison also leaves out benefits enrollment, compliance support and HR tools, which Patriot's $17 base plus $4 per worker does not include in its Basic plan.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/zenefits/cases.json",
+    "sha256": "56575a36a84fec1c94c4eb02dade5f832635b9810f1ec89f11c455eb10669be3"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 3 of 7 compared options on 2026-12-03.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/zenefits/public-comparison-plan.json",
+        "sha256": "3f04ca83f5e036df6cccd5700f25a5d72ab50290ff8a21deee95750ac7a38805"
+      },
+      "coveredItems": [
+        "Justworks",
+        "Justworks PEO",
+        "Patriot Software"
+      ],
+      "excludedItems": {
+        "Zenefits": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "OnPay": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Rippling": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Paychex": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "Justworks",
+          "url": "https://justworks.com/pricing",
+          "checkedAt": "2026-12-03T16:43:28Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/zenefits-benchmark-vendors.json",
+            "sha256": "3474060a9cdddfeafeaac5050b849ab9214927b888000bc3e9c4dc78637b3424"
+          },
+          "extractedFacts": "Justworks (Payroll): base=$50/mo, perSeat=$8/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Justworks PEO",
+          "url": "https://justworks.com/pricing",
+          "checkedAt": "2026-12-03T16:43:28Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/zenefits-benchmark-vendors.json",
+            "sha256": "3474060a9cdddfeafeaac5050b849ab9214927b888000bc3e9c4dc78637b3424"
+          },
+          "extractedFacts": "Justworks PEO (PEO Basic): base=$0/mo, perSeat=$79/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Patriot Software",
+          "url": "https://www.patriotsoftware.com/payroll/pricing/",
+          "checkedAt": "2026-12-03T16:43:28Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/zenefits-benchmark-vendors.json",
+            "sha256": "3474060a9cdddfeafeaac5050b849ab9214927b888000bc3e9c4dc78637b3424"
+          },
+          "extractedFacts": "Patriot Software (Basic Payroll): base=$17/mo, perSeat=$4/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/research/sources/zenefits-benchmark-vendors.json",
+      "sha256": "3474060a9cdddfeafeaac5050b849ab9214927b888000bc3e9c4dc78637b3424"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/zenefits/benchmark-inputs.json",
+      "sha256": "83877245e637210e6d61b6bd3d46cf888283f1e2a3fb92a59507f369bc30e05f"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/zenefits/public-comparison-plan.json",
+      "sha256": "3f04ca83f5e036df6cccd5700f25a5d72ab50290ff8a21deee95750ac7a38805"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-03/mindmap/evidence/zenefits/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/zenefits/model.py",
+      "sha256": "47977ecd558de245b71c39bbd6f73f1e07e9e67ff860de6e91a3491a466f66c9"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/zenefits/benchmark-inputs.json",
+        "sha256": "83877245e637210e6d61b6bd3d46cf888283f1e2a3fb92a59507f369bc30e05f"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-03/mindmap/evidence/zenefits/output.json",
+      "sha256": "6280319d63bb4107fe50d56d8cca5163aec1115d9379257e08c9934a2a2f93c9"
+    }
+  }
+}
