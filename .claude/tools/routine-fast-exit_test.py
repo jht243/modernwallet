@@ -88,11 +88,12 @@ class RoutineFastExitTests(unittest.TestCase):
         prev_remote = os.environ.get('CLAUDE_CODE_REMOTE')
         try:
             os.environ['CLAUDE_CODE_REMOTE'] = 'true'
-            cloud_primary_upsell = self.mod.check_paid_publisher(self.root)
-            self.assertFalse(cloud_primary_upsell['fastExit'])
-            self.assertEqual(cloud_primary_upsell['upsells'], ['q_attached'])
+            # Cloud privacy-guard boundary (f3242cfd5): Q2b upsells delegate cleanly to publisher-failover
+            # instead of booting an hourly cloud run only to skip Q2b.
+            cloud_upsell = self.mod.check_paid_publisher(self.root)
+            self.assertTrue(cloud_upsell['fastExit'])
+            self.assertIn('delegated to GitHub Actions publisher-failover', cloud_upsell['summary'])
 
-            # Unattached sister-site new-build upsell delegates cleanly; allowExisting runs on primary
             (pp / 'upsell-queue.json').write_text(json.dumps({'rows': [
                 {'id': 'q_ext_new', 'status': 'queued', 'destinationSite': 'pipeflare.io', 'allowExisting': False},
             ]}))
@@ -100,12 +101,6 @@ class RoutineFastExitTests(unittest.TestCase):
             self.assertTrue(cloud_quiet['fastExit'])
             self.assertIn('delegated to GitHub Actions publisher-failover', cloud_quiet['summary'])
 
-            (pp / 'upsell-queue.json').write_text(json.dumps({'rows': [
-                {'id': 'q_ext_exist', 'status': 'queued', 'destinationSite': 'pipeflare.io', 'allowExisting': True},
-            ]}))
-            cloud_exist = self.mod.check_paid_publisher(self.root)
-            self.assertFalse(cloud_exist['fastExit'])
-            self.assertEqual(cloud_exist['upsells'], ['q_ext_exist'])
             (pp / 'upsell-queue.json').write_text(json.dumps({'rows': []}))
 
             # Attached-repo orders (e.g. layer3labs.io) run directly in Claude Cloud as primary!

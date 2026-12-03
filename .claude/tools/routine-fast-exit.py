@@ -395,9 +395,24 @@ def check_paid_publisher(root: Path, *, site: str = 'https://www.layer3labs.io',
             if not isinstance(r, dict):
                 continue
             rid = str(r.get('id') or r.get('sessionId') or r.get('brand') or '')
-            if r.get('status') in ('queued', 'building') and rid:
+            st = str(r.get('status') or '')
+            if st in ('queued', 'building') and rid:
                 active_ids.add(rid)
-            if r.get('status') != 'queued':
+            if st == 'building':
+                b_raw = str(r.get('buildingSince') or '').strip()
+                stale_building = not b_raw
+                if b_raw:
+                    try:
+                        b_dt = dt.datetime.fromisoformat(b_raw.replace('Z', '+00:00'))
+                        if b_dt.tzinfo is not None:
+                            stale_building = (now_utc - b_dt.astimezone(dt.timezone.utc)) >= dt.timedelta(hours=3)
+                        else:
+                            stale_building = True
+                    except ValueError:
+                        stale_building = True
+                if not stale_building:
+                    continue
+            elif st != 'queued':
                 continue
             if r.get('sentAt') or r.get('replySentAt') or _is_row_held_or_blocked(r):
                 continue
@@ -460,11 +475,12 @@ def check_paid_publisher(root: Path, *, site: str = 'https://www.layer3labs.io',
             standing_hasher.update(cand.read_bytes())
     standing_sha = standing_hasher.hexdigest()
     state_file = root / '.git' / 'routine-fast-exit-publisher.json'
+    prev_state: dict = {}
     standing_changed = False
     if state_file.is_file():
         try:
-            prev = json.loads(state_file.read_text(encoding='utf-8'))
-            standing_changed = prev.get('standingSha256') != standing_sha
+            prev_state = json.loads(state_file.read_text(encoding='utf-8'))
+            standing_changed = prev_state.get('standingSha256') != standing_sha
         except Exception:
             standing_changed = True
     if not standing_changed and not actionable_orders and not actionable_fixes:
@@ -488,23 +504,17 @@ def check_paid_publisher(root: Path, *, site: str = 'https://www.layer3labs.io',
                     pass
 
     if is_claude_cloud:
-        # Primary-First Rule (2026-11-25): Claude Cloud ALWAYS runs attached-repo orders, fixes, AND upsells
-        # (plus allowExisting upsells that verify live over HTTPS without cloning an external repo).
-        # Only genuinely unattached external-repo items delegate to GitHub Actions backup.
+        # Primary-First Rule (2026-11-25) + Cloud Privacy Guard Boundary (2026-11-29, f3242cfd5):
+        # Claude Cloud ALWAYS runs attached-repo paid orders and fixes first.
+        # Q2b upsell finalization (profiles.py / queue_finalize.py) hits the remote privacy guard,
+        # so Q2b upsells delegate cleanly to GitHub Actions publisher-failover instead of wasting
+        # hourly cloud tokens only to skip Q2b.
         runnable_orders = [oid for oid in actionable_orders if _is_attached_in_claude_cloud(order_hosts_by_id.get(oid, []))]
         delegated_orders = [oid for oid in actionable_orders if oid not in set(runnable_orders)]
         runnable_fixes = [fid for fid in actionable_fixes if _is_attached_in_claude_cloud(fix_hosts_by_id.get(fid, []))]
         delegated_fixes = [fid for fid in actionable_fixes if fid not in set(runnable_fixes)]
         runnable_upsells = []
-        delegated_upsells = []
-        for uid in actionable_upsells:
-            urow = upsell_rows_by_id.get(uid) or {}
-            uhost = _extract_host(urow.get('destinationSite') or urow.get('site')) or 'layer3labs.io'
-            can_existing = bool(urow.get('allowExisting')) and not urow.get('existingNoFitAt')
-            if _is_attached_in_claude_cloud([uhost]) or can_existing:
-                runnable_upsells.append(uid)
-            else:
-                delegated_upsells.append(uid)
+        delegated_upsells = list(actionable_upsells)
     elif is_unauth_sandbox:
         runnable_orders = []
         delegated_orders = list(actionable_orders)
@@ -542,10 +552,7 @@ def check_paid_publisher(root: Path, *, site: str = 'https://www.layer3labs.io',
             'standingChanged': standing_changed,
         }
 
-    try:
-        state_file.write_text(json.dumps({'standingSha256': standing_sha, 'checkedAt': dt.datetime.now(dt.timezone.utc).isoformat()}) + '\n')
-    except Exception:
-        pass
+    dispatched_upsells_now = False
     if is_claude_cloud and (delegated_orders or delegated_fixes):
         dispatcher = Path.home() / '.layer3-ops/native_cloud_dispatch.py'
         if _safe_is_file(dispatcher):
@@ -556,6 +563,49 @@ def check_paid_publisher(root: Path, *, site: str = 'https://www.layer3labs.io',
                 )
             except Exception:
                 pass
+    elif is_claude_cloud and delegated_upsells:
+        # Respect >=6h multi-hour cooldown on optional upsell backup wakes (2026-11-25 checklist).
+        upsell_cooldown = dt.timedelta(hours=6)
+        has_due_upsell = False
+        for uid in delegated_upsells:
+            urow = upsell_rows_by_id.get(uid) or {}
+            ref_raw = urow.get('sendAfter') or urow.get('queuedAt') or urow.get('buildingSince')
+            try:
+                ref_dt = dt.datetime.fromisoformat(str(ref_raw).replace('Z', '+00:00')) if ref_raw else None
+            except ValueError:
+                ref_dt = None
+            if ref_dt is None or (now_utc - ref_dt) >= upsell_cooldown:
+                has_due_upsell = True
+                break
+        last_dispatch_raw = prev_state.get('lastUpsellDispatchAt') if isinstance(prev_state, dict) else None
+        try:
+            last_dispatch_dt = dt.datetime.fromisoformat(str(last_dispatch_raw).replace('Z', '+00:00')) if last_dispatch_raw else None
+        except ValueError:
+            last_dispatch_dt = None
+        if has_due_upsell and (last_dispatch_dt is None or (now_utc - last_dispatch_dt) >= upsell_cooldown):
+            dispatcher = Path.home() / '.layer3-ops/native_cloud_dispatch.py'
+            if _safe_is_file(dispatcher):
+                try:
+                    proc = subprocess.run(
+                        [sys.executable, str(dispatcher), 'dispatch-publisher'],
+                        cwd=root, capture_output=True, text=True, timeout=25,
+                    )
+                    if proc.returncode == 0:
+                        dispatched_upsells_now = True
+                except Exception:
+                    pass
+    new_state = {
+        'standingSha256': standing_sha,
+        'checkedAt': now_utc.isoformat(),
+    }
+    if dispatched_upsells_now:
+        new_state['lastUpsellDispatchAt'] = now_utc.isoformat()
+    elif isinstance(prev_state, dict) and prev_state.get('lastUpsellDispatchAt'):
+        new_state['lastUpsellDispatchAt'] = prev_state['lastUpsellDispatchAt']
+    try:
+        state_file.write_text(json.dumps(new_state) + '\n')
+    except Exception:
+        pass
     order_note = (
         f'{len(delegated_orders)} unattached external orders delegated to GitHub Actions publisher-failover'
         if (is_claude_cloud and delegated_orders)
@@ -567,7 +617,7 @@ def check_paid_publisher(root: Path, *, site: str = 'https://www.layer3labs.io',
         else '0 actionable fixes'
     )
     upsell_note = (
-        f'{len(delegated_upsells)} unattached external upsells delegated to GitHub Actions publisher-failover'
+        f'{len(delegated_upsells)} Q2b upsells delegated to GitHub Actions publisher-failover'
         if (is_claude_cloud and delegated_upsells)
         else f'{len(actionable_upsells)} upsells deferred/unrunnable'
     )

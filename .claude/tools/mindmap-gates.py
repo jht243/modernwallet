@@ -2785,14 +2785,6 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                     pass
             else:
                 advisories.append({'slug': slug, 'route': target, 'round2ZeroBlockPass': True, 'deferredRound1Coaching': r1_coaching_items})
-            if not already_coached_r1:
-                issues.extend(r1_coaching_items)
-                try:
-                    r1_marker.write_text('round1-coached\n')
-                except Exception:
-                    pass
-            else:
-                advisories.append({'slug': slug, 'route': target, 'round2ZeroBlockPass': True, 'deferredRound1Coaching': r1_coaching_items})
         if enforce_track_proof and tracks_mod is not None and draft_file.suffix == '.json' and isinstance(data, dict):
             br = brief_by_id.get(row.get('id', ''), {})
             row_tr = track if track in tracks_mod.TRACKS else tracks_mod.classify_action(row, br, plan)

@@ -1453,6 +1453,58 @@ class Gates(unittest.TestCase):
             self.assertIn('Pre-write blocker detected BEFORE content_gen.py ran', str(ctx.exception))
             self.assertIn('/guides/locked-route/', str(ctx.exception))
 
+    def test_write_scope_allows_ia_json_and_parent_hub_while_blocking_rogue_page(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            subprocess.run(['git', 'init', '-q'], cwd=repo, check=True)
+            subprocess.run(['git', 'config', 'user.email', 'test@example.com'], cwd=repo, check=True)
+            subprocess.run(['git', 'config', 'user.name', 'Test'], cwd=repo, check=True)
+            for rel, body in (
+                ('content/guides/ia.json', json.dumps({'hubs': [{'slug': 'bryce-canyon'}], 'pages': [{'hub': 'bryce-canyon', 'slug': 'bryce-canyon-shuttle'}]})),
+                ('content/guides/hubs/bryce-canyon.json', json.dumps({'slug': 'bryce-canyon', 'spokes': ['bryce-canyon-shuttle']})),
+                ('content/guides/pages/rogue-page.json', json.dumps({'slug': 'rogue-page'})),
+                ('sitemap.xml', '<urlset></urlset>\n'),
+                ('search-index.json', '[]\n'),
+            ):
+                p = repo / rel
+                p.parent.mkdir(parents=True, exist_ok=True)
+                p.write_text(body)
+            subprocess.run(['git', 'add', '.'], cwd=repo, check=True)
+            subprocess.run(['git', 'commit', '-q', '-m', 'init'], cwd=repo, check=True)
+
+            manifest = {
+                'actions': [
+                    {'id': 'A1', 'bucket': 'create new content', 'target': '/guides/bryce-canyon/bryce-canyon-visitor-center/'},
+                ],
+                'newPageBriefs': [],
+            }
+            (repo / 'reports/run').mkdir(parents=True, exist_ok=True)
+            (repo / 'reports/run/approval-manifest.json').write_text(json.dumps(manifest))
+
+            # Approved edits: new guide page + ia.json + parent hub JSON + sitemap.xml + search-index.json
+            (repo / 'content/guides/pages/bryce-canyon-visitor-center.json').write_text('{"slug":"bryce-canyon-visitor-center"}\n')
+            (repo / 'content/guides/ia.json').write_text(json.dumps({
+                'hubs': [{'slug': 'bryce-canyon'}],
+                'pages': [
+                    {'hub': 'bryce-canyon', 'slug': 'bryce-canyon-shuttle'},
+                    {'hub': 'bryce-canyon', 'slug': 'bryce-canyon-visitor-center'},
+                ],
+            }))
+            (repo / 'content/guides/hubs/bryce-canyon.json').write_text(json.dumps({
+                'slug': 'bryce-canyon',
+                'spokes': ['bryce-canyon-shuttle', 'bryce-canyon-visitor-center'],
+            }))
+            (repo / 'sitemap.xml').write_text('<urlset><url><loc>https://example.com/guides/bryce-canyon/bryce-canyon-visitor-center/</loc></url></urlset>\n')
+            (repo / 'search-index.json').write_text('[{"u":"/guides/bryce-canyon/bryce-canyon-visitor-center/"}]\n')
+
+            res_ok = g.check_write_scope(repo, 'reports/run/approval-manifest.json')
+            self.assertEqual(res_ok['status'], 'PASS', res_ok)
+
+            # Rogue standalone content page modification must still be caught
+            (repo / 'content/guides/pages/rogue-page.json').write_text('{"slug":"rogue-page","tampered":true}\n')
+            res_bad = g.check_write_scope(repo, 'reports/run/approval-manifest.json')
+            self.assertEqual(res_bad['status'], 'FAIL')
+            self.assertEqual([v['file'] for v in res_bad['violations']], ['content/guides/pages/rogue-page.json'])
 
     def test_prepare_write_packets_and_precheck_enforce_publishers_take_and_flag_tagline_boilerplate(self):
         with tempfile.TemporaryDirectory() as tmp:

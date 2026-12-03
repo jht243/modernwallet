@@ -2163,6 +2163,8 @@ def init_decision_review(intake_path, chart_path, author, reviewer, decisions_ra
             require(isinstance(paths, list) and all(isinstance(p, str) and p.startswith('/') for p in paths),
                     f'Decision {item.get("id")} paths must be local / routes')
             require(status != 'published' or len(paths) >= 1, f'Published decision {item.get("id")} lacks routes')
+            require(status != 'pending' or len(paths) >= 1,
+                    f'Pending decision {item.get("id")} lacks target / routes; pending decisions must list planned routes')
             if paths or 'paths' in item:
                 entry['paths'] = paths
         normalized.append(entry)
