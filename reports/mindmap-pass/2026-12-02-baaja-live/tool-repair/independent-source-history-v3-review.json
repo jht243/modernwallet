@@ -1,0 +1,48 @@
+{
+  "reviewer": "/root/write_communities",
+  "scope": "Independent technical review of append-only source-history reconciliation; not an editorial content PASS or publication receipt",
+  "status": "approved-exact-v3-technical-patch",
+  "helperSha256": "89b01c9cf56938cd3761cf90fbd32cda6be2b92516932050980e8e202c8b7aa2",
+  "patchSha256": "3cf64b5797c4d9c478930a9a336f7ef6cc25decbdd6a49dad448965d2a42c259",
+  "checks": [
+    {
+      "claim": "Native report/admission numbers and original verdict remain immutable",
+      "evidence": "validate_source_history_receipt binds report object hash, actor, job, snapshot, admission, fingerprint and verdict; Journal stores a separate reconcile-source-history event. Independent full replay fixture checks unchanged source report bytes."
+    },
+    {
+      "claim": "No extra review allowance or over-cap release",
+      "evidence": "Reconciliation requires exact retained source-report count and native number + source count == cycle ceiling. Independent tests reject native2+source2 and omitted prior report; reserve includes cycle offset."
+    },
+    {
+      "claim": "Trailing slash normalization does not mutate saved canonical records",
+      "evidence": "Validator, source-history handoff membership and dependency export compare normalized routes. Independent fixture validates actual trailing-slash MW rows with normalized Journal identity and replays all original events plus appended metadata."
+    },
+    {
+      "claim": "No liability or independence bypass",
+      "evidence": "Existing explicit liability flag remains and exhausted() refuses it. Actor/snapshot mutation negatives pass; source report reviewer must differ from current author; no native legacy double count."
+    },
+    {
+      "claim": "Durable references remain collectible",
+      "evidence": "Inspected content-review-durable.collect recursive path/sha visitor plus active_review_events: new event receipt and nested report/source/handoff references are followed. sources() exports the separate reconciliation receipt and original dependencies."
+    }
+  ],
+  "executedTests": [
+    {
+      "file": "independent_history_review.py",
+      "passed": 7,
+      "failed": 0,
+      "basis": "Actual MW immutable native report/admission/source history; temp-only git Journal replay, no actual-site mutation"
+    },
+    {
+      "file": "test_history.py",
+      "passed": 14,
+      "failed": 0,
+      "basis": "Existing real source-history fixtures and negative integrity cases"
+    }
+  ],
+  "limitations": [
+    "Technical helper must land before journals containing the new event are archived to consumers using the old event parser.",
+    "No actual repository helper, content source, remote journal, database or publication was modified by these tests.",
+    "No new editorial round or content PASS is created; actual source2/native1 remains the consumed three-round history."
+  ]
+}

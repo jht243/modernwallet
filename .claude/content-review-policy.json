@@ -88,6 +88,11 @@
       "sha256": "d8c9efc2fef5e3be9bf6ad17394d3541ca08894eb5803079cd7e2c02746e9f4a",
       "commit": "32a6d2f21c665d28dd6e4c331ba3e5b2ec6c4198",
       "reason": "Preserve recorded admissions, counters and candidate snapshots across the November 18 durable mark_published checkpoint and stale cross-run journal auto-close update."
+    },
+    {
+      "sha256": "694bfc27b9a8b7e25263b6cc1a4d82f5d327cc4b50fcfd16426a1cf59ee32df2",
+      "commit": "a98240a82503eee4cdfd81fa9ff3ff474995ac1d",
+      "reason": "Retain immutable native admissions, actual independent verdicts, source artifacts and counters across the exhausted-only historical-source reconciliation repair."
     }
   ],
   "releaseAtAuditLimit": true,
