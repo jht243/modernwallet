@@ -7120,10 +7120,23 @@
           "at": "2026-12-03T16:56:14+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-03T17:02:16+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded",
+            "slug",
+            "writer"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-02T16:39:36+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-03T17:02:16+00:00",
       "precheck": {
         "checkedAt": "2026-12-02T16:39:31+00:00",
         "checkedUrl": "https://www.paychex.com/",
@@ -7173,7 +7186,13 @@
           }
         ],
         "recordedAt": "2026-12-03T16:56:14+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/paychex/",
+      "commit": "4a6fd1b6",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-03",
+      "writer": "in_context_fallback",
+      "slug": "paychex"
     },
     {
       "vendor": "Justworks",
@@ -7442,10 +7461,23 @@
           "at": "2026-12-03T16:56:14+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-03T17:02:16+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded",
+            "slug",
+            "writer"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-03T16:39:37+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-03T17:02:16+00:00",
       "precheck": {
         "checkedAt": "2026-12-03T16:39:26+00:00",
         "checkedUrl": "https://www.zenefits.com/pricing/",
@@ -7502,7 +7534,13 @@
           }
         ],
         "recordedAt": "2026-12-03T16:56:14+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/zenefits/",
+      "commit": "4a6fd1b6",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-03",
+      "writer": "in_context_fallback",
+      "slug": "zenefits"
     },
     {
       "vendor": "MoneyLion",
@@ -7539,10 +7577,23 @@
           "at": "2026-12-03T16:56:14+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-03T17:02:17+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded",
+            "slug",
+            "writer"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-03T16:39:37+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-03T17:02:17+00:00",
       "precheck": {
         "checkedAt": "2026-12-03T16:39:26+00:00",
         "checkedUrl": "https://www.moneylion.com/",
@@ -7613,7 +7664,13 @@
           }
         ],
         "recordedAt": "2026-12-03T16:56:14+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/moneylion/",
+      "commit": "4a6fd1b6",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-03",
+      "writer": "in_context_fallback",
+      "slug": "moneylion"
     }
   ]
 }
