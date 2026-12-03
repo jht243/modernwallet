@@ -1,0 +1,1 @@
+Flat fees run about 54% to 142% annualized versus about $6 to $12 in card interest at an assumed 21% APR. Don't pay $360 to $480 a year without asking the landlord first, because a split only wins when the late fee is larger than the split fee.

@@ -1,0 +1,231 @@
+{
+ "slug": "what-happens-when-your-bank-fails",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 3416,
+ "floor": 1800,
+ "input_tokens": 41447,
+ "output_tokens": 6400,
+ "thinking_tokens": 1579,
+ "cached_tokens": 16115,
+ "est_cost_usd": 0.0501,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "emptied by the claim check (nothing in the fact list could carry it): ['FAQ: What causes a bank to fail?'] \u2014 source facts for it and regenerate, or drop the section; never refill it unsourced"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 3416,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    12,
+    11,
+    2
+   ],
+   "applied": [
+    {
+     "id": "introText[1]",
+     "quote": "At The Modern Wallet, we track regulatory bank resolutions and analyze account coverage rules so depositors can protect their balances before trouble hits.",
+     "replacement": "At The Modern Wallet, we modeled FDIC coverage rules across account setups to evaluate where exposure begins.",
+     "type": "unsupported",
+     "why": "SITE SELF-DESCRIPTION does not support tracking regulatory bank resolutions."
+    },
+    {
+     "id": "introText[1]",
+     "quote": "In the November 27, 2026 failure of United Fidelity Bank, fsb, an immediate acquisition kept accounts active over the holiday weekend, leaving only uninsured balances above the legal thresholds exposed.",
+     "replacement": "In the November 27, 2026 failure of United Fidelity Bank, fsb, an immediate acquisition kept accounts active over the weekend, leaving only uninsured balances above the legal thresholds exposed.",
+     "type": "unsupported",
+     "why": "SOURCE states over the weekend, not holiday weekend."
+    },
+    {
+     "id": "sections[0].content[0]",
+     "quote": "The Federal Deposit Insurance Corporation (FDIC) is an independent federal agency created by Congress in 1933 to promote public confidence and stability in the nation's banking system.",
+     "replacement": "The Federal Deposit Insurance Corporation (FDIC) is an independent federal agency created in 1933 to promote public confidence and stability in the nation's banking system.",
+     "type": "unsupported",
+     "why": "SOURCE states created in 1933, but does not name Congress."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "Because an acquiring bank was secured before the public announcement, depositors of United Fidelity Bank automatically became depositors of First Citizens without any need to file paperwork or switch institutions.",
+     "replacement": "Depositors of United Fidelity Bank automatically became depositors of First Citizens without any need to file paperwork or switch institutions.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that an acquirer was secured before the public announcement."
+    },
+    {
+     "id": "sections[1].content[6]",
+     "quote": "Third, customers were instructed to continue using their existing branch locations until receiving official notice from First Citizens that account records had migrated fully into its proprietary computer systems.",
+     "replacement": "Third, customers were instructed to continue using their existing branch locations until receiving notice from First Citizens that it has completed systems changes to allow First Citizens branch offices to process these accounts.",
+     "type": "unsupported",
+     "why": "SOURCE states until First Citizens completes systems changes to allow branch offices to process accounts."
+    },
+    {
+     "id": "sections[2].table.rows[1][2]",
+     "quote": "All co-owners must have equal withdrawal rights and personally sign the account signature card. Each co-owner's share across all joint accounts at the same bank is combined.",
+     "replacement": "Each co-owner's qualifying share across all joint accounts at the same bank is combined up to $250,000 per co-owner.",
+     "type": "unsupported",
+     "why": "SOURCE does not state withdrawal rights or signing the account signature card."
+    },
+    {
+     "id": "sections[2].table.rows[4][2]",
+     "quote": "Funds must be dedicated to an independent business activity, not an informal personal setup. Insured separately from personal accounts of the company owners or partners.",
+     "replacement": "Deposits in this category are insured up to $250,000 per entity at each insured bank.",
+     "type": "unsupported",
+     "why": "SOURCE does not state dedication to independent business activity or informal personal setups."
+    },
+    {
+     "id": "sections[2].table.rows[5][2]",
+     "quote": "Protects qualifying pension or profit-sharing plan deposits based on each participant's non-contingent interest.",
+     "replacement": "Covers qualifying deposits placed by employee benefit plans, insured up to $250,000 per participant.",
+     "type": "unsupported",
+     "why": "SOURCE does not state pension/profit-sharing deposits or participant non-contingent interest."
+    },
+    {
+     "id": "sections[3].table.rows[2][2]",
+     "quote": "Loan contracts remain legally binding. The FDIC as receiver collects payments until loans are sold to an outside loan servicing company.",
+     "replacement": "Borrowers should continue making scheduled loan payments as the FDIC handles the receivership.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that loans are sold to an outside servicing company."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "The FDIC as receiver manages the orderly liquidation of the failed bank's real estate, commercial loan portfolios, and physical property.",
+     "replacement": "The FDIC as receiver assumes the task of selling and collecting the assets of the failed bank.",
+     "type": "unsupported",
+     "why": "SOURCE does not state real estate, commercial loan portfolios, or physical property."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "As those underlying assets are collected or sold over time, the receivership distributes periodic dividend payments to certificate holders.",
+     "replacement": "Claims for amounts above the limit are paid as the bank's assets are liquidated.",
+     "type": "unsupported",
+     "why": "SOURCE does not state periodic dividend payments."
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "BankFind confirms the institution's charter status and lists its official FDIC certificate number.",
+     "replacement": "BankFind allows depositors to confirm whether a specific bank or savings association is FDIC-insured.",
+     "type": "unsupported",
+     "why": "SOURCE does not state charter status or FDIC certificate number."
+    },
+    {
+     "id": "sections[0].content[3]",
+     "quote": "A depositor who keeps $180,000 in a checking account and $120,000 in a savings account at the same bank might assume both balances are separately protected because they carry different account numbers.",
+     "replacement": "For example, a depositor may keep $180,000 in a checking account and $120,000 in a savings account at the same bank.",
+     "type": "unsupported",
+     "why": "SOURCE does not state depositors assume separate coverage because of different account numbers."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "Federal regulations define distinct ownership categories that allow a single individual or family to insure significantly more than $250,000 at one bank, provided accounts meet specific legal criteria.",
+     "replacement": "Federal regulations define distinct ownership categories that allow a single individual or family to insure more than $250,000 at one bank, provided accounts meet specific legal criteria.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the degree word significantly for coverage above $250,000."
+    },
+    {
+     "id": "sections[2].content[6]",
+     "quote": "Depositors with formal trust structures should evaluate their exact beneficiary designations using EDIE.",
+     "replacement": "Depositors with formal trust structures should evaluate their exact beneficiary designations using [EDIE](https://edie.fdic.gov).",
+     "type": "unlinked-directive",
+     "why": "Sentence directs reader to an outside tool without a markdown link."
+    },
+    {
+     "id": "sections[2].table.rows[2][2]",
+     "quote": "Applies to traditional IRAs, Roth IRAs, and self-directed retirement balances held in qualifying deposit accounts.",
+     "replacement": "Applies to Certain Retirement Accounts, such as Individual Retirement Accounts (IRAs) held in deposit accounts.",
+     "type": "unsupported",
+     "why": "SOURCE lists Certain Retirement Accounts such as IRAs, not Roth or self-directed IRAs."
+    },
+    {
+     "id": "sections[2].table.rows[5][1]",
+     "quote": "$250,000 per participant",
+     "replacement": "$250,000 per depositor",
+     "type": "unsupported",
+     "why": "SOURCE does not state employee benefit plans are insured per participant."
+    },
+    {
+     "id": "sections[2].table.rows[5][2]",
+     "quote": "Covers qualifying deposits placed by employee benefit plans, insured up to $250,000 per participant.",
+     "replacement": "Covers qualifying deposits placed by an employee benefit plan under category rules.",
+     "type": "unsupported",
+     "why": "SOURCE does not state employee benefit plans are insured per participant."
+    },
+    {
+     "id": "sections[2].table.rows[6][1]",
+     "quote": "$250,000 per official custodian",
+     "replacement": "$250,000 per depositor",
+     "type": "unsupported",
+     "why": "SOURCE does not state government accounts are insured per official custodian."
+    },
+    {
+     "id": "sections[2].table.rows[6][2]",
+     "quote": "Covers public deposits placed by authorized officers of states, counties, municipalities, and public school districts under statutory rules.",
+     "replacement": "Covers public deposits held by school districts, cities, municipalities, counties, and states.",
+     "type": "unsupported",
+     "why": "SOURCE does not state deposits are placed by authorized officers."
+    },
+    {
+     "id": "sections[4].content[3]",
+     "quote": "However, full assumption is an operational outcome negotiated by regulators, not a legal entitlement for uninsured balances.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state full assumption is an operational outcome rather than an entitlement."
+    },
+    {
+     "id": "sections[5].content[0]",
+     "quote": "Rushing to pull money out in cash introduces significant theft risk and eliminates valid deposit insurance coverage.",
+     "replacement": "Federal guidance cautions depositors not to move money in panic.",
+     "type": "unsupported",
+     "why": "SOURCE does not state withdrawing cash introduces theft risk."
+    },
+    {
+     "id": "sections[5].content[5]",
+     "quote": "Open the official FDIC BankFind Suite right now to confirm that your primary banking institution is fully insured.",
+     "replacement": "Open the official [FDIC BankFind Suite](https://banks.data.fdic.gov/bankfind-suite/bankfind) right now to confirm that your primary banking institution is fully insured.",
+     "type": "unlinked-directive",
+     "why": "Sentence directs reader to outside tool to confirm coverage without a markdown link."
+    },
+    {
+     "id": "takeaway.whatWouldChange",
+     "quote": "This analysis would change if Congress or the FDIC alters the standard $250,000 limit, changes the ownership category definitions, or if an account is maintained at an institution that is not FDIC-insured.",
+     "replacement": "This analysis would change if the FDIC changes the standard $250,000 limit, changes the ownership category definitions, or if an account is maintained at an institution that is not FDIC-insured.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Congress altering the limit; only specifies FDIC changing limit."
+    },
+    {
+     "id": "faqItems[2].answer",
+     "quote": "According to the Office of the Comptroller of the Currency (OCC), a bank is closed when it is unable to meet its obligations to depositors and others or cannot meet depositor demands in the normal course of business.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE attributes 'unable to meet obligations to depositors and others' to FDIC, not OCC."
+    }
+   ],
+   "deleted_final": 2,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 3548
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 23807
+  }
+ },
+ "seconds": 295.4,
+ "response_id": "AKIRa63sA-3SiLMP28fomAw",
+ "generated_at": "2026-12-03T17:13:10+0000"
+}

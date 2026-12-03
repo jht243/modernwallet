@@ -1,0 +1,105 @@
+{
+ "inputs": {
+  "flex_fees": "5.99 subscription + 0.5% processing on full rent + 3% split fee on deferred portion (NCLC, 2026)",
+  "livble_fees": "$30 split on day 1, $35 day 2-3, $40 day 4+ (NCLC, 2026)",
+  "cc_apr_assumption": 21.0,
+  "pal_apr_ceiling": 28.0
+ },
+ "cases": [
+  {
+   "product": "Flex",
+   "rent": 1400,
+   "deferred": 700,
+   "days": 27,
+   "fees": 33.99,
+   "apr_pct": 65.6,
+   "credit_card_interest_same_deferral": 10.87,
+   "pal_interest_max_same_deferral": 14.5
+  },
+  {
+   "product": "Flex",
+   "rent": 1400,
+   "deferred": 700,
+   "days": 14,
+   "fees": 33.99,
+   "apr_pct": 126.6,
+   "credit_card_interest_same_deferral": 5.64,
+   "pal_interest_max_same_deferral": 7.52
+  },
+  {
+   "product": "Flex",
+   "rent": 2000,
+   "deferred": 1000,
+   "days": 27,
+   "fees": 45.99,
+   "apr_pct": 62.2,
+   "credit_card_interest_same_deferral": 15.53,
+   "pal_interest_max_same_deferral": 20.71
+  },
+  {
+   "product": "Flex",
+   "rent": 840,
+   "deferred": 420,
+   "days": 14,
+   "fees": 22.79,
+   "apr_pct": 141.5,
+   "credit_card_interest_same_deferral": 3.38,
+   "pal_interest_max_same_deferral": 4.51
+  },
+  {
+   "product": "Flex",
+   "rent": 1500,
+   "deferred": 750,
+   "days": 14,
+   "fees": 35.99,
+   "apr_pct": 125.1,
+   "credit_card_interest_same_deferral": 6.04,
+   "pal_interest_max_same_deferral": 8.05
+  },
+  {
+   "product": "Livble",
+   "rent": 1500,
+   "deferred": 750,
+   "days": 14,
+   "fees": 30,
+   "apr_pct": 104.3,
+   "credit_card_interest_same_deferral": 6.04,
+   "pal_interest_max_same_deferral": 8.05
+  },
+  {
+   "product": "Livble",
+   "rent": 1500,
+   "deferred": 750,
+   "days": 14,
+   "fees": 35,
+   "apr_pct": 121.7,
+   "credit_card_interest_same_deferral": 6.04,
+   "pal_interest_max_same_deferral": 8.05
+  },
+  {
+   "product": "Livble",
+   "rent": 1500,
+   "deferred": 750,
+   "days": 14,
+   "fees": 40,
+   "apr_pct": 139.0,
+   "credit_card_interest_same_deferral": 6.04,
+   "pal_interest_max_same_deferral": 8.05
+  },
+  {
+   "product": "Livble",
+   "rent": 1500,
+   "deferred": 750,
+   "days": 27,
+   "fees": 30,
+   "apr_pct": 54.1,
+   "credit_card_interest_same_deferral": 11.65,
+   "pal_interest_max_same_deferral": 15.53
+  }
+ ],
+ "annual_if_monthly": {
+  "flex_1400_rent_split_700": 407.88,
+  "livble_30_fee": 360,
+  "livble_40_fee": 480
+ }
+}

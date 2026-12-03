@@ -5819,7 +5819,7 @@ export const ROUNDUPS: RoundupEntry[] = [
       {
         heading: "Promotional boosts vs. durable rates: read the fine print",
         content:
-          "Several banks on this list — Marcus, Wealthfront, and periodically SoFi — offer a temporary rate boost layered on top of their standard APY, usually tied to a referral, a new-account signup, or a qualifying direct deposit. These boosts commonly last three months and then revert to the base rate automatically.\n\nA boost is worth taking if you're opening the account anyway, but don't treat a promotional number as the account's ongoing rate when you're comparing banks long-term. Ask two questions before you move money to chase a promo: what's the exact expiration date, and what does the rate become the day after it ends?",
+          "Several banks on this list — Marcus, Wealthfront, and periodically SoFi — offer a temporary rate boost layered on top of their standard APY, usually tied to a referral, a new-account signup, or a qualifying direct deposit. These boosts commonly last three months and then revert to the base rate automatically.\n\nA boost is worth taking if you're opening the account anyway, but don't treat a promotional number as the account's ongoing rate when you're comparing banks long-term. Ask two questions before you move money to chase a promo: what's the exact expiration date, and what does the rate become the day after it ends? Before you move a large balance, read [what happens if your bank fails](/guides/what-happens-when-your-bank-fails/), since FDIC limits apply per bank and per ownership category.",
       },
       {
         heading: "The Capital One–Discover merger, explained for savers",

@@ -1,0 +1,91 @@
+er participant's interest\" | \"Applies only to plans not self-directed and properly titled, where the plan administrator keeps participant records. Coverage is not simply participants times $250,000.\" Government Accounts | \"$250,000 per official custodian (in-state: $250,000 time and savings plus $250,000 demand)\" | \"Covers public units such as school districts, cities, counties and states, through the official custodian.\""
+    },
+    {
+      "id": "A2-4",
+      "status": "open",
+      "evidence": "REPLACE the two lead sentences with \"Check these five things this week:\". In step 3 replace \"consider opening a joint account with your spouse, establishing qualifying retirement deposits, or distributing excess cash across accounts at different insured institutions\" with \"run the balances through EDIE first, then consider holding the excess at a second insured bank. A joint account with a co-owner adds coverage for that co-owner's share.\" Replace \"Reviewing how much emergency fund you need helps determine what portion of your net worth needs immediate liquidity versus structured long-term deposit placement.\" with \"Our emergency fund guide shows how much cash to keep within reach.\" and \"Reviewing our comparison of credit union vs bank accounts clarifies how credit union share insurance differs from commercial bank coverage.\" with \"Our credit union vs bank comparison explains how credit union share insurance differs.\""
+    },
+    {
+      "id": "A2-5",
+      "status": "open",
+      "evidence": "\"utilize two primary resolution mechanisms\" -> \"use two resolution methods\"; \"Our analysis demonstrates that holding $400,000\" -> \"In our calculation, holding $400,000\"; \"The tool accepts your specific balances\" -> \"EDIE accepts your specific balances\"."
+    },
+    {
+      "id": "A2-6",
+      "status": "open",
+      "evidence": "Split the 53-word sentence: \"The FDIC's Understanding Deposit Insurance page (last updated April 1, 2024) lists the covered products. They include checking, NOW, savings and money market deposit accounts, time deposits such as CDs, and official items such as cashier's checks and money orders.\" Split the 37-word opener sentence after \"your insured money.\" and the 43-word EDIE trust sentence after \"per eligible beneficiary\"."
+    },
+    {
+      "id": "A2-7",
+      "status": "open",
+      "evidence": "Link the first body mentions: Federal Deposit Insurance Corporation -> https://www.fdic.gov, Office of the Comptroller of the Currency -> https://www.occ.gov, First-Citizens Bank & Trust Company -> https://www.firstcitizens.com, National Credit Union Administration -> https://www.ncua.gov, and Republic First Bank -> the FDIC failed-bank page or the NPR article."
+    },
+    {
+      "id": "A2-8",
+      "status": "open",
+      "evidence": "REPLACE meta description with (160 characters): \"Learn what happens to your money if your bank fails, how the $250,000 deposit insurance limit works across accounts, and what the United Fidelity closure shows.\""
+    },
+    {
+      "id": "A2-9",
+      "status": "open",
+      "evidence": "\"In a direct deposit payoff\" -> \"In a deposit payoff\". Soften the payoff-loan cell to \"Watch for a notice from the FDIC or your loan servicer about where to send payments.\" and the payoff-direct-deposit cell to \"The FDIC typically tries to arrange a temporary arrangement with a nearby bank.\" Change \"Checks drawn on the failed bank continue processing\" to \"usually continue\"."
+    },
+    {
+      "id": "A2-10",
+      "status": "open",
+      "evidence": "Move the tee-up to sentence 2 and move the United Fidelity sentence to its own paragraph. In src/data/reviewer-notes.ts replace the note with two sentences such as: \"If your balances sit under $250,000 per ownership category at an insured bank, a failure like United Fidelity's should not touch your money. Run your accounts through the FDIC's EDIE tool before you move anything, because a rushed transfer can cost more in missed bills than it saves.\""
+    },
+    {
+      "id": "A2-11",
+      "status": "open",
+      "evidence": "No change required. Optionally say \"calculated\" instead of \"internal modeling\" and add a sourced FAQ on why banks fail if a primary source is saved."
+    },
+    {
+      "id": "R1-2-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "Seven source links resolve to the saved FDIC and NPR/STLPR pages, EDIE and BankFind are deep-linked, and inbound links from emergency fund, HYSA roundup and credit union vs bank exist. Fails the first-mention gate for FDIC (first body mention), OCC, First-Citizens, Republic First Bank and NCUA (finding A2-7)."
+    },
+    {
+      "id": "R1-2-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Closure facts (22 branches, $5.9B/$5.4B, $1.83B DIF, call-center number, reopening times), NPR facts, 1933 record, DIF funding and the $255,000 Receiver's Certificate example match saved FDIC/NPR text. Fails: opening paragraph contradicts the FDIC release on uninsured balances (A2-1); employee-benefit and government rows misstate FDIC Your Insured Deposits (A2-3); intermediary exception omitted (A2-2); two unsourced payoff cells (A2-9)."
+    },
+    {
+      "id": "R1-2-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Top answer, table, takeaway and FAQ agree on $250,000 per depositor, per bank, per category, but the opener says only uninsured balances were exposed while the UFB section says all funds were retained (A2-1), the FAQ and takeaway use universal negatives (A2-2), and the Publisher's Take pulls against step 3 (A2-10)."
+    },
+    {
+      "id": "R1-2-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Tested the \"only balances above the limit are at risk\" claim against the strongest primary-source counterexample on the cited Payment to Depositors page (fiduciary and custodian failures, paperwork-dependent accounts) and found it omitted (A2-2); category-limit table rows for employee benefit plans and government accounts are wrong (A2-3)."
+    },
+    {
+      "id": "R1-2-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "\"Ensures your liquid reserves remain safe\" overpromises and step 3 retirement-deposit advice is unsourced (A2-4); the intermediary exception is missing from the takeaway (A2-2)."
+    },
+    {
+      "id": "A3-1",
+      "status": "open",
+      "evidence": "REPLACE \"The NCLC rent-splitting report shows that Livble\" with \"The Rent Now, Pain Later report by Protect Borrowers and Towards Justice (2026), attached to NCLC's comments to the FDIC, shows that Livble\" and link it to https://protectborrowers.org/wp-content/uploads/2026/02/Rent-Now-Pain-Later.pdf (the URL NCLC cites). Apply the same to \"In the NCLC's standard illustration\", the FAQ \"According to NCLC research, Livble charges\", the Conditions sentence (Flex fees: NCLC comments, November 2026; Livble fees: Protect Borrowers and Towards Justice report, 2026), and add the report to Sources. Add \"Livble may have changed these fees since the report\" beside the Livble fee list."
+    },
+    {
+      "id": "A3-2",
+      "status": "open",
+      "evidence": "REPLACE the paragraph with: \"NCLC warns that if a rent-splitting company fails to pay your landlord, you can face threats of eviction. NCLC also reports that the terms of use at Flex, Livble and Zip include arbitration clauses and class action waivers, which limit your options if a payment goes wrong.\""
+    },
+    {
+      "id": "A3-3",
+      "status": "open",
+      "evidence": "REPLACE with \"NCLC notes that Flex discloses no APR.\" REPLACE \"creates severe exposure to bank overdraft charges if payroll deposits are delayed\" with \"can trigger overdraft or insufficient-funds fees if a debit fails, NCLC warns.\" DELETE the buy-now-pay-later sentence \"As documented in our examination of buy now pay later risks, ... compounding liabilities.\" In the card row replace \"interest compounds if unpaid\" with \"carrying a balance costs interest at the card rate\"."
+    },
+    {
+      "id": "A3-4",
+      "status": "open",
+      "evidence": "Title and H1: \"What Rent Now Pay Later Costs on Flex and Livble in 2026\" (55 characters). H2s: \"What Rent Now Pay Later Costs\", \"How Livble Charges for Splitting Rent\", \"Annualized Cost by Rent Size and Days Deferred\", \"When a Split Costs Less Than the Late Fee\". Update the matching anchors in Tools for this journey if they quote the title."
+    },
+    {
+      "id": "A3-5",
+      "status": "open",
+      "evidence": "REPLACE the first two sentences with: \"Flex and Livble cost far more than a credit card for the same rent gap. On Flex, splitting $1,400 of rent for 27 days costs $33.99, a 65.6% annualized rate in our calculation, against $10.87 of card interest at 21% APR. On Livble, a $30 to $40 fee to defer $750 for 14 days equals 104.3% to 139.0%, against $6.04 on a card.\" then the tee-up. R

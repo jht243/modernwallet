@@ -1,0 +1,681 @@
+{
+  "schemaVersion": 1,
+  "preparationMode": "full",
+  "jobId": "xtrends-2026-12-03",
+  "author": "mindmap-build",
+  "date": "2026-12-03",
+  "source": "reports/mindmap-pass/2026-12-03-xtrends-run/brief.txt",
+  "interpretedBrief": "Three X-trend candidates for themodernwallet.com from the Dec 2-3 scout: (1) enrich the index fund guide with Warren Buffett's 90/10 plan (death reported Dec 1, 2026 by NPR and others) run against 60/40 and a near-retirement target-date mix, with sequence-of-returns risk and a short BRK.B note; (2) new page on what happens to your money when a bank fails, anchored on the United Fidelity Bank, fsb closure (OCC Nov 27, 2026; First Citizens assumed deposits); (3) new page on rent now pay later (Flex, Livble): real cost and cheaper alternatives. Finance/YMYL: educational only, no personalized advice, primary sources (FDIC, NPR, Berkshire letter, NCLC, NCUA rule, Fed G.19).",
+  "chartPath": "reports/mindmap-pass/2026-12-03-xtrends.md",
+  "request": {
+    "source": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/brief.txt",
+      "sha256": "2643c85ab6d6bb9440a1ce2cb54e9903d8a9cb320987672efeac6c5aaa4e5090"
+    },
+    "goal": "Capture fresh trending finance queries with accurate, primary-sourced pages that answer the reader's question quickly and link into the existing investing, savings and renting clusters.",
+    "requirements": [
+      {
+        "id": "REQ-1",
+        "description": "Enrich /guides/what-is-an-index-fund/ with Buffett's 90/10 plan: what he instructed, run against 60/40 and target-date, sequence-of-returns risk, BRK.B note.",
+        "acceptance": "Index fund guide has a section 2 on the 90/10 plan sourced to Berkshire's 2013 letter, a modeled table comparing 90/10, 60/40 and 50/50 target-date stand-in under bad-early, bad-late and flat sequences with a no-withdrawal counterexample, a BRK.B note, and no personalized advice.",
+        "actionIds": [
+          "A1"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "description": "New page on what happens to your money when your bank fails using the United Fidelity Bank case and FDIC limits.",
+        "acceptance": "New /guides/what-happens-when-your-bank-fails/ answers the question in section 1, covers the Nov 27 closure facts, $250,000 per depositor per bank per ownership category with worked examples, checks/direct deposit/loans/safe deposit boxes, uninsured balances, all sourced to FDIC pages.",
+        "actionIds": [
+          "A2"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "description": "New page on rent now pay later (Flex, Livble): real cost and cheaper alternatives.",
+        "acceptance": "New /guides/rent-now-pay-later/ gives fee schedules attributed to NCLC, our annualized-cost calculation with a flip case where the late fee is larger, and a table of cheaper alternatives (landlord date change, credit union PAL, credit card) sourced to NCUA rule text and the Fed G.19 release.",
+        "actionIds": [
+          "A3"
+        ]
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "problem": "News-driven plus evergreen: Warren Buffett's death was reported Dec 1, 2026 (NPR, Fortune, Washington Post) and readers search his 90/10 plan (SEMRUSH us 2026-12-03: 'buffett 90/10' 30/mo, 'buffett 90 10 portfolio' 20/mo, 'warren buffett 90/10 portfolio' 10/mo, measured but lagging a 3,127 to 9,635 post/day spike; fresh-trend rule so no volume veto). Autocomplete questions: what is buffett's 90/10 strategy / rule, how buffett 90/10 rule works. lookup: /guides/what-is-an-index-fund exact slug, never mentions Buffett; related pages /compare/60-40-vs-90-10-portfolio, /guides/is-60-40-portfolio-dead, /compare/target-date-fund-vs-sp500 serve portfolio-mix questions, not the Buffett plan. Right home, angle missing.",
+      "solution": "Add a new section 2 'Buffett's 90/10 Plan: What He Told His Trustee' to the existing guide (additive, no rewrite): quote of the 2013 shareholder-letter instruction, why it was written for one trust, a modeled table comparing 90/10, 60/40 and 50/50 (stand-in for a near-retirement target-date fund) under three return orders with 4% withdrawals plus a no-withdrawal counterexample, a short BRK.B and Berkshire note, links to existing 60/40 calculator and comparisons. [table + short prose]",
+      "bucket": "update existing body text",
+      "target": "/guides/what-is-an-index-fund/",
+      "format": "article section with modeled comparison table - the reader wants a verdict with its break-even",
+      "best_medium": "structured guide with comparison table",
+      "resolved_deliverable": "structured guide with comparison table",
+      "serp_verdict": "winnable (AI Overview present)",
+      "serp_evidence": "DataForSEO 2026-12-03 'buffett 90/10 portfolio': top domains beanstox.com, pinterest, winchellhouse.com, awesomefintech.com, newtraderu.com, economictimes; no major platform lock, not forum-dominated; AI Overview present; PAA: What is the 60/40 portfolio rule?; Who is Warren Buffett?; latest news on Berkshire stock.",
+      "reader_question": "Does Warren Buffett's 90/10 plan work for a normal retirement portfolio compared with 60/40 or a target-date fund? [PAA 1/6 on-topic (60/40 rule), 3/6 off-topic: Berkshire news, Nvidia, Americans with $300,000; ac 28/30 question completions on-topic: what is buffett's 90/10 strategy, how the rule works]",
+      "answer": "Buffett's 90% S&P 500 index fund / 10% short-term government bond instruction was written in his 2013 shareholder letter for the cash held in trust for his wife, not as a rule for everyone; in our modeled 30-year retirement scenario the stock-heavy mix ended higher in every order tested, but it also fell furthest early, and a 3-year early slump with 4% withdrawals cut the starting $1,000,000 to $643,811 after year 3 for 90/10 versus $742,970 for 60/40 and $777,557 for 50/50, so the plan fits investors who can tolerate that drawdown and not those who must withdraw soon. Shape: verdict with the break-even.",
+      "answer_placement": "section 2: \"Buffett's 90/10 Plan: What He Told His Trustee\"",
+      "presentation": {
+        "medium": "structured guide with comparison table",
+        "placement": "New section 2 after 'How an Index Fund Works', table directly after the sourced quote",
+        "reason": "Finite scenarios (three allocations x three return orders) are clearer in a table; the reader can still open the existing 60/40 portfolio and withdrawal calculators for their own numbers, so no new tool is built.",
+        "readerInputs": [
+          "Starting balance",
+          "Withdrawal rate",
+          "Stock/bond mix"
+        ],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "The existing /portfolio/60-40-portfolio-calculator/ and /investing/withdrawal-calculator/ are linked for reader-specific inputs; the static modeled table carries the answer without interaction."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static tables answer faster; no sequence or changing values that motion would explain."
+        }
+      }
+    },
+    {
+      "id": "A2",
+      "problem": "News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press release). SEMRUSH us 2026-12-03: 'fdic insurance limit' 12,100/mo KD 56; 'united fidelity bank' 6,600/mo KD 52; 'bank failure' 2,400/mo KD 60; 'is my money safe in the bank' 140/mo KD 23; 'what happens if your bank fails' 20/mo KD 0 (head phrase small; family is large). lookup: no existing page in repo, sitemap or redirects; /guides/buy-now-pay-later-risks and savings pages are different reader goals. Site has no bank-failure or FDIC page.",
+      "solution": "Create /guides/what-happens-when-your-bank-fails/: opening answer, United Fidelity timeline, FDIC coverage table by ownership category with computed worked examples, table of what happens to checks, direct deposits, loans, safe deposit boxes and interest in a purchase-and-assumption vs a payoff, uninsured balances, a short 'what to check this week' list, FAQs from PAA. [article with comparison tables]",
+      "bucket": "create new content",
+      "target": "/guides/what-happens-when-your-bank-fails/",
+      "format": "article - the reader wants an answer to what happens (mechanism) plus a limit (figure), served by a situation table and a coverage table",
+      "best_medium": "structured guide with comparison table",
+      "resolved_deliverable": "structured guide with comparison table",
+      "serp_verdict": "winnable (AI Overview present)",
+      "serp_evidence": "DataForSEO 2026-12-03 'what happens if your bank fails': top domains sewkis.com, anthemeap.com, providentfc.com, finance.yahoo.com, mybanktracker.com, cnbc.com, bloomberg.com, jdsupra.com; not forum-dominated; AI Overview present; PAA: Can banks take your money if they fail?; Is it safe to keep over $250,000 in one bank account?; What causes a bank to fail?; Do you lose all your money if a bank fails?",
+      "reader_question": "What happens to my money if my bank fails, and how much is protected? [PAA 4/6 on-topic (can banks take your money, over $250,000, causes, lose all your money); 2/6 off-topic: bank mistake deadline, $3000 bank rule; ac 6/16 question completions on-topic: what happens to your money if a bank fails, what happens if an fdic insured bank fails]",
+      "answer": "If your bank is FDIC-insured, your deposits are protected up to $250,000 per depositor, per bank, per ownership category, and in most failures (as with United Fidelity on Nov 27, 2026) another bank assumes the accounts so debit cards, checks and branches keep working; only balances above the limit are at risk. Shape: mechanism plus figure.",
+      "answer_placement": "section 1: \"What Happens to Your Money When a Bank Fails\"",
+      "presentation": {
+        "medium": "structured guide with comparison table",
+        "placement": "Opening answer in section 1; United Fidelity timeline in section 2; coverage table with worked examples in section 3; situation table in section 4",
+        "reason": "Readers have one of a finite set of situations (account type, check, loan, safe deposit box) and a finite set of ownership categories; tables let them find theirs. FDIC's own EDIE estimator handles personalized totals, so we link it instead of rebuilding it.",
+        "readerInputs": [
+          "Balance",
+          "Ownership category",
+          "Number of banks"
+        ],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "The FDIC's official Electronic Deposit Insurance Estimator already takes the reader's own accounts; our finite worked examples answer the common cases without a widget."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static tables answer faster; no sequence or changing values that motion would explain."
+        }
+      }
+    },
+    {
+      "id": "A3",
+      "problem": "News-driven plus evergreen: a More Perfect Union exposé (Dec 2) on rent-splitting apps went viral; NCLC's 2026 comments report Flex charges a $5.99 subscription, a 0.5% processing fee on all rent and a 3% split fee on the deferred portion (about 60% APR) and that RealPage's Livble charges $30 to $40 per split (104% to 139% APR). SEMRUSH us 2026-12-03: 'flex rent' 33,100/mo KD 38; 'livble' 5,400/mo KD 33; 'pay rent in installments' 1,600/mo KD 21; 'rent now pay later' 590/mo KD 46. lookup: /guides/buy-now-pay-later-risks is general BNPL (different reader goal, no rent, no Flex or Livble); /guides/how-much-should-i-spend-on-rent and /checklists/renting-checklist are budget and checklist pages. No page covers rent-splitting cost.",
+      "solution": "Create /guides/rent-now-pay-later/: opening answer with the annualized cost, how Flex and Livble charge (attributed to NCLC and each company's pages), our annualized-cost table across rent sizes and deferral lengths, cheaper alternatives table (ask the landlord, credit union payday alternative loan, credit card), the case where a split can still beat a larger late fee, FAQs. [article with calculated comparison tables]",
+      "bucket": "create new content",
+      "target": "/guides/rent-now-pay-later/",
+      "format": "article - the reader wants a verdict (is it worth the cost) with a figure, served by a calculated cost table and an alternatives table",
+      "best_medium": "structured guide with comparison table",
+      "resolved_deliverable": "structured guide with comparison table",
+      "serp_verdict": "winnable (AI Overview present)",
+      "serp_evidence": "DataForSEO 2026-12-03 'rent now pay later': top domains connectcre.com, kvue.com, moneywise.com, wjtv.com, f6s.com, wpri.com (local news and trade press); not forum-dominated; AI Overview present; PAA: Is there an Afterpay for rent?; Can I use Afterpay for flex rent?; Is it legal to pay rent in advance?",
+      "reader_question": "Is rent now pay later worth the cost, and what are cheaper ways to cover rent? [PAA 2/6 on-topic (Afterpay for rent, Afterpay for Flex); 4/6 off-topic: rent affordability, 2% rule, Zelle; ac 5/16 question completions on-topic: how does rent now pay later work, is it legit, no credit check]",
+      "answer": "Flex and Livble are expensive short-term credit: using NCLC's reported fee schedules, splitting $1,400 of rent for 27 days costs about $34 on Flex (about 66% annualized in our calculation) and a $30 to $40 Livble split on a $750 deferral for 14 days is 104% to 139% annualized, versus about $6 of interest on a credit card at roughly 21% APR for the same deferral, so ask the landlord for a later due date first. Shape: verdict with the break-even.",
+      "answer_placement": "section 1: \"What Rent Now Pay Later Really Costs\"",
+      "presentation": {
+        "medium": "structured guide with comparison table",
+        "placement": "Opening answer and cost table in section 1; alternatives table in section 4",
+        "reason": "The answer depends on rent, split amount and days deferred; a finite cost table across common cases shows the pattern, and the break-even against a late fee is one comparison. Our existing payday-loan and credit-card calculators cover reader-specific numbers.",
+        "readerInputs": [
+          "Monthly rent",
+          "Amount deferred",
+          "Days deferred",
+          "Late fee"
+        ],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "A grid of representative rents and deferral lengths shows the cost pattern without interaction; a custom calculator would restate a one-line formula (fees / deferred amount x 365 / days) already explained in the page."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static tables answer faster; no sequence or changing values that motion would explain."
+        }
+      }
+    }
+  ],
+  "emergingClusters": [
+    "Buffett 90/10 plan (buffett 90/10; buffett 90 10 portfolio; warren buffett 90/10 portfolio; what is buffett's 90 10 strategy): news-driven; right home exists, angle missing; lever update existing body text; target /guides/what-is-an-index-fund/; format article section with table; SEMRUSH measured but lagging the spike (10-30/mo), demand inferred from live news",
+    "Bank failure and FDIC limits (what happens if your bank fails; fdic insurance limit 12,100/mo; united fidelity bank 6,600/mo; bank failure 2,400/mo; is my money safe in the bank 140/mo): coverage gap at theme level; lever create new content; target /guides/what-happens-when-your-bank-fails/; format article; measured SEMRUSH",
+    "Rent splitting apps (flex rent 33,100/mo; livble 5,400/mo; pay rent in installments 1,600/mo; rent now pay later 590/mo): coverage gap at theme level; lever create new content; target /guides/rent-now-pay-later/; format article; measured SEMRUSH"
+  ],
+  "exclusions": [
+    "Separate /guides/buffett-90-10-portfolio page: dropped, enrich-over-thin-new-page rule; the close page /guides/what-is-an-index-fund/ exists and 90/10 vs 60/40 is already /compare/60-40-vs-90-10-portfolio/ (linked, not duplicated); SEMRUSH 10-30/mo.",
+    "Separate United Fidelity news page or /guides/united-fidelity-bank: dropped; one evergreen bank-failure page carries the case study (avoids a thin news page).",
+    "Intake claim that Flex costs 'about 98% APR if used every month': not reproduced from any retrievable primary source; page uses NCLC's reported ~60% and our own calculation instead.",
+    "Intake claim 'AP reports no big immediate changes expected at Berkshire': AP page blocked (HTTP 403) in this run, not asserted; Berkshire note limited to NPR-sourced facts (died Dec 1, stepped down as CEO end of 2025).",
+    "Flex's own help page (help.getflex.com) returned HTTP 403 to our fetch: Flex fees are attributed to NCLC's quoted schedule and readers are told to confirm in the app; Flex fees conflict across NCLC documents (older $14.99 membership + 1% bill payment fee product), recorded as a limitation.",
+    "HUD rental assistance page returned no usable content (JS-rendered): local rental assistance programs excluded as an unsourced alternative.",
+    "No tested/TESTED label, no 'we tested' claim on any page: financial topic outside _experience.md section G; evidence basis is calculated/modeled and reported only.",
+    "Medical, psychedelic and other site exclusions: none apply."
+  ],
+  "preparation": {
+    "status": "PASS",
+    "readiness": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/readiness.md",
+      "sha256": "7419860dfbb14b7b02d88c154b92d6f3f7a879ca25c390e0fa711e1d99961594"
+    }
+  },
+  "evidenceFiles": [
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/brief.txt",
+      "sha256": "2643c85ab6d6bb9440a1ce2cb54e9903d8a9cb320987672efeac6c5aaa4e5090"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "2277031b66388c24bea9c7db12ccd698a7ffb2e53aa1175d559efb59e1856fe0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/volumes.json",
+      "sha256": "6610b61194d020336863e1d45b94987189e3a2d0a46b29490b4c032ea638a1d6"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/serp.json",
+      "sha256": "37fb8df0ba2bb5f0a7cccb18c38f784b7e5b1f4b68b8078430d17279a6c7ccf3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/ac.buffett-90-10.csv",
+      "sha256": "2473e3b3e070b7c4a7e7dbedfad4fe137e525163c8d122190065554e2e384562"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/ac.rent-now-pay-later.csv",
+      "sha256": "9c277fc021f51effb11202f201f5477cc99d32412960e3cf698156f2a6935529"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/ac.what-happens-if-your-bank-fails.csv",
+      "sha256": "591db3f675ce0519ea08383878b252fe9ce40048bb11716671dac87c6850b701"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/berkshire-2013-letter.txt",
+      "sha256": "bd9b6a30d920cc279eca2e5d8a42977cd2ed447a3e08ccff7dea0e8125e92bd9"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/cfpb-bnpl.txt",
+      "sha256": "afa3016f8e256842cee05ca36b25ab1b6e75359ca863407c22f9f93048c2c830"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/ecfr-12cfr701-21.txt",
+      "sha256": "69f1473287b7286284b9da7ba2de33c802f10e184784f633dffd9a2335dac319"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-edie.txt",
+      "sha256": "ada88ba9929ad830f53100c66d4890c31260caf9a94405a83fcebc52327ea93f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-insurance.txt",
+      "sha256": "fcba83a8b8a57c99c40eead57e7595fd5df8fe6307109054ada676ccdd66d892"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-payment.txt",
+      "sha256": "f991085ff89c3abfd84086c49b061c69a199ee8db8dc20f1567a4a0004cdb304"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-ufb-press.txt",
+      "sha256": "a5977c051f714c59a7e03e966b05f97fd521f3662239e05e036f941701f55315"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-when-bank-fails.txt",
+      "sha256": "0b213385da3e29ea17778175fe63e4a044e094e6a1fc75a1789e4a0dfcd36f15"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-your-insured-deposits.txt",
+      "sha256": "40472ffd4909a797bb3ae70b2b31548db5275068dbf496689cc5f7aba754553c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fed-g19.txt",
+      "sha256": "28d30e2de46b35e990f67d26be8d5e7966cb0811b57e3a8708705f5dc075a4f8"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/hud-rental.txt",
+      "sha256": "8abec25ede2c82487f06553de046f89cf007644d8773f2f4ece00ca7491e92a0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/nclc-flex.txt",
+      "sha256": "3e9f927e93fe3af6ff0a9ffad9ef00696f4516221684f001838c1549774273e7"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/nclc-rent.txt",
+      "sha256": "5727bb74cef1395efdc211fae21a9c35a99b31d074baaf2532f00c49b7267836"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/npr-buffett.txt",
+      "sha256": "827d0bf598a98fd2e76c1f4df6be796a0a695e1daa669e06d8ad8069aed5021c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/npr-ufb.txt",
+      "sha256": "5d393dcad6fe65e4ab378c3a38b0da93e261b296d4b4ca47185104783b61f6ae"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/sec-index.txt",
+      "sha256": "cabac838fd39e18212dd936f6d968f6f3ae2c5af0abda286c5e9ffc8bb095a70"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-is-an-index-fund/sequence_model.py",
+      "sha256": "7df25c4791f0e0c28570a9d07b687158928f7ccdb9ca2302d8cf24468fcdf7d0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-is-an-index-fund/sequence_output.json",
+      "sha256": "08f8cf4eace27f95677f1c180907b53d4e4772bd9a1f4a768050f2024681c1e9"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_examples.py",
+      "sha256": "a0b761fa23c13a56ff2ca0e0eea3bf771aa4ee59927e677863f7d0a49ccf20c8"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_output.json",
+      "sha256": "15456ce2d7014037513ef740835bd75bb8d889e4ac6d39b3e81fec0dcaf91f87"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_split_cost.py",
+      "sha256": "5f06c3e8f84cef57bc96f90492197f754b2e7151f7aa7ffa8f6e59a24bf66e4b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_output.json",
+      "sha256": "48e5e3b08d793c86a193e55c38bfa22fedf179cd4bf370c102250eed940b01d8"
+    }
+  ],
+  "executionPlan": [
+    {
+      "phase": 1,
+      "action": "Record advisory cannibalization check (no destructive merges)."
+    },
+    {
+      "phase": 2,
+      "action": "Apply any approved metadata updates (or N/A when none in chart)."
+    },
+    {
+      "phase": 3,
+      "action": "Generate net-new approved routes with verified evidence packets."
+    },
+    {
+      "phase": 4,
+      "action": "Run independent Phase 4 rendered-page audit on all changed routes."
+    },
+    {
+      "phase": 5,
+      "action": "Apply any approved existing-page body enrichments (or N/A when none)."
+    },
+    {
+      "phase": 6,
+      "action": "Add approved inbound and outbound internal links across inspected routes."
+    },
+    {
+      "phase": 7,
+      "action": "Update sitemaps and prepare IndexNow URL list without pre-deploy ping."
+    },
+    {
+      "phase": 8,
+      "action": "Compile Phase 8 execution and cluster summary."
+    },
+    {
+      "phase": 9,
+      "action": "Commit, deploy to main, verify HTTP 200 live renders, and submit IndexNow."
+    }
+  ],
+  "publicationScope": {
+    "commit": true,
+    "push": true,
+    "liveVerification": true,
+    "indexNow": true
+  },
+  "newPageBriefs": [
+    {
+      "actionId": "A2",
+      "target": "/guides/what-happens-when-your-bank-fails/",
+      "identity": {
+        "title": "What Happens to Your Money When a Bank Fails",
+        "pageType": "guide",
+        "format": "article",
+        "medium": "structured guide with comparison table"
+      },
+      "readerAndAnswer": {
+        "question": "What happens to my money if my bank fails, and how much is protected? [PAA 4/6 on-topic (can banks take your money, over $250,000, causes, lose all your money); 2/6 off-topic: bank mistake deadline, $3000 bank rule; ac 6/16 question completions on-topic: what happens to your money if a bank fails, what happens if an fdic insured bank fails]",
+        "answer": "If your bank is FDIC-insured, your deposits are protected up to $250,000 per depositor, per bank, per ownership category, and in most failures (as with United Fidelity on Nov 27, 2026) another bank assumes the accounts so debit cards, checks and branches keep working; only balances above the limit are at risk. Shape: mechanism plus figure.",
+        "placement": "section 1: \"What Happens to Your Money When a Bank Fails\""
+      },
+      "keywordEvidence": "SEMRUSH us 2026-12-03 (KEYWORD_PROVIDERS=semrush,dataforseo): primary 'what happens if your bank fails' 20/mo KD 0; 'what happens to your money if your bank fails' 20/mo; supporting 'fdic insurance limit' 12,100/mo KD 56, 'united fidelity bank' 6,600/mo KD 52, 'bank failure' 2,400/mo KD 60, 'is my money safe in the bank' 140/mo KD 23. Autocomplete corroborated. Fresh-trend rule: head-phrase volume does not veto. Raw file research/volumes.json.",
+      "serpAndQuestions": "research/serp.json (DataForSEO 2026-12-03): winnable, no forum domination, AI Overview present (answer block needed up top), PAA 6 questions of which 4 on-topic shape section 1 and FAQ; autocomplete research/ac.what-happens-if-your-bank-fails.csv.",
+      "whyNewPage": "coverage_lookup.py 2026-12-03: no existing page in repo (924 pages), sitemap (950 routes), redirects or past charts for this intent; checked commits naming the topic: none; closest /guides/how-much-emergency-fund/ and /roundup/best-high-yield-savings-accounts/ are savings-choice pages, not failure mechanics. Independent duplicate review is the CHART-REVIEW stage.",
+      "outline": [
+        {
+          "heading": "What Happens to Your Money When a Bank Fails",
+          "purpose": "Direct answer: insured up to $250,000 per depositor, per bank, per ownership category; most failures are a purchase-and-assumption with accounts moving automatically; top-half original analysis block with worked coverage cases."
+        },
+        {
+          "heading": "The United Fidelity Bank Failure, Step by Step",
+          "purpose": "Nov 27, 2026 closure facts from the FDIC release: OCC closed, FDIC receiver, First Citizens assumed substantially all deposits, 22 branches, weekend access, $5.9B assets, $5.4B deposits, $1.83B Deposit Insurance Fund cost, NPR context."
+        },
+        {
+          "heading": "How Much of Your Money Is FDIC Insured",
+          "purpose": "Ownership-category table (single, joint, retirement, trust) and our six computed worked cases including the over-limit and two-bank cases."
+        },
+        {
+          "heading": "What Happens to Checks, Direct Deposits, Loans and Safe Deposit Boxes",
+          "purpose": "Situation table split by assumption versus payoff with FDIC wording on checks, direct deposit, loan payments, safe deposit boxes and interest."
+        },
+        {
+          "heading": "What Happens to Money Above the Limit",
+          "purpose": "Uninsured depositors become receivership claimants; FDIC says recovery depends on asset sales; no promise of timing."
+        },
+        {
+          "heading": "What to Check This Week",
+          "purpose": "Verify FDIC insurance with BankFind, run EDIE on own accounts, keep balances by ownership category, do not move money in panic; concrete next action."
+        }
+      ],
+      "contributionAndEvidence": "Decision gap: readers who just saw the United Fidelity news cannot tell from the news whether their own balance is safe. Evidence basis: reported (FDIC press release, FDIC 'When a Bank Fails' facts, FDIC 'Your Insured Deposits' brochure, NPR) plus calculated worked cases (evidence/what-happens-when-your-bank-fails/coverage_examples.py and coverage_output.json). Counterexample: coverage flips when balances are in different ownership categories or banks. Sources checked 2026-12-03: FDIC press release (2026-11-27), FDIC facts page (last updated 2014 by FDIC, re-checked against 2026 release), FDIC insured deposits brochure, NPR 2026-11-28.",
+      "tablesToolsVisuals": "Table 1: ownership category | how counted | limit. Table 2: six worked cases (total, insured, uninsured). Table 3: situation | if another bank assumes | if FDIC pays depositors directly. No calculator: FDIC EDIE linked for personal totals.",
+      "testingAndReview": "Site permission: _experience.md section G does not license testing of financial services, so no TESTED format, no 'we tested' wording, no testing schema or byline. Evidence basis is reported (FDIC, NPR, NCLC, NCUA, Fed) plus our own calculation labeled as modeling ('In our internal cost analysis, we modeled...'). Review profile HIGH (consequential financial claims): independent Phase 4 audit with the original shared 1/2 round budget; no professional-review requirement recorded; educational only, no personalized advice. Reviewer/author per _experience.md: ModernWallet Research Desk, Jonathan Teplitsky MBA as reviewer with a fresh 2-sentence Publisher's Take registered via mindmap-tracks.py.",
+      "takeaway": "Planned takeaway: if every dollar sits at an FDIC-insured bank and each ownership category stays at or under $250,000, a failure like United Fidelity's changes your bank's name, not your balance; money above the limit is the only exposure. Applies to US deposit accounts, not investments, crypto or app balances not held at an insured bank. Based on our internal modeling of six account setups. Would change if the FDIC changes the limit or the bank is not FDIC-insured.",
+      "inboundLinks": {
+        "required": 3,
+        "placements": [
+          {
+            "source": "/guides/how-much-emergency-fund/",
+            "target": "/guides/what-happens-when-your-bank-fails/",
+            "section": "Where to keep your emergency fund",
+            "anchor": "how deposit insurance works if a bank fails",
+            "purpose": "reader asks whether emergency cash is safe",
+            "inspection": {
+              "path": "src/data/guides.ts",
+              "sha256": "71a14545291f60f93c15798647ac99c44e54d78355f1a99931062816493b5164"
+            }
+          },
+          {
+            "source": "/roundup/best-high-yield-savings-accounts/",
+            "target": "/guides/what-happens-when-your-bank-fails/",
+            "section": "Promotional boosts vs. durable rates: read the fine print",
+            "anchor": "what happens if your bank fails",
+            "purpose": "reader choosing an online bank checks protection",
+            "inspection": {
+              "path": "src/data/roundups.ts",
+              "sha256": "fd107a6b9ea7de218c0669fdd4d638e41dfedc8e67ea07073fcca874cc95d77e"
+            }
+          },
+          {
+            "source": "/compare/credit-union-vs-bank/",
+            "target": "/guides/what-happens-when-your-bank-fails/",
+            "section": "Deposit Insurance Rules and Account Safety Limits",
+            "anchor": "what happens when a bank fails",
+            "purpose": "reader comparing institutions weighs insurance",
+            "inspection": {
+              "path": "src/data/comparisons.ts",
+              "sha256": "aba37e69eec50dba8c9b7eb1cef03f0ea0359db17a3f42e43dc401ccba0fb09c"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/guides/what-happens-when-your-bank-fails/",
+            "target": "/guides/how-much-emergency-fund/",
+            "section": "What to Check This Week",
+            "anchor": "how much emergency fund you need",
+            "purpose": "reader sizing cash after checking coverage",
+            "inspection": {
+              "path": "src/data/guides.ts",
+              "sha256": "71a14545291f60f93c15798647ac99c44e54d78355f1a99931062816493b5164"
+            }
+          },
+          {
+            "source": "/guides/what-happens-when-your-bank-fails/",
+            "target": "/roundup/best-high-yield-savings-accounts/",
+            "section": "How Much of Your Money Is FDIC Insured",
+            "anchor": "best high-yield savings accounts",
+            "purpose": "reader looking for FDIC-insured accounts",
+            "inspection": {
+              "path": "src/data/roundups.ts",
+              "sha256": "fd107a6b9ea7de218c0669fdd4d638e41dfedc8e67ea07073fcca874cc95d77e"
+            }
+          },
+          {
+            "source": "/guides/what-happens-when-your-bank-fails/",
+            "target": "/compare/credit-union-vs-bank/",
+            "section": "What to Check This Week",
+            "anchor": "credit union vs bank",
+            "purpose": "reader weighing credit union (NCUA) insurance",
+            "inspection": {
+              "path": "src/data/comparisons.ts",
+              "sha256": "aba37e69eec50dba8c9b7eb1cef03f0ea0359db17a3f42e43dc401ccba0fb09c"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Canonical https://www.themodernwallet.com/guides/what-happens-when-your-bank-fails/ via existing guides data record in src/data/guides.ts (Article + FAQPage schema from existing builder); sitemap auto-built by Astro; IndexNow after live verification. Measurement: baseline not-yet-published, age-matched comparator for the query family 'bank failure / fdic insurance limit'; GSC data unavailable here, recorded as unavailable not zero; no uplift claimed.",
+      "evidenceFiles": [
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-ufb-press.txt",
+          "sha256": "a5977c051f714c59a7e03e966b05f97fd521f3662239e05e036f941701f55315"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-when-bank-fails.txt",
+          "sha256": "0b213385da3e29ea17778175fe63e4a044e094e6a1fc75a1789e4a0dfcd36f15"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-payment.txt",
+          "sha256": "f991085ff89c3abfd84086c49b061c69a199ee8db8dc20f1567a4a0004cdb304"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-insurance.txt",
+          "sha256": "fcba83a8b8a57c99c40eead57e7595fd5df8fe6307109054ada676ccdd66d892"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-your-insured-deposits.txt",
+          "sha256": "40472ffd4909a797bb3ae70b2b31548db5275068dbf496689cc5f7aba754553c"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-edie.txt",
+          "sha256": "ada88ba9929ad830f53100c66d4890c31260caf9a94405a83fcebc52327ea93f"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/npr-ufb.txt",
+          "sha256": "5d393dcad6fe65e4ab378c3a38b0da93e261b296d4b4ca47185104783b61f6ae"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/volumes.json",
+          "sha256": "6610b61194d020336863e1d45b94987189e3a2d0a46b29490b4c032ea638a1d6"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/serp.json",
+          "sha256": "37fb8df0ba2bb5f0a7cccb18c38f784b7e5b1f4b68b8078430d17279a6c7ccf3"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/coverage-lookup.txt",
+          "sha256": "2277031b66388c24bea9c7db12ccd698a7ffb2e53aa1175d559efb59e1856fe0"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_examples.py",
+          "sha256": "a0b761fa23c13a56ff2ca0e0eea3bf771aa4ee59927e677863f7d0a49ccf20c8"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_output.json",
+          "sha256": "15456ce2d7014037513ef740835bd75bb8d889e4ac6d39b3e81fec0dcaf91f87"
+        }
+      ]
+    },
+    {
+      "actionId": "A3",
+      "target": "/guides/rent-now-pay-later/",
+      "identity": {
+        "title": "Rent Now Pay Later: What Flex and Livble Really Cost",
+        "pageType": "guide",
+        "format": "article",
+        "medium": "structured guide with comparison table"
+      },
+      "readerAndAnswer": {
+        "question": "Is rent now pay later worth the cost, and what are cheaper ways to cover rent? [PAA 2/6 on-topic (Afterpay for rent, Afterpay for Flex); 4/6 off-topic: rent affordability, 2% rule, Zelle; ac 5/16 question completions on-topic: how does rent now pay later work, is it legit, no credit check]",
+        "answer": "Flex and Livble are expensive short-term credit: using NCLC's reported fee schedules, splitting $1,400 of rent for 27 days costs about $34 on Flex (about 66% annualized in our calculation) and a $30 to $40 Livble split on a $750 deferral for 14 days is 104% to 139% annualized, versus about $6 of interest on a credit card at roughly 21% APR for the same deferral, so ask the landlord for a later due date first. Shape: verdict with the break-even.",
+        "placement": "section 1: \"What Rent Now Pay Later Really Costs\""
+      },
+      "keywordEvidence": "SEMRUSH us 2026-12-03: primary 'rent now pay later' 590/mo KD 46; supporting 'flex rent' 33,100/mo KD 38 (brand head, mixed intent), 'livble' 5,400/mo KD 33, 'pay rent in installments' 1,600/mo KD 21. Autocomplete corroborated. Raw file research/volumes.json.",
+      "serpAndQuestions": "research/serp.json: winnable, local news and trade press, AI Overview present, not forum-dominated; PAA includes 'Is there an Afterpay for rent?' and 'Can I use Afterpay for flex rent?' (not answerable from primary sources, left to FAQ only if sourced, otherwise omitted); research/ac.rent-now-pay-later.csv.",
+      "whyNewPage": "coverage_lookup.py 2026-12-03: only /guides/buy-now-pay-later-risks (general BNPL, no rent, no Flex/Livble; different reader goal: risk of BNPL shopping) matched; no commits name the topic; /guides/how-much-should-i-spend-on-rent and /checklists/renting-checklist are budget and checklist pages. Independent duplicate review is the CHART-REVIEW stage.",
+      "outline": [
+        {
+          "heading": "What Rent Now Pay Later Really Costs",
+          "purpose": "Direct answer with annualized cost figures, the credit card and credit union comparison, and the top-half original analysis block with cost table and flip case."
+        },
+        {
+          "heading": "How Flex Charges for Splitting Rent",
+          "purpose": "Subscription, processing and split fees as reported by NCLC with the conflicting older fee structure noted; attribution and a prompt to confirm current fees in the app."
+        },
+        {
+          "heading": "How Livble Charges and Why RealPage Matters",
+          "purpose": "$30/$35/$40 finance charges by split date, RealPage purchase July 2025 and landlord-portal integration (NCLC)."
+        },
+        {
+          "heading": "Our Cost Table: Rent Size, Days Deferred and Annualized Cost",
+          "purpose": "Modeled grid of five Flex cases and four Livble cases with fees, annualized cost and the credit card and payday alternative loan interest on the same deferral."
+        },
+        {
+          "heading": "Cheaper Ways to Cover Rent Until Payday",
+          "purpose": "Table: ask landlord for a later due date, credit union payday alternative loan (NCUA rule: $200-$1,000, 1-6 months, application fee max $20, rate 10 points above the Board ceiling), credit card (Fed G.19 about 21%)."
+        },
+        {
+          "heading": "When a Split Can Still Cost Less Than the Late Fee",
+          "purpose": "Counterexample: if the landlord's late fee or eviction-notice risk exceeds the split fee, the math flips; do the comparison with own lease numbers."
+        }
+      ],
+      "contributionAndEvidence": "Decision gap: readers cannot compare a flat dollar fee with an interest rate. Evidence basis: reported (NCLC 2026 comments and fact sheet quoting Flex and Livble fee pages; NCUA rule text 12 CFR 701.21; Fed G.19 release Nov 6, 2026) plus calculated annualized cost (evidence/rent-now-pay-later/rent_split_cost.py, rent_output.json, formula fees / deferred x 365 / days). Our Livble result matches NCLC's 104% and 139%; our Flex $1,400 case gives about 66% over 27 days versus NCLC's ~60%. Limitations: Flex's own page returned HTTP 403, fees reported via NCLC; simple annualization ignores compounding. Intake '98% APR' not reproduced.",
+      "tablesToolsVisuals": "Table 1: Flex and Livble cases (rent, deferred, days, fees, annualized cost, credit card interest, PAL interest). Table 2: alternatives (cost, speed, catch). No calculator: finite grid plus linked payday-loan guide.",
+      "testingAndReview": "Site permission: _experience.md section G does not license testing of financial services, so no TESTED format, no 'we tested' wording, no testing schema or byline. Evidence basis is reported (FDIC, NPR, NCLC, NCUA, Fed) plus our own calculation labeled as modeling ('In our internal cost analysis, we modeled...'). Review profile HIGH (consequential financial claims): independent Phase 4 audit with the original shared 1/2 round budget; no professional-review requirement recorded; educational only, no personalized advice. Reviewer/author per _experience.md: ModernWallet Research Desk, Jonathan Teplitsky MBA as reviewer with a fresh 2-sentence Publisher's Take registered via mindmap-tracks.py.",
+      "takeaway": "Planned takeaway: rent-splitting apps charge flat fees that equal roughly 50% to 140% annualized in our modeling, so use them only when a landlord's late fee or the risk of a notice is larger than the split fee and you cannot move the due date or borrow cheaper; otherwise ask the landlord, a credit union payday alternative loan or a card first. Applies to US renters with short, one-off gaps; repeated monthly use signals a budget gap. Based on our internal cost analysis using NCLC-reported fees. Would change if Flex or Livble change fees.",
+      "inboundLinks": {
+        "required": 3,
+        "placements": [
+          {
+            "source": "/guides/buy-now-pay-later-risks/",
+            "target": "/guides/rent-now-pay-later/",
+            "section": "Who Should Not Use Buy Now, Pay Later Right Now",
+            "anchor": "rent now pay later costs",
+            "purpose": "reader exploring BNPL for rent",
+            "inspection": {
+              "path": "src/data/guides.ts",
+              "sha256": "71a14545291f60f93c15798647ac99c44e54d78355f1a99931062816493b5164"
+            }
+          },
+          {
+            "source": "/guides/how-much-should-i-spend-on-rent/",
+            "target": "/guides/rent-now-pay-later/",
+            "section": "What Would Change This Answer",
+            "anchor": "splitting rent with apps like Flex",
+            "purpose": "reader short on rent this month",
+            "inspection": {
+              "path": "src/data/guides.ts",
+              "sha256": "71a14545291f60f93c15798647ac99c44e54d78355f1a99931062816493b5164"
+            }
+          },
+          {
+            "source": "/guides/payday-loan-calculator-explained/",
+            "target": "/guides/rent-now-pay-later/",
+            "section": "Comparing Payday Loan Alternatives",
+            "anchor": "rent-splitting apps",
+            "purpose": "reader comparing short-term loan alternatives sees rent-splitting cost",
+            "inspection": {
+              "path": "src/data/guides.ts",
+              "sha256": "71a14545291f60f93c15798647ac99c44e54d78355f1a99931062816493b5164"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/guides/rent-now-pay-later/",
+            "target": "/guides/buy-now-pay-later-risks/",
+            "section": "How Flex Charges for Splitting Rent",
+            "anchor": "buy now pay later risks",
+            "purpose": "reader compares to general BNPL",
+            "inspection": {
+              "path": "src/data/guides.ts",
+              "sha256": "71a14545291f60f93c15798647ac99c44e54d78355f1a99931062816493b5164"
+            }
+          },
+          {
+            "source": "/guides/rent-now-pay-later/",
+            "target": "/guides/payday-loan-calculator-explained/",
+            "section": "Cheaper Ways to Cover Rent Until Payday",
+            "anchor": "how short-term loan costs are calculated",
+            "purpose": "reader converts fees to APR",
+            "inspection": {
+              "path": "src/data/guides.ts",
+              "sha256": "71a14545291f60f93c15798647ac99c44e54d78355f1a99931062816493b5164"
+            }
+          },
+          {
+            "source": "/guides/rent-now-pay-later/",
+            "target": "/guides/how-much-should-i-spend-on-rent/",
+            "section": "When a Split Can Still Cost Less Than the Late Fee",
+            "anchor": "how much to spend on rent",
+            "purpose": "reader fixing underlying budget gap",
+            "inspection": {
+              "path": "src/data/guides.ts",
+              "sha256": "71a14545291f60f93c15798647ac99c44e54d78355f1a99931062816493b5164"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Canonical https://www.themodernwallet.com/guides/rent-now-pay-later/ via guides data record in src/data/guides.ts (existing Article + FAQPage schema); sitemap auto-built; IndexNow after live verification. Measurement: not-yet-published baseline, age-matched comparator for query family 'rent splitting apps'; GSC unavailable here, recorded as unavailable; no uplift claimed.",
+      "evidenceFiles": [
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/nclc-flex.txt",
+          "sha256": "3e9f927e93fe3af6ff0a9ffad9ef00696f4516221684f001838c1549774273e7"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/nclc-rent.txt",
+          "sha256": "5727bb74cef1395efdc211fae21a9c35a99b31d074baaf2532f00c49b7267836"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/ecfr-12cfr701-21.txt",
+          "sha256": "69f1473287b7286284b9da7ba2de33c802f10e184784f633dffd9a2335dac319"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fed-g19.txt",
+          "sha256": "28d30e2de46b35e990f67d26be8d5e7966cb0811b57e3a8708705f5dc075a4f8"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/cfpb-bnpl.txt",
+          "sha256": "afa3016f8e256842cee05ca36b25ab1b6e75359ca863407c22f9f93048c2c830"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/volumes.json",
+          "sha256": "6610b61194d020336863e1d45b94987189e3a2d0a46b29490b4c032ea638a1d6"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/serp.json",
+          "sha256": "37fb8df0ba2bb5f0a7cccb18c38f784b7e5b1f4b68b8078430d17279a6c7ccf3"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/coverage-lookup.txt",
+          "sha256": "2277031b66388c24bea9c7db12ccd698a7ffb2e53aa1175d559efb59e1856fe0"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_split_cost.py",
+          "sha256": "5f06c3e8f84cef57bc96f90492197f754b2e7151f7aa7ffa8f6e59a24bf66e4b"
+        },
+        {
+          "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_output.json",
+          "sha256": "48e5e3b08d793c86a193e55c38bfa22fedf179cd4bf370c102250eed940b01d8"
+        }
+      ]
+    }
+  ],
+  "reviewerGuardrails": [
+    "F1 (important): Rewrite the answer so each product's cost is paired with the card interest for its own case: Flex $1,400 rent, $700 deferred 27 days = $33.99, about 66%, versus $10.87 on a card at the cited rate; Livble $750 for 14 days = $30-$40, 104%-139%, versus $6.04. State the takeaway range from rent_output.json (about 54% to 142% in our modeled cases) or say 'roughly 50% to 140%+' with the table showing the min/max.",
+    "F2 (important): Either (a) fetch the NCUA primary source for the current Board ceiling, save it to research/sources, and regenerate the figures with a source-bound ceiling and label them 'at the ceiling', or (b) drop the PAL dollar-interest column and describe PAL only by the rule text (rate 10 points above the Board ceiling, $200-$1,000, 1-6 months, max $20 application fee, one-month membership, one-month minimum term). In both cases state that PALs cannot cover a 14-day gap. Mention PAL II exists (up to 12 months) only if sourced from the saved rule text.",
+    "F3 (important): Scope the claim to the rows shown (say 'at a 4% withdrawal rate') or include the 5% rows; add the 5% bad-first depletion (year 21 vs 22) as the visible counterexample; state that the model shows 90/10 with the deepest early drawdown (balance after year 3 $643,811 vs $742,970 vs $777,557) but not a lower ending balance at 4%; word the takeaway as 'deeper early drawdown, higher or equal long-run ending balance under these assumptions, earlier depletion only at 5% with bad early returns'. Keep the visible 'In our internal modeling, we ...' attribution and list the assumptions (7% stocks, 3% bonds, 2.5% inflation step-up, annual rebalance, 50/50 as a stand-in for a near-retirement target-date fund, not a specific fund). No historical-returns or 'tested' wording.",
+    "F4 (important): Add to the A1 brief/execution constraints: (1) quote attributed as 'the 2013 Berkshire shareholder letter (published February 2014)', his instruction to a trustee for cash bequeathed to his wife, as of that letter, not a current or confirmed plan or a recommendation; (2) the philanthropy sentence is either omitted or labeled as a 2013 statement without a current source; (3) the BRK.B note limited to NPR-sourced facts plus 'we have not verified current estate or shareholder details' and no price or buy/sell guidance; (4) no AP-sourced claim (AP unreachable).",
+    "F5 (important): State trust coverage only as the EDIE-sourced rule (per owner, per bank, up to $250,000 per beneficiary, maximum $1,250,000 for five or more beneficiaries as of April 1, 2024) and link EDIE; label each worked case with its ownership category and the equal-share joint assumption; cite the FDIC 'Understanding Deposit Insurance' page (last updated April 1, 2024) for limits and the 2026 press release for the failure facts; say the FDIC facts page is dated 2014 where used. Attribute the NPR facts to NPR as syndicated by STLPR.",
+    "REQ-1 (requestCoverage): Section 2 plan, Berkshire 2013 quote, modeled 90/10 / 60/40 / 50/50 table and no-withdrawal counterexample are source-bound and the sequence numbers match sequence_output.json; not satisfied yet because the answer overstates the model ('every order', 'flips') and the philanthropy/current-plan caveat is not a chart obligation (F3, F4). No personalized advice, no tested label; AIO-defended-pages check recorded.",
+    "REQ-2 (requestCoverage): Closure facts, categories, six worked cases (arithmetic verified), checks/direct deposit/loan payments and receivership above-limit coverage are supported by saved FDIC and NPR text; trust-category rule and category labels on worked cases still need the fix in F5. HIGH profile retained; no testing label.",
+    "REQ-3 (requestCoverage): Flex and Livble fees reproduce from NCLC text; 98% APR correctly excluded; flip case and alternatives table present. Not satisfied until the answer pairs each case with its own card cost (F1) and the PAL 28% ceiling is source-bound or removed (F2)."
+  ]
+}

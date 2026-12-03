@@ -1,0 +1,58 @@
+{
+  "status": "PASS",
+  "jobId": "xtrends-2026-12-03",
+  "subBatchingRecommended": true,
+  "batchCount": 2,
+  "totalNewPages": 2,
+  "totalEnrichments": 1,
+  "totalSubstantiveRoutes": 3,
+  "totalRoutes": 9,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A2",
+        "A3",
+        "A1"
+      ],
+      "newPageRoutes": [
+        "/guides/what-happens-when-your-bank-fails/",
+        "/guides/rent-now-pay-later/"
+      ],
+      "existingRoutes": [
+        "/guides/what-is-an-index-fund/",
+        "/guides/how-much-emergency-fund/",
+        "/roundup/best-high-yield-savings-accounts/",
+        "/compare/credit-union-vs-bank/",
+        "/guides/buy-now-pay-later-risks/",
+        "/guides/how-much-should-i-spend-on-rent/"
+      ],
+      "routes": [
+        "/guides/what-happens-when-your-bank-fails/",
+        "/guides/rent-now-pay-later/",
+        "/guides/what-is-an-index-fund/",
+        "/guides/how-much-emergency-fund/",
+        "/roundup/best-high-yield-savings-accounts/",
+        "/compare/credit-union-vs-bank/",
+        "/guides/buy-now-pay-later-risks/",
+        "/guides/how-much-should-i-spend-on-rent/"
+      ],
+      "routeFlags": "--route /guides/what-happens-when-your-bank-fails/ --route /guides/rent-now-pay-later/ --route /guides/what-is-an-index-fund/ --route /guides/how-much-emergency-fund/ --route /roundup/best-high-yield-savings-accounts/ --route /compare/credit-union-vs-bank/ --route /guides/buy-now-pay-later-risks/ --route /guides/how-much-should-i-spend-on-rent/"
+    },
+    {
+      "batchIndex": 2,
+      "label": "batch-2",
+      "actionIds": [],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/guides/payday-loan-calculator-explained/"
+      ],
+      "routes": [
+        "/guides/payday-loan-calculator-explained/"
+      ],
+      "routeFlags": "--route /guides/payday-loan-calculator-explained/"
+    }
+  ]
+}

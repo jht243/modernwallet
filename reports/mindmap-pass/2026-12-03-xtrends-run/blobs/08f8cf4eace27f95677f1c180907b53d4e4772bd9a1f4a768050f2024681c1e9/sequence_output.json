@@ -1,0 +1,131 @@
+{
+ "assumptions": {
+  "stock_geo_30yr": 0.07,
+  "bond": 0.03,
+  "years": 30,
+  "early_returns": [
+   -0.2,
+   -0.1,
+   0.0
+  ],
+  "late_constant_stock_return": 0.091271,
+  "inflation_adjust": 0.025,
+  "start": 1000000,
+  "rebalance": "annual"
+ },
+ "results": {
+  "w0|90/10|bad-first": {
+   "end_balance": 6844311.63,
+   "depleted_in_year": null
+  },
+  "w0|90/10|bad-last": {
+   "end_balance": 6844311.63,
+   "depleted_in_year": null
+  },
+  "w0|90/10|flat": {
+   "end_balance": 6803245.46,
+   "depleted_in_year": null
+  },
+  "w0|60/40|bad-first": {
+   "end_balance": 4920537.68,
+   "depleted_in_year": null
+  },
+  "w0|60/40|bad-last": {
+   "end_balance": 4920537.68,
+   "depleted_in_year": null
+  },
+  "w0|60/40|flat": {
+   "end_balance": 4844158.29,
+   "depleted_in_year": null
+  },
+  "w0|50/50|bad-first": {
+   "end_balance": 4392389.8,
+   "depleted_in_year": null
+  },
+  "w0|50/50|bad-last": {
+   "end_balance": 4392389.8,
+   "depleted_in_year": null
+  },
+  "w0|50/50|flat": {
+   "end_balance": 4321942.38,
+   "depleted_in_year": null
+  },
+  "w4|90/10|bad-first": {
+   "end_balance": 302524.91,
+   "depleted_in_year": null
+  },
+  "w4|90/10|bad-last": {
+   "end_balance": 2778119.76,
+   "depleted_in_year": null
+  },
+  "w4|90/10|flat": {
+   "end_balance": 1909340.46,
+   "depleted_in_year": null
+  },
+  "w4|60/40|bad-first": {
+   "end_balance": 97184.01,
+   "depleted_in_year": null
+  },
+  "w4|60/40|bad-last": {
+   "end_balance": 1395522.14,
+   "depleted_in_year": null
+  },
+  "w4|60/40|flat": {
+   "end_balance": 851183.65,
+   "depleted_in_year": null
+  },
+  "w4|50/50|bad-first": {
+   "end_balance": 24561.63,
+   "depleted_in_year": null
+  },
+  "w4|50/50|bad-last": {
+   "end_balance": 1026115.14,
+   "depleted_in_year": null
+  },
+  "w4|50/50|flat": {
+   "end_balance": 584992.72,
+   "depleted_in_year": null
+  },
+  "w5|90/10|bad-first": {
+   "end_balance": 0.0,
+   "depleted_in_year": 21
+  },
+  "w5|90/10|bad-last": {
+   "end_balance": 1761571.8,
+   "depleted_in_year": null
+  },
+  "w5|90/10|flat": {
+   "end_balance": 685864.21,
+   "depleted_in_year": null
+  },
+  "w5|60/40|bad-first": {
+   "end_balance": 0.0,
+   "depleted_in_year": 22
+  },
+  "w5|60/40|bad-last": {
+   "end_balance": 514268.26,
+   "depleted_in_year": null
+  },
+  "w5|60/40|flat": {
+   "end_balance": 0.0,
+   "depleted_in_year": 29
+  },
+  "w5|50/50|bad-first": {
+   "end_balance": 0.0,
+   "depleted_in_year": 22
+  },
+  "w5|50/50|bad-last": {
+   "end_balance": 184546.47,
+   "depleted_in_year": null
+  },
+  "w5|50/50|flat": {
+   "end_balance": 0.0,
+   "depleted_in_year": 27
+  }
+ },
+ "balance_after_year3_bad_first_4pct": {
+  "90/10": 643810.7,
+  "60/40": 742969.56,
+  "50/50": 777556.99
+ }
+}

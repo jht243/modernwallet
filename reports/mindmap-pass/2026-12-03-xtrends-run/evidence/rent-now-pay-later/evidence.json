@@ -1,0 +1,148 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/guides/rent-now-pay-later/",
+  "readerQuestion": "Is rent now pay later worth the cost, and what are cheaper ways to cover rent? [PAA 2/6 on-topic (Afterpay for rent, Afterpay for Flex); 4/6 off-topic: rent affordability, 2% rule, Zelle; ac 5/16 question completions on-topic: how does rent now pay later work, is it legit, no credit check]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/approval-manifest.json",
+      "sha256": "2d6d9d3b4f7ff0d69ef4ec0adf931dd4fa6f214c0aea0811c691e5b01e24da3c"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/chart-review.json",
+      "sha256": "feecc6a49010f3a4467c7301a670d74f1a11ec68459c71e9db709dc7a238d8ed"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "structured guide with comparison table",
+    "placement": "Opening answer and cost table in section 1; alternatives table in section 4",
+    "reason": "The answer depends on rent, split amount and days deferred; a finite cost table across common cases shows the pattern, and the break-even against a late fee is one comparison. Our existing payday-loan and credit-card calculators cover reader-specific numbers.",
+    "readerInputs": [
+      "Monthly rent",
+      "Amount deferred",
+      "Days deferred",
+      "Late fee"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "A grid of representative rents and deferral lengths shows the cost pattern without interaction; a custom calculator would restate a one-line formula (fees / deferred amount x 365 / days) already explained in the page."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static tables answer faster; no sequence or changing values that motion would explain."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers who see a flat dollar fee on a rent-splitting app cannot compare it with an interest rate on a credit card or a credit union loan, so they cannot tell whether the split costs more than the alternatives for their own deferral.",
+  "finding": "Using the Flex and Livble fee schedules reported by the National Consumer Law Center (NCLC) in 2026, our nine modeled cases (Flex $1,400/$2,000/$840/$1,500 rent; Livble $1,500 rent) annualize to between 54.1% and 141.5% in simple-interest terms (fee divided by deferred amount, times 365 over days deferred). Each case costs more than card interest on the same deferral at an assumed 21% rate, for example Flex $1,400 rent with $700 deferred 27 days: $33.99 in fees (65.6% annualized) versus $10.87 of card interest; Livble $750 deferred 14 days: $30 to $40 (104.3% to 139.0%) versus $6.04. The split can still cost less than a landlord late fee that exceeds the split fee.",
+  "conditions": "Fee schedules are as reported by NCLC (Flex fees: NCLC comments to the FDIC dated November 13, 2026; Livble fees: the Protect Borrowers and Towards Justice report 'Rent Now, Pain Later' (2026), which is Appendix B of those comments and is saved inside nclc-flex.txt) and can change; simple annualization ignores compounding; card comparator uses an assumed 21% APR consistent with the Federal Reserve G.19 release (about 21% for all credit card accounts); Flex's own page returned HTTP 403 so Flex fees are NCLC-reported, not verified on Flex's site; the case grid is illustrative, not every rent amount. A payday alternative loan (PAL) is described by rule text only because no current NCUA rate ceiling is saved as a source.",
+  "whatWouldChange": "Flex or Livble changing fees; a landlord late fee or notice risk larger than the split fee; a landlord granting a later due date or two installments at no cost; a credit union PAL being unavailable inside the deferral window (PALs run one to six months, so they cannot bridge a 14-day gap).",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/cases.json",
+    "sha256": "deedaefcc310116ac17e92c8856c205a59ecf72c86e5871358d251ee8e3ad1d9"
+  },
+  "caseDecisions": "Reviewed the retrieved catalog candidates. None is a documented, relevant observation for this reader decision, so no client or fleet record is used and no client is named; the page rests on cited primary sources and our own calculation.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/nclc-flex.txt",
+      "sha256": "3e9f927e93fe3af6ff0a9ffad9ef00696f4516221684f001838c1549774273e7"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/nclc-rent.txt",
+      "sha256": "5727bb74cef1395efdc211fae21a9c35a99b31d074baaf2532f00c49b7267836"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/ecfr-12cfr701-21.txt",
+      "sha256": "69f1473287b7286284b9da7ba2de33c802f10e184784f633dffd9a2335dac319"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fed-g19.txt",
+      "sha256": "28d30e2de46b35e990f67d26be8d5e7966cb0811b57e3a8708705f5dc075a4f8"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/cfpb-bnpl.txt",
+      "sha256": "afa3016f8e256842cee05ca36b25ab1b6e75359ca863407c22f9f93048c2c830"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/volumes.json",
+      "sha256": "6610b61194d020336863e1d45b94987189e3a2d0a46b29490b4c032ea638a1d6"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/serp.json",
+      "sha256": "37fb8df0ba2bb5f0a7cccb18c38f784b7e5b1f4b68b8078430d17279a6c7ccf3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "2277031b66388c24bea9c7db12ccd698a7ffb2e53aa1175d559efb59e1856fe0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_split_cost.py",
+      "sha256": "90dfe31ce1b9fcbf51d5b6f178dcf7b329f563d9d26727282bc41b09db887705"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_output.json",
+      "sha256": "b1c3e617cd5d948cf2c2e6b9b9e0a3d141135db730c566c2885aa48cd294c10c"
+    }
+  ],
+  "method": "Annualized cost = fees / deferred amount x 365 / days deferred. Flex fees = $5.99 subscription + 0.5% of full rent + 3% of the deferred portion (no credit-card surcharge case). Livble fee = $30, $35 or $40 flat by split day. Card interest = deferred amount x 21% x days / 365.",
+  "units": "USD for fees and interest; percent annualized (simple interest)",
+  "limitations": "Simple (non-compounded) annualization; fees as reported by NCLC rather than verified on each app; credit card rate is an assumption; no credit-score, late-fee or eviction-risk effects modeled; PAL interest not modeled because the current NCUA ceiling is not a saved source.",
+  "counterexample": "If a landlord's late fee is larger than the split fee (for example a $75 late fee versus a $30 Livble split) or a missed due date risks a notice, the split costs less than the penalty and the recommendation flips for that one month.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_split_cost.py",
+      "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_output.json"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_split_cost.py",
+      "sha256": "90dfe31ce1b9fcbf51d5b6f178dcf7b329f563d9d26727282bc41b09db887705"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/nclc-flex.txt",
+        "sha256": "3e9f927e93fe3af6ff0a9ffad9ef00696f4516221684f001838c1549774273e7"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/nclc-rent.txt",
+        "sha256": "5727bb74cef1395efdc211fae21a9c35a99b31d074baaf2532f00c49b7267836"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/ecfr-12cfr701-21.txt",
+        "sha256": "69f1473287b7286284b9da7ba2de33c802f10e184784f633dffd9a2335dac319"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fed-g19.txt",
+        "sha256": "28d30e2de46b35e990f67d26be8d5e7966cb0811b57e3a8708705f5dc075a4f8"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/cfpb-bnpl.txt",
+        "sha256": "afa3016f8e256842cee05ca36b25ab1b6e75359ca863407c22f9f93048c2c830"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/volumes.json",
+        "sha256": "6610b61194d020336863e1d45b94987189e3a2d0a46b29490b4c032ea638a1d6"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/serp.json",
+        "sha256": "37fb8df0ba2bb5f0a7cccb18c38f784b7e5b1f4b68b8078430d17279a6c7ccf3"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/coverage-lookup.txt",
+        "sha256": "2277031b66388c24bea9c7db12ccd698a7ffb2e53aa1175d559efb59e1856fe0"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_output.json",
+      "sha256": "b1c3e617cd5d948cf2c2e6b9b9e0a3d141135db730c566c2885aa48cd294c10c"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Our own annualized-cost arithmetic on NCLC-reported fee schedules for the nine cases shown; assumed 21% card APR; not a test of either app and not a statement about every renter's cost.",
+    "publicMethod": "Formula and inputs listed beside the cost table: fees / deferred amount x 365 / days deferred.",
+    "placement": "Top-half original analysis block and cost table, with the takeaway restating the range."
+  }
+}

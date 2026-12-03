@@ -1,0 +1,71 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write-b1",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/guides/what-is-an-index-fund/",
+      "claimCategories": [
+        "financial",
+        "investment"
+      ]
+    },
+    {
+      "path": "/guides/what-happens-when-your-bank-fails/",
+      "claimCategories": [
+        "financial",
+        "investment"
+      ]
+    },
+    {
+      "path": "/guides/rent-now-pay-later/",
+      "claimCategories": [
+        "financial",
+        "investment"
+      ]
+    },
+    {
+      "path": "/guides/how-much-emergency-fund/",
+      "claimCategories": [
+        "financial",
+        "investment"
+      ]
+    },
+    {
+      "path": "/roundup/best-high-yield-savings-accounts/",
+      "claimCategories": [
+        "financial",
+        "investment"
+      ]
+    },
+    {
+      "path": "/compare/credit-union-vs-bank/",
+      "claimCategories": [
+        "financial",
+        "investment"
+      ]
+    },
+    {
+      "path": "/guides/buy-now-pay-later-risks/",
+      "claimCategories": [
+        "financial",
+        "investment"
+      ]
+    },
+    {
+      "path": "/guides/how-much-should-i-spend-on-rent/",
+      "claimCategories": [
+        "financial",
+        "investment"
+      ]
+    },
+    {
+      "path": "/guides/payday-loan-calculator-explained/",
+      "claimCategories": [
+        "financial",
+        "investment"
+      ]
+    }
+  ],
+  "jobId": "xtrends-2026-12-03"
+}

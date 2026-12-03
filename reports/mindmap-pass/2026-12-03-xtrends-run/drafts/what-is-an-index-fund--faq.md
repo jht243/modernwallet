@@ -1,0 +1,1 @@
+The 90/10 rule refers to allocating 90% of cash into a very low-cost S&P 500 index fund and 10% into short-term government bonds. Warren Buffett wrote this instruction in his 2013 Berkshire Hathaway shareholder letter for the trustee of cash left for his wife's benefit, and it is not a recommendation for individual readers.

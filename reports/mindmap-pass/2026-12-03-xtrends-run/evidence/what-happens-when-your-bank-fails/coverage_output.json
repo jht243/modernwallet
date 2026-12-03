@@ -1,0 +1,53 @@
+{
+ "limit": 250000,
+ "cases": [
+  {
+   "case": "One single-owner account, $400,000",
+   "category": "Single accounts",
+   "assumption": "joint accounts: co-owners hold equal shares and each is a separate owner at the same bank",
+   "total": 400000,
+   "insured": 250000,
+   "uninsured": 150000
+  },
+  {
+   "case": "Checking $180,000 + savings $120,000, both single-owner, same bank (combined $300,000)",
+   "category": "Single accounts",
+   "assumption": "joint accounts: co-owners hold equal shares and each is a separate owner at the same bank",
+   "total": 300000,
+   "insured": 250000,
+   "uninsured": 50000
+  },
+  {
+   "case": "Joint account of two equal owners, $500,000",
+   "category": "Joint accounts",
+   "assumption": "joint accounts: co-owners hold equal shares and each is a separate owner at the same bank",
+   "total": 500000,
+   "insured": 500000,
+   "uninsured": 0
+  },
+  {
+   "case": "Joint account of two owners, $600,000",
+   "category": "Joint accounts",
+   "assumption": "joint accounts: co-owners hold equal shares and each is a separate owner at the same bank",
+   "total": 600000,
+   "insured": 500000,
+   "uninsured": 100000
+  },
+  {
+   "case": "Single $250,000 + joint (2 owners) $500,000 + IRA $250,000 at one bank",
+   "category": "Single accounts, Joint accounts and Certain Retirement Accounts",
+   "assumption": "joint accounts: co-owners hold equal shares and each is a separate owner at the same bank",
+   "total": 1000000,
+   "insured": 1000000,
+   "uninsured": 0
+  },
+  {
+   "case": "$400,000 split across two different insured banks (single-owner, $200,000 each)",
+   "category": "Single accounts, at two different banks",
+   "assumption": "joint accounts: co-owners hold equal shares and each is a separate owner at the same bank",
+   "total": 400000,
+   "insured": 400000,
+   "uninsured": 0
+  }
+ ]
+}

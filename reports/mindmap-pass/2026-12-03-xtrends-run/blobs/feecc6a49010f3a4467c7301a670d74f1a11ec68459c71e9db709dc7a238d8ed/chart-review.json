@@ -1,0 +1,75 @@
+{
+  "jobId": "xtrends-2026-12-03",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "d1233e47b18ff9dff421dfdfb2a8c6ecdc4f62dc43b4dd3ed592eafcadba9ca2",
+  "manifestFileSha256": "2d6d9d3b4f7ff0d69ef4ec0adf931dd4fa6f214c0aea0811c691e5b01e24da3c",
+  "readinessSha256": "7419860dfbb14b7b02d88c154b92d6f3f7a879ca25c390e0fa711e1d99961594",
+  "verdict": "PASS",
+  "evidence": "Independent review from disk sources (no coverage_lookup rerun, no live fetch needed). Duplicates: coverage-lookup.txt plus my own grep of src/data: no Buffett content in guides.ts/what-is-an-index-fund; no bank-failure/United Fidelity page (only FDIC mentions inside savings/MMA/HYSA guides and international-high-yield-savings-accounts, different intent); no Flex/Livble/rent-splitting page (buy-now-pay-later-risks is general BNPL). Three-way duplicate ruling agreed. Inspection sha256 for guides.ts, roundups.ts, comparisons.ts match current files; planned link sections exist; link targets exist. Primary sources verified in saved text: Berkshire 2013 letter quote (lines 1380-1386) incl. philanthropy parenthetical; FDIC UFB release (22 branches, $5.9B/$5.4B, $1.83B DIF, First Citizens); NPR/STLPR (seventh failure this year, largest since 2024); FDIC understanding-deposit-insurance (April 2024) categories and examples; EDIE trust change ($1.25M, 5+ beneficiaries); NCLC Flex fee schedule ($5.99 + 0.5% + 3%, +2.5% card, about 60% APR; $45.99 on $2,000 verified by arithmetic; older $14.99 + 1% product recorded as conflict); NCLC Livble $30/$35/$40, 104%/139% on $750 deferred 14 days (matches script); 12 CFR 701.21 PAL I terms ($200-$1,000, 1-6 months, $20 app fee, 1000 bps above Board ceiling). Exclusions confirmed honest: Flex 98% APR unreproduced and excluded; AP 403 and not asserted; Flex help 403 and attributed to NCLC; HUD unusable and excluded; no TESTED/we-tested labels, financial topic outside _experience.md G, modeled/calculated labels used with visible 'In our internal ...' attribution. Re-ran arithmetic from evidence JSON: sequence figures ($643,811/$742,970/$777,557 after year 3) match sequence_output.json; Flex $33.99 and 65.6% match. FAIL because the chart text carries five defects that would flow into HIGH-profile YMYL pages (F1-F5); all are fixable in the chart without new research except F2 (one NCUA primary fetch or drop the column).",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "important",
+      "kind": "calculation-consistency",
+      "target": "A3 answer / Reader and answer / Planned takeaway",
+      "finding": "A3 headline answer mixes two different cases: the Flex figure ($34, 66% annualized) is a $700 deferral for 27 days, but the card comparison '$6 of interest... for the same deferral' is the $750/14-day Livble case ($6.04). The Flex 27-day case card interest in rent_output.json is $10.87 (PAL max $14.50). The takeaway range 'roughly 50% to 140%' also does not match the output (54.1% to 141.5%; the 126%/125% 14-day Flex cases are omitted).",
+      "fix": "Rewrite the answer so each product's cost is paired with the card interest for its own case: Flex $1,400 rent, $700 deferred 27 days = $33.99, about 66%, versus $10.87 on a card at the cited rate; Livble $750 for 14 days = $30-$40, 104%-139%, versus $6.04. State the takeaway range from rent_output.json (about 54% to 142% in our modeled cases) or say 'roughly 50% to 140%+' with the table showing the min/max."
+    },
+    {
+      "id": "F2",
+      "severity": "important",
+      "kind": "unverified-assumption",
+      "target": "A3 evidence rent_split_cost.py, Table 1 PAL column, alternatives table",
+      "finding": "The PAL interest column and rent_output.json use a hard-coded 28% ceiling ('pal_apr_ceiling': 28.0). No saved source states the Board's current ceiling (12 CFR 701.21 saved text gives only '1000 basis points above' the Board ceiling and a 15 percent baseline). Readiness itself says do not state 28% unless checked, but the chart still commits to a PAL interest column. Also PAL I has a one-month minimum maturity and one-month membership requirement, so a 14-day PAL cost comparison is a stylization.",
+      "fix": "Either (a) fetch the NCUA primary source for the current Board ceiling, save it to research/sources, and regenerate the figures with a source-bound ceiling and label them 'at the ceiling', or (b) drop the PAL dollar-interest column and describe PAL only by the rule text (rate 10 points above the Board ceiling, $200-$1,000, 1-6 months, max $20 application fee, one-month membership, one-month minimum term). In both cases state that PALs cannot cover a 14-day gap. Mention PAL II exists (up to 12 months) only if sourced from the saved rule text."
+    },
+    {
+      "id": "F3",
+      "severity": "important",
+      "kind": "modeled-claim-overreach",
+      "target": "A1 answer, planned takeaway, section 2 table",
+      "finding": "The A1 answer says the stock-heavy mix 'ended higher in every order tested' and the readiness takeaway says the verdict 'flips with near-term withdrawals'. The model does not show a flip in ending balance at 0% or 4% withdrawals (90/10 ends highest in all orders, even bad-first: $302,525 vs $97,184 vs $24,562). The only counter-result is at 5% withdrawals, bad-first: 90/10 is depleted in year 21 versus year 22 for 60/40 and 50/50 (and 90/10 survives in bad-last and flat where 60/40 and 50/50 deplete in flat). 'Every order tested' is false once the 5% rows are included, and the stated 'fits investors who can tolerate that drawdown' conclusion rests on interim drawdown, not on a modeled end-balance flip. The model also rests on assumed constant 3% bonds and 7% stock geometric return with a single 3-year -20/-10/0 sequence, which is not history.",
+      "fix": "Scope the claim to the rows shown (say 'at a 4% withdrawal rate') or include the 5% rows; add the 5% bad-first depletion (year 21 vs 22) as the visible counterexample; state that the model shows 90/10 with the deepest early drawdown (balance after year 3 $643,811 vs $742,970 vs $777,557) but not a lower ending balance at 4%; word the takeaway as 'deeper early drawdown, higher or equal long-run ending balance under these assumptions, earlier depletion only at 5% with bad early returns'. Keep the visible 'In our internal modeling, we ...' attribution and list the assumptions (7% stocks, 3% bonds, 2.5% inflation step-up, annual rebalance, 50/50 as a stand-in for a near-retirement target-date fund, not a specific fund). No historical-returns or 'tested' wording."
+    },
+    {
+      "id": "F4",
+      "severity": "important",
+      "kind": "currency-caveat",
+      "target": "A1 BRK.B/Berkshire note and quote framing",
+      "finding": "Readiness records that the 2013 letter's statement that all Berkshire shares go to philanthropy over ten years after the estate closes must not be presented as a current plan, but neither approval-manifest.json nor draft-chart.md carries that as a chart obligation, so WRITE and Phase 4 are not bound by it. The saved NPR text supports only: death Dec 1, 2026 at age 96, stepped down as CEO at end of 2025 and as chair earlier this year. No saved source covers BRK.B shareholders, succession detail or estate execution.",
+      "fix": "Add to the A1 brief/execution constraints: (1) quote attributed as 'the 2013 Berkshire shareholder letter (published February 2014)', his instruction to a trustee for cash bequeathed to his wife, as of that letter, not a current or confirmed plan or a recommendation; (2) the philanthropy sentence is either omitted or labeled as a 2013 statement without a current source; (3) the BRK.B note limited to NPR-sourced facts plus 'we have not verified current estate or shareholder details' and no price or buy/sell guidance; (4) no AP-sourced claim (AP unreachable)."
+    },
+    {
+      "id": "F5",
+      "severity": "important",
+      "kind": "coverage-rule-completeness",
+      "target": "A2 Table 1 ownership categories and worked cases",
+      "finding": "A2 outline promises an ownership-category table including trusts, but the six worked cases and the saved FDIC page say nothing numeric about trust accounts; the saved EDIE page states the April 1, 2024 rule (up to $1,250,000 per owner with five or more beneficiaries). Joint-account cases assume two owners with equal shares, and the 'One single-owner $400,000' etc. cases need the category stated. The 2014 'When a Bank Fails' page is cited for the mechanism; its brochure date must be disclosed because current FDIC pages govern the limit.",
+      "fix": "State trust coverage only as the EDIE-sourced rule (per owner, per bank, up to $250,000 per beneficiary, maximum $1,250,000 for five or more beneficiaries as of April 1, 2024) and link EDIE; label each worked case with its ownership category and the equal-share joint assumption; cite the FDIC 'Understanding Deposit Insurance' page (last updated April 1, 2024) for limits and the 2026 press release for the failure facts; say the FDIC facts page is dated 2014 where used. Attribute the NPR facts to NPR as syndicated by STLPR."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "Section 2 plan, Berkshire 2013 quote, modeled 90/10 / 60/40 / 50/50 table and no-withdrawal counterexample are source-bound and the sequence numbers match sequence_output.json; not satisfied yet because the answer overstates the model ('every order', 'flips') and the philanthropy/current-plan caveat is not a chart obligation (F3, F4). No personalized advice, no tested label; AIO-defended-pages check recorded.",
+      "priorStatus": "FAIL"
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Closure facts, categories, six worked cases (arithmetic verified), checks/direct deposit/loan payments and receivership above-limit coverage are supported by saved FDIC and NPR text; trust-category rule and category labels on worked cases still need the fix in F5. HIGH profile retained; no testing label.",
+      "priorStatus": "FAIL"
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "Flex and Livble fees reproduce from NCLC text; 98% APR correctly excluded; flip case and alternatives table present. Not satisfied until the answer pairs each case with its own card cost (F1) and the PAL 28% ceiling is source-bound or removed (F2).",
+      "priorStatus": "FAIL"
+    }
+  ],
+  "atReviewLimit": true,
+  "priorVerdictRetained": "FAIL"
+}

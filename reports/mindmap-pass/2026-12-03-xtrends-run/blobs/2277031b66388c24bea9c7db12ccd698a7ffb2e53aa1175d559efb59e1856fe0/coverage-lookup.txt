@@ -1,0 +1,65 @@
+coverage_lookup: 3 candidate(s) vs 924 repo pages / 950 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1425 past-chart lines
+
+### /guides/what-is-an-index-fund  — row - · create new content
+keyword: Warren Buffett 90/10 plan index fund
+reader question (new page intent): How does Buffett's 90/10 S&P 500 plan compare to 60/40 and target date funds?
+lookup terms: index fund warren buffett v90.10   format cues: pricing release
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/what-is-an-index-fund  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.4 on index fund]
+    title: What Is an Index Fund and How Does It Work?
+    desc:  What is an index fund? Learn how index funds work, what they cost, how they differ from ETFs and mutual funds, and how to start investing.
+- /roundup/best-index-funds  [PARENT PAGE · in sitemap · src/data/roundups.ts · topic match 0.4 on index fund · same format: pricing]
+    title: Best Index Funds to Invest In (2026): 8 Ranked by Cost
+    desc:  8 best index funds to invest in for 2026, ranked by expense ratio: 0.00% (FZROX) to 0.03% (VOO), plus coverage and minimums for long-term investors.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-29-trend-lane-c.md [table] | Preparation check | ✅ Passed | reports/mindmap-pass/2026-10-29-trend-lane-c.serp.json, .volumes.json, .autocomplete.index-investment-funds.csv; reviewer verdicts below |
+- 2026-10-29-trend-lane-c.md [exclusions] - /guides/index-investment-funds ("index investment funds" 74,000/mo KD 37, measured): DROP. /roundup/best-index-funds, /guides/what-is-an-index-fund, /compare/index-fund-vs-etf, /investing/sp500-calculator serve it. SER
+- 2026-11-04-podcast.md [table] | Lens 1 direct intent (podcast: How to Money 'capital gains harvesting', Ready For Retirement brokerage episode). 'tax loss harvesting' 12,100/mo KD 53 CPC $3.93 (SEMRUSH us 2026-11-04, measured); 'tax loss harvesting r
+- 2026-11-23-comparison.md [table] | Lens 1 direct intent (brief candidate). 'bonds vs bond funds': 480/mo KD 6 (DataForSEO 2026-11-23, us). lookup: no same-intent page; Closest existing: /compare/stocks-vs-bonds (asset-class question), /compare/i-bonds-v
+- 2026-11-25-search-gap.md [table] | Direct intent (6 search events from /investing/, one visitor refining one question). Cluster: dividend stock vs S&P 500 index stock; members 'dividend stocks vs s&p 500', 'dividend stock vs index fund', 'are dividend s
+- 2026-11-25-search-gap.md [table] | The asker was on /investing/ (investment calculator) when the search returned zero results, and no page on the site links a dividend-vs-index answer from it; its body already mentions index funds and dividend-paying fu
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/what-happens-when-your-bank-fails  — row - · create new content
+keyword: bank failure what happens to my money; FDIC insurance limit; United Fidelity Bank failure
+reader question (new page intent): What happens to my money if my bank fails?
+lookup terms: happen bank fail failure money fdic insurance united fidelity   format cues: limits
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-04-podcast.md [table] | Lens 1 direct intent (podcast: How to Money 'Maxxing HSA Benefits'). 'hsa triple tax advantage' 2,400/mo KD 37 CPC $1.11 (SEMRUSH us 2026-11-04, measured); supporting 'hsa contribution limits 2026' 33,100 KD 44, 'hsa t
+- 2026-11-10-competitor-18b9b55e45cc.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet when and how to switch advisors). Head 'switch financial advisors': autocomplete estimate 75-750/mo, NOT measured. lookup: /guides/financial-advisor-conflicts-of-int
+- 2026-11-16-comparison.md [table] | lookup: /compare/annuity-vs-cd and /compare/pension-vs-annuity - different pairings. Lens 1 direct intent (brief candidate 6). "annuity vs 401k" 1,600/mo KD 24 SEMRUSH; no page compares the two; SERP winnable. | Create
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent plus release news (Google blog Nov 13 2026). lookup: no match in repo, sitemap or past charts; /roundup/best-budgeting-apps is an app ranking (different reader goal). Autocomplete question sweep ru
+- 2026-11-30-comparison.md [table] | No page answers 'executor vs trustee' (590/mo KD 7, semrush, 2026-11-30); /guides/probate-process-guide and /guides/is-a-living-trust-worth-it cover executor and trust in passing; no page on the role difference. | Crea
+- 2026-12-01-xtrends.md [table] | Reader gap, news-driven plus evergreen: Apple Cash had an Apple-listed issue Nov 30 4:00-7:12 p.m. PST (resolved) and readers search 'apple cash not working', 'apple cash pending', 'cancel apple cash payment' (autocomp
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/rent-now-pay-later  — row - · create new content
+keyword: rent now pay later; flex rent; livble
+reader question (new page intent): Is rent now pay later worth the cost?
+lookup terms: rent now pay later flex livble   format cues: pricing review
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/buy-now-pay-later-risks  [in sitemap · src/data/guides.ts · topic match 0.5 on now pay later]
+    title: Buy Now Pay Later Risks: What to Know Before You Tap
+    desc:  Explore primary Buy Now, Pay Later (BNPL) risks, from hidden loan stacking and scattered repayment dates to shifting credit reporting and dispute rules.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-11-tool-usage.cannibalization.md [table] | /social-security-break-even-calculator/ (new) | /retirement/social-security-retirement-calculator/ (10 tool users / 28 views in 3 days; GSC n/a) | "when to take social security" / break-even age. The existing page has 
+- 2026-10-21-tool-usage.md [table] | 2 | Lens 1 (tool usage, real-estate — 15 people on /real-estate/capital-gains-calculator/). Persona: married landlord selling an 11-year rental (bought $185,000 + $4,000 closing, $15,000 roof, $310,000 offer). Walkthro
+- 2026-10-26-moving.md [table] | 1 | **Lens 1 (direct intent — the brief).** `moving checklist` **12,100/mo, KD 32** (dataforseo; close variants merged — "checklist for moving", "moving to do checklist", "moving list checklist" KD 16). Folded secondar
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent (tax calculator 1,911,300 combined, income tax calculator 110,000, federal income tax calculator 14,800, income tax estimator 49,500, tax estimator 18,100, tax percentage calculator 8,100;
+- 2026-11-16-comparison.md [table] | lookup: /roundup/best-cash-back-credit-cards - many-card list, not this pairing. Lens 1 direct intent (brief candidate 8). "chase freedom flex vs unlimited" 720/mo KD 36 SEMRUSH; no head-to-head page; SERP winnable. | 
+- 2026-12-02-tool-usage.md [table] | 529-savings-calculator (12 people, 12 uses). Persona 2026-12-02: mother, phone, $300/mo into a 529 gets $116,206 at 18 and a shortfall line when she enters a college cost, but no next step on aid. Verdict fit, books on
+Commits naming the topic: none
+Same run overlap: none
+

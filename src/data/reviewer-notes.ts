@@ -220,7 +220,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 3, 2026",
     note: "The Turbo fee is optional and standard delivery is $0, so the instant-fee table only matters to someone who regularly needs money within minutes, where 7.5% adds up faster than a $5 minimum. Anyone who can wait one to two business days pays nothing on any of these apps' standard options.",
   },
-
+  "/guides/what-happens-when-your-bank-fails/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 3, 2026",
+    note: "If your balances sit under $250,000 per ownership category at an insured bank, a failure like United Fidelity's should not touch your money. Run your accounts through the FDIC's EDIE tool before you move anything, because a rushed transfer can cost more in missed bills than it saves.",
+  },
+  "/guides/rent-now-pay-later/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 3, 2026",
+    note: "Flat fees run about 54% to 142% annualized versus about $3 to $16 in card interest at an assumed 21% APR. Don't pay $360 to $480 a year without asking the landlord first, because a split only wins when the late fee is larger than the split fee.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

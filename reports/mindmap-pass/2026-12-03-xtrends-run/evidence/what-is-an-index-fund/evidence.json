@@ -1,0 +1,139 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/guides/what-is-an-index-fund/",
+  "readerQuestion": "Does Warren Buffett's 90/10 plan work for a normal retirement portfolio compared with 60/40 or a target-date fund? [PAA 1/6 on-topic (60/40 rule), 3/6 off-topic: Berkshire news, Nvidia, Americans with $300,000; ac 28/30 question completions on-topic: what is buffett's 90/10 strategy, how the rule works]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/approval-manifest.json",
+      "sha256": "2d6d9d3b4f7ff0d69ef4ec0adf931dd4fa6f214c0aea0811c691e5b01e24da3c"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/chart-review.json",
+      "sha256": "feecc6a49010f3a4467c7301a670d74f1a11ec68459c71e9db709dc7a238d8ed"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured guide with comparison table",
+    "placement": "New section 2 after 'How an Index Fund Works', table directly after the sourced quote",
+    "reason": "Finite scenarios (three allocations x three return orders) are clearer in a table; the reader can still open the existing 60/40 portfolio and withdrawal calculators for their own numbers, so no new tool is built.",
+    "readerInputs": [
+      "Starting balance",
+      "Withdrawal rate",
+      "Stock/bond mix"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The existing /portfolio/60-40-portfolio-calculator/ and /investing/withdrawal-calculator/ are linked for reader-specific inputs; the static modeled table carries the answer without interaction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static tables answer faster; no sequence or changing values that motion would explain."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers searching Warren Buffett's 90/10 plan cannot tell from news or short explainers whether a 90% stock mix suits a retirement portfolio that is withdrawing money, compared with 60/40 or a near-retirement target-date mix.",
+  "finding": "In our stylized 30-year model ($1,000,000 start, 7% annual compound stock return, 3% bonds, annual rebalancing, withdrawals of 4% of the starting balance raised 2.5% a year), 90/10 ended at or above 60/40 and 50/50 in every row shown at a 4% withdrawal rate, but it fell furthest early: after a 3-year early slump (stocks -20%, -10%, 0%) the balance was $643,811 for 90/10, $742,970 for 60/40 and $777,557 for 50/50. At a 5% withdrawal rate with bad early returns the 90/10 mix ran out in year 21 versus year 22 for 60/40 and 50/50. With no withdrawals, 90/10 ended at $6,803,245 to $6,844,312 versus $4,844,158 to $4,920,538 for 60/40 and $4,321,942 to $4,392,390 for 50/50.",
+  "conditions": "Stylized assumptions, not historical returns: 7% stock compound return over 30 years, 3% constant bond return, annual rebalancing, no taxes or fees, 4% and 5% initial withdrawal rates raised 2.5% a year for inflation, three stock-return orders (bad years first, bad years last, flat). 50/50 is a stand-in for a near-retirement target-date mix, not a specific fund. Buffett's instruction was written in his 2013 Berkshire Hathaway shareholder letter (published February 2014) to a trustee for cash left to his wife; it is not a current plan or a recommendation.",
+  "whatWouldChange": "A higher withdrawal rate (5% with bad early returns reverses the result for 90/10), lower assumed stock returns, a shorter retirement horizon, or a reader who cannot tolerate a deep early drawdown.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-is-an-index-fund/cases.json",
+    "sha256": "8a51b4c9cd93ea25e9589781e808adfed147375f659395c1ce0491a5a4de0cf7"
+  },
+  "caseDecisions": "Reviewed the retrieved catalog candidates (including the anonymized small-business-founder group). None documents observations about portfolio withdrawal sequences, so no client record is used and no client is named; the section rests on the Berkshire letter, NPR and our own modeling.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "2277031b66388c24bea9c7db12ccd698a7ffb2e53aa1175d559efb59e1856fe0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/volumes.json",
+      "sha256": "6610b61194d020336863e1d45b94987189e3a2d0a46b29490b4c032ea638a1d6"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/serp.json",
+      "sha256": "37fb8df0ba2bb5f0a7cccb18c38f784b7e5b1f4b68b8078430d17279a6c7ccf3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/ac.buffett-90-10.csv",
+      "sha256": "2473e3b3e070b7c4a7e7dbedfad4fe137e525163c8d122190065554e2e384562"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/berkshire-2013-letter.txt",
+      "sha256": "bd9b6a30d920cc279eca2e5d8a42977cd2ed447a3e08ccff7dea0e8125e92bd9"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/npr-buffett.txt",
+      "sha256": "827d0bf598a98fd2e76c1f4df6be796a0a695e1daa669e06d8ad8069aed5021c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/sec-index.txt",
+      "sha256": "cabac838fd39e18212dd936f6d968f6f3ae2c5af0abda286c5e9ffc8bb095a70"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-is-an-index-fund/sequence_model.py",
+      "sha256": "3641af12cff301fd62654eb897fe9d28b89f85e6d29349be1ae1058f22bc7d6d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-is-an-index-fund/sequence_output.json",
+      "sha256": "1a8be2b0eadc917c60c29360228a880e4ec802b80943130689a73fe62d5dbff4"
+    }
+  ],
+  "method": "Annual loop: subtract the inflation-adjusted withdrawal, then apply the blended return (equity weight x stock return + bond weight x 3%). Early stock returns -20%, -10%, 0% followed by a constant rate that keeps the 30-year compound return at 7%; 'bad-last' reverses the order.",
+  "units": "USD balance after years; years until depletion",
+  "limitations": "Stylized returns with no volatility between early years, no taxes, fees, inflation-indexed bond effects or behavioral selling; result depends on the assumed returns; not a forecast or a recommendation; no historical backtest. Sensitivity rerun (rework round 1): with a 5% 30-year stock return, bad years first and 4% withdrawals, 90/10 depletes in year 25, 60/40 in year 26 and 50/50 in year 27; after the 3-year slump the model needs about 9.1% a year from stocks in years 4 to 30 to average 7%.",
+  "counterexample": "At a 5% starting withdrawal rate with bad years first, 90/10 depletes in year 21 while 60/40 and 50/50 last until year 22, so the stock-heavy mix is not safer for someone who must withdraw soon and early.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-is-an-index-fund/sequence_model.py",
+      "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-is-an-index-fund/sequence_output.json"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-is-an-index-fund/sequence_model.py",
+      "sha256": "3641af12cff301fd62654eb897fe9d28b89f85e6d29349be1ae1058f22bc7d6d"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/coverage-lookup.txt",
+        "sha256": "2277031b66388c24bea9c7db12ccd698a7ffb2e53aa1175d559efb59e1856fe0"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/volumes.json",
+        "sha256": "6610b61194d020336863e1d45b94987189e3a2d0a46b29490b4c032ea638a1d6"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/serp.json",
+        "sha256": "37fb8df0ba2bb5f0a7cccb18c38f784b7e5b1f4b68b8078430d17279a6c7ccf3"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/ac.buffett-90-10.csv",
+        "sha256": "2473e3b3e070b7c4a7e7dbedfad4fe137e525163c8d122190065554e2e384562"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/berkshire-2013-letter.txt",
+        "sha256": "bd9b6a30d920cc279eca2e5d8a42977cd2ed447a3e08ccff7dea0e8125e92bd9"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/npr-buffett.txt",
+        "sha256": "827d0bf598a98fd2e76c1f4df6be796a0a695e1daa669e06d8ad8069aed5021c"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/sec-index.txt",
+        "sha256": "cabac838fd39e18212dd936f6d968f6f3ae2c5af0abda286c5e9ffc8bb095a70"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-is-an-index-fund/sequence_output.json",
+      "sha256": "1a8be2b0eadc917c60c29360228a880e4ec802b80943130689a73fe62d5dbff4"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Our own stylized 30-year withdrawal model with explicit assumed returns, not historical data or a test of any fund; Buffett facts come from his 2013 letter and NPR only.",
+    "publicMethod": "Assumptions (returns, rebalancing, withdrawal rule, 50/50 as stand-in for a near-retirement target-date mix) are listed beside the table.",
+    "placement": "Section 2 after the quoted instruction; the takeaway restates the drawdown versus ending-balance tradeoff."
+  }
+}

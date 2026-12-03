@@ -1,0 +1,118 @@
+{
+ "rows": [
+  {
+   "keyword": "what happens if your bank fails",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.sewkis.com",
+    "www.anthemeap.com",
+    "www.providentfc.com",
+    "finance.yahoo.com",
+    "www.americanhartfordgold.com",
+    "www.mybanktracker.com",
+    "www.cnbc.com",
+    "www.bloomberg.com",
+    "www.jdsupra.com"
+   ],
+   "major_domains": [
+    "www.bloomberg.com"
+   ],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "Can banks take your money if they fail?",
+    "Is it safe to keep over $250,000 in one bank account?",
+    "How long does a bank have to fix a mistake?",
+    "What causes a bank to fail?",
+    "Do you lose all your money if a bank fails?",
+    "What is the $3000 bank rule?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "1/10 major platforms (www.bloomberg.com); AI Overview present",
+   "se_results_count": 73
+  },
+  {
+   "keyword": "rent now pay later",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.connectcre.com",
+    "www.kvue.com",
+    "moneywise.com",
+    "www.wjtv.com",
+    "www.f6s.com",
+    "www.wpri.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 8,
+    "people_also_ask": 1,
+    "video": 1
+   },
+   "paa": [
+    "Is it legal to pay rent in advance?",
+    "What salary do I need to afford $1500 rent?",
+    "What is the 2% rule for rentals?",
+    "Is there an Afterpay for rent?",
+    "Can I use Zelle to collect rent?",
+    "Can I use Afterpay for flex rent?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "text page with a how-to / step structure \u2014 video results present",
+   "evidence": "AI Overview present",
+   "se_results_count": 63
+  },
+  {
+   "keyword": "buffett 90/10 portfolio",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "beanstox.com",
+    "in.pinterest.com",
+    "winchellhouse.com",
+    "www.awesomefintech.com",
+    "www.newtraderu.com",
+    "economictimes.indiatimes.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "images": 1,
+    "organic": 7,
+    "people_also_ask": 1,
+    "video": 1
+   },
+   "paa": [
+    "What is the 60/40 portfolio rule?",
+    "Who is Warren Buffett?",
+    "What are the latest news and updates about Berkshire Hathaway stock?",
+    "What if you invested $1000 in Berkshire Hathaway 20 years ago?",
+    "What if I invested $10,000 in Nvidia 10 years ago?",
+    "What percentage of Americans have $300,000 in the stock market?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "text page with a how-to / step structure \u2014 video results present",
+   "evidence": "AI Overview present",
+   "se_results_count": 94
+  }
+ ],
+ "cost": "DataForSEO: 3 calls, $0.00645 of $2.00 budget"
+}

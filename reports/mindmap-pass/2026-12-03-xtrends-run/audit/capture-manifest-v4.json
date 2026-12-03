@@ -1,0 +1,15 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write-b1",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/guides/rent-now-pay-later/",
+      "claimCategories": [
+        "financial",
+        "investment"
+      ]
+    }
+  ],
+  "jobId": "xtrends-2026-12-03"
+}

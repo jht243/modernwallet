@@ -1,0 +1,97 @@
+tatus": "open",
+      "evidence": "Strongest counterexample tested by rerun: bad years first with a 5% 30-year stock return flips the ranking (90/10 depletes year 25 vs 26 and 27). The page gives only the 5% withdrawal counterexample and does not warn that the result depends on the 7% assumption."
+    },
+    {
+      "id": "R1-1-factualReview-limitationsAndJurisdiction",
+      "status": "open",
+      "evidence": "Assumed returns, no taxes or fees and a single three-year slump are disclosed, but the implied 9.1% return after the slump and the return threshold at which the conclusion flips are not."
+    },
+    {
+      "id": "R1-1-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "The fits-an-investor conclusion is stated more strongly than the 4% rows support (A1-2) and omits the sensitivity to the assumed returns (A1-1); at 5% withdrawals with bad early returns the stock-heavy mix depletes a year earlier, which is shown."
+    },
+    {
+      "id": "A2-1",
+      "status": "open",
+      "evidence": "REPLACE with: \"First-Citizens Bank & Trust Company assumed substantially all deposits, so customers kept access to all of their funds that weekend.\""
+    },
+    {
+      "id": "A2-2",
+      "status": "open",
+      "evidence": "REPLACE with: \"You can lose money if your balances exceed the limits, if your funds are in non-deposit products like stocks or crypto, if your bank is not FDIC-insured, or if a broker or app holding your money never placed it in a deposit account at an insured bank with the records the FDIC needs.\" In the takeaway replace \"Only balances exceeding statutory limits are exposed to financial loss.\" with \"Balances above the limit are the main exposure, along with money held through an intermediary that did not place it in an insured deposit account.\""
+    },
+    {
+      "id": "A2-3",
+      "status": "open",
+      "evidence": "REPLACE row cells: Employee Benefit Plan Accounts | \"$250,000 per participant's interest\" | \"Applies only to plans not self-directed and properly titled, where the plan administrator keeps participant records. Coverage is not simply participants times $250,000.\" Government Accounts | \"$250,000 per official custodian (in-state: $250,000 time and savings plus $250,000 demand)\" | \"Covers public units such as school districts, cities, counties and states, through the official custodian.\""
+    },
+    {
+      "id": "A2-4",
+      "status": "open",
+      "evidence": "REPLACE the two lead sentences with \"Check these five things this week:\". In step 3 replace \"consider opening a joint account with your spouse, establishing qualifying retirement deposits, or distributing excess cash across accounts at different insured institutions\" with \"run the balances through EDIE first, then consider holding the excess at a second insured bank. A joint account with a co-owner adds coverage for that co-owner's share.\" Replace \"Reviewing how much emergency fund you need helps determine what portion of your net worth needs immediate liquidity versus structured long-term deposit placement.\" with \"Our emergency fund guide shows how much cash to keep within reach.\" and \"Reviewing our comparison of credit union vs bank accounts clarifies how credit union share insurance differs from commercial bank coverage.\" with \"Our credit union vs bank comparison explains how credit union share insurance differs.\""
+    },
+    {
+      "id": "A2-5",
+      "status": "open",
+      "evidence": "\"utilize two primary resolution mechanisms\" -> \"use two resolution methods\"; \"Our analysis demonstrates that holding $400,000\" -> \"In our calculation, holding $400,000\"; \"The tool accepts your specific balances\" -> \"EDIE accepts your specific balances\"."
+    },
+    {
+      "id": "A2-6",
+      "status": "open",
+      "evidence": "Split the 53-word sentence: \"The FDIC's Understanding Deposit Insurance page (last updated April 1, 2024) lists the covered products. They include checking, NOW, savings and money market deposit accounts, time deposits such as CDs, and official items such as cashier's checks and money orders.\" Split the 37-word opener sentence after \"your insured money.\" and the 43-word EDIE trust sentence after \"per eligible beneficiary\"."
+    },
+    {
+      "id": "A2-7",
+      "status": "open",
+      "evidence": "Link the first body mentions: Federal Deposit Insurance Corporation -> https://www.fdic.gov, Office of the Comptroller of the Currency -> https://www.occ.gov, First-Citizens Bank & Trust Company -> https://www.firstcitizens.com, National Credit Union Administration -> https://www.ncua.gov, and Republic First Bank -> the FDIC failed-bank page or the NPR article."
+    },
+    {
+      "id": "A2-8",
+      "status": "open",
+      "evidence": "REPLACE meta description with (160 characters): \"Learn what happens to your money if your bank fails, how the $250,000 deposit insurance limit works across accounts, and what the United Fidelity closure shows.\""
+    },
+    {
+      "id": "A2-9",
+      "status": "open",
+      "evidence": "\"In a direct deposit payoff\" -> \"In a deposit payoff\". Soften the payoff-loan cell to \"Watch for a notice from the FDIC or your loan servicer about where to send payments.\" and the payoff-direct-deposit cell to \"The FDIC typically tries to arrange a temporary arrangement with a nearby bank.\" Change \"Checks drawn on the failed bank continue processing\" to \"usually continue\"."
+    },
+    {
+      "id": "A2-10",
+      "status": "open",
+      "evidence": "Move the tee-up to sentence 2 and move the United Fidelity sentence to its own paragraph. In src/data/reviewer-notes.ts replace the note with two sentences such as: \"If your balances sit under $250,000 per ownership category at an insured bank, a failure like United Fidelity's should not touch your money. Run your accounts through the FDIC's EDIE tool before you move anything, because a rushed transfer can cost more in missed bills than it saves.\""
+    },
+    {
+      "id": "A2-11",
+      "status": "open",
+      "evidence": "No change required. Optionally say \"calculated\" instead of \"internal modeling\" and add a sourced FAQ on why banks fail if a primary source is saved."
+    },
+    {
+      "id": "R1-2-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "Seven source links resolve to the saved FDIC and NPR/STLPR pages, EDIE and BankFind are deep-linked, and inbound links from emergency fund, HYSA roundup and credit union vs bank exist. Fails the first-mention gate for FDIC (first body mention), OCC, First-Citizens, Republic First Bank and NCUA (finding A2-7)."
+    },
+    {
+      "id": "R1-2-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Closure facts (22 branches, $5.9B/$5.4B, $1.83B DIF, call-center number, reopening times), NPR facts, 1933 record, DIF funding and the $255,000 Receiver's Certificate example match saved FDIC/NPR text. Fails: opening paragraph contradicts the FDIC release on uninsured balances (A2-1); employee-benefit and government rows misstate FDIC Your Insured Deposits (A2-3); intermediary exception omitted (A2-2); two unsourced payoff cells (A2-9)."
+    },
+    {
+      "id": "R1-2-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Top answer, table, takeaway and FAQ agree on $250,000 per depositor, per bank, per category, but the opener says only uninsured balances were exposed while the UFB section says all funds were retained (A2-1), the FAQ and takeaway use universal negatives (A2-2), and the Publisher's Take pulls against step 3 (A2-10)."
+    },
+    {
+      "id": "R1-2-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Tested the \"only balances above the limit are at risk\" claim against the strongest primary-source counterexample on the cited Payment to Depositors page (fiduciary and custodian failures, paperwork-dependent accounts) and found it omitted (A2-2); category-limit table rows for employee benefit plans and government accounts are wrong (A2-3)."
+    },
+    {
+      "id": "R1-2-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "\"Ensures your liquid reserves remain safe\" overpromises and step 3 retirement-deposit advice is unsourced (A2-4); the intermediary exception is missing from the takeaway (A2-2)."
+    },
+    {
+      "id": "A3-1",
+      "status": "open",
+      "evidence": "REPLACE \"The NCLC rent-splitting report shows that Livble\" with \"The Rent Now, Pain Later report by Protect Borrowers and Towards Justice (2026), attached to NCLC's comments to the FDIC, shows that Livble\" and link it to https://protectborrowers.org/wp-content/uploads/2026/02/Rent-Now-Pain-Later.pdf (the URL NCLC cites). Apply the same to \"In the NCLC's standard illustration\", the FAQ \"According to NCLC research, Livble charges\", the Conditions sentence (Flex fees: NCLC comments, November 2026; Livble fees: Protect Borrowers and Towards Justice report

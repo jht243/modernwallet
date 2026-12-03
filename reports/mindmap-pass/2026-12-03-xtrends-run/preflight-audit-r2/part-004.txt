@@ -1,0 +1,133 @@
+cee05ca36b25ab1b6e75359ca863407c22f9f93048c2c830",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/cfpb-bnpl.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/69f1473287b7286284b9da7ba2de33c802f10e184784f633dffd9a2335dac319/ecfr-12cfr701-21.txt",
+      "sha256": "69f1473287b7286284b9da7ba2de33c802f10e184784f633dffd9a2335dac319",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/ecfr-12cfr701-21.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/ada88ba9929ad830f53100c66d4890c31260caf9a94405a83fcebc52327ea93f/fdic-edie.txt",
+      "sha256": "ada88ba9929ad830f53100c66d4890c31260caf9a94405a83fcebc52327ea93f",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-edie.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/fcba83a8b8a57c99c40eead57e7595fd5df8fe6307109054ada676ccdd66d892/fdic-insurance.txt",
+      "sha256": "fcba83a8b8a57c99c40eead57e7595fd5df8fe6307109054ada676ccdd66d892",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-insurance.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/f991085ff89c3abfd84086c49b061c69a199ee8db8dc20f1567a4a0004cdb304/fdic-payment.txt",
+      "sha256": "f991085ff89c3abfd84086c49b061c69a199ee8db8dc20f1567a4a0004cdb304",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-payment.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/a5977c051f714c59a7e03e966b05f97fd521f3662239e05e036f941701f55315/fdic-ufb-press.txt",
+      "sha256": "a5977c051f714c59a7e03e966b05f97fd521f3662239e05e036f941701f55315",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-ufb-press.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/0b213385da3e29ea17778175fe63e4a044e094e6a1fc75a1789e4a0dfcd36f15/fdic-when-bank-fails.txt",
+      "sha256": "0b213385da3e29ea17778175fe63e4a044e094e6a1fc75a1789e4a0dfcd36f15",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-when-bank-fails.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/40472ffd4909a797bb3ae70b2b31548db5275068dbf496689cc5f7aba754553c/fdic-your-insured-deposits.txt",
+      "sha256": "40472ffd4909a797bb3ae70b2b31548db5275068dbf496689cc5f7aba754553c",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-your-insured-deposits.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/28d30e2de46b35e990f67d26be8d5e7966cb0811b57e3a8708705f5dc075a4f8/fed-g19.txt",
+      "sha256": "28d30e2de46b35e990f67d26be8d5e7966cb0811b57e3a8708705f5dc075a4f8",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fed-g19.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/8abec25ede2c82487f06553de046f89cf007644d8773f2f4ece00ca7491e92a0/hud-rental.txt",
+      "sha256": "8abec25ede2c82487f06553de046f89cf007644d8773f2f4ece00ca7491e92a0",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/hud-rental.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/3e9f927e93fe3af6ff0a9ffad9ef00696f4516221684f001838c1549774273e7/nclc-flex.txt",
+      "sha256": "3e9f927e93fe3af6ff0a9ffad9ef00696f4516221684f001838c1549774273e7",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/nclc-flex.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/5727bb74cef1395efdc211fae21a9c35a99b31d074baaf2532f00c49b7267836/nclc-rent.txt",
+      "sha256": "5727bb74cef1395efdc211fae21a9c35a99b31d074baaf2532f00c49b7267836",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/nclc-rent.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/827d0bf598a98fd2e76c1f4df6be796a0a695e1daa669e06d8ad8069aed5021c/npr-buffett.txt",
+      "sha256": "827d0bf598a98fd2e76c1f4df6be796a0a695e1daa669e06d8ad8069aed5021c",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/npr-buffett.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/5d393dcad6fe65e4ab378c3a38b0da93e261b296d4b4ca47185104783b61f6ae/npr-ufb.txt",
+      "sha256": "5d393dcad6fe65e4ab378c3a38b0da93e261b296d4b4ca47185104783b61f6ae",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/npr-ufb.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/cabac838fd39e18212dd936f6d968f6f3ae2c5af0abda286c5e9ffc8bb095a70/sec-index.txt",
+      "sha256": "cabac838fd39e18212dd936f6d968f6f3ae2c5af0abda286c5e9ffc8bb095a70",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/sec-index.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/3641af12cff301fd62654eb897fe9d28b89f85e6d29349be1ae1058f22bc7d6d/sequence_model.py",
+      "sha256": "3641af12cff301fd62654eb897fe9d28b89f85e6d29349be1ae1058f22bc7d6d",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-is-an-index-fund/sequence_model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/1a8be2b0eadc917c60c29360228a880e4ec802b80943130689a73fe62d5dbff4/sequence_output.json",
+      "sha256": "1a8be2b0eadc917c60c29360228a880e4ec802b80943130689a73fe62d5dbff4",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": 

@@ -1,0 +1,133 @@
+"reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-is-an-index-fund/sequence_output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/26245d8044540e228aaa93d067c1e67645211957ac8142851d877df44cf5e7e3/coverage_examples.py",
+      "sha256": "26245d8044540e228aaa93d067c1e67645211957ac8142851d877df44cf5e7e3",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_examples.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/185acb4a790d9d8da874a9c23f9f4110e36ea87da101cd79662b86d67871a325/coverage_output.json",
+      "sha256": "185acb4a790d9d8da874a9c23f9f4110e36ea87da101cd79662b86d67871a325",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/90dfe31ce1b9fcbf51d5b6f178dcf7b329f563d9d26727282bc41b09db887705/rent_split_cost.py",
+      "sha256": "90dfe31ce1b9fcbf51d5b6f178dcf7b329f563d9d26727282bc41b09db887705",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_split_cost.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/b1c3e617cd5d948cf2c2e6b9b9e0a3d141135db730c566c2885aa48cd294c10c/rent_output.json",
+      "sha256": "b1c3e617cd5d948cf2c2e6b9b9e0a3d141135db730c566c2885aa48cd294c10c",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/rent-now-pay-later/rent_output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/d7dba7da9cd7c9a3c19e46b822678d59bcea92e5badd24bb2ae667626ed98c70/review.json",
+      "sha256": "d7dba7da9cd7c9a3c19e46b822678d59bcea92e5badd24bb2ae667626ed98c70",
+      "checkedAt": "2026-12-03T17:50:43.912534+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/audit/review.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-03-xtrends-run/blobs/bb731b616ddb2b550274f3f7f7771e126ff5712a2377cfddb7159ab1d4bf0f4c/preview-snapshot-v3.json",
+    "sha256": "bb731b616ddb2b550274f3f7f7771e126ff5712a2377cfddb7159ab1d4bf0f4c",
+    "originPath": "reports/mindmap-pass/2026-12-03-xtrends-run/audit/preview-snapshot-v3.json"
+  },
+  "findings": [
+    {
+      "id": "A1-1",
+      "status": "open",
+      "evidence": "ADD after \"These figures represent assumed model returns rather than historical returns or market forecasts.\": \"The stock-heavy results depend on the assumed 7% stock return against 3% for bonds. After the three-year slump, the model needs about 9.1% a year from stocks in years 4 to 30 to average 7%. If stocks earned less, the 90/10 mix would lose its edge: with a 5% 30-year stock return, bad years first and 4% withdrawals, a rerun depletes 90/10 in year 25, 60/40 in year 26 and 50/50 in year 27.\" Add the 5% rerun to sequence_model.py/sequence_output.json so the numbers trace to the packet, or keep only the qualitative sentence."
+    },
+    {
+      "id": "A1-2",
+      "status": "open",
+      "evidence": "REPLACE with: \"Warren Buffett's 90/10 plan was an instruction for one specific trust. It was not a rule for every retiree. In our model it ended with the most money at a 4% withdrawal rate, but it fell furthest in an early market slump.\""
+    },
+    {
+      "id": "A1-3",
+      "status": "open",
+      "evidence": "REPLACE with: \"Our guide on whether the 60/40 portfolio is dead covers the same allocations.\" keeping the link to /guides/is-60-40-portfolio-dead/ on \"whether the 60/40 portfolio is dead\"."
+    },
+    {
+      "id": "A1-4",
+      "status": "open",
+      "evidence": "REPLACE with: \"With no withdrawals, 90/10 also ends highest.\" and in the closing sentence change \"a higher or equal long-run ending balance\" to \"a higher ending balance\"."
+    },
+    {
+      "id": "A1-5",
+      "status": "open",
+      "evidence": "REPLACE the single sentence with \"We examined three return sequences:\" followed by a bullet list: \"Bad years first: stocks return -20%, -10% and 0% in years 1 to 3, then a constant rate that keeps the 30-year compound return at 7%.\" / \"Bad years last: the same annual returns in reverse order.\" / \"Flat: 7% stock returns each year.\""
+    },
+    {
+      "id": "A1-6",
+      "status": "open",
+      "evidence": "Link \"Vanguard's\" in the quote (or the first \"Vanguard S&P 500 ETF (VOO)\" mention) to the official Vanguard VOO page and link \"Fidelity 500 Index Fund (FXAIX)\" to its Fidelity fund page."
+    },
+    {
+      "id": "A1-7",
+      "status": "open",
+      "evidence": "Optionally add FAQ \"What is Buffett's 90/10 rule?\" answered in two sentences from the 2013 letter quote and the not-a-recommendation caveat."
+    },
+    {
+      "id": "A1-8",
+      "status": "open",
+      "evidence": "Convert the bolded labels to a list or remove the asterisks; capitalise the FAQ H2."
+    },
+    {
+      "id": "R1-1-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "Canonical self-referencing, FAQPage JSON-LD intact (7 questions); NPR, Berkshire 2013 letter and FINRA links resolve to the saved primary sources and the internal comparison/calculator links in section 2 are present. Fails the first-mention gate: Vanguard first appears unlinked inside the Buffett quote and Fidelity stays unlinked (finding A1-6); link-text splice breaks one sentence (A1-3)."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Lead sentence says the plan fits those who can tolerate early drawdown \"rather than one who must withdraw money soon\", which the 4% rows do not show; closing paragraph says \"higher or equal\" with no equal case; no flip condition for the assumed 7% vs 3% spread and the undisclosed 9.1% post-slump stock return; garbled link sentence (findings A1-1 to A1-4)."
+    },
+    {
+      "id": "R1-1-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Strongest counterexample tested by rerun: bad years first with a 5% 30-year stock return flips the ranking (90/10 depletes year 25 vs 26 and 27). The page gives only the 5% withdrawal counterexample and does not warn that the result depends on the 7% assumption."
+    },
+    {
+      "id": "R1-1-factualReview-limitationsAndJurisdiction",
+      "status": "open",
+      "evidence": "Assumed returns, no taxes or fees and a single three-year slump are disclosed, but the implied 9.1% return after the slump and the return threshold at which the conclusion flips are not."
+    },
+    {
+      "id": "R1-1-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "The fits-an-investor conclusion is stated more strongly than the 4% rows support (A1-2) and omits the sensitivity to the assumed returns (A1-1); at 5% withdrawals with bad early returns the stock-heavy mix depletes a year earlier, which is shown."
+    },
+    {
+      "id": "A2-1",
+      "status": "open",
+      "evidence": "REPLACE with: \"First-Citizens Bank & Trust Company assumed substantially all deposits, so customers kept access to all of their funds that weekend.\""
+    },
+    {
+      "id": "A2-2",
+      "status": "open",
+      "evidence": "REPLACE with: \"You can lose money if your balances exceed the limits, if your funds are in non-deposit products like stocks or crypto, if your bank is not FDIC-insured, or if a broker or app holding your money never placed it in a deposit account at an insured bank with the records the FDIC needs.\" In the takeaway replace \"Only balances exceeding statutory limits are exposed to financial loss.\" with \"Balances above the limit are the main exposure, along with money held through an intermediary that did not place it in an insured deposit account.\""
+    },
+    {
+      "id": "A2-3",
+      "status": "open",
+      "evidence": "REPLACE row cells: Employee Benefit Plan Accounts | \"$250,000 p

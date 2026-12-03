@@ -1,0 +1,163 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/guides/what-happens-when-your-bank-fails/",
+  "readerQuestion": "What happens to my money if my bank fails, and how much is protected? [PAA 4/6 on-topic (can banks take your money, over $250,000, causes, lose all your money); 2/6 off-topic: bank mistake deadline, $3000 bank rule; ac 6/16 question completions on-topic: what happens to your money if a bank fails, what happens if an fdic insured bank fails]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/approval-manifest.json",
+      "sha256": "2d6d9d3b4f7ff0d69ef4ec0adf931dd4fa6f214c0aea0811c691e5b01e24da3c"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/chart-review.json",
+      "sha256": "feecc6a49010f3a4467c7301a670d74f1a11ec68459c71e9db709dc7a238d8ed"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured guide with comparison table",
+    "placement": "Opening answer in section 1; United Fidelity timeline in section 2; coverage table with worked examples in section 3; situation table in section 4",
+    "reason": "Readers have one of a finite set of situations (account type, check, loan, safe deposit box) and a finite set of ownership categories; tables let them find theirs. FDIC's own EDIE estimator handles personalized totals, so we link it instead of rebuilding it.",
+    "readerInputs": [
+      "Balance",
+      "Ownership category",
+      "Number of banks"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The FDIC's official Electronic Deposit Insurance Estimator already takes the reader's own accounts; our finite worked examples answer the common cases without a widget."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static tables answer faster; no sequence or changing values that motion would explain."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers who just saw the United Fidelity Bank news cannot tell from the news whether their own balance is protected, because the answer depends on ownership category, number of banks and joint ownership.",
+  "finding": "Under the FDIC standard of $250,000 per depositor, per insured bank, per ownership category, our six worked cases show the over-limit exposure: $400,000 in one single account leaves $150,000 uninsured; checking $180,000 plus savings $120,000 (both single, same bank) leaves $50,000 uninsured; a joint account of two equal owners is fully insured at $500,000 and leaves $100,000 uninsured at $600,000; single $250,000 plus joint $500,000 plus IRA $250,000 at one bank is fully insured at $1,000,000; and $400,000 split across two insured banks is fully insured. In the United Fidelity Bank failure on November 27, 2026, First-Citizens Bank & Trust assumed substantially all deposits, so depositors kept their funds and deposit insurance coverage.",
+  "conditions": "US deposit accounts at an FDIC-insured bank only; joint accounts assume two co-owners with equal shares who each have no other joint accounts at that bank; trust coverage stated only as the EDIE rule (per owner, per bank, up to $250,000 per beneficiary, maximum $1,250,000 for five or more beneficiaries as of April 1, 2024); the FDIC 'When a Bank Fails' facts page is dated July 28, 2014 and the Payment to Depositors page July 27, 2010, so those are used for process facts and checked against the 2026 press release; the FDIC Understanding Deposit Insurance page was last updated April 1, 2024.",
+  "whatWouldChange": "The FDIC changing the standard limit or ownership-category rules; a bank that is not FDIC-insured; balances held in non-deposit products (stocks, bonds, mutual funds, annuities, crypto, safe deposit box contents) or at a fintech app that is not itself an insured bank.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/cases.json",
+    "sha256": "1e1a378012898932609a8f5e9c620a40686fbf8d18982f57c0e38c395894610f"
+  },
+  "caseDecisions": "Reviewed the retrieved catalog candidates. None is a documented, relevant observation for this reader decision, so no client or fleet record is used and no client is named; the page rests on cited primary sources and our own calculation.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-ufb-press.txt",
+      "sha256": "a5977c051f714c59a7e03e966b05f97fd521f3662239e05e036f941701f55315"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-when-bank-fails.txt",
+      "sha256": "0b213385da3e29ea17778175fe63e4a044e094e6a1fc75a1789e4a0dfcd36f15"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-payment.txt",
+      "sha256": "f991085ff89c3abfd84086c49b061c69a199ee8db8dc20f1567a4a0004cdb304"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-insurance.txt",
+      "sha256": "fcba83a8b8a57c99c40eead57e7595fd5df8fe6307109054ada676ccdd66d892"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-your-insured-deposits.txt",
+      "sha256": "40472ffd4909a797bb3ae70b2b31548db5275068dbf496689cc5f7aba754553c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-edie.txt",
+      "sha256": "ada88ba9929ad830f53100c66d4890c31260caf9a94405a83fcebc52327ea93f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/npr-ufb.txt",
+      "sha256": "5d393dcad6fe65e4ab378c3a38b0da93e261b296d4b4ca47185104783b61f6ae"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/volumes.json",
+      "sha256": "6610b61194d020336863e1d45b94987189e3a2d0a46b29490b4c032ea638a1d6"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/serp.json",
+      "sha256": "37fb8df0ba2bb5f0a7cccb18c38f784b7e5b1f4b68b8078430d17279a6c7ccf3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "2277031b66388c24bea9c7db12ccd698a7ffb2e53aa1175d559efb59e1856fe0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_examples.py",
+      "sha256": "26245d8044540e228aaa93d067c1e67645211957ac8142851d877df44cf5e7e3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_output.json",
+      "sha256": "185acb4a790d9d8da874a9c23f9f4110e36ea87da101cd79662b86d67871a325"
+    }
+  ],
+  "method": "Insured amount per case = sum over ownership categories of min(balance in that category, $250,000 per owner), with joint balances split equally between two owners; uninsured = total minus insured.",
+  "units": "USD",
+  "limitations": "Simplified equal-share joint assumption; ignores trust and business categories beyond the EDIE trust rule; does not model the timing or amount of any recovery on uninsured balances; the FDIC's EDIE tool, not this page, determines a person's actual coverage.",
+  "counterexample": "Two single accounts at the same bank are added together, so $300,000 in checking plus savings leaves $50,000 uninsured; moving $50,000 to a different insured bank or a different ownership category flips the result to fully insured.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_examples.py",
+      "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_output.json"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_examples.py",
+      "sha256": "26245d8044540e228aaa93d067c1e67645211957ac8142851d877df44cf5e7e3"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-ufb-press.txt",
+        "sha256": "a5977c051f714c59a7e03e966b05f97fd521f3662239e05e036f941701f55315"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-when-bank-fails.txt",
+        "sha256": "0b213385da3e29ea17778175fe63e4a044e094e6a1fc75a1789e4a0dfcd36f15"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-payment.txt",
+        "sha256": "f991085ff89c3abfd84086c49b061c69a199ee8db8dc20f1567a4a0004cdb304"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-insurance.txt",
+        "sha256": "fcba83a8b8a57c99c40eead57e7595fd5df8fe6307109054ada676ccdd66d892"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-your-insured-deposits.txt",
+        "sha256": "40472ffd4909a797bb3ae70b2b31548db5275068dbf496689cc5f7aba754553c"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/fdic-edie.txt",
+        "sha256": "ada88ba9929ad830f53100c66d4890c31260caf9a94405a83fcebc52327ea93f"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/sources/npr-ufb.txt",
+        "sha256": "5d393dcad6fe65e4ab378c3a38b0da93e261b296d4b4ca47185104783b61f6ae"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/volumes.json",
+        "sha256": "6610b61194d020336863e1d45b94987189e3a2d0a46b29490b4c032ea638a1d6"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/serp.json",
+        "sha256": "37fb8df0ba2bb5f0a7cccb18c38f784b7e5b1f4b68b8078430d17279a6c7ccf3"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-03-xtrends-run/research/coverage-lookup.txt",
+        "sha256": "2277031b66388c24bea9c7db12ccd698a7ffb2e53aa1175d559efb59e1856fe0"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-03-xtrends-run/evidence/what-happens-when-your-bank-fails/coverage_output.json",
+      "sha256": "185acb4a790d9d8da874a9c23f9f4110e36ea87da101cd79662b86d67871a325"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Our own coverage arithmetic on FDIC-published rules for six account setups; reported facts about the United Fidelity Bank failure come from the FDIC press release and NPR (syndicated by St. Louis Public Radio, STLPR); educational only, not personal advice.",
+    "publicMethod": "Each worked case lists the account setup, ownership category and the equal-share joint assumption beside the table; readers can run their own accounts through the FDIC's EDIE tool.",
+    "placement": "Top-half original analysis block (worked cases table) and the takeaway."
+  }
+}

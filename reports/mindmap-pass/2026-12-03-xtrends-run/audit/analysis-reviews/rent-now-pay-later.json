@@ -1,0 +1,49 @@
+{
+  "caseUseReview": {
+    "evidence": "No relevant approved record; none used or named.",
+    "status": "PASS"
+  },
+  "conditionsAndCounterexample": {
+    "evidence": "Late-fee flip, conditions and what-would-change present; PAL I and II limits stated.",
+    "status": "PASS"
+  },
+  "localExclusions": {
+    "evidence": "No tested wording; excluded items stay out.",
+    "status": "PASS"
+  },
+  "packetSha256": "5a25ee1928dc1c519c512f6d8171c3a8a2326ea22492dc2101694f2cf08576db",
+  "presentationReview": {
+    "evidence": "Static cost and alternatives tables in table-wrap; answer readable without interaction.",
+    "status": "PASS"
+  },
+  "renderedConsistency": {
+    "evidence": "Facts agree across opener, table, takeaway and FAQ; ordinary style defects remain: long-band run, backward-pronoun \"That means\", faked numbered FAQ list (R3-A3-1 to R3-A3-3).",
+    "status": "FAIL"
+  },
+  "renderedReview": {
+    "path": "reports/mindmap-pass/2026-12-03-xtrends-run/audit/review-r3.json",
+    "sha256": "ed9a33cbf06852b34d999d7092e84a07991306afa3c328cc5356036b5a852906"
+  },
+  "renderedSnapshot": {
+    "path": "reports/mindmap-pass/2026-12-03-xtrends-run/audit/preview-snapshot-v4.json",
+    "sha256": "d829717ea8691f2f94db101ff0582dd00e57ceb95a5d0a7caf7e9dfc4c686ff3"
+  },
+  "requestCoverage": [
+    {
+      "evidence": "REQ-3 content, sourcing and arithmetic are correct and delivered; only ordinary sentence-level style findings remain (R3-A3-1 to R3-A3-3), which publish at the audit limit.",
+      "requirementId": "REQ-3",
+      "status": "FAIL"
+    }
+  ],
+  "reviewer": "auditor-xtrends",
+  "sourceAndAssumptions": {
+    "evidence": "rent_split_cost.py and rent_output.json reproduce; Livble facts attributed to Protect Borrowers and Towards Justice and Flex facts to NCLC; v4 changed only sentence structure.",
+    "status": "PASS"
+  },
+  "usefulness": {
+    "evidence": "Opening answer pairs each product with its own card interest, tables answer worth-it and cheaper-ways, flip case present.",
+    "status": "PASS"
+  },
+  "verdict": "FAIL",
+  "replaySha256": "6c5cc11ac9319cdd3e1097fa3b94d044c4d4c77944e0c8d08b2a050ff66f262f"
+}

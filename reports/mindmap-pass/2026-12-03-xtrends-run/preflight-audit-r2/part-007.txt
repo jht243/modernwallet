@@ -1,0 +1,80 @@
+eplace the last sentence of the paragraph with \"Use the table below to price your own split.\""
+    },
+    {
+      "id": "A3-6",
+      "status": "open",
+      "evidence": "DELETE all three bullet lists (each restates the preceding paragraph sentence for sentence). Keep the fee schedule once in prose."
+    },
+    {
+      "id": "A3-7",
+      "status": "open",
+      "evidence": "REPLACE with: \"If you need to split rent every month, timing is not the problem. Your rent may be too high for your income, so compare it with how much to spend on rent.\" Section opener: \"Flex divides a tenant's monthly rent into two payments:\" (drop the comma). Delete both \"Furthermore,\" openers; \"utilizing\" -> \"using\"; \"demonstrates\" -> \"shows\"; \"severe exposure\" -> \"exposure\"; \"dramatically\" -> \"far\"; \"masking an unsustainable budget gap\" -> \"pointing to a budget gap\"."
+    },
+    {
+      "id": "A3-8",
+      "status": "open",
+      "evidence": "In src/data/reviewer-notes.ts change \"about $6 to $12 in card interest\" to \"$3 to $16 in card interest\"."
+    },
+    {
+      "id": "A3-9",
+      "status": "open",
+      "evidence": "Link first body mentions: Flex -> https://getflex.com/, Livble -> https://www.livble.com/, Federal Deposit Insurance Corporation -> https://www.fdic.gov, National Consumer Law Center -> https://www.nclc.org/, Federal Reserve G.19 -> https://www.federalreserve.gov/releases/g19/current/, National Credit Union Administration -> https://www.ncua.gov."
+    },
+    {
+      "id": "A3-10",
+      "status": "open",
+      "evidence": "Add one sentence after the Flex fee schedule: \"NCLC puts Flex's cost at about 60% APR; our 65.6% is the 27-day $700 case.\" Add \"(the same release lists 22.36% for accounts that paid interest)\" after the 21.19% figure. Scope the membership sentence to PALs I and add \"PALs II (up to $2,000, one to 12 months) also have a one-month minimum term.\""
+    },
+    {
+      "id": "A3-11",
+      "status": "open",
+      "evidence": "REPLACE with: \"We could not open Flex's own fee page, so these fees come from NCLC's comments.\""
+    },
+    {
+      "id": "R1-3-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "Outbound links go to NCLC comments, eCFR 12 CFR 701.21 and the Fed G.19; inbound links from payday explainer, BNPL risks and rent guide exist. Fails: the \"NCLC rent-splitting report\" link points to a brief with no Livble fees (A3-1), and first mentions of Flex, Livble, FDIC, NCLC, Fed G.19 and NCUA are unlinked in body prose (A3-9)."
+    },
+    {
+      "id": "R1-3-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Flex fee schedule ($5.99, 0.5%, 3%, 2.5% card, $712.99/$721.00, $45.99 at $2,000) matches NCLC comments; PAL I terms ($200 to $1,000, one to six months, $20, three loans per six months, one-month membership, no rollover) match 12 CFR 701.21(c)(7)(iii); Fed G.19 21.19% matches. Fails: Livble facts attributed to NCLC when they come from Protect Borrowers and Towards Justice (A3-1), eviction/arbitration overstated (A3-2), four unsourced statements (A3-3)."
+    },
+    {
+      "id": "R1-3-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Top answer, table, takeaway and FAQ agree on the 54% to 142% range and the one-off flip case, and chart-review F1 pairing is fixed. Remaining incoherence: the Publisher's Take card-interest range does not match the table (A3-8), the opener is a 48-word stack repeating the Take (A3-5) and three bullet lists restate paragraphs (A3-6)."
+    },
+    {
+      "id": "R1-3-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Tested the eviction and arbitration claims against the strongest primary-source reading: NCLC says \"threats of eviction\" and that Flex, Livble and Zip have arbitration clauses and class waivers; the page states formal eviction proceedings and universal terms (A3-2). Counterexample for the verdict (late fee larger than split fee) is present and sound."
+    },
+    {
+      "id": "R1-3-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "Livble fees are dated \"November 2026\" and credited to NCLC when the schedule comes from a 2026 Protect Borrowers and Towards Justice report attached to those comments (A3-1); Flex fees are NCLC-reported and the page tells readers to confirm in the app."
+    },
+    {
+      "id": "R1-3-factualReview-primarySources",
+      "status": "open",
+      "evidence": "Primary sources are cited (NCLC, eCFR, Federal Reserve) but the Livble facts link to the wrong document and the Protect Borrowers and Towards Justice report is not named or linked (A3-1)."
+    },
+    {
+      "id": "R1-3-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title and H1 carry \"Really\" and a colon two-clause form, an H2 uses \"Still\", and two more H2s are two-clause (A3-4); title is 52 characters and meta 155, both in range."
+    },
+    {
+      "id": "CU-1",
+      "status": "open",
+      "evidence": "REPLACE \"Federally chartered credit unions and state-chartered credit unions carry an identical level of protection\" with \"Federal credit unions and most state-chartered credit unions carry the same $250,000 protection\"."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-03-xtrends-run/handoff-write-v3.json",
+    "sha256": "79b0a49692dedae21c4b526d1d2dbbd403b70c0fe8de8a4434bce7ef16130869"
+  }
+}
+
