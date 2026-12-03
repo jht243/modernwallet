@@ -1,17 +1,10 @@
 {
- "slug": "best-high-yield-savings-accounts",
- "rows": [
-  {
-   "name": "FNBO",
-   "domain": "fnbo.com",
-   "url": "https://www.fnbo.com/personal-banking/savings",
-   "values": [
-    "No minimum deposit or balance",
-    "None",
-    "Not published",
-    "APY not listed on page; rates vary by county of residence"
-   ]
-  }
- ],
- "cut": []
+  "slug": "best-high-yield-savings-accounts",
+  "rows": [],
+  "cut": [
+    {
+      "domain": "wefthours.com",
+      "why": "category 4 \u2014 time tracking and invoicing software; fits invoicing-apps-for-freelancers"
+    }
+  ]
 }
