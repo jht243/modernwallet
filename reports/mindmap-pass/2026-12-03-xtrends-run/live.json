@@ -1,0 +1,35 @@
+{
+  "status": "all-live",
+  "attempts": 12,
+  "verifiedCount": 3,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/guides/what-is-an-index-fund/",
+      "finalUrl": "https://www.themodernwallet.com/guides/what-is-an-index-fund/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/what-is-an-index-fund/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/what-happens-when-your-bank-fails/",
+      "finalUrl": "https://www.themodernwallet.com/guides/what-happens-when-your-bank-fails/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/what-happens-when-your-bank-fails/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/rent-now-pay-later/",
+      "finalUrl": "https://www.themodernwallet.com/guides/rent-now-pay-later/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/rent-now-pay-later/"
+    }
+  ]
+}
