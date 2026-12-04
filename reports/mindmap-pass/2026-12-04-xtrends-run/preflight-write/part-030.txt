@@ -1,0 +1,5 @@
+": "reports/mindmap-pass/2026-12-04-xtrends-run/handoff-write.json",
+    "sha256": "f4426cb015a0d07b9760026d638fb36725dda14a5207e8674ebb8338e005f0f9"
+  }
+}
+

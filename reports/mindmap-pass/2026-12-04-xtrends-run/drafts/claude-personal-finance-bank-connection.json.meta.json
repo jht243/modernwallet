@@ -1,0 +1,140 @@
+{
+ "slug": "claude-personal-finance-bank-connection",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 3115,
+ "floor": 1800,
+ "input_tokens": 32474,
+ "output_tokens": 5183,
+ "thinking_tokens": 1697,
+ "cached_tokens": 16175,
+ "est_cost_usd": 0.0392,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "tested": {
+   "mode": "no"
+  },
+  "disallowed_urls_removed": [],
+  "words": 3115,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    11,
+    1
+   ],
+   "applied": [
+    {
+     "id": "introText[1]",
+     "quote": "At The Modern Wallet, we evaluate automated money tools by calculating the exact cash outlay required before a user gives up personal data.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SITE SELF-DESCRIPTION does not support evaluating automated money tools by calculating cash outlay before data sharing."
+    },
+    {
+     "id": "sections[1].table.rows[3][2]",
+     "quote": "Expanded usage capacity, priority access, Personal Finance beta",
+     "replacement": "Personal Finance beta and Max plan access",
+     "type": "unsupported",
+     "why": "SOURCE does not state Max features like expanded usage capacity or priority access."
+    },
+    {
+     "id": "sections[1].table.rows[3][3]",
+     "quote": "Do not buy solely for finance; intended for heavy engineering and text workloads",
+     "replacement": "Do not buy solely for personal finance; marginal cost is $1,200 per year.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Max is intended for heavy engineering and text workloads."
+    },
+    {
+     "id": "sections[1].table.rows[4][2]",
+     "quote": "Maximum capacity tier, highest limits, Personal Finance beta",
+     "replacement": "Personal Finance beta and Ultra plan access",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ultra features like maximum capacity tier or highest limits."
+    },
+    {
+     "id": "sections[1].table.rows[4][3]",
+     "quote": "Do not buy for personal finance; purely an enterprise-grade individual tier",
+     "replacement": "Do not buy solely for personal finance; marginal cost is $2,400 per year.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ultra is an enterprise-grade individual tier."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "Claude imports your real-time balances, available credit lines, and current credit limits across deposit and credit accounts.",
+     "replacement": "Claude imports your balances and credit limits across deposit and credit accounts.",
+     "type": "contradicted",
+     "why": "SOURCE states balances can be a day or two old, not real-time."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "For consumer credit cards, mortgages, auto loans, and student loans, Claude reads interest rates, statement balances, minimum payment amounts, last payment amounts, upcoming due dates, delinquency status, original loan amounts, start dates, and scheduled payoff timelines.",
+     "replacement": "For credit cards and loans (including mortgages and student loans), Claude reads interest rates, statement balances, last and next payments, due dates, whether a payment is overdue, and a loan's start date, original amount, and scheduled payoff date.",
+     "type": "unsupported",
+     "why": "SOURCE specifies mortgages and student loans, not auto loans or minimum payment amounts."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "For investment and brokerage accounts, Claude reads historical transactions such as security trades, cash dividend payouts, contributions, and fee assessments, alongside specific security holdings, ticker symbols, share counts, cost basis, and current asset valuations.",
+     "replacement": "For investment and retirement accounts, Claude can read investment holdings and transactions such as trades, dividends, and contributions.",
+     "type": "unsupported",
+     "why": "SOURCE does not list ticker symbols, share counts, cost basis, or asset valuations."
+    },
+    {
+     "id": "sections[5].content[0]",
+     "quote": "Claude never sees, captures, or stores your bank login username, password, or multi-factor authentication passcodes.",
+     "replacement": "Claude never asks for or sees your bank password.",
+     "type": "unsupported",
+     "why": "SOURCE specifies Claude does not see your bank password, not usernames or MFA passcodes."
+    },
+    {
+     "id": "sections[6].content[1]",
+     "quote": "You can also bypass Claude entirely by visiting my.plaid.com, logging in with your phone number, and disconnecting Anthropic directly from your centralized Plaid authorization registry.",
+     "replacement": "You can also bypass Claude entirely by disconnecting Claude at my.plaid.com.",
+     "type": "unsupported",
+     "why": "SOURCE states you can disconnect Claude at my.plaid.com without specifying phone login."
+    },
+    {
+     "id": "sections[7].content[2]",
+     "quote": "While Google tests conversational finance across various Google Workspace and One subscription levels, Claude strictly confines access to individual Pro, Max, and Ultra tiers priced between $20 and $200 per month.",
+     "replacement": "While eligibility differs between the two tools, Claude confines access to individual Pro, Max, and Ultra tiers priced between $20 and $200 per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Google Workspace or One subscription tiers for Gemini."
+    },
+    {
+     "id": "sections[6].content[0]",
+     "quote": "If you linked three deposit accounts and two credit cards under a single Chase or Wells Fargo login, unlinking that bank login instantly severs access to all five accounts simultaneously.",
+     "replacement": "If you linked multiple accounts under a single bank login, unlinking that bank login instantly severs access to all accounts under that login simultaneously.",
+     "type": "unsupported",
+     "why": "SOURCE does not name Chase or Wells Fargo or these specific account numbers."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 3190
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 16473
+  }
+ },
+ "seconds": 193.7,
+ "response_id": "AvESa-3nG7_PiLMPtP6C2Qs",
+ "generated_at": "2026-12-04T17:00:50+0000"
+}

@@ -1,0 +1,55 @@
+{
+  "counterexample": "A reader already on Pro, Max or Ultra has $0 marginal cost, so price never argues against connecting; the walk-away reasons are privacy tolerance, a non-US bank, or casual sharing of chat links and artifacts.",
+  "derived": {
+    "max_extra_over_pro_monthly_per_year": 960.0,
+    "pro_annual_saving_vs_monthly": 40.0,
+    "ultra_extra_over_pro_monthly_per_year": 2160.0
+  },
+  "inputs": {
+    "max_monthly": 100.0,
+    "pro_annual_upfront": 200.0,
+    "pro_monthly": 20.0,
+    "ultra_monthly": 200.0
+  },
+  "months": 12,
+  "scenarios": [
+    {
+      "annual_cost_of_access": 0.0,
+      "id": "already-subscribed",
+      "label": "Already pays for Pro, Max or Ultra",
+      "monthly_equivalent": 0.0,
+      "note": "Marginal cost is $0; the decision rests on privacy, not price."
+    },
+    {
+      "annual_cost_of_access": 240.0,
+      "id": "new-pro-monthly",
+      "label": "New Pro subscriber, billed monthly",
+      "monthly_equivalent": 20.0
+    },
+    {
+      "annual_cost_of_access": 200.0,
+      "id": "new-pro-annual",
+      "label": "New Pro subscriber, billed annually",
+      "monthly_equivalent": 16.67
+    },
+    {
+      "annual_cost_of_access": 1200.0,
+      "id": "new-max",
+      "label": "New Max subscriber, billed monthly",
+      "monthly_equivalent": 100.0
+    },
+    {
+      "annual_cost_of_access": 2400.0,
+      "id": "new-ultra",
+      "label": "New Ultra subscriber, billed monthly",
+      "monthly_equivalent": 200.0
+    },
+    {
+      "annual_cost_of_access": 0.0,
+      "id": "free-manual-budget",
+      "label": "Free manual budget (no subscription)",
+      "monthly_equivalent": 0.0,
+      "note": "Zero-based budget calculator on this site; reader enters figures by hand."
+    }
+  ]
+}

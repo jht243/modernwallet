@@ -1,0 +1,3 @@
+URL: https://claude.com/pricing
+Retrieved: 2026-12-04T16:52:17Z via WebFetch (table summary).
+Free $0. Pro $20/mo billed monthly; $17/mo billed annually ($200 up front). Max $100/mo (annual not listed). Ultra $200/mo (annual not listed). Personal Finance not mentioned on pricing page content returned.

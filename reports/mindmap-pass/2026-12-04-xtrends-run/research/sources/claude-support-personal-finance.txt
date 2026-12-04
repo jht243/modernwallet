@@ -1,0 +1,11 @@
+URL: https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude
+Retrieved: 2026-12-04T16:50:53Z via WebFetch. NOTE: the fetch tool returns a section-by-section summary, not raw text; the tool refused verbatim reproduction. Treat as a faithful tool summary, WRITE/AUDIT must re-fetch for exact wording before quoting.
+- Beta for Pro, Max, Ultra plans, US only. Web, Claude Desktop, iOS, Android. Not on Free, Team, Enterprise. Gradual rollout.
+- Setup from "Personal Finance" side menu; connect via Plaid; up to 16 banks; choose which accounts to share.
+- Claude can read bank/account names, account types, last four digits, balances, credit limits; up to 24 months of transactions; loan/card rates, payment/due-date, repayment info; investment holdings and investment transactions.
+- Sign in through Plaid; Claude never sees bank password. Read-only; cannot move or invest money.
+- Personal Finance hub chats not used to train models. Data stays in chat history until deleted. Plaid handles bank data under its own terms.
+- Claude reads linked accounts without asking each time unless setting changed. Chats using accounts kept out of memory, search, monthly recap. Artifacts/shared links can expose account figures.
+- Plaid can be switched off/on from Connectors menu in message box.
+- Unlinking removes access for every account under that bank login; unlink all banks or disconnect Claude at my.plaid.com. Paid plan ends -> lose access, banks stay linked until unlinked. Deleting account unlinks banks.
+- Limits: US banks only; linked accounts not usable in scheduled tasks, Cowork tasks, Claude Code; may not work in projects; not in Claude Duet; data export excludes saved dashboard.

@@ -1,0 +1,20 @@
+coverage_lookup: 1 candidate(s) vs 929 repo pages / 955 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1438 past-chart lines
+
+### /guides/connect-bank-accounts-to-claude  — row - · create new content
+keyword: connect bank accounts to claude; claude personal finance; ai budgeting assistant
+reader question (new page intent): Should I connect my bank accounts to Claude Personal Finance?
+lookup terms: connect bank account claude personal finance budgeting assistant   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-16-xtrends.md [exclusions] - Lens 3 vs/alternatives/pricing: no comparable entity pair with real demand surfaced; Gemini vs other AI budgeting assistants not added (no verified rival data). Lens 2b: no transferable modifier wrapper in the brief.
+- 2026-11-23-xtrends.md [exclusions] - GTA 6 PlayStation refund: DROP. Sony policy verified (14-day cancel only before download/stream starts; faulty content exempt) but gaming-consumer topic is off-mission for a personal finance site, no existing games con
+- 2026-11-26-xtrends.md [table] | lookup: /guides/elon-musk-spacex-share-for-kids - reader wants to know whether the Oct 19 pledge is claimable; page is stale (Oct 19) and says nothing can be claimed after Nov 25 SpaceX commitment to every active Trump
+- 2026-11-30-comparison.md [table] | No page answers 'executor vs trustee' (590/mo KD 7, semrush, 2026-11-30); /guides/probate-process-guide and /guides/is-a-living-trust-worth-it cover executor and trust in passing; no page on the role difference. | Crea
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+Commits naming the topic: none
+Same run overlap: none
+

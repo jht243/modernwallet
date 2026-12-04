@@ -1,0 +1,5 @@
+URL: https://cryptobriefing.com/anthropic-claude-personal-finance-beta-expands/
+Retrieved: 2026-12-04T16:50:53Z via WebFetch (summary, not raw text; secondary source).
+- Beta expanded to all eligible US subscribers on Pro, Max, Ultra. Beta launched Nov 5, 2026; expanded group by Dec 3, 2026. Free and international not included.
+- Plaid linking; balances, transactions, categories, bills; up to 24 months history; account names, types, last four digits.
+- Read-only: "can look at your money" but "cannot touch it". Hub chats not used for training; no ads/sponsored content. Analytical not advisory. OpenAI comparable finance feature for ChatGPT May 2026.

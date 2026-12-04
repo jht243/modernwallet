@@ -1,0 +1,113 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-12-04-claude-personal-finance",
+  "producer": "mindmap-build",
+  "routes": [
+    "/guides/claude-personal-finance-bank-connection",
+    "/guides/google-wallet-gemini-bank-connection",
+    "/guides/how-to-make-money-with-claude",
+    "/roundup/best-budgeting-apps"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/16dec8855e4142f4c4bf48c03fff8eb9c663803f2696cfdb68c437625c351ac4/approval-manifest.json",
+      "sha256": "16dec8855e4142f4c4bf48c03fff8eb9c663803f2696cfdb68c437625c351ac4",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends-run/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/34751b87b5539a319f24c0e943f80a3873d45c805df72ed58e168473c4c84c96/2026-12-04-xtrends.md",
+      "sha256": "34751b87b5539a319f24c0e943f80a3873d45c805df72ed58e168473c4c84c96",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/b33f7db2b8bbbe86a0a9bef48cc7b73ee59b4ca8ebc7727620099086b195f31b/readiness.md",
+      "sha256": "b33f7db2b8bbbe86a0a9bef48cc7b73ee59b4ca8ebc7727620099086b195f31b",
+      "checkedAt": "2026-12-04T16:54:57.438350+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/d01e598bc7587ea98a69ca2e2281ed2fbb2a1f289d56dd0617aee869bec449f9/chart-review.json",
+      "sha256": "d01e598bc7587ea98a69ca2e2281ed2fbb2a1f289d56dd0617aee869bec449f9",
+      "checkedAt": "2026-12-04T16:54:57.438350+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/c704ce951c662683bf2d469938f887a4a45c0454fd8ec7367a3c01e4a56ed609/brief.txt",
+      "sha256": "c704ce951c662683bf2d469938f887a4a45c0454fd8ec7367a3c01e4a56ed609",
+      "checkedAt": "2026-12-04T16:54:57.438350+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends-run/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/1c507c69a895f2dfc9bf2daf6cf2ef75c911b3fd6db7b55bc5f3815a3d4a6fea/coverage-lookup.txt",
+      "sha256": "1c507c69a895f2dfc9bf2daf6cf2ef75c911b3fd6db7b55bc5f3815a3d4a6fea",
+      "checkedAt": "2026-12-04T16:54:57.438350+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/e7b750b29afc287a0656614b6f28fbb24722ef8500a886ac719b7e4175ec4542/kw-volumes.json",
+      "sha256": "e7b750b29afc287a0656614b6f28fbb24722ef8500a886ac719b7e4175ec4542",
+      "checkedAt": "2026-12-04T16:54:57.438350+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends-run/research/kw-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/18d6e639974bcd8963ec96911716750aa466a08c7062534f3183a6b7d10525a8/autocomplete-claude-personal-finance.csv",
+      "sha256": "18d6e639974bcd8963ec96911716750aa466a08c7062534f3183a6b7d10525a8",
+      "checkedAt": "2026-12-04T16:54:57.438350+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends-run/research/autocomplete-claude-personal-finance.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/176e91a970ee9eaa59911a7f205cc1acae28e957fca1a213ec69ce055d1c5cd3/claude-support-personal-finance.txt",
+      "sha256": "176e91a970ee9eaa59911a7f205cc1acae28e957fca1a213ec69ce055d1c5cd3",
+      "checkedAt": "2026-12-04T16:54:57.438350+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends-run/research/sources/claude-support-personal-finance.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/247c9dddb5174b71cb3c518c501bb6f4d99c930e3a4a29b57ebd8d3667b956fc/cryptobriefing-personal-finance-beta.txt",
+      "sha256": "247c9dddb5174b71cb3c518c501bb6f4d99c930e3a4a29b57ebd8d3667b956fc",
+      "checkedAt": "2026-12-04T16:54:57.438350+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends-run/research/sources/cryptobriefing-personal-finance-beta.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/4843cf48ace616bb35b87c3721017c540f7baea41dcc1fca3d716ac3c342f08d/x-claudeai-status.txt",
+      "sha256": "4843cf48ace616bb35b87c3721017c540f7baea41dcc1fca3d716ac3c342f08d",
+      "checkedAt": "2026-12-04T16:54:57.438350+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends-run/research/sources/x-claudeai-status.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/blobs/0a2895a53540b3059a8aae8299fbff0d60344147f4186d7f6ae7c4685c0dfb36/claude-pricing.txt",
+      "sha256": "0a2895a53540b3059a8aae8299fbff0d60344147f4186d7f6ae7c4685c0dfb36",
+      "checkedAt": "2026-12-04T16:54:57.438350+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-04-xtrends-run/research/sources/claude-pricing.txt"
+    }
+  ],
+  "findings": [],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet"
+}

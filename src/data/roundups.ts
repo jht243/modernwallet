@@ -4900,7 +4900,7 @@ export const ROUNDUPS: RoundupEntry[] = [
       {
         heading: "Do you need a bank-linked app, or is manual entry enough?",
         content:
-          "Bank-linked apps (YNAB, Monarch, Rocket Money, PocketGuard, Copilot) save time because transactions import automatically, but they require you to trust the app with read access to your accounts. Manual-entry apps (Goodbudget, and EveryDollar's free tier) take more discipline to keep updated but avoid linking financial credentials entirely.\n\nIf you tend to abandon habits that require daily upkeep, a bank-linked app is the more realistic long-term choice — the data shows up whether or not you remembered to log in. If you specifically want to avoid linking accounts, budget the extra 5–10 minutes a week that manual entry requires.",
+          "Bank-linked apps (YNAB, Monarch, Rocket Money, PocketGuard, Copilot) save time because transactions import automatically, but they require you to trust the app with read access to your accounts. Manual-entry apps (Goodbudget, and EveryDollar's free tier) take more discipline to keep updated but avoid linking financial credentials entirely.\n\nIf you tend to abandon habits that require daily upkeep, a bank-linked app is the more realistic long-term choice — the data shows up whether or not you remembered to log in. If you specifically want to avoid linking accounts, budget the extra 5–10 minutes a week that manual entry requires.\n\nIf you already pay for Claude Pro, Max or Ultra, an [AI budgeting assistant inside Claude](/guides/claude-personal-finance-bank-connection/) can also read linked US bank accounts, so check its eligibility and privacy limits before you link.",
       },
     ],
     faqs: [

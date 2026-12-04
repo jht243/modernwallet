@@ -1,0 +1,54 @@
+{
+  "jobId": "xtrends-2026-12-04-claude-personal-finance",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "6b5afd3f2d89bf1d91a958c32ce84b0e16e4802754655acfbf232d499a777f1f",
+  "manifestFileSha256": "16dec8855e4142f4c4bf48c03fff8eb9c663803f2696cfdb68c437625c351ac4",
+  "readinessSha256": "b33f7db2b8bbbe86a0a9bef48cc7b73ee59b4ca8ebc7727620099086b195f31b",
+  "verdict": "PASS",
+  "evidence": "Independent re-fetch of support.claude.com/en/articles/18185620 on 2026-12-04 (WebFetch summary, not raw text) confirms: beta on Pro, Max, Ultra; not Free/Team/Enterprise; US only, US banks only; Plaid sign-in, Claude does not see password; read-only ('can't move, manage, or invest your money'); up to 24 months of transactions; up to 16 banks; gradual rollout; hub chats not used for training (outside hub, privacy settings apply); limits (scheduled/Cowork/Claude Code, projects, Duet, export). Not in article: pricing, rollout date. claude.com/pricing re-fetched: Pro $20 monthly / $200 annual ($17/mo), Max $100, Ultra $200, Team/Enterprise separate; Personal Finance not mentioned, so cost is calculated and tier eligibility rests on the support article only. Duplicate check: coverage-lookup.txt and my grep of src/ and reports/ show no existing Claude Personal Finance page (only reports/x-trends/2026-12-04.md, the source triage); Gemini sibling google-wallet-gemini-bank-connection and how-to-make-money-with-claude are different intents; no cannibalization. Inbound/outbound link targets exist and inspection sha256s match disk (guides.ts, roundups.ts, spokes-budget.ts). Demand honestly labelled estimate NOT measured, SERP unread. Testing labels: no tested claim, no Tested YYYY; ordinary reported/calculated. Risk: financial/data-security YMYL, HIGH content-review level; no liabilityBlock, professionalReviewRequired false. Preflight: warm reuse of build bundle (0 new parts), check delivery-complete-sources-current. Intended final chart reports/mindmap-pass/2026-12-04-xtrends.md does not yet exist; render-chart produces it.",
+  "findings": [
+    {
+      "id": "CR1-001",
+      "severity": "mechanical",
+      "summary": "Review level not stated as a level: brief says 'HIGH-adjacent'.",
+      "fix": "State content-review level HIGH (financial/security claims) in WRITE/AUDIT handoff."
+    },
+    {
+      "id": "CR1-002",
+      "severity": "minor",
+      "summary": "Verdict says a free manual budget 'does the same job at $0'; a manual budget does not replicate Claude's analysis, and article says Claude can make mistakes and balances can be a day or two old.",
+      "fix": "WRITE: soften to 'covers budgeting needs without a subscription' and include the article's accuracy, stale-balance and 'not designed for investment advice' limits."
+    },
+    {
+      "id": "CR1-003",
+      "severity": "minor",
+      "summary": "Training claim applies to Personal Finance hub chats only; outside the hub privacy settings apply. Plaid Connectors toggle, my.plaid.com, memory/search/recap exclusion and 'banks stay linked after plan ends' were not re-confirmed in my fetch.",
+      "fix": "WRITE must re-read the raw support article before stating them, scope the training claim to the hub, and note unlinking works per bank not per account."
+    },
+    {
+      "id": "CR1-004",
+      "severity": "minor",
+      "summary": "Site's existing how-to-make-money-with-claude page uses Max 5x/20x naming ($100/$200) while pricing page and support article say Max and Ultra.",
+      "fix": "WRITE: use plan names as on claude.com/pricing dated 2026-12-04, and avoid contradicting the sibling page; consider noting Ultra = $200."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "Verdict section 1 plus visibility/limits/eligibility sections planned; all facts match primary article re-fetch; cryptobriefing marked secondary."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Top-half cost/scenario table with walk-away list planned; zero-based-budget-calculator link in outbound plan, route verified in spokes-budget.ts."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "Source snapshots saved in evidenceFiles; no tested wording; WRITE must re-read raw support article for any quoted text."
+    }
+  ]
+}

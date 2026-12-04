@@ -245,7 +245,11 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 4, 2026",
     note: "The $549 starting price is a floor, and the real bill moves with expenses, revenue and added CFO or tax lines. A founder who only needs a tidy ledger and a bookkeeper they already trust should skip a managed team and price software first.",
   },
-
+  "/guides/claude-personal-finance-bank-connection/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 4, 2026",
+    note: "If you already pay for Pro, linking costs you nothing extra, so the real price is what you share afterward. Don't send a chat link or publish an artifact from a session that used your accounts, because anyone who opens it sees your figures, and walk away if you'd have to buy a plan just to try it.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

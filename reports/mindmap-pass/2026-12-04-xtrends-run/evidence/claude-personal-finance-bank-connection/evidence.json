@@ -1,0 +1,115 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/guides/claude-personal-finance-bank-connection",
+  "readerQuestion": "Should I connect my bank accounts to Claude Personal Finance? [PAA unavailable; ac 12/40 safe/free/available questions on-topic; autocomplete question sweep n=65]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/approval-manifest.json",
+      "sha256": "16dec8855e4142f4c4bf48c03fff8eb9c663803f2696cfdb68c437625c351ac4"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/chart-review.json",
+      "sha256": "d01e598bc7587ea98a69ca2e2281ed2fbb2a1f289d56dd0617aee869bec449f9"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Section 1 opening answer, then top-half scenario table in section 2",
+    "reason": "The decision turns on a handful of finite cases (already subscribed vs not, plan tier, bank location); a table shows each case's marginal cost and verdict without a widget.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The variable-input budgeting job is already served by the site's zero-based budget calculator, which the page links contextually instead of building a new tool."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Finite scenarios read faster as a static table; motion explains no changing value."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Anthropic's help article says what Personal Finance can read but not what access costs or when a free manual budget is enough, so a reader cannot tell whether linking a bank is worth a plan, or whether it is worth the privacy trade-off for someone already subscribed.",
+  "finding": "Using list prices from claude.com/pricing (checked 2026-12-04), access costs $0 extra for a reader already on Pro, Max or Ultra, and $240 a year for a new Pro subscriber billed monthly ($200 billed annually, $1,200 on Max at $100 a month, $2,400 on Ultra at $200 a month). A reader who would buy a plan only for this feature pays that amount for read-only balances and up to 24 months of transactions, while the free zero-based budget calculator covers budgeting needs without a subscription. Cost therefore does not decide the question for existing subscribers; privacy tolerance, a US bank and care with shared chat links and artifacts do.",
+  "conditions": "Anthropic's support article (read raw 2026-12-04) states Personal Finance is a beta on Pro, Max and Ultra in the US only, not on Free, Team or Enterprise, US banks only, rolling out gradually. Prices are list prices that can change; Personal Finance is not priced or mentioned on the pricing page, so tier eligibility rests on the support article alone. Claude can make mistakes, balances can be a day or two old, and the feature is not designed to give investment advice.",
+  "whatWouldChange": "Anthropic extending Personal Finance to Free, Team or Enterprise, adding write access, changing price tiers, or changing the data-use terms; a reader's bank being outside the US or the reader sharing chat links or artifacts casually would flip the answer to walk away.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-04-xtrends-run/evidence/claude-personal-finance-bank-connection/cases.json",
+    "sha256": "ef71b9c7742f04c8ec400e5772a3a4a20648c8e5b6f4290948f70929568babce"
+  },
+  "caseDecisions": "Reviewed the retrieved cases.json candidates (fleet-finance, small-business founder group and others). None documents an observation about linking bank accounts to an AI assistant, so no client or fleet record is used and no client is named; the page rests on Anthropic's own support article, claude.com/pricing and our own cost arithmetic.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/brief.txt",
+      "sha256": "c704ce951c662683bf2d469938f887a4a45c0454fd8ec7367a3c01e4a56ed609"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "1c507c69a895f2dfc9bf2daf6cf2ef75c911b3fd6db7b55bc5f3815a3d4a6fea"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/research/kw-volumes.json",
+      "sha256": "e7b750b29afc287a0656614b6f28fbb24722ef8500a886ac719b7e4175ec4542"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/research/autocomplete-claude-personal-finance.csv",
+      "sha256": "18d6e639974bcd8963ec96911716750aa466a08c7062534f3183a6b7d10525a8"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/research/sources/claude-support-personal-finance.txt",
+      "sha256": "176e91a970ee9eaa59911a7f205cc1acae28e957fca1a213ec69ce055d1c5cd3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/research/sources/cryptobriefing-personal-finance-beta.txt",
+      "sha256": "247c9dddb5174b71cb3c518c501bb6f4d99c930e3a4a29b57ebd8d3667b956fc"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/research/sources/x-claudeai-status.txt",
+      "sha256": "4843cf48ace616bb35b87c3721017c540f7baea41dcc1fca3d716ac3c342f08d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/research/sources/claude-pricing.txt",
+      "sha256": "0a2895a53540b3059a8aae8299fbff0d60344147f4186d7f6ae7c4685c0dfb36"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/research/sources/claude-support-personal-finance-raw.txt",
+      "sha256": "bd2f7922d06d8a341c8a8c85c7d9434f5654aff37eaecca4558839a847d4cc39"
+    }
+  ],
+  "method": "Annual cost of access = monthly list price x 12 (Pro $20, Max $100, Ultra $200) or the $200 annual Pro price; $0 for readers already on a qualifying plan and for a free manual budget. Source for prices: claude.com/pricing checked 2026-12-04. Source for eligibility and data access: support.claude.com/en/articles/18185620, read raw 2026-12-04.",
+  "units": "USD per year; USD per month equivalent",
+  "limitations": "List prices only (no taxes, promotions, app-store pricing or Team/Enterprise rates); Personal Finance is a beta whose eligibility and terms can change; the model prices access, not the value of Claude's answers, so it does not show whether the feature saves time or money; no hands-on use of the feature by us, so nothing here is a test of its accuracy.",
+  "counterexample": "A reader already on Pro, Max or Ultra has $0 marginal cost, so price never argues against connecting; the walk-away reasons are a non-US bank, discomfort with Plaid and Anthropic holding read-only copies of balances and transactions, or casual sharing of chat links and artifacts that can show account figures.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-04-xtrends-run/evidence/claude-personal-finance-bank-connection/model.py",
+      "reports/mindmap-pass/2026-12-04-xtrends-run/evidence/claude-personal-finance-bank-connection/output.json"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/evidence/claude-personal-finance-bank-connection/model.py",
+      "sha256": "7b1ca155dc71212ee0777487c759167d07143fd1291ab6b9ab1b8a9c9c35ab52"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-04-xtrends-run/research/sources/claude-pricing.txt",
+        "sha256": "0a2895a53540b3059a8aae8299fbff0d60344147f4186d7f6ae7c4685c0dfb36"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-04-xtrends-run/research/sources/claude-support-personal-finance-raw.txt",
+        "sha256": "bd2f7922d06d8a341c8a8c85c7d9434f5654aff37eaecca4558839a847d4cc39"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-04-xtrends-run/evidence/claude-personal-finance-bank-connection/output.json",
+      "sha256": "8f937242f8fb5690ae838fe34273c13ebcf31429172c530fa2ecb44662ff3988"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Our own annual-cost arithmetic on Anthropic's published list prices for six scenarios; eligibility and data-access facts are reported from Anthropic's support article. Not a test of the feature and not a statement about every reader's total cost.",
+    "publicMethod": "Monthly list price x 12 per scenario, with the prices and checked date shown beside the scenario table.",
+    "placement": "Top-half original analysis block and scenario table in section 2, with the takeaway restating the result."
+  }
+}
