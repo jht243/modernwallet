@@ -1,0 +1,17 @@
+{
+  "status": "all-live",
+  "attempts": 8,
+  "verifiedCount": 1,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/guides/claude-personal-finance-bank-connection",
+      "finalUrl": "https://www.themodernwallet.com/guides/claude-personal-finance-bank-connection",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/claude-personal-finance-bank-connection/"
+    }
+  ]
+}

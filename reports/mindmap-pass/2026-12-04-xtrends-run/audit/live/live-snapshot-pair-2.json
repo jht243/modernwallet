@@ -1,0 +1,3399 @@
+{
+  "capturedAt": "2026-12-04T17:20:32.648351+00:00",
+  "baseUrl": "https://www.themodernwallet.com",
+  "domDir": null,
+  "manifest": {
+    "workflowKind": "mindmap-pass",
+    "author": "mindmap-write",
+    "canonicalBase": "https://www.themodernwallet.com",
+    "routes": [
+      {
+        "path": "/guides/claude-personal-finance-bank-connection",
+        "claimCategories": [
+          "ordinary"
+        ]
+      }
+    ],
+    "jobId": "xtrends-2026-12-04-claude-personal-finance"
+  },
+  "routes": [
+    {
+      "path": "/guides/claude-personal-finance-bank-connection",
+      "status": 200,
+      "fingerprint": "807ad8c6cc45fa6ef0d707a6f4c97b0e8d9fceec9ca1d6bf44cecc96a2be7753",
+      "semantic": {
+        "text": "ModernWallet Free Financial Calculators Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover FERS Retirement Monte Carlo Retirement Retirement Countdown Wedding Budget × ModernWallet / Guides / Claude Personal Finance: Should You Connect Your Bank? Claude Personal Finance: Should You Connect Your Bank? By ModernWallet Research Desk · Reviewed by Jonathan Teplitsky, MBA · Updated December 4, 2026 · How we review Publisher's Take — Jonathan Teplitsky, MBA · December 4, 2026 If you already pay for Pro, linking costs you nothing extra, so the real price is what you share afterward. Don't send a chat link or publish an artifact from a session that used your accounts, because anyone who opens it sees your figures, and walk away if you'd have to buy a plan just to try it. Connect your bank to Claude Personal Finance only if you already pay for Pro, Max or Ultra, bank in the United States, and accept that Plaid and Anthropic hold read-only copies of your data. At ModernWallet, we priced each plan from Anthropic's published list prices. If you already pay for a qualifying plan, access costs $0 extra. A new Pro subscriber pays $240 a year on monthly billing or $200 billed annually, and a free manual budget covers budgeting needs without a subscription. Personal Finance is a beta feature that Anthropic is rolling out gradually on Pro, Max and Ultra plans in the United States. It connects through Plaid and can only read your accounts. It cannot move, manage or invest your money. The sections below cover what Claude can see, what it cannot do, how your chats are handled, and what access costs compared with a free budget. Tools for this journey Zero-based budget calculator → On This Page Should You Connect Your Bank Accounts to Claude? What Claude Costs Before It Can See Your Accounts What Claude Can See Through Plaid What Claude Cannot Do With Your Money Who Can Use Personal Finance Today Privacy Trade-Offs Before You Link How to Disconnect Claude From Your Bank Claude vs Gemini for Linking Your Bank Our Takeaway Should You Connect Your Bank Accounts to Claude? Connect only if you already pay for Pro, Max, or Ultra, bank at a US institution, and accept Plaid and Anthropic reading your accounts. Otherwise a free manual budget covers budgeting needs without a subscription. The Personal Finance feature runs inside Claude as a dedicated hub where widgets display your spending patterns, cash flow summaries, account lists, recurring subscriptions, and upcoming bills. Claude uses Plaid to connect to your bank, so you sign in through Plaid and Claude never asks for or sees your bank password. For existing subscribers, you can link up to 16 banks and ask Claude questions about your money at no added cost. On the Free plan, the feature is not available, so using it means paying at least $20 a month. What Claude Costs Before It Can See Your Accounts In our internal cost analysis, we modeled six scenarios using Anthropic's list prices from the Claude pricing page (Pro at $20 a month billed monthly or $200 billed annually, Max at $100 a month, and Ultra at $200 a month, checked 2026-12-04) and found that the annual cost of access ranges from $0 to $2,400 per year depending on whether you already pay for a qualifying plan. The annual cost equals the monthly list price multiplied by 12, or the upfront annual rate for Pro, while manual budgeting tools on our site carry an access cost of exactly $0. Scenario Annual Cost of Access What You Get Verdict Already pays for Pro, Max, or Ultra $0 marginal cost Personal Finance hub, widgets, and questions about your linked accounts Connect if comfortable with Plaid data sharing and read-only transaction history New Pro subscriber, billed monthly $240 per year ($20/month) Pro plan plus Personal Finance and up to 16 linked banks Walk away if linking accounts is your only reason to buy the plan New Pro subscriber, billed annually $200 upfront ($16.67/month equiv.) Pro plan, $200 billed up front, Personal Finance beta Walk away unless you need Claude Pro models for professional daily work New Max subscriber, billed monthly $1,200 per year ($100/month) Personal Finance beta and Max plan access Do not buy solely for personal finance, because the cost is $1,200 per year. New Ultra subscriber, billed monthly $2,400 per year ($200/month) Personal Finance beta and Ultra plan access Do not buy solely for personal finance, because the cost is $2,400 per year. Free manual budget (no subscription) $0 total cost Zero-based budgeting structure, self-directed categories, no account linking Best choice for cost-conscious users who prefer entering numbers by hand A subscriber who already pays for Claude Pro for coding, writing, or analysis incurs a marginal cost of $0 to enable bank connections. In that case, price never argues against linking accounts. Your decision depends on your comfort with Plaid and Anthropic holding your data and on whether you share chat links or artifacts that show account figures. Conversely, a user who does not use Claude and considers purchasing a tier solely for personal finance pays $240 over 12 months on monthly Pro billing or $200 upfront annually. Paying $200 to $240 a year to view balances and categorize past transactions makes little financial sense when our free zero-based budget calculator lets you plan income and expenses without linking an account. The break-even for existing subscribers is $0, so the counterexample that reverses the answer is a new buyer who would pay for a plan only for this feature. Walk away from connecting your bank to Claude if any of the following apply to your situation: Walk away if you would have to buy a paid Claude plan solely for this feature, because a free manual budget covers your core tracking needs without an annual bill. Walk away if your primary bank or credit union is located outside the United States, because the beta integration currently supports US institutions only. Walk away if you are uncomfortable with Plaid and Anthropic holding read-only copies of your account balances and up to 24 months of transaction history. Walk away if you frequently share chat links or project artifacts with coworkers, friends, or public forums, because shared links can expose private financial balances. Walk away if you need an automated tool that executes bank transfers, pays monthly bills, rebalances portfolios, or moves money, because Claude is strictly read-only. What Claude Can See Through Plaid When you authenticate institutions through Plaid, Claude can read the accounts you choose to share at up to 16 banks. For each account, Anthropic says Claude can read the bank name, account name and type, and the last four digits. Plaid gives Claude only the last few digits of an account number, but if your bank writes a full number into an account name or a transaction description, Claude may see it there. Claude imports your balances and credit limits across deposit and credit accounts. Claude can also read up to 24 months of transactions, including the amount, date, merchant, category, and your bank's description. Claude can also read debt and investment details. For credit cards and loans (including mortgages and student loans), Claude reads interest rates, statement balances, last and next payments, due dates, whether a payment is overdue, and a loan's start date, original amount, and scheduled payoff date. For a student loan, Claude can also read its status and its type of repayment plan, such as income-based. For investment and retirement accounts, Claude can read what the account holds and its transactions, such as trades, dividends, and contributions. What Claude Cannot Do With Your Money Anthropic's help article says Personal Finance can only read your accounts. It cannot move, manage or invest your money, so Claude cannot pay a bill or shift cash between accounts for you. Anthropic lists several limits. Claude cannot use your linked accounts in Claude Code, scheduled tasks, or Cowork tasks (Cowork is a separate Claude feature), and it may not be able to use them in a project. Personal Finance is not available in Claude Duet, a separate Claude product. Data exports do not yet include your saved Personal Finance dashboard. Claude is AI and can make mistakes, so check important figures against your bank's app or statements. Balances can be a day or two old. Personal Finance helps you understand your money and is not designed to give investment advice. While Claude cannot read a bank, the page's spending figures leave that bank out, so a budget can show more money left than you have. Who Can Use Personal Finance Today Personal Finance is a beta for Pro, Max and Ultra plans in the US only, and you can link US banks only. Pro costs $20 a month or $200 billed annually, Max $100 a month, and Ultra $200 a month. It is not available on the Free plan. Team and Enterprise plans are not eligible. If you move to a Team or Enterprise organization, Claude unlinks your banks when you start the move. Anthropic is rolling the beta out gradually, so you might not see it yet. It works on Claude on the web, Claude Desktop, Claude for iOS, and Claude for Android. If you pay for Pro, Max, or Ultra in the US but do not see \"Personal Finance\" in the side menu (hover over More), Anthropic may not have turned the feature on for your account yet. Privacy Trade-Offs Before You Link Linking a bank means your data passes through Plaid to Claude, and it stays in your chat history afterward. When you link, you sign in to your financial institution through Plaid. Anthropic says conversations in the Personal Finance hub are not used to train its models. For anything you share with Claude outside the hub, your privacy settings apply. The data stays in your chat history until you delete the chat. Claude reads linked accounts without asking each time unless you switch Plaid off. On the web and Claude Desktop, click \"+\" in the message box, click \"Connectors,\" then switch Plaid off or on. Once Claude has used your accounts in a chat, it is designed not to save anything from that chat to memory or search that chat later, and it leaves the chat out of your monthly recap. Sharing is the larger risk. Artifacts and shared chat links can show figures from your accounts to everyone who opens them. Plaid handles bank data under its own terms and privacy policy. How to Disconnect Claude From Your Bank You can unlink a bank at any time. Unlinking works per bank login, so every account you linked with that login is unlinked and you cannot unlink a single account. In Personal Finance, open \"Manage linked accounts\" to unlink one bank or choose \"Unlink all banks.\" You can also disconnect Claude at my.plaid.com . If you unlink your last bank, your widgets, their settings such as budgets, and your setup answers are deleted, and this cannot be undone. When your paid plan ends, you cannot open Personal Finance and Claude cannot read your accounts in chats, but your banks stay linked until you unlink them. Unlink them before your plan ends if you do not plan to come back. Deleting your Claude account unlinks your banks automatically after the deletion is processed. Claude vs Gemini for Linking Your Bank Google offers a comparable link through Google Wallet in Gemini , which also connects accounts through Plaid. Both are read-only, so neither can move your money. Eligibility differs. Gemini is for adults in the United States with a personal Google Account and Keep Activity on, while Claude needs a paid Pro, Max or Ultra plan. Claude requires a paid plan at $20 to $200 a month. Google's pages do not state a price for the Wallet connection, so our guide to Gemini gives no cost difference to compare. Our Takeaway Connect only if you already pay for Pro, Max or Ultra and bank in the US. Our cost model shows $0 extra for existing subscribers, so your choice rests on whether asking Claude about your spending is worth Plaid and Anthropic holding your data. The benefit disappears if you would buy a plan only for this. Paying $200 to $240 a year for Pro to view balances and spending categories costs more than the free manual tools and many apps in our guide to the best budgeting apps . Our answer would change if Anthropic opens Personal Finance to the Free plan or to banks outside the United States, adds the ability to move money, or changes its data-use terms. If you already pay for Pro, open Personal Finance in Claude and read the \"Connect Plaid to Claude\" screen before you link a bank. Frequently Asked Questions Is Claude Personal Finance free to use? No. Claude Personal Finance is available only to paid subscribers on Claude Pro ($20 a month or $200 a year), Claude Max ($100 a month), or Claude Ultra ($200 a month). It is not available on the Free plan. Can Claude move my money or pay bills? No. Claude has read-only access to your financial institutions through Plaid. It cannot initiate transfers, pay bills, invest funds, or execute transactions of any kind. Does Anthropic use my financial data to train AI models? Conversations conducted directly inside the Personal Finance hub are not used to train Anthropic's foundation models. However, if you discuss your finances in regular chats outside the hub, your standard account privacy settings apply. How many banks can I connect to Claude? You can connect up to 16 distinct financial institutions. If you hit the 16-bank limit, you must unlink an existing institution before you can link a new one. What happens to my linked banks if I cancel my Claude Pro subscription? If your paid subscription ends, you lose access to the Personal Finance hub and Claude cannot read your accounts in chat. However, your banks remain linked on the backend until you manually unlink them or delete your Claude account. Can Claude make mistakes with my account balances? Yes. Claude is an artificial intelligence model and can misinterpret data or make arithmetic errors. Balances can also be a day or two old. Always verify critical figures against your bank's official statements. Sources We prioritize primary sources for rules, formulas, rates, limits, and definitions. See our calculator methodology and editorial policy . Anthropic Help Center: Use Personal Finance in Claude Claude pricing This guide is general educational information about a beta feature's published terms and Anthropic's list prices as checked on December 4, 2026. It is not personal financial or investment advice, and Anthropic's and Plaid's current terms control. ModernWallet Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results. 📣 Advertise With Us Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover FERS Retirement Monte Carlo Retirement Retirement Countdown Wedding Budget Comparisons All comparisons 401(k) vs Roth IRA Roth vs Traditional 401(k) 529 vs Roth IRA ETF vs Mutual Fund HSA vs FSA VA Loan vs Conventional 15 vs 30-Year Mortgage Fixed vs ARM Mortgage HYSA vs Money Market Stocks vs Bonds Free Templates All templates Freelance Invoice Freelance Contract Statement of Work Retainer Agreement Mileage Log Expense Report S-Corp Tax Calculator QBI Deduction Explained LLC vs S Corp Guides & Best-of All best-of roundups First-Time Home Buyer How to Buy a Car Best 401(k) Providers Best Budgeting Apps Best Money Market Accounts Best Net Worth Trackers Best Retirement Accounts Best Mileage Tracker Apps Best Freelance Accounting Software Best Invoicing Apps © 2026 ModernWallet · For educational purposes — not financial advice. Guides · About · Contact · Advertise · Editorial Policy · Methodology · Privacy Policy · Powered by Layer3Labs Some links on this site are referral or affiliate links. We may earn a reward or commission at no cost to you.",
+        "h1": "Claude Personal Finance: Should You Connect Your Bank?",
+        "title": "Claude Personal Finance: Should You Connect Your Bank?",
+        "canonical": "https://www.themodernwallet.com/guides/claude-personal-finance-bank-connection/",
+        "meta": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "generator": "Astro v4.16.19",
+          "description": "Claude Personal Finance connects to US banks via Plaid for balances and 24 months of transactions. Learn pricing, privacy trade-offs, and limits before linking.",
+          "og:type": "website",
+          "og:site_name": "ModernWallet",
+          "og:title": "Claude Personal Finance: Should You Connect Your Bank?",
+          "og:description": "Claude Personal Finance connects to US banks via Plaid for balances and 24 months of transactions. Learn pricing, privacy trade-offs, and limits before linking.",
+          "og:url": "https://www.themodernwallet.com/guides/claude-personal-finance-bank-connection/",
+          "og:image": "https://www.themodernwallet.com/favicon-192.png",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Claude Personal Finance: Should You Connect Your Bank?",
+          "twitter:description": "Claude Personal Finance connects to US banks via Plaid for balances and 24 months of transactions. Learn pricing, privacy trade-offs, and limits before linking.",
+          "twitter:image": "https://www.themodernwallet.com/favicon-192.png"
+        },
+        "links": [
+          "/",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/fers-retirement-calculator/",
+          "/monte-carlo-retirement-calculator/",
+          "/retirement-countdown-calculator/",
+          "/wedding-budget-calculator/",
+          "/",
+          "/guides/",
+          "/editorial-policy/",
+          "/about/jonathan-teplitsky/",
+          "/editorial-policy/",
+          "/about/jonathan-teplitsky/",
+          "https://plaid.com/how-it-works-for-consumers/",
+          "https://www.anthropic.com/",
+          "/budget/zero-based-budget-calculator/",
+          "#benefits-section-1",
+          "#benefits-section-2",
+          "#benefits-section-3",
+          "#benefits-section-4",
+          "#benefits-section-5",
+          "#benefits-section-6",
+          "#benefits-section-7",
+          "#benefits-section-8",
+          "#benefits-section-9",
+          "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
+          "https://claude.com/pricing",
+          "/budget/zero-based-budget-calculator/",
+          "https://my.plaid.com/",
+          "https://www.google.com/",
+          "/guides/google-wallet-gemini-bank-connection/",
+          "/roundup/best-budgeting-apps/",
+          "/methodology/",
+          "/editorial-policy/",
+          "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
+          "https://claude.com/pricing",
+          "/",
+          "/advertise/?src=footer_advertise",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/fers-retirement-calculator/",
+          "/monte-carlo-retirement-calculator/",
+          "/retirement-countdown-calculator/",
+          "/wedding-budget-calculator/",
+          "/compare/",
+          "/compare/401k-vs-roth-ira/",
+          "/compare/roth-401k-vs-traditional-401k/",
+          "/compare/529-vs-roth-ira/",
+          "/compare/etf-vs-mutual-fund/",
+          "/compare/hsa-vs-fsa/",
+          "/compare/va-loan-vs-conventional-loan/",
+          "/compare/15-year-vs-30-year-mortgage/",
+          "/compare/fixed-vs-arm-mortgage/",
+          "/compare/hysa-vs-money-market/",
+          "/compare/stocks-vs-bonds/",
+          "/templates/",
+          "/templates/freelance-invoice-template/",
+          "/templates/freelance-contract-template/",
+          "/templates/statement-of-work-template/",
+          "/templates/retainer-agreement-template/",
+          "/templates/mileage-log-template/",
+          "/templates/expense-report-template/",
+          "/s-corp-tax/",
+          "/guides/qbi-deduction-explained/",
+          "/compare/llc-vs-s-corp/",
+          "/roundup/",
+          "/guides/first-time-home-buyer-guide/",
+          "/guides/how-to-buy-a-car/",
+          "/roundup/best-401k-providers-for-small-business/",
+          "/roundup/best-budgeting-apps-for-couples/",
+          "/roundup/best-money-market-accounts/",
+          "/roundup/best-net-worth-tracker/",
+          "/roundup/best-retirement-accounts-for-self-employed/",
+          "/roundup/best-mileage-tracker-apps/",
+          "/roundup/best-accounting-software-for-freelancers/",
+          "/roundup/best-invoicing-apps-for-freelancers/",
+          "/guides/",
+          "/about/",
+          "/contact/",
+          "/advertise/?src=footer_advertise",
+          "/editorial-policy/",
+          "/methodology/",
+          "/privacy-policy/",
+          "https://www.layer3labs.io"
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://www.themodernwallet.com/#organization",
+            "name": "ModernWallet",
+            "url": "https://www.themodernwallet.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon-192.png",
+              "width": 192,
+              "height": 192
+            },
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results.",
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://www.themodernwallet.com/#website",
+            "url": "https://www.themodernwallet.com/",
+            "name": "ModernWallet",
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results."
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ModernWallet",
+                "item": "https://www.themodernwallet.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://www.themodernwallet.com/guides/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Claude Personal Finance: Should You Connect Your Bank?",
+                "item": "https://www.themodernwallet.com/guides/claude-personal-finance-bank-connection/"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "Is Claude Personal Finance free to use?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Claude Personal Finance is available only to paid subscribers on Claude Pro ($20 a month or $200 a year), Claude Max ($100 a month), or Claude Ultra ($200 a month). It is not available on the Free plan."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can Claude move my money or pay bills?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "No. Claude has read-only access to your financial institutions through Plaid. It cannot initiate transfers, pay bills, invest funds, or execute transactions of any kind."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does Anthropic use my financial data to train AI models?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Conversations conducted directly inside the Personal Finance hub are not used to train Anthropic's foundation models. However, if you discuss your finances in regular chats outside the hub, your standard account privacy settings apply."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How many banks can I connect to Claude?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You can connect up to 16 distinct financial institutions. If you hit the 16-bank limit, you must unlink an existing institution before you can link a new one."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What happens to my linked banks if I cancel my Claude Pro subscription?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "If your paid subscription ends, you lose access to the Personal Finance hub and Claude cannot read your accounts in chat. However, your banks remain linked on the backend until you manually unlink them or delete your Claude account."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can Claude make mistakes with my account balances?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. Claude is an artificial intelligence model and can misinterpret data or make arithmetic errors. Balances can also be a day or two old. Always verify critical figures against your bank's official statements."
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "@id": "https://www.jonathanteplitsky.com/#person",
+            "name": "Jonathan Teplitsky",
+            "honorificSuffix": "MBA",
+            "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+            "image": "https://www.themodernwallet.com/images/jonathan-teplitsky.png",
+            "jobTitle": "Publisher & Editorial Reviewer",
+            "description": "Jonathan Teplitsky is the Publisher and Editorial Reviewer of ModernWallet and Founder & CEO of Layer3Labs. He holds an MBA from Harvard Business School (2014–2016), previously led marketing for a $200M+ business at Amazon and product launches at Uber, and served as a Former U.S. Army Captain (Military Intelligence). He oversees ModernWallet's editorial standards, formula verification rules, and primary-source review process.",
+            "sameAs": [
+              "https://www.jonathanteplitsky.com/",
+              "https://www.linkedin.com/in/jonathanteplitsky/"
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Harvard Business School",
+                "sameAs": "https://www.hbs.edu/"
+              }
+            ],
+            "hasCredential": {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "license",
+              "name": "Licensed Florida Real Estate Agent (#3440355)",
+              "recognizedBy": {
+                "@type": "GovernmentOrganization",
+                "name": "Florida Department of Business and Professional Regulation (DBPR)",
+                "url": "https://www.myfloridalicense.com/"
+              }
+            },
+            "knowsAbout": [
+              "Personal finance",
+              "Loan amortization",
+              "Interest rates and APR",
+              "Mortgage and auto financing",
+              "Retirement and investment math",
+              "Debt payoff strategies"
+            ],
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Claude Personal Finance: Should You Connect Your Bank?",
+            "description": "Claude Personal Finance connects to US banks via Plaid for balances and 24 months of transactions. Learn pricing, privacy trade-offs, and limits before linking.",
+            "url": "https://www.themodernwallet.com/guides/claude-personal-finance-bank-connection/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon.svg"
+            },
+            "datePublished": "2026-12-04",
+            "dateModified": "2026-12-04",
+            "author": {
+              "@type": "Organization",
+              "name": "ModernWallet Research Desk",
+              "url": "https://www.themodernwallet.com/editorial-policy/"
+            },
+            "editor": {
+              "@type": "Person",
+              "@id": "https://www.jonathanteplitsky.com/#person",
+              "name": "Jonathan Teplitsky",
+              "honorificSuffix": "MBA",
+              "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+              "sameAs": [
+                "https://www.jonathanteplitsky.com/",
+                "https://www.linkedin.com/in/jonathanteplitsky/"
+              ]
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "ModernWallet",
+              "url": "https://www.themodernwallet.com",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.themodernwallet.com/favicon.svg"
+              }
+            },
+            "citation": [
+              {
+                "@type": "CreativeWork",
+                "name": "Anthropic Help Center: Use Personal Finance in Claude",
+                "url": "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Claude pricing",
+                "url": "https://claude.com/pricing"
+              }
+            ]
+          }
+        ],
+        "structure": [
+          [
+            "html",
+            {}
+          ],
+          [
+            "body",
+            {}
+          ],
+          [
+            "header",
+            {
+              "class": "site-header"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "hdr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "brand-group"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "26",
+              "height": "26",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "19.8",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "22",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-name"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-divider",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-tagline"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "primary-nav",
+              "aria-label": "Primary"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-dd"
+            }
+          ],
+          [
+            "button",
+            {
+              "type": "button",
+              "class": "nav-trigger"
+            }
+          ],
+          [
+            "svg",
+            {
+              "class": "chev",
+              "viewbox": "0 0 24 24",
+              "width": "16",
+              "height": "16",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "polyline",
+            {
+              "points": "6 9 12 15 18 9"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-menu",
+              "role": "menu"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "menu-all",
+              "href": "/calculators/",
+              "role": "menuitem"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "menu-cols"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/fers-retirement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/monte-carlo-retirement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement-countdown-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/wedding-budget-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__toggle",
+              "type": "button",
+              "aria-label": "Search"
+            }
+          ],
+          [
+            "svg",
+            {
+              "width": "18",
+              "height": "18",
+              "viewbox": "0 0 24 24",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "11",
+              "cy": "11",
+              "r": "7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "m20 20-3.5-3.5"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__panel",
+              "hidden": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__box"
+            }
+          ],
+          [
+            "input",
+            {
+              "class": "ns__input",
+              "type": "search",
+              "placeholder": "Search calculators, guides…",
+              "aria-label": "Search the site",
+              "role": "combobox"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__close",
+              "type": "button",
+              "aria-label": "Close search"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__results",
+              "role": "listbox"
+            }
+          ],
+          [
+            "main",
+            {
+              "class": "page"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "crumb",
+              "aria-label": "Breadcrumb"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "crumb-current"
+            }
+          ],
+          [
+            "header",
+            {
+              "class": "hero"
+            }
+          ],
+          [
+            "h1",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "byline-wrap"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "byline"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "by"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/jonathan-teplitsky/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "policy-link",
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "aside",
+            {
+              "class": "reviewer-note",
+              "aria-label": "Editorial reviewer note"
+            }
+          ],
+          [
+            "img",
+            {
+              "src": "/images/jonathan-teplitsky.png",
+              "alt": "Jonathan Teplitsky, MBA",
+              "width": "44",
+              "height": "44",
+              "class": "rn-avatar"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "rn-body"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "rn-head"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/about/jonathan-teplitsky/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rn-date"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "rn-text"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "https://plaid.com/how-it-works-for-consumers/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.anthropic.com/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "tools",
+              "aria-label": "Tools for this journey"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "tools-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "tool-pills"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "tool-pill",
+              "href": "/budget/zero-based-budget-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "benefits-toc",
+              "aria-label": "On This Page"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "ol",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "#benefits-section-1"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "#benefits-section-2"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "#benefits-section-3"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "#benefits-section-4"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "#benefits-section-5"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "#benefits-section-6"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "#benefits-section-7"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "#benefits-section-8"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "#benefits-section-9"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://claude.com/pricing",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "table-wrap"
+            }
+          ],
+          [
+            "table",
+            {
+              "class": "prose-table"
+            }
+          ],
+          [
+            "thead",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "tbody",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/zero-based-budget-calculator/"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "ul",
+            {
+              "class": "prose-list"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://my.plaid.com/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.google.com/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/google-wallet-gemini-bank-connection/"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-budgeting-apps/"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "faqs"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section sources"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "source-note"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://support.claude.com/en/articles/18185620-use-personal-finance-in-claude",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://claude.com/pricing",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "aside",
+            {
+              "class": "benefits-notice",
+              "role": "note",
+              "aria-label": "Financial Information"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "footer",
+            {
+              "class": "site-footer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-left"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "22",
+              "height": "22",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "tagline"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "sponsor-pill",
+              "href": "/advertise/?src=footer_advertise",
+              "rel": "nofollow"
+            }
+          ],
+          [
+            "span",
+            {
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-navs"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer calculators"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/calculators/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/fers-retirement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/monte-carlo-retirement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement-countdown-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/wedding-budget-calculator/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer comparisons"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/401k-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/roth-401k-vs-traditional-401k/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/529-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/etf-vs-mutual-fund/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hsa-vs-fsa/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/va-loan-vs-conventional-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/15-year-vs-30-year-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/fixed-vs-arm-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hysa-vs-money-market/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/stocks-vs-bonds/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer templates"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-invoice-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-contract-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/statement-of-work-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/retainer-agreement-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/mileage-log-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/expense-report-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/qbi-deduction-explained/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/llc-vs-s-corp/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer guides"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/first-time-home-buyer-guide/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/how-to-buy-a-car/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-401k-providers-for-small-business/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-budgeting-apps-for-couples/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-money-market-accounts/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-net-worth-tracker/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-retirement-accounts-for-self-employed/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-mileage-tracker-apps/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-accounting-software-for-freelancers/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-invoicing-apps-for-freelancers/"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-legal"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "legal-left"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "legal-right"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/contact/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/advertise/?src=footer_advertise"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/privacy-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.layer3labs.io",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-disclosure"
+            }
+          ],
+          [
+            "p",
+            {}
+          ]
+        ]
+      },
+      "failures": [],
+      "htmlSha256": "c6dd60779f0f2ecf01f1a9ea3caf7a62c25e320743f50fd1183309368737e5de",
+      "htmlFile": "reports/mindmap-pass/2026-12-04-xtrends-run/audit/live/live-snapshot-pair-2/48fc0f09fcbf7ae705e4.html",
+      "textFile": "reports/mindmap-pass/2026-12-04-xtrends-run/audit/live/live-snapshot-pair-2/48fc0f09fcbf7ae705e4.txt",
+      "textSha256": "a368afbe214d683abf6755b1b1f60771021380d408ada6175dea0feba7843891"
+    }
+  ],
+  "contentReviewPolicy": {
+    "version": "risk-review-budget-2026-11-08.1",
+    "sha256": "ad3a3c05d3fbcf4b97afff06fa66421df9b3db5a5822e680195ee58d5de3dc58"
+  },
+  "correctionBoundary": {
+    "path": "reports/mindmap-pass/2026-12-04-xtrends-run/audit/live/live-snapshot-pair-2/correction-boundary.json",
+    "sha256": "4f7a04af5de1deb21f68e3637eeadf7ead68c1957c73b7a179d5a58843e1cd0c",
+    "version": "targeted-corrections-2026-11-08.1"
+  },
+  "snapshotSha256": "ce285ae4ae9bd778dba6d01876ddd4c6e34a8be5c3ab713cd26d693a1215a466"
+}
