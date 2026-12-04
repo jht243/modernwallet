@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T16:09:00.032Z",
+  "generated": "2026-12-04T16:07:46.849Z",
   "rows": [
     {
       "vertical": "dataannotation-alternatives",
@@ -230,21 +230,10 @@
       "vertical": "high-yield-savings-accounts",
       "label": "high-yield savings accounts",
       "roundupSlug": "best-high-yield-savings-accounts",
-      "route": "ENRICH",
-      "qualified": 11,
+      "route": "ACCRUE",
+      "qualified": 10,
       "listed": 10,
-      "missing": [
-        {
-          "domain": "wefthours.com",
-          "name": "Weft",
-          "site_url": "https://wefthours.com/",
-          "one_liner": "Show HN: Weft – pay-once time tracking and invoicing, offline, no account",
-          "site_kind": "vendor",
-          "has_pricing": true,
-          "serp_rank": null,
-          "primary_email": "hello@wefthours.com"
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "robo-advisors",
@@ -420,41 +409,19 @@
       "vertical": "invoice-factoring-companies",
       "label": "invoice factoring companies",
       "roundupSlug": "best-invoice-factoring-companies",
-      "route": "ENRICH",
-      "qualified": 34,
+      "route": "ACCRUE",
+      "qualified": 33,
       "listed": 33,
-      "missing": [
-        {
-          "domain": "nexapilot.xyz",
-          "name": "Free browser-only overdue invoice reminder generator (no signup)",
-          "site_url": "https://nexapilot.xyz/tools/payment-reminder-generator",
-          "one_liner": "Show HN: Free browser-only overdue invoice reminder generator (no signup)",
-          "site_kind": "vendor",
-          "has_pricing": true,
-          "serp_rank": null,
-          "primary_email": "support@nexapilot.xyz"
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "business-line-of-credit-rates-by-lender",
       "label": "business line of credit lenders",
       "roundupSlug": "business-line-of-credit-rates-by-lender",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 11,
-      "listed": 10,
-      "missing": [
-        {
-          "domain": "amucu.org",
-          "name": "Best Business Line of Credit for Your Company",
-          "site_url": "https://amucu.org",
-          "one_liner": "How much credit can I access? In general, business credit lines range from $100,000 to $500,000. Companies that can demonstrate higher revenue can qualify for ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 15,
-          "primary_email": null
-        }
-      ]
+      "listed": 11,
+      "missing": []
     },
     {
       "vertical": "business-credit-cards",
@@ -470,29 +437,18 @@
       "label": "business lenders",
       "roundupSlug": "best-same-day-business-loans",
       "route": "ACCRUE",
-      "qualified": 9,
-      "listed": 9,
+      "qualified": 8,
+      "listed": 8,
       "missing": []
     },
     {
       "vertical": "business-bank-accounts",
       "label": "business bank accounts",
       "roundupSlug": "best-business-bank-accounts",
-      "route": "ENRICH",
-      "qualified": 20,
+      "route": "ACCRUE",
+      "qualified": 19,
       "listed": 19,
-      "missing": [
-        {
-          "domain": "radarbg.com",
-          "name": "RadarBG",
-          "site_url": "https://radarbg.com/",
-          "one_liner": "Show HN: RadarBG – EU bank statement, e-invoice (XRechnung/ZUGFeRD) & VAT tools",
-          "site_kind": "vendor",
-          "has_pricing": true,
-          "serp_rank": null,
-          "primary_email": null
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "mileage-tracker-apps",
