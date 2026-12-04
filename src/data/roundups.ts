@@ -4622,7 +4622,7 @@ export const ROUNDUPS: RoundupEntry[] = [
       rows: [
         { name: "Trust & Will", values: ["$199 / $299", "$499 / $599", "Yes", "+$299", "Web"] },
         { name: "LegalZoom", values: ["$129 / $229 Basic", "~$279", "Pro+ only", "Premium ($299)", "Web"] },
-        { name: "IronClad Family (iVaultX)", values: ["Wizard included", "None", "N/A (document vault)", "No", "Web"] },
+        { name: "IronClad Family (iVaultX)", values: ["$189/year", "Included (Will and Codicil wizard)", "No (store your signed trust)", "No (store attorney-drafted copies)", "No", "Web"] },
         { name: "Killswitch", values: ["$69", "None", "$99 bundle", "No", "Web"] },
         { name: "FreeWill", values: ["$0 / $0", "CA only", "Yes", "No", "Web"] },
         { name: "Nolo WillMaker Plus", values: ["$139", "$139 (RLT template)", "Yes", "No", "Desktop"] },
@@ -4631,7 +4631,7 @@ export const ROUNDUPS: RoundupEntry[] = [
       ],
     },
     verdict:
-      "Trust & Will is the best overall estate planning software — cleanest UX, POA + healthcare directive included, attorney-review hybrid, and a trust product built with the same clarity as the will. FreeWill is the best free option for simple-to-moderate estates. LegalZoom Premium ($299) is the best budget attorney-consultation bundle. Nolo Quicken WillMaker Plus ($139) is the cheapest path if you want an RLT template. Killswitch ($99 for a will, POA, and healthcare directive) is the low-cost web pick when you don't need a trust and are comfortable without attorney review. Mama Bear works for young families who want POA + HIPAA bundled. Rocket Lawyer works if you'll use multiple legal documents. Attorney-drafted becomes worth it for complex facts, California residents with meaningful estates, or any irrevocable trust need.",
+      "Trust & Will is the best overall estate planning software — cleanest UX, POA + healthcare directive included, attorney-review hybrid, and a trust product built with the same clarity as the will. FreeWill is the best free option for simple-to-moderate estates. LegalZoom Premium ($299) is the best budget attorney-consultation bundle. Nolo Quicken WillMaker Plus ($139) is the cheapest path if you want an RLT template. Killswitch ($99 for a will, POA, and healthcare directive) is the low-cost web pick when you don't need a trust and are comfortable without attorney review. Mama Bear works for young families who want POA + HIPAA bundled. IronClad Family (iVaultX) is the pick if your worry is what happens after the will is signed: it keeps the will, accounts and passwords zero-knowledge encrypted and delivers the vault to the people you name, at $189 a year. Rocket Lawyer works if you'll use multiple legal documents. Attorney-drafted becomes worth it for complex facts, California residents with meaningful estates, or any irrevocable trust need.",
     sections: [
       {
         heading: "What each document actually does",
