@@ -144,7 +144,7 @@ TRACK_CONTRACTS = {
         '- **Output Schema:** `GuidePage` JSON (`1,800+` visible words): `slug`, `metaTitle`, `metaDescription`, `h1`, `subtitle`, `introText` (`string[]`), `inlineCta` (`{text, buttonLabel, buttonHref}`), `sections` (`[{id, heading, content: string[], bullets?: string[], orderedList?: boolean, table?: {caption?: string, headers: string[], rows: string[][]}}]`), `takeaway` (`{heading?, paragraphs: string[], conditions?: string, whatWouldChange?: string}`), `faqItems` (`[{question, answer}]` — exact key `faqItems`, never `faq`), `ctaTitle` (`string`), `ctaText` (`string`), `ctaButton` (`string`), `relatedLinks` (`[{title, description, href, category}]`), `sourceNote`, `pricingNote`, `publishedDate`, `updatedDate`.\n'
         '- **Top-Half Placement & 15%–20% Original Proof Block:**\n'
         '  1. **Paragraph-1 Number Hook (`introText[0]`):** Answer the exact reader question AND include a concrete verified number (`$`, `%`, cap, or benchmark figure from `SOURCE`) inside `introText[0]` itself (not saved for Paragraph 2).\n'
-        '  2. **Section 1–3 Original Analysis (Non-Exempt Routes):** Place a **150–250 word original analysis/modeling/probe block + structured `sections[].table` + counterexample** in Section 1, 2, or 3 from the Evidence Pool, linking any matched site calculator prominently. Build table columns ONLY from facts/numbers explicitly present in `SOURCE` so zero cells become `"Not published"`. On regulated medical/legal/policy routes, stay strictly source-only (`whyNoInternalData`).\n'
+        '  2. **Section 1–3 Original Analysis (Non-Exempt Routes):** Place a **150–250 word original analysis/modeling/probe block + structured `sections[].table` + explicit walk-away counterexample (`walk away if`, `skip ... if`, `when not to use`, and `What would change our answer`)** right inside Section 1, 2, or 3 from the Evidence Pool, linking any matched site calculator (`/tools/`, `/calculators/`, or `/<hub>/*-calculator/` spoke routes) prominently in body copy and `tools` pills. Build table columns ONLY from facts/numbers explicitly present in `SOURCE` so zero cells become `"Not published"`. On regulated medical/legal/policy routes, stay strictly source-only (`whyNoInternalData`).\n'
         '  3. Populate `takeaway` (`conditions` + `whatWouldChange` as strings), `faqItems`, `ctaTitle`/`ctaText`/`ctaButton`, `sourceNote`, and 3+ contextual internal links.\n'
     ),
     'launch': (
@@ -912,6 +912,18 @@ def assess_draft_proof_quality(
         flags.append('thin-proof-section-under-150w')
         suggestions.append('Expand the original analysis/scenario section to 150-250 words with explicit assumptions and a counterexample showing when the verdict flips.')
 
+    counterexample_re = re.compile(
+        r'what\s+would\s+change\s+our\s+(?:answer|guidance|recommendation|verdict)|'
+        r'when\s+[^\n.]{2,50}\s+is\s+(?:still\s+)?the\s+better\s+fit|'
+        r'who\s+this\s+is\s+not\s+for|when\s+not\s+to\s+use|'
+        r'counterexample|break-even|breaks\s+even|crossover|reverses|flips|'
+        r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+if|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
+        re.I,
+    )
+    if used_types and not counterexample_re.search(dump_for_filler):
+        flags.append('missing-counterexample')
+        suggestions.append('Add an explicit walk-away counterexample ("walk away if...", "skip ... if...", "when not to use", and "What would change our answer") inside the top-half multi-scenario cost model.')
+
     if matched_calculators:
         full_low = (json.dumps(draft_obj, ensure_ascii=False) + ' ' + (raw_text or '')).lower()
         if not any(str(mc.get('route') or '').lower() in full_low for mc in matched_calculators if mc.get('route')):
@@ -1009,7 +1021,7 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
     clean_target = '/' + (target_route or '').strip().strip('/')
     q_words = set(_words(query_text)) - {
         'the', 'and', 'for', 'with', 'best', 'how', 'what', 'vs', 'alternatives', 'guide', 'review',
-        '2025', '2026', '2027', 'tool', 'tools', 'calculator', 'ai', 'free', 'online',
+        '2025', '2026', '2027', 'tool', 'tools', 'calculator', 'ai', 'free', 'online', 'pay', 'now', 'later',
     }
     if not q_words:
         return []
@@ -1060,6 +1072,20 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
             title_m = re.search(r'(?:title|h1)\s*[=:]\s*["\']([^"\']{8,110})["\']', head_txt)
             t_label = title_m.group(1).split('|')[0].strip() if title_m else fp.stem.replace('-', ' ').title()
             _maybe_add(rt, fp.stem, t_label)
+
+    # Also check dynamic Astro spoke calculator catalogs (e.g. `src/data/spokes-*.ts` on modernwallet -> `/<calculator>/<slug>/`)
+    if _safe_is_dir(root / 'src/data'):
+        spoke_entry_re = re.compile(
+            r'calculator\s*:\s*["\']([a-z0-9-]+)["\'][\s\S]{0,260}?slug\s*:\s*["\']([a-z0-9-]+calculator[a-z0-9-]*)["\'][\s\S]{0,420}?h1\s*:\s*["\']([^"\']{6,110})["\']'
+        )
+        for sp_fp in sorted((root / 'src/data').glob('*spoke*.ts')):
+            if not _safe_is_file(sp_fp) or sp_fp.name == 'spokes.ts':
+                continue
+            sp_txt = sp_fp.read_text(errors='ignore')
+            for sm in spoke_entry_re.finditer(sp_txt):
+                calc_hub, calc_slug, calc_h1 = sm.group(1), sm.group(2), sm.group(3).strip()
+                extra_aliases = ' budgeting' if calc_slug == 'zero-based-budget-calculator' else ''
+                _maybe_add(f'/{calc_hub}/{calc_slug}/', calc_slug + extra_aliases, calc_h1)
 
     if not found_tools:
         # Sparse checkouts exclude src/pages/*; fall back to checked-in tool/main sitemaps.
