@@ -1247,6 +1247,55 @@ def _live_page_text(url):
         return ''
 
 
+def _editorial_phrases_from_snapshot(text, snap_page, boilerplate):
+    """Extract 25-160 char non-boilerplate sentences, preferring editorial <main>/<article> HTML over chrome."""
+    def _extract(src):
+        parts = re.sub(r'([.!?]["”’\')\]]?)\s+', r'\1\n', src).splitlines()
+        return [s.strip() for s in parts
+                if 25 <= len(s.strip()) <= 160 and ' '.join(s.split()) not in boilerplate]
+
+    if isinstance(snap_page, dict) and snap_page.get('htmlFile') and snap_page.get('htmlSha256'):
+        hpath = Path(snap_page['htmlFile'])
+        if hpath.is_file():
+            try:
+                raw = hpath.read_bytes()
+                if hashlib.sha256(raw).hexdigest() == snap_page['htmlSha256']:
+                    html_str = raw.decode('utf-8', 'replace')
+                    body_match = (re.search(r'<article\b[^>]*>(.*?)</article>', html_str, re.S | re.I)
+                                  or re.search(r'<main\b[^>]*>(.*?)</main>', html_str, re.S | re.I))
+                    if body_match:
+                        chunk = body_match.group(1)
+                        for tag in ('script', 'style', 'noscript', 'nav', 'aside', 'form', 'header', 'footer'):
+                            chunk = re.sub(rf'<{tag}\b.*?</{tag}>', ' ', chunk, flags=re.S | re.I)
+                        chunk = re.sub(r'<section\b[^>]*class=["\'][^"\']*w-quiz[^"\']*["\'][^>]*>.*?</section>', ' ', chunk, flags=re.S | re.I)
+                        body_text = page_text(chunk)
+                        body_phrases = [p for p in _extract(body_text) if p in text]
+                        if body_phrases:
+                            return body_phrases
+            except OSError:
+                pass
+    return _extract(text)
+
+
+def _select_passing_required_text(text, snap_doc, snap_page, norm_route, boilerplate, prod_text):
+    """Choose live-verifiable requiredText phrases without picking synthetic preview-only chrome."""
+    manifest_routes = ((snap_doc or {}).get('manifest') or {}).get('routes') or []
+    m_route = next((r for r in manifest_routes if isinstance(r, dict) and ((r.get('path') or '').rstrip('/') or '/') == norm_route), {})
+    manifest_req = [
+        ' '.join(str(x).split()) for x in (m_route.get('requiredText') or [])
+        if isinstance(x, str) and len(x.strip()) >= 20
+        and ' '.join(x.split()) in text and ' '.join(x.split()) not in boilerplate
+    ]
+    if manifest_req:
+        unpub_req = [p for p in manifest_req if not prod_text or p not in prod_text]
+        return (unpub_req or manifest_req)[:2]
+    phrases = _editorial_phrases_from_snapshot(text, snap_page, boilerplate)
+    if not phrases:
+        return []
+    diff_phrases = [p for p in phrases if p not in prod_text] if prod_text else []
+    return (diff_phrases or phrases)[:2]
+
+
 def discover_passing_written(packet, base, boilerplate, canonical_jobs, created_at, explicit_written=None, intake_sha=None):
     """Supplement explicit written drafts with routes that passed independent Journal review in this job
     when a manifest or completion maps the route unambiguously to a candidate. Held/failed drafts are never added."""
@@ -1320,17 +1369,22 @@ def discover_passing_written(packet, base, boilerplate, canonical_jobs, created_
                     break
                 last_r = all_rounds[-1]
                 verdict = last_r.get('verdict')
+                adm_doc = read(last_r['admission']['path']) if isinstance(last_r.get('admission'), dict) and last_r['admission'].get('path') and Path(last_r['admission']['path']).is_file() else {}
+                snap_ref = adm_doc.get('snapshot') if isinstance(adm_doc.get('snapshot'), dict) else {}
+                snap_doc = read(snap_ref['path']) if snap_ref.get('path') and Path(snap_ref['path']).is_file() else {}
+                snap_page = next((x for x in (snap_doc.get('routes') or []) if isinstance(x, dict) and ((x.get('path') or '').rstrip('/') or '/') == norm_route), {})
                 if verdict != 'PASS':
                     max_r = int(cycle.get('maximumRounds') or policy.audit_limit(policy.policy(Path.cwd()), cycle['profile']))
                     if verdict != 'FAIL' or len(all_rounds) < max_r:
                         ok = False
                         break
-                    adm_doc = read(last_r['admission']['path'])
-                    snap_doc = read(adm_doc['snapshot']['path'])
+                    if not snap_doc:
+                        adm_doc = read(last_r['admission']['path'])
+                        snap_doc = read(adm_doc['snapshot']['path'])
+                        snap_page = next((x for x in (snap_doc.get('routes') or []) if isinstance(x, dict) and ((x.get('path') or '').rstrip('/') or '/') == norm_route), {})
                     rep_path = last_r['report']['path'] if isinstance(last_r.get('report'), dict) else last_r.get('report')
                     rep_doc = read(rep_path) if rep_path and Path(rep_path).is_file() else {}
                     rep_row = next((x for x in (rep_doc.get('routes') or []) if isinstance(x, dict) and ((x.get('path') or '').rstrip('/') or '/') == norm_route), {})
-                    snap_page = next((x for x in (snap_doc.get('routes') or []) if isinstance(x, dict) and ((x.get('path') or '').rstrip('/') or '/') == norm_route), {})
                     if (not policy.capped_release(Path.cwd(), snap_doc)
                             or _report_blocks_auto_release(rep_doc, verdict)
                             or policy.validate_liability_block(rep_row, snap_page)):
@@ -1340,14 +1394,12 @@ def discover_passing_written(packet, base, boilerplate, canonical_jobs, created_
                 if not text:
                     ok = False
                     break
-                phrases = [s.strip() for s in re.split(r'(?<=[.!?])\s+', text)
-                           if 25 <= len(s.strip()) <= 160 and ' '.join(s.split()) not in boilerplate]
-                if not phrases:
+                prod_text = _live_page_text(base + route)
+                req_phrases = _select_passing_required_text(text, snap_doc, snap_page, norm_route, boilerplate, prod_text)
+                if not req_phrases:
                     ok = False
                     break
-                prod_text = _live_page_text(base + route)
-                diff_phrases = [p for p in phrases if p not in prod_text] if prod_text else []
-                route_specs.append({'path': route, 'requiredText': (diff_phrases or phrases)[:2]})
+                route_specs.append({'path': route, 'requiredText': req_phrases})
             except Exception:
                 ok = False
                 break

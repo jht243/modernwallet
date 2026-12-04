@@ -1287,4 +1287,91 @@ class SessionEndHookAndArchiveTests(unittest.TestCase):
             'Additional FAQ sentence explaining trademark licensing versus veteran ownership.',
         ])
 
+    def test_discover_passing_written_prefers_manifest_required_and_strips_chrome_on_live_match(self):
+        root = Path(self.tmp.name)
+        (root / 'reports/content-review-journals').mkdir(parents=True, exist_ok=True)
+        (root / '.claude/tools').mkdir(parents=True, exist_ok=True)
+        (root / '.claude/tools/content-review-policy.py').write_text('# stub\n')
+        mm_dir = root / 'reports/mindmap-pass/2026-12-04-search-gap-chrome'
+        mm_dir.mkdir(parents=True, exist_ok=True)
+        (mm_dir / 'approval-manifest.json').write_text(json.dumps({
+            'jobId': 'sg-20261204-chrome',
+            'actions': [
+                {'id': 'A1', 'bucket': 'update existing body text', 'target': '/cases/trend', 'candidateIds': ['cand_a']},
+                {'id': 'A2', 'bucket': 'update existing body text', 'target': '/cases/other', 'candidateIds': ['cand_b']},
+            ],
+        }))
+        html_a = (
+            '<html><body><nav>Synthetic preview nav only sentence here.</nav>'
+            '<article><p>An expired FTC refund check does not forfeit your money automatically.</p>'
+            '<section class="w-quiz"><p>Synthetic quiz prompt only in preview fixture.</p></section>'
+            '<p>Call the refund administrator to ask whether your payment can be reissued.</p>'
+            '</article><aside>Synthetic sidebar testimonial only.</aside></body></html>'
+        ).encode()
+        html_a_file = mm_dir / 'trend.html'
+        html_a_file.write_bytes(html_a)
+        txt_a = worker.page_text(html_a.decode()).encode()
+        txt_a_file = mm_dir / 'trend.txt'
+        txt_a_file.write_bytes(txt_a)
+
+        txt_b = b'General settlement guidance text here. New Family Dollar pointer added to settlements hub.'
+        txt_b_file = mm_dir / 'other.txt'
+        txt_b_file.write_bytes(txt_b)
+
+        snap_file = mm_dir / 'snapshot.json'
+        snap_file.write_text(json.dumps({
+            'manifest': {
+                'routes': [
+                    {'path': '/cases/trend', 'claimCategories': ['ordinary']},
+                    {'path': '/cases/other', 'requiredText': ['New Family Dollar pointer added to settlements hub.']},
+                ],
+            },
+            'routes': [
+                {
+                    'path': '/cases/trend',
+                    'htmlFile': html_a_file.relative_to(root).as_posix(),
+                    'htmlSha256': hashlib.sha256(html_a).hexdigest(),
+                    'textFile': txt_a_file.relative_to(root).as_posix(),
+                    'textSha256': hashlib.sha256(txt_a).hexdigest(),
+                },
+                {
+                    'path': '/cases/other',
+                    'textFile': txt_b_file.relative_to(root).as_posix(),
+                    'textSha256': hashlib.sha256(txt_b).hexdigest(),
+                },
+            ],
+        }))
+        adm_file = mm_dir / 'admission.json'
+        adm_file.write_text(json.dumps({'snapshot': {
+            'path': snap_file.relative_to(root).as_posix(),
+            'sha256': worker.digest(snap_file),
+        }}))
+        now_utc = worker.native.dt.datetime.now(worker.native.dt.timezone.utc)
+        cycle = {
+            'jobId': 'sg-20261204-chrome',
+            'status': 'complete',
+            'rounds': [{'status': 'complete', 'verdict': 'PASS', 'admission': {'path': adm_file.relative_to(root).as_posix()}}],
+        }
+        events = [{'kind': 'begin', 'recordedAt': (now_utc + worker.native.dt.timedelta(seconds=5)).isoformat()}]
+        packet = {
+            'site': 'one.test',
+            'runId': 'run-chrome',
+            'candidates': [{'id': 'cand_a', 'eventIds': ['e1']}, {'id': 'cand_b', 'eventIds': ['e2']}],
+        }
+        live_map = {
+            'https://one.test/cases/trend': 'An expired FTC refund check does not forfeit your money automatically. Call the refund administrator to ask whether your payment can be reissued.',
+            'https://one.test/cases/other': 'Different intro on live. New Family Dollar pointer added to settlements hub.',
+        }
+        with patch.object(worker, 'native_tool', return_value=SimpleNamespace()), \
+             patch.object(worker, '_open_route_journal', return_value=(cycle, events)), \
+             patch.object(worker, '_live_page_text', side_effect=lambda u: live_map[u]):
+            found = worker.discover_passing_written(packet, 'https://one.test', 'Home boilerplate only', {'sg-20261204-chrome'}, now_utc)
+        self.assertEqual(found['cand_a'][0]['requiredText'], [
+            'An expired FTC refund check does not forfeit your money automatically.',
+            'Call the refund administrator to ask whether your payment can be reissued.',
+        ])
+        self.assertEqual(found['cand_b'][0]['requiredText'], [
+            'New Family Dollar pointer added to settlements hub.',
+        ])
+
 if __name__=='__main__':unittest.main()
