@@ -5062,10 +5062,10 @@
      "domain": "sparkreceipt.com",
      "url": "https://sparkreceipt.com/",
      "values": [
-      "None; 7-day trial on paid plans",
+      "Mobile app only, limited free tier; 7-day trial on paid plans",
       "$5.75/mo Pro, $10.75/mo Elite, billed annually",
-      "GPS or manual logging; auto start/stop not stated",
-      "AI receipt scanning, bank matching, expense reports, QuickBooks and Xero"
+      "Elite: starts and stops when the phone connects to the car (Bluetooth or CarPlay); other plans manual start and stop",
+      "AI receipt scanning, bank matching, expense reports, general ledger with P&L and balance sheet, per diem, expense claims, QuickBooks and Xero"
      ],
      "added": "2026-10-17"
     },
