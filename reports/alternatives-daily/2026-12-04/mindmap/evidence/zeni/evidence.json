@@ -1,0 +1,156 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/zeni/",
+  "readerQuestion": "What can I use instead of Zeni for startup bookkeeping? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-04/mindmap/approval-manifest.json",
+      "sha256": "c31390fd3876c01c6877dfcaa20c0b90b51a5238d102faca8d3a5f4970470bd5"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-04/mindmap/chart-review.json",
+      "sha256": "0c2c4766c1a4e71f07df90313ac256b0fbe87caad8f1ac05e448aea8e8be4954"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Zeni options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Published pricing pages list per-plan sticker rates in isolation without modeling seat scaling, volume overages, or add-on break-even thresholds across Zeni and its top alternatives.",
+  "finding": "Pilot, Puzzle, Xero, Zoho Books and FreshBooks are five Zeni alternatives. Zeni lists AI bookkeeping from $549 a month ($494 billed annually), while Pilot lists Essentials at $99 a month, Puzzle lists software from $30 a month and Xero lists plans from $27 a month.",
+  "conditions": "Applies to published self-serve USD/EUR rates converted at parity as of the verification date on annual billing unless noted.",
+  "whatWouldChange": "A reduction in Zeni add-on or overage pricing, or removal of free/starter tier allowances on competing platforms, would shift the break-even threshold.",
+  "method": "Deterministic total-cost-of-ownership calculation across 3 standardized team/usage scenarios using published base fees, per-seat charges, included volume caps, overage blocks, and mandatory channel add-ons.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes negotiated enterprise discounts, implementation labor, and third-party telephony/LLM API pass-through usage outside published plan allowances.",
+  "counterexample": "Software at $30-$120 a month is not the same product as a $549 service. Zeni's price includes a dedicated finance team and AI bill payments, while Puzzle's $72 Core plan and Xero's $59 Growing plan are tools you operate yourself, and Puzzle's service layer starts at $171 a month for up to $10,000 of monthly expenses. A founder who needs closed books every month and will not touch the software should compare Zeni to Pilot and Puzzle's service plans, not to Xero's subscription.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-04/mindmap/evidence/zeni/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-04/mindmap/evidence/zeni/model.py",
+      "sha256": "d0cb9bf1854d48d8234dc5145c0af6e49bbf2b7e89f6ce8ee9d14b9aaba985e2"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-04/mindmap/research/sources/zeni-vendors.json",
+        "sha256": "fc7c40850ac9fb0c29f86b912927f1a4bd02c3c5e8ebbacd48ba775532806c19"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-04/mindmap/evidence/zeni/output.json",
+      "sha256": "7b65166b8c2224b5180caac9597dec0dd836091f14e89f791d4aca9ad9e3e127"
+    }
+  },
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-04/mindmap/evidence/zeni/cases.json",
+    "sha256": "8463844e806d58e55ee28bbe53939dddfa375613c8f785df5f08ecc1dbd954b3"
+  },
+  "caseDecisions": "Evaluated retrieved _approved-cases.json candidates; relied on deterministic vendor-rate scenario modeling and Layer3 catalog context without claiming unverified client outcomes.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Multi-vendor published pricing tiers and usage caps directly govern switching TCO.",
+      "scope": "Published self-serve tiers across 6 compared vendors as of 2026-12-04.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-04/mindmap/evidence/zeni/comparison-plan.json",
+        "sha256": "c32de5fa31b49d7047f2f97a4f621f9eaa6039cc3968e26213b5224512354bc2"
+      },
+      "coveredItems": [
+        "Zeni",
+        "Pilot",
+        "Puzzle",
+        "Xero",
+        "Zoho Books",
+        "FreshBooks"
+      ],
+      "excludedItems": {},
+      "sources": [
+        {
+          "item": "Zeni",
+          "url": "https://www.zeni.ai/pricing",
+          "checkedAt": "2026-12-04T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-04/mindmap/research/sources/zeni-vendors.json",
+            "sha256": "fc7c40850ac9fb0c29f86b912927f1a4bd02c3c5e8ebbacd48ba775532806c19"
+          },
+          "extractedFacts": "Zeni (AI Bookkeeping Starter): base=$549/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: pre-revenue startups that want a dedicated finance team. Features/Notes: Starter from $549 a month ($494 billed annually); Growth from $799 ($719 annually); Enterprise custom; pricing based on complexity, monthly expenses and annual revenue; CFO Lite from $1,599 a month plus a $2,000 setup fee."
+        },
+        {
+          "item": "Pilot",
+          "url": "https://pilot.com/pricing",
+          "checkedAt": "2026-12-04T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-04/mindmap/research/sources/zeni-vendors.json",
+            "sha256": "fc7c40850ac9fb0c29f86b912927f1a4bd02c3c5e8ebbacd48ba775532806c19"
+          },
+          "extractedFacts": "Pilot (Essentials): base=$99/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: small businesses with up to $100,000 of monthly expenses. Features/Notes: Essentials $99 a month for up to $100,000 in monthly expenses; Core is quote-based with no public price; cash-basis bookkeeping with a year-end package for your tax preparer."
+        },
+        {
+          "item": "Puzzle",
+          "url": "https://www.puzzle.io/pricing",
+          "checkedAt": "2026-12-04T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-04/mindmap/research/sources/zeni-vendors.json",
+            "sha256": "fc7c40850ac9fb0c29f86b912927f1a4bd02c3c5e8ebbacd48ba775532806c19"
+          },
+          "extractedFacts": "Puzzle (Core): base=$72/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: founders who want AI-drafted books they review. Features/Notes: Starter $30 a month (1 seat); Core $72 a month (5 seats); Complete $120 a month; accounting service from $171 a month for up to $10,000 of monthly expenses."
+        },
+        {
+          "item": "Xero",
+          "url": "https://www.xero.com/us/pricing/",
+          "checkedAt": "2026-12-04T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-04/mindmap/research/sources/zeni-vendors.json",
+            "sha256": "fc7c40850ac9fb0c29f86b912927f1a4bd02c3c5e8ebbacd48ba775532806c19"
+          },
+          "extractedFacts": "Xero (Growing): base=$59/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: small businesses that want unlimited users. Features/Notes: Early $27 a month; Growing $59 a month; Established $97 a month; 80% off for the first 3 months advertised; no per-user license fees."
+        },
+        {
+          "item": "Zoho Books",
+          "url": "https://www.zoho.com/us/books/pricing/",
+          "checkedAt": "2026-12-04T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-04/mindmap/research/sources/zeni-vendors.json",
+            "sha256": "fc7c40850ac9fb0c29f86b912927f1a4bd02c3c5e8ebbacd48ba775532806c19"
+          },
+          "extractedFacts": "Zoho Books (Standard): base=$20/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: small businesses that want a free entry plan. Features/Notes: Free plan $0 (1 user plus 1 accountant); Standard $20 a month ($15 billed annually, 3 users); Professional $50 ($40 annually, 5 users); Premium $70 ($60 annually, 10 users)."
+        },
+        {
+          "item": "FreshBooks",
+          "url": "https://www.freshbooks.com/pricing",
+          "checkedAt": "2026-12-04T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-04/mindmap/research/sources/zeni-vendors.json",
+            "sha256": "fc7c40850ac9fb0c29f86b912927f1a4bd02c3c5e8ebbacd48ba775532806c19"
+          },
+          "extractedFacts": "FreshBooks (Plus): base=$43/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: freelancers whose cost should follow client count. Features/Notes: Lite $23 a month (up to 5 billable clients); Plus $43 a month (up to 50 clients); Premium $70 a month; team members $11 a month each."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-04/mindmap/research/sources/zeni-vendors.json",
+      "sha256": "fc7c40850ac9fb0c29f86b912927f1a4bd02c3c5e8ebbacd48ba775532806c19"
+    }
+  ]
+}

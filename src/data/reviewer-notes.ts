@@ -230,6 +230,22 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 3, 2026",
     note: "Flat fees run about 54% to 142% annualized versus about $3 to $16 in card interest at an assumed 21% APR. Don't pay $360 to $480 a year without asking the landlord first, because a split only wins when the late fee is larger than the split fee.",
   },
+  "/alternatives/airwallex/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 4, 2026",
+    note: "The first month looks cheap on a $0 plan, but the friction shows up later when volume grows and minor-currency conversions bill at 1% instead of 0.5%. A business that mostly moves money inside the United States should skip a multi-currency platform and price a plain business bank account first.",
+  },
+  "/alternatives/avant/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 4, 2026",
+    note: "The advertised APR floor rarely matches the first offer, and an origination fee taken from the proceeds means a $10,000 loan can arrive as $9,001. Anyone who needs the full amount in hand should size the loan up before applying, and anyone who may repay early should read the offer for fees first.",
+  },
+  "/alternatives/zeni/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 4, 2026",
+    note: "The $549 starting price is a floor, and the real bill moves with expenses, revenue and added CFO or tax lines. A founder who only needs a tidy ledger and a bookkeeper they already trust should skip a managed team and price software first.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

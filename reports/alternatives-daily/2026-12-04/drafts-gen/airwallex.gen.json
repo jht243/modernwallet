@@ -1,0 +1,95 @@
+{
+  "slug": "airwallex",
+  "product": "Airwallex",
+  "officialUrl": "https://www.airwallex.com/",
+  "title": "Airwallex Alternatives 2026: Fees and Plans Compared",
+  "h1": "Airwallex Alternatives: 6 Payment Options Compared",
+  "metaDescription": "Compare 6 Airwallex alternatives for business payments. Review verified 2026 fees, foreign exchange markups, plan caps, and switching cost models.",
+  "published": "2026-12-04",
+  "updated": "2026-12-04",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Don't judge an international payments platform solely by its zero-dollar base subscription when currency markups do the real damage. As transaction volume scales up, a small difference between a point-two-three percent rate and a point-five percent margin compounds into thousands of dollars."
+  },
+  "intro": "Wise Business, Payoneer, Mercury, PayPal Business, Brex, and Relay are six alternatives to [Airwallex](https://www.airwallex.com/) for international business payments. Airwallex lists a $0 Explore plan with currency conversion at 0.5% above interbank rates for major currencies, while Wise Business publishes conversion fees starting from 0.23% with no recurring subscription, and Payoneer charges between 1.2% and 4% on conversion withdrawals.\n\nSelecting the right international payment partner comes down to how your business moves funds across borders and how many team members need cards. Airwallex provides free batch transfers to over 120 countries and includes up to 10 free Spend users on its Explore tier.",
+  "tableTitle": "Airwallex vs. Leading Business Payment Alternatives",
+  "tableNote": "Fees and prices from each provider's own website, checked December 4, 2026.",
+  "tableColumns": [
+    "Product",
+    "Fees and pricing",
+    "Best fit"
+  ],
+  "rows": [
+    {
+      "product": "Airwallex",
+      "pricing": "Explore: $0/mo; 10 free Spend users (then $12/user/mo); FX: 0.5% major, 1.0% others; Grow: $12/user + platform fee",
+      "bestFit": "Businesses that convert and hold many currencies",
+      "subject": true
+    },
+    {
+      "product": "Wise Business",
+      "pricing": "No subscription; FX from 0.23%; $6.11 USD wire receipt; $9 multi-currency card",
+      "bestFit": "Teams that want no subscription and per-transfer pricing"
+    },
+    {
+      "product": "Payoneer",
+      "pricing": "$0 base; 1.2%-4% conversion withdrawal; 1% non-local receiving; card up to 3.99% + $0.49",
+      "bestFit": "Marketplace sellers and freelancers paid from abroad"
+    },
+    {
+      "product": "Mercury",
+      "pricing": "Essentials: $0/mo; Plus: $29.90/mo; Pro: $299/mo; free ACH, wires, real-time payments",
+      "bestFit": "US startups that want free banking with ACH and wires"
+    },
+    {
+      "product": "PayPal Business",
+      "pricing": "Checkout: 3.49% + fixed fee; +1.50% international commercial; QR: 2.29% + fixed fee",
+      "bestFit": "Businesses selling online that want checkout"
+    },
+    {
+      "product": "Brex",
+      "pricing": "Essentials: $0/user/mo; Premium: $12/user/mo; custom Enterprise; local wires included",
+      "bestFit": "Startups that want cards and spend controls"
+    },
+    {
+      "product": "Relay",
+      "pricing": "Starter: $0/mo (1.19% APY); Grow: $30/mo (1.87% APY); Scale: $120/mo ($90/mo annual, 3.21% APY)",
+      "bestFit": "Small teams that want multiple checking accounts"
+    }
+  ],
+  "chooseSection": {
+    "heading": "How to Choose a Airwallex Alternative",
+    "body": "In our internal cost analysis, we modeled multi-currency transfer workloads across published vendor pricing schedules to measure actual monthly spend. Looking strictly at base plan costs hides the real expense, because transaction spreads and user seats drive your monthly invoice. Evaluating how these platforms handle foreign exchange volume clarifies when an alternative cuts your overhead.\n\n| Workload Scenario | Airwallex | Wise Business | Payoneer | Lowest-Cost Pick |\n| :--- | :--- | :--- | :--- | :--- |\n| 5 spend users, $10,000 converted a month | $50.00/mo | $23.00/mo | $120.00/mo | Wise Business ($23.00/mo) |\n| 10 spend users, $50,000 converted a month | $250.00/mo | $115.00/mo | $600.00/mo | Wise Business ($115.00/mo) |\n| 10 spend users, $200,000 converted a month | $1,000.00/mo | $460.00/mo | $2,400.00/mo | Wise Business ($460.00/mo) |\n\nBreak-even counterexample: A lower starting fee is not a lower bill. Wise Business publishes fees starting at 0.23% that scale depending on the currency pair. In contrast, Airwallex charges 0.5% above interbank rates for major currencies and 1.0% for all others, while Payoneer charges between 1.2% and 4.0% on conversion withdrawals. At $50,000 converted per month, a 0.5% rate costs $250 while a 1.0% rate costs $500, meaning a team converting minor currencies pays twice the headline rate. Furthermore, Airwallex charges $12 per active Spend user per month after the initial 10 free seats. A 25-person team adds $180 a month in user fees alone. You can test your staffing and overhead limits using our [1099 vs W-2 calculator](/freelance-rate/1099-vs-w2-calculator) or check capital constraints with our [car affordability calculator](/auto-loan/car-affordability-calculator)."
+  },
+  "alternatives": [
+    {
+      "heading": "Wise Business: Pricing, Caps, and Tradeoffs vs. Airwallex",
+      "body": "It charges no monthly subscription fees, and registration is free. Multi-currency debit cards require a $9 one-time setup fee, incoming USD domestic wires cost a fixed $6.11 fee, and currency conversions start from 0.23%, varying by currency corridor.\n\nWise Business fits teams that want no subscription and per-transfer pricing. In our modeled scenario of converting $50,000 across major currencies with 10 spend users, Wise Business costs $115.00 monthly compared to $250.00 on Airwallex. However, Airwallex includes free batch transfers to over 120 countries directly on its Explore plan."
+    },
+    {
+      "heading": "Payoneer: Pricing, Caps, and Tradeoffs vs. Airwallex",
+      "body": "Payoneer provides accounts for marketplace sellers and freelancers paid from abroad. The Payoneer account has a $0 base monthly plan fee. Transactions between Payoneer customers are free, local currency receiving accounts are free, non-local receiving incurs a 1% fee (with a $1 minimum), credit card payments cost up to 3.99% plus $0.49, moving funds between internal balances costs 0.50%, and conversion withdrawals range from 1.2% to 4%.\n\nThis platform fits marketplace sellers and freelancers paid from abroad. In our cost modeling for $10,000 in monthly conversions with 5 users, Payoneer totaled $120.00 monthly versus $50.00 on Airwallex. At $200,000 monthly conversions, Payoneer costs $2,400.00 compared to $1,000.00 on Airwallex."
+    },
+    {
+      "heading": "Mercury: Pricing, Caps, and Tradeoffs vs. Airwallex",
+      "body": "Mercury provides banking options for US startups. Its core Banking Essentials plan is $0 per month and includes free ACH, wires, and real-time payments. Upgraded tiers include Mercury Plus at $29.90 per month on annual billing and Mercury Pro at $299 per month.\n\nMercury fits US startups that want free banking with ACH and wires. Unlike Airwallex, Mercury publishes no currency-conversion rate on its pricing page."
+    },
+    {
+      "heading": "PayPal Business: Pricing, Caps, and Tradeoffs vs. Airwallex",
+      "body": "PayPal Business provides checkout options for commercial transactions. Standard PayPal Checkout transactions cost 3.49% plus a fixed fee for domestic US receipts. International commercial transactions incur an additional 1.50% fee, while QR code transactions cost 2.29% plus a fixed fee.\n\nPayPal Business fits businesses selling online that want checkout. Airwallex charges 0.5% above interbank rates for major currencies, whereas PayPal Checkout adds 1.50% on international commercial transactions on top of its 3.49% plus fixed fee."
+    },
+    {
+      "heading": "Brex: Pricing, Caps, and Tradeoffs vs. Airwallex",
+      "body": "Brex provides cards and spend controls for startups. Its Essentials tier costs $0 per user per month and includes local currency wires. The Premium tier costs $12 per user per month, while Enterprise offers custom pricing.\n\nBrex fits startups that want cards and spend controls. While Brex includes local currency wires on Essentials, Airwallex fits businesses that convert and hold many currencies."
+    },
+    {
+      "heading": "Relay: Pricing, Caps, and Tradeoffs vs. Airwallex",
+      "body": "Relay is a banking platform for small teams. The Starter plan costs $0 a month with a 1.19% savings APY. The Grow plan costs $30 per month with a 1.87% APY, while the Scale plan costs $120 per month (or $90 per month on annual billing) with a 3.21% APY.\n\nRelay fits small teams that want multiple checking accounts."
+    }
+  ],
+  "stillBetterFit": {
+    "heading": "When Airwallex Is Still the Better Fit",
+    "body": "Its Explore tier provides a $0 base subscription, up to 10 free Spend users, and foreign exchange conversion at 0.5% above interbank rates for major currencies. Airwallex includes free batch transfers to over 120 countries on its Explore tier.\n\n Airwallex fits businesses that convert and hold many currencies."
+  },
+  "verdict": "Wise Business is the lowest-cost alternative in our modeled scenarios for teams that want no subscription, saving $135 per month over Airwallex at $50,000 monthly volume. Mercury and Brex serve startups needing banking or spend controls, while Payoneer serves marketplace sellers and freelancers paid from abroad. To see how these tools fit alongside other platforms, explore our [alternatives](/alternatives) and [benefits comparisons](/benefits-comparisons) guides.\n\nWho This Is Not For:\nThis comparison does not fit individual consumers seeking personal international money transfers, nor does it serve businesses that only conduct domestic US operations. \n\nWhat Would Change Our Answer:\nOur recommendation would change if Wise Business introduced monthly platform maintenance fees, if Airwallex lowered its non-major currency spread below 1.0%, or if Mercury published transparent interbank foreign exchange rates on its standard checking tier. Review your monthly currency conversion breakdown and active cardholder count to determine whether per-transfer pricing or structured multi-currency accounts offer lower overall operating costs."
+}

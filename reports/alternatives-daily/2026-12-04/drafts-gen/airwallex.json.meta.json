@@ -1,0 +1,337 @@
+{
+ "slug": "airwallex",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1343,
+ "floor": 1500,
+ "input_tokens": 28246,
+ "output_tokens": 3312,
+ "thinking_tokens": null,
+ "cached_tokens": 16882,
+ "est_cost_usd": 0.0222,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "1343 words < depth floor 1500",
+   "1343 words < floor 1500 after removing unsupported claims: the fact list is too thin for this page. Expand it with SOURCED facts, then regenerate (Rung 2). Never pad."
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1343,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    22,
+    13,
+    5
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Wise Business, Payoneer, Mercury, PayPal Business, Brex, and Relay are six leading alternatives to [Airwallex](https://www.airwallex.com/) for business payments and international treasury operations.",
+     "replacement": "Wise Business, Payoneer, Mercury, PayPal Business, Brex, and Relay are six alternatives to [Airwallex](https://www.airwallex.com/) for international business payments.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe them as leading or for international treasury operations."
+    },
+    {
+     "id": "intro",
+     "quote": "Airwallex provides free batch transfers to over 120 countries and includes 10 free Spend users on its Explore tier, but teams needing domestic banking rails or simpler transactional pricing often look elsewhere.",
+     "replacement": "Airwallex provides free batch transfers to over 120 countries and includes up to 10 free Spend users on its Explore tier.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what teams look elsewhere for."
+    },
+    {
+     "id": "rows[3].pricing",
+     "quote": "Essentials: $0/mo; Plus: $29.90/mo; Pro: $299/mo; free ACH and domestic wires",
+     "replacement": "Essentials: $0/mo; Plus: $29.90/mo; Pro: $299/mo; free ACH, wires, real-time payments",
+     "type": "unsupported",
+     "why": "SOURCE states free ACH, wires and real-time payments without specifying domestic."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "Startups that want corporate cards and spend controls",
+     "replacement": "Startups that want cards and spend controls",
+     "type": "unsupported",
+     "why": "SOURCE states cards and spend controls without the word corporate."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "A company with 25 cardholders incurs $180 per month in user fees alone, flipping the pricing dynamic against providers with unlimited seat access.",
+     "replacement": "A 25-person team adds $180 a month in user fees alone.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that providers offer unlimited seat access."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "However, Wise Business falls short for larger organizations requiring complex corporate card fleets, built-in merchant checkout engines, or native batch payment routing across 120+ countries directly inside an Explore plan.",
+     "replacement": "However, Airwallex includes free batch transfers to over 120 countries directly on its Explore plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention complex corporate card fleets or merchant checkout engines."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "This platform fits cross-border merchants selling across global marketplaces like Amazon, Upwork, or Fiverr who need local receiving rails.",
+     "replacement": "This platform fits marketplace sellers and freelancers paid from abroad who need receiving accounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Amazon, Upwork, or Fiverr."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Upgraded tiers include Mercury Plus at $29.90 per month on annual billing and Mercury Pro at $299 per month, which unlock custom workflows and deeper software integrations.",
+     "replacement": "Upgraded tiers include Mercury Plus at $29.90 per month on annual billing and Mercury Pro at $299 per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Plus and Pro unlock workflows or software integrations."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Mercury fits US-registered startups seeking complete checking, corporate debit cards, and seamless venture funding management without routine domestic transaction fees.",
+     "replacement": "Mercury fits US startups that want free banking with ACH and wires.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention corporate debit cards or venture funding management."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Unlike Airwallex, Mercury publishes no fixed currency conversion fee schedule on its public pricing page, making cross-border foreign exchange markups less transparent for businesses requiring active multi-currency hedging.",
+     "replacement": "Unlike Airwallex, Mercury publishes no currency-conversion rate on its pricing page.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention multi-currency hedging."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "PayPal Business fits consumer brands requiring recognized digital checkout buttons to maximize storefront conversion.",
+     "replacement": "PayPal Business fits businesses selling online that want checkout.",
+     "type": "unsupported",
+     "why": "SOURCE does not state maximizing storefront conversion or recognized checkout buttons."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Where Airwallex provides interbank wholesale rates starting at 0.5% for global treasury operations, PayPal Business functions primarily as an acquiring gateway where processing fees and international surcharges can consume more than 5% of gross cross-border order volume.",
+     "replacement": "Airwallex charges 0.5% above interbank rates for major currencies, whereas PayPal Checkout adds 1.50% on international commercial transactions on top of its 3.49% plus fixed fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe PayPal Business as an acquiring gateway or treasury operations."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "The Premium tier costs $12 per user per month, providing advanced expense tracking, custom budgets, and automated travel policy rules, while Enterprise offers custom contract pricing.",
+     "replacement": "The Premium tier costs $12 per user per month, while Enterprise offers custom pricing.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention expense tracking, custom budgets, or travel policy rules."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Brex fits domestic and scaling tech startups that prioritize unified spend controls, high credit limits, and travel management over multi-currency accounts.",
+     "replacement": "Brex fits startups that want cards and spend controls.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention high credit limits or travel management."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "While Brex supports local currency wires on Essentials, it lacks Airwallex's native foreign currency collections infrastructure, which lets businesses open local receiving accounts in foreign jurisdictions.",
+     "replacement": "While Brex includes local currency wires on Essentials, Airwallex is built for businesses that convert and hold many currencies.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Airwallex provides local foreign receiving accounts."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "The Starter plan costs $0 per month and provides up to 20 checking accounts with a 1.19% savings annual percentage yield (APY).",
+     "replacement": "The Starter plan costs $0 a month with a 1.19% savings APY.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Starter provides up to 20 checking accounts."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Relay fits small teams and professional service firms implementing cash-allocation frameworks like Profit First that require multiple checking accounts.",
+     "replacement": "Relay fits small teams that want multiple checking accounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Profit First or cash-allocation frameworks."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "However, Relay does not offer the global multi-currency holding accounts or low 0.5% major currency conversion markups that international importers and global sellers access on Airwallex.",
+     "replacement": "However, Relay does not offer currency conversion at 0.5% above interbank rates for major currencies like Airwallex.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Airwallex users as international importers."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Businesses managing cross-border payroll across dozens of jurisdictions benefit heavily from Airwallex's free batch transfers to over 120 countries, which eliminates wire fees common among traditional business banks.",
+     "replacement": "Airwallex includes free batch transfers to over 120 countries on its Explore tier.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention cross-border payroll or wire fees at traditional banks."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Additionally, companies requiring integrated card issuance alongside multi-currency merchant payment acceptance will find Airwallex more capable than standalone domestic fintechs.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention standalone domestic fintechs or merchant payment acceptance."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "For businesses operating outside the United States or handling high-volume collections in foreign currencies, Airwallex eliminates unnecessary double-conversions.",
+     "replacement": "Airwallex fits businesses that convert and hold many currencies.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention eliminating unnecessary double-conversions."
+    },
+    {
+     "id": "verdict",
+     "quote": "Mercury and Brex serve US startups requiring specialized corporate cards and domestic banking infrastructure, while Payoneer serves marketplace sellers needing foreign merchant payouts.",
+     "replacement": "Mercury and Brex serve startups needing banking or spend controls, while Payoneer serves marketplace sellers and freelancers paid from abroad.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention specialized corporate cards or domestic banking infrastructure."
+    },
+    {
+     "id": "intro",
+     "quote": "Evaluating these providers across verified pricing tiers and foreign exchange spreads highlights which option best protects your operating margin.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention operating margins or protecting margins."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Wise Business is an international payments platform built for transparent foreign exchange pricing without ongoing platform maintenance costs.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Wise Business as built for transparent pricing."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Wise Business fits companies seeking transactional transparency without monthly SaaS commitments.",
+     "replacement": "Wise Business fits teams that want no subscription and per-transfer pricing.",
+     "type": "unsupported",
+     "why": "SOURCE states best fit is teams wanting no subscription and per-transfer pricing."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Payoneer provides global payment rails designed specifically for marketplace sellers, export vendors, and international freelancers.",
+     "replacement": "Payoneer provides accounts for marketplace sellers and freelancers paid from abroad.",
+     "type": "unsupported",
+     "why": "SOURCE does not state export vendors or that Payoneer provides global payment rails."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "At $200,000 monthly conversions, Payoneer's withdrawal spread drives costs up to $2,400.00 compared to $1,000.00 on Airwallex, making Payoneer substantially more expensive for standard treasury management.",
+     "replacement": "At $200,000 monthly conversions, Payoneer costs $2,400.00 compared to $1,000.00 on Airwallex.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention standard treasury management or state substantially more expensive."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Mercury provides dedicated financial technology banking services for incorporated tech startups and digital companies.",
+     "replacement": "Mercury provides banking options for US startups.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Mercury as dedicated financial technology for digital companies."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "PayPal Business is an enterprise commerce and checkout solution that enables online merchants to accept digital customer payments.",
+     "replacement": "PayPal Business provides checkout options for commercial transactions.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe PayPal Business as an enterprise commerce solution."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Brex is a spend management and corporate credit card platform built for fast-growing venture-backed businesses.",
+     "replacement": "Brex provides cards and spend controls for startups.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Brex is built for fast-growing venture-backed businesses."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Relay is an online business banking platform tailored for small business owners seeking structured cash flow management.",
+     "replacement": "Relay is a banking platform for small teams.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Relay is tailored for structured cash flow management."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "However, Relay does not offer currency conversion at 0.5% above interbank rates for major currencies like Airwallex.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state whether Relay offers currency conversion."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Airwallex remains the stronger platform for organizations that actively bill customers, receive revenues, and pay vendors in multiple foreign currencies without forcing immediate USD conversion.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Airwallex is the stronger platform for billing customers."
+    },
+    {
+     "id": "verdict",
+     "quote": "Wise Business is the most cost-effective alternative for companies prioritizing transparent, low-margin currency conversions without subscription fees, saving $135 per month over Airwallex at $50,000 monthly volume.",
+     "replacement": "Wise Business is the lowest-cost alternative in our modeled scenarios for teams that want no subscription, saving $135 per month over Airwallex at $50,000 monthly volume.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Wise Business conversions as transparent or low-margin."
+    },
+    {
+     "id": "verdict",
+     "quote": "Companies with strictly domestic vendor payments should use a fee-free commercial banking platform like Mercury or Relay rather than establishing international multi-currency accounts.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not recommend fee-free banking platforms for domestic vendor payments."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "This platform fits marketplace sellers and freelancers paid from abroad who need receiving accounts.",
+     "replacement": "This platform fits marketplace sellers and freelancers paid from abroad.",
+     "type": "unsupported",
+     "why": "SOURCE states best fit as marketplace sellers and freelancers paid from abroad without adding who need receiving accounts."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Its core Banking Essentials plan is $0 per month and includes free ACH transfers, domestic wires, and real-time payments.",
+     "replacement": "Its core Banking Essentials plan is $0 per month and includes free ACH, wires, and real-time payments.",
+     "type": "unsupported",
+     "why": "SOURCE specifies free ACH, wires and real-time payments, not domestic wires."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "International commercial transactions incur an additional 1.50% fee, while in-person QR code transactions cost 2.29% plus a fixed fee.",
+     "replacement": "International commercial transactions incur an additional 1.50% fee, while QR code transactions cost 2.29% plus a fixed fee.",
+     "type": "unsupported",
+     "why": "SOURCE specifies QR code transactions, not in-person QR code transactions."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Its Essentials tier costs $0 per user per month and includes free local currency wires alongside integrated corporate cards.",
+     "replacement": "Its Essentials tier costs $0 per user per month and includes local currency wires.",
+     "type": "unsupported",
+     "why": "SOURCE states local currency wires included in Essentials, not alongside integrated corporate cards."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "While Brex includes local currency wires on Essentials, Airwallex is built for businesses that convert and hold many currencies.",
+     "replacement": "While Brex includes local currency wires on Essentials, Airwallex fits businesses that convert and hold many currencies.",
+     "type": "unsupported",
+     "why": "SOURCE does not say Airwallex is built for businesses that convert and hold many currencies."
+    }
+   ],
+   "deleted_final": 5,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 1715
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11448
+  }
+ },
+ "seconds": 218.0,
+ "response_id": "Ae4Sa__gFpCiuMYP5oPzuQQ",
+ "generated_at": "2026-12-04T16:48:25+0000"
+}

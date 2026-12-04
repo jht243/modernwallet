@@ -1,0 +1,123 @@
+{
+  "retrievedAt": "2026-12-04T00:00:00Z",
+  "subject": "Airwallex",
+  "officialUrl": "https://www.airwallex.com/",
+  "vendors": [
+    {
+      "name": "Airwallex",
+      "planName": "Explore",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 5,
+      "bestFit": "businesses that convert and hold many currencies",
+      "notes": "Explore $0 per user per month, up to 10 free Spend users, then $12 per active Spend user up to 250; conversion 0.5% above interbank rates for major currencies, 1% for all others; free batch transfers to 120+ countries; Grow plan $12 per user plus a platform fee based on team size",
+      "limits": "",
+      "sourceUrl": "https://www.airwallex.com/us/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Wise Business",
+      "planName": "Wise Business",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 2.3,
+      "bestFit": "teams that want no subscription and per-transfer pricing",
+      "notes": "No subscriptions or monthly fees; registration free; conversion fees from 0.23% and vary by currency; USD domestic wire receipt fixed $6.11; Wise Multi-Currency Card $9 one-time",
+      "limits": "",
+      "sourceUrl": "https://wise.com/us/pricing/",
+      "modeled": true
+    },
+    {
+      "name": "Payoneer",
+      "planName": "Payoneer account",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 12,
+      "bestFit": "marketplace sellers and freelancers paid from abroad",
+      "notes": "Receive from another Payoneer customer free; local-currency receiving account free, non-local 1% (minimum $1); card payers up to 3.99% + $0.49; withdrawals involving currency conversion 1.2%-4%; moving between balances 0.50%",
+      "limits": "",
+      "sourceUrl": "https://www.payoneer.com/pricing/",
+      "modeled": true
+    },
+    {
+      "name": "Mercury",
+      "planName": "Mercury (Free)",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "US startups that want free banking with ACH and wires",
+      "notes": "Banking essentials $0 per month; Plus $29.90 per month on annual billing; Pro $299 per month; free ACH, wires and real-time payments; pricing page publishes no currency-conversion rate",
+      "limits": "",
+      "sourceUrl": "https://mercury.com/pricing",
+      "modeled": false
+    },
+    {
+      "name": "PayPal Business",
+      "planName": "Commercial transactions",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "businesses selling online that want checkout",
+      "notes": "PayPal Checkout 3.49% plus a fixed fee for US domestic receipts; additional 1.50% on international commercial transactions; QR code transactions 2.29% plus fixed fee",
+      "limits": "",
+      "sourceUrl": "https://www.paypal.com/us/business/paypal-business-fees",
+      "modeled": false
+    },
+    {
+      "name": "Brex",
+      "planName": "Essentials",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "startups that want cards and spend controls",
+      "notes": "Essentials $0 per user per month; Premium $12 per user per month; custom pricing for Enterprise; local currency wires included in Essentials",
+      "limits": "",
+      "sourceUrl": "https://www.brex.com/pricing",
+      "modeled": false
+    },
+    {
+      "name": "Relay",
+      "planName": "Starter",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small teams that want multiple checking accounts",
+      "notes": "Starter $0 a month; Grow $30 a month; Scale $120 a month ($90 on its annual rate); savings APY 1.19% on Starter, 1.87% on Grow, 3.21% on Scale",
+      "limits": "",
+      "sourceUrl": "https://relayfi.com/pricing",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "5 spend users, $10,000 converted a month",
+      "seats": 5,
+      "monthlyVolume": 10
+    },
+    {
+      "name": "10 spend users, $50,000 converted a month",
+      "seats": 10,
+      "monthlyVolume": 50
+    },
+    {
+      "name": "10 spend users, $200,000 converted a month",
+      "seats": 10,
+      "monthlyVolume": 200
+    }
+  ],
+  "notes": []
+}

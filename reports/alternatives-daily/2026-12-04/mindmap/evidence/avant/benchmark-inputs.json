@@ -1,0 +1,107 @@
+{
+  "mode": "saas-tco",
+  "subject": "Avant",
+  "items": [
+    {
+      "name": "Avant",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 99.9,
+      "bestFit": "borrowers who want a $2,000-$35,000 loan",
+      "notes": "Loans $2,000-$35,000; APR 9.95%-35.99%; terms 24-60 months; administration fee up to 9.99% (modeled at the maximum)",
+      "limits": "",
+      "sourceUrl": "https://www.avant.com/personal-loans",
+      "modeled": true
+    },
+    {
+      "name": "Upgrade",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 99.9,
+      "bestFit": "borrowers who want up to $50,000",
+      "notes": "Loans up to $50,000; APR 7.74%-35.99%; origination fee 1.85%-9.99% deducted from proceeds (modeled at the maximum)",
+      "limits": "",
+      "sourceUrl": "https://www.upgrade.com/personal-loans/",
+      "modeled": true
+    },
+    {
+      "name": "Prosper",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 99.9,
+      "bestFit": "borrowers who want $2,000-$50,000 with terms to six years",
+      "notes": "Loans $2,000-$50,000; APR 8.99%-35.99%; terms two to six years; origination fee 1%-9.99% (modeled at the maximum)",
+      "limits": "",
+      "sourceUrl": "https://www.prosper.com/personal-loans",
+      "modeled": true
+    },
+    {
+      "name": "Best Egg",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 99.9,
+      "bestFit": "borrowers who want $2,000-$50,000",
+      "notes": "Loans $2,000-$50,000; APR 6.99%-35.99%; origination fee 0.99%-9.99% of the loan amount (modeled at the maximum)",
+      "limits": "",
+      "sourceUrl": "https://www.bestegg.com/personal-loans/",
+      "modeled": true
+    },
+    {
+      "name": "Upstart",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who want $1,000-$75,000",
+      "notes": "Loans $1,000-$75,000; APR 6.1%-35.99% on 5-year rates offered in September 2026; published example shows an 8.31% origination fee; no maximum fee published on the homepage",
+      "limits": "",
+      "sourceUrl": "https://www.upstart.com/",
+      "modeled": false
+    },
+    {
+      "name": "OneMain Financial",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 100,
+      "bestFit": "borrowers who want a branch network and secured options",
+      "notes": "Loans $1,500-$35,000; APR 11.99%-35.99%; terms 24-60 months; origination fee flat $25-$500 or 1%-10% of the loan (modeled at 10%)",
+      "limits": "",
+      "sourceUrl": "https://www.onemainfinancial.com/personal-loans",
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$5,000 loan",
+      "seats": 1,
+      "monthlyVolume": 5
+    },
+    {
+      "name": "$10,000 loan",
+      "seats": 1,
+      "monthlyVolume": 10
+    },
+    {
+      "name": "$20,000 loan",
+      "seats": 1,
+      "monthlyVolume": 20
+    }
+  ]
+}

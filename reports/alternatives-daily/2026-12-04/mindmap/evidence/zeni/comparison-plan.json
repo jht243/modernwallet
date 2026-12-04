@@ -1,0 +1,24 @@
+{
+  "kind": "public-data",
+  "readerQuestion": "What can I use instead of Zeni for startup bookkeeping? [verb-only — no PAA, no completions]",
+  "items": [
+    "Zeni",
+    "Pilot",
+    "Puzzle",
+    "Xero",
+    "Zoho Books",
+    "FreshBooks"
+  ],
+  "decision": "Select the lowest total-cost-of-ownership option among Zeni and alternatives for the reader workload.",
+  "conditions": "Published self-serve plan rates, seat pricing, included usage allowances, and required add-ons.",
+  "dimensions": [
+    "baseMonthlyUsd",
+    "perSeatMonthlyUsd",
+    "includedVolume",
+    "overageUsdPerUnit",
+    "requiredAddonMonthlyUsd"
+  ],
+  "normalization": "Monthly and annual USD totals across identical seat and monthly usage scenarios.",
+  "unknowns": "Custom negotiated enterprise contracts and unlisted volume discounts.",
+  "sourceRefreshTrigger": "Re-verify when any listed vendor changes plan names, base fees, or included usage caps."
+}

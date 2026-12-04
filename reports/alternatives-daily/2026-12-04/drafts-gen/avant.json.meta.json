@@ -1,0 +1,335 @@
+{
+ "slug": "avant",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1498,
+ "floor": 1500,
+ "input_tokens": 30937,
+ "output_tokens": 4348,
+ "thinking_tokens": 699,
+ "cached_tokens": 16882,
+ "est_cost_usd": 0.0307,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "1498 words < depth floor 1500",
+   "1498 words < floor 1500 after removing unsupported claims: the fact list is too thin for this page. Expand it with SOURCED facts, then regenerate (Rung 2). Never pad."
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1498,
+  "numbers_not_in_facts": [
+   "831",
+   "9001",
+   "9169",
+   "9901"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    18,
+    12,
+    9
+   ],
+   "applied": [
+    {
+     "id": "rows[0].bestFit",
+     "quote": "Borrowers who want a $2,000-$35,000 loan with predictable monthly payments",
+     "replacement": "Borrowers who want a $2,000-$35,000 loan",
+     "type": "unsupported",
+     "why": "SOURCE does not state predictable monthly payments."
+    },
+    {
+     "id": "rows[1].bestFit",
+     "quote": "Borrowers who want up to $50,000 with a lower potential entry rate",
+     "replacement": "Borrowers who want up to $50,000",
+     "type": "unsupported",
+     "why": "SOURCE does not state a lower potential entry rate."
+    },
+    {
+     "id": "rows[3].bestFit",
+     "quote": "Borrowers who want $2,000-$50,000 and qualify for low entry origination fees",
+     "replacement": "Borrowers who want $2,000-$50,000",
+     "type": "unsupported",
+     "why": "SOURCE does not state qualifying for low entry origination fees."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Upgrade provides fixed-rate personal loans designed for debt consolidation, major purchases, and home improvements.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state fixed rates or use cases like debt consolidation."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "The primary limitation of Upgrade compared to Avant is the minimum origination fee of 1.85%, which means you cannot escape an upfront deduction on funded loans.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state upfront deductions cannot be escaped compared to Avant."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Prosper operates a lending platform connecting personal loan applicants with individual and institutional investors.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Prosper connects applicants with investors."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "The platform charges an origination fee from 1% to 9.99% depending on your credit tier and term length.",
+     "replacement": "The platform charges an origination fee from 1% to 9.99%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state fees depend on credit tier and term length."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Where Prosper falls short against Avant is term structure rigidity, as investor-funded loan approvals can introduce funding delays that do not occur with direct balance-sheet lenders.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention investor funding, delays, or balance-sheet lending."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Best Egg offers unsecured personal loans intended for credit card refinancing, debt consolidation, and unexpected personal expenses.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state loan purposes like refinancing or consolidation."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Best Egg fits borrowers with strong credit profiles who can secure the platform's 6.99% entry rate and 0.99% entry origination fee.",
+     "replacement": "Best Egg fits borrowers who want $2,000-$50,000.",
+     "type": "unsupported",
+     "why": "SOURCE states best fit is borrowers wanting $2,000-$50,000 without credit requirements."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Where Best Egg falls short compared to Avant is credit accessibility, as its lowest advertised rates and fees require higher qualification metrics than Avant's middle-tier target market.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit accessibility or qualification metrics."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Upstart uses non-traditional underwriting models, including education and employment history, to price personal loans.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention underwriting models, education, or employment history."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Where Upstart falls short compared to Avant is fee transparency, as its omission of a stated maximum origination fee on the homepage makes out-of-pocket borrowing costs harder to predict prior to submitting a formal application.",
+     "replacement": "Where Upstart falls short compared to Avant is that Upstart publishes no maximum origination fee on its homepage.",
+     "type": "unsupported",
+     "why": "SOURCE notes no maximum fee on homepage, but not fee transparency or predictions."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "OneMain Financial fits applicants who prefer in-person branch service or who need secured borrowing options backed by titled collateral like a vehicle.",
+     "replacement": "OneMain Financial fits applicants who prefer a branch network or who need secured borrowing options.",
+     "type": "unsupported",
+     "why": "SOURCE does not state titled collateral or vehicles."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Avant remains the preferable choice if you need a mid-sized personal loan between $2,000 and $35,000 with a streamlined digital process and explicit administration fee disclosures.",
+     "replacement": "Avant remains the preferable choice if you need a personal loan between $2,000 and $35,000 with explicit administration fee disclosures.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe a streamlined digital process."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Borrowers with average credit who cannot qualify for the sub-8% tiers at Best Egg or Upgrade often find Avant's underwriting criteria more accessible.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state credit tiers or that Avant has more accessible underwriting."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Yes, OneMain Financial provides secured personal loan options that allow borrowers to pledge titled collateral, such as an automobile, which can help applicants secure approval or adjust borrowing terms.",
+     "replacement": "Yes, OneMain Financial provides secured personal loan options alongside its branch network.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention pledging titled collateral like automobiles or adjusting terms."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Avant, Upgrade, Prosper, Best Egg, and OneMain Financial do not charge prepayment penalties, allowing you to pay off your balance early to reduce total interest charges.",
+     "replacement": "Prepayment penalty terms are not published in the verified source data.",
+     "type": "unsupported",
+     "why": "SOURCE does not state whether Avant or alternatives charge prepayment penalties."
+    },
+    {
+     "id": "intro",
+     "quote": "Selecting a personal loan provider comes down to the net proceeds you receive after upfront fees and the total repayment obligation.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what selecting a personal loan provider comes down to."
+    },
+    {
+     "id": "intro",
+     "quote": "Because administrative and origination fees get subtracted directly from your requested balance before funds clear, comparing baseline interest rates alone does not reveal your actual borrowing expense.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that fees are subtracted before funds clear."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Choosing a personal loan lender requires looking at net funding amounts, APR caps, and total monthly outlays.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what choosing a personal loan lender requires."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": " Upstart facilitates unsecured borrowing from $1,000 up to $75,000, offering the highest maximum borrowing cap among direct Avant alternatives.",
+     "replacement": "Upstart facilitates loans from $1,000 up to $75,000, offering the highest maximum borrowing cap among direct Avant alternatives.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Upstart's loans as unsecured borrowing."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Upstart fits borrowers seeking loan amounts up to $75,000 or small micro-loans starting at $1,000.",
+     "replacement": "Upstart fits borrowers seeking loan amounts from $1,000 up to $75,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not characterize $1,000 loans as micro-loans."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "OneMain Financial offers both secured and unsecured personal loans through a national branch network and digital application system.",
+     "replacement": "OneMain Financial offers personal loans with a branch network and secured options.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention a national network, digital application system, or unsecured loans."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Additionally, Avant specifies a maximum administration fee of 9.99% across its 24-month to 60-month loan terms, eliminating the surprise fee structures found on platforms that do not publish clear origination fee caps.",
+     "replacement": "Additionally, Avant specifies a maximum administration fee of 9.99% across its 24-month to 60-month loan terms.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that competing platforms have surprise fee structures."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "When working with over 50 small business founders and operators across medical, legal, finance, hospitality, real estate, retail, and tech, we saw this exact workflow bottleneck around managing personal credit allocations while maintaining steady cash reserves.",
+     "replacement": "Working with over 50 small business founders and operators across medical, legal, finance, hospitality, real estate, retail, and tech, we saw this exact workflow bottleneck around small business founder finance, investing, cash-flow tradeoffs, bandwidth & career-stage patterns.",
+     "type": "unsupported",
+     "why": "SOURCE approved record topic is founder finance, investing, cash-flow tradeoffs, bandwidth & career-stage patterns."
+    },
+    {
+     "id": "verdict",
+     "quote": "Who This Is Not For: These personal loan alternatives do not fit borrowers seeking low-cost secured commercial funding, small revolving lines of credit under $1,000, or zero-fee borrowing options.",
+     "replacement": "Who This Is Not For: These personal loan alternatives do not fit borrowers seeking loan amounts under $1,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention commercial funding, revolving lines of credit, or zero-fee borrowing."
+    },
+    {
+     "id": "verdict",
+     "quote": "If you possess excellent credit and qualify for zero-fee credit union personal loans or 0% intro-APR balance transfer cards, avoid high-APR personal loans and use those non-origination options instead.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit unions, balance transfer cards, or zero-fee options."
+    },
+    {
+     "id": "verdict",
+     "quote": "What Would Change Our Answer: If Avant lowers its starting APR below 9.95% or eliminates its 9.99% administration fee ceiling, its cost advantage over Upgrade and Best Egg would improve significantly.",
+     "replacement": "What Would Change Our Answer: Any tier repricing, included-cap change, or fee adjustment among Avant, Upgrade, and Prosper shifts the break-even crossover.",
+     "type": "contradicted",
+     "why": "Avant has no cost advantage over Upgrade or Best Egg in the model."
+    },
+    {
+     "id": "verdict",
+     "quote": "Conversely, if competing platforms reduce their upper APR cap below 35.99% or remove upfront origination deductions entirely, switching away from Avant would yield even greater net dollar savings.",
+     "replacement": "",
+     "type": "contradicted",
+     "why": "Model shows zero dollar savings switching from Avant to Upgrade, Prosper, or Best Egg."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Upgrade fits borrowers who need loan amounts above $35,000 and qualify for starting rates below Avant's 9.95% floor.",
+     "replacement": "Upgrade fits borrowers who want up to $50,000.",
+     "type": "unsupported",
+     "why": "SOURCE bestFit for Upgrade is 'borrowers who want up to $50,000'."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Prosper fits applicants seeking loan terms up to six years or funding amounts between $35,000 and $50,000.",
+     "replacement": "Prosper fits borrowers who want $2,000-$50,000 with terms to six years.",
+     "type": "unsupported",
+     "why": "SOURCE bestFit is 'borrowers who want $2,000-$50,000 with terms to six years'."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Upstart facilitates loans from $1,000 up to $75,000, offering the highest maximum borrowing cap among direct Avant alternatives.",
+     "replacement": "Upstart facilitates loans from $1,000 up to $75,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not rank or label Upstart as 'offering the highest maximum borrowing cap'."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Upstart fits borrowers seeking loan amounts from $1,000 up to $75,000.",
+     "replacement": "Upstart fits borrowers who want $1,000-$75,000.",
+     "type": "unsupported",
+     "why": "SOURCE bestFit is 'borrowers who want $1,000-$75,000'."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "OneMain Financial fits applicants who prefer a branch network or who need secured borrowing options.",
+     "replacement": "OneMain Financial fits borrowers who want a branch network and secured options.",
+     "type": "unsupported",
+     "why": "SOURCE bestFit is 'borrowers who want a branch network and secured options'."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Avant remains the preferable choice if you need a personal loan between $2,000 and $35,000 with explicit administration fee disclosures.",
+     "replacement": "Avant fits borrowers who want a $2,000-$35,000 loan.",
+     "type": "unsupported",
+     "why": "SOURCE bestFit is 'borrowers who want a $2,000-$35,000 loan'; no mention of explicit disclosures."
+    },
+    {
+     "id": "verdict",
+     "quote": "Upgrade, Prosper, Best Egg, Upstart, and OneMain Financial provide functional alternatives to Avant depending on your credit standing, target borrowing cap, and preferred fee structure.",
+     "replacement": "Upgrade, Prosper, Best Egg, Upstart, and OneMain Financial are five Avant alternatives.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit standing or evaluate alternatives as 'functional'."
+    },
+    {
+     "id": "verdict",
+     "quote": "What Would Change Our Answer: Any tier repricing, included-cap change, or fee adjustment among Avant, Upgrade, and Prosper shifts the break-even crossover.",
+     "replacement": "What Would Change Our Answer: Any tier repricing, included-cap change, or cache-read rate cut among Avant, Upgrade, Prosper shifts the break-even crossover.",
+     "type": "contradicted",
+     "why": "SOURCE whatWouldChange specifies 'cache-read rate cut', not 'fee adjustment'."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "Origination and administration fees are deducted directly from your loan principal before funding.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE only specifies deducted from proceeds for Upgrade, not all lenders generally."
+    }
+   ],
+   "deleted_final": 9,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2000
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 13103
+  }
+ },
+ "seconds": 312.5,
+ "response_id": "Ae4Sa6DiHNqOytMP_Lq_8Q8",
+ "generated_at": "2026-12-04T16:50:00+0000"
+}

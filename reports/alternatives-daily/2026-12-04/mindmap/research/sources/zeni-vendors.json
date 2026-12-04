@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-04T00:00:00Z",
+  "subject": "Zeni",
+  "officialUrl": "https://www.zeni.ai/",
+  "vendors": [
+    {
+      "name": "Zeni",
+      "planName": "AI Bookkeeping Starter",
+      "baseMonthlyUsd": 549,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "pre-revenue startups that want a dedicated finance team",
+      "notes": "Starter from $549 a month ($494 billed annually); Growth from $799 ($719 annually); Enterprise custom; pricing based on complexity, monthly expenses and annual revenue; CFO Lite from $1,599 a month plus a $2,000 setup fee",
+      "limits": "",
+      "sourceUrl": "https://www.zeni.ai/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Pilot",
+      "planName": "Essentials",
+      "baseMonthlyUsd": 99,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small businesses with up to $100,000 of monthly expenses",
+      "notes": "Essentials $99 a month for up to $100,000 in monthly expenses; Core is quote-based with no public price; cash-basis bookkeeping with a year-end package for your tax preparer",
+      "limits": "",
+      "sourceUrl": "https://pilot.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Puzzle",
+      "planName": "Core",
+      "baseMonthlyUsd": 72,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "founders who want AI-drafted books they review",
+      "notes": "Starter $30 a month (1 seat); Core $72 a month (5 seats); Complete $120 a month; accounting service from $171 a month for up to $10,000 of monthly expenses",
+      "limits": "",
+      "sourceUrl": "https://www.puzzle.io/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Xero",
+      "planName": "Growing",
+      "baseMonthlyUsd": 59,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small businesses that want unlimited users",
+      "notes": "Early $27 a month; Growing $59 a month; Established $97 a month; 80% off for the first 3 months advertised; no per-user license fees",
+      "limits": "",
+      "sourceUrl": "https://www.xero.com/us/pricing/",
+      "modeled": true
+    },
+    {
+      "name": "Zoho Books",
+      "planName": "Standard",
+      "baseMonthlyUsd": 20,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small businesses that want a free entry plan",
+      "notes": "Free plan $0 (1 user plus 1 accountant); Standard $20 a month ($15 billed annually, 3 users); Professional $50 ($40 annually, 5 users); Premium $70 ($60 annually, 10 users)",
+      "limits": "",
+      "sourceUrl": "https://www.zoho.com/us/books/pricing/",
+      "modeled": true
+    },
+    {
+      "name": "FreshBooks",
+      "planName": "Plus",
+      "baseMonthlyUsd": 43,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "freelancers whose cost should follow client count",
+      "notes": "Lite $23 a month (up to 5 billable clients); Plus $43 a month (up to 50 clients); Premium $70 a month; team members $11 a month each",
+      "limits": "",
+      "sourceUrl": "https://www.freshbooks.com/pricing",
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "1 user, books closed by a service",
+      "seats": 1,
+      "monthlyVolume": 1
+    },
+    {
+      "name": "5 users, books closed by a service",
+      "seats": 5,
+      "monthlyVolume": 1
+    },
+    {
+      "name": "5 users, software only",
+      "seats": 5,
+      "monthlyVolume": 0
+    }
+  ],
+  "notes": []
+}

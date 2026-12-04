@@ -1,0 +1,13 @@
+{
+ "checked": "2026-12-04",
+ "sources": {
+  "Airwallex": "https://www.airwallex.com/us/pricing",
+  "Wise Business": "https://wise.com/us/pricing/",
+  "Payoneer": "https://www.payoneer.com/pricing/",
+  "Mercury": "https://mercury.com/pricing",
+  "PayPal Business": "https://www.paypal.com/us/business/paypal-business-fees",
+  "Brex": "https://www.brex.com/pricing",
+  "Relay": "https://relayfi.com/pricing",
+  "Wise Business home": "https://wise.com/us/business/"
+ }
+}

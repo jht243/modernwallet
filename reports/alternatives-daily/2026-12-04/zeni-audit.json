@@ -1,0 +1,34 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Xero, Zoho Books and FreshBooks are software plans from $20 to $70 a month",
+   "problem": "Verdict price range contradicts the page and vendor sites: Xero Established is $97 a month, Xero starts at $27, FreshBooks Lite is $23, Zoho Books has a $0 Free plan.",
+   "fix": "Write 'from $0 to $97 a month' (or list per-vendor ranges).",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "on anything the vendor does for you",
+   "problem": "coy-abstraction: 'the vendor' used in the Zoho Books section where the page names its subject (Zeni) and Zoho.",
+   "fix": "Replace with 'Zeni' or 'Zoho'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Zeni's list price includes ... the sum of separate services, not the lowest sticker price",
+   "problem": "Single-instance ban: comma antithesis 'X, not Y' (also 'the subscription provides software, not bookkeeping labor'; 'not with the lowest software plan').",
+   "fix": "Rewrite as plain declaratives.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Free $0 (1 user plus 1 accountant)",
+   "problem": "Zoho's page states the Free plan is available indefinitely only while financial-year revenue does not exceed $50K. The limit is omitted from the row and section.",
+   "fix": "Add the $50K revenue condition.",
+   "hard_blocker": false
+  }
+ ]
+}

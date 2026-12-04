@@ -1,0 +1,183 @@
+{
+  "subject": "Zeni",
+  "scenarioCount": 3,
+  "scenarios": [
+    {
+      "scenario": "1 user, books closed by a service",
+      "seats": 1,
+      "monthlyVolume": 1,
+      "requiresAddon": false,
+      "lowestCostVendor": "Zoho Books",
+      "lowestMonthlyUsd": 20.0,
+      "lowestAnnualUsd": 240.0,
+      "quotes": {
+        "Zeni": {
+          "monthlyUsd": 549.0,
+          "annualUsd": 6588.0,
+          "unitOverageUsd": 0.0,
+          "plan": "AI Bookkeeping Starter",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Pilot": {
+          "monthlyUsd": 99.0,
+          "annualUsd": 1188.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Essentials",
+          "savingsVsSubjectMonthlyUsd": 450.0,
+          "savingsVsSubjectAnnualUsd": 5400.0
+        },
+        "Puzzle": {
+          "monthlyUsd": 72.0,
+          "annualUsd": 864.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Core",
+          "savingsVsSubjectMonthlyUsd": 477.0,
+          "savingsVsSubjectAnnualUsd": 5724.0
+        },
+        "Xero": {
+          "monthlyUsd": 59.0,
+          "annualUsd": 708.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Growing",
+          "savingsVsSubjectMonthlyUsd": 490.0,
+          "savingsVsSubjectAnnualUsd": 5880.0
+        },
+        "Zoho Books": {
+          "monthlyUsd": 20.0,
+          "annualUsd": 240.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Standard",
+          "savingsVsSubjectMonthlyUsd": 529.0,
+          "savingsVsSubjectAnnualUsd": 6348.0
+        },
+        "FreshBooks": {
+          "monthlyUsd": 43.0,
+          "annualUsd": 516.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Plus",
+          "savingsVsSubjectMonthlyUsd": 506.0,
+          "savingsVsSubjectAnnualUsd": 6072.0
+        }
+      }
+    },
+    {
+      "scenario": "5 users, books closed by a service",
+      "seats": 5,
+      "monthlyVolume": 1,
+      "requiresAddon": false,
+      "lowestCostVendor": "Zoho Books",
+      "lowestMonthlyUsd": 20.0,
+      "lowestAnnualUsd": 240.0,
+      "quotes": {
+        "Zeni": {
+          "monthlyUsd": 549.0,
+          "annualUsd": 6588.0,
+          "unitOverageUsd": 0.0,
+          "plan": "AI Bookkeeping Starter",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Pilot": {
+          "monthlyUsd": 99.0,
+          "annualUsd": 1188.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Essentials",
+          "savingsVsSubjectMonthlyUsd": 450.0,
+          "savingsVsSubjectAnnualUsd": 5400.0
+        },
+        "Puzzle": {
+          "monthlyUsd": 72.0,
+          "annualUsd": 864.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Core",
+          "savingsVsSubjectMonthlyUsd": 477.0,
+          "savingsVsSubjectAnnualUsd": 5724.0
+        },
+        "Xero": {
+          "monthlyUsd": 59.0,
+          "annualUsd": 708.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Growing",
+          "savingsVsSubjectMonthlyUsd": 490.0,
+          "savingsVsSubjectAnnualUsd": 5880.0
+        },
+        "Zoho Books": {
+          "monthlyUsd": 20.0,
+          "annualUsd": 240.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Standard",
+          "savingsVsSubjectMonthlyUsd": 529.0,
+          "savingsVsSubjectAnnualUsd": 6348.0
+        },
+        "FreshBooks": {
+          "monthlyUsd": 43.0,
+          "annualUsd": 516.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Plus",
+          "savingsVsSubjectMonthlyUsd": 506.0,
+          "savingsVsSubjectAnnualUsd": 6072.0
+        }
+      }
+    },
+    {
+      "scenario": "5 users, software only",
+      "seats": 5,
+      "monthlyVolume": 0,
+      "requiresAddon": false,
+      "lowestCostVendor": "Zoho Books",
+      "lowestMonthlyUsd": 20.0,
+      "lowestAnnualUsd": 240.0,
+      "quotes": {
+        "Zeni": {
+          "monthlyUsd": 549.0,
+          "annualUsd": 6588.0,
+          "unitOverageUsd": 0.0,
+          "plan": "AI Bookkeeping Starter",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Pilot": {
+          "monthlyUsd": 99.0,
+          "annualUsd": 1188.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Essentials",
+          "savingsVsSubjectMonthlyUsd": 450.0,
+          "savingsVsSubjectAnnualUsd": 5400.0
+        },
+        "Puzzle": {
+          "monthlyUsd": 72.0,
+          "annualUsd": 864.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Core",
+          "savingsVsSubjectMonthlyUsd": 477.0,
+          "savingsVsSubjectAnnualUsd": 5724.0
+        },
+        "Xero": {
+          "monthlyUsd": 59.0,
+          "annualUsd": 708.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Growing",
+          "savingsVsSubjectMonthlyUsd": 490.0,
+          "savingsVsSubjectAnnualUsd": 5880.0
+        },
+        "Zoho Books": {
+          "monthlyUsd": 20.0,
+          "annualUsd": 240.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Standard",
+          "savingsVsSubjectMonthlyUsd": 529.0,
+          "savingsVsSubjectAnnualUsd": 6348.0
+        },
+        "FreshBooks": {
+          "monthlyUsd": 43.0,
+          "annualUsd": 516.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Plus",
+          "savingsVsSubjectMonthlyUsd": 506.0,
+          "savingsVsSubjectAnnualUsd": 6072.0
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Prosper's six-year term is the longest published among these lenders; Avant and OneMain list 24 to 60 months",
+   "problem": "Upgrade's own page lists terms of 24 to 84 months, longer than Prosper's two to six years. The Prosper row bestFit 'Fits borrowers who want a term of up to six years' is also unsupported as a differentiator.",
+   "fix": "Say Upgrade lists 24 to 84 months (the longest) and Prosper two to six years; rewrite the Prosper bestFit and the Upgrade row to include the 84-month term.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Best Egg's floor is $99 ... lowest fee floor ... 0.99%",
+   "problem": "Best Egg's page states the origination fee on a loan term of 4 years or longer will be at least 4.99%, and lists only 36 and 60 month terms. The $99 minimum on $10,000 (cost table, break-even counterexample, row, section, verdict) holds only for the 36-month term; Avant and Prosper offer 60 months.",
+   "fix": "Add the 4.99% floor for terms of four years or longer in the row, the Best Egg section, the table (add a $499 column or footnote) and the counterexample; adjust the $900 spread claim.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Upgrade falls short for a borrower who cares about cash in hand: because the fee comes out of the proceeds",
+   "problem": "Avant's own page states its administration fee is deducted from the loan proceeds, and Prosper's example pays out $9,101 on $10,000. Presenting proceeds deduction as an Upgrade-specific drawback (and FAQ 'Upgrade, Best Egg and Upstart state ...') is misleading against the subject; Upstart's homepage does not say 'deducted', it only shows $9,169 received.",
+   "fix": "State that Avant and Prosper also deduct the fee, drop the Upgrade-only framing, and phrase Upstart as 'its example shows $9,169 received'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F4",
+   "quote": "the personal offer, not the advertised range, decides the cost",
+   "problem": "Single-instance ban: comma antithesis 'X, not Y' (four more: 'a ceiling and a floor, not a typical charge'; 'depends on the applicant, not the lender's range'; 'compare the APR and the proceeds, not the range').",
+   "fix": "Rewrite as plain declaratives.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "On a $10,000 loan the maximum fee is $999 at four of the five lenders ...",
+   "problem": "monotone-rhythm: 11 consecutive long sentences (lengths 22,18,15,28,38,28,27,32,21,17,29) from the choose section into the Upgrade section, plus 5 consecutive sentences within 3 words (16,19,16,19,18) in the choose section.",
+   "fix": "Vary sentence lengths in the choose and Upgrade sections.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "How to Choose an Avant Alternative (body 278 words incl. table, 216 without)",
+   "problem": "The choose section math block is nearer the top of the 180-250 band only when the table is excluded; including the table it is 278. Advisory.",
+   "fix": "Trim slightly if the table is counted.",
+   "hard_blocker": false
+  }
+ ]
+}

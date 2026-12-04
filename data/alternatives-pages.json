@@ -411,6 +411,27 @@
       "officialHosts": [
         "www.moneylion.com"
       ]
+    },
+    {
+      "route": "/alternatives/airwallex/",
+      "vendorHost": "airwallex.com",
+      "officialHosts": [
+        "www.airwallex.com"
+      ]
+    },
+    {
+      "route": "/alternatives/avant/",
+      "vendorHost": "avant.com",
+      "officialHosts": [
+        "www.avant.com"
+      ]
+    },
+    {
+      "route": "/alternatives/zeni/",
+      "vendorHost": "zeni.ai",
+      "officialHosts": [
+        "www.zeni.ai"
+      ]
     }
   ]
 }

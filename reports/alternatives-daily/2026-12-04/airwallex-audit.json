@@ -1,0 +1,48 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "no currency-conversion rate published on its pricing page",
+   "problem": "Mercury's own pricing page (mercury.com/pricing) lists a 1% currency exchange fee on non-USD international wires and a 3% fee on non-USD card transactions. The claim appears in the Mercury row, the Mercury section, the choose section lead-in, the verdict, 'What would change our answer', and the FAQ 'Which Airwallex alternatives publish no conversion fee?'.",
+   "fix": "Replace with Mercury's published 1% non-USD wire fee and 3% non-USD card fee in the row, section, verdict, what-would-change and FAQ. Add Mercury (1%) to the cost table or state why it is omitted; recompute ($500 a month on $50,000, $6,000 a year).",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "PayPal ... publish no comparable conversion rate",
+   "problem": "PayPal's fee page (Currency Conversions section) lists a 4.00% currency conversion spread. The page and FAQ say PayPal publishes no conversion rate and calls the 1.50% a receiving fee.",
+   "fix": "State PayPal's 4.00% conversion spread in the PayPal row and section, and fix the choose section, verdict and FAQ that list PayPal among providers with no rate.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "withdrawals that involve a currency conversion ... 1.2% to 4%",
+   "problem": "Payoneer's page lists 1.2%-4% for withdrawals both with and without currency conversion (local-currency bank account also 1.2%-4%). It is a withdrawal fee, not a conversion fee, yet the cost table prices 1.2% as Payoneer's conversion rate on $10,000, $50,000 and $200,000 converted.",
+   "fix": "Relabel as a withdrawal fee that applies with or without conversion, and either drop the Payoneer column from the conversion model or label it a withdrawal-fee estimate; fix the intro, row, section and FAQ wording.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Wise's quote for a specific currency pair, not its starting rate, decides the comparison",
+   "problem": "Single-instance ban: comma antithesis 'X, not Y' (also 'Compare the two ... not on the headline rate alone').",
+   "fix": "Rewrite as plain declaratives.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "sentence runs: 'Its Explore plan lists business accounts ...' through the verdict (lengths 40,17,15,38,18,21,27,16,26,29)",
+   "problem": "monotone-rhythm: 10 consecutive sentences in the long band (15+ words) across the still-better-fit section and verdict; a second 11-sentence long run spans the intro and the choose section. Distribution 6 short / 18 medium / 64 long of 88.",
+   "fix": "Vary real sentence lengths in the still-better-fit and verdict sections.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "Wise also advertises that 96% of payments take less than 24 hours ... up to 1,000 contractors ... FDIC",
+   "problem": "Facts are true on wise.com/us/business/ but that URL is not in airwallex-sources.json (only wise.com/us/pricing/ is listed), so the receipt does not cover them.",
+   "fix": "Add https://wise.com/us/business/ to airwallex-sources.json.",
+   "hard_blocker": false
+  }
+ ]
+}

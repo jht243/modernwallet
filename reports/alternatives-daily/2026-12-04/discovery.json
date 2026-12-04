@@ -1,0 +1,142 @@
+[
+ {
+  "vendor": "Airwallex",
+  "product": "Airwallex",
+  "officialUrl": "https://www.airwallex.com/us/pricing",
+  "targetQuery": "airwallex alternatives",
+  "demand": {
+   "volume": 260,
+   "kd": "8",
+   "source": "semrush"
+  },
+  "category": "payments",
+  "priority": 260,
+  "source": "discovery 2026-12-04"
+ },
+ {
+  "vendor": "Zeni",
+  "product": "Zeni",
+  "officialUrl": "https://www.zeni.ai/pricing",
+  "targetQuery": "zeni alternatives",
+  "demand": {
+   "volume": 40,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "accounting",
+  "priority": 40,
+  "source": "discovery 2026-12-04"
+ },
+ {
+  "vendor": "Avant",
+  "product": "Avant",
+  "officialUrl": "https://www.avant.com/",
+  "targetQuery": "avant alternatives",
+  "demand": {
+   "volume": 50,
+   "kd": "0",
+   "source": "estimate"
+  },
+  "category": "lending",
+  "priority": 50,
+  "source": "discovery 2026-12-04"
+ },
+ {
+  "vendor": "Prosper",
+  "product": "Prosper",
+  "officialUrl": "https://www.prosper.com/",
+  "targetQuery": "prosper alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "lending",
+  "priority": 20,
+  "source": "discovery 2026-12-04"
+ },
+ {
+  "vendor": "Upgrade",
+  "product": "Upgrade",
+  "officialUrl": "https://www.upgrade.com/",
+  "targetQuery": "upgrade alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "estimate"
+  },
+  "category": "lending",
+  "priority": 20,
+  "source": "discovery 2026-12-04"
+ },
+ {
+  "vendor": "Lendio",
+  "product": "Lendio",
+  "officialUrl": "https://www.lendio.com/",
+  "targetQuery": "lendio alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "business-lending",
+  "priority": 20,
+  "source": "discovery 2026-12-04"
+ },
+ {
+  "vendor": "Capital One 360",
+  "product": "Capital One 360",
+  "officialUrl": "https://www.capitalone.com/bank/savings-accounts/online-savings-account/",
+  "targetQuery": "capital one 360 alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "estimate"
+  },
+  "category": "banking",
+  "priority": 20,
+  "source": "discovery 2026-12-04"
+ },
+ {
+  "vendor": "Rocket Mortgage",
+  "product": "Rocket Mortgage",
+  "officialUrl": "https://www.rocketmortgage.com/",
+  "targetQuery": "rocket mortgage alternatives",
+  "demand": {
+   "volume": 40,
+   "kd": "47",
+   "source": "semrush"
+  },
+  "category": "mortgage",
+  "priority": 40,
+  "source": "discovery 2026-12-04"
+ },
+ {
+  "vendor": "Keeper Tax",
+  "product": "Keeper Tax",
+  "officialUrl": "https://www.keepertax.com/",
+  "targetQuery": "keeper tax alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "tax",
+  "priority": 20,
+  "source": "discovery 2026-12-04"
+ },
+ {
+  "vendor": "Ellevest",
+  "product": "Ellevest",
+  "officialUrl": "https://www.ellevest.com/",
+  "targetQuery": "ellevest alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "investing",
+  "priority": 20,
+  "source": "discovery 2026-12-04"
+ }
+]

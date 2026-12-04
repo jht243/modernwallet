@@ -7671,6 +7671,479 @@
       "seoUpgraded": "2026-12-03",
       "writer": "in_context_fallback",
       "slug": "moneylion"
+    },
+    {
+      "vendor": "Airwallex",
+      "product": "Airwallex",
+      "officialUrl": "https://www.airwallex.com/us/pricing",
+      "targetQuery": "airwallex alternatives",
+      "demand": {
+        "volume": 260,
+        "kd": "8",
+        "source": "semrush"
+      },
+      "category": "payments",
+      "priority": 260,
+      "source": "discovery 2026-12-04",
+      "id": "alt-airwallex-com-us-pricing",
+      "createdAt": "2026-12-04T16:40:44+00:00",
+      "history": [
+        {
+          "at": "2026-12-04T16:40:44+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-04"
+        },
+        {
+          "at": "2026-12-04T16:40:47+00:00",
+          "status": "eligible",
+          "note": "qualified",
+          "fields": []
+        },
+        {
+          "at": "2026-12-04T16:40:48+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-04"
+        },
+        {
+          "at": "2026-12-04T16:53:49+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-04T16:58:29+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        }
+      ],
+      "status": "in_progress",
+      "updatedAt": "2026-12-04T16:53:49+00:00",
+      "claimedOn": "2026-12-04",
+      "attempts": 1,
+      "lastNextAt": "2026-12-04T16:40:48+00:00",
+      "writer": "in_context_fallback",
+      "slug": "airwallex",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "no currency-conversion rate published on its pricing page",
+            "problem": "Mercury's own pricing page (mercury.com/pricing) lists a 1% currency exchange fee on non-USD international wires and a 3% fee on non-USD card transactions. The claim appears in the Mercury row, the Mercury section, the choose section lead-in, the verdict, 'What would change our answer', and the FAQ 'Which Airwallex alternatives publish no conversion fee?'.",
+            "fix": "Replace with Mercury's published 1% non-USD wire fee and 3% non-USD card fee in the row, section, verdict, what-would-change and FAQ. Add Mercury (1%) to the cost table or state why it is omitted; recompute ($500 a month on $50,000, $6,000 a year).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "PayPal ... publish no comparable conversion rate",
+            "problem": "PayPal's fee page (Currency Conversions section) lists a 4.00% currency conversion spread. The page and FAQ say PayPal publishes no conversion rate and calls the 1.50% a receiving fee.",
+            "fix": "State PayPal's 4.00% conversion spread in the PayPal row and section, and fix the choose section, verdict and FAQ that list PayPal among providers with no rate.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "withdrawals that involve a currency conversion ... 1.2% to 4%",
+            "problem": "Payoneer's page lists 1.2%-4% for withdrawals both with and without currency conversion (local-currency bank account also 1.2%-4%). It is a withdrawal fee, not a conversion fee, yet the cost table prices 1.2% as Payoneer's conversion rate on $10,000, $50,000 and $200,000 converted.",
+            "fix": "Relabel as a withdrawal fee that applies with or without conversion, and either drop the Payoneer column from the conversion model or label it a withdrawal-fee estimate; fix the intro, row, section and FAQ wording.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Wise's quote for a specific currency pair, not its starting rate, decides the comparison",
+            "problem": "Single-instance ban: comma antithesis 'X, not Y' (also 'Compare the two ... not on the headline rate alone').",
+            "fix": "Rewrite as plain declaratives.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "sentence runs: 'Its Explore plan lists business accounts ...' through the verdict (lengths 40,17,15,38,18,21,27,16,26,29)",
+            "problem": "monotone-rhythm: 10 consecutive sentences in the long band (15+ words) across the still-better-fit section and verdict; a second 11-sentence long run spans the intro and the choose section. Distribution 6 short / 18 medium / 64 long of 88.",
+            "fix": "Vary real sentence lengths in the still-better-fit and verdict sections.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "Wise also advertises that 96% of payments take less than 24 hours ... up to 1,000 contractors ... FDIC",
+            "problem": "Facts are true on wise.com/us/business/ but that URL is not in airwallex-sources.json (only wise.com/us/pricing/ is listed), so the receipt does not cover them.",
+            "fix": "Add https://wise.com/us/business/ to airwallex-sources.json.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-04T16:58:29+00:00"
+      }
+    },
+    {
+      "vendor": "Zeni",
+      "product": "Zeni",
+      "officialUrl": "https://www.zeni.ai/pricing",
+      "targetQuery": "zeni alternatives",
+      "demand": {
+        "volume": 40,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "accounting",
+      "priority": 40,
+      "source": "discovery 2026-12-04",
+      "id": "alt-zeni-ai-pricing",
+      "createdAt": "2026-12-04T16:40:44+00:00",
+      "history": [
+        {
+          "at": "2026-12-04T16:40:44+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-04"
+        },
+        {
+          "at": "2026-12-04T16:40:47+00:00",
+          "status": "eligible",
+          "note": "qualified",
+          "fields": []
+        },
+        {
+          "at": "2026-12-04T16:40:48+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-04"
+        },
+        {
+          "at": "2026-12-04T16:53:49+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-04T16:58:29+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        }
+      ],
+      "status": "in_progress",
+      "updatedAt": "2026-12-04T16:53:49+00:00",
+      "claimedOn": "2026-12-04",
+      "attempts": 1,
+      "lastNextAt": "2026-12-04T16:40:48+00:00",
+      "writer": "in_context_fallback",
+      "slug": "zeni",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Xero, Zoho Books and FreshBooks are software plans from $20 to $70 a month",
+            "problem": "Verdict price range contradicts the page and vendor sites: Xero Established is $97 a month, Xero starts at $27, FreshBooks Lite is $23, Zoho Books has a $0 Free plan.",
+            "fix": "Write 'from $0 to $97 a month' (or list per-vendor ranges).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "on anything the vendor does for you",
+            "problem": "coy-abstraction: 'the vendor' used in the Zoho Books section where the page names its subject (Zeni) and Zoho.",
+            "fix": "Replace with 'Zeni' or 'Zoho'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Zeni's list price includes ... the sum of separate services, not the lowest sticker price",
+            "problem": "Single-instance ban: comma antithesis 'X, not Y' (also 'the subscription provides software, not bookkeeping labor'; 'not with the lowest software plan').",
+            "fix": "Rewrite as plain declaratives.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Free $0 (1 user plus 1 accountant)",
+            "problem": "Zoho's page states the Free plan is available indefinitely only while financial-year revenue does not exceed $50K. The limit is omitted from the row and section.",
+            "fix": "Add the $50K revenue condition.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-04T16:58:29+00:00"
+      }
+    },
+    {
+      "vendor": "Avant",
+      "product": "Avant",
+      "officialUrl": "https://www.avant.com/",
+      "targetQuery": "avant alternatives",
+      "demand": {
+        "volume": 50,
+        "kd": "0",
+        "source": "estimate"
+      },
+      "category": "lending",
+      "priority": 50,
+      "source": "discovery 2026-12-04",
+      "id": "alt-avant-com",
+      "createdAt": "2026-12-04T16:40:44+00:00",
+      "history": [
+        {
+          "at": "2026-12-04T16:40:44+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-04"
+        },
+        {
+          "at": "2026-12-04T16:40:47+00:00",
+          "status": "eligible",
+          "note": "qualified",
+          "fields": []
+        },
+        {
+          "at": "2026-12-04T16:40:48+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-04"
+        },
+        {
+          "at": "2026-12-04T16:53:49+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-04T16:58:29+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        }
+      ],
+      "status": "in_progress",
+      "updatedAt": "2026-12-04T16:53:49+00:00",
+      "claimedOn": "2026-12-04",
+      "attempts": 1,
+      "lastNextAt": "2026-12-04T16:40:48+00:00",
+      "writer": "in_context_fallback",
+      "slug": "avant",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Prosper's six-year term is the longest published among these lenders; Avant and OneMain list 24 to 60 months",
+            "problem": "Upgrade's own page lists terms of 24 to 84 months, longer than Prosper's two to six years. The Prosper row bestFit 'Fits borrowers who want a term of up to six years' is also unsupported as a differentiator.",
+            "fix": "Say Upgrade lists 24 to 84 months (the longest) and Prosper two to six years; rewrite the Prosper bestFit and the Upgrade row to include the 84-month term.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Best Egg's floor is $99 ... lowest fee floor ... 0.99%",
+            "problem": "Best Egg's page states the origination fee on a loan term of 4 years or longer will be at least 4.99%, and lists only 36 and 60 month terms. The $99 minimum on $10,000 (cost table, break-even counterexample, row, section, verdict) holds only for the 36-month term; Avant and Prosper offer 60 months.",
+            "fix": "Add the 4.99% floor for terms of four years or longer in the row, the Best Egg section, the table (add a $499 column or footnote) and the counterexample; adjust the $900 spread claim.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Upgrade falls short for a borrower who cares about cash in hand: because the fee comes out of the proceeds",
+            "problem": "Avant's own page states its administration fee is deducted from the loan proceeds, and Prosper's example pays out $9,101 on $10,000. Presenting proceeds deduction as an Upgrade-specific drawback (and FAQ 'Upgrade, Best Egg and Upstart state ...') is misleading against the subject; Upstart's homepage does not say 'deducted', it only shows $9,169 received.",
+            "fix": "State that Avant and Prosper also deduct the fee, drop the Upgrade-only framing, and phrase Upstart as 'its example shows $9,169 received'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F4",
+            "quote": "the personal offer, not the advertised range, decides the cost",
+            "problem": "Single-instance ban: comma antithesis 'X, not Y' (four more: 'a ceiling and a floor, not a typical charge'; 'depends on the applicant, not the lender's range'; 'compare the APR and the proceeds, not the range').",
+            "fix": "Rewrite as plain declaratives.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "On a $10,000 loan the maximum fee is $999 at four of the five lenders ...",
+            "problem": "monotone-rhythm: 11 consecutive long sentences (lengths 22,18,15,28,38,28,27,32,21,17,29) from the choose section into the Upgrade section, plus 5 consecutive sentences within 3 words (16,19,16,19,18) in the choose section.",
+            "fix": "Vary sentence lengths in the choose and Upgrade sections.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "How to Choose an Avant Alternative (body 278 words incl. table, 216 without)",
+            "problem": "The choose section math block is nearer the top of the 180-250 band only when the table is excluded; including the table it is 278. Advisory.",
+            "fix": "Trim slightly if the table is counted.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-04T16:58:29+00:00"
+      }
+    },
+    {
+      "vendor": "Prosper",
+      "product": "Prosper",
+      "officialUrl": "https://www.prosper.com/",
+      "targetQuery": "prosper alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "lending",
+      "priority": 20,
+      "source": "discovery 2026-12-04",
+      "id": "alt-prosper-com",
+      "createdAt": "2026-12-04T16:40:44+00:00",
+      "history": [
+        {
+          "at": "2026-12-04T16:40:44+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-04"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-04T16:40:44+00:00"
+    },
+    {
+      "vendor": "Upgrade",
+      "product": "Upgrade",
+      "officialUrl": "https://www.upgrade.com/",
+      "targetQuery": "upgrade alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "estimate"
+      },
+      "category": "lending",
+      "priority": 20,
+      "source": "discovery 2026-12-04",
+      "id": "alt-upgrade-com",
+      "createdAt": "2026-12-04T16:40:44+00:00",
+      "history": [
+        {
+          "at": "2026-12-04T16:40:44+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-04"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-04T16:40:44+00:00"
+    },
+    {
+      "vendor": "Lendio",
+      "product": "Lendio",
+      "officialUrl": "https://www.lendio.com/",
+      "targetQuery": "lendio alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "business-lending",
+      "priority": 20,
+      "source": "discovery 2026-12-04",
+      "id": "alt-lendio-com",
+      "createdAt": "2026-12-04T16:40:44+00:00",
+      "history": [
+        {
+          "at": "2026-12-04T16:40:44+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-04"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-04T16:40:44+00:00"
+    },
+    {
+      "vendor": "Capital One 360",
+      "product": "Capital One 360",
+      "officialUrl": "https://www.capitalone.com/bank/savings-accounts/online-savings-account/",
+      "targetQuery": "capital one 360 alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "estimate"
+      },
+      "category": "banking",
+      "priority": 20,
+      "source": "discovery 2026-12-04",
+      "id": "alt-capitalone-com-bank-savings-accounts-online-savings-account",
+      "createdAt": "2026-12-04T16:40:44+00:00",
+      "history": [
+        {
+          "at": "2026-12-04T16:40:44+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-04"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-04T16:40:44+00:00"
+    },
+    {
+      "vendor": "Rocket Mortgage",
+      "product": "Rocket Mortgage",
+      "officialUrl": "https://www.rocketmortgage.com/",
+      "targetQuery": "rocket mortgage alternatives",
+      "demand": {
+        "volume": 40,
+        "kd": "47",
+        "source": "semrush"
+      },
+      "category": "mortgage",
+      "priority": 40,
+      "source": "discovery 2026-12-04",
+      "id": "alt-rocketmortgage-com",
+      "createdAt": "2026-12-04T16:40:44+00:00",
+      "history": [
+        {
+          "at": "2026-12-04T16:40:44+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-04"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-04T16:40:44+00:00"
+    },
+    {
+      "vendor": "Keeper Tax",
+      "product": "Keeper Tax",
+      "officialUrl": "https://www.keepertax.com/",
+      "targetQuery": "keeper tax alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "tax",
+      "priority": 20,
+      "source": "discovery 2026-12-04",
+      "id": "alt-keepertax-com",
+      "createdAt": "2026-12-04T16:40:44+00:00",
+      "history": [
+        {
+          "at": "2026-12-04T16:40:44+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-04"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-04T16:40:44+00:00"
+    },
+    {
+      "vendor": "Ellevest",
+      "product": "Ellevest",
+      "officialUrl": "https://www.ellevest.com/",
+      "targetQuery": "ellevest alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "investing",
+      "priority": 20,
+      "source": "discovery 2026-12-04",
+      "id": "alt-ellevest-com",
+      "createdAt": "2026-12-04T16:40:44+00:00",
+      "history": [
+        {
+          "at": "2026-12-04T16:40:44+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-04"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-04T16:40:44+00:00"
     }
   ]
 }

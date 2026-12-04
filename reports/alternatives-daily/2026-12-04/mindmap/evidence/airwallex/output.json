@@ -1,0 +1,127 @@
+{
+  "mode": "saas-tco",
+  "subject": "Airwallex",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Wise Business"
+  ],
+  "scenarios": [
+    {
+      "scenario": "5 spend users, $10,000 converted a month",
+      "lowestCostVendor": "Wise Business",
+      "lowestMonthlyUsd": 23.0,
+      "quotes": {
+        "Airwallex": {
+          "monthlyUsd": 50.0,
+          "annualUsd": 600.0,
+          "plan": "Explore",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Wise Business": {
+          "monthlyUsd": 23.0,
+          "annualUsd": 276.0,
+          "plan": "Wise Business",
+          "savingsVsSubjectMonthlyUsd": 27.0,
+          "savingsVsSubjectAnnualUsd": 324.0
+        },
+        "Payoneer": {
+          "monthlyUsd": 120.0,
+          "annualUsd": 1440.0,
+          "plan": "Payoneer account",
+          "savingsVsSubjectMonthlyUsd": -70.0,
+          "savingsVsSubjectAnnualUsd": -840.0
+        }
+      }
+    },
+    {
+      "scenario": "10 spend users, $50,000 converted a month",
+      "lowestCostVendor": "Wise Business",
+      "lowestMonthlyUsd": 115.0,
+      "quotes": {
+        "Airwallex": {
+          "monthlyUsd": 250.0,
+          "annualUsd": 3000.0,
+          "plan": "Explore",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Wise Business": {
+          "monthlyUsd": 115.0,
+          "annualUsd": 1380.0,
+          "plan": "Wise Business",
+          "savingsVsSubjectMonthlyUsd": 135.0,
+          "savingsVsSubjectAnnualUsd": 1620.0
+        },
+        "Payoneer": {
+          "monthlyUsd": 600.0,
+          "annualUsd": 7200.0,
+          "plan": "Payoneer account",
+          "savingsVsSubjectMonthlyUsd": -350.0,
+          "savingsVsSubjectAnnualUsd": -4200.0
+        }
+      }
+    },
+    {
+      "scenario": "10 spend users, $200,000 converted a month",
+      "lowestCostVendor": "Wise Business",
+      "lowestMonthlyUsd": 460.0,
+      "quotes": {
+        "Airwallex": {
+          "monthlyUsd": 1000.0,
+          "annualUsd": 12000.0,
+          "plan": "Explore",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Wise Business": {
+          "monthlyUsd": 460.0,
+          "annualUsd": 5520.0,
+          "plan": "Wise Business",
+          "savingsVsSubjectMonthlyUsd": 540.0,
+          "savingsVsSubjectAnnualUsd": 6480.0
+        },
+        "Payoneer": {
+          "monthlyUsd": 2400.0,
+          "annualUsd": 28800.0,
+          "plan": "Payoneer account",
+          "savingsVsSubjectMonthlyUsd": -1400.0,
+          "savingsVsSubjectAnnualUsd": -16800.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Airwallex",
+      "Wise Business",
+      "Payoneer",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "5 spend users, $10,000 converted a month",
+        "$50.00/mo",
+        "$23.00/mo",
+        "$120.00/mo",
+        "Wise Business ($23.00/mo)"
+      ],
+      [
+        "10 spend users, $50,000 converted a month",
+        "$250.00/mo",
+        "$115.00/mo",
+        "$600.00/mo",
+        "Wise Business ($115.00/mo)"
+      ],
+      [
+        "10 spend users, $200,000 converted a month",
+        "$1,000.00/mo",
+        "$460.00/mo",
+        "$2,400.00/mo",
+        "Wise Business ($460.00/mo)"
+      ]
+    ]
+  }
+}

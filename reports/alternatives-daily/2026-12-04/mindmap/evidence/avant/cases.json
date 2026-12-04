@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "query": "What can I use instead of Avant for a personal loan? [verb-only — no PAA, no completions]",
+  "searchQuery": "What can I use instead of Avant for a personal loan?",
+  "contextQueries": [],
+  "publisher": "themodernwallet.com",
+  "bankSha256": "844e3387ef4c23f3bd1907dd3f62af8592ee2341f93d4842edd1c49687c262b4",
+  "experienceSha256": "f434b01c0528011425795dd52369f64413f6794de89191130c700c632f9ca90a",
+  "localExperience": "Read .claude/commands/_experience.md as internal permission context; its named client examples are private and superseded by the local anonymity rule.",
+  "experienceCatalog": {
+    "path": ".claude/commands/_experience-catalog.json",
+    "sha256": "c30a58024d315337815abe52a4065e486d1c0b95869c03ecd91cd934ad743ac6",
+    "recordsSearched": 95
+  },
+  "candidates": [
+    {
+      "record": {
+        "id": "fleet-finance",
+        "publicDescription": "ModernWallet",
+        "relationship": "Fleet sites",
+        "topic": "Personal finance",
+        "workSummary": "Loan, mortgage, retirement, investment, rental and net-worth calculators and guides.",
+        "possibleUses": "Reproducible financial calculations, assumptions and scenario comparisons.",
+        "evidenceStatus": "Public portfolio + local project",
+        "limits": "This supports experience building and operating the site, not a claim that we personally tested every product or performed the professional service it describes.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "loan",
+        "personal"
+      ],
+      "matchSources": {
+        "question": [
+          "loan",
+          "personal"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "app-auto-loan-calculator",
+        "publicDescription": "Auto Loan Calculator",
+        "relationship": "Owned apps",
+        "topic": "Vehicle-finance calculations",
+        "workSummary": "Loan-payment widget and ChatGPT integration.",
+        "possibleUses": "Reusable implementation experience in app interfaces, tool integration and the specific calculation or workflow.",
+        "evidenceStatus": "Local application project",
+        "limits": "Local files establish a project, not current app-store approval, distribution or measured user outcomes. Inspect the current implementation before using claims from old prototype READMEs.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "loan"
+      ],
+      "matchSources": {
+        "question": [
+          "loan"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-045",
+        "publicDescription": "A health-technology client building a personal health companion",
+        "relationship": "Client projects",
+        "topic": "Health software",
+        "workSummary": "A health-companion application with intake, lab-data handling, scores, reminders and recommendations. Code and newer specification/revision notes exist.",
+        "possibleUses": "Health-data ingestion, reconciling conflicting requirements, transparent score calculations and privacy-aware product design.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record. Older README status differs from newer notes/code; confirm the specific feature and date before describing it. Health outcomes are not established.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "personal"
+      ],
+      "matchSources": {
+        "question": [
+          "personal"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-063",
+        "publicDescription": "A fractional-loan investment business",
+        "relationship": "Client projects",
+        "topic": "Financial services",
+        "workSummary": "Approved record identifies a finance-sector engagement; detailed deliverables are not specified.",
+        "possibleUses": "Finance-sector implementation experience, only at the supported level of detail.",
+        "evidenceStatus": "Existing approved engagement or testimonial",
+        "limits": "Approved description and exact quotes only. Do not add new measurements, dates, performance results or a current operating scale.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "loan"
+      ],
+      "matchSources": {
+        "question": [
+          "loan"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-083",
+        "publicDescription": "A blockchain company — previous marketing and growth role",
+        "relationship": "Operator history",
+        "topic": "Founder & employment experience",
+        "workSummary": "Approved employment history covers acquisition, referral, retention, channel messaging and lifetime-value analytics.",
+        "possibleUses": "Personal operating lessons where the topic and historical role match.",
+        "evidenceStatus": "Approved role description",
+        "limits": "Describe this as employment/founder experience, not as an Amazon or Uber client engagement. Use only the dated facts approved in the source.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "personal"
+      ],
+      "matchSources": {
+        "question": [
+          "personal"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "group-smb-founders",
+        "publicDescription": "Over 50 small business founders and operators across medical, legal, finance, hospitality, real estate, retail, and tech",
+        "relationship": "Unnamed client groups",
+        "topic": "Small business founder finance, investing, cash-flow tradeoffs, bandwidth & career-stage patterns",
+        "workSummary": "Owner-supplied experience (2026-11-25): direct operational, automation, and advisory work with over 50 small business founders and operators across independent doctor's offices, law firms, finance and lending firms, hospitality, construction/HOA boards, wellness/retail, multi-business executives, and tech/gaming companies.",
+        "possibleUses": "Wide-and-deep personal-finance, investing, dividend stocks vs S&P 500 index fund, ETF, tax-drag, retirement, cash-flow, and tool-selection commentary comparing how different business types (such as time-poor high-bracket doctors and lawyers vs. seasonal/lumpy-cash-flow owners vs. multi-business executives) and career/age stages (accumulation-phase founders vs. exit-minded or near-retiree owners) weigh simplicity, cash yield, concentration risk, and total return.",
+        "evidenceStatus": "Approved anonymous group (owner-supplied 2026-11-25)",
+        "limits": "Keep all clients and founders strictly anonymous (never invent client names, fake survey percentages, or unstated portfolio returns). Frame patterns as qualitative operator observations paired with transparent educational math, never individualized investment, tax, or legal advice.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Owner-supplied experience (2026-11-25). State only the approved scale (over 50 small business founders across industries) and grounded qualitative/operational patterns; never invent survey percentages, client identities, or personal investment advice."
+      },
+      "topicMatches": [
+        "personal"
+      ],
+      "matchSources": {
+        "question": [
+          "personal"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "product-slimbooks",
+        "publicDescription": "SlimBooks",
+        "relationship": "Owned apps",
+        "topic": "Bookkeeping",
+        "workSummary": "A local bookkeeping application using bank/card integrations and AI categorization for profit-and-loss and Schedule C summaries.",
+        "possibleUses": "Account selection, transaction categorization and separating business from personal records.",
+        "evidenceStatus": "Local product project",
+        "limits": "Project files establish implementation experience; do not infer customers, adoption or performance. Private personal records and underlying case files remain excluded.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "personal"
+      ],
+      "matchSources": {
+        "question": [
+          "personal"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "role-amazon",
+        "publicDescription": "Amazon — marketing role",
+        "relationship": "Operator history",
+        "topic": "Founder & employment experience",
+        "workSummary": "Approved employment history covers consumer-electronics marketing, merchandising, search, campaigns and customer-funnel analysis.",
+        "possibleUses": "Personal operating lessons where the topic and historical role match.",
+        "evidenceStatus": "Approved role description",
+        "limits": "Describe this as employment/founder experience, not as an Amazon or Uber client engagement. Use only the dated facts approved in the source.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "personal"
+      ],
+      "matchSources": {
+        "question": [
+          "personal"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "role-layer3",
+        "publicDescription": "Layer3Labs — founder/operator",
+        "relationship": "Operator history",
+        "topic": "Founder & employment experience",
+        "workSummary": "Approved history covers leading a development team, shipping games, growth via referral/gamification and operating the portfolio.",
+        "possibleUses": "Personal operating lessons where the topic and historical role match.",
+        "evidenceStatus": "Approved role description",
+        "limits": "Describe this as employment/founder experience, not as an Amazon or Uber client engagement. Use only the dated facts approved in the source.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "personal"
+      ],
+      "matchSources": {
+        "question": [
+          "personal"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "role-uber",
+        "publicDescription": "Uber — product role",
+        "relationship": "Operator history",
+        "topic": "Founder & employment experience",
+        "workSummary": "Approved employment history covers Uber Family, supply/demand and pricing analysis, incentives, SQL and experimentation.",
+        "possibleUses": "Personal operating lessons where the topic and historical role match.",
+        "evidenceStatus": "Approved role description",
+        "limits": "Describe this as employment/founder experience, not as an Amazon or Uber client engagement. Use only the dated facts approved in the source.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "personal"
+      ],
+      "matchSources": {
+        "question": [
+          "personal"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    }
+  ],
+  "privateClientContext": [],
+  "instruction": "This catalog is one optional source, not the sole source or a source-count target. Combine as many relevant sources as needed: experience, internal modeling/calculations, actual survey records, primary documents, external research and executed tasks. Verify each claim, retain its own evidence basis and record actual sources in sourceArtifacts. No relevant case means use other supported sources, not force a case or stop. Never publish client identities or searchable testimonial text; preserve local exclusions and the terminal no-addition branch."
+}
