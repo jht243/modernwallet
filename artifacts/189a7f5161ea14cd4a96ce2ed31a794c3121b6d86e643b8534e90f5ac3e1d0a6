@@ -1,0 +1,69 @@
+{
+  "id": "53",
+  "reader_question": "How would compensatory and punitive damages differ under Section3001?",
+  "answer_placement": "opening paragraph before first H2",
+  "evidence_basis": "reported",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+      "sections": "3001",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.everycrsreport.com/reports/R49506.html",
+      "sections": "3001",
+      "checked": "2026-12-02"
+    }
+  ],
+  "consequential_claims": [
+    "Punitive damages remain outside described exclusion",
+    "No unsupported allocation of settlement components",
+    "Evidentiary rule does not guarantee every tax treatment"
+  ],
+  "conditions": [
+    "Draft as of Dec2; enactment not independently confirmed in drafting run",
+    "Educational analysis; no personalized legal/financial opinion",
+    "Publication requires site-specific dedup and review"
+  ],
+  "takeaway": "Obtain a document-based review of payment categories and dates before deciding how punitive damages taxes affect a return.",
+  "demand": "unavailable; owner-selected news brief; external keyword APIs prohibited",
+  "duplicate_check": "live fleet-wide dedup not completed; keep as draft",
+  "testing": "not tested",
+  "publication": "not published",
+  "likely_integration": "IDs47-49 and50-51 are related mining branches;52-53 related tax branches;58-60 contextual procurement articles. Preserve distinct reader questions; check fleet overlap before routes.",
+  "page_type": "explainer",
+  "register": "reporter",
+  "medium": "prose \u2192 prose",
+  "primary_keyword": "punitive damages taxes",
+  "seo_title": "Punitive Damages Taxes Under the BAAJA Settlement Rule",
+  "meta_description": "Understand punitive damages taxes under BAAJA and why payment categories, settlement dates and documents matter before treating a recovery as excluded income.",
+  "source_snapshot_date": "2026-12-02",
+  "enactment_status": "not independently confirmed; passed-text framing only",
+  "internal_links": {
+    "verified_existing_same_site": [
+      "https://www.themodernwallet.com/guides/2026-tax-brackets/",
+      "https://www.themodernwallet.com/roundup/how-to-choose-a-cpa-or-tax-adviser/"
+    ],
+    "verification": "Live web search/open inspected exact existing routes on Dec2/3UTC; source refs retained in writing conversation",
+    "inbound": "planned only; no existing route modified",
+    "cross_destination_note": "Multi-site adaptations require destination-specific linking before publication"
+  },
+  "inbound_links": "planned only; existing routes not modified",
+  "source_qualifiers": "No current grant, procurement or personal tax eligibility established",
+  "revision": "Expanded native-written explainer; source and actual SEO review required",
+  "extra_analysis": "Added task-specific document, implementation or acceptance analysis; no invented measurements.",
+  "content_sha256": "0dbe175f6156f280b9f14dcb94f0d373503d28ea6ce89fb5cd080f0c2500d371",
+  "required_professional_review": "site-specific determination not complete; educational draft only",
+  "independent_review_corrections": "Named-publisher voice, first-use acronym explanations, first-mention links, opening repetition and source-link corrections; no invented experience.",
+  "enactment_update": {
+    "as_of": "2026-12-03",
+    "finding": "Signed into law; implementation remains provision-specific.",
+    "source": "https://walberg.house.gov/media/press-releases/walberg-applauds-signing-historic-legislation-cut-red-tape-and-lower-costs",
+    "independent_source_review": "enactment-independent-review.json",
+    "original_content_sha256": "9e0ac45a4f3bcd5769b98ce7e7975352b9a1f5f54109ca0f036f89ef4152e355",
+    "original_evidence_sha256": "359d87d49db2ee4b3474dadbdf4bc5994c39e9a98e724fc9459685ae1932e678",
+    "change": "Only the exact shared enactment note added after original opening answer; no blanket operative-verb changes.",
+    "whitespace_normalization": "none",
+    "reviewer": "/root/review_articles"
+  }
+}

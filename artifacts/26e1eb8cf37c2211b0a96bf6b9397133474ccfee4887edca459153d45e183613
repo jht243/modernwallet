@@ -1,0 +1,222 @@
+{
+  "reviewer": "/root/write_home_energy",
+  "scope": "Independent full draft prose/evidence and relevant primary-source inspection; not rendered/live/professional/publication approval. Review completed before environment interruption, receipt now finalized against unchanged saved hash pairs.",
+  "source_inspection": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+      "opened": true
+    },
+    {
+      "url": "https://www.everycrsreport.com/reports/R49506.html",
+      "opened": true
+    },
+    {
+      "url": "https://www.anybotics.com/robotics/anymal/",
+      "opened": true
+    },
+    {
+      "url": "https://www.faa.gov/uas/commercial_operators",
+      "opened": true
+    },
+    {
+      "url": "https://www.epa.gov/emergencies-iaq/wildfires-and-indoor-air-quality-iaq",
+      "opened": true
+    }
+  ],
+  "resolved_findings": [
+    "Publisher voice including residual52 corrected; first acronym/agency links defined;55 incorrect501c6 source corrected;54/57/59 redundant openings removed;60 same versus cross-site links classified.",
+    "Final52,58,59 changes read before final saved mechanical receipt. No further edits requested."
+  ],
+  "residual_findings": "REGISTER_GENRE_MISMATCH58\u201360 retained under capped review.",
+  "articles": [
+    {
+      "id": "47",
+      "sha256": "cfb9076f7e979f532b1c70b9808d4ac6670054b7dc111c385cdb79a62441f617",
+      "evidence_sha256": "c2483cddd9269eaceb34f6861418e7cdc5f0f9d46026d6d61a062cf5264a4de7",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2107: computational-load definitions; federal transmission versus state retail"
+      ],
+      "findings": [],
+      "verdict": "DRAFT_REVIEW_PASS"
+    },
+    {
+      "id": "48",
+      "sha256": "7b434f701a19757716ce09a7cef48f110533115992b80d0e8c81dc45389ac3e9",
+      "evidence_sha256": "5317c9908f08d7f18615facd862a77afbf26b5c9a08046be6121fdafa8c25d3a",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2107: rate classes/self supply/existing agreements"
+      ],
+      "findings": [],
+      "verdict": "DRAFT_REVIEW_PASS"
+    },
+    {
+      "id": "49",
+      "sha256": "8419f8ed20bef6924880539dafcbd78f6a3f0c9ad95d85ba91400d6a2eaf3c43",
+      "evidence_sha256": "5cd92c961bd4db9bc816f7833e757e0992f66e8ee194bf6625c4a6302e5d5706",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2107: cost allocation/financial commitments"
+      ],
+      "findings": [],
+      "verdict": "DRAFT_REVIEW_PASS"
+    },
+    {
+      "id": "50",
+      "sha256": "0fe57664e44c347d52cce222c08d5ae02d7508f7fa498a4a83a0121455d5f5bb",
+      "evidence_sha256": "50dc1b3dcec70112324377ebca16015545361161d2e1ab0f5c37ae89835fbdb2",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2114: Form861 definition/no prescribed fields"
+      ],
+      "findings": [],
+      "verdict": "DRAFT_REVIEW_PASS"
+    },
+    {
+      "id": "51",
+      "sha256": "0cdaeb668c14f5082720209b3bc5ec8574483ebf4801ed5c3cbc52abae2c88b3",
+      "evidence_sha256": "2300fd6dd700193746d92f591308b2fa2a06135909dec448393d81b3136adc71",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2117: government assistance/voluntary developer info"
+      ],
+      "findings": [],
+      "verdict": "DRAFT_REVIEW_PASS"
+    },
+    {
+      "id": "52",
+      "sha256": "619633618d9b006ee583ae61a2781089566548895c372146ed2bc04271176500",
+      "evidence_sha256": "8619d462063f24a2c5e0d0d2af2a50d741e3981c3d9ac73cc503efa779584d9f",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "3001: nonpunitive qualifying damages/evidence/effective dates"
+      ],
+      "findings": [],
+      "verdict": "DRAFT_REVIEW_PASS"
+    },
+    {
+      "id": "53",
+      "sha256": "9e0ac45a4f3bcd5769b98ce7e7975352b9a1f5f54109ca0f036f89ef4152e355",
+      "evidence_sha256": "359d87d49db2ee4b3474dadbdf4bc5994c39e9a98e724fc9459685ae1932e678",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "3001: punitive exclusion/payment categories/effective dates"
+      ],
+      "findings": [],
+      "verdict": "DRAFT_REVIEW_PASS"
+    },
+    {
+      "id": "54",
+      "sha256": "85ef3271361244c9e732c225539bea9eb294802d82dd8062401b29862a2052e6",
+      "evidence_sha256": "5dd629804c8bdd5265efd453a2959c32d71c259ca752f4df0a293db0c55a161d",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "1601: exceptional events versus actual smoke grants",
+        "EPA indoor smoke guidance"
+      ],
+      "findings": [],
+      "verdict": "DRAFT_REVIEW_PASS"
+    },
+    {
+      "id": "55",
+      "sha256": "cac660be5f68bc15284f321978c32ec1ca8d63cd25d4b70e366777da323ef29b",
+      "evidence_sha256": "3e23f48aa140a60acdcd5dc6fffed861d117579436ac322359548e2594332413",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "1602:501c6/demolition approval/funding not cleanup"
+      ],
+      "findings": [],
+      "verdict": "DRAFT_REVIEW_PASS"
+    },
+    {
+      "id": "56",
+      "sha256": "620f6f679f94eef9f1c575a4a3bd6a7acdfda6fb9df928947b52e2d37844eb89",
+      "evidence_sha256": "46f5c27d230355808cf6cb0834b6d643c71f5e4810f5b191850470610a764907",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "1308:NFWF/coastal state recipients/appropriations"
+      ],
+      "findings": [],
+      "verdict": "DRAFT_REVIEW_PASS"
+    },
+    {
+      "id": "57",
+      "sha256": "d9ff706029b3d03bcab6bf430b7c5e83aa2d7a653a54f44708c846b3e5c5bbba",
+      "evidence_sha256": "af01db5c4b4bc076dc60a331e1fd8c7a048131616d2e7346607bc434461171ce",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2302:THPO consultation database/sensitive disclosure"
+      ],
+      "findings": [],
+      "verdict": "DRAFT_REVIEW_PASS"
+    },
+    {
+      "id": "58",
+      "sha256": "f03f60b9ee87c81cce7d76350b43516c3ded6024ed487a86a0958d6e5e944ecb",
+      "evidence_sha256": "4cbb42f0d4dae4a2af28b91bc94e99a8f8b4ee0b93eb056a1232a1570bc2567e",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "BAAJA context only",
+        "ANYbotics manufacturer capability attribution"
+      ],
+      "findings": [
+        {
+          "severity": "medium",
+          "code": "REGISTER_GENRE_MISMATCH",
+          "detail": "Reporter metadata while body gives procurement/buying decisions more consistent with operator register. No invented experience or testing. Retained under capped-review instruction without further broad rewrite."
+        }
+      ],
+      "verdict": "REVIEWED_WITH_FINDINGS"
+    },
+    {
+      "id": "59",
+      "sha256": "85a10f8c7856c9ccffa2872df4811535c0999463551a978c5b90723899b9897f",
+      "evidence_sha256": "459555dde64916c2ecc822c3d1d429b8548f3089a7154f6dcd5c124c55816dff",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "BAAJA context only",
+        "FAA commercial mission/airspace conditions"
+      ],
+      "findings": [
+        {
+          "severity": "medium",
+          "code": "REGISTER_GENRE_MISMATCH",
+          "detail": "Reporter metadata while body gives procurement/buying decisions more consistent with operator register. No invented experience or testing. Retained under capped-review instruction without further broad rewrite."
+        }
+      ],
+      "verdict": "REVIEWED_WITH_FINDINGS"
+    },
+    {
+      "id": "60",
+      "sha256": "06dee50910a615eb71ce06a2524db3342aeb44fae9199c76493c41460605bbf6",
+      "evidence_sha256": "f49e623fa4911e39288c8095e338ea92da9a54a828c8f98ef3901ca60d046013",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "BAAJA context only; no procurement evidence inferred"
+      ],
+      "findings": [
+        {
+          "severity": "medium",
+          "code": "REGISTER_GENRE_MISMATCH",
+          "detail": "Reporter metadata while body gives procurement/buying decisions more consistent with operator register. No invented experience or testing. Retained under capped-review instruction without further broad rewrite."
+        }
+      ],
+      "verdict": "REVIEWED_WITH_FINDINGS"
+    }
+  ]
+}

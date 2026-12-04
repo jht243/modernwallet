@@ -1,0 +1,69 @@
+{
+  "id": "52",
+  "reader_question": "Which survivor settlement damages would the BAAJA tax provision address?",
+  "answer_placement": "opening paragraph before first H2",
+  "evidence_basis": "reported",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+      "sections": "3001",
+      "checked": "2026-12-02"
+    },
+    {
+      "url": "https://www.everycrsreport.com/reports/R49506.html",
+      "sections": "3001",
+      "checked": "2026-12-02"
+    }
+  ],
+  "consequential_claims": [
+    "Proposed IRC104(a)(2) expansion excludes punitive damages",
+    "No observable-injury/medical-record requirement for new sexual-act/contact route",
+    "Effective date special rules include decisions first paid later and no resetting old agreements by revision"
+  ],
+  "conditions": [
+    "Draft as of Dec2; enactment not independently confirmed in drafting run",
+    "Educational analysis; no personalized legal/financial opinion",
+    "Publication requires site-specific dedup and review"
+  ],
+  "takeaway": "Bring the agreement, decision and payment dates to a private professional review of survivor settlement taxes.",
+  "demand": "unavailable; owner-selected news brief; external keyword APIs prohibited",
+  "duplicate_check": "live fleet-wide dedup not completed; keep as draft",
+  "testing": "not tested",
+  "publication": "not published",
+  "likely_integration": "IDs47-49 and50-51 are related mining branches;52-53 related tax branches;58-60 contextual procurement articles. Preserve distinct reader questions; check fleet overlap before routes.",
+  "page_type": "explainer",
+  "register": "reporter",
+  "medium": "prose \u2192 prose",
+  "primary_keyword": "survivor settlement taxes",
+  "seo_title": "Survivor Settlement Taxes Under the BAAJA Exclusion",
+  "meta_description": "Understand survivor settlement taxes under the passed BAAJA provision, including qualifying damages, effective dates and the documents a private review needs.",
+  "source_snapshot_date": "2026-12-02",
+  "enactment_status": "not independently confirmed; passed-text framing only",
+  "internal_links": {
+    "verified_existing_same_site": [
+      "https://www.themodernwallet.com/guides/2026-tax-brackets/",
+      "https://www.themodernwallet.com/roundup/how-to-choose-a-cpa-or-tax-adviser/"
+    ],
+    "verification": "Live web search/open inspected exact existing routes on Dec2/3UTC; source refs retained in writing conversation",
+    "inbound": "planned only; no existing route modified",
+    "cross_destination_note": "Multi-site adaptations require destination-specific linking before publication"
+  },
+  "inbound_links": "planned only; existing routes not modified",
+  "source_qualifiers": "No current grant, procurement or personal tax eligibility established",
+  "revision": "Expanded native-written explainer; source and actual SEO review required",
+  "extra_analysis": "Added task-specific document, implementation or acceptance analysis; no invented measurements.",
+  "content_sha256": "2fd632cab269fea0da4097bfd50718388becff6cb8dade461b00d0ea4f5f47e4",
+  "required_professional_review": "site-specific determination not complete; educational draft only",
+  "independent_review_corrections": "Named-publisher voice, first-use acronym explanations, first-mention links, opening repetition and source-link corrections; no invented experience.",
+  "enactment_update": {
+    "as_of": "2026-12-03",
+    "finding": "Signed into law; implementation remains provision-specific.",
+    "source": "https://walberg.house.gov/media/press-releases/walberg-applauds-signing-historic-legislation-cut-red-tape-and-lower-costs",
+    "independent_source_review": "enactment-independent-review.json",
+    "original_content_sha256": "619633618d9b006ee583ae61a2781089566548895c372146ed2bc04271176500",
+    "original_evidence_sha256": "8619d462063f24a2c5e0d0d2af2a50d741e3981c3d9ac73cc503efa779584d9f",
+    "change": "Only the exact shared enactment note added after original opening answer; no blanket operative-verb changes.",
+    "whitespace_normalization": "none",
+    "reviewer": "/root/review_articles"
+  }
+}
