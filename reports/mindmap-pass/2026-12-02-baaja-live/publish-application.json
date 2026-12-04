@@ -1,0 +1,28 @@
+{
+  "actor": "/root/publish_wallet_law",
+  "phase": "publish",
+  "contextId": "baaja-1065a93179e74a5aa1958df3a2af0b8e",
+  "contextEpoch": "resumed-2026-12-04",
+  "sourceHashes": {
+    ".claude/commands/_workflow-checkpoints.md": "26a0d28b08309e497abdf496519be2fbbda746f8fa3919f28be1b07b1dbbc6ae",
+    ".claude/commands/_rendered-page-audit.md": "5d3359c3235be9f976eb763934c6eb9138dab55127e0e32d8c698f90b884b4c3",
+    ".claude/commands/mindmap-pass/phase-7-sitemap-indexnow.md": "03b378823a11b281d6a243efb4f3b1c2dd7df533bf2cad92b35f5757b6f67d4d",
+    ".claude/commands/mindmap-pass/phase-9-commit-deliver.md": "4ea056c174bf5fe06f70c1170a83762edc3c415a033de17fe0fbbb0fe17c4f73",
+    ".claude/commands/_workflow-efficiency.md": "ccede9a57d33d6ac07cdabc097da2bd6dfd0142096bec2083beb869ec64dd651",
+    "reports/mindmap-pass/2026-12-02-baaja-live/preflight-publish-wallet-law/task.json": "f2c93d310e3462871846e72dc2a39258691d53beb2253fada6f130319970fccd"
+  },
+  "application": [
+    {
+      "rule": "Preserve exact exhausted non-liability findings and route scope",
+      "evidence": "handoff-publish.json retains snapshot-v3 and immutable audit/review.json; source-history reconciliation retains source2/native1; no article prose changed."
+    },
+    {
+      "rule": "Preserve native testing attribution and source rules",
+      "evidence": "Four new BAAJA guides use native publisher attribution and no human-review/test claim; independent six-route audit retained. Two link-only existing guides preserve dates."
+    },
+    {
+      "rule": "Publish authorized scoped artifacts then verify deployed output and indexing",
+      "evidence": "Stage only reviewed guides/component/native source, technical privacyguard and owned proof; actual host commit, exact six-route capture/compare, sitemap and IndexNow required before claim."
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "31",
+    "route": "/guides/baaja-battery-program-payments/",
+    "title": "Battery Program Payments Under BAAJA Cannot Be Duplicated",
+    "title_length": 57,
+    "description_length": 159,
+    "h1s": 1,
+    "canonical": "https://www.themodernwallet.com/guides/baaja-battery-program-payments/",
+    "body_words": 1410,
+    "faq_schema": true,
+    "noindex": false,
+    "unsupported_review_claim": false,
+    "raw_markdown_headings": false,
+    "raw_emphasis": false
+  },
+  {
+    "id": "32",
+    "route": "/guides/baaja-battery-payback/",
+    "title": "Battery Payback Under BAAJA Depends on Actual Net Income",
+    "title_length": 56,
+    "description_length": 160,
+    "h1s": 1,
+    "canonical": "https://www.themodernwallet.com/guides/baaja-battery-payback/",
+    "body_words": 1407,
+    "faq_schema": true,
+    "noindex": false,
+    "unsupported_review_claim": false,
+    "raw_markdown_headings": false,
+    "raw_emphasis": false
+  },
+  {
+    "id": "52",
+    "route": "/guides/baaja-survivor-settlement-taxes/",
+    "title": "Survivor Settlement Taxes Under the BAAJA Exclusion",
+    "title_length": 51,
+    "description_length": 158,
+    "h1s": 1,
+    "canonical": "https://www.themodernwallet.com/guides/baaja-survivor-settlement-taxes/",
+    "body_words": 1630,
+    "faq_schema": true,
+    "noindex": false,
+    "unsupported_review_claim": false,
+    "raw_markdown_headings": false,
+    "raw_emphasis": false
+  },
+  {
+    "id": "53",
+    "route": "/guides/baaja-punitive-damages-taxes/",
+    "title": "Punitive Damages Taxes Under the BAAJA Settlement Rule",
+    "title_length": 54,
+    "description_length": 158,
+    "h1s": 1,
+    "canonical": "https://www.themodernwallet.com/guides/baaja-punitive-damages-taxes/",
+    "body_words": 1654,
+    "faq_schema": true,
+    "noindex": false,
+    "unsupported_review_claim": false,
+    "raw_markdown_headings": false,
+    "raw_emphasis": false
+  }
+]

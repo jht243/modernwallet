@@ -1,0 +1,117 @@
+4956e0916698cc04be96d617e8d92fafa9cc3e41bfa10806/cross-review-home-energy.json",
+      "sha256": "bc2ad9cd29c55e474956e0916698cc04be96d617e8d92fafa9cc3e41bfa10806",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate",
+      "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/cross-review-home-energy.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/26e1eb8cf37c2211b0a96bf6b9397133474ccfee4887edca459153d45e183613/cross-review-other.json",
+      "sha256": "26e1eb8cf37c2211b0a96bf6b9397133474ccfee4887edca459153d45e183613",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate",
+      "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/cross-review-other.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/a160bf9ef39f71bfa934d42d0f9d294e1f53f257ba75eb9766ef0ad84801d586/review.json",
+      "sha256": "a160bf9ef39f71bfa934d42d0f9d294e1f53f257ba75eb9766ef0ad84801d586",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate",
+      "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/bc49dea328aa530d37b82eda7c6f466a5d3854ea10bdaae70f913e665d3cf8cc/review-expanded-source-final.json",
+      "sha256": "bc49dea328aa530d37b82eda7c6f466a5d3854ea10bdaae70f913e665d3cf8cc",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate",
+      "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/review-expanded-source-final.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/5464d6dcfb74811ea2a31b2aafcd73ca26dfa5a354a6c5e0ea3e29cde211cf55/enactment-update.json",
+      "sha256": "5464d6dcfb74811ea2a31b2aafcd73ca26dfa5a354a6c5e0ea3e29cde211cf55",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate",
+      "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/enactment-update.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/5a1604fb56930bea94a09002cb2b3b48191ffe33460eee6db12312f111f7fa77/enactment-reconciliation.json",
+      "sha256": "5a1604fb56930bea94a09002cb2b3b48191ffe33460eee6db12312f111f7fa77",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate",
+      "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/enactment-reconciliation.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/2995cdac0bd59b65e5fc1b32e15b2bbc985e4035d6faa688bf894a435e394fc8/authorization.json",
+      "sha256": "2995cdac0bd59b65e5fc1b32e15b2bbc985e4035d6faa688bf894a435e394fc8",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate",
+      "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/authorization.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/2fecec87dd3fc8e37197d36dd3c9f3725d13190a5c3e38ea6a6f198e3f4a9ce1/31-baaja-battery-double-compensation.evidence.json",
+      "sha256": "2fecec87dd3fc8e37197d36dd3c9f3725d13190a5c3e38ea6a6f198e3f4a9ce1",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate",
+      "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/31-baaja-battery-double-compensation.evidence.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/13df3002629b8803e379d6eabdc43eba6609e55de3da1ed069f8b9aff41d13d9/32-baaja-battery-payback.evidence.json",
+      "sha256": "13df3002629b8803e379d6eabdc43eba6609e55de3da1ed069f8b9aff41d13d9",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate",
+      "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/32-baaja-battery-payback.evidence.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/756b99d8546cd6b330df75392763840d9061779e978b6086748a64f629c5ba0c/52-baaja-would-change-tax-treatment-of-survivor-damages.evidence.json",
+      "sha256": "756b99d8546cd6b330df75392763840d9061779e978b6086748a64f629c5ba0c",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate",
+      "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/52-baaja-would-change-tax-treatment-of-survivor-damages.evidence.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/189a7f5161ea14cd4a96ce2ed31a794c3121b6d86e643b8534e90f5ac3e1d0a6/53-separate-punitive-damages-in-the-baaja-tax-change.evidence.json",
+      "sha256": "189a7f5161ea14cd4a96ce2ed31a794c3121b6d86e643b8534e90f5ac3e1d0a6",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate",
+      "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/53-separate-punitive-damages-in-the-baaja-tax-change.evidence.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 3,
+    "reworks": 2
+  },
+  "counterScope": "Actual two source reviews plus one independent native exact-render audit; actual two source reworks retained; source-history receipt reconciles budget without new judgment.",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/31762e0e8b732274185903633e06c9518ae7d3364695cf6752c1db1cfb18a81b/snapshot-v3.json",
+    "sha256": "31762e0e8b732274185903633e06c9518ae7d3364695cf6752c1db1cfb18a81b",
+    "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/snapshot-v3.json"
+  },
+  "review": {
+    "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/3c98a39635e411d8a5a32beb0fffc1dc679c8fe6e5f0d96bd8a805dfd7dd556b/review.json",
+    "sha256": "3c98a39635e411d8a5a32beb0fffc1dc679c8fe6e5f0d96bd8a805dfd7dd556b",
+    "originPath": "reports/mindmap-pass/2026-12-02-baaja-live/audit/review.json"
+  },
+  "findings": [
+    {
+      "id": "draft-procedure-boundary",
+      "status": "open",
+      "evidence": "Historical source drafts passed content and mechanical checks; native rendering, deployed URL, sitemap and IndexNow verification remain to be completed."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-02-baaja-live/handoff-publish.json",
+    "sha256": "a8224d8269d3b45a66272f4b56db2f2e25ff80ccd0e7faa7c6de9a50c9b02b66"
+  }
+}
+

@@ -18,6 +18,16 @@ export function getStaticPaths() {
 }
 
 const { guide } = Astro.props;
+const baajaRelated: Record<string, { href: string; label: string }[]> = {
+  "investment-appraisal-methods-npv-irr": [
+    { href: "/guides/baaja-battery-payback/", label: "Battery payback using actual net program income" },
+    { href: "/guides/baaja-battery-program-payments/", label: "Battery program payments and duplicate compensation" },
+  ],
+  "2026-tax-brackets": [
+    { href: "/guides/baaja-survivor-settlement-taxes/", label: "Survivor settlement taxes under the BAAJA exclusion" },
+    { href: "/guides/baaja-punitive-damages-taxes/", label: "Punitive damages taxes under the BAAJA settlement rule" },
+  ],
+};
 const canonicalUrl = new URL(`/guides/${guide.slug}/`, Astro.site).toString();
 const APPROVED_SECTION_ANCHORS: Record<string, Record<string, string>> = {
   "how-to-make-a-budget": {
@@ -90,18 +100,18 @@ const jsonLdArticle = articleSchema({
 
     <header class="hero">
       <h1>{guide.h1}</h1>
-      <Byline updated={guide.updated} reviewerNote={(guide as any).reviewerNote} />
+      <Byline updated={guide.updated} reviewerNote={(guide as any).reviewerNote} showHumanReview={!guide.publisherOnly} />
       {(guide.disclaimerText ? benefitParagraphs(guide.introText) : paragraphs(guide.introText)).map((para) => <p class="lede" {...(guide.slug === "how-to-buy-anthropic-stock" ? { "data-no-entity-link": "" } : {})} set:html={linkify(para, richTextOptions)} />)}
     </header>
 
-    <section class="tools" aria-label="Tools for this journey">
+    {(!guide.publisherOnly || guide.tools.length > 0) && <section class="tools" aria-label="Tools for this journey">
       <span class="tools-title">Tools for this journey</span>
       <div class="tool-pills">
         {guide.tools.map((t) => (
           <a class="tool-pill" href={t.href}>{t.label}<span class="arrow" aria-hidden="true">→</span></a>
         ))}
       </div>
-    </section>
+    </section>}
 
     {guide.disclaimerText && <nav class="benefits-toc" aria-label="On This Page"><strong>On This Page</strong><ol>{renderedSections.map((section, i) => <li><a href={`#benefits-section-${i + 1}`}>{section.heading}</a></li>)}</ol></nav>}
 
@@ -124,6 +134,11 @@ const jsonLdArticle = articleSchema({
         {i === sponsorAfterIdx && <SponsorSlot path={`/guides/${guide.slug}/`} />}
       </>
     ))}
+
+    {baajaRelated[guide.slug] && <section class="section" aria-label="Related BAAJA guides">
+      <h2>Related BAAJA Guides</h2>
+      <ul>{baajaRelated[guide.slug].map((item) => <li><a href={item.href}>{item.label}</a></li>)}</ul>
+    </section>}
 
     <section class="section" {...(guide.slug === "how-to-buy-anthropic-stock" ? { "data-no-entity-link": "" } : {})}>
       <h2>{guide.disclaimerText ? "Frequently Asked Questions" : "Frequently asked questions"}</h2>

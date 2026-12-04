@@ -1,0 +1,1780 @@
+{
+  "reviewer": "/root/review_articles",
+  "scope": "draft content review, not full Mindmap or publication approval",
+  "articles": [
+    {
+      "id": "01",
+      "path": "articles/01-digital-environmental-review-workflows.md",
+      "sha256": "443f4386abb34351c1aee07f29a42ec573729071cacb3753968bd2962e231d19",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "1121"
+      ],
+      "source_support": "Key statutory statements verified against bill lines1921-2400, particularly data standards, functional requirements, access distinctions and deadlines. Implementation examples clearly identified as recommendations.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings are sentence case; author instructed to convert major words to Title Case."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "02",
+      "path": "articles/02-epermit-common-application-portal.md",
+      "sha256": "4512909a38d64e864c1b4f2dc4ba9cceb320ace64b8010dd52719bdd15514c9e",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "1121"
+      ],
+      "source_support": "Key statutory statements verified against bill lines1921-2400, particularly data standards, functional requirements, access distinctions and deadlines. Implementation examples clearly identified as recommendations.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings are sentence case; author instructed to convert major words to Title Case."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "03",
+      "path": "articles/03-permit-application-case-management.md",
+      "sha256": "0851cf260b6d157f29838d4e8f87d64070dcf039852a970bb62bac4983c1aff1",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "1121"
+      ],
+      "source_support": "Key statutory statements verified against bill lines1921-2400, particularly data standards, functional requirements, access distinctions and deadlines. Implementation examples clearly identified as recommendations.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings are sentence case; author instructed to convert major words to Title Case."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "04",
+      "path": "articles/04-permitting-data-standards-apis.md",
+      "sha256": "be4a7c0c6893aca53d7d98e10bfc7b6e78aa4869214eec0f6d4b403ff6298cca",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "1121"
+      ],
+      "source_support": "Key statutory statements verified against bill lines1921-2400, particularly data standards, functional requirements, access distinctions and deadlines. Implementation examples clearly identified as recommendations.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings are sentence case; author instructed to convert major words to Title Case."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "05",
+      "path": "articles/05-ai-permitting-public-oversight.md",
+      "sha256": "5f17c88851a5dfb752a3073f43b7920a095976dfc28bd924528cb11b3b5133fa",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "1121"
+      ],
+      "source_support": "Key statutory statements verified against bill lines1921-2400, particularly data standards, functional requirements, access distinctions and deadlines. Implementation examples clearly identified as recommendations.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings are sentence case; author instructed to convert major words to Title Case."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "06",
+      "path": "articles/06-environmental-review-permitting-tracker.md",
+      "sha256": "5457fb8a309fc06242f0ebade3f9c861a03ee6f7f4aa290a46d858ec99f99b4d",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "section": "1131;1132",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "section": "1131;1132",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [],
+      "status": "draft-review-no-material-factual-finding"
+    },
+    {
+      "id": "07",
+      "path": "articles/07-permitting-improvement-fund.md",
+      "sha256": "812b801e309a3132c2bbadee05c85b26324eb2d558d752aaee12192d0a6e6006",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "section": "1133",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "section": "1133",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [],
+      "status": "draft-review-no-material-factual-finding"
+    },
+    {
+      "id": "08",
+      "path": "articles/08-ai-grid-interconnection-studies.md",
+      "sha256": "9b90275c0ea49151031a9991a54361b90aea77e43d1a5ced33a27300a6974dac",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "section": "2110;2111",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "section": "2110;2111",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [],
+      "status": "draft-review-no-material-factual-finding"
+    },
+    {
+      "id": "09",
+      "path": "articles/09-grid-data-automated-study-access.md",
+      "sha256": "7347387ef5768bbb85d3de2448dedbe1a2df69fdc40aa6e9a6fa23f00e2bb223",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "section": "2111",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "section": "2111",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [],
+      "status": "draft-review-no-material-factual-finding"
+    },
+    {
+      "id": "10",
+      "path": "articles/10-local-energy-permitting-software.md",
+      "sha256": "92b5661c57c8c0de8bc415fd9a1c9aca6713282e3458bf6cea995a42cc34c788",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "section": "2108(e)",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "section": "2108(e)",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [],
+      "status": "draft-review-no-material-factual-finding"
+    },
+    {
+      "id": "11",
+      "path": "articles/11-data-center-grid-costs.md",
+      "sha256": "f1a03ce06d500f75db4e912ad77958907b80d9696ce1e7948c44ee60f43a772d",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2107"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "12",
+      "path": "articles/12-data-center-financial-assurances.md",
+      "sha256": "d88de9bdea0d062afb736045217a27804f96b1ef95d99f969cca430dfc9bea9f",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2107"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "13",
+      "path": "articles/13-existing-data-center-agreements.md",
+      "sha256": "3d0693163d2c5950041e1dbe05c107fdb50180a90399eaa1b619c07904ab614e",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2107"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "14",
+      "path": "articles/14-state-data-center-rates.md",
+      "sha256": "6f10ceb6c2ddbe755b37db343e5452db8964e8f7bcc4cd317671d7dd9a1f1642",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2107"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        },
+        {
+          "severity": "clarity",
+          "code": "retail-transmission",
+          "quote": "A successful proposal would need the specified demand and transmission service category recorded.",
+          "detail": "Remove unclear unsupported conflation of retail solicitation and transmission category."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "15",
+      "path": "articles/15-data-center-own-generation.md",
+      "sha256": "20391302d9b3e720bca43650feb4349ad6168756dc433729a7c1441fbb077076",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2107"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        },
+        {
+          "severity": "provenance",
+          "code": "source-section",
+          "detail": "Add2117 to15 and1102 to36 sidecar sections because article draws on those provisions."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "16",
+      "path": "articles/16-computational-load-reporting.md",
+      "sha256": "5430247f86d26ae5708c675ee263bbe3d9abb4f8d67c0d55262238be050a795f",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2114"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "17",
+      "path": "articles/17-data-center-community-assistance.md",
+      "sha256": "8e9fdfb5bf0cd8491a8e10ead397c53270dacd60cbde1a583fcbd02ee7d41424",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2117"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "18",
+      "path": "articles/18-questions-data-center-developers.md",
+      "sha256": "945dbbb3da681caa38d1a218213986c46d538581cdaf02a013b908d0300b6ab0",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2117"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "19",
+      "path": "articles/19-data-center-water-cooling.md",
+      "sha256": "c2af773336c100446959cb619966b0848b2fffd13449eff4efeca5ae04a64ee4",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2117"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "20",
+      "path": "articles/20-data-center-construction-permanent-jobs.md",
+      "sha256": "037e00e50b35f8b3037d4d50f44516f8f0f517d186095f58a3829dae36d602fb",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2117"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "21",
+      "path": "articles/21-data-center-subsidy-benefits.md",
+      "sha256": "940bbced7aed369a716b05467771a948ed7702d6c12f556e381ccc7323d9fe3a",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2117"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "22",
+      "path": "articles/22-independent-data-center-forecast-review.md",
+      "sha256": "8a8b07f9c9d2200ae6ba5a1786fb3abf96ca38bc0897a9c51abae91dc03920db",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2117"
+          ],
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "23",
+      "path": "articles/23-baaja-rooftop-solar-permits.md",
+      "sha256": "bacc82f3e3718d9c4b957844f06e5a6379c1e493e256a432aa969db07d5967c9",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2108(e)"
+          ],
+          "inspected_on": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": [
+            "2108"
+          ],
+          "role": "Congressional Research Service section summary"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "brief",
+          "code": "reader-question",
+          "detail": "Replace H1-plus-question-mark evidence field with natural reader question matching actual answer; requested."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "24",
+      "path": "articles/24-baaja-battery-installation-permits.md",
+      "sha256": "508db7755da85991a1be8396e5813b49f3e603b8a4d5cf395b0d0ea503cd1a2f",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2108(e)"
+          ],
+          "inspected_on": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": [
+            "2108"
+          ],
+          "role": "Congressional Research Service section summary"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "brief",
+          "code": "reader-question",
+          "detail": "Replace H1-plus-question-mark evidence field with natural reader question matching actual answer; requested."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "25",
+      "path": "articles/25-baaja-ev-charger-permitting.md",
+      "sha256": "81b08defa0a1b70d5489c49d417e7062aa3c35f9fd34e3f6dd628ffcbaa89440",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2108(e)"
+          ],
+          "inspected_on": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": [
+            "2108"
+          ],
+          "role": "Congressional Research Service section summary"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "brief",
+          "code": "reader-question",
+          "detail": "Replace H1-plus-question-mark evidence field with natural reader question matching actual answer; requested."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "26",
+      "path": "articles/26-baaja-remote-energy-inspections.md",
+      "sha256": "34dd1698736bf0e666bacef340c58d3c8d7e1a8d9fcaf0434a4cb0751d4348e4",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2108(e)"
+          ],
+          "inspected_on": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": [
+            "2108"
+          ],
+          "role": "Congressional Research Service section summary"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "brief",
+          "code": "reader-question",
+          "detail": "Replace H1-plus-question-mark evidence field with natural reader question matching actual answer; requested."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "27",
+      "path": "articles/27-baaja-installer-inspection-records.md",
+      "sha256": "e4d17820529fcbefa0ddd8de19259e699e7ed20193888e2b45584d5fbad73730",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2108(e)"
+          ],
+          "inspected_on": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": [
+            "2108"
+          ],
+          "role": "Congressional Research Service section summary"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "brief",
+          "code": "reader-question",
+          "detail": "Replace H1-plus-question-mark evidence field with natural reader question matching actual answer; requested."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "28",
+      "path": "articles/28-baaja-community-battery-markets.md",
+      "sha256": "c09c57cbd85c09156390f6bfd392be479e3f930b01f1a508ae05deeb88974c6d",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2108"
+          ],
+          "inspected_on": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": [
+            "2108"
+          ],
+          "role": "Congressional Research Service section summary"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "brief",
+          "code": "reader-question",
+          "detail": "Replace H1-plus-question-mark evidence field with natural reader question matching actual answer; requested."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "29",
+      "path": "articles/29-baaja-battery-telemetry-eligibility.md",
+      "sha256": "8704e8fcd9ab309fcdd98d24af560835657ce6c627485f4243322c46d4130488",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2108"
+          ],
+          "inspected_on": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": [
+            "2108"
+          ],
+          "role": "Congressional Research Service section summary"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "brief",
+          "code": "reader-question",
+          "detail": "Replace H1-plus-question-mark evidence field with natural reader question matching actual answer; requested."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "30",
+      "path": "articles/30-baaja-battery-utility-interconnection.md",
+      "sha256": "132c08f9114d6aa7ffe9f3ca5d662277e3242e57c0b0ea2b2266e5e56ccadb4a",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2108"
+          ],
+          "inspected_on": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": [
+            "2108"
+          ],
+          "role": "Congressional Research Service section summary"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "brief",
+          "code": "reader-question",
+          "detail": "Replace H1-plus-question-mark evidence field with natural reader question matching actual answer; requested."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "31",
+      "path": "articles/31-baaja-battery-double-compensation.md",
+      "sha256": "d760b755ab94c799af760a68aaaa54c4d5d51ae3f3af9668a22b03df187f4fc7",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2108"
+          ],
+          "inspected_on": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": [
+            "2108"
+          ],
+          "role": "Congressional Research Service section summary"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "brief",
+          "code": "reader-question",
+          "detail": "Replace H1-plus-question-mark evidence field with natural reader question matching actual answer; requested."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "32",
+      "path": "articles/32-baaja-battery-payback.md",
+      "sha256": "c3498af260d400aca9d52b1dae1eb1c0330d16af74416484b9855c2be61c1445",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": [
+            "2108"
+          ],
+          "inspected_on": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": [
+            "2108"
+          ],
+          "role": "Congressional Research Service section summary"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "brief",
+          "code": "reader-question",
+          "detail": "Replace H1-plus-question-mark evidence field with natural reader question matching actual answer; requested."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "33",
+      "path": "articles/33-baaja-would-narrow-federal-environmental-review.md",
+      "sha256": "0d1e389bcd1ca18d388b21782272b9a4fb381f82ce0c938068686c91d63e9da0",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1102",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1102",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "34",
+      "path": "articles/34-baaja-would-change-environmental-review-schedules.md",
+      "sha256": "36ab1dc3cdc62203cc428bc767d8631198e2993b854f28064e52dc78504c850a",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1106",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1106",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "35",
+      "path": "articles/35-baaja-would-expand-reuse-of-environmental-reviews.md",
+      "sha256": "b2583315286a56babbbb0f7b8c6a76c01ba84863449436833cd54b76c25143d9",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1107-1108",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1107-1108",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "36",
+      "path": "articles/36-baaja-would-require-stakeholder-engagement-records.md",
+      "sha256": "c9bfd41eea21c53e701a2fe0fecf35f04974a7504b70869581cc9dde3961085a",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1109",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1109",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        },
+        {
+          "severity": "provenance",
+          "code": "source-section",
+          "detail": "Add2117 to15 and1102 to36 sidecar sections because article draws on those provisions."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "37",
+      "path": "articles/37-baaja-would-shorten-environmental-challenge-windows.md",
+      "sha256": "97d83caf0defc7270e39251e4a8189b71213c81401d47172560de0c295b04790",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1110;1134",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1110;1134",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "38",
+      "path": "articles/38-baaja-would-limit-state-water-certification-reviews.md",
+      "sha256": "5cc150027fd84f99fb0aa8dd1584a71937db3bda4c058c0cceb90d32cd71e381",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1202",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1202",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "39",
+      "path": "articles/39-baaja-wastewater-permits-differ-from-tap-water-rules.md",
+      "sha256": "26945d4a021bfd530ce202208774f13c3116673180c428e41077f8175a2b0cac",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1203",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1203",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Read full prose and sidecar; central statutory synthesis consistent with passed bill/CRS; conditional application, no enactment assertion, no individualized advice. Source checks include2107 federal/retail distinction;2114 form limits;1102/1106/1107/1108/1109/1110/1134/1202/1203.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "H2 headings need Title Case; author instructed."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "40",
+      "path": "articles/40-baaja-would-change-wetland-fill-permits.md",
+      "sha256": "8716f3a70eec860c10a3cf233a282ae5885e5b194f9f50fc98a91f67e47a3984",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1204",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1204",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "41",
+      "path": "articles/41-baaja-would-change-wetland-permit-challenges.md",
+      "sha256": "54ae30db0762de58bfa69e081a49fc169c6a149fb2a9650a7f635996aa057e2a",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1205",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1205",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "42",
+      "path": "articles/42-baaja-would-protect-some-existing-federal-permits.md",
+      "sha256": "74e449c51c253a271087e5edb5b2b6aae1e7aa2a1a03023e0a54551a8c82abc3",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1401",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1401",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "43",
+      "path": "articles/43-baaja-would-add-remedies-for-permit-interference.md",
+      "sha256": "b7b8e612fa78eb17816a522e4fda0e2104f4b262ff3d20afbce703968bd335d3",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1401",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1401",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "44",
+      "path": "articles/44-baaja-would-create-bad-faith-permitting-claims.md",
+      "sha256": "3d6a32fe3c668e845d833c546d7eedaf00050b20b9053c30895e0b7cce184006",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1402",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1402",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "45",
+      "path": "articles/45-baaja-would-add-a-remedy-for-some-permit-delays.md",
+      "sha256": "e839c9c0c81017548cb5c9654ef8fc78a0b696ece4aa94cc324beacf0560c5c5",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1403",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1403",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "46",
+      "path": "articles/46-baaja-would-change-historic-preservation-reviews.md",
+      "sha256": "0201d9eb5b1d673e00793afc2f391cd393403e9342d133cbd7c23210c7d6a35d",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "2301",
+          "inspected": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "2301",
+          "inspected": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "47",
+      "path": "articles/47-baaja-would-assign-grid-costs-to-crypto-mines.md",
+      "sha256": "2e3c9fac65de6a1e5ef568669af742ee3c7b47d1efa56e78738ebed3d4160346",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "2107",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "2107",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "48",
+      "path": "articles/48-state-power-rules-could-change-mining-site-economics.md",
+      "sha256": "8fc1c71ebb0d0c3894f2fd8417a4459eac7d03e2519403adb7551bcb4123e454",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "2107",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "2107",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "49",
+      "path": "articles/49-model-mining-expansion-beyond-the-energy-rate.md",
+      "sha256": "9a4b5cf9ad11d9a71a4dccac74e05e9ae892ab82769c0ac1887e30e3b194eb92",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "2107",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "2107",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "context",
+          "code": "as-of-note",
+          "detail": "Add concise passed-text/as-of enactment-unverified note where missing."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "50",
+      "path": "articles/50-crypto-mines-in-baaja-electricity-reporting.md",
+      "sha256": "e1bbae88c87a92cdcf0805c3768ea86d69974c8468ed9c90ceca32bdb7fcd5ac",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "2114",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "2114",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "style",
+          "code": "raw-url-label",
+          "detail": "Use natural CRS source link label rather than literal URL in prose; requested."
+        },
+        {
+          "severity": "context",
+          "code": "as-of-note",
+          "detail": "Add concise passed-text/as-of enactment-unverified note where missing."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "51",
+      "path": "articles/51-evaluate-a-crypto-mining-proposal-with-site-evidence.md",
+      "sha256": "e752fba2739c84645c5976ff42f6d0734fba0737a75be4597e87ff0171c4483f",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "2117",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "2117",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "context",
+          "code": "as-of-note",
+          "detail": "Add concise passed-text/as-of enactment-unverified note where missing."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "52",
+      "path": "articles/52-baaja-would-change-tax-treatment-of-survivor-damages.md",
+      "sha256": "ab2649e96a72ae5671c7d9220c5cbd317181c6518d4bacec08f7edcb607d5d9b",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "3001",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "3001",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "53",
+      "path": "articles/53-separate-punitive-damages-in-the-baaja-tax-change.md",
+      "sha256": "aed3a2f3e9fe4a2a70d7ef6c34e3db48e91dafe57cdd5ec08d2b95599d244b3d",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "3001",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "3001",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "style",
+          "code": "spacing",
+          "detail": "Section3001 description needs space."
+        },
+        {
+          "severity": "context",
+          "code": "as-of-note",
+          "detail": "Add concise passed-text/as-of enactment-unverified note where missing."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "54",
+      "path": "articles/54-baaja-smoke-rules-would-not-make-indoor-air-safe.md",
+      "sha256": "6b609dcb1c9af02a5d3be9e2dfe825baf3d51692968ff57c2e8a41a4726a1968",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1601",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1601",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.epa.gov/emergencies-iaq/wildfires-and-indoor-air-quality-iaq",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "context",
+          "code": "as-of-note",
+          "detail": "Add concise passed-text/as-of enactment-unverified note where missing."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "55",
+      "path": "articles/55-brownfields-questions-for-an-hoa-near-redevelopment.md",
+      "sha256": "5f49b4c258b2e95d1b369d43b661a5a49f6443beddc90479fe1ce2a650f2cb42",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1602",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1602",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "style",
+          "code": "raw-url-label",
+          "detail": "Use natural CRS source link label rather than literal URL in prose; requested."
+        },
+        {
+          "severity": "context",
+          "code": "as-of-note",
+          "detail": "Add concise passed-text/as-of enactment-unverified note where missing."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "56",
+      "path": "articles/56-coastal-restoration-funding-would-go-through-states.md",
+      "sha256": "6e0e86ae68592cfa209535e1e7a0f63d8d36d9d156cf99bffd4cf1d6f26353cb",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "1308",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "1308",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "style",
+          "code": "raw-url-label",
+          "detail": "Use natural CRS source link label rather than literal URL in prose; requested."
+        },
+        {
+          "severity": "context",
+          "code": "as-of-note",
+          "detail": "Add concise passed-text/as-of enactment-unverified note where missing."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "57",
+      "path": "articles/57-tribal-preservation-databases-need-access-controls.md",
+      "sha256": "757ac38efa3720978939394aad5f036c60ab33adf8c75c2a5dfd5ed39002b547",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "2302",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "2302",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "style",
+          "code": "raw-url-label",
+          "detail": "Use natural CRS source link label rather than literal URL in prose; requested."
+        },
+        {
+          "severity": "context",
+          "code": "as-of-note",
+          "detail": "Add concise passed-text/as-of enactment-unverified note where missing."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "58",
+      "path": "articles/58-choose-inspection-robots-around-the-required-record.md",
+      "sha256": "115aac7608006477f387fde67799a0cc54015db279986ffee76cef7fcce3a0f3",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "context only",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "context only",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.anybotics.com/robotics/anymal/",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "context",
+          "code": "as-of-note",
+          "detail": "Add concise passed-text/as-of enactment-unverified note where missing."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "59",
+      "path": "articles/59-energy-drone-contracts-need-more-than-a-permit.md",
+      "sha256": "f2f0bd4d8821fb02d095e36d2d286c00eaecf031e19f898ae81cddd38676be44",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "context only",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "context only",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.faa.gov/uas/commercial_operators",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "context",
+          "code": "as-of-note",
+          "detail": "Add concise passed-text/as-of enactment-unverified note where missing."
+        }
+      ],
+      "status": "correction-requested"
+    },
+    {
+      "id": "60",
+      "path": "articles/60-verify-infrastructure-automation-demand-by-project.md",
+      "sha256": "14ef1b8a9366695902d8093b7e3aab243b684440eb9eeb419de81e2b50b1bb99",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        {
+          "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+          "sections": "context only",
+          "checked": "2026-12-02"
+        },
+        {
+          "url": "https://www.everycrsreport.com/reports/R49506.html",
+          "sections": "context only",
+          "checked": "2026-12-02"
+        }
+      ],
+      "source_support": "Full article and material evidence fields read. Statutory claims consistent with section support and clearly separated from recommendations, assumed scenarios, actual implementation, awards and local authority. No individualized filing/tax instructions or unsupported deployment claims.",
+      "findings": [
+        {
+          "severity": "style",
+          "code": "heading-case",
+          "detail": "Convert H2 major words to Title Case; requested from writer."
+        },
+        {
+          "severity": "style",
+          "code": "raw-url-label",
+          "detail": "Use natural CRS source link label rather than literal URL in prose; requested."
+        },
+        {
+          "severity": "context",
+          "code": "as-of-note",
+          "detail": "Add concise passed-text/as-of enactment-unverified note where missing."
+        }
+      ],
+      "status": "correction-requested"
+    }
+  ],
+  "all_bodies_read": true,
+  "checked_scope_count": 60
+}

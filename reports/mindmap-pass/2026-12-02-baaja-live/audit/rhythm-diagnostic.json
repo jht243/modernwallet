@@ -1,0 +1,95 @@
+[
+  {
+    "path": "/guides/baaja-battery-program-payments/",
+    "paragraph_sentence_bands": {
+      "short": 11,
+      "medium": 41,
+      "long": 39
+    },
+    "five_sentence_flat_runs": [],
+    "scope": "Diagnostic proseparagraph measurement; FAQ answers/tablecells excluded, inheritedparagraphs present. Reader judgment remainsrequired."
+  },
+  {
+    "path": "/guides/baaja-battery-payback/",
+    "paragraph_sentence_bands": {
+      "short": 9,
+      "medium": 44,
+      "long": 37
+    },
+    "five_sentence_flat_runs": [
+      {
+        "start": 20,
+        "lengths": [
+          17,
+          16,
+          18,
+          15,
+          15
+        ]
+      }
+    ],
+    "scope": "Diagnostic proseparagraph measurement; FAQ answers/tablecells excluded, inheritedparagraphs present. Reader judgment remainsrequired."
+  },
+  {
+    "path": "/guides/baaja-survivor-settlement-taxes/",
+    "paragraph_sentence_bands": {
+      "short": 8,
+      "medium": 38,
+      "long": 49
+    },
+    "five_sentence_flat_runs": [
+      {
+        "start": 74,
+        "lengths": [
+          15,
+          13,
+          13,
+          12,
+          14
+        ]
+      }
+    ],
+    "scope": "Diagnostic proseparagraph measurement; FAQ answers/tablecells excluded, inheritedparagraphs present. Reader judgment remainsrequired."
+  },
+  {
+    "path": "/guides/baaja-punitive-damages-taxes/",
+    "paragraph_sentence_bands": {
+      "short": 11,
+      "medium": 31,
+      "long": 54
+    },
+    "five_sentence_flat_runs": [],
+    "scope": "Diagnostic proseparagraph measurement; FAQ answers/tablecells excluded, inheritedparagraphs present. Reader judgment remainsrequired."
+  },
+  {
+    "path": "/guides/investment-appraisal-methods-npv-irr/",
+    "paragraph_sentence_bands": {
+      "short": 14,
+      "medium": 8,
+      "long": 47
+    },
+    "five_sentence_flat_runs": [
+      {
+        "start": 23,
+        "lengths": [
+          23,
+          21,
+          21,
+          21,
+          20
+        ]
+      }
+    ],
+    "scope": "Diagnostic proseparagraph measurement; FAQ answers/tablecells excluded, inheritedparagraphs present. Reader judgment remainsrequired."
+  },
+  {
+    "path": "/guides/2026-tax-brackets/",
+    "paragraph_sentence_bands": {
+      "short": 11,
+      "medium": 22,
+      "long": 45
+    },
+    "five_sentence_flat_runs": [],
+    "scope": "Diagnostic proseparagraph measurement; FAQ answers/tablecells excluded, inheritedparagraphs present. Reader judgment remainsrequired."
+  }
+]

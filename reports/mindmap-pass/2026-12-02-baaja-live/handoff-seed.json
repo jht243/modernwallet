@@ -1,0 +1,132 @@
+{
+  "version": 1,
+  "siteId": "jht243/modernwallet",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "baaja-1065a93179e74a5aa1958df3a2af0b8e-modernwallet",
+  "producer": "/root",
+  "routes": [
+    "/guides/baaja-battery-program-payments/",
+    "/guides/baaja-battery-payback/",
+    "/guides/baaja-survivor-settlement-taxes/",
+    "/guides/baaja-punitive-damages-taxes/",
+    "/guides/investment-appraisal-methods-npv-irr/",
+    "/guides/2026-tax-brackets/"
+  ],
+  "nextAction": "Mechanically integrate the existing reviewed source articles into native Guide records, preserve qualifications, then independently inspect exact built pages including template attribution and inbound links.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/31-baaja-battery-double-compensation.md",
+      "sha256": "f99a19b1573bfe878991db3c628a94c74bf907504aa0161dca55c850a9de8d4a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/32-baaja-battery-payback.md",
+      "sha256": "0025d36f3b12242ab48ca75856b756cbfcb892e2915538cd0aecd6dc3aea1638"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/52-baaja-would-change-tax-treatment-of-survivor-damages.md",
+      "sha256": "2fd632cab269fea0da4097bfd50718388becff6cb8dade461b00d0ea4f5f47e4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/53-separate-punitive-damages-in-the-baaja-tax-change.md",
+      "sha256": "0dbe175f6156f280b9f14dcb94f0d373503d28ea6ce89fb5cd080f0c2500d371"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/review-round1.json",
+      "sha256": "a1a2fe9574a7accf08f3652a495f0484118671d8f426b9e12a710a45813f5d5b",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/cross-review-home-energy.json",
+      "sha256": "bc2ad9cd29c55e474956e0916698cc04be96d617e8d92fafa9cc3e41bfa10806",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/cross-review-other.json",
+      "sha256": "26e1eb8cf37c2211b0a96bf6b9397133474ccfee4887edca459153d45e183613",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/review.json",
+      "sha256": "a160bf9ef39f71bfa934d42d0f9d294e1f53f257ba75eb9766ef0ad84801d586",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/review-expanded-source-final.json",
+      "sha256": "bc49dea328aa530d37b82eda7c6f466a5d3854ea10bdaae70f913e665d3cf8cc",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/enactment-update.json",
+      "sha256": "5464d6dcfb74811ea2a31b2aafcd73ca26dfa5a354a6c5e0ea3e29cde211cf55",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/enactment-reconciliation.json",
+      "sha256": "5a1604fb56930bea94a09002cb2b3b48191ffe33460eee6db12312f111f7fa77",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/authorization.json",
+      "sha256": "2995cdac0bd59b65e5fc1b32e15b2bbc985e4035d6faa688bf894a435e394fc8",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/31-baaja-battery-double-compensation.evidence.json",
+      "sha256": "2fecec87dd3fc8e37197d36dd3c9f3725d13190a5c3e38ea6a6f198e3f4a9ce1",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/32-baaja-battery-payback.evidence.json",
+      "sha256": "13df3002629b8803e379d6eabdc43eba6609e55de3da1ed069f8b9aff41d13d9",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/52-baaja-would-change-tax-treatment-of-survivor-damages.evidence.json",
+      "sha256": "756b99d8546cd6b330df75392763840d9061779e978b6086748a64f629c5ba0c",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-02-baaja-live/53-separate-punitive-damages-in-the-baaja-tax-change.evidence.json",
+      "sha256": "189a7f5161ea14cd4a96ce2ed31a794c3121b6d86e643b8534e90f5ac3e1d0a6",
+      "checkedAt": "2026-12-03T22:56:31.625984+00:00",
+      "refreshWhen": "When the imported source, review or enactment evidence changes",
+      "scope": "Exact reviewed source and actual historical findings; native rendering approval remains separate"
+    }
+  ],
+  "findings": [
+    {
+      "id": "draft-procedure-boundary",
+      "status": "open",
+      "evidence": "Historical source drafts passed content and mechanical checks; native rendering, deployed URL, sitemap and IndexNow verification remain to be completed."
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 2,
+    "reworks": 2
+  },
+  "counterScope": "Actual initial and expanded full draft reviews imported unchanged; narrow enactment reconciliation retained separately, not a new full editorial round."
+}

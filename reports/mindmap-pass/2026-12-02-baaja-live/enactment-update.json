@@ -1,0 +1,427 @@
+{
+  "date": "2026-12-03",
+  "source": "https://walberg.house.gov/media/press-releases/walberg-applauds-signing-historic-legislation-cut-red-tape-and-lower-costs",
+  "note": "**December 3 update:** President Trump [signed the Bipartisan American Affordability and Jobs Act into law](https://walberg.house.gov/media/press-releases/walberg-applauds-signing-historic-legislation-cut-red-tape-and-lower-costs). Section-specific effective dates, rulemaking requirements, funding and participation conditions still matter.",
+  "changes": [
+    {
+      "id": "01",
+      "file": "01-digital-environmental-review-workflows.md",
+      "before_sha256": "aeaa9a27f51d57852cfb6a04402cb7f49a4759e7b3f06ed707d7946bdac95e2a",
+      "after_sha256": "6ad37faf3750b5af294c7a744d8074d4ded60366bd6ce2b98ea9a707ae852ac7",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "02",
+      "file": "02-epermit-common-application-portal.md",
+      "before_sha256": "cd1e582ffd293f6cf6f6842c819c99e2d2197d982f76994d6e4676dae4f2f9ae",
+      "after_sha256": "a135e8e37384eeb43b815b05b5e1ab6458f0e409aff71bd74eeaba409e6b7c5e",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "03",
+      "file": "03-permit-application-case-management.md",
+      "before_sha256": "c470403e01af58a706e96f8371474064ffd439d6b958b7263c430a3cea0daed8",
+      "after_sha256": "bb94b630b15c1aa3f4a913866c53a69ebd09092496651e7da43af7975930a02d",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "04",
+      "file": "04-permitting-data-standards-apis.md",
+      "before_sha256": "2ba1a3b01c9ad7d2f92680ea3473b3fe2ffc2fd7736c96678e0f84ed9376d5e4",
+      "after_sha256": "93c8beac3a4c0202abf4f7bb62d4ac50ab58ae86c36b14df52f5bded8a68827c",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "05",
+      "file": "05-ai-permitting-public-oversight.md",
+      "before_sha256": "2c54d1c90d7e2ad03fef6e8bb6e268c622ab6a037f2fb6ad66fdbd78c1ab4ec4",
+      "after_sha256": "82491bdbac448ddffe2243c575f5406f94ef58abf1d909fd64be9da13a9324c1",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "06",
+      "file": "06-environmental-review-permitting-tracker.md",
+      "before_sha256": "bcc598960d5739f8a576159614422ce7bbce5a95af8d3156196a68b3fe18325f",
+      "after_sha256": "ce9ed48c7701c79eddda24375b6b8efb8a008d396339a703105f5f96a8e74170",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "07",
+      "file": "07-permitting-improvement-fund.md",
+      "before_sha256": "d0bcc4df6827bee8ef9835c0586851660f365a84200e890c01fd9f3c8946fbb8",
+      "after_sha256": "c2d9f5816a5f07f452f05f53a4686ac396be35c8847315987b9538336eb83170",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "08",
+      "file": "08-ai-grid-interconnection-studies.md",
+      "before_sha256": "060f8d4fcfe9fb359b353d80e129c1d87109d951a3882e0f3da4080d3c3aefaa",
+      "after_sha256": "9cfcd69f87b539388384faaa7d0952151f36f3a4900908d9eaeea932e319d035",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "09",
+      "file": "09-grid-data-automated-study-access.md",
+      "before_sha256": "d74422ba68a57c810019c8e44a797fde3ba1925e1349b0734a786b5b078bd39a",
+      "after_sha256": "e136dc560eb831860327d83e03d98f91281617b78c7262b2436c57e94ecee595",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "10",
+      "file": "10-local-energy-permitting-software.md",
+      "before_sha256": "a785f58af176a8e19e5120a66f3bf3e77d465bde3552c1ec9ad45e84a9526e12",
+      "after_sha256": "8e1aab3f28f1a28fe47674b414d1655c5a531a83b3e4ce614368f7f46a2339ad",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "11",
+      "file": "11-data-center-grid-costs.md",
+      "before_sha256": "444511c95f3adb580773a44936dc9f020d4f086979c0ba30cac1bc6ec9e0b11b",
+      "after_sha256": "a5faed2b0d6f651a32a70587aa6209da010269beed3e7e8181426d3f27a6db1e",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "12",
+      "file": "12-data-center-financial-assurances.md",
+      "before_sha256": "24e0ab55804e1ba775840729c04458ddfe20d61da9f523aa5f925983b8da9608",
+      "after_sha256": "81b438a937866162e32577a77cddc8cddad775431720843a333c361c458b3d28",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "13",
+      "file": "13-existing-data-center-agreements.md",
+      "before_sha256": "56ab03ebb0d58d4fc2700d568bba74d0f09f4dd909108578e9e108e30a9fed0f",
+      "after_sha256": "74b2c117a25c286c2512c8a44a1699ac22aafcbc91a9c50b05ccb91ffb09ce2c",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "14",
+      "file": "14-state-data-center-rates.md",
+      "before_sha256": "c498673859c609e317ef4b31c97416bef78e638bff571886d3ad14e559e1bd1d",
+      "after_sha256": "9335116ad1559810a933a09f3473786a196b56fef3745855f129cdb832e3f040",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "15",
+      "file": "15-data-center-own-generation.md",
+      "before_sha256": "2ede9308d7adcbeb9712d707f6356422add183f88a1f03e4c8436d3ced780e66",
+      "after_sha256": "da735eb682ff8282ef12c7b7f4b252bb3fb352d39d049df32e1d2a5e82ad9040",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "16",
+      "file": "16-computational-load-reporting.md",
+      "before_sha256": "b830d892be35add4b7f1ec7f38547e021d6ce23bcbafc2bf6e9e62002c17c48c",
+      "after_sha256": "719d34f262b28d945b92320351f1e4e48ee2f2dd4d3c5b50c8880a263deac319",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "17",
+      "file": "17-data-center-community-assistance.md",
+      "before_sha256": "262f1d97843c09c5c40ccc5833c9e7aaeb0360fb69cee8d84e8631eeee578d59",
+      "after_sha256": "f3eeebbefce74958f3333dd8baef9e79939a2c68878a78f7341d5523d3f0129f",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "18",
+      "file": "18-questions-data-center-developers.md",
+      "before_sha256": "89658677415b5515fb2dfabb0c26420caada061779330defbeb11ec0ce3f2974",
+      "after_sha256": "541738892709f2b60fee79d04070543b3e486944bc2f8c7952c3672a86ec2540",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "19",
+      "file": "19-data-center-water-cooling.md",
+      "before_sha256": "07d38bbaffb4938164abe9f2fe77cb1c8d92bd3650c1a227f046d40f8fc60ed3",
+      "after_sha256": "6149119def204a721c3e78a57a5d1b56c3e557ead2fd0eb53ac0bf25913d5f2a",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "20",
+      "file": "20-data-center-construction-permanent-jobs.md",
+      "before_sha256": "94ea0731592926acc16a541c205742d53356a0006299614a55d9900ff356fb35",
+      "after_sha256": "6fd47d427acfc97af0661a70f4c3e8652639373e5fb925757721d8569456d297",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "21",
+      "file": "21-data-center-subsidy-benefits.md",
+      "before_sha256": "8233e868ff441fa918d83416f38dc1d9babd9a2b20b35d218fe3098e15f27236",
+      "after_sha256": "99b2db4cf4b3f4c527ca6efe03c937283da313351f0965607c196e721e635d42",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "22",
+      "file": "22-independent-data-center-forecast-review.md",
+      "before_sha256": "5119850f8d303facb17ade85df099ecefda9526f3a01d7007cdf5561e0130084",
+      "after_sha256": "c611cebad4f4512c66d97a72bf379a5c34928bfe6dca9fd8f57111786527035b",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "23",
+      "file": "23-baaja-rooftop-solar-permits.md",
+      "before_sha256": "0484214262bc64324f8da2eacf024cc9c25fa7a260a91f3d2073b0d68f5236d0",
+      "after_sha256": "cb8805d1acd814ef31e3bec1163ea7b2451bfc4cc712b29e5e8fda8c1650de82",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "24",
+      "file": "24-baaja-battery-installation-permits.md",
+      "before_sha256": "488641188f73f8cf88f699d9ce71f108dff4ecf3ff1c494bfa7e1360fbba46aa",
+      "after_sha256": "dd1226f63b6a9ecd37e82f21bfb3d868a06ea7b2e2406ee544c60f1941656d93",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "25",
+      "file": "25-baaja-ev-charger-permitting.md",
+      "before_sha256": "0c2bc20b7d218daac88585e7f701f1257b7f498a2c0aedf65bd85a1cc4df3ed2",
+      "after_sha256": "be7966e32b25f45bda1037fc3f1017fd6faeadf0528f41401362a5dfea2f694f",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "26",
+      "file": "26-baaja-remote-energy-inspections.md",
+      "before_sha256": "d5c630a07baa3bc46e589567c22d7804e20cc3f5cc395b494c26b669b20365a0",
+      "after_sha256": "32327eddc7a6e4393f06dc519f06d7a3d5f47eb3fb976cd4a6f332f663419279",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "27",
+      "file": "27-baaja-installer-inspection-records.md",
+      "before_sha256": "3f04055bf994568a03f230e6352430f415666606bf65adef8db26b9124db4dac",
+      "after_sha256": "2ecd64be946fc70eafc91fe230a07907522c64407806033e333a4d3d9b26819f",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "28",
+      "file": "28-baaja-community-battery-markets.md",
+      "before_sha256": "20e2fffab1e28e4942f900ac7bc8089400be3e945c2d6c90c845f85c0082af3b",
+      "after_sha256": "341064a895d2b089eb6268ae360ed8e5f562b03e5cb2efb5bf3719e6e8bbcfdc",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "29",
+      "file": "29-baaja-battery-telemetry-eligibility.md",
+      "before_sha256": "952887247164dcdb1b5a7e3c4a5f04b0688187565db6b583dbb459cdb14126f1",
+      "after_sha256": "18003febf18864d76ca382023aa7eb69349cc340e29c8c720cf93abb8a90ff15",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "30",
+      "file": "30-baaja-battery-utility-interconnection.md",
+      "before_sha256": "0a72a0a36e5ce183dc7d9693a5ed8d9f64d8789e0dab13b17e022a8cda6980b0",
+      "after_sha256": "242725b86535502b6d9144bedaef9e7f32f13de1ae8b04c03ff3e7fecd4cec07",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "31",
+      "file": "31-baaja-battery-double-compensation.md",
+      "before_sha256": "d9e28d823cd593a5b88d82a320fd75efe58b844949648800a5028709ecd1ca9c",
+      "after_sha256": "f99a19b1573bfe878991db3c628a94c74bf907504aa0161dca55c850a9de8d4a",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "32",
+      "file": "32-baaja-battery-payback.md",
+      "before_sha256": "3b7a740ec4783b7591475764bb491da740f2901de3cb683b80618ab7b05103e2",
+      "after_sha256": "0025d36f3b12242ab48ca75856b756cbfcb892e2915538cd0aecd6dc3aea1638",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "33",
+      "file": "33-baaja-would-narrow-federal-environmental-review.md",
+      "before_sha256": "79bb6d244a2b1767aada0c4359c94670e233b163ae0cb70665388b510e5cff3a",
+      "after_sha256": "98cc07d21d90cec88d393da5d1145b01785840f3aad119415aaeccb5ae3f3a51",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "34",
+      "file": "34-baaja-would-change-environmental-review-schedules.md",
+      "before_sha256": "cfbd0ff9c070b44c661553017ca63ef42e370b547bab336b10e88c9b6ae64a8a",
+      "after_sha256": "550e17b5372a5e502f5e65cc71eed1a8d1fdcb3a805be8f5c8d683ef197b9ac4",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "35",
+      "file": "35-baaja-would-expand-reuse-of-environmental-reviews.md",
+      "before_sha256": "8ceeff1174966e63366a816042c58187ad29e61bdd2c369f7e74312655707152",
+      "after_sha256": "0001beeca2bbd3f1be4887ac254d13419d302b60130c5c069efa9919961429f6",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "36",
+      "file": "36-baaja-would-require-stakeholder-engagement-records.md",
+      "before_sha256": "380567e4d3d473439833f8d91a8a54763879e9bb970308fd7aa94f7d72803da0",
+      "after_sha256": "29d4e567020095680588d874a7254271d38a60c20d055d1ad1ac48e646ed2e32",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "37",
+      "file": "37-baaja-would-shorten-environmental-challenge-windows.md",
+      "before_sha256": "71c121b3311f5dd9a22a5fc465a1cc0da9245f81cf6f772814bb1cb27a2fd942",
+      "after_sha256": "91c7bb8a6f4d62748eb8920dcfdc93a906426726f48acab5a64f12c21e85c174",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "38",
+      "file": "38-baaja-would-limit-state-water-certification-reviews.md",
+      "before_sha256": "a955cbd04f53b71c90ac1113bf08c9863a3249b8a783b1bff04f1759492a474e",
+      "after_sha256": "9110a627d88ea97b527c6396f54d103fdcf724981fdb14c071a01eb55b758ec3",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "39",
+      "file": "39-baaja-wastewater-permits-differ-from-tap-water-rules.md",
+      "before_sha256": "21903f8007ef0e949d7495085a6988f711491476cf7d19d7373a32b62415f5e0",
+      "after_sha256": "2e8d505503a3c94d661f0bb098e73aa80735fd493c9479f7fe08a800f3fadc64",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "40",
+      "file": "40-baaja-would-change-wetland-fill-permits.md",
+      "before_sha256": "3223f5f0c8aabf6cdcc4e64a79d5ae74559c33e3a46e53f3041d73b8a7c8ef02",
+      "after_sha256": "c603efc4d49bb8bfdc61a8ed24480e2df16c5027228d0100b35d2bf8e7959376",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "41",
+      "file": "41-baaja-would-change-wetland-permit-challenges.md",
+      "before_sha256": "7a4daf8855882a80e9d17d7b4dc057faf16aa1eb3d1afa6475746956f5415816",
+      "after_sha256": "38a371607db6cee75dd5b858f301a169b6fdb0ccf1545c63d28a60ab4748d9de",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "42",
+      "file": "42-baaja-would-protect-some-existing-federal-permits.md",
+      "before_sha256": "806fe9cb89f47ea9c85257d8e365f4c8980b3347c5c0cd3d35fd934c156bf996",
+      "after_sha256": "2f1898746f23f03b74c270d6b53fd9103b7598ac49b2566a881d305b21729cfc",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "43",
+      "file": "43-baaja-would-add-remedies-for-permit-interference.md",
+      "before_sha256": "567035de450e1d08d962c3b249494760595199c9ad17f543e774fc78787cfd42",
+      "after_sha256": "45d7f3be64619dea6cb1b0678434b6dad67595dd3ffb985837747bc5f33e3192",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "44",
+      "file": "44-baaja-would-create-bad-faith-permitting-claims.md",
+      "before_sha256": "77a7aa7c3236c6b2f35511150280e1cd4e1260ebdb05ba20032c3f4b4232e715",
+      "after_sha256": "1e7539f43bf78577e446e2e7b82f5295c275f5cdeb994516ee76cd181153bf89",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "45",
+      "file": "45-baaja-would-add-a-remedy-for-some-permit-delays.md",
+      "before_sha256": "aac36ca346d5d10e0505cfdb92e72e21a602c56a67a7c6f86bf8073bbbdc63cd",
+      "after_sha256": "920acf224b7e2f70139ec89c321978d80d269e50344dbbcb30b6b790f8e81a86",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "46",
+      "file": "46-baaja-would-change-historic-preservation-reviews.md",
+      "before_sha256": "8733ab6f4fa3fc7eb71fac26022141390c310c438a4c9d952ea2fddeff9e460b",
+      "after_sha256": "7cefb91f996acb5956ccea6c6e8f4169cbabb1ea05bcf7ada6c7466cee3f3a87",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "47",
+      "file": "47-baaja-would-assign-grid-costs-to-crypto-mines.md",
+      "before_sha256": "cfb9076f7e979f532b1c70b9808d4ac6670054b7dc111c385cdb79a62441f617",
+      "after_sha256": "bb42cc97ed696c7a95be49334d723614c80007cc0a9853bf25affbf37d8938d8",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "48",
+      "file": "48-state-power-rules-could-change-mining-site-economics.md",
+      "before_sha256": "7b434f701a19757716ce09a7cef48f110533115992b80d0e8c81dc45389ac3e9",
+      "after_sha256": "2795a02e861a189dd6086b6d53fd77ab97f4fdb59ec9e92fcd507420719567c5",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "49",
+      "file": "49-model-mining-expansion-beyond-the-energy-rate.md",
+      "before_sha256": "8419f8ed20bef6924880539dafcbd78f6a3f0c9ad95d85ba91400d6a2eaf3c43",
+      "after_sha256": "e0e1659ab74e1df0225a4a6852b2c5059810bba1d95a31f9def7bb8524fdc178",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "50",
+      "file": "50-crypto-mines-in-baaja-electricity-reporting.md",
+      "before_sha256": "0fe57664e44c347d52cce222c08d5ae02d7508f7fa498a4a83a0121455d5f5bb",
+      "after_sha256": "ef41476186c70fe0ded27e822b4f9f165301041515adcaa7fb1c214799f4dc9c",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "51",
+      "file": "51-evaluate-a-crypto-mining-proposal-with-site-evidence.md",
+      "before_sha256": "0cdaeb668c14f5082720209b3bc5ec8574483ebf4801ed5c3cbc52abae2c88b3",
+      "after_sha256": "5af8700a6577a8f9430157604af553c7a0bf5cf94f51d0621382a3b03340c82e",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "52",
+      "file": "52-baaja-would-change-tax-treatment-of-survivor-damages.md",
+      "before_sha256": "619633618d9b006ee583ae61a2781089566548895c372146ed2bc04271176500",
+      "after_sha256": "2fd632cab269fea0da4097bfd50718388becff6cb8dade461b00d0ea4f5f47e4",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "53",
+      "file": "53-separate-punitive-damages-in-the-baaja-tax-change.md",
+      "before_sha256": "9e0ac45a4f3bcd5769b98ce7e7975352b9a1f5f54109ca0f036f89ef4152e355",
+      "after_sha256": "0dbe175f6156f280b9f14dcb94f0d373503d28ea6ce89fb5cd080f0c2500d371",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "54",
+      "file": "54-baaja-smoke-rules-would-not-make-indoor-air-safe.md",
+      "before_sha256": "85ef3271361244c9e732c225539bea9eb294802d82dd8062401b29862a2052e6",
+      "after_sha256": "e363dffa43093fa337749b1edfdcc10af87757f1bb0c49f8b0d40ca8585c2502",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "55",
+      "file": "55-brownfields-questions-for-an-hoa-near-redevelopment.md",
+      "before_sha256": "cac660be5f68bc15284f321978c32ec1ca8d63cd25d4b70e366777da323ef29b",
+      "after_sha256": "cbad9ba089cadb7e3a813b5d25eec62f5c8a3f0bf8d97ea23293525e7d1d89d3",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "56",
+      "file": "56-coastal-restoration-funding-would-go-through-states.md",
+      "before_sha256": "620f6f679f94eef9f1c575a4a3bd6a7acdfda6fb9df928947b52e2d37844eb89",
+      "after_sha256": "797ba054f5b4c02463bcf74723da74a6dcfdf681a2adafeb1b952e644399aa2c",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "57",
+      "file": "57-tribal-preservation-databases-need-access-controls.md",
+      "before_sha256": "d9ff706029b3d03bcab6bf430b7c5e83aa2d7a653a54f44708c846b3e5c5bbba",
+      "after_sha256": "fee7dabb99b5e21daee9a8cb5ed37f1eabd5fe326859e3266c3f027ddc37fdc8",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "58",
+      "file": "58-choose-inspection-robots-around-the-required-record.md",
+      "before_sha256": "f03f60b9ee87c81cce7d76350b43516c3ded6024ed487a86a0958d6e5e944ecb",
+      "after_sha256": "42864dc16890bd79ba033414107460f02d2440bca3c68f232ad90d9820b7000d",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "59",
+      "file": "59-energy-drone-contracts-need-more-than-a-permit.md",
+      "before_sha256": "85a10f8c7856c9ccffa2872df4811535c0999463551a978c5b90723899b9897f",
+      "after_sha256": "aae2fe6605cf530f84cfa63d3c9df89b899bf6aad6ef96a253f1a934583a0379",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    },
+    {
+      "id": "60",
+      "file": "60-verify-infrastructure-automation-demand-by-project.md",
+      "before_sha256": "06dee50910a615eb71ce06a2524db3342aeb44fae9199c76493c41460605bbf6",
+      "after_sha256": "83eef2d20349b18bd2d6e219f65e41331b51f06adf05c5ba8078dcd3ba59d847",
+      "change": "identical enactment update only; no blanket operative-verb replacement"
+    }
+  ]
+}

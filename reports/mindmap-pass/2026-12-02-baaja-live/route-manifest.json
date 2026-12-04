@@ -1,0 +1,90 @@
+{
+  "author": "/root",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "baaja-1065a93179e74a5aa1958df3a2af0b8e-modernwallet",
+  "workflowKind": "mindmap-pass",
+  "routes": [
+    {
+      "path": "/guides/baaja-battery-program-payments/",
+      "expectedUpdatedDate": "2026-12-03",
+      "requiredText": [
+        "December 3 update:",
+        "Section-specific effective dates"
+      ],
+      "forbiddenText": [
+        "Reviewed by Jonathan",
+        "We tested",
+        "Tested and reviewed"
+      ],
+      "claimCategories": [
+        "legal"
+      ]
+    },
+    {
+      "path": "/guides/baaja-battery-payback/",
+      "expectedUpdatedDate": "2026-12-03",
+      "requiredText": [
+        "December 3 update:",
+        "Section-specific effective dates"
+      ],
+      "forbiddenText": [
+        "Reviewed by Jonathan",
+        "We tested",
+        "Tested and reviewed"
+      ],
+      "claimCategories": [
+        "legal"
+      ]
+    },
+    {
+      "path": "/guides/baaja-survivor-settlement-taxes/",
+      "expectedUpdatedDate": "2026-12-03",
+      "requiredText": [
+        "December 3 update:",
+        "Section-specific effective dates"
+      ],
+      "forbiddenText": [
+        "Reviewed by Jonathan",
+        "We tested",
+        "Tested and reviewed"
+      ],
+      "claimCategories": [
+        "legal"
+      ]
+    },
+    {
+      "path": "/guides/baaja-punitive-damages-taxes/",
+      "expectedUpdatedDate": "2026-12-03",
+      "requiredText": [
+        "December 3 update:",
+        "Section-specific effective dates"
+      ],
+      "forbiddenText": [
+        "Reviewed by Jonathan",
+        "We tested",
+        "Tested and reviewed"
+      ],
+      "claimCategories": [
+        "legal"
+      ]
+    },
+    {
+      "path": "/guides/investment-appraisal-methods-npv-irr/",
+      "requiredText": [
+        "Related BAAJA Guides"
+      ],
+      "claimCategories": [
+        "legal"
+      ]
+    },
+    {
+      "path": "/guides/2026-tax-brackets/",
+      "requiredText": [
+        "Related BAAJA Guides"
+      ],
+      "claimCategories": [
+        "legal"
+      ]
+    }
+  ]
+}

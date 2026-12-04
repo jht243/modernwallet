@@ -1,0 +1,41 @@
+{
+  "method": "Exact normalized main-visible text vs FAQPage name and acceptedAnswer; HTML tags stripped and punctuation whitespace normalized",
+  "routes": [
+    {
+      "path": "/guides/baaja-battery-program-payments/",
+      "faq_count": 3,
+      "all_visible": true,
+      "missing": []
+    },
+    {
+      "path": "/guides/baaja-battery-payback/",
+      "faq_count": 3,
+      "all_visible": true,
+      "missing": []
+    },
+    {
+      "path": "/guides/baaja-survivor-settlement-taxes/",
+      "faq_count": 3,
+      "all_visible": true,
+      "missing": []
+    },
+    {
+      "path": "/guides/baaja-punitive-damages-taxes/",
+      "faq_count": 3,
+      "all_visible": true,
+      "missing": []
+    },
+    {
+      "path": "/guides/investment-appraisal-methods-npv-irr/",
+      "faq_count": 6,
+      "all_visible": true,
+      "missing": []
+    },
+    {
+      "path": "/guides/2026-tax-brackets/",
+      "faq_count": 6,
+      "all_visible": true,
+      "missing": []
+    }
+  ]
+}

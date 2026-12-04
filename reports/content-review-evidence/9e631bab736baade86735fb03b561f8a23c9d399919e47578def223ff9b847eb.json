@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 1,
+  "reviewer": "/root/write_communities",
+  "jobId": "baaja-1065a93179e74a5aa1958df3a2af0b8e-modernwallet",
+  "snapshotSha256": "4057d8b4fcf471e1843e7b37e50af339b3be8ce12fd715a56602c000c93ceb87",
+  "review": {
+    "path": "reports/mindmap-pass/2026-12-02-baaja-live/audit/review.json",
+    "sha256": "3c98a39635e411d8a5a32beb0fffc1dc679c8fe6e5f0d96bd8a805dfd7dd556b"
+  },
+  "routes": [
+    {
+      "path": "/guides/baaja-battery-program-payments/",
+      "historicalSourceHistory": {
+        "articleId": "31",
+        "handoff": {
+          "path": "reports/mindmap-pass/2026-12-02-baaja-live/handoff-audit-v3.json",
+          "sha256": "e094bd292da6e0bb6c057b464539c6ba8a9da1c999220d92b1aeaa79f5d82378"
+        },
+        "currentSource": {
+          "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/f99a19b1573bfe878991db3c628a94c74bf907504aa0161dca55c850a9de8d4a/31-baaja-battery-double-compensation.md",
+          "sha256": "f99a19b1573bfe878991db3c628a94c74bf907504aa0161dca55c850a9de8d4a"
+        },
+        "reviews": [
+          {
+            "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/a1a2fe9574a7accf08f3652a495f0484118671d8f426b9e12a710a45813f5d5b/review-round1.json",
+            "sha256": "a1a2fe9574a7accf08f3652a495f0484118671d8f426b9e12a710a45813f5d5b"
+          },
+          {
+            "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/bc2ad9cd29c55e474956e0916698cc04be96d617e8d92fafa9cc3e41bfa10806/cross-review-home-energy.json",
+            "sha256": "bc2ad9cd29c55e474956e0916698cc04be96d617e8d92fafa9cc3e41bfa10806"
+          }
+        ],
+        "mappingEvidence": "Article 31 is the exact retained Markdown source converted into this native ModernWallet guide route. The conversion manifest and frozen v3 capture preserve its reviewed source claims, while review-round1 and the expanded independent article review retain their original source-only hashes and findings. The native exact-render audit is separately recorded as native round 1; these two earlier source reviews consume the remaining historical budget and provide no synthetic rendered approval."
+      }
+    },
+    {
+      "path": "/guides/baaja-battery-payback/",
+      "historicalSourceHistory": {
+        "articleId": "32",
+        "handoff": {
+          "path": "reports/mindmap-pass/2026-12-02-baaja-live/handoff-audit-v3.json",
+          "sha256": "e094bd292da6e0bb6c057b464539c6ba8a9da1c999220d92b1aeaa79f5d82378"
+        },
+        "currentSource": {
+          "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/0025d36f3b12242ab48ca75856b756cbfcb892e2915538cd0aecd6dc3aea1638/32-baaja-battery-payback.md",
+          "sha256": "0025d36f3b12242ab48ca75856b756cbfcb892e2915538cd0aecd6dc3aea1638"
+        },
+        "reviews": [
+          {
+            "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/a1a2fe9574a7accf08f3652a495f0484118671d8f426b9e12a710a45813f5d5b/review-round1.json",
+            "sha256": "a1a2fe9574a7accf08f3652a495f0484118671d8f426b9e12a710a45813f5d5b"
+          },
+          {
+            "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/bc2ad9cd29c55e474956e0916698cc04be96d617e8d92fafa9cc3e41bfa10806/cross-review-home-energy.json",
+            "sha256": "bc2ad9cd29c55e474956e0916698cc04be96d617e8d92fafa9cc3e41bfa10806"
+          }
+        ],
+        "mappingEvidence": "Article 32 is the exact retained Markdown source converted into this native ModernWallet guide route. The conversion manifest and frozen v3 capture preserve its reviewed source claims, while review-round1 and the expanded independent article review retain their original source-only hashes and findings. The native exact-render audit is separately recorded as native round 1; these two earlier source reviews consume the remaining historical budget and provide no synthetic rendered approval."
+      }
+    },
+    {
+      "path": "/guides/baaja-survivor-settlement-taxes/",
+      "historicalSourceHistory": {
+        "articleId": "52",
+        "handoff": {
+          "path": "reports/mindmap-pass/2026-12-02-baaja-live/handoff-audit-v3.json",
+          "sha256": "e094bd292da6e0bb6c057b464539c6ba8a9da1c999220d92b1aeaa79f5d82378"
+        },
+        "currentSource": {
+          "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/2fd632cab269fea0da4097bfd50718388becff6cb8dade461b00d0ea4f5f47e4/52-baaja-would-change-tax-treatment-of-survivor-damages.md",
+          "sha256": "2fd632cab269fea0da4097bfd50718388becff6cb8dade461b00d0ea4f5f47e4"
+        },
+        "reviews": [
+          {
+            "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/a1a2fe9574a7accf08f3652a495f0484118671d8f426b9e12a710a45813f5d5b/review-round1.json",
+            "sha256": "a1a2fe9574a7accf08f3652a495f0484118671d8f426b9e12a710a45813f5d5b"
+          },
+          {
+            "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/26e1eb8cf37c2211b0a96bf6b9397133474ccfee4887edca459153d45e183613/cross-review-other.json",
+            "sha256": "26e1eb8cf37c2211b0a96bf6b9397133474ccfee4887edca459153d45e183613"
+          }
+        ],
+        "mappingEvidence": "Article 52 is the exact retained Markdown source converted into this native ModernWallet guide route. The conversion manifest and frozen v3 capture preserve its reviewed source claims, while review-round1 and the expanded independent article review retain their original source-only hashes and findings. The native exact-render audit is separately recorded as native round 1; these two earlier source reviews consume the remaining historical budget and provide no synthetic rendered approval."
+      }
+    },
+    {
+      "path": "/guides/baaja-punitive-damages-taxes/",
+      "historicalSourceHistory": {
+        "articleId": "53",
+        "handoff": {
+          "path": "reports/mindmap-pass/2026-12-02-baaja-live/handoff-audit-v3.json",
+          "sha256": "e094bd292da6e0bb6c057b464539c6ba8a9da1c999220d92b1aeaa79f5d82378"
+        },
+        "currentSource": {
+          "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/0dbe175f6156f280b9f14dcb94f0d373503d28ea6ce89fb5cd080f0c2500d371/53-separate-punitive-damages-in-the-baaja-tax-change.md",
+          "sha256": "0dbe175f6156f280b9f14dcb94f0d373503d28ea6ce89fb5cd080f0c2500d371"
+        },
+        "reviews": [
+          {
+            "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/a1a2fe9574a7accf08f3652a495f0484118671d8f426b9e12a710a45813f5d5b/review-round1.json",
+            "sha256": "a1a2fe9574a7accf08f3652a495f0484118671d8f426b9e12a710a45813f5d5b"
+          },
+          {
+            "path": "reports/mindmap-pass/2026-12-02-baaja-live/blobs/26e1eb8cf37c2211b0a96bf6b9397133474ccfee4887edca459153d45e183613/cross-review-other.json",
+            "sha256": "26e1eb8cf37c2211b0a96bf6b9397133474ccfee4887edca459153d45e183613"
+          }
+        ],
+        "mappingEvidence": "Article 53 is the exact retained Markdown source converted into this native ModernWallet guide route. The conversion manifest and frozen v3 capture preserve its reviewed source claims, while review-round1 and the expanded independent article review retain their original source-only hashes and findings. The native exact-render audit is separately recorded as native round 1; these two earlier source reviews consume the remaining historical budget and provide no synthetic rendered approval."
+      }
+    }
+  ],
+  "scope": "Four new guides only. Two unchanged existing guides with link-only additions have one native exact-render PASS and no imported article-source rounds. Original immutable native report stays unchanged."
+}

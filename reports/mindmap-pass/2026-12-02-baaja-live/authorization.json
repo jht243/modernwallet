@@ -1,0 +1,15 @@
+{
+  "owner_instruction": "go live; HTTP200 checks; sitemap; IndexNow",
+  "draft_origin": "1065a93179e74a5aa1958df3a2af0b8e",
+  "native_actor": "/root",
+  "native_context_epoch": "2026-12-03-modernwallet-integration",
+  "scope_ids": [
+    "31",
+    "32",
+    "52",
+    "53"
+  ],
+  "publication_authorized": true,
+  "imported_review_history": "Two full draft rounds, initial and expanded; separate narrow factual enactment reconciliation. Exact native templates not yet reviewed.",
+  "counter_scope": "Native integration must retain actual historical findings and consumed rounds; no fabricated PASS."
+}

@@ -7,8 +7,8 @@ import { EDITORIAL_DESK, EDITORIAL_REVIEWER, LAST_UPDATED } from "../data/site";
 import { getReviewerNote, type ReviewerNoteEntry } from "../data/reviewer-notes";
 import type { Reviewer } from "../data/types";
 
-interface Props { reviewer?: Reviewer; updated?: string; tested?: boolean; reviewerNote?: ReviewerNoteEntry; }
-const { reviewer, updated: updatedProp, tested, reviewerNote: reviewerNoteProp } = Astro.props as Props;
+interface Props { reviewer?: Reviewer; updated?: string; tested?: boolean; reviewerNote?: ReviewerNoteEntry; showHumanReview?: boolean; }
+const { reviewer, updated: updatedProp, tested, reviewerNote: reviewerNoteProp, showHumanReview = true } = Astro.props as Props;
 
 const updated = new Date((updatedProp ?? LAST_UPDATED) + "T00:00:00Z").toLocaleDateString("en-US", {
   year: "numeric", month: "long", day: "numeric", timeZone: "UTC",
@@ -21,10 +21,10 @@ const reviewerNote = getReviewerNote(Astro.url.pathname) ?? reviewerNoteProp;
     <span class="by">
       {tested ? "Evaluated by" : "By"} <a href={EDITORIAL_DESK.path}>{EDITORIAL_DESK.name}</a>
     </span>
-    <span class="sep" aria-hidden="true">·</span>
+    {showHumanReview && <><span class="sep" aria-hidden="true">·</span>
     <span class="rev">
       Reviewed by <a href={EDITORIAL_REVIEWER.path}>{EDITORIAL_REVIEWER.displayName}</a>
-    </span>
+    </span></>}
     <span class="sep" aria-hidden="true">·</span>
     <span class="rev">Updated {updated}</span>
     <span class="sep" aria-hidden="true">·</span>

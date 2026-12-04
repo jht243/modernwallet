@@ -1,0 +1,58 @@
+[
+  {
+    "id": "31",
+    "route": "/guides/baaja-battery-program-payments/",
+    "source": "31-baaja-battery-double-compensation.md",
+    "source_sha256": "f99a19b1573bfe878991db3c628a94c74bf907504aa0161dca55c850a9de8d4a",
+    "transforms": [
+      "frontmatter to native Guide fields",
+      "H1 kept separately",
+      "FAQ sections to native FAQ records",
+      "intro emphasis markers removed for native links-only renderer; words and links unchanged"
+    ],
+    "sections": 8,
+    "faqs": 3
+  },
+  {
+    "id": "32",
+    "route": "/guides/baaja-battery-payback/",
+    "source": "32-baaja-battery-payback.md",
+    "source_sha256": "0025d36f3b12242ab48ca75856b756cbfcb892e2915538cd0aecd6dc3aea1638",
+    "transforms": [
+      "frontmatter to native Guide fields",
+      "H1 kept separately",
+      "FAQ sections to native FAQ records",
+      "intro emphasis markers removed for native links-only renderer; words and links unchanged"
+    ],
+    "sections": 8,
+    "faqs": 3
+  },
+  {
+    "id": "52",
+    "route": "/guides/baaja-survivor-settlement-taxes/",
+    "source": "52-baaja-would-change-tax-treatment-of-survivor-damages.md",
+    "source_sha256": "2fd632cab269fea0da4097bfd50718388becff6cb8dade461b00d0ea4f5f47e4",
+    "transforms": [
+      "frontmatter to native Guide fields",
+      "H1 kept separately",
+      "FAQ sections to native FAQ records",
+      "intro emphasis markers removed for native links-only renderer; words and links unchanged"
+    ],
+    "sections": 9,
+    "faqs": 3
+  },
+  {
+    "id": "53",
+    "route": "/guides/baaja-punitive-damages-taxes/",
+    "source": "53-separate-punitive-damages-in-the-baaja-tax-change.md",
+    "source_sha256": "0dbe175f6156f280b9f14dcb94f0d373503d28ea6ce89fb5cd080f0c2500d371",
+    "transforms": [
+      "frontmatter to native Guide fields",
+      "H1 kept separately",
+      "FAQ sections to native FAQ records",
+      "intro emphasis markers removed for native links-only renderer; words and links unchanged"
+    ],
+    "sections": 9,
+    "faqs": 3
+  }
+]

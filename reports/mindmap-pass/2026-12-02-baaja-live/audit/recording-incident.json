@@ -1,0 +1,144 @@
+{
+  "status": "local-all-six-recorded-durable-checkpoint-failed",
+  "reviewPath": "reports/mindmap-pass/2026-12-02-baaja-live/audit/review.json",
+  "reviewSha256": "3c98a39635e411d8a5a32beb0fffc1dc679c8fe6e5f0d96bd8a805dfd7dd556b",
+  "error": "Durable control store unavailable; do not duplicate work",
+  "retryPerformed": false,
+  "historicalSourceReviews": 2,
+  "actualNativeReview": 1,
+  "noAdditionalEditorialRetries": true,
+  "routes": [
+    {
+      "route": "/guides/baaja-battery-program-payments",
+      "journal": "reports/content-review-journals/c41fa7f9917b61819d991c28fecddd06f4246c65356f3df74284b8c3897075ee.jsonl",
+      "journalSha256": "73a67f4f7a0c56d1b83cad12d896935fc16f5db4578316371d28a3a87d7d306a",
+      "events": [
+        {
+          "kind": "begin",
+          "number": null,
+          "verdict": null
+        },
+        {
+          "kind": "reserve",
+          "number": 1,
+          "verdict": null
+        },
+        {
+          "kind": "record",
+          "number": 1,
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "route": "/guides/baaja-battery-payback",
+      "journal": "reports/content-review-journals/d89ad6d17ba79004fe6b49b154cfa1561e61d13f586a14cc53ba5413efcfd70a.jsonl",
+      "journalSha256": "90fb63b772c23f64d53cc22b44fc35ded026bef0cacfee5d79ab855cd1ec0e0f",
+      "events": [
+        {
+          "kind": "begin",
+          "number": null,
+          "verdict": null
+        },
+        {
+          "kind": "reserve",
+          "number": 1,
+          "verdict": null
+        },
+        {
+          "kind": "record",
+          "number": 1,
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "route": "/guides/baaja-survivor-settlement-taxes",
+      "journal": "reports/content-review-journals/b5d09d4d9101c5297972249553c5f89dd78f4e316a55070f4869ad3343b23425.jsonl",
+      "journalSha256": "2be0b0f2eb4e72f66b33ac21042a686c69a864796a96a2bd347c96540f3e6ef9",
+      "events": [
+        {
+          "kind": "begin",
+          "number": null,
+          "verdict": null
+        },
+        {
+          "kind": "reserve",
+          "number": 1,
+          "verdict": null
+        },
+        {
+          "kind": "record",
+          "number": 1,
+          "verdict": "FAIL"
+        }
+      ]
+    },
+    {
+      "route": "/guides/baaja-punitive-damages-taxes",
+      "journal": "reports/content-review-journals/2685c918c8c07e2c74bff98fde79e9ce3e0240c1e5fe13651658c24a7cb9993f.jsonl",
+      "journalSha256": "ddb50cbe358c9693f9580d8464a26c8a54dd54c8465a11ee1ed3396c3725ac35",
+      "events": [
+        {
+          "kind": "begin",
+          "number": null,
+          "verdict": null
+        },
+        {
+          "kind": "reserve",
+          "number": 1,
+          "verdict": null
+        },
+        {
+          "kind": "record",
+          "number": 1,
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "route": "/guides/investment-appraisal-methods-npv-irr",
+      "journal": "reports/content-review-journals/759257b27a754535e2229b25b0176f8e97607cf707275cd1772dabd84f072cec.jsonl",
+      "journalSha256": "1b7e555819580a9a0f0ac4d4681595b9e5e26578c7ef8e84d1727b23281d1877",
+      "events": [
+        {
+          "kind": "begin",
+          "number": null,
+          "verdict": null
+        },
+        {
+          "kind": "reserve",
+          "number": 1,
+          "verdict": null
+        },
+        {
+          "kind": "record",
+          "number": 1,
+          "verdict": "PASS"
+        }
+      ]
+    },
+    {
+      "route": "/guides/2026-tax-brackets",
+      "journal": "reports/content-review-journals/535547f51442945956f2df1b24fd0e1aee3e42f15a71a710315aadf3d34dac43.jsonl",
+      "journalSha256": "b140a5451484a347484bd9ca83fa428d653cb0a0aa69c6ef3ba1b240ebd17e57",
+      "events": [
+        {
+          "kind": "begin",
+          "number": null,
+          "verdict": null
+        },
+        {
+          "kind": "reserve",
+          "number": 1,
+          "verdict": null
+        },
+        {
+          "kind": "record",
+          "number": 1,
+          "verdict": "PASS"
+        }
+      ]
+    }
+  ]
+}

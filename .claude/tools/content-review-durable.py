@@ -76,6 +76,9 @@ def _resolve_supabase_env(root):
  return url,svc_key
 
 def _search_gap_job_closed_for_restart(root,journal,old_job_id):
+ # Privacy-preserving fail-closed option: do not auto-retire any old cycle.
+ # Git-backed canonical history remains required and unchanged.
+ if os.environ.get("CONTENT_REVIEW_SKIP_OPTIONAL_SUPABASE_RETIREMENT") == "1":return False
  import re,urllib.parse,urllib.request
  url,svc_key=_resolve_supabase_env(root)
  if not url or not svc_key or not isinstance(old_job_id,str) or not old_job_id:return False

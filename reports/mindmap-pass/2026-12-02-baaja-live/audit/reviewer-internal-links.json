@@ -1,0 +1,115 @@
+{
+  "checked_at": "2026-12-03T23:22:15.256576+00:00",
+  "links": [
+    {
+      "path": "/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/"
+    },
+    {
+      "path": "/about/jonathan-teplitsky/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/about/jonathan-teplitsky/"
+    },
+    {
+      "path": "/calculators/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/calculators/"
+    },
+    {
+      "path": "/compare/ordinary-income-vs-capital-gains-tax/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/compare/ordinary-income-vs-capital-gains-tax/"
+    },
+    {
+      "path": "/editorial-policy/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/editorial-policy/"
+    },
+    {
+      "path": "/guides/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/"
+    },
+    {
+      "path": "/guides/2026-tax-brackets/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/2026-tax-brackets/"
+    },
+    {
+      "path": "/guides/2027-tax-brackets-projected/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/2027-tax-brackets-projected/"
+    },
+    {
+      "path": "/guides/adoption-credit-carryforward-refund/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/adoption-credit-carryforward-refund/"
+    },
+    {
+      "path": "/guides/baaja-battery-payback/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/baaja-battery-payback/"
+    },
+    {
+      "path": "/guides/baaja-battery-program-payments/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/baaja-battery-program-payments/"
+    },
+    {
+      "path": "/guides/baaja-punitive-damages-taxes/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/baaja-punitive-damages-taxes/"
+    },
+    {
+      "path": "/guides/baaja-survivor-settlement-taxes/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/baaja-survivor-settlement-taxes/"
+    },
+    {
+      "path": "/guides/free-cash-flow-calculator-and-dcf-valuation-explained/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/free-cash-flow-calculator-and-dcf-valuation-explained/"
+    },
+    {
+      "path": "/guides/how-much-tax-will-i-pay/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/how-much-tax-will-i-pay/"
+    },
+    {
+      "path": "/guides/investment-appraisal-methods-npv-irr/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/investment-appraisal-methods-npv-irr/"
+    },
+    {
+      "path": "/guides/trust-tax-rates-explained/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/guides/trust-tax-rates-explained/"
+    },
+    {
+      "path": "/investing/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/investing/"
+    },
+    {
+      "path": "/methodology/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/methodology/"
+    },
+    {
+      "path": "/net-worth/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/net-worth/"
+    },
+    {
+      "path": "/roundup/how-to-choose-a-cpa-or-tax-adviser/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/roundup/how-to-choose-a-cpa-or-tax-adviser/"
+    },
+    {
+      "path": "/tax-bracket-calculator/",
+      "status": 200,
+      "final_url": "http://127.0.0.1:62641/tax-bracket-calculator/"
+    }
+  ]
+}

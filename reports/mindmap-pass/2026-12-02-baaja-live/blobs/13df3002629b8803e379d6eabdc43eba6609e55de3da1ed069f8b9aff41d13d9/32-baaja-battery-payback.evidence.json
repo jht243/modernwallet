@@ -1,0 +1,104 @@
+{
+  "id": "32",
+  "reader_question": "Can BAAJA establish a payback period for my battery?",
+  "answer_placement": "Opening paragraph, before context and definitions",
+  "evidence_basis": "reported",
+  "sources": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+      "sections": [
+        "2108"
+      ],
+      "inspected_on": "2026-12-02"
+    },
+    {
+      "url": "https://www.everycrsreport.com/reports/R49506.html",
+      "sections": [
+        "2108"
+      ],
+      "role": "Congressional Research Service section summary"
+    }
+  ],
+  "consequential_claims": {
+    "opening": "Battery payback would depend on actual installation costs and net program benefits under the passed Bipartisan American Affordability and Jobs Act (BAAJA).",
+    "conditions": [
+      "Passed bill described conditionally; signature and implemented programs not verified.",
+      "Local permitting definitions are separate from wholesale participation definitions.",
+      "State roles, utility exceptions, actual tariffs and contracts determine application.",
+      "No guaranteed income, permit exemption or homeowner funding award is asserted."
+    ]
+  },
+  "takeaway": "Before approving a battery payback estimate, compare a documented no-market-income case with the actual program offer and its net cash flows.",
+  "demand": "unavailable; owner-selected news brief; external keyword APIs prohibited",
+  "duplicate_check": "live fleet-wide dedup not completed; keep as draft",
+  "testing": "not tested",
+  "publication": "not published",
+  "presentation": {
+    "format": "article",
+    "medium": "prose with decision table or focused checklist where useful",
+    "reason": "The decision depends on eligibility and responsibility boundaries rather than a fabricated numeric result."
+  },
+  "integration_note": "Related to other Section2108 drafts; inspect destination-site intent before assigning separate canonical routes.",
+  "page_type": "explainer",
+  "register": "reporter",
+  "medium": "prose -> prose",
+  "primary_keyword": "battery payback",
+  "seo_title": "Battery Payback Under BAAJA Depends on Actual Net Income",
+  "meta_description": "Battery payback under BAAJA needs actual installation costs and program terms. Separate net receipts, incentives, financing, backup value, and uncertain income.",
+  "body_word_count": 1232,
+  "word_count_method": "Reader-facing prose, bullets/table cells and FAQ answers; excludes YAML, all headings/FAQquestions, URL destinations and divider-only rows.",
+  "as_of": "2026-12-02",
+  "freshness_limit": "Congress passed text used; enactment, implemented programs and local participation unverified.",
+  "inbound_links": {
+    "status": "planned; not implemented",
+    "reason": "Draft-only files, no existing site content changed"
+  },
+  "outbound_internal_links": [
+    {
+      "url": "https://www.themodernwallet.com/guides/investment-appraisal-methods-npv-irr/",
+      "verification": "opened or returned as exact existing search result during native research",
+      "planned_placement": "contextual body paragraph"
+    },
+    {
+      "url": "https://www.themodernwallet.com/calculators/",
+      "verification": "opened or returned as exact existing search result during native research",
+      "planned_placement": "contextual body paragraph"
+    }
+  ],
+  "seo_review_status": "writer checks complete; independent review requested",
+  "scope": "draft only; no rendered site or publication PASS",
+  "internal_links": {
+    "verified_existing_same_site": [
+      "https://www.themodernwallet.com/guides/investment-appraisal-methods-npv-irr/",
+      "https://www.themodernwallet.com/calculators/"
+    ],
+    "verification_method": "Exact live URLs opened through search service in this draft expansion, with contextual body placement.",
+    "verification_refs": [
+      "turn761700263view0",
+      "turn761700263view1",
+      "turn761700263view2",
+      "turn524028552view0",
+      "turn524028552view1",
+      "turn130865276view0",
+      "turn130865276view1",
+      "turn130865276view2",
+      "turn130865276view3",
+      "turn269127619search1"
+    ],
+    "inbound_status": "Planned only; no live pages edited"
+  },
+  "content_sha256": "0025d36f3b12242ab48ca75856b756cbfcb892e2915538cd0aecd6dc3aea1638",
+  "first_mention_links": "Full bill name linked at first body mention; DOE and FERC named mentions linked when present.",
+  "internal_link_relevance_note": "Removed growth calculator detour; retained directly relevant appraisal guide and budgeting-tool directory.",
+  "enactment_update": {
+    "as_of": "2026-12-03",
+    "finding": "Signed into law; implementation remains provision-specific.",
+    "source": "https://walberg.house.gov/media/press-releases/walberg-applauds-signing-historic-legislation-cut-red-tape-and-lower-costs",
+    "independent_source_review": "enactment-independent-review.json",
+    "original_content_sha256": "3b7a740ec4783b7591475764bb491da740f2901de3cb683b80618ab7b05103e2",
+    "original_evidence_sha256": "128893d47943400d147d2d117ef01b626de5ad17bb53771dc80d7d0f25dc9f9f",
+    "change": "Only the exact shared enactment note added after original opening answer; no blanket operative-verb changes.",
+    "whitespace_normalization": "none",
+    "reviewer": "/root/review_articles"
+  }
+}

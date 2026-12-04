@@ -1,0 +1,315 @@
+{
+  "reviewer": "/root/write_communities",
+  "review_scope": "Independent full-draft content, source, evidence and SEO review, not full rendered Mindmap/site/publication approval. Native model review only; no external model API.",
+  "source_inspection": [
+    {
+      "url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/html/BILLS-119hr2347eas.htm",
+      "sections": [
+        "2108(a)-(e)"
+      ],
+      "inspection": "Native web open exact lines6852-6960,7076-7287; threshold,market,stateexception,definitions,voluntary localprogram verified."
+    }
+  ],
+  "link_inspection": {
+    "method": "Native web open8actualdestinationpages; also read exact link bodies and writer-side provenance",
+    "refs": [
+      "turn367354488view0",
+      "turn367354488view1",
+      "turn367354488view2",
+      "turn367354488view3",
+      "turn367354488view4",
+      "turn367354488view5",
+      "turn367354488view6",
+      "turn367354488view7"
+    ],
+    "note": "Destination pages observed; noclaim of sitewide liveHTTP/buildverification."
+  },
+  "resolved_findings": [
+    "Firstbodybillname linkedall10",
+    "DOEdefinition23/24",
+    "Grammar24",
+    "EVdefinition25",
+    "FERCfirstlink28/30",
+    "FPAfirstlink30",
+    "DIYsame-sitelinks29/30",
+    "Removedforcedgrowthdetour31/32"
+  ],
+  "depth_distribution": {
+    "passing": 10,
+    "failing": 0,
+    "median": 1254.0,
+    "floor": 1200,
+    "finding": "Median is within10%of floor; recorded as advisory without requestingpadding."
+  },
+  "articles": [
+    {
+      "id": "23",
+      "path": "articles/23-baaja-rooftop-solar-permits.md",
+      "sha256": "0484214262bc64324f8da2eacf024cc9c25fa7a260a91f3d2073b0d68f5236d0",
+      "evidence_sha256": "728abb73d935492aae5ebd988a5f46f4d15c5dba83392790bcbea60555701ec7",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2108(e)(1)-(6)"
+      ],
+      "source_reasoning": "Voluntary local adoption distinguished from building, utility and association approvals; source says distributed renewable equipment. No universal instant permit.",
+      "body_words": 1281,
+      "findings": [
+        {
+          "severity": "advisory",
+          "code": "near-depth-floor",
+          "detail": "1281 body words clears1200floor but within10%; retain draft depth observation, no filler requested."
+        },
+        {
+          "severity": "advisory",
+          "code": "publication-integration-outstanding",
+          "detail": "Fleet-wide duplicate/canonical decision, inbound links, site rendering/build/live checks remain outstanding; draft review does not approve publication."
+        }
+      ],
+      "verdict": "PASS_DRAFT_CONTENT_WITH_ADVISORIES"
+    },
+    {
+      "id": "24",
+      "path": "articles/24-baaja-battery-installation-permits.md",
+      "sha256": "488641188f73f8cf88f699d9ce71f108dff4ecf3ff1c494bfa7e1360fbba46aa",
+      "evidence_sha256": "68750138cea190e1ceb94dd53c98d4e4cd5e8a851ef704267873add2b1a872f3",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2108(e)(1)-(6)"
+      ],
+      "source_reasoning": "At least2kWh local-permit definition kept separate from5kWto5MW wholesale power range; no payment/retroactiveapproval promise. Electrical work referred to qualified professionals.",
+      "body_words": 1225,
+      "findings": [
+        {
+          "severity": "advisory",
+          "code": "near-depth-floor",
+          "detail": "1225 body words clears1200floor but within10%; retain draft depth observation, no filler requested."
+        },
+        {
+          "severity": "advisory",
+          "code": "publication-integration-outstanding",
+          "detail": "Fleet-wide duplicate/canonical decision, inbound links, site rendering/build/live checks remain outstanding; draft review does not approve publication."
+        }
+      ],
+      "verdict": "PASS_DRAFT_CONTENT_WITH_ADVISORIES"
+    },
+    {
+      "id": "25",
+      "path": "articles/25-baaja-ev-charger-permitting.md",
+      "sha256": "0c2bc20b7d218daac88585e7f701f1257b7f498a2c0aedf65bd85a1cc4df3ed2",
+      "evidence_sha256": "edafa9d7d50b8fa24cba9be2a809917dec339862bbba1f967fdab9dda54a44d4",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2108(e)(1)-(6)"
+      ],
+      "source_reasoning": "At least2kWchargingrate definition and local-adoption conditions supported; property rights and recurring charges kept separate; EVdefinition correction verified.",
+      "body_words": 1252,
+      "findings": [
+        {
+          "severity": "advisory",
+          "code": "near-depth-floor",
+          "detail": "1252 body words clears1200floor but within10%; retain draft depth observation, no filler requested."
+        },
+        {
+          "severity": "advisory",
+          "code": "publication-integration-outstanding",
+          "detail": "Fleet-wide duplicate/canonical decision, inbound links, site rendering/build/live checks remain outstanding; draft review does not approve publication."
+        }
+      ],
+      "verdict": "PASS_DRAFT_CONTENT_WITH_ADVISORIES"
+    },
+    {
+      "id": "26",
+      "path": "articles/26-baaja-remote-energy-inspections.md",
+      "sha256": "d5c630a07baa3bc46e589567c22d7804e20cc3f5cc395b494c26b669b20365a0",
+      "evidence_sha256": "c947ecd3ce7d38b0429f345ef98e0ab34c7ef8131a150f66439cef3731cf25ad",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2108(e)(1)-(6)"
+      ],
+      "source_reasoning": "Remoteinspection is an investigation into potential, not universal acceptance. Interface/checklist language is explicitly proposed design guidance, no invented approval/time-saving test.",
+      "body_words": 1258,
+      "findings": [
+        {
+          "severity": "advisory",
+          "code": "near-depth-floor",
+          "detail": "1258 body words clears1200floor but within10%; retain draft depth observation, no filler requested."
+        },
+        {
+          "severity": "advisory",
+          "code": "publication-integration-outstanding",
+          "detail": "Fleet-wide duplicate/canonical decision, inbound links, site rendering/build/live checks remain outstanding; draft review does not approve publication."
+        }
+      ],
+      "verdict": "PASS_DRAFT_CONTENT_WITH_ADVISORIES"
+    },
+    {
+      "id": "27",
+      "path": "articles/27-baaja-installer-inspection-records.md",
+      "sha256": "3f04055bf994568a03f230e6352430f415666606bf65adef8db26b9124db4dac",
+      "evidence_sha256": "06ddf57dddc9d36f46a27392b968f55796327089f4c6170ec7ec89ed01a49b04",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2108(e)(1)-(6)"
+      ],
+      "source_reasoning": "Sample-based process is investigated for installers with demonstrated high-quality work; no invented national failure score, online-rating substitute or exemption.",
+      "body_words": 1256,
+      "findings": [
+        {
+          "severity": "advisory",
+          "code": "near-depth-floor",
+          "detail": "1256 body words clears1200floor but within10%; retain draft depth observation, no filler requested."
+        },
+        {
+          "severity": "advisory",
+          "code": "publication-integration-outstanding",
+          "detail": "Fleet-wide duplicate/canonical decision, inbound links, site rendering/build/live checks remain outstanding; draft review does not approve publication."
+        }
+      ],
+      "verdict": "PASS_DRAFT_CONTENT_WITH_ADVISORIES"
+    },
+    {
+      "id": "28",
+      "path": "articles/28-baaja-community-battery-markets.md",
+      "sha256": "20e2fffab1e28e4942f900ac7bc8089400be3e945c2d6c90c845f85c0082af3b",
+      "evidence_sha256": "02622a7dd552bcb8f0044667730fd29878946ec30d500d51cc3983cf931ea199",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2108(a)-(d)",
+        "proposed FPA230"
+      ],
+      "source_reasoning": "Facilities5kWto5MW,15minresponse;aggregation2ormore/atleast100kW;18month timing tied to enactment; optionalparticipation and state roles supported.",
+      "body_words": 1218,
+      "findings": [
+        {
+          "severity": "advisory",
+          "code": "near-depth-floor",
+          "detail": "1218 body words clears1200floor but within10%; retain draft depth observation, no filler requested."
+        },
+        {
+          "severity": "advisory",
+          "code": "publication-integration-outstanding",
+          "detail": "Fleet-wide duplicate/canonical decision, inbound links, site rendering/build/live checks remain outstanding; draft review does not approve publication."
+        }
+      ],
+      "verdict": "PASS_DRAFT_CONTENT_WITH_ADVISORIES"
+    },
+    {
+      "id": "29",
+      "path": "articles/29-baaja-battery-telemetry-eligibility.md",
+      "sha256": "952887247164dcdb1b5a7e3c4a5f04b0688187565db6b583dbb459cdb14126f1",
+      "evidence_sha256": "c7a0980369edc86cd4c8946829755bc7878590bf954ff8d39afb7d5180c3da2e",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2108(a)-(d)",
+        "proposed FPA230"
+      ],
+      "source_reasoning": "Dispatch/telemetry/data claims map \u00a72108(a);device-level equipment allowed without certifying every inverter; no universal compatibility; firstdestinationDIY internal links corrected.",
+      "body_words": 1269,
+      "findings": [
+        {
+          "severity": "advisory",
+          "code": "near-depth-floor",
+          "detail": "1269 body words clears1200floor but within10%; retain draft depth observation, no filler requested."
+        },
+        {
+          "severity": "advisory",
+          "code": "publication-integration-outstanding",
+          "detail": "Fleet-wide duplicate/canonical decision, inbound links, site rendering/build/live checks remain outstanding; draft review does not approve publication."
+        }
+      ],
+      "verdict": "PASS_DRAFT_CONTENT_WITH_ADVISORIES"
+    },
+    {
+      "id": "30",
+      "path": "articles/30-baaja-battery-utility-interconnection.md",
+      "sha256": "0a72a0a36e5ce183dc7d9693a5ed8d9f64d8789e0dab13b17e022a8cda6980b0",
+      "evidence_sha256": "6b7cd090cf3e6d83e8a17c3714266805cb245993c8a4fef8b5eca5c6ee0a9643",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2108(d),proposed FPA231"
+      ],
+      "source_reasoning": "Distribution obligation qualified by state law, market geography and\u00a7201(f) voluntary treatment; retail credits reserved tostate; no automatic exports; FederalPowerActfirstlink corrected.",
+      "body_words": 1261,
+      "findings": [
+        {
+          "severity": "advisory",
+          "code": "near-depth-floor",
+          "detail": "1261 body words clears1200floor but within10%; retain draft depth observation, no filler requested."
+        },
+        {
+          "severity": "advisory",
+          "code": "publication-integration-outstanding",
+          "detail": "Fleet-wide duplicate/canonical decision, inbound links, site rendering/build/live checks remain outstanding; draft review does not approve publication."
+        }
+      ],
+      "verdict": "PASS_DRAFT_CONTENT_WITH_ADVISORIES"
+    },
+    {
+      "id": "31",
+      "path": "articles/31-baaja-battery-double-compensation.md",
+      "sha256": "d9e28d823cd593a5b88d82a320fd75efe58b844949648800a5028709ecd1ca9c",
+      "evidence_sha256": "5ac38ef193acfdb40afd5d489e6e44a5547596b6b957844567709d3f0c9d323d",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2108(c),proposed FPA230(f)-(g)"
+      ],
+      "source_reasoning": "Doublepayment definition uses same service/sameinterval; retail participation preserved while settlement avoidsduplication; penalties conditional, no individualized liability; forcedgrowthlinkremoved.",
+      "body_words": 1240,
+      "findings": [
+        {
+          "severity": "advisory",
+          "code": "near-depth-floor",
+          "detail": "1240 body words clears1200floor but within10%; retain draft depth observation, no filler requested."
+        },
+        {
+          "severity": "advisory",
+          "code": "publication-integration-outstanding",
+          "detail": "Fleet-wide duplicate/canonical decision, inbound links, site rendering/build/live checks remain outstanding; draft review does not approve publication."
+        }
+      ],
+      "verdict": "PASS_DRAFT_CONTENT_WITH_ADVISORIES"
+    },
+    {
+      "id": "32",
+      "path": "articles/32-baaja-battery-payback.md",
+      "sha256": "3b7a740ec4783b7591475764bb491da740f2901de3cb683b80618ab7b05103e2",
+      "evidence_sha256": "128893d47943400d147d2d117ef01b626de5ad17bb53771dc80d7d0f25dc9f9f",
+      "body_read": true,
+      "evidence_read": true,
+      "source_sections_checked": [
+        "2108(a)-(d)",
+        "proposed FPA230"
+      ],
+      "source_reasoning": "Symbolicpayback formula and sensitivity correctlydescribed as planning, no fabricated numerical result or performance claim; documentedcashflows and backupvalue keptdistinct.",
+      "body_words": 1232,
+      "findings": [
+        {
+          "severity": "advisory",
+          "code": "near-depth-floor",
+          "detail": "1232 body words clears1200floor but within10%; retain draft depth observation, no filler requested."
+        },
+        {
+          "severity": "advisory",
+          "code": "publication-integration-outstanding",
+          "detail": "Fleet-wide duplicate/canonical decision, inbound links, site rendering/build/live checks remain outstanding; draft review does not approve publication."
+        }
+      ],
+      "verdict": "PASS_DRAFT_CONTENT_WITH_ADVISORIES"
+    }
+  ],
+  "sidecar_rebind": {
+    "id": "31",
+    "reason": "Writer corrected body_word_count1235to1240; prose unchanged; current sidecar inspected, source and claim text unchanged by reported correction",
+    "body_word_count": 1240,
+    "actor": "/root/write_communities"
+  }
+}

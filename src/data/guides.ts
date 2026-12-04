@@ -4,6 +4,7 @@ import { BUSINESS_GUIDES } from "./guides-business";
 import { SELF_EMPLOYED_GUIDES } from "./guides-self-employed";
 import { CLIENT_REVIEW_GUIDES } from "./guides-client-reviews";
 import { AMEX_GUIDES } from "./guides-amex";
+import { BAAJA_GUIDES } from "./guides-baaja";
 
 // Long-form GUIDE pages — top-of-funnel "journey" content that threads multiple calculators
 // together for a persona (home buyer, car buyer, pre-retiree). CONTENT via the keyword-gap
@@ -13,6 +14,8 @@ export interface GuideSection { heading: string; body: string; }
 export interface GuideTool { href: string; label: string; }
 
 export interface Guide {
+  /** Source-researched publisher attribution without a personal review claim. */
+  publisherOnly?: boolean;
   /** ISO yyyy-mm-dd this page's content was last revised. Omit until the page is actually
    *  edited; the byline and schema fall back to the site-wide LAST_UPDATED. */
   updated?: string;
@@ -36,6 +39,7 @@ export interface Guide {
 }
 
 export const GUIDES: Guide[] = [
+  ...BAAJA_GUIDES,
   ...AMEX_GUIDES,
   // ── x-trends-mindmap-auto 2026-12-01: apple-cash-not-working ──
   {

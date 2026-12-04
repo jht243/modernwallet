@@ -1,0 +1,35 @@
+{
+  "scope": "Local post-upstream-integration fingerprint comparison; not live verification or new editorial judgment",
+  "routes": [
+    {
+      "path": "/guides/baaja-battery-program-payments/",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "/guides/baaja-battery-payback/",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "/guides/baaja-survivor-settlement-taxes/",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "/guides/baaja-punitive-damages-taxes/",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "/guides/investment-appraisal-methods-npv-irr/",
+      "status": 200,
+      "exact": true
+    },
+    {
+      "path": "/guides/2026-tax-brackets/",
+      "status": 200,
+      "exact": true
+    }
+  ]
+}
