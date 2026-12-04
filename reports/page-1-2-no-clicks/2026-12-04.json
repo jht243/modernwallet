@@ -1,0 +1,87 @@
+{
+  "status": "OK",
+  "site": "sc-domain:themodernwallet.com",
+  "base_url": "https://www.themodernwallet.com",
+  "generated_at": "2026-12-04T17:01:36.626321+00:00",
+  "mode": "FIX",
+  "mode_override": null,
+  "google_update_ongoing": [
+    "December 2026 core update"
+  ],
+  "windows": {
+    "w90": [
+      "2026-09-04",
+      "2026-12-02"
+    ],
+    "w28": [
+      "2026-11-05",
+      "2026-12-02"
+    ],
+    "age_window": [
+      "2026-08-05",
+      "2026-10-18"
+    ]
+  },
+  "google_updates": {
+    "ongoing": [
+      {
+        "name": "December 2026 core update",
+        "begin": "2026-11-24",
+        "end": null
+      }
+    ],
+    "recent_60d": [
+      {
+        "name": "December 2026 core update",
+        "begin": "2026-11-24",
+        "end": null
+      },
+      {
+        "name": "November 2026 core update",
+        "begin": "2026-11-10",
+        "end": "2026-11-24"
+      }
+    ]
+  },
+  "band_median_ctr": {
+    "(0, 5)": 0.0,
+    "(5, 10)": 0.02632,
+    "(10, 15)": 0.0,
+    "(15, 20.5)": 0.0
+  },
+  "pages": [],
+  "skipped": [],
+  "backlog": [],
+  "handoff": [],
+  "demand": [],
+  "unstable": [],
+  "stats": {
+    "pages_90d": 206,
+    "below_impression_floor": 202,
+    "too_young": 0,
+    "nav_or_hub": 1,
+    "mostly_synthetic": 0,
+    "beyond_page_2": 2,
+    "ctr_ok": 0,
+    "cooldown": 0,
+    "recently_edited": 0,
+    "impression_floor": 150,
+    "engine_unsupported": 0,
+    "candidates": 0,
+    "picked": 0,
+    "top_pages_facts_only": 0
+  },
+  "provenance": {
+    "sources": [
+      "searchconsole.googleapis.com",
+      "analyticsdata.googleapis.com",
+      "status.search.google.com"
+    ],
+    "gsc_property": "sc-domain:themodernwallet.com",
+    "ga4_property": "543459487",
+    "service_account": "indexing-api-bot@caracas-research.iam.gserviceaccount.com",
+    "gsc_data_state": "final",
+    "third_party_sources": [],
+    "sha256": "80746b60cff28967453c92c9c22fcfc78ed1ee3bd3b02f2ddaeff3a0ff880f87"
+  }
+}
