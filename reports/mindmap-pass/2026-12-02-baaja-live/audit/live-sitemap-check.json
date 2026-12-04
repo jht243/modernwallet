@@ -1,0 +1,28 @@
+{
+  "index": "https://www.themodernwallet.com/sitemap-index.xml",
+  "status": 200,
+  "sitemaps": [
+    {
+      "url": "https://www.themodernwallet.com/sitemap-0.xml",
+      "sha256": "4a284acf32494679d230241f149dd5abb3caa8a3cca805b5948d73a4057e0bca"
+    }
+  ],
+  "routes": [
+    {
+      "url": "https://www.themodernwallet.com/guides/baaja-battery-program-payments/",
+      "sitemapOccurrences": 1
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/baaja-battery-payback/",
+      "sitemapOccurrences": 1
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/baaja-survivor-settlement-taxes/",
+      "sitemapOccurrences": 1
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/baaja-punitive-damages-taxes/",
+      "sitemapOccurrences": 1
+    }
+  ]
+}

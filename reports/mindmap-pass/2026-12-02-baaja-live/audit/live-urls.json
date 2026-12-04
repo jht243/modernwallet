@@ -1,0 +1,62 @@
+{
+  "status": "all-live",
+  "attempts": 1,
+  "verifiedCount": 6,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/guides/baaja-battery-program-payments/",
+      "finalUrl": "https://www.themodernwallet.com/guides/baaja-battery-program-payments/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/baaja-battery-program-payments/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/baaja-battery-payback/",
+      "finalUrl": "https://www.themodernwallet.com/guides/baaja-battery-payback/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/baaja-battery-payback/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/baaja-survivor-settlement-taxes/",
+      "finalUrl": "https://www.themodernwallet.com/guides/baaja-survivor-settlement-taxes/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/baaja-survivor-settlement-taxes/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/baaja-punitive-damages-taxes/",
+      "finalUrl": "https://www.themodernwallet.com/guides/baaja-punitive-damages-taxes/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/baaja-punitive-damages-taxes/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/investment-appraisal-methods-npv-irr/",
+      "finalUrl": "https://www.themodernwallet.com/guides/investment-appraisal-methods-npv-irr/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/investment-appraisal-methods-npv-irr/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/2026-tax-brackets/",
+      "finalUrl": "https://www.themodernwallet.com/guides/2026-tax-brackets/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/2026-tax-brackets/"
+    }
+  ]
+}
