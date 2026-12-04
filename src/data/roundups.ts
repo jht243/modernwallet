@@ -4454,7 +4454,7 @@ export const ROUNDUPS: RoundupEntry[] = [
 
   // ── Best Estate Planning Software ────────────────────────────────────────
   {
-    updated: "2026-10-10",
+    updated: "2026-12-04",
     slug: "best-estate-planning-software",
     noAds: true,
     title: "Best Estate Planning Software 2026: Verified Picks",
@@ -4505,6 +4505,25 @@ export const ROUNDUPS: RoundupEntry[] = [
           "Trust pricing not fully verified during 2026-07 check",
         ],
         pricing: "Basic $129/$229; Pro $149/$249; Premium $299/$399; Trust ~$279.",
+      },
+      {
+        name: "IronClad Family (iVaultX)",
+        bestFor: "Best for storing and delivering your estate documents, passwords and accounts to family",
+        description:
+          "[IronClad Family](https://www.ironcladfamily.com/secure-family-vault) makes iVaultX, a zero-knowledge family vault: your documents are AES-256 encrypted before they are stored, so the company cannot read them. It holds a will, insurance policies, financial accounts, passwords, medical directives and final wishes, then delivers each vault to the people you name on a set date, at your passing, on incapacitation, or immediately. It also includes a will and codicil wizard. $189 a year covers unlimited people, vaults and storage, with a 14-day trial. It stores and delivers your documents rather than replacing legal advice; the company points trusts, powers of attorney and state-specific rules to a licensed attorney.",
+        strengths: [
+          "Zero-knowledge, AES-256 encryption: the company cannot read stored files",
+          "Delivery to named people on a date, at death, on incapacitation, or right away",
+          "$189/year with unlimited people, vaults and storage",
+          "Includes a will and codicil wizard",
+          "14-day trial",
+        ],
+        limitations: [
+          "Stores and delivers documents; it does not produce a trust or power of attorney",
+          "Not a law firm and does not give legal advice",
+          "Card is required at first login and $189 is charged on day 14 unless you cancel",
+        ],
+        pricing: "$189/year; unlimited people, vaults and storage; 14-day trial.",
       },
       {
         name: "Killswitch",
@@ -4603,6 +4622,7 @@ export const ROUNDUPS: RoundupEntry[] = [
       rows: [
         { name: "Trust & Will", values: ["$199 / $299", "$499 / $599", "Yes", "+$299", "Web"] },
         { name: "LegalZoom", values: ["$129 / $229 Basic", "~$279", "Pro+ only", "Premium ($299)", "Web"] },
+        { name: "IronClad Family (iVaultX)", values: ["Wizard included", "None", "N/A (document vault)", "No", "Web"] },
         { name: "Killswitch", values: ["$69", "None", "$99 bundle", "No", "Web"] },
         { name: "FreeWill", values: ["$0 / $0", "CA only", "Yes", "No", "Web"] },
         { name: "Nolo WillMaker Plus", values: ["$139", "$139 (RLT template)", "Yes", "No", "Desktop"] },
