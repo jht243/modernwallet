@@ -121,6 +121,7 @@ today's pages are published, and also when step 1 finds nothing new to publish.
     - Your `Agent` prompt string MUST NOT contain any raw `https://` URLs, vendor domain names, scraped web text, or CTA phrases like `"Contact us"` or `"Update your listing"` (which trigger the platform's `Unsanctioned Communication` classifier). Example safe `Agent` prompt: `"Execute Step 2 of .claude/commands/alternatives-daily-auto.md for the claimed rows listed in reports/alternatives-daily/<day>/claimed-wave.json and write the drafts and scout-spec under reports/alternatives-daily/<day>/."`
   - **Platform `Agent` Denial Fallback (MANDATORY — NEVER exit with 0 pages when `Agent` is blocked):** If the platform denies or blocks the `Agent` tool call (e.g. `Unsanctioned Communication` or hook/subagent dispatch denial), do NOT retry `Agent` and do NOT stop or exit with 0 pages published! Immediately execute Step 2 (`fetch_page.py` research $\rightarrow$ `scout-spec.json` $\rightarrow$ `mindmap-tracks.py intake` $\rightarrow$ `mindmap-gates.py prepare-write-packets --track alternatives` $\rightarrow$ `content_gen.py write` $\rightarrow$ `mindmap-gates.py precheck-drafts` $\rightarrow$ splice into page store/registry/sitemap) directly in `MAIN` via `Bash`.
   - **Competitor 403 / Unreadable Pricing Rule (HARD — NEVER stop before drafting):** During Step 2 vendor research, if the **subject** vendor's own official pricing page is unreadable after trying `fetch_page.py` and `WebFetch`, immediately mark that subject row `--status held --note "official site unreadable"`, claim a replacement subject from `backlog.py next`, and continue. If one of the **5–8 comparison-table alternatives** (competitors) for a readable subject has an unreadable pricing page (e.g. 403 / Cloudflare / JS-shell on ChatGPT, Lumo Plus, etc.), **NEVER stop before drafting**! Either swap that competitor for another readable alternative in the same category (e.g. Claude, Mistral Le Chat, Duck.ai, Proton, Firefox, LibreWolf, Krita, Affinity, etc.) OR list its free tier / `"Quote-based; no public price"` and proceed immediately to `scout-spec.json` and `content_gen.py write`. Furthermore, even if 0 new pages can be drafted in Step 2, you MUST still execute Step 7b (`upgradeQueue`) before exiting!
+  - **HARD PRE-DRAFT PROOF-POOL GATE (NEVER BYPASS `prepare-write-packets`):** Before drafting ANY page — whether via `alternatives-builder`, `content_gen.py write`, or emergency in-session fallback — you MUST run `mindmap-tracks.py intake` + `mindmap-gates.py prepare-write-packets --track alternatives` (or `mindmap-tracks.py evidence-pool --route "/alternatives/<slug>/" --track alternatives --title "<title>" --out "reports/alternatives-daily/<day>/prompts/<slug>.pool-receipt.json"`) FIRST so `poolPresented` is ALWAYS `true` and `<slug>.pool-receipt.json` exists on disk before a single paragraph is written. Never bypass `prepare-write-packets` via a standalone legacy JSON write path (`scripts/alternatives_daily/check_built.py` mechanically fails any `>= 2026-12-05` page with `poolPresented != true` or `qualityTier == "empty"`).
   - Research the subject product and 5–8 real alternatives from each vendor's own website via `python3 scripts/alternatives_daily/fetch_page.py <url> [--grep price]` (reusing `/tmp/alternatives-fetch-cache-<UTC-date>/`), save `<slug>-sources.json`, and build a Mindmap `alternatives` Scout Intake spec (`reports/alternatives-daily/<day>/scout-spec.json`) listing each claimed candidate's `target`, `subject`, `officialUrl`, `officialHosts`, `readerQuestion`, `workingAnswer`, `counterexample`, 3 standardized `scenarios`, and verified `vendors` pricing tiers.
   - Run the 1-command Mindmap `alternatives` track intake + track-sliced prompt compiler (which pre-computes 3-scenario monthly/annual/overage/savings math in Python at `$0` tokens, matches any first-party experience catalog, and compiles the ~51%-smaller cache-aligned `system.alternatives.md` + subject-only `<slug>.allowed-urls.txt`):
     ```bash
@@ -144,7 +145,7 @@ of the commit. A held page frees its slot: run `backlog.py next` again, claim a 
 and produce it the same way, until 3 pages are published today or nothing eligible is left
 (qualify or discover more if needed). Re-run the build gate.
 
-**6. Publish.** Commit only this run's files — **always including `reports/internal-proof-log.jsonl`, `reports/alternatives-daily/<day>/prompts/*.pool-receipt.json`, and this site's reviewer-notes store (`src/utils/reviewerNotes.ts`, `src/data/reviewer-notes.ts`, `lib/reviewer-notes.ts`, or `src/reviewer_notes.py` when updated)** alongside the page store, registry, and sitemap — then `.claude/scripts/deploy-run-to-main.sh push`.
+**6. Publish.** Before committing, run `python3 scripts/alternatives_daily/check_built.py` and verify that every newly created or Step 7b-upgraded `/alternatives/<slug>/` page has (a) `poolPresented: true` in `reports/internal-proof-log.jsonl`, (b) a concrete Paragraph-1 numeric hook (`P1_CONCRETE_NUMBER_RE`) in the first paragraph of `intro`, (c) a top-half (`<= 45%` offset) `>= 160` word (`180–240` target) 3-scenario fee/balance/APR model + explicit walk-away counterexample (`walk away if`, `skip ... when`) in `chooseSection.body`, (d) a contextual internal link `[anchor](/calculator-route/)` to any matching ModernWallet calculator, and (e) a plain-English 2-sentence *Publisher's Take* (`>= 18` words, no numbers required) wired in `src/data/reviewer-notes.ts`. Commit only this run's files — **always including `reports/internal-proof-log.jsonl`, `reports/alternatives-daily/<day>/prompts/*.pool-receipt.json`, and `src/data/reviewer-notes.ts`** alongside `src/data/alternatives.json` and `data/alternatives-pages.json` — then `.claude/scripts/deploy-run-to-main.sh push`.
 Exit 3 → push the branch, report the manual-merge note, stop. Then
 `.claude/scripts/deploy-run-to-main.sh verify <each new URL>` in the foreground (Bash timeout
 600000). For each live URL run
@@ -201,38 +202,41 @@ check passes.
   products that are discontinued, and names that are ambiguous between unrelated products.
   These pages LIST products and their published fees; they never recommend, rank for a reader's
   situation, or give financial advice ("fits people who…", never "you should…").
-- **Review scope (owner, 2026-11-13):** there is no deep or professional review on these pages,
-  including tax, legal and lender pages. The ONE audit (step 4) checks every fee, price, APY/APR
-  range, plan name and limit against each product's own website, plus the title, link and CTA
-  rules. A rate or fee that changes daily or by applicant is written as the vendor publishes it
-  ("APY as published on <date>", "rates vary by applicant"); otherwise "Published plans; see vendor site".
+- **Review & proof scope (owner, 2026-11-13; updated 2026-12-05):** there is no separate HIGH-tier human review on these pages, including tax, legal and lender pages, and pages never give personalized financial advice ("fits people who…", never "you should…") or fabricate hands-on account testing (`"we tested"`, `"we tried"`, `"hands-on"`). A rate or fee that changes daily or by applicant is written as the vendor publishes it ("APY as published on <date>", "rates vary by applicant"); when unpublished write `"Quote-based; no public price"` (never `"see vendor site"`). **Every page MUST run `mindmap-tracks.py intake` + `mindmap-gates.py prepare-write-packets --track alternatives` BEFORE drafting (`poolPresented: true`), open Paragraph 1 of `intro` with a concrete verified fee/rate/cap numeric hook (`P1_CONCRETE_NUMBER_RE`), place a `>= 160` word (`180–240` target) 3-scenario fee/balance/APR modeling breakdown + Markdown pipe table + explicit walk-away counterexample (`walk away if`, `skip ... when`) + matching ModernWallet calculator link inside `chooseSection.body` (`<= 45%` offset), and wire a 2-sentence *Publisher's Take* (`>= 18` words) in `src/data/reviewer-notes.ts`.**
 - **Already covered?** Before qualifying a row, search the site for an existing answer:
   `grep -rli "<product> alternatives" src/data data` and `grep -rl "<product-slug>-alternatives" src/data`
   (existing examples: `/roundup/robinhood-agentic-trading-alternatives/`, `/roundup/dataannotation-alternatives/`,
   `/guides/bankruptcy-alternatives/`, `/guides/trump-account-alternatives/`), plus
   `src/data/alternatives.json`. A page that already answers "<product> alternatives" → `duplicate`.
-- **Files to edit to add a page (plus `src/data/reviewer-notes.ts` via `register-reviewer-note` and `reports/internal-proof-log.jsonl` via `log-proof`):**
+- **Files to edit to add a page (three repo edits + `reports/internal-proof-log.jsonl`):**
   1. `src/data/alternatives.json` — append one object to the array. Fields (types and comments in
      `src/data/alternatives.ts`): `slug` (`<product-slug>`, lowercase-hyphen), `product`,
      `officialUrl` (https, the subject's own site), `title` and `h1` (both start
      `<Product> Alternatives`, title ≤ 60 chars), `metaDescription` (50–160 chars), `published`
-     (= day, yyyy-mm-dd), `intro` (answers "what should I use instead of <Product>?" in the first two
-     sentences; contains the ONE external link `[<Product>](<officialUrl>)`), `tableTitle`,
+     (= day, yyyy-mm-dd), `intro` (first paragraph MUST answer "what should I use instead of <Product>?" in the first two
+     sentences, cite a concrete verified fee/rate/limit matching `P1_CONCRETE_NUMBER_RE`, and contain the ONE external link `[<Product>](<officialUrl>)`), `tableTitle`,
      optional `tableNote` (e.g. "Fees and prices from each provider's own website, checked <Month D, YYYY>."),
      optional `tableColumns` (default `["Product", "Fees and pricing", "Best fit"]`), `rows`
      (`{product, pricing, bestFit}`; the subject row first with `"subject": true`, then 5–8
-     alternatives), `chooseSection` `{heading, body}` (the second section right below the table — MUST carry the 180–250 word 3-scenario fee/balance math breakdown + Markdown scenario table + break-even counterexample, e.g. "How to choose a
+     alternatives), `chooseSection` `{heading, body}` (the second section right below the table — MUST carry a `>= 160` word (`180–240` target) 3-scenario fee/balance/APR modeling breakdown (`"In our internal cost modeling across three scenarios..."`) + Markdown pipe table + explicit walk-away counterexample (`walk away if`, `skip ... when`) + contextual `[anchor](/calculator-route/)` link, e.g. "How to choose a
      <Product> alternative"; the "Want to be added" band renders at its end), `alternatives`
      (one `{heading, body}` per alternative), `stillBetterFit` `{heading: "When <Product> is still
      the better fit", body}`, `verdict`, `faqs` (3–5 `{question, answer}`), optional `related`
      (internal `{label, href: "/path/"}` only). Body text: paragraphs separated by a blank line,
-     `- ` lines for a list, links as `[text](/internal/)` or `[text](https://<official host>/…)`.
+     `- ` lines for a list, `| ... |` lines for Markdown pipe tables, links as `[text](/internal/)` or `[text](https://<official host>/…)` (rendered cleanly via `altInline`/`altBlocks` in `src/lib/alternatives.ts`).
      No raw HTML, no other external links, no "tested"/"we tried" wording.
   2. `data/alternatives-pages.json` — append to `pages`:
      `{"route": "/alternatives/<slug>/", "vendorHost": "<apex host, e.g. chime.com>", "officialHosts": ["<every exact host the page links, e.g. www.chime.com>"]}`.
      Without this row the page does not render. The row turns on both CTAs, the outbound-link
      guard (other external links are rendered as plain text), `noAds` (no Mediavine), no
      entity/Robinhood referral auto-links, and a plain-text footer credit.
+  3. `src/data/reviewer-notes.ts` — register a 2-sentence plain-English *Publisher's Take* (`>= 18` words, naming real post-month-1 account/fee/transfer friction and clear skip/walk-away guidance; no numbers required) under `"/alternatives/<slug>/"` via `python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "/alternatives/<slug>/" --note "<2-sentence friction + walk-away note>"` (rendered by `<Byline />` in `src/pages/alternatives/[slug].astro`), and log `reports/internal-proof-log.jsonl` via `mindmap-tracks.py log-proof`.
+- **Matching calculators (MANDATORY for Signal 5):** Check `<slug>.pool-receipt.json` `matchedCalculators` and include a contextual internal link `[anchor](/calculator-route/)` inside `intro` or `chooseSection.body` (plus `related`):
+  - **Budgeting / subscription / money-tracking apps** (`tiller`, `copilot-money`, `ynab`, `monarch-money`, `budget`): `/budget/zero-based-budget-calculator/` or `/budget/50-30-20-budget-calculator/`.
+  - **Investing / brokerages / robo-advisors / retirement**: `/investing/compound-interest-calculator/` or `/investing/dividend-reinvestment-calculator/`.
+  - **Savings / CDs / neobanks**: `/cd-calculator/` or `/investing/compound-interest-calculator/`.
+  - **Mortgage / HELOC / auto / personal / business loans**: `/mortgage/piti-calculator/`, `/mortgage/down-payment-calculator/`, `/auto-loan/payoff-calculator/`, `/personal-loan-calculator/`, `/heloc-calculator/`, or `/invoice-factoring-calculator/`.
+  - **Freelancer / 1099 / estate / 529**: `/self-employment-tax-calculator/`, `/living-trust-cost-calculator/`, `/529-savings-calculator/`, or `/calculators/`.
   URL: `https://www.themodernwallet.com/alternatives/<slug>/`. Breadcrumb: Compare.
 - **Sitemap / search / hub:** automatic. `@astrojs/sitemap` lists the page (lastmod = `updated`
   or `published`, see `astro.config.mjs`), `scripts/build_search_index.mjs` (prebuild) adds it to
@@ -249,7 +253,7 @@ check passes.
   growth-sites-api pitched list, no secrets);
   `python3 scripts/alternatives_daily/check_built.py` (title/H1, canonical, only official hosts
   linked, no ads/sponsored/entity links, both CTAs in place and apart, FAQPage JSON-LD, sitemap,
-  search index, /compare/ card). All must exit 0. Note: if the subject is on the outreach
+  search index, /compare/ card, AND fail-closed proof gates for all `updated/published >= 2026-12-05` pages: `poolPresented: true`, Paragraph-1 numeric hook, top-half `<= 45%` `>= 160` word 3-scenario model + walk-away counterexample in `chooseSection`, matching ModernWallet calculator link, and wired `>= 18`-word *Publisher's Take* in `src/data/reviewer-notes.ts` rendered in HTML). All must exit 0. Note: if the subject is on the outreach
   "pitched" list, `unlink_pitched.mjs` unwraps its link (owner rule 2026-10-15); the page then has
   no external link, which still passes. Do not work around it.
 - **Publish:** Render auto-deploys `main`. `.claude/scripts/deploy-run-to-main.sh mark` at start,
