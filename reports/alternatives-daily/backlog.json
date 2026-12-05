@@ -8131,10 +8131,22 @@
           "at": "2026-12-05T16:50:31+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-05T16:55:42+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-05T16:38:39+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-05T16:55:42+00:00",
       "precheck": {
         "checkedAt": "2026-12-05T16:38:36+00:00",
         "checkedUrl": "https://www.capitalone.com/bank/savings-accounts/online-savings-account/",
@@ -8170,7 +8182,12 @@
           }
         ],
         "recordedAt": "2026-12-05T16:50:31+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/capital-one-360/",
+      "commit": "bd882fd7",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-05",
+      "bodyWords": 1799
     },
     {
       "vendor": "Rocket Mortgage",
@@ -8237,10 +8254,22 @@
           "at": "2026-12-05T16:50:32+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-05T16:55:42+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-05T16:38:39+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-05T16:55:42+00:00",
       "precheck": {
         "checkedAt": "2026-12-05T16:38:36+00:00",
         "checkedUrl": "https://www.keepertax.com/",
@@ -8304,7 +8333,12 @@
           }
         ],
         "recordedAt": "2026-12-05T16:50:32+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/keeper-tax/",
+      "commit": "bd882fd7",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-05",
+      "bodyWords": 1677
     },
     {
       "vendor": "Ellevest",
@@ -8341,10 +8375,22 @@
           "at": "2026-12-05T16:50:31+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-05T16:55:42+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-05T16:38:39+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-05T16:55:42+00:00",
       "precheck": {
         "checkedAt": "2026-12-05T16:38:36+00:00",
         "checkedUrl": "https://www.ellevest.com/",
@@ -8394,7 +8440,12 @@
           }
         ],
         "recordedAt": "2026-12-05T16:50:31+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/ellevest/",
+      "commit": "bd882fd7",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-05",
+      "bodyWords": 1721
     }
   ]
 }
