@@ -180,3 +180,11 @@
 | /auto-loan/ | 2026-11-21 | nerdwallet auto loan calculator | ABSENT | no | www.nerdwallet.com | none | n/a |
 | /compare/roth-401k-vs-traditional-401k/ | 2026-11-28 | roth or regular 401k | ABSENT | no | www.reddit.com/www.benefits.ml.com/www.nerdwallet.com (+3 more) | none | n/a |
 | /auto-loan/ | 2026-11-28 | nerdwallet auto loan calculator | ABSENT | no | www.nerdwallet.com | none | n/a |
+| /guides/trump-account-worth-it/ | 2026-12-05 | is trump account legit | ABSENT | no | www.irs.gov/trumpaccounts.gov/www.usbank.com (+3 more) | none | n/a |
+| / | 2026-12-05 | solo 401k loan calculator | ABSENT | no | none listed | none | n/a |
+| /guides/ | 2026-12-05 | wealthability cost | ABSENT | no | none listed | none | n/a |
+| /calculators/ | 2026-12-05 | 20000 for 72 months | ABSENT | no | www.speedwaycars.com/www.nerdwallet.com/cars.usnews.com | none | n/a |
+| /investing/ | 2026-12-05 | investment growth calculator | ABSENT | no | www.calculator.net/smartasset.com/www.investor.gov (+2 more) | none | n/a |
+| /compare/529-vs-roth-ira/ | 2026-12-05 | 401k vs 529 | ABSENT | no | www.experian.com/www.greenbushfinancial.com/www.youtube.com (+1 more) | none | n/a |
+| /compare/roth-401k-vs-traditional-401k/ | 2026-12-05 | roth or regular 401k | ABSENT | no | www.benefits.ml.com/www.nerdwallet.com/www.schwab.com (+3 more) | none | n/a |
+| /auto-loan/ | 2026-12-05 | nerdwallet auto loan calculator | ABSENT | no | www.nerdwallet.com | none | n/a |

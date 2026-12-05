@@ -1,0 +1,275 @@
+{
+ "pages": {
+  "/guides/trump-account-worth-it/": {
+   "query": "is trump account legit",
+   "paa": [
+    "Is the Trump account app legitimate?",
+    "Is there a catch for Trump accounts?",
+    "Can I lose money in a Trump account?",
+    "Who owns the money in a Trump account?",
+    "Should I open a Trump account?",
+    "Can anyone put money in a Trump account?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.irs.gov",
+    "trumpaccounts.gov",
+    "www.usbank.com",
+    "www.schwab.com",
+    "www.fastcompany.com",
+    "www.fool.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.irs.gov",
+    "trumpaccounts.gov",
+    "www.schwab.com",
+    "www.usbank.com",
+    "www.wellsfargo.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/": {
+   "query": "solo 401k loan calculator",
+   "paa": [
+    "How much loan can I take on my 401K?",
+    "What is the best online retirement calculator?",
+    "Is a Solo 401k qualified?",
+    "Which Solo 401k is best?",
+    "What is the downside of a Solo 401k?",
+    "Which Solo 401(k) plans allow loans?"
+   ],
+   "related_searches": [
+    "Solo 401k retirement calculator",
+    "Solo 401k s corp calculator",
+    "Beacon solo 401k calculator"
+   ],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.mysolo401k.net",
+    "staging.solo401k.com",
+    "swoopfunding.com",
+    "staging.solo401k.com",
+    "massmutual.advisor360.com",
+    "401k.is",
+    "ttlc.intuit.com",
+    "www.esl.org",
+    "www.nextgen-wealth.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/guides/": {
+   "query": "wealthability cost",
+   "paa": [
+    "Is $4 million in assets considered wealthy?",
+    "What is considered ultra high net worth in wealth management?",
+    "What percentage of Americans have $1,000,000 net worth?",
+    "How to tell if someone is quietly wealthy?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": true,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "vsl.untaxablewealthplancoach.com",
+    "www.youtube.com",
+    "thewealthylife.com",
+    "www.youtube.com",
+    "wealthstrategy.ai",
+    "www.wealthmanagement.com",
+    "www.youtube.com",
+    "www.instagram.com",
+    "www.blumandwhite.com"
+   ],
+   "recommended_shape": "experience-led / operator-voice or interactive tool \u2014 a vendor explainer will not outrank first-person community answers"
+  },
+  "/calculators/": {
+   "query": "20000 for 72 months",
+   "paa": [
+    "How much is a 17k car payment for 72 months?",
+    "Should you finance for 72 months?",
+    "How to pay off a $20,000 car loan fast?",
+    "How much income to afford a 20k car?",
+    "How much is a $20,000 car payment per month?",
+    "How much is a $25,000 car loan payment for 72 months?"
+   ],
+   "related_searches": [
+    "20000 for 72 months calculator",
+    "20000 for 72 months car loan",
+    "20000 for 72 months car",
+    "20000 for 72 months 2022",
+    "20000 for 72 months auto loan",
+    "NerdWallet car loan calculator",
+    "NerdWallet auto loan rates",
+    "Is $300 a month a good car payment"
+   ],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.speedwaycars.com",
+    "www.nerdwallet.com",
+    "cars.usnews.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.nerdwallet.com",
+    "www.maximumautooutlet.com",
+    "www.switchwize.com",
+    "www.mycarnova.com",
+    "www.mycarnova.com",
+    "www.securedautogroup.com",
+    "www.carmartva.com",
+    "www.securedautogroup.com",
+    "calculator.me"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/investing/": {
+   "query": "investment growth calculator",
+   "paa": [
+    "How much will $1,000,000 grow in 5 years?",
+    "What is the 70/30 Buffett rule investing?",
+    "How much will $100,000 grow in 10 years?",
+    "How much will $10,000 grow in 20 years?",
+    "Can you live off interest of $100,000?",
+    "How long does it take to turn $100,000 into $1 million?"
+   ],
+   "related_searches": [
+    "Stock investment growth calculator",
+    "Investment growth calculator Excel",
+    "Investment growth calculator with monthly contributions",
+    "Investment growth calculator retirement",
+    "Monthly investment calculator",
+    "Monthly investment growth calculator",
+    "Investment growth calculator with inflation",
+    "Investment growth calculator with withdrawals"
+   ],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.calculator.net",
+    "smartasset.com",
+    "www.investor.gov",
+    "www.ishares.com",
+    "www.capitalgroup.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.investor.gov",
+    "www.calculator.net",
+    "www.fidelity.ca",
+    "www.nerdwallet.com",
+    "www.ramseysolutions.com",
+    "smartasset.com",
+    "www.ishares.com",
+    "www.capitalgroup.com",
+    "www.ameriprise.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/compare/529-vs-roth-ira/": {
+   "query": "401k vs 529",
+   "paa": [
+    "What are the negatives of 529?",
+    "What happens to 529 if child doesn't go to college?",
+    "Which is better for me, an IRA or a 401(k)?",
+    "What are three disadvantages of 401k accounts?",
+    "Are 401ks even worth it anymore?",
+    "Why does Dave Ramsey say to stop contributing to a 401K?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.experian.com",
+    "www.greenbushfinancial.com",
+    "www.youtube.com",
+    "www.seic.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "joingerald.com",
+    "joingerald.com",
+    "inforadar360.com",
+    "askthemoneycoach.com",
+    "www.davidlerner.com",
+    "joingerald.com",
+    "budget.moneymentoronline.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/compare/roth-401k-vs-traditional-401k/": {
+   "query": "roth or regular 401k",
+   "paa": [
+    "Is $1000 a month in a 401k good?",
+    "How much will $10,000 make in a Roth IRA?",
+    "Can I retire at 62 with $400,000 in 401k?",
+    "What does Dave Ramsey say about Roth 401(k)?",
+    "Is it better to do a Roth 401K or a regular 401K?",
+    "How much will $20,000 in 401K be worth in 20 years?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.benefits.ml.com",
+    "www.nerdwallet.com",
+    "www.schwab.com",
+    "www.reddit.com",
+    "www.fidelity.com",
+    "www.sharebuilder401k.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.harborgroup.com",
+    "www.broadviewfinancial.com",
+    "nepsis.com",
+    "www.synthesiswealth.com",
+    "www.zephyrusfs.com",
+    "financialtips.bankatpeoples.com",
+    "www.hicapitalize.com",
+    "www.roundtreefinancial.com",
+    "www.bluecurveadvisory.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/auto-loan/": {
+   "query": "nerdwallet auto loan calculator",
+   "paa": [],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.nerdwallet.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.instagram.com",
+    "www.loanyzer.com",
+    "getool.base44.app",
+    "milled.com",
+    "joingerald.com",
+    "walletwaypoint.com",
+    "www.instagram.com",
+    "joingerald.com",
+    "mydollartools.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  }
+ },
+ "cost": "DataForSEO: 8 calls, $0.01705 of $2.00 budget"
+}
