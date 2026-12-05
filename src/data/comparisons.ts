@@ -5752,7 +5752,7 @@ export const COMPARISONS: ComparisonEntry[] = [
     comparisonTable: {
       rows: [
         { dimension: "Primary purpose", a: "Education expenses", b: "Retirement (college is secondary use)" },
-        { dimension: "Annual contribution limit", a: "No federal limit; $18k gift-tax exclusion", b: "$7,000/year ($8,000 if 50+)" },
+        { dimension: "Annual contribution limit", a: "No federal limit; $18k gift-tax exclusion", b: "$7,500/year ($8,600 if 50+) in 2026" },
         { dimension: "Tax on withdrawals", a: "Tax-free for qualified education expenses", b: "Contributions: always tax-free; earnings: tax-free at 59½+" },
         { dimension: "State tax deduction", a: "Available in most states", b: "None" },
         { dimension: "Financial aid impact", a: "Counted at 5.64% of balance (parental asset)", b: "Not counted in FAFSA (retirement account)" },
@@ -5808,7 +5808,12 @@ export const COMPARISONS: ComparisonEntry[] = [
       {
         question: "Does the 529-to-Roth IRA rollover require the beneficiary to have earned income?",
         answer:
-          "Effectively yes. The rollover is capped each year by that year's regular Roth IRA contribution limit ($7,000 for most people, $8,000 if 50+), and a Roth IRA contribution — including one funded by a 529 rollover — can never exceed the account owner's earned income for the year. A beneficiary with $3,000 of summer-job income, for example, can only roll over up to $3,000 that year, even though the annual limit is higher. This is one of the most-missed rules in the new $35,000-lifetime 529-to-Roth rollover, since it can stretch a full rollover out over several years of the beneficiary actually working.",
+          "Effectively yes. The rollover is capped each year by that year's regular Roth IRA contribution limit ($7,500 for most people, $8,600 if 50+, for 2026), and a Roth IRA contribution — including one funded by a 529 rollover — can never exceed the account owner's earned income for the year. A beneficiary with $3,000 of summer-job income, for example, can only roll over up to $3,000 that year, even though the annual limit is higher. This is one of the most-missed rules in the new $35,000-lifetime 529-to-Roth rollover, since it can stretch a full rollover out over several years of the beneficiary actually working.",
+      },
+      {
+        question: "Can I contribute to a Roth IRA if I make $200,000 a year?",
+        answer:
+          "At an income of $200,000, married couples filing jointly can make a full Roth IRA contribution, while single filers cannot contribute directly. Under 2026 rules outlined in our [retirement account comparison](/compare/roth-401k-vs-traditional-401k/), the phase-out spans $153,000 to $168,000 for single filers and $242,000 to $252,000 for joint filers, up to the $7,500 limit. By contrast, a 529 plan sets no income limit on who may contribute.",
       },
     ],
     sources: [
@@ -7142,6 +7147,11 @@ export const COMPARISONS: ComparisonEntry[] = [
         question: "Can I have both a custodial account and a savings account for my kid?",
         answer:
           "Yes, and many families do exactly that. A savings account covers near-term needs and gifts you still control, while a custodial account grows money for the long term that you are ready to gift outright. Neither account limits how many of the other type you can also open.",
+      },
+      {
+        question: "Do parents pay taxes on custodial accounts?",
+        answer:
+          "The child owes the tax, not the parents, because custodial account assets belong irrevocably to the child, but under the kiddie tax unearned income above $2,700 (the 2025 figure) is taxed at the parents' rate. IRS Topic 553 covers tax on a child's investment and other unearned income. For details on how these limits apply, read our guide on [custodial account taxes and the kiddie tax](/guides/custodial-account-taxes-kiddie-tax/).",
       },
     ],
     sources: [

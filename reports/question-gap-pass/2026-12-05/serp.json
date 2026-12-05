@@ -1,0 +1,131 @@
+{
+ "pages": {
+  "/roundup/best-retirement-accounts-for-self-employed/": {
+   "query": "best retirement accounts for self employed",
+   "paa": [
+    "How do you save for retirement if you're self-employed?",
+    "What is the most overlooked retirement tax break?",
+    "What is the $1000 a month rule for retirees?",
+    "What is the best personal retirement account?",
+    "What does Dave Ramsey recommend for retirement?",
+    "How much will $10,000 in an IRA be in 20 years?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.irs.gov",
+    "www.fidelity.com",
+    "www.usbank.com",
+    "www.schwab.com",
+    "www.youtube.com"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "mysolo401k.net",
+    "www.solo401k.com",
+    "money.com",
+    "www.santacruzsentinel.com",
+    "www.startribune.com",
+    "www.oobtax.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/guides/529-leftover-money-options/": {
+   "query": "what to do with leftover 529 money",
+   "paa": [
+    "What can 529 funds be used for?",
+    "How much is $100 a month in a 529 for 18 years?",
+    "What to do with leftover FAFSA money?",
+    "What happens to my 529 plan if my child doesn't go to college?",
+    "What is the grandparent loophole 529?",
+    "Can I use my 529 to buy a car?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.reddit.com",
+    "www.savingforcollege.com",
+    "www.usbank.com",
+    "www.merceradvisors.com",
+    "www.jtstratford.com",
+    "milestonefinancialplanning.com",
+    "www.edwardjones.com",
+    "www.tiaa.org"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "forwardlegacygroup.bairdwealth.com",
+    "www.latimes.com",
+    "skpadvisors.com",
+    "www.experian.com",
+    "powwowllc.com",
+    "www.wealthenhancement.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/compare/529-vs-roth-ira/": {
+   "query": "529 vs roth ira",
+   "paa": [
+    "Can you transfer a 529 to a Roth IRA?",
+    "What happens to 529 if child doesn't go to college?",
+    "Can I contribute to a Roth IRA if I make $200,000 a year?",
+    "What are the key differences between a Roth IRA and a Health savings account (HSA)?",
+    "What are 11 mistakes to avoid when using a Roth IRA?",
+    "How much will $10,000 make in a Roth IRA?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [
+    "www.savingforcollege.com",
+    "www.kiplinger.com",
+    "www.lpl.com",
+    "www.hawkinsash.cpa",
+    "www.schwab.com",
+    "www.fidelity.com",
+    "www.mefa.org",
+    "www.tiaa.org"
+   ],
+   "featured_snippet": null,
+   "top10_domains": [
+    "castlewm.com",
+    "bearmountaincapital.com",
+    "forbes.com",
+    "www.thinkadvisor.com",
+    "www.pantheonwealthplanning.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/compare/custodial-account-vs-savings-account/": {
+   "query": "custodial account vs savings account",
+   "paa": [
+    "What is the difference between a trust and a custodial account?",
+    "What is the difference between a savings account and a regular savings account?",
+    "What are the best custodial accounts for kids?",
+    "Who owns the assets in a custodial account?",
+    "What are the downsides of a custodial account?",
+    "Do parents pay taxes on custodial accounts?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "bautisfinancial.com",
+    "stamfordmoms.com",
+    "mymemorybank.app",
+    "www.bogleheads.org",
+    "www.hanoveradvisorsinc.com"
+   ],
+   "recommended_shape": "text page with a how-to / step structure \u2014 video results present"
+  }
+ },
+ "cost": "DataForSEO: 4 calls, $0.00860 of $2.00 budget"
+}

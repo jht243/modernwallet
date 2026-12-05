@@ -1,0 +1,4 @@
+- 2026 Roth IRA contribution limit: $7,500 ($8,600 if 50 or older) (source: site /compare/roth-401k-vs-traditional-401k/ table)
+- 2026 Roth IRA income phase-out: $153,000 to $168,000 for single filers; $242,000 to $252,000 for married filing jointly (source: site table, same page; IRS)
+- Single filer at $200,000 is above the top of the range, so cannot contribute directly; married couple filing jointly at $200,000 is below the start of the range so can contribute the full amount (arithmetic from the above)
+- A 529 plan has no income limit on who may contribute (source: IRS Publication 970 / site page 529 section)

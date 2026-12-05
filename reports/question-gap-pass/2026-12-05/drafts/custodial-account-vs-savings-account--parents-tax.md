@@ -1,0 +1,1 @@
+Custodial account assets belong irrevocably to the child, though unearned income above $2,700 is taxed at the parents' rate under kiddie tax rules. IRS Topic 553 covers tax on a child's investment and other unearned income. For details on how these limits apply, read our guide on [custodial account taxes and the kiddie tax](/guides/custodial-account-taxes-kiddie-tax/).

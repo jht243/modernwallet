@@ -1,0 +1,60 @@
+{
+ "slug": "529-vs-roth-ira--roth-income",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 65,
+ "floor": 0,
+ "input_tokens": 17932,
+ "output_tokens": 156,
+ "thinking_tokens": 2603,
+ "cached_tokens": 17121,
+ "est_cost_usd": 0.0122,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 65,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    1,
+    0
+   ],
+   "applied": [
+    {
+     "id": "L1",
+     "quote": "By contrast, a 529 plan sets no income limit on who may contribute, leaving education savings open to high earners who exceed retirement thresholds.",
+     "replacement": "By contrast, a 529 plan sets no income limit on who may contribute.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that 529 plans are for education savings."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 76
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 3175
+  }
+ },
+ "seconds": 44.7,
+ "response_id": "gowUa5e5OPqtiLMPrs_k4Q4",
+ "generated_at": "2026-12-05T22:14:06+0000"
+}
