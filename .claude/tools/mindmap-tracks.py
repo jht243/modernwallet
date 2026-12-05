@@ -770,7 +770,11 @@ def resolve_page_type_and_evidence_pool(
     )
     is_calculator_page = bool(
         clean_route.startswith(('/tools/', '/calculators/'))
-        or re.search(r'(?:^|-)(?:calculator|converter|checker|estimator|simulator|sizer)(?:$|-)', slug, re.I)
+        or re.search(
+            r'(?:^|-)(?:calculator|matcher|planner|estimator|checker|builder|tracker|generator|toolkit|converter|picker|finder|sizer|simulator|assessment)(?:$|-)',
+            slug,
+            re.I,
+        )
     )
     voice_profile = load_reviewer_voice_profile(root)
     is_medical_no_quote = _is_medical_or_excluded_no_quote_site(root)
@@ -891,7 +895,10 @@ def log_internal_proof_outcome(
         used_types.append('internal_cost_or_spec_modeling')
     if (
         ((evidence_obj.get('presentation') or {}).get('interaction') or {}).get('decision') in ('build', 'reuse')
-        or re.search(r'/(?:tools|roi|calculators|board-toolkit)(?:/[a-z0-9-]+|/)|/[a-z0-9-]+/[a-z0-9-]+-(?:calculator|converter|checker|tracker|matcher|picker)(?:/|\b)', cleaned_low)
+        or re.search(
+            r'/(?:tools|roi|calculators|board-toolkit)(?:/[a-z0-9-]+|/)|/[a-z0-9-]+/[a-z0-9-]+-(?:calculator|matcher|planner|estimator|checker|builder|tracker|generator|toolkit|converter|picker|finder|sizer)(?:/|\b)',
+            cleaned_low,
+        )
     ):
         used_types.append('interactive_tool_or_calculator')
 
@@ -1217,30 +1224,185 @@ def match_operator_benchmarks(root: Path, query_text: str, page_category: str = 
     ]
 
 
+_TOOL_SLUG_KEYWORDS: tuple[str, ...] = (
+    'calculator', 'matcher', 'planner', 'estimator', 'checker', 'builder',
+    'tracker', 'generator', 'toolkit', 'converter', 'picker', 'checklist',
+    'finder', 'sizer', 'simulator', 'comparer', 'assessment', 'to-usd',
+    'lifetime-cost', 'size-for-room', 'dehumidifier-size', 'reading-order',
+)
+
+_TOOL_QUERY_STOPWORDS: frozenset[str] = frozenset({
+    'the', 'and', 'for', 'with', 'best', 'how', 'what', 'why', 'when', 'explained', 'explainer',
+    'vs', 'alternatives', 'guide', 'guides', 'review', 'reviews', '2024', '2025', '2026', '2027', '2028',
+    'tool', 'tools', 'calculator', 'calculators', 'matcher', 'planner', 'estimator', 'checker',
+    'builder', 'tracker', 'generator', 'toolkit', 'converter', 'picker', 'checklist', 'finder',
+    'sizer', 'simulator', 'comparer', 'ai', 'free', 'online', 'pay', 'now', 'later', 'access',
+})
+
+# Mirror `internal-proof-monitor.py` Signal 5 `FLEET_CALCULATORS` 1:1 so `prepare-write-packets`
+# and `precheck-drafts` never miss an interactive tool/calculator that Signal 5 checks.
+_SIGNAL5_CALCULATOR_TRIGGERS: dict[str, tuple[tuple[str, tuple[str, ...], int], ...]] = {
+    _FLAGSHIP_SLUG: (
+        ('/tools/local-ai-hardware-calculator', ('dgx-spark', 'mac-studio', 'ryzen-ai-max', 'ryzen-ai-halo', 'geekom-a9', 'evo-x5', 'rtx-spark', 'local-ai', 'local-llm', 'vram', 'unified-memory'), 1),
+        ('/tools/what-llm-can-i-run', ('dgx-spark', 'mac-studio', 'ryzen-ai-max', 'ryzen-ai-halo', 'geekom-a9', 'evo-x5', 'rtx-spark', 'local-ai', 'local-llm'), 1),
+        ('/tools/gpu-rent-vs-buy-calculator', ('dgx-spark', 'mac-studio', 'ryzen-ai-max', 'gpu-rent', 'local-ai'), 1),
+        ('/tools/wordpress-cost-calculator', ('wordpress', 'get-off-wordpress', 'hostinger-ai-website-builder'), 1),
+        ('/roi/ai-receptionist-roi-calculator', ('appointment-scheduling', 'ai-receptionist', 'missed-call', 'telephone-booking'), 1),
+        ('/tools/support-savings-calculator', ('agentic-commerce', 'chatgpt-shopping', 'acp-vs-ucp'), 1),
+        ('/tools/ai-vendor-evaluation-checklist', ('chatgpt-shopping', 'get-off-wordpress'), 1),
+        ('/tools/ai-model-cost-calculator', ('token-pricing', 'api-pricing', 'model-pricing', 'deepseek-pricing', 'claude-pricing', 'gemini-pricing', 'wix-ai-website-builder', 'framer-ai', 'agentic-commerce'), 1),
+        ('/tools/llm-routing-cost-calculator', ('token-pricing', 'api-pricing', 'model-pricing', 'claude-pricing', 'gemini-pricing', 'openrouter-pricing'), 1),
+        ('/tools/ai-plan-model-picker', ('claude-pricing', 'gemini-pricing', 'chatgpt-pricing', 'cur' + 'sor-pricing', 'perplexity-pricing'), 1),
+        ('/tools/voice-agent-cost-calculator', ('voice-agent', 'speechify-pricing', 'tts', 'voice-generator'), 1),
+    ),
+    'modernwallet': (
+        ('/investing/compound-interest-calculator/', ('compound-interest', 'excel-google-sheets'), 1),
+        ('/mortgage/piti-calculator/', ('property-tax-by-state', 'mortgage-payment'), 1),
+        ('/mortgage/down-payment-calculator/', ('conforming-loan-limit', 'down-payment'), 1),
+        ('/investing/dividend-reinvestment-calculator/', ('dividend-stocks', 'sp500'), 1),
+        ('/budget/zero-based-budget-calculator/', ('tiller', 'copilot-money', 'ynab', 'monarch-money', 'budgeting'), 1),
+        ('/budget/aca-subsidy-calculator/', ('medicaid-work-requirements', 'aca-vs-medicaid'), 1),
+    ),
+    'pipeflare-site': (
+        ('/tax/crypto-tax-calculator', ('crypto-tax-calculator', 'koinly', 'cointracker', 'tax-loss'), 1),
+        ('/staking/crypto-staking-calculator', ('lido-alternatives', 'liquid-staking', 'rocket-pool', 'eth-staking'), 1),
+        ('/invest/bitcoin-dca-calculator', ('river-alternatives', 'recurring-bitcoin', 'dca', 'swan-bitcoin'), 1),
+        ('/fees/bitcoin-transaction-fee-calculator', ('network-fee', 'mempool', 'utxo', 'sats-to-usd'), 1),
+    ),
+    'orbitalintel': (
+        ('/tools/satellite-tracker', ('track-space-debris', 'space-debris', 'satellite-deorbit', 'deorbit', 'conjunction', 'space-track'), 1),
+        ('/tools/satellite-service-matcher', ('satellite-spectrum', 'constellation', 'starlink', 'ngso'), 1),
+        ('/tools/rideshare-payload-fit-calculator', ('rideshare', 'payload', 'cubesat', 'transporter'), 1),
+    ),
+    'readnext': (
+        ('/tools/series-reading-order', ('books-in-order', 'percy-jackson-books-in-order', 'hunger-games-books-in-order', 'chronological-order'), 1),
+        ('/tools/reading-time-calculator', ('do-audiobooks-count-as-reading', 'audiobook', 'reading-speed', 'listening-time'), 1),
+        ('/tools/book-gift-finder', ('book-gifts', 'gifts-for-audiobook-lovers', 'gifts-for-kid-book-lovers'), 1),
+    ),
+    'thehoaguide': (
+        ('/tools/hoa-reserve-fund-calculator', ('reserve-study', 'reserve-fund', 'special-assessment', 'fannie-mae-condo'), 1),
+        ('/board-toolkit/', ('clickpay-alternatives', 'avigilon-alta-alternatives', 'payhoa', 'buildium', 'appfolio', 'hoa-accounting'), 1),
+    ),
+    'theindoorreport': (
+        ('/air/air-purifier-lifetime-cost', ('levoit', 'air-purifier', 'airfanta', 'dreo', 'hepa', 'cadr', 'filter-replacement'), 1),
+        ('/air/air-purifier-size-for-room', ('levoit', 'air-purifier', 'airfanta', 'dreo', 'cadr'), 1),
+        ('/humidity/dehumidifier-size', ('midea', 'dehumidifier', 'humidity', 'pint', 'moisture'), 1),
+    ),
+    'chalkbox': (
+        ('/tools/', ('education-com-alternatives', 'hapara-alternatives', 'memrise-alternatives', 'worksheet', 'classroom'), 1),
+    ),
+    'vet_tools': (
+        ('/tsp-rmd-calculator', ('vanguard', 'charles-schwab', 'tsp', 'brokerage', 'robo-advisor', 'ira'), 1),
+        ('/va-funding-fee-calculator', ('funding-fee', 'va-loan', 'upstart', 'personal-loan'), 1),
+        ('/gi-bill-calculator', ('gi-bill', 'post-9-11', 'education-benefits', 'yellow-ribbon'), 1),
+    ),
+    'undertheload': (
+        ('/tools/ruck-weight-calculator', ('ruck', 'rucking', 'pack-weight'), 1),
+        ('/tools/weighted-vest-weight-calculator', ('weighted-vest', 'vest-weight'), 1),
+    ),
+    'diy-repair-guide': (
+        ('/calculators/concrete-calculator', ('concrete', 'slab', 'footing'), 1),
+        ('/calculators/stair-stringer-calculator', ('stair', 'stringer', 'riser', 'tread'), 1),
+    ),
+    'jet-and-beyond': (
+        ('/cost/private-jet-cost-calculator', ('charter', 'jet-card', 'fractional', 'hourly-rate'), 1),
+    ),
+    'humidor-atlas': (
+        ('/humidor-tracker', ('humidor', 'rh', 'boveda', 'seasoning', 'hygrometer'), 1),
+    ),
+    'colombia-concierge': (
+        ('/tools/closing-cost-calculator/', ('closing-cost', 'notary-fee', 'property-purchase', 'buying-property'), 1),
+        ('/tools/house-price-converter/', ('cop-to-usd', 'exchange-rate', 'trm', 'send-money', 'wire-transfer'), 2),
+        ('/tools/investor-visa-checker/', ('investor-visa', 'm-visa', 'real-estate-visa'), 1),
+    ),
+}
+
+_HOST_TO_SIGNAL5_KEY: dict[str, str] = {
+    _FLAGSHIP_HOST: _FLAGSHIP_SLUG,
+    'themodernwallet.com': 'modernwallet',
+    'pipeflare.io': 'pipeflare-site',
+    'orbitalintel.org': 'orbitalintel',
+    'readnextguide.com': 'readnext',
+    'thehoaguide.com': 'thehoaguide',
+    'theindoorreport.com': 'theindoorreport',
+    'chalkbox.org': 'chalkbox',
+    'rankandpay.org': 'vet_tools',
+    'undertheload.com': 'undertheload',
+    'diyrepairguide.com': 'diy-repair-guide',
+    'jetandbeyond.com': 'jet-and-beyond',
+    'humidorist.com': 'humidor-atlas',
+    'colombiadesk.com': 'colombia-concierge',
+}
+
+
+def _stem_tool_token(word: str) -> str:
+    w = (word or '').lower().strip()
+    if len(w) < 4 or w.endswith(('ss', 'us', 'is')):
+        return w
+    if w.endswith('ies') and len(w) >= 5:
+        return w[:-3] + 'y'
+    if w.endswith(('ches', 'shes')) or (w.endswith('es') and len(w) >= 5 and w[-3] in 'sxz'):
+        return w[:-2]
+    if w.endswith('s'):
+        return w[:-1]
+    return w
+
+
+def _expanded_tool_tokens(text: str) -> set[str]:
+    raw = [w for w in _words(text) if w and w not in _TOOL_QUERY_STOPWORDS]
+    out: set[str] = set()
+    for w in raw:
+        out.add(w)
+        st = _stem_tool_token(w)
+        if st and st not in _TOOL_QUERY_STOPWORDS:
+            out.add(st)
+    return out
+
+
+def _read_existing_route_head(root: Path, clean_target: str, max_chars: int = 1500) -> str:
+    leaf = clean_target.strip('/').split('/')[-1]
+    if not leaf:
+        return ''
+    for pat in (
+        f'src/content/**/*{leaf}.md',
+        f'src/content/**/*{leaf}.mdx',
+        f'content/**/*{leaf}.md',
+        f'data/alternatives/{leaf}.json',
+        f'data/explainers/{leaf}.json',
+    ):
+        for p in root.glob(pat):
+            if _safe_is_file(p):
+                try:
+                    return p.read_text(encoding='utf-8', errors='ignore')[:max_chars]
+                except OSError:
+                    continue
+    return ''
+
+
 def match_site_calculators_and_usage(root: Path, query_text: str, target_route: str = '', limit: int = 2) -> list[dict]:
     """Auto-discover matching interactive tools/calculators on the active site + verified N>=25 usage telemetry ($0 tokens)."""
     root = root.resolve()
     clean_target = '/' + (target_route or '').strip().strip('/')
-    q_words = set(_words(query_text)) - {
-        'the', 'and', 'for', 'with', 'best', 'how', 'what', 'vs', 'alternatives', 'guide', 'review',
-        '2025', '2026', '2027', 'tool', 'tools', 'calculator', 'ai', 'free', 'online', 'pay', 'now', 'later',
-    }
-    if not q_words:
+    existing_head = _read_existing_route_head(root, clean_target, max_chars=1500)
+    combined_query = ' '.join(filter(None, [clean_target, query_text, existing_head]))
+    q_words = _expanded_tool_tokens(combined_query)
+    if not q_words and not query_text:
         return []
 
-    found_tools: list[dict] = []
-    seen_routes: set[str] = set()
+    discovered: dict[str, dict] = {}
 
-    def _maybe_add(rt: str, slug: str, t_label: str) -> None:
-        norm_rt = rt.rstrip('/')
-        if norm_rt == clean_target.rstrip('/') or norm_rt in seen_routes:
+    def _register_candidate(rt: str, slug: str, t_label: str, extra_terms: str = '') -> None:
+        norm_rt = '/' + rt.strip('/') if rt.strip('/') else '/'
+        if norm_rt != '/':
+            norm_rt = norm_rt.rstrip('/')
+        if norm_rt == clean_target.rstrip('/') or norm_rt in discovered:
             return
-        seen_routes.add(norm_rt)
-        slug_terms = set(_words(slug + ' ' + t_label)) - {'ai', 'tool', 'tools', 'calculator', 'checker', 'generator', 'the', 'for', 'and'}
-        overlap = len(q_words & slug_terms)
-        if overlap >= 1:
-            sc = overlap * 3.0 + (1.5 if any(k in slug for k in ('calculator', 'checker', 'comparer', 'picker')) else 0.5)
-            found_tools.append({'score': sc, 'route': norm_rt, 'slug': slug, 'title': t_label})
+        discovered[norm_rt] = {
+            'route': norm_rt,
+            'slug': slug.strip('/').split('/')[-1] or 'tools',
+            'matchBlob': f'{slug} {t_label} {extra_terms}',
+            'title': t_label,
+        }
 
     for rel_dir, url_prefix in (
         ('src/pages/tools', '/tools'),
@@ -1258,19 +1420,22 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
             rt = f'{url_prefix}/{fp.stem}'
             head_txt = fp.read_text(errors='ignore')[:2500]
             title_m = re.search(r'(?:title|h1)\s*[=:]\s*["\']([^"\']{8,110})["\']', head_txt)
+            desc_m = re.search(r'description\s*[=:]\s*["\']([^"\']{12,180})["\']', head_txt)
             t_label = title_m.group(1).split('|')[0].strip() if title_m else fp.stem.replace('-', ' ').title()
-            _maybe_add(rt, fp.stem, t_label)
+            _register_candidate(rt, fp.stem, t_label, extra_terms=(desc_m.group(1) if desc_m else ''))
 
-    # Check top-level toolkits and nested `src/pages/**` or `pages/**` calculator pages
+    # Check top-level toolkits and nested `src/pages/**` or `pages/**` calculator/tool pages
     if _safe_is_file(root / 'src/pages/board-toolkit/index.astro'):
-        _maybe_add('/board-toolkit/', 'board-toolkit hoa software accounting payhoa buildium appfolio', 'HOA Board Toolkit')
+        _register_candidate('/board-toolkit/', 'board-toolkit', 'HOA Board Toolkit', extra_terms='hoa software accounting payhoa buildium appfolio')
+    if _safe_is_file(root / 'src/pages/tools/index.astro'):
+        _register_candidate('/tools/', 'tools', 'Interactive Tools', extra_terms='worksheet classroom')
     for pages_rel in ('src/pages', 'pages'):
         pages_dir = root / pages_rel
         if _safe_is_dir(pages_dir):
             for fp in sorted(pages_dir.rglob('*')):
                 if not _safe_is_file(fp) or fp.suffix not in ('.tsx', '.astro') or fp.stem in ('index', '[slug]', '[...slug]'):
                     continue
-                if not any(k in fp.stem for k in ('calculator', 'converter', 'tracker', 'picker', 'matcher', 'checklist', 'checker')):
+                if not any(k in fp.stem for k in _TOOL_SLUG_KEYWORDS):
                     continue
                 rel_parts = fp.relative_to(pages_dir).with_suffix('').parts
                 if any(p.startswith('[') for p in rel_parts):
@@ -1278,8 +1443,9 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
                 rt = '/' + '/'.join(rel_parts)
                 head_txt = fp.read_text(errors='ignore')[:2500]
                 title_m = re.search(r'(?:title|h1)\s*[=:]\s*["\']([^"\']{8,110})["\']', head_txt)
+                desc_m = re.search(r'description\s*[=:]\s*["\']([^"\']{12,180})["\']', head_txt)
                 t_label = title_m.group(1).split('|')[0].strip() if title_m else fp.stem.replace('-', ' ').title()
-                _maybe_add(rt, fp.stem, t_label)
+                _register_candidate(rt, fp.stem, t_label, extra_terms=(desc_m.group(1) if desc_m else ''))
 
     # Check Next.js App Router calculator/tool routes (`app/**/page.tsx` or `src/app/**/page.tsx`, e.g. pipeflare-site)
     for app_rel in ('app', 'src/app'):
@@ -1295,18 +1461,18 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
                 if not rel_parts:
                     continue
                 leaf = rel_parts[-1]
-                if not any(k in leaf for k in ('calculator', 'converter', 'tracker', 'picker', 'matcher', 'checklist', 'checker', 'to-usd')) and 'tools' not in rel_parts:
+                if not any(k in leaf for k in _TOOL_SLUG_KEYWORDS) and 'tools' not in rel_parts:
                     continue
                 rt = '/' + '/'.join(rel_parts)
                 head_txt = fp.read_text(errors='ignore')[:2500]
                 title_m = re.search(r'(?:title|h1)\s*[=:]\s*["\']([^"\']{8,110})["\']', head_txt)
                 t_label = title_m.group(1).split('|')[0].strip() if title_m else leaf.replace('-', ' ').title()
-                _maybe_add(rt, leaf, t_label)
+                _register_candidate(rt, leaf, t_label)
 
     # Check Astro dynamic spoke calculator catalogs (`src/data/*spoke*.ts`, e.g. modernwallet -> `/<calculator>/<slug>/`)
     if _safe_is_dir(root / 'src/data'):
         spoke_entry_re = re.compile(
-            r'calculator\s*:\s*["\']([a-z0-9-]+)["\'][\s\S]{0,260}?slug\s*:\s*["\']([a-z0-9-]+(?:calculator|converter|checker|estimator)[a-z0-9-]*)["\'][\s\S]{0,420}?h1\s*:\s*["\']([^"\']{6,110})["\']'
+            r'calculator\s*:\s*["\']([a-z0-9-]+)["\'][\s\S]{0,260}?slug\s*:\s*["\']([a-z0-9-]+(?:calculator|matcher|planner|estimator|checker|builder|tracker|generator|toolkit|converter|picker|finder|sizer)[a-z0-9-]*)["\'][\s\S]{0,420}?h1\s*:\s*["\']([^"\']{6,110})["\']'
         )
         for sp_fp in sorted((root / 'src/data').glob('*spoke*.ts')):
             if not _safe_is_file(sp_fp) or sp_fp.name == 'spokes.ts':
@@ -1315,7 +1481,7 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
             for sm in spoke_entry_re.finditer(sp_txt):
                 calc_hub, calc_slug, calc_h1 = sm.group(1), sm.group(2), sm.group(3).strip()
                 extra_aliases = ' budgeting budget rent' if calc_slug == 'zero-based-budget-calculator' else ''
-                _maybe_add(f'/{calc_hub}/{calc_slug}/', calc_slug + extra_aliases, calc_h1)
+                _register_candidate(f'/{calc_hub}/{calc_slug}/', calc_slug, calc_h1, extra_terms=extra_aliases)
 
     # Check Flask / Jinja `/tools/*` registries and templates (`vet_tools`, `banthebots`, etc.)
     for py_entry in ('server.py', 'app.py', 'src/app.py'):
@@ -1327,7 +1493,7 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
                 py_txt,
             ):
                 t_slug, t_title = tm.group(1), tm.group(2).strip()
-                _maybe_add(f'/tools/{t_slug}/', t_slug, t_title)
+                _register_candidate(f'/tools/{t_slug}/', t_slug, t_title)
     if _safe_is_dir(root / 'templates/tool_prose'):
         for tp_fp in sorted((root / 'templates/tool_prose').glob('*.html*')):
             if not _safe_is_file(tp_fp) or tp_fp.stem == 'index':
@@ -1335,7 +1501,7 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
             head_txt = tp_fp.read_text(errors='ignore')[:1500]
             h_m = re.search(r'<h[12][^>]*>([^<]{6,110})</h[12]>', head_txt, re.I)
             t_label = h_m.group(1).strip() if h_m else tp_fp.stem.replace('-', ' ').title()
-            _maybe_add(f'/tools/{tp_fp.stem}/', tp_fp.stem, t_label)
+            _register_candidate(f'/tools/{tp_fp.stem}/', tp_fp.stem, t_label)
     if _safe_is_dir(root / 'templates/tools'):
         for tp_fp in sorted((root / 'templates/tools').glob('*.html*')):
             if not _safe_is_file(tp_fp) or tp_fp.stem in ('index', 'tools_index') or tp_fp.name.startswith('_'):
@@ -1344,7 +1510,7 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
             head_txt = tp_fp.read_text(errors='ignore')[:1500]
             h_m = re.search(r'<h[12][^>]*>([^<]{6,110})</h[12]>', head_txt, re.I)
             t_label = h_m.group(1).strip() if h_m else t_slug.replace('-', ' ').title()
-            _maybe_add(f'/tools/{t_slug}/', t_slug, t_label)
+            _register_candidate(f'/tools/{t_slug}/', t_slug, t_label)
     if _safe_is_dir(root / 'templates'):
         for tp_fp in sorted((root / 'templates').glob('tool_*.html*')):
             if not _safe_is_file(tp_fp) or tp_fp.name.startswith('_'):
@@ -1353,27 +1519,90 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
             if stem_base in ('tool_placeholder', 'tool_fleet_planner', 'tools_index'):
                 continue
             slug_base = stem_base.removeprefix('tool_').replace('_', '-')
-            if not slug_base.endswith(('calculator', 'estimator', 'quiz', 'checklist', 'tree', 'planner')):
+            if not slug_base.endswith(('calculator', 'matcher', 'planner', 'estimator', 'checker', 'builder', 'tracker', 'generator', 'toolkit', 'converter', 'quiz', 'checklist', 'tree')):
                 slug_cand = f'{slug_base}-calculator'
             else:
                 slug_cand = slug_base
-            if f'/tools/{slug_cand}' in seen_routes or f'/tools/{slug_base}' in seen_routes:
+            if f'/tools/{slug_cand}' in discovered or f'/tools/{slug_base}' in discovered:
                 continue
             head_txt = tp_fp.read_text(errors='ignore')[:2000]
             h_m = re.search(r'<h1[^>]*>([^<{]{6,110})</h1>', head_txt, re.I)
             t_label = h_m.group(1).strip() if h_m else slug_cand.replace('-', ' ').title()
-            _maybe_add(f'/tools/{slug_cand}/', slug_cand, t_label)
+            _register_candidate(f'/tools/{slug_cand}/', slug_cand, t_label)
 
-    if not found_tools:
-        # Sparse checkouts exclude src/pages/*; fall back to checked-in tool/main sitemaps.
-        for sm_rel in ('public/sitemap-tools.xml', 'public/sitemap.xml', 'public/sitemap-0.xml'):
-            sm_path = root / sm_rel
-            if not _safe_is_file(sm_path):
+    # Supplement with checked-in tool/main sitemaps (covers sparse checkouts and custom hub tool routes).
+    sitemap_tool_re = re.compile(
+        r'<loc>\s*https?://[^/<\s]+(/(?:(?:tools|roi|calculators)(?:/([a-z0-9][a-z0-9-]+))?|(?:[a-z0-9-]+/)?([a-z0-9-]+-(?:calculator|matcher|planner|estimator|checker|builder|tracker|generator|toolkit|converter|picker|checklist|finder|sizer))|board-toolkit))/?\s*</loc>',
+        re.IGNORECASE,
+    )
+    for sm_rel in ('public/sitemap-tools.xml', 'public/sitemap.xml', 'public/sitemap-0.xml'):
+        sm_path = root / sm_rel
+        if not _safe_is_file(sm_path):
+            continue
+        sm_txt = sm_path.read_text(errors='ignore')
+        for m in sitemap_tool_re.finditer(sm_txt):
+            raw_rt = m.group(1)
+            slug = m.group(2) or m.group(3) or ('board-toolkit' if 'board-toolkit' in raw_rt.lower() else 'tools')
+            if raw_rt.rstrip('/') == '/tools' and slug == 'tools' and any(r.startswith('/tools/') for r in discovered):
                 continue
-            sm_txt = sm_path.read_text(errors='ignore')
-            for m in re.finditer(r'<loc>\s*https?://[^/<\s]+(/(?:(?:tools|roi|calculators)/([a-z0-9][a-z0-9-]+)|[a-z0-9-]+/([a-z0-9-]+-calculator)|board-toolkit))/?\s*</loc>', sm_txt, re.IGNORECASE):
-                slug = m.group(2) or m.group(3) or 'board-toolkit'
-                _maybe_add(m.group(1), slug, slug.replace('-', ' ').title())
+            _register_candidate(raw_rt, slug, slug.replace('-', ' ').title())
+
+    # Evaluate Signal 5 `FLEET_CALCULATORS` keyword triggers identically to `internal-proof-monitor.py`
+    rname_clean, repo_hosts = _repo_host_tokens(root)
+    sig5_key = ''
+    if rname_clean in _SIGNAL5_CALCULATOR_TRIGGERS:
+        sig5_key = rname_clean
+    else:
+        rname_dash = rname_clean.replace('_', '-')
+        if rname_dash in _SIGNAL5_CALCULATOR_TRIGGERS:
+            sig5_key = rname_dash
+        else:
+            for h in repo_hosts:
+                if h in _HOST_TO_SIGNAL5_KEY:
+                    sig5_key = _HOST_TO_SIGNAL5_KEY[h]
+                    break
+
+    signal5_boosts: dict[str, float] = {}
+    hay_low = combined_query.lower()
+    hay_norm_space = hay_low.replace('-', ' ')
+    has_git_checkout = (root / '.git').exists()
+    for trig_rt, trig_kws, min_hits in _SIGNAL5_CALCULATOR_TRIGGERS.get(sig5_key, ()):
+        norm_trig = ('/' + trig_rt.strip('/')) if trig_rt.strip('/') else '/'
+        if norm_trig != '/':
+            norm_trig = norm_trig.rstrip('/')
+        if norm_trig == clean_target.rstrip('/'):
+            continue
+        hits = sum(
+            1
+            for kw in trig_kws
+            if re.search(rf'\b{re.escape(kw)}\b', hay_low)
+            or re.search(rf'\b{re.escape(kw.replace("-", " "))}\b', hay_norm_space)
+        )
+        if hits >= min_hits:
+            if norm_trig not in discovered and has_git_checkout:
+                t_slug = norm_trig.strip('/').split('/')[-1] or 'tools'
+                _register_candidate(norm_trig, t_slug, t_slug.replace('-', ' ').title())
+            if norm_trig in discovered:
+                signal5_boosts[norm_trig] = 15.0 + hits * 2.0
+
+    found_tools: list[dict] = []
+    for norm_rt, info in discovered.items():
+        if norm_rt == '/tools' and norm_rt not in signal5_boosts:
+            continue
+        slug_terms = _expanded_tool_tokens(info['slug'] + ' ' + info['title'])
+        extra_terms = _expanded_tool_tokens(info['matchBlob']) - slug_terms
+        overlap = len(q_words & slug_terms)
+        extra_overlap = len(q_words & extra_terms)
+        sig5_bonus = signal5_boosts.get(norm_rt, 0.0)
+        if overlap >= 1 or sig5_bonus > 0 or extra_overlap >= 2:
+            suffix_bonus = 1.5 if any(k in info['slug'] for k in _TOOL_SLUG_KEYWORDS) else 0.5
+            sc = sig5_bonus + overlap * 3.0 + min(extra_overlap, 3) * 0.75 + suffix_bonus
+            found_tools.append({
+                'score': sc,
+                'route': norm_rt,
+                'slug': info['slug'],
+                'title': info['title'],
+            })
 
     if not found_tools:
         return []

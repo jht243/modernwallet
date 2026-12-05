@@ -557,6 +557,79 @@ class MindmapTracksTests(unittest.TestCase):
             short_issues = tracks.lint_reviewer_note('Skip this plan if renewal caps hurt your team.')
             self.assertTrue(any('18-95 words' in x for x in short_issues))
 
+    def test_orbitalintel_iris2_and_tool_suffix_signal5_matcher_parity(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            orb = Path(tmp) / 'orbitalintel'
+            (orb / '.claude').mkdir(parents=True)
+            (orb / 'src/pages/tools').mkdir(parents=True)
+            (orb / 'src/content/satellites').mkdir(parents=True)
+            (orb / 'src/pages/tools/satellite-service-matcher.astro').write_text(
+                '<ToolFrame title="Satellite Service Access Matcher" slug="satellite-service-matcher" '
+                'description="Find a satellite communication pathway for your country, device and communication need." />\n'
+            )
+            (orb / 'src/pages/tools/satellite-imagery-order-planner.astro').write_text(
+                '<ToolFrame title="Satellite Imagery Order Planner" slug="satellite-imagery-order-planner" />\n'
+            )
+            (orb / 'src/pages/tools/satellite-tracker.astro').write_text(
+                '<ToolFrame title="Satellite Debris Tracker" slug="satellite-tracker" />\n'
+            )
+            (orb / 'src/pages/tools/rideshare-payload-fit-calculator.astro').write_text(
+                '<ToolFrame title="Rideshare Payload Fit Calculator" slug="rideshare-payload-fit-calculator" />\n'
+            )
+            (orb / 'src/content/satellites/iris2-explained.md').write_text(
+                '---\ntitle: "IRIS2 Explained: Europe Secure Satellite Constellation"\n---\n'
+                'IRIS2 is the European Union secure multi-orbital satellite constellation for sovereign broadband.\n'
+            )
+
+            # 1. Existing-route refresh on `/satellites/iris2-explained` (even with minimal Hype Radar row query)
+            # matches `/tools/satellite-service-matcher` #1 via plural stem (`satellites` -> `satellite`) + Signal 5 `constellation` trigger.
+            iris_calcs = tracks.match_site_calculators_and_usage(
+                orb,
+                'IRIS2 Spain gateway section',
+                target_route='/satellites/iris2-explained',
+                limit=2,
+            )
+            self.assertTrue(iris_calcs, 'Expected /tools/satellite-service-matcher for /satellites/iris2-explained')
+            self.assertEqual(iris_calcs[0]['route'], '/tools/satellite-service-matcher')
+
+            pool_iris = tracks.resolve_page_type_and_evidence_pool(
+                orb,
+                route='/satellites/iris2-explained',
+                track='guide',
+                title='IRIS2 Explained',
+            )
+            self.assertTrue(
+                any(c['route'] == '/tools/satellite-service-matcher' for c in pool_iris['matchedCalculators']),
+                f"Expected /tools/satellite-service-matcher in pool matchedCalculators, got {pool_iris['matchedCalculators']}",
+            )
+
+            # 2. Expanded tool suffixes (`matcher`, `planner`, `estimator`, `checker`, `builder`, `tracker`, `generator`, `toolkit`)
+            # discover nested pages and sitemap entries identically.
+            multi = Path(tmp) / 'multi-tools-site'
+            (multi / 'src/pages/ops').mkdir(parents=True)
+            (multi / 'public').mkdir(parents=True)
+            for suf, topic in (
+                ('matcher', 'provider'),
+                ('planner', 'capacity'),
+                ('estimator', 'roofing'),
+                ('checker', 'eligibility'),
+                ('builder', 'schedule'),
+                ('tracker', 'shipment'),
+                ('generator', 'invoice'),
+                ('toolkit', 'governance'),
+            ):
+                (multi / f'src/pages/ops/{topic}-{suf}.astro').write_text(f'<h1>{topic.title()} {suf.title()}</h1>\n')
+                hits = tracks.match_site_calculators_and_usage(
+                    multi,
+                    f'{topic}s workflow comparison',
+                    target_route=f'/guides/{topic}-overview',
+                )
+                self.assertEqual(
+                    [c['route'] for c in hits],
+                    [f'/ops/{topic}-{suf}'],
+                    f'Failed suffix {suf} with plural query {topic}s',
+                )
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -2375,8 +2375,17 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
                         '```',
                     ])
             if hasattr(tracks_mod, 'match_site_calculators_and_usage'):
-                matched_calcs = tracks_mod.match_site_calculators_and_usage(root, row_query_blob, target_route=target, limit=2)
+                matched_calcs = tracks_mod.match_site_calculators_and_usage(root, row_query_blob, target_route=target, limit=3)
                 if matched_calcs:
+                    seen_pool_mc = {str(c.get('route') or '').rstrip('/') for c in (pool_info.get('matchedCalculators') or []) if isinstance(c, dict)}
+                    merged_pool_mc = list(pool_info.get('matchedCalculators') or [])
+                    for mc in matched_calcs:
+                        if isinstance(mc, dict) and str(mc.get('route') or '').rstrip('/') not in seen_pool_mc:
+                            merged_pool_mc.append(mc)
+                            seen_pool_mc.add(str(mc.get('route') or '').rstrip('/'))
+                    if len(merged_pool_mc) != len(pool_info.get('matchedCalculators') or []):
+                        pool_info['matchedCalculators'] = merged_pool_mc
+                        pool_receipt_file.write_text(json.dumps(pool_info, indent=2, ensure_ascii=False) + '\n')
                     prompt_lines.extend([
                         '',
                         '## Matched Live Site Calculators & Verified User Telemetry (Link Prominently in Top Half)',
@@ -3362,10 +3371,14 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                     str(row.get('solution') or ''),
                     str(row.get('reader_question') or ''),
                 ])
-                if isinstance(pool_rec, dict) and pool_rec.get('matchedCalculators'):
-                    m_calcs = list(pool_rec['matchedCalculators'])
-                elif hasattr(tracks_mod, 'match_site_calculators_and_usage'):
-                    m_calcs = tracks_mod.match_site_calculators_and_usage(root, calc_q, target_route=target, limit=2)
+                m_calcs = list(pool_rec['matchedCalculators']) if isinstance(pool_rec, dict) and pool_rec.get('matchedCalculators') else []
+                if hasattr(tracks_mod, 'match_site_calculators_and_usage'):
+                    extra_mc = tracks_mod.match_site_calculators_and_usage(root, f'{calc_q} {(raw_txt or "")[:1500]}', target_route=target, limit=3)
+                    seen_mc = {str(c.get('route') or '').rstrip('/') for c in m_calcs if isinstance(c, dict)}
+                    for ec in extra_mc:
+                        if isinstance(ec, dict) and str(ec.get('route') or '').rstrip('/') not in seen_mc:
+                            m_calcs.append(ec)
+                            seen_mc.add(str(ec.get('route') or '').rstrip('/'))
                 q_adv = tracks_mod.assess_draft_proof_quality(
                     draft_obj=data if isinstance(data, dict) else None,
                     raw_text=raw_txt,
@@ -3702,16 +3715,21 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
             )
             if proof_rec.get('legitimateExemption'):
                 continue
-            if isinstance(pool_rec, dict) and pool_rec.get('matchedCalculators'):
-                m_calcs = list(pool_rec['matchedCalculators'])
-            elif hasattr(tracks_mod, 'match_site_calculators_and_usage'):
+            m_calcs = list(pool_rec['matchedCalculators']) if isinstance(pool_rec, dict) and pool_rec.get('matchedCalculators') else []
+            if hasattr(tracks_mod, 'match_site_calculators_and_usage'):
                 calc_q = ' '.join([
                     slug.replace('-', ' '),
                     target.replace('/', ' ').replace('-', ' '),
                     str(row.get('solution') or ''),
                     str(row.get('reader_question') or ''),
+                    (page_raw or '')[:1500],
                 ])
-                m_calcs = tracks_mod.match_site_calculators_and_usage(root, calc_q, target_route=target, limit=2)
+                extra_mc = tracks_mod.match_site_calculators_and_usage(root, calc_q, target_route=target, limit=3)
+                seen_mc = {str(c.get('route') or '').rstrip('/') for c in m_calcs if isinstance(c, dict)}
+                for ec in extra_mc:
+                    if isinstance(ec, dict) and str(ec.get('route') or '').rstrip('/') not in seen_mc:
+                        m_calcs.append(ec)
+                        seen_mc.add(str(ec.get('route') or '').rstrip('/'))
             if hasattr(tracks_mod, 'assess_draft_proof_quality'):
                 q_adv = tracks_mod.assess_draft_proof_quality(
                     draft_obj=page_obj if isinstance(page_obj, dict) else None,
