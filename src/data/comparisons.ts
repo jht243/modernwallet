@@ -8365,6 +8365,7 @@ export const COMPARISONS: ComparisonEntry[] = [
 
   {
     slug: "fha-vs-conventional-loan",
+    updated: "2026-12-05",
     title: "FHA vs Conventional Loan: 2025 Key Differences",
     metaDescription:
       "FHA vs conventional loan compared for 2025: down payment, credit score, mortgage insurance, and loan limits. See which mortgage fits your budget.",
@@ -8374,14 +8375,14 @@ export const COMPARISONS: ComparisonEntry[] = [
     segment: "Mortgages",
     h1: "FHA vs Conventional Loan: Which Mortgage Is Better?",
     introText:
-      "An FHA loan is better suited to buyers with lower credit scores and small down payments, while a conventional loan is better for buyers with strong credit who want to drop mortgage insurance. FHA loans are government-insured through HUD and accept credit scores as low as 580 with 3.5% down. Conventional loans follow Fannie Mae and Freddie Mac rules, usually require a 620 score, and allow you to cancel mortgage insurance once you build 20% equity. This guide compares both loan types on cost, credit, and long-term value for buyers in 2025 and 2026.",
+      "An FHA loan is better suited to buyers with lower credit scores and small down payments, while a conventional loan is better for buyers with strong credit who want to drop mortgage insurance. FHA loans are government-insured through HUD and accept credit scores as low as 580 with 3.5% down. Conventional loans follow Fannie Mae and Freddie Mac rules, usually require a 620 score, and allow you to cancel mortgage insurance once you build 20% equity. This guide compares both loan types on cost, credit, and long-term value for buyers closing in 2027.",
     comparisonTable: {
       rows: [
         { dimension: "Minimum down payment", a: "3.5% with a 580+ credit score (10% for scores 500-579)", b: "As low as 3% on some programs; 5% is common" },
         { dimension: "Minimum credit score", a: "580 for 3.5% down; 500 with 10% down", b: "Typically 620 or higher" },
         { dimension: "Mortgage insurance", a: "Upfront MIP of 1.75% plus an annual MIP (about 0.55% for most loans)", b: "PMI required only if you put down less than 20%" },
         { dimension: "Insurance cancellation", a: "MIP lasts the life of the loan if you put less than 10% down", b: "PMI is cancellable at 80% LTV and auto-ends at 78% LTV" },
-        { dimension: "2025 loan limits", a: "$524,225 base; up to $1,209,750 in high-cost areas", b: "$806,500 baseline conforming limit; up to $1,209,750 in high-cost areas" },
+        { dimension: "2027 loan limits", a: "$556,010 floor; up to $1,283,100 in high-cost areas (case numbers assigned on or after Jan 1, 2027)", b: "$855,400 baseline conforming limit; up to $1,283,100 in high-cost areas" },
         { dimension: "Debt-to-income flexibility", a: "More lenient; higher DTI often allowed", b: "Stricter; strong credit and lower DTI preferred" },
         { dimension: "Best-fit borrower", a: "Buyers with lower credit or limited savings", b: "Buyers with strong credit who want to drop insurance later" },
       ],
@@ -8407,7 +8408,7 @@ export const COMPARISONS: ComparisonEntry[] = [
       {
         heading: "Loan Limits and Which Loan Fits Your Situation",
         content:
-          "Conventional loans allow larger balances than FHA loans in most areas. For 2025, the baseline conforming limit is $806,500, rising to $1,209,750 in high-cost markets.\n\nThe FHA base limit is lower at $524,225, though it also reaches $1,209,750 in high-cost areas.\n\nA non-obvious decision rule helps here. If you plan to reach 20% equity within a few years, conventional often wins because you can shed PMI. If you need to buy now with limited credit or cash, FHA gets you in the door faster. Compare it with a [VA loan vs conventional loan](/compare/va-loan-vs-conventional-loan/) if you have served.",
+          "Conventional loans allow larger balances than FHA loans in most areas. For 2027, the baseline conforming limit is $855,400, rising to $1,283,100 in high-cost markets.\n\nThe FHA floor is lower at $556,010 for case numbers assigned on or after January 1, 2027, though it also reaches $1,283,100 in high-cost areas. See our [2027 FHA loan limits](/guides/fha-loan-limits-2027/) guide to find your county limit and see what changes when your base loan is over it.\n\nA non-obvious decision rule helps here. If you plan to reach 20% equity within a few years, conventional often wins because you can shed PMI. If you need to buy now with limited credit or cash, FHA gets you in the door faster. Compare it with a [VA loan vs conventional loan](/compare/va-loan-vs-conventional-loan/) if you have served.",
       },
     ],
     faqs: [
@@ -8422,7 +8423,7 @@ export const COMPARISONS: ComparisonEntry[] = [
           "Usually no if you put down less than 10%. On most FHA loans, MIP lasts the life of the loan. To remove it, most borrowers refinance into a conventional loan after building 20% equity.",
       },
       {
-        question: "What credit score do you need for a conventional loan in 2025?",
+        question: "What credit score do you need for a conventional loan in 2027?",
         answer:
           "Most lenders require a credit score of at least 620 for a conventional loan. A higher score often earns a lower interest rate and a smaller mortgage insurance premium.",
       },
@@ -8432,9 +8433,9 @@ export const COMPARISONS: ComparisonEntry[] = [
           "You need 3.5% down with a credit score of 580 or higher. If your score falls between 500 and 579, you must put down at least 10% to qualify.",
       },
       {
-        question: "What is the 2025 conforming loan limit for conventional loans?",
+        question: "What is the 2027 conforming loan limit for conventional loans?",
         answer:
-          "The 2025 baseline conforming loan limit is $806,500 for a one-unit home. In high-cost areas, the limit rises to $1,209,750, which is 150% of the baseline.",
+          "The 2027 baseline conforming loan limit is $855,400 for a one-unit home in most counties. In high-cost areas the limit rises to $1,283,100, which is 150% of the baseline.",
       },
       {
         question: "Does an FHA loan cost more than a conventional loan?",
@@ -8445,7 +8446,8 @@ export const COMPARISONS: ComparisonEntry[] = [
     sources: [
       { label: "HUD / FHA — Single Family Housing Policy Handbook 4000.1", url: "https://www.hud.gov/program_offices/housing/sfh/handbook_4000-1" },
       { label: "CFPB — Cancelling private mortgage insurance (PMI)", url: "https://www.consumerfinance.gov/ask-cfpb/how-can-i-cancel-my-private-mortgage-insurance-pmi-en-202/" },
-      { label: "FHFA — Conforming Loan Limit Values for 2025", url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2025" },
+      { label: "FHFA Announces Conforming Loan Limit for 2027", url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027" },
+      { label: "HUD News Release No. 26-103: 2027 FHA Forward Mortgage Limits", url: "https://www.hud.gov/news/hud-no-26-103" },
     ],
     relatedComparisons: ["va-loan-vs-conventional-loan", "15-year-vs-30-year-mortgage", "fixed-vs-arm-mortgage", "fha-loan-vs-va-loan", "construction-loan-vs-traditional-mortgage"],
     calculatorLinks: [

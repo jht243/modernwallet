@@ -1,0 +1,105 @@
+l intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/blobs/eb91e45ab4753b30ff0b494c8ce4f46dc0294087fe52dc716c3e11fbe1da580e/hud-no-26-103.txt",
+      "sha256": "eb91e45ab4753b30ff0b494c8ce4f46dc0294087fe52dc716c3e11fbe1da580e",
+      "checkedAt": "2026-12-05T16:58:24.901523+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/hud-no-26-103.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/blobs/c2986c2c56e82ded06fd3bcdfb536901493d574c79ffa4998c912dd807a513f3/nahb-fha-loan-limits.txt",
+      "sha256": "c2986c2c56e82ded06fd3bcdfb536901493d574c79ffa4998c912dd807a513f3",
+      "checkedAt": "2026-12-05T16:58:24.901523+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/nahb-fha-loan-limits.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/blobs/a9d2445552ff03b7df06ffd2c88e44a76d58d782ecf2330c81ffde4ec9f6e7c4/fhfa-cll-2027.txt",
+      "sha256": "a9d2445552ff03b7df06ffd2c88e44a76d58d782ecf2330c81ffde4ec9f6e7c4",
+      "checkedAt": "2026-12-05T16:58:24.901523+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/fhfa-cll-2027.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/blobs/e9cf7e4020a1e9b8f514224ae0c0f1e2b57c0c12df1451bd481399e2bd02174d/hud-ml-2023-05.txt",
+      "sha256": "e9cf7e4020a1e9b8f514224ae0c0f1e2b57c0c12df1451bd481399e2bd02174d",
+      "checkedAt": "2026-12-05T16:58:24.901523+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/hud-ml-2023-05.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/blobs/990eedf10c37c0f82dafdbfcd2ec284ee6dffb5451e7061a8c1b914ed7c73458/hud-handbook-4000-1-excerpt.txt",
+      "sha256": "990eedf10c37c0f82dafdbfcd2ec284ee6dffb5451e7061a8c1b914ed7c73458",
+      "checkedAt": "2026-12-05T16:58:24.901523+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/hud-handbook-4000-1-excerpt.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/blobs/bb51d25ad6a327bd602d0911ee6cf96008d445ea2cb5cd7cd9d25634c92a170e/coverage-lookup.txt",
+      "sha256": "bb51d25ad6a327bd602d0911ee6cf96008d445ea2cb5cd7cd9d25634c92a170e",
+      "checkedAt": "2026-12-05T16:58:24.901523+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/blobs/d3d2a898d821702e4a747086c237b130d073f636a22b0d8c44cea41c97fc32b9/volumes.json",
+      "sha256": "d3d2a898d821702e4a747086c237b130d073f636a22b0d8c44cea41c97fc32b9",
+      "checkedAt": "2026-12-05T16:58:24.901523+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/keywords/volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/blobs/563dc000603a5d28ebc191d9a863983f4a7586191038bec2b04cbec7ea9ab84b/autocomplete.csv",
+      "sha256": "563dc000603a5d28ebc191d9a863983f4a7586191038bec2b04cbec7ea9ab84b",
+      "checkedAt": "2026-12-05T16:58:24.901523+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/keywords/autocomplete.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/blobs/845b3300e4e80bff351d8e5fbb963a26ae4ed27b2a7cfe83371043b0656c5d8b/model.py",
+      "sha256": "845b3300e4e80bff351d8e5fbb963a26ae4ed27b2a7cfe83371043b0656c5d8b",
+      "checkedAt": "2026-12-05T16:58:24.901523+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/evidence/fha-loan-limits-2027/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/blobs/09fcdd614843e4f5b839e5e1bd93f0d62da97a260e607ed5ed3548f1596ed604/model-output.json",
+      "sha256": "09fcdd614843e4f5b839e5e1bd93f0d62da97a260e607ed5ed3548f1596ed604",
+      "checkedAt": "2026-12-05T16:58:24.901523+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/evidence/fha-loan-limits-2027/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/blobs/d73004ee93b05e84469629cfb3e538e070a47b33967bb8145f47e784e9ad54e8/cases.json",
+      "sha256": "d73004ee93b05e84469629cfb3e538e070a47b33967bb8145f47e784e9ad54e8",
+      "checkedAt": "2026-12-05T16:58:24.901523+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-05-xtrends/evidence/fha-loan-limits-2027/cases.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/handoff-write.json",
+    "sha256": "47c59a969de914c9e2cc9a9019426f090a49c3276a7611bcd23c460a21e00499"
+  }
+}
+

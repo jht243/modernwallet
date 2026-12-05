@@ -1,0 +1,271 @@
+export interface ReviewerNoteEntry {
+  note: string;
+  reviewedDate: string;
+  label?: string;
+}
+
+/**
+ * Page-specific Publisher / Editorial Reviewer notes by canonical route path.
+ * Each entry is generated specifically for its own route grounded in Jonathan Teplitsky's
+ * verified career dossier and voice profile (.claude/reviewer-voice-profile.json).
+ */
+export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
+  "/roundup/best-retirement-accounts-for-self-employed/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 24, 2026",
+    note: "Once your self-employed profit grows past side-hustle territory, picking between a Solo 401(k) and a SEP IRA can swing your annual tax-advantaged contribution room by tens of thousands of dollars. Run both numbers against your actual net business income before year-end deadlines lock you out.",
+  },
+  "/guides/529-leftover-money-options/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 24, 2026",
+    note: "Parents hesitate to fund 529 plans because they worry about locking money up if their kid skips college or gets a scholarship. With the newer Roth IRA rollover rules and beneficiary-transfer options, unused balances have far more flexibility than most families realize, so check the holding-period rules before paying a penalty.",
+  },
+  "/debt-payoff-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 25, 2026",
+    note: "Mathematical modeling shows the avalanche strategy eliminates debt with the lowest overall interest cost, yet the behavioral momentum of early snowball wins cannot be discounted for individuals seeking immediate milestones. Reviewing the spread between your highest and lowest borrowing rates clarifies whether the interest savings justify delaying that first account closure.",
+  },
+  "/guides/compound-interest-formula-excel-google-sheets/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 25, 2026",
+    note: "Spreadsheet models only deliver dependable projections when input periods strictly match cash flow timing. Confirming your periodic rates against documented formula baselines prevents projection errors in multi-year wealth plans.",
+  },
+  "/guides/property-tax-by-state-mortgage-payment/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 25, 2026",
+    note: "State-level effective tax rates offer a helpful baseline, but regional millage variances and assessment formulas ultimately dictate your closing escrow requirements. When sizing residential debt, always verify your specific county tax rate to avoid sudden shifts in debt-to-income underwriting.",
+  },
+  "/sep-ira-solo-401k-contribution-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 25, 2026",
+    note: "A solo 401(k) usually leaves room for far more than a SEP IRA at the same profit, but only while you have no employees and no other job plan using up the deferral limit. Run your own profit through both columns first, then check the plan setup deadline before the year closes.",
+  },
+  "/social-security-withholding-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 25, 2026",
+    note: "Form W-4V offers four fixed rates, so the practical question is which one lands nearest your estimated tax without falling short. If none fits, estimated payments on your other income are the cleaner fix than a rate that over-withholds all year.",
+  },
+  "/capital-loss-carryover-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 25, 2026",
+    note: "A big realized loss stays on your books until it is used, and with no gains the yearly cap against other income can stretch that over many years. Check last year's carryover worksheet before you enter figures, and treat a low-income year as a chance to realize gains.",
+  },
+  "/guides/medicaid-work-requirements-2027-hold-harmless/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 25, 2026",
+    note: "Based on our work optimizing operations across over 7 small medical practices, Medicaid eligibility changes almost always show up as front-desk surprises and billing delays long before patients expect a coverage gap. Treat the first half of 2027 as a preparation window by confirming state hold-harmless rules early, gathering exemption or 80-hour records ahead of renewal, and running coverage checks days before any clinic visit.",
+  },
+  "/compare/dividend-stocks-vs-sp500/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 25, 2026",
+    note: "Based on our work with over 50 small business founders, doctors, and law firm owners, the real divide between dividend stocks and an S&P 500 index fund comes down to tax bracket and owner bandwidth rather than headline yield. Busy owners in peak earning years usually get more value from low-maintenance index compounding, while owners preparing for an exit or needing quarterly cash flow tend to look harder at dividend payers once they can manage single-company risk.",
+  },
+  "/guides/conforming-loan-limit-2027/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 25, 2026",
+    note: "Borrowers near the borrowing boundary should calculate their loan balance rather than relying on listing prices, because each additional dollar of cash equity lowers the debt dollar for dollar. The $22,650 baseline expansion provides meaningful flexibility for purchases in early 2027, provided your lender confirms that your mortgage qualifies under the new annual acquisition schedule.",
+  },
+  "/guides/hud-mixed-status-housing-rule/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 25, 2026",
+    note: "HUD's shift from permanent proration to a temporary 90-day verification window directly threatens household stability across public housing and voucher programs. Families must request written documentation from housing authorities immediately while monitoring whether the multi-state federal lawsuit yields an injunction before mid-December.",
+  },
+  "/alternatives/upstart/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 27, 2026",
+    note: "The trap after the first month is that Upstart shows its fee only after a rate check, so a borrower who budgeted for the full loan amount can receive less cash than expected. Anyone who needs the exact proceeds fixed in advance, or needs a loan under $1,000, should walk away from this page and read each lender's disclosure first.",
+  },
+  "/alternatives/square/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 28, 2026",
+    note: "Switching card systems after month one means re-keying items, tax settings and saved customers, which costs real hours that a few cents per sale rarely repays. If your average ticket is above $100, Square's free plan already costs less per sale than Stripe Terminal, so staying put is the cheaper move.",
+  },
+  "/alternatives/expensify/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 28, 2026",
+    note: "Teams under five people tend to pay for empty seats whenever a vendor sets a five-seat minimum, and that cost shows up on every invoice. Ramp's Plus tier adds a platform fee that isn't posted publicly, so its full total can only be known after a quote.",
+  },
+  "/alternatives/stripe/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 28, 2026",
+    note: "After month one, the fee that stings is usually the first $15 dispute or the first batch of international cards at an extra 1.5%. If a large share of your buyers are overseas, price those lines before moving, and skip the switch if a $25 monthly gateway fee would outweigh the rate you save.",
+  },
+  "/guides/surprise-anesthesia-bill-no-surprises-act/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 28, 2026",
+    note: "Before you pay a surprise anesthesia bill, line it up against the Patient Balance on your EOB, since CMS says the bill shouldn't be higher. If the numbers don't match, call your plan first, then the No Surprises Help Desk at 1-800-985-3059 with both papers in hand.",
+  },
+  "/guides/property-tax-appeal/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 29, 2026",
+    note: "The trap is showing up with \"my taxes are too high\", because Washington says that is not a ground and Texas wants more than saying the district is wrong. If your bill rose because a taxing unit raised its rate, walk away from the appeal, since the board can only touch the value.",
+  },
+  "/alternatives/zoho-books/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 29, 2026",
+    note: "After month one, migrating historical bank feeds, chart-of-accounts mappings, and open invoices is where bookkeeping switches bog down, especially once a second or third team member needs seat access. Skip switching off a working free ledger unless user caps, accountant access, or multi-entity billing already force you onto a paid tier.",
+  },
+  "/alternatives/bonsai/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 29, 2026",
+    note: "After month one, per-seat pricing jumps quickly the moment you invite contractors or a bookkeeper who only need occasional invoice visibility rather than full client-portal workflows. Solo freelancers who send a handful of standard invoices should walk away from bundled client-suite tiers and stick with a zero-fee ledger until contract automation saves real weekly hours.",
+  },
+  "/alternatives/bill/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 29, 2026",
+    note: "After month one, per-approver seat charges and expedited ACH or international wire fees routinely eclipse the headline subscription line once finance teams route every department invoice through the queue. Teams without multi-step purchase-order matching or ERP sync requirements should walk away from per-seat AP suites and use a flat-fee or zero-subscription bill-pay tool.",
+  },
+  "/compare/short-sale-vs-foreclosure/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "Don't close a short sale on a verbal promise from your servicer, because some states let the lender sue for the gap, so get any deficiency waiver in writing. If your home is worth more than you owe, skip both and sell it, since CFPB says that's typically better for your money and your credit.",
+  },
+  "/compare/executor-vs-trustee/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "A trustee's job doesn't stop at signing papers, because LII's definition requires separate accounts, prudent investing and clear records for the trust's assets. If you're naming one person as both executor and trustee, pick someone who'll keep that bookkeeping clean, and have a local estate attorney read both documents first.",
+  },
+  "/compare/loan-modification-vs-refinance/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "If you've missed a recent payment, don't start with a refinance application, since the CFPB ties refinancing to a clean recent payment record and a lender's approval. Call your servicer and a HUD-approved counselor first, and walk away from anyone who wants money upfront to save your home.",
+  },
+  "/compare/living-will-vs-health-care-proxy/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "A living will only covers what you wrote down, so the proxy you name is the person who handles the situations the paper doesn't name. Don't sign either form until you've asked a lawyer in your state which version it accepts, because forms and legal effect vary by state.",
+  },
+  "/compare/jumbo-loan-vs-conforming-loan/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "The $855,400 figure isn't your line if you're shopping in a high-cost county, where the 2027 limit can reach $1,283,100. Look up your county's number before you make an offer, because going over it puts you on whatever jumbo terms that lender sets.",
+  },
+  "/alternatives/fundbox/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 30, 2026",
+    note: "Because Fundbox publishes no rate, the real cost of any of these lines only shows up after an application, so collect written quotes before comparing. Skip Fundbox if you need a published price up front, and skip the alternatives with a 12-month history rule if your business is newer.",
+  },
+  "/alternatives/current/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 30, 2026",
+    note: "Every bonus rate here depends on a direct deposit, and Current's 4.00% stops at $6,000, so a larger balance earns less than it looks. Skip the paid subscription apps if the monthly fee outweighs the roughly $240 a year the Current Boost can pay.",
+  },
+  "/guides/medicare-noncitizen-eligibility-february-2027/": {
+    label: "Publisher's Take",
+    reviewedDate: "November 30, 2026",
+    note: "The pink CMS letter arriving in December isn't the one that explains how to send documents, so don't treat it as your to-do list. If you're a green card holder or COFA resident, the Social Security or RRB letter tells you how to send proof before February 1, 2027.",
+  },
+  "/alternatives/zelle/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 1, 2026",
+    note: "The fee on one instant cash-out is easy to ignore, but it repeats every time money lands in Venmo or PayPal and it adds up by year end. People paid by senders who can wait 1 to 3 business days can use the free standard transfer and skip paying for speed.",
+  },
+  "/alternatives/earnin/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 1, 2026",
+    note: "EarnIn's $3.99 is a starting price, so a second expedited advance may carry a different fee than the first. At that $3.99 floor, a tip above $3.51 on a $100 advance would put EarnIn above MoneyLion's $7.50 Turbo fee, though MoneyLion lists optional tips too.",
+  },
+  "/alternatives/interactive-brokers/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 1, 2026",
+    note: "Moving a brokerage account out can cost a flat fee, such as the $75.00 per outgoing stock transfer Webull lists, which a $0.00 commission headline does not show. People who place only a few stock orders a month pay little under any listed schedule, so the commission gap between these brokers shows up mainly in options volume.",
+  },
+  "/guides/apple-cash-not-working/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 1, 2026",
+    note: "A payment marked Pending in Wallet means the recipient has not accepted it yet, so check that status before you send the money a second time. Apple lets you cancel a Pending payment but not one marked Sent and Completed.",
+  },
+  "/guides/trump-account-donations/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-11-30",
+    note: "Donation headlines move faster than deposits, and SpaceX's own release still doesn't say what makes an account active or when shares show up. Claim the account so the federal seed and family money can land, and don't build a plan around a share that hasn't got a date.",
+  },
+  "/monte-carlo-retirement-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-02",
+    note: "Most retirement tools lull savers into false confidence by assuming steady annual gains, but real market volatility creates sequence risk that can break an otherwise sound nest egg. Don't rely on a single average return when planning thirty years of withdrawals; stress-test your spending against wide volatility bands before you quit your day job.",
+  },
+  "/retirement-countdown-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-02",
+    note: "Counting down your remaining days gives you a clear psychological goal, but don't let calendar milestones distract you from your actual withdrawal math. Confirm your cash reserves cover living expenses before submitting final separation paperwork to your benefits administrator.",
+  },
+  "/fers-retirement-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-02",
+    note: "The trap with FERS timing is the calendar. Separating a few weeks before your 62nd birthday, or one month short of 20 years of service, means an immediate annuity is figured at 1 percent. If your dates sit that close to either line, confirm them against OPM's creditable service rules before you file, and ask OPM whether postponing the annuity changes the multiplier.",
+  },
+  "/wedding-budget-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-02",
+    note: "The trap with wedding budgets is the deposit schedule. Venue and catering contracts often lock in a guest minimum, so a guest list you trim after signing may save nothing. Lock your headcount before you tour venues, and skip a card-funded balance if the monthly figure above looks out of reach.",
+  },
+  "/alternatives/etoro/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 2, 2026",
+    note: "A 1.00% crypto fee looks small until a $5.00 USD withdrawal fee lands on a small cash-out, and the stock commission that may apply is set by country and exchange, so check the trade ticket before confirming. People who only buy U.S. stocks and ETFs can skip eToro's crypto schedule, since the listed alternatives show $0.00 online commissions.",
+  },
+  "/alternatives/paychex/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 3, 2026",
+    note: "A quote-only payroll provider can look cheaper or dearer than a listed price depending on what the quote bundles, and Patriot's $17 base plus $4 per worker leaves tax filing to the $37 plan. Teams that need benefits administration or multi-state compliance support will find this payroll-only table understates what they are comparing.",
+  },
+  "/alternatives/zenefits/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 3, 2026",
+    note: "Zenefits no longer posts a price, so the only like-for-like numbers here are Justworks and Patriot, and a $79 per employee PEO plan is a different product from an $8 per employee payroll plan. Anyone who only needs payroll will find the PEO rows beside the point.",
+  },
+  "/alternatives/moneylion/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 3, 2026",
+    note: "The Turbo fee is optional and standard delivery is $0, so the instant-fee table only matters to someone who regularly needs money within minutes, where 7.5% adds up faster than a $5 minimum. Anyone who can wait one to two business days pays nothing on any of these apps' standard options.",
+  },
+  "/guides/what-happens-when-your-bank-fails/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 3, 2026",
+    note: "If your balances sit under $250,000 per ownership category at an insured bank, a failure like United Fidelity's should not touch your money. Run your accounts through the FDIC's EDIE tool before you move anything, because a rushed transfer can cost more in missed bills than it saves.",
+  },
+  "/guides/rent-now-pay-later/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 3, 2026",
+    note: "Flat fees run about 54% to 142% annualized versus about $3 to $16 in card interest at an assumed 21% APR. Don't pay $360 to $480 a year without asking the landlord first, because a split only wins when the late fee is larger than the split fee.",
+  },
+  "/alternatives/airwallex/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 4, 2026",
+    note: "The first month looks cheap on a $0 plan, but the friction shows up later when volume grows and minor-currency conversions bill at 1% instead of 0.5%. A business that mostly moves money inside the United States should skip a multi-currency platform and price a plain business bank account first.",
+  },
+  "/alternatives/avant/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 4, 2026",
+    note: "The advertised APR floor rarely matches the first offer, and an origination fee taken from the proceeds means a $10,000 loan can arrive as $9,001. Anyone who needs the full amount in hand should size the loan up before applying, and anyone who may repay early should read the offer for fees first.",
+  },
+  "/alternatives/zeni/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 4, 2026",
+    note: "The $549 starting price is a floor, and the real bill moves with expenses, revenue and added CFO or tax lines. A founder who only needs a tidy ledger and a bookkeeper they already trust should skip a managed team and price software first.",
+  },
+  "/guides/claude-personal-finance-bank-connection/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 4, 2026",
+    note: "If you already pay for Pro, linking costs you nothing extra, so the real price is what you share afterward. Don't send a chat link or publish an artifact from a session that used your accounts, because anyone who opens it sees your figures, and walk away if you'd have to buy a plan just to try it.",
+  },
+  "/guides/fha-loan-limits-2027/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 5, 2026",
+    note: "FHA loan limits restrict your base borrowing before the mandatory 1.75 percent upfront mortgage insurance premium gets financed on top. If your target purchase price pushes past your county ceiling, check whether bringing extra cash or shifting to conventional financing protects your closing timeline.",
+  },
+
+};
+
+export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {
+  const normalized = pathname.endsWith("/") ? pathname : `${pathname}/`;
+  const direct = REVIEWER_NOTES[normalized] ?? REVIEWER_NOTES[pathname.replace(/\/$/, "")];
+  if (direct) return direct;
+  const segs = normalized.split("/").filter(Boolean);
+  if (segs.length >= 2) {
+    const leaf = `/${segs[segs.length - 1]}/`;
+    return REVIEWER_NOTES[leaf] ?? REVIEWER_NOTES[leaf.slice(0, -1)];
+  }
+  return undefined;
+}

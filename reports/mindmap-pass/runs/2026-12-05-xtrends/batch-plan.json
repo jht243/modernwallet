@@ -1,0 +1,35 @@
+{
+  "status": "PASS",
+  "jobId": "xtrends-2026-12-05-modernwallet",
+  "subBatchingRecommended": false,
+  "batchCount": 1,
+  "totalNewPages": 1,
+  "totalEnrichments": 0,
+  "totalSubstantiveRoutes": 1,
+  "totalRoutes": 4,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1"
+      ],
+      "newPageRoutes": [
+        "/guides/fha-loan-limits-2027/"
+      ],
+      "existingRoutes": [
+        "/guides/conforming-loan-limit-2027/",
+        "/mortgage/fha-calculator/",
+        "/compare/fha-vs-conventional-loan/"
+      ],
+      "routes": [
+        "/guides/fha-loan-limits-2027/",
+        "/guides/conforming-loan-limit-2027/",
+        "/mortgage/fha-calculator/",
+        "/compare/fha-vs-conventional-loan/"
+      ],
+      "routeFlags": "--route /guides/fha-loan-limits-2027/ --route /guides/conforming-loan-limit-2027/ --route /mortgage/fha-calculator/ --route /compare/fha-vs-conventional-loan/"
+    }
+  ]
+}

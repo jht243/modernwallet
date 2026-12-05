@@ -265,7 +265,11 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 5, 2026",
     note: "A $0 filing tool still leaves the record-keeping to you, and Keeper's $199 buys year-round bookkeeping that the free tools do not include. Anyone with clean records and one state should skip the subscription, while an S-corp owner should walk away from filing-only tools.",
   },
-
+  "/guides/fha-loan-limits-2027/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 5, 2026",
+    note: "FHA loan limits restrict your base borrowing before the mandatory 1.75 percent upfront mortgage insurance premium, which most borrowers finance on top. If your target purchase price pushes past your county ceiling, check whether bringing extra cash or shifting to conventional financing protects your closing timeline.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

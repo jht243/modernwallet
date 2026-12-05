@@ -1,0 +1,53 @@
+URL: https://www.hud.gov/sites/dfiles/OCHCO/documents/4000.1hsgh.pdf (HUD SF Handbook 4000.1, II.A.2.a.iii-iv, II.A.2.b.ii excerpts; PDF vintage Last Revised 2019, dollar figures there are superseded, rules cited only)
+Retrieved: 2026-12-05T16:51:44Z
+
+
+        i. National Housing Act’s Statutory Limits
+
+        The National Housing Act establishes the maximum Mortgage limits and the mortgage
+        amounts for all FHA mortgage insurance programs.
+
+        ii. Nationwide Mortgage Limits
+
+        Mortgage limits are calculated based on the median house prices in accordance with the
+        statute. FHA’s Single Family mortgage limits are set by Metropolitan Statistical Area and
+        county and will be published periodically. FHA’s Single Family mortgage limits are
+Handbook 4000.1                                                                                158
+Effective Date: 09/14/2015 | Last Revised: 08/14/2019
+                • One-unit: $954,225
+                • Two-unit: $1,221,750
+                • Three-unit: $1,476,775
+                • Four-unit: $1,835,200
+
+        iii. Financing of Upfront Mortgage Insurance Premium
+
+        Unless otherwise stated in this section (Origination through Post-Closing/Endorsement),
+        restrictions to mortgage amounts and LTVs are based upon the amount prior to the
+        financing of the Upfront Mortgage Insurance Premium (UFMIP) (Base Loan Amount).
+        The total mortgage amount may be increased by the financed UFMIP amount.
+
+        iv. Calculating Maximum Mortgage Amounts on Purchases
+
+        The maximum mortgage amount that FHA will insure on a specific purchase is calculated
+        by multiplying the appropriate LTV percentage by the Adjusted Value.
+
+        In order for FHA to insure this maximum mortgage amount, the Borrower must make a
+        Minimum Required Investment (MRI) of at least 3.5 percent of the Adjusted Value.
+
+*Refer to the online version of SF Handbook 4000.1 for specific sections’ effective dates
+II. ORIGINATION THROUGH POST-CLOSING/ENDORSEMENT
+A. Title II Insured Housing Programs Forward Mortgages
+2. Allowable Mortgage Parameters
+
+        ii. Annual (or Periodic) Mortgage Insurance Premium
+
+        The periodic MIP is an annual MIP that is payable monthly. The amount of the annual
+        MIP is based on the LTV ratio, Base Loan Amount and the term of the Mortgage.
+
+        Calculation of the MIP
+
+        The MIP rate and duration of the MIP assessment period vary by mortgage term, Base
+        Loan Amount, and LTV ratio for the Mortgage, as shown in the MIP chart.
+
+
+

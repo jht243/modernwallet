@@ -1,0 +1,62 @@
+{
+ "results": [
+  {
+   "scenario": "A floor county, $575,000, 3.5% down",
+   "limit": 556010,
+   "price": 575000,
+   "down": 20125.0,
+   "down_pct": 3.5,
+   "base": 554875.0,
+   "over_limit_by": 0,
+   "ltv_pct": 96.5,
+   "ufmip": 9710.31,
+   "total_loan_with_financed_ufmip": 564585.31,
+   "annual_mip_bps": 55
+  },
+  {
+   "scenario": "B1 floor county, $600,000, 3.5% down",
+   "limit": 556010,
+   "price": 600000,
+   "down": 21000.0,
+   "down_pct": 3.5,
+   "base": 579000.0,
+   "over_limit_by": 22990.0
+  },
+  {
+   "scenario": "B2 floor county, $600,000, minimum down to fit",
+   "limit": 556010,
+   "price": 600000,
+   "down": 43990,
+   "down_pct": 7.33,
+   "base": 556010,
+   "over_limit_by": 0,
+   "ltv_pct": 92.67,
+   "ufmip": 9730.18,
+   "total_loan_with_financed_ufmip": 565740.18,
+   "annual_mip_bps": 50
+  },
+  {
+   "scenario": "C ceiling county, $1,325,000, 3.5% down",
+   "limit": 1283100,
+   "price": 1325000,
+   "down": 46375.0,
+   "down_pct": 3.5,
+   "base": 1278625.0,
+   "over_limit_by": 0,
+   "ltv_pct": 96.5,
+   "ufmip": 22375.94,
+   "total_loan_with_financed_ufmip": 1301000.94,
+   "annual_mip_bps": 75
+  }
+ ],
+ "extra": {
+  "max_price_floor_3.5pct": 576176.17,
+  "max_price_floor_10pct": 617788.89,
+  "max_price_ceiling_3.5pct": 1329637.31,
+  "floor_change_dollars": 14723,
+  "floor_change_pct": 2.72,
+  "floor_over_baseline_cll": 65.0,
+  "ceiling_over_baseline_cll": 150.0,
+  "extra_cash_B1_to_B2": 22990.0
+ }
+}

@@ -1,0 +1,20 @@
+coverage_lookup: 1 candidate(s) vs 937 repo pages / 963 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1444 past-chart lines
+
+### /guides/fha-loan-limits-2027/  — row - · create new content
+keyword: FHA loan limits 2027; fha loan limit 2027 by county; fha loan limit 2027 floor ceiling
+reader question (new page intent): What is the FHA loan limit in my county for 2027 and what changes if I'm near the limit?
+lookup terms: fha loan 2027 by county floor ceiling   format cues: limits
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-30-musk-child-share.md [table] | Lens 1 direct intent plus news-driven (Nov 25-30). Cluster: spacex trump account 140/mo KD38 (semrush 2026-11-30); spacex shares trump accounts 10; elon musk trump accounts 50; spacex shares for kids est 500-5000 (auto
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+- 2026-12-02-tool-usage.md [table] | s-corp-tax (14 people, 14 uses). Persona 2026-12-02: freelance consultant, laptop, $150k profit, gets net saving $5,131 and then has nowhere to learn how the election, payroll and Form 1120-S work. Verdict fit, books o
+- 2026-12-02-tool-usage.md [table] | charitable-donation-tax-deduction-calculator (10 people, 10 uses). Persona 2026-12-02: retired couple gives $12,000, gets 'standard deduction wins, $440 saved' and bunching comparison, but nothing about filing it corre
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: a More Perfect Union exposé (Dec 2) on rent-splitting apps went viral; NCLC's 2026 comments report Flex charges a $5.99 subscription, a 0.5% processing fee on all rent and a 3% split fee on 
+Commits naming the topic: none
+Same run overlap: none
+

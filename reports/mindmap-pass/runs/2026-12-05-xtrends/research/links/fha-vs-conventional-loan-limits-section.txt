@@ -1,0 +1,57 @@
+SOURCE src/data/comparisons.ts slug fha-vs-conventional-loan, section Loan Limits and Which Loan Fits Your Situation
+
+heading: "Loan Limits and Which Loan Fits Your Situation",
+        content:
+          "Conventional loans allow larger balances than FHA loans in most areas. For 2025, the baseline conforming limit is $806,500, rising to $1,209,750 in high-cost markets.\n\nThe FHA base limit is lower at $524,225, though it also reaches $1,209,750 in high-cost areas.\n\nA non-obvious decision rule helps here. If you plan to reach 20% equity within a few years, conventional often wins because you can shed PMI. If you need to buy now with limited credit or cash, FHA gets you in the door faster. Compare it with a [VA loan vs conventional loan](/compare/va-loan-vs-conventional-loan/) if you have served.",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is an FHA loan or conventional loan better?",
+        answer:
+          "It depends on your credit and down payment. FHA is better for scores under 620 or small down payments. Conventional is better for strong-credit buyers who want to cancel mortgage insurance later.",
+      },
+      {
+        question: "Can you cancel mortgage insurance on an FHA loan?",
+        answer:
+          "Usually no if you put down less than 10%. On most FHA loans, MIP lasts the life of the loan. To remove it, most borrowers refinance into a conventional loan after building 20% equity.",
+      },
+      {
+        question: "What credit score do you need for a conventional loan in 2025?",
+        answer:
+          "Most lenders require a credit score of at least 620 for a conventional loan. A higher score often earns a lower interest rate and a smaller mortgage insurance premium.",
+      },
+      {
+        question: "How much down payment do you need for an FHA loan?",
+        answer:
+          "You need 3.5% down with a credit score of 580 or higher. If your score falls between 500 and 579, you must put down at least 10% to qualify.",
+      },
+      {
+        question: "What is the 2025 conforming loan limit for conventional loans?",
+        answer:
+          "The 2025 baseline conforming loan limit is $806,500 for a one-unit home. In high-cost areas, the limit rises to $1,209,750, which is 150% of the baseline.",
+      },
+      {
+        question: "Does an FHA loan cost more than a conventional loan?",
+        answer:
+          "It often costs more over time because of lasting mortgage insurance. FHA MIP does not cancel on low-down-payment loans, while conventional PMI ends at 78% loan-to-value.",
+      },
+    ],
+    sources: [
+      { label: "HUD / FHA — Single Family Housing Policy Handbook 4000.1", url: "https://www.hud.gov/program_offices/housing/sfh/handbook_4000-1" },
+      { label: "CFPB — Cancelling private mortgage insurance (PMI)", url: "https://www.consumerfinance.gov/ask-cfpb/how-can-i-cancel-my-private-mortgage-insurance-pmi-en-202/" },
+      { label: "FHFA — Conforming Loan Limit Values for 2025", url: "https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-values-for-2025" },
+    ],
+    relatedComparisons: ["va-loan-vs-conventional-loan", "15-year-vs-30-year-mortgage", "fixed-vs-arm-mortgage", "fha-loan-vs-va-loan", "construction-loan-vs-traditional-mortgage"],
+    calculatorLinks: [
+      { label: "Mortgage Payment Calculator", href: "/mortgage/" },
+      { label: "Net Worth Tracker", href: "/net-worth/" },
+      { label: "Budget Planner", href: "/budget/" },
+    ],
+  },
+
+  {
+    slug: "pension-vs-401k",
+    title: "Pension vs 401(k): Key Differences (2025)",
+    metaDescription:
+      "Pe

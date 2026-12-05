@@ -1,0 +1,16 @@
+SOURCE src/data/spokes-mortgage.ts slug fha-calculator, FAQ What are the FHA loan limits for 2024? and commonMistakes limits item
+
+ve long-term than conventional PMI, especially if you have strong credit. Once you have 20% equity, conventional loans let you drop PMI — FHA does not unless you refinance.",
+      },
+      {
+        question: "What are the FHA loan limits for 2024?",
+        answer:
+          "FHA loan limits vary by county. For 2024, the national floor is $498,257 for a single-family home in lower-cost areas. The ceiling in high-cost areas is $1,149,825. Check HUD's website for your specific county limit before shopping for a home.",
+      },
+      {
+        question: "Can I refinance out of FHA to remove MIP?",
+        answer:
+          "Yes. Once you reach 20% equity, you can refinance into a conventional loan and eliminate MIP entirely. This is one of the most common strategies for FHA borrowers, especially after home values rise. Compare the cost of refinancing against the ongoing MIP savings to find your break-even. See our [refinance calculator](/mortgage/refinance-calculator/) for the analysis.",
+      },
+      {
+        question: "Is an FHA loan better than a conventional loan for first-tim

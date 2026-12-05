@@ -1,0 +1,76 @@
+{
+  "jobId": "xtrends-2026-12-05-modernwallet",
+  "reviewer": "mindmap-chart-reviewer-xtrends",
+  "round": 1,
+  "manifestSha256": "cd6390d1b54e4696f35e071f5465e9e9d7e1c13f883c9e11612d07fc03b7a112",
+  "manifestFileSha256": "7c2833a27ea4c077a67ce92b4bb207d5918a91ff9769f0c832285f4600e779c2",
+  "readinessSha256": "5402cc042847cc2bbe88efc35529461eb03cb6488934776d17ee4568c700e6e1",
+  "verdict": "PASS",
+  "evidence": "Independent review, disk sources first. HUD no. 26-103 (research/sources/hud-no-26-103.txt) re-fetched live from hud.gov: floor $556,010 / ceiling $1,283,100, 2-4 unit rows, HECM $1,283,100, effective for case numbers assigned on or after Jan 1, 2027 all CONFIRMED. FHFA release: CLL $855,400, ceiling $1,283,100 = 150%, 556,010/855,400 = 65.0%; NAHB 2026 floor $541,287 gives +$14,723 / +2.72%. Model re-derived by hand: A base $554,875 fits; max price at 3.5% down $576,176.17; B1 base $579,000 over by $22,990; B2 down $43,990 (7.33%); C base $1,278,625 fits, UFMIP 1.75% figures and ML 2023-05 tier bps (55 / 50 / 75) match the saved ML table. Duplicate decision: independently agree no existing home (grep of src for FHA limit content hits only the stale FAQ/comparison passages; slugs with fha are fha-calculator, fha-loan-vs-va-loan, fha-vs-conventional-loan, usda-loan-vs-fha-loan; conforming guide has no FHA content): new page justified, not a cannibalization. Labelling: modeled only, no Tested label/howWeTested/testing schema; site excludes financial services from testing; wording 'internal modeling' acceptable provided it matches the table. Counterexample, matched calculator link (/mortgage/fha-calculator/), Publisher's Take plan (register-reviewer-note, 2 sentences) and link-only inbound edits are planned. Known disclosures accepted: county values unverified (HUD lookup), MIP schedule from ML 2023-05. FAIL because two substantive items remain: (F1) the first-year monthly MIP column is computed on the loan INCLUDING financed UFMIP and no saved source supports that basis (Handbook excerpt cuts off before the calculation rule; HUD practice excludes financed UFMIP, so figures are likely overstated by about 1.75%); (F2) the three inbound edits are link-only into passages that state stale 2024/2025 FHA limits, so the changed routes would carry visible contradictions of the new page. Per unattended rules no BUILD round 2: findings carry as WRITE/AUDIT guardrails.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "important",
+      "category": "calculation-basis",
+      "finding": "Model computes first-year monthly MIP as total_loan (base + financed UFMIP) x bps / 12 (e.g. A $258.77, B2 $235.73, C $813.13). No saved source states annual MIP is assessed on the balance including financed UFMIP; Handbook 4000.1 excerpt stops at 'Calculation of the MIP'. Published dollar figures have an unverified basis.",
+      "fix": "Either locate and save the primary rule for the MIP assessment balance (Handbook 4000.1 / HUD MIP page) and recompute from it (likely base loan, giving A about $254.31, B2 about $231.69, C about $799.44), or drop the monthly MIP column and give only UFMIP and the annual rate; if kept, label 'estimate on the base loan, your lender's figure will differ' and update model.py / model-output.json before WRITE."
+    },
+    {
+      "id": "F2",
+      "severity": "important",
+      "category": "inherited-contradiction",
+      "finding": "A2 inbound links are to be placed inside fha-calculator FAQ 'What are the FHA loan limits for 2024?' (floor $498,257, ceiling $1,149,825) and the fha-vs-conventional Loan Limits section (2025 FHA base $524,225). 'Link-only, no body rewrite' leaves the changed routes stating figures that contradict the new page; the rendered-page audit blocks inherited contradictions affecting the answer. Readiness already flags this as a follow-up outside scope.",
+      "fix": "Make A2 a one-sentence sourced correction on each stale passage in the same edit (state current 2027 floor/ceiling and link the new guide; also the commonMistakes 2024 ceiling/floor line on fha-calculator), or word each link sentence to say the older figures are superseded. Do not leave the 2024/2025 numbers unqualified beside the link."
+    },
+    {
+      "id": "F3",
+      "severity": "nit",
+      "category": "disclosure",
+      "finding": "MIP rate tiers come from ML 2023-05 (effective 2023-03-20); 'later superseding ML not located' is not a negative search record. Threshold ($726,200 in 2023) is unverified for 2027 though scenarios avoid it (A, B2 below; C above under any plausible threshold).",
+      "fix": "Page must visibly date the annual-MIP schedule ('rates under ML 2023-05; confirm with your lender') and not state the 2027 threshold value."
+    },
+    {
+      "id": "F4",
+      "severity": "nit",
+      "category": "reader-question",
+      "finding": "Reader question asks for the limit in my county but no county values are published (HUD lookup not queryable). Disclosed, acceptable, but the answer block must not imply a county value.",
+      "fix": "Section 1 states the floor-to-ceiling range plus the 115%-of-median rule and a direct HUD lookup link with steps; say plainly county values are not listed here."
+    },
+    {
+      "id": "F5",
+      "severity": "nit",
+      "category": "model-wording",
+      "finding": "Attribution says 'we ran three scenarios' but model has A, B1, B2, C1; model also assumes appraised value equals price (FHA uses lesser of price/appraisal) and 580+ score.",
+      "fix": "Describe as three scenarios with B shown two ways; state the appraisal=price and 580+ credit assumptions; keep basis modeled, no Tested label, no testing schema."
+    },
+    {
+      "id": "F6",
+      "severity": "nit",
+      "category": "counterexample",
+      "finding": "Walk-away text says conventional at the $855,400 limit may serve better; conventional down payment/PMI cost is not modeled or sourced.",
+      "fix": "Phrase as 'check conventional, whose 2027 baseline limit is $855,400', no claim it is cheaper; link /compare/fha-vs-conventional-loan/."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "Figures, effective date and HUD no. 26-103 verified against saved and live HUD text; multi-unit table matches."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "County answer plan acceptable with F4 disclosure; modeled table sound except unverified monthly-MIP basis (F1); counterexample needs F6 wording.",
+      "priorStatus": "FAIL"
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "Outbound links and Publisher's Take plan fine; inbound link-only edits leave stale 2024/2025 contradictions (F2).",
+      "priorStatus": "FAIL"
+    }
+  ],
+  "atReviewLimit": true,
+  "priorVerdictRetained": "FAIL"
+}

@@ -1,0 +1,154 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-xtrends",
+  "route": "/guides/fha-loan-limits-2027/",
+  "readerQuestion": "What is the FHA loan limit in my county for 2027, and what happens if the home I want costs more than it? [PAA unread - DataForSEO unavailable; ac 47/47 on-topic question completions (7 'what is the limit in <place>', 2 'does it include UFMIP/down payment'); dominant pattern = figure]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/approval-manifest.json",
+      "sha256": "7c2833a27ea4c077a67ce92b4bb207d5918a91ff9769f0c832285f4600e779c2"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/chart-review.json",
+      "sha256": "64a2aa13a630c176ba3601fa159e5d911da242e3068529f510fe6e6a0f91f688"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Section 1 opening answer, then modeled 3-scenario table within the top 40 percent of the page",
+    "reason": "The reader needs their county limit and a clear read on what happens at the edge; three finite cases (fits, overshoots, ceiling county) show the decision-changing numbers, and the existing fha-calculator handles reader-adjustable payment inputs",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three finite cases show the limit boundary (cap on base loan before UFMIP) that a payment calculator does not enforce; the existing /mortgage/fha-calculator/ is linked beside the table for reader-adjustable price, down payment and rate, so a second widget would duplicate it"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Three fixed scenarios read faster as a table; no changing sequence to animate"
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "HUD's release lists the 2027 FHA floor and ceiling but does not tell a buyer how to find the county figure or what to do when the base loan exceeds it. Readers searching 'fha loan limit by county' or 'does the fha loan limit include ufmip' get a lookup form and a handbook, not the boundary arithmetic.",
+  "finding": "One-unit FHA forward limits for case numbers assigned on or after Jan 1, 2027 run from $556,010 (floor, 65% of the $855,400 baseline conforming limit) to $1,283,100 (ceiling, 150%), up $14,723 (2.72%) from the 2026 floor of $541,287. The limit caps the base loan before financed upfront MIP. Modeled: at 3.5% down a floor-county buyer fits up to a price of about $576,176; a $600,000 home overshoots the base-loan cap by $22,990 and needs $43,990 down (7.33%) to fit; a $1,325,000 ceiling-county purchase at 3.5% down fits with a $1,278,625 base loan. County values were not retrievable programmatically, so none are published.",
+  "conditions": "One-unit principal residence purchase; 30-year fixed term; appraised value equals price (FHA uses the lesser of price or appraisal); credit score 580 or higher so 3.5% minimum investment applies; case number assigned on or after Jan 1, 2027; county limit equals the floor in scenarios A and B and the ceiling in scenario C; annual MIP rate tiers from HUD ML 2023-05 (effective March 20, 2023), the latest schedule located, to be confirmed with the lender; no lender overlays modeled.",
+  "whatWouldChange": "The recommendation flips if the reader's county limit is above the floor (the cap rises and scenario B fits), if the case number was assigned before Jan 1, 2027 (2026 limits apply), if HUD supersedes ML 2023-05 or the base-loan threshold for annual MIP, if the appraisal comes in under price, if credit is below 580 (higher minimum investment), or if the extra cash for the overshoot is out of reach and a conventional loan under the $855,400 baseline conforming limit fits.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/evidence/fha-loan-limits-2027/cases.json",
+    "sha256": "d73004ee93b05e84469629cfb3e538e070a47b33967bb8145f47e784e9ad54e8"
+  },
+  "caseDecisions": "Reviewed all six retrieved candidates in cases.json (Auto Loan Calculator app, a fractional-loan investment business, ModernWallet fleet record, Medical Frontier, Get ZEN, DIY Repair Guide). None documents FHA mortgage limits, MIP or purchase-limit work; topic matches are only the generic word 'loan'. All rejected: forcing a client or app mention here would be a force-fit anchor. Anchor is the original three-scenario model instead; no client reference.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/brief.txt",
+      "sha256": "626497487c164b388c566826e589b0733b5286c11956212c8bb5021e637c0aef"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/hud-no-26-103.txt",
+      "sha256": "eb91e45ab4753b30ff0b494c8ce4f46dc0294087fe52dc716c3e11fbe1da580e"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/nahb-fha-loan-limits.txt",
+      "sha256": "c2986c2c56e82ded06fd3bcdfb536901493d574c79ffa4998c912dd807a513f3"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/fhfa-cll-2027.txt",
+      "sha256": "a9d2445552ff03b7df06ffd2c88e44a76d58d782ecf2330c81ffde4ec9f6e7c4"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/hud-ml-2023-05.txt",
+      "sha256": "e9cf7e4020a1e9b8f514224ae0c0f1e2b57c0c12df1451bd481399e2bd02174d"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/hud-handbook-4000-1-excerpt.txt",
+      "sha256": "990eedf10c37c0f82dafdbfcd2ec284ee6dffb5451e7061a8c1b914ed7c73458"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/coverage-lookup.txt",
+      "sha256": "bb51d25ad6a327bd602d0911ee6cf96008d445ea2cb5cd7cd9d25634c92a170e"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/keywords/volumes.json",
+      "sha256": "d3d2a898d821702e4a747086c237b130d073f636a22b0d8c44cea41c97fc32b9"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/keywords/autocomplete.csv",
+      "sha256": "563dc000603a5d28ebc191d9a863983f4a7586191038bec2b04cbec7ea9ab84b"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/links/conforming-loan-limit-2027-find-county.txt",
+      "sha256": "daef33b71d15dc7d943b02b8d1af1c0a402b073360ac69d747bd5c603548a03f"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/links/fha-calculator-limits-faq.txt",
+      "sha256": "f895814e21cce60ffa65160df4acea897a1a92ab3d624f9be0bee66bd9cd3a3f"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/links/fha-vs-conventional-loan-limits-section.txt",
+      "sha256": "c4f1f21c0f85d4a40f808af9ec1409e685181af90e667b9181249e3a650a7441"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/evidence/fha-loan-limits-2027/cases.json",
+      "sha256": "d73004ee93b05e84469629cfb3e538e070a47b33967bb8145f47e784e9ad54e8"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/evidence/fha-loan-limits-2027/model_v2.py",
+      "sha256": "720901c1bffdfd85dcf73e3147f1b145c400128a046b10b76215642038079440"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/evidence/fha-loan-limits-2027/model-output-v2.json",
+      "sha256": "69baf4a77b6dc0ef18be3a3eed182b9c95ccc72f9f4a0579543b174e7f6acc52"
+    }
+  ],
+  "method": "Deterministic Python model (model_v2.py). For each scenario: base loan = price - down payment; over-limit = max(0, base - county limit); upfront MIP = 1.75% of the base loan (HUD ML 2023-05); financed total = base + UFMIP; annual MIP rate (bps) looked up by LTV and base loan under the ML 2023-05 table for terms over 15 years. Max price at 3.5% down = limit / 0.965. The monthly MIP dollar column from model.py was removed (chart-review F1) because no saved primary source states the balance on which annual MIP is assessed.",
+  "units": "USD for loan amounts and premiums; percent for down payment, LTV and limit changes; basis points (bps) for annual MIP rate",
+  "limitations": "Modeled, not tested. No county limit values (HUD lookup form not queryable programmatically). Annual MIP dollars not modeled (assessment basis not in a saved primary source). Base-loan threshold for the higher annual MIP tier is the 2023 value in ML 2023-05; the 2027 value was not located, so scenarios stay clear of it. 30-year term, appraisal equals price, 580+ credit assumed. Lender overlays, taxes, insurance and closing costs excluded. Not individualized financial advice.",
+  "counterexample": "Walk away from FHA when the shortfall above the cap exceeds the cash you can bring: a $600,000 home in a floor county at 3.5% down overshoots by $22,990 and needs $43,990 down (7.33%) to fit. If you cannot bring that cash, or the county limit is the floor and the price is above about $576,176 at 3.5% down, check a conventional loan, whose 2027 baseline conforming limit is $855,400 (cost not modeled here).",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/runs/2026-12-05-xtrends/evidence/fha-loan-limits-2027/model_v2.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/evidence/fha-loan-limits-2027/model_v2.py",
+      "sha256": "720901c1bffdfd85dcf73e3147f1b145c400128a046b10b76215642038079440"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/hud-no-26-103.txt",
+        "sha256": "eb91e45ab4753b30ff0b494c8ce4f46dc0294087fe52dc716c3e11fbe1da580e"
+      },
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/hud-ml-2023-05.txt",
+        "sha256": "e9cf7e4020a1e9b8f514224ae0c0f1e2b57c0c12df1451bd481399e2bd02174d"
+      },
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/fhfa-cll-2027.txt",
+        "sha256": "a9d2445552ff03b7df06ffd2c88e44a76d58d782ecf2330c81ffde4ec9f6e7c4"
+      },
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/research/sources/nahb-fha-loan-limits.txt",
+        "sha256": "c2986c2c56e82ded06fd3bcdfb536901493d574c79ffa4998c912dd807a513f3"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/runs/2026-12-05-xtrends/evidence/fha-loan-limits-2027/model-output-v2.json",
+      "sha256": "69baf4a77b6dc0ef18be3a3eed182b9c95ccc72f9f4a0579543b174e7f6acc52"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Our own deterministic calculation from HUD no. 26-103, FHFA 2027 conforming limit release, NAHB 2026 floor and HUD ML 2023-05 / Handbook 4000.1 rules. Three scenarios (B shown two ways). Not a product test, not a client record, not individualized advice.",
+    "publicMethod": "In our internal modeling, we ran three scenarios (a floor-county purchase that fits, a $600,000 floor-county purchase that overshoots, and a ceiling-county purchase) using HUD's 2027 limits and the ML 2023-05 premium schedule, assuming a 30-year loan, appraisal equal to price and a 580+ credit score.",
+    "placement": "Section 2 table intro, top half of page, and repeated in Our Takeaway"
+  },
+  "takeaway": {
+    "conclusion": "If your base loan (price minus down payment) is at or under your county limit, FHA works at 3.5% down; in a floor county that caps the price near $576,176. Above it, bring the shortfall in cash (about $22,990 more on a $600,000 home) or compare a conventional loan.",
+    "appliesTo": "One-unit purchase buyers with 580+ credit, case number on or after Jan 1, 2027",
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "changesIf": "County limit above the floor, case number before Jan 1, 2027, lender overlays, appraisal below price, or a revised annual-MIP schedule"
+  },
+  "caseUses": []
+}

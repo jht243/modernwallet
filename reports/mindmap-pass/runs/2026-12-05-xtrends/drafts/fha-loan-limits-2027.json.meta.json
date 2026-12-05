@@ -1,0 +1,118 @@
+{
+ "slug": "fha-loan-limits-2027",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2754,
+ "floor": 1800,
+ "input_tokens": 40156,
+ "output_tokens": 6172,
+ "thinking_tokens": 2218,
+ "cached_tokens": 16995,
+ "est_cost_usd": 0.0501,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2754,
+  "numbers_not_in_facts": [
+   "0.55"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    9,
+    0
+   ],
+   "applied": [
+    {
+     "id": "sections[0].content[2]",
+     "quote": "Individual county limit figures are not published in full on this page because the federal government evaluates housing data for over 3,000 counties and county equivalents across the country.",
+     "replacement": "Individual county limit figures are not published on this page.",
+     "type": "unsupported",
+     "why": "SOURCE does not state county count or reason figures are omitted."
+    },
+    {
+     "id": "sections[2].content[0]",
+     "quote": "Because home values vary significantly across metropolitan areas and rural regions, two adjacent counties can have substantially different FHA borrowing caps.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention rural regions or adjacent county differences."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "This protection ensures that home buyers in lower-priced markets maintain access to affordable financing.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state the policy purpose of the floor."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "In expensive housing markets such as coastal metropolitan statistical areas, 115 percent of median prices often far exceeds $556,010.",
+     "replacement": "In high-cost areas, 115 percent of the median home price exceeds $556,010.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention coastal metropolitan statistical areas."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "The Federal Housing Administration establishes separate lending caps for multi-unit residential properties up to four units, expanding opportunities for owner-occupant house hackers.",
+     "replacement": "The Federal Housing Administration establishes separate lending caps for multi-unit residential properties up to four units.",
+     "type": "unsupported",
+     "why": "SOURCE does not state house hacking or expanding opportunities."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "These multi-unit caps allow eligible owner-occupants to purchase small multi-family properties with standard low down payment terms, provided the borrower resides in one of the units as their primary residence.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state residency or down payment rules for multi-unit properties."
+    },
+    {
+     "id": "sections[3].table.rows[4][3]",
+     "quote": "$1,924,650",
+     "replacement": "$1,283,100",
+     "type": "contradicted",
+     "why": "HECM limit is $1,283,100 nationwide and does not vary by location."
+    },
+    {
+     "id": "sections[4].content[4]",
+     "quote": "The [2027 conforming loan limit of $855,400](/guides/conforming-loan-limit-2027/) provides significantly more borrowing headroom in baseline counties than the FHA floor of $556,010.",
+     "replacement": "The [2027 conforming loan limit of $855,400](/guides/conforming-loan-limit-2027/) provides a higher limit in baseline counties than the FHA floor of $556,010.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the degree word 'significantly'."
+    },
+    {
+     "id": "sections[4].content[4]",
+     "quote": "Buyers with qualifying credit scores can utilize conventional programs with low down payment requirements without encountering FHA's lower county ceiling.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state down payment requirements for conventional loans."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2872
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 20777
+  }
+ },
+ "seconds": 158.7,
+ "response_id": "eUMUa_LgN4vDxdIP-5rR0Ac",
+ "generated_at": "2026-12-05T17:04:23+0000"
+}
