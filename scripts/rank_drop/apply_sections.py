@@ -112,7 +112,7 @@ def _register_reviewer_note_if_eligible(route: str, note_text: str, today: str, 
     Returns `(relative_store_file, note_msg)` or `(None, skip_or_warn_msg)`."""
     if not note_text or not note_text.strip():
         return None, None
-    if ROOT.name in MEDICAL_NO_QUOTE_REPOS or not (ROOT / ".claude/reviewer-voice-profile.json").exists():
+    if ROOT.name in MEDICAL_NO_QUOTE_REPOS:
         return None, "skipped reviewer_note: quote-free / medical site"
     if re.search(r"dapper\s+labs", note_text, re.I):
         return None, "skipped reviewer_note: forbidden reference"
@@ -122,16 +122,27 @@ def _register_reviewer_note_if_eligible(route: str, note_text: str, today: str, 
     spec = importlib.util.spec_from_file_location("_mm_tracks", mt_path)
     mod = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(mod)
+    if hasattr(mod, "_is_medical_or_excluded_no_quote_site") and mod._is_medical_or_excluded_no_quote_site(ROOT):
+        return None, "skipped reviewer_note: quote-free / medical site"
+    has_store_or_profile = (ROOT / ".claude/reviewer-voice-profile.json").exists() or any(
+        (ROOT / rel).is_file()
+        for rel in ("src/data/reviewer-notes.ts", "src/utils/reviewerNotes.ts", "lib/reviewer-notes.ts", "src/reviewer_notes.py")
+    )
+    if not has_store_or_profile:
+        return None, "skipped reviewer_note: no reviewer-notes store or voice profile"
 
     clean_note = note_text.replace("—", ", ").replace(" -- ", ", ").strip()
-    lint_res = mod.lint_reviewer_note(clean_note, ROOT)
-    if not lint_res.get("ok"):
-        return None, f"skipped reviewer_note lint: {lint_res.get('issues')}"
+    issues = mod.lint_reviewer_note(clean_note, mod.load_reviewer_voice_profile(ROOT))
+    if issues:
+        return None, f"skipped reviewer_note lint: {issues}"
     if dry_run:
         return None, "dry-run reviewer_note validated"
-    reg = mod.register_reviewer_note(ROOT, route, clean_note, reviewed_date=today)
-    if reg.get("ok") and reg.get("store_file"):
-        rel = Path(reg["store_file"]).resolve().relative_to(ROOT.resolve()).as_posix()
+    try:
+        reg = mod.register_reviewer_note(ROOT, route, clean_note, reviewed_date=today)
+    except Exception as e:  # noqa: BLE001
+        return None, f"skipped reviewer_note: {str(e)[:200]}"
+    if reg.get("store"):
+        rel = Path(reg["store"]).as_posix()
         return rel, f"registered reviewer_note in {rel}"
     return None, f"skipped reviewer_note: {reg.get('reason') or 'not registered'}"
 
@@ -251,7 +262,7 @@ def main(argv=None) -> int:
                 meta = {} if a.rework else (plan.get("meta") or {})
                 if meta.get("metaTitle") or meta.get("metaDescription"):
                     ops.append({"op": "meta", "title": meta.get("metaTitle"), "description": meta.get("metaDescription")})
-                if not a.rework and plan.get("reviewer_note"):
+                if plan.get("reviewer_note"):
                     rn_file, rn_msg = _register_reviewer_note_if_eligible(item["path"], plan["reviewer_note"], a.date, a.dry_run)
                     if rn_file:
                         extra_files.append(rn_file)
@@ -268,6 +279,17 @@ def main(argv=None) -> int:
                 page = json.load(open(draft))
                 if page.get("slug") not in (None, slug):
                     raise ValueError(f"draft slug {page.get('slug')!r} != {slug!r}")
+                rn_rewrite = plan.get("reviewer_note")
+                if not rn_rewrite and isinstance(page.get("reviewerNote"), dict):
+                    rn_rewrite = page["reviewerNote"].get("note")
+                elif not rn_rewrite and isinstance(page.get("reviewerNote"), str):
+                    rn_rewrite = page["reviewerNote"]
+                if rn_rewrite:
+                    rn_file, rn_msg = _register_reviewer_note_if_eligible(item["path"], rn_rewrite, a.date, a.dry_run)
+                    if rn_file:
+                        extra_files.append(rn_file)
+                    if rn_msg:
+                        extra_notes.append(rn_msg)
                 repl = {k: v for k, v in page.items() if k not in REWRITE_KEEP}
                 ops = [{"op": "rewrite", "fields": repl}]
                 kind = "REWORK" if a.rework else "REWRITE"
