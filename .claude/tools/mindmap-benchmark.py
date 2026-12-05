@@ -1152,8 +1152,12 @@ def run_benchmark_for_candidate(
             'output': output_ref,
         }
     else:
-        pkt['whyNoQuantitativeAnalysis'] = 'Fewer than two options publish comparable self-serve numerical pricing/rates; stepping down cleanly to Rung 4 primary-source reporting without forced calculations.'
-        pkt['reasoning'] = 'Compared documented primary-source capabilities, terms, and explicit pricing availability directly without fabricating unpriced numbers.'
+        pkt['whyNoQuantitativeAnalysis'] = 'Fewer than two options publish comparable self-serve numerical pricing/rates; stepping down cleanly to Rung 4 primary-source capability scenario evaluation without fabricating unpriced dollar numbers.'
+        pkt['reasoning'] = (
+            'Compared documented primary-source capabilities, deployment tiers, and procurement trade-offs across three buyer scenarios '
+            '(Scenario 1: pilot/small-team evaluation, Scenario 2: mid-market production deployment, Scenario 3: enterprise/regulated boundary) '
+            'paired with an explicit walk-away counterexample grounded in verified vendor documentation.'
+        )
 
     ev_path = ev_dir / 'evidence.json'
     ev_path.write_text(json.dumps(pkt, indent=2, ensure_ascii=False) + '\n')

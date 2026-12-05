@@ -1833,6 +1833,198 @@ class Gates(unittest.TestCase):
             self.assertEqual(med_res['status'], 'PASS', med_res)
             self.assertEqual((med / 'src/data/reviewer-notes.ts').read_text(), 'export const REVIEWER_NOTES: Record<string, any> = {};\n')
 
+    def test_precheck_drafts_enforces_body_refresh_5_signals_on_legacy_pages_with_round2_zero_block(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp) / 'humidor-atlas'
+            (repo / '.claude/commands').mkdir(parents=True)
+            (repo / 'src/data').mkdir(parents=True)
+            (repo / 'src/content/brands').mkdir(parents=True)
+            (repo / 'lib').mkdir(parents=True)
+            (repo / 'src/pages/calculators').mkdir(parents=True)
+            (repo / 'reports/run/prompts').mkdir(parents=True)
+            (repo / 'reports/run/drafts').mkdir(parents=True)
+            (repo / 'src/data/reviewer-notes.ts').write_text('export const REVIEWER_NOTES: Record<string, any> = {};\n')
+            (repo / 'src/pages/calculators/cigar-humidor-calculator.astro').write_text(
+                '---\nconst title = "Cigar Humidor Size & Wrapper Humidity Calculator";\n---\n<main>Calculator</main>\n'
+            )
+
+            # 1) Legacy Markdown brand page (`my-father.md`) updated with a plain section but still missing all 5 signals
+            (repo / 'src/content/brands/my-father.md').write_text(
+                '---\ntitle: "My Father Cigars Brand Guide"\nslug: "my-father"\n---\n\n'
+                'My Father Cigars was founded in Miami in 2008 by Jose Pepin Garcia and operates factories in Esteli.\n\n'
+                '## Blend Lineup\n\n'
+                + ('The Flor de las Antillas and Le Bijou lines use Nicaraguan binder and filler tobaccos. ' * 40)
+            )
+            # 2) Legacy TypeScript guide entry (`lib/guide-content.ts`) + exempt biography + exempt calculator route
+            (repo / 'lib/guide-content.ts').write_text(
+                "export const GUIDES = [\n"
+                "  {\n"
+                "    slug: 'humidor-wrapper-storage',\n"
+                "    h1: 'Humidor Wrapper Storage Guide',\n"
+                "    introText: ['Proper cigar storage keeps wrappers supple in 2026 across wooden desktop boxes.'],\n"
+                "    sections: [\n"
+                "      { id: 'overview', heading: 'Storage Basics', content: ['Spanish cedar linings help buffer ambient swings over time.'] }\n"
+                "    ]\n"
+                "  }\n"
+                "];\n"
+            )
+            (repo / 'src/content/brands/who-is-jose-pepin-garcia.md').write_text(
+                '---\ntitle: "Who Is Jose Pepin Garcia?"\n---\n\nJose Pepin Garcia is a master blender born in Cuba in 1950.\n'
+            )
+
+            manifest = {
+                'schemaVersion': 1,
+                'jobId': 'search-gap-2026-12-05',
+                'source': 'search-gap-content-auto',
+                'chartPath': 'reports/mindmap-pass/2026-12-05-sg.md',
+                'actions': [
+                    {'id': 'B1', 'bucket': 'update existing body text', 'target': '/brands/my-father', 'solution': 'Add cigar humidor wrapper aging section'},
+                    {'id': 'B2', 'bucket': 'update existing body text', 'target': '/guides/humidor-wrapper-storage', 'solution': 'Refresh humidor wrapper storage section'},
+                    {'id': 'B3', 'bucket': 'update existing body text', 'target': '/people/who-is-jose-pepin-garcia', 'solution': 'Update career timeline'},
+                    {'id': 'B4', 'bucket': 'update existing body text', 'target': '/calculators/cigar-humidor-calculator', 'solution': 'Clarify Boveda pack note'},
+                ],
+            }
+            (repo / 'reports/run/approval-manifest.json').write_text(json.dumps(manifest))
+
+            r1 = g.precheck_drafts(
+                repo,
+                'reports/run/approval-manifest.json',
+                'reports/run/drafts',
+                prompts_dir='reports/run/prompts',
+            )
+            self.assertEqual(r1['status'], 'FAIL')
+            mf_kinds = {i['kind'] for i in r1['issues'] if i['slug'] == 'my-father'}
+            self.assertEqual(mf_kinds, {
+                'body-refresh-missing-substantive-proof',
+                'body-refresh-missing-counterexample',
+                'body-refresh-missing-para1-numeric-hook',
+                'body-refresh-missed-matching-calculator',
+                'body-refresh-missing-reviewer-note',
+            })
+            ts_kinds = {i['kind'] for i in r1['issues'] if i['slug'] == 'humidor-wrapper-storage'}
+            self.assertIn('body-refresh-missing-substantive-proof', ts_kinds)
+            self.assertIn('body-refresh-missing-para1-numeric-hook', ts_kinds)
+            # Biography and calculator routes are exempt from body-refresh 5-signal failure
+            self.assertFalse(any(i['slug'] in ('who-is-jose-pepin-garcia', 'cigar-humidor-calculator') for i in r1['issues']))
+
+            # Round 2 honors Zero-Block once .precheck-round1.done exists
+            r2 = g.precheck_drafts(
+                repo,
+                'reports/run/approval-manifest.json',
+                'reports/run/drafts',
+                prompts_dir='reports/run/prompts',
+            )
+            self.assertEqual(r2['status'], 'PASS')
+            self.assertTrue(any(a.get('round2ZeroBlockPass') and a.get('slug') == 'my-father' for a in r2['informationGainAdvisory']))
+
+            # Reset marker on my-father, additively backfill all 5 signals + register Publisher's Take -> Round 1 PASS!
+            (repo / 'reports/run/prompts/my-father.precheck-round1.done').unlink()
+            (repo / 'src/content/brands/my-father.md').write_text(
+                '---\ntitle: "My Father Cigars Brand Guide"\nslug: "my-father"\n---\n\n'
+                'My Father Cigars blends full-bodied Nicaraguan vitolas aged at 65% RH across 6 core factory lines.\n\n'
+                '## Humidor Aging & Wrapper Selection Across Three Storage Scenarios\n\n'
+                'In our internal storage and specification modeling across three humidor scenarios, we compared wrapper oil retention, '
+                'resting windows, and ring-gauge airflow using published factory blend specs and our '
+                '[Cigar Humidor Calculator](/calculators/cigar-humidor-calculator). '
+                'Scenario 1 covers 25-count desktop cedar travel storage at 65% RH for Corojo wrappers; '
+                'Scenario 2 covers 100-count cabinet resting over 90 days for Oscuro Le Bijou vitolas; '
+                'Scenario 3 covers multi-box long-term aging above 180 days at 63% RH. '
+                'When to walk away (counterexample): Walk away if you prefer mild Connecticut-shade morning cigars or store sticks above 72% RH '
+                'without two-way humidity packs, where dense Oscuro ligero blends tunnel and lose draw balance. '
+                + ('Verified factory vitola specification and ring-gauge detail from primary catalog. ' * 16) + '\n\n'
+                '| Scenario | Target RH & Rest | Best My Father Line |\n'
+                '| --- | --- | --- |\n'
+                '| Scenario 1: Desktop Ready | 65% RH / 14 days | Flor de las Antillas Toro |\n'
+                '| Scenario 2: Cabinet Rest | 65% RH / 90 days | Le Bijou 1922 Torpedo |\n'
+                '| Scenario 3: Long Aging | 63% RH / 180+ days | The Judge Grand Robusto |\n'
+            )
+            (repo / 'src/data/reviewer-notes.ts').write_text(
+                'export const REVIEWER_NOTES: Record<string, any> = {\n'
+                '  "/brands/my-father/": {\n'
+                '    label: "Publisher\'s Take",\n'
+                '    reviewedDate: "December 5, 2026",\n'
+                '    note: "Heavy Oscuro wrappers punish over-humidified desktop boxes with plugged draws after month one. Skip Le Bijou boxes unless you hold steady 65% RH and rest sticks two weeks before lighting."\n'
+                '  }\n'
+                '};\n'
+            )
+            r1_backfilled = g.precheck_drafts(
+                repo,
+                'reports/run/approval-manifest.json',
+                'reports/run/drafts',
+                prompts_dir='reports/run/prompts',
+                routes=['/brands/my-father'],
+            )
+            self.assertEqual(r1_backfilled['status'], 'PASS', r1_backfilled)
+
+    def test_validate_analysis_rejects_non_exempt_reported_optouts_and_allows_exempt_routes(self):
+        # Switch self.plan off 'Synthetic test fixture' to a real routine source so Round-1 enforcement runs
+        self.plan['source'] = 'search-gap-content-auto'
+        self.row['target'] = '/vehicles/most-powerful-rockets-compared'
+        self.brief['target'] = self.row['target']
+        self.brief['inboundLinks']['placements'][0]['target'] = self.row['target']
+        self.brief['outboundLinks']['placements'][0]['source'] = self.row['target']
+        self.packet['route'] = self.row['target']
+        self.bind_plan()
+
+        # 1) Non-exempt route with basis='reported' and NASA/no-price opt-out excuse fails Round 1
+        bad_pkt = copy.deepcopy(self.packet)
+        bad_pkt.pop('execution', None)
+        bad_pkt.pop('counterexample', None)
+        bad_pkt.update(
+            basis='reported',
+            whyNoQuantitativeAnalysis='NASA documentation answers directly and no price exists for government launch vehicles.',
+            reasoning='Summarized published thrust figures from agency fact sheets.',
+        )
+        pkt_path = self.root / 'evidence/most-powerful-rockets-compared/evidence.json'
+        pkt_path.parent.mkdir(parents=True, exist_ok=True)
+        pkt_path.write_text(json.dumps(bad_pkt))
+
+        with self.assertRaisesRegex(ValueError, 'cannot opt out of 5-Signal internal proof'):
+            g.validate_analysis(self.root, bad_pkt, packet_path=pkt_path)
+        marker = pkt_path.parent / '.analysis-round1-most-powerful-rockets-compared.done'
+        self.assertTrue(marker.is_file())
+
+        # Round 2 honors zero-block once marker exists
+        g.validate_analysis(self.root, bad_pkt, packet_path=pkt_path)
+
+        # 2) Remove marker and supply concrete 3-scenario payload/orbit trade-off comparison + counterexample -> Round 1 PASS!
+        marker.unlink()
+        good_rep = copy.deepcopy(bad_pkt)
+        good_rep.update(
+            whyNoQuantitativeAnalysis='Commercial per-launch contract prices vary by government mission; evaluated published LEO/TLI mass-to-orbit specs across three mission scenarios.',
+            finding='Across three payload scenarios (Scenario 1: 25t LEO constellation deployment, Scenario 2: 45t lunar TLI cargo, Scenario 3: 100t+ super-heavy orbital refuel architecture), Starship leads raw LEO mass while Falcon Heavy holds flight-proven high-energy C3 Insertion.',
+            reasoning='Compared verified FAA/NASA payload planner mass thresholds across three orbital scenarios without inventing unpublished contract prices.',
+            counterexample='Walk away if your mission requires flight-certified Category 3 high-energy C3 insertion before orbital refueling is demonstrated; select Falcon Heavy or Vulcan Centaur instead.',
+        )
+        g.validate_analysis(self.root, good_rep, packet_path=pkt_path)
+
+        # 3) Public-figure biography route (`/people/*`) passes Round 1 with simple `basis: "reported"` without forcing 3 scenarios
+        self.row['target'] = '/people/gwynne-shotwell'
+        self.brief['target'] = self.row['target']
+        self.brief['inboundLinks']['placements'][0]['target'] = self.row['target']
+        self.brief['outboundLinks']['placements'][0]['source'] = self.row['target']
+        self.bind_plan()
+        bio_pkt = copy.deepcopy(bad_pkt)
+        bio_pkt['route'] = '/people/gwynne-shotwell'
+        bio_pkt['approvedPlan'] = {'manifest': self.ref('plan.json'), 'review': self.ref('review.json'), 'actionId': 'A1'}
+        bio_pkt['whyNoQuantitativeAnalysis'] = 'Biographical career profile relies strictly on verified institutional appointments.'
+        g.validate_analysis(self.root, bio_pkt)
+
+        # 4) Regulated medical site (`medicalfrontier.org` in content-review-policy.json) also passes Round 1 with `basis: "reported"`
+        (self.root / '.claude').mkdir(parents=True, exist_ok=True)
+        (self.root / '.claude/content-review-policy.json').write_text(json.dumps({'canonicalHosts': ['medicalfrontier.org']}))
+        shutil.copyfile(Path(__file__).with_name('mindmap-tracks.py'), self.root / '.claude/tools/mindmap-tracks.py')
+        self.row['target'] = '/guides/phase-2-ketamine-protocol-overview'
+        self.brief['target'] = self.row['target']
+        self.brief['inboundLinks']['placements'][0]['target'] = self.row['target']
+        self.brief['outboundLinks']['placements'][0]['source'] = self.row['target']
+        self.bind_plan()
+        med_pkt = copy.deepcopy(bad_pkt)
+        med_pkt['route'] = '/guides/phase-2-ketamine-protocol-overview'
+        med_pkt['approvedPlan'] = {'manifest': self.ref('plan.json'), 'review': self.ref('review.json'), 'actionId': 'A1'}
+        med_pkt['whyNoQuantitativeAnalysis'] = 'Regulated clinical trial summary excludes synthetic commercial scenario modeling.'
+        g.validate_analysis(self.root, med_pkt)
+
 
 if __name__ == '__main__':
     unittest.main()

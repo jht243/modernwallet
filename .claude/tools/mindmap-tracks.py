@@ -570,7 +570,9 @@ FORBIDDEN_PROOF_OPTOUT_RE = re.compile(
     r'no\s+price(?:,\s*rate)?(?:\s+or\s+measurable\s+input)?\s+exists|'
     r'nothing\s+to\s+calculate|'
     r'records\s+dated,\s*sourced\s+facts\s+about\s+one\s+entity|'
-    r'no\s+official\s+(?:neighborhood\s+)?crime\s+stat(?:istic)?s',
+    r'no\s+official\s+(?:neighborhood\s+)?crime\s+stat(?:istic)?s|'
+    r'combat\s+drone[^\n]{0,80}no\s+defensible\s+estimate|'
+    r'undisclosed\s+price(?:/performance)?[^\n]{0,80}(?:no\s+numerical|no\s+defensible)',
     re.I,
 )
 
@@ -766,6 +768,10 @@ def resolve_page_type_and_evidence_pool(
         'regulated-legal-or-financial',
         'public-figure-biography',
     )
+    is_calculator_page = bool(
+        clean_route.startswith(('/tools/', '/calculators/'))
+        or re.search(r'(?:^|-)(?:calculator|converter|checker|estimator|simulator|sizer)(?:$|-)', slug, re.I)
+    )
     voice_profile = load_reviewer_voice_profile(root)
     is_medical_no_quote = _is_medical_or_excluded_no_quote_site(root)
     has_reviewer_store = any((root / rel).is_file() for rel in (
@@ -786,6 +792,8 @@ def resolve_page_type_and_evidence_pool(
         'track': track,
         'testedEligible': elig['eligible'],
         'legitimateZeroInternalDomain': legitimate_zero_data_domain,
+        'legitimateExemption': legitimate_zero_data_domain,
+        'isCalculatorPage': is_calculator_page,
         'poolPresented': True,
         'poolCount': len(pool),
         'pool': pool,

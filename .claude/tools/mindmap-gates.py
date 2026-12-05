@@ -762,7 +762,7 @@ def layer3_comparisons(root, packet):
                     'Incomplete practical item/repetition coverage')
 
 
-def analysis(root, packet):
+def analysis(root, packet, packet_path=None, *, enforce_round1_proof=True):
     require(packet.get('gateSchemaVersion') == VERSION, 'Missing current analysis gate packet')
     for field in ['author', 'route', 'readerQuestion']:
         content(packet.get(field), 'analysis.' + field)
@@ -773,7 +773,8 @@ def analysis(root, packet):
         artifact(root, packet.get('existingAnswer'))
         return packet
     bound = packet.get('approvedPlan', {})
-    plan = read(artifact(root, bound.get('manifest')))
+    m_art = artifact(root, bound.get('manifest'))
+    plan = read(m_art)
     require(plan.get('preparationMode', 'full') == 'full',
             'Fast-scope chart requires post-approval full brief and link-inspection expansion before Phase 3 analysis or writing')
     chart(root, plan, read(artifact(root, bound.get('review'))))
@@ -844,10 +845,17 @@ def analysis(root, packet):
     else:
         content(packet.get('whyNoQuantitativeAnalysis'), 'relevance-based non-quantitative rationale')
         content(packet.get('reasoning'), 'source-to-conclusion reasoning')
+        if enforce_round1_proof and basis == 'reported':
+            _validate_round1_reported_analysis(root, plan, rows[0], packet, m_art, packet_path=packet_path)
     return packet
 
 
-def generation(root, plan, review, packet, slug, section=False):
+def validate_analysis(root, packet, packet_path=None):
+    """Validate `evidence/<slug>/evidence.json`, enforcing Round-1 3-scenario proof on non-exempt routes."""
+    return analysis(root, packet, packet_path=packet_path, enforce_round1_proof=True)
+
+
+def generation(root, plan, review, packet, slug, section=False, packet_path=None):
     require(plan.get('preparationMode', 'full') == 'full',
             'Fast-scope chart requires post-approval full brief and link-inspection expansion before Phase 3 analysis or writing')
     chart(root, plan, review)
@@ -855,7 +863,7 @@ def generation(root, plan, review, packet, slug, section=False):
     complete_news_chart(root, plan, review)
     complete_hype_chart(root, plan, review)
     complete_competitor_chart(root, plan, review)
-    analysis(root, packet)
+    analysis(root, packet, packet_path=packet_path)
     require(packet['basis'] != 'no-addition', 'No-addition is terminal; do not call the writer')
     require(digest(read(artifact(root, packet['approvedPlan']['manifest']))) == digest(plan),
             'Writer and analysis refer to different approved plans')
@@ -987,7 +995,7 @@ def check_calculation_replay(original, rerun, normalization=None):
 
 
 def audit_analysis(root, packet, review, replay):
-    analysis(root, packet)
+    analysis(root, packet, enforce_round1_proof=False)
     at_limit = False
     if packet['basis'] != 'no-addition' and review.get('renderedReview'):
         result = read(artifact(root, review['renderedReview']))
@@ -1553,7 +1561,7 @@ def init_skeleton(root, kind, out=None, out_dir=None, manifest_path=None, review
                 })
             else:
                 pkt.update({
-                    'whyNoQuantitativeAnalysis': 'TODO: explain why primary documentation/policy facts answer this question directly without synthetic modeling',
+                    'whyNoQuantitativeAnalysis': 'TODO: ONLY valid on genuinely exempt routes (public-figure biography, devotional prayer, regulated medical/psychedelic/sanctions, or narrow statutory lookup); on non-exempt commercial/technical/company/country routes use basis="modeled" or include a 3-scenario spec/workload/advisory comparison + counterexample',
                     'reasoning': 'TODO: trace primary source facts in sourceArtifacts to the conclusion and takeaway',
                 })
             ev_path.parent.mkdir(parents=True, exist_ok=True)
@@ -2540,9 +2548,125 @@ FORBIDDEN_PROOF_OPTOUT_RE = re.compile(
     r'no\s+price(?:,\s*rate)?(?:\s+or\s+measurable\s+input)?\s+exists|'
     r'nothing\s+to\s+calculate|'
     r'records\s+dated,\s*sourced\s+facts\s+about\s+one\s+entity|'
-    r'no\s+official\s+(?:neighborhood\s+)?crime\s+stat(?:istic)?s',
+    r'no\s+official\s+(?:neighborhood\s+)?crime\s+stat(?:istic)?s|'
+    r'combat\s+drone[^\n]{0,80}no\s+defensible\s+estimate|'
+    r'undisclosed\s+price(?:/performance)?[^\n]{0,80}(?:no\s+numerical|no\s+defensible)',
     re.I,
 )
+
+
+def _is_bio_route_or_plan(target, plan=None):
+    clean_t = str(target or '').strip()
+    return bool(
+        (
+            re.search(
+                r'(?:^|/)(?:people|person|bio|bios|biographies|authors|executives|founders|profiles)/|(?:^|/)who-is-[a-z0-9-]+(?:/|$)',
+                clean_t,
+                re.I,
+            )
+            and not clean_t.rstrip('/').endswith('-alternatives')
+        )
+        or ('people-radar' in str((plan or {}).get('source') or '').lower())
+    )
+
+
+def _validate_round1_reported_analysis(root, plan, action_row, packet, manifest_file, packet_path=None):
+    """Reject non-exempt `basis: 'reported'` opt-outs in Round 1 (before `.analysis-round1-<slug>.done`)."""
+    root_p = Path(root).resolve()
+    if str(plan.get('source') or '') == 'Synthetic test fixture' or _is_excluded_client_site(root_p):
+        return
+    route = str(packet.get('route') or action_row.get('target') or '').strip()
+    slug = _route_slug(route)
+    if _is_bio_route_or_plan(route, plan):
+        return
+    if route.startswith(('/tools/', '/calculators/')) or re.search(r'(?:^|-)(?:calculator|converter|checker|estimator|simulator|sizer)(?:$|-)', slug, re.I):
+        return
+
+    tracks_mod = _load_tracks_module()
+    legit_exempt = False
+    is_calc_page = False
+    if tracks_mod is not None and hasattr(tracks_mod, 'resolve_page_type_and_evidence_pool'):
+        brief_by_id = {
+            b.get('actionId'): b
+            for b in (plan.get('newPageBriefs') or []) + (plan.get('scopeBriefs') or [])
+            if isinstance(b, dict) and b.get('actionId')
+        }
+        br = brief_by_id.get(action_row.get('id', ''), {})
+        ident = br.get('identity') or {}
+        row_tr = tracks_mod.classify_action(action_row, br, plan) if hasattr(tracks_mod, 'classify_action') else 'guide'
+        pool_info = tracks_mod.resolve_page_type_and_evidence_pool(
+            root_p,
+            route,
+            row_tr,
+            title=str(ident.get('title') or action_row.get('solution') or slug),
+            h1=str(ident.get('title') or action_row.get('solution') or slug),
+            description=str(action_row.get('problem') or ''),
+        )
+        legit_exempt = bool(pool_info.get('legitimateExemption') or pool_info.get('legitimateZeroInternalDomain'))
+        is_calc_page = bool(pool_info.get('isCalculatorPage'))
+    if legit_exempt or is_calc_page:
+        return
+
+    m_dir = Path(manifest_file).resolve().parent
+    pkt_dir = None
+    if packet_path:
+        cand_p = Path(packet_path)
+        pkt_dir = (cand_p if cand_p.is_absolute() else (root_p / cand_p)).resolve().parent
+    if pkt_dir is None:
+        pkt_dir = (m_dir / 'evidence' / slug) if (m_dir / 'evidence' / slug).is_dir() else m_dir
+
+    marker_name = f'.analysis-round1-{slug}.done'
+    marker_candidates = [
+        pkt_dir / marker_name,
+        m_dir / marker_name,
+        m_dir / 'evidence' / slug / marker_name,
+    ]
+    if any(mc.is_file() for mc in marker_candidates):
+        return
+
+    why_txt = str(packet.get('whyNoQuantitativeAnalysis') or '')
+    find_txt = str(packet.get('finding') or '')
+    reas_txt = str(packet.get('reasoning') or '')
+    cond_txt = str(packet.get('conditions') or '')
+    ce_txt = str(packet.get('counterexample') or '')
+    optout_blob = f'{why_txt}\n{find_txt}\n{reas_txt}'
+    combined_txt = f'{find_txt}\n{reas_txt}\n{cond_txt}\n{why_txt}'
+
+    optout_hit = bool(FORBIDDEN_PROOF_OPTOUT_RE.search(optout_blob))
+    has_three_scenarios = bool(
+        re.search(
+            r'\b(?:three|3)\s+[a-z0-9\s/-]{0,45}(?:scenarios?|tiers?|workloads?|profiles?|configurations?|advisories|sizes?|deployments?|options?)\b'
+            r'|\bscenario\s*1\b[\s\S]*?\bscenario\s*2\b[\s\S]*?\bscenario\s*3\b',
+            combined_txt,
+            re.I,
+        )
+    )
+    has_counterexample = bool(
+        (ce_txt.strip() and not ce_txt.strip().upper().startswith('TODO'))
+        or COUNTEREXAMPLE_RE.search(f'{combined_txt}\n{ce_txt}')
+    )
+    if not optout_hit and has_three_scenarios and has_counterexample:
+        return
+
+    try:
+        pkt_dir.mkdir(parents=True, exist_ok=True)
+        (pkt_dir / marker_name).write_text('round1-analysis-coached\n')
+    except Exception:
+        pass
+
+    reasons = []
+    if optout_hit:
+        reasons.append('matched forbidden non-price opt-out excuse (`FORBIDDEN_PROOF_OPTOUT_RE`)')
+    if not has_three_scenarios:
+        reasons.append('missing explicit 3-scenario comparison structure (`three scenarios` / `Scenario 1..3`)')
+    if not has_counterexample:
+        reasons.append('missing explicit walk-away counterexample (`counterexample` field or `walk away if` / `skip ... when`)')
+    raise ValueError(
+        f'Non-exempt route {route} cannot opt out of 5-Signal internal proof with `basis: "reported"` ({"; ".join(reasons)}). '
+        'Upgrade `evidence.json` to `basis: "modeled"` with deterministic 3-scenario execution OR record a concrete 3-scenario '
+        'specification, capability-tier, operational-workload, or official-advisory trade-off comparison + explicit walk-away '
+        '`counterexample` grounded 100% in verified primary facts (removing any "no price exists" / "documentation answers" excuse).'
+    )
 
 _SUBSTANTIVE_PROOF_CUE_RE = re.compile(
     r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|hardware|fleet-readiness|procurement|site-readiness|workload|migration|infrastructure|cryptographic|operational|advisory|safety|token|tco|break-even|testing|modeling|analysis|calculation|comparison|evaluation|breakdown|matrix)|'
@@ -2679,6 +2803,288 @@ def _evaluate_top_half_3scenario_model(data, raw_txt):
         or re.search(r'\b(?:three|3)\s+[a-z0-9\s-]{0,35}(?:scenarios?|workloads?|profiles?|tiers?|sizes?)\b|\bscenario\s*[123a-c]\b', top_slice, re.I)
     )
     return (offset_pct, top_words, has_multi)
+
+
+def _match_balanced_span(text, open_idx):
+    pairs = {'{': '}', '[': ']'}
+    open_ch = text[open_idx]
+    close_ch = pairs[open_ch]
+    depth = 0
+    quote = None
+    i = open_idx
+    n = len(text)
+    while i < n:
+        c = text[i]
+        if quote:
+            if c == '\\':
+                i += 2
+                continue
+            if c == quote:
+                quote = None
+        elif c in ('"', "'", '`'):
+            quote = c
+        elif text.startswith('//', i):
+            nl = text.find('\n', i)
+            i = n if nl < 0 else nl
+            continue
+        elif text.startswith('/*', i):
+            end_c = text.find('*/', i + 2)
+            i = n if end_c < 0 else end_c + 2
+            continue
+        elif c == open_ch:
+            depth += 1
+        elif c == close_ch:
+            depth -= 1
+            if depth == 0:
+                return i + 1
+        i += 1
+    return -1
+
+
+def _find_enclosing_object_span(src, pos):
+    stack = []
+    quote = None
+    i = 0
+    n = len(src)
+    best = None
+    while i < n:
+        c = src[i]
+        if quote:
+            if c == '\\':
+                i += 2
+                continue
+            if c == quote:
+                quote = None
+        elif c in ('"', "'", '`'):
+            quote = c
+        elif src.startswith('//', i):
+            nl = src.find('\n', i)
+            i = n if nl < 0 else nl
+            continue
+        elif src.startswith('/*', i):
+            end_c = src.find('*/', i + 2)
+            i = n if end_c < 0 else end_c + 2
+            continue
+        elif c == '{':
+            stack.append(i)
+        elif c == '}' and stack:
+            start = stack.pop()
+            if start <= pos < i + 1:
+                if best is None or (i + 1 - start) < (best[1] - best[0]):
+                    best = (start, i + 1)
+        i += 1
+    return best
+
+
+def _extract_js_strings(snippet):
+    out = []
+    for m in re.finditer(r'(["\'`])((?:\\.|(?!\1).)*)\1', snippet, re.S):
+        raw_s = m.group(2)
+        raw_s = raw_s.replace('\\n', '\n').replace("\\'", "'").replace('\\"', '"')
+        if raw_s.strip():
+            out.append(raw_s)
+    return out
+
+
+def _parse_ts_entry_dict(entry_src):
+    try:
+        parsed = json.loads(entry_src)
+        if isinstance(parsed, dict):
+            return parsed
+    except Exception:
+        pass
+    out = {}
+    for arr_field in ('introText', 'intro', 'opening'):
+        m = re.search(rf'["\']?{arr_field}["\']?\s*:\s*\[', entry_src)
+        if m:
+            end_i = _match_balanced_span(entry_src, m.end() - 1)
+            if end_i > 0:
+                strs = _extract_js_strings(entry_src[m.end():end_i - 1])
+                if strs:
+                    out[arr_field] = strs
+                    break
+        m_s = re.search(rf'["\']?{arr_field}["\']?\s*:\s*(["\'`])((?:\\.|(?!\1).)*)\1', entry_src, re.S)
+        if m_s and len(m_s.group(2).strip()) > 15:
+            out[arr_field] = m_s.group(2).replace('\\n', '\n').replace("\\'", "'").replace('\\"', '"')
+            break
+    for s_field in ('summary', 'body_html'):
+        m_sf = re.search(rf'["\']?{s_field}["\']?\s*:\s*(["\'`])((?:\\.|(?!\1).)*)\1', entry_src, re.S)
+        if m_sf and m_sf.group(2).strip():
+            out[s_field] = m_sf.group(2).replace('\\n', '\n').replace("\\'", "'").replace('\\"', '"')
+    if re.search(r'["\']?scenarioTable["\']?\s*:\s*\{', entry_src):
+        out['scenarioTable'] = {'present': True}
+    if re.search(r'["\']?howWeTested["\']?\s*:\s*\[', entry_src):
+        out['howWeTested'] = ['present']
+    m_rn = re.search(r'["\']?reviewerNote["\']?\s*:\s*\{([\s\S]{10,800}?)\}', entry_src)
+    if m_rn:
+        m_nt = re.search(r'["\']?note["\']?\s*:\s*(["\'`])((?:\\.|(?!\1).)*)\1', m_rn.group(1), re.S)
+        if m_nt:
+            out['reviewerNote'] = {'note': m_nt.group(2).replace("\\'", "'").replace('\\"', '"').strip()}
+    for sec_key in ('sections', 'buyingGuide', 'bodySections'):
+        m_sec = re.search(rf'["\']?{sec_key}["\']?\s*:\s*\[', entry_src)
+        if not m_sec:
+            continue
+        sec_end = _match_balanced_span(entry_src, m_sec.end() - 1)
+        if sec_end <= 0:
+            continue
+        arr_body = entry_src[m_sec.end():sec_end - 1]
+        secs = []
+        idx = 0
+        while idx < len(arr_body):
+            ob = arr_body.find('{', idx)
+            if ob < 0:
+                break
+            cb = _match_balanced_span(arr_body, ob)
+            if cb <= 0:
+                break
+            sec_chunk = arr_body[ob:cb]
+            sec_dict = {}
+            mh = re.search(r'["\']?(?:heading|h2|title)["\']?\s*:\s*(["\'`])((?:\\.|(?!\1).)*)\1', sec_chunk, re.S)
+            if mh:
+                sec_dict['heading'] = mh.group(2)
+            for b_key in ('content', 'paragraphs', 'body'):
+                mb_arr = re.search(rf'["\']?{b_key}["\']?\s*:\s*\[', sec_chunk)
+                if mb_arr:
+                    b_end = _match_balanced_span(sec_chunk, mb_arr.end() - 1)
+                    if b_end > 0:
+                        sec_dict['content'] = _extract_js_strings(sec_chunk[mb_arr.end():b_end - 1])
+                        break
+                mb_str = re.search(rf'["\']?{b_key}["\']?\s*:\s*(["\'`])((?:\\.|(?!\1).)*)\1', sec_chunk, re.S)
+                if mb_str:
+                    sec_dict['content'] = [mb_str.group(2).replace('\\n', '\n').replace("\\'", "'").replace('\\"', '"')]
+                    break
+            mt = re.search(r'["\']?table["\']?\s*:\s*\{', sec_chunk)
+            if mt:
+                t_end = _match_balanced_span(sec_chunk, mt.end() - 1)
+                if t_end > 0:
+                    t_str = sec_chunk[mt.end() - 1:t_end]
+                    try:
+                        sec_dict['table'] = json.loads(t_str)
+                    except Exception:
+                        sec_dict['table'] = {'headers': ['Col'], 'rows': _extract_js_strings(t_str)}
+            secs.append(sec_dict)
+            idx = cb
+        if secs:
+            out['sections'] = secs
+            break
+    return out if out else None
+
+
+def _locate_existing_route_target(root, target):
+    """Locate an existing route's modified target file on disk across Astro/Next/TS/JSON/MD stores.
+    Returns `(rel_path, page_dict_or_none, page_raw_text)` or `None` if not present on disk."""
+    root_p = Path(root).resolve()
+    clean_rt = _norm_route_path(target)
+    slug = _route_slug(target)
+    if not clean_rt or not slug or clean_rt == '/':
+        return None
+    skip_names = {'reviewer-notes.ts', 'reviewernotes.ts', 'types.ts', 'index.ts', 'pricing.ts', 'ia.json', 'park-facts.json'}
+
+    # 1. Direct standalone content/page files matching slug (`src/content/**`, `content/**`, `data/**/*.json`, `src/pages/**`, `app/**`)
+    rel_segs = [s for s in clean_rt.strip('/').split('/') if s]
+    standalone_candidates = []
+    for base_rel in ('src/content', 'content', 'data', 'src/data', 'src/pages', 'app', 'src/app'):
+        base_dir = root_p / base_rel
+        if not base_dir.is_dir():
+            continue
+        for fp in sorted(base_dir.rglob('*')):
+            if not fp.is_file() or fp.name.lower() in skip_names or '_test.' in fp.name or '.test.' in fp.name:
+                continue
+            if fp.suffix not in ('.md', '.mdx', '.json', '.astro', '.tsx', '.ts'):
+                continue
+            stem_low = fp.stem.lower()
+            parent_low = fp.parent.name.lower()
+            is_slug_file = (stem_low == slug.lower())
+            is_index_route = (stem_low in ('index', 'page') and parent_low == slug.lower())
+            if not (is_slug_file or is_index_route):
+                continue
+            rel_str = fp.relative_to(root_p).as_posix()
+            seg_bonus = sum(1 for seg in rel_segs[:-1] if f'/{seg.lower()}/' in f'/{rel_str.lower()}/')
+            standalone_candidates.append((-seg_bonus, rel_str, fp))
+    if standalone_candidates:
+        standalone_candidates.sort(key=lambda x: (x[0], x[1]))
+        _, rel_str, fp = standalone_candidates[0]
+        raw = fp.read_text(errors='ignore')
+        if fp.suffix == '.json':
+            try:
+                obj = json.loads(raw)
+                if isinstance(obj, dict):
+                    return (rel_str, obj, raw)
+            except Exception:
+                pass
+            return (rel_str, None, raw)
+        if fp.suffix in ('.md', '.mdx'):
+            fm_dict = None
+            fm_m = re.match(r'\A---\n(.*?)\n---\n', raw, flags=re.S)
+            if fm_m:
+                rn_fm = re.search(r'(?m)^reviewerNote:\s*["\']?([^\n"\']{18,500})["\']?\s*$', fm_m.group(1))
+                if rn_fm:
+                    fm_dict = {'reviewerNote': {'note': rn_fm.group(1).strip()}}
+            return (rel_str, fm_dict, raw)
+        if fp.suffix == '.ts':
+            m_exp = re.search(r'export\s+(?:const\s+\w+(?:\s*:[^=]+)?\s*=|default)\s*\{', raw)
+            if m_exp:
+                end_b = _match_balanced_span(raw, m_exp.end() - 1)
+                if end_b > 0:
+                    entry_s = raw[m_exp.end() - 1:end_b]
+                    return (rel_str, _parse_ts_entry_dict(entry_s), entry_s)
+            return (rel_str, _parse_ts_entry_dict(raw), raw)
+        # .astro / .tsx standalone route
+        markup = re.sub(r'\A---\n.*?\n---\n', '', raw, flags=re.S)
+        markup_dict = {'body_html': markup} if '<p' in markup.lower() else None
+        return (rel_str, markup_dict, markup)
+
+    # 2. Shared JSON page stores (`data/**/*.json`, `src/data/**/*.json`, `content/**/*.json`)
+    for j_base in ('data', 'src/data', 'content', 'src/content'):
+        jb = root_p / j_base
+        if not jb.is_dir():
+            continue
+        for jp in sorted(jb.rglob('*.json')):
+            if jp.name.lower() in skip_names or '_test.' in jp.name:
+                continue
+            try:
+                doc = json.loads(jp.read_text(errors='ignore'))
+            except Exception:
+                continue
+            rel_str = jp.relative_to(root_p).as_posix()
+            items = doc.get('pages') if isinstance(doc, dict) and isinstance(doc.get('pages'), list) else (doc if isinstance(doc, list) else None)
+            if isinstance(items, list):
+                for item in items:
+                    if not isinstance(item, dict):
+                        continue
+                    it_rt = _norm_route_path(item.get('route') or item.get('path') or item.get('url') or '')
+                    it_sl = str(item.get('slug') or item.get('id') or '').strip().lower()
+                    if (it_rt and it_rt == clean_rt) or (it_sl and it_sl == slug.lower()):
+                        return (rel_str, item, json.dumps(item, ensure_ascii=False))
+            elif isinstance(doc, dict):
+                for k_cand in (clean_rt, clean_rt + '/', slug):
+                    if isinstance(doc.get(k_cand), dict):
+                        item = doc[k_cand]
+                        return (rel_str, item, json.dumps(item, ensure_ascii=False))
+
+    # 3. Shared TypeScript content stores (`data/*.ts`, `src/data/*.ts`, `lib/*content*.ts`, `src/lib/*content*.ts`)
+    ts_candidates = []
+    for gl in ('data/*.ts', 'src/data/*.ts', 'lib/*content*.ts', 'src/lib/*content*.ts'):
+        ts_candidates.extend(sorted(root_p.glob(gl)))
+    slug_pat = re.compile(rf'["\']?slug["\']?\s*:\s*["\']{re.escape(slug)}["\']')
+    key_pat = re.compile(rf'^\s*["\']?{re.escape(slug)}["\']?\s*:\s*\{{', re.M)
+    for tp in ts_candidates:
+        if not tp.is_file() or tp.name.lower() in skip_names or '_test.' in tp.name:
+            continue
+        src = tp.read_text(errors='ignore')
+        m_sl = slug_pat.search(src)
+        if m_sl:
+            span = _find_enclosing_object_span(src, m_sl.start())
+            if span:
+                entry_s = src[span[0]:span[1]]
+                return (tp.relative_to(root_p).as_posix(), _parse_ts_entry_dict(entry_s), entry_s)
+        m_kp = key_pat.search(src)
+        if m_kp:
+            end_b = _match_balanced_span(src, m_kp.end() - 1)
+            if end_b > 0:
+                entry_s = src[m_kp.end() - 1:end_b]
+                return (tp.relative_to(root_p).as_posix(), _parse_ts_entry_dict(entry_s), entry_s)
+    return None
 
 
 def _registered_reviewer_note_word_count(root, route):
@@ -3203,6 +3609,220 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                 subject_official_hosts=subj_hosts,
             ):
                 issues.append({'slug': slug, **tr_issue})
+
+    # Inspect `update existing body text` rows on disk so legacy pages receive additive 5-Signal backfill in Round 1
+    body_update_rows = [
+        r for r in (plan.get('actions') or [])
+        if isinstance(r, dict) and r.get('bucket') == 'update existing body text' and _matches_route_filter(r.get('target', ''), routes)
+    ]
+    client_excluded_root = _is_excluded_client_site(root)
+    is_synthetic_plan = str(plan.get('source') or '') == 'Synthetic test fixture'
+    for row in body_update_rows:
+        target = str(row.get('target') or '').strip()
+        slug = _route_slug(target)
+        located = _locate_existing_route_target(root, target)
+        if located is None:
+            continue
+        target_rel, page_obj, page_raw = located
+        checked += 1
+        if is_synthetic_plan or client_excluded_root or _is_bio_route_or_plan(target, plan):
+            continue
+        if target.startswith(('/tools/', '/calculators/')) or re.search(r'(?:^|-)(?:calculator|converter|checker|estimator|simulator|sizer)(?:$|-)', slug, re.I):
+            continue
+
+        ev_obj = None
+        ev_f = ev_base / slug / 'evidence.json'
+        if ev_f.is_file():
+            try:
+                ev_obj = read(ev_f)
+            except Exception:
+                ev_obj = None
+        pool_rec = None
+        if p_dir is not None and (p_dir / f'{slug}.pool-receipt.json').is_file():
+            try:
+                pool_rec = read(p_dir / f'{slug}.pool-receipt.json')
+            except Exception:
+                pool_rec = None
+        if pool_rec is None and tracks_mod is not None and hasattr(tracks_mod, 'resolve_page_type_and_evidence_pool'):
+            br_b = brief_by_id.get(row.get('id', ''), {})
+            ident_b = br_b.get('identity') or {}
+            row_tr_b = tracks_mod.classify_action(row, br_b, plan) if hasattr(tracks_mod, 'classify_action') else 'guide'
+            try:
+                pool_rec = tracks_mod.resolve_page_type_and_evidence_pool(
+                    root,
+                    target,
+                    row_tr_b,
+                    title=str(ident_b.get('title') or row.get('solution') or slug),
+                    h1=str(ident_b.get('title') or row.get('solution') or slug),
+                    description=str(row.get('problem') or ''),
+                )
+            except Exception:
+                pool_rec = None
+        if isinstance(pool_rec, dict) and (
+            pool_rec.get('legitimateExemption')
+            or pool_rec.get('legitimateZeroInternalDomain')
+            or pool_rec.get('isCalculatorPage')
+        ):
+            continue
+
+        requires_take = bool((pool_rec or {}).get('requiresPublishersTake'))
+        rn_obj = page_obj.get('reviewerNote') if isinstance(page_obj, dict) else None
+        rn_text = (
+            str(rn_obj.get('note') or '').strip()
+            if isinstance(rn_obj, dict)
+            else (rn_obj.strip() if isinstance(rn_obj, str) else '')
+        )
+        rn_reg_error = None
+        if rn_text and requires_take and tracks_mod is not None and hasattr(tracks_mod, 'register_reviewer_note'):
+            try:
+                tracks_mod.register_reviewer_note(
+                    root,
+                    route=target,
+                    note_text=rn_text,
+                    label=(str(rn_obj.get('label') or '').strip() or None) if isinstance(rn_obj, dict) else None,
+                    reviewed_date=(str(rn_obj.get('reviewedDate') or rn_obj.get('reviewed_date') or '').strip() or None) if isinstance(rn_obj, dict) else None,
+                )
+            except Exception as exc:
+                rn_reg_error = str(exc)
+
+        proof_rec = None
+        q_adv = {}
+        m_calcs = []
+        if tracks_mod is not None and hasattr(tracks_mod, 'log_internal_proof_outcome'):
+            proof_rec = tracks_mod.log_internal_proof_outcome(
+                root,
+                route=target,
+                draft_obj=page_obj if isinstance(page_obj, dict) else None,
+                raw_text=page_raw,
+                evidence_obj=ev_obj,
+                pool_receipt=pool_rec,
+                routine=str(plan.get('source') or plan.get('mindmapTrack') or 'mindmap-pass'),
+                job_id=str(plan.get('jobId') or ''),
+                published_status='body-refresh-checked',
+            )
+            if proof_rec.get('legitimateExemption'):
+                continue
+            if isinstance(pool_rec, dict) and pool_rec.get('matchedCalculators'):
+                m_calcs = list(pool_rec['matchedCalculators'])
+            elif hasattr(tracks_mod, 'match_site_calculators_and_usage'):
+                calc_q = ' '.join([
+                    slug.replace('-', ' '),
+                    target.replace('/', ' ').replace('-', ' '),
+                    str(row.get('solution') or ''),
+                    str(row.get('reader_question') or ''),
+                ])
+                m_calcs = tracks_mod.match_site_calculators_and_usage(root, calc_q, target_route=target, limit=2)
+            if hasattr(tracks_mod, 'assess_draft_proof_quality'):
+                q_adv = tracks_mod.assess_draft_proof_quality(
+                    draft_obj=page_obj if isinstance(page_obj, dict) else None,
+                    raw_text=page_raw,
+                    used_types=proof_rec.get('proofTypesUsed') or [],
+                    legit_exempt=bool(proof_rec.get('legitimateExemption')),
+                    has_generic_tagline_only=('tagline-only-no-substantive-proof' in (proof_rec.get('qualityFlags') or [])),
+                    matched_calculators=m_calcs,
+                    page_category=str(proof_rec.get('pageCategory') or ''),
+                )
+                if q_adv.get('qualityFlags'):
+                    advisories.append({'slug': slug, 'route': target, 'targetFile': target_rel, **q_adv})
+
+        r1_marker_dir = p_dir if p_dir is not None else d_dir
+        r1_marker = r1_marker_dir / f'{slug}.precheck-round1.done'
+        already_coached_r1 = r1_marker.is_file()
+        r1_body_items = []
+        if proof_rec is not None:
+            page_cat_b = str(proof_rec.get('pageCategory') or '')
+            q_flags_b = set((q_adv or {}).get('qualityFlags') or [])
+            offset_pct_b, top_words_b, has_multi_b = _evaluate_top_half_3scenario_model(page_obj, page_raw)
+            min_words_b = 180 if page_cat_b == 'company-profile' else 160
+            optout_b = bool(FORBIDDEN_PROOF_OPTOUT_RE.search(page_raw + '\n' + json.dumps(ev_obj or {}, ensure_ascii=False)))
+
+            # 1. Top-half 3-scenario substantive proof check
+            missing_proof = (
+                not proof_rec.get('usedInternalProof')
+                or optout_b
+                or 'tagline-only-no-substantive-proof' in q_flags_b
+                or offset_pct_b > 45.0
+                or (page_cat_b == 'company-profile' and (top_words_b < 180 or not has_multi_b))
+                or ('internal_cost_or_spec_modeling' in (proof_rec.get('proofTypesUsed') or []) and (top_words_b < min_words_b or not has_multi_b))
+            )
+            if missing_proof:
+                r1_body_items.append({
+                    'slug': slug,
+                    'kind': 'body-refresh-missing-substantive-proof',
+                    'detail': (
+                        f'Existing non-exempt page {target} ({target_rel}) updated via `update existing body text` still lacks a top-half (<=45% offset, <40% target) '
+                        f'180-240w (>={min_words_b}w minimum) 3-scenario internal cost/workload/specification/advisory comparison model + structured table '
+                        f'(usedInternalProof={proof_rec.get("usedInternalProof")}, offsetPct={offset_pct_b}, topWords={top_words_b}, multiScenario={has_multi_b}). '
+                        'Additively backfill the 3-scenario model + table in Section 1 or 2 while preserving existing <title>, <h1>, slug, and prose.'
+                    ),
+                })
+
+            # 2. Explicit walk-away counterexample in top half
+            top_half_b = _extract_top_half_scenario_text(page_obj, page_raw, pct=0.45)
+            if not COUNTEREXAMPLE_RE.search(top_half_b):
+                r1_body_items.append({
+                    'slug': slug,
+                    'kind': 'body-refresh-missing-counterexample',
+                    'detail': (
+                        f'Existing non-exempt page {target} ({target_rel}) updated via `update existing body text` lacks an explicit walk-away counterexample '
+                        '(`walk away if`, `skip ... when`, `when not to use`, or `what would change our answer`) inside the top-half scenario breakdown.'
+                    ),
+                })
+
+            # 3. Concrete Paragraph-1 numeric hook with unit
+            p1_cands_b = _extract_p1_hook_candidates(page_obj, page_raw)
+            missing_p1_b = [
+                lbl for lbl, txt in p1_cands_b
+                if txt and not P1_CONCRETE_NUMBER_RE.search(P1_STRIP_STATUTE_OR_YEAR_RE.sub(' ', txt))
+            ]
+            if not p1_cands_b or missing_p1_b:
+                r1_body_items.append({
+                    'slug': slug,
+                    'kind': 'body-refresh-missing-para1-numeric-hook',
+                    'detail': (
+                        f'Existing non-exempt page {target} ({target_rel}) updated via `update existing body text` lacks a concrete Paragraph-1 numeric hook WITH unit '
+                        f'in {", ".join(missing_p1_b) if missing_p1_b else "Paragraph 1"} (bare 19xx/20xx years and U.S.C./C.F.R. citations do not count).'
+                    ),
+                })
+
+            # 4. Matched site calculator link
+            if m_calcs:
+                full_b_low = (page_raw + ' ' + (json.dumps(page_obj, ensure_ascii=False) if isinstance(page_obj, dict) else '')).lower()
+                if not any(str(mc.get('route') or '').lower().rstrip('/') in full_b_low for mc in m_calcs if mc.get('route')):
+                    top_mc_b = m_calcs[0]
+                    r1_body_items.append({
+                        'slug': slug,
+                        'kind': 'body-refresh-missed-matching-calculator',
+                        'detail': (
+                            f'Existing non-exempt page {target} ({target_rel}) updated via `update existing body text` omitted this site\'s matching calculator '
+                            f'`{top_mc_b.get("route")}` ({top_mc_b.get("title")}). Add a contextual internal link near the top-half scenario model.'
+                        ),
+                    })
+
+            # 5. Wired 2-sentence Publisher's Take (>=18w) on non-medical sites
+            if requires_take and tracks_mod is not None and hasattr(tracks_mod, 'has_registered_reviewer_note'):
+                has_rn_b = tracks_mod.has_registered_reviewer_note(root, target)
+                rn_words_b = _registered_reviewer_note_word_count(root, target) if has_rn_b else 0
+                if not has_rn_b or (0 < rn_words_b < 18):
+                    lint_hint_b = f' (inline reviewerNote registration failed: {rn_reg_error})' if rn_reg_error else (f' (registered note has only {rn_words_b} words; >=18 words required)' if has_rn_b else '')
+                    r1_body_items.append({
+                        'slug': slug,
+                        'kind': 'body-refresh-missing-reviewer-note',
+                        'detail': (
+                            f'Existing non-exempt page {target} ({target_rel}) updated via `update existing body text` lacks a registered >=18w Publisher\'s Take{lint_hint_b}. '
+                            f'Register one via: python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<2 sentences naming post-month-1 friction and who should walk away>"'
+                        ),
+                    })
+
+        if r1_body_items:
+            if not already_coached_r1:
+                issues.extend(r1_body_items)
+                try:
+                    r1_marker.write_text('round1-coached\n')
+                except Exception:
+                    pass
+            else:
+                advisories.append({'slug': slug, 'route': target, 'targetFile': target_rel, 'round2ZeroBlockPass': True, 'deferredRound1Coaching': r1_body_items})
 
     return {
         'status': 'PASS' if not issues else 'FAIL',
@@ -4335,7 +4955,7 @@ def main():
         ), indent=2))
         return
     if a.command == 'validate-analysis':
-        analysis(root, read(a.packet))
+        validate_analysis(root, read(a.packet), packet_path=a.packet)
     elif a.command == 'audit-analysis':
         audit_analysis(root, read(a.packet), read(a.review), a.replay_output)
     elif a.command == 'validate-chart' and not a.review:
@@ -4345,7 +4965,7 @@ def main():
         plan, review = read(a.manifest), read(a.review)
         chart(root, plan, review)
         if a.command == 'generation-check':
-            generation(root, plan, review, read(a.packet), a.slug, a.section)
+            generation(root, plan, review, read(a.packet), a.slug, a.section, packet_path=a.packet)
         if a.command == 'render-chart':
             destination = (root / plan['chartPath']).resolve()
             require(destination.is_relative_to(root) and destination == Path(a.out).resolve(), 'Output must be the manifest\u2019s actual chartPath inside the repository')
