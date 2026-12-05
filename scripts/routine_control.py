@@ -735,6 +735,48 @@ def agent_review_tasks(job, agent, review=None):
     return tasks or ([review] if review else [])
 
 
+def _resolve_reviewer_sandbox_path(store, task, job, agent, raw_value, allow_subdir=False):
+    path = safe_path(store.root, raw_value)
+    tasks = agent_review_tasks(job, agent, task)
+    bases = [(store.root / t['preflight_dir']).resolve() for t in tasks if t.get('preflight_dir')]
+    if any(path == b or b in path.parents for b in bases):
+        return path
+    reports_root = (store.root / 'reports').resolve()
+    primary_base = (store.root / task['preflight_dir']).resolve() if task.get('preflight_dir') else (bases[0] if bases else None)
+    if primary_base is not None and reports_root in path.parents:
+        parts = path.relative_to(reports_root).parts
+        for idx, seg in enumerate(parts):
+            if seg.startswith('preflight'):
+                mapped = primary_base.joinpath(*parts[idx:]).resolve()
+                if primary_base == mapped or primary_base in mapped.parents:
+                    return mapped
+    return None
+
+
+def _resolve_reviewer_instruction(store, path):
+    if not re.fullmatch(r'[A-Za-z0-9_./-]+\.md', path):
+        return None
+    candidates = [path]
+    if path == '.claude/commands/mindmap-pass.md':
+        candidates.append('.claude/commands/mindmappass-getopt.md')
+    elif path.startswith('.claude/commands/mindmap-pass/'):
+        suffix = path[len('.claude/commands/mindmap-pass/'):]
+        candidates.append('.claude/commands/mindmappass-getopt/' + suffix)
+    commands = (store.root / '.claude/commands').resolve()
+    agents_dir = (store.root / '.claude/agents').resolve()
+    for cand in candidates:
+        resolved = (store.root / cand).resolve()
+        if resolved.is_file() and (commands in resolved.parents or agents_dir in resolved.parents or resolved.parent == store.root):
+            return cand
+    return None
+
+
+def _reap_unstarted_pending_tools(job, exclude_tid=None):
+    for k, v in (job.get('tools') or {}).items():
+        if k != exclude_tid and v.get('status') == 'pending' and not v.get('agent'):
+            v.update(status='interrupted', error='Aborted or hook-denied before SubagentStart')
+
+
 def reviewer_understanding(store, task, inp, job=None, agent=None):
     """Canonical retained-evidence operations; no candidate/source writes."""
     command = inp.get('command', '')
@@ -749,14 +791,15 @@ def reviewer_understanding(store, task, inp, job=None, agent=None):
         if required is None or len(args[3:]) != 2 * len(required): return None
         values = dict(zip(args[3::2],args[4::2]))
         if set(values) != required: return None
-        bases = [(store.root / t['preflight_dir']).resolve() for t in agent_review_tasks(job, agent, task) if t.get('preflight_dir')]
+        rewritten = [args[0], str(store.root / '.claude/tools/instruction-understanding.py'), action]
         for key, value in values.items():
-            path = safe_path(store.root, value)
-            if not any(path == b or b in path.parents for b in bases): return None
+            path = _resolve_reviewer_sandbox_path(store, task, job, agent, value)
+            if path is None: return None
             if key == '--run-dir' and not path.is_dir(): return None
             if key in {'--confirmation','--application'} and not path.is_file(): return None
             if key == '--out' and (path.suffix != '.json' or path.exists()): return None
-        return dict(inp, run_in_background=False, timeout=max(inp.get('timeout', 0),600000))
+            rewritten += [key, path.relative_to(store.root.resolve()).as_posix()]
+        return dict(inp, command=shlex.join(rewritten), run_in_background=False, timeout=max(inp.get('timeout', 0),600000))
     except (ValueError,ControlError,OSError): return None
 
 
@@ -790,9 +833,9 @@ def reviewer_preflight(store, task, agent, inp, run_id, job=None):
             elif key in values: return None
             else: values[key] = value
         directory = values.get('--run-dir', '')
-        actual = safe_path(store.root, directory)
         bases = [(store.root / t['preflight_dir']).resolve() for t in agent_review_tasks(job, agent, task) if t.get('preflight_dir')]
-        if not any(actual == b or b in actual.parents for b in bases): return None
+        actual = _resolve_reviewer_sandbox_path(store, task, job, agent, directory)
+        if actual is None: return None
         rel_dir = actual.relative_to(store.root.resolve()).as_posix()
         use_serial = serial_delivery or ('--through' in values and action == 'next')
         out = ([args[0], str(store.root / '.claude/tools/workflow-delivery-serial.local.py'), '--run-dir', rel_dir]
@@ -803,12 +846,9 @@ def reviewer_preflight(store, task, agent, inp, run_id, job=None):
             if (store.root / '.claude/tools/workflow-efficiency.py').is_file() or (store.root / '.claude/workflow-policy.local.json').is_file():
                 out += ['--context-id', agent, '--context-epoch', values.get('--context-epoch', 'initial')]
             for path in instructions:
-                resolved = (store.root / path).resolve()
-                commands = (store.root / '.claude/commands').resolve()
-                agents_dir = (store.root / '.claude/agents').resolve()
-                if not re.fullmatch(r'[A-Za-z0-9_./-]+\.md', path) or not resolved.is_file(): return None
-                if commands not in resolved.parents and agents_dir not in resolved.parents and resolved.parent != store.root: return None
-                out += ['--instruction', path]
+                mapped_inst = _resolve_reviewer_instruction(store, path)
+                if not mapped_inst: return None
+                out += ['--instruction', mapped_inst]
             for key in ('--handoff','--context-packet','--reuse-application'):
                 if key not in values:
                     continue
@@ -828,8 +868,8 @@ def reviewer_preflight(store, task, agent, inp, run_id, job=None):
         else:
             if instructions or set(values) - {'--run-dir','--part','--through','--application'}: return None
             if '--application' in values:
-                application = safe_path(store.root, values['--application'])
-                if action != 'check' or not any(b in application.parents for b in bases) or not application.is_file():
+                application = _resolve_reviewer_sandbox_path(store, task, job, agent, values['--application'])
+                if action != 'check' or application is None or application in bases or not application.is_file():
                     return None
                 out += ['--application', application.relative_to(store.root.resolve()).as_posix()]
             if '--part' in values:
@@ -882,8 +922,11 @@ def hook(store, event):
             authored_evidence = any(internal in path.parents for internal in internals) and path.suffix == '.json' and not path.exists()
             allowed = tool == 'Write' and (path in receipts or path in native_receipt_paths or authored_evidence)
             if not allowed:
+                extra_hint = ''
+                if tool == 'Bash' and ('workflow-preflight.py' in inp.get('command', '') or 'workflow-delivery-serial.local.py' in inp.get('command', '')):
+                    extra_hint = ' (Preflight hint: pass single command without &&/;/pipes/subshells, --run-dir ' + review['preflight_dir'] + ', and existing .claude/commands/*.md --instruction paths.)'
                 return {'hookSpecificOutput': {'hookEventName': name, 'permissionDecision': 'deny',
-                        'permissionDecisionReason': 'Independent reviewer may read sources, use only canonical preflight/delivery/retained-understanding helpers in '+review['preflight_dir']+', and Write its assigned verdict (' + ', '.join(sorted(str(t['receipt']) for t in tasks if t.get('receipt'))) + ') or a new internal JSON application receipt. Other shell commands, connector mutations and content edits are forbidden; ask the root to supply deterministic check artifacts.'}}
+                        'permissionDecisionReason': 'Independent reviewer may read sources, use only canonical preflight/delivery/retained-understanding helpers in '+review['preflight_dir']+', and Write its assigned verdict (' + ', '.join(sorted(str(t['receipt']) for t in tasks if t.get('receipt'))) + ') or a new internal JSON application receipt. Other shell commands, connector mutations and content edits are forbidden; ask the root to supply deterministic check artifacts.' + extra_hint}}
         if tool == 'SendMessage':
             tid = event['tool_use_id']
             recipient = str(inp.get('to') or inp.get('recipient') or inp.get('agent_id') or inp.get('agentId') or '').strip()
@@ -905,6 +948,7 @@ def hook(store, event):
                     if path.is_file(): before[rel] = sha(path.read_bytes())
                 def start_send(s):
                     j = store.owned(s, sid)
+                    _reap_unstarted_pending_tools(j, exclude_tid=tid)
                     j['tools'][tid] = {'status': 'pending', 'review': True, 'agent': recipient, 'receipt': receipt, 'before': before, 'native_receipts': native_receipts, 'created': time.time(), 'preflight_dir': 'reports/routine-control/preflight/' + re.sub(r'[^a-zA-Z0-9_-]', '_', tid)}
                     j['next'] = 'Retrieve the actual pending worker result and receipt; do not launch a duplicate or end while waiting.'
                 store.mutate(start_send)
@@ -942,6 +986,7 @@ def hook(store, event):
                 if path.is_file(): before[rel] = sha(path.read_bytes())
             def start(s):
                 j = store.owned(s, sid)
+                _reap_unstarted_pending_tools(j, exclude_tid=tid)
                 entry = {'status': 'pending', 'review': is_review, 'receipt': receipt, 'before': before, 'native_receipts': native_receipts, 'created': time.time(), 'preflight_dir': 'reports/routine-control/preflight/' + re.sub(r'[^a-zA-Z0-9_-]', '_', tid)}
                 if resumed_agent and any(v.get('agent') == resumed_agent for v in j['tools'].values()):
                     entry['agent'] = resumed_agent
@@ -1206,6 +1251,7 @@ def main(argv=None):
                     raise ControlError('releaseAtAuditLimit is true and candidate is eligible for capped/approved release: publish the exact reviewed candidate live, run rendered-audit.py compare + record-deployment, scraper.py record, and disposition --status published')
             c.update(state=a.status, disposition_evidence=a.evidence)
         elif a.cmd == 'finish':
+            _reap_unstarted_pending_tools(job)
             pending = [v for v in job['tools'].values() if v['status'] == 'pending']
             commands = [v for v in job.get('commands', {}).values() if v['status'] == 'running']
             if pending or commands or any(c['state'] not in TERMINAL for c in state['candidates'].values()):

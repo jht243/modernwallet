@@ -580,6 +580,50 @@ class RoutineFastExitTests(unittest.TestCase):
             self.assertEqual(r_tri['droppedCount'], 3)
             self.assertFalse(clean_p.exists())
 
+    def test_paid_publisher_retries_stalled_overdue_upsell_dispatch_after_90m(self):
+        import hashlib, os
+        from unittest.mock import patch
+        pp = self.root / 'scripts/paid_placements'
+        pp.mkdir(parents=True, exist_ok=True)
+        (self.root / '.git').mkdir(exist_ok=True)
+        (pp / 'ledger.json').write_text(json.dumps({'queued': [], 'fulfilled': []}))
+        (pp / 'fix-queue.json').write_text(json.dumps({'rows': []}))
+        now = dt.datetime.now(dt.timezone.utc)
+        (pp / 'upsell-queue.json').write_text(json.dumps([
+            {
+                'id': 'u_overdue',
+                'status': 'queued',
+                'attempts': 0,
+                'destinationSite': 'layer3labs.io',
+                'sendAfter': (now - dt.timedelta(hours=10)).isoformat().replace('+00:00', 'Z'),
+            }
+        ]))
+        state_file = self.root / '.git/routine-fast-exit-publisher.json'
+        # Simulate a prior dispatch 2h ago that exited on coordinationWait without advancing attempts
+        state_file.write_text(json.dumps({
+            'standingSha256': hashlib.sha256(b'').hexdigest(),
+            'lastUpsellDispatchAt': (now - dt.timedelta(minutes=120)).isoformat(),
+        }))
+        fake_home = self.root / 'fake_home'
+        dispatcher = fake_home / '.layer3-ops/native_cloud_dispatch.py'
+        dispatcher.parent.mkdir(parents=True, exist_ok=True)
+        dispatcher.write_text('import sys; sys.exit(0)\n')
+        prev_remote = os.environ.get('CLAUDE_CODE_REMOTE')
+        try:
+            os.environ['CLAUDE_CODE_REMOTE'] = 'true'
+            with patch.object(Path, 'home', return_value=fake_home), patch('subprocess.run') as mock_run:
+                mock_run.return_value.returncode = 0
+                mock_run.return_value.stdout = 'Sponsor standing: no changes\n'
+                res = self.mod.check_paid_publisher(self.root)
+                self.assertTrue(res['fastExit'])
+                dispatched_calls = [c for c in mock_run.call_args_list if 'dispatch-publisher' in str(c)]
+                self.assertTrue(dispatched_calls, 'Expected overdue unattempted upsell to re-dispatch after >=90m stall')
+        finally:
+            if prev_remote is None:
+                os.environ.pop('CLAUDE_CODE_REMOTE', None)
+            else:
+                os.environ['CLAUDE_CODE_REMOTE'] = prev_remote
+
 
 if __name__ == '__main__':
     unittest.main()

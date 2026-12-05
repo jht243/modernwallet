@@ -567,6 +567,7 @@ def check_paid_publisher(root: Path, *, site: str = 'https://www.layer3labs.io',
         # Respect >=6h multi-hour cooldown on optional upsell backup wakes (2026-11-25 checklist).
         upsell_cooldown = dt.timedelta(hours=6)
         has_due_upsell = False
+        has_overdue_unattempted_upsell = False
         for uid in delegated_upsells:
             urow = upsell_rows_by_id.get(uid) or {}
             ref_raw = urow.get('sendAfter') or urow.get('queuedAt') or urow.get('buildingSince')
@@ -576,13 +577,20 @@ def check_paid_publisher(root: Path, *, site: str = 'https://www.layer3labs.io',
                 ref_dt = None
             if ref_dt is None or (now_utc - ref_dt) >= upsell_cooldown:
                 has_due_upsell = True
+                if urow.get('status') == 'queued' and int(urow.get('attempts') or 0) == 0:
+                    has_overdue_unattempted_upsell = True
                 break
         last_dispatch_raw = prev_state.get('lastUpsellDispatchAt') if isinstance(prev_state, dict) else None
         try:
             last_dispatch_dt = dt.datetime.fromisoformat(str(last_dispatch_raw).replace('Z', '+00:00')) if last_dispatch_raw else None
         except ValueError:
             last_dispatch_dt = None
-        if has_due_upsell and (last_dispatch_dt is None or (now_utc - last_dispatch_dt) >= upsell_cooldown):
+        retry_stalled_wait = dt.timedelta(minutes=90)
+        if has_due_upsell and (
+            last_dispatch_dt is None
+            or (now_utc - last_dispatch_dt) >= upsell_cooldown
+            or (has_overdue_unattempted_upsell and (now_utc - last_dispatch_dt) >= retry_stalled_wait)
+        ):
             dispatcher = Path.home() / '.layer3-ops/native_cloud_dispatch.py'
             if _safe_is_file(dispatcher):
                 try:

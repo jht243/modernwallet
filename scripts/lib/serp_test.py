@@ -67,6 +67,49 @@ class SerpGotoDomainTests(unittest.TestCase):
         self.assertEqual(out["verdict"], "winnable")
         self.assertEqual(out["ai_overview_cited_domains"], ["www.mayoclinic.org"])
 
+    def test_google_goto_recovers_reddit_and_ai_overview_source_labels(self):
+        payload = {
+            "se_results_count": 100,
+            "items": [
+                {
+                    "type": "organic",
+                    "rank_group": 1,
+                    "domain": "google.com",
+                    "breadcrumb": "20+ comments · 2 weeks ago",
+                    "website_name": "Reddit\u00a0·\u00a0r/ClaudeAI",
+                    "url": "https://google.com/goto?url=CAESreddit1",
+                    "links": [
+                        {
+                            "title": "More results from www.reddit.com",
+                            "url": "https://www.google.com/search?q=claude+pro+vs+team+site:www.reddit.com",
+                            "domain": "www.google.com",
+                        }
+                    ],
+                },
+                {
+                    "type": "organic",
+                    "rank_group": 2,
+                    "domain": "google.com",
+                    "breadcrumb": "8 months ago",
+                    "website_name": "Reddit\u00a0·\u00a0@olegtalk",
+                    "url": "https://google.com/goto?url=CAESreddit2",
+                },
+                {
+                    "type": "ai_overview",
+                    "references": [
+                        {"domain": "google.com", "url": "https://google.com/goto?url=CAESai1", "source": "Reddit"},
+                        {"domain": "google.com", "url": "https://google.com/goto?url=CAESai2", "source": "deepseekv4pro.com"},
+                        {"domain": "google.com", "url": "https://google.com/goto?url=CAESai3", "source": "Some Brand"},
+                    ],
+                },
+            ],
+        }
+        out = serp.summarize("claude pro vs team", payload)
+        self.assertEqual(out["top10_domains"], ["www.reddit.com", "reddit.com"])
+        self.assertTrue(out["forum_dominated"])
+        self.assertEqual(out["verdict"], "winnable")
+        self.assertEqual(out["ai_overview_cited_domains"], ["reddit.com", "deepseekv4pro.com"])
+
 
 if __name__ == "__main__":
     unittest.main()

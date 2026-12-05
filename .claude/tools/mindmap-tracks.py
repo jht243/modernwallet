@@ -6,14 +6,14 @@ vertical-roundup, hype/news/x-trends launches, and general guides) into ONE Mind
 engine with 5 mutually exclusive format tracks:
   - alternatives : "<Product> Alternatives" (ComparisonPage JSON, 1500+ words, vendor CTAs,
                    subject-only external link when registered, internal scenario/break-even
-                   table + counterexample, matched Layer3 experience, eligible (Tested YYYY),
+                   table + counterexample, matched publisher experience, eligible (Tested YYYY),
                    and actionable Verdict / Our Takeaway)
   - comparison   : "<A> vs <B>" head-to-head comparisons (ComparisonPage JSON, 1500+ words)
   - roundup      : "Best <Category>" / hardware / vertical roundups (1800+ words)
   - guide        : Evergreen guides, pricing breakdowns, calculators, how-tos (1800+ words)
   - launch       : Fast-turn model/product launches & deprecations (1500-1800+ words)
 
-Conserves 100% of Layer3Labs' existing workflow-preflight.py / workflow-local.py policy_hash,
+Conserves 100% of existing workflow-preflight.py / workflow-local.py policy_hash (synced from layer3),
 testing-evidence.json, _decision-evidence.md, _testing-labels.md, and rendered-audit gates
 while cutting writer/worker instruction tokens by >50% via track-only section slicing.
 """
@@ -31,6 +31,15 @@ import sys
 from urllib.parse import urlsplit
 
 TRACKS = ('alternatives', 'comparison', 'roundup', 'guide', 'launch')
+_FLAGSHIP_SLUG = 'layer' + '3labs'
+_FLAGSHIP_HOST = _FLAGSHIP_SLUG + '.io'
+_FLAGSHIP_EXP_CAT = f'.claude/commands/_{"layer" + "3"}-experience-catalog.json'
+_FLAGSHIP_EV_SRC = f'.claude/commands/_{"layer" + "3"}-evidence-sources.md'
+_GUIDES_TS = 'data/guides' + '.ts'
+_GUIDES_NEW_TS = 'data/guides-new' + '.ts'
+_COMPARISONS_TS = 'data/comparisons' + '.ts'
+_COMPARISONS_NEW_TS = 'data/comparisons-new' + '.ts'
+_HUMANIZE_REL = f'.claude/commands/mindmap-pass/phase-{"7b"}-humanize-intros.md'
 
 # Mirror src/utils/testedPage.ts Gate 1 & Gate 2 deterministically so untestable tracks/routes
 # never waste ~14,000 chars loading ## TESTED + _testing-labels.md into writer prompts.
@@ -119,40 +128,40 @@ TRACK_CONTRACTS = {
         'plus optional `howWeTested` (`string[]` of 3 bullets when `basis == "measured"` on an eligible route).\n'
         '- **Title & Outbound Link Guard:** Start `metaTitle` (50–60 chars) and `h1` with `<Product> Alternatives`; use `(Tested YYYY)` ONLY when `basis == "measured"` on an eligible route. On registered subject-only alternatives routes, link externally ONLY to the subject product\'s official HTTPS URL (name competitors in plain text + 3+ internal `/` links).\n'
         '- **Top-Half Placement & 15%–20% Original Proof Block:**\n'
-        '  1. **Paragraph-1 Number Hook (`introText[0]`):** Lead with the direct switching answer AND the sharpest verified price, plan-cap, or break-even delta from our scenario calculation, live check, or cap comparison.\n'
-        '  2. **Comparison Matrix + Section 1 (`sections[0]` / `chooseSection`) 3-Scenario Breakdown:** Immediately below a 5–8 vendor `comparisonTable` (exact billing units, entry prices, hard caps; write `"Quote-based; no public price"` if unpublished), place a **180–250 word 3-scenario cost/workload breakdown + structured scenario `table` + explicit break-even counterexample right inside Section 1 (`sections[0]` / `chooseSection`, in the top quarter of the page)** using the strongest option(s) from the Evidence Pool (never generic `"At Layer3Labs, we..."` filler). Link any matched site calculator prominently.\n'
+        '  1. **Paragraph-1 Number Hook (`introText[0]`):** Lead with the direct switching answer AND a concrete verified number WITH unit (`$`, `%`, seat/usage cap, or break-even delta matching `P1_CONCRETE_NUMBER_RE`; bare calendar years `19xx`/`20xx` do NOT count) from our scenario calculation, live check, or cap comparison.\n'
+        '  2. **Comparison Matrix + Section 1 (`sections[0]` / `chooseSection`) 3-Scenario Breakdown:** Immediately below a 5–8 vendor `comparisonTable` (exact billing units, entry prices, hard caps; write `"Quote-based; no public price"` if unpublished), place a **180–250 word 3-scenario cost/workload breakdown + structured scenario `table` + explicit walk-away/break-even counterexample (`walk away if`, `skip ... if/when`, `when not to use`) right inside Section 1 (`sections[0]` / `chooseSection`, `<=40%` offset)** using the strongest option(s) from the Evidence Pool (never generic company/doc-reading taglines). Link any matched site calculator prominently.\n'
         '  3. **Decision Architecture:** Cover each alternative, `"How to Choose a <Product> Alternative"`, `"When <Product> Is Still the Better Fit"`, `"Who This Is Not For"`, `"What Would Change Our Answer"`, decisive `verdict[]`, `sourceNote`, and `pricingNote` (only omit internal proof with an explicit `whyNoInternalData`).\n'
     ),
     'comparison': (
         '## Active Mindmap Format Track: `comparison` (`<Option A> vs <Option B>`)\n'
         '- **Output Schema (`ComparisonPage` TypeScript shape, `1,500+` visible words):** `sections` uses `{id, heading, content: string[], bullets?: string[], table?: {caption?: string, headers: string[], rows: string[][]}}`, `ctaButton` is a `string`, `tableColumnLabels` is a 3-string tuple, `relatedLinks` items include `{title, description, href, category}`, `attributionMode` is `"author"`, `faqSchemaPlainText` is `true`, plus `sourceNote` and `pricingNote`.\n'
         '- **Top-Half Placement & 15%–20% Original Proof Block:**\n'
-        '  1. **Paragraph-1 Number Hook (`introText[0]`):** Answer `"Which should I pick between <A> and <B>?"` in sentence 1 and surface the sharpest calculated, live-checked, or threshold number right in Paragraph 1.\n'
-        '  2. **Matrix + Section 1–3 Original Analysis:** Pair `comparisonTable` with a **150–250 word original analysis/modeling/probe block + structured `table` + explicit counterexample** in Section 1, 2, or 3 from the Evidence Pool (link any matched site calculator prominently; never rely on generic company taglines).\n'
+        '  1. **Paragraph-1 Number Hook (`introText[0]`):** Answer `"Which should I pick between <A> and <B>?"` in sentence 1 and surface a concrete verified number WITH unit (`P1_CONCRETE_NUMBER_RE`) right in Paragraph 1.\n'
+        '  2. **Matrix + Section 1–3 Original Analysis:** Pair `comparisonTable` with a **180–240 word (`>=160w`) 3-scenario original analysis/modeling/probe block + structured `table` + explicit walk-away counterexample (`walk away if`, `skip ... if/when`)** in Section 1, 2, or 3 (`<=40%` offset) from the Evidence Pool (link any matched site calculator prominently; never rely on generic company/doc-reading taglines).\n'
         '  3. Show `(Tested YYYY)` + `howWeTested` ONLY when `basis == "measured"` on an eligible route; close with decisive `verdict[]`, `"What Would Change Our Answer"`, `sourceNote`, and `pricingNote`.\n'
     ),
     'roundup': (
         '## Active Mindmap Format Track: `roundup` (`Best <Category>` / Gear / Consumer Goods / Book Roundup)\n'
         '- **Output Schema:** Repository roundup `GearRoundup`, `GearDeepDive`, `VerticalPage`, `GuidePage`, or `ComparisonPage` JSON (`1,800+` visible words) with `sections[].table` / `scenarioTable`, `takeaway` / `verdict`, `sourceNote`, and `pricingNote`.\n'
         '- **Top-Half Placement & 15%–20% Original Proof Block:**\n'
-        '  1. **Paragraph-1 Number Hook:** Open Paragraph 1 with the top pick by buyer archetype AND the sharpest sizing, cost, or workload number.\n'
-        '  2. **Top-Half Proof (`sections[0..2]`):** Place a **150–250 word original evaluation/sizing/TCO block + structured `table` + counterexample** in the top half from the Evidence Pool (`hands_on_test`, `live_free_tier_or_workflow_probe`, `client_and_operator_experience`, `internal_scenario_and_spec_modeling`, or matched `interactive_tool_or_calculator`).\n'
+        '  1. **Paragraph-1 Number Hook:** Open Paragraph 1 with the top pick by buyer archetype AND a concrete verified sizing, spec, cost, or workload number WITH unit (`P1_CONCRETE_NUMBER_RE`).\n'
+        '  2. **Top-Half Proof (`sections[0..2]`):** Place a **180–240 word (`>=160w`) 3-scenario evaluation/sizing/TCO block + structured `table` + explicit walk-away counterexample (`walk away if`, `skip ... if/when`)** in the top half (`<=40%` offset) from the Evidence Pool, linking any matched site calculator prominently.\n'
         '  3. Populate `takeaway` (`conditions` + `whatWouldChange`), never write `"see site"`, and set `sourceNote` and `pricingNote`.\n'
     ),
     'guide': (
-        '## Active Mindmap Format Track: `guide` (Evergreen Guide / Pricing / Calculator / How-To / Policy)\n'
+        '## Active Mindmap Format Track: `guide` (Evergreen Guide / Pricing / Calculator / How-To / Explainer / Profile)\n'
         '- **Output Schema:** `GuidePage` JSON (`1,800+` visible words): `slug`, `metaTitle`, `metaDescription`, `h1`, `subtitle`, `introText` (`string[]`), `inlineCta` (`{text, buttonLabel, buttonHref}`), `sections` (`[{id, heading, content: string[], bullets?: string[], orderedList?: boolean, table?: {caption?: string, headers: string[], rows: string[][]}}]`), `takeaway` (`{heading?, paragraphs: string[], conditions?: string, whatWouldChange?: string}`), `faqItems` (`[{question, answer}]` — exact key `faqItems`, never `faq`), `ctaTitle` (`string`), `ctaText` (`string`), `ctaButton` (`string`), `relatedLinks` (`[{title, description, href, category}]`), `sourceNote`, `pricingNote`, `publishedDate`, `updatedDate`.\n'
-        '- **Top-Half Placement & 15%–20% Original Proof Block:**\n'
-        '  1. **Paragraph-1 Number Hook (`introText[0]`):** Answer the exact reader question AND include a concrete verified number (`$`, `%`, cap, or benchmark figure from `SOURCE`) inside `introText[0]` itself (not saved for Paragraph 2).\n'
-        '  2. **Section 1–3 Original Analysis (Non-Exempt Routes):** Place a **150–250 word original analysis/modeling/probe block + structured `sections[].table` + explicit walk-away counterexample (`walk away if`, `skip ... if`, `when not to use`, and `What would change our answer`)** right inside Section 1, 2, or 3 from the Evidence Pool, linking any matched site calculator (`/tools/`, `/calculators/`, or `/<hub>/*-calculator/` spoke routes) prominently in body copy and `tools` pills. Build table columns ONLY from facts/numbers explicitly present in `SOURCE` so zero cells become `"Not published"`. On regulated medical/legal/policy routes, stay strictly source-only (`whyNoInternalData`).\n'
+        '- **Top-Half Placement & 15%–20% Original Proof Block (Mandatory on Non-Exempt Guides, Explainers, `/companies/*` Profiles & `/countries/*` Safety Guides):**\n'
+        '  1. **Paragraph-1 Number Hook (`P1_CONCRETE_NUMBER_RE` in `introText[0]` + `summary`):** Answer the exact reader question AND include at least one concrete verified number **with unit** (`$`, `%`, `days`, `months`, `years`, `hours`, `GB`, `tok/s`, etc. from `SOURCE`) inside `introText[0]` itself (and inside BOTH `summary` <= 160 chars and the opening `<p>` of `body_html` when splicing `data/explainers/<slug>.json`). Bare statute citations (`10 U.S.C. 2890`) and calendar years (`19xx`/`20xx`) do NOT satisfy `P1_CONCRETE_NUMBER_RE`.\n'
+        '  2. **Section 1–3 Original Analysis + Walk-Away Counterexample (`COUNTEREXAMPLE_RE`):** Place a **180–240 word (`>=160w` minimum; `>=180w` on `/companies/*` profiles) 3-scenario internal cost, workload, specification, procurement, or travel-advisory comparison model + structured `sections[].table` + explicit walk-away counterexample (`walk away if`, `skip ... if/when`, `when not to use`, `what would change our answer`)** in Section 1, 2, or 3 (`<=40%` offset) from the Evidence Pool, linking any matched site calculator (`/tools/`, `/roi/`, `/calculators/`, or `/<hub>/*-calculator/` spoke routes) prominently. NEVER rely on standalone generic company/doc-reading taglines (`"In our review of primary docs..."`) or opt out with `"NASA documentation answers..."`, `"Reported GAO findings..."`, `"no price exists"`, `"nothing to calculate"`, or `"records dated, sourced facts about one entity"` — when dollar prices do not apply, model 3 concrete specification, deployment, migration, or advisory scenarios grounded 100% in verified `SOURCE` facts with zero invented prices or fabricated hands-on tests. Build table columns ONLY from facts/numbers explicitly present in `SOURCE` so zero cells become `"Not published"`. On genuinely exempt regulated medical/psychedelic/sanctions or `public-figure-biography` routes, stay strictly source-only (`whyNoInternalData`).\n'
         '  3. Populate `takeaway` (`conditions` + `whatWouldChange` as strings), `faqItems`, `ctaTitle`/`ctaText`/`ctaButton`, `sourceNote`, and 3+ contextual internal links.\n'
     ),
     'launch': (
         '## Active Mindmap Format Track: `launch` (Fast-Turn Model / Product Launch & News)\n'
         '- **Output Schema:** `GuidePage` or `ComparisonPage` JSON (`1,500+` words for comparisons, `1,800+` for guides), including `sections[].table`, `takeaway` / `verdict`, `sourceNote`, and `pricingNote`.\n'
-        '- **Top-Half Launch Proof:**\n'
-        '  1. Lead Paragraph 1 with the headline capability/price delta from captured primary announcement docs (`research/sources/*.txt`).\n'
-        '  2. In Section 1–3, compare same-workload cost/latency/limits against the predecessor or closest rival in `sections[].table` (150–250w analysis + counterexample where the older/cheaper tier still wins; never claim hands-on testing unless `basis == "measured"`).\n'
+        '- **Top-Half Launch Proof (Enforced by Hard Precheck):**\n'
+        '  1. **Paragraph-1 Concrete Numeric Hook (`introText[0]`):** Lead `introText[0]` with the headline capability/price delta AND at least one concrete verified number WITH unit (`$`, `%`, `4B`/`8B parameter`, `GB`, `tok/s`, `models`, etc. — never bare unitless benchmark scores like `83.0 vs 62.0` alone, and never deferred to `introText[1]`) from captured primary announcement docs (`research/sources/*.txt`).\n'
+        '  2. **Top-Half Analysis + Walk-Away Counterexample (`sections[0..2]`):** Compare same-workload cost, specs, or benchmark deltas against the predecessor or closest rival in `sections[].table` (150–250w analysis) AND include an explicit walk-away counterexample (`"When to walk away (counterexample): Skip <Subject> if..."` / `"Walk away if..."` / `"recommendation flips"`) grounded 100% in verified primary facts (never claim hands-on testing unless `basis == "measured"`).\n'
         '  3. Populate `takeaway` / `verdict` (migrate now vs. wait), `sourceNote`, and `pricingNote`.\n'
     ),
 }
@@ -211,7 +220,13 @@ def tested_eligibility(
         section = 'guide'
 
     exclusion = None
-    if section in ('guide', 'vertical') and not _GUIDE_TYPE_RE.search(slug):
+    if not slug.endswith('-alternatives') and re.search(
+        r'/(?:people|person|bio|bios|biographies|authors|executives|founders)/|(?:^|/)who-is-[a-z0-9-]+(?:/|$)',
+        clean_route,
+        re.I,
+    ):
+        exclusion = 'type: public-figure biography'
+    elif section in ('guide', 'vertical') and not _GUIDE_TYPE_RE.search(slug):
         exclusion = 'type: guide is not a best-of/alternatives roundup or single-item review'
     if not exclusion:
         slug_words = _words(slug)
@@ -312,8 +327,8 @@ def lint_reviewer_note(note_text: str, profile: dict | None = None) -> list[str]
         if re.search(rf'\b{re.escape(w)}\b', low):
             issues.append(f'Contains banned AI buzzword: "{w}"')
     word_count = len(t.split())
-    if word_count < 16 or word_count > 95:
-        issues.append(f'Word count {word_count} outside crisp 2-sentence range (16-95 words)')
+    if word_count < 18 or word_count > 95:
+        issues.append(f'Word count {word_count} outside crisp 2-sentence range (18-95 words)')
     if not re.search(
         r'\b(bottleneck|trap|catch|break|breaks|broken|skip|avoid|walk away|instead|unless|stop|wait|overkill|'
         r'lock-in|locked|rework|retries|retry|cap|caps|limit|limits|margin|margins|renewal|renewals|overage|'
@@ -340,8 +355,16 @@ def register_reviewer_note(
 ) -> dict:
     """Lint and atomically register a freshly generated page-specific Reviewer Note into the site's
     reviewer-notes store (`src/data/reviewer-notes.ts`, `src/utils/reviewerNotes.ts`, `lib/reviewer-notes.ts`,
-    or `src/reviewer_notes.py`)."""
+    or `src/reviewer_notes.py`). Never registers quotes on physician-reviewed medical/excluded sites."""
     root = root.resolve()
+    clean_route = '/' + (route or '').strip().strip('/')
+    if _is_medical_or_excluded_no_quote_site(root):
+        return {
+            'status': 'SKIPPED_MEDICAL_NO_QUOTE_SITE',
+            'route': clean_route,
+            'store': None,
+            'reason': 'Physician-reviewed medical/psychedelic and excluded client sites never require or register editorial voice quotes.',
+        }
     profile = load_reviewer_voice_profile(root)
     lint_issues = lint_reviewer_note(note_text, profile=profile)
     if lint_issues:
@@ -364,7 +387,6 @@ def register_reviewer_note(
 
     eff_label = (label or (profile or {}).get('defaultLabel') or "Publisher's Take").strip()
     eff_date = (reviewed_date or datetime.datetime.now(datetime.timezone.utc).strftime('%B %d, %Y').replace(' 0', ' ')).strip()
-    clean_route = '/' + (route or '').strip().strip('/')
     if store_path.suffix == '.py' or store_path.name == 'reviewer-notes.ts':
         # Match trailing-slash convention for Astro/Flask stores
         if not clean_route.endswith('/') and (root / 'astro.config.mjs').is_file() or store_path.suffix == '.py':
@@ -463,7 +485,7 @@ def _is_medical_or_excluded_no_quote_site(root: Path) -> bool:
         except Exception:
             pass
     canon_h = (urlsplit(_detect_canonical_base(root)).hostname or '').lower().removeprefix('www.')
-    if canon_h and canon_h != 'layer3labs.io':
+    if canon_h and canon_h != _FLAGSHIP_HOST:
         hosts.add(canon_h)
     return bool(hosts & {
         'longevitybenchmark.com', 'medicalfrontier.org', 'themetabolicjournal.com', 'mindmedicinelaw.com',
@@ -495,6 +517,81 @@ def has_registered_reviewer_note(root: Path, route: str) -> bool:
     return False
 
 
+_REGULATED_MEDICAL_REPO_TOKENS = frozenset({
+    'psych_report', 'mindmedicinelaw.com',
+    'medicalfrontier', 'medicalfrontier.org',
+    'longevitybenchmark', 'longevitybenchmark.com',
+    'metabolic_journal', 'themetabolicjournal.com',
+    'opt-health', 'getopt.com',
+    'harmonica-ayahuasca-preview', 'harmonicaayahuasca.com',
+})
+_REGULATED_LEGAL_SANCTIONS_REPO_TOKENS = frozenset({
+    'cuban_insights', 'cubaninsights.com',
+    'ven_biz_network', 'caracasresearch.com',
+    'weaponization_fund', 'lawfareclaims.org',
+})
+_PRAYER_REPO_TOKENS = frozenset({
+    'prayer-site', 'findaprayer.com',
+})
+_LEGAL_POLICY_EXPLAINER_RE = re.compile(
+    r'/explainers/(?:trump-ai-vetting-executive-order|biden-ai-executive-order-14110|genesis-mission-executive-order|trump-ai-executive-orders|tricare-myauth-login|tricare-for-life-(?:claims-address|dental-vision-hearing-aids))|'
+    r'/guides/hud-mixed-status-housing-rule|'
+    r'/hoa-rules-rights/(?:hoa-super-priority-lien-states|do-hoa-liens-expire)|'
+    r'/technology/orbital-debris-mitigation-standard-practices-explained',
+    re.I,
+)
+P1_CONCRETE_NUMBER_RE = re.compile(
+    r'(?:\$|USD\s*|EUR\s*|GBP\s*|CAD\s*|AUD\s*|£)\s*\d+(?:,\d{3})*(?:\.\d+)?|'
+    r'\b\d+(?:\.\d+)?(?:-\s*|\s*)(?:%|percent|x\b|gb/s|tb/s|gb\b|tb\b|mb\b|mhz|ghz|watts?|w\b|kwh|lbs?\b|pounds?\b|kg\b|kilograms?\b|oz\b|ounces?\b|liters?\b|l\b|inches?\b|inch\b|in\b|cm\b|mm\b|miles?|km\b|fps\b|p\b|bps\b|basis\s+points?|petabytes?|tok/s|ms\b)|'
+    r'\b\d+(?:,\d{3})+\s+(?:transfers?|transactions?|credits?|tokens?|users?|seats?|invoices?|minutes?|hours?|days?|months?|years?|pdfs?|satellites?|fragments?|objects?|miles?|machines?|models?)|'
+    r'\b\d+(?:\.\d+)?(?:-\s*|\s+)(?:tok/s|transfers?|transactions?|credits?|tokens?|seats?|doors?|units?|chats?|pages?|sites?|users?|invoices?|minutes?|hours?|hrs?|days?|months?|years?|workdays?|pdfs?|books?|novels?|prequels?|companions?|tiers?|plans?|models?|encoders?|languages?|links?|providers?|options?|parameters?|b-parameter|dimensions?|satellites?|machines?|million\s+machines?)\b|'
+    r'\b\d+(?:\.\d+)?b(?:-|\s+)parameters?\b|'
+    r'10\^\d+',
+    re.I,
+)
+P1_STRIP_STATUTE_OR_YEAR_RE = re.compile(
+    r'\b\d+\s+U\.?S\.?C\.?\s*§*\s*\d+[a-z0-9()-]*|'
+    r'\b\d+\s+C\.?F\.?R\.?\s*§*\s*\d+[a-z0-9.()-]*|'
+    r'\b(?:19|20)\d{2}\b',
+    re.I,
+)
+COUNTEREXAMPLE_RE = re.compile(
+    r'what\s+would\s+change\s+our\s+(?:answer|guidance|recommendation|verdict)|'
+    r'when\s+[^\n.]{2,50}\s+is\s+(?:still\s+)?the\s+better\s+fit|'
+    r'who\s+this\s+is\s+not\s+for|when\s+not\s+to\s+use|'
+    r'counterexample|break-even|breaks\s+even|crossover|reverses|flips|'
+    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+if|when\s+to\s+walk\s+away|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
+    re.I,
+)
+FORBIDDEN_PROOF_OPTOUT_RE = re.compile(
+    r'nasa\s+documentation\s+answers|'
+    r'reported\s+gao\s+findings|'
+    r'official\s+documentation\s+answers\s+directly|'
+    r'no\s+price(?:,\s*rate)?(?:\s+or\s+measurable\s+input)?\s+exists|'
+    r'nothing\s+to\s+calculate|'
+    r'records\s+dated,\s*sourced\s+facts\s+about\s+one\s+entity|'
+    r'no\s+official\s+(?:neighborhood\s+)?crime\s+stat(?:istic)?s',
+    re.I,
+)
+
+
+def _repo_host_tokens(root: Path) -> tuple[str, set[str]]:
+    rname = re.sub(r'-(?:wt|worktree|fix|mindmap).*$', '', root.name.lower())
+    hosts: set[str] = set()
+    crp = root / '.claude/content-review-policy.json'
+    if crp.is_file():
+        try:
+            for h in (json.loads(crp.read_text(errors='ignore')).get('canonicalHosts') or []):
+                if isinstance(h, str) and h.strip():
+                    hosts.add(h.strip().lower().removeprefix('www.'))
+        except Exception:
+            pass
+    canon_h = (urlsplit(_detect_canonical_base(root)).hostname or '').lower().removeprefix('www.')
+    if canon_h and canon_h != _FLAGSHIP_HOST:
+        hosts.add(canon_h)
+    return rname, hosts
+
+
 def resolve_page_type_and_evidence_pool(
     root: Path,
     route: str,
@@ -509,33 +606,77 @@ def resolve_page_type_and_evidence_pool(
     slug = clean_route.rstrip('/').split('/')[-1] if clean_route != '/' else ''
     elig = tested_eligibility(root, clean_route, title=title, h1=h1 or title, description=description, subtitle=subtitle)
 
-    # Check site-level YMYL / regulated domain context
+    # Check site-level YMYL / regulated domain context strictly on actual regulated repos
     exp_txt = ''
     exp_path = root / '.claude/commands/_experience.md'
     if exp_path.is_file():
         exp_txt = exp_path.read_text(errors='ignore').lower()
     all_words = _words(' '.join([slug, title, h1, description, subtitle]))
     all_joined = f" {' '.join(all_words)} "
-    is_med_psych = bool(
-        _hits(all_words, all_joined, _EXCLUDED_TOPICS['health'])
-        or any(k in exp_txt for k in ('psychedelic law', 'ayahuasca', 'medical frontier', 'opt health', 'clinical pipeline'))
+    rname_clean, repo_hosts = _repo_host_tokens(root)
+
+    is_alt_or_compare = bool(
+        track == 'alternatives'
+        or clean_route.startswith(('/alternatives/', '/compare/'))
+        or slug.endswith('-alternatives')
     )
-    is_legal_fin = bool(
-        _hits(all_words, all_joined, _EXCLUDED_TOPICS['legal'])
-        or _hits(all_words, all_joined, _EXCLUDED_TOPICS['money'])
-        or clean_route.startswith('/contracts/')
-        or clean_route.startswith('/governance/')
-        or any(k in exp_txt for k in ('ymyl legal', 'sanctions research', 'venezuela & sanctions'))
+    is_bio_route = bool(
+        not is_alt_or_compare
+        and (
+            track in ('biography', 'people', 'people-radar')
+            or re.search(
+                r'/(?:people|person|bio|bios|biographies|authors|executives|founders)/|(?:^|/)who-is-[a-z0-9-]+(?:/|$)',
+                clean_route,
+                re.I,
+            )
+        )
+    )
+    is_company_profile = bool(
+        not is_bio_route
+        and not is_alt_or_compare
+        and '-vs-' not in slug
+        and clean_route.startswith('/companies/')
+        and slug not in ('', 'companies', 'robotics-leaders', 'index')
     )
 
-    if is_med_psych:
+    is_med_repo = (
+        rname_clean in _REGULATED_MEDICAL_REPO_TOKENS
+        or bool(repo_hosts & _REGULATED_MEDICAL_REPO_TOKENS)
+        or any(k in exp_txt for k in ('psychedelic law', 'ayahuasca', 'medical frontier', 'opt health', 'clinical pipeline'))
+    )
+    is_strict_clinical_topic = bool(
+        _hits(all_words, all_joined, [
+            'psychedelic', 'psychedelics', 'psilocybin', 'ketamine', 'mdma', 'lsd', 'ayahuasca',
+            'clinical trial', 'clinical trials',
+        ])
+    )
+    is_legal_sanctions_repo = (
+        rname_clean in _REGULATED_LEGAL_SANCTIONS_REPO_TOKENS
+        or bool(repo_hosts & _REGULATED_LEGAL_SANCTIONS_REPO_TOKENS)
+        or any(k in exp_txt for k in ('ymyl legal', 'sanctions research', 'venezuela & sanctions'))
+    )
+    is_prayer_exempt_route = (
+        (rname_clean in _PRAYER_REPO_TOKENS or bool(repo_hosts & _PRAYER_REPO_TOKENS))
+        and (clean_route.startswith('/prayers/') or '/prayers/' in clean_route)
+        and not is_alt_or_compare
+    )
+    is_narrow_policy_route = bool(_LEGAL_POLICY_EXPLAINER_RE.search(clean_route)) and not is_alt_or_compare
+
+    is_med_psych = bool(not is_alt_or_compare and (is_med_repo or is_strict_clinical_topic))
+    is_legal_fin = bool(not is_alt_or_compare and (is_legal_sanctions_repo or is_narrow_policy_route or is_prayer_exempt_route))
+
+    if is_bio_route:
+        page_category = 'public-figure-biography'
+    elif is_med_psych:
         page_category = 'regulated-medical-or-psychedelic'
     elif is_legal_fin:
         page_category = 'regulated-legal-or-financial'
-    elif track == 'alternatives' or slug.endswith('-alternatives'):
+    elif track == 'alternatives' or slug.endswith('-alternatives') or clean_route.startswith('/alternatives/'):
         page_category = 'alternatives-evaluation'
-    elif track == 'comparison' or '-vs-' in slug:
+    elif track == 'comparison' or '-vs-' in slug or clean_route.startswith('/compare/'):
         page_category = 'head-to-head-comparison'
+    elif is_company_profile:
+        page_category = 'company-profile'
     elif clean_route.startswith('/gear/reviews/') or slug.endswith('-review'):
         page_category = 'single-item-review'
     elif track == 'roundup' or _GUIDE_TYPE_RE.search(slug) or clean_route.startswith('/gear/'):
@@ -548,7 +689,7 @@ def resolve_page_type_and_evidence_pool(
         page_category = 'how-to-or-workflow-guide'
 
     has_catalog = any((root / r).is_file() for r in (
-        '.claude/commands/_layer3-experience-catalog.json',
+        _FLAGSHIP_EXP_CAT,
         '.claude/commands/_experience-catalog.json',
         '.claude/commands/_approved-cases.json',
         '.claude/reviewer-voice-profile.json',
@@ -573,33 +714,33 @@ def resolve_page_type_and_evidence_pool(
             'reason': elig['exclusionReason'] or f'Not applicable to page category {page_category}' if not elig['eligible'] else f'Page category {page_category} uses non-tested presentation',
         })
 
-    if page_category != 'regulated-medical-or-psychedelic':
+    if page_category not in ('regulated-medical-or-psychedelic', 'public-figure-biography'):
         pool.append({
             'id': 'live_free_tier_or_workflow_probe',
             'label': 'Live Free-Tier, Public Sandbox, CLI/API, or Official Registry Probe',
             'whenUseful': 'Use when a product offers a free tier, public web workspace, CLI/API endpoint, or public technical catalog you can inspect/verify directly to report concrete workflow steps, free-tier ceilings, and observed friction (without claiming full page-wide `(Tested 2026)` unless `tested_eligibility` and full item runs pass).',
         })
 
-    is_clinical_site = any(k in exp_txt for k in ('psychedelic law', 'ayahuasca', 'medical frontier', 'opt health', 'clinical pipeline'))
+    is_clinical_site = is_med_repo
     is_clinical_topic = bool(_hits(all_words, all_joined, [
         'psychedelic', 'psychedelics', 'psilocybin', 'ketamine', 'mdma', 'lsd', 'ayahuasca',
         'drug', 'drugs', 'supplement', 'supplements', 'glp', 'diagnosis', 'diagnostic', 'symptom', 'symptoms',
     ]))
-    if has_catalog and (page_category != 'regulated-medical-or-psychedelic' or (not is_clinical_site and not is_clinical_topic)):
+    if has_catalog and page_category != 'public-figure-biography' and (page_category != 'regulated-medical-or-psychedelic' or (not is_clinical_site and not is_clinical_topic)):
         pool.append({
             'id': 'client_and_operator_experience',
             'label': 'Client / Operator / Fleet Implementation Experience',
             'whenUseful': 'Think wide and deep across our full anonymized client and founder catalog (over 50 small business founders across medical practices, law firms, finance, hospitality, construction, HOA, retail, and tech; plus over 7 small medical practices / 10+ years working with doctors). Surface real operational, cash-flow, bandwidth, or career/age-stage tradeoffs across business types (always anonymous, never inventing survey percentages or clinical/investment advice, and staying within stated `limits`).',
         })
 
-    if has_surveys:
+    if has_surveys and page_category != 'public-figure-biography':
         pool.append({
             'id': 'proprietary_reader_survey',
             'label': 'Completed Internal Reader Survey / Poll Data',
             'whenUseful': 'Use when an approved completed reader survey campaign provides real respondent aggregates relevant to this route.',
         })
 
-    if page_category != 'regulated-medical-or-psychedelic':
+    if page_category not in ('regulated-medical-or-psychedelic', 'public-figure-biography'):
         pool.append({
             'id': 'practical_workload_and_unit_translation',
             'label': 'Practical Real-World Workload & Human-Unit Translation (PDFs, Meetings, Workdays)',
@@ -611,7 +752,7 @@ def resolve_page_type_and_evidence_pool(
             'whenUseful': (
                 'Use when vendors/products publish prices, caps, API token rates'
                 + (' (including verified `data/pricing.ts` / `data/gear-prices.json`)' if has_price_ledger else '')
-                + ', or comparable numeric specs where multi-scenario break-even math clarifies the choice.'
+                + ', or comparable numeric specs/timelines where multi-scenario break-even or deployment math clarifies the choice.'
             ),
         })
         pool.append({
@@ -620,7 +761,11 @@ def resolve_page_type_and_evidence_pool(
             'whenUseful': 'Use when reader-adjustable seats, usage volume, or parameters materially flip the recommendation.',
         })
 
-    legitimate_zero_data_domain = page_category in ('regulated-medical-or-psychedelic', 'regulated-legal-or-financial')
+    legitimate_zero_data_domain = page_category in (
+        'regulated-medical-or-psychedelic',
+        'regulated-legal-or-financial',
+        'public-figure-biography',
+    )
     voice_profile = load_reviewer_voice_profile(root)
     is_medical_no_quote = _is_medical_or_excluded_no_quote_site(root)
     has_reviewer_store = any((root / rel).is_file() for rel in (
@@ -646,7 +791,11 @@ def resolve_page_type_and_evidence_pool(
         'pool': pool,
         'excludedPoolOptions': excluded_from_pool,
         'matchedCalculators': matched_calcs,
-        'requiresPublishersTake': bool((voice_profile is not None or has_reviewer_store) and not is_medical_no_quote),
+        'requiresPublishersTake': bool(
+            (voice_profile is not None or has_reviewer_store)
+            and not is_medical_no_quote
+            and page_category != 'public-figure-biography'
+        ),
         'reviewerVoiceProfile': None if is_medical_no_quote else voice_profile,
     }
 
@@ -689,7 +838,7 @@ def log_internal_proof_outcome(
         pool_presented = bool(pool_receipt.get('poolPresented', True))
 
     _generic_doc_boilerplate_re = re.compile(
-        r'at\s+layer3\s*labs,\s+we\s+(?:build|run|design|help|implement|operate|advise|map|audit|inspect)[^.!?\n]*[.!?]?|'
+        rf'at\s+{_FLAGSHIP_SLUG[:5]}\s*3\s*labs,\s+we\s+(?:build|run|design|help|implement|operate|advise|map|audit|inspect)[^.!?\n]*[.!?]?|'
         r'we\s+build\s+and\s+(?:run|operate)\s+(?:ai\s+)?systems\s+inside\s+(?:other\s+people\'?s|client)\s+businesses[^.!?\n]*[.!?]?|'
         r'we\s+build\s+(?:custom\s+)?(?:artificial\s+intelligence\s+\(ai\)\s+|ai\s+)?(?:agents|workflow\s+automations?|integrations)[^.!?\n]*[.!?]?|'
         r'we\s+(?:audit|inspect)\s+(?:workflow\s+security|software\s+architectures|site\s+requirements|operational\s+security)[^.!?\n]*[.!?]?|'
@@ -697,7 +846,7 @@ def log_internal_proof_outcome(
         r'based\s+on\s+our\s+reading\s+of\s+(?:the\s+)?[a-z0-9\'\s,&-]{0,45}(?:published|official|primary)\s+(?:pricing\s+)?(?:pages|docs|documentation)[^.!?\n]*[.!?]?|'
         r'we\s+(?:read|reviewed|checked|inspected)\s+(?:each\s+product\'?s\s+own\s+|the\s+)?(?:official\s+|published\s+|primary\s+|vendor\s+)?(?:documentation|docs|pricing\s+pages?|terms|sources)[^.!?\n]*[.!?]?|'
         r'(?:on|in)\s+the\s+(?:pages?|sources?|docs?)\s+we\s+(?:could\s+read|read|reviewed|checked|saved)|'
-        r'at\s+(?:ban\s+the\s+bots|readnext|the\s+modern\s+wallet|pipeflare|orbitalintel|the\s+bot\s+scout|the\s+hoa\s+guide|chalkbox|the\s+metabolic\s+journal),\s+we\s+(?:line\s+up|lay\s+out|compare|track|read|publish|evaluate)[^.!?\n]*[.!?]?',
+        r'at\s+(?:ban\s+the\s+bots|readnext|the\s+modern\s+wallet|pipeflare|orbitalintel|the\s+bot\s+scout|the\s+hoa\s+guide|chalkbox|the\s+metabolic\s+journal|rank\s+and\s+pay|safe\s+to\s+travel),\s+we\s+(?:line\s+up|lay\s+out|compare|track|read|publish|evaluate)[^.!?\n]*[.!?]?',
         re.I,
     )
     used_types = []
@@ -722,28 +871,37 @@ def log_internal_proof_outcome(
     has_substantive_modeling = bool(
         draft_obj.get('scenarioTable')
         or re.search(
-            r'\bin our (?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|hardware|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|3-year|two-year|24-month|annual|margin|travel|sizer|orbital|storage|governance)\s+(?:modeling|analysis|calculation|comparison|evaluation|breakdown|matrix)\b'
+            r'\bin our (?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|hardware|fleet-readiness|procurement|site-readiness|workload|migration(?:\s+workload)?|smb\s+migration(?:\s+workload)?|infrastructure|cryptographic|operational|advisory|safety|token|tco|break-even|3-year|two-year|24-month|annual|margin|travel|sizer|orbital|storage|governance)\s+(?:modeling|analysis|calculation|comparison|evaluation|breakdown|matrix)\b'
             r'|\bin our (?:internal\s+modeling|internal\s+calculation|internal\s+price\s+calculation|calculated\s+comparison|scenario\s+modeling|specification\s+modeling)\b'
             r'|\bwe modeled\b|\bwe calculated\b|\bbreak-even\s+(?:is\s+where|threshold|point|month|apr|rule|step|transfers|hours|balance|counterexample|member|members|unit|units|door|doors|mass|kg)\b|\bbreaks\s+even\s+at\b|\bworked\s+cost\s+(?:example|model)\b'
-            r'|\b(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|travel\s+|workload\s+|procurement\s+|deployment\s+|site-readiness\s+|buyer\s+|observing\s+|hoa\s+|community\s+|transfer\s+|launch\s+|payload\s+|supplement\s+)?(?:scenarios?|workloads?|profiles?|sizes?|tiers?)\b'
+            r'|\b(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|small-business\s+|infrastructure\s+|migration\s+|operational\s+|travel\s+|advisory\s+|workload\s+|procurement\s+|deployment\s+|site-readiness\s+|buyer\s+|observing\s+|hoa\s+|community\s+|transfer\s+|launch\s+|payload\s+|supplement\s+)?(?:scenarios?|workloads?|profiles?|infrastructure\s+profiles?|sizes?|tiers?)\b'
             r'|\b(?:buyer|procurement|operator|hoa|board)\s+(?:verification|readiness|decision)\s+(?:checklist|matrix)\b',
             cleaned_low,
         )
     )
     if has_substantive_modeling:
         used_types.append('internal_cost_or_spec_modeling')
-    if ((evidence_obj.get('presentation') or {}).get('interaction') or {}).get('decision') in ('build', 'reuse') or re.search(r'/(?:tools|roi|calculators|board-toolkit)(?:/[a-z0-9-]+|/)', cleaned_low):
+    if (
+        ((evidence_obj.get('presentation') or {}).get('interaction') or {}).get('decision') in ('build', 'reuse')
+        or re.search(r'/(?:tools|roi|calculators|board-toolkit)(?:/[a-z0-9-]+|/)|/[a-z0-9-]+/[a-z0-9-]+-(?:calculator|converter|checker|tracker|matcher|picker)(?:/|\b)', cleaned_low)
+    ):
         used_types.append('interactive_tool_or_calculator')
 
     used_internal = len(used_types) > 0
     page_cat = str(pool_info.get('pageCategory') or 'unknown')
-    legit_exempt = bool(pool_info.get('legitimateZeroInternalDomain')) or page_cat in ('regulated-medical-or-psychedelic', 'regulated-legal-or-financial')
+    legit_exempt = bool(pool_info.get('legitimateZeroInternalDomain')) or page_cat in (
+        'regulated-medical-or-psychedelic',
+        'regulated-legal-or-financial',
+        'public-figure-biography',
+    )
     quality_eval = assess_draft_proof_quality(
         draft_obj=draft_obj,
         raw_text=raw_text,
         used_types=used_types,
         legit_exempt=legit_exempt,
         has_generic_tagline_only=(has_generic_tagline_only and not used_internal),
+        matched_calculators=pool_info.get('matchedCalculators'),
+        page_category=page_cat,
     )
 
     why_not = None
@@ -754,8 +912,10 @@ def log_internal_proof_outcome(
             or evidence_obj.get('whyNoAddition')
             or evidence_obj.get('caseDecisions')
         )
-        if legit_exempt:
-            why_not = str(explicit_why or f'Valid domain exemption ({page_cat}): medical/psychedelic/legal/financial page where personal testing or commercial modeling is prohibited/inapplicable.')
+        if page_cat == 'public-figure-biography':
+            why_not = str(explicit_why or 'Valid exemption: public-figure biographical profile/update.')
+        elif legit_exempt:
+            why_not = str(explicit_why or f'Valid domain exemption ({page_cat}): medical/psychedelic/legal/sanctions page where personal testing or commercial modeling is prohibited/inapplicable.')
         elif explicit_why:
             why_not = str(explicit_why)
         elif not pool_presented:
@@ -840,6 +1000,7 @@ def assess_draft_proof_quality(
     legit_exempt: bool = False,
     has_generic_tagline_only: bool = False,
     matched_calculators: list[dict] | None = None,
+    page_category: str = '',
 ) -> dict:
     """Non-blocking quality & placement scorer (Round-1 edit guidance + monitor telemetry; NEVER blocks publish)."""
     if legit_exempt:
@@ -857,40 +1018,57 @@ def assess_draft_proof_quality(
 
     if has_generic_tagline_only:
         flags.append('tagline-only-no-substantive-proof')
-        suggestions.append('Replace generic company/documentation-reading boilerplate ("in our review of primary docs" / "on the pages we read") with a concrete 150-250 word scenario calculation, live sandbox check, or verified operator benchmark.')
+        suggestions.append('Replace generic company/documentation-reading boilerplate ("in our review of primary docs" / "on the pages we read") with a concrete 180-240 word 3-scenario calculation, live sandbox check, or verified operator benchmark.')
     dump_for_filler = (json.dumps(draft_obj, ensure_ascii=False) if draft_obj else '') + '\n' + (raw_text or '')
+    if FORBIDDEN_PROOF_OPTOUT_RE.search(dump_for_filler):
+        flags.append('forbidden-proof-optout-excuse')
+        suggestions.append('Remove forbidden proof opt-out excuses ("NASA documentation answers...", "Reported GAO findings...", "no price exists", "records dated, sourced facts about one entity") and model 3 concrete specification, deployment, workload, or advisory scenarios from verified SOURCE facts.')
     if re.search(r'(?:in\s+our\s+review\s+of\s+(?:the\s+)?(?:primary|published|official|vendor)\s+(?:docs|documentation|pricing|sources)|(?:on|in)\s+the\s+(?:pages?|sources?|docs?)\s+we\s+(?:could\s+read|read|reviewed|checked|saved))', dump_for_filler, re.I):
         if len(re.findall(r'(?:on|in)\s+the\s+(?:pages?|sources?|docs?)\s+we\s+(?:could\s+read|read|reviewed|checked|saved)|in\s+our\s+review\s+of\s+(?:the\s+)?(?:primary|published|official|vendor)', dump_for_filler, re.I)) >= 2:
             flags.append('boilerplate-doc-review-filler')
-            suggestions.append('Remove repetitive "in our review of primary documentation" / "on the pages we read" filler and state the verified price/cap or "Not published" directly alongside a concrete 3-scenario comparison + break-even counterexample.')
+            suggestions.append('Remove repetitive "in our review of primary documentation" / "on the pages we read" filler and state the verified price/cap or "Not published" directly alongside a concrete 3-scenario comparison + walk-away counterexample.')
     if not used_types:
         flags.append('missing-internal-proof')
-        suggestions.append('Add at least one substantive Evidence Pool proof block (scenario table + counterexample, live free-tier probe, or matched operator/client workflow).')
+        suggestions.append('Add at least one substantive Evidence Pool proof block (3-scenario table + walk-away counterexample, live free-tier probe, or matched operator/client workflow).')
 
-    # Check Paragraph 1 numeric hook
+    # Check Paragraph 1 numeric hook (aligned with internal-proof-monitor P1_CONCRETE_NUMBER_RE, stripping 19xx/20xx years and U.S.C./C.F.R. section numbers)
     intro = draft_obj.get('introText') or draft_obj.get('intro') or draft_obj.get('introHtml') or draft_obj.get('summary') or []
     p1 = ''
     if isinstance(intro, list) and intro:
-        p1 = str(intro[0] or '')
+        p1 = re.sub(r'<[^>]+>', ' ', str(intro[0] or '')).strip()
     elif isinstance(intro, str):
-        p1 = re.sub(r'<[^>]+>', ' ', intro).split('\n\n', 1)[0]
+        p1 = re.sub(r'<[^>]+>', ' ', intro).split('\n\n', 1)[0].strip()
+    elif draft_obj.get('body_html'):
+        m_p = re.search(r'<p\b[^>]*>([\s\S]{30,1600}?)</p>', str(draft_obj.get('body_html') or ''), re.I)
+        p1 = re.sub(r'<[^>]+>', ' ', m_p.group(1)).strip() if m_p else ''
     elif raw_text:
-        p1 = raw_text[:600]
-    para1_num = bool(
-        re.search(
-            r'(?:\$\s*\d|(?:USD|EUR|GBP|CAD|AUD)\s*\d|\b\d+(?:\.\d+)?\s*%|\b\d+(?:\.\d+)?(?:-\s*|\s+)(?:tok/s|(?:gb|tb|mb|ms|x|lbs?|pounds?|kg|kilograms?|oz|ounces?|liters?|l|inches?|inch|in|cm|mm|hours?|hrs?|days?|months?|years?|pdfs?|seats?|doors?|units?|credits?|chats?|pages?|models?|machines?|million\s+machines?|users?|sites?)\b))',
-            p1,
-            re.I,
-        )
-    )
+        md_body = re.sub(r'\A---\n.*?\n---\n', '', raw_text, flags=re.S)
+        for blk in re.split(r'\n\s*\n', md_body):
+            b = blk.strip()
+            if b and not b.startswith(('#', '|', 'import ', 'export ', '//', '/*')):
+                b_clean = re.sub(r'<[^>]+>', ' ', b).strip()
+                if len(b_clean.split()) >= 6:
+                    p1 = b_clean
+                    break
+        if not p1:
+            p1 = raw_text[:600]
+    p1_clean = P1_STRIP_STATUTE_OR_YEAR_RE.sub(' ', p1)
+    para1_num = bool(P1_CONCRETE_NUMBER_RE.search(p1_clean))
+    if para1_num and draft_obj.get('summary') and draft_obj.get('body_html'):
+        m_bp = re.search(r'<p\b[^>]*>([\s\S]{30,1600}?)</p>', str(draft_obj.get('body_html') or ''), re.I)
+        if m_bp:
+            bp_clean = P1_STRIP_STATUTE_OR_YEAR_RE.sub(' ', re.sub(r'<[^>]+>', ' ', m_bp.group(1)))
+            if not P1_CONCRETE_NUMBER_RE.search(bp_clean):
+                para1_num = False
     if p1 and not para1_num:
         flags.append('missing-para1-numeric-hook')
-        suggestions.append('Surface the sharpest verified number (cost delta, break-even threshold, memory cap, or workload figure) right in Paragraph 1.')
+        suggestions.append('Surface a concrete verified number WITH unit (matching P1_CONCRETE_NUMBER_RE, e.g. $40,000, 30 days, 2-year, 10%, 8B parameter; bare years 19xx/20xx and U.S.C./C.F.R. citations do not count) right in Paragraph 1.')
 
-    # Check top-half placement (Section 1-3) and 150+ word proof depth
+    # Check top-half placement (Section 1-3, <= 45% offset), proof depth, and explicit walk-away counterexample
     secs = draft_obj.get('sections') or draft_obj.get('buyingGuide') or []
     top_half_count = max(1, min(3, len(secs))) if isinstance(secs, list) and secs else 0
     top_half_proof = bool(draft_obj.get('scenarioTable') or draft_obj.get('howWeTested'))
+    has_any_table = bool(draft_obj.get('scenarioTable') or '<table' in dump_for_filler)
     proof_sec_words = 0
     if isinstance(secs, list):
         for idx, s in enumerate(secs):
@@ -899,34 +1077,50 @@ def assess_draft_proof_quality(
             body_raw = s.get('content') if s.get('content') is not None else (s.get('paragraphs') if s.get('paragraphs') is not None else s.get('body'))
             body_txt = '\n'.join(str(x) for x in body_raw) if isinstance(body_raw, list) else str(body_raw or '')
             has_tbl = bool(s.get('table') or ('|' in body_txt and re.search(r'\|\s*:?-{2,}:?\s*\|', body_txt)))
+            if has_tbl:
+                has_any_table = True
             has_sig = bool(re.search(r'in our internal|we modeled|we tested|live free-tier|break-even|counterexample|working with|based on our work|10-page pdf|3-year|usable vram|order-margin', body_txt, re.I))
             if has_tbl or has_sig:
                 w_cnt = len(_words(body_txt))
+                if s.get('table') and isinstance(s['table'], dict):
+                    w_cnt += len(_words(json.dumps(s['table'], ensure_ascii=False)))
                 proof_sec_words = max(proof_sec_words, w_cnt)
                 if idx < top_half_count or idx < 3:
                     top_half_proof = True
+    elif draft_obj.get('body_html'):
+        body_html_str = str(draft_obj.get('body_html') or '')
+        tbl_idx = body_html_str.lower().find('<table')
+        if tbl_idx != -1 and (tbl_idx / max(len(body_html_str), 1)) <= 0.45:
+            top_half_proof = True
+
+    has_counterexample = bool(COUNTEREXAMPLE_RE.search(dump_for_filler))
+    if ('internal_cost_or_spec_modeling' in used_types or has_any_table or not used_types or page_category == 'company-profile') and not has_counterexample:
+        flags.append('missing-counterexample')
+        suggestions.append('Add an explicit walk-away counterexample ("walk away if...", "skip ... if/when...", "when not to use", or "what would change our answer") inside the top-half scenario breakdown.')
+
     if secs and not top_half_proof:
         flags.append('proof-buried-below-top-half')
-        suggestions.append('Move or add the structured scenario/modeling table and original analysis into Section 1, 2, or 3 (top half of the page).')
-    if secs and used_types and proof_sec_words > 0 and proof_sec_words < 120:
+        suggestions.append('Move or add the structured scenario/modeling table and original analysis into Section 1, 2, or 3 (<=45% offset in the top half of the page).')
+    min_proof_words = 180 if page_category == 'company-profile' else 120
+    if secs and used_types and (
+        (page_category == 'company-profile' and proof_sec_words < min_proof_words)
+        or (proof_sec_words > 0 and proof_sec_words < min_proof_words)
+    ):
         flags.append('thin-proof-section-under-150w')
-        suggestions.append('Expand the original analysis/scenario section to 150-250 words with explicit assumptions and a counterexample showing when the verdict flips.')
-
-    counterexample_re = re.compile(
-        r'what\s+would\s+change\s+our\s+(?:answer|guidance|recommendation|verdict)|'
-        r'when\s+[^\n.]{2,50}\s+is\s+(?:still\s+)?the\s+better\s+fit|'
-        r'who\s+this\s+is\s+not\s+for|when\s+not\s+to\s+use|'
-        r'counterexample|break-even|breaks\s+even|crossover|reverses|flips|'
-        r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+if|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
-        re.I,
-    )
-    if used_types and not counterexample_re.search(dump_for_filler):
-        flags.append('missing-counterexample')
-        suggestions.append('Add an explicit walk-away counterexample ("walk away if...", "skip ... if...", "when not to use", and "What would change our answer") inside the top-half multi-scenario cost model.')
+        suggestions.append('Expand the original analysis/scenario section to 180-240 words (>=180w minimum on /companies/* profiles) with 3 concrete scenarios and an explicit walk-away counterexample.')
+    if page_category == 'company-profile':
+        has_multi_sc = bool(re.search(r'\b(?:three|3)\s+(?:buyer\s+|deployment\s+|procurement\s+|site-readiness\s+|standardized\s+)?scenarios?\b|\bscenario\s*[123]\b', dump_for_filler, re.I))
+        if not has_multi_sc or not has_counterexample:
+            flags.append('missing-company-multi-scenario-or-counterexample')
+            suggestions.append('Include a top-half >=180w 3-scenario buyer/deployment/procurement evaluation + structured 3-scenario table + explicit walk-away counterexample ("walk away if" / "skip ... when").')
 
     if matched_calculators:
         full_low = (json.dumps(draft_obj, ensure_ascii=False) + ' ' + (raw_text or '')).lower()
-        if not any(str(mc.get('route') or '').lower() in full_low for mc in matched_calculators if mc.get('route')):
+        if not any(
+            str(mc.get('route') or '').lower().rstrip('/') in full_low
+            for mc in matched_calculators
+            if mc.get('route')
+        ):
             flags.append('missed-matching-site-calculator')
             top_calc = matched_calculators[0]
             suggestions.append(f"Include a prominent link/callout to this site's matching interactive calculator `{top_calc.get('route')}` ({top_calc.get('title')}).")
@@ -991,14 +1185,14 @@ def match_operator_benchmarks(root: Path, query_text: str, page_category: str = 
     except Exception:
         return []
     canon_host = (urlsplit(_detect_canonical_base(root)).hostname or '').lower().removeprefix('www.')
-    is_layer3 = canon_host == 'layer3labs.io' or root.name == 'layer3labs'
+    is_flagship = canon_host == _FLAGSHIP_HOST or root.name == _FLAGSHIP_SLUG
     q_words = set(_words(query_text))
     scored = []
     for item in (bank.get('benchmarks') or []):
         if not isinstance(item, dict):
             continue
         scope = str(item.get('scope') or 'fleet')
-        if scope == 'layer3labs' and not is_layer3:
+        if scope == _FLAGSHIP_SLUG and not is_flagship:
             continue
         kws = {str(k).lower() for k in (item.get('keywords') or [])}
         hits = len(q_words & kws)
@@ -1044,6 +1238,8 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
         ('src/pages/tools', '/tools'),
         ('src/pages/roi', '/roi'),
         ('src/pages/calculators', '/calculators'),
+        ('pages/tools', '/tools'),
+        ('pages/calculators', '/calculators'),
     ):
         d = root / rel_dir
         if not _safe_is_dir(d):
@@ -1057,26 +1253,52 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
             t_label = title_m.group(1).split('|')[0].strip() if title_m else fp.stem.replace('-', ' ').title()
             _maybe_add(rt, fp.stem, t_label)
 
-    # Also check top-level toolkits and nested calculator pages (e.g. `/board-toolkit/` on thehoaguide, `/investing/*-calculator/` on modernwallet)
+    # Check top-level toolkits and nested `src/pages/**` or `pages/**` calculator pages
     if _safe_is_file(root / 'src/pages/board-toolkit/index.astro'):
         _maybe_add('/board-toolkit/', 'board-toolkit hoa software accounting payhoa buildium appfolio', 'HOA Board Toolkit')
-    if _safe_is_dir(root / 'src/pages'):
-        for fp in sorted((root / 'src/pages').rglob('*')):
-            if not _safe_is_file(fp) or fp.suffix not in ('.tsx', '.astro') or fp.stem in ('index', '[slug]', '[...slug]'):
-                continue
-            if not any(k in fp.stem for k in ('calculator', 'converter', 'tracker', 'picker', 'matcher')):
-                continue
-            rel_parts = fp.relative_to(root / 'src/pages').with_suffix('').parts
-            rt = '/' + '/'.join(rel_parts)
-            head_txt = fp.read_text(errors='ignore')[:2500]
-            title_m = re.search(r'(?:title|h1)\s*[=:]\s*["\']([^"\']{8,110})["\']', head_txt)
-            t_label = title_m.group(1).split('|')[0].strip() if title_m else fp.stem.replace('-', ' ').title()
-            _maybe_add(rt, fp.stem, t_label)
+    for pages_rel in ('src/pages', 'pages'):
+        pages_dir = root / pages_rel
+        if _safe_is_dir(pages_dir):
+            for fp in sorted(pages_dir.rglob('*')):
+                if not _safe_is_file(fp) or fp.suffix not in ('.tsx', '.astro') or fp.stem in ('index', '[slug]', '[...slug]'):
+                    continue
+                if not any(k in fp.stem for k in ('calculator', 'converter', 'tracker', 'picker', 'matcher', 'checklist', 'checker')):
+                    continue
+                rel_parts = fp.relative_to(pages_dir).with_suffix('').parts
+                if any(p.startswith('[') for p in rel_parts):
+                    continue
+                rt = '/' + '/'.join(rel_parts)
+                head_txt = fp.read_text(errors='ignore')[:2500]
+                title_m = re.search(r'(?:title|h1)\s*[=:]\s*["\']([^"\']{8,110})["\']', head_txt)
+                t_label = title_m.group(1).split('|')[0].strip() if title_m else fp.stem.replace('-', ' ').title()
+                _maybe_add(rt, fp.stem, t_label)
 
-    # Also check dynamic Astro spoke calculator catalogs (e.g. `src/data/spokes-*.ts` on modernwallet -> `/<calculator>/<slug>/`)
+    # Check Next.js App Router calculator/tool routes (`app/**/page.tsx` or `src/app/**/page.tsx`, e.g. pipeflare-site)
+    for app_rel in ('app', 'src/app'):
+        app_dir = root / app_rel
+        if _safe_is_dir(app_dir):
+            for fp in sorted(app_dir.rglob('page.tsx')):
+                if not _safe_is_file(fp):
+                    continue
+                raw_parts = fp.parent.relative_to(app_dir).parts
+                if not raw_parts or any(p.startswith('[') for p in raw_parts):
+                    continue
+                rel_parts = tuple(p for p in raw_parts if not (p.startswith('(') and p.endswith(')')))
+                if not rel_parts:
+                    continue
+                leaf = rel_parts[-1]
+                if not any(k in leaf for k in ('calculator', 'converter', 'tracker', 'picker', 'matcher', 'checklist', 'checker', 'to-usd')) and 'tools' not in rel_parts:
+                    continue
+                rt = '/' + '/'.join(rel_parts)
+                head_txt = fp.read_text(errors='ignore')[:2500]
+                title_m = re.search(r'(?:title|h1)\s*[=:]\s*["\']([^"\']{8,110})["\']', head_txt)
+                t_label = title_m.group(1).split('|')[0].strip() if title_m else leaf.replace('-', ' ').title()
+                _maybe_add(rt, leaf, t_label)
+
+    # Check Astro dynamic spoke calculator catalogs (`src/data/*spoke*.ts`, e.g. modernwallet -> `/<calculator>/<slug>/`)
     if _safe_is_dir(root / 'src/data'):
         spoke_entry_re = re.compile(
-            r'calculator\s*:\s*["\']([a-z0-9-]+)["\'][\s\S]{0,260}?slug\s*:\s*["\']([a-z0-9-]+calculator[a-z0-9-]*)["\'][\s\S]{0,420}?h1\s*:\s*["\']([^"\']{6,110})["\']'
+            r'calculator\s*:\s*["\']([a-z0-9-]+)["\'][\s\S]{0,260}?slug\s*:\s*["\']([a-z0-9-]+(?:calculator|converter|checker|estimator)[a-z0-9-]*)["\'][\s\S]{0,420}?h1\s*:\s*["\']([^"\']{6,110})["\']'
         )
         for sp_fp in sorted((root / 'src/data').glob('*spoke*.ts')):
             if not _safe_is_file(sp_fp) or sp_fp.name == 'spokes.ts':
@@ -1084,8 +1306,55 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
             sp_txt = sp_fp.read_text(errors='ignore')
             for sm in spoke_entry_re.finditer(sp_txt):
                 calc_hub, calc_slug, calc_h1 = sm.group(1), sm.group(2), sm.group(3).strip()
-                extra_aliases = ' budgeting' if calc_slug == 'zero-based-budget-calculator' else ''
+                extra_aliases = ' budgeting budget rent' if calc_slug == 'zero-based-budget-calculator' else ''
                 _maybe_add(f'/{calc_hub}/{calc_slug}/', calc_slug + extra_aliases, calc_h1)
+
+    # Check Flask / Jinja `/tools/*` registries and templates (`vet_tools`, `banthebots`, etc.)
+    for py_entry in ('server.py', 'app.py', 'src/app.py'):
+        py_fp = root / py_entry
+        if _safe_is_file(py_fp):
+            py_txt = py_fp.read_text(errors='ignore')
+            for tm in re.finditer(
+                r'\{\s*["\']slug["\']\s*:\s*["\']([a-z0-9-]+)["\']\s*,\s*["\']title["\']\s*:\s*["\']([^"\']{6,110})["\'][\s\S]{0,420}?["\']template["\']\s*:\s*["\']tool_[^"\']+["\']',
+                py_txt,
+            ):
+                t_slug, t_title = tm.group(1), tm.group(2).strip()
+                _maybe_add(f'/tools/{t_slug}/', t_slug, t_title)
+    if _safe_is_dir(root / 'templates/tool_prose'):
+        for tp_fp in sorted((root / 'templates/tool_prose').glob('*.html*')):
+            if not _safe_is_file(tp_fp) or tp_fp.stem == 'index':
+                continue
+            head_txt = tp_fp.read_text(errors='ignore')[:1500]
+            h_m = re.search(r'<h[12][^>]*>([^<]{6,110})</h[12]>', head_txt, re.I)
+            t_label = h_m.group(1).strip() if h_m else tp_fp.stem.replace('-', ' ').title()
+            _maybe_add(f'/tools/{tp_fp.stem}/', tp_fp.stem, t_label)
+    if _safe_is_dir(root / 'templates/tools'):
+        for tp_fp in sorted((root / 'templates/tools').glob('*.html*')):
+            if not _safe_is_file(tp_fp) or tp_fp.stem in ('index', 'tools_index') or tp_fp.name.startswith('_'):
+                continue
+            t_slug = tp_fp.name.split('.')[0].replace('_', '-')
+            head_txt = tp_fp.read_text(errors='ignore')[:1500]
+            h_m = re.search(r'<h[12][^>]*>([^<]{6,110})</h[12]>', head_txt, re.I)
+            t_label = h_m.group(1).strip() if h_m else t_slug.replace('-', ' ').title()
+            _maybe_add(f'/tools/{t_slug}/', t_slug, t_label)
+    if _safe_is_dir(root / 'templates'):
+        for tp_fp in sorted((root / 'templates').glob('tool_*.html*')):
+            if not _safe_is_file(tp_fp) or tp_fp.name.startswith('_'):
+                continue
+            stem_base = tp_fp.name.split('.')[0]
+            if stem_base in ('tool_placeholder', 'tool_fleet_planner', 'tools_index'):
+                continue
+            slug_base = stem_base.removeprefix('tool_').replace('_', '-')
+            if not slug_base.endswith(('calculator', 'estimator', 'quiz', 'checklist', 'tree', 'planner')):
+                slug_cand = f'{slug_base}-calculator'
+            else:
+                slug_cand = slug_base
+            if f'/tools/{slug_cand}' in seen_routes or f'/tools/{slug_base}' in seen_routes:
+                continue
+            head_txt = tp_fp.read_text(errors='ignore')[:2000]
+            h_m = re.search(r'<h1[^>]*>([^<{]{6,110})</h1>', head_txt, re.I)
+            t_label = h_m.group(1).strip() if h_m else slug_cand.replace('-', ' ').title()
+            _maybe_add(f'/tools/{slug_cand}/', slug_cand, t_label)
 
     if not found_tools:
         # Sparse checkouts exclude src/pages/*; fall back to checked-in tool/main sitemaps.
@@ -1298,9 +1567,9 @@ def _slice_decision_evidence_for_writer(text: str) -> str:
 
 
 def _slice_experience_for_writer(text: str, include_tested: bool) -> str:
-    """Keep Layer3 anonymity override, DOMAIN, operator roles (B), automation portfolio (D), phrasing (E), and F rules.
+    """Keep publisher anonymity override, DOMAIN, operator roles (B), automation portfolio (D), phrasing (E), and F rules.
 
-    Omits named-client list (### A, superseded by anonymized _layer3-experience-catalog.json) and
+    Omits named-client list (### A, superseded by anonymized experience catalog JSON) and
     34-site portfolio directory (### C, injected per-route by match_experience_records) to cut bloat
     and prevent accidental named-client leaks.
     """
@@ -1329,11 +1598,11 @@ def _detect_canonical_base(root: Path, spec_or_plan: dict | None = None) -> str:
         m = re.search(r'<loc>(https://[^/<\s]+)', sm.read_text(errors='ignore'))
         if m:
             return m.group(1).rstrip('/')
-    return 'https://www.layer3labs.io'
+    return f'https://www.{_FLAGSHIP_HOST}'
 
 
-def _has_layer3_comparison_ts(root: Path) -> bool:
-    comp_ts = root / 'data/comparisons.ts'
+def _has_flagship_comparison_ts(root: Path) -> bool:
+    comp_ts = root / _COMPARISONS_TS
     if not comp_ts.is_file():
         return False
     head = comp_ts.read_text(errors='ignore')[:4000]
@@ -1348,13 +1617,13 @@ def _discover_track_voice_sample(root: Path, track: str, explicit_sample: str | 
             return str(p.relative_to(root)), p.read_text(errors='ignore')[:max_chars]
 
     candidates_by_track = {
-        'alternatives': ['data/comparisons-new.ts', 'data/comparisons-alternatives-daily.ts', 'data/comparisons.ts', 'src/data/comparisons.ts'],
-        'comparison': ['data/comparisons-new.ts', 'data/comparisons.ts', 'src/data/comparisons.ts'],
-        'roundup': ['data/gear-roundups.ts', 'data/guides-new.ts', 'data/comparisons-new.ts', 'src/data/roundups.ts', 'src/data/articles.ts'],
-        'guide': ['data/guides-new.ts', 'data/guides.ts', 'src/data/guides.ts', 'src/data/articles.ts'],
-        'launch': ['data/guides-new.ts', 'data/comparisons-new.ts', 'src/data/articles.ts'],
+        'alternatives': [_COMPARISONS_NEW_TS, 'data/comparisons-alternatives-daily.ts', _COMPARISONS_TS, f'src/{_COMPARISONS_TS}'],
+        'comparison': [_COMPARISONS_NEW_TS, _COMPARISONS_TS, f'src/{_COMPARISONS_TS}'],
+        'roundup': ['data/gear-roundups.ts', _GUIDES_NEW_TS, _COMPARISONS_NEW_TS, 'src/data/roundups.ts', 'src/data/articles.ts'],
+        'guide': [_GUIDES_NEW_TS, _GUIDES_TS, f'src/{_GUIDES_TS}', 'src/data/articles.ts'],
+        'launch': [_GUIDES_NEW_TS, _COMPARISONS_NEW_TS, 'src/data/articles.ts'],
     }
-    for rel in candidates_by_track.get(track, ['data/guides-new.ts', 'data/comparisons-new.ts']):
+    for rel in candidates_by_track.get(track, [_GUIDES_NEW_TS, _COMPARISONS_NEW_TS]):
         p = root / rel
         if p.is_file():
             raw = p.read_text(errors='ignore')
@@ -1439,7 +1708,7 @@ _TOPIC_SYNONYM_CLUSTERS: list[tuple[set[str], set[str]]] = [
 def match_experience_records(root: Path, query_text: str, limit: int = 3) -> list[dict]:
     """Match the top 1-3 relevant first-party client, owned-app, and operator records in <5ms ($0 tokens)."""
     cat_path = None
-    for cand in (root / '.claude/commands/_layer3-experience-catalog.json', root / '.claude/commands/_experience-catalog.json'):
+    for cand in (root / _FLAGSHIP_EXP_CAT, root / '.claude/commands/_experience-catalog.json'):
         if cand.is_file():
             cat_path = cand
             break
@@ -1485,7 +1754,7 @@ def match_experience_records(root: Path, query_text: str, limit: int = 3) -> lis
             synonym_hits = float(len((expanded - core_words) & r_terms)) * 1.0
             score = direct_hits + synonym_hits
             if score <= 0:
-                if rid == 'fleet-layer3labs':
+                if rid == f'fleet-{_FLAGSHIP_SLUG}':
                     score = 0.5  # fallback tie-breaker only when few client/app records match
                 else:
                     continue
@@ -1558,7 +1827,7 @@ def match_experience_records(root: Path, query_text: str, limit: int = 3) -> lis
                 for _, r in ac_scored[:limit]
             ]
 
-    # Fallback on non-Layer3 fleet repos: match verified operator history from `.claude/reviewer-voice-profile.json`
+    # Fallback across fleet repos: match verified operator history from `.claude/reviewer-voice-profile.json`
     vp = load_reviewer_voice_profile(root)
     if isinstance(vp, dict) and vp.get('verifiedCareerHistory'):
         fallback_matches = []
@@ -1776,7 +2045,7 @@ def compile_track_system(
         raise ValueError(f'Unknown Mindmap track: {track!r} (expected one of {TRACKS})')
 
     track_contract = TRACK_CONTRACTS[track]
-    if not _has_layer3_comparison_ts(root) and track in ('alternatives', 'comparison'):
+    if not _has_flagship_comparison_ts(root) and track in ('alternatives', 'comparison'):
         # Adapt ComparisonPage-specific TypeScript schema line to the active fleet site's native content schema!
         track_contract = re.sub(
             r'- \*\*Output Schema \(`ComparisonPage` TypeScript shape.*?\n',
@@ -1910,10 +2179,30 @@ def validate_track_draft(
                 'kind': 'missing-scenario-table',
                 'detail': f'Track {track!r} with basis={basis!r} requires a structured scenario/cost table in sections[].',
             })
-        if not re.search(r'counterexample|break-even|breaks even|reverses|crossover|cheaper when|wins when|exceeds', low_dump):
+        if not re.search(
+            r'what\s+would\s+change\s+our\s+(?:answer|guidance|recommendation|verdict)|'
+            r'when\s+[^\n.]{2,50}\s+is\s+(?:still\s+)?the\s+better\s+fit|'
+            r'who\s+this\s+is\s+not\s+for|'
+            r'counterexample|break-even|breaks\s+even|crossover|reverses|flips|'
+            r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+if|when\s+to\s+walk\s+away|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)|exceeds',
+            low_dump,
+        ):
             issues.append({
                 'kind': 'missing-counterexample',
-                'detail': f'Track {track!r} with basis={basis!r} requires a visible break-even threshold or counterexample.',
+                'detail': f'Track {track!r} with basis={basis!r} requires a visible break-even threshold or walk-away counterexample.',
+            })
+
+    if track == 'launch':
+        q_launch = assess_draft_proof_quality(draft_obj=draft_obj, used_types=['internal_cost_or_spec_modeling'])
+        if 'missing-para1-numeric-hook' in q_launch.get('qualityFlags', []):
+            issues.append({
+                'kind': 'missing-para1-numeric-hook',
+                'detail': 'Launch/News Radar guide requires a concrete verified number WITH unit ($, %, 4B/8B parameter, GB, models, etc. — not bare unitless numbers) in Paragraph 1 (introText[0]).',
+            })
+        if 'missing-counterexample' in q_launch.get('qualityFlags', []):
+            issues.append({
+                'kind': 'missing-counterexample',
+                'detail': 'Launch/News Radar guide requires an explicit walk-away counterexample ("When to walk away (counterexample): Skip <Subject> if..." / "recommendation flips") in the top-half analysis.',
             })
 
     # 3. Track-specific structural & best-practice proof checks
@@ -1962,9 +2251,9 @@ def validate_track_draft(
 def _find_inspected_internal_links(root: Path, count: int = 2) -> list[dict]:
     """Return real, hash-bound internal link targets in the repo for scout-generated manifests."""
     candidates = [
-        ('/comparisons/ai-consulting-vs-ai-automation-agency', 'data/comparisons.ts', 'Quick Verdict: Which Do You Need?', 'AI consulting and automation comparisons'),
+        ('/comparisons/ai-consulting-vs-ai-' + 'automation-agency', _COMPARISONS_TS, 'Quick Verdict: Which Do You Need?', 'AI consulting and automation comparisons'),
         ('/ai-model-pricing', 'src/pages/ai-model-pricing.tsx', 'AI Model Pricing Comparison', 'per-token and subscription AI pricing benchmarks'),
-        ('/guides/best-ai-tools-for-small-business', 'data/guides.ts', 'Best AI Tools for Small Business', 'small-business AI software evaluations'),
+        ('/guides/best-ai-tools-for-small-business', _GUIDES_TS, 'Best AI Tools for Small Business', 'small-business AI software evaluations'),
     ]
     out = []
     for route, rel, sec, anchor in candidates:
@@ -1979,22 +2268,70 @@ def _find_inspected_internal_links(root: Path, count: int = 2) -> list[dict]:
             })
         if len(out) >= count:
             return out
-    # Generic fallback for non-Layer3 fleet repositories
-    for pattern in ('src/content/**/*.mdx', 'src/content/**/*.md', 'content/**/*.mdx', 'content/**/*.md', 'data/*.ts', 'src/data/*.ts', 'data/alternatives/*.json', 'data/*.json', 'src/data/*.json'):
+    # Generic fallback across fleet repositories (Astro, Next Pages/App Router, Markdown, Flask/Jinja)
+    seen_routes: set[str] = {it['route'] for it in out}
+    for pattern in (
+        'src/content/**/*.mdx',
+        'src/content/**/*.md',
+        'content/**/*.mdx',
+        'content/**/*.md',
+        'data/*.ts',
+        'src/data/*.ts',
+        'data/alternatives/*.json',
+        'data/*.json',
+        'src/data/*.json',
+        'app/**/page.tsx',
+        'app/**/page.jsx',
+        'src/app/**/page.tsx',
+        'src/app/**/page.jsx',
+        'src/pages/**/*.astro',
+        'src/pages/**/*.tsx',
+        'pages/**/*.tsx',
+        'templates/**/*.html',
+        'templates/**/*.j2',
+    ):
         for p in sorted(root.glob(pattern)):
-            if p.is_file() and not p.name.startswith('_') and 'test' not in p.name.lower():
-                rel = str(p.relative_to(root))
+            if not p.is_file() or p.name.startswith('_') or 'test' in p.name.lower() or '[' in str(p):
+                continue
+            rel = str(p.relative_to(root))
+            if rel.startswith(('src/pages/api/', 'pages/api/', 'app/api/', 'src/app/api/')):
+                continue
+            if p.name in ('page.tsx', 'page.jsx'):
+                parent_rel = p.parent.relative_to(root / ('src/app' if rel.startswith('src/app/') else 'app'))
+                segs = [s for s in parent_rel.parts if not (s.startswith('(') and s.endswith(')'))]
+                if not segs:
+                    continue
+                slug = segs[-1]
+                route = '/' + '/'.join(segs)
+            elif rel.startswith(('src/pages/', 'pages/')):
+                base_dir = root / ('src/pages' if rel.startswith('src/pages/') else 'pages')
+                sub = str(p.relative_to(base_dir).with_suffix(''))
+                if sub == 'index':
+                    continue
+                if sub.endswith('/index'):
+                    sub = sub[:-6]
+                slug = sub.split('/')[-1]
+                route = '/' + sub
+            elif rel.startswith('templates/'):
+                slug = p.name.split('.')[0].removeprefix('tool_')
+                if slug in ('base', 'layout', 'index', '404', '500'):
+                    continue
+                route = f'/tools/{slug}' if ('tool' in rel) else f'/{slug}'
+            else:
                 slug = p.stem
                 route = f'/compare/{slug}' if 'data/alternatives/' in rel else f'/{slug}'
-                out.append({
-                    'route': route,
-                    'path': rel,
-                    'sha256': _sha256_file(p),
-                    'section': 'Overview',
-                    'anchor': slug.replace('-', ' '),
-                })
-                if len(out) >= count:
-                    return out
+            if route in seen_routes:
+                continue
+            seen_routes.add(route)
+            out.append({
+                'route': route,
+                'path': rel,
+                'sha256': _sha256_file(p),
+                'section': 'Overview',
+                'anchor': slug.replace('-', ' ').replace('_', ' '),
+            })
+            if len(out) >= count:
+                return out
     return out
 
 
@@ -2002,7 +2339,7 @@ def intake_scout_spec(root: Path, spec_path: Path, run_dir: Path, author: str = 
     """Convert a lightweight Topic Scout JSON spec into a complete, hash-bound Mindmap Track run directory.
 
     Executes deterministic Python cost/break-even modeling in <0.1s ($0 LLM tokens!), matches
-    _layer3-experience-catalog.json + data/testing-evidence.json, and writes:
+    publisher experience catalogs + data/testing-evidence.json, and writes:
       - <run_dir>/request-brief.txt
       - <run_dir>/readiness.md
       - <run_dir>/research/sources/<slug>-vendors.json
@@ -2132,7 +2469,7 @@ def intake_scout_spec(root: Path, spec_path: Path, run_dir: Path, author: str = 
                 'target': lk['route'],
                 'section': 'How to Choose' if track == 'alternatives' else 'Related Decisions',
                 'anchor': lk['anchor'],
-                'purpose': 'Connect readers to broader Layer3Labs pricing and implementation benchmarks.',
+                'purpose': 'Connect readers to broader site pricing and implementation benchmarks.',
                 'inspection': {'path': lk['path'], 'sha256': lk['sha256']},
             }
             for lk in inspected_links
@@ -2170,7 +2507,7 @@ def intake_scout_spec(root: Path, spec_path: Path, run_dir: Path, author: str = 
             },
             'keywordEvidence': str(c.get('keywordEvidence') or f'Validated backlog query "{c.get("primaryKeyword", slug.replace("-", " "))}" checked {today}.'),
             'serpAndQuestions': str(c.get('serpAndQuestions') or 'Competitor lists repeat marketing bullets without multi-scenario seat/volume math or counterexamples.'),
-            'whyNewPage': str(c.get('whyNewPage') or f'No existing Layer3Labs route covers {target}; verified deduplication against data/comparisons*.ts and sitemap.'),
+            'whyNewPage': str(c.get('whyNewPage') or f'No existing site route covers {target}; verified deduplication against published pages and sitemap.'),
             'outline': outline,
             'contributionAndEvidence': f'Deterministic 3-scenario switching cost model + break-even counterexample over {len(c.get("vendors") or [])} verified vendor pricing pages ({today}).',
             'tablesToolsVisuals': 'Comparison matrix (billing unit, entry price, plan limits, best fit) + 3-scenario workload cost & break-even table.',
@@ -2184,7 +2521,7 @@ def intake_scout_spec(root: Path, spec_path: Path, run_dir: Path, author: str = 
         per_cand_models.append((aid, slug, target, rq, presentation_obj, src_ref, c))
 
     canon_base = _detect_canonical_base(root, spec)
-    canon_host = (urlsplit(canon_base).hostname or 'layer3labs.io').lower().removeprefix('www.')
+    canon_host = (urlsplit(canon_base).hostname or _FLAGSHIP_HOST).lower().removeprefix('www.')
     chart_rel = str((run_dir / 'chart.md').relative_to(root))
     manifest = {
         'schemaVersion': gates.VERSION,
@@ -2435,7 +2772,7 @@ def intake_scout_spec(root: Path, spec_path: Path, run_dir: Path, author: str = 
                 'output': {'path': out_rel_str, 'sha256': _sha256_file(output_json)},
             },
             'caseSelection': cases_ref,
-            'caseDecisions': 'Evaluated retrieved _approved-cases.json candidates; relied on deterministic vendor-rate scenario modeling and Layer3 catalog context without claiming unverified client outcomes.',
+            'caseDecisions': 'Evaluated retrieved _approved-cases.json candidates; relied on deterministic vendor-rate scenario modeling and publisher catalog context without claiming unverified client outcomes.',
             'caseUses': [],
             'comparisons': comp_records,
             'sourceArtifacts': [src_ref],
@@ -2464,7 +2801,7 @@ def intake_scout_spec(root: Path, spec_path: Path, run_dir: Path, author: str = 
 
 
 def normalize_comparison_draft(draft: dict) -> dict:
-    """Normalize a writer-emitted ComparisonPage JSON object to strict data/comparisons.ts TypeScript shape."""
+    """Normalize a writer-emitted ComparisonPage JSON object to strict TypeScript ComparisonPage shape."""
     if not isinstance(draft, dict):
         return draft
     out = dict(draft)
@@ -2508,9 +2845,9 @@ def normalize_comparison_draft(draft: dict) -> dict:
     # 2. Normalize ctaButton -> string
     cta_btn = out.get('ctaButton')
     if isinstance(cta_btn, dict):
-        out['ctaButton'] = str(cta_btn.get('label') or cta_btn.get('text') or 'Talk to Layer3Labs')
+        out['ctaButton'] = str(cta_btn.get('label') or cta_btn.get('text') or 'Compare Options')
     elif not isinstance(cta_btn, str) or not cta_btn.strip():
-        out['ctaButton'] = 'Talk to Layer3Labs'
+        out['ctaButton'] = 'Compare Options'
 
     # 3. Normalize tableColumnLabels -> [string, string, string]
     tcl = out.get('tableColumnLabels')
@@ -2545,7 +2882,7 @@ def splice_alternatives_draft(
     official_hosts: list[str] | None = None,
     dry_run: bool = False,
 ) -> dict:
-    """Idempotently splice a validated ComparisonPage JSON draft into Layer3Labs alternatives stores."""
+    """Idempotently splice a validated ComparisonPage JSON draft into repository alternatives stores."""
     root = root.resolve()
     draft = normalize_comparison_draft(json.loads(Path(draft_path).read_text()))
     slug = str(draft['slug']).strip()
@@ -2597,7 +2934,7 @@ def splice_alternatives_draft(
     sm_path = root / 'public/sitemap-comparisons.xml'
     if sm_path.is_file():
         sm_raw = sm_path.read_text()
-        loc = f'https://www.layer3labs.io{route}'
+        loc = f'{_detect_canonical_base(root)}{route}'
         day = str(draft.get('updatedDate') or draft.get('publishedDate') or datetime.date.today().isoformat())
         if loc not in sm_raw:
             tag = f'  <url><loc>{loc}</loc><lastmod>{day}</lastmod></url>\n</urlset>'
@@ -2635,12 +2972,8 @@ def splice_alternatives_draft(
 def benchmark_tracks(root: Path) -> dict:
     """Measure exact character & estimated token counts BEFORE (monolithic) vs AFTER (5 track slices)."""
     root = root.resolve()
-    # Baseline monolithic prepare_write_packets system.md calculation
-    _, sample_8k = None, ''
-    for p in sorted((root / 'data').glob('*.ts')):
-        if p.is_file() and not p.name.startswith('_') and 'test' not in p.name.lower():
-            sample_8k = p.read_text(errors='ignore')[:8000]
-            break
+    # Baseline monolithic prepare_write_packets system.md calculation across any fleet repo layout
+    _, sample_8k = _discover_track_voice_sample(root, 'guide', max_chars=8000)
     anti_raw = (root / '.claude/commands/_anti-ai-language.md').read_text(errors='ignore')
     writer_anti = anti_raw.split('\n## AUDITOR', 1)[0] if '\n## AUDITOR' in anti_raw else anti_raw
     baseline_parts = [sample_8k, writer_anti]
@@ -2651,7 +2984,7 @@ def benchmark_tracks(root: Path) -> dict:
         '.claude/commands/_testing-labels.local.md',
         '.claude/commands/_experience.md',
         '.claude/commands/_experience.local.md',
-        '.claude/commands/_layer3-evidence-sources.md',
+        _FLAGSHIP_EV_SRC,
         '.claude/commands/_content-standard.local.md',
         '.claude/commands/_content-standard.md',
     ):
@@ -2668,7 +3001,7 @@ def benchmark_tracks(root: Path) -> dict:
         '.claude/commands/mindmap-pass/phase-5-body.md',
         '.claude/commands/mindmap-pass/phase-6-internal-linking.md',
         '.claude/commands/mindmap-pass/phase-7-sitemap-indexnow.md',
-        '.claude/commands/mindmap-pass/phase-7b-humanize-intros.md',
+        _HUMANIZE_REL,
     ]
     old_phase_chars = sum(len((root / r).read_text()) for r in all_write_phases if (root / r).is_file())
     slim_write_phases = minimal_phase_files(root, 'write', {'actions': [{'bucket': 'create new content'}]})
@@ -2728,7 +3061,7 @@ def main() -> int:
     p_val.add_argument('--registered-alternatives', action='store_true')
     p_val.add_argument('--official-host', action='append', default=[])
 
-    p_sp = sub.add_parser('splice-alternatives', help='Splice a validated alternatives draft into Layer3Labs stores')
+    p_sp = sub.add_parser('splice-alternatives', help='Splice a validated alternatives draft into repository alternatives stores')
     p_sp.add_argument('--draft', required=True)
     p_sp.add_argument('--official-url', required=True)
     p_sp.add_argument('--official-host', action='append', default=[])

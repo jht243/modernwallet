@@ -1578,6 +1578,7 @@ class Gates(unittest.TestCase):
             self.assertEqual(r1['status'], 'FAIL')
             by_slug_kinds = [(i['slug'], i['kind']) for i in r1['issues']]
             self.assertIn(('tool-explained', 'missing-substantive-internal-proof'), by_slug_kinds)
+            self.assertIn(('tool-explained', 'tagline-only-proof'), by_slug_kinds)
             self.assertIn(('tool-explained', 'boilerplate-doc-review-filler'), by_slug_kinds)
             self.assertIn(('tool-explained', 'missing-reviewer-note'), by_slug_kinds)
             self.assertFalse(any(s == 'jane-founder' for s, _ in by_slug_kinds))
@@ -1585,6 +1586,252 @@ class Gates(unittest.TestCase):
             # Round 2 honors Zero-Block (does not stall auto-publish)
             r2 = g.precheck_drafts(repo, 'reports/run/approval-manifest.json', 'reports/run/drafts', prompts_dir='reports/run/prompts')
             self.assertEqual(r2['status'], 'PASS')
+
+    def test_news_radar_guides_enforce_hard_para1_hook_and_walk_away_counterexample(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            (repo / '.claude/commands').mkdir(parents=True)
+            (repo / 'src/utils').mkdir(parents=True)
+            (repo / 'src/utils/reviewerNotes.ts').write_text(
+                'export const REVIEWER_NOTES = {\n'
+                '  "/guides/molmo-3-explained": { label: "Publisher\'s Take", note: "Wait for independent replications and a published weights license before committing engineering hours." }\n'
+                '};\n'
+            )
+            (repo / 'reports/news-radar/build-1/prompts').mkdir(parents=True)
+            (repo / 'reports/news-radar/build-1/drafts').mkdir(parents=True)
+            manifest = {
+                'schemaVersion': 1,
+                'jobId': 'news-radar-2026-12-04-test',
+                'source': 'reports/news-radar/build-1/request-brief.txt',
+                'chartPath': 'reports/mindmap-pass/2026-12-04-news-test.md',
+                'actions': [
+                    {'id': 'A1', 'bucket': 'create new content', 'target': '/guides/molmo-3-explained', 'solution': 'Explain Molmo 3'},
+                    {'id': 'A2', 'bucket': 'create new content', 'target': '/companies/who-is-teddy-ort', 'solution': 'Profile Teddy Ort'},
+                ],
+                'newPageBriefs': [
+                    {
+                        'actionId': 'A1',
+                        'target': '/guides/molmo-3-explained',
+                        'identity': {'title': 'Molmo 3 Explained', 'pageType': 'guide'},
+                        'readerAndAnswer': {'question': 'What is Molmo 3?', 'answer': 'Open 4B/8B 3D VLM', 'placement': 'Section 1'},
+                        'sources': [{'url': 'https://allenai.org/blog/molmo3', 'title': 'Ai2 Blog'}],
+                    },
+                    {
+                        'actionId': 'A2',
+                        'target': '/companies/who-is-teddy-ort',
+                        'identity': {'title': 'Who Is Teddy Ort?', 'pageType': 'guide'},
+                        'readerAndAnswer': {'question': 'Who is Teddy Ort?', 'answer': 'Symbotic CTO', 'placement': 'Section 1'},
+                        'sources': [{'url': 'https://symbotic.example/leadership', 'title': 'Symbotic'}],
+                    },
+                ],
+            }
+            (repo / 'reports/news-radar/build-1/approval-manifest.json').write_text(json.dumps(manifest))
+            pkt = g.prepare_write_packets(repo, 'reports/news-radar/build-1/approval-manifest.json', 'reports/news-radar/build-1/prompts')
+            self.assertEqual(pkt['status'], 'PASS')
+            molmo_prompt = (repo / 'reports/news-radar/build-1/prompts/molmo-3-explained.prompt.md').read_text()
+            self.assertIn('Hard Precheck Gate for News Radar & Launch Guides', molmo_prompt)
+            bio_prompt = (repo / 'reports/news-radar/build-1/prompts/who-is-teddy-ort.prompt.md').read_text()
+            self.assertNotIn('Hard Precheck Gate for News Radar & Launch Guides', bio_prompt)
+
+            # Even if .precheck-round1.done already exists, missing P1 numeric unit or walk-away counterexample hard-fails News Radar guide
+            (repo / 'reports/news-radar/build-1/prompts/molmo-3-explained.precheck-round1.done').write_text('round1-coached\n')
+            filler = ' '.join(['verified'] * 950)
+            (repo / 'reports/news-radar/build-1/drafts/molmo-3-explained.json').write_text(json.dumps({
+                'slug': 'molmo-3-explained',
+                'introText': ['Molmo 3 is an open vision-language model scoring 83.0 vs 62.0 on Depth-Eval in vendor benchmarks.'],
+                'sections': [{
+                    'heading': 'Benchmark Deltas',
+                    'content': ['In our internal calculation across 12 rows, Molmo 3 leads on depth. ' + filler],
+                    'table': {'headers': ['Benchmark', 'Delta'], 'rows': [['Depth-Eval', '+21.0']]},
+                }],
+            }))
+            (repo / 'reports/news-radar/build-1/drafts/molmo-3-explained.json.meta.json').write_text(json.dumps({'provider': 'google', 'model': 'gemini-3.8-flash'}))
+            (repo / 'reports/news-radar/build-1/drafts/who-is-teddy-ort.json').write_text(json.dumps({
+                'slug': 'who-is-teddy-ort',
+                'introText': ['Teddy Ort was appointed Chief Technology Officer of Symbotic in December 2026.'],
+                'sections': [{'heading': 'Career', 'content': [filler]}],
+            }))
+            (repo / 'reports/news-radar/build-1/drafts/who-is-teddy-ort.json.meta.json').write_text(json.dumps({'provider': 'google', 'model': 'gemini-3.8-flash'}))
+
+            bad = g.precheck_drafts(
+                repo,
+                'reports/news-radar/build-1/approval-manifest.json',
+                'reports/news-radar/build-1/drafts',
+                prompts_dir='reports/news-radar/build-1/prompts',
+            )
+            self.assertEqual(bad['status'], 'FAIL')
+            by_slug_kinds = [(i['slug'], i['kind']) for i in bad['issues']]
+            self.assertIn(('molmo-3-explained', 'missing-para1-numeric-hook'), by_slug_kinds)
+            self.assertIn(('molmo-3-explained', 'missing-counterexample'), by_slug_kinds)
+            self.assertFalse(any(s == 'who-is-teddy-ort' for s, _ in by_slug_kinds))
+
+            # Add P1 unit hook + explicit top-half walk-away counterexample -> PASS!
+            (repo / 'reports/news-radar/build-1/drafts/molmo-3-explained.json').write_text(json.dumps({
+                'slug': 'molmo-3-explained',
+                'introText': ['Molmo 3 is released in 4B and 8B parameter sizes and scores 76.0% vs 58.3% on Distance-Eval.'],
+                'sections': [{
+                    'heading': 'Benchmark Deltas',
+                    'content': [
+                        'In our internal calculation across 12 rows, Molmo 3 leads on depth. '
+                        'When to walk away (counterexample): Skip Molmo 3 if your pipeline requires dense 2D mask segmentation where SAM 3 wins by 8.2 mIoU. '
+                        + filler
+                    ],
+                    'table': {'headers': ['Benchmark', 'Delta'], 'rows': [['Depth-Eval', '+21.0']]},
+                }],
+            }))
+            good = g.precheck_drafts(
+                repo,
+                'reports/news-radar/build-1/approval-manifest.json',
+                'reports/news-radar/build-1/drafts',
+                prompts_dir='reports/news-radar/build-1/prompts',
+            )
+            self.assertEqual(good['status'], 'PASS', good)
+
+    def test_unified_round1_five_signal_precheck_optout_ban_and_body_edit_backfill(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp) / 'the_bot_scout'
+            (repo / '.claude/commands').mkdir(parents=True)
+            (repo / 'src/data').mkdir(parents=True)
+            (repo / 'src/pages/tools').mkdir(parents=True)
+            (repo / 'src/data/reviewer-notes.ts').write_text('export const REVIEWER_NOTES: Record<string, any> = {};\n')
+            (repo / 'src/pages/tools/robot-roi-calculator.tsx').write_text('export default function Page() { const title = "Robot ROI Calculator"; return null; }\n')
+            (repo / 'reports/run/prompts').mkdir(parents=True)
+            (repo / 'reports/run/drafts').mkdir(parents=True)
+
+            manifest = {
+                'schemaVersion': 1,
+                'jobId': 'autocomplete-2026-12-05',
+                'source': 'reports/mindmap-pass/2026-12-05-autocomplete-brief.md',
+                'chartPath': 'reports/mindmap-pass/2026-12-05-autocomplete.md',
+                'actions': [
+                    {'id': 'A1', 'bucket': 'create new content', 'target': '/companies/minimal-robotics', 'solution': 'Evaluate Minimal Robotics robot ROI'},
+                    {'id': 'B1', 'bucket': 'update existing body text', 'target': '/guides/warehouse-robot-safety', 'solution': 'Refresh warehouse robot safety guide'},
+                ],
+                'newPageBriefs': [
+                    {
+                        'actionId': 'A1',
+                        'target': '/companies/minimal-robotics',
+                        'identity': {'title': 'Minimal Robotics Robot ROI & Deployment', 'pageType': 'guide'},
+                        'readerAndAnswer': {'question': 'Is Minimal Robotics ready for warehouse deployment?', 'answer': 'Pilot stage', 'placement': 'Section 1'},
+                        'sources': [{'url': 'https://minimal.example/specs', 'title': 'Specs'}],
+                    },
+                ],
+            }
+            (repo / 'reports/run/approval-manifest.json').write_text(json.dumps(manifest))
+
+            pkt = g.prepare_write_packets(repo, 'reports/run/approval-manifest.json', 'reports/run/prompts')
+            self.assertEqual(pkt['status'], 'PASS')
+            comp_prompt = (repo / 'reports/run/prompts/minimal-robotics.prompt.md').read_text()
+            body_prompt = (repo / 'reports/run/prompts/warehouse-robot-safety.prompt.md').read_text()
+            self.assertIn('Mandatory `/companies/*` Buyer & Deployment Scenario Block', comp_prompt)
+            self.assertIn('Mandatory 5-Signal Internal Proof Precheck Contract', comp_prompt)
+            self.assertIn('Phase 3b / Body-Edit Legacy 5-Signal Backfill Requirement', body_prompt)
+            self.assertIn('currently LACKS a registered Publisher\'s Take', body_prompt)
+
+            filler = ' '.join(['factual'] * 950)
+            # Round 1: buried proof (>45% offset), statute/year-only P1, forbidden opt-out excuse, missing counterexample, missing calculator link, missing reviewer note
+            (repo / 'reports/run/drafts/minimal-robotics.json').write_text(json.dumps({
+                'slug': 'minimal-robotics',
+                'introText': ['Minimal Robotics filed under 10 U.S.C. 2890 in 2026 for industrial pilot deployments.'],
+                'sections': [
+                    {'heading': 'Background', 'content': [filler]},
+                    {'heading': 'History', 'content': ['This page records dated, sourced facts about one entity and no price exists. ' + filler]},
+                    {
+                        'heading': 'Late Scenario Note',
+                        'content': ['In our internal procurement modeling, we modeled three buyer scenarios briefly.'],
+                    },
+                ],
+            }))
+            (repo / 'reports/run/drafts/minimal-robotics.json.meta.json').write_text(json.dumps({'provider': 'anthropic', 'model': 'claude-opus-4-7'}))
+
+            r1 = g.precheck_drafts(
+                repo,
+                'reports/run/approval-manifest.json',
+                'reports/run/drafts',
+                prompts_dir='reports/run/prompts',
+            )
+            self.assertEqual(r1['status'], 'FAIL')
+            r1_kinds = {i['kind'] for i in r1['issues'] if i['slug'] == 'minimal-robotics'}
+            self.assertIn('forbidden-proof-optout', r1_kinds)
+            self.assertIn('proof-buried-below-top-half', r1_kinds)
+            self.assertIn('company-profile-scenario-depth', r1_kinds)
+            self.assertIn('missing-counterexample', r1_kinds)
+            self.assertIn('missing-para1-numeric-hook', r1_kinds)
+            self.assertIn('missed-matching-calculator', r1_kinds)
+            self.assertIn('missing-reviewer-note', r1_kinds)
+
+            # Reset round-1 marker and supply all 5 signals cleanly -> Round 1 PASSes immediately!
+            (repo / 'reports/run/prompts/minimal-robotics.precheck-round1.done').unlink()
+            scenario_prose = (
+                'In our internal procurement and deployment modeling across three buyer scenarios, we evaluated payload capacity, '
+                'dock integration lead times, and spare-parts SLAs using published Minimal Robotics pilot specifications and our '
+                '[Robot ROI Calculator](/tools/robot-roi-calculator). '
+                'Scenario 1 covers single-shift 2-dock light fulfillment; Scenario 2 covers 2-shift 8-dock regional distribution; '
+                'Scenario 3 covers 24/7 high-throughput cold-chain automation. '
+                'When to walk away (counterexample): Walk away if your facility requires guaranteed 4-hour on-site field service '
+                'or fixed turnkey unit pricing today, where established off-the-shelf AMR vendors remain the safer fit. '
+                + ('Verified specification detail from primary pilot datasheet. ' * 20)
+            )
+            (repo / 'reports/run/drafts/minimal-robotics.json').write_text(json.dumps({
+                'slug': 'minimal-robotics',
+                'introText': ['Minimal Robotics targets 25 kg payload warehouse picking across 2-shift pilot deployments.'],
+                'sections': [
+                    {
+                        'heading': 'Deployment Readiness Across Three Buyer Scenarios',
+                        'content': [scenario_prose],
+                        'table': {
+                            'headers': ['Buyer Scenario', 'Shift Load', 'Fit Verdict'],
+                            'rows': [
+                                ['Scenario 1: Light Pilot', '1 shift / 25 kg', 'Viable pilot candidate'],
+                                ['Scenario 2: Regional Hub', '2 shifts / 8 docks', 'Conditional on spare-parts SLA'],
+                                ['Scenario 3: 24/7 Cold Chain', '3 shifts continuous', 'Skip until turnkey SLA ships'],
+                            ],
+                        },
+                    },
+                    {'heading': 'Architecture Overview', 'content': [filler]},
+                ],
+                'reviewerNote': {
+                    'label': "Publisher's Take",
+                    'note': 'Early robotics pilots rarely fail on demo pick speed, they stall when spare-parts lead times halt a live dock. Walk away if your warehouse cannot absorb multi-day downtime without an on-site technician SLA.',
+                },
+            }))
+            r1_clean = g.precheck_drafts(
+                repo,
+                'reports/run/approval-manifest.json',
+                'reports/run/drafts',
+                prompts_dir='reports/run/prompts',
+            )
+            self.assertEqual(r1_clean['status'], 'PASS', r1_clean)
+            self.assertIn('/companies/minimal-robotics', (repo / 'src/data/reviewer-notes.ts').read_text())
+
+            # Medical site (`medicalfrontier`) NEVER requires or registers editorial voice quotes even if inline reviewerNote appears
+            med = Path(tmp) / 'medicalfrontier'
+            (med / '.claude/commands').mkdir(parents=True)
+            (med / 'src/data').mkdir(parents=True)
+            (med / 'src/data/reviewer-notes.ts').write_text('export const REVIEWER_NOTES: Record<string, any> = {};\n')
+            (med / 'reports/run/prompts').mkdir(parents=True)
+            (med / 'reports/run/drafts').mkdir(parents=True)
+            (med / 'reports/run/approval-manifest.json').write_text(json.dumps({
+                'schemaVersion': 1,
+                'jobId': 'med-alt-1',
+                'source': 'alternatives-daily',
+                'actions': [{'id': 'A1', 'bucket': 'create new content', 'target': '/alternatives/ro-alternatives', 'solution': 'Ro Alternatives'}],
+                'newPageBriefs': [{'actionId': 'A1', 'target': '/alternatives/ro-alternatives', 'identity': {'title': 'Ro Alternatives'}, 'readerAndAnswer': {'question': 'What instead of Ro?', 'answer': 'Compare telehealth tiers', 'placement': 'Section 1'}}],
+            }))
+            (med / 'reports/run/drafts/ro-alternatives.json').write_text(json.dumps({
+                'slug': 'ro-alternatives',
+                'introText': ['Telehealth membership fees range from $49/month to $145/month before medication costs.'],
+                'sections': [{
+                    'heading': 'Three-Scenario Membership Cost Model',
+                    'content': [scenario_prose + ' ' + filler],
+                    'table': {'headers': ['Scenario', 'Monthly Cost'], 'rows': [['3-month', '$145/mo'], ['12-month', '$99/mo']]},
+                }],
+                'reviewerNote': {'label': "Publisher's Take", 'note': 'Should never be written to medical store even if present in JSON.'},
+            }))
+            (med / 'reports/run/drafts/ro-alternatives.json.meta.json').write_text(json.dumps({'provider': 'anthropic', 'model': 'claude-opus-4-7'}))
+            med_res = g.precheck_drafts(med, 'reports/run/approval-manifest.json', 'reports/run/drafts', prompts_dir='reports/run/prompts')
+            self.assertEqual(med_res['status'], 'PASS', med_res)
+            self.assertEqual((med / 'src/data/reviewer-notes.ts').read_text(), 'export const REVIEWER_NOTES: Record<string, any> = {};\n')
 
 
 if __name__ == '__main__':

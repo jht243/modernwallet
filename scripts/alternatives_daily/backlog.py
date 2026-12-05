@@ -253,7 +253,12 @@ WRITER_NOTE = (
     'and published. NEVER abort with 0 pages while untested eligible or pending rows remain. '
     'RETRY & QUARANTINE RULE: if one vendor hits an unrecoverable gate/deploy blocker, quarantine ONLY that vendor '
     '(`backlog.py set --id <id> --status quarantined --note "<why>"`), ship all passing sibling vendors in the same run, '
-    'and report `--status failure` naming the quarantined vendor so the Failure-Fixer AI picks it up.'
+    'and report `--status failure` naming the quarantined vendor so the Failure-Fixer AI picks it up. '
+    'MANDATORY 5-SIGNAL PROOF RULE: every net-new or Step 7b upgraded page MUST carry (1) a Paragraph-1 concrete number+unit hook '
+    '(not a bare 19xx/20xx year), (2) a top-half (<40% offset) 180-240w (>=160w) 3-scenario cost/workload model + table, '
+    '(3) an explicit walk-away/skip counterexample, (4) a contextual link to any matched site calculator (`matchedCalculators`), '
+    'and (5) a wired >=18-word 2-sentence Publisher\'s Take registered via `mindmap-tracks.py register-reviewer-note` '
+    '(except on the 4 physician-reviewed medical sites).'
 )
 
 
@@ -548,7 +553,7 @@ def _ensure_published_proof_receipt(row, live_url):
                 pass
 
     tracks_path = repo_root / '.claude/tools/mindmap-tracks.py'
-    if tracks_path.is_file() and (raw_txt or draft_obj is not None) and prior_match is None:
+    if tracks_path.is_file() and (raw_txt or draft_obj is not None):
         try:
             import importlib.util
             spec = importlib.util.spec_from_file_location('alt_backlog_tracks', tracks_path)

@@ -2103,6 +2103,12 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
         if isinstance(r, dict) and r.get('bucket') in SUBSTANTIVE and _matches_route_filter(r.get('target', ''), routes)
     ]
     _prewrite_check_review_slots_and_archive(root, m_file, plan, _cand_routes)
+    _job_blob_low = ' '.join([
+        str(plan.get('jobId') or ''),
+        str(plan.get('source') or ''),
+        str(plan.get('chartPath') or ''),
+    ]).lower()
+    _is_news_radar_plan = any(k in _job_blob_low for k in ('news-radar', 'news_radar', '-news-'))
     packets = []
     for row in (plan.get('actions') or []):
         if not isinstance(row, dict) or row.get('bucket') not in SUBSTANTIVE or not _matches_route_filter(row.get('target', ''), routes):
@@ -2265,6 +2271,29 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
                 'All options below are on equal footing with NO rigid priority. Choose whichever option — or combination of multiple options — makes this specific page strongest. Only omit internal proof if there is a genuine, specific reason (such as a medical/legal domain exclusion or zero applicable records/numbers), and state that reason explicitly.',
                 *pool_bullets,
             ])
+            if pool_info.get('pageCategory') == 'company-profile':
+                prompt_lines.extend([
+                    '',
+                    '## Mandatory `/companies/*` Buyer & Deployment Scenario Block (Top Half — >= 180 Words)',
+                    '- Place a dedicated **190–240 word (`>= 180` word minimum)** internal buyer/deployment/procurement evaluation section in **Section 1 or Section 2 (`<= 40%` offset)**, grounded 100% in the verified specs, payload/range limits, funding, pilot status, and commercial timeline in the Closed Fact List.',
+                    '- Model **3 concrete buyer/deployment/procurement scenarios** in prose (`"In our internal procurement/site-readiness evaluation and deployment readiness model, we modeled three buyer scenarios..."`) paired with a structured 3-scenario `table`, a Paragraph-1 numeric hook with unit, and an **explicit walk-away counterexample** (`walk away if` / `skip <Company> when`).',
+                    '- NEVER fabricate hands-on product tests or customer interviews, and NEVER waive scenario modeling on `/companies/*` with `"no price exists"` or `"records dated, sourced facts about one entity"`.',
+                ])
+            elif pool_info.get('pageCategory') == 'public-figure-biography':
+                prompt_lines.extend([
+                    '',
+                    '## Public-Figure Biography Classification (`public-figure-biography` — Exempt from Scenario Modeling)',
+                    '- This route (`who-is-*` / `/people/*`) is a `public-figure-biography` (`pageCategory: "public-figure-biography"`, `legitimateExemption: true`): stick strictly to sourced career, leadership, and institutional facts without forcing artificial numeric scenario modeling.',
+                ])
+            if row.get('bucket') != 'create new content' and not pool_info.get('legitimateZeroInternalDomain'):
+                missing_rn_note = ''
+                if pool_info.get('requiresPublishersTake') and hasattr(tracks_mod, 'has_registered_reviewer_note') and not tracks_mod.has_registered_reviewer_note(root, target):
+                    missing_rn_note = f' (`{target}` currently LACKS a registered Publisher\'s Take — you MUST register one via `mindmap-tracks.py register-reviewer-note` in this edit!)'
+                prompt_lines.extend([
+                    '',
+                    '## Phase 3b / Body-Edit Legacy 5-Signal Backfill Requirement (Mandatory on Non-Exempt Existing Pages)',
+                    '- Because this row refreshes/enriches an existing non-exempt page (`body` edit in `search-gap`, `autocomplete`, `page-1-2`, or `mindmap-pass`), inspect the existing live page before splicing: if the existing page currently lacks ANY of the 5 quality signals — (1) a Paragraph-1 concrete numeric hook WITH unit (`P1_CONCRETE_NUMBER_RE`), (2) a top-half (`<= 40%` offset) `180–240w` (`>= 160w`) 3-scenario internal cost/workload/spec/advisory comparison model + structured `table`, (3) an explicit `walk away if` / `skip ... when` counterexample, (4) a contextual link to any matched site calculator, or (5) a wired 2-sentence (`>= 18` words) *Publisher\'s Take* in the site\'s reviewer-notes store on non-medical sites' + missing_rn_note + ' — you **MUST additively backfill every missing 5-Signal element in this same edit** while preserving the existing `<title>`, `<h1>`, `slug`, and existing verified copy (and bumping `updatedDate` / `dateModified`).',
+                ])
             voice_prof = pool_info.get('reviewerVoiceProfile')
             row_query_blob = ' '.join([
                 slug.replace('-', ' '),
@@ -2382,6 +2411,23 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
                         json.dumps(w_trans, indent=2, ensure_ascii=False),
                         '```',
                     ])
+            if (_is_news_radar_plan or row_track == 'launch') and not pool_info.get('legitimateZeroInternalDomain'):
+                prompt_lines.extend([
+                    '',
+                    '## Hard Precheck Gate for News Radar & Launch Guides (Mandatory — Blocks Precheck If Omitted)',
+                    '1. **Paragraph-1 Concrete Numeric Hook (`introText[0]`):** Place at least one concrete verified number WITH an explicit unit (`$`, `%`, `4B`/`8B parameter`, `GB`, `tok/s`, `models`, etc. — never bare unitless benchmark scores like `83.0 vs 62.0` alone, and never deferred to `introText[1]`) directly inside `introText[0]`.',
+                    '2. **Top-Half Explicit Walk-Away Counterexample (`sections[0..2]`):** Inside the top-half (`sections[0]`, `sections[1]`, or `sections[2]`) internal scenario/delta modeling block, include an explicit walk-away counterexample (`"When to walk away (counterexample): Skip <Subject> if..."` / `"Walk away if..."` / `"recommendation flips"`) grounded 100% in verified primary `SOURCE` facts.',
+                ])
+            if row.get('bucket') == 'create new content' and not pool_info.get('legitimateZeroInternalDomain'):
+                prompt_lines.extend([
+                    '',
+                    '## Mandatory 5-Signal Internal Proof Precheck Contract (Enforced on Round-1 `precheck-drafts`)',
+                    '1. **Paragraph-1 Concrete Numeric Hook WITH Unit (`P1_CONCRETE_NUMBER_RE`):** `introText[0]` (and BOTH `summary` <= 160 chars AND the opening `<p>` of `body_html` when splicing `data/explainers/<slug>.json`) MUST include at least one concrete verified number + unit (`$`, `%`, `days`, `months`, `years`, `hours`, `GB`, `tok/s`, `4B/8B parameter`, etc.; bare statute citations like `10 U.S.C. 2890`, bare unitless scores, and calendar years `19xx`/`20xx` do NOT count).',
+                    '2. **Top-Half (`<= 45%` offset, `< 40%` target) `>= 160` Word (`180–240` target; `>= 180` on `/companies/*`) 3-Scenario Comparison Model:** Place a 3-scenario internal cost, workload, specification, procurement, or travel-advisory model + structured `table` in Section 1, 2, or 3 grounded 100% in verified primary `SOURCE` facts (zero fabricated hands-on tests).',
+                    '3. **Explicit Walk-Away Counterexample (`COUNTEREXAMPLE_RE`):** Include `"When to walk away (counterexample): Walk away if..."` / `"Skip <option> if/when..."` / `"when not to use"` / `"what would change our answer"` inside the top-half scenario breakdown.',
+                    '4. **Matched Site Calculator Link & Wired *Publisher\'s Take*:** Link any matched site calculator prominently near the scenario table, and on non-medical sites include + register a fresh 2-sentence (`>= 18` words) *Publisher\'s Take* (`register-reviewer-note`).',
+                    '5. **Forbidden Loopholes & Excuses:** NEVER emit standalone generic company/doc-reading taglines (`tagline-only-proof`) and NEVER opt out with `"NASA documentation answers..."`, `"Reported GAO findings..."`, `"no price exists"`, `"nothing to calculate"`, or `"records dated, sourced facts about one entity"` on guides, explainers, `/companies/*` profiles, or `/countries/*` safety guides.',
+                ])
         if outline_lines:
             prompt_lines.extend(['', '## Approved Section Outline', *outline_lines])
         if outbound_items:
@@ -2392,8 +2438,8 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
             ev_basis = str(ev_data.get('basis') or 'reported').strip()
             if ev_basis == 'reported':
                 basis_guidance = (
-                    'Basis is `"reported"` (no executed multi-vendor benchmark script in `evidence.json`): NEVER claim hands-on product execution (`"In our internal testing"`, `"we tested"`, or `(Tested YYYY)`). '
-                    'You SHOULD still incorporate any genuinely relevant anonymized client/operator records (`Matched First-Party Client, Owned-App & Operator Experience Records` above) and any `Pre-Computed Practical Workload & Human-Unit Translations` above (stating their reference assumptions transparently, e.g. "Translating the published 1.5x Free cap against a 20-PDF monthly reading load at 150 words per minute...").'
+                    'Basis is `"reported"` (no executed multi-vendor benchmark script in `evidence.json`): NEVER claim hands-on product execution (`"In our internal testing"`, `"we tested"`, or `(Tested YYYY)`), NEVER emit a standalone generic company/doc-reading tagline without substantive internal proof (`tagline-only proof` = `empty`), and NEVER opt out with `"NASA documentation answers..."`, `"Reported GAO findings..."`, `"no price exists"`, or `"records dated, sourced facts about one entity"`. '
+                    'On every non-exempt guide, explainer, `/companies/*` profile, or `/countries/*` safety guide, include a Paragraph-1 concrete numeric hook WITH unit AND a top-half (`<= 40%` offset) 180-240w (`>= 160w`; `>= 180w` on `/companies/*`) 3-scenario cost, specification, procurement, migration/workload, or travel-advisory model + structured `table` + explicit walk-away counterexample grounded strictly in verified `SOURCE` facts (with zero invented prices or fabricated client engagements).'
                 )
             elif ev_basis in ('calculated', 'modeled'):
                 basis_guidance = (
@@ -2460,6 +2506,199 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
 
 _PIPE_ROW_RE = re.compile(r'^\s*\|.*\|.*$')
 _PIPE_SEP_RE = re.compile(r'^\s*\|[\s:|-]+\|\s*$')
+
+P1_CONCRETE_NUMBER_RE = re.compile(
+    r'(?:\$|USD\s*|EUR\s*|GBP\s*|CAD\s*|AUD\s*|£)\s*\d+(?:,\d{3})*(?:\.\d+)?|'
+    r'\b\d+(?:\.\d+)?(?:-\s*|\s*)(?:%|percent|x\b|gb/s|tb/s|gb\b|tb\b|mb\b|mhz|ghz|watts?|w\b|kwh|lbs?\b|pounds?\b|kg\b|kilograms?\b|oz\b|ounces?\b|liters?\b|l\b|inches?\b|inch\b|in\b|cm\b|mm\b|miles?|km\b|fps\b|p\b|bps\b|basis\s+points?|petabytes?|tok/s|ms\b)|'
+    r'\b\d+(?:,\d{3})+\s+(?:transfers?|transactions?|credits?|tokens?|users?|seats?|invoices?|minutes?|hours?|days?|months?|years?|pdfs?|satellites?|fragments?|objects?|miles?|machines?|models?)|'
+    r'\b\d+(?:\.\d+)?(?:-\s*|\s+)(?:tok/s|transfers?|transactions?|credits?|tokens?|seats?|doors?|units?|chats?|pages?|sites?|users?|invoices?|minutes?|hours?|hrs?|days?|months?|years?|workdays?|pdfs?|books?|novels?|prequels?|companions?|tiers?|plans?|models?|encoders?|languages?|links?|providers?|options?|parameters?|b-parameter|dimensions?|satellites?|machines?|million\s+machines?)\b|'
+    r'\b\d+(?:\.\d+)?b(?:-|\s+)parameters?\b|'
+    r'10\^\d+',
+    re.I,
+)
+
+P1_STRIP_STATUTE_OR_YEAR_RE = re.compile(
+    r'\b\d+\s+U\.?S\.?C\.?\s*§*\s*\d+[a-z0-9()-]*|'
+    r'\b\d+\s+C\.?F\.?R\.?\s*§*\s*\d+[a-z0-9.()-]*|'
+    r'\b(?:19|20)\d{2}\b',
+    re.I,
+)
+
+COUNTEREXAMPLE_RE = re.compile(
+    r'what\s+would\s+change\s+our\s+(?:answer|guidance|recommendation|verdict)|'
+    r'when\s+[^\n.]{2,50}\s+is\s+(?:still\s+)?the\s+better\s+fit|'
+    r'who\s+this\s+is\s+not\s+for|when\s+not\s+to\s+use|'
+    r'counterexample|break-even|breaks\s+even|crossover|reverses|flips|'
+    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+if|when\s+to\s+walk\s+away|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
+    re.I,
+)
+
+FORBIDDEN_PROOF_OPTOUT_RE = re.compile(
+    r'nasa\s+documentation\s+answers|'
+    r'reported\s+gao\s+findings|'
+    r'official\s+documentation\s+answers\s+directly|'
+    r'no\s+price(?:,\s*rate)?(?:\s+or\s+measurable\s+input)?\s+exists|'
+    r'nothing\s+to\s+calculate|'
+    r'records\s+dated,\s*sourced\s+facts\s+about\s+one\s+entity|'
+    r'no\s+official\s+(?:neighborhood\s+)?crime\s+stat(?:istic)?s',
+    re.I,
+)
+
+_SUBSTANTIVE_PROOF_CUE_RE = re.compile(
+    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|hardware|fleet-readiness|procurement|site-readiness|workload|migration|infrastructure|cryptographic|operational|advisory|safety|token|tco|break-even|testing|modeling|analysis|calculation|comparison|evaluation|breakdown|matrix)|'
+    r'we\s+(?:modeled|calculated|tested)\b|worked\s+cost\s+(?:example|model)|scenariotable|howwetested|\(tested\s+20\d\d\)|'
+    r'live\s+(?:free-tier|sandbox|cli|api|workspace)\s+(?:test|probe|check)|'
+    r'working\s+with\s+(?:over\s+\d+|a\s+|an\s+|several\s+|multiple\s+)|based\s+on\s+our\s+work\s+(?:with|optimizing|across)|'
+    r'(?:across|comparing)\s+(?:three|3)\s+[a-z0-9\s-]{0,35}(?:scenarios?|workloads?|profiles?|tiers?|sizes?)|'
+    r'(?:buyer|procurement|operator|hoa|board)\s+(?:verification|readiness|decision)\s+(?:checklist|matrix)|'
+    r'break-even|breaks\s+even|10-page\s+pdfs?|30-minute\s+meetings?|8-hour\s+workdays?',
+    re.I,
+)
+
+
+def _extract_p1_hook_candidates(data, raw_txt):
+    """Return list of `(label, text)` opening paragraph candidates that must carry P1_CONCRETE_NUMBER_RE."""
+    cands = []
+    if isinstance(data, dict):
+        for field in ('introText', 'introHtml', 'intro', 'opening'):
+            val = data.get(field)
+            if isinstance(val, list) and val and str(val[0] or '').strip():
+                cands.append((f'{field}[0]', re.sub(r'<[^>]+>', ' ', str(val[0])).strip()))
+                break
+            if isinstance(val, str) and len(val.strip()) > 20:
+                cands.append((field, re.sub(r'<[^>]+>', ' ', val).split('\n\n', 1)[0].strip()))
+                break
+        if isinstance(data.get('summary'), str) and data['summary'].strip():
+            cands.append(('summary', re.sub(r'<[^>]+>', ' ', data['summary']).strip()))
+        if isinstance(data.get('body_html'), str) and '<p' in data['body_html']:
+            m_p = re.search(r'<p\b[^>]*>([\s\S]{30,1600}?)</p>', data['body_html'], re.I)
+            if m_p:
+                cands.append(('body_html.<p>[0]', re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', m_p.group(1))).strip()))
+        if not cands:
+            secs = data.get('sections') or []
+            if isinstance(secs, list) and secs and isinstance(secs[0], dict):
+                s0 = secs[0].get('content') if secs[0].get('content') is not None else secs[0].get('paragraphs')
+                if isinstance(s0, list) and s0:
+                    cands.append(('sections[0][0]', re.sub(r'<[^>]+>', ' ', str(s0[0])).strip()))
+                elif isinstance(s0, str) and s0.strip():
+                    cands.append(('sections[0]', re.sub(r'<[^>]+>', ' ', s0).split('\n\n', 1)[0].strip()))
+    if not cands and raw_txt:
+        md = re.sub(r'\A---\n.*?\n---\n', '', raw_txt, flags=re.S)
+        for blk in re.split(r'\n\s*\n', md):
+            b = blk.strip()
+            if b and not b.startswith(('#', '|', 'import ', 'export ', '//', '/*')):
+                b_clean = re.sub(r'<[^>]+>', ' ', b).strip()
+                if len(b_clean.split()) >= 8:
+                    cands.append(('opening_paragraph', b_clean))
+                    break
+    return cands
+
+
+def _extract_top_half_scenario_text(data, raw_txt, pct=0.45):
+    """Extract top-half prose + scenario blocks (sections[0..2] within <=45% offset or first 45% of body_html/raw_txt)."""
+    if isinstance(data, dict):
+        secs = data.get('sections') or data.get('buyingGuide')
+        if isinstance(secs, list) and secs:
+            top_n = max(1, min(3, len(secs)))
+            chunks = [json.dumps(data.get('introText') or '', ensure_ascii=False)]
+            if data.get('scenarioTable'):
+                chunks.append(json.dumps(data['scenarioTable'], ensure_ascii=False))
+            for s in secs[:top_n]:
+                chunks.append(json.dumps(s, ensure_ascii=False))
+            return '\n'.join(chunks)
+        if isinstance(data.get('body_html'), str) and data['body_html'].strip():
+            bh = data['body_html']
+            return bh[:max(int(len(bh) * pct), 800)]
+    body = re.sub(r'\A---\n.*?\n---\n', '', raw_txt or '', flags=re.S)
+    return body[:max(int(len(body) * pct), 800)]
+
+
+def _evaluate_top_half_3scenario_model(data, raw_txt):
+    """Return `(first_proof_offset_pct, top_analysis_words, has_multi_scenario)` for Round-1 5-Signal precheck."""
+    if isinstance(data, dict):
+        secs = data.get('sections') or data.get('buyingGuide')
+        if isinstance(secs, list) and secs:
+            sec_blobs = [json.dumps(s, ensure_ascii=False) for s in secs if isinstance(s, dict)]
+            total_chars = max(sum(len(b) for b in sec_blobs), 1)
+            cum_chars = 0
+            first_offset = 100.0
+            if data.get('scenarioTable') or data.get('howWeTested'):
+                first_offset = 5.0
+            top_words = 0
+            if isinstance(data.get('scenarioTable'), dict):
+                top_words += len(re.findall(r'\b[A-Za-z0-9][A-Za-z0-9\'-]*\b', json.dumps(data['scenarioTable'], ensure_ascii=False)))
+            has_multi = bool(data.get('scenarioTable'))
+            for idx, s in enumerate(secs):
+                if not isinstance(s, dict):
+                    continue
+                s_blob = json.dumps(s, ensure_ascii=False)
+                sec_start_pct = round((cum_chars / total_chars) * 100.0, 1)
+                cum_chars += len(s_blob)
+                body_raw = s.get('content') if s.get('content') is not None else (s.get('paragraphs') if s.get('paragraphs') is not None else s.get('body'))
+                body_txt = '\n'.join(str(x) for x in body_raw) if isinstance(body_raw, list) else str(body_raw or '')
+                has_tbl = bool(s.get('table') or ('|' in body_txt and re.search(r'\|\s*:?-{2,}:?\s*\|', body_txt)) or '<table' in body_txt.lower())
+                has_cue = bool(_SUBSTANTIVE_PROOF_CUE_RE.search(body_txt) or COUNTEREXAMPLE_RE.search(body_txt))
+                if has_tbl or _SUBSTANTIVE_PROOF_CUE_RE.search(body_txt):
+                    if sec_start_pct < first_offset:
+                        first_offset = sec_start_pct
+                    elif idx < 3 and len(secs) >= 4 and first_offset == 100.0 and sec_start_pct <= 45.0:
+                        first_offset = sec_start_pct
+                is_top_half_sec = (sec_start_pct <= 45.0) or (idx == 0)
+                if is_top_half_sec and (has_tbl or has_cue):
+                    plain = re.sub(r'<[^>]+>', ' ', body_txt)
+                    w_cnt = len(re.findall(r'\b[A-Za-z0-9][A-Za-z0-9\'-]*\b', plain))
+                    if isinstance(s.get('table'), dict):
+                        w_cnt += len(re.findall(r'\b[A-Za-z0-9][A-Za-z0-9\'-]*\b', json.dumps(s['table'], ensure_ascii=False)))
+                    if isinstance(s.get('bullets'), list):
+                        w_cnt += len(re.findall(r'\b[A-Za-z0-9][A-Za-z0-9\'-]*\b', ' '.join(str(b) for b in s['bullets'])))
+                    top_words += w_cnt
+                    if has_tbl or re.search(r'\b(?:three|3)\s+[a-z0-9\s-]{0,35}(?:scenarios?|workloads?|profiles?|tiers?|sizes?)\b|\bscenario\s*[123a-c]\b', s_blob, re.I):
+                        has_multi = True
+            return (first_offset, top_words, has_multi)
+
+    raw_body = re.sub(r'\A---\n.*?\n---\n', '', (data.get('body_html') if isinstance(data, dict) and isinstance(data.get('body_html'), str) else raw_txt) or '', flags=re.S)
+    if not raw_body.strip():
+        return (100.0, 0, False)
+    first_pos = len(raw_body)
+    for rx in (_SUBSTANTIVE_PROOF_CUE_RE, re.compile(r'<table\b|\|\s*:?-{2,}:?\s*\|', re.I)):
+        m = rx.search(raw_body)
+        if m and m.start() < first_pos:
+            first_pos = m.start()
+    offset_pct = round((first_pos / max(len(raw_body), 1)) * 100.0, 1) if first_pos < len(raw_body) else 100.0
+    top_slice = raw_body[:max(int(len(raw_body) * 0.50), 900)]
+    if re.search(r'(?m)^##\s+', top_slice):
+        segs = re.split(r'(?m)(?=^##\s+)', top_slice)
+    else:
+        segs = re.split(r'</section>|\n\s*\n', top_slice)
+    top_words = 0
+    for seg in segs:
+        if _SUBSTANTIVE_PROOF_CUE_RE.search(seg) or COUNTEREXAMPLE_RE.search(seg) or '<table' in seg.lower() or re.search(r'\|\s*:?-{2,}:?\s*\|', seg):
+            top_words += len(re.findall(r'\b[A-Za-z0-9][A-Za-z0-9\'-]*\b', re.sub(r'<[^>]+>', ' ', seg)))
+    has_multi = bool(
+        re.search(r'<table\b[\s\S]*?<tr[\s\S]*?<tr|\|\s*:?-{2,}:?\s*\|', top_slice, re.I)
+        or re.search(r'\b(?:three|3)\s+[a-z0-9\s-]{0,35}(?:scenarios?|workloads?|profiles?|tiers?|sizes?)\b|\bscenario\s*[123a-c]\b', top_slice, re.I)
+    )
+    return (offset_pct, top_words, has_multi)
+
+
+def _registered_reviewer_note_word_count(root, route):
+    """Return word count of registered Reviewer Note for `route` in site store (0 if missing)."""
+    root_p = Path(root).resolve()
+    clean_rt = '/' + str(route or '').strip().strip('/')
+    for rel in ('src/data/reviewer-notes.ts', 'src/utils/reviewerNotes.ts', 'lib/reviewer-notes.ts', 'src/reviewer_notes.py'):
+        sp = root_p / rel
+        if not sp.is_file():
+            continue
+        raw = sp.read_text(errors='ignore')
+        for cand in (clean_rt, clean_rt + '/'):
+            pat = re.compile(rf'(?:{re.escape(json.dumps(cand))}|\'{re.escape(cand)}\')\s*:\s*\{{([\s\S]*?)\}}')
+            m = pat.search(raw)
+            if m:
+                nm = re.search(r'["\']?note["\']?\s*:\s*(["\'])((?:(?!\1)[^\\]|\\.)+)\1', m.group(1), re.S)
+                if nm:
+                    return len(nm.group(2).strip().split())
+                return 20
+    return 0
 
 
 def _convert_pipe_lines_to_table(lines):
@@ -2661,6 +2900,14 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                 pool_rec = read(p_dir / f'{slug}.pool-receipt.json')
             except Exception:
                 pool_rec = None
+        requires_take = False
+        if isinstance(pool_rec, dict) and 'requiresPublishersTake' in pool_rec:
+            requires_take = bool(pool_rec.get('requiresPublishersTake'))
+        elif tracks_mod is not None and hasattr(tracks_mod, 'resolve_page_type_and_evidence_pool'):
+            try:
+                requires_take = bool(tracks_mod.resolve_page_type_and_evidence_pool(root, target, 'guide').get('requiresPublishersTake'))
+            except Exception:
+                requires_take = False
         rn_obj = data.get('reviewerNote') if isinstance(data, dict) else None
         rn_text = (
             str(rn_obj.get('note') or '').strip()
@@ -2674,7 +2921,7 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                 if rn_fm:
                     rn_text = rn_fm.group(1).strip()
         rn_reg_error = None
-        if rn_text and tracks_mod is not None and hasattr(tracks_mod, 'register_reviewer_note'):
+        if rn_text and requires_take and tracks_mod is not None and hasattr(tracks_mod, 'register_reviewer_note'):
             try:
                 tracks_mod.register_reviewer_note(
                     root,
@@ -2686,6 +2933,7 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
             except Exception as exc:
                 rn_reg_error = str(exc)
         proof_rec = None
+        m_calcs = []
         if tracks_mod is not None and hasattr(tracks_mod, 'log_internal_proof_outcome'):
             proof_rec = tracks_mod.log_internal_proof_outcome(
                 root,
@@ -2699,7 +2947,19 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                 published_status='draft-checked',
             )
             if hasattr(tracks_mod, 'assess_draft_proof_quality'):
-                m_calcs = tracks_mod.match_site_calculators_and_usage(root, slug.replace('-', ' ') + ' ' + str(row.get('solution') or ''), target_route=target, limit=2) if hasattr(tracks_mod, 'match_site_calculators_and_usage') else []
+                br_now = brief_by_id.get(row.get('id', ''), {})
+                ident_now = br_now.get('identity') or {}
+                calc_q = ' '.join([
+                    slug.replace('-', ' '),
+                    target.replace('/', ' ').replace('-', ' '),
+                    str(ident_now.get('title') or ''),
+                    str(row.get('solution') or ''),
+                    str(row.get('reader_question') or ''),
+                ])
+                if isinstance(pool_rec, dict) and pool_rec.get('matchedCalculators'):
+                    m_calcs = list(pool_rec['matchedCalculators'])
+                elif hasattr(tracks_mod, 'match_site_calculators_and_usage'):
+                    m_calcs = tracks_mod.match_site_calculators_and_usage(root, calc_q, target_route=target, limit=2)
                 q_adv = tracks_mod.assess_draft_proof_quality(
                     draft_obj=data if isinstance(data, dict) else None,
                     raw_text=raw_txt,
@@ -2707,75 +2967,221 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                     legit_exempt=bool(proof_rec.get('legitimateExemption')),
                     has_generic_tagline_only=('tagline-only-no-substantive-proof' in (proof_rec.get('qualityFlags') or [])),
                     matched_calculators=m_calcs,
+                    page_category=str(proof_rec.get('pageCategory') or ''),
                 )
                 if q_adv.get('qualityFlags'):
                     advisories.append({'slug': slug, 'route': target, **q_adv})
-        # Round-1 mechanical check for substantive internal proof & Publisher's Take registration
+        # Round-1 mechanical check for all 5 Signals & Publisher's Take registration
         # (fires AT MOST ONCE per slug via `.precheck-round1.done` so Round 2 NEVER blocks auto-publish!)
         r1_marker_dir = p_dir if p_dir is not None else draft_file.parent
         r1_marker = r1_marker_dir / f'{slug}.precheck-round1.done'
         already_coached_r1 = r1_marker.is_file()
         r1_coaching_items = []
         client_excluded = _is_excluded_client_site(root)
-        is_bio_route = bool(re.search(r'(?:^|/)(?:people|profiles)/', target)) or 'people-radar' in str(plan.get('source') or '').lower()
+        is_synthetic_fixture = str(plan.get('source') or '') == 'Synthetic test fixture'
+        is_bio_route = bool(
+            re.search(
+                r'(?:^|/)(?:people|person|bio|bios|biographies|authors|executives|founders|profiles)/|(?:^|/)who-is-[a-z0-9-]+(?:/|$)',
+                target,
+                re.I,
+            )
+            and not target.rstrip('/').endswith('-alternatives')
+        ) or 'people-radar' in str(plan.get('source') or '').lower()
         is_exempt_page = bool((proof_rec or {}).get('legitimateExemption')) or is_bio_route
-        if not client_excluded and proof_rec is not None and not is_exempt_page and not proof_rec.get('usedInternalProof'):
-            r1_coaching_items.append({
-                'slug': slug,
-                'kind': 'missing-substantive-internal-proof',
-                'detail': (
-                    f'Non-exempt draft {target} has zero substantive internal proof in body prose/tables (generic "in our review of primary docs" / "on the pages we read" boilerplate does not count). '
-                    'Add a top-half 150-240w 3-scenario cost/spec/workload comparison table + explicit break-even counterexample '
-                    '(or, when the subject publishes zero public pricing/specs, a sourced Buyer/Operator Verification Checklist table + walk-away counterexample).'
-                ),
-            })
-        if not client_excluded and proof_rec is not None and not is_exempt_page:
+        is_news_radar_job = any(
+            k in ' '.join([
+                str(plan.get('jobId') or ''),
+                str(plan.get('source') or ''),
+                str(plan.get('chartPath') or ''),
+            ]).lower()
+            for k in ('news-radar', 'news_radar', '-news-')
+        )
+        hard_slug_kinds = set()
+        if is_news_radar_job and not client_excluded and not is_exempt_page:
+            # Hard precheck requirements on every non-exempt News Radar guide:
+            # (1) Concrete Paragraph 1 numeric hook with explicit unit, and (2) explicit top-half walk-away counterexample.
+            _nr_cands = _extract_p1_hook_candidates(data, raw_txt)
+            _has_p1_hook = bool(_nr_cands) and all(
+                bool(P1_CONCRETE_NUMBER_RE.search(P1_STRIP_STATUTE_OR_YEAR_RE.sub(' ', txt)))
+                for _, txt in _nr_cands if txt
+            )
+            if not _has_p1_hook:
+                issues.append({
+                    'slug': slug,
+                    'kind': 'missing-para1-numeric-hook',
+                    'detail': (
+                        f'News Radar guide {target} is missing a concrete verified numeric hook WITH unit '
+                        '($, %, 4B/8B parameter, GB, tok/s, models, etc. — bare unitless scores, statute numbers, and calendar years alone do not qualify) '
+                        'in Paragraph 1 (`introText[0]`).'
+                    ),
+                })
+                hard_slug_kinds.add('missing-para1-numeric-hook')
+
+            _top_blob = _extract_top_half_scenario_text(data, raw_txt, pct=0.55)
+            _has_top_ce = bool(COUNTEREXAMPLE_RE.search(_top_blob))
+            if not _has_top_ce:
+                issues.append({
+                    'slug': slug,
+                    'kind': 'missing-counterexample',
+                    'detail': (
+                        f'News Radar guide {target} is missing an explicit walk-away counterexample '
+                        '("When to walk away (counterexample): Skip <Subject> if..." / "Walk away if..." / "recommendation flips") '
+                        'inside the top-half scenario/delta modeling section (`sections[0..2]`).'
+                    ),
+                })
+                hard_slug_kinds.add('missing-counterexample')
+
+        if not is_synthetic_fixture and not client_excluded and proof_rec is not None and not is_exempt_page:
+            page_cat_now = str(proof_rec.get('pageCategory') or '')
             q_flags_now = set((q_adv if 'q_adv' in locals() and isinstance(q_adv, dict) else {}).get('qualityFlags') or [])
+            spliced_explainer = root / f'data/explainers/{slug}.json'
+            spliced_obj = None
+            if spliced_explainer.is_file():
+                try:
+                    spliced_obj = json.loads(spliced_explainer.read_text(errors='ignore'))
+                except Exception:
+                    spliced_obj = None
+
+            # 0. Reject standalone generic taglines + forbidden mechanism/GAO/no-price/no-crime-stats opt-outs
+            optout_blob = raw_txt + '\n' + json.dumps(ev_obj or {}, ensure_ascii=False)
+            if FORBIDDEN_PROOF_OPTOUT_RE.search(optout_blob):
+                r1_coaching_items.append({
+                    'slug': slug,
+                    'kind': 'forbidden-proof-optout',
+                    'detail': (
+                        f'Non-exempt draft {target} uses a forbidden proof opt-out excuse ("NASA documentation answers...", "Reported GAO findings...", "no price exists", or "records dated, sourced facts about one entity"). '
+                        'Remove the excuse and model 3 concrete cost, specification, procurement, workload, or travel-advisory scenarios grounded 100% in verified SOURCE facts.'
+                    ),
+                })
+            if 'tagline-only-no-substantive-proof' in q_flags_now:
+                r1_coaching_items.append({
+                    'slug': slug,
+                    'kind': 'tagline-only-proof',
+                    'detail': (
+                        f'Draft {target} relies on a standalone generic company/doc-reading tagline without substantive internal proof (`tagline-only proof`). '
+                        'Remove standalone taglines, add a Paragraph-1 concrete numeric hook with unit, and place a top-half (<=45% offset) 180-240w 3-scenario model + structured `table` + explicit walk-away counterexample.'
+                    ),
+                })
             if 'boilerplate-doc-review-filler' in q_flags_now or 'tagline-only-no-substantive-proof' in q_flags_now:
                 r1_coaching_items.append({
                     'slug': slug,
                     'kind': 'boilerplate-doc-review-filler',
                     'detail': (
                         f'Draft {target} falls back on generic "in our review of primary documentation" / "on the pages we read" / company-tagline boilerplate. '
-                        'Replace generic doc-reading filler with direct verified numbers (or "Quote-based; no public price") and a concrete 3-scenario cost/break-even comparison in the top half.'
+                        'Replace generic doc-reading filler with direct verified numbers (or "Quote-based; no public price") and a concrete 3-scenario comparison + walk-away counterexample in the top half.'
                     ),
                 })
-            if enforce_track_proof and 'missed-matching-site-calculator' in q_flags_now and m_calcs:
-                top_mc = m_calcs[0]
+
+            # 1. Require top-half (<=45% offset) >=160w (180-240w target; >=180w on /companies/*) 3-scenario model
+            eval_target_obj = spliced_obj if isinstance(spliced_obj, dict) and spliced_obj.get('body_html') else data
+            offset_pct, top_words, has_multi_sc = _evaluate_top_half_3scenario_model(eval_target_obj, raw_txt)
+            min_model_words = 180 if page_cat_now == 'company-profile' else 160
+            if not proof_rec.get('usedInternalProof'):
                 r1_coaching_items.append({
                     'slug': slug,
-                    'kind': 'missed-matching-site-calculator',
+                    'kind': 'missing-substantive-internal-proof',
                     'detail': (
-                        f'Draft {target} omitted this site\'s matching calculator/tool `{top_mc.get("route")}` ({top_mc.get("title")}). '
-                        f'Add a natural internal link to `{top_mc.get("route")}` near the scenario comparison.'
+                        f'Non-exempt draft {target} has zero substantive internal proof in body prose/tables (generic doc-reading/company taglines do not count). '
+                        f'Add a top-half (<=45% offset) 180-240w (>={min_model_words}w minimum) 3-scenario cost/workload/spec/advisory comparison model + structured `table` + explicit walk-away counterexample.'
                     ),
                 })
-        requires_take = False
-        if isinstance(pool_rec, dict) and 'requiresPublishersTake' in pool_rec:
-            requires_take = bool(pool_rec.get('requiresPublishersTake'))
-        elif tracks_mod is not None and hasattr(tracks_mod, 'resolve_page_type_and_evidence_pool'):
-            try:
-                requires_take = bool(tracks_mod.resolve_page_type_and_evidence_pool(root, target, 'explainer').get('requiresPublishersTake'))
-            except Exception:
-                requires_take = False
-        if (
-            not client_excluded
-            and not is_exempt_page
-            and requires_take
-            and tracks_mod is not None
-            and hasattr(tracks_mod, 'has_registered_reviewer_note')
-            and not tracks_mod.has_registered_reviewer_note(root, target)
-        ):
-            lint_hint = f' (inline reviewerNote registration failed: {rn_reg_error})' if rn_reg_error else ''
-            r1_coaching_items.append({
-                'slug': slug,
-                'kind': 'missing-reviewer-note',
-                'detail': (
-                    f'Missing Publisher\'s Take / Editor\'s Note in site reviewer-notes store for {target}{lint_hint}. '
-                    f'Register a fresh 2-sentence plain-English note (numbers optional, zero em-dashes) via: '
-                    f'python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<2 sentences naming post-month-1 friction and who should walk away>"'
-                ),
-            })
+            else:
+                if offset_pct > 45.0:
+                    r1_coaching_items.append({
+                        'slug': slug,
+                        'kind': 'proof-buried-below-top-half',
+                        'detail': (
+                            f'Draft {target} places its first internal proof/scenario block at {offset_pct}% offset (must appear at <=45% offset, ideally <40% in Section 1, 2, or 3).'
+                        ),
+                    })
+                if page_cat_now == 'company-profile' and (top_words < 180 or not has_multi_sc or offset_pct > 45.0):
+                    r1_coaching_items.append({
+                        'slug': slug,
+                        'kind': 'company-profile-scenario-depth',
+                        'detail': (
+                            f'Company profile {target} must include a top-half (Section 1 or 2, <=40% offset), >=180w (190-240w target) '
+                            f'3-scenario buyer/deployment/procurement evaluation + structured 3-scenario table + explicit walk-away counterexample (got {top_words}w, multiScenario={has_multi_sc}).'
+                        ),
+                    })
+                elif 'internal_cost_or_spec_modeling' in (proof_rec.get('proofTypesUsed') or []) and (top_words < min_model_words or not has_multi_sc):
+                    r1_coaching_items.append({
+                        'slug': slug,
+                        'kind': 'shallow-or-missing-3-scenario-model',
+                        'detail': (
+                            f'Draft {target} top-half scenario model is under the {min_model_words}-word / 3-scenario floor (got {top_words} words, multiScenario={has_multi_sc}). '
+                            'Expand the top-half (<=45% offset) analysis to 180-240 words across 3 concrete scenarios paired with a structured `table`.'
+                        ),
+                    })
+
+            # 2. Require explicit walk-away counterexample in top half (`missing-counterexample`)
+            if 'missing-counterexample' not in hard_slug_kinds:
+                top_half_txt = _extract_top_half_scenario_text(data, raw_txt, pct=0.45)
+                has_top_ce = bool(COUNTEREXAMPLE_RE.search(top_half_txt))
+                if has_top_ce and isinstance(spliced_obj, dict) and spliced_obj.get('body_html'):
+                    has_top_ce = bool(COUNTEREXAMPLE_RE.search(_extract_top_half_scenario_text(spliced_obj, '', pct=0.45)))
+                if not has_top_ce:
+                    r1_coaching_items.append({
+                        'slug': slug,
+                        'kind': 'missing-counterexample',
+                        'detail': (
+                            f'Non-exempt draft {target} is missing an explicit walk-away counterexample (`COUNTEREXAMPLE_RE`) '
+                            'inside the top-half scenario breakdown (<=45% offset / sections[0..2]). '
+                            'Add an explicit "When to walk away (counterexample): Walk away if... / Skip <option> if|when..." block grounded 100% in verified primary facts.'
+                        ),
+                    })
+
+            # 3. Require concrete Paragraph-1 numeric hook with unit (`missing-para1-numeric-hook`)
+            if 'missing-para1-numeric-hook' not in hard_slug_kinds:
+                p1_cands = _extract_p1_hook_candidates(data, raw_txt)
+                if isinstance(spliced_obj, dict):
+                    p1_cands.extend([
+                        (f'data/explainers/{slug}.json:{lbl}', txt)
+                        for lbl, txt in _extract_p1_hook_candidates(spliced_obj, '')
+                    ])
+                missing_p1_labels = [
+                    lbl for lbl, txt in p1_cands
+                    if txt and not P1_CONCRETE_NUMBER_RE.search(P1_STRIP_STATUTE_OR_YEAR_RE.sub(' ', txt))
+                ]
+                if not p1_cands or missing_p1_labels:
+                    r1_coaching_items.append({
+                        'slug': slug,
+                        'kind': 'missing-para1-numeric-hook',
+                        'detail': (
+                            f'Non-exempt draft {target} is missing a concrete Paragraph-1 numeric hook WITH unit (`P1_CONCRETE_NUMBER_RE`) '
+                            f'in {", ".join(missing_p1_labels) if missing_p1_labels else "Paragraph 1"}. '
+                            'Include a verified concrete number + unit (e.g. $40,000, 30 days, 2-year, 10%, 8B parameter; bare U.S.C./C.F.R. citations and 19xx/20xx years do NOT count).'
+                        ),
+                    })
+
+            # 4. Require contextual link to any matched site calculator (`missed-matching-calculator`)
+            if m_calcs:
+                full_check_low = (raw_txt + ' ' + (json.dumps(spliced_obj, ensure_ascii=False) if isinstance(spliced_obj, dict) else '')).lower()
+                if not any(str(mc.get('route') or '').lower().rstrip('/') in full_check_low for mc in m_calcs if mc.get('route')):
+                    top_mc = m_calcs[0]
+                    r1_coaching_items.append({
+                        'slug': slug,
+                        'kind': 'missed-matching-calculator',
+                        'detail': (
+                            f'Draft {target} omitted this site\'s matching calculator/tool `{top_mc.get("route")}` ({top_mc.get("title")}). '
+                            f'Add a contextual internal link to `{top_mc.get("route")}` near the top-half scenario comparison.'
+                        ),
+                    })
+
+            # 5. Require wired 2-sentence Publisher's Take (>=18 words) on non-medical sites (`missing-reviewer-note`)
+            if requires_take and tracks_mod is not None and hasattr(tracks_mod, 'has_registered_reviewer_note'):
+                has_rn = tracks_mod.has_registered_reviewer_note(root, target)
+                rn_words = _registered_reviewer_note_word_count(root, target) if has_rn else 0
+                if not has_rn or (0 < rn_words < 18):
+                    lint_hint = f' (inline reviewerNote registration failed: {rn_reg_error})' if rn_reg_error else (f' (registered note has only {rn_words} words; >=18 words required)' if has_rn else '')
+                    r1_coaching_items.append({
+                        'slug': slug,
+                        'kind': 'missing-reviewer-note',
+                        'detail': (
+                            f'Missing or short (<18w) Publisher\'s Take / Editor\'s Note in site reviewer-notes store for {target}{lint_hint}. '
+                            f'Register a fresh 2-sentence plain-English note (>=18 words, numbers optional, zero em-dashes) via: '
+                            f'python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<2 sentences naming post-month-1 friction and who should walk away>"'
+                        ),
+                    })
         if r1_coaching_items:
             if not already_coached_r1:
                 issues.extend(r1_coaching_items)

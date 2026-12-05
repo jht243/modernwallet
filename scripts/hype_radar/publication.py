@@ -283,6 +283,20 @@ def reconcile_orphaned(root, pull, durable=False):
                         'routesPresentOnMain': sorted(chart_routes),
                     },
                 )
+        non_ret_ref = str(plan.get('sourceRef') or '').strip()
+        if plan.get('state') in ('pending', 'blocked') and non_ret_ref:
+            local_nr = subprocess.run(['git', 'show-ref', '--verify', '--quiet', non_ret_ref], cwd=root, capture_output=True)
+            if local_nr.returncode != 0:
+                hc = subprocess.run(['git', 'ls-remote', 'origin', 'HEAD'], cwd=root, capture_output=True, text=True)
+                rc = subprocess.run(['git', 'ls-remote', 'origin', non_ret_ref], cwd=root, capture_output=True, text=True)
+                if hc.returncode == 0 and hc.stdout.strip() and rc.returncode == 0 and not rc.stdout.strip():
+                    return retire(
+                        root,
+                        pull,
+                        'orphaned-source-branch-deleted',
+                        durable=True,
+                        extra={'orphanedSourceVerified': True},
+                    )
         return None
     source_commit = str(plan.get('sourceCommit') or '').strip()
     source_ref = str(plan.get('sourceRef') or '').strip()

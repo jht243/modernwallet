@@ -114,7 +114,9 @@ def _domain_from_text(text: str) -> str:
 
 
 def _item_domain(item: dict) -> str:
-    """Resolve real ranking domain when Google wraps organic hrefs in google.com/goto."""
+    """Resolve real ranking/cited domain when Google wraps hrefs in google.com/goto."""
+    if _dfs and hasattr(_dfs, "resolve_serp_domain"):
+        return _dfs.resolve_serp_domain(item)
     raw = (item.get("domain") or "").strip().lower()
     url = (item.get("url") or "").strip()
     if _root(raw) == "google.com" and _is_google_redirect_url(url):

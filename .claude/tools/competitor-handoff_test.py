@@ -242,4 +242,22 @@ class Tests(unittest.TestCase):
    rev_ref=result['routes'][0]['review']
    rev_doc=json.loads((fixture.root/rev_ref['path']).read_text())
    self.assertEqual(rev_doc.get('jobId'),job)
+ def test_inline_decision_target_and_drop_prefix_supported_in_record(self):
+  plan=copy.deepcopy(self.fixture.plan)
+  plan['actions'][0]['target']='/gear/best-jogging-stroller'
+  plan['evidenceFiles'].append({'path':str(self.path.relative_to(self.root)),'sha256':self.path.stem})
+  plan.pop('request',None)
+  for action in plan['actions']:action.pop('presentation',None)
+  plan['candidateDispositions']=[
+   {'candidate':self.payload['candidates'][0]['url'],'decision':'KEEP: update existing body text (row A1, /gear/best-jogging-stroller) -> enriched','reason':'Synthetic inline target decision string from approved chart.'},
+   {'candidate':self.payload['candidates'][1]['url'],'decision':'DROP: skipped-off-niche','reason':'Synthetic prefixed drop decision string from approved chart.'},
+  ]
+  review={'jobId':'inline-target-fixture','reviewer':'independent-chart-reviewer','manifestSha256':h.sha(h.canonical(plan)),'verdict':'PASS','findings':[],'resolvedFindingIds':[]}
+  h.after_chart(self.root,plan,review)
+  outcomes={'dispositions':{
+   self.payload['candidates'][0]['url']:{'disposition':'enriched','our_url':'/gear/best-jogging-stroller/'},
+   self.payload['candidates'][1]['url']:{'disposition':'skipped-off-niche'},
+  }}
+  verified=h.record(self.root,outcomes);h.complete(self.root,verified)
+  self.assertTrue(h.completed(self.root,self.path))
 if __name__=='__main__':unittest.main()

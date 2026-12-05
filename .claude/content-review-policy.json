@@ -93,6 +93,11 @@
       "sha256": "694bfc27b9a8b7e25263b6cc1a4d82f5d327cc4b50fcfd16426a1cf59ee32df2",
       "commit": "a98240a82503eee4cdfd81fa9ff3ff474995ac1d",
       "reason": "Retain immutable native admissions, actual independent verdicts, source artifacts and counters across the exhausted-only historical-source reconciliation repair."
+    },
+    {
+      "sha256": "ad3a3c05d3fbcf4b97afff06fa66421df9b3db5a5822e680195ee58d5de3dc58",
+      "commit": "95a481d3ebce0c4ab2d7c9d62412a015bcf65571",
+      "reason": "Preserve completed and pending independent review history across the November 13 fleet audit-exhaustion auto-publish and narrow direct legal-liability block update."
     }
   ],
   "releaseAtAuditLimit": true,
