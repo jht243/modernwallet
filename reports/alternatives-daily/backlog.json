@@ -8116,10 +8116,61 @@
           "at": "2026-12-04T16:40:44+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-04"
+        },
+        {
+          "at": "2026-12-05T16:38:36+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.capitalone.com/bank/savings-accounts/online-savings-account/)"
+        },
+        {
+          "at": "2026-12-05T16:38:39+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-05"
+        },
+        {
+          "at": "2026-12-05T16:50:31+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-04T16:40:44+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-05T16:38:39+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-05T16:38:36+00:00",
+        "checkedUrl": "https://www.capitalone.com/bank/savings-accounts/online-savings-account/",
+        "chars": 2369
+      },
+      "claimedOn": "2026-12-05",
+      "attempts": 1,
+      "lastNextAt": "2026-12-05T16:38:39+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "quote": "Ally, Marcus, SoFi, Betterment and American Express are the Capital One 360 alternatives compared on this page, and the published savings rates run from 3.2% APY at Ally to 3.50% at Marcus, a gap of $300 a year on $100,000.",
+            "problem": "GATE Opening sentence (weak-opener): 40-word clause stack carrying a list, a rate range and a dollar gap, so it needs a second read.",
+            "fix": "Split it: a short first sentence naming the alternatives and the 3.2% to 3.50% APY range, then a second sentence for the $300-a-year gap on $100,000. Keep the numeric hook in paragraph 1.",
+            "hard_blocker": true,
+            "id": "F1"
+          },
+          {
+            "quote": "Fits savers who want the highest rate in this table with no conditions",
+            "problem": "Marcus bestFit and the section/verdict wording ('highest published standard rate') ignore that Betterment lists the same 3.50% (dated 9/21/2026), and Marcus's page says 'Maximum balance limits apply', so 'no conditions' is not accurate.",
+            "fix": "Reword to 'Fits savers who want a 3.50% standard APY with no direct-deposit requirement; maximum balance limits apply' and note the Betterment tie.",
+            "hard_blocker": false,
+            "id": "F2"
+          },
+          {
+            "id": "F3",
+            "quote": "reports/standards-ledger.jsonl newest load-script entries are 2026-12-03 and 2026-12-04; none for 2026-12-05",
+            "problem": "GATE Load receipt: no via:load-script ledger entry for this routine and date, so no proof the writer loaded the standard (note no-load-receipt). Process receipt, not page content.",
+            "fix": "MAIN runs the standards load script for this run and stages the ledger entry; no page edit needed.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-05T16:50:31+00:00"
+      }
     },
     {
       "vendor": "Rocket Mortgage",
@@ -8141,10 +8192,15 @@
           "at": "2026-12-04T16:40:44+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-04"
+        },
+        {
+          "at": "2026-12-05T16:38:36+00:00",
+          "status": "held",
+          "note": "zero-cost precheck: official site unreadable (http_403)"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-04T16:40:44+00:00"
+      "status": "held",
+      "updatedAt": "2026-12-05T16:38:36+00:00"
     },
     {
       "vendor": "Keeper Tax",
@@ -8166,10 +8222,89 @@
           "at": "2026-12-04T16:40:44+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-04"
+        },
+        {
+          "at": "2026-12-05T16:38:36+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.keepertax.com/)"
+        },
+        {
+          "at": "2026-12-05T16:38:39+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-05"
+        },
+        {
+          "at": "2026-12-05T16:50:32+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-04T16:40:44+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-05T16:38:39+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-05T16:38:36+00:00",
+        "checkedUrl": "https://www.keepertax.com/",
+        "chars": 82190
+      },
+      "claimedOn": "2026-12-05",
+      "attempts": 1,
+      "lastNextAt": "2026-12-05T16:38:39+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "quote": "TaxAct lists a Free Edition for qualifying federal returns filed on Form 1040 without attached forms or schedules. ... The page read did not show prices for the paid tiers, so no cost example can be calculated.",
+            "problem": "Factual error and deferral-in-cell. TaxAct's own page (python3 scripts/alternatives_daily/fetch_page.py https://www.taxact.com/, same text the writer received) lists Free $0.00, Deluxe $59.99, Premier $99.99 and Self-Employed $109.99, each '+ State Additional', plus live expert help for $45 additional and 'Let a Tax Pro File Taxes For You' starting at $99 (prices as of its April 1, 2026 comparison note). The table cell 'paid prices not listed on the page read', the intro sentence 'TurboTax and TaxAct publish limited price detail on the pages read', and the verdict line 'TurboTax or TaxAct publishing paid-tier prices' are therefore false.",
+            "fix": "Replace the TaxAct row and section with the published tiers (Self-Employed $109.99 plus state is the relevant one for a freelancer, $89.01 below Keeper's $199 before state fees), add the worked cost example, and delete the 'TaxAct publishing paid-tier prices' item from What Would Change Our Answer and the 'limited price detail' wording in the intro. Re-verify arithmetic.",
+            "hard_blocker": true,
+            "id": "F1"
+          },
+          {
+            "quote": "paid prices set when you print or e-file and not listed on the page read; Expert Advisory Business $20 a month or $200 a year for sole proprietors and single-member LLCs",
+            "problem": "GATE No deferral in a data cell. TurboTax's page does show figures ($0 / $0 / $99 DIY and $59 / $39 / $159 with expert help, plus state additional, marked 'Price ends 2/28'), so 'not listed' is inaccurate and 'on the page read' is a deferral. The $20/$200 Expert Advisory Business price itself is confirmed in the page's subscription terms.",
+            "fix": "State the fact: TurboTax shows promotional price ranges that end 2/28 ($0 to $99 self-filed, $39 to $159 with expert help, state additional) with final price set at print or e-file. Update the TurboTax section and intro the same way.",
+            "hard_blocker": true,
+            "id": "F2"
+          },
+          {
+            "quote": "FreeTaxUSA lists federal filing as always free ... Cash App Taxes says it is 100% free for federal and state returns",
+            "problem": "GATE Sentence rhythm (monotone-rhythm): body sentences 41-50, the FreeTaxUSA and Cash App Taxes sections, are 10 consecutive long sentences, lengths [15,23,17,22,27,20,29,21,32,24].",
+            "fix": "Break up with one or two short factual sentences (for example 'The state return is $15.99.') and merge a pair of others. No padding.",
+            "hard_blocker": true,
+            "id": "F3"
+          },
+          {
+            "quote": "Everlance, FreeTaxUSA, Cash App Taxes, TurboTax and TaxAct are the Keeper Tax alternatives compared on this page, and the price gap is large: [Keeper Tax](https://www.keepertax.com/) lists its Standard plan at $199 a year, while Cash App Taxes lists $0 for federal and state returns, FreeTaxUSA lists $0 federal plus $15.99 per state, and Everlance lists plans from $10.99 a month.",
+            "problem": "GATE Opening sentence (weak-opener): 60-word clause stack.",
+            "fix": "Split into: the alternatives named; then Keeper's $199 Standard against $0 at Cash App Taxes, $0 plus $15.99 per state at FreeTaxUSA and $10.99 a month at Everlance.",
+            "hard_blocker": true,
+            "id": "F4"
+          },
+          {
+            "quote": "it is a filing service, so there is no bookkeeping, expense tracking or tax-pro review listed on the page read, and a tax pro does not sign the return.",
+            "problem": "'A tax pro does not sign the return' is not on Cash App's page; it is an inference. Similarly, 'Everlance started as a mileage tracker' is not sourced from the pages read.",
+            "fix": "Say 'the page read lists no tax-pro review' and drop the background claim, or source it.",
+            "hard_blocker": false,
+            "id": "F5"
+          },
+          {
+            "quote": "(page body, tables included) 1,502 words; 1,421 with pipe-table rows excluded",
+            "problem": "GATE Depth: clears the 1,500 floor by 2 words only when table rows count. Advisory: depth barely clears floor.",
+            "fix": "The TaxAct and TurboTax corrections add real content; confirm at least 1,500 words of prose after edits.",
+            "hard_blocker": false,
+            "id": "F6"
+          },
+          {
+            "id": "F7",
+            "quote": "reports/standards-ledger.jsonl newest load-script entries are 2026-12-03 and 2026-12-04; none for 2026-12-05",
+            "problem": "GATE Load receipt: no via:load-script ledger entry for this routine and date, so no proof the writer loaded the standard (note no-load-receipt). Process receipt, not page content.",
+            "fix": "MAIN runs the standards load script for this run and stages the ledger entry; no page edit needed.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-05T16:50:32+00:00"
+      }
     },
     {
       "vendor": "Ellevest",
@@ -8191,10 +8326,75 @@
           "at": "2026-12-04T16:40:44+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-04"
+        },
+        {
+          "at": "2026-12-05T16:38:36+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.ellevest.com/)"
+        },
+        {
+          "at": "2026-12-05T16:38:39+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-05"
+        },
+        {
+          "at": "2026-12-05T16:50:31+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-04T16:40:44+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-05T16:38:39+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-05T16:38:36+00:00",
+        "checkedUrl": "https://www.ellevest.com/",
+        "chars": 13691
+      },
+      "claimedOn": "2026-12-05",
+      "attempts": 1,
+      "lastNextAt": "2026-12-05T16:38:39+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "quote": "Betterment, Wealthfront, Schwab Intelligent Portfolios and Fidelity Go are the Ellevest alternatives compared on this page, and the main difference is the fee: [Ellevest](https://www.ellevest.com/) lists an advisory fee of 0.35% to 1.25% for wealth management clients with $500,000 or more, against 0.25% a year at Betterment's digital plan and Wealthfront and $0 at Schwab.",
+            "problem": "GATE Opening sentence (weak-opener): 54-word clause stack with a colon, a link and three fee comparisons.",
+            "fix": "Split into two or three sentences: alternatives named; Ellevest's 0.35% to 1.25% fee from $500,000; then the 0.25% and $0 comparators.",
+            "hard_blocker": true,
+            "id": "F1"
+          },
+          {
+            "quote": "Its wealth management is for clients with $500,000 or more, and it describes a holistic, total-portfolio approach",
+            "problem": "GATE Sentence rhythm (monotone-rhythm): body sentences 22-32 are 11 consecutive long (15+ word) sentences, lengths [27,22,24,17,16,24,26,18,15,17,25], running from the When Ellevest Is Still the Better Fit section into the next block. Ten or more in one band fails.",
+            "fix": "Vary real sentences in that section: break one long sentence into a short factual one (for example 'The flat planning fee is $4,800 a year.') and merge two others. Do not pad.",
+            "hard_blocker": true,
+            "id": "F2"
+          },
+          {
+            "quote": "It is an SEC-registered investment adviser and says it is a fee-only firm with more than $1 billion in assets under management.",
+            "problem": "Ellevest's page says it was 'named one of the fastest-growing fee-only RIAs in the US with assets of over $1 billion'. Page turns a named-as claim into a plain self-description, and 'assets under management' is not the vendor's wording.",
+            "fix": "Say it describes itself as an SEC-registered adviser named one of the fastest-growing fee-only RIAs, with assets of over $1 billion.",
+            "hard_blocker": false,
+            "id": "F3"
+          },
+          {
+            "quote": "(page body, tables included) 1,503 words; 1,439 with pipe-table rows excluded",
+            "problem": "GATE Depth: clears the 1,500 floor by 3 words only when the pricing table rows are counted. Fixes that split sentences or trim text can drop it under. Advisory: depth barely clears floor.",
+            "fix": "When fixing F1/F2, add 100+ words of real substance (for example what Ellevest's planning fee includes versus Betterment Premium, or a worked 0.90%/0.95% bracket example at $2M-$3M).",
+            "hard_blocker": false,
+            "id": "F4"
+          },
+          {
+            "id": "F5",
+            "quote": "reports/standards-ledger.jsonl newest load-script entries are 2026-12-03 and 2026-12-04; none for 2026-12-05",
+            "problem": "GATE Load receipt: no via:load-script ledger entry for this routine and date, so no proof the writer loaded the standard (note no-load-receipt). Process receipt, not page content.",
+            "fix": "MAIN runs the standards load script for this run and stages the ledger entry; no page edit needed.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-05T16:50:31+00:00"
+      }
     }
   ]
 }

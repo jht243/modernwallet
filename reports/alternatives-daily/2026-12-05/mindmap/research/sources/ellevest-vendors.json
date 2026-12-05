@@ -1,0 +1,95 @@
+{
+  "retrievedAt": "2026-12-05T00:00:00Z",
+  "subject": "Ellevest",
+  "officialUrl": "https://www.ellevest.com/",
+  "vendors": [
+    {
+      "name": "Ellevest",
+      "planName": "Wealth management",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "households with $500,000 or more",
+      "notes": "0.35%-1.25% by balance; $500,000 minimum; planning $4,800 a year",
+      "limits": "",
+      "sourceUrl": "https://www.ellevest.com/pricing",
+      "modeled": false
+    },
+    {
+      "name": "Betterment",
+      "planName": "Digital",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.2083,
+      "bestFit": "automated investing",
+      "notes": "0.25% a year with $200 monthly deposits or $24,000",
+      "limits": "",
+      "sourceUrl": "https://www.betterment.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Wealthfront",
+      "planName": "Wealthfront Portfolio",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.2083,
+      "bestFit": "software-managed investing",
+      "notes": "0.25% a year",
+      "limits": "",
+      "sourceUrl": "https://www.wealthfront.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Fidelity Go",
+      "planName": "Go",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.2917,
+      "bestFit": "Fidelity account holders",
+      "notes": "0.35% from $25,000; $0 below",
+      "limits": "",
+      "sourceUrl": "https://www.fidelity.com/managed-accounts/fidelity-go/overview",
+      "modeled": true
+    },
+    {
+      "name": "Schwab",
+      "planName": "Intelligent Portfolios",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors with $5,000",
+      "notes": "no advisory fee; $5,000 minimum; ETF costs apply",
+      "limits": "",
+      "sourceUrl": "https://www.schwab.com/intelligent-portfolios",
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$100,000 invested",
+      "seats": 1,
+      "monthlyVolume": 100
+    },
+    {
+      "name": "$500,000 invested",
+      "seats": 1,
+      "monthlyVolume": 500
+    },
+    {
+      "name": "$750,000 invested",
+      "seats": 1,
+      "monthlyVolume": 750
+    }
+  ],
+  "notes": []
+}

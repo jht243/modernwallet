@@ -432,6 +432,27 @@
       "officialHosts": [
         "www.zeni.ai"
       ]
+    },
+    {
+      "route": "/alternatives/capital-one-360/",
+      "vendorHost": "capitalone.com",
+      "officialHosts": [
+        "www.capitalone.com"
+      ]
+    },
+    {
+      "route": "/alternatives/ellevest/",
+      "vendorHost": "ellevest.com",
+      "officialHosts": [
+        "www.ellevest.com"
+      ]
+    },
+    {
+      "route": "/alternatives/keeper-tax/",
+      "vendorHost": "keepertax.com",
+      "officialHosts": [
+        "www.keepertax.com"
+      ]
     }
   ]
 }

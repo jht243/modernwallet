@@ -1,0 +1,93 @@
+{
+  "mode": "saas-tco",
+  "subject": "Capital One 360",
+  "items": [
+    {
+      "name": "Capital One 360",
+      "planName": "360 Performance Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "savers who want savings and checking at one bank",
+      "notes": "$0 monthly fee; no minimum; APY variable, not readable on page",
+      "limits": "",
+      "sourceUrl": "https://www.capitalone.com/bank/savings-accounts/online-savings-account/",
+      "modeled": false
+    },
+    {
+      "name": "Ally",
+      "planName": "Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "single published rate",
+      "notes": "3.2% APY as of 11/30/2026; no fees; 10 limited withdrawals per cycle",
+      "limits": "",
+      "sourceUrl": "https://www.ally.com/bank/online-savings-account/",
+      "modeled": false
+    },
+    {
+      "name": "Marcus",
+      "planName": "Online Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "highest standard rate",
+      "notes": "3.50% APY as of 12/5/2026; no fees",
+      "limits": "",
+      "sourceUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
+      "modeled": false
+    },
+    {
+      "name": "SoFi",
+      "planName": "Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "direct deposit users",
+      "notes": "3.30% APY with direct deposit as of 10/20/2026",
+      "limits": "",
+      "sourceUrl": "https://www.sofi.com/banking/savings-account/",
+      "modeled": false
+    },
+    {
+      "name": "Betterment",
+      "planName": "Cash Reserve",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors who keep cash with Betterment",
+      "notes": "3.50% variable APY as of 9/21/2026",
+      "limits": "",
+      "sourceUrl": "https://www.betterment.com/pricing",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$5,000 balance",
+      "seats": 1,
+      "monthlyVolume": 5
+    },
+    {
+      "name": "$25,000 balance",
+      "seats": 1,
+      "monthlyVolume": 25
+    },
+    {
+      "name": "$100,000 balance",
+      "seats": 1,
+      "monthlyVolume": 100
+    }
+  ]
+}

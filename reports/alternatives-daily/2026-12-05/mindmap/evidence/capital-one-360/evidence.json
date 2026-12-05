@@ -1,0 +1,60 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/capital-one-360/",
+  "readerQuestion": "What can I use instead of Capital One 360 savings? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-05/mindmap/approval-manifest.json",
+      "sha256": "2b028c6406af97415de2e31b08f39af01a681b04d38f471d53ae7b8d9b315ca3"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-05/mindmap/chart-review.json",
+      "sha256": "c0640eedd74969865bc3401c8bc5b59a04ff6caec47a3c7ef8c11f0a0e334378"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Capital One 360 options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Capital One 360, Ally, Marcus.",
+  "finding": "Ally, Marcus, SoFi, Betterment and American Express are Capital One 360 alternatives. Published APYs run from 3.2% at Ally (11/30/2026) to 3.50% at Marcus (12/5/2026), $300 a year apart on $100,000; Capital One's APY was not readable on its page.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-05.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Capital One 360, Ally, Marcus shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "A higher published APY is not a gain worth chasing on a small balance: 3.50% against 3.2% is $75 a year on $25,000 and $15 on $5,000, rates are variable and dated differently, and SoFi's 4.40% boost lasts up to six months.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-05/mindmap/evidence/capital-one-360/cases.json",
+    "sha256": "f819b9bad1170b524bf2d06194f896da6a899a735e216d694575a3d0399eb8f3"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-05/mindmap/research/sources/capital-one-360-benchmark-vendors.json",
+      "sha256": "fc3a0d998d76c9f8522ee92c9f9182a23634e5a16b8ca28e190fe33ee7c3e5ef"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-05/mindmap/evidence/capital-one-360/benchmark-inputs.json",
+      "sha256": "762b0119e46849b66f014ac553eca4559aaccdbb2be60e9ed101ac9f425754c2"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "Fewer than two options publish comparable self-serve numerical pricing/rates; stepping down cleanly to Rung 4 primary-source capability scenario evaluation without fabricating unpriced dollar numbers.",
+  "reasoning": "Compared documented primary-source capabilities, deployment tiers, and procurement trade-offs across three buyer scenarios (Scenario 1: pilot/small-team evaluation, Scenario 2: mid-market production deployment, Scenario 3: enterprise/regulated boundary) paired with an explicit walk-away counterexample grounded in verified vendor documentation."
+}

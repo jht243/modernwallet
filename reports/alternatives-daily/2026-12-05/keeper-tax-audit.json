@@ -1,0 +1,55 @@
+{
+  "reviewer": "audit-subagent",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "quote": "TaxAct lists a Free Edition for qualifying federal returns filed on Form 1040 without attached forms or schedules. ... The page read did not show prices for the paid tiers, so no cost example can be calculated.",
+      "problem": "Factual error and deferral-in-cell. TaxAct's own page (python3 scripts/alternatives_daily/fetch_page.py https://www.taxact.com/, same text the writer received) lists Free $0.00, Deluxe $59.99, Premier $99.99 and Self-Employed $109.99, each '+ State Additional', plus live expert help for $45 additional and 'Let a Tax Pro File Taxes For You' starting at $99 (prices as of its April 1, 2026 comparison note). The table cell 'paid prices not listed on the page read', the intro sentence 'TurboTax and TaxAct publish limited price detail on the pages read', and the verdict line 'TurboTax or TaxAct publishing paid-tier prices' are therefore false.",
+      "fix": "Replace the TaxAct row and section with the published tiers (Self-Employed $109.99 plus state is the relevant one for a freelancer, $89.01 below Keeper's $199 before state fees), add the worked cost example, and delete the 'TaxAct publishing paid-tier prices' item from What Would Change Our Answer and the 'limited price detail' wording in the intro. Re-verify arithmetic.",
+      "hard_blocker": true,
+      "id": "F1"
+    },
+    {
+      "quote": "paid prices set when you print or e-file and not listed on the page read; Expert Advisory Business $20 a month or $200 a year for sole proprietors and single-member LLCs",
+      "problem": "GATE No deferral in a data cell. TurboTax's page does show figures ($0 / $0 / $99 DIY and $59 / $39 / $159 with expert help, plus state additional, marked 'Price ends 2/28'), so 'not listed' is inaccurate and 'on the page read' is a deferral. The $20/$200 Expert Advisory Business price itself is confirmed in the page's subscription terms.",
+      "fix": "State the fact: TurboTax shows promotional price ranges that end 2/28 ($0 to $99 self-filed, $39 to $159 with expert help, state additional) with final price set at print or e-file. Update the TurboTax section and intro the same way.",
+      "hard_blocker": true,
+      "id": "F2"
+    },
+    {
+      "quote": "FreeTaxUSA lists federal filing as always free ... Cash App Taxes says it is 100% free for federal and state returns",
+      "problem": "GATE Sentence rhythm (monotone-rhythm): body sentences 41-50, the FreeTaxUSA and Cash App Taxes sections, are 10 consecutive long sentences, lengths [15,23,17,22,27,20,29,21,32,24].",
+      "fix": "Break up with one or two short factual sentences (for example 'The state return is $15.99.') and merge a pair of others. No padding.",
+      "hard_blocker": true,
+      "id": "F3"
+    },
+    {
+      "quote": "Everlance, FreeTaxUSA, Cash App Taxes, TurboTax and TaxAct are the Keeper Tax alternatives compared on this page, and the price gap is large: [Keeper Tax](https://www.keepertax.com/) lists its Standard plan at $199 a year, while Cash App Taxes lists $0 for federal and state returns, FreeTaxUSA lists $0 federal plus $15.99 per state, and Everlance lists plans from $10.99 a month.",
+      "problem": "GATE Opening sentence (weak-opener): 60-word clause stack.",
+      "fix": "Split into: the alternatives named; then Keeper's $199 Standard against $0 at Cash App Taxes, $0 plus $15.99 per state at FreeTaxUSA and $10.99 a month at Everlance.",
+      "hard_blocker": true,
+      "id": "F4"
+    },
+    {
+      "quote": "it is a filing service, so there is no bookkeeping, expense tracking or tax-pro review listed on the page read, and a tax pro does not sign the return.",
+      "problem": "'A tax pro does not sign the return' is not on Cash App's page; it is an inference. Similarly, 'Everlance started as a mileage tracker' is not sourced from the pages read.",
+      "fix": "Say 'the page read lists no tax-pro review' and drop the background claim, or source it.",
+      "hard_blocker": false,
+      "id": "F5"
+    },
+    {
+      "quote": "(page body, tables included) 1,502 words; 1,421 with pipe-table rows excluded",
+      "problem": "GATE Depth: clears the 1,500 floor by 2 words only when table rows count. Advisory: depth barely clears floor.",
+      "fix": "The TaxAct and TurboTax corrections add real content; confirm at least 1,500 words of prose after edits.",
+      "hard_blocker": false,
+      "id": "F6"
+    },
+    {
+      "id": "F7",
+      "quote": "reports/standards-ledger.jsonl newest load-script entries are 2026-12-03 and 2026-12-04; none for 2026-12-05",
+      "problem": "GATE Load receipt: no via:load-script ledger entry for this routine and date, so no proof the writer loaded the standard (note no-load-receipt). Process receipt, not page content.",
+      "fix": "MAIN runs the standards load script for this run and stages the ledger entry; no page edit needed.",
+      "hard_blocker": false
+    }
+  ]
+}

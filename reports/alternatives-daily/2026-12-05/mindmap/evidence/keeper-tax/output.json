@@ -1,0 +1,152 @@
+{
+  "mode": "saas-tco",
+  "subject": "Keeper Tax",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Cash App Taxes"
+  ],
+  "scenarios": [
+    {
+      "scenario": "1099 filer, one state",
+      "lowestCostVendor": "Cash App Taxes",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Keeper Tax": {
+          "monthlyUsd": 16.58,
+          "annualUsd": 198.96,
+          "plan": "Standard",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Everlance": {
+          "monthlyUsd": 10.0,
+          "annualUsd": 120.0,
+          "plan": "Professional",
+          "savingsVsSubjectMonthlyUsd": 6.58,
+          "savingsVsSubjectAnnualUsd": 78.96
+        },
+        "FreeTaxUSA": {
+          "monthlyUsd": 1.33,
+          "annualUsd": 15.96,
+          "plan": "Federal free",
+          "savingsVsSubjectMonthlyUsd": 15.25,
+          "savingsVsSubjectAnnualUsd": 183.0
+        },
+        "Cash App Taxes": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free",
+          "savingsVsSubjectMonthlyUsd": 16.58,
+          "savingsVsSubjectAnnualUsd": 198.96
+        }
+      }
+    },
+    {
+      "scenario": "1099 filer, two states",
+      "lowestCostVendor": "Cash App Taxes",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Keeper Tax": {
+          "monthlyUsd": 16.58,
+          "annualUsd": 198.96,
+          "plan": "Standard",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Everlance": {
+          "monthlyUsd": 10.0,
+          "annualUsd": 120.0,
+          "plan": "Professional",
+          "savingsVsSubjectMonthlyUsd": 6.58,
+          "savingsVsSubjectAnnualUsd": 78.96
+        },
+        "FreeTaxUSA": {
+          "monthlyUsd": 2.66,
+          "annualUsd": 31.92,
+          "plan": "Federal free",
+          "savingsVsSubjectMonthlyUsd": 13.92,
+          "savingsVsSubjectAnnualUsd": 167.04
+        },
+        "Cash App Taxes": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free",
+          "savingsVsSubjectMonthlyUsd": 16.58,
+          "savingsVsSubjectAnnualUsd": 198.96
+        }
+      }
+    },
+    {
+      "scenario": "S-corp owner",
+      "lowestCostVendor": "Cash App Taxes",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Keeper Tax": {
+          "monthlyUsd": 16.58,
+          "annualUsd": 198.96,
+          "plan": "Standard",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Everlance": {
+          "monthlyUsd": 10.0,
+          "annualUsd": 120.0,
+          "plan": "Professional",
+          "savingsVsSubjectMonthlyUsd": 6.58,
+          "savingsVsSubjectAnnualUsd": 78.96
+        },
+        "FreeTaxUSA": {
+          "monthlyUsd": 3.99,
+          "annualUsd": 47.88,
+          "plan": "Federal free",
+          "savingsVsSubjectMonthlyUsd": 12.59,
+          "savingsVsSubjectAnnualUsd": 151.08
+        },
+        "Cash App Taxes": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free",
+          "savingsVsSubjectMonthlyUsd": 16.58,
+          "savingsVsSubjectAnnualUsd": 198.96
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Keeper Tax",
+      "Everlance",
+      "FreeTaxUSA",
+      "Cash App Taxes",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "1099 filer, one state",
+        "$16.58/mo",
+        "$10.00/mo",
+        "$1.33/mo",
+        "$0.00/mo",
+        "Cash App Taxes ($0.00/mo)"
+      ],
+      [
+        "1099 filer, two states",
+        "$16.58/mo",
+        "$10.00/mo",
+        "$2.66/mo",
+        "$0.00/mo",
+        "Cash App Taxes ($0.00/mo)"
+      ],
+      [
+        "S-corp owner",
+        "$16.58/mo",
+        "$10.00/mo",
+        "$3.99/mo",
+        "$0.00/mo",
+        "Cash App Taxes ($0.00/mo)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,145 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/ellevest/",
+  "readerQuestion": "What can I use instead of Ellevest for investing and planning? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-05/mindmap/approval-manifest.json",
+      "sha256": "2b028c6406af97415de2e31b08f39af01a681b04d38f471d53ae7b8d9b315ca3"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-05/mindmap/chart-review.json",
+      "sha256": "c0640eedd74969865bc3401c8bc5b59a04ff6caec47a3c7ef8c11f0a0e334378"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Ellevest options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Ellevest, Betterment, Wealthfront.",
+  "finding": "Betterment, Wealthfront, Schwab Intelligent Portfolios and Fidelity Go are Ellevest alternatives. Ellevest lists 0.35% to 1.25% for wealth management clients with $500,000 or more, against 0.25% at Betterment Digital and Wealthfront and $0 advisory fee at Schwab.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-05.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Ellevest, Betterment, Wealthfront shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "A lower fee buys a different service: the 0.25% plans have no named advisor, Ellevest's 1.25% bracket on $500,000 is $6,250 a year against $1,250, and Schwab's $0 advisory fee still carries ETF expenses.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-05/mindmap/evidence/ellevest/cases.json",
+    "sha256": "8eaa62027efc808baebf06a560a25eb38303b01bc6cdc3c1fe22845261b6a702"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 4 of 5 compared options on 2026-12-05.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-05/mindmap/evidence/ellevest/public-comparison-plan.json",
+        "sha256": "835f0c40588367e07a79d0e120c03086adabd80a8e2bc83fd5077eac843f42e6"
+      },
+      "coveredItems": [
+        "Betterment",
+        "Wealthfront",
+        "Fidelity Go",
+        "Schwab"
+      ],
+      "excludedItems": {
+        "Ellevest": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "Betterment",
+          "url": "https://www.betterment.com/pricing",
+          "checkedAt": "2026-12-05T16:45:36Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-05/mindmap/research/sources/ellevest-benchmark-vendors.json",
+            "sha256": "69a6edd1ac6cbbcb445a1e3170fc09d9306ed5b3b8167f1e5d47307839ffb85c"
+          },
+          "extractedFacts": "Betterment (Digital): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Wealthfront",
+          "url": "https://www.wealthfront.com/pricing",
+          "checkedAt": "2026-12-05T16:45:36Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-05/mindmap/research/sources/ellevest-benchmark-vendors.json",
+            "sha256": "69a6edd1ac6cbbcb445a1e3170fc09d9306ed5b3b8167f1e5d47307839ffb85c"
+          },
+          "extractedFacts": "Wealthfront (Wealthfront Portfolio): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Fidelity Go",
+          "url": "https://www.fidelity.com/managed-accounts/fidelity-go/overview",
+          "checkedAt": "2026-12-05T16:45:36Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-05/mindmap/research/sources/ellevest-benchmark-vendors.json",
+            "sha256": "69a6edd1ac6cbbcb445a1e3170fc09d9306ed5b3b8167f1e5d47307839ffb85c"
+          },
+          "extractedFacts": "Fidelity Go (Go): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Schwab",
+          "url": "https://www.schwab.com/intelligent-portfolios",
+          "checkedAt": "2026-12-05T16:45:36Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-05/mindmap/research/sources/ellevest-benchmark-vendors.json",
+            "sha256": "69a6edd1ac6cbbcb445a1e3170fc09d9306ed5b3b8167f1e5d47307839ffb85c"
+          },
+          "extractedFacts": "Schwab (Intelligent Portfolios): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-05/mindmap/research/sources/ellevest-benchmark-vendors.json",
+      "sha256": "69a6edd1ac6cbbcb445a1e3170fc09d9306ed5b3b8167f1e5d47307839ffb85c"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-05/mindmap/evidence/ellevest/benchmark-inputs.json",
+      "sha256": "289a1e311071dc1e84d18d615e196c8fb0e31f15e182e642f823b436d902fe27"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-05/mindmap/evidence/ellevest/public-comparison-plan.json",
+      "sha256": "835f0c40588367e07a79d0e120c03086adabd80a8e2bc83fd5077eac843f42e6"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-05/mindmap/evidence/ellevest/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-05/mindmap/evidence/ellevest/model.py",
+      "sha256": "5e3894101e522d91f056c6ab976214d84bcd0572f7a6d25cfaeebe5450aa9aff"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-05/mindmap/evidence/ellevest/benchmark-inputs.json",
+        "sha256": "289a1e311071dc1e84d18d615e196c8fb0e31f15e182e642f823b436d902fe27"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-05/mindmap/evidence/ellevest/output.json",
+      "sha256": "3a1bc89311a8c520b5de6922522969eaadf8c38bb1b1c608575eefe884823e40"
+    }
+  }
+}

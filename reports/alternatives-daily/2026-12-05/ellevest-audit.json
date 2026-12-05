@@ -1,0 +1,41 @@
+{
+  "reviewer": "audit-subagent",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "quote": "Betterment, Wealthfront, Schwab Intelligent Portfolios and Fidelity Go are the Ellevest alternatives compared on this page, and the main difference is the fee: [Ellevest](https://www.ellevest.com/) lists an advisory fee of 0.35% to 1.25% for wealth management clients with $500,000 or more, against 0.25% a year at Betterment's digital plan and Wealthfront and $0 at Schwab.",
+      "problem": "GATE Opening sentence (weak-opener): 54-word clause stack with a colon, a link and three fee comparisons.",
+      "fix": "Split into two or three sentences: alternatives named; Ellevest's 0.35% to 1.25% fee from $500,000; then the 0.25% and $0 comparators.",
+      "hard_blocker": true,
+      "id": "F1"
+    },
+    {
+      "quote": "Its wealth management is for clients with $500,000 or more, and it describes a holistic, total-portfolio approach",
+      "problem": "GATE Sentence rhythm (monotone-rhythm): body sentences 22-32 are 11 consecutive long (15+ word) sentences, lengths [27,22,24,17,16,24,26,18,15,17,25], running from the When Ellevest Is Still the Better Fit section into the next block. Ten or more in one band fails.",
+      "fix": "Vary real sentences in that section: break one long sentence into a short factual one (for example 'The flat planning fee is $4,800 a year.') and merge two others. Do not pad.",
+      "hard_blocker": true,
+      "id": "F2"
+    },
+    {
+      "quote": "It is an SEC-registered investment adviser and says it is a fee-only firm with more than $1 billion in assets under management.",
+      "problem": "Ellevest's page says it was 'named one of the fastest-growing fee-only RIAs in the US with assets of over $1 billion'. Page turns a named-as claim into a plain self-description, and 'assets under management' is not the vendor's wording.",
+      "fix": "Say it describes itself as an SEC-registered adviser named one of the fastest-growing fee-only RIAs, with assets of over $1 billion.",
+      "hard_blocker": false,
+      "id": "F3"
+    },
+    {
+      "quote": "(page body, tables included) 1,503 words; 1,439 with pipe-table rows excluded",
+      "problem": "GATE Depth: clears the 1,500 floor by 3 words only when the pricing table rows are counted. Fixes that split sentences or trim text can drop it under. Advisory: depth barely clears floor.",
+      "fix": "When fixing F1/F2, add 100+ words of real substance (for example what Ellevest's planning fee includes versus Betterment Premium, or a worked 0.90%/0.95% bracket example at $2M-$3M).",
+      "hard_blocker": false,
+      "id": "F4"
+    },
+    {
+      "id": "F5",
+      "quote": "reports/standards-ledger.jsonl newest load-script entries are 2026-12-03 and 2026-12-04; none for 2026-12-05",
+      "problem": "GATE Load receipt: no via:load-script ledger entry for this routine and date, so no proof the writer loaded the standard (note no-load-receipt). Process receipt, not page content.",
+      "fix": "MAIN runs the standards load script for this run and stages the ledger entry; no page edit needed.",
+      "hard_blocker": false
+    }
+  ]
+}

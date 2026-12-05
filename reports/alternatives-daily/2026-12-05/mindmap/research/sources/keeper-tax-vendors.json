@@ -1,0 +1,95 @@
+{
+  "retrievedAt": "2026-12-05T00:00:00Z",
+  "subject": "Keeper Tax",
+  "officialUrl": "https://www.keepertax.com/",
+  "vendors": [
+    {
+      "name": "Keeper Tax",
+      "planName": "Standard",
+      "baseMonthlyUsd": 16.58,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "bookkeeping and filing together",
+      "notes": "$199 a year Standard; $399 Premium; $1,199 Business",
+      "limits": "",
+      "sourceUrl": "https://www.keepertax.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Everlance",
+      "planName": "Professional",
+      "baseMonthlyUsd": 10,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "mileage-heavy independent workers",
+      "notes": "$119.99 a year Professional",
+      "limits": "",
+      "sourceUrl": "https://everlance.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "FreeTaxUSA",
+      "planName": "Federal free",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 1.33,
+      "bestFit": "filers who track their own expenses",
+      "notes": "federal $0; state $15.99 each",
+      "limits": "",
+      "sourceUrl": "https://www.freetaxusa.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Cash App Taxes",
+      "planName": "Free",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "self-service filers",
+      "notes": "$0 federal and state",
+      "limits": "",
+      "sourceUrl": "https://www.cash.app/taxes",
+      "modeled": true
+    },
+    {
+      "name": "TurboTax",
+      "planName": "Expert Advisory Business",
+      "baseMonthlyUsd": 16.67,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "expert help",
+      "notes": "$200 a year advisory; other prices unpublished",
+      "limits": "",
+      "sourceUrl": "https://turbotax.intuit.com/personal-taxes/online/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "1099 filer, one state",
+      "seats": 1,
+      "monthlyVolume": 1
+    },
+    {
+      "name": "1099 filer, two states",
+      "seats": 1,
+      "monthlyVolume": 2
+    },
+    {
+      "name": "S-corp owner",
+      "seats": 1,
+      "monthlyVolume": 3
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,27 @@
+{
+  "reviewer": "audit-subagent",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "quote": "Ally, Marcus, SoFi, Betterment and American Express are the Capital One 360 alternatives compared on this page, and the published savings rates run from 3.2% APY at Ally to 3.50% at Marcus, a gap of $300 a year on $100,000.",
+      "problem": "GATE Opening sentence (weak-opener): 40-word clause stack carrying a list, a rate range and a dollar gap, so it needs a second read.",
+      "fix": "Split it: a short first sentence naming the alternatives and the 3.2% to 3.50% APY range, then a second sentence for the $300-a-year gap on $100,000. Keep the numeric hook in paragraph 1.",
+      "hard_blocker": true,
+      "id": "F1"
+    },
+    {
+      "quote": "Fits savers who want the highest rate in this table with no conditions",
+      "problem": "Marcus bestFit and the section/verdict wording ('highest published standard rate') ignore that Betterment lists the same 3.50% (dated 9/21/2026), and Marcus's page says 'Maximum balance limits apply', so 'no conditions' is not accurate.",
+      "fix": "Reword to 'Fits savers who want a 3.50% standard APY with no direct-deposit requirement; maximum balance limits apply' and note the Betterment tie.",
+      "hard_blocker": false,
+      "id": "F2"
+    },
+    {
+      "id": "F3",
+      "quote": "reports/standards-ledger.jsonl newest load-script entries are 2026-12-03 and 2026-12-04; none for 2026-12-05",
+      "problem": "GATE Load receipt: no via:load-script ledger entry for this routine and date, so no proof the writer loaded the standard (note no-load-receipt). Process receipt, not page content.",
+      "fix": "MAIN runs the standards load script for this run and stages the ledger entry; no page edit needed.",
+      "hard_blocker": false
+    }
+  ]
+}

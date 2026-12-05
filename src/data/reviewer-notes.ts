@@ -250,6 +250,22 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 4, 2026",
     note: "If you already pay for Pro, linking costs you nothing extra, so the real price is what you share afterward. Don't send a chat link or publish an artifact from a session that used your accounts, because anyone who opens it sees your figures, and walk away if you'd have to buy a plan just to try it.",
   },
+  "/alternatives/capital-one-360/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 5, 2026",
+    note: "Capital One's rate was not readable when we checked, so any gap to Marcus or Ally is unknown until you see the live APY. Anyone moving money for an extra $75 a year on $25,000 should skip the switch, and savers who need more than 10 withdrawals a month should walk away from Ally.",
+  },
+  "/alternatives/ellevest/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 5, 2026",
+    note: "The advisory fee is only part of the bill, because fund expenses come on top and Ellevest does not say whether its brackets are marginal. Anyone below $500,000 should skip Ellevest's wealth management, and anyone who needs real tax or estate advice should walk away from a software-only plan.",
+  },
+  "/alternatives/keeper-tax/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 5, 2026",
+    note: "A $0 filing tool still leaves the record-keeping to you, and Keeper's $199 buys year-round bookkeeping that the free tools do not include. Anyone with clean records and one state should skip the subscription, while an S-corp owner should walk away from filing-only tools.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

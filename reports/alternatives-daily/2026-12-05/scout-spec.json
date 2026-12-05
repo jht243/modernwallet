@@ -1,0 +1,313 @@
+{
+ "track": "alternatives",
+ "jobId": "mindmap-alternatives-2026-12-05",
+ "canonicalBase": "https://www.themodernwallet.com",
+ "candidates": [
+  {
+   "target": "/alternatives/capital-one-360/",
+   "subject": "Capital One 360",
+   "title": "Capital One 360 Alternatives 2026: Rates and Fees Compared",
+   "officialUrl": "https://www.capitalone.com/bank/savings-accounts/online-savings-account/",
+   "officialHosts": [
+    "www.capitalone.com"
+   ],
+   "primaryKeyword": "capital one 360 alternatives",
+   "readerQuestion": "What can I use instead of Capital One 360 savings? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Ally, Marcus, SoFi, Betterment and American Express are Capital One 360 alternatives. Published APYs run from 3.2% at Ally (11/30/2026) to 3.50% at Marcus (12/5/2026), $300 a year apart on $100,000; Capital One's APY was not readable on its page.",
+   "counterexample": "A higher published APY is not a gain worth chasing on a small balance: 3.50% against 3.2% is $75 a year on $25,000 and $15 on $5,000, rates are variable and dated differently, and SoFi's 4.40% boost lasts up to six months.",
+   "scenarios": [
+    {
+     "name": "$5,000 balance",
+     "seats": 1,
+     "monthlyVolume": 5
+    },
+    {
+     "name": "$25,000 balance",
+     "seats": 1,
+     "monthlyVolume": 25
+    },
+    {
+     "name": "$100,000 balance",
+     "seats": 1,
+     "monthlyVolume": 100
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Capital One 360",
+     "planName": "360 Performance Savings",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "savers who want savings and checking at one bank",
+     "notes": "$0 monthly fee; no minimum; APY variable, not readable on page",
+     "limits": "",
+     "sourceUrl": "https://www.capitalone.com/bank/savings-accounts/online-savings-account/",
+     "modeled": false
+    },
+    {
+     "name": "Ally",
+     "planName": "Savings",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "single published rate",
+     "notes": "3.2% APY as of 11/30/2026; no fees; 10 limited withdrawals per cycle",
+     "limits": "",
+     "sourceUrl": "https://www.ally.com/bank/online-savings-account/",
+     "modeled": false
+    },
+    {
+     "name": "Marcus",
+     "planName": "Online Savings",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "highest standard rate",
+     "notes": "3.50% APY as of 12/5/2026; no fees",
+     "limits": "",
+     "sourceUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
+     "modeled": false
+    },
+    {
+     "name": "SoFi",
+     "planName": "Savings",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "direct deposit users",
+     "notes": "3.30% APY with direct deposit as of 10/20/2026",
+     "limits": "",
+     "sourceUrl": "https://www.sofi.com/banking/savings-account/",
+     "modeled": false
+    },
+    {
+     "name": "Betterment",
+     "planName": "Cash Reserve",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "investors who keep cash with Betterment",
+     "notes": "3.50% variable APY as of 9/21/2026",
+     "limits": "",
+     "sourceUrl": "https://www.betterment.com/pricing",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/ellevest/",
+   "subject": "Ellevest",
+   "title": "Ellevest Alternatives 2026: Advisory Fees Compared",
+   "officialUrl": "https://www.ellevest.com/",
+   "officialHosts": [
+    "www.ellevest.com"
+   ],
+   "primaryKeyword": "ellevest alternatives",
+   "readerQuestion": "What can I use instead of Ellevest for investing and planning? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Betterment, Wealthfront, Schwab Intelligent Portfolios and Fidelity Go are Ellevest alternatives. Ellevest lists 0.35% to 1.25% for wealth management clients with $500,000 or more, against 0.25% at Betterment Digital and Wealthfront and $0 advisory fee at Schwab.",
+   "counterexample": "A lower fee buys a different service: the 0.25% plans have no named advisor, Ellevest's 1.25% bracket on $500,000 is $6,250 a year against $1,250, and Schwab's $0 advisory fee still carries ETF expenses.",
+   "scenarios": [
+    {
+     "name": "$100,000 invested",
+     "seats": 1,
+     "monthlyVolume": 100
+    },
+    {
+     "name": "$500,000 invested",
+     "seats": 1,
+     "monthlyVolume": 500
+    },
+    {
+     "name": "$750,000 invested",
+     "seats": 1,
+     "monthlyVolume": 750
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Ellevest",
+     "planName": "Wealth management",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "households with $500,000 or more",
+     "notes": "0.35%-1.25% by balance; $500,000 minimum; planning $4,800 a year",
+     "limits": "",
+     "sourceUrl": "https://www.ellevest.com/pricing",
+     "modeled": false
+    },
+    {
+     "name": "Betterment",
+     "planName": "Digital",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.2083,
+     "bestFit": "automated investing",
+     "notes": "0.25% a year with $200 monthly deposits or $24,000",
+     "limits": "",
+     "sourceUrl": "https://www.betterment.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Wealthfront",
+     "planName": "Wealthfront Portfolio",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.2083,
+     "bestFit": "software-managed investing",
+     "notes": "0.25% a year",
+     "limits": "",
+     "sourceUrl": "https://www.wealthfront.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Fidelity Go",
+     "planName": "Go",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.2917,
+     "bestFit": "Fidelity account holders",
+     "notes": "0.35% from $25,000; $0 below",
+     "limits": "",
+     "sourceUrl": "https://www.fidelity.com/managed-accounts/fidelity-go/overview",
+     "modeled": true
+    },
+    {
+     "name": "Schwab",
+     "planName": "Intelligent Portfolios",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "investors with $5,000",
+     "notes": "no advisory fee; $5,000 minimum; ETF costs apply",
+     "limits": "",
+     "sourceUrl": "https://www.schwab.com/intelligent-portfolios",
+     "modeled": true
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/keeper-tax/",
+   "subject": "Keeper Tax",
+   "title": "Keeper Tax Alternatives 2026: Prices and Plans Compared",
+   "officialUrl": "https://www.keepertax.com/",
+   "officialHosts": [
+    "www.keepertax.com"
+   ],
+   "primaryKeyword": "keeper tax alternatives",
+   "readerQuestion": "What can I use instead of Keeper Tax for freelancer taxes? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Everlance, FreeTaxUSA, Cash App Taxes, TurboTax and TaxAct are Keeper Tax alternatives. Keeper lists Standard at $199 a year, against $0 at Cash App Taxes, $0 federal plus $15.99 per state at FreeTaxUSA and $119.99 a year for Everlance Professional.",
+   "counterexample": "The cheapest filer is not the cheapest year: FreeTaxUSA and Cash App Taxes only file, so a freelancer with scattered receipts, quarterly payments or an S-corp still needs bookkeeping, which Keeper bundles from $199 a year and prices at $20 a month alone.",
+   "scenarios": [
+    {
+     "name": "1099 filer, one state",
+     "seats": 1,
+     "monthlyVolume": 1
+    },
+    {
+     "name": "1099 filer, two states",
+     "seats": 1,
+     "monthlyVolume": 2
+    },
+    {
+     "name": "S-corp owner",
+     "seats": 1,
+     "monthlyVolume": 3
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Keeper Tax",
+     "planName": "Standard",
+     "baseMonthlyUsd": 16.58,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "bookkeeping and filing together",
+     "notes": "$199 a year Standard; $399 Premium; $1,199 Business",
+     "limits": "",
+     "sourceUrl": "https://www.keepertax.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Everlance",
+     "planName": "Professional",
+     "baseMonthlyUsd": 10,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "mileage-heavy independent workers",
+     "notes": "$119.99 a year Professional",
+     "limits": "",
+     "sourceUrl": "https://everlance.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "FreeTaxUSA",
+     "planName": "Federal free",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 1.33,
+     "bestFit": "filers who track their own expenses",
+     "notes": "federal $0; state $15.99 each",
+     "limits": "",
+     "sourceUrl": "https://www.freetaxusa.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Cash App Taxes",
+     "planName": "Free",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "self-service filers",
+     "notes": "$0 federal and state",
+     "limits": "",
+     "sourceUrl": "https://www.cash.app/taxes",
+     "modeled": true
+    },
+    {
+     "name": "TurboTax",
+     "planName": "Expert Advisory Business",
+     "baseMonthlyUsd": 16.67,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "expert help",
+     "notes": "$200 a year advisory; other prices unpublished",
+     "limits": "",
+     "sourceUrl": "https://turbotax.intuit.com/personal-taxes/online/",
+     "modeled": false
+    }
+   ]
+  }
+ ]
+}

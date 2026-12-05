@@ -1,0 +1,128 @@
+{
+  "mode": "saas-tco",
+  "subject": "Ellevest",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Schwab"
+  ],
+  "scenarios": [
+    {
+      "scenario": "$100,000 invested",
+      "lowestCostVendor": "Schwab",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Betterment": {
+          "monthlyUsd": 20.83,
+          "annualUsd": 249.96,
+          "plan": "Digital"
+        },
+        "Wealthfront": {
+          "monthlyUsd": 20.83,
+          "annualUsd": 249.96,
+          "plan": "Wealthfront Portfolio"
+        },
+        "Fidelity Go": {
+          "monthlyUsd": 29.17,
+          "annualUsd": 350.04,
+          "plan": "Go"
+        },
+        "Schwab": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Intelligent Portfolios"
+        }
+      }
+    },
+    {
+      "scenario": "$500,000 invested",
+      "lowestCostVendor": "Schwab",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Betterment": {
+          "monthlyUsd": 104.15,
+          "annualUsd": 1249.8,
+          "plan": "Digital"
+        },
+        "Wealthfront": {
+          "monthlyUsd": 104.15,
+          "annualUsd": 1249.8,
+          "plan": "Wealthfront Portfolio"
+        },
+        "Fidelity Go": {
+          "monthlyUsd": 145.85,
+          "annualUsd": 1750.2,
+          "plan": "Go"
+        },
+        "Schwab": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Intelligent Portfolios"
+        }
+      }
+    },
+    {
+      "scenario": "$750,000 invested",
+      "lowestCostVendor": "Schwab",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Betterment": {
+          "monthlyUsd": 156.22,
+          "annualUsd": 1874.64,
+          "plan": "Digital"
+        },
+        "Wealthfront": {
+          "monthlyUsd": 156.22,
+          "annualUsd": 1874.64,
+          "plan": "Wealthfront Portfolio"
+        },
+        "Fidelity Go": {
+          "monthlyUsd": 218.77,
+          "annualUsd": 2625.24,
+          "plan": "Go"
+        },
+        "Schwab": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Intelligent Portfolios"
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Betterment",
+      "Wealthfront",
+      "Fidelity Go",
+      "Schwab",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "$100,000 invested",
+        "$20.83/mo",
+        "$20.83/mo",
+        "$29.17/mo",
+        "$0.00/mo",
+        "Schwab ($0.00/mo)"
+      ],
+      [
+        "$500,000 invested",
+        "$104.15/mo",
+        "$104.15/mo",
+        "$145.85/mo",
+        "$0.00/mo",
+        "Schwab ($0.00/mo)"
+      ],
+      [
+        "$750,000 invested",
+        "$156.22/mo",
+        "$156.22/mo",
+        "$218.77/mo",
+        "$0.00/mo",
+        "Schwab ($0.00/mo)"
+      ]
+    ]
+  }
+}
