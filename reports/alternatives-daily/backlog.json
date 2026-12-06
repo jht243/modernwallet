@@ -8065,10 +8065,22 @@
             "slug",
             "writer"
           ]
+        },
+        {
+          "at": "2026-12-06T17:04:23+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-06T17:00:39+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-06T17:04:23+00:00",
       "precheck": {
         "checkedAt": "2026-12-06T16:38:38+00:00",
         "checkedUrl": "https://www.prosper.com/",
@@ -8148,7 +8160,12 @@
         "recordedAt": "2026-12-06T16:57:10+00:00"
       },
       "writer": "content_gen",
-      "slug": "prosper"
+      "slug": "prosper",
+      "liveUrl": "https://www.themodernwallet.com/alternatives/prosper/",
+      "commit": "57cbb250",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-06",
+      "bodyWords": 1700
     },
     {
       "vendor": "Upgrade",
@@ -8194,10 +8211,22 @@
             "slug",
             "writer"
           ]
+        },
+        {
+          "at": "2026-12-06T17:04:23+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-06T17:00:39+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-06T17:04:23+00:00",
       "precheck": {
         "checkedAt": "2026-12-06T16:38:38+00:00",
         "checkedUrl": "https://www.upgrade.com/",
@@ -8284,7 +8313,12 @@
         "recordedAt": "2026-12-06T16:57:10+00:00"
       },
       "writer": "content_gen",
-      "slug": "upgrade"
+      "slug": "upgrade",
+      "liveUrl": "https://www.themodernwallet.com/alternatives/upgrade/",
+      "commit": "57cbb250",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-06",
+      "bodyWords": 1700
     },
     {
       "vendor": "Lendio",
@@ -8330,10 +8364,22 @@
             "slug",
             "writer"
           ]
+        },
+        {
+          "at": "2026-12-06T17:04:23+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-06T17:00:39+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-06T17:04:23+00:00",
       "precheck": {
         "checkedAt": "2026-12-06T16:38:38+00:00",
         "checkedUrl": "https://www.lendio.com/",
@@ -8441,7 +8487,12 @@
         "recordedAt": "2026-12-06T16:57:10+00:00"
       },
       "writer": "content_gen",
-      "slug": "lendio"
+      "slug": "lendio",
+      "liveUrl": "https://www.themodernwallet.com/alternatives/lendio/",
+      "commit": "57cbb250",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-06",
+      "bodyWords": 1700
     },
     {
       "vendor": "Capital One 360",
