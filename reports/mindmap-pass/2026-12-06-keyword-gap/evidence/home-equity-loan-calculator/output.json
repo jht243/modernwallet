@@ -1,0 +1,39 @@
+{
+  "method": "max = value x cap - balance; level fixed payment; total interest = payment x months - loan.",
+  "units": "US dollars; percent",
+  "scenarios": [
+    {
+      "cltvCapPct": 70,
+      "maxLoan": 30000.0,
+      "payment": 286.7,
+      "totalInterest": 21605.21,
+      "equityLeft": 120000.0,
+      "cltvAfterPct": 70.0
+    },
+    {
+      "cltvCapPct": 80,
+      "maxLoan": 70000.0,
+      "payment": 668.96,
+      "totalInterest": 50412.16,
+      "equityLeft": 80000.0,
+      "cltvAfterPct": 80.0
+    },
+    {
+      "cltvCapPct": 85,
+      "maxLoan": 90000.0,
+      "payment": 860.09,
+      "totalInterest": 64815.64,
+      "equityLeft": 60000.0,
+      "cltvAfterPct": 85.0
+    }
+  ],
+  "counterexample": "At a 70% cap the same home supports only $30,000; and a $330,000 balance leaves no room under an 80% cap, so the maximum is $0.",
+  "noRoomExample": {
+    "cltvCapPct": 80,
+    "maxLoan": 0,
+    "payment": 0,
+    "totalInterest": 0,
+    "equityLeft": 70000,
+    "cltvAfterPct": 82.5
+  }
+}

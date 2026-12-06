@@ -1,0 +1,67 @@
+{
+ "slug": "full-retirement-age-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gpt-6-sol",
+ "provider": "openai",
+ "requested_model": "gpt-6-sol",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_OPENAI_KEY",
+ "finish_reason": "STOP",
+ "words": 3000,
+ "floor": 1500,
+ "input_tokens": 37340,
+ "output_tokens": 6422,
+ "thinking_tokens": 1034,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.1492,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 3000,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    1,
+    1
+   ],
+   "applied": [
+    {
+     "id": "sections[4].content[3]",
+     "quote": "Those dates are the cases in which a quick birth-year lookup is most likely to give you the right age but the wrong applicable year or benefit month.",
+     "replacement": "For those dates, a birth-year lookup alone can give the wrong applicable age or benefit month.",
+     "type": "inference",
+     "why": "SOURCE does not rank these cases by likelihood; January 1 can also change the age."
+    },
+    {
+     "id": "sections[2].content[3]",
+     "quote": "The [retirement calculator with Social Security](/retirement/social-security-retirement-calculator/) can place benefit assumptions alongside a retirement plan; this page supplies the age and month to use as reference points.",
+     "replacement": "The [retirement calculator with Social Security](/retirement/social-security-retirement-calculator/) estimates benefits; this page supplies the age and month to use as reference points.",
+     "type": "unsupported",
+     "why": "SOURCE says the linked calculator estimates benefits, not that it places assumptions alongside a plan."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 3018
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 19390
+  }
+ },
+ "seconds": 71.4,
+ "response_id": "resp_08091e17cfec2b0e006b1525845d9487d1ae9c025efdc664fc",
+ "generated_at": "2026-12-06T09:07:22+0000"
+}

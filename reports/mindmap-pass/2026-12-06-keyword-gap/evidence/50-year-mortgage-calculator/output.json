@@ -1,0 +1,35 @@
+{
+  "method": "Level payment = L i /(1-(1+i)^-n); total interest = payment x n - L. Same rate for every term (real rates differ by term).",
+  "units": "US dollars per month; US dollars",
+  "scenarios": [
+    {
+      "years": 15,
+      "payment": 3484.43,
+      "totalInterest": 227197.3,
+      "totalPaid": 627197.3
+    },
+    {
+      "years": 30,
+      "payment": 2528.27,
+      "totalInterest": 510177.95,
+      "totalPaid": 910177.95
+    },
+    {
+      "years": 40,
+      "payment": 2341.83,
+      "totalInterest": 724077.08,
+      "totalPaid": 1124077.08
+    },
+    {
+      "years": 50,
+      "payment": 2254.87,
+      "totalInterest": 952920.53,
+      "totalPaid": 1352920.53
+    }
+  ],
+  "payment50vs30Pct": -10.81,
+  "interest50vs30Pct": 86.78,
+  "extraInterest50vs30": 442742.58,
+  "monthlySaving50vs30": 273.4,
+  "counterexample": "A 50-year term saves about $273 a month against 30 years but costs about $442,743 more in interest; a lower-priced home or larger down payment cuts the payment without that cost."
+}

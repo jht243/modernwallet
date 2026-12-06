@@ -1,0 +1,4 @@
+URL: https://www.ssa.gov/kc/rp_paybenefits.htm ; https://www.ssa.gov/OP_Home/cfr20/404/404-1807.htm ; https://www.ssa.gov/pubs/ES-05-10931-2027.pdf
+RETRIEVED_UTC: 2026-12-06T08:11:09Z
+PROVENANCE: ssa.gov returns HTTP 403 from this environment. Text below is the ssa.gov-restricted WebSearch result summary, NOT verbatim. WRITE/AUDIT must re-verify against ssa.gov or the published SSA 2027 payment schedule PDF before publication.
+Rule: insured individuals born 1st-10th are paid the second Wednesday of the month; 11th-20th the third Wednesday; 21st-31st the fourth Wednesday. If the scheduled day is a federal legal holiday, payment is made on the first preceding day that is not a federal legal holiday. Benefits are paid on the 3rd of the month for people who were receiving or applied for benefits on or before April 30, 1997, or who also receive SSI. SSI-only recipients are paid on the 1st. Survivor benefits follow the deceased worker's birth date.

@@ -1,0 +1,114 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/mortgage/50-year-mortgage-calculator/",
+  "readerQuestion": "How much lower is the payment on a 50-year mortgage, and how much more interest do I pay? [PAA unread - no DataForSEO key; ac 19 question completions, can/is pattern: can you get a 50 year mortgage, is there a 50 year mortgage]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A10"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Page top, directly under the opening answer",
+    "reason": "The reader's own inputs change the answer.",
+    "readerInputs": [
+      "See tool inputs in brief"
+    ],
+    "interaction": {
+      "decision": "reuse",
+      "reason": "Reuses the mortgage island with term presets; reader inputs change totals"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers cannot see on this site how much a longer mortgage term lowers the payment and raises total interest, or that terms over 30 years cannot be qualified mortgages.",
+  "finding": "At an illustrative 6.5% on $400,000, the payment is $3,484.43 for 15 years, $2,528.27 for 30 years, $2,341.83 for 40 years and $2,254.87 for 50 years. Stretching from 30 to 50 years lowers the payment by $273.40 (10.8%) but raises total interest from $510,177.95 to $952,920.53, an extra $442,742.58 (86.8%). 12 CFR 1026.43(e)(2)(ii) requires a loan term that does not exceed 30 years for a qualified mortgage.",
+  "conditions": "Principal and interest only, the same illustrative rate for every term, fixed rate, level payments. Real rates differ by term and lender.",
+  "whatWouldChange": "A higher rate on longer terms, a lender that does not offer a given term, a change to the qualified mortgage rule, or paying extra principal.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/50-year-mortgage-calculator/cases.json",
+    "sha256": "39556d1a889d6758a2f6002ae07cb56fe404347c488bcf51412587cee0a9a868"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfpb-1026-43-qm-term.txt",
+      "sha256": "f47e4e5b786b01d1812a273e8ea948bbc4a86eabe8f534b94d8901a8e08d1d95"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/TermCompareCalculator.tsx",
+      "sha256": "34aa54d2719487ed83e284e48e5381ce196e15cd6e2e9db2871c520b920d570b"
+    },
+    {
+      "path": "src/lib/term-compare.ts",
+      "sha256": "3490e3978060d6277d3feb36b57b4fef5193c3e6ec494269fee4627c61290daf"
+    },
+    {
+      "path": "scripts/test-batch34-libs.mjs",
+      "sha256": "a7d9993e04eaa3ae6547b63c605fcb3b3bfa2ef3271c6332d58936aeb36da44d"
+    }
+  ],
+  "method": "Python model (model.py, independent of the TypeScript engine) computes level payments and total interest for 15, 30, 40 and 50 years; scripts/test-batch34-libs.mjs checks the engine.",
+  "units": "US dollars per month; US dollars; years",
+  "limitations": "No taxes, insurance, mortgage insurance, fees or rate differences by term. Whether a 50-year loan is offered by any lender is not claimed.",
+  "counterexample": "A longer term saves $273 a month but costs about $442,743 more in interest; a lower-priced home or a larger down payment cuts the payment without that cost. Walk away from a 50-year term if the payment is not your binding constraint.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/50-year-mortgage-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/50-year-mortgage-calculator/model.py",
+      "sha256": "99ef379bdd7bc6e69bbd2300ab37f4ea13bb44d424ae238e135b5c0a2d5089d1"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfpb-1026-43-qm-term.txt",
+        "sha256": "f47e4e5b786b01d1812a273e8ea948bbc4a86eabe8f534b94d8901a8e08d1d95"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/50-year-mortgage-calculator/output.json",
+      "sha256": "01d553f9f62f150fa1ce160ddb718b5b53b7e8752e5d08a7746a9da546c7a9b3"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated from standard amortization; the qualified mortgage term limit is quoted from the CFPB's 12 CFR 1026.43 page. No lender offer or client observation is claimed.",
+    "publicMethod": "In our internal calculation we compared payment and total interest for 15, 30, 40 and 50 years on a $400,000 loan at an illustrative 6.5%. Readers can reproduce each row by entering the same amount and rate in the calculator below.",
+    "placement": "Top half, in the opening answer section, then repeated in Our Takeaway"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/apr-calculator/",
+  "readerQuestion": "How do I calculate the APR of a loan that has fees? [PAA unread - no DataForSEO key; ac 67 question completions, what-is/how pattern: what is apr in loan calculator, how is apr calculated]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Page top, directly under the opening answer",
+    "reason": "The reader's own inputs change the answer.",
+    "readerInputs": [
+      "See tool inputs in brief"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Fees, term and rate each change APR; a static table cannot cover a reader own loan"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "A reader holding a loan offer with fees cannot see on this site how fees turn a 6% note rate into a higher APR, or how the APR changes if the loan is repaid early or has a different term.",
+  "finding": "On $10,000 at a 6% note rate over 36 months the payment is $304.22. Prepaid fees of $0, $300 and $600 give an APR of 6.00%, 8.06% and 10.21%. With the $300 fee, repaying after 12 payments raises the effective yearly cost to 9.67%. A 60-month loan with the same $300 fee shows a lower APR (7.27%) than the 36-month loan (8.06%) yet costs $1,899.68 in total finance charges against $1,251.90.",
+  "conditions": "Equal monthly payments, first payment one month after funding, fixed rate, fees deducted from the cash received, no odd first period, no rounding tolerance. APR is a disclosure measure over the full term. Lender's disclosed APR controls.",
+  "whatWouldChange": "Refundable fees, an adjustable rate, an open-end line of credit, odd first periods or add-on products would change the APR. Comparing loans with different terms or planned payoff dates changes which loan is cheaper in dollars.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/apr-calculator/cases.json",
+    "sha256": "580f7c176856bf8c3c4470c73c8449dec2c863e814a5053c8c8600bf98c5dcf0"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used in the page; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/ecfr-1026-app-j.txt",
+      "sha256": "bba0ee368e6690f2e94112c1ec2dd58b1aca76771c913968884072a6ba261a74"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfpb-apr-vs-rate.txt",
+      "sha256": "c8c767d3da377fae73e106153f7002ed307d355bde98e229875fae8253f9e80e"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/AprCalculator.tsx",
+      "sha256": "428d67ba3970094711ce501fc35079a987907c1c23f79ff74e9fca6db1156adc"
+    },
+    {
+      "path": "src/lib/apr.ts",
+      "sha256": "a78993ca5dd0e13086fc07743c3d993d86bde929d18e1ec33ee2832ad989d7cc"
+    },
+    {
+      "path": "scripts/test-apr.mjs",
+      "sha256": "7779795b7059c2a74cb34dc25ed1cb7f03717e571af34b0ed87eaaa76826b13f"
+    }
+  ],
+  "method": "Python model (model.py, independent of the TypeScript engine) solves 12 x i for the monthly rate i where amount financed equals the present value of the level payments (Regulation Z Appendix J, actuarial method). A second solve discounts h payments plus the remaining note balance for the effective rate if repaid early. The TypeScript engine is checked against these figures in scripts/test-apr.mjs.",
+  "units": "percent per year; US dollars; months",
+  "limitations": "Does not model odd first periods, daily-accrual loans, adjustable rates, points paid out of pocket versus rolled into the loan, taxes, insurance or lender-specific rounding. The repaid-early rate is our own sensitivity measure and is not a disclosed APR.",
+  "counterexample": "Two offers with the same $300 fee and 6% rate: the 36-month loan has an 8.06% APR and $1,251.90 finance charge, the 60-month loan has a 7.27% APR but $1,899.68 finance charge. The lower APR is the more expensive loan, so APR alone is the wrong comparison when terms differ or when you will repay early.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/apr-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/apr-calculator/model.py",
+      "sha256": "56846c4085cfc732cad8724be53604120d3e0b3a67012c28bdc425b08f25210f"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/ecfr-1026-app-j.txt",
+        "sha256": "bba0ee368e6690f2e94112c1ec2dd58b1aca76771c913968884072a6ba261a74"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfpb-apr-vs-rate.txt",
+        "sha256": "c8c767d3da377fae73e106153f7002ed307d355bde98e229875fae8253f9e80e"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/apr-calculator/output.json",
+      "sha256": "494005742049c5431570df57cf07555c543caad80688e58977c941249a8a4e77"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated from Regulation Z rules and our own formula runs on stated scenario inputs; no product, lender or client test is claimed.",
+    "publicMethod": "In our internal calculation we modeled three fee scenarios on a $10,000, 36-month, 6% loan using the actuarial method in Regulation Z Appendix J, then reran the loan as if repaid after 12 months. Readers can reproduce any row in the calculator above by entering the same amount, rate, term and fees.",
+    "placement": "Top half, in the opening answer section directly under the calculator, then repeated in Our Takeaway"
+  },
+  "takeaway": "For comparing loan offers, APR (not note rate) is the like-for-like number when terms match; when terms differ or you will repay early, compare total cost over your holding period instead. APR does not include non-finance charges. Would change if fees are refundable or the loan is open-end."
+}

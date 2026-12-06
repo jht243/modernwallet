@@ -1,0 +1,81 @@
+{
+ "slug": "50-year-mortgage-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gpt-6-sol",
+ "provider": "openai",
+ "requested_model": "gpt-6-sol",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_OPENAI_KEY",
+ "finish_reason": "STOP",
+ "words": 2669,
+ "floor": 1500,
+ "input_tokens": 30250,
+ "output_tokens": 5156,
+ "thinking_tokens": 516,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.1172,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2669,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    1,
+    3
+   ],
+   "applied": [
+    {
+     "id": "sections[5].content[1]",
+     "quote": "A change to the qualified-mortgage term rule would also require a fresh reading of the linked Regulation Z provision before using the rule-based conclusion on this page.",
+     "replacement": "A change to the qualified-mortgage term rule would also require a fresh reading of the linked [Regulation Z provision](https://www.consumerfinance.gov/rules-policy/regulations/1026/43/) before using the rule-based conclusion on this page.",
+     "type": "unlinked-directive",
+     "why": "Directs readers to check an outside provision without a link in the sentence."
+    },
+    {
+     "id": "sections[1].content[1]",
+     "quote": "If those payments are too high for the amount you plan to borrow, the [home affordability calculator](/mortgage/affordability-calculator/) gives you another way to examine the purchase amount instead of lengthening the term.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE names that route but does not state what its calculator examines."
+    },
+    {
+     "id": "sections[2].content[3]",
+     "quote": "Use the linked home affordability calculator to examine the purchase decision separately.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not establish what the linked calculator examines."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "Use the home affordability calculator for the broader purchase question, then return to this term comparison when you have a loan amount to examine.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that this calculator addresses the broader purchase question."
+    }
+   ],
+   "deleted_final": 3,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2736
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 14673
+  }
+ },
+ "seconds": 56.9,
+ "response_id": "resp_0ee5a797912b901e006b152985981487d1959a53da9b3d5451",
+ "generated_at": "2026-12-06T09:24:14+0000"
+}

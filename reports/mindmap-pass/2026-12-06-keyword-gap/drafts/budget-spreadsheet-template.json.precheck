@@ -1,0 +1,207 @@
+{
+  "slug": "budget-spreadsheet-template",
+  "metaTitle": "Free Budget Spreadsheet Template for Excel and Google Sheets",
+  "metaDescription": "Download a free budget spreadsheet template for Excel or Google Sheets. Enter income, plan monthly costs, and see how much is left to assign.",
+  "h1": "Free Budget Spreadsheet Template",
+  "subtitle": "A downloadable monthly budget file with Planned and Actual columns, automatic totals, and room for savings goals.",
+  "introText": [
+    "Download the free budget spreadsheet template, open it in Excel or Google Sheets, and enter your monthly take-home income and expenses. The file totals your plan and shows the amount left to assign; the Planned column should reach $0 when every dollar has a job.",
+    "Start with the blank file, then use the steps below to fill it in and review what you spent."
+  ],
+  "inlineCta": {
+    "text": "Want to try a starting split before entering amounts in the budget spreadsheet template? Put your take-home pay into the 50/30/20 budget calculator.",
+    "buttonLabel": "Try Your Numbers",
+    "buttonHref": "/budget/50-30-20-budget-calculator/"
+  },
+  "sections": [
+    {
+      "id": "free-budget-spreadsheet-template",
+      "heading": "Free Budget Spreadsheet Template",
+      "content": [
+        "The free budget spreadsheet template is a downloadable comma-separated values (CSV) file that opens in Excel and Google Sheets. Use the download button on this page to get the file. In Google Sheets, use File, then Import. Enter monthly amounts in the blank Planned and Actual cells; blank cells count as zero.",
+        "In our internal calculation, we filled the file with sample amounts and recomputed its totals independently. We entered $4,000 of planned income and $4,400 of planned spending and saving: $2,300 in fixed costs, $1,200 in variable costs, and $900 in goals. Left to assign showed minus $400. That negative amount flags a plan that assigns more money than the income entered. The sample Actual amounts totaled $4,500, so its Actual left-to-assign figure was minus $500. These are sample entries for checking the file, not household spending benchmarks.",
+        "We also applied the 50/30/20 rule of thumb to three monthly take-home amounts. At $3,000, the starting amounts are $1,500 for needs, $900 for wants, and $600 for saving or debt. At $4,000, they are $2,000, $1,200, and $800. At $5,000, they are $2,500, $1,500, and $1,000. Those amounts are arithmetic starting points, not amounts the template requires you to spend. Try your own income in the [50/30/20 budget calculator](/budget/50-30-20-budget-calculator/) before entering category plans.",
+        "Walk away from this result if your income changes from month to month: a split based on an average month can leave you planning around money you may not receive. Use your lowest recent month for the Planned income instead."
+      ],
+      "bullets": [
+        "Four columns: Category, Planned, Actual, and Difference. Difference is Planned minus Actual.",
+        "Income rows for Paycheck 1, Paycheck 2 or other income, and Total income.",
+        "Fixed and variable cost rows, including housing, groceries, transportation, and subscriptions.",
+        "Goal rows for an emergency fund, retirement saving, and extra debt payment.",
+        "Section totals, Total spending and saving, Left to assign, and a how-to-use note at the bottom of the file."
+      ],
+      "table": {
+        "caption": "Monthly 50/30/20 starting amounts based on take-home pay",
+        "headers": [
+          "Monthly take-home pay",
+          "Needs: 50%",
+          "Wants: 30%",
+          "Saving or debt: 20%"
+        ],
+        "rows": [
+          [
+            "$3,000",
+            "$1,500",
+            "$900",
+            "$600"
+          ],
+          [
+            "$4,000",
+            "$2,000",
+            "$1,200",
+            "$800"
+          ],
+          [
+            "$5,000",
+            "$2,500",
+            "$1,500",
+            "$1,000"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "set-up-your-budget",
+      "heading": "Set Up Your Budget in 5 Steps",
+      "content": [
+        "Make your budget spreadsheet by entering take-home income, planning each cost category, assigning money to goals, and comparing the plan with Actual amounts. Work in monthly amounts throughout the file. That keeps an annual bill from being mistaken for one month of spending.",
+        "The Planned and Actual columns answer different questions. Planned records what you intend to assign this month. Actual records what happened. Start with Planned even if you have not spent anything yet. As amounts become known, fill in Actual rather than replacing the plan. You can then see both the original decision and the result.",
+        "Aim for zero in the Planned Left to assign row. If that row is negative, the Planned costs and goals exceed Planned income. Revise category amounts before treating the plan as complete. If it is positive, some income has not been assigned to a cost or goal. A zero is a check on the arithmetic of the entries, not a promise that the month will go as planned."
+      ],
+      "bullets": [
+        "Enter income. Put after-tax pay in Paycheck 1 and, where applicable, Paycheck 2 or other income. Use the amount available for this monthly plan. If income varies, base Planned income on your lowest recent month rather than an average that could overstate what you can assign.",
+        "Plan fixed costs. Fill in Rent or mortgage, Utilities, Insurance, Minimum debt payments, and Fixed transportation as they apply to your month. Check the fixed-cost total before assigning the rest of your income. An annual insurance bill belongs in the monthly plan as a share spread across months.",
+        "Plan variable costs. Enter monthly amounts for Groceries, Dining out, Fuel and rides, Health and personal care, and Fun and subscriptions. Keep separate categories if you want to see which Planned amount differed from Actual. Revise a category when its planned amount does not fit the money available.",
+        "Assign goals. Use the Emergency fund, Retirement saving, and Extra debt payment rows for amounts you intend to set aside. The file adds goals to costs in Total spending and saving. If Left to assign turns negative, reduce an assignment or revise another Planned amount until the income and assignments fit.",
+        "Review the month. Enter what you received and spent in Actual without overwriting Planned. Compare the two columns and read Left to assign in each. A negative Actual result calls for a change to the next plan or to spending that has yet to happen; changing the Planned column afterward would hide the original comparison."
+      ],
+      "orderedList": true
+    },
+    {
+      "id": "starting-splits",
+      "heading": "Starting Splits for a Budget Spreadsheet Template",
+      "content": [
+        "The 50/30/20 split gives you a starting allocation for monthly take-home pay: 50% needs, 30% wants, and 20% saving or debt. It is a rule of thumb, not a required setting in the file. The table above shows the arithmetic for three income amounts. Use the [50/30/20 budget calculator](/budget/50-30-20-budget-calculator/) to work out the amounts for a different take-home figure.",
+        "The template does not label its cost rows as needs or wants. You decide how an expense fits your plan, then enter it in the file's named category. For example, the file provides separate rows for Groceries and Dining out. Keep those entries separate so their Planned and Actual amounts remain visible. The split is useful only if its needs amount can cover the needs you enter.",
+        "A [zero-based budget](/budget/zero-based-budget-calculator/) starts with a different check: assign all Planned income until Planned Left to assign reaches zero. The file supports that check directly because it subtracts Total spending and saving from Total income. Zero does not mean you must spend every dollar. Money assigned to an emergency fund or another listed goal appears in the goals section and counts toward the plan.",
+        "You can use the split to draft amounts and then use the zero-based check to finish the sheet. Enter the proposed needs, wants, and goal amounts in their rows. If the file shows a negative Left to assign figure, reduce Planned assignments until they fit income. If it shows a positive figure, choose whether that money belongs in an existing cost or goal row. Do not force a 50% needs target when the needs you have entered exceed it; plan around those costs and use the file's income-minus-total calculation to see the constraint.",
+        "If you would rather work through monthly amounts in an on-page tool, use the [monthly budget calculator](/budget/monthly-budget-calculator/). Keep the spreadsheet when you want to retain Planned and Actual entries together for your own review. For a fuller walkthrough of choosing categories and amounts, read [how to make a budget](/guides/how-to-make-a-budget/)."
+      ]
+    },
+    {
+      "id": "common-budget-mistakes",
+      "heading": "Common Budget Spreadsheet Mistakes",
+      "content": [
+        "A budget spreadsheet misses costs when you leave irregular expenses out of the monthly plan. An insurance bill or car registration may be due outside the month you are filling in. Spread those bills across months and include the resulting amount in Planned spending. Otherwise, a zero Left to assign can look complete while leaving that future bill unfunded.",
+        "Another mistake is treating a blank Planned cell as a reminder to fill it later. The file counts blanks as zero. If an applicable cost row stays blank, the total has no amount to include for that cost. Scan the named rows before relying on Left to assign. Add an amount to each category you expect to use, and leave a row blank only when zero is your intended monthly plan.",
+        "Do not enter an annual bill in full as though it belongs to one ordinary month unless you are deliberately planning that payment in that month's income. Spread an annual bill across months when you are setting aside money for it. The file's monthly totals then reflect the share you intend to assign each month. When the bill is paid, record the relevant Actual amount so the difference from Planned is visible.",
+        "Do not replace Planned amounts with Actual amounts during a review. The Difference column is Planned minus Actual, so replacing the plan removes the comparison you need. Keep the original monthly plan in Planned and enter the amount received or spent in Actual. Read a difference beside its category: income and spending rows use the same subtraction, but you will interpret a shortfall in income differently from spending above plan.",
+        "Finally, do not treat a completed sheet as a fix for overspending. The sample plan had $4,000 of income against $4,400 of planned costs and goals. The file showed minus $400; it could not choose which assignment to change. Use a negative figure to revisit the Planned entries. If Actual spending exceeds the plan, use that comparison when setting the next month's amounts."
+      ],
+      "bullets": [
+        "Spread irregular and annual bills, including insurance and car registration, across months.",
+        "Review blank category cells because blank counts as zero.",
+        "Keep Planned entries in place while recording Actual amounts."
+      ]
+    },
+    {
+      "id": "who-this-is-not-for",
+      "heading": "Who This Budget Spreadsheet Template Is Not For",
+      "content": [
+        "The 50/30/20 starting split is a poor fit when needs already exceed half of your take-home pay. Use the file's category rows and Left to assign calculation instead of forcing the split. Enter the needs you must plan for, then adjust other Planned assignments to fit the income you entered.",
+        "An average-month plan is also a poor fit for someone whose income varies enough that the average overstates a lower month. Start Planned income with your lowest recent month. If a month brings in more, you can decide where to assign that extra amount. The lower-income plan gives you a more cautious starting point than the three fixed-income examples in the table.",
+        "The download is a CSV without formatting or charts. If you need those features in the delivered file, this download does not provide them. Use the CSV for its category rows, formulas, and Planned-versus-Actual comparison, or use one of the linked budget calculators when you only need to work through amounts without a file."
+      ]
+    },
+    {
+      "id": "what-would-change-our-answer",
+      "heading": "What Would Change Our Budget Spreadsheet Recommendation",
+      "content": [
+        "Start with this simple sheet if you will enter monthly figures and review the difference between Planned and Actual. Change the starting method when the inputs make its first split misleading. Variable income calls for a plan based on your lowest recent month. Needs above half of take-home pay call for category-by-category planning rather than a forced 50/30/20 allocation.",
+        "Annual bills also change the amounts you should enter. A plan that omits insurance or car registration will leave too much income appearing available in the monthly total. Add monthly shares of those bills before deciding that the remaining amount can go to goals or variable costs.",
+        "The sheet's zero target is useful only after the relevant amounts are entered. If Planned Left to assign is zero because a bill was left blank, fill in the missing cost and revise the assignments. If Actual Left to assign is negative, examine the Actual category entries alongside Planned rather than changing the old plan to make the difference disappear."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "Start with the simplest monthly sheet you will update. In our internal calculation, $4,000 of income against $4,400 of planned costs and goals produced minus $400 Left to assign. The file made the over-assignment visible, but changing the plan remained the next step.",
+      "Use the 50/30/20 amounts as a starting split only when they fit the costs you have entered. If income varies, budget from your lowest recent month; if annual bills are missing, spread them across months before relying on the remaining balance. Download the budget spreadsheet template and enter your take-home pay in Planned income."
+    ],
+    "conditions": "The worked amounts use monthly take-home pay in US dollars. The 50/30/20 split is a rule of thumb; the file's Left to assign row checks income against the costs and goals entered.",
+    "whatWouldChange": "Variable income, needs above half of take-home pay, or annual bills left out of monthly amounts would change the appropriate starting plan."
+  },
+  "faqItems": [
+    {
+      "question": "How do I make a budget spreadsheet?",
+      "answer": "Download the file, open it in Excel or Google Sheets, and enter monthly take-home income in Planned. Add fixed costs, variable costs, and goals in their named rows. The file totals those sections and subtracts Total spending and saving from Total income. Revise Planned entries until Left to assign reaches zero, then enter Actual amounts as the month unfolds."
+    },
+    {
+      "question": "Where can I get a free budget template?",
+      "answer": "Use the download button on this page to get the free budget spreadsheet template. The file is a CSV with Category, Planned, Actual, and Difference columns. It includes income, cost, and goal rows, plus formulas for section totals and Left to assign. The file does not include formatting or charts."
+    },
+    {
+      "question": "How do I open the CSV in Google Sheets?",
+      "answer": "Use File, then Import in Google Sheets to open the downloaded CSV. The file contains blank Planned and Actual entry cells and formulas for its totals. Start by entering monthly take-home income, then fill in the categories you expect to use. Check Left to assign after entering costs and goals."
+    },
+    {
+      "question": "What is the 50/30/20 rule?",
+      "answer": "The 50/30/20 rule of thumb divides take-home pay into 50% needs, 30% wants, and 20% saving or debt. At $4,000 of monthly take-home pay, that gives starting amounts of $2,000, $1,200, and $800. It is not a required setting in the template. If needs exceed the starting needs amount, enter those costs and adjust the rest of the plan."
+    },
+    {
+      "question": "What if my income changes each month?",
+      "answer": "Base Planned income on your lowest recent month rather than a higher average. A plan built from an average can assign money that a lower-income month does not bring in. Enter the lower amount first, assign costs and goals against it, and use Left to assign to spot an over-assigned plan."
+    },
+    {
+      "question": "Should I budget before or after tax?",
+      "answer": "Enter take-home pay after tax in the income section. The Planned Left to assign formula compares that income with the costs and goals you enter. Using an income amount that is higher than the pay available to you would make the resulting balance an unhelpful basis for monthly assignments."
+    },
+    {
+      "question": "Why is Left to assign negative?",
+      "answer": "A negative Planned Left to assign amount means Planned spending and saving exceed Planned income. In our sample entries, $4,400 of planned costs and goals against $4,000 of income produced minus $400. Review the category amounts and reduce or revise assignments until they fit the income entered. A negative Actual amount shows the same comparison using Actual entries."
+    },
+    {
+      "question": "Does zero Left to assign mean my budget is complete?",
+      "answer": "Zero means the Planned income you entered equals the Planned costs and goals you entered. It does not show whether you omitted a cost, because blank cells count as zero. Check the named categories and include monthly shares of irregular bills before relying on that balance. Keep Planned amounts in place so you can compare them with Actual amounts later."
+    }
+  ],
+  "ctaTitle": "Put Your Monthly Numbers in the File",
+  "ctaText": "Download the free CSV, enter take-home pay and Planned category amounts, and check Left to assign before recording Actual spending.",
+  "ctaButton": "Download the Template",
+  "relatedLinks": [
+    {
+      "title": "50/30/20 Budget Calculator",
+      "description": "Work out a starting needs, wants, and saving-or-debt split using your take-home pay.",
+      "href": "/budget/50-30-20-budget-calculator/",
+      "category": "Budget calculator"
+    },
+    {
+      "title": "Zero-Based Budget Calculator",
+      "description": "Assign monthly income to costs and goals until the planned balance reaches zero.",
+      "href": "/budget/zero-based-budget-calculator/",
+      "category": "Budget calculator"
+    },
+    {
+      "title": "Monthly Budget Calculator",
+      "description": "Work through monthly budget amounts in an on-page calculator.",
+      "href": "/budget/monthly-budget-calculator/",
+      "category": "Budget calculator"
+    },
+    {
+      "title": "How to Make a Budget",
+      "description": "Read the step-by-step budgeting guide before choosing category amounts.",
+      "href": "/guides/how-to-make-a-budget/",
+      "category": "Guide"
+    }
+  ],
+  "sourceNote": "The downloadable CSV supplies the category names and formulas described here. For the worked example, we filled the file with sample figures and recomputed every total independently. The three 50/30/20 rows are arithmetic on the stated take-home amounts; the sample entries are not household spending benchmarks or a hands-on test of Excel or Google Sheets.",
+  "pricingNote": "The CSV template is free to download. It has no formatting or charts.",
+  "publishedDate": "2026-12-06",
+  "updatedDate": "2026-12-06",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-12-06",
+    "note": "A Harvard Business School MBA doesn't make a budget useful if annual insurance bills never enter the Planned column. Spread those bills across months and check Left to assign; a negative balance tells you to revise the plan before recording Actual spending."
+  }
+}

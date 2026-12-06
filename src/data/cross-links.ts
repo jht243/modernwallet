@@ -280,6 +280,26 @@ export const CROSS_LINKS: Record<string, CrossLink[]> = {
     { href: "/debt-consolidation-calculator/", label: "Several balances? Compare one loan" },
     { href: "/budget/", label: "Build a payoff plan into your budget" },
   ],
+  // Keyword-gap pass (2026-12-06): related next steps for the three new calculators.
+  "apr-calculator": [
+    { href: "/loan-payment-calculator/", label: "Find the monthly payment on any fixed-rate loan" },
+    { href: "/compare/factor-rate-vs-interest-rate/", label: "Convert a business factor rate to a yearly rate" },
+    { href: "/credit-card-interest-calculator/", label: "See what a card balance costs each cycle" },
+    { href: "/personal-loan/", label: "Personal loan calculator with fees" },
+    { href: "/auto-loan/", label: "Auto loan calculator" },
+  ],
+  "sales-tax-calculator": [
+    { href: "/compare/sales-tax-vs-use-tax/", label: "Sales tax vs use tax on untaxed purchases" },
+    { href: "/guides/sales-tax-holidays-guide/", label: "How sales tax holidays change what you pay" },
+    { href: "/paycheck-calculator/", label: "Estimate take-home pay" },
+    { href: "/budget/", label: "Fit the total into your budget" },
+  ],
+  "social-security-payment-schedule-calculator": [
+    { href: "/social-security-cola-calculator/", label: "See your benefit after the cost-of-living adjustment" },
+    { href: "/social-security-break-even-calculator/", label: "Compare claiming ages with a break-even calculator" },
+    { href: "/social-security-taxable-benefits-calculator/", label: "Estimate how much of your benefit is taxable" },
+    { href: "/retirement/", label: "Plan retirement income" },
+  ],
   "loan-payment-calculator": [
     { href: "/personal-loan/", label: "Personal loan calculator with fees" },
     { href: "/auto-loan/", label: "Auto loan calculator" },

@@ -1,0 +1,225 @@
+{
+ "slug": "apr-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 3031,
+ "floor": 1500,
+ "input_tokens": 34691,
+ "output_tokens": 5944,
+ "thinking_tokens": 2267,
+ "cached_tokens": 16995,
+ "est_cost_usd": 0.0453,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 3031,
+  "numbers_not_in_facts": [
+   "0.6714",
+   "10951.9",
+   "647.78"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    24,
+    0
+   ],
+   "applied": [
+    {
+     "id": "sections[1].content[0]",
+     "quote": "Both approaches ensure that finance charges reflect the true cost of credit over time rather than simple uncompounded interest.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this purpose or contrast with simple uncompounded interest"
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "Because this equation cannot be isolated algebraically through simple arithmetic, financial calculators and software use iterative numerical methods to converge on the precise decimal percentage.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state why the equation cannot be isolated or mention numerical methods"
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "This layout enables consumers to inspect their monthly payment obligations on page 1 while comparing total credit costs across competing institutions on page 3.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state the design function or purpose of the layout"
+    },
+    {
+     "id": "sections[2].content[5]",
+     "quote": "Comparing a fixed-rate loan APR to an adjustable-rate APR can disguise substantial future payment risk.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that comparing them disguises future payment risk"
+    },
+    {
+     "id": "sections[2].content[6]",
+     "quote": "Closed-end loan APRs incorporate upfront closing fees into the annualized rate, whereas open-end lines of credit generally disclose APR based solely on the periodic interest rate without fee amortization.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state how open-end lines of credit disclose APR"
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "Lenders and auto dealers frequently advertise attractive monthly payments while obscuring the nominal interest rate required to produce those figures.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what lenders or auto dealers advertise or obscure"
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": "Solving for the implied interest rate gives borrowers negotiating power when examining vehicle financing or installment purchases.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention negotiating power for vehicle financing"
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": "You can quickly cross-check dealer financing sheets against standard bank rates with our [auto loan interest calculator](/auto-loan/interest-calculator/) to confirm whether promotional monthly payments reflect competitive rates or hidden markups.",
+     "replacement": "You can also model vehicle financing with our [auto loan interest calculator](/auto-loan/interest-calculator/).",
+     "type": "unsupported",
+     "why": "SOURCE does not state anything about dealer financing sheets or hidden markups"
+    },
+    {
+     "id": "sections[3].content[5]",
+     "quote": "For revolving debt balances or cards, consumers face different compounding mechanics entirely.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention compounding mechanics"
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "Open-end credit agreements do not possess fixed repayment schedules, set maturity dates, or fixed unit-periods, meaning their APR disclosures follow separate federal rules that omit closing costs from the annualized percentage rate.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state these structural rules for open-end credit agreements"
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "Because future interest adjustments are unknown at consummation, calculating lifetime APR on variable debt requires specialized index forecasting that exceeds standard closed-end fixed calculations.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that calculating variable APR requires index forecasting"
+    },
+    {
+     "id": "sections[4].content[3]",
+     "quote": "Third, borrowers with irregular payment schedules, balloon payments, seasonal repayment plans, or interest-only periods cannot use this calculator.",
+     "replacement": "Third, borrowers with irregular payment schedules cannot use this calculator.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention balloon payments, seasonal repayment plans, or interest-only periods"
+    },
+    {
+     "id": "sections[4].content[4]",
+     "quote": "In all lending transactions, your lender's officially disclosed Truth in Lending statement or Loan Estimate provides the governing legal disclosure.",
+     "replacement": "In all lending transactions, the lender's disclosed APR controls.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Truth in Lending statements; states lender's disclosed APR controls"
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "If loan origination fees, application charges, or prepaid points are contractually refundable upon early termination, paying off the debt ahead of schedule does not penalize the borrower.",
+     "replacement": "If prepaid fees are refundable upon early payoff, that changes the calculation.",
+     "type": "unsupported",
+     "why": "SOURCE does not state which fees are refundable or early payoff penalties"
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "In such cases, the effective yearly cost of early payoff would decline rather than increasing to 9.67% after 12 months.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that the effective cost would decline"
+    },
+    {
+     "id": "sections[5].content[2]",
+     "quote": "However, if you plan to sell a financed asset, refinance, or pay off principal within one or two years, a loan with a slightly higher note rate and zero upfront fees will almost always cost less in total dollars than a low-rate loan loaded with expensive upfront points.",
+     "replacement": "However, when you will repay early, compare total cost over your holding period instead.",
+     "type": "unsupported",
+     "why": "SOURCE does not state these refinancing scenarios or comparisons between hypothetical packages"
+    },
+    {
+     "id": "sections[5].content[3]",
+     "quote": "Under federal disclosure rules, third-party charges such as recording fees, title insurance, and government transfer taxes are often excluded from the legal finance charge if they meet regulatory standards.",
+     "replacement": "APR does not include non-finance charges.",
+     "type": "unsupported",
+     "why": "Forbidden by instructions and not in SOURCE"
+    },
+    {
+     "id": "sections[5].content[4]",
+     "quote": "If your lender establishes a long first period (such as 45 days before the initial payment) or a short first period, the unit-period fraction changes the actuarial equation under Regulation Z rules, slightly shifting the calculated APR.",
+     "replacement": "Odd first periods would change the APR.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention 45-day first periods or unit-period fractions shifting APR"
+    },
+    {
+     "id": "faqItems[4].answer",
+     "quote": "Lenders must account for specific transaction details governed by Regulation Z, such as odd first periods where the first payment is due in more or less than 30 days, calendar leap years, exact daily interest accrual, and regulatory rounding rules.",
+     "replacement": "Lenders may account for specific transaction details such as odd first periods, daily accrual, or rounding.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention calendar leap years, 30 days, or regulatory rounding rules"
+    },
+    {
+     "id": "faqItems[4].answer",
+     "quote": "The lender's official Truth in Lending or Loan Estimate disclosure always controls.",
+     "replacement": "The lender's disclosed APR controls.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Truth in Lending disclosures; states lender's disclosed APR controls"
+    },
+    {
+     "id": "faqItems[5].answer",
+     "quote": "The annual percentage rate appears on page 3 under the Comparisons section, where it is presented alongside the total financing costs incurred over the loan lifecycle.",
+     "replacement": "The annual percentage rate appears on page 3 under the Comparisons section.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what appears alongside APR under Comparisons"
+    },
+    {
+     "id": "faqItems[6].answer",
+     "quote": "No, the APR does not include property taxes, homeowner hazard insurance, or routine escrow payments.",
+     "replacement": "No, the APR does not include taxes or insurance.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention routine escrow payments"
+    },
+    {
+     "id": "faqItems[6].answer",
+     "quote": "Under federal lending regulations, the finance charge used to compute APR includes only fees paid directly to secure credit, such as interest, origination fees, underwriting costs, and loan discount points.",
+     "replacement": "The APR reflects the interest rate, any points, mortgage broker fees, and other charges paid to get the loan.",
+     "type": "unsupported",
+     "why": "SOURCE forbids naming fees beyond interest, points, and mortgage broker fees"
+    },
+    {
+     "id": "pricingNote",
+     "quote": "Lenders' official Truth in Lending disclosures govern all binding financing agreements.",
+     "replacement": "The lender's disclosed APR controls.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Truth in Lending disclosures; states lender's disclosed APR controls"
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 3474
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 16509
+  }
+ },
+ "seconds": 269.3,
+ "response_id": "oBwVa4G1IO-s5NoP8d6o0As",
+ "generated_at": "2026-12-06T08:32:44+0000"
+}

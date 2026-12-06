@@ -1,0 +1,138 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b2",
+  "route": "/guides/tax-filing-deadline-2027/",
+  "readerQuestion": "When is the tax filing deadline for my 2026 return, and what if I need more time? [PAA unread - no DataForSEO key; ac 48 question completions, when/how/is pattern: how to extend tax filing deadline, is tax filing deadline extended]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A5"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Page top after the opening answer",
+    "reason": "Dates are finite and fixed; a table answers faster than inputs",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Dates are finite and fixed; a table answers faster than inputs"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers need the 2026-return deadline, what an extension does and does not cover, and what lateness would cost in dollars, in one place with the 2027 dates labeled as derived.",
+  "finding": "Applying the IRS rule (day 15 of the fourth month, moved to the next business day if it falls on a weekend or legal holiday), the 2026 individual return is due Thursday, April 15, 2027, and the Form 4868 extended date is Friday, October 15, 2027. On a $5,000 unpaid balance, filing and paying by April 15 costs $0 in penalties, extending and paying by April 15 costs $0, filing and paying on the October 15 extended date costs $150 in failure-to-pay penalty (6 months at 0.5%), and filing and paying on July 15, 2027 with no extension costs $750 ($675 failure to file plus $75 failure to pay), before interest.",
+  "conditions": "Dates are derived from the IRS rule, not announced for 2027; the IRS page captured on 2026-12-06 lists the 2025 return date of April 15, 2026. Penalty arithmetic uses IRS rates (5% and 0.5% per month, 25% maximums) and excludes interest.",
+  "whatWouldChange": "An IRS announcement of different 2027 dates, a disaster or combat-zone relief, an approved payment plan (0.25% monthly failure-to-pay rate while on the plan for timely filers), reasonable-cause relief, or a refund due instead of a balance.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/tax-filing-deadline-2027/cases.json",
+    "sha256": "956733e0148dc0d61ba664d96f459f26aac5f8f5203e2e3d350c9807fd25e218"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-when-to-file.txt",
+      "sha256": "3591d89467be782e5d073edd1c130a0c61198efba9f1a4af2453749dc8ebb1e4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-2027-dates-note.txt",
+      "sha256": "6485365d00a2ed7b6a416212a703cd0ae9abf99a5dcb2565c1390c75cf087ce7"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-ftf-penalty.txt",
+      "sha256": "1e8462deace52c84b36db5f671d53872bf65fff21577b0d110febd937a4c3fa2"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-ftp-penalty.txt",
+      "sha256": "d21366c28f4f59fb304bda530cd0110fabf946d02957ed16040787abbc5500e1"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-form-4868.txt",
+      "sha256": "627e28cc135804a16ecfac8974bcff1d7c91971c93604297a65e0677af813846"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-refunds.txt",
+      "sha256": "41798c2accb4047414440d1ea1ab7c767dedf2f90bbf47fd913ffe36442a76b8"
+    }
+  ],
+  "method": "Python model (model.py) derives the April and October dates with the IRS next-business-day rule and computes failure-to-file and failure-to-pay penalties on a $5,000 balance for four filing and payment scenarios using the IRS monthly rates, with the failure-to-file rate reduced by the failure-to-pay rate in overlapping months.",
+  "units": "calendar dates; US dollars; months",
+  "limitations": "Interest is not modeled. No state deadlines, no estimated-tax dates, no disaster-relief dates are asserted. The minimum failure-to-file penalty ($525 for returns due after 12/31/2025) applies only to returns more than 60 days late and was not triggered in these scenarios.",
+  "counterexample": "Extending only to avoid paying fails: an extension of time to file is not an extension of time to pay, so the unpaid balance still accrues the 0.5% monthly penalty and interest after April 15, 2027. If you expect a refund, no balance exists and the extension carries no penalty.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/tax-filing-deadline-2027/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/tax-filing-deadline-2027/model.py",
+      "sha256": "7a526a8beff720ba6946f2f0f7a757a05f7536400f943e1d0278359e34c6891c"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-when-to-file.txt",
+        "sha256": "3591d89467be782e5d073edd1c130a0c61198efba9f1a4af2453749dc8ebb1e4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-2027-dates-note.txt",
+        "sha256": "6485365d00a2ed7b6a416212a703cd0ae9abf99a5dcb2565c1390c75cf087ce7"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-ftf-penalty.txt",
+        "sha256": "1e8462deace52c84b36db5f671d53872bf65fff21577b0d110febd937a4c3fa2"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-ftp-penalty.txt",
+        "sha256": "d21366c28f4f59fb304bda530cd0110fabf946d02957ed16040787abbc5500e1"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-form-4868.txt",
+        "sha256": "627e28cc135804a16ecfac8974bcff1d7c91971c93604297a65e0677af813846"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/irs-refunds.txt",
+        "sha256": "41798c2accb4047414440d1ea1ab7c767dedf2f90bbf47fd913ffe36442a76b8"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/tax-filing-deadline-2027/output.json",
+      "sha256": "61ab6e42a3079d1dc4ca23f7260f1c9fc8c7249a38e98fa390c3bada5d2316d9"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated from IRS rules and penalty rates captured 2026-12-06; the 2027 dates are derived and labeled as such. No product test or client observation is claimed.",
+    "publicMethod": "In our internal calculation we derived the 2027 due dates from the IRS rule and modeled four filing and payment scenarios on a $5,000 balance using the IRS failure-to-file and failure-to-pay rates. Readers can reproduce each row with the rates shown in the table.",
+    "placement": "Top half, in the opening answer section, then repeated in Our Takeaway"
+  }
+}

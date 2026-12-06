@@ -1,0 +1,110 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/investing/dave-ramsey-investment-calculator/",
+  "readerQuestion": "What would my investments grow to at Dave Ramsey 12% return, and is that realistic? [PAA unread - no DataForSEO key; ac 37 question completions, how/is pattern]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A9"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Page top, directly under the opening answer",
+    "reason": "The reader's own inputs change the answer.",
+    "readerInputs": [
+      "See tool inputs in brief"
+    ],
+    "interaction": {
+      "decision": "reuse",
+      "reason": "Reuses the existing investment island; presets change the answer, inputs vary by reader"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers who hear Ramsey's 12% figure cannot see on this site what $500 a month becomes at 12% versus lower returns, in nominal and inflation-adjusted dollars, without endorsing the 12% as a forecast.",
+  "finding": "A steady $500 a month for 30 years from $0, compounded monthly, grows to $1,747,482 at 12%, $1,130,244 at 10%, $609,986 at 7% and $416,129 at 5%, against $180,000 contributed. The 12% result is 2.87 times the 7% result. In today's dollars at an illustrative 3% inflation, those balances are $719,939, $465,646, $251,306 and $171,440. Planning on 12% but earning 7% leaves a $1,137,497 shortfall.",
+  "conditions": "Monthly compounding, steady contributions, no taxes or fees, returns constant every year. 12% is the assumption Ramsey Solutions uses (its page says ETFs that average 10-12% a year); the other rates and the 3% inflation are hypothetical inputs.",
+  "whatWouldChange": "Taxes, fees, volatile or negative return years, changing contribution amounts, a different inflation rate, or a different time horizon. Real returns vary by year and are not guaranteed.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/dave-ramsey-investment-calculator/cases.json",
+    "sha256": "60d0398dd59394c5dc3c74720b5b666e26e3d0139039b55552cdf4759e2e0a75"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/ramsey-investment-calculator.txt",
+      "sha256": "8ab096705197b0edb56d7f9d9f756d3bbd7c48da9dcf29c857ce9c10c7ffda31"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/ReturnScenarioCalculator.tsx",
+      "sha256": "2b4162b09eda4a7908a39278dcf7dcc12132ded570d1e05139a4dc25ec929b44"
+    },
+    {
+      "path": "src/lib/investment.ts",
+      "sha256": "1a9f0be44f8525bbcee165aa218ba2670b4ccc24a2b024feb9644b6030e5e8bb"
+    }
+  ],
+  "method": "Python model (model.py, independent of the TypeScript engine) applies FV = PMT x ((1+i)^n - 1)/i with i = rate/12 and n = 360, then divides by 1.03^30 for today's dollars. The page calculator uses the site's compound-interest engine, checked to the cent against the model.",
+  "units": "US dollars",
+  "limitations": "No historical return data was captured, so none is stated. Constant returns hide sequence risk. Not a forecast, not investment advice, and not endorsed by or affiliated with Ramsey Solutions.",
+  "counterexample": "If your retirement date is fixed, the 12% case should not be the only number you save against: planning on 12% but earning 7% leaves about $1.14 million less than expected after 30 years. Treat 12% as an upside case.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/dave-ramsey-investment-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/dave-ramsey-investment-calculator/model.py",
+      "sha256": "6c86cf948ea63e3c1f76c4c90b6e8e5f29ad849a92bbbf09740213806c1cc09b"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/ramsey-investment-calculator.txt",
+        "sha256": "8ab096705197b0edb56d7f9d9f756d3bbd7c48da9dcf29c857ce9c10c7ffda31"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/dave-ramsey-investment-calculator/output.json",
+      "sha256": "75c9e8b7717f777342067ff68edf31aee8ab2e58785e25fb80df3f730789e4df"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated from the compound-interest formula; the 12% figure is attributed to Ramsey Solutions' own page and not endorsed. No product test or client observation is claimed.",
+    "publicMethod": "In our internal calculation we ran $500 a month for 30 years at 12%, 10%, 7% and 5%, then adjusted each result for an illustrative 3% inflation. Readers can reproduce every row in the calculator below.",
+    "placement": "Top half, in the opening answer section, then repeated in Our Takeaway"
+  }
+}

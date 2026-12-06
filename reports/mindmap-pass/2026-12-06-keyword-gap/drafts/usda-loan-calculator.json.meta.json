@@ -1,0 +1,158 @@
+{
+ "slug": "usda-loan-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gpt-6-sol",
+ "provider": "openai",
+ "requested_model": "gpt-6-sol",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_OPENAI_KEY",
+ "finish_reason": "STOP",
+ "words": 3141,
+ "floor": 1500,
+ "input_tokens": 33095,
+ "output_tokens": 6355,
+ "thinking_tokens": 1413,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.1439,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 3141,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    15,
+    0
+   ],
+   "applied": [
+    {
+     "id": "sections[0].content[2]",
+     "quote": "Walk away from this result if the property or your household income falls outside USDA eligibility rules; ask a USDA-approved lender about eligibility before using this payment to make a decision.",
+     "replacement": "Walk away from this result if the property or your household income falls outside USDA eligibility rules; check [USDA's program information](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and ask a USDA-approved lender about eligibility before using this payment to make a decision.",
+     "type": "unlinked-directive",
+     "why": "The eligibility-check directive has no markdown link in its sentence."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "Ask a USDA-approved lender how the fee would be collected before treating the checked result as an available loan structure.",
+     "replacement": "For the arrangement described in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a USDA-approved lender how the fee would be collected before treating the checked result as an available loan structure.",
+     "type": "unlinked-directive",
+     "why": "The directive to confirm fee collection with a lender has no markdown link."
+    },
+    {
+     "id": "sections[2].content[4]",
+     "quote": "Ask the lender for its payment figures if a difference of a few dollars affects your comparison.",
+     "replacement": "For a comparison under [USDA's guaranteed loan program](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans), ask the lender for its payment figures if a difference affects your comparison.",
+     "type": "unlinked-directive",
+     "why": "The directive to obtain lender payment figures has no markdown link."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "Ask a USDA-approved lender which arrangement, if either, is available for the transaction.",
+     "replacement": "For the upfront fee addressed in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a USDA-approved lender which arrangement, if either, is available for the transaction.",
+     "type": "unlinked-directive",
+     "why": "The directive to confirm an available fee arrangement has no markdown link."
+    },
+    {
+     "id": "sections[5].content[0]",
+     "quote": "Start with USDA's linked program page and a USDA-approved lender.",
+     "replacement": "Start with [USDA's program page](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and a USDA-approved lender.",
+     "type": "unlinked-directive",
+     "why": "The eligibility-check directive refers outside the page without a markdown link."
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "Leave the checkbox off for a fee-paid-separately estimate, and ask a lender about the collection arrangement before using the checked scenario.",
+     "replacement": "Leave the checkbox off for a fee-paid-separately estimate, and, for the fee addressed in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a lender about the collection arrangement before using the checked scenario.",
+     "type": "unlinked-directive",
+     "why": "The directive to confirm fee collection with a lender has no markdown link."
+    },
+    {
+     "id": "sections[6].content[0]",
+     "quote": "Check the applicable USDA fee notice before using these defaults for a transaction in another fiscal year.",
+     "replacement": "Check [USDA's fee bulletin](https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054) and the applicable USDA fee notice before using these defaults for a transaction in another fiscal year.",
+     "type": "unlinked-directive",
+     "why": "The directive to check an outside fee notice has no markdown link."
+    },
+    {
+     "id": "sections[6].content[1]",
+     "quote": "Ask a USDA-approved lender which fee collection arrangement applies rather than selecting the lower figure without that answer.",
+     "replacement": "For the upfront fee addressed in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a USDA-approved lender which collection arrangement applies rather than selecting the lower figure without that answer.",
+     "type": "unlinked-directive",
+     "why": "The directive to confirm the lender's fee arrangement has no markdown link."
+    },
+    {
+     "id": "takeaway.paragraphs[1]",
+     "quote": "Check the property and household against USDA's linked program information and discuss the fee arrangement with a USDA-approved lender.",
+     "replacement": "Check the property and household against [USDA's program information](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and discuss the fee arrangement with a USDA-approved lender.",
+     "type": "unlinked-directive",
+     "why": "The eligibility-check directive has no markdown link in its sentence."
+    },
+    {
+     "id": "faqItems[2].answer",
+     "quote": "Ask a lender for its own fee and payment breakdown if you need transaction-specific amounts.",
+     "replacement": "For the annual fee described in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a lender for its own fee and payment breakdown if you need transaction-specific amounts.",
+     "type": "unlinked-directive",
+     "why": "The directive to obtain lender figures has no markdown link."
+    },
+    {
+     "id": "faqItems[3].answer",
+     "quote": "Check USDA's linked eligibility information and ask a USDA-approved lender about the property and household before relying on the estimate.",
+     "replacement": "Check [USDA's eligibility information](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and ask a USDA-approved lender about the property and household before relying on the estimate.",
+     "type": "unlinked-directive",
+     "why": "The eligibility-check directive has no markdown link in its sentence."
+    },
+    {
+     "id": "faqItems[4].answer",
+     "quote": "Enter a candidate price to see its payment, then check property-location and household-income eligibility through USDA's linked program page and a USDA-approved lender.",
+     "replacement": "Enter a candidate price to see its payment, then check property-location and household-income eligibility through [USDA's program page](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and a USDA-approved lender.",
+     "type": "unlinked-directive",
+     "why": "The directive to check eligibility outside the page has no markdown link."
+    },
+    {
+     "id": "faqItems[5].answer",
+     "quote": "Ask a USDA-approved lender how the fee would be collected for your transaction.",
+     "replacement": "For the upfront fee addressed in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a USDA-approved lender how the fee would be collected for your transaction.",
+     "type": "unlinked-directive",
+     "why": "The directive to confirm fee collection with a lender has no markdown link."
+    },
+    {
+     "id": "faqItems[7].answer",
+     "quote": "Keep the USDA upfront-fee arrangement clear when comparing monthly figures, and ask a USDA-approved lender about eligibility before treating the USDA estimate as an available offer.",
+     "replacement": "Keep the USDA upfront-fee arrangement clear when comparing monthly figures, and check [USDA's program information](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and ask a USDA-approved lender about eligibility before treating the USDA estimate as an available offer.",
+     "type": "unlinked-directive",
+     "why": "The directive to confirm eligibility with a lender has no markdown link."
+    },
+    {
+     "id": "pricingNote",
+     "quote": "Fiscal year 2027 USDA guarantee fees are 1.00% upfront and 0.35% annually; confirm the applicable published fees and lender payment breakdown for a transaction.",
+     "replacement": "Fiscal year 2027 USDA guarantee fees are 1.00% upfront and 0.35% annually; check [USDA's fee bulletin](https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054) and confirm the applicable published fees and lender payment breakdown for a transaction.",
+     "type": "unlinked-directive",
+     "why": "The directive to confirm outside fee and payment figures has no markdown link."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 3071
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 18090
+  }
+ },
+ "seconds": 80.1,
+ "response_id": "resp_03fc170408f90806006b15260baacc87d1bda1c5dd8ffac0c8",
+ "generated_at": "2026-12-06T09:09:47+0000"
+}

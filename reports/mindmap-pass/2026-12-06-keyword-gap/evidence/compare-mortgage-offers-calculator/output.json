@@ -1,0 +1,127 @@
+{
+  "method": "Standard amortization; cost = upfront cash + interest paid over the horizon. Rates, points, fees and credits are illustrative scenario inputs, not market offers.",
+  "units": "US dollars; months; years",
+  "byHorizon": {
+    "2": [
+      {
+        "offer": "A",
+        "ratePct": 6.5,
+        "points": 0,
+        "fees": 3000,
+        "credit": 0,
+        "payment": 1896.2,
+        "upfront": 3000.0,
+        "horizonYears": 2,
+        "interestPaid": 38577.98,
+        "costAtHorizon": 41577.98
+      },
+      {
+        "offer": "B",
+        "ratePct": 6.0,
+        "points": 1,
+        "fees": 3000,
+        "credit": 0,
+        "payment": 1798.65,
+        "upfront": 6000.0,
+        "horizonYears": 2,
+        "interestPaid": 35572.34,
+        "costAtHorizon": 41572.34
+      },
+      {
+        "offer": "C",
+        "ratePct": 6.75,
+        "points": 0,
+        "fees": 3000,
+        "credit": 2000,
+        "payment": 1945.79,
+        "upfront": 1000.0,
+        "horizonYears": 2,
+        "interestPaid": 40081.96,
+        "costAtHorizon": 41081.96
+      }
+    ],
+    "5": [
+      {
+        "offer": "A",
+        "ratePct": 6.5,
+        "points": 0,
+        "fees": 3000,
+        "credit": 0,
+        "payment": 1896.2,
+        "upfront": 3000.0,
+        "horizonYears": 5,
+        "interestPaid": 94605.18,
+        "costAtHorizon": 97605.18
+      },
+      {
+        "offer": "B",
+        "ratePct": 6.0,
+        "points": 1,
+        "fees": 3000,
+        "credit": 0,
+        "payment": 1798.65,
+        "upfront": 6000.0,
+        "horizonYears": 5,
+        "interestPaid": 87082.16,
+        "costAtHorizon": 93082.16
+      },
+      {
+        "offer": "C",
+        "ratePct": 6.75,
+        "points": 0,
+        "fees": 3000,
+        "credit": 2000,
+        "payment": 1945.79,
+        "upfront": 1000.0,
+        "horizonYears": 5,
+        "interestPaid": 98374.79,
+        "costAtHorizon": 99374.79
+      }
+    ],
+    "10": [
+      {
+        "offer": "A",
+        "ratePct": 6.5,
+        "points": 0,
+        "fees": 3000,
+        "credit": 0,
+        "payment": 1896.2,
+        "upfront": 3000.0,
+        "horizonYears": 10,
+        "interestPaid": 181872.87,
+        "costAtHorizon": 184872.87
+      },
+      {
+        "offer": "B",
+        "ratePct": 6.0,
+        "points": 1,
+        "fees": 3000,
+        "credit": 0,
+        "payment": 1798.65,
+        "upfront": 6000.0,
+        "horizonYears": 10,
+        "interestPaid": 166895.36,
+        "costAtHorizon": 172895.36
+      },
+      {
+        "offer": "C",
+        "ratePct": 6.75,
+        "points": 0,
+        "fees": 3000,
+        "credit": 2000,
+        "payment": 1945.79,
+        "upfront": 1000.0,
+        "horizonYears": 10,
+        "interestPaid": 189398.31,
+        "costAtHorizon": 190398.31
+      }
+    ]
+  },
+  "breakEvenAvsB": {
+    "extraUpfrontB": 3000,
+    "paymentSavingB": 97.55,
+    "months": 30.75,
+    "monthRoundedUp": 31
+  },
+  "counterexample": "If you may sell or refinance within about 31 months, paying the 1 point (Offer B) does not pay back; Offer C, with the lowest upfront cost, is cheapest at 2 years."
+}

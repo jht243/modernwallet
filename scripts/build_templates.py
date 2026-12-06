@@ -193,6 +193,64 @@ def write_csv(name: str, header: list[str], sample_rows: list[list[str]], notes:
     return path
 
 
+# Budget spreadsheet template (keyword-gap pass 2026-12-06). Row 1 is the header so Excel and Google Sheets treat columns as a table.
+# Totals and differences are real spreadsheet formulas (cells starting with "="). Planned and Actual start blank (blank counts as 0).
+BUDGET_ROWS: list[list[str]] = []
+
+
+def budget_rows() -> list[list[str]]:
+    r: list[list[str]] = [["Category", "Planned", "Actual", "Difference (planned minus actual)"]]  # row 1
+    def line(label: str) -> None:
+        n = len(r) + 1
+        r.append([label, "", "", f"=B{n}-C{n}"])
+    def total(label: str, a: int, b: int) -> int:
+        n = len(r) + 1
+        r.append([label, f"=SUM(B{a}:B{b})", f"=SUM(C{a}:C{b})", f"=B{n}-C{n}"])
+        return n
+    r.append(["INCOME (take-home pay, after tax)", "", "", ""])  # row 2
+    a = len(r) + 1
+    r.append(["Paycheck 1", "", "", ""]); r.append(["Paycheck 2 or other income", "", "", ""])
+    inc = len(r) + 1
+    r.append(["Total income", f"=SUM(B{a}:B{inc - 1})", f"=SUM(C{a}:C{inc - 1})", ""])
+    r.append(["", "", "", ""])
+    r.append(["FIXED COSTS", "", "", ""]); a = len(r) + 1
+    for x in ("Rent or mortgage", "Utilities", "Insurance", "Minimum debt payments", "Fixed transportation (car payment, pass)"): line(x)
+    fixed = total("Total fixed costs", a, len(r))
+    r.append(["", "", "", ""])
+    r.append(["VARIABLE COSTS", "", "", ""]); a = len(r) + 1
+    for x in ("Groceries", "Dining out", "Fuel and rides", "Health and personal care", "Fun and subscriptions"): line(x)
+    var = total("Total variable costs", a, len(r))
+    r.append(["", "", "", ""])
+    r.append(["GOALS", "", "", ""]); a = len(r) + 1
+    for x in ("Emergency fund", "Retirement saving", "Extra debt payment"): line(x)
+    goals = total("Total goals", a, len(r))
+    r.append(["", "", "", ""])
+    n = len(r) + 1
+    r.append(["Total spending and saving", f"=B{fixed}+B{var}+B{goals}", f"=C{fixed}+C{var}+C{goals}", f"=B{n}-C{n}"])
+    tot = n
+    n = len(r) + 1
+    r.append(["Left to assign (income minus total)", f"=B{inc}-B{tot}", f"=C{inc}-C{tot}", ""])
+    r.append(["", "", "", ""])
+    r.append(["HOW TO USE THIS SHEET", "", "", ""])
+    for note in (
+        "Enter take-home pay, not gross pay. Use the lowest recent month if your income varies.",
+        "Fill the Planned column first, then the Actual column at the end of each month. Blank cells count as zero.",
+        "Left to assign should reach zero in the Planned column. A negative number means planned spending is above income.",
+        "Add a row inside a section if you need one, and copy the Difference formula down. Extend the SUM range if you add a row below the first or last line.",
+    ):
+        r.append([note, "", "", ""])
+    return r
+
+
+def write_budget_csv(name: str = "budget-spreadsheet-template.csv") -> Path:
+    path = OUT_DIR / name
+    with path.open("w", newline="", encoding="utf-8") as fh:
+        w = csv.writer(fh)
+        for row in budget_rows():
+            w.writerow(row)
+    return path
+
+
 # --------------------------------------------------------------------------------------
 # The templates
 # --------------------------------------------------------------------------------------
@@ -523,6 +581,9 @@ def main() -> None:
         ],
         EXPENSE_NOTES,
     )
+    built.append((p.name, p.stat().st_size))
+
+    p = write_budget_csv()
     built.append((p.name, p.stat().st_size))
 
     print(f"Wrote {len(built)} templates to {OUT_DIR}:")

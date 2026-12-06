@@ -1,0 +1,68 @@
+{
+  "method": "FRA months = statute table keyed by the year the person attains age 62 (attains on the day before the 62nd birthday).",
+  "units": "years and months; calendar months",
+  "table": {
+    "1938": "65 years 2 months",
+    "1939": "65 years 4 months",
+    "1940": "65 years 6 months",
+    "1941": "65 years 8 months",
+    "1942": "65 years 10 months",
+    "1943": "66 years 0 months",
+    "1944": "66 years 0 months",
+    "1945": "66 years 0 months",
+    "1946": "66 years 0 months",
+    "1947": "66 years 0 months",
+    "1948": "66 years 0 months",
+    "1949": "66 years 0 months",
+    "1950": "66 years 0 months",
+    "1951": "66 years 0 months",
+    "1952": "66 years 0 months",
+    "1953": "66 years 0 months",
+    "1954": "66 years 0 months",
+    "1955": "66 years 2 months",
+    "1956": "66 years 4 months",
+    "1957": "66 years 6 months",
+    "1958": "66 years 8 months",
+    "1959": "66 years 10 months",
+    "1960": "67 years 0 months"
+  },
+  "scenarios": [
+    {
+      "birth": "1957-06-15",
+      "fra": "66 years 6 months",
+      "fraAttained": "2023-12-14",
+      "fraMonth": "2023-12",
+      "age62Month": "2019-07",
+      "age70Month": "2027-06",
+      "monthsBetweenAge62MonthAndFraMonth": 53
+    },
+    {
+      "birth": "1960-06-15",
+      "fra": "67 years 0 months",
+      "fraAttained": "2027-06-14",
+      "fraMonth": "2027-06",
+      "age62Month": "2022-07",
+      "age70Month": "2030-06",
+      "monthsBetweenAge62MonthAndFraMonth": 59
+    },
+    {
+      "birth": "1960-01-01",
+      "fra": "66 years 10 months",
+      "fraAttained": "2026-10-31",
+      "fraMonth": "2026-10",
+      "age62Month": "2022-01",
+      "age70Month": "2029-12",
+      "monthsBetweenAge62MonthAndFraMonth": 57
+    }
+  ],
+  "firstOfMonth": {
+    "birth": "1962-06-01",
+    "fra": "67 years 0 months",
+    "fraAttained": "2029-05-31",
+    "fraMonth": "2029-05",
+    "age62Month": "2024-06",
+    "age70Month": "2032-05",
+    "monthsBetweenAge62MonthAndFraMonth": 59
+  },
+  "counterexample": "Survivor benefits: 42 U.S.C. 416(l)(2) counts early retirement age as 60 for widow's and widower's benefits, so their retirement age differs from this table. Use SSA's survivor information instead."
+}

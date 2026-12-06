@@ -1,0 +1,52 @@
+art.sh --cloud`. Local isolated checkouts must include current uncommitted/unpushed source instructions, code, configuration and dependencies; cloud checkouts must match the live published default branch, not a cached remote reference. Cloud cannot see unpublished laptop files: ship reviewed workflow changes before expecting cloud to use them. Missing helpers, failed verification or stale inputs block the affected repository; resolve/integrate the listed dependencies while preserving unrelated work, then recheck. Never bulk-copy dirty files, bypass the check, invent a passing receipt or publish inherited changes without their required review. The check permits this run's own edits after a verified start. Preserve all existing scope, exclusions, schedules, approvals and publication rules. Non-repository tasks have no checkout to check. No new human approval gate.
+Run startup as a standalone command and inspect its actual exit code; never pipe it through head/tail/tee or continue after failure.
+Startup returns a fresh `runId` after verification; pass it via `--run-id` to this run's later startup checks and every `workflow-preflight.py prepare`. Never reuse an old run ID for a new routine, including in the same chat. A runner may instead supply a fresh per-invocation `WORKFLOW_RUN_ID` consistently.
+<!-- /workflow-source-freshness-v1 -->
+
+
+# /keyword-gap-pass-auto — competitor keyword gap → /mindmap-pass
+
+[Repeated passage at this position: .claude/commands/mindmap-pass.md, paragraph 7. Use its exact text under this source/section context.]
+
+[Repeated passage at this position: .claude/commands/mindmap-pass.md, paragraph 8. Use its exact text under this source/section context.]
+
+[Repeated passage at this position: .claude/commands/mindmap-pass.md, paragraph 10. Use its exact text under this source/section context.]
+
+
+> **‼️ AUTONOMOUS.** No human checkpoint. Never print "Approve?".
+> Run `.claude/scripts/deploy-run-to-main.sh mark` FIRST, before any commit.
+
+## STEP 1 — Harvest
+Run **Step A** (refresh the competitor set live) and **Step B** (Lens 1 competitor gap + Lens 2 whitespace) of `.claude/commands/keyword-gap-pass/phase-build-keywords.md`, with its API-budget rules, every command in the FOREGROUND with a Bash timeout of 600000. Stop before Step C — mindmap does the classifying and dedup. Persist the refreshed competitor set as that file says, save the full raw opportunity table (keyword · volume · KD · competitors ranking · lens) to `reports/keyword-pass/<TODAY>.raw.md`, and keep the lossless intent-clustered table produced by `dfs_keyword_gap.py` at `reports/seo-research/keyword-gap.brief.md` (which preserves **100% of raw keywords — zero rows cut** — grouped by SERP intent with pre-matched existing site routes).
+
+If live SEMRUSH and DataForSEO are both unavailable or out of credits, `dfs_keyword_gap.py` automatically falls back to cached pulls (`reports/seo-research/dfs-cache/` or committed `reports/seo-research/semrush-keyword-gap.json` / `keyword-gap.json` diffed against current `target-keywords.md` and live routes), and Lens 2 runs free live Google Autocomplete (`.claude/tools/autocomplete-paa/autocomplete.py`) — never fail the run on `ERROR 132` / missing DataForSEO credentials. If `new_gap_count == 0` AND Lens 2 produced `0` net-new untargeted candidates → email `--status no-changes` and exit 0 immediately without spawning Mindmap workers.
+
+## STEP 2 — Send 100% of opportunities (losslessly clustered by SERP intent)
+Never drop, cap, or filter out adjacent/long-tail keywords. Pass the complete lossless intent-clustered table (`reports/seo-research/keyword-gap.brief.md` + Lens 2 whitespace clusters) into the brief so **every single keyword** is represented while Mindmap `BUILD` and `CHART-REVIEW` evaluate **one row per SERP-intent cluster** (carrying **all** member `Supporting Variants` into the winning page's supporting keywords and `target-keywords.md`, and using `Pre-Matched Existing Route(s)` as starting coverage evidence instead of repeating duplicate file scans per spelling variant).
+
+## STEP 3 — Execute Mindmap Pass in this same run (NEVER stop after Step 1 harvest)
+Do **NOT** commit and exit after Step 1 harvest, and do **NOT** treat `/mindmap-pass` as a literal CLI command or external post-run step. Continue immediately in **this same invocation** by creating `<RUN_DIR>` (`reports/mindmap-pass/<YYYY-MM-DD>-keyword-gap`), writing `<RUN_DIR>/brief.md` starting with these lines verbatim followed by the lossless clustered table, and dispatching the Mindmap stage workers per `mindmap-caller-thin-dispatch-v1` above (`.claude/commands/mindmap-pass.md`):
+
+> Source: weekly competitor keyword-gap pull for <BASE_URL> (competitors: <list>). Every cluster row preserves 100% of discovered keywords (`Primary Keyword` + all `Supporting Variants`) with measured volume/KD from the gap engine — use those figures, do not re-pull them, and never drop `adjacent` or supporting variants (carry every member keyword of an approved cluster into the page's supporting keywords). Evaluate dispositions at the SERP-intent cluster level rather than repeating duplicate prose per spelling inflection.
+> Unattended run: save the chart to `reports/mindmap-pass/<YYYY-MM-DD>-keyword-gap.md` (this exact name, so it never collides with another mindmap run today), treat the Phase 0 manifest as approved, and continue to Phase 9 without stopping.
+
+1. Spawn the foreground `BUILD` worker (`Agent` tool, `run_in_background: false`, `model: "sonnet"`, `layer3-mindmap-build` when `.claude/workflow-policy.local.json` exists else `mindmap-build`) to evaluate all clusters, perform source research + dedup, and save `reports/mindmap-pass/<YYYY-MM-DD>-keyword-gap.md` + `<RUN_DIR>/approval-manifest.json`.
+2. Spawn the foreground independent `CHART-REVIEW` worker (`layer3-mindmap-chart-review` or `mindmap-chart-review`). If `CHART-REVIEW` confirms `0` approved actions (`no-addition`), commit the refreshed gap + reviewed chart artifacts, push cleanly, send `send-routine-email.py --status no-op`, and exit 0.
+3. When `>= 1` action is approved, run `mindmap-gates.py plan-batches`, dispatch foreground `WRITE` → independent `AUDIT` worker(s), add every shipped keyword to `reports/seo-research/target-keywords.md` (or `target-keyword-inventory.md`, Step E of `phase-build-keywords.md`), run inline `PUBLISH` (`deploy-run-to-main.sh push` or `land-run.sh land`), `verify-live-urls.py`, `deployment-evidence.py`, `rendered-audit.py record-pairs`, IndexNow, and `send-routine-email.py --status success`.
+
+[Source: .claude/commands/_mindmap-chart-obligations.generated.md]
+# Mindmap Downstream Chart-Planning Obligations (Compiled Verbatim)
+
+These obligations are extracted verbatim from this repository's downstream writing, tool, audit, linking, sitemap, and publication contracts so BUILD and CHART-REVIEW enforce every planning constraint without loading execution-only procedures. Execution workers (WRITE, AUDIT, PUBLISH) still load their full phase and standard files.
+
+## [cs-tested-anchor-neutrality] (.claude/commands/_content-standard.md @ 944c2d85565a)
+
+**Applies to** operator-register pages whose `page type:` is a roundup ("best X", "X alternatives", any ranked list), a product or model review, or an "X vs Y" comparison. **Skip** pricing, how-to, explainer, definition, tool and news (reporter-register) pages. **Also skip** any page whose ranked or compared items fall outside what this site's `_experience.md` section G licenses as tested (for example medical treatments, clinics, drugs, legal or financial services). If the site's `_experience.md` has no section G, skip TESTED entirely. Only relevant executed runs, independently reviewed against the exact page, license first-person testing claims; calculations, modeling, client observations and external research use their own accurate labels.
+
+Plan an extra 3–5-row comparison table + "when to choose X" section (`COMPARISON` net-add) whenever a natural comparison axis exists; plan one honest proprietary `ANCHOR` from `_experience.md` / original analysis (max 2 named-client refs, or explicit `anchor-exempt:` justification — never force-fit); and never plan claims of vendor neutrality, "no paid placement", or self-undercutting disclaimers about what we have not tested or used (`NEUTRALITY`). Reuse this site's established author/publisher identity automatically without blocking on missing Person/reviewer profiles.
+
+## [cs-seo-and-elements] (.claude/commands/_content-standard.md @ 944c2d85565a)
+
+Every planned new page and substantive outline must budget for these required elements (in both `operator` and `reporter` registers unless noted):
+- **50–60 char SEO title** carrying the primary keyword; Title Case H1/H2/H3 headings; sentence-case FAQ questions; define every acronym on first use; link related hub/spoke/cluster pages; no `Conclusion` or `Summary` heading.
+- **Reader question & answer placement (INTENT):** decide `reader question: "<in t

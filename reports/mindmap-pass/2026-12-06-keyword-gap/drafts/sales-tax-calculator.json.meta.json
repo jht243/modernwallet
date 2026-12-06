@@ -1,0 +1,219 @@
+{
+ "slug": "sales-tax-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1902,
+ "floor": 1500,
+ "input_tokens": 33491,
+ "output_tokens": 3871,
+ "thinking_tokens": null,
+ "cached_tokens": 16995,
+ "est_cost_usd": 0.0282,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 1902,
+  "numbers_not_in_facts": [
+   "0.01",
+   "0.07",
+   "0.08",
+   "0.081675",
+   "0.0825",
+   "0.08875",
+   "0.245025",
+   "1.07",
+   "1.08875",
+   "1.7741125"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    14,
+    8,
+    0
+   ],
+   "applied": [
+    {
+     "id": "sections[0].content[2]",
+     "quote": "When to walk away (counterexample): Walk away if you are purchasing exempt items like qualifying groceries or prescription medicine in your jurisdiction.",
+     "replacement": "When to walk away (counterexample): Walk away if you are purchasing exempt items like qualifying groceries or clothing in your jurisdiction.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention prescription medicine as an exempt category."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "Because tax rates vary by address, you must consult primary sources rather than guessing municipal boundaries.",
+     "replacement": "Because tax rates vary by address, combined rates depend on specific municipal boundaries.",
+     "type": "unlinked-directive",
+     "why": "Directs reader to consult primary sources without a markdown link."
+    },
+    {
+     "id": "sections[2].content[3]",
+     "quote": "You should consult your receipt or your state revenue department to locate the active combined rate for your transaction.",
+     "replacement": "Your receipt or state revenue department provides the active combined rate for your transaction.",
+     "type": "unlinked-directive",
+     "why": "Directs reader to state revenue department without a markdown link in the sentence."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "State legislatures establish specific rules regarding taxable and non-taxable merchandise, frequently exempting groceries, prescription medications, or certain apparel from general sales taxes.",
+     "replacement": "State legislatures establish specific rules regarding taxable and non-taxable merchandise, frequently exempting groceries or clothing in some states from general sales taxes.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention prescription medications as an exempt category."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "During designated [sales tax holidays](/guides/sales-tax-holidays-guide/), states lift tax collection on qualifying clothing, emergency supplies, or school gear below statutory price caps.",
+     "replacement": "During designated [sales tax holidays](/guides/sales-tax-holidays-guide/), states lift tax collection on qualifying clothing below statutory price caps.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention emergency supplies or school gear."
+    },
+    {
+     "id": "sections[4].content[0]",
+     "quote": "This tool is not designed for businesses seeking automated multi-state tax filing, automated nexus tracking, or specialized product taxability matrices.",
+     "replacement": "This tool does not model exempt categories, tax holidays, rate caps, or use tax.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention nexus tracking or product taxability matrices."
+    },
+    {
+     "id": "sections[4].content[0]",
+     "quote": "Merchants managing remote commerce across dozens of taxing jurisdictions require dedicated enterprise tax compliance software that monitors state-specific threshold rules.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention enterprise tax compliance software or threshold rules."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "This tool also does not apply to transactions involving exempt wholesale goods purchased with a valid resale certificate, or specialized excise taxes like lodging, alcohol, or car rental fees.",
+     "replacement": "This tool also does not model special local taxes such as admissions, entertainment, liquor, lodging, or restaurant taxes.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention resale certificates, wholesale goods, or car rental fees."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "Buyers evaluating tax obligations on untaxed out-of-state deliveries should consult their state revenue department for specific reporting schedules.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to state revenue department without a link, and reporting schedules unsupported."
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "State legislative action altering the baseline state rate or municipal ballot measures modifying local district surcharges.",
+     "replacement": "Rate changes at the state, county, or municipal level that alter the combined rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention municipal ballot measures."
+    },
+    {
+     "id": "sections[5].content[2]",
+     "quote": "Purchasing an item that qualifies for a statutory exemption, such as groceries or prescription drugs, which reduces the tax owed to $0.00.",
+     "replacement": "Purchasing an item that qualifies for a statutory exemption, such as groceries in some states, which reduces the tax owed to $0.00.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention prescription drugs as an exempt category."
+    },
+    {
+     "id": "takeaway.paragraphs[0]",
+     "quote": "Use your actual register receipt or your official state revenue department portal to confirm your combined rate before calculating final costs.",
+     "replacement": "Your register receipt or state revenue department combined rate provides the figures needed to calculate final costs.",
+     "type": "unlinked-directive",
+     "why": "Directs reader to state revenue department portal without a markdown link."
+    },
+    {
+     "id": "faqItems[2].answer",
+     "quote": "Locate your combined rate by checking your store receipt or searching your address on your state revenue department website.",
+     "replacement": "Combined rates can be found on store receipts or through state revenue department websites.",
+     "type": "unlinked-directive",
+     "why": "Directs reader to state revenue department website without a markdown link."
+    },
+    {
+     "id": "faqItems[4].answer",
+     "quote": "Many states exempt standard grocery food while taxing prepared meals or candy, so you must verify food definitions directly with your state revenue department.",
+     "replacement": "Different states establish their own exemption rules for specific grocery items.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention prepared meals or candy and directive lacks a link."
+    },
+    {
+     "id": "sections[0].content[0]",
+     "quote": "When the rate reaches 10%, the tax amount doubles compared to the initial bracket, generating $20.00 in tax for a $220.00 total.",
+     "replacement": "At a 10% rate, the purchase incurs $20.00 in tax for a $220.00 total.",
+     "type": "contradicted",
+     "why": "$20.00 tax is 2.5 times $8.00, not double; wrong arithmetic on SOURCE numbers."
+    },
+    {
+     "id": "sections[2].content[0]",
+     "quote": "Sales tax rates in the United States typically represent a stacked total of separate levies assessed by states, counties, cities, and special transit or school districts.",
+     "replacement": "Sales tax rates in the United States typically represent a stacked total of separate levies assessed by states, counties, cities, and districts.",
+     "type": "unsupported",
+     "why": "SOURCE does not state transit or school districts, only districts."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "State legislatures establish specific rules regarding taxable and non-taxable merchandise, frequently exempting groceries or clothing in some states from general sales taxes.",
+     "replacement": "State rules establish taxable and non-taxable merchandise, frequently exempting groceries or clothing in some states from general sales taxes.",
+     "type": "unsupported",
+     "why": "SOURCE does not name state legislatures as an authority."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "During designated [sales tax holidays](/guides/sales-tax-holidays-guide/), states lift tax collection on qualifying clothing below statutory price caps.",
+     "replacement": "During designated [sales tax holidays](/guides/sales-tax-holidays-guide/), state rules can alter the tax owed on a purchase.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that tax holidays lift collection on clothing below price caps."
+    },
+    {
+     "id": "sections[3].content[6]",
+     "quote": "The final register total differs by $0.01 depending on the seller's point-of-sale software configuration.",
+     "replacement": "The final register total differs by $0.01 depending on the seller's receipt method.",
+     "type": "unsupported",
+     "why": "SOURCE states the seller's receipt method decides rounding, not software configuration."
+    },
+    {
+     "id": "sections[5].content[3]",
+     "quote": "Shopping during an active state sales tax holiday that temporarily suspends collections on eligible items under designated price caps.",
+     "replacement": "Shopping during an active state tax holiday or under a rate cap.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that tax holidays suspend collections on items under price caps."
+    },
+    {
+     "id": "faqItems[2].answer",
+     "quote": "Many states, such as Minnesota with its online rate locator, offer address and 9-digit ZIP code lookups that combine state, county, and municipal levies.",
+     "replacement": "State revenue departments, such as Minnesota with its online rate calculator, offer address and 9-digit ZIP code lookups that combine state and local rates.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that many states offer 9-digit ZIP lookups, only Minnesota."
+    },
+    {
+     "id": "faqItems[5].answer",
+     "quote": "Online purchases generally incur sales tax if the remote seller meets state registration requirements to collect tax in your state. ",
+     "replacement": "",
+     "type": "contradicted",
+     "why": "Forbidden by FAQ spec to answer only that use tax applies when no tax collected."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2039
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 15377
+  }
+ },
+ "seconds": 211.2,
+ "response_id": "rR0Va_W9IMev5NoP0Oq7qAs",
+ "generated_at": "2026-12-06T08:36:16+0000"
+}

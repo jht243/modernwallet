@@ -1,0 +1,108 @@
+ange epoch after real context loss. On a missing-identity error, supply the correct actual flags and retain --reuse when access and understanding are still current. Prepare a new current-task bundle with --reuse OLD_READING and the NEW handoff, rather than rereading unchanged rules or using the old task as the current handoff. Same actor/context/epoch can retain unchanged source hashes across stages; new/changed applicable rules and the current task are delivered completely. Distinct authors/reviewers, native understanding/application receipts, full first readings and all existing review/release requirements remain.
+
+Before dispatching a writer, run the existing render-chart/validate-chart preparation checks. They check already-referenced current analysis packets, exact reader-question/case identities and the installed writer's canonical job scope together, without reserving paid generation. Keep the original jobId in both manifest and the actual independent review. Use the exact approved reader_question string, including internal evidence annotations, for packet.readerQuestion and deterministic case lookup; when it changes, regenerate that lookup and refresh its references in the same preparation correction. Keep these internal annotations out of public copy. Historical chart receipts retain their original structural validation scope.
+
+Join each native worker's terminal handback, including blocked/failure handbacks, before the next phase. Workers retain a current internal result on every exit through the existing handoff path. A dispatcher must not wait only for a successful content diff that will never appear after a blocked handback, or add fixed sleeps after completion. Use native completion or an artifact-aware blocking wait for the current terminal result; keep genuine deployment/readiness checks. No new human gate.
+
+<!-- credential-free-deployment-proof-20261110 -->
+Before paid content production, use the installed `deployment-evidence.py --check --timeout 0` to confirm the native public host-source proof is available. Its endpoint contains only the actual provider-bound commit/repository metadata; no keys are needed. During publication, run `python3 .claude/tools/deployment-evidence.py --expected-commit FULL_CONTENT_COMMIT --out NEW_INTERNAL_HOST_PROOF.json` as one foreground command with the existing long Bash timeout. This waits boundedly for the actual deployed source to include the intended commit and verifies repository ancestry. Use the proof’s actual `commit` in `rendered-audit.py record-deployment`, together with exact live comparison and genuine retained reviews. Do not replace it with a URL/200 assertion or fabricate host evidence; genuine required customer/professional holds and platform protections remain. Competitor publication recovery begins with `competitor-handoff.py publication-plan --out NEW_INTERNAL_DIRECTORY/plan.json`, which selects the actual last per-route journal records and projects existing decisions without adding reviews. A remaining original content round is distinct from an exhausted budget. Native clients retain their scoped release rules.
+<!-- /credential-free-deployment-proof-20261110 -->
+
+For new scheduled editorial runs, use this repository’s checked-in land-run.sh mark and land commands from the start. Continue to build and compare the exact approved content live. An explicit production denial remains pending at its original boundary; never try a different release path after a denial.
+
+[Source: reports/mindmap-pass/2026-12-06-keyword-gap/preflight-audit/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "keyword-gap-2026-12-06",
+  "producer": "MAIN",
+  "routes": [
+    "/apr-calculator/",
+    "/sales-tax-calculator/",
+    "/social-security-payment-schedule-calculator/",
+    "/retirement/full-retirement-age-calculator/",
+    "/guides/tax-filing-deadline-2027/",
+    "/mortgage/usda-loan-calculator/",
+    "/mortgage/compare-mortgage-offers-calculator/",
+    "/home-equity-loan-calculator/",
+    "/investing/dave-ramsey-investment-calculator/",
+    "/mortgage/50-year-mortgage-calculator/",
+    "/templates/budget-spreadsheet-template/",
+    "/property-tax-calculator/",
+    "/loan-payment-calculator/",
+    "/credit-card-interest-calculator/",
+    "/compare/sales-tax-vs-use-tax/",
+    "/guides/sales-tax-holidays-guide/",
+    "/guides/social-security-changes-2027/",
+    "/guides/2027-ssdi-cola/",
+    "/social-security-break-even-calculator/",
+    "/retirement/social-security-retirement-calculator/",
+    "/tax-bracket-calculator/",
+    "/paycheck-calculator/",
+    "/compare/usda-loan-vs-fha-loan/",
+    "/mortgage/fha-calculator/",
+    "/mortgage/refinance-calculator/",
+    "/mortgage/closing-cost-calculator/",
+    "/heloc-calculator/",
+    "/compare/heloc-vs-home-equity-loan/",
+    "/guides/dave-ramsey-12-percent-investment-return-explained/",
+    "/investing/compound-interest-calculator/",
+    "/compare/15-year-vs-30-year-mortgage/",
+    "/mortgage/affordability-calculator/",
+    "/guides/how-to-make-a-budget/",
+    "/budget/monthly-budget-calculator/",
+    "/guides/property-tax-appeal/",
+    "/mortgage/piti-calculator/"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/7ce0b86058f838cc6d6970a8581bf68f277918b988267f126d01abd5993628fe/2026-12-06-keyword-gap.md",
+      "sha256": "7ce0b86058f838cc6d6970a8581bf68f277918b988267f126d01abd5993628fe",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/77a926da698e077ff1dc7feffd1cc31698de15e049134a29746aadd6b5532cda/readiness.md",
+      "sha256": "77a926da698e077ff1dc7feffd1cc31698de15e049134a29746aadd6b5532cda",
+      "checkedAt": "2026-12-06T08:17:03.372279+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d",
+      "checkedAt": "2026-12-06T08:17:03.372279+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4",
+      "checkedAt": "2026-12-06T08:17:03.372279+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/write-handoff.json",
+    "sha256": "d4b616accf49817c22c1738f11b837cf8b98ba90d6551cf887397137f137148b"
+  }
+}
+

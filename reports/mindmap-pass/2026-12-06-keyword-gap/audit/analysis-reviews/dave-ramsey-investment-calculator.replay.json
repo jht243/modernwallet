@@ -1,0 +1,38 @@
+{
+  "method": "FV = PMT x ((1+i)^n - 1)/i with i = rate/12, n = 360; real value = FV / 1.03^30.",
+  "units": "US dollars",
+  "scenarios": [
+    {
+      "returnPct": 12,
+      "balance": 1747482.07,
+      "todaysDollars3PctInflation": 719939.47,
+      "contributions": 180000,
+      "growth": 1567482.07
+    },
+    {
+      "returnPct": 10,
+      "balance": 1130243.96,
+      "todaysDollars3PctInflation": 465645.55,
+      "contributions": 180000,
+      "growth": 950243.96
+    },
+    {
+      "returnPct": 7,
+      "balance": 609985.5,
+      "todaysDollars3PctInflation": 251305.95,
+      "contributions": 180000,
+      "growth": 429985.5
+    },
+    {
+      "returnPct": 5,
+      "balance": 416129.32,
+      "todaysDollars3PctInflation": 171439.77,
+      "contributions": 180000,
+      "growth": 236129.32
+    }
+  ],
+  "ratio12to7": 2.865,
+  "ratio12to7Real": 2.865,
+  "shortfallIf12AssumedButEarn7": 1137496.57,
+  "counterexample": "If retirement is a fixed date and you save $500 a month planning on 12% ($1,747,482) but earn 7%, you end 30 years with $609,985, a shortfall of $1,137,496.57."
+}

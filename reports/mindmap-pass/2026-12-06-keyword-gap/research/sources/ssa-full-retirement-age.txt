@@ -1,0 +1,4 @@
+URL: https://www.ssa.gov/oact/progdata/nra.html ; https://www.ssa.gov/benefits/retirement/planner/agereduction.html ; https://www.ssa.gov/benefits/retirement/planner/1960.html
+RETRIEVED_UTC: 2026-12-06T08:11:09Z
+PROVENANCE: ssa.gov returns HTTP 403 to WebFetch and curl from this environment. The text below is the ssa.gov-restricted WebSearch result summary (allowed_domains=ssa.gov), NOT a verbatim page capture. WRITE/AUDIT must re-verify the table against ssa.gov (browser/other route) before publication or narrow the claim.
+Full retirement age by birth year: 1943-1954 = 66; 1955 = 66 and 2 months; 1956 = 66 and 4 months; 1957 = 66 and 6 months; 1958 = 66 and 8 months; 1959 = 66 and 10 months; 1960 or later = 67. SSA notes people born on January 1 should use the previous year, and a person born on the 1st of a month is treated as if born in the previous month. Survivor benefits may use a different full retirement age.

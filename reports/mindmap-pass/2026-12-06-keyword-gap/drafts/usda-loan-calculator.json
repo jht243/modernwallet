@@ -1,0 +1,205 @@
+{
+  "slug": "usda-loan-calculator",
+  "metaTitle": "USDA Loan Calculator: Monthly Payment With Guarantee Fees",
+  "metaDescription": "Estimate a USDA loan payment with the upfront guarantee fee, declining annual fee, property tax and insurance. Compare three fee scenarios.",
+  "h1": "USDA Loan Calculator",
+  "subtitle": "Estimate your monthly payment using your home price, loan terms, taxes, insurance and USDA guarantee fees.",
+  "introText": [
+    "For a $250,000 loan at an illustrative 6.5% rate over 30 years, the [United States Department of Agriculture (USDA)](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) loan payment is approximately $2,002.72 a month in the first year. That estimate includes $350.00 a month for taxes and insurance and an approximately $72.55 monthly annual guarantee fee. The $2,500 upfront fee is paid separately in this example.",
+    "Enter your own price, down payment, rate, term, taxes and insurance in the calculator below to see how the payment changes."
+  ],
+  "inlineCta": {
+    "text": "After estimating a USDA loan payment, compare the same home price with an FHA payment estimate. Keep your tax and insurance inputs the same.",
+    "buttonLabel": "Compare FHA Payments",
+    "buttonHref": "/mortgage/fha-calculator/"
+  },
+  "sections": [
+    {
+      "id": "usda-loan-calculator",
+      "heading": "USDA Loan Calculator",
+      "content": [
+        "A USDA loan payment includes principal, interest, the annual guarantee fee, and the property tax and insurance amounts you enter. The calculator also shows the upfront guarantee fee separately. Enter a home price and down payment to set the starting loan amount, then enter an interest rate and term to calculate principal and interest. The displayed 6.5% rate is an illustrative input, not a market rate or a loan offer.",
+        "In our internal calculation, we modeled three fee scenarios on a $250,000 loan at 6.5% over 30 years. Each uses $3,000 a year in property tax and $1,200 a year in insurance. We calculated each loan year's annual fee from the average of its 12 scheduled monthly balances, then divided that fee into monthly amounts. This is our approximation of the average annual scheduled unpaid principal balance described in [7 Code of Federal Regulations (CFR) 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), rather than a lender quote.",
+        "With the upfront fee paid separately, principal and interest are $1,580.17 a month and the first-year payment is $2,002.72. Adding the $2,500 upfront fee to the loan raises the first-year estimate to $2,019.24; that row is a hypothetical lender scenario, not a claim that USDA permits financing the fee. Raising the annual fee input to the 0.5% federal ceiling produces $2,033.81. The ceiling is not the published fiscal year 2027 fee. Run the same home price through the [FHA loan calculator](/mortgage/fha-calculator/) to compare payment estimates. Walk away from this result if the property or your household income falls outside USDA eligibility rules; check [USDA's program information](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and ask a USDA-approved lender about eligibility before using this payment to make a decision."
+      ],
+      "table": {
+        "caption": "Our calculated payment scenarios. Each uses a $250,000 home price, $0 down, an illustrative 6.5% rate, a 30-year term, and $350.00 a month in entered taxes and insurance.",
+        "headers": [
+          "Fee scenario",
+          "Upfront fee",
+          "Loan amount",
+          "First-year monthly annual fee",
+          "First-year monthly payment",
+          "Last-year monthly payment"
+        ],
+        "rows": [
+          [
+            "Fiscal year 2027 fees; upfront fee paid separately",
+            "$2,500",
+            "$250,000",
+            "Approximately $72.55",
+            "Approximately $2,002.72",
+            "Approximately $1,933.09"
+          ],
+          [
+            "Fiscal year 2027 fees; hypothetical upfront fee added to loan",
+            "$2,500",
+            "$252,500",
+            "Approximately $73.27",
+            "Approximately $2,019.24",
+            "Approximately $1,948.92"
+          ],
+          [
+            "Upfront fee paid separately; annual fee input at 0.5% federal ceiling",
+            "$2,500",
+            "$250,000",
+            "Approximately $103.64",
+            "Approximately $2,033.81",
+            "Approximately $1,934.34"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "using-the-calculator",
+      "heading": "How to Use the USDA Loan Calculator",
+      "content": [
+        "The USDA loan calculator uses your entries to estimate a payment; its default entries are an example rather than an eligibility finding. Home price and down payment determine the base loan amount. Interest rate and term determine the level monthly principal-and-interest amount. Enter property tax and insurance as yearly amounts so the calculator can include their monthly shares in the payment.",
+        "The fee fields let you replace the defaults when you have figures for the transaction you are considering. The upfront guarantee fee defaults to 1.00%, and the annual fee defaults to 0.35%. Those are the rates in USDA's fiscal year 2027 bulletin for purchase and refinance transactions. If you change either field, read the result as a scenario using your entered rate, not as a statement that USDA has changed its published fee.",
+        "Use the checkbox labeled \"Scenario: my lender adds the upfront fee to the loan\" only to explore that arrangement. With the default $250,000 base loan, checking it makes the illustrated loan amount $252,500. It changes principal and interest as well as the annual-fee estimate because both calculations use the higher loan amount. The USDA fee bulletin does not establish whether the upfront charge may be financed. For the arrangement described in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a USDA-approved lender how the fee would be collected before treating the checked result as an available loan structure.",
+        "Read the first-year and last-year payment outputs together. Principal and interest stay level under the calculator's fixed-rate assumption, while its estimated annual fee follows the declining scheduled balance. The last-year figure therefore answers a different question from the first-year figure. Neither output predicts a change in the property tax or insurance amounts you entered; those amounts are held constant in this estimate.",
+        "The total annual-fees output adds the modeled annual charges over the entered term. It does not include the upfront guarantee fee in that total. For the default scenario with the upfront fee paid separately, modeled annual fees total $17,169.45 over 30 years. Look at that amount alongside the separate $2,500 upfront charge when comparing fee arrangements."
+      ]
+    },
+    {
+      "id": "usda-guarantee-fees",
+      "heading": "USDA Guarantee Fees",
+      "content": [
+        "USDA's [fiscal year 2027 fee bulletin](https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054) sets a 1.00% upfront guarantee fee and a 0.35% annual fee for both purchase and refinance transactions. Fiscal year 2027 runs from October 1, 2026, through September 30, 2027. On the example $250,000 loan, 1.00% produces a $2,500 upfront fee. Treat that charge separately from the monthly payment unless a lender confirms another collection arrangement.",
+        "The federal rule describes who owes the charges to USDA and how their cost can reach a borrower. Under 7 CFR 3555.107(g), the lender pays a nonrefundable upfront guarantee fee and may pass its cost to the borrower. The rule caps that fee at 3.5% of the principal obligation and says the current fee may change periodically. The cap is a limit on the charge, not the fiscal year 2027 rate. For a payment estimate using the published rate, keep the calculator's upfront field at 1.00%.",
+        "Under 7 CFR 3555.107(h), USDA may impose an annual fee on the lender for the life of the loan. The rule caps it at 0.5% of the average annual scheduled unpaid principal balance and allows the lender to pass the cost to the borrower. The published fiscal year 2027 rate is 0.35%. Entering 0.5% in the calculator shows a ceiling scenario; it does not describe the fee USDA announced for that fiscal year.",
+        "The annual fee in this calculator falls as the scheduled balance falls. For the default example, our scheduled-balance approximation puts it at about $72.55 a month in the first year, $54.01 a month in year 15 and $2.92 a month in the last year. A quicker calculation, 0.35% of the starting $250,000 balance divided by 12, gives $72.92 a month. That $72.92 is a flat-starting-balance approximation for the first year. Repeating it for every year would miss the declining balance used in our estimate.",
+        "The exact annual-fee amount a lender collects may differ from this model's approximation. For a comparison under [USDA's guaranteed loan program](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans), ask the lender for its payment figures if a difference affects your comparison. Keep the fee year in view as well: if USDA publishes different fees for a later fiscal year, replace the defaults with the applicable published figures rather than carrying the fiscal year 2027 example forward."
+      ]
+    },
+    {
+      "id": "who-qualifies",
+      "heading": "Who Qualifies for a USDA Loan",
+      "content": [
+        "USDA loan eligibility depends in part on property location and household income. The payment calculator does not determine either. Its $0 down default is an input for estimating a payment, not a finding that a particular applicant qualifies for a loan with that down payment.",
+        "Use USDA's [Single Family Housing Guaranteed Loan Program page](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) for program eligibility information, then ask a USDA-approved lender to assess the property and household you have in mind. Do that before relying on a favorable payment comparison. A calculated monthly amount cannot make an ineligible property or household eligible.",
+        "Keep the eligibility question separate from the payment question when you use the tool. For the payment question, you can enter a price, rate, term, taxes and insurance and see the effect of each. For the eligibility question, the calculator has no household-income or property-location result. A lower displayed payment cannot settle a question the inputs do not address.",
+        "A useful comparison begins with the same home price across the payment tools. If USDA eligibility remains uncertain, keep the USDA figure as a conditional estimate and calculate another loan option as well. That gives you a payment figure to discuss with a lender without assuming the USDA program is available for the property."
+      ]
+    },
+    {
+      "id": "usda-vs-fha-vs-conventional",
+      "heading": "USDA vs FHA vs Conventional Payments",
+      "content": [
+        "Compare USDA, Federal Housing Administration (FHA) and conventional payment figures using the same home price and the same tax and insurance assumptions. Otherwise, a change in the home or its entered costs can obscure the loan difference you meant to examine. Use this USDA loan calculator for the USDA fee estimate and the linked FHA loan calculator for a separate FHA estimate.",
+        "A payment comparison needs more than the first displayed monthly number. In the USDA example, the $2,500 upfront fee is outside the $2,002.72 first-year monthly estimate. The alternative checkbox puts that fee into the hypothetical loan amount and raises the first-year estimate to $2,019.24. If you compare those rows with another payment, state which upfront-fee arrangement each USDA number assumes. For the upfront fee addressed in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a USDA-approved lender which arrangement, if either, is available for the transaction.",
+        "For the program-level choice between USDA and FHA, read [USDA loan vs FHA loan](/compare/usda-loan-vs-fha-loan/) after calculating the payments. If you want another payment estimate with property tax and insurance entered explicitly, use the [mortgage payment calculator with taxes and insurance](/mortgage/piti-calculator/). Neither comparison replaces a lender's eligibility determination or a quote for the loan you are considering.",
+        "A conventional payment should likewise use the same price and entered housing costs. This calculator does not supply conventional-loan terms or fees, so do not treat the USDA result alone as proof that USDA costs less. The narrower conclusion supported by the model is that changing the treatment of the upfront fee or the annual fee changes the USDA estimate, even when the example home price and rate stay fixed."
+      ]
+    },
+    {
+      "id": "who-this-is-not-for",
+      "heading": "Who Should Not Rely on This USDA Estimate",
+      "content": [
+        "Do not use the USDA estimate as your only payment figure if you have not established whether the property and household meet USDA's location and income rules. Start with [USDA's program page](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and a USDA-approved lender. If the loan is unavailable, compare an FHA or conventional option instead of adjusting the calculator until the USDA payment looks affordable.",
+        "The estimate also does not settle how an upfront fee would be collected. The published bulletin states the fiscal year 2027 fee rates, while the cited regulation says the lender may pass the upfront cost to the borrower. Neither source cited here establishes that adding the fee to the loan is available for your transaction. Leave the checkbox off for a fee-paid-separately estimate, and, for the fee addressed in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a lender about the collection arrangement before using the checked scenario.",
+        "If you need a payment based on a lender's terms, replace the illustrative 6.5% rate and the example tax and insurance entries with figures for the home and loan you are evaluating. A payment calculated from example entries answers what those entries produce. It does not answer what a lender will offer you."
+      ]
+    },
+    {
+      "id": "what-would-change-our-answer",
+      "heading": "What Would Change Our USDA Payment Answer",
+      "content": [
+        "A different USDA fee for a later fiscal year would change the fee portion of this estimate. The fiscal year 2027 bulletin supplies the calculator's default 1.00% upfront and 0.35% annual rates; the regulation says the upfront fee may change periodically. Check [USDA's fee bulletin](https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054) and the applicable USDA fee notice before using these defaults for a transaction in another fiscal year.",
+        "A lender's treatment of the upfront fee would change both the amount due separately and, in the hypothetical add-to-loan scenario, the calculated monthly payment. On the stated example inputs, those first-year monthly estimates are $2,002.72 and $2,019.24 respectively. For the upfront fee addressed in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a USDA-approved lender which collection arrangement applies rather than selecting the lower figure without that answer.",
+        "A lender's annual-fee calculation may also differ from our scheduled-balance approximation. Compare the lender's payment breakdown with the calculator's principal-and-interest, annual-fee, tax and insurance amounts to locate the difference. If the property or household fails USDA eligibility rules, stop using a USDA payment as the basis for choosing that loan and compare available alternatives."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "Our internal calculation puts the first-year payment at approximately $2,002.72 on the stated $250,000 example when the $2,500 upfront fee is paid separately. The annual-fee estimate follows the declining scheduled balance, so the modeled last-year payment is approximately $1,933.09 with the entered taxes and insurance held constant.",
+      "The estimate applies only to the inputs and fee arrangement shown. USDA eligibility, a lender's fee collection arrangement, a different annual-fee method or a later fiscal year's published fees can change which payment is relevant. Check the property and household against [USDA's program information](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and discuss the fee arrangement with a USDA-approved lender.",
+      "Enter the applicable fee figures and your loan inputs in the USDA loan calculator, then compare the result with a lender's payment breakdown."
+    ],
+    "conditions": "The example assumes a fixed 6.5% rate, a 30-year term, $3,000 a year in tax, $1,200 a year in insurance, fiscal year 2027 fees, and an annual fee approximated from each loan year's 12 scheduled monthly balances.",
+    "whatWouldChange": "Different published fiscal-year fees, a lender's fee calculation or collection arrangement, or failure to meet USDA property-location or household-income rules would change the answer."
+  },
+  "faqItems": [
+    {
+      "question": "How is the USDA monthly payment calculated?",
+      "answer": "The calculator adds monthly principal and interest, its estimated monthly annual guarantee fee, and the monthly shares of the property tax and insurance amounts you enter. It shows the upfront fee separately unless you select the hypothetical checkbox for adding that fee to the loan. For the default example with the fee paid separately, $1,580.17 of principal and interest, about $72.55 of annual fee, and $350.00 of tax and insurance produce a first-year estimate of about $2,002.72."
+    },
+    {
+      "question": "What are the USDA guarantee fees for fiscal year 2027?",
+      "answer": "USDA's fiscal year 2027 bulletin sets a 1.00% upfront guarantee fee and a 0.35% annual fee for purchase and refinance transactions. That fiscal year runs from October 1, 2026, through September 30, 2027. On the example $250,000 base loan, the 1.00% upfront charge is $2,500. Use the published rates applicable to the transaction you are evaluating."
+    },
+    {
+      "question": "Does the USDA annual fee go down over time?",
+      "answer": "The calculator's estimated annual-fee amount falls as the scheduled unpaid principal balance falls. Its calculation approximates the balance measure described in 7 CFR 3555.107(h). On the default example, the estimated monthly fee is $72.55 in the first year, $54.01 in year 15 and $2.92 in the last year. For the annual fee described in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a lender for its own fee and payment breakdown if you need transaction-specific amounts."
+    },
+    {
+      "question": "Can I enter a $0 down payment?",
+      "answer": "Yes. The calculator accepts $0 down, and its default example uses that input. A $0 entry calculates a payment scenario; it does not establish loan eligibility or the terms a lender would offer. Check [USDA's eligibility information](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and ask a USDA-approved lender about the property and household before relying on the estimate."
+    },
+    {
+      "question": "How much house can I afford with a USDA loan?",
+      "answer": "This calculator estimates a payment from the home price and other figures you enter; it does not calculate an affordable home price or determine USDA eligibility. Enter a candidate price to see its payment, then check property-location and household-income eligibility through [USDA's program page](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and a USDA-approved lender. Do not read a displayed payment as an approval amount."
+    },
+    {
+      "question": "Can the upfront USDA fee be rolled into the loan?",
+      "answer": "The cited USDA bulletin gives the upfront fee rate but does not say the fee can be financed. Under 7 CFR 3555.107(g), the lender pays the fee and may pass its cost to the borrower. The calculator's add-to-loan checkbox is a hypothetical scenario, not a statement that the arrangement is available. For the upfront fee addressed in [7 CFR 3555.107](https://www.law.cornell.edu/cfr/text/7/3555.107), ask a USDA-approved lender how the fee would be collected for your transaction."
+    },
+    {
+      "question": "Why does the first-year annual fee differ from 0.35% of the starting balance divided by 12?",
+      "answer": "Using the flat starting balance on the $250,000 example gives $72.92 a month, which is a first-year shortcut. Our calculation instead uses the average of 12 scheduled monthly balances in the first loan year, producing approximately $72.55 a month. The same scheduled-balance approach makes the estimated fee decline in later years."
+    },
+    {
+      "question": "Should I compare the USDA estimate with an FHA payment?",
+      "answer": "Yes, if both are options you are considering. Enter the same home price, tax and insurance assumptions in this calculator and the linked FHA loan calculator. Keep the USDA upfront-fee arrangement clear when comparing monthly figures, and check [USDA's program information](https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans) and ask a USDA-approved lender about eligibility before treating the USDA estimate as an available offer."
+    }
+  ],
+  "ctaTitle": "Compare the Payment Using the Same Home Price",
+  "ctaText": "Use the same home price, tax and insurance entries when you compare this USDA estimate with an FHA payment.",
+  "ctaButton": "Open FHA Loan Calculator",
+  "relatedLinks": [
+    {
+      "title": "FHA Loan Calculator",
+      "description": "Calculate a separate FHA payment estimate using the home price you entered here.",
+      "href": "/mortgage/fha-calculator/",
+      "category": "Mortgage calculators"
+    },
+    {
+      "title": "VA Loan Calculator",
+      "description": "Explore another mortgage payment scenario with a dedicated calculator.",
+      "href": "/mortgage/va-loan-calculator/",
+      "category": "Mortgage calculators"
+    },
+    {
+      "title": "USDA Loan vs FHA Loan",
+      "description": "Read the program comparison after estimating payments.",
+      "href": "/compare/usda-loan-vs-fha-loan/",
+      "category": "Loan comparisons"
+    },
+    {
+      "title": "Mortgage Payment Calculator With Taxes and Insurance",
+      "description": "Estimate a payment with property tax and insurance entered separately.",
+      "href": "/mortgage/piti-calculator/",
+      "category": "Mortgage calculators"
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Ask your lender how the $2,500 upfront fee would be collected before you compare this payment with an FHA quote. The annual fee shrinks as the balance does, so the first-year payment overstates the cost of later years."
+  },
+  "sourceNote": "Fee rates come from USDA Rural Development's fiscal year 2027 conditional commitment bulletin. The fee caps and scheduled-balance basis come from 7 CFR 3555.107. Eligibility information is linked to USDA's Single Family Housing Guaranteed Loan Program page. The payment examples are internal calculations, not lender quotes or hands-on loan-product tests.",
+  "pricingNote": "The 6.5% interest rate, $3,000 annual property tax and $1,200 annual insurance are illustrative inputs, not market figures. Fiscal year 2027 USDA guarantee fees are 1.00% upfront and 0.35% annually; check [USDA's fee bulletin](https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054) and confirm the applicable published fees and lender payment breakdown for a transaction.",
+  "publishedDate": "2026-12-06",
+  "updatedDate": "2026-12-06"
+}

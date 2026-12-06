@@ -20,7 +20,7 @@ export const INVESTING_SPOKES: SpokeEntry[] = [
     estimatedKD: 65,
     h1: "Compound Interest Calculator",
     introText:
-      "This compound interest calculator shows how your money can grow when you earn interest on your interest. Enter your starting amount, monthly contribution, expected return, and time period. You can also choose how often the interest compounds (from yearly to daily) and see the effect for yourself.",
+      "This compound interest calculator shows how your money can grow when you earn interest on your interest. Enter your starting amount, monthly contribution, expected return, and time period. You can also choose how often the interest compounds (from yearly to daily) and see the effect for yourself. To compare 12% with lower returns, use our [Ramsey 12% investment calculator](/investing/dave-ramsey-investment-calculator/).",
     howItWorks:
       "Compound interest is the interest you earn on both your original money and the interest it has already earned. Over time, this snowball effect can grow your balance far beyond what you put in. To use the tool, enter your starting balance, regular contribution, annual return rate, and number of years.\n\nThe calculator above includes a compounding frequency control. Compounding frequency is how often your earned interest gets added back to your balance. More frequent compounding earns slightly more. But time and your return rate matter far more, so focus there first. To project a full portfolio, try the [investment growth calculator](/investing/investment-growth-calculator/). To copy the math into a sheet, see the [compound interest formula for Excel and Google Sheets](/guides/compound-interest-formula-excel-google-sheets/).",
     commonMistakes: [
@@ -1201,4 +1201,108 @@ export const INVESTING_SPOKES: SpokeEntry[] = [
     ]
   },
 
+  // Keyword-gap pass (2026-12-06), dave-ramsey-investment-calculator. Prose via scripts/lib/content_gen.py (drafts + meta in reports/mindmap-pass/2026-12-06-keyword-gap/drafts/).
+  {
+    "calculator": "investing",
+    "slug": "dave-ramsey-investment-calculator",
+    "published": "2026-12-06",
+    "updated": "2026-12-06",
+    "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns",
+    "metaDescription": "Compare a 12% investment return with 10%, 7%, and your own rate. See how monthly contributions, years, and inflation change the result.",
+    "targetKeyword": "dave ramsey investment calculator",
+    "h1": "Dave Ramsey Investment Calculator: Compare 12% With Lower Returns",
+    "introText": "At 12%, investing $500 a month for 30 years grows to $1,747,482.07 in this calculator; at 7%, it grows to $609,985.50. Neither return is guaranteed. [Ramsey Solutions](https://www.ramseysolutions.com/retirement/investment-calculator) refers to 10 to 12% average annual returns in its investment discussion, but you should treat that figure as a scenario rather than a forecast.\n\nEnter a monthly amount, starting balance, investment length, and your own return below to see how much the assumption changes your result.",
+    "howItWorks": "Plan with a range of returns that includes a lower case, and treat 12% as an upside scenario. In our internal calculation, $500 a month for 30 years produced $1,747,482.07 at 12% and $609,985.50 at 7%, with constant returns, monthly compounding, and no taxes or fees. Neither balance is a forecast.\n\nIf your retirement date is fixed, the $1,137,496.57 gap makes the lower balance worth checking against your goal before you choose a contribution amount. Enter your monthly savings and investment length in the Dave Ramsey investment calculator, then compare the 12% result with the 7% and custom-return rows.\n\nConditions: The worked comparison assumes a $0 starting balance, steady $500 monthly contributions for 30 years, constant annual returns compounded monthly, and no taxes or fees. Today's-dollar amounts use illustrative 3% inflation.\n\nWhat would change this answer: A different contribution amount, starting balance, time horizon, inflation assumption, taxes, fees, or variable returns would change the result. If the lower-return balance meets your goal, the fixed-date counterexample may not change your contribution decision.",
+    "sections": [
+      {
+        "heading": "Dave Ramsey Investment Calculator",
+        "body": "A $500 monthly contribution over 30 years produces very different balances at 12%, 7%, and 5%. In our internal calculation, we started at $0, added $500 each month, and applied a constant annual return with monthly compounding. Contributions total $180,000 in every row. We then divided each ending balance by 1.03 for each of the 30 years to show its value in today's dollars using an illustrative 3% inflation rate. These are calculated scenarios, not observed investment results.\n\nAt 12%, the ending balance is $1,747,482.07. At 7%, it is $609,985.50. The 12% result is 2.865 times the 7% result even though the contributions are identical. The 5% row shows another lower-return case without asking you to change how much you save. Compare the future balance with the inflation-adjusted column before deciding which number to use for planning. The calculator below also displays a 10% row and lets you replace the 5% custom return with your own assumption.\n\n| Annual return assumption | Future balance | Balance in today's dollars | Total contributed |\n|---|---|---|---|\n| 12% | $1,747,482.07 | $719,939.47 | $180,000 |\n| 7% | $609,985.50 | $251,305.95 | $180,000 |\n| 5% | $416,129.32 | $171,439.77 | $180,000 |\n\nWalk away from this result if a fixed retirement date makes the 12% balance the only amount you can accept. Saving for that date on a 12% assumption and earning 7% instead leaves $1,137,496.57 less than planned after 30 years. Use the [compound interest calculator](/investing/compound-interest-calculator/) near this comparison to try another contribution or rate."
+      },
+      {
+        "heading": "What the 12% Assumption Is",
+        "body": "The 12% figure is a return assumption associated with Ramsey Solutions, not a return this page expects you to earn. On its [investment calculator page](https://www.ramseysolutions.com/retirement/investment-calculator), Ramsey Solutions says exchange-traded funds that average 10% to 12% annually can be good to include in a taxable brokerage account as part of a long-term investing strategy. That statement does not make either rate a dependable outcome for your contributions.\n\nThis independent calculator places 12% beside 10%, 7%, and a return you choose. It does not reproduce the Ramsey Solutions calculator or endorse its return assumption. If you came here to understand the background of the claim rather than run numbers, read the [12% return explained](/guides/dave-ramsey-12-percent-investment-return-explained/) guide. Use the calculator here when the question is how much a different assumption changes an ending balance.\n\nThe difference between a stated average and this calculation matters. Every scenario here applies one constant return throughout the investment length. Actual returns can vary by year, including negative years, so a smooth calculation cannot show what a particular path of gains and losses would produce. This page has no captured historical index-return figures to compare with the 12% statement. It cannot establish that 12%, 10%, 7%, or 5% is typical or likely. Enter a range of rates rather than treating a single row as the answer to what you will have."
+      },
+      {
+        "heading": "Nominal Versus Inflation-Adjusted Results",
+        "body": "The future balance and the balance in today's dollars answer different questions. The future balance shows the calculated amount at the end of 30 years. The today's-dollars figure uses an illustrative 3% inflation rate to express that future amount in current purchasing-power terms. For the 12% case, $1,747,482.07 in future dollars becomes $719,939.47 in today's dollars under that inflation assumption.\n\nThe same adjustment changes the displayed size of every other outcome. The 10% case goes from $1,130,243.96 in future dollars to $465,645.55 in today's dollars. At 7%, $609,985.50 becomes $251,305.95. At 5%, $416,129.32 becomes $171,439.77. These pairs let you compare returns within either column without mixing a future-dollar target with a today's-dollar result.\n\nInflation does not remove the gap between the return scenarios. With the same 3% inflation input applied to both, the 12% result remains 2.865 times the 7% result in today's dollars. The adjustment changes the units used to describe each balance; it does not turn a 12% investment return into a guaranteed path.\n\nChange the inflation input if 3% is not the assumption you want to explore. A higher inflation assumption lowers the displayed today's-dollars balance for a given future balance. A lower assumption raises it. Keep the investment return and inflation inputs separate when you read the results: one changes the calculated future balance, while the other changes how that balance is expressed in today's dollars."
+      },
+      {
+        "heading": "Walk-Away Counterexample",
+        "body": "A fixed retirement date makes relying only on the 12% case unsafe. Suppose you start with $0, contribute $500 each month for 30 years, and plan around the $1,747,482.07 balance shown at 12%. If the return is 7% under the same constant-return calculation, the balance is $609,985.50. The gap is $1,137,496.57. Your contributions remain $180,000 in both cases; changing the return assumption accounts for the difference in the model.\n\nThat gap gives you a direct planning check. Ask whether the lower balance would leave enough for the goal you have in mind at the end of the same 30 years. If it would not, the 12% result should be an upside case rather than the only amount you save against. Try a different monthly contribution in the calculator and watch both balances change. You can also change the investment length if your date is flexible.\n\nThe example cannot tell you which return you will earn. It also keeps contributions steady and leaves taxes and fees out of the calculation. If contributions change, the displayed result needs to be recalculated with the amount you intend to enter. If taxes or fees matter to the amount you can spend, do not treat the displayed balance as that spendable amount.\n\nWalk away from a plan that works only when the 12% row comes true. A lower-return row gives you another outcome to compare with your goal without requiring a prediction about future markets."
+      },
+      {
+        "heading": "How to Use the Dave Ramsey Investment Calculator Inputs",
+        "body": "The Dave Ramsey investment calculator comparison changes when you enter a different monthly amount, number of years, starting balance, custom return, or inflation rate. The displayed example starts at $500 a month for 30 years with a $0 starting balance. Its custom return starts at 5%, and its inflation input starts at 3%. Replace those defaults with assumptions you want to examine.\n\nChange one input at a time when you want to see its effect. Increasing the monthly contribution increases the amount you put in and changes the ending balances. Changing the years alters how long contributions and calculated growth run. Entering a starting balance includes money already present at the beginning of the calculation. The return input changes the custom row, while the 12%, 10%, and 7% comparison rows remain available.\n\nThe headline ratio compares the 12% balance with the 7% balance for the inputs shown. In the default example, that ratio is 2.865. A ratio describes the spread between two calculated outcomes. It is our own comparison measure, not an official figure and not a probability that either outcome will occur. Read the dollar balances beside it so you can see what the spread means for the contribution amount you entered.\n\nUse the inflation field to read each future balance in today's dollars. If you only want to compare calculated account balances at the end of the chosen period, use the future-balance column. If your goal is stated in today's dollars, keep your attention on the inflation-adjusted column and make the inflation assumption visible when you share the result."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "body": "The recommendation to treat 12% as an upside case follows from the size of the calculated gap. At $500 a month for 30 years, the 12% balance exceeds the 7% balance by $1,137,496.57. If your goal works at the lower balance as well as the higher one, the danger of relying on the 12% figure for that specific goal is smaller. You should run the inputs that match the goal rather than borrow the default example's conclusion.\n\nA different contribution amount or investment length can change both the dollar gap and the amount available at the end. A different return path can change an actual outcome in a way a constant-rate model cannot show. Taxes, fees, and changing contributions would also change what the simplified balance represents. Use the calculator to compare assumptions, then keep those omissions attached to any figure you carry into a plan.\n\nRamsey Solutions' 12% statement does not settle which return you should enter. Nor does this page's 7% example claim to identify a likely return. The lower rate is a comparison case: it shows how much the same contributions would produce under a less favorable constant-return assumption. If a different assumption is more useful for the question you are asking, enter it in the custom row and compare its future balance and today's-dollars balance with the displayed cases."
+      },
+      {
+        "heading": "Our Takeaway",
+        "body": "Plan with a range of returns that includes a lower case, and treat 12% as an upside scenario. In our internal calculation, $500 a month for 30 years produced $1,747,482.07 at 12% and $609,985.50 at 7%, with constant returns, monthly compounding, and no taxes or fees. Neither balance is a forecast.\n\nIf your retirement date is fixed, the $1,137,496.57 gap makes the lower balance worth checking against your goal before you choose a contribution amount. Enter your monthly savings and investment length in the Dave Ramsey investment calculator, then compare the 12% result with the 7% and custom-return rows.\n\nConditions: The worked comparison assumes a $0 starting balance, steady $500 monthly contributions for 30 years, constant annual returns compounded monthly, and no taxes or fees. Today's-dollar amounts use illustrative 3% inflation.\n\nWhat would change this answer: A different contribution amount, starting balance, time horizon, inflation assumption, taxes, fees, or variable returns would change the result. If the lower-return balance meets your goal, the fixed-date counterexample may not change your contribution decision."
+      }
+    ],
+    "commonMistakes": [
+      "This calculator is not a forecast of a particular investment or a guarantee of a retirement balance. It is for comparing how stated inputs change a calculation. If you need to know what an actual investment will earn, none of the 12%, 10%, 7%, or custom rows can supply that answer. Returns vary by year, and the calculator holds each selected rate constant to make the comparisons readable.",
+      "It is also a poor fit if you need a result that includes changing contributions, taxes, or fees. The worked example contributes the same $500 every month and includes no taxes or fees. If your contribution amount will change, rerun the calculator for amounts you want to examine rather than presenting the default result as a personal projection. If the balance you can use after costs is the question, the figures on this page do not answer it.",
+      "A reader who wants the history behind the 12% claim should use the [12% return explained](/guides/dave-ramsey-12-percent-investment-return-explained/) guide. A reader who wants to work with a different rate or contribution can use this page's custom input or the [compound interest calculator](/investing/compound-interest-calculator/). Neither route turns a hypothetical return into a promised one.",
+      "For a fixed retirement date, use the lower-return comparison as a check on the 12% result. If the lower balance would miss the amount you need, change the savings input you are evaluating or reconsider the goal. Do not make the decision from the largest displayed balance alone."
+    ],
+    "commonMistakesHeading": "Who This Is Not For",
+    "faqs": [
+      {
+        "question": "What would $500 a month grow to at 12%?",
+        "answer": "In this calculation, $500 contributed monthly for 30 years from a $0 starting balance grows to $1,747,482.07 at a constant 12% annual return with monthly compounding. You contribute $180,000 of that total. At illustrative 3% inflation, the ending balance is $719,939.47 in today's dollars. The calculation leaves out taxes and fees, and a constant 12% return is not guaranteed."
+      },
+      {
+        "question": "Is a 12% investment return realistic?",
+        "answer": "This page cannot establish whether 12% is a likely return. Ramsey Solutions uses the figure in its [investment discussion](https://www.ramseysolutions.com/retirement/investment-calculator), but no historical return series was captured for this page. Returns vary by year and are not guaranteed. Compare 12% with lower rates in the calculator rather than using it as your only planning result."
+      },
+      {
+        "question": "What is the difference between the future balance and today's dollars?",
+        "answer": "The future balance is the calculated amount at the end of the investment period. The today's-dollars balance adjusts that amount for the inflation rate you enter. With $500 monthly contributions over 30 years, the 7% case shows $609,985.50 in future dollars and $251,305.95 in today's dollars at illustrative 3% inflation. Read figures in the same column when comparing return assumptions."
+      },
+      {
+        "question": "How much does a lower return change the result?",
+        "answer": "For $500 a month over 30 years from $0, changing the constant-return assumption from 12% to 7% changes the ending balance from $1,747,482.07 to $609,985.50. The difference is $1,137,496.57 while total contributions remain $180,000. If that lower balance would miss a fixed-date goal, use the calculator to examine another monthly contribution."
+      },
+      {
+        "question": "Can I change the calculator's return and inflation assumptions?",
+        "answer": "Yes. Enter your own return to change the custom row, and change the inflation input to recalculate balances in today's dollars. The calculator also shows 12%, 10%, and 7% return rows. A custom assumption lets you compare another outcome; it does not make that outcome more certain. Keep the chosen inflation rate with any today's-dollars figure you use."
+      },
+      {
+        "question": "Is this Ramsey Solutions' investment calculator?",
+        "answer": "No. This is an independent calculator that compares a 12% return assumption with lower rates and a custom rate. It is not affiliated with or endorsed by Ramsey Solutions. To see the statement attributed to Ramsey Solutions, read its [investment calculator page](https://www.ramseysolutions.com/retirement/investment-calculator)."
+      },
+      {
+        "question": "Why does the calculator show a 12% to 7% ratio?",
+        "answer": "The ratio shows how far apart those two calculated balances are for the displayed inputs. With $500 monthly contributions for 30 years, the 12% balance is 2.865 times the 7% balance. That ratio is our own comparison measure, not an official figure or a prediction. Check the dollar amounts as well: a ratio alone does not show whether either balance meets your goal."
+      },
+      {
+        "question": "Does the calculator include taxes, fees, and changing returns?",
+        "answer": "No. The worked calculation uses steady contributions and a constant selected return, with no taxes or fees. Actual returns can vary by year, so the displayed balance should be read as a hypothetical result. If costs or changing contributions affect your goal, do not use this balance as the amount you can spend. Compare the assumptions this calculator can display and keep its omissions in view."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Ramsey Solutions: Investment calculator",
+        "url": "https://www.ramseysolutions.com/retirement/investment-calculator"
+      }
+    ],
+    "toolHeading": "Compare 12% With Lower Returns",
+    "toolSubheading": "Hypothetical returns, not forecasts. This is not Ramsey Solutions' calculator.",
+    "islandId": "dave-ramsey-investment-calculator",
+    "preset": {
+      "monthly": 500,
+      "years": 30,
+      "startBalance": 0,
+      "customPct": 5,
+      "inflationPct": 3
+    },
+    "relatedSlugs": [
+      "compound-interest-calculator",
+      "retirement-savings-calculator"
+    ]
+  },
 ];

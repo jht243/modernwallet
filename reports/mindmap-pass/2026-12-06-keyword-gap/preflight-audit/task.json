@@ -1,0 +1,94 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "keyword-gap-2026-12-06",
+  "producer": "MAIN",
+  "routes": [
+    "/apr-calculator/",
+    "/sales-tax-calculator/",
+    "/social-security-payment-schedule-calculator/",
+    "/retirement/full-retirement-age-calculator/",
+    "/guides/tax-filing-deadline-2027/",
+    "/mortgage/usda-loan-calculator/",
+    "/mortgage/compare-mortgage-offers-calculator/",
+    "/home-equity-loan-calculator/",
+    "/investing/dave-ramsey-investment-calculator/",
+    "/mortgage/50-year-mortgage-calculator/",
+    "/templates/budget-spreadsheet-template/",
+    "/property-tax-calculator/",
+    "/loan-payment-calculator/",
+    "/credit-card-interest-calculator/",
+    "/compare/sales-tax-vs-use-tax/",
+    "/guides/sales-tax-holidays-guide/",
+    "/guides/social-security-changes-2027/",
+    "/guides/2027-ssdi-cola/",
+    "/social-security-break-even-calculator/",
+    "/retirement/social-security-retirement-calculator/",
+    "/tax-bracket-calculator/",
+    "/paycheck-calculator/",
+    "/compare/usda-loan-vs-fha-loan/",
+    "/mortgage/fha-calculator/",
+    "/mortgage/refinance-calculator/",
+    "/mortgage/closing-cost-calculator/",
+    "/heloc-calculator/",
+    "/compare/heloc-vs-home-equity-loan/",
+    "/guides/dave-ramsey-12-percent-investment-return-explained/",
+    "/investing/compound-interest-calculator/",
+    "/compare/15-year-vs-30-year-mortgage/",
+    "/mortgage/affordability-calculator/",
+    "/guides/how-to-make-a-budget/",
+    "/budget/monthly-budget-calculator/",
+    "/guides/property-tax-appeal/",
+    "/mortgage/piti-calculator/"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/7ce0b86058f838cc6d6970a8581bf68f277918b988267f126d01abd5993628fe/2026-12-06-keyword-gap.md",
+      "sha256": "7ce0b86058f838cc6d6970a8581bf68f277918b988267f126d01abd5993628fe",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/77a926da698e077ff1dc7feffd1cc31698de15e049134a29746aadd6b5532cda/readiness.md",
+      "sha256": "77a926da698e077ff1dc7feffd1cc31698de15e049134a29746aadd6b5532cda",
+      "checkedAt": "2026-12-06T08:17:03.372279+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d",
+      "checkedAt": "2026-12-06T08:17:03.372279+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4",
+      "checkedAt": "2026-12-06T08:17:03.372279+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/write-handoff.json",
+    "sha256": "d4b616accf49817c22c1738f11b837cf8b98ba90d6551cf887397137f137148b"
+  }
+}

@@ -1,0 +1,123 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/sales-tax-calculator/",
+  "readerQuestion": "How do I add sales tax to a price, or work out the pre-tax price from a total? [PAA unread - no DataForSEO key; ac 46 question completions, how-calculate pattern: how sales tax calculate, how sales tax calculator works]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Page top, directly under the opening answer",
+    "reason": "The reader's own inputs change the answer.",
+    "readerInputs": [
+      "See tool inputs in brief"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Any price and rate; reverse mode is a different question than add mode"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "A shopper or small seller who has a price and a rate cannot get, on this site, the tax and total, or the pre-tax price from a receipt total, with the rounding method visible.",
+  "finding": "At a combined rate of 7% a $50.00 item totals $53.50 and a $107.00 receipt contains $100.00 pre-tax and $7.00 tax. The same $200 purchase totals $208.00, $214.00 and $220.00 at 4%, 7% and 10%. Three $0.99 items at 8.25% carry $0.25 tax when the subtotal is taxed once and $0.24 when each item is rounded first. Stacking a 6.5% state rate and a 2.375% local rate gives 8.875%.",
+  "conditions": "One combined rate applied to the whole amount, entered by the reader. Cent rounding half up. No exemptions, caps, holidays or special local taxes are modeled.",
+  "whatWouldChange": "An exempt item, a state tax holiday, a rate cap or a local special tax changes the tax owed. The seller's receipt method decides rounding.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/sales-tax-calculator/cases.json",
+    "sha256": "2caefecbc8727cec4f4b60933ffad9f077e75b36f1fa1d20e5b9cf8ecee1bb0c"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used in the page; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/mn-dor-rate-calculator.txt",
+      "sha256": "d18501c5416b8e5b1c1047910a5ab3d0befe9729e8ab5504d3df3bb04f40c21d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/sstgb-home.txt",
+      "sha256": "03d15574684dc597178e5c8e20606f10c877fc60ce478840b0609538e2f22d18"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/SalesTaxCalculator.tsx",
+      "sha256": "3c35049b08bf2431e6d8d7f1b718a90d12d845572894af06db04ac6cb534eaab"
+    },
+    {
+      "path": "src/lib/sales-tax.ts",
+      "sha256": "1450534c52347c7ca84adaa88cb4c1032f5f9901e1313a7d80ca1c469883a478"
+    },
+    {
+      "path": "scripts/test-sales-tax.mjs",
+      "sha256": "373bd66b77c5936e5b65c0936f450b39224bb9d3b644f99f626d37d3ece97eb0"
+    }
+  ],
+  "method": "Python model (model.py, Decimal arithmetic, independent of the TypeScript engine) computes add and remove cases for explicit scenario inputs. The TypeScript engine uses integer cents and is checked against these figures in scripts/test-sales-tax.mjs.",
+  "units": "US dollars; percent",
+  "limitations": "No rate table is stored or implied. Does not model exempt categories, tax holidays, rate caps, shipping or fee taxability, or use tax. Rounding shown is one-cent half-up.",
+  "counterexample": "If the purchase is exempt in the buyer's state, such as groceries in many states, the correct tax is $0.00 and the calculator's $14.00 on a $200 item at 7% overstates the total. Do not use the result for exempt purchases.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/sales-tax-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/sales-tax-calculator/model.py",
+      "sha256": "ce9b2fb279f1ffdd5d2d51dee37e41c707ec1aa38e272381ac9164bd68ab08c1"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/mn-dor-rate-calculator.txt",
+        "sha256": "d18501c5416b8e5b1c1047910a5ab3d0befe9729e8ab5504d3df3bb04f40c21d"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/sstgb-home.txt",
+        "sha256": "03d15574684dc597178e5c8e20606f10c877fc60ce478840b0609538e2f22d18"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/sales-tax-calculator/output.json",
+      "sha256": "ad8f785af6fac03eaea7169a4b520abc2d966c40f691164884103df35e4a81c8"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated from arithmetic on stated inputs; the combined rate is always the reader's own entry. Rate sources are state revenue departments and the Streamlined Sales Tax Governing Board, cited for lookup only.",
+    "publicMethod": "In our internal calculation we ran add and remove cases at 4%, 7% and 10% plus a stacked 8.875% rate and a multi-item rounding case. Readers can reproduce each row by entering the same price and rate in the calculator above.",
+    "placement": "Top half, in the opening answer section directly under the calculator, then repeated in Our Takeaway"
+  },
+  "takeaway": "Use the receipt or your state revenue department combined rate; a calculator cannot know local exemptions. Walk away from the result when buying exempt categories (groceries, clothing in some states) because the taxable amount differs."
+}

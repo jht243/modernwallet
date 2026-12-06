@@ -270,6 +270,67 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 5, 2026",
     note: "FHA loan limits restrict your base borrowing before the mandatory 1.75 percent upfront mortgage insurance premium, which most borrowers finance on top. If your target purchase price pushes past your county ceiling, check whether bringing extra cash or shifting to conventional financing protects your closing timeline.",
   },
+  "/apr-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "Borrowers often fixate on the contract note rate when shopping for debt, but prepaid fees quietly distort your true borrowing cost. Before signing loan documents, plug your exact fees into the calculator so you can compare the actual annual percentage rate against competing offers.",
+  },
+  "/sales-tax-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "When you're running business expenses or personal budgets, failing to separate pre-tax pricing from stacked municipal rates will distort your cash-flow projections. Always verify local product exemptions before relying on generic calculator totals.",
+  },
+  "/social-security-payment-schedule-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "When you budget your monthly cash flow, don't assume your benefit hits on the exact calendar day every single cycle. Review your birth-day cohort against federal bank holidays to avoid overdrafts when payment dates shift.",
+  },
+  "/retirement/full-retirement-age-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "Don't plan around age 67 until you've checked your exact birth date, because a January 1 birthday can shift your full retirement age by up to two months. Walk away from this date if you're looking at survivor benefits, since those follow a different age.",
+  },
+  "/guides/tax-filing-deadline-2027/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "Don't treat Form 4868 as a payment extension, because that's the trap: April 15 is still your payment date. Walk away from waiting until October to pay a $5,000 balance, since it adds $150 in penalties before interest.",
+  },
+  "/mortgage/usda-loan-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "Don't compare this payment with an FHA quote until you've asked your lender how the $2,500 upfront fee would be collected. Walk away from the USDA number if your property or income falls outside USDA's rules, since a lower payment won't matter then.",
+  },
+  "/mortgage/compare-mortgage-offers-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "Don't pay for a lower rate until you've compared the cash due at closing with the years you're likely to keep the loan. Walk away from the point if a sale or refinance could come before month 31, since the savings won't have paid it back.",
+  },
+  "/home-equity-loan-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "Don't start with the maximum, start with the payment: a $70,000 limit doesn't make a $668.96 monthly payment comfortable. Walk away from borrowing against your home for spending that won't build value or cash flow, since missed payments put the home at risk.",
+  },
+  "/investing/dave-ramsey-investment-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "Don't set a fixed retirement target using only the 12% case, because that's the trap if returns come in lower. Run the 7% case too: $500 a month for 30 years comes to $609,985.50 under these assumptions.",
+  },
+  "/mortgage/50-year-mortgage-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "Don't let the smaller monthly bill hide the cost: stretching $400,000 from 30 to 50 years at 6.5% adds $442,742.58 in interest. Walk away from the longer term if the $273.40 a month doesn't solve a real payment constraint, and compare a lower price first.",
+  },
+  "/templates/budget-spreadsheet-template/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "Don't forget annual bills like insurance, because annual bills break a monthly budget. Spread them across months in the Planned column and check Left to assign before you record any Actual spending.",
+  },
+  "/property-tax-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "Don't trust a clean estimate built on the wrong inputs: a $2,750 result means little if your exemption or local rate doesn't match the bill. Walk away from an appeal over a calculator mismatch and compare your assessment with comparable homes first.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

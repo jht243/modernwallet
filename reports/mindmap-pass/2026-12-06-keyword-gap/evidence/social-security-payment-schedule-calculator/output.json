@@ -1,0 +1,502 @@
+{
+ "method": "Wednesday group by insured birth day (1-10 = 2nd, 11-20 = 3rd, 21-31 = 4th Wednesday); 3rd-of-month group; SSI on the 1st. Any date on a Saturday, Sunday or 5 USC 6103(a) holiday moves to the first preceding day that is not one.",
+ "units": "calendar dates (ISO 8601), 2027",
+ "holidays2027": [
+  "2027-01-01",
+  "2027-01-18",
+  "2027-02-15",
+  "2027-05-31",
+  "2027-06-19",
+  "2027-07-04",
+  "2027-09-06",
+  "2027-10-11",
+  "2027-11-11",
+  "2027-11-25",
+  "2027-12-25"
+ ],
+ "wednesday2nd": [
+  {
+   "month": 1,
+   "scheduled": "2027-01-13",
+   "paid": "2027-01-13",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 2,
+   "scheduled": "2027-02-10",
+   "paid": "2027-02-10",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 3,
+   "scheduled": "2027-03-10",
+   "paid": "2027-03-10",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 4,
+   "scheduled": "2027-04-14",
+   "paid": "2027-04-14",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 5,
+   "scheduled": "2027-05-12",
+   "paid": "2027-05-12",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 6,
+   "scheduled": "2027-06-09",
+   "paid": "2027-06-09",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 7,
+   "scheduled": "2027-07-14",
+   "paid": "2027-07-14",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 8,
+   "scheduled": "2027-08-11",
+   "paid": "2027-08-11",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 9,
+   "scheduled": "2027-09-08",
+   "paid": "2027-09-08",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 10,
+   "scheduled": "2027-10-13",
+   "paid": "2027-10-13",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 11,
+   "scheduled": "2027-11-10",
+   "paid": "2027-11-10",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 12,
+   "scheduled": "2027-12-08",
+   "paid": "2027-12-08",
+   "weekday": "Wednesday",
+   "moved": false
+  }
+ ],
+ "wednesday3rd": [
+  {
+   "month": 1,
+   "scheduled": "2027-01-20",
+   "paid": "2027-01-20",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 2,
+   "scheduled": "2027-02-17",
+   "paid": "2027-02-17",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 3,
+   "scheduled": "2027-03-17",
+   "paid": "2027-03-17",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 4,
+   "scheduled": "2027-04-21",
+   "paid": "2027-04-21",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 5,
+   "scheduled": "2027-05-19",
+   "paid": "2027-05-19",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 6,
+   "scheduled": "2027-06-16",
+   "paid": "2027-06-16",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 7,
+   "scheduled": "2027-07-21",
+   "paid": "2027-07-21",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 8,
+   "scheduled": "2027-08-18",
+   "paid": "2027-08-18",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 9,
+   "scheduled": "2027-09-15",
+   "paid": "2027-09-15",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 10,
+   "scheduled": "2027-10-20",
+   "paid": "2027-10-20",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 11,
+   "scheduled": "2027-11-17",
+   "paid": "2027-11-17",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 12,
+   "scheduled": "2027-12-15",
+   "paid": "2027-12-15",
+   "weekday": "Wednesday",
+   "moved": false
+  }
+ ],
+ "wednesday4th": [
+  {
+   "month": 1,
+   "scheduled": "2027-01-27",
+   "paid": "2027-01-27",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 2,
+   "scheduled": "2027-02-24",
+   "paid": "2027-02-24",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 3,
+   "scheduled": "2027-03-24",
+   "paid": "2027-03-24",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 4,
+   "scheduled": "2027-04-28",
+   "paid": "2027-04-28",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 5,
+   "scheduled": "2027-05-26",
+   "paid": "2027-05-26",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 6,
+   "scheduled": "2027-06-23",
+   "paid": "2027-06-23",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 7,
+   "scheduled": "2027-07-28",
+   "paid": "2027-07-28",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 8,
+   "scheduled": "2027-08-25",
+   "paid": "2027-08-25",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 9,
+   "scheduled": "2027-09-22",
+   "paid": "2027-09-22",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 10,
+   "scheduled": "2027-10-27",
+   "paid": "2027-10-27",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 11,
+   "scheduled": "2027-11-24",
+   "paid": "2027-11-24",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 12,
+   "scheduled": "2027-12-22",
+   "paid": "2027-12-22",
+   "weekday": "Wednesday",
+   "moved": false
+  }
+ ],
+ "third": [
+  {
+   "month": 1,
+   "scheduled": "2027-01-03",
+   "paid": "2026-12-31",
+   "weekday": "Thursday",
+   "moved": true
+  },
+  {
+   "month": 2,
+   "scheduled": "2027-02-03",
+   "paid": "2027-02-03",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 3,
+   "scheduled": "2027-03-03",
+   "paid": "2027-03-03",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 4,
+   "scheduled": "2027-04-03",
+   "paid": "2027-04-02",
+   "weekday": "Friday",
+   "moved": true
+  },
+  {
+   "month": 5,
+   "scheduled": "2027-05-03",
+   "paid": "2027-05-03",
+   "weekday": "Monday",
+   "moved": false
+  },
+  {
+   "month": 6,
+   "scheduled": "2027-06-03",
+   "paid": "2027-06-03",
+   "weekday": "Thursday",
+   "moved": false
+  },
+  {
+   "month": 7,
+   "scheduled": "2027-07-03",
+   "paid": "2027-07-02",
+   "weekday": "Friday",
+   "moved": true
+  },
+  {
+   "month": 8,
+   "scheduled": "2027-08-03",
+   "paid": "2027-08-03",
+   "weekday": "Tuesday",
+   "moved": false
+  },
+  {
+   "month": 9,
+   "scheduled": "2027-09-03",
+   "paid": "2027-09-03",
+   "weekday": "Friday",
+   "moved": false
+  },
+  {
+   "month": 10,
+   "scheduled": "2027-10-03",
+   "paid": "2027-10-01",
+   "weekday": "Friday",
+   "moved": true
+  },
+  {
+   "month": 11,
+   "scheduled": "2027-11-03",
+   "paid": "2027-11-03",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 12,
+   "scheduled": "2027-12-03",
+   "paid": "2027-12-03",
+   "weekday": "Friday",
+   "moved": false
+  }
+ ],
+ "ssi": [
+  {
+   "month": 1,
+   "scheduled": "2027-01-01",
+   "paid": "2026-12-31",
+   "weekday": "Thursday",
+   "moved": true
+  },
+  {
+   "month": 2,
+   "scheduled": "2027-02-01",
+   "paid": "2027-02-01",
+   "weekday": "Monday",
+   "moved": false
+  },
+  {
+   "month": 3,
+   "scheduled": "2027-03-01",
+   "paid": "2027-03-01",
+   "weekday": "Monday",
+   "moved": false
+  },
+  {
+   "month": 4,
+   "scheduled": "2027-04-01",
+   "paid": "2027-04-01",
+   "weekday": "Thursday",
+   "moved": false
+  },
+  {
+   "month": 5,
+   "scheduled": "2027-05-01",
+   "paid": "2027-04-30",
+   "weekday": "Friday",
+   "moved": true
+  },
+  {
+   "month": 6,
+   "scheduled": "2027-06-01",
+   "paid": "2027-06-01",
+   "weekday": "Tuesday",
+   "moved": false
+  },
+  {
+   "month": 7,
+   "scheduled": "2027-07-01",
+   "paid": "2027-07-01",
+   "weekday": "Thursday",
+   "moved": false
+  },
+  {
+   "month": 8,
+   "scheduled": "2027-08-01",
+   "paid": "2027-07-30",
+   "weekday": "Friday",
+   "moved": true
+  },
+  {
+   "month": 9,
+   "scheduled": "2027-09-01",
+   "paid": "2027-09-01",
+   "weekday": "Wednesday",
+   "moved": false
+  },
+  {
+   "month": 10,
+   "scheduled": "2027-10-01",
+   "paid": "2027-10-01",
+   "weekday": "Friday",
+   "moved": false
+  },
+  {
+   "month": 11,
+   "scheduled": "2027-11-01",
+   "paid": "2027-11-01",
+   "weekday": "Monday",
+   "moved": false
+  },
+  {
+   "month": 12,
+   "scheduled": "2027-12-01",
+   "paid": "2027-12-01",
+   "weekday": "Wednesday",
+   "moved": false
+  }
+ ],
+ "movedDates2027": {
+  "third": [
+   {
+    "month": 1,
+    "scheduled": "2027-01-03",
+    "paid": "2026-12-31",
+    "weekday": "Thursday",
+    "moved": true
+   },
+   {
+    "month": 4,
+    "scheduled": "2027-04-03",
+    "paid": "2027-04-02",
+    "weekday": "Friday",
+    "moved": true
+   },
+   {
+    "month": 7,
+    "scheduled": "2027-07-03",
+    "paid": "2027-07-02",
+    "weekday": "Friday",
+    "moved": true
+   },
+   {
+    "month": 10,
+    "scheduled": "2027-10-03",
+    "paid": "2027-10-01",
+    "weekday": "Friday",
+    "moved": true
+   }
+  ],
+  "ssi": [
+   {
+    "month": 1,
+    "scheduled": "2027-01-01",
+    "paid": "2026-12-31",
+    "weekday": "Thursday",
+    "moved": true
+   },
+   {
+    "month": 5,
+    "scheduled": "2027-05-01",
+    "paid": "2027-04-30",
+    "weekday": "Friday",
+    "moved": true
+   },
+   {
+    "month": 8,
+    "scheduled": "2027-08-01",
+    "paid": "2027-07-30",
+    "weekday": "Friday",
+    "moved": true
+   }
+  ]
+ }
+}

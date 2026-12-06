@@ -84,6 +84,16 @@ import MonteCarloRetirementCalculator from "./MonteCarloRetirementCalculator";
 import RetirementCountdownCalculator from "./RetirementCountdownCalculator";
 import WeddingBudgetCalculator from "./WeddingBudgetCalculator";
 import Rule78Calculator from "./Rule78Calculator";
+import AprCalculator from "./AprCalculator";
+import FullRetirementAgeCalculator from "./FullRetirementAgeCalculator";
+import UsdaLoanCalculator from "./UsdaLoanCalculator";
+import MortgageOffersCalculator from "./MortgageOffersCalculator";
+import HomeEquityLoanCalculator from "./HomeEquityLoanCalculator";
+import ReturnScenarioCalculator from "./ReturnScenarioCalculator";
+import TermCompareCalculator from "./TermCompareCalculator";
+import PropertyTaxCalculator from "./PropertyTaxCalculator";
+import SalesTaxCalculator from "./SalesTaxCalculator";
+import SocialSecurityPaymentDateCalculator from "./SocialSecurityPaymentDateCalculator";
 import DebtToIncomeCalculator from "./DebtToIncomeCalculator";
 import SocialSecurityTaxableCalculator from "./SocialSecurityTaxableCalculator";
 import SepSolo401kCalculator from "./SepSolo401kCalculator";
@@ -210,6 +220,19 @@ const ISLANDS: Record<string, React.ComponentType<any>> = {
   "pay-off-mortgage-or-invest-calculator": PayoffVsInvestCalculator,
   // trend-lane-c pass (2026-11-23): Rule of 78 interest allocation and early-payoff refund vs the actuarial method.
   "rule-of-78-calculator": Rule78Calculator,
+  // keyword-gap pass (2026-12-06): APR with fees, sales tax add/remove, Social Security payment dates.
+  "apr-calculator": AprCalculator,
+  // keyword-gap pass batch 2 (2026-12-06): full retirement age by birth date, USDA guaranteed loan payment with guarantee fees.
+  "full-retirement-age-calculator": FullRetirementAgeCalculator,
+  "usda-loan-calculator": UsdaLoanCalculator,
+  // keyword-gap pass batches 3 and 4 (2026-12-06).
+  "compare-mortgage-offers-calculator": MortgageOffersCalculator,
+  "home-equity-loan-calculator": HomeEquityLoanCalculator,
+  "dave-ramsey-investment-calculator": ReturnScenarioCalculator,
+  "50-year-mortgage-calculator": TermCompareCalculator,
+  "property-tax-calculator": PropertyTaxCalculator,
+  "sales-tax-calculator": SalesTaxCalculator,
+  "social-security-payment-schedule-calculator": SocialSecurityPaymentDateCalculator,
   "debt-to-income-ratio-calculator": DebtToIncomeCalculator,
   "social-security-taxable-benefits-calculator": SocialSecurityTaxableCalculator,
   // tool-usage pass (2026-11-25): the next tool each persona reached for — SEP IRA vs solo 401(k) maximums (seed: self-employment tax),

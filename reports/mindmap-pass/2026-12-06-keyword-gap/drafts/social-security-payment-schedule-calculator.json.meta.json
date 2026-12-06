@@ -1,0 +1,81 @@
+{
+ "slug": "social-security-payment-schedule-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2238,
+ "floor": 1500,
+ "input_tokens": 42008,
+ "output_tokens": 5350,
+ "thinking_tokens": null,
+ "cached_tokens": 16995,
+ "est_cost_usd": 0.0401,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2238,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    4,
+    0
+   ],
+   "applied": [
+    {
+     "id": "sections[2].content[2]",
+     "quote": "In accordance with SSA Program Operations Manual System (POMS) GN 02401.035 ([SSA POMS GN 02401.035](https://secure.ssa.gov/poms.Nsf/lnx/0202401035)), the Department of the Treasury dates monthly SSI checks and electronic transfers for the business day immediately preceding the 1st whenever a weekend or holiday occurs.",
+     "replacement": "In accordance with SSA Program Operations Manual System (POMS) GN 02401.035 ([SSA POMS GN 02401.035](https://secure.ssa.gov/poms.Nsf/lnx/0202401035)), the Department of the Treasury dates monthly SSI checks for the business day immediately preceding the 1st whenever a weekend or holiday occurs.",
+     "type": "unsupported",
+     "why": "POMS GN 02401.035 specifies SSI checks, not electronic transfers."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "If the date in your records aligns with the statutory schedule but your bank has not credited the funds, contact the Social Security Administration directly or review your account status through your official online portal.",
+     "replacement": "If your payment has not arrived by your scheduled date, contact the Social Security Administration directly.",
+     "type": "unsupported",
+     "why": "SOURCE forbids late steps beyond checking SSA notice, SSA page, and contacting SSA."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "The agency manages payment records, address changes, and direct deposit routing updates.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Not in SOURCE; SOURCE forbids unstated administrative duties and late steps."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "Beneficiaries experiencing individual administrative delays, representative-payee complications, or state-specific Supplemental Security Income supplement timing differences should consult their local Social Security Administration field office rather than relying solely on standard calendar projections.",
+     "replacement": "Standard calendar projections do not model individual administrative delays, representative-payee delays, or state-specific Supplemental Security Income supplement timing differences.",
+     "type": "unlinked-directive",
+     "why": "Unlinked directive to consult field office; SOURCE notes exclusions without directing visits."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2285
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 21204
+  }
+ },
+ "seconds": 126.0,
+ "response_id": "gR4Va7_GB8eC1sgPq7-1sQM",
+ "generated_at": "2026-12-06T08:38:22+0000"
+}

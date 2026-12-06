@@ -1,0 +1,100 @@
+{
+  "method": "APR = 12 x monthly rate i solving amountFinanced = sum P/(1+i)^t over n level payments (12 CFR 1026 App J (b)(1), (b)(8)); effective-rate-if-repaid-early is our own sensitivity measure, not an APR.",
+  "units": "percent per year; US dollars",
+  "scenarios": [
+    {
+      "amount": 10000,
+      "noteRatePct": 6,
+      "termMonths": 36,
+      "fees": 0,
+      "payment": 304.22,
+      "amountFinanced": 10000,
+      "aprPct": 6.0,
+      "aprMinusRatePts": 0.0,
+      "totalInterest": 951.9,
+      "financeCharge": 951.9
+    },
+    {
+      "amount": 10000,
+      "noteRatePct": 6,
+      "termMonths": 36,
+      "fees": 300,
+      "payment": 304.22,
+      "amountFinanced": 9700,
+      "aprPct": 8.0573,
+      "aprMinusRatePts": 2.0573,
+      "totalInterest": 951.9,
+      "financeCharge": 1251.9
+    },
+    {
+      "amount": 10000,
+      "noteRatePct": 6,
+      "termMonths": 36,
+      "fees": 600,
+      "payment": 304.22,
+      "amountFinanced": 9400,
+      "aprPct": 10.2055,
+      "aprMinusRatePts": 4.2055,
+      "totalInterest": 951.9,
+      "financeCharge": 1551.9
+    }
+  ],
+  "earlyRepayCounterexample": [
+    {
+      "amount": 10000,
+      "noteRatePct": 6,
+      "termMonths": 36,
+      "fees": 300,
+      "payment": 304.22,
+      "amountFinanced": 9700,
+      "aprPct": 8.0573,
+      "aprMinusRatePts": 2.0573,
+      "totalInterest": 951.9,
+      "financeCharge": 1251.9,
+      "holdMonths": 12,
+      "payoffBalance": 6864.06,
+      "effectiveRateIfRepaidPct": 9.6725
+    },
+    {
+      "amount": 10000,
+      "noteRatePct": 6,
+      "termMonths": 36,
+      "fees": 300,
+      "payment": 304.22,
+      "amountFinanced": 9700,
+      "aprPct": 8.0573,
+      "aprMinusRatePts": 2.0573,
+      "totalInterest": 951.9,
+      "financeCharge": 1251.9,
+      "holdMonths": 24,
+      "payoffBalance": 3534.7,
+      "effectiveRateIfRepaidPct": 8.3151
+    }
+  ],
+  "termMismatch": [
+    {
+      "amount": 10000,
+      "noteRatePct": 6,
+      "termMonths": 36,
+      "fees": 300,
+      "payment": 304.22,
+      "amountFinanced": 9700,
+      "aprPct": 8.0573,
+      "aprMinusRatePts": 2.0573,
+      "totalInterest": 951.9,
+      "financeCharge": 1251.9
+    },
+    {
+      "amount": 10000,
+      "noteRatePct": 6,
+      "termMonths": 60,
+      "fees": 300,
+      "payment": 193.33,
+      "amountFinanced": 9700,
+      "aprPct": 7.274,
+      "aprMinusRatePts": 1.274,
+      "totalInterest": 1599.68,
+      "financeCharge": 1899.68
+    }
+  ]
+}

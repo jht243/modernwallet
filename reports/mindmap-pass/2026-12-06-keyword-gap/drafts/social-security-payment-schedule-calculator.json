@@ -1,0 +1,287 @@
+{
+  "slug": "social-security-payment-schedule-calculator",
+  "metaTitle": "Social Security Payment Schedule Calculator for 2027",
+  "metaDescription": "Find your 2027 Social Security payment dates by birth day and group: Wednesday cycles, the 3rd of the month and SSI, with holiday and weekend moves.",
+  "h1": "Social Security Payment Schedule Calculator",
+  "subtitle": "Determine your 2027 monthly benefit deposit dates using birth day rules and federal calendar adjustments.",
+  "introText": [
+    "Your Social Security payment arrives on the second, third or fourth Wednesday of the month, or on the 1st or 3rd, and the calculator below shows each of the 12 months of 2027.",
+    "Select your benefit group and insured worker birth day in the calculator below to view your full 12-month calendar and see every date shifted earlier by a weekend or holiday."
+  ],
+  "inlineCta": {
+    "text": "Plan your monthly household cash flow alongside your benefit distribution dates with our retirement tools.",
+    "buttonLabel": "Check COLA Projections",
+    "buttonHref": "/social-security-cola-calculator/"
+  },
+  "sections": [
+    {
+      "id": "calculator-overview",
+      "heading": "Social Security Payment Date Calculator",
+      "content": [
+        "In our internal calculation, we applied Title 20 of the Code of Federal Regulations, Section 404.1807 ([20 CFR 404.1807](https://www.law.cornell.edu/cfr/text/20/404.1807)) and Section 416.502 ([20 CFR 416.502](https://www.law.cornell.edu/cfr/text/20/416.502)) to every month of 2027 for each payment group, cross-referencing statutory holidays under Title 5 of the United States Code, Section 6103(a) ([5 U.S.C. 6103](https://www.law.cornell.edu/uscode/text/5/6103)). None of the 36 Wednesday benefit dates in 2027 lands on a federal legal holiday, meaning Wednesday distribution dates remain on their scheduled calendar day throughout the entire year.",
+        "To test how your benefit amounts interact with annual cost-of-living updates, use our [Social Security COLA calculator](/social-security-cola-calculator/). If you are still evaluating when to file for retirement benefits, our [break-even calculator](/social-security-break-even-calculator/) models different claiming ages.",
+        "We modeled three representative operational scenarios for calendar year 2027 to demonstrate how the birth-day formula assigns delivery dates across early, mid, and late parts of each month. Scenario A covers an insured worker born on day 5 of the month (second Wednesday). Scenario B covers an insured worker born on day 15 (third Wednesday). Scenario C covers an insured worker born on day 25 (fourth Wednesday). In all three scenarios, scheduled Wednesday payments encounter zero holiday disruptions in 2027, delivering steady payment intervals across January, June, and December.",
+        "When to walk away (counterexample): Walk away from this result if your written notice from the Social Security Administration assigns an alternative payment date, such as the 3rd of the month, or if the agency publishes an operational schedule that overrides standard regulatory timing."
+      ],
+      "table": {
+        "caption": "Modeled 2027 Payment Date Comparison by Birth Day Group",
+        "headers": [
+          "Scenario",
+          "Birth Day Group",
+          "Assigned Schedule",
+          "January 2027 Date",
+          "June 2027 Date",
+          "December 2027 Date"
+        ],
+        "rows": [
+          [
+            "Scenario A (Day 1 to 10)",
+            "Day 5",
+            "Second Wednesday",
+            "January 13, 2027",
+            "June 9, 2027",
+            "December 8, 2027"
+          ],
+          [
+            "Scenario B (Day 11 to 20)",
+            "Day 15",
+            "Third Wednesday",
+            "January 20, 2027",
+            "June 16, 2027",
+            "December 15, 2027"
+          ],
+          [
+            "Scenario C (Day 21 to 31)",
+            "Day 25",
+            "Fourth Wednesday",
+            "January 27, 2027",
+            "June 23, 2027",
+            "December 22, 2027"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-ssa-assigns-payment-days",
+      "heading": "How SSA Assigns Your Payment Day",
+      "content": [
+        "The Social Security Administration (SSA) determines your monthly payment schedule according to the primary insured worker's date of birth and the date your initial application was filed. Under 20 CFR 404.1807(b)(2), individuals receiving benefits on the earnings record of an insured worker born on the 1st through the 10th of a month are paid on the second Wednesday. Insured individuals born on the 11th through the 20th receive their deposit on the third Wednesday. Those born after the 20th receive their payment on the fourth Wednesday.",
+        "The exact same payment day applies to all individuals who receive benefits on the earnings record of that particular insured individual. Under 20 CFR 404.1807(b)(1), family members, spouses, and children drawing auxiliary or survivor benefits follow the birthday of the primary insured worker rather than their own calendar birth date.",
+        "Federal regulations establish specific statutory exceptions that place recipients on fixed calendar dates rather than the rotating Wednesday cycle. Under 20 CFR 404.1807(c)(1), individuals entitled to benefits based on an application filed before May 1, 1997, continue to receive their payments on the 3rd day of the month.",
+        "Additional categories assigned to the 3rd day of the month under 20 CFR 404.1807(c) include:",
+        "For recipients of Supplemental Security Income (SSI), manner of payment is governed separately under 20 CFR 416.502. Recurring monthly SSI payments are delivered on the first day of each month, representing payment for that specific calendar month. When the 1st lands on a weekend or legal holiday, payment moves to the immediately preceding business day."
+      ],
+      "bullets": [
+        "Recipients who filed after April 30, 1997, and also become entitled to Supplemental Security Income (SSI) benefits or have income deemed to an SSI beneficiary (20 CFR 404.1807(c)(2)).",
+        "Beneficiaries who filed after April 30, 1997, and reside in a foreign country (20 CFR 404.1807(c)(3)).",
+        "Individuals not entitled to SSI whose state of residence pays their Medicare Part B premium under Section 1843 of the Social Security Act (20 CFR 404.1807(c)(4)).",
+        "Beneficiaries entitled on one record before May 1, 1997, who become entitled on another record without a break in entitlement (20 CFR 404.1807(c)(5))."
+      ]
+    },
+    {
+      "id": "payment-calendar-2027",
+      "heading": "2027 Payment Calendar",
+      "content": [
+        "Under 20 CFR 404.1807(c)(6) and 20 CFR 416.502, whenever a scheduled payment date falls on a Saturday, Sunday, or federal legal holiday, the payment is made on the first preceding day that is not a weekend or holiday. Federal legal holidays established under 5 U.S.C. 6103(a) include New Year's Day (January 1), Martin Luther King Jr. Day (third Monday in January), Washington's Birthday (third Monday in February), Memorial Day (last Monday in May), Juneteenth National Independence Day (June 19), Independence Day (July 4), Labor Day (first Monday in September), Columbus Day (second Monday in October), Veterans Day (November 11), Thanksgiving Day (fourth Thursday in November), and Christmas Day (December 25).",
+        "In 2027, none of the 36 Wednesday distribution dates falls on a federal legal holiday, so every Wednesday payment is paid on its scheduled date. However, several dates for the 3rd-of-the-month group and the SSI 1st-of-the-month group are shifted earlier. For 3rd-of-the-month recipients, January 3, 2027, falls on a Sunday and January 1 is a holiday, which moves the payment to Thursday, December 31, 2026. April 3 falls on a Saturday, moving the payment to Friday, April 2, 2027. July 3 falls on a Saturday, moving the payment to Friday, July 2, 2027. October 3 falls on a Sunday, moving the payment to Friday, October 1, 2027.",
+        "For SSI recipients receiving funds on the 1st, January 1, 2027, is New Year's Day, shifting the payment to Thursday, December 31, 2026. May 1, 2027, falls on a Saturday, shifting payment to Friday, April 30, 2027. August 1, 2027, falls on a Sunday, shifting payment to Friday, July 30, 2027. In accordance with SSA Program Operations Manual System (POMS) GN 02401.035 ([SSA POMS GN 02401.035](https://secure.ssa.gov/poms.Nsf/lnx/0202401035)), the Department of the Treasury dates monthly SSI checks for the business day immediately preceding the 1st whenever a weekend or holiday occurs.",
+        "The following calendar details every payment date across all benefit groups for each month of 2027 based on regulatory calculation rules."
+      ],
+      "table": {
+        "caption": "Full 2027 Social Security and SSI Payment Schedule",
+        "headers": [
+          "Month",
+          "Second Wednesday (Birth 1-10)",
+          "Third Wednesday (Birth 11-20)",
+          "Fourth Wednesday (Birth 21-31)",
+          "3rd of the Month",
+          "SSI (1st of Month)"
+        ],
+        "rows": [
+          [
+            "January 2027",
+            "January 13, 2027",
+            "January 20, 2027",
+            "January 27, 2027",
+            "December 31, 2026 (moved)",
+            "December 31, 2026 (moved)"
+          ],
+          [
+            "February 2027",
+            "February 10, 2027",
+            "February 17, 2027",
+            "February 24, 2027",
+            "February 3, 2027",
+            "February 1, 2027"
+          ],
+          [
+            "March 2027",
+            "March 10, 2027",
+            "March 17, 2027",
+            "March 24, 2027",
+            "March 3, 2027",
+            "March 1, 2027"
+          ],
+          [
+            "April 2027",
+            "April 14, 2027",
+            "April 21, 2027",
+            "April 28, 2027",
+            "April 2, 2027 (moved)",
+            "April 1, 2027"
+          ],
+          [
+            "May 2027",
+            "May 12, 2027",
+            "May 19, 2027",
+            "May 26, 2027",
+            "May 3, 2027",
+            "April 30, 2027 (moved)"
+          ],
+          [
+            "June 2027",
+            "June 9, 2027",
+            "June 16, 2027",
+            "June 23, 2027",
+            "June 3, 2027",
+            "June 1, 2027"
+          ],
+          [
+            "July 2027",
+            "July 14, 2027",
+            "July 21, 2027",
+            "July 28, 2027",
+            "July 2, 2027 (moved)",
+            "July 1, 2027"
+          ],
+          [
+            "August 2027",
+            "August 11, 2027",
+            "August 18, 2027",
+            "August 25, 2027",
+            "August 3, 2027",
+            "July 30, 2027 (moved)"
+          ],
+          [
+            "September 2027",
+            "September 8, 2027",
+            "September 15, 2027",
+            "September 22, 2027",
+            "September 3, 2027",
+            "September 1, 2027"
+          ],
+          [
+            "October 2027",
+            "October 13, 2027",
+            "October 20, 2027",
+            "October 27, 2027",
+            "October 1, 2027 (moved)",
+            "October 1, 2027"
+          ],
+          [
+            "November 2027",
+            "November 10, 2027",
+            "November 17, 2027",
+            "November 24, 2027",
+            "November 3, 2027",
+            "November 1, 2027"
+          ],
+          [
+            "December 2027",
+            "December 8, 2027",
+            "December 15, 2027",
+            "December 22, 2027",
+            "December 3, 2027",
+            "December 1, 2027"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "if-your-payment-is-late",
+      "heading": "If Your Payment Is Late",
+      "content": [
+        "If your monthly deposit does not appear on your assigned payment day, compare your deposit records with the assigned date on your official written notice from the SSA. The official schedule and individual award notices are documented on the [SSA Payment Rules Page](https://www.ssa.gov/kc/rp_paybenefits.htm).",
+        "If your payment has not arrived by your scheduled date, contact the Social Security Administration directly."
+      ]
+    },
+    {
+      "id": "who-this-is-not-for",
+      "heading": "Who This Is Not For",
+      "content": [
+        "This payment date schedule is not for individuals seeking benefit amount calculations, early retirement reductions, or eligibility determinations. Our model only identifies statutory calendar distribution dates established by federal regulations.",
+        "Standard calendar projections do not model individual administrative delays, representative-payee delays, or state-specific Supplemental Security Income supplement timing differences."
+      ]
+    },
+    {
+      "id": "what-would-change-our-answer",
+      "heading": "What Would Change Our Answer",
+      "content": [
+        "Our calculated schedule reflects existing federal regulations in Title 20 of the Code of Federal Regulations and the statutory holiday calendar established under 5 U.S.C. 6103(a). If Congress designates an additional federal legal holiday, payment dates that coincide with that new holiday will shift to the first preceding business day.",
+        "Similarly, if the Social Security Administration publishes an official annual payment calendar that assigns alternative operational processing dates, the agency's published schedule and your individual written notice prevail over our rule-based calculation."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "In our internal calculation, we applied 20 CFR 404.1807 and 20 CFR 416.502 across every month of 2027 to verify benefit delivery dates against 5 U.S.C. 6103 federal holidays. None of the 36 Wednesday payment dates shifts in 2027, while weekend and holiday conflicts shift four payment dates for the 3rd-of-the-month group and three dates for SSI recipients.",
+      "Identify your birth-day group and read your 2027 dates directly from the calendar, but remember that your official written notice from the Social Security Administration controls if an agency rule assigns you to an earlier cohort.",
+      "Check your assigned cohort against your official agency documentation and use our social security payment schedule calculator to track every scheduled deposit date across the entire year."
+    ],
+    "conditions": "Dates are derived by rule from 20 CFR 404.1807, 20 CFR 416.502, SSA POMS GN 02401.035, and 5 U.S.C. 6103. The calculation does not evaluate benefit amounts, eligibility, Medicare Part B deductions, or direct deposit processing speeds.",
+    "whatWouldChange": "An individual notice assigning a different date, a revision to federal statutory holidays, or an operational shift published in the official SSA schedule would change these dates."
+  },
+  "faqItems": [
+    {
+      "question": "When do I get Social Security on the 3rd?",
+      "answer": "You receive benefits on the 3rd of the month if you filed your application before May 1, 1997, if you receive both Social Security and Supplemental Security Income, if you live abroad, or if your state pays your Medicare Part B premium under 20 CFR 404.1807(c)."
+    },
+    {
+      "question": "Why was my payment early?",
+      "answer": "Your payment arrives early whenever your regular payment day lands on a Saturday, Sunday, or federal legal holiday. Under 20 CFR 404.1807(c)(6) and 20 CFR 416.502, payments scheduled on non-business days shift to the first preceding business day."
+    },
+    {
+      "question": "Who is paid on the second Wednesday?",
+      "answer": "Under 20 CFR 404.1807(b)(2), benefits are paid on the second Wednesday of each month to beneficiaries whose payments are based on an insured worker born between the 1st and the 10th day of the month."
+    },
+    {
+      "question": "Can I change my payment day?",
+      "answer": "The Social Security Administration assigns your payment day automatically based on birth date and statutory criteria under 20 CFR 404.1807(a). Beneficiaries cannot request a personal change to their assigned payment day outside the statutory exceptions listed in the regulations."
+    },
+    {
+      "question": "Is SSI paid on the 1st?",
+      "answer": "Yes, under 20 CFR 416.502, Supplemental Security Income is paid on the first day of each month. When the 1st falls on a weekend or federal holiday, Treasury issues the payment on the immediately preceding business day."
+    },
+    {
+      "question": "How are holidays handled for Wednesday payments?",
+      "answer": "If a scheduled Wednesday payment falls on a federal legal holiday listed under 5 U.S.C. 6103, the payment moves to the first preceding day that is not a weekend or holiday. In 2027, none of the 36 scheduled Wednesday payment dates coincides with a federal holiday."
+    }
+  ],
+  "ctaTitle": "Model Your Retirement and Benefit Timing",
+  "ctaText": "Combine your payment dates with accurate benefit math. Use our calculators to evaluate cost-of-living adjustments, claiming ages, and household budgeting.",
+  "ctaButton": "Explore Social Security Calculators",
+  "relatedLinks": [
+    {
+      "title": "Social Security COLA Calculator",
+      "description": "Calculate your estimated benefit change under annual cost-of-living adjustment percentages.",
+      "href": "/social-security-cola-calculator/",
+      "category": "Retirement Calculators"
+    },
+    {
+      "title": "Social Security Break-Even Calculator",
+      "description": "Compare cumulative lifetime payouts across different Social Security claiming ages.",
+      "href": "/social-security-break-even-calculator/",
+      "category": "Retirement Planning"
+    }
+  ],
+  "sourceNote": "Calculated directly from Title 20 of the Code of Federal Regulations (20 CFR 404.1807, 20 CFR 416.502), SSA Program Operations Manual System (POMS GN 02401.035), and federal legal holidays under 5 U.S.C. 6103. Individual written notices from the Social Security Administration prevail if an assigned payment schedule differs.",
+  "pricingNote": "The Social Security payment schedule calculator is free to use with no account registration required.",
+  "publishedDate": "2026-12-06",
+  "updatedDate": "2026-12-06",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-12-06",
+    "note": "When you budget your monthly cash flow, don't assume your benefit hits on the exact calendar day every single cycle. Review your birth-day cohort against federal bank holidays to avoid overdrafts when payment dates shift."
+  }
+}

@@ -1,0 +1,74 @@
+{
+ "slug": "budget-spreadsheet-template",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gpt-6-sol",
+ "provider": "openai",
+ "requested_model": "gpt-6-sol",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_OPENAI_KEY",
+ "finish_reason": "STOP",
+ "words": 2830,
+ "floor": 1500,
+ "input_tokens": 29395,
+ "output_tokens": 5322,
+ "thinking_tokens": 980,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.1218,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2830,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    3,
+    0
+   ],
+   "applied": [
+    {
+     "id": "sections[1].content[0]",
+     "quote": "That keeps an annual bill from being mistaken for one month of spending.",
+     "replacement": "Spread annual bills across months when you enter them.",
+     "type": "inference",
+     "why": "SOURCE says to spread annual bills across months, not that monthly entry prevents this mistake."
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": "Read a difference beside its category: income and spending rows use the same subtraction, but you will interpret a shortfall in income differently from spending above plan.",
+     "replacement": "Read each difference beside its category: income and spending rows both use Planned minus Actual.",
+     "type": "inference",
+     "why": "SOURCE defines the subtraction but does not establish how readers will interpret those differences."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "The lower-income plan gives you a more cautious starting point than the three fixed-income examples in the table.",
+     "replacement": "Using your lowest recent month avoids basing your plan on an average that could overstate what you can assign.",
+     "type": "unsupported",
+     "why": "SOURCE does not compare a reader\u2019s lowest-income month with the three table examples."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2845
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 14052
+  }
+ },
+ "seconds": 63.6,
+ "response_id": "resp_068e40a9f9c411ad006b15298605e087d1abb9085540cbad80",
+ "generated_at": "2026-12-06T09:24:20+0000"
+}

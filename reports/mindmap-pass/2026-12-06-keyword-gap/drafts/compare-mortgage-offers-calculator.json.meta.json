@@ -1,0 +1,51 @@
+{
+ "slug": "compare-mortgage-offers-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gpt-6-sol",
+ "provider": "openai",
+ "requested_model": "gpt-6-sol",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_OPENAI_KEY",
+ "finish_reason": "STOP",
+ "words": 2993,
+ "floor": 1500,
+ "input_tokens": 32660,
+ "output_tokens": 5377,
+ "thinking_tokens": 724,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.1263,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2993,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 1,
+   "found": [
+    0
+   ],
+   "applied": [],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2993
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 17299
+  }
+ },
+ "seconds": 51.1,
+ "response_id": "resp_031a3d547041d589006b152943b1e087d1912dfb0dffd1303a",
+ "generated_at": "2026-12-06T09:23:01+0000"
+}

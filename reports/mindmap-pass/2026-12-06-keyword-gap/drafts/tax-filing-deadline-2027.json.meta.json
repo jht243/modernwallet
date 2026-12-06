@@ -1,0 +1,76 @@
+{
+ "slug": "tax-filing-deadline-2027",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gpt-6-sol",
+ "provider": "openai",
+ "requested_model": "gpt-6-sol",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_OPENAI_KEY",
+ "finish_reason": "STOP",
+ "words": 2792,
+ "floor": 1500,
+ "input_tokens": 35224,
+ "output_tokens": 5861,
+ "thinking_tokens": 952,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.1386,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2792,
+  "numbers_not_in_facts": [
+   "5.5"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    2,
+    1
+   ],
+   "applied": [
+    {
+     "id": "sections[1].content[3]",
+     "quote": "Check the linked IRS page for the dates that apply.",
+     "replacement": "Check the [IRS estimated-tax page](https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes) for the dates that apply.",
+     "type": "unlinked-directive",
+     "why": "The sentence directs readers to an outside source without a markdown link."
+    },
+    {
+     "id": "sourceNote",
+     "quote": "Recheck IRS guidance before acting.",
+     "replacement": "Recheck [IRS guidance](https://www.irs.gov/filing/individuals/when-to-file) before acting.",
+     "type": "unlinked-directive",
+     "why": "The sentence directs readers to an outside source without a markdown link."
+    },
+    {
+     "id": "sections[1].table.rows[3][1]",
+     "quote": "Check IRS schedule",
+     "replacement": "Not published",
+     "type": "unlinked-directive",
+     "why": "Directs readers outside to check dates without a link in the cell."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2793
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 19895
+  }
+ },
+ "seconds": 61.1,
+ "response_id": "resp_020412ee93d16751006b1525ccc29c87d199404e1334ce9116",
+ "generated_at": "2026-12-06T09:08:25+0000"
+}

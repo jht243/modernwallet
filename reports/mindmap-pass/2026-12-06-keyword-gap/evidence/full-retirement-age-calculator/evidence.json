@@ -1,0 +1,142 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b2",
+  "route": "/retirement/full-retirement-age-calculator/",
+  "readerQuestion": "What is my full retirement age for Social Security, and what happens if I claim earlier? [PAA unread - no DataForSEO key; ac 71 question completions, what/how/is pattern: how is full retirement age determined, is full retirement age 67 or 70]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A4"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Page top, directly under the opening answer",
+    "reason": "The reader's own inputs change the answer.",
+    "readerInputs": [
+      "See tool inputs in brief"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Birth date changes the answer; the table alone makes readers do date arithmetic"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers cannot get, on this site, the exact age, calendar month and earliest-claim month that follow from a specific birth date, including January 1 and first-of-month births.",
+  "finding": "42 U.S.C. 416(l) sets full retirement age by the year a person attains 62: 65 plus 2 months per year for those turning 62 in 2000 to 2004 (born 1938 to 1942), 66 for 2005 to 2016 (born 1943 to 1954), 66 plus 2 months per year for 2017 to 2021 (born 1955 to 1959), and 67 after 2021 (born 1960 or later). Because a person attains an age the day before the birthday, a January 1 birth takes the prior year's full retirement age (born January 1, 1960 is 66 and 10 months). For a June 15, 1960 birth, full retirement age 67 is reached June 14, 2027, and the earliest retirement month (age 62 throughout the month) is July 2022, 59 months earlier.",
+  "conditions": "Old-age retirement benefits on the person's own record, birth years 1938 to 2010. Attainment follows the day-before-birthday rule in SSA POMS GN 00302.400; unreduced benefits are payable from the month FRA is attained (POMS RS 00615.015).",
+  "whatWouldChange": "A change to 42 U.S.C. 416(l), a survivor, spouse or disability situation (different age bases), or an SSA record that shows a different birth date would change the result. SSA's own calculators and your record control.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/full-retirement-age-calculator/cases.json",
+    "sha256": "7f207686f66067e054a2fd6d69a044c0566faf0620c6315d19b0aa78101f4688"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/ssa-full-retirement-age.txt",
+      "sha256": "e9f2413c8cfb8a0aede34014c551657e0433cd02ffc093c84a5c9d753a22df20"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/usc-42-416.txt",
+      "sha256": "d0e6a147cdc4db391c56179e3f331ba68725d61ca35e2ba41b75fde701ce7025"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/poms-gn-00302-400.txt",
+      "sha256": "89e806f7d1fe3eabb92ccef067a439b85dbc2471687813ec944ab73c419cf78d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/poms-rs-00615-015.txt",
+      "sha256": "0eb3aa3956720a7b320f3cf5858619329c7155a84a25d10e0322b6cb952d105c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/poms-rs-00615-004.txt",
+      "sha256": "b6bdb1326f82f3f1bc9eb7a2e303e6cd13a16e68db7608d42e3bec4eac5b35fa"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/FullRetirementAgeCalculator.tsx",
+      "sha256": "d4202ba155dbfd1c7220ef4f794c0f841c77c6393fcf46d17b0336b14b49dfc3"
+    },
+    {
+      "path": "src/lib/fra.ts",
+      "sha256": "0b717706c31da81141968a981e2ec65d8812820cbfb3fb0119ada9f1cfdc0e58"
+    },
+    {
+      "path": "scripts/test-fra.mjs",
+      "sha256": "7f45cf586bdf6e04d28f85634daffb2f8521a917b724ca00b428e489be7ea4d3"
+    }
+  ],
+  "method": "Python model (model.py, independent of the TypeScript engine) applies the statute's year-of-attaining-62 table with a day-before-birthday attainment date, then derives the FRA date, the earliest month with age 62 throughout the month, and the month of age 70. scripts/test-fra.mjs checks the TypeScript engine against hand-derived statute values.",
+  "units": "years and months; calendar months",
+  "limitations": "Does not model survivor or disability benefits, benefit amounts, early-reduction percentages or delayed credits. SSA's own benefit planner pages could not be fetched here (ssa.gov returns 403), so only the statute and POMS were captured.",
+  "counterexample": "Survivor benefits: 42 U.S.C. 416(l)(2) counts early retirement age as 60 for widow's and widower's benefits, so the retirement age for a survivor differs from this table. Do not use the result for survivor benefits.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/full-retirement-age-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/full-retirement-age-calculator/model.py",
+      "sha256": "d3d3949b6cfab1daf8bee9399962a3f02da87774865ededc3a0349c9e8783d22"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/usc-42-416.txt",
+        "sha256": "d0e6a147cdc4db391c56179e3f331ba68725d61ca35e2ba41b75fde701ce7025"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/poms-gn-00302-400.txt",
+        "sha256": "89e806f7d1fe3eabb92ccef067a439b85dbc2471687813ec944ab73c419cf78d"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/poms-rs-00615-015.txt",
+        "sha256": "0eb3aa3956720a7b320f3cf5858619329c7155a84a25d10e0322b6cb952d105c"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/poms-rs-00615-004.txt",
+        "sha256": "b6bdb1326f82f3f1bc9eb7a2e303e6cd13a16e68db7608d42e3bec4eac5b35fa"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/full-retirement-age-calculator/output.json",
+      "sha256": "9a442d9b754693ccd2d39a2a5623909e9177d41e9caf1365b8568cad47508af9"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated from 42 U.S.C. 416(l) and SSA POMS rules; no testing of SSA systems or client observation is claimed.",
+    "publicMethod": "In our internal calculation we applied 42 U.S.C. 416(l) and SSA's day-before-birthday attainment rule to birth dates in 1957, 1960 and January 1, 1960. Readers can check any birth date by entering it in the calculator above.",
+    "placement": "Top half, in the opening answer section, then repeated in Our Takeaway"
+  }
+}

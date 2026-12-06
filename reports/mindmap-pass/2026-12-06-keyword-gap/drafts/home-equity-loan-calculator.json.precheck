@@ -1,0 +1,194 @@
+{
+  "slug": "home-equity-loan-calculator",
+  "metaTitle": "Home Equity Loan Calculator: How Much Can You Borrow?",
+  "metaDescription": "Estimate how much you can borrow against your home and the fixed monthly payment. Adjust home value, mortgage balance, lender cap, rate, term, and costs.",
+  "h1": "Home Equity Loan Calculator",
+  "subtitle": "Estimate a borrowing limit and fixed payment using your home value, mortgage balance, and an editable lender cap.",
+  "introText": [
+    "A home equity loan calculator estimates your borrowing limit by multiplying your home value by a lender's combined loan-to-value cap, then subtracting your mortgage balance. At an assumed 80% cap, a $400,000 home with a $250,000 mortgage leaves room for a $70,000 loan. Enter your figures in the calculator below to estimate the limit and a fixed monthly payment.",
+    "Leave the amount you want to borrow blank to calculate the maximum, or enter a smaller amount to see its payment."
+  ],
+  "inlineCta": {
+    "text": "Compare the home equity loan calculator's fixed-loan estimate with a line-of-credit estimate if you may need to draw money more than once.",
+    "buttonLabel": "Compare HELOC Payments",
+    "buttonHref": "/heloc-calculator/"
+  },
+  "sections": [
+    {
+      "id": "home-equity-loan-calculator",
+      "heading": "Home Equity Loan Calculator",
+      "content": [
+        "The home equity loan calculator separates the most you could borrow under an assumed lender cap from the amount you choose to borrow. Its limit uses home value, mortgage balance, and a combined loan-to-value (CLTV) cap. Its fixed-payment estimate also uses the interest rate and term you enter. Closing costs appear separately; they are not included in the modeled payment.",
+        "In our internal calculation, we modeled three CLTV caps for a $400,000 home with a $250,000 mortgage. Each row assumes you borrow the full amount permitted by that cap, take a 15-year fixed loan, and pay an illustrative 8% rate. The 80% cap permits $70,000, with a calculated payment of $668.96 a month. Raising the assumed cap to 85% permits $90,000, but the payment rises to $860.09. Lowering the cap to 70% cuts the limit to $30,000 and the payment to $286.70.",
+        "These are borrowing-limit scenarios, not lender offers. The lender sets its cap, and you must enter the rate and term you want to model. You can reproduce a row by entering its figures in the calculator and leaving the requested amount blank. Then enter the amount you would choose to borrow, even if the displayed maximum is higher. For a comparison with a line you can draw from more than once, use the [HELOC calculator](/heloc-calculator/). Walk away from this result if the payment strains your budget or the borrowing would fund spending that does not build value or cash flow. Your home secures the loan, and missed payments put it at risk."
+      ],
+      "table": {
+        "caption": "Internal calculation: $400,000 home, $250,000 mortgage, full amount borrowed, 15-year fixed loan at an illustrative 8%; closing costs excluded from payments.",
+        "headers": [
+          "Assumed lender CLTV cap",
+          "Maximum loan",
+          "Monthly payment",
+          "Total interest",
+          "Equity left"
+        ],
+        "rows": [
+          [
+            "70%",
+            "$30,000",
+            "$286.70",
+            "$21,605.21",
+            "$120,000"
+          ],
+          [
+            "80%",
+            "$70,000",
+            "$668.96",
+            "$50,412.16",
+            "$80,000"
+          ],
+          [
+            "85%",
+            "$90,000",
+            "$860.09",
+            "$64,815.64",
+            "$60,000"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-borrowing-limits-work",
+      "heading": "How Home Equity Loan Borrowing Limits Work",
+      "content": [
+        "A CLTV cap limits the total borrowing against the home in this calculator. Multiply the home value by the assumed cap, then subtract the existing mortgage balance. At the modeled 80% cap, 80% of $400,000 is $320,000; subtracting the $250,000 mortgage leaves $70,000. The 80% figure is an editable assumption, not a cap that every lender offers.",
+        "Home equity and room under a CLTV cap answer different questions. In the 80% scenario, the home has $150,000 in value above the existing $250,000 mortgage. The modeled loan limit is $70,000 because the assumed cap leaves part of that equity outside the amount available to borrow. If you take the full $70,000, the calculated equity left is $80,000 and the combined loan-to-value after borrowing is 80%.",
+        "A positive equity figure does not guarantee borrowing room. Change only the mortgage balance to $330,000 while keeping the $400,000 value and 80% cap. The balance already puts combined loan-to-value at 82.5%, so the calculated maximum is $0. Enter a different value or lender cap if those assumptions change; increasing the mortgage balance reduces the available room under a fixed cap.",
+        "The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/) describes a home equity loan as a specific amount borrowed against the equity in your home. The formula here estimates a limit under your entered figures. It does not decide whether a lender will approve a loan: credit, income, debt-to-income, and appraisal rules are outside this calculation. Ask a prospective lender for the cap and terms it would apply before treating an estimate as an available loan."
+      ]
+    },
+    {
+      "id": "fixed-payment-and-total-interest",
+      "heading": "Fixed Payment and Total Interest",
+      "content": [
+        "The fixed-payment estimate spreads the loan amount and interest across the term you enter. The calculator models level monthly payments at the entered rate. It shows the payment for the amount used in the calculation, which may be less than the maximum allowed under your assumed CLTV cap. Entering a requested amount lets you compare a smaller loan with the full-limit result.",
+        "For the modeled $70,000 loan at an illustrative 8% over 15 years, the calculated monthly payment is $668.96 and total interest is $50,412.16. The interest figure comes from the unrounded payment calculation across the full term, less the $70,000 borrowed. Multiplying the displayed, rounded monthly payment can produce a slightly different total. Neither figure includes closing costs in the payment.",
+        "Look at both outputs before choosing an amount. The maximum answers how much room the assumed cap leaves; the payment answers what the modeled fixed loan would require each month. In our three scenarios, moving from a 70% to an 85% cap increases the permitted loan from $30,000 to $90,000. Borrowing the full higher amount also raises the modeled monthly payment from $286.70 to $860.09 and total interest from $21,605.21 to $64,815.64.",
+        "A shorter or longer term changes the level-payment calculation, so enter the term you want to examine rather than treating the 15-year example as a required choice. The rate matters as well: the 8% used here is an illustration, not a supplied rate or offer. If an offered rate or term differs, put those terms into the calculator and use the revised payment to make your decision.",
+        "Closing costs need their own check. Enter them to keep the displayed cost alongside the borrowing and payment figures, but do not assume the modeled monthly payment finances those costs. If costs would be added to a loan, the payment on the resulting amount would differ from a payment calculated without them. Compare the amount you would borrow and the costs you would pay under the terms you are considering."
+      ]
+    },
+    {
+      "id": "home-equity-loan-vs-heloc",
+      "heading": "Home Equity Loan vs Home Equity Line of Credit",
+      "content": [
+        "A home equity loan provides a lump sum, while a home equity line of credit (HELOC) lets you draw from an available limit more than once. The CFPB says a home equity loan may carry a fixed or adjustable rate. This calculator deliberately models a fixed rate and level payments, so its payment does not describe every home equity loan.",
+        "The CFPB says a HELOC usually has an adjustable rate. Its payment can also vary with the outstanding balance. That makes a single fixed-loan payment a poor substitute for a line-of-credit calculation. Use the [HELOC vs home equity loan](/compare/heloc-vs-home-equity-loan/) comparison to examine the borrowing structures, then enter line-of-credit assumptions in the [HELOC calculator](/heloc-calculator/) if repeated draws fit the way you would borrow.",
+        "The borrowing question comes before the payment comparison. If you know the amount you would take as a lump sum, enter that requested amount here and examine its fixed-payment estimate. If you would draw money multiple times, compare a HELOC estimate instead of reading this calculator's full-limit payment as a forecast of those draws. Neither calculation turns an assumed cap or rate into a lender commitment.",
+        "The CFPB also notes that, when you already have a mortgage, either form of home equity borrowing would be a second mortgage paid in addition to the first. Judge the estimated new payment alongside that existing obligation. If the combined payments would strain your budget, a borrowing limit alone is not a reason to take the loan."
+      ]
+    },
+    {
+      "id": "who-this-is-not-for",
+      "heading": "Who This Home Equity Loan Estimate Is Not For",
+      "content": [
+        "Do not use the fixed-payment result to plan an adjustable-rate loan. The CFPB says a home equity loan can have an adjustable rate, while this calculator holds the entered rate fixed throughout the term. Ask for the proposed rate terms and use the fixed-payment result only if a fixed-rate scenario is the one you intend to compare.",
+        "This estimate is also a poor basis for taking the full available loan when you need less. At the illustrative 80% cap, the maximum is $70,000. Enter the amount you would use instead of leaving the requested amount blank; the payment should reflect your planned borrowing, not merely the room under the assumed cap. If a lower amount meets your purpose, the maximum remains a limit rather than a target.",
+        "People having trouble paying an existing mortgage should take a different next step. The [CFPB's home equity borrowing guidance](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/) says to talk to a housing counselor before taking out a home equity loan or HELOC in that situation. A calculated maximum cannot resolve a payment problem, and missed payments on a loan secured by the home put the home at risk.",
+        "If you do not want to secure the borrowing with your home, compare [home equity loan vs personal loan](/compare/home-equity-loan-vs-personal-loan/) rather than relying on this calculator to choose for you. The calculator shows the modeled home equity loan amount and payment. It does not calculate the terms of the alternative."
+      ]
+    },
+    {
+      "id": "what-would-change-our-answer",
+      "heading": "What Would Change Our Answer",
+      "content": [
+        "A different lender CLTV cap changes the maximum before any payment calculation begins. Our modeled home and mortgage support $30,000 at 70%, $70,000 at 80%, and $90,000 at 85%. Enter the cap a lender would use rather than assuming the default 80% applies. A lower home value or higher mortgage balance reduces the room under a fixed cap; a higher value or lower balance increases it.",
+        "A different rate, term, or borrowing amount changes the modeled fixed payment and total interest. The table holds the home value, mortgage balance, rate, and term steady so you can see the effect of changing the cap. It does not show what would happen under another rate or term. Change one input at a time in the calculator if you want to see which assumption changes your result.",
+        "Fees change the cost you must consider even though the modeled payment excludes closing costs. Enter the closing costs you expect to compare with the displayed loan and interest figures. If costs would be rolled into borrowing, calculate the payment using the amount that would be financed. Do not read the separate closing-cost display as proof those costs are included in the monthly payment.",
+        "Our recommendation would change if the amount needed, the terms available, or the risk to your home changed. A higher permitted limit alone does not improve a payment you cannot comfortably make. If you need access to money through repeated draws, use the HELOC comparison and calculator instead of forcing that borrowing pattern into a fixed lump-sum estimate."
+      ]
+    },
+    {
+      "id": "choosing-an-amount",
+      "heading": "Choosing a Home Equity Loan Amount",
+      "content": [
+        "Choose the amount to model from the borrowing you plan, then use the cap result as a boundary. Leaving the requested amount blank answers the maximum-loan question. Filling it in answers the separate payment question for the amount you enter. If the request exceeds the assumed cap, read the calculator's warning and reduce the request or revisit the lender-cap assumption.",
+        "The $330,000 mortgage-balance example is a useful check on that boundary. A $400,000 home can have $70,000 of equity above that balance, yet the modeled 80% cap leaves $0 available to borrow. If the calculator shows no room, changing the loan term or interest rate cannot create room under that same value, balance, and cap. Recheck the inputs and ask a lender which cap it would apply.",
+        "Once the requested amount fits within the assumed limit, look at the monthly payment, total interest, closing costs, and equity left together. The payment is for the new modeled loan; an existing mortgage remains payable as well. If the new payment would strain your budget, enter a smaller requested amount or walk away from home-secured borrowing."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "Based on our internal calculation, an assumed 80% cap leaves room for a $70,000 home equity loan on a $400,000 home with a $250,000 mortgage. Borrowing that full amount at an illustrative fixed 8% for 15 years produces a calculated $668.96 monthly payment. The lender's cap and the loan terms you enter determine whether that result applies to your situation.",
+      "Borrow only the amount the payment and your plan justify, even when the assumed cap allows more. A higher mortgage balance can erase the room entirely: $330,000 leaves a $0 maximum under the modeled 80% cap. Walk away if the payment strains your budget or the spending would not build value or cash flow. Enter your planned amount, lender cap, rate, term, and costs in the home equity loan calculator."
+    ],
+    "conditions": "The examples assume a $400,000 home, a $250,000 mortgage, a fixed 8% rate, a 15-year term, and no closing costs included in the payment. The CLTV cap is lender-set; the table models 70%, 80%, and 85% as assumptions.",
+    "whatWouldChange": "A different lender cap, home value, mortgage balance, rate, term, or treatment of closing costs changes the estimate. Repeated draws call for a HELOC calculation instead of a fixed lump-sum payment."
+  },
+  "faqItems": [
+    {
+      "question": "How much can I borrow with a home equity loan?",
+      "answer": "Under this calculator's limit formula, multiply your home value by the assumed lender CLTV cap and subtract your mortgage balance. A $400,000 home and $250,000 mortgage leave a calculated $70,000 maximum at an assumed 80% cap. That is an estimate under entered assumptions, not a loan offer. Change the cap to the figure a lender would use; the maximum falls when the cap falls or the mortgage balance rises."
+    },
+    {
+      "question": "What is combined loan-to-value?",
+      "answer": "Combined loan-to-value compares borrowing secured by the home with the home's value. In the modeled 80% scenario, a $250,000 existing mortgage plus a $70,000 home equity loan reaches the assumed cap on a $400,000 home. The cap is an editable lender assumption in this calculator. Use the cap that applies to the terms you are considering rather than treating 80% as a rule for every loan."
+    },
+    {
+      "question": "Is a home equity loan a second mortgage?",
+      "answer": "Yes, if you already have a mortgage, the [CFPB explains](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/) that a home equity loan would be a second mortgage paid in addition to the first. The monthly payment shown here covers only the new modeled loan. Include the existing mortgage payment when deciding whether you could manage both."
+    },
+    {
+      "question": "What happens if I miss payments on a home equity loan?",
+      "answer": "Your home secures the loan, so missed payments put the home at risk. Do not treat a calculated borrowing maximum as an amount you must take. Enter the amount you plan to borrow and judge its payment against your budget. If you are having trouble paying an existing mortgage, the [CFPB says to talk to a housing counselor](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/) before taking out home equity borrowing."
+    },
+    {
+      "question": "How is a home equity loan different from a HELOC?",
+      "answer": "A home equity loan gives you a lump sum, while a HELOC allows multiple draws from an available limit. The CFPB says home equity loans may have fixed or adjustable rates; HELOCs usually have adjustable rates and payments that vary with the outstanding balance. This page models a fixed loan. Use the [HELOC calculator](/heloc-calculator/) for a line-of-credit estimate."
+    },
+    {
+      "question": "How does the loan term change the payment?",
+      "answer": "The term changes how the calculator spreads repayment of the entered loan amount at a fixed rate. The table uses a 15-year term, so its payments apply only to that modeled term and rate. Enter the term you want to examine and compare both the new monthly payment and total interest. The CLTV-based maximum does not change merely because you edit the term."
+    },
+    {
+      "question": "Does the monthly payment include closing costs?",
+      "answer": "No. The calculator displays entered closing costs separately from its modeled fixed monthly payment. If costs would be financed, a payment calculated without that added borrowing would not describe the financed amount. Keep the costs beside the interest and payment figures when comparing terms, and calculate the payment using the amount that would be borrowed."
+    },
+    {
+      "question": "Can I have equity but no room for a home equity loan?",
+      "answer": "Yes, under an assumed CLTV cap. With a $400,000 home and $330,000 mortgage balance, the modeled 80% cap leaves a $0 maximum even though the home's value exceeds the balance. The existing balance already puts combined loan-to-value at 82.5%. Recheck the home value, balance, and lender cap; changing only the rate or term will not create borrowing room under those same limit inputs."
+    }
+  ],
+  "ctaTitle": "Run the Numbers for the Amount You Need",
+  "ctaText": "Enter your home value, mortgage balance, assumed lender cap, requested loan amount, rate, term, and closing costs. Compare the maximum with the fixed payment before choosing an amount.",
+  "ctaButton": "Calculate My Estimate",
+  "relatedLinks": [
+    {
+      "title": "HELOC Calculator",
+      "description": "Estimate borrowing through a line of credit when repeated draws fit your plan.",
+      "href": "/heloc-calculator/",
+      "category": "Calculator"
+    },
+    {
+      "title": "HELOC vs Home Equity Loan",
+      "description": "Compare a line of credit with a lump-sum home equity loan.",
+      "href": "/compare/heloc-vs-home-equity-loan/",
+      "category": "Comparison"
+    },
+    {
+      "title": "Home Equity Loan vs Personal Loan",
+      "description": "Examine the choice between home-secured borrowing and a personal loan.",
+      "href": "/compare/home-equity-loan-vs-personal-loan/",
+      "category": "Comparison"
+    }
+  ],
+  "sourceNote": "Product definitions and the distinction between a home equity loan and a HELOC come from the Consumer Financial Protection Bureau's [home equity borrowing explanation](https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/), last reviewed August 28, 2026. Scenario limits, payments, interest, and equity figures are internal calculations using the assumptions stated beside the table. They are not lender offers or product tests.",
+  "pricingNote": "The 8% rate and the 70%, 80%, and 85% caps are illustrative inputs, not offered rates or generally available lender limits. Closing costs are entered and displayed separately; the modeled monthly payment excludes them.",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "As a licensed Florida real estate agent, I'd start with the payment, then check how much room the lender's cap leaves. A $70,000 limit doesn't make a $668.96 monthly payment comfortable, and your home is at risk if you miss payments."
+  },
+  "publishedDate": "2026-12-06",
+  "updatedDate": "2026-12-06"
+}

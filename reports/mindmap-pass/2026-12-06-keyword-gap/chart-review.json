@@ -1,0 +1,93 @@
+{
+  "jobId": "keyword-gap-2026-12-06",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "cb95ddf46ab03fe8a301130664081c1371c2ef87a6e8d95b8f7531e29e5519b7",
+  "manifestFileSha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7",
+  "readinessSha256": "77a926da698e077ff1dc7feffd1cc31698de15e049134a29746aadd6b5532cda",
+  "verdict": "PASS",
+  "evidence": "Independent Round-1 review of all 12 create-new-content actions (A1-A12) and the 411-cluster accounting. Disk sources read first (research/sources/*.txt, coverage-lookup.txt, cluster-dispositions.json, readiness.md, newPageBriefs); no coverage_lookup rerun. DUPLICATES: grep of src/data slugs/hrefs and git ls-files found no existing route for any of the 12 targets; nearest neighbours checked and judged different reader goal: /compare/factor-rate-vs-interest-rate (A1, MCA factor rates), /compare/usda-loan-vs-fha-loan (A6, comparison), /heloc-calculator/ (A8, HELOC differs from fixed home equity loan), /guides/40-year-mortgage-explained (A10), /retirement/social-security-retirement-calculator/ and /social-security-break-even-calculator/ (A4, they take FRA benefit as input and do not output FRA by birth date), /guides/dave-ramsey-12-percent-investment-return-explained (A9, explainer without tool; head-keyword overlap handled by guardrail F5), /guides/retirement-calculator-spreadsheet-template and /budget/* calculators (A11, downloadable template). No duplicate collision found; no route needs pruning. PRIMARY SOURCES VERIFIED LIVE (BUILD could not reach ssa.gov): A3 - 20 CFR 404.1807(b)(2) birth-day Wednesday rule and (c)(6) preceding-business-day rule confirmed via Cornell LII; the 3rd-of-month rule is in 404.1807(c) and is broader than the brief states (F2). A4 - FRA table re-derived from 42 USC 416(l) age-increase-factor arithmetic (1943-54=66, +2 months per year 1955-59, 1960+=67) matches the saved table and the live break-even calculator text; verified. A6 - 7 CFR 3555.107(g),(h): upfront cap 3.5%, annual fee cap 0.5% of average annual scheduled unpaid principal balance, so 1.00%/0.35% from the FY2027 bulletin (usda-bulletin2.txt, verbatim) are within caps but the annual fee base is a declining balance (F1). A5 - IRS when-to-file rule captured verbatim; Apr 15 2027 = Thursday, Oct 15 2027 = Friday recomputed; correctly labeled derived. A1 - Reg Z App J captured; worked example recomputed ($304.22 payment, APR 8.057%). A9/A10 numbers recomputed ($1,747,482 / $609,985; $2,528.27 vs $2,254.87, interest $510,178 vs $952,921). A6 $73/month = 0.35% x $250,000 / 12 = $72.92 first-year approximation only. ACCOUNTING: 411 clusters present with counts matching manifest (BUILD 38 = A1-A12 sub-buckets). Sampled ~45 covered/partial/dropped/deferred rows (including every COVERED row with pre-match none and volume >=8,000, and every dropped calculator-intent row). Covered claims by lexical bucket are acceptable as coverage (salary/inflation/tax-bracket/PITI/mortgage hub routes exist). Defects in reason coding only, no missed build: n=281, 316, 318, 369 (mortgage with taxes and insurance) are coded DROP-OFFMISSION with an insurance-product reason although /mortgage/piti-calculator/ serves them; n=98 'home equity line of credit' deferred though /heloc-calculator/ exists (F7). YMYL/EXCLUSIONS: HIGH-floor finance claims, no medical/legal dosing, no professional-review requirement, no TESTED labels, no first-person testing claims, no invented rates/limits; live-rate, brand, insurance, state-tax and state-mortgage clusters excluded with reasons. Demand is advisory only (cached 2026-11-15 intake, SERP/PAA unread, no DataForSEO key) and honestly disclosed. Verdict PASS with binding guardrails F1-F7 carried to WRITE and Phase 4 AUDIT; none is a hard block.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "medium",
+      "actionId": "A6",
+      "route": "/mortgage/usda-loan-calculator/",
+      "status": "open",
+      "finding": "7 CFR 3555.107(h) bases the USDA annual fee on the average annual scheduled unpaid principal balance (cap 0.5%), so the brief's 'about $73 a month' on $250,000 is only a first-year approximation. Brief also calls the 1.00% upfront fee 'financeable', which the captured FY2027 bulletin does not state.",
+      "fix": "Calculator must compute the annual fee on the declining scheduled balance (or state exactly the first-year approximation used) and show the $73 figure only as 'first-year, on the starting balance'. Cite 7 CFR 3555.107 and the FY2027 bulletin; state upfront financing only if a captured USDA source says so. Keep 'fees can change each fiscal year' and no invented income limits or eligibility text; re-verify rd.usda.gov eligibility before quoting."
+    },
+    {
+      "id": "F2",
+      "severity": "medium",
+      "actionId": "A3",
+      "route": "/social-security-payment-schedule-calculator/",
+      "status": "open",
+      "finding": "BUILD source note was a search summary. Reviewer verified 20 CFR 404.1807(b)(2) and (c)(6) via Cornell LII. The 3rd-of-month rule in 404.1807(c) also covers SSI-linked or deemed-income beneficiaries, foreign residents and people with state-paid Medicare premiums, and the brief omits those. The SSI-only 1st-of-month rule and the SSA 2027 payment-schedule PDF were not verified; 416.501 does not state the 1st rule.",
+      "fix": "WRITE/AUDIT cite 20 CFR 404.1807 as the primary source and include all (c) categories or say 'other situations, see 404.1807(c)'. Include the SSI 1st-of-month rule only with a captured primary citation (SSA/eCFR); otherwise narrow the tool to Title II (Wednesday cycles and the 3rd) and link SSA for SSI. Do not claim the SSA 2027 PDF was read unless captured. Compute federal holidays from 5 USC 6103, SSA schedule prevails on disagreement, no benefit-amount advice. Do not carry stale-year keywords (December 2025) into title or copy."
+    },
+    {
+      "id": "F3",
+      "severity": "medium",
+      "actionId": "A4",
+      "route": "/retirement/full-retirement-age-calculator/",
+      "status": "open",
+      "finding": "FRA table verified by 42 USC 416(l) arithmetic, not by an SSA page capture. The SSA Jan-1 and 1st-of-month birth-date conventions and survivor FRA difference are SSA administrative rules not re-verified.",
+      "fix": "Cite 42 USC 416(l) and the SSA page without claiming a verbatim SSA capture. Include the Jan-1 and 1st-of-month conventions only if a primary source is captured, else omit and tell readers to use the SSA planner. Say survivor FRA differs and exclude it. Link to the existing break-even and retirement calculators; do not copy their FRA paragraph."
+    },
+    {
+      "id": "F4",
+      "severity": "low",
+      "actionId": "A5",
+      "route": "/guides/tax-filing-deadline-2027/",
+      "status": "open",
+      "finding": "2027 dates (Thu Apr 15 2027 and Fri Oct 15 2027) are derived from the IRS rule, not announced; dates were recomputed and are correct.",
+      "fix": "Label as derived from IRS rules with the IRS source and check date, re-check irs.gov for any announcement before publish, state that Form 4868 extends time to file not to pay, and avoid asserting state deadlines or disaster-relief dates not captured."
+    },
+    {
+      "id": "F5",
+      "severity": "medium",
+      "actionId": "A9",
+      "route": "/investing/dave-ramsey-investment-calculator/",
+      "status": "open",
+      "finding": "Existing guide /guides/dave-ramsey-12-percent-investment-return-explained is titled 'Investment Calculator Dave Ramsey' and already targets the same head keyword without a tool. Calculator vs explainer intents differ, but the title overlap risks cannibalization and the page must not read as Ramsey's tool or endorsement.",
+      "fix": "Differentiate title/H1 as an independent calculator ('12% vs lower return scenarios') and keep the 12% history to a brief link to the guide instead of restating it. Add a top-of-guide link to the tool and a guide-to-tool link in the manifest placements. Source the 11.86%/12% claim to Ramsey Solutions as their stated figure, show nominal vs inflation-adjusted scenarios, label outputs as hypothetical, no guarantee or advice."
+    },
+    {
+      "id": "F6",
+      "severity": "low",
+      "actionId": "A7",
+      "route": "/mortgage/compare-mortgage-offers-calculator/",
+      "status": "open",
+      "finding": "CFPB Loan Estimate references were not captured by BUILD (deferred to WRITE).",
+      "fix": "Capture the CFPB Loan Estimate source into research/sources before quoting any form line names or rules; keep all numbers reader-entered. A8 CLTV cap must stay an editable labeled assumption, A12 tax rates reader-entered with no state rate table."
+    },
+    {
+      "id": "F7",
+      "severity": "mechanical",
+      "actionId": "accounting",
+      "route": "cluster-dispositions.json",
+      "status": "open",
+      "finding": "Reason-coding errors in rule-assisted dispositions: n=281, 316, 318, 369 (mortgage with taxes and insurance) are DROP-OFFMISSION with an insurance-product reason though the PITI calculator serves them; n=98 'home equity line of credit' DEFERRED though /heloc-calculator/ exists. No missed build opportunity found in the sample.",
+      "fix": "Optionally recode these rows to COVERED with the correct serving route and refresh the hash; they do not change any action, and WRITE must not treat them as instructions. Demand fields remain advisory."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "411 clusters/473 keywords dispositioned with a reason; counts reconciled to manifest; ~45 rows sampled, only reason-coding defects (F7), no unjustified drop or false cover."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "A1-A4, A6-A10, A12 have cited-rule or reader-input constants; A1/A9/A10 numbers recomputed; A3, A4, A6 sources re-verified from primary regulation/statute (F1-F3 bind WRITE); no invented rates."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "A5 dated guide uses IRS rule with derived dates labeled (F4); A11 CSV template fits public/downloads precedent with no invented benchmarks."
+    }
+  ]
+}

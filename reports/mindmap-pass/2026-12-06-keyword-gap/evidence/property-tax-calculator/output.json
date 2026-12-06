@@ -1,0 +1,46 @@
+{
+  "method": "taxable = market value x ratio - exemptions; bill = taxable x rate; 1 mill = $1 per $1,000 = 0.1%.",
+  "units": "US dollars per year",
+  "scenarios": [
+    {
+      "marketValue": 300000,
+      "assessmentRatioPct": 100,
+      "exemptions": 50000,
+      "taxable": 250000.0,
+      "rateFractionPct": 1.1,
+      "annualBill": 2750.0,
+      "monthlyEscrow": 229.17
+    },
+    {
+      "marketValue": 300000,
+      "assessmentRatioPct": 100,
+      "exemptions": 0,
+      "taxable": 300000.0,
+      "rateFractionPct": 1.1,
+      "annualBill": 3300.0,
+      "monthlyEscrow": 275.0
+    },
+    {
+      "marketValue": 300000,
+      "assessmentRatioPct": 50,
+      "exemptions": 25000,
+      "taxable": 125000.0,
+      "rateFractionPct": 2.2,
+      "annualBill": 2750.0,
+      "monthlyEscrow": 229.17
+    }
+  ],
+  "nyExample": {
+    "taxable": 150000,
+    "ratePerThousand": 50,
+    "bill": 7500.0
+  },
+  "growth": [
+    2750.0,
+    2832.5,
+    2917.47,
+    3005.0,
+    3095.15
+  ],
+  "counterexample": "If your tax bill shows a different assessed value or additional levies, the formula omits them; compare the estimate with the bill before relying on it. An appeal only makes sense if assessed value exceeds market value."
+}

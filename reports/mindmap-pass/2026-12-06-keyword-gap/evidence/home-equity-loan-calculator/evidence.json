@@ -1,0 +1,114 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/home-equity-loan-calculator/",
+  "readerQuestion": "How much can I borrow with a home equity loan and what will the payment be? [PAA unread - no DataForSEO key; ac 37 question completions, how/what pattern: how much home equity loan can i get]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A8"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Page top, directly under the opening answer",
+    "reason": "The reader's own inputs change the answer.",
+    "readerInputs": [
+      "See tool inputs in brief"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Value, balance and cap change the limit; reader needs own numbers"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers cannot see on this site how a lender's combined loan-to-value cap, their mortgage balance and the term set a maximum home equity loan and payment.",
+  "finding": "For a $400,000 home with a $250,000 mortgage and a 15-year fixed loan at an illustrative 8%, a 70% combined loan-to-value cap supports $30,000 ($286.70 a month), an 80% cap supports $70,000 ($668.96 a month, $50,412.16 total interest, $80,000 equity left) and an 85% cap supports $90,000 ($860.09 a month). With a $330,000 balance the 80% cap leaves no room: the maximum is $0.",
+  "conditions": "Maximum loan = home value x cap - mortgage balance. The cap, rate and term are reader-entered assumptions; lenders set their own caps. Fixed rate, level payments, no closing costs in the payment.",
+  "whatWouldChange": "A lender with a different cap, a lower appraisal, a higher or adjustable rate, a different term, or fees rolled into the loan would change the maximum and the payment.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/home-equity-loan-calculator/cases.json",
+    "sha256": "d8b8115968f579c19f775bee96295b1e3ddaa45cae08ace6d8052adb979ccf7f"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfpb-heloc-vs-home-equity-loan.txt",
+      "sha256": "47471b2efd1c8566f6ed5b670840527305906a08761bfd8079b05ad74af0c202"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/HomeEquityLoanCalculator.tsx",
+      "sha256": "91857918728ef84e9df699c1565ab338e97f334b34ed98bfcebee76bca45c354"
+    },
+    {
+      "path": "src/lib/home-equity-loan.ts",
+      "sha256": "804307c0f5ed1cd581c3a13caeb6f6c79c787430eb6ba218480cbd878cf95a08"
+    },
+    {
+      "path": "scripts/test-batch34-libs.mjs",
+      "sha256": "a7d9993e04eaa3ae6547b63c605fcb3b3bfa2ef3271c6332d58936aeb36da44d"
+    }
+  ],
+  "method": "Python model (model.py, independent of the TypeScript engine) computes the cap-limited loan, the level payment and total interest for three caps; scripts/test-batch34-libs.mjs checks the engine.",
+  "units": "US dollars; percent; years",
+  "limitations": "No credit, income, debt-to-income or appraisal rules are modeled. Rates are scenario inputs, not offers. HELOCs (variable rates, draw periods) are out of scope and covered by a separate calculator.",
+  "counterexample": "The home secures the loan, so walk away if the money is for spending that does not build value or cash flow, or if the payment strains your budget even though the cap allows more; missed payments put the home at risk.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/home-equity-loan-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/home-equity-loan-calculator/model.py",
+      "sha256": "3b0073fbc1202fd4fa1dcabeb6ea0dd7e43315b3525895de8d43b5f6b70bd299"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfpb-heloc-vs-home-equity-loan.txt",
+        "sha256": "47471b2efd1c8566f6ed5b670840527305906a08761bfd8079b05ad74af0c202"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/home-equity-loan-calculator/output.json",
+      "sha256": "0519d4ca64dfb705f87578ac498b76ecc65e8393efd36283e669e245d1c3052d"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated from the CLTV formula and standard amortization; the CFPB page is cited for the definition of a home equity loan. No lender offer or client observation is claimed.",
+    "publicMethod": "In our internal calculation we modeled three lender caps (70%, 80% and 85%) on a $400,000 home with a $250,000 mortgage and a 15-year loan at an illustrative 8%. Readers can reproduce each row by entering the same values in the calculator below.",
+    "placement": "Top half, in the opening answer section, then repeated in Our Takeaway"
+  }
+}

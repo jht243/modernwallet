@@ -1,0 +1,179 @@
+{
+  "status": "PASS",
+  "jobId": "keyword-gap-2026-12-06",
+  "subBatchingRecommended": true,
+  "batchCount": 7,
+  "totalNewPages": 12,
+  "totalEnrichments": 0,
+  "totalSubstantiveRoutes": 12,
+  "totalRoutes": 36,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "newPageRoutes": [
+        "/apr-calculator/",
+        "/sales-tax-calculator/",
+        "/social-security-payment-schedule-calculator/"
+      ],
+      "existingRoutes": [],
+      "routes": [
+        "/apr-calculator/",
+        "/sales-tax-calculator/",
+        "/social-security-payment-schedule-calculator/"
+      ],
+      "routeFlags": "--route /apr-calculator/ --route /sales-tax-calculator/ --route /social-security-payment-schedule-calculator/"
+    },
+    {
+      "batchIndex": 2,
+      "label": "batch-2",
+      "actionIds": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "newPageRoutes": [
+        "/retirement/full-retirement-age-calculator/",
+        "/guides/tax-filing-deadline-2027/",
+        "/mortgage/usda-loan-calculator/"
+      ],
+      "existingRoutes": [],
+      "routes": [
+        "/retirement/full-retirement-age-calculator/",
+        "/guides/tax-filing-deadline-2027/",
+        "/mortgage/usda-loan-calculator/"
+      ],
+      "routeFlags": "--route /retirement/full-retirement-age-calculator/ --route /guides/tax-filing-deadline-2027/ --route /mortgage/usda-loan-calculator/"
+    },
+    {
+      "batchIndex": 3,
+      "label": "batch-3",
+      "actionIds": [
+        "A7",
+        "A8",
+        "A9"
+      ],
+      "newPageRoutes": [
+        "/mortgage/compare-mortgage-offers-calculator/",
+        "/home-equity-loan-calculator/",
+        "/investing/dave-ramsey-investment-calculator/"
+      ],
+      "existingRoutes": [],
+      "routes": [
+        "/mortgage/compare-mortgage-offers-calculator/",
+        "/home-equity-loan-calculator/",
+        "/investing/dave-ramsey-investment-calculator/"
+      ],
+      "routeFlags": "--route /mortgage/compare-mortgage-offers-calculator/ --route /home-equity-loan-calculator/ --route /investing/dave-ramsey-investment-calculator/"
+    },
+    {
+      "batchIndex": 4,
+      "label": "batch-4",
+      "actionIds": [
+        "A10",
+        "A11",
+        "A12"
+      ],
+      "newPageRoutes": [
+        "/mortgage/50-year-mortgage-calculator/",
+        "/templates/budget-spreadsheet-template/",
+        "/property-tax-calculator/"
+      ],
+      "existingRoutes": [
+        "/loan-payment-calculator/",
+        "/credit-card-interest-calculator/",
+        "/compare/sales-tax-vs-use-tax/",
+        "/guides/sales-tax-holidays-guide/",
+        "/guides/social-security-changes-2027/"
+      ],
+      "routes": [
+        "/mortgage/50-year-mortgage-calculator/",
+        "/templates/budget-spreadsheet-template/",
+        "/property-tax-calculator/",
+        "/loan-payment-calculator/",
+        "/credit-card-interest-calculator/",
+        "/compare/sales-tax-vs-use-tax/",
+        "/guides/sales-tax-holidays-guide/",
+        "/guides/social-security-changes-2027/"
+      ],
+      "routeFlags": "--route /mortgage/50-year-mortgage-calculator/ --route /templates/budget-spreadsheet-template/ --route /property-tax-calculator/ --route /loan-payment-calculator/ --route /credit-card-interest-calculator/ --route /compare/sales-tax-vs-use-tax/ --route /guides/sales-tax-holidays-guide/ --route /guides/social-security-changes-2027/"
+    },
+    {
+      "batchIndex": 5,
+      "label": "batch-5",
+      "actionIds": [],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/guides/2027-ssdi-cola/",
+        "/social-security-break-even-calculator/",
+        "/retirement/social-security-retirement-calculator/",
+        "/tax-bracket-calculator/",
+        "/paycheck-calculator/",
+        "/compare/usda-loan-vs-fha-loan/",
+        "/mortgage/fha-calculator/",
+        "/mortgage/refinance-calculator/"
+      ],
+      "routes": [
+        "/guides/2027-ssdi-cola/",
+        "/social-security-break-even-calculator/",
+        "/retirement/social-security-retirement-calculator/",
+        "/tax-bracket-calculator/",
+        "/paycheck-calculator/",
+        "/compare/usda-loan-vs-fha-loan/",
+        "/mortgage/fha-calculator/",
+        "/mortgage/refinance-calculator/"
+      ],
+      "routeFlags": "--route /guides/2027-ssdi-cola/ --route /social-security-break-even-calculator/ --route /retirement/social-security-retirement-calculator/ --route /tax-bracket-calculator/ --route /paycheck-calculator/ --route /compare/usda-loan-vs-fha-loan/ --route /mortgage/fha-calculator/ --route /mortgage/refinance-calculator/"
+    },
+    {
+      "batchIndex": 6,
+      "label": "batch-6",
+      "actionIds": [],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/mortgage/closing-cost-calculator/",
+        "/heloc-calculator/",
+        "/compare/heloc-vs-home-equity-loan/",
+        "/guides/dave-ramsey-12-percent-investment-return-explained/",
+        "/investing/compound-interest-calculator/",
+        "/compare/15-year-vs-30-year-mortgage/",
+        "/mortgage/affordability-calculator/",
+        "/guides/how-to-make-a-budget/"
+      ],
+      "routes": [
+        "/mortgage/closing-cost-calculator/",
+        "/heloc-calculator/",
+        "/compare/heloc-vs-home-equity-loan/",
+        "/guides/dave-ramsey-12-percent-investment-return-explained/",
+        "/investing/compound-interest-calculator/",
+        "/compare/15-year-vs-30-year-mortgage/",
+        "/mortgage/affordability-calculator/",
+        "/guides/how-to-make-a-budget/"
+      ],
+      "routeFlags": "--route /mortgage/closing-cost-calculator/ --route /heloc-calculator/ --route /compare/heloc-vs-home-equity-loan/ --route /guides/dave-ramsey-12-percent-investment-return-explained/ --route /investing/compound-interest-calculator/ --route /compare/15-year-vs-30-year-mortgage/ --route /mortgage/affordability-calculator/ --route /guides/how-to-make-a-budget/"
+    },
+    {
+      "batchIndex": 7,
+      "label": "batch-7",
+      "actionIds": [],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/budget/monthly-budget-calculator/",
+        "/guides/property-tax-appeal/",
+        "/mortgage/piti-calculator/"
+      ],
+      "routes": [
+        "/budget/monthly-budget-calculator/",
+        "/guides/property-tax-appeal/",
+        "/mortgage/piti-calculator/"
+      ],
+      "routeFlags": "--route /budget/monthly-budget-calculator/ --route /guides/property-tax-appeal/ --route /mortgage/piti-calculator/"
+    }
+  ]
+}

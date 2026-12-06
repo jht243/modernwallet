@@ -1,0 +1,122 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/mortgage/compare-mortgage-offers-calculator/",
+  "readerQuestion": "How do I compare two or three mortgage offers to see which costs less? [PAA unread - no DataForSEO key; ac 33 question completions, how-to-compare pattern: how to compare mortgage rates, how compare mortgage offers calculator]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A7"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Page top, directly under the opening answer",
+    "reason": "The reader's own inputs change the answer.",
+    "readerInputs": [
+      "See tool inputs in brief"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Offers, points and hold time interact; no static table can cover them"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers holding two or three Loan Estimates cannot see on this site which offer costs less over the years they will keep the loan, or when paying points breaks even.",
+  "finding": "On a $300,000 30-year loan, Offer A (6.5%, no points, $3,000 fees) has a $1,896.20 payment; Offer B (6.0%, 1 point, $3,000 fees) has $1,798.65 and $3,000 more upfront, so it breaks even in month 31 ($97.55 a month saved); Offer C (6.75%, $3,000 fees, $2,000 lender credit) has a $1,945.79 payment and $1,000 upfront. Cost over 2 years is lowest for C ($41,081.96), over 5 years for B ($93,082.16 versus $97,605.18 for A), and over 10 years for B ($172,895.36).",
+  "conditions": "Illustrative rates, points, fees and credits entered by the reader; interest paid plus upfront cost over the months kept; same loan amount and term; taxes, insurance and mortgage insurance excluded.",
+  "whatWouldChange": "A different holding period, a refinance or sale before the break-even month, an adjustable rate, points that do not buy the quoted rate reduction, or different loan amounts or terms across offers.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/compare-mortgage-offers-calculator/cases.json",
+    "sha256": "f67afdbee7fae1d9c88413a5207fe379c207dd797a8c95c1d79df61073e724ca"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfpb-loan-estimate.txt",
+      "sha256": "31471426340702d35e5ea018d6e32f83b123b9dd17d38e1e42b5be7f8fb8c274"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfpb-points-credits.txt",
+      "sha256": "82983e70d51532a7e287da229ea0ac6afd4714b77c7cdbf6477b80ebb2cf32dd"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/MortgageOffersCalculator.tsx",
+      "sha256": "fbba2a04d8305386b53c9f0bb0b5ea6a65074bf124655152f1eb297101a32b90"
+    },
+    {
+      "path": "src/lib/mortgage-offers.ts",
+      "sha256": "66d4521ba60ddc570d03a0da4e9a68f35d85456bb500876530e0f92f317b78b6"
+    },
+    {
+      "path": "scripts/test-mortgage-offers.mjs",
+      "sha256": "c450336a1d859d5d52ab95eab655b8c27b57b19bb27470f40ccf45c88a45ea84"
+    }
+  ],
+  "method": "Python model (model.py, independent of the TypeScript engine) amortizes each offer, sums interest in the months kept, adds upfront cost (points + fees - credit) and computes break-even as upfront difference over payment difference; scripts/test-mortgage-offers.mjs checks the engine against it.",
+  "units": "US dollars; months; years",
+  "limitations": "Cost excludes principal repaid (equity), taxes, insurance, mortgage insurance and the time value of money. Break-even is a simple ratio and ignores interest on the extra upfront cash. Rates here are scenario inputs, not market offers.",
+  "counterexample": "If you may sell or refinance within about 31 months, paying the point on Offer B does not pay back; Offer C, with the lowest upfront cost, is cheapest at 2 years. Walk away from the lower rate if you will not hold the loan past break-even.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/compare-mortgage-offers-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/compare-mortgage-offers-calculator/model.py",
+      "sha256": "ceaecff11fa896567e60f5120a756398c2237f72864d6ad2ad1ea7687e7ceffc"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfpb-loan-estimate.txt",
+        "sha256": "31471426340702d35e5ea018d6e32f83b123b9dd17d38e1e42b5be7f8fb8c274"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfpb-points-credits.txt",
+        "sha256": "82983e70d51532a7e287da229ea0ac6afd4714b77c7cdbf6477b80ebb2cf32dd"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/compare-mortgage-offers-calculator/output.json",
+      "sha256": "b6b0b71d0cd741e3de98a9dd84c36260cb2b1c48f6342a6352bc938deedcb32f"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated from CFPB's description of points and lender credits and standard amortization; no lender offer, product test or client observation is claimed.",
+    "publicMethod": "In our internal calculation we modeled three offers on a $300,000 30-year loan at 2, 5 and 10 years of ownership, using the CFPB description of points and lender credits. Readers can reproduce each row by entering the same rates, points and fees in the calculator below.",
+    "placement": "Top half, in the opening answer section, then repeated in Our Takeaway"
+  }
+}

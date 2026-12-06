@@ -1,0 +1,362 @@
+coverage_lookup: 12 candidate(s) vs 941 repo pages / 967 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1454 past-chart lines
+
+### /apr-calculator/  — row - · create new content
+keyword: apr calculator; interest rate calculator
+reader question (new page intent): How do I calculate the APR of a loan with fees?
+lookup terms: apr interest rate   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/factor-rate-vs-interest-rate  [in sitemap · src/data/comparisons-business.ts · topic match 0.67 on interest rate]
+    title: Factor Rate vs Interest Rate: Key Differences
+    desc:  Factor rate vs interest rate: a 1.40 factor on $100,000 is a fixed $40,000 fee (~95% APR). See why a factor rate never shrinks and APR does.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-23-trend-lane-c.md [table] | [coverage / top-10] Lane B: 'rule of 78 calculator' (0 clicks, 3 impr, pos 64.33) is UNCOVERED. Lens 1 direct intent; Lens 2 cluster 'Rule of 78 loan interest': rule of 78 1,000/mo; what is the rule of 78 210; rule of 
+- 2026-11-23-xtrends.md [table] | Lens 1 direct intent + news-driven (brief bullet 2). Autocomplete (estimate, NOT measured): 'credit card interest cap trump', 'credit card interest cap when does it start' (31 completions). lookup: EXACT SLUG /credit-c
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'debt payoff calculator' cluster, 181 completions + 65 template/planner variants (avalanche, snowball, multiple loans/cards, extra payments, biweekly, lump sum, how long, payoff date). Source: estimate (autoc
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'compound interest calculator excel / google sheets / formula / spreadsheet / template' 28 completions. Source: estimate (autocomplete) NOT measured. lookup: /investing/compound-interest-calculator/ is a web 
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'mortgage calculator <state> / with taxes and insurance / property tax / escrow' 90 completions across ~45 states. Source: estimate (autocomplete) NOT measured. lookup: /mortgage/piti-calculator generic; no s
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: a More Perfect Union exposé (Dec 2) on rent-splitting apps went viral; NCLC's 2026 comments report Flex charges a $5.99 subscription, a 0.5% processing fee on all rent and a 3% split fee on 
+Commits naming the topic: none
+Same run overlap: none
+
+### /sales-tax-calculator/  — row - · create new content
+keyword: sales tax calculator
+reader question (new page intent): How do I add or back out sales tax from a price?
+lookup terms: sale tax   format cues: calculator pricing
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/sales-tax-vs-use-tax  [in sitemap · src/data/comparisons.ts · topic match 1.0 on sale tax]
+    title: Sales Tax vs. Use Tax: What's the Difference?
+    desc:  Sales tax vs. use tax explained: who collects each, when use tax applies to online purchases, and how to report it on your state return.
+- /guides/sales-tax-holidays-guide  [in sitemap · src/data/guides.ts · topic match 1.0 on sale tax]
+    title: Sales Tax Holidays: Do They Actually Save You Money?
+    desc:  How state sales tax holidays work, what typically qualifies, the real math on savings, and how to find your state's exact dates each year.
+- /guides/avoid-capital-gains-tax-on-land-sale  [in sitemap · src/data/guides.ts · topic match 1.0 on sale tax]
+    title: 6 Legal Ways to Avoid Capital Gains Tax on a Land Sale
+    desc:  Selling raw land can trigger a large tax bill. Learn how capital gains tax on land sale works and 6 IRS-backed ways to legally reduce or defer it in 2026.
+- /alternatives/keeper-tax  [in sitemap · src/data/alternatives.json · topic match 0.5 on tax · same format: pricing]
+    title: Keeper Tax Alternatives 2026: Prices and Plans Compared
+    desc:  Keeper Tax alternatives compared on published prices: Everlance, FreeTaxUSA, Cash App Taxes, TurboTax and TaxAct, with plan costs and what each includes.
+- /estate-tax-calculator  [NOT IN SITEMAP (unreleased, or live but missing from the sitemap) · src/data/spokes-estate-planning.ts · topic match 0.5 on tax · same format: calculator]
+    title: Federal + State Estate Tax Calculator: All 50 States, 2026
+    desc:  Free estate tax calculator: federal ($15M) + all 12 state + 5 inheritance-tax exposure for 2026, with the exact formula, NY's 105% cliff, and penalty math.
+- /self-employment-tax/1099-tax-calculator  [in sitemap · src/data/spokes-self-employed.ts · topic match 0.5 on tax · same format: calculator]
+    title: 1099 Tax Calculator: What You'll Owe in 2026
+    desc:  Free 1099 tax calculator using 2026 IRS rates. Enter your contractor income and expenses to see your self-employment tax, income tax, and quarterly payment.
+- /tax-bracket-calculator  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on tax · same format: calculator]
+    title: Tax Bracket Calculator 2026: Find Your Bracket & Rate
+    desc:  Tax bracket calculator for 2026. Enter income and filing status to see your federal bracket, estimated tax, effective rate and room left in your bracket.
+- /compare/s-corp-vs-c-corp  [in sitemap · src/data/comparisons.ts · topic match 0.5 on tax]
+    title: S Corp vs C Corp: Which Tax Structure Fits in 2026?
+    desc:  S corp vs C corp compared: taxes, ownership rules, stock classes, and reasonable salary requirements so you can choose the right structure.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-30-musk-child-share.md [exclusions] - New page 'can my child sell the SpaceX share / tax' dropped: demand estimate 0-25/mo (autocomplete band, NOT measured), existing section on the A1 page covers the sale rule; the child's tax treatment of the gifted stoc
+- 2026-11-30-musk-child-share.md [exclusions] - Not claimed anywhere: that SpaceX will use a specific T.D. 10056 route (the regulation provides a route for eligible donors; SpaceX has not said which), that SpaceX cannot use one, that unclaimed accounts are excluded 
+- 2026-11-30-musk-child-share.md [exclusions] - Risk: HIGH (investment-adjacent stock gift and account rules); no personalized investment or tax advice; two audits maximum unless the reviewer quotes a genuine medical/legal claim.
+- 2026-12-02-tool-usage.md [table] | s-corp-tax (14 people, 14 uses). Persona 2026-12-02: freelance consultant, laptop, $150k profit, gets net saving $5,131 and then has nowhere to learn how the election, payroll and Form 1120-S work. Verdict fit, books o
+- 2026-12-02-tool-usage.md [table] | estate-planning (10 people, 10 uses). Persona 2026-12-02: father, California, married with minor children, $850k net worth, gets 'Will + POA + healthcare directive' with cost range but no plain-English reading before m
+- 2026-12-02-tool-usage.md [table] | charitable-donation-tax-deduction-calculator (10 people, 10 uses). Persona 2026-12-02: retired couple gives $12,000, gets 'standard deduction wins, $440 saved' and bunching comparison, but nothing about filing it corre
+Commits naming the topic: none
+Same run overlap: row - /guides/tax-filing-deadline-2027/ (0.5); row - /property-tax-calculator/ (0.5)
+
+### /social-security-payment-schedule-calculator/  — row - · create new content
+keyword: social security payment schedule; december social security
+reader question (new page intent): When will my Social Security payment arrive in 2027?
+lookup terms: social security payment schedule december   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-tool-usage.md [exclusions] - Monetization for social-security-cola-calculator, mileage-deduction, investing and portfolio: already shipped books, no change (persona verdicts).
+- 2026-11-25-tool-usage.md [exclusions] - 2027 Social Security wage base: not retrieved from a primary source in this environment; no 2027 SE-tax base is asserted in any brief.
+- 2026-11-30-xtrends.md [table] | Fresh news trend with consequential deadline; site has Medicare pages but nothing on immigration status (coverage_lookup: no possible home). Demand inferred - fresh trend, no tool volume (autocomplete est. only). | Cre
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+- 2026-12-02-autocomplete.md [exclusions] - Rows already served by existing pages (861 of 1,380): the retirement hub and its spokes (couples, retirement-income, early-retirement, pension, social-security, 401k, fire), /investing/withdrawal-calculator/, net-worth
+- 2026-12-03-xtrends.md [exclusions] - Flex's own help page (help.getflex.com) returned HTTP 403 to our fetch: Flex fees are attributed to NCLC's quoted schedule and readers are told to confirm in the app; Flex fees conflict across NCLC documents (older $14
+Commits naming the topic: none
+Same run overlap: none
+
+### /retirement/full-retirement-age-calculator/  — row - · create new content
+keyword: full retirement age
+reader question (new page intent): What is my Social Security full retirement age?
+lookup terms: retirement age   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/ideal-retirement-age-for-your-health  [in sitemap · src/data/guides.ts · topic match 1.0 on retirement age]
+    title: Ideal Retirement Age for Your Health: What Research Shows
+    desc:  Retirement age affects your health in real, researched ways. See what studies on retirement and longevity show, and how to find your own ideal age.
+- /guides/average-retirement-savings-by-age  [in sitemap · src/data/guides.ts · topic match 1.0 on retirement age]
+    title: Average Retirement Savings by Age for Families in 2025
+    desc:  Average retirement savings by age runs from $48,400 under 35 to $670,200 at 55 to 64, per the Federal Reserve. All-ages median: $106,000.
+- /retirement  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on retirement]
+    title: Retirement Calculator: Are You On Track to Retire?
+    desc:  Use our free retirement calculator to project your investment growth, see how much you
+- /guides/retirement-calculator-spreadsheet-template  [in sitemap · src/data/guides.ts · topic match 0.5 on retirement · same format: calculator]
+    title: Retirement Calculator Spreadsheet Template (Google Sheets)
+    desc:  Build a retirement calculator spreadsheet template in Google Sheets or Excel. Copy the compound growth and safe withdrawal rate formulas step by step.
+- /investing/how-much-can-i-withdraw-calculator  [in sitemap · src/data/spokes-investing.ts · topic match 0.5 on retirement · same format: calculator]
+    title: How Much Can I Withdraw in Retirement? Calculator
+    desc:  Enter your balance, expected return, and years, and this calculator solves for the most you can withdraw each month before your money runs out.
+- /retirement/401k-calculator  [in sitemap · src/data/spokes-retirement.ts · topic match 0.5 on retirement · same format: calculator]
+    title: 401k Calculator: How Much You'll Have at Retirement
+    desc:  See how much your 401(k) could be worth at retirement. Enter your balance, contributions, employer match, and expected return for a free projection.
+- /retirement/retirement-savings-calculator  [in sitemap · src/data/spokes-retirement.ts · topic match 0.5 on retirement · same format: calculator]
+    title: Retirement Savings Calculator: Saving Enough?
+    desc:  Use our retirement savings calculator to project how much your nest egg will grow and estimate your future monthly income from those savings.
+- /retirement/couples-retirement-calculator  [in sitemap · src/data/spokes-retirement.ts · topic match 0.5 on retirement · same format: calculator]
+    title: Couples Retirement Calculator: Retirement Projection
+    desc:  See your combined retirement savings projection as a couple, plus how spousal and survivor Social Security benefits can raise your household income.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-02-autocomplete.md [table] | Lens 2 adjacent demand. 'retirement countdown calculator' 390/mo KD37, 'retirement calculator countdown' 50/mo (SEMRUSH us); completions: countdown, countdown app, days left, days left to work, how many days left, date
+- 2026-12-02-autocomplete.md [table] | Lens 1 coverage follow-through. The four new calculators need inbound links from relevant existing retirement, budget and guide pages so readers and crawlers reach them; lookup shows no existing links. | Add 2 inbound 
+- 2026-12-02-autocomplete.md [exclusions] - Rows already served by existing pages (861 of 1,380): the retirement hub and its spokes (couples, retirement-income, early-retirement, pension, social-security, 401k, fire), /investing/withdrawal-calculator/, net-worth
+- 2026-12-02-autocomplete.md [exclusions] - Deferred (37): retirement age / full retirement age (volume 2,900-4,400, KD 66-84; SSA/OPM primary pages returned HTTP 403 to automated fetch), state and local pension systems, savings goals by age, savings rate, vacat
+- 2026-12-02-autocomplete.md [exclusions] - Retirement hub already answers 'is this a Monte Carlo calculator' and 'why calculators give different results', and the emergency-fund calculator already answers amount, income basis and timeline, so no body updates we
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: Warren Buffett's death was reported Dec 1, 2026 (NPR, Fortune, Washington Post) and readers search his 90/10 plan (SEMRUSH us 2026-12-03: 'buffett 90/10' 30/mo, 'buffett 90 10 portfolio' 20/
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/tax-filing-deadline-2027/  — row - · create new content
+keyword: tax filing deadline; when is tax day
+reader question (new page intent): When is the tax filing deadline for 2026 returns?
+lookup terms: tax filing deadline 2027 day   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/2027-tax-brackets-projected  [in sitemap · src/data/guides.ts · topic match 0.6 on tax filing 2027]
+    title: Projected 2027 Tax Brackets and Standard Deduction
+    desc:  Projected 2027 tax brackets: the single 10% rate tops out at $12,800 and 37% starts above $661,375. Estimates until the Internal Revenue Service publishes.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-30-musk-child-share.md [table] | Lens 1 direct intent plus news-driven (Nov 25-30). Cluster: spacex trump account 140/mo KD38 (semrush 2026-11-30); spacex shares trump accounts 10; elon musk trump accounts 50; spacex shares for kids est 500-5000 (auto
+- 2026-11-30-xtrends.md [table] | Fresh news trend with consequential deadline; site has Medicare pages but nothing on immigration status (coverage_lookup: no possible home). Demand inferred - fresh trend, no tool volume (autocomplete est. only). | Cre
+- 2026-11-30-xtrends.md [exclusions] - Unverified claims: any 'preliminary vs termination notice' distinction, response-day windows and Jan 4, 2027 date, unless retrieved from a primary source
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+- 2026-12-02-tool-usage.md [table] | s-corp-tax (14 people, 14 uses). Persona 2026-12-02: freelance consultant, laptop, $150k profit, gets net saving $5,131 and then has nowhere to learn how the election, payroll and Form 1120-S work. Verdict fit, books o
+- 2026-12-02-tool-usage.md [table] | charitable-donation-tax-deduction-calculator (10 people, 10 uses). Persona 2026-12-02: retired couple gives $12,000, gets 'standard deduction wins, $440 saved' and bunching comparison, but nothing about filing it corre
+Commits naming the topic: none
+Same run overlap: none
+
+### /mortgage/usda-loan-calculator/  — row - · create new content
+keyword: usda home loan calculator
+reader question (new page intent): What is the monthly payment on a USDA loan?
+lookup terms: usda loan home   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/usda-loan-vs-fha-loan  [in sitemap · src/data/comparisons.ts · topic match 0.67 on usda loan]
+    title: USDA Loan vs FHA Loan: Which Wins for You in 2026?
+    desc:  USDA loan vs FHA loan compared: down payment, income limits, mortgage insurance, and eligibility, so you can pick the right zero-to-low-down loan.
+- /guides/home-improvement-loan-guide  [in sitemap · src/data/guides.ts · topic match 0.67 on loan home]
+    title: How to Choose a Home Improvement Loan by Total Cost
+    desc:  Compare home improvement loan types, calculate real monthly payments on a $25,000 project, and see IRS rules on tax-deductible interest.
+- /compare/home-equity-loan-vs-personal-loan  [in sitemap · src/data/comparisons.ts · topic match 0.67 on loan home]
+    title: Home Equity Loan vs Personal Loan: How to Choose in 2026
+    desc:  Compare a home equity loan vs personal loan on interest rates, closing costs, collateral risk, and tax rules to pick the right borrowing route.
+- /compare/heloc-vs-home-equity-loan  [in sitemap · src/data/comparisons.ts · topic match 0.67 on loan home]
+    title: HELOC vs. Home Equity Loan: Which Is Better?
+    desc:  HELOC vs home equity loan: a HELOC is a variable-rate revolving line; a home equity loan is a fixed-rate lump sum. See rates, costs, and which to pick.
+- /compare/heloc-vs-personal-loan  [in sitemap · src/data/comparisons.ts · topic match 0.67 on loan home]
+    title: HELOC vs. Personal Loan: Which Is Cheaper in 2026?
+    desc:  HELOC vs personal loan compared: 2026 rates, fees, speed, and tax deductibility — see which financing option costs less for your home project.
+- /compare/bridge-loan-vs-heloc  [in sitemap · src/data/comparisons.ts · topic match 0.67 on loan home]
+    title: Bridge Loan vs HELOC: Which Wins When Buying First?
+    desc:  Bridge loan vs HELOC for buying a new home before selling your current one: rates, speed to close, fees, and which fits your timeline.
+- /compare/fixed-vs-arm-mortgage  [in sitemap · src/data/comparisons.ts · topic match 0.67 on loan home]
+    title: Fixed vs ARM Mortgage: Which Rate Will Save You More?
+    desc:  Fixed vs ARM mortgage compared: rate stability, initial rates, long-term cost, and which loan type saves more for your situation.
+- /guides/mortgage-mistakes-before-applying  [in sitemap · src/data/guides.ts · topic match 0.67 on loan home]
+    title: Mortgage Mistakes to Avoid Before Applying for a Loan
+    desc:  Learn key mortgage mistakes to avoid before applying, from credit card changes and job switches to undocumented deposits that can derail loan approval.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-27-trend-lane-c.md [exclusions] - best lenders for home loans / most trusted living trust company for real estate owners / coast fire amount / index investment funds: /roundup/best-mortgage-lenders, /roundup/best-living-trust-services, /guides/coast-fi
+- 2026-10-29-xtrends.md [table] | Scout bullet marked [ENRICH /guides/fed-rate-hike-savings-investments/]. The guide (updated 2026-09-16) stops at the Sept 16 hike and says nothing about the Oct 28 hold with two dissents for a hike. 'fed rate decision'
+- 2026-11-25-autocomplete.md [exclusions] - mortgage DSCR/USDA/jumbo/land/mobile-home variants: single completions, covered by PITI/commercial pages or insufficient evidence; no new page.
+- 2026-11-25-xtrends.md [table] | lookup: no match; no loan-limit page on site (closest: /mortgage/home-affordability-calculator/, /mortgage/down-payment-calculator/, /guides/types-of-mortgage-loans/ - different intent). Demand inferred - fresh news tr
+- 2026-12-05-xtrends.md [table] | No page on the site answers FHA loan limits. Lens 1 direct intent plus news-driven (HUD no. 26-103, Dec 4, 2026). Cluster: fha loan limits 2027 / fha loan limit by county / does fha loan limit include ufmip (autocomple
+- 2026-12-05-xtrends.md [exclusions] - FHA vs conventional, FHA vs VA, USDA vs FHA and an 'FHA loan limit' vs 'conforming limit' standalone comparison: already shipped (/compare/fha-vs-conventional-loan/, /compare/fha-loan-vs-va-loan/, /compare/usda-loan-vs
+Commits naming the topic: none
+Same run overlap: row - /mortgage/compare-mortgage-offers-calculator/ (0.67); row - /home-equity-loan-calculator/ (0.67)
+
+### /mortgage/compare-mortgage-offers-calculator/  — row - · create new content
+keyword: compare home loan offers; compare mortgage rates
+reader question (new page intent): Which of two mortgage offers costs less?
+lookup terms: compare mortgage offer home loan rate   format cues: calculator pricing
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/fixed-vs-arm-mortgage  [in sitemap · src/data/comparisons.ts · topic match 0.67 on mortgage home loan rate]
+    title: Fixed vs ARM Mortgage: Which Rate Will Save You More?
+    desc:  Fixed vs ARM mortgage compared: rate stability, initial rates, long-term cost, and which loan type saves more for your situation.
+- /guides/home-improvement-loan-guide  [in sitemap · src/data/guides.ts · topic match 0.5 on compare home loan · same format: pricing]
+    title: How to Choose a Home Improvement Loan by Total Cost
+    desc:  Compare home improvement loan types, calculate real monthly payments on a $25,000 project, and see IRS rules on tax-deductible interest.
+- /roundup/best-student-loan-refinance  [in sitemap · src/data/roundups.ts · topic match 0.5 on compare loan rate]
+    title: Best Student Loan Refinance Companies of 2026: Compare Rates
+    desc:  Compare the best student loan refinance companies of 2026 by rate, fees, and requirements, and see what refinancing costs you if you have federal loans.
+- /guides/mortgage-mistakes-before-applying  [in sitemap · src/data/guides.ts · topic match 0.5 on mortgage home loan]
+    title: Mortgage Mistakes to Avoid Before Applying for a Loan
+    desc:  Learn key mortgage mistakes to avoid before applying, from credit card changes and job switches to undocumented deposits that can derail loan approval.
+- /guides/questions-to-ask-a-mortgage-lender  [in sitemap · src/data/guides.ts · topic match 0.5 on mortgage home loan]
+    title: Questions to Ask a Mortgage Lender Before You Apply
+    desc:  Learn the essential questions to ask a mortgage lender. Compare loan programs, fees, rate locks, and closing costs using standard Loan Estimates.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: Warren Buffett's death was reported Dec 1, 2026 (NPR, Fortune, Washington Post) and readers search his 90/10 plan (SEMRUSH us 2026-12-03: 'buffett 90/10' 30/mo, 'buffett 90 10 portfolio' 20/
+- 2026-12-05-xtrends.md [table] | No page on the site answers FHA loan limits. Lens 1 direct intent plus news-driven (HUD no. 26-103, Dec 4, 2026). Cluster: fha loan limits 2027 / fha loan limit by county / does fha loan limit include ufmip (autocomple
+- 2026-12-05-xtrends.md [table] | Three existing pages discuss FHA or conforming limits but cannot reach the new page: /guides/conforming-loan-limit-2027/ (Find Your County Limit, conventional only), /mortgage/fha-calculator/ (limits FAQ cites 2024 fig
+- 2026-12-05-xtrends.md [exclusions] - FHA vs conventional, FHA vs VA, USDA vs FHA and an 'FHA loan limit' vs 'conforming limit' standalone comparison: already shipped (/compare/fha-vs-conventional-loan/, /compare/fha-loan-vs-va-loan/, /compare/usda-loan-vs
+- 2026-12-05-xtrends.md [exclusions] - Stale 2024 FHA limit figures on /mortgage/fha-calculator/ and 2025 figures on /compare/fha-vs-conventional-loan/: both are dated in-text; correcting them is an existing-body edit outside this run's one-page brief, flag
+Commits naming the topic: none
+Same run overlap: none
+
+### /home-equity-loan-calculator/  — row - · create new content
+keyword: home equity loan calculator
+reader question (new page intent): How much can I borrow with a home equity loan?
+lookup terms: home equity loan   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/home-equity-loan-vs-personal-loan  [in sitemap · src/data/comparisons.ts · topic match 1.0 on home equity loan]
+    title: Home Equity Loan vs Personal Loan: How to Choose in 2026
+    desc:  Compare a home equity loan vs personal loan on interest rates, closing costs, collateral risk, and tax rules to pick the right borrowing route.
+- /compare/heloc-vs-home-equity-loan  [in sitemap · src/data/comparisons.ts · topic match 1.0 on home equity loan]
+    title: HELOC vs. Home Equity Loan: Which Is Better?
+    desc:  HELOC vs home equity loan: a HELOC is a variable-rate revolving line; a home equity loan is a fixed-rate lump sum. See rates, costs, and which to pick.
+- /guides/home-improvement-loan-guide  [in sitemap · src/data/guides.ts · topic match 0.67 on home loan]
+    title: How to Choose a Home Improvement Loan by Total Cost
+    desc:  Compare home improvement loan types, calculate real monthly payments on a $25,000 project, and see IRS rules on tax-deductible interest.
+- /guides/home-equity-investment-guide  [in sitemap · src/data/guides.ts · topic match 0.67 on home equity]
+    title: Home Equity Investment: How It Works and What It Costs
+    desc:  A home equity investment pays cash with no monthly bill — but CFPB research found effective costs of 19.5% to 22% a year. See the math before you sign.
+- /compare/heloc-vs-personal-loan  [in sitemap · src/data/comparisons.ts · topic match 0.67 on home loan]
+    title: HELOC vs. Personal Loan: Which Is Cheaper in 2026?
+    desc:  HELOC vs personal loan compared: 2026 rates, fees, speed, and tax deductibility — see which financing option costs less for your home project.
+- /compare/bridge-loan-vs-heloc  [in sitemap · src/data/comparisons.ts · topic match 0.67 on home loan]
+    title: Bridge Loan vs HELOC: Which Wins When Buying First?
+    desc:  Bridge loan vs HELOC for buying a new home before selling your current one: rates, speed to close, fees, and which fits your timeline.
+- /compare/fixed-vs-arm-mortgage  [in sitemap · src/data/comparisons.ts · topic match 0.67 on home loan]
+    title: Fixed vs ARM Mortgage: Which Rate Will Save You More?
+    desc:  Fixed vs ARM mortgage compared: rate stability, initial rates, long-term cost, and which loan type saves more for your situation.
+- /guides/mortgage-mistakes-before-applying  [in sitemap · src/data/guides.ts · topic match 0.67 on home loan]
+    title: Mortgage Mistakes to Avoid Before Applying for a Loan
+    desc:  Learn key mortgage mistakes to avoid before applying, from credit card changes and job switches to undocumented deposits that can derail loan approval.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-25.md [table] | 2 | **Lens 1 (direct intent — brief item 1, house buying).** `home buying checklist` **1,600/KD 5** (primary), `home buying process checklist` 1,000/KD 7, `what to look for when buying a house` 1,700/KD 0 (secondary on
+- 2026-10-27-trend-lane-c.md [exclusions] - best lenders for home loans / most trusted living trust company for real estate owners / coast fire amount / index investment funds: /roundup/best-mortgage-lenders, /roundup/best-living-trust-services, /guides/coast-fi
+- 2026-10-28-competitor.md [exclusions] - NerdWallet loan to buy a business: HELD, SBA acquisition rules (equity injection, seller notes) are mid-revision (SOP 50 10 8.1 reported for 2026-10-01) and no SBA primary page could be read this run.
+- 2026-10-29-xtrends.md [table] | Scout bullet marked [ENRICH /guides/fed-rate-hike-savings-investments/]. The guide (updated 2026-09-16) stops at the Sept 16 hike and says nothing about the Oct 28 hold with two dissents for a hike. 'fed rate decision'
+- 2026-11-25-xtrends.md [table] | lookup: no match; no loan-limit page on site (closest: /mortgage/home-affordability-calculator/, /mortgage/down-payment-calculator/, /guides/types-of-mortgage-loans/ - different intent). Demand inferred - fresh news tr
+- 2026-12-05-xtrends.md [table] | No page on the site answers FHA loan limits. Lens 1 direct intent plus news-driven (HUD no. 26-103, Dec 4, 2026). Cluster: fha loan limits 2027 / fha loan limit by county / does fha loan limit include ufmip (autocomple
+Commits naming the topic: none
+Same run overlap: row - /mortgage/usda-loan-calculator/ (0.67); row - /mortgage/compare-mortgage-offers-calculator/ (0.67)
+
+### /investing/dave-ramsey-investment-calculator/  — row - · create new content
+keyword: dave ramsey investment calculator
+reader question (new page intent): What will I have if I invest at Ramsey's 12 percent?
+lookup terms: dave ramsey investment   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/dave-ramsey-12-percent-investment-return-explained  [in sitemap · src/data/guides.ts · topic match 1.0 on dave ramsey investment · same format: calculator]
+    title: Investment Calculator Dave Ramsey: The 12% Return Explained
+    desc:  Before setting an investment calculator Dave Ramsey return at 12%, see what historical data shows for nominal vs inflation-adjusted S&P 500 returns.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-10-trend-lane-c.md [exclusions] - "roth 401k versus traditional 401k" (12,100/mo, KD 4) — head DROP: /compare/roth-401k-vs-traditional-401k/ exists. Reviewer found a PARTIAL GAP (PAA "downside of a Roth 401k", "Dave Ramsey on Roth 401k", "$20,000 in 40
+- 2026-10-27-podcast.md [table] | 3 | Direct intent (podcast: Rental Income Podcast Ep 510 "Does It Make Sense To Buy Rentals With 15 Year Mortgages?"). Cluster: 15 year mortgage for rental property ~250/mo (DataForSEO ESTIMATE band 250-2,500, NOT meas
+- 2026-10-28-autocomplete.md [exclusions] - Non-US completions (UK, Canada, Australia, India, NZ, Singapore, Malaysia and others) across all six seeds: DROP, the site serves US readers. Branded lender, tool and calculator names (NYT, Zillow, Dave Ramsey, banks):
+- 2026-11-04-podcast.md [table] | Lens 1 direct intent (podcast: How to Money 'Maxxing HSA Benefits'). 'hsa triple tax advantage' 2,400/mo KD 37 CPC $1.11 (SEMRUSH us 2026-11-04, measured); supporting 'hsa contribution limits 2026' 33,100 KD 44, 'hsa t
+- 2026-11-05-trend-lane-c.md [exclusions] - best trust services, living trust services, trust and will reviews, nerdwallet/dave ramsey retirement calculator variants: DROP/HELD as 2026-11-03 and 2026-11-04 (covered by /roundup/best-living-trust-services/, /round
+- 2026-11-09-competitor-9031ce2b2c89.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet questions-ask-financial-advisor). Head 'questions to ask a financial advisor': autocomplete estimate only, NOT measured (no provider keys). lookup: /guides/how-to-ch
+Commits naming the topic: none
+Same run overlap: none
+
+### /mortgage/50-year-mortgage-calculator/  — row - · create new content
+keyword: 50 year mortgage calculator
+reader question (new page intent): How much does a 50-year mortgage cost compared with 30 years?
+lookup terms: v50 year mortgage   format cues: calculator pricing
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-28-autocomplete.md [table] | 1 | Lens 1 (seed "rent vs buy calculator", 158 completions). `rent vs buy calculator` 14,800/mo KD 49 CPC $1.06 and `rent or buy calculator` 14,800/mo KD 49 (DataForSEO measured, US, 2026-10-28); `rent vs buy calculato
+- 2026-10-29-xtrends.md [table] | Lens 1 direct intent + news-driven (Zillow and Thumbtack 2026 study, Fox Business 2026-10-22). 'hidden cost of owning a home' 210/mo KD 4, 'cost of owning a home calculator' 170/mo KD 25, 'home maintenance cost calcula
+- 2026-11-04-tool-usage.md [table] | 14 | Lens 1 (queued spec from tool-usage 2026-10-14 and 2026-10-21, seed tool mortgage /mortgage/payoff-calculator/). 'biweekly mortgage calculator' 1,900/mo KD 29, 'bi weekly mortgage calculator' 720, 'biweekly mortga
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'mortgage calculator <state> / with taxes and insurance / property tax / escrow' 90 completions across ~45 states. Source: estimate (autocomplete) NOT measured. lookup: /mortgage/piti-calculator generic; no s
+- 2026-11-30-musk-child-share.md [table] | Lens 1 direct intent plus news-driven (Nov 25-30). Cluster: spacex trump account 140/mo KD38 (semrush 2026-11-30); spacex shares trump accounts 10; elon musk trump accounts 50; spacex shares for kids est 500-5000 (auto
+- 2026-11-30-musk-child-share.md [table] | Lens 2 adjacent demand + Lens 3 comparison. Cluster 'who funds Trump Accounts': trump account donations 260/mo KD26 (semrush, 2026-11-30); trump account dell spacex est 150-1500 (autocomplete band, NOT measured); space
+Commits naming the topic: none
+Same run overlap: none
+
+### /templates/budget-spreadsheet-template/  — row - · create new content
+keyword: create a budget spreadsheet; free budget templates; budget planner
+reader question (new page intent): How do I make a budget spreadsheet?
+lookup terms: budget spreadsheet create template planner   format cues: free template
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'compound interest calculator excel / google sheets / formula / spreadsheet / template' 28 completions. Source: estimate (autocomplete) NOT measured. lookup: /investing/compound-interest-calculator/ is a web 
+- 2026-11-25-autocomplete.md [exclusions] - 65 debt payoff spreadsheet/planner/printable completions folded into A1 FAQ; standalone planner-app roundup excluded (would need vendor pricing sources and tested claims not permitted for financial tools).
+- 2026-12-02-autocomplete.md [table] | Lens 2 adjacent demand. 'wedding budget calculator' 1,300/mo KD25 (SEMRUSH us); completion: budget calculator wedding (1 row from the budget seed). lookup: no match; /budget/ pages are generic monthly budgets. | Create
+- 2026-12-02-autocomplete.md [exclusions] - Rows already served by existing pages (861 of 1,380): the retirement hub and its spokes (couples, retirement-income, early-retirement, pension, social-security, 401k, fire), /investing/withdrawal-calculator/, net-worth
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: a More Perfect Union exposé (Dec 2) on rent-splitting apps went viral; NCLC's 2026 comments report Flex charges a $5.99 subscription, a 0.5% processing fee on all rent and a 3% split fee on 
+- 2026-12-04-xtrends.md [table] | Adjacent-demand/release row. lookup: no match (coverage_lookup 2026-12-04: no existing home among 929 repo pages / 955 sitemap routes; closest sibling /guides/google-wallet-gemini-bank-connection covers Gemini only; /g
+Commits naming the topic: none
+Same run overlap: none
+
+### /property-tax-calculator/  — row - · create new content
+keyword: property tax calculator
+reader question (new page intent): How do I calculate my annual property tax bill?
+lookup terms: property tax   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/property-tax-appeal  [in sitemap · src/data/guides.ts · topic match 1.0 on property tax]
+    title: How to Appeal Your Property Tax Assessment by the Deadline
+    desc:  A property tax appeal challenges the assessed value. Compare Washington, Texas and Cook County deadlines and the evidence each board accepts.
+- /guides/rental-property-tax-deductions  [in sitemap · src/data/guides.ts · topic match 1.0 on property tax]
+    title: Rental Property Tax Deductions Landlords Can Claim
+    desc:  Discover the top rental property tax deductions for landlords, including mortgage interest, depreciation, repairs, insurance, and mileage rules.
+- /guides/capital-gains-tax-on-inherited-property  [in sitemap · src/data/guides.ts · topic match 1.0 on property tax]
+    title: Capital Gains Tax on Inherited Property: The Stepped-Up Basis
+    desc:  Inheriting a house doesn't create an automatic tax bill. Learn how the stepped-up basis resets your cost basis at death, with a real-number example.
+- /compare/tenants-in-common-vs-joint-tenancy  [in sitemap · src/data/comparisons.ts · topic match 1.0 on property tax]
+    title: Tenants in Common vs Joint Tenancy Death and Tax Rules
+    desc:  Compare tenants in common vs joint tenancy property ownership. Learn how death, survivorship, Florida statute rules, and federal tax basis change your share.
+- /guides/minnesota-truth-in-taxation-notice  [in sitemap · src/data/guides.ts · topic match 1.0 on property tax]
+    title: Minnesota Truth-in-Taxation Notice for 2027 Property Tax
+    desc:  A Minnesota Truth-in-Taxation notice is a proposal, not a bill. See what its columns mean, why levies rose and how to use local hearings before final votes.
+- /guides/property-tax-by-state-mortgage-payment  [in sitemap · src/data/guides.ts · topic match 1.0 on property tax]
+    title: Property Tax by State: What It Adds to Your Mortgage Payment
+    desc:  See what property taxes add to a monthly mortgage payment by state, from $97 in Hawaii to $627 in New Jersey on a $400,000 home.
+- /real-estate/roi-calculator  [in sitemap · src/data/spokes-real-estate.ts · topic match 0.5 on property · same format: calculator]
+    title: Rental Property ROI Calculator: Total Return Tool
+    desc:  Use our rental property ROI calculator to project total return over time, blending cash flow, appreciation, and loan paydown into one clear number.
+- /estate-tax-calculator  [NOT IN SITEMAP (unreleased, or live but missing from the sitemap) · src/data/spokes-estate-planning.ts · topic match 0.5 on tax · same format: calculator]
+    title: Federal + State Estate Tax Calculator: All 50 States, 2026
+    desc:  Free estate tax calculator: federal ($15M) + all 12 state + 5 inheritance-tax exposure for 2026, with the exact formula, NY's 105% cliff, and penalty math.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-30-musk-child-share.md [exclusions] - New page 'can my child sell the SpaceX share / tax' dropped: demand estimate 0-25/mo (autocomplete band, NOT measured), existing section on the A1 page covers the sale rule; the child's tax treatment of the gifted stoc
+- 2026-11-30-musk-child-share.md [exclusions] - Not claimed anywhere: that SpaceX will use a specific T.D. 10056 route (the regulation provides a route for eligible donors; SpaceX has not said which), that SpaceX cannot use one, that unclaimed accounts are excluded 
+- 2026-11-30-musk-child-share.md [exclusions] - Risk: HIGH (investment-adjacent stock gift and account rules); no personalized investment or tax advice; two audits maximum unless the reviewer quotes a genuine medical/legal claim.
+- 2026-12-02-tool-usage.md [table] | s-corp-tax (14 people, 14 uses). Persona 2026-12-02: freelance consultant, laptop, $150k profit, gets net saving $5,131 and then has nowhere to learn how the election, payroll and Form 1120-S work. Verdict fit, books o
+- 2026-12-02-tool-usage.md [table] | estate-planning (10 people, 10 uses). Persona 2026-12-02: father, California, married with minor children, $850k net worth, gets 'Will + POA + healthcare directive' with cost range but no plain-English reading before m
+- 2026-12-02-tool-usage.md [table] | charitable-donation-tax-deduction-calculator (10 people, 10 uses). Persona 2026-12-02: retired couple gives $12,000, gets 'standard deduction wins, $440 saved' and bunching comparison, but nothing about filing it corre
+Commits naming the topic: none
+Same run overlap: row - /sales-tax-calculator/ (0.5); row - /guides/tax-filing-deadline-2027/ (0.5)
+

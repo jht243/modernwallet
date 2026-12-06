@@ -1,0 +1,122 @@
+spokes-auto.ts	?	payoff-calculator	auto loan payoff calculator
+spokes-auto.ts	?	extra-payment-calculator	auto loan extra payment calculator
+spokes-auto.ts	?	early-payoff-calculator	pay off car loan early calculator
+spokes-auto.ts	?	amortization-schedule	auto loan amortization calculator
+spokes-auto.ts	?	interest-calculator	auto loan interest calculator
+spokes-auto.ts	?	car-affordability-calculator	car affordability calculator
+spokes-auto.ts	?	refinance-calculator	auto loan refinance calculator
+spokes-budget.ts	?	50-30-20-budget-calculator	50 30 20 budget calculator
+spokes-budget.ts	?	monthly-budget-calculator	monthly budget calculator
+spokes-budget.ts	?	zero-based-budget-calculator	zero based budget calculator
+spokes-budget.ts	?	household-budget-calculator	household budget calculator
+spokes-budget.ts	?	student-budget-calculator	budget calculator for students
+spokes-business-financing.ts	?	factor-rate-calculator	factor rate calculator
+spokes-business-financing.ts	?	merchant-cash-advance-payoff-calculator	merchant cash advance payoff
+spokes-business-financing.ts	?	accounts-receivable-financing	accounts receivable financing
+spokes-business-financing.ts	?	factoring-fee-calculator	factoring fee calculator
+spokes-elder-care.ts	?	medicaid-spend-down-calculator	medicaid spend down calculator
+spokes-elder-care.ts	?	special-needs-trust-calculator	special needs trust calculator
+spokes-elder-care.ts	?	long-term-care-cost-calculator	long term care cost calculator
+spokes-estate-planning.ts	?	will-cost-calculator	will cost calculator
+spokes-estate-planning.ts	?	living-trust-cost-calculator	living trust cost calculator
+spokes-estate-planning.ts	?	estate-tax-calculator	estate tax calculator
+spokes-estate-planning.ts	?	prenup-cost-calculator	prenup cost calculator
+spokes-estate-planning.ts	?	us-estate-tax-for-non-citizens	US estate tax for non-citizens
+spokes-fleet-tools.ts	?	inherited-ira-withdrawal-calculator	inherited IRA withdrawal calculator
+spokes-fleet-tools.ts	?	medicare-irmaa-calculator	IRMAA calculator
+spokes-fleet-tools.ts	?	mileage-log-checker	mileage log checker
+spokes-freelance-rate.ts	?	billable-hours-calculator	billable hours calculator
+spokes-freelance-rate.ts	?	day-rate-calculator	day rate calculator
+spokes-freelance-rate.ts	?	1099-vs-w2-calculator	1099 vs W-2 calculator
+spokes-freelance-rate.ts	?	creative-freelancer-rate-calculator	freelance design rate calculator
+spokes-gig-drivers.ts	?	doordash-taxes	DoorDash taxes
+spokes-gig-drivers.ts	?	uber-driver-taxes	Uber driver taxes
+spokes-gig-drivers.ts	?	uber-eats-taxes	Uber Eats taxes
+spokes-gig-drivers.ts	?	lyft-driver-taxes	Lyft driver taxes
+spokes-gig-drivers.ts	?	instacart-taxes	Instacart taxes
+spokes-gig-drivers.ts	?	amazon-flex-taxes	Amazon Flex taxes
+spokes-gig-drivers.ts	?	shipt-taxes	Shipt taxes
+spokes-gig-online.ts	?	rover-taxes	Rover taxes
+spokes-gig-online.ts	?	twitch-taxes	Twitch taxes
+spokes-gig-online.ts	?	upwork-taxes	Upwork taxes
+spokes-gig-online.ts	?	fiverr-taxes	Fiverr taxes
+spokes-gig-online.ts	?	etsy-taxes	Etsy seller taxes
+spokes-investing.ts	?	compound-interest-calculator	compound interest calculator
+spokes-investing.ts	?	investment-growth-calculator	investment growth calculator
+spokes-investing.ts	?	investment-calculator-increasing-contributions	investment calculator with increasing contributions
+spokes-investing.ts	?	high-yield-savings-calculator	high yield savings calculator
+spokes-investing.ts	?	savings-goal-calculator	savings goal calculator
+spokes-investing.ts	?	roth-ira-calculator	Roth IRA calculator
+spokes-investing.ts	?	dividend-calculator	dividend reinvestment calculator
+spokes-investing.ts	?	dollar-cost-averaging-calculator	dollar cost averaging calculator
+spokes-investing.ts	?	sp500-calculator	S&P 500 calculator
+spokes-investing.ts	?	withdrawal-calculator	investment withdrawal calculator
+spokes-investing.ts	?	how-much-can-i-withdraw-calculator	how much can i withdraw calculator
+spokes-investing.ts	?	sip-calculator	sip calculator
+spokes-investing.ts	?	stock-investment-calculator	stock investment calculator
+spokes-investing.ts	?	tsp-calculator	tsp calculator
+spokes-investing.ts	?	annualized-return-calculator	annualized return calculator
+spokes-mileage.ts	?	irs-mileage-rate-2026	IRS mileage rate 2026
+spokes-mileage.ts	?	standard-mileage-vs-actual-expenses	standard mileage vs actual expenses
+spokes-mileage.ts	?	doordash-mileage-deduction	DoorDash mileage deduction
+spokes-mortgage.ts	?	payoff-calculator	mortgage payoff calculator
+spokes-mortgage.ts	?	extra-payment-calculator	mortgage extra payment calculator
+spokes-mortgage.ts	?	amortization-schedule	mortgage amortization calculator
+spokes-mortgage.ts	?	early-payoff-calculator	pay off mortgage early calculator
+spokes-mortgage.ts	?	piti-calculator	mortgage calculator with taxes and insurance
+spokes-mortgage.ts	?	affordability-calculator	mortgage affordability calculator
+spokes-mortgage.ts	?	refinance-calculator	mortgage refinance calculator
+spokes-mortgage.ts	?	fha-calculator	FHA loan calculator
+spokes-mortgage.ts	?	va-loan-calculator	VA loan calculator
+spokes-mortgage.ts	?	interest-only-calculator	interest only mortgage calculator
+spokes-mortgage.ts	?	home-affordability-calculator	home affordability calculator
+spokes-mortgage.ts	?	down-payment-calculator	down payment calculator
+spokes-mortgage.ts	?	closing-cost-calculator	closing cost calculator
+spokes-net-worth.ts	?	how-to-calculate-net-worth	how to calculate net worth
+spokes-net-worth.ts	?	net-worth-by-age-calculator	net worth by age calculator
+spokes-net-worth.ts	?	liquid-net-worth-calculator	liquid net worth calculator
+spokes-net-worth.ts	?	net-worth-percentile-calculator	net worth percentile calculator
+spokes-net-worth.ts	?	couples-net-worth-calculator	couples net worth calculator
+spokes-net-worth.ts	?	net-worth-projection-calculator	net worth projection calculator
+spokes-net-worth.ts	?	net-worth-calculator-international	net worth calculator international
+spokes-personal-loan.ts	?	extra-payment-calculator	personal loan extra payment calculator
+spokes-portfolio.ts	?	asset-allocation-calculator	asset allocation calculator
+spokes-portfolio.ts	?	60-40-portfolio-calculator	60/40 portfolio calculator
+spokes-portfolio.ts	?	expected-return-calculator	expected return calculator
+spokes-portfolio.ts	?	portfolio-risk-calculator	portfolio risk calculator
+spokes-portfolio.ts	?	70-30-portfolio-calculator	70/30 portfolio calculator
+spokes-portfolio.ts	?	80-20-portfolio-calculator	80/20 portfolio calculator
+spokes-portfolio.ts	?	90-10-portfolio-calculator	90/10 portfolio calculator
+spokes-probate.ts	?	fee-calculator	probate fee calculator
+spokes-probate.ts	?	timeline-calculator	probate timeline calculator
+spokes-probate.ts	?	cost-vs-trust-calculator	probate vs living trust calculator
+spokes-real-estate.ts	?	cash-flow-calculator	rental property cash flow calculator
+spokes-real-estate.ts	?	rental-income-calculator	rental income calculator
+spokes-real-estate.ts	?	cap-rate-calculator	cap rate calculator
+spokes-real-estate.ts	?	cash-on-cash-return-calculator	cash on cash return calculator
+spokes-real-estate.ts	?	roi-calculator	rental property ROI calculator
+spokes-real-estate.ts	?	depreciation-calculator	rental property depreciation calculator
+spokes-real-estate.ts	?	rental-income-tax-calculator	rental income tax calculator
+spokes-real-estate.ts	?	airbnb-calculator	Airbnb income calculator
+spokes-real-estate.ts	?	capital-gains-calculator	rental property capital gains calculator
+spokes-retirement.ts	?	401k-early-withdrawal-calculator	401k early withdrawal calculator
+spokes-retirement.ts	?	ira-early-withdrawal-calculator	ira early withdrawal calculator
+spokes-retirement.ts	?	401k-calculator	401k calculator
+spokes-retirement.ts	?	retirement-savings-calculator	retirement savings calculator
+spokes-retirement.ts	?	rmd-calculator	RMD calculator
+spokes-retirement.ts	?	fire-calculator	FIRE calculator
+spokes-retirement.ts	?	couples-retirement-calculator	couples retirement calculator
+spokes-retirement.ts	?	retirement-income-calculator	retirement income calculator
+spokes-retirement.ts	?	military-retirement-calculator	military retirement calculator
+spokes-retirement.ts	?	early-retirement-calculator	early retirement calculator
+spokes-retirement.ts	?	pension-calculator	retirement calculator with pension
+spokes-retirement.ts	?	social-security-retirement-calculator	retirement calculator with social security
+spokes-s-corp.ts	?	s-corp-reasonable-salary-calculator	s corp reasonable salary calculator
+spokes-s-corp.ts	?	llc-vs-s-corp-tax-calculator	llc vs s corp tax calculator
+spokes-s-corp.ts	?	quarterly-estimated-tax-calculator	quarterly estimated tax calculator
+spokes-self-employed.ts	?	1099-tax-calculator	1099 tax calculator
+spokes-self-employed.ts	?	how-much-to-set-aside-for-taxes	how much should i set aside for taxes 1099
+spokes-tax-resolution.ts	?	offer-in-compromise-calculator	offer in compromise calculator
+spokes-tax-resolution.ts	?	irs-payment-plan-calculator	irs payment plan calculator
+spokes-tax-resolution.ts	?	penalty-abatement-calculator	irs penalty abatement calculator
+spokes-tax-resolution.ts	?	back-taxes-impact-calculator	back taxes impact calculator

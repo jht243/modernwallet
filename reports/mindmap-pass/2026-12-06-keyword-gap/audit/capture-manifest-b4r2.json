@@ -1,0 +1,26 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write-b1",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/mortgage/50-year-mortgage-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/templates/budget-spreadsheet-template/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/property-tax-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "keyword-gap-2026-12-06"
+}

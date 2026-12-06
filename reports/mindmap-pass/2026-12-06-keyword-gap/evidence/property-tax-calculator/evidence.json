@@ -1,0 +1,122 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/property-tax-calculator/",
+  "readerQuestion": "How do I calculate my annual property tax bill? [PAA unread - no DataForSEO key; ac 48 question completions, how pattern: how property tax calculator works, how property tax is calculated]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A12"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Page top, directly under the opening answer",
+    "reason": "The reader's own inputs change the answer.",
+    "readerInputs": [
+      "See tool inputs in brief"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Value, ratio, exemptions and rate vary by reader"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers cannot see on this site how market value, the assessment ratio, exemptions and the rate unit combine into an annual bill and monthly escrow.",
+  "finding": "The New York Department of Taxation and Finance formula is taxes owed = taxable assessment x rate per thousand: a $150,000 taxable assessment at $50 per $1,000 is $7,500. For a $300,000 home at a 100% ratio with a $50,000 exemption and a 1.1% rate the bill is $2,750 ($229.17 a month); without the exemption it is $3,300; at a 50% ratio with a $25,000 exemption and 22 mills it is also $2,750. A 3% yearly rise takes the $2,750 bill to $3,095.15 in year 5.",
+  "conditions": "Reader-entered ratio, exemptions and rate; 1 mill is $1 per $1,000 (0.1%). Rates are set locally by taxing units (Texas Comptroller). No rates are stored or implied.",
+  "whatWouldChange": "Reassessment, assessment caps, new levies, special districts, credits or a different exemption would change the bill. Your tax bill controls.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/property-tax-calculator/cases.json",
+    "sha256": "5251e039aba17d591f21682b83358248632e362e85fc05fdd7d3362fcd98bbe4"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/ny-tax-property-calc.txt",
+      "sha256": "7509501c46c3c7aa6fd9ea358938d000690b47e3f1556f5d2d56d9b87fa591e1"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/tx-comptroller-property-tax.txt",
+      "sha256": "2279731fbfdd5e2486b7e24ef3279062ab7a696a6b807ae10d24091cd4693079"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/PropertyTaxCalculator.tsx",
+      "sha256": "be8a1f5c0347e8c6f69890fa9117c3e3e93a74ad6279cf78a0aa3cd0ed962fd0"
+    },
+    {
+      "path": "src/lib/property-tax.ts",
+      "sha256": "c4874d0efd06becf4ef4c867adbced49b8c30ced2005fd599b0d71949b5c7f8b"
+    },
+    {
+      "path": "scripts/test-batch34-libs.mjs",
+      "sha256": "a7d9993e04eaa3ae6547b63c605fcb3b3bfa2ef3271c6332d58936aeb36da44d"
+    }
+  ],
+  "method": "Python model (model.py, independent of the TypeScript engine) applies taxable = market value x ratio - exemptions and bill = taxable x rate for three scenarios plus the New York example; scripts/test-batch34-libs.mjs checks the engine.",
+  "units": "US dollars per year; percent; mills",
+  "limitations": "No jurisdiction's actual rate or ratio is used. Caps, abatements and special assessments are not modeled; exemptions are subtracted after the ratio.",
+  "counterexample": "If the estimate and your bill differ, look for exemptions, caps or levies the formula omits; consider an appeal only if assessed value exceeds market value.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/property-tax-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/property-tax-calculator/model.py",
+      "sha256": "65a1507a92fb3ced6ef6cc1d0b551af692d2b907c7d0002d39b79ceee8f5d3c1"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/ny-tax-property-calc.txt",
+        "sha256": "7509501c46c3c7aa6fd9ea358938d000690b47e3f1556f5d2d56d9b87fa591e1"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/tx-comptroller-property-tax.txt",
+        "sha256": "2279731fbfdd5e2486b7e24ef3279062ab7a696a6b807ae10d24091cd4693079"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/property-tax-calculator/output.json",
+      "sha256": "6911e539b4a988bd2003e84b3707017482a9a60d447062dac8a1c43ddf4311bc"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated from the formula published by the New York Department of Taxation and Finance and the local-rate-setting note from the Texas Comptroller. No rate table or client observation is claimed.",
+    "publicMethod": "In our internal calculation we computed three bills on a $300,000 home from different ratio, exemption and rate-unit combinations, plus a five-year projection at a 3% yearly rise. Readers can reproduce each row by entering the same values in the calculator below.",
+    "placement": "Top half, in the opening answer section, then repeated in Our Takeaway"
+  }
+}

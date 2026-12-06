@@ -1,0 +1,51 @@
+{
+ "slug": "dave-ramsey-investment-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gpt-6-sol",
+ "provider": "openai",
+ "requested_model": "gpt-6-sol",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_OPENAI_KEY",
+ "finish_reason": "STOP",
+ "words": 2699,
+ "floor": 1500,
+ "input_tokens": 30703,
+ "output_tokens": 5338,
+ "thinking_tokens": 919,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.124,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2699,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 1,
+   "found": [
+    0
+   ],
+   "applied": [],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2699
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 15423
+  }
+ },
+ "seconds": 49.3,
+ "response_id": "resp_04c2c81e483b97e4006b152943c9fc87d1851288aef46dec5b",
+ "generated_at": "2026-12-06T09:22:59+0000"
+}

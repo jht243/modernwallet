@@ -1,0 +1,70 @@
+{
+ "slug": "home-equity-loan-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gpt-6-sol",
+ "provider": "openai",
+ "requested_model": "gpt-6-sol",
+ "fallback_used": false,
+ "fallback_reason": null,
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "CONTENT_OPENAI_KEY",
+ "finish_reason": "STOP",
+ "words": 3006,
+ "floor": 1500,
+ "input_tokens": 30277,
+ "output_tokens": 5509,
+ "thinking_tokens": 710,
+ "cached_tokens": 0,
+ "est_cost_usd": 0.1227,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 3006,
+  "numbers_not_in_facts": [
+   "150000",
+   "320000"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    2,
+    0
+   ],
+   "applied": [
+    {
+     "id": "sections[4].content[2]",
+     "quote": "A calculated maximum cannot resolve a payment problem, and missed payments on a loan secured by the home put the home at risk.",
+     "replacement": "The calculated maximum does not include your existing mortgage payment, and missed payments on a loan secured by the home put the home at risk.",
+     "type": "inference",
+     "why": "SOURCE does not say a calculated maximum cannot resolve an existing payment problem."
+    },
+    {
+     "id": "takeaway.paragraphs[0]",
+     "quote": "The lender's cap and the loan terms you enter determine whether that result applies to your situation.",
+     "replacement": "Changing the lender's cap or the loan terms changes the estimate.",
+     "type": "inference",
+     "why": "The calculation excludes approval factors; entered cap and terms cannot establish whether it applies."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 3010
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 14782
+  }
+ },
+ "seconds": 64.1,
+ "response_id": "resp_0f170d7b39cf35fd006b152943a9b887d1901b3d8304817f2e",
+ "generated_at": "2026-12-06T09:23:14+0000"
+}

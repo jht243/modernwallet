@@ -1,0 +1,182 @@
+{
+  "slug": "sales-tax-calculator",
+  "metaTitle": "Sales Tax Calculator: Add or Remove Tax From a Price",
+  "metaDescription": "Calculate sales tax on any purchase or back out pre-tax amounts from receipt totals. Enter your combined rate to see tax owed, total price, and rounding.",
+  "h1": "Sales Tax Calculator",
+  "subtitle": "Calculate sales tax to add to a purchase or back out the pre-tax cost from a receipt total using your local combined rate.",
+  "introText": [
+    "To calculate sales tax on a purchase, multiply the pre-tax price by your combined tax rate, which means a $50.00 item at a 7% rate incurs $3.50 in tax for a $53.50 total. To back sales tax out of a receipt, divide the total by 1 plus the tax rate, which shows that a $107.00 receipt at a 7% rate contains $100.00 before tax and $7.00 in sales tax.",
+    "Our interactive tool computes both calculations without storing rates or requiring signups. You enter the pre-tax price or receipt total along with your state and local percentage rates to review the exact tax dollar amount, final price, and rounding adjustments."
+  ],
+  "inlineCta": {
+    "text": "Plan your personal budget with precision by modeling tax obligations alongside your take-home pay.",
+    "buttonLabel": "Check Paycheck Math",
+    "buttonHref": "/paycheck-calculator/"
+  },
+  "sections": [
+    {
+      "id": "sales-tax-calculator",
+      "heading": "Sales Tax Calculator and Comparison Scenarios",
+      "content": [
+        "In our internal calculation, we modeled three tax rate scenarios using an identical $200.00 pre-tax purchase at combined rates of 4%, 7%, and 10%. At a 4% combined rate, the purchase incurs $8.00 in tax for a $208.00 total. Increasing the rate to 7% raises the tax obligation to $14.00 for a $214.00 total. When the rate reaches 10%, the tax amount doubles compared to the initial bracket, generating $20.00 in tax for a $220.00 total.",
+        "The arithmetic demonstrates how local district additions compound the overall cost on identical merchandise. Each calculation applies standard rounding half up to the nearest cent. You can cross-reference your net purchasing power against our [paycheck calculator](/paycheck-calculator/) to understand how sales tax impacts take-home earnings on recurring household expenditures.",
+        "When to walk away (counterexample): Walk away if you are purchasing exempt items like qualifying groceries or prescription medicine in your jurisdiction. If an item is exempt in your state, it owes $0.00 in sales tax. Applying a general 7% rate to a $200.00 exempt purchase overstates your true total by $14.00. Skip the standard calculator total when buying non-taxable goods because the statutory tax rate does not apply to that merchandise."
+      ],
+      "table": {
+        "caption": "Modeled Sales Tax Obligations on a $200 Purchase Across Three Rates",
+        "headers": [
+          "Pre-Tax Price",
+          "Combined Rate",
+          "Tax Amount",
+          "Total Price"
+        ],
+        "rows": [
+          [
+            "$200.00",
+            "4%",
+            "$8.00",
+            "$208.00"
+          ],
+          [
+            "$200.00",
+            "7%",
+            "$14.00",
+            "$214.00"
+          ],
+          [
+            "$200.00",
+            "10%",
+            "$20.00",
+            "$220.00"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-sales-tax-is-calculated",
+      "heading": "How Sales Tax Is Calculated for Purchases and Receipts",
+      "content": [
+        "Adding sales tax to a price requires converting your combined tax rate from a percentage to a decimal, multiplying it by the purchase price, and rounding half up to the nearest cent. Once you have the tax figure, add it directly to the purchase price to obtain the final total.",
+        "Formula for adding sales tax:",
+        "Tax Amount = Price x Tax Rate",
+        "Total Price = Price + Tax Amount",
+        "For example, if you purchase a $50.00 item in a jurisdiction with a 7% combined rate, convert 7% to 0.07. Multiplying $50.00 by 0.07 yields $3.50 in tax. Adding $3.50 to $50.00 gives a final total of $53.50.",
+        "Removing sales tax from a receipt total requires reversing the process by dividing the final figure by 1 plus the tax rate expressed as a decimal. This calculation isolates the original pre-tax price from the tax collected.",
+        "Formula for removing sales tax:",
+        "Pre-Tax Price = Total Paid / (1 + Tax Rate)",
+        "Tax Amount = Total Paid - Pre-Tax Price",
+        "If you hold a receipt for $107.00 from a store charging a 7% combined rate, divide $107.00 by 1.07. The result is exactly $100.00 for the pre-tax price. Subtracting $100.00 from $107.00 leaves $7.00 as the sales tax collected.",
+        "In jurisdictions with fractional percentages, the reverse calculation follows the exact same formula. For instance, paying $10.00 under an 8.875% stacked rate gives a pre-tax amount of $9.18 ($10.00 / 1.08875 rounded) and an isolated tax figure of $0.82 ($10.00 - $9.18)."
+      ]
+    },
+    {
+      "id": "find-your-combined-rate",
+      "heading": "Find Your Combined Rate Across State and Local Jurisdictions",
+      "content": [
+        "Sales tax rates in the United States typically represent a stacked total of separate levies assessed by states, counties, cities, and special transit or school districts. A merchant collects the single combined rate that applies at the physical point of sale or delivery address.",
+        "Stacking occurs when local taxing authorities add optional surcharges on top of the statutory state rate. For instance, combining a 6.5% state rate with a 2.375% local county and city rate produces an 8.875% combined tax rate. Buying a $19.99 item under this 8.875% stacked rate generates $1.77 in sales tax ($19.99 x 0.08875 = $1.7741125, rounded half up), producing a final register charge of $21.76.",
+        "Because tax rates vary by address, you must consult primary sources rather than guessing municipal boundaries. The [Minnesota Department of Revenue rate calculator](https://www.revenue.state.mn.us/sales-tax-rate-calculator) demonstrates how state agencies publish combined rates searchable by address and 9-digit ZIP code. That portal notes that general tools do not include special local taxes on admissions, entertainment, liquor, lodging, or restaurant dining, and changes are published roughly 30 days before taking effect.",
+        "For multi-state compliance and statutory coordination, the [Streamlined Sales Tax Governing Board](https://www.streamlinedsalestax.org/) works with participating states and businesses to create simpler, more uniform sales and use tax systems. You should consult your receipt or your state revenue department to locate the active combined rate for your transaction."
+      ]
+    },
+    {
+      "id": "common-mistakes",
+      "heading": "Common Mistakes: Exemptions, Rounding Methods, and Use Tax",
+      "content": [
+        "Assuming every purchased item faces the same tax rate is a frequent budgeting mistake. State legislatures establish specific rules regarding taxable and non-taxable merchandise, frequently exempting groceries, prescription medications, or certain apparel from general sales taxes.",
+        "During designated [sales tax holidays](/guides/sales-tax-holidays-guide/), states lift tax collection on qualifying clothing, emergency supplies, or school gear below statutory price caps. Entering an exempt transaction into a standard calculator distorts your accounting because zero tax is legally due.",
+        "Rounding rules introduce another common discrepancy between shopping carts and registers. Tax can be calculated on the aggregated receipt subtotal or calculated on each item individually and summed.",
+        "In our internal calculation, we evaluated three $0.99 items purchased at an 8.25% sales tax rate to observe rounding divergence:",
+        "Method 1 (Subtotal Rounding): Multiplying the $2.97 subtotal ($0.99 x 3) by 0.0825 equals $0.245025. Rounded half up to the nearest cent, the sales tax is $0.25, bringing the total paid to $3.22.",
+        "Method 2 (Itemized Rounding): Multiplying an individual $0.99 item by 0.0825 equals $0.081675, which rounds down to $0.08 per item. Summing the tax across all three items yields $0.24 ($0.08 x 3).",
+        "The final register total differs by $0.01 depending on the seller's point-of-sale software configuration.",
+        "Another critical error involves confusing sales tax with use tax. When an out-of-state or online merchant does not collect tax on a taxable item delivered to your home, state law generally requires you to report and pay the tax yourself. To review how these obligations compare, examine our guide on [sales tax vs use tax](/compare/sales-tax-vs-use-tax/)."
+      ]
+    },
+    {
+      "id": "who-this-is-not-for",
+      "heading": "Who This Calculator Is Not For",
+      "content": [
+        "This tool is not designed for businesses seeking automated multi-state tax filing, automated nexus tracking, or specialized product taxability matrices. Merchants managing remote commerce across dozens of taxing jurisdictions require dedicated enterprise tax compliance software that monitors state-specific threshold rules.",
+        "This tool also does not apply to transactions involving exempt wholesale goods purchased with a valid resale certificate, or specialized excise taxes like lodging, alcohol, or car rental fees. Buyers evaluating tax obligations on untaxed out-of-state deliveries should consult their state revenue department for specific reporting schedules."
+      ]
+    },
+    {
+      "id": "what-would-change-our-answer",
+      "heading": "What Would Change the Calculation Results",
+      "content": [
+        "Our calculation results depend entirely on the combined rate and product taxability parameters provided by the user. Several legal and statutory adjustments will alter the final tax figures:",
+        "State legislative action altering the baseline state rate or municipal ballot measures modifying local district surcharges.",
+        "Purchasing an item that qualifies for a statutory exemption, such as groceries or prescription drugs, which reduces the tax owed to $0.00.",
+        "Shopping during an active state sales tax holiday that temporarily suspends collections on eligible items under designated price caps.",
+        "A seller utilizing per-item tax rounding rather than transaction subtotal rounding on multi-unit orders of identical low-cost goods."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "Use your actual register receipt or your official state revenue department portal to confirm your combined rate before calculating final costs. In our internal calculation, applying general tax rates to exempt goods created significant variances, such as overstating a $200.00 grocery bill by $14.00 under a 7% rate.",
+      "Always verify local product exemptions and point-of-sale rounding methods when balancing records. To calculate exact cash flow impacts on your household budget, enter your verified combined percentage into our sales tax calculator."
+    ],
+    "conditions": "One combined rate applied to the whole amount, entered by the reader. Cent rounding half up. No exemptions, caps, holidays or special local taxes are modeled.",
+    "whatWouldChange": "An exempt item, a state tax holiday, a rate cap or a local special tax changes the tax owed. The seller's receipt method decides rounding."
+  },
+  "faqItems": [
+    {
+      "question": "How do I calculate sales tax on a price?",
+      "answer": "Multiply the pre-tax price by your combined sales tax rate expressed as a decimal and round half up to the nearest cent. For example, a $50.00 purchase at a 7% rate requires multiplying $50.00 by 0.07, which yields $3.50 in sales tax for a total of $53.50."
+    },
+    {
+      "question": "How do I take sales tax out of a total receipt price?",
+      "answer": "Divide the total receipt price by 1 plus the tax rate as a decimal to find the pre-tax amount, then subtract the pre-tax amount from the total to isolate the tax. For instance, a $107.00 receipt at a 7% rate divided by 1.07 equals $100.00 before tax, leaving $7.00 in sales tax."
+    },
+    {
+      "question": "How do I find my combined sales tax rate?",
+      "answer": "Locate your combined rate by checking your store receipt or searching your address on your state revenue department website. Many states, such as Minnesota with its online rate locator, offer address and 9-digit ZIP code lookups that combine state, county, and municipal levies."
+    },
+    {
+      "question": "Does rounding change the total sales tax on a purchase?",
+      "answer": "Yes, rounding can change the final sales tax by a cent or more depending on whether the merchant rounds tax on each item individually or calculates tax on the subtotal. On three $0.99 items at an 8.25% rate, subtotal rounding produces $0.25 in tax while itemized rounding produces $0.24."
+    },
+    {
+      "question": "Are groceries subject to sales tax?",
+      "answer": "Whether groceries are taxed depends on the state and the specific item purchased. Many states exempt standard grocery food while taxing prepared meals or candy, so you must verify food definitions directly with your state revenue department."
+    },
+    {
+      "question": "Do online purchases have sales tax?",
+      "answer": "Online purchases generally incur sales tax if the remote seller meets state registration requirements to collect tax in your state. When an online retailer does not collect sales tax on a taxable item, use tax typically applies instead, which you report directly on your state tax return."
+    }
+  ],
+  "ctaTitle": "Calculate Your Sales Tax and Cash Flow",
+  "ctaText": "Use our sales tax calculator to add tax to an upcoming purchase, back out pre-tax figures from store receipts, and model local rate variations.",
+  "ctaButton": "Use Sales Tax Calculator",
+  "relatedLinks": [
+    {
+      "title": "Sales Tax vs Use Tax: What Is the Difference?",
+      "description": "Understand who collects sales tax, when use tax applies to out-of-state purchases, and how to report untaxed transactions.",
+      "href": "/compare/sales-tax-vs-use-tax/",
+      "category": "Tax Guides"
+    },
+    {
+      "title": "Paycheck Calculator",
+      "description": "Calculate take-home pay after federal, state, and payroll deductions to plan your net discretionary spending.",
+      "href": "/paycheck-calculator/",
+      "category": "Calculators"
+    },
+    {
+      "title": "Sales Tax Holidays Guide",
+      "description": "Explore state sales tax holiday rules, qualifying merchandise, statutory price limits, and true savings math.",
+      "href": "/guides/sales-tax-holidays-guide/",
+      "category": "Tax Guides"
+    }
+  ],
+  "sourceNote": "Calculated using standard decimal arithmetic with half-up cent rounding. Sourced from the Minnesota Department of Revenue sales tax rate calculator documentation and the Streamlined Sales Tax Governing Board statutory materials.",
+  "pricingNote": "The sales tax calculator does not store pre-loaded rates. All calculations rely on the specific combined percentage entered by the user.",
+  "publishedDate": "2026-12-06",
+  "updatedDate": "2026-12-06",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "When you're running business expenses or personal budgets, failing to separate pre-tax pricing from stacked municipal rates will distort your cash-flow projections. Always verify local product exemptions before relying on generic calculator totals."
+  }
+}

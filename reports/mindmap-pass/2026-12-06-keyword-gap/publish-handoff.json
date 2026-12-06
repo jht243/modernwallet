@@ -1,0 +1,241 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "keyword-gap-2026-12-06",
+  "producer": "MAIN",
+  "routes": [
+    "/apr-calculator/",
+    "/sales-tax-calculator/",
+    "/social-security-payment-schedule-calculator/",
+    "/mortgage/usda-loan-calculator/",
+    "/investing/dave-ramsey-investment-calculator/",
+    "/mortgage/50-year-mortgage-calculator/",
+    "/templates/budget-spreadsheet-template/",
+    "/property-tax-calculator/",
+    "/loan-payment-calculator/",
+    "/credit-card-interest-calculator/",
+    "/compare/sales-tax-vs-use-tax/",
+    "/guides/sales-tax-holidays-guide/",
+    "/guides/social-security-changes-2027/",
+    "/guides/2027-ssdi-cola/",
+    "/social-security-break-even-calculator/",
+    "/retirement/social-security-retirement-calculator/",
+    "/tax-bracket-calculator/",
+    "/paycheck-calculator/",
+    "/compare/usda-loan-vs-fha-loan/",
+    "/mortgage/fha-calculator/",
+    "/mortgage/refinance-calculator/",
+    "/mortgage/closing-cost-calculator/",
+    "/heloc-calculator/",
+    "/compare/heloc-vs-home-equity-loan/",
+    "/guides/dave-ramsey-12-percent-investment-return-explained/",
+    "/investing/compound-interest-calculator/",
+    "/compare/15-year-vs-30-year-mortgage/",
+    "/mortgage/affordability-calculator/",
+    "/guides/how-to-make-a-budget/",
+    "/budget/monthly-budget-calculator/",
+    "/guides/property-tax-appeal/",
+    "/mortgage/piti-calculator/"
+  ],
+  "nextAction": "Publish exact independently reviewed Mindmap output to main and verify live.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/7ce0b86058f838cc6d6970a8581bf68f277918b988267f126d01abd5993628fe/2026-12-06-keyword-gap.md",
+      "sha256": "7ce0b86058f838cc6d6970a8581bf68f277918b988267f126d01abd5993628fe",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/202018c9cbf8f953dee57e28a246a61ed646e9ce86b155749338e89fcd6bd537/preview-snapshot-b1r2.json",
+      "sha256": "202018c9cbf8f953dee57e28a246a61ed646e9ce86b155749338e89fcd6bd537",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/preview-snapshot-b1r2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/550844451471a2b8677d2ae63724757f1a0c4c9c17d289c65c44244f6c89fa09/preview-snapshot-b2r2.json",
+      "sha256": "550844451471a2b8677d2ae63724757f1a0c4c9c17d289c65c44244f6c89fa09",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/preview-snapshot-b2r2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/48cc15c26fadc3252b86a29d7e0cd68fa5487575ec667531938ffb746fcdd2e1/preview-snapshot-b3r2.json",
+      "sha256": "48cc15c26fadc3252b86a29d7e0cd68fa5487575ec667531938ffb746fcdd2e1",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/preview-snapshot-b3r2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/2e8e19c59bae99771375ace51ca262fd5027fc3266d95a466e06a2547e042030/preview-snapshot-b4r2.json",
+      "sha256": "2e8e19c59bae99771375ace51ca262fd5027fc3266d95a466e06a2547e042030",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/preview-snapshot-b4r2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/e0d79c6f77ce510dc7b69847c481e1a19b4284cb685a228ab75fea5c042e4cbc/preview-snapshot-links2.json",
+      "sha256": "e0d79c6f77ce510dc7b69847c481e1a19b4284cb685a228ab75fea5c042e4cbc",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/preview-snapshot-links2.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/77a926da698e077ff1dc7feffd1cc31698de15e049134a29746aadd6b5532cda/readiness.md",
+      "sha256": "77a926da698e077ff1dc7feffd1cc31698de15e049134a29746aadd6b5532cda",
+      "checkedAt": "2026-12-06T08:17:03.372279+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d",
+      "checkedAt": "2026-12-06T08:17:03.372279+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4",
+      "checkedAt": "2026-12-06T08:17:03.372279+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/77a926da698e077ff1dc7feffd1cc31698de15e049134a29746aadd6b5532cda/readiness.md",
+      "sha256": "77a926da698e077ff1dc7feffd1cc31698de15e049134a29746aadd6b5532cda",
+      "checkedAt": "2026-12-06T09:52:36.599286+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d",
+      "checkedAt": "2026-12-06T09:52:36.599286+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4",
+      "checkedAt": "2026-12-06T09:52:36.599286+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/af682e420098d18064a697e06e22d1dd515848c2f413126ca74bf6bec2fa4386/review-b1r2.json",
+      "sha256": "af682e420098d18064a697e06e22d1dd515848c2f413126ca74bf6bec2fa4386",
+      "checkedAt": "2026-12-06T09:52:36.599286+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report (reviewPair)",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/review-b1r2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/554bcec97dc82919cd5069b4e1b00a0acf4e9a1509337d9e77819004e10a53e5/review-b2r2.json",
+      "sha256": "554bcec97dc82919cd5069b4e1b00a0acf4e9a1509337d9e77819004e10a53e5",
+      "checkedAt": "2026-12-06T09:52:36.599286+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report (reviewPair)",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/review-b2r2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/47e951659741690fee35f887e1dbdca01d373ce8387801bc73dfbdb9386dcd6d/review-b3r2.json",
+      "sha256": "47e951659741690fee35f887e1dbdca01d373ce8387801bc73dfbdb9386dcd6d",
+      "checkedAt": "2026-12-06T09:52:36.599286+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report (reviewPair)",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/review-b3r2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/1559392c3ba86af1b2702f7b8aba22d86d7ae64d1f1f3e2a58ea98f8cbb84289/review-b4r2.json",
+      "sha256": "1559392c3ba86af1b2702f7b8aba22d86d7ae64d1f1f3e2a58ea98f8cbb84289",
+      "checkedAt": "2026-12-06T09:52:36.599286+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report (reviewPair)",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/review-b4r2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/b965554f4a825d752d9e5ca28ce0639f2f4c28ed869a787d3fb6811a09ecebbc/review-links2.json",
+      "sha256": "b965554f4a825d752d9e5ca28ce0639f2f4c28ed869a787d3fb6811a09ecebbc",
+      "checkedAt": "2026-12-06T09:52:36.599286+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report (reviewPair)",
+      "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/review-links2.json"
+    }
+  ],
+  "findings": [],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "previous": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/d4b616accf49817c22c1738f11b837cf8b98ba90d6551cf887397137f137148b/write-handoff.json",
+    "sha256": "d4b616accf49817c22c1738f11b837cf8b98ba90d6551cf887397137f137148b",
+    "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/write-handoff.json"
+  },
+  "reviewPairs": [
+    {
+      "snapshot": {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/202018c9cbf8f953dee57e28a246a61ed646e9ce86b155749338e89fcd6bd537/preview-snapshot-b1r2.json",
+        "sha256": "202018c9cbf8f953dee57e28a246a61ed646e9ce86b155749338e89fcd6bd537",
+        "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/preview-snapshot-b1r2.json"
+      },
+      "review": {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/af682e420098d18064a697e06e22d1dd515848c2f413126ca74bf6bec2fa4386/review-b1r2.json",
+        "sha256": "af682e420098d18064a697e06e22d1dd515848c2f413126ca74bf6bec2fa4386",
+        "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/review-b1r2.json"
+      }
+    },
+    {
+      "snapshot": {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/550844451471a2b8677d2ae63724757f1a0c4c9c17d289c65c44244f6c89fa09/preview-snapshot-b2r2.json",
+        "sha256": "550844451471a2b8677d2ae63724757f1a0c4c9c17d289c65c44244f6c89fa09",
+        "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/preview-snapshot-b2r2.json"
+      },
+      "review": {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/554bcec97dc82919cd5069b4e1b00a0acf4e9a1509337d9e77819004e10a53e5/review-b2r2.json",
+        "sha256": "554bcec97dc82919cd5069b4e1b00a0acf4e9a1509337d9e77819004e10a53e5",
+        "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/review-b2r2.json"
+      }
+    },
+    {
+      "snapshot": {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/48cc15c26fadc3252b86a29d7e0cd68fa5487575ec667531938ffb746fcdd2e1/preview-snapshot-b3r2.json",
+        "sha256": "48cc15c26fadc3252b86a29d7e0cd68fa5487575ec667531938ffb746fcdd2e1",
+        "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/preview-snapshot-b3r2.json"
+      },
+      "review": {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/47e951659741690fee35f887e1dbdca01d373ce8387801bc73dfbdb9386dcd6d/review-b3r2.json",
+        "sha256": "47e951659741690fee35f887e1dbdca01d373ce8387801bc73dfbdb9386dcd6d",
+        "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/review-b3r2.json"
+      }
+    },
+    {
+      "snapshot": {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/2e8e19c59bae99771375ace51ca262fd5027fc3266d95a466e06a2547e042030/preview-snapshot-b4r2.json",
+        "sha256": "2e8e19c59bae99771375ace51ca262fd5027fc3266d95a466e06a2547e042030",
+        "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/preview-snapshot-b4r2.json"
+      },
+      "review": {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/1559392c3ba86af1b2702f7b8aba22d86d7ae64d1f1f3e2a58ea98f8cbb84289/review-b4r2.json",
+        "sha256": "1559392c3ba86af1b2702f7b8aba22d86d7ae64d1f1f3e2a58ea98f8cbb84289",
+        "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/review-b4r2.json"
+      }
+    },
+    {
+      "snapshot": {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/e0d79c6f77ce510dc7b69847c481e1a19b4284cb685a228ab75fea5c042e4cbc/preview-snapshot-links2.json",
+        "sha256": "e0d79c6f77ce510dc7b69847c481e1a19b4284cb685a228ab75fea5c042e4cbc",
+        "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/preview-snapshot-links2.json"
+      },
+      "review": {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/blobs/b965554f4a825d752d9e5ca28ce0639f2f4c28ed869a787d3fb6811a09ecebbc/review-links2.json",
+        "sha256": "b965554f4a825d752d9e5ca28ce0639f2f4c28ed869a787d3fb6811a09ecebbc",
+        "originPath": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/review-links2.json"
+      }
+    }
+  ]
+}

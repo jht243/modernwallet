@@ -1,0 +1,228 @@
+{
+  "slug": "tax-filing-deadline-2027",
+  "metaTitle": "Tax Filing Deadline 2027: Dates for 2026 Tax Returns",
+  "metaDescription": "The 2026 individual return is due April 15, 2027, under IRS rules. See the derived dates, how to request an extension, and what late payment can cost.",
+  "h1": "Tax Filing Deadline 2027",
+  "subtitle": "The 2026 return dates are derived from IRS rules. An extension gives you more time to file, while payment remains due in April.",
+  "introText": [
+    "The tax filing deadline 2027 for your 2026 individual return is Thursday, April 15, and you can request a 6-month filing extension. We derived that date from the [Internal Revenue Service (IRS) filing rule](https://www.irs.gov/filing/individuals/when-to-file); the IRS page we read had not published a 2027 date.",
+    "If you need more time, request an extension by the April deadline and work out what you can pay by then."
+  ],
+  "inlineCta": {
+    "text": "The tax filing deadline and the amount you owe are separate questions. Use the calculator to explore the tax-bracket side of your estimate.",
+    "buttonLabel": "Explore Tax Brackets",
+    "buttonHref": "/tax-bracket-calculator/"
+  },
+  "sections": [
+    {
+      "id": "tax-filing-deadline-for-2026-returns",
+      "heading": "Tax Filing Deadline for 2026 Returns",
+      "content": [
+        "Individual 2026 returns are due Thursday, April 15, 2027, under the IRS filing rule. We derived the date because April 15 falls on a Thursday; the [IRS filing page](https://www.irs.gov/filing/individuals/when-to-file) we read listed the prior return's date instead of announcing one for 2027. A timely [Form 4868 extension](https://www.irs.gov/forms-pubs/about-form-4868) moves the filing date to Friday, October 15, 2027. It does not move the payment date.",
+        "In our internal calculation, we compared three ways to handle a $5,000 unpaid balance. We used the IRS monthly [failure-to-file rate](https://www.irs.gov/payments/failure-to-file-penalty) and [failure-to-pay rate](https://www.irs.gov/payments/failure-to-pay-penalty). The table shows penalties only; interest is excluded. Paying by April and filing by the extended October date produces $0 in modeled penalties. Keeping the full balance unpaid until October produces $150 in failure-to-pay penalties. Filing and paying on July 15 without an extension produces $750: $675 for filing late and $75 for paying late.",
+        "The July calculation applies the IRS rule that reduces the filing penalty when both penalties apply in the same month. If you can file and pay by April 15, the modeled penalties are also $0. Use the [tax bracket calculator](/tax-bracket-calculator/) to explore the amount you may need to pay; the table assumes exactly $5,000 remains unpaid. Walk away from this result if your balance differs, you qualify for a different deadline or relief, or you expect a refund instead of owing tax. In particular, skip an extension as a way to delay payment: an unpaid balance can incur the monthly payment penalty and interest after April 15."
+      ],
+      "table": {
+        "caption": "Our penalty calculation on a $5,000 unpaid balance. Dates are derived from IRS rules; interest is excluded.",
+        "headers": [
+          "Filing and payment choice",
+          "Filing date",
+          "Payment date",
+          "Failure to file",
+          "Failure to pay",
+          "Total penalties"
+        ],
+        "rows": [
+          [
+            "Extend with Form 4868; pay by April",
+            "October 15, 2027",
+            "April 15, 2027",
+            "$0",
+            "$0",
+            "$0"
+          ],
+          [
+            "Extend; file and pay in October",
+            "October 15, 2027",
+            "October 15, 2027",
+            "$0",
+            "$150",
+            "$150"
+          ],
+          [
+            "Do not extend; file and pay in July",
+            "July 15, 2027",
+            "July 15, 2027",
+            "$675",
+            "$75",
+            "$750"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "tax-filing-deadline-2027-key-dates",
+      "heading": "Tax Filing Deadline 2027 Key Dates",
+      "content": [
+        "The April and October dates below are derived dates for individual 2026 returns, not dates announced on the IRS page we read. The IRS rule puts a calendar-year individual return on April 15, unless the date falls on a Saturday, Sunday or legal holiday. The deadline then moves to the next business day. April 15, 2027, is a Thursday, and October 15, 2027, is a Friday.",
+        "Treat filing and payment as separate entries on your calendar. The April date is the original deadline for both. If you cannot file then, submit Form 4868 by that original due date to request an automatic 6-month filing extension. The October date applies to filing when you have that extension; it does not replace the April payment deadline.",
+        "The April deadline also matters if you plan to mail a return. The IRS says a return is on time when it is properly addressed, postmarked and mailed by the due date. That mailing rule concerns whether the return was filed on time. It does not turn an October filing extension into extra time to pay.",
+        "Estimated payments are a separate question. The [IRS estimated-tax page](https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes) says individuals generally must make them if they expect to owe $1,000 or more when they file. This table does not assign dates to estimated payments, so do not use the April or October return dates as an estimated-payment schedule. Check the linked IRS page for the dates that apply."
+      ],
+      "table": {
+        "caption": "Individual 2026 return dates calculated from IRS rules; estimated-payment dates are not included.",
+        "headers": [
+          "Event",
+          "Date",
+          "What the date covers",
+          "Status"
+        ],
+        "rows": [
+          [
+            "Original return deadline",
+            "Thursday, April 15, 2027",
+            "File the return and pay tax owed",
+            "Derived from IRS rule"
+          ],
+          [
+            "Request Form 4868",
+            "By Thursday, April 15, 2027",
+            "Request more time to file; payment remains due",
+            "Derived from IRS rule"
+          ],
+          [
+            "Extended return deadline",
+            "Friday, October 15, 2027",
+            "File after a timely extension request",
+            "Derived from IRS rule"
+          ],
+          [
+            "Estimated payments",
+            "Check IRS schedule",
+            "Separate payment obligation",
+            "No dates stated here"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-happens-if-you-miss-the-deadline",
+      "heading": "What Happens If You Miss the Deadline",
+      "content": [
+        "Missing the filing deadline when tax remains due can produce a failure-to-file penalty. The IRS calculates it as 5% of tax due, after subtracting tax paid on time and available credits, for each month or part of a month the return is late. The penalty is capped at 25%. A timely extension changes the filing deadline used for that penalty. Without an extension, the original filing deadline applies.",
+        "Missing the payment deadline can produce a different charge even when you requested an extension. The IRS failure-to-pay penalty is 0.5% of unpaid tax for each month or part of a month, up to 25%. The IRS charges interest on penalties too. Our scenario table leaves interest out, so its totals are lower than a bill that includes interest.",
+        "The two monthly rates do not simply add to 5.5% when both penalties apply in the same month. The IRS reduces the failure-to-file rate by the failure-to-pay rate for those overlapping months. At the stated rates, that means 4.5% for filing plus 0.5% for payment. On the modeled $5,000 balance, filing and paying 3 months late without an extension produces $675 in filing penalties and $75 in payment penalties. The modeled total is $750 before interest.",
+        "For Forms 1040 and 1120 due after December 31, 2025, the IRS also states a minimum failure-to-file penalty when the return is more than 60 days late. That minimum is $525 or 100% of the underpayment, whichever is less. It does not replace the larger $675 filing penalty in our July scenario. A different balance or filing date can change the comparison, so use the [IRS failure-to-file rules](https://www.irs.gov/payments/failure-to-file-penalty) rather than treating $750 as a universal late-filing charge.",
+        "If you filed on time as an individual and have an approved payment plan, the IRS says the failure-to-pay rate drops to 0.25% per month or part of a month during that plan. The IRS also says it may remove or reduce a penalty for reasonable cause. Those conditions can lower the applicable penalty; neither is assumed in our table. If you cannot pay in full, filing on time avoids adding an avoidable filing penalty to the unpaid balance."
+      ]
+    },
+    {
+      "id": "when-the-date-moves",
+      "heading": "When the Date Moves",
+      "content": [
+        "The standard IRS due date moves to the next business day if the 15th falls on a Saturday, Sunday or legal holiday. Our derived April 15, 2027, date does not need a weekend adjustment because it falls on a Thursday. The derived October 15 extension date falls on a Friday. Check the [IRS when-to-file page](https://www.irs.gov/filing/individuals/when-to-file) before relying on either derived date, because that page had not announced 2027 dates when we read it.",
+        "Some filers may have relief beyond the ordinary calendar rule. The IRS says qualifying service in a combat zone or contingency operation provides at least 180 days after leaving to file and pay. That relief can move both obligations, unlike an ordinary Form 4868 filing extension. The number of days alone does not identify your personal deadline; use the [IRS filing guidance](https://www.irs.gov/filing/individuals/when-to-file) to determine whether the provision applies.",
+        "The IRS also describes relief connected to a presidentially declared disaster or terroristic or military action. Depending on the deadline the IRS specifies, that relief can allow up to one year after the usual due date to file and pay. We have not assigned a relief date to any location or event. If you think relief applies, check the [IRS filing page](https://www.irs.gov/filing/individuals/when-to-file) for the specified deadline before following the standard April date.",
+        "These exceptions change the answer in different ways. The weekend and holiday rule adjusts the ordinary due date. A Form 4868 request changes the filing date while leaving the payment date in place. Qualifying combat-zone or specified disaster relief can affect both filing and payment. Identify which rule applies to you before using the penalty table, which assumes the ordinary April payment deadline."
+      ]
+    },
+    {
+      "id": "refund-timing",
+      "heading": "Refund Timing",
+      "content": [
+        "The filing deadline does not tell you when a refund will arrive. The [IRS refund page](https://www.irs.gov/refunds) says a typical refund takes 3 weeks from the date you e-file. For a mailed return, the typical time is 6 or more weeks from the date the IRS receives it. Those are typical periods, so they do not turn a filing date into a promised refund date.",
+        "You can check status before the typical refund period ends. The IRS says status becomes available 24 hours after you e-file a current-year return or 4 weeks after you file a paper return. If you have filed and are waiting, use the [IRS refund tracker](https://www.irs.gov/refunds) instead of calculating an arrival date from the tax filing deadline.",
+        "A return that includes the Earned Income Credit has a separate timing constraint: the IRS says those refunds are held until mid-February by law. The IRS also says a refund may be reduced to pay past-due taxes or certain other debts. Either condition can change the amount or timing you expected. The [refund page](https://www.irs.gov/refunds) is the place to check status and the IRS explanation of possible delays or reductions.",
+        "If you expect a refund rather than a balance due, the $5,000 penalty example does not describe your return. Its filing and payment penalties were calculated on unpaid tax. You may still want to file so the IRS can process the return and any refund; use the refund tracker only after you submit it and the IRS status window has opened."
+      ]
+    },
+    {
+      "id": "who-this-is-not-for",
+      "heading": "Who This Is Not For",
+      "content": [
+        "The standard April and October dates are not a personal deadline for someone whose filing and payment dates qualify for different IRS relief. Combat-zone service and specified disaster relief may change both dates. Check the [IRS filing guidance](https://www.irs.gov/filing/individuals/when-to-file) for the rule that applies before marking either date as final.",
+        "The penalty table is also a poor fit if you do not owe $5,000. It assumes the entire $5,000 remains unpaid until the payment date shown in each row, and it excludes interest. If you expect a refund, use the [IRS refund page](https://www.irs.gov/refunds) for timing and status instead of using an unpaid-balance example to predict a charge.",
+        "Do not use this return-deadline table to schedule estimated payments. The IRS says the general estimated-payment requirement can apply when an individual expects to owe $1,000 or more at filing, but the table gives no estimated-payment dates. Use the [IRS estimated-tax page](https://www.irs.gov/businesses/small-businesses-self-employed/estimated-taxes) for that separate schedule."
+      ]
+    },
+    {
+      "id": "what-would-change-our-answer",
+      "heading": "What Would Change Our Answer",
+      "content": [
+        "An IRS announcement of a different 2027 date would replace our derived date. The [IRS when-to-file page](https://www.irs.gov/filing/individuals/when-to-file) is the source to recheck before you file or request an extension. A qualifying relief provision could move your filing and payment dates beyond the standard dates shown here.",
+        "Your balance and payment date also change the penalty answer. Paying the modeled $5,000 by April 15 while filing by the extended October date produced $0 in our calculation. Leaving it unpaid until October produced $150 before interest. If you expect a refund, neither unpaid-balance result applies to that return. If you filed on time and enter an approved payment plan, the stated IRS monthly payment-penalty rate may be lower than the rate we modeled.",
+        "For a separate estimate of tax rather than a deadline calculation, start with the [2026 tax brackets](/guides/2026-tax-brackets/) and explore the [tax bracket calculator](/tax-bracket-calculator/). The [paycheck calculator](/paycheck-calculator/) is another route for examining paycheck numbers. None of those routes changes the IRS filing or payment rule."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "Mark April 15, 2027, as the derived filing and payment date for an individual 2026 return. If you need more time to prepare the return, request Form 4868 by that original date. Our calculation shows why the payment date deserves its own entry: delaying a modeled $5,000 payment until the extended October filing date adds $150 in failure-to-pay penalties before interest.",
+      "The IRS page we read had not announced 2027 dates, and qualifying relief may change both obligations. Recheck the [IRS filing rule](https://www.irs.gov/filing/individuals/when-to-file), then mark the tax filing deadline 2027 and the payment date that applies to you."
+    ],
+    "conditions": "The April and October 2027 dates are derived for an individual 2026 return under the ordinary IRS rule. The penalty comparison assumes a $5,000 unpaid balance and excludes interest.",
+    "whatWouldChange": "A different IRS-announced date, qualifying relief, a different unpaid balance, a refund due, an approved payment plan or reasonable-cause relief could change the date or penalty answer."
+  },
+  "faqItems": [
+    {
+      "question": "When is the tax deadline for 2026 returns?",
+      "answer": "The derived deadline for an individual 2026 return is Thursday, April 15, 2027. We applied the [IRS filing rule](https://www.irs.gov/filing/individuals/when-to-file); the page we read had not announced a 2027 date. Recheck that IRS page before relying on the calculation."
+    },
+    {
+      "question": "How do I extend my tax filing deadline?",
+      "answer": "Request the automatic 6-month filing extension with [Form 4868](https://www.irs.gov/forms-pubs/about-form-4868) by the original due date. Under the derived dates, that means requesting it by April 15, 2027, to file by October 15, 2027. Pay tax owed by the original deadline to avoid possible payment penalties."
+    },
+    {
+      "question": "Does an extension give me more time to pay?",
+      "answer": "No. [IRS filing guidance](https://www.irs.gov/filing/individuals/when-to-file) says the extension gives more time to file, not to pay. In our $5,000 example, paying at the October extended filing date instead of the April payment deadline produces $150 in modeled payment penalties before interest."
+    },
+    {
+      "question": "What is the penalty for filing a return late?",
+      "answer": "The [IRS failure-to-file penalty](https://www.irs.gov/payments/failure-to-file-penalty) is generally 5% of tax due after timely payments and available credits for each month or part of a month late, up to 25%. When a failure-to-pay penalty applies in the same month, the filing rate is reduced by that payment rate. The amount depends on the unpaid tax and the applicable filing deadline."
+    },
+    {
+      "question": "What happens if I file on time but pay late?",
+      "answer": "The [IRS failure-to-pay penalty](https://www.irs.gov/payments/failure-to-pay-penalty) generally runs at 0.5% of unpaid tax for each month or part of a month, up to 25%. Filing on time avoids a filing penalty, but it does not stop a payment penalty or interest on the unpaid balance."
+    },
+    {
+      "question": "What if I am owed a refund?",
+      "answer": "The $5,000 unpaid-balance penalty example does not apply if you have no unpaid tax. After filing, check the [IRS refund page](https://www.irs.gov/refunds) for status. The IRS says status is available 24 hours after e-filing a current-year return or 4 weeks after filing a paper return."
+    },
+    {
+      "question": "Can the tax filing deadline move?",
+      "answer": "Yes. The [IRS filing rule](https://www.irs.gov/filing/individuals/when-to-file) moves a due date to the next business day when the 15th falls on a Saturday, Sunday or legal holiday. Qualifying combat-zone service or specified disaster relief can also change filing and payment deadlines. Check the linked IRS guidance for the deadline that applies."
+    }
+  ],
+  "ctaTitle": "Separate Your Filing Date From Your Tax Estimate",
+  "ctaText": "The derived 2027 dates tell you when to act. Explore your tax figures separately before deciding how much to pay by the original deadline.",
+  "ctaButton": "Explore Tax Brackets",
+  "relatedLinks": [
+    {
+      "title": "2026 Tax Brackets",
+      "description": "See the brackets for the tax year covered by this return.",
+      "href": "/guides/2026-tax-brackets/",
+      "category": "Guide"
+    },
+    {
+      "title": "Tax Bracket Calculator",
+      "description": "Explore tax-bracket figures separately from the filing-date calculation.",
+      "href": "/tax-bracket-calculator/",
+      "category": "Calculator"
+    },
+    {
+      "title": "Paycheck Calculator",
+      "description": "Examine paycheck numbers alongside your return-planning work.",
+      "href": "/paycheck-calculator/",
+      "category": "Calculator"
+    }
+  ],
+  "sourceNote": "The April 15 and October 15, 2027, dates are our calculations from the [IRS when-to-file rule](https://www.irs.gov/filing/individuals/when-to-file), not 2027 dates announced on the IRS page read December 6, 2026. Extension details come from the [IRS Form 4868 page](https://www.irs.gov/forms-pubs/about-form-4868). Penalty inputs come from the IRS [failure-to-file](https://www.irs.gov/payments/failure-to-file-penalty) and [failure-to-pay](https://www.irs.gov/payments/failure-to-pay-penalty) pages. Refund timing comes from [IRS refunds](https://www.irs.gov/refunds). Recheck IRS guidance before acting.",
+  "pricingNote": "The dollar amounts are our modeled penalties on a $5,000 unpaid balance, not a quoted charge for every return. Interest is excluded.",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "As a former intelligence analyst, I'd keep the filing date and payment date on separate lines: April 15 is the derived payment deadline even if you file in October. Don't use Form 4868 to postpone a $5,000 payment; our six-month example adds $150 in penalties before interest."
+  },
+  "publishedDate": "2026-12-06",
+  "updatedDate": "2026-12-06"
+}

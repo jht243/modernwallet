@@ -1,0 +1,247 @@
+{
+  "slug": "full-retirement-age-calculator",
+  "metaTitle": "Full Retirement Age Calculator: Your Social Security Age",
+  "metaDescription": "Enter your birth date to find your full retirement age, the month unreduced Social Security retirement benefits can begin, and your earliest claim month.",
+  "h1": "Full Retirement Age Calculator",
+  "subtitle": "Find the age and calendar month that apply to retirement benefits on your own record.",
+  "introText": [
+    "Your full retirement age is 67 years if you were born in 1960 or later, except on January 1. Enter your birth date in the calculator below to find your exact age and the month you reach it under [Social Security Administration rules](https://secure.ssa.gov/apps10/poms.nsf/lnx/0200302400).",
+    "You can also compare that month with the earliest month retirement benefits could begin on your own record."
+  ],
+  "inlineCta": {
+    "text": "After finding your full retirement age, compare claiming months using the Social Security break-even calculator.",
+    "buttonLabel": "Compare Claiming Ages",
+    "buttonHref": "/social-security-break-even-calculator/"
+  },
+  "sections": [
+    {
+      "id": "full-retirement-age-calculator",
+      "heading": "Full Retirement Age Calculator",
+      "content": [
+        "The full retirement age calculator takes your birth month, day, and year and returns the age and date you reach full retirement age. It also shows the first month unreduced retirement benefits can begin, the earliest retirement benefit month, the number of months between those benefit months, and the month you attain age 70. The available birth years are 1938 to 2010. The calculator starts with June 15, 1965, which produces a full retirement age of 67 years; replace that date with yours.",
+        "At The Modern Wallet, we calculated the examples below from [42 U.S.C. 416(l)](https://www.law.cornell.edu/uscode/text/42/416) and the Social Security Administration's [day-before-birthday rule](https://secure.ssa.gov/apps10/poms.nsf/lnx/0200302400). For June 15, 1957, full retirement age arrives at 66 years and 6 months. For June 15, 1960, it arrives at 67 years. January 1, 1960 gives a different result: 66 years and 10 months, because that person attains age 62 in the preceding calendar year. The gap between the earliest benefit month and the full-retirement-age month is our own comparison measure, not an official figure. It shows how many months separate the dates; it does not calculate a payment reduction.",
+        "Walk away from this result if you are checking survivor benefits or if the birth date in your Social Security Administration record differs from the date you entered. Survivor benefits have a different age basis. For an amount comparison after this date lookup, use the [Social Security break-even calculator](/social-security-break-even-calculator/)."
+      ],
+      "table": {
+        "caption": "Three birth-date scenarios calculated from the statute and Social Security Administration age-attainment rules",
+        "headers": [
+          "Birth date",
+          "Full retirement age",
+          "Date attained",
+          "Earliest benefit month",
+          "Months to full-retirement-age month"
+        ],
+        "rows": [
+          [
+            "June 15, 1957",
+            "66 years, 6 months",
+            "December 14, 2023",
+            "July 2019",
+            "53 months"
+          ],
+          [
+            "June 15, 1960",
+            "67 years",
+            "June 14, 2027",
+            "July 2022",
+            "59 months"
+          ],
+          [
+            "January 1, 1960",
+            "66 years, 10 months",
+            "October 31, 2026",
+            "January 2022",
+            "57 months"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "full-retirement-age-by-birth-year",
+      "heading": "Full Retirement Age by Birth Year",
+      "content": [
+        "Full retirement age depends on the year a person attains early retirement age, which is 62 for retirement benefits on their own record under [42 U.S.C. 416(l)](https://www.law.cornell.edu/uscode/text/42/416). The table translates that statutory rule into birth years. It gives the usual result for each listed year; a January 1 birthday can take the preceding year's result because age is attained the day before the birthday.",
+        "The earlier part of the table rises in two-month steps from 65 years and 2 months for a 1938 birth to 65 years and 10 months for a 1942 birth. Birth years 1943 through 1954 share an age of 66 years. Another series of two-month steps covers 1955 through 1959. For 1960 or later, the listed age is 67 years, subject to the January 1 exception.",
+        "Use your complete birth date when a calendar month matters. A birth-year row tells you the age, but it cannot tell you whether you attain that age in your birthday month or the preceding month. For example, someone born June 1, 1962 attains full retirement age on May 31, 2029. The first month unreduced retirement benefits can begin is May 2029 under the [Social Security Administration's rule for the month full retirement age is attained](https://secure.ssa.gov/poms.nsf/lnx/0300615015). Someone reading only the birth year and birthday month could miss that earlier calendar month.",
+        "The calculator performs that date step for you. If you use the table instead, find the age first and then apply the day-before-birthday rule. Keep the age-attainment date separate from the date a payment arrives: this table addresses age and benefit entitlement months, not a payment schedule."
+      ],
+      "table": {
+        "caption": "Full retirement age derived from 42 U.S.C. 416(l); January 1 birthdays require the preceding-year check",
+        "headers": [
+          "Birth year",
+          "Full retirement age"
+        ],
+        "rows": [
+          [
+            "1938",
+            "65 years, 2 months"
+          ],
+          [
+            "1939",
+            "65 years, 4 months"
+          ],
+          [
+            "1940",
+            "65 years, 6 months"
+          ],
+          [
+            "1941",
+            "65 years, 8 months"
+          ],
+          [
+            "1942",
+            "65 years, 10 months"
+          ],
+          [
+            "1943 to 1954",
+            "66 years"
+          ],
+          [
+            "1955",
+            "66 years, 2 months"
+          ],
+          [
+            "1956",
+            "66 years, 4 months"
+          ],
+          [
+            "1957",
+            "66 years, 6 months"
+          ],
+          [
+            "1958",
+            "66 years, 8 months"
+          ],
+          [
+            "1959",
+            "66 years, 10 months"
+          ],
+          [
+            "1960 or later",
+            "67 years"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "claiming-before-or-after-full-retirement-age",
+      "heading": "Claiming Before or After Full Retirement Age",
+      "content": [
+        "Retirement benefits are reduced for each month of entitlement before the month you attain full retirement age, according to the Social Security Administration's [benefit-month policy](https://secure.ssa.gov/poms.nsf/lnx/0300615015). Unreduced retirement benefits can begin in the month full retirement age is attained, regardless of the day in that month. That distinction is why the calculator shows both an exact attainment date and a benefit month.",
+        "For a June 15, 1960 birth, the calculated earliest retirement benefit month is July 2022. Full retirement age is attained June 14, 2027, and June 2027 is the first month unreduced benefits can begin. The 59-month span between those months is our own comparison measure, not an official benefit-reduction figure. It gives you a time span to investigate; it does not tell you how much a monthly payment would change. The [Social Security Administration's age-reduction page](https://www.ssa.gov/benefits/retirement/planner/agereduction.html) is the source to use for its published early-claiming rules.",
+        "The calculator also reports the month you attain age 70. For that June 15, 1960 birth, it reports June 2030. Treat this as another date for comparing a possible claim, not as an estimate of its payment. The date lookup does not calculate delayed retirement credits, earnings-based benefit amounts, or a best claiming age.",
+        "Compare the dates with the cash-flow question you need to answer. The [retirement calculator with Social Security](/retirement/social-security-retirement-calculator/) can place benefit assumptions alongside a retirement plan; this page supplies the age and month to use as reference points. If you want to compare claiming ages rather than locate your full-retirement-age month, use the [Social Security break-even calculator](/social-security-break-even-calculator/). Neither date alone settles a decision that also depends on health, other income, and spouse benefits.",
+        "The month a benefit can begin and the month a payment appears answer different questions. Once you have a possible claiming month, use the [Social Security payment schedule calculator](/social-security-payment-schedule-calculator/) for the separate payment-timing question."
+      ]
+    },
+    {
+      "id": "born-on-january-1-or-first-of-month",
+      "heading": "Born on January 1 or the 1st of the Month",
+      "content": [
+        "A person attains an age on the day before their birthday under the Social Security Administration's [age-attainment rule](https://secure.ssa.gov/apps10/poms.nsf/lnx/0200302400). If your birthday is January 1, you attain each age on December 31 of the preceding year. That changes which statutory birth-year row applies near a change in full retirement age. If your birthday falls on the 1st of another month, you attain the age on the last day of the preceding month.",
+        "Consider January 1, 1960. The year alone points to 67 years in the usual birth-year table. The person attains age 62 on December 31 of the preceding year, so the applicable full retirement age is 66 years and 10 months. That age is attained October 31, 2026. October 2026 is therefore the first month unreduced retirement benefits can begin. The calculator also reports January 2022 as the earliest retirement benefit month and December 2029 as the month age 70 is attained.",
+        "A first-of-month birthday can move the full-retirement-age month without changing the listed age. A person born June 1, 1962 has a full retirement age of 67 years and attains it May 31, 2029. Unreduced retirement benefits can begin with May 2029. Entering the complete date avoids treating June as that person's first unreduced month.",
+        "The earliest month for age-62 retirement benefits follows another rule: the person must be 62 throughout the entire month. The Social Security Administration explains both rules on its [day-of-birth benefits page](https://secure.ssa.gov/poms.nsf/lnx/0300615015). That is why you should read the calculator's earliest benefit month separately from its full-retirement-age date. A birth date on the 1st can shift the latter into the preceding month; it does not give every birthday the same earliest-claim month.",
+        "If a result near a month or year boundary looks unexpected, check the birth date entered and read the displayed rule note. For a discrepancy involving the birth date on your Social Security Administration record, the record needs to be resolved before relying on a calculated month."
+      ]
+    },
+    {
+      "id": "how-to-read-the-full-retirement-age-calculator",
+      "heading": "How to Read the Full Retirement Age Calculator",
+      "content": [
+        "The full retirement age calculator returns dates for retirement benefits on your own record, not a recommended claim date. Start with the full-retirement-age result in years and months. Then read the date attained and the first month unreduced benefits can begin. Those fields can show different kinds of information even when they refer to the same point in the claiming timeline: one is a calendar day, and the other is an entitlement month.",
+        "Next, compare the earliest retirement benefit month with that unreduced month. The month count describes the gap if benefits begin at the earliest eligible month. It is our own comparison measure, not an official reduction factor. Moving from the gap to a dollar decision requires benefit information that a birth date cannot supply. Use the [retirement calculator with Social Security](/retirement/social-security-retirement-calculator/) to consider benefit amounts in a broader plan, and the [Social Security break-even calculator](/social-security-break-even-calculator/) to compare possible claiming ages.",
+        "Finally, read the age-70 month as a date marker. The calculator does not attach a monthly benefit to it. For a June 15, 1960 birth, June 2030 is the age-70 month shown by our calculation. July 2022 and June 2027 are the earliest and full-retirement-age benefit months. Seeing those dates together helps you frame the question to take to the Social Security Administration's [published early-claiming information](https://www.ssa.gov/benefits/retirement/planner/agereduction.html), without mistaking the calendar-month gap for a payment estimate.",
+        "If the calculator displays a January 1 or first-of-month note, keep it with the result. Those dates are the cases in which a quick birth-year lookup is most likely to give you the right age but the wrong applicable year or benefit month."
+      ]
+    },
+    {
+      "id": "who-this-is-not-for",
+      "heading": "Who This Is Not For",
+      "content": [
+        "This calculator is for old-age retirement benefits on your own record. Do not use its full-retirement-age result as a survivor-benefit age. [42 U.S.C. 416(l)](https://www.law.cornell.edu/uscode/text/42/416) uses age 60 as early retirement age for widow's and widower's benefits, rather than the age-62 basis used for old-age benefits. The Social Security Administration's [separate age-attainment chart for benefit types](https://secure.ssa.gov/poms.nsf/lnx/0300615004) shows why the resulting ages and months can differ.",
+        "The result also does not settle a spouse-benefit or disability question. If either is the benefit you mean, do not transfer this own-record retirement date to that claim. Identify the benefit type before comparing dates. The [Social Security Administration's benefit-type chart](https://secure.ssa.gov/poms.nsf/lnx/0300615004) is a starting point for the retirement-versus-survivor distinction; the own-record calculator should remain an own-record lookup.",
+        "This calculator is also a poor stopping point if you need a monthly payment amount. It asks for a birth date, not the information needed to estimate a benefit. A person deciding whether an earlier payment is preferable to waiting needs more than the number of intervening months. Use the [retirement calculator with Social Security](/retirement/social-security-retirement-calculator/) for a planning estimate, then compare claiming ages with the [Social Security break-even calculator](/social-security-break-even-calculator/)."
+      ]
+    },
+    {
+      "id": "what-would-change-our-answer",
+      "heading": "What Would Change Our Answer",
+      "content": [
+        "A change to [42 U.S.C. 416(l)](https://www.law.cornell.edu/uscode/text/42/416) would change the statutory ages this calculator applies. A different birth date in a Social Security Administration record could change the applicable age, attainment date, or benefit month. If either issue applies, use the controlling rule and record rather than treating a date entered here as a final determination.",
+        "The benefit type changes the question as well. The January 1, 1960 example produces 66 years and 10 months for old-age retirement benefits on the person's own record. It does not establish that same age for survivor benefits. The Social Security Administration's [benefit-type age chart](https://secure.ssa.gov/poms.nsf/lnx/0300615004) sets out the distinction for births around the transition years.",
+        "A date result cannot resolve whether claiming early fits your circumstances. Earlier entitlement means more months before full retirement age for which the [Social Security Administration's reduction rule](https://secure.ssa.gov/poms.nsf/lnx/0300615015) applies. Health, other income, and spouse benefits may change how you weigh that tradeoff. Use the full-retirement-age month as the reference point, then compare benefit amounts and timing separately instead of treating age 67 or age 70 as an automatic instruction."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "Use your full retirement age as an anchor for comparing claiming months, not as an instruction to claim in that month. Our internal calculation applied the statute and the Social Security Administration's day-before-birthday rule to complete birth dates. It found that a June 15, 1960 birth reaches full retirement age at 67 years in June 2027, while a January 1, 1960 birth uses the preceding year's age rule and reaches 66 years and 10 months in October 2026.",
+      "If you are considering survivor benefits, the own-record result does not apply; use the Social Security Administration's [benefit-type age chart](https://secure.ssa.gov/poms.nsf/lnx/0300615004). If you are comparing payments, use benefit amounts rather than the calculator's month gap alone. Enter your complete birth date in the full retirement age calculator, then compare the resulting month with the claiming months you are considering."
+    ],
+    "conditions": "Applies to old-age retirement benefits on the person's own record for birth years 1938 to 2010. The month gap is our own comparison measure, not an official benefit-reduction figure.",
+    "whatWouldChange": "A change to 42 U.S.C. 416(l), a different birth date on the Social Security Administration record, or a survivor, spouse, or disability benefit question would require a different answer or benefit-specific check."
+  },
+  "faqItems": [
+    {
+      "question": "Is full retirement age 67 or 70?",
+      "answer": "Full retirement age is 67 years for a person born in 1960 or later under the usual birth-year rule, with a January 1 exception. Age 70 is a separate date the calculator displays for comparison; it is not the full retirement age for that birth-year group. For someone born June 15, 1960, our calculation gives June 2027 as the full-retirement-age month and June 2030 as the age-70 month. Those dates do not, by themselves, identify the better claiming month."
+    },
+    {
+      "question": "Does full retirement age change by birth year?",
+      "answer": "Yes. The age is 66 years for birth years 1943 through 1954, rises by two months per birth year from 1955 through 1959, and is generally 67 years for 1960 or later. Earlier birth years shown in the table have different ages. January 1 births need an extra check because the [Social Security Administration's age-attainment rule](https://secure.ssa.gov/apps10/poms.nsf/lnx/0200302400) places attainment on the day before the birthday. Enter the full birth date rather than relying only on a year."
+    },
+    {
+      "question": "What is my full retirement age if I was born in 1960?",
+      "answer": "The usual full retirement age for a 1960 birth is 67 years. If the birthday is January 1, 1960, the applicable result is 66 years and 10 months because the person attains age 62 in the preceding calendar year. For June 15, 1960, our calculation gives June 14, 2027 as the date full retirement age is attained. Enter the day and month to get the applicable date and unreduced benefit month."
+    },
+    {
+      "question": "What if I was born on January 1?",
+      "answer": "You attain each age on December 31 of the preceding year under the Social Security Administration's [day-before-birthday rule](https://secure.ssa.gov/apps10/poms.nsf/lnx/0200302400). That can make the preceding birth-year row apply. For January 1, 1960, our calculation gives a full retirement age of 66 years and 10 months, attained October 31, 2026. October 2026 is the first month unreduced retirement benefits can begin on the own-record calculation."
+    },
+    {
+      "question": "Can retirement benefits start as soon as I turn 62?",
+      "answer": "Retirement benefits on your own record can begin in the first month you are 62 throughout the entire month, according to the Social Security Administration's [day-of-birth policy](https://secure.ssa.gov/poms.nsf/lnx/0300615015). That month is not necessarily your birthday month. For a June 15, 1960 birth, our calculation gives July 2022 as the earliest benefit month. Benefits beginning before the month full retirement age is attained are subject to the published reduction rule."
+    },
+    {
+      "question": "Is survivor full retirement age the same as retirement full retirement age?",
+      "answer": "Not necessarily. [42 U.S.C. 416(l)](https://www.law.cornell.edu/uscode/text/42/416) uses age 60 as the early-retirement-age basis for widow's and widower's benefits and age 62 for old-age benefits. The Social Security Administration's [benefit-type age chart](https://secure.ssa.gov/poms.nsf/lnx/0300615004) shows different results for some birth dates. Do not use this own-record retirement calculator to decide a survivor-benefit claiming month."
+    },
+    {
+      "question": "Does the calculator show how much claiming early reduces my payment?",
+      "answer": "No. The calculator shows the number of calendar months between the earliest benefit month and the full-retirement-age month. That is our own comparison measure, not an official benefit-reduction percentage or payment estimate. The Social Security Administration says retirement benefits are reduced for each month of entitlement before the month full retirement age is attained. Read its [age-reduction page](https://www.ssa.gov/benefits/retirement/planner/agereduction.html) for the published reduction rules, and use a benefit estimate when comparing payment amounts."
+    }
+  ],
+  "ctaTitle": "Compare Your Claiming Months",
+  "ctaText": "Use the age and month from this calculator as a starting point, then compare possible claiming dates with your benefit assumptions.",
+  "ctaButton": "Compare Claiming Ages",
+  "relatedLinks": [
+    {
+      "title": "Social Security Break-Even Calculator",
+      "description": "Compare possible claiming ages after finding your full retirement age.",
+      "href": "/social-security-break-even-calculator/",
+      "category": "Retirement"
+    },
+    {
+      "title": "Retirement Calculator With Social Security",
+      "description": "Place Social Security benefit assumptions alongside a retirement plan.",
+      "href": "/retirement/social-security-retirement-calculator/",
+      "category": "Retirement"
+    },
+    {
+      "title": "Social Security Payment Schedule Calculator",
+      "description": "Look at payment timing after identifying a possible benefit month.",
+      "href": "/social-security-payment-schedule-calculator/",
+      "category": "Retirement"
+    }
+  ],
+  "sourceNote": "The age table is calculated from [42 U.S.C. 416(l)](https://www.law.cornell.edu/uscode/text/42/416). Exact attainment dates and benefit months apply the Social Security Administration's [age-attainment rule](https://secure.ssa.gov/apps10/poms.nsf/lnx/0200302400) and [day-of-birth benefits policy](https://secure.ssa.gov/poms.nsf/lnx/0300615015). The three-scenario month gaps are our own comparison measures, not official benefit figures.",
+  "pricingNote": "This calculator reports ages and calendar months. It does not estimate monthly benefits, early-claiming reductions, or delayed retirement credits.",
+  "publishedDate": "2026-12-06",
+  "updatedDate": "2026-12-06",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "A January 1 birthday can change which full retirement age applies, so don't stop at a birth-year lookup. Use the exact date and benefit month before you compare an early claim with waiting."
+  }
+}

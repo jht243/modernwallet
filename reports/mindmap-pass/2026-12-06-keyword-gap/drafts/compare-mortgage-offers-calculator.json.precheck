@@ -1,0 +1,198 @@
+{
+  "slug": "compare-mortgage-offers-calculator",
+  "metaTitle": "Compare Mortgage Offers: Rate, Points and Fees Side by Side",
+  "metaDescription": "Use a compare mortgage offers calculator to weigh payments, points, lender credits and fees over the years you expect to keep the loan.",
+  "h1": "Compare Mortgage Offers Calculator",
+  "subtitle": "Compare up to three offers by the cost of keeping the loan, including interest and upfront charges.",
+  "introText": [
+    "Compare mortgage offers by adding upfront costs to the interest you would pay while keeping each loan. In our illustrative model, the cheapest offer at 2 years costs $41,081.96, while a different offer wins at 5 years.",
+    "Enter your offers in the calculator below, then change the years you expect to keep the loan to see whether your choice changes."
+  ],
+  "inlineCta": {
+    "text": "If the fees on your mortgage offers need a closer look, estimate them before comparing total costs.",
+    "buttonLabel": "Estimate Closing Costs",
+    "buttonHref": "/mortgage/closing-cost-calculator/"
+  },
+  "sections": [
+    {
+      "id": "compare-mortgage-offers-calculator",
+      "heading": "Compare Mortgage Offers Calculator",
+      "content": [
+        "The cheapest mortgage offer depends on how long you keep the loan. Enter two or three offers with each loan amount, rate, term, points, other upfront fees and lender credit. Set the years you expect to keep the loan. The calculator shows monthly principal and interest, upfront cost, interest paid and total cost for each offer, then highlights the lowest total cost.",
+        "In our internal calculation, we modeled three offers on the same $300,000, 30-year loan. The rates and charges are illustrative inputs, not market offers. Offer A has a 6.5% rate, no points and $3,000 in fees. Offer B has a 6.0% rate, 1 point and $3,000 in fees. Offer C has a 6.75% rate, $3,000 in fees and a $2,000 lender credit. The table adds upfront cost to interest paid during each holding period. It excludes principal repaid, which builds equity.",
+        "At 2 years, Offer C costs least because its lender credit reduces upfront cost to $1,000. At 5 and 10 years, Offer B costs least despite its $6,000 upfront cost. You can reproduce each row by entering the listed offers and changing the holding period. If the fees on your estimates need sorting before you enter them, use the [closing cost calculator](/mortgage/closing-cost-calculator/).",
+        "Walk away from this result if your loan amounts or terms differ, or if you may sell or refinance before the modeled holding period. The simple payment-based payback for B versus A reaches month 31; at 2 years, C is the lowest-cost offer in this model."
+      ],
+      "table": {
+        "caption": "Illustrative cost by holding period: upfront cost plus interest paid",
+        "headers": [
+          "Years kept",
+          "Offer A: 6.5%",
+          "Offer B: 6.0%",
+          "Offer C: 6.75%",
+          "Lowest cost"
+        ],
+        "rows": [
+          [
+            "2 years",
+            "$41,577.98",
+            "$41,572.34",
+            "$41,081.96",
+            "Offer C"
+          ],
+          [
+            "5 years",
+            "$97,605.18",
+            "$93,082.16",
+            "$99,374.79",
+            "Offer B"
+          ],
+          [
+            "10 years",
+            "$184,872.87",
+            "$172,895.36",
+            "$190,398.31",
+            "Offer B"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-to-read-loan-estimates",
+      "heading": "How to Read Loan Estimates",
+      "content": [
+        "Copy comparable figures from each Loan Estimate before deciding which mortgage offer costs less. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/owning-a-home/loan-estimate/) says a Loan Estimate describes the loan you requested and recommends requesting multiple estimates from different lenders. Put the estimates next to one another so you can catch differences before entering the numbers.",
+        "Start with the loan amount and term. A payment comparison loses its meaning if one estimate uses a different amount or repayment period. Check the purpose, product and loan type as well. Those fields tell you whether the estimates describe the same kind of borrowing decision. If an estimate differs from what you requested, ask the lender why before using it as a comparison input.",
+        "Enter the stated interest rate, then read the monthly principal-and-interest figure. The calculator computes its own payment from the amount, rate and term. Compare that result with the estimate before relying on the cost ranking. The CFPB also directs borrowers to review Estimated Total Monthly Payment, which can include charges beyond principal and interest. This calculator's payment result does not represent that broader figure.",
+        "For upfront charges, identify points, other fees and any lender credit. Enter each charge once. Estimated Closing Costs and Estimated Cash to Close are useful checks, but they are not interchangeable with the calculator's individual fee inputs. Cash to close answers how much money you need at closing; this comparison isolates the stated financing charges. If you need to work through the closing-cost figures, use the [closing cost calculator](/mortgage/closing-cost-calculator/) before copying fees into each offer.",
+        "The [CFPB's explanation of points and lender credits](https://www.consumerfinance.gov/ask-cfpb/what-are-discount-points-and-lender-credits-and-how-do-they-work-en-136/) says points lower the rate in exchange for more cash at closing, while lender credits reduce closing costs in exchange for a higher rate. Ask the lender to explain the quoted rate associated with any point or credit. Do not assume that the same point charge produces the same rate reduction across offers."
+      ],
+      "bullets": [
+        "Check that the loan amount, term, purpose, product and loan type match the comparison you intend to make.",
+        "Copy the rate and compare the calculated principal-and-interest payment with the estimate.",
+        "Separate points, other upfront fees and lender credits so each amount enters the calculator once.",
+        "Read Estimated Total Monthly Payment and Estimated Cash to Close separately from the calculator's financing-cost result."
+      ],
+      "orderedList": true
+    },
+    {
+      "id": "break-even-month",
+      "heading": "Break-Even Month for Mortgage Points",
+      "content": [
+        "A simple break-even month divides the extra upfront cost of a lower-payment offer by its monthly payment saving. In the illustration, Offer B costs $6,000 upfront and Offer A costs $3,000. B therefore requires $3,000 more at closing. Its $1,798.65 monthly principal-and-interest payment is $97.55 below A's $1,896.20 payment.",
+        "Divide $3,000 by $97.55 to get 30.75 months. Round up to month 31 for the simple payment-based payback. If you expect to keep the loan for less time, that monthly saving alone will not recover the extra upfront cash. If you expect to keep it longer, the lower payment has more months to offset the initial difference.",
+        "The break-even line and the total-cost ranking answer related but distinct questions. Break-even uses the difference in monthly payments. The table uses upfront cost plus interest paid during the holding period, leaving out principal repaid because it becomes equity. Under that cost method, B costs $41,572.34 at 2 years versus A's $41,577.98, even though the simple payment-based payback has not reached month 31. C costs less than either at that horizon.",
+        "Use the break-even line as a quick screen for a points decision, then use the total-cost result for the holding period you expect. For a closer look at how a payment is split between interest and principal over time, open the [mortgage amortization calculator](/mortgage/amortization-schedule/). It helps explain why a payment-based payback and an interest-plus-upfront comparison can differ.",
+        "The CFPB suggests asking a loan officer to calculate costs for the shortest, longest and most likely periods you might keep a loan. Run those periods in this calculator too. A single holding-period entry can hide a change in the cheapest offer."
+      ]
+    },
+    {
+      "id": "when-the-lower-rate-is-not-cheaper",
+      "heading": "When the Lower Rate Is Not Cheaper",
+      "content": [
+        "The lowest rate does not always produce the lowest cost over the time you keep a mortgage. Offer B's 6.0% rate is below Offer C's 6.75%, and B's monthly payment is lower. Yet B requires $6,000 upfront compared with C's $1,000. After 2 years, the modeled interest-plus-upfront cost is $41,572.34 for B and $41,081.96 for C.",
+        "The ordering reverses at the longer modeled periods. At 5 years, B costs $93,082.16 while C costs $99,374.79. At 10 years, B costs $172,895.36 while C costs $190,398.31. C's credit helps at closing, but the higher rate increases interest paid over time. B's point increases cash needed at closing, while its lower rate reduces later interest. The holding period determines which effect has more time to matter.",
+        "A sale or refinance can shorten that period. If either is a real possibility, run the shorter period instead of treating the full 30-year term as your holding period. The [refinance calculator](/mortgage/refinance-calculator/) addresses a different decision: comparing a proposed refinance with an existing loan. Use it when that is the choice in front of you, rather than treating a new-purchase offer comparison as a refinance calculation.",
+        "This example does not establish what rate reduction a point should buy. The CFPB says that reduction depends on the lender, loan type and mortgage market. Enter the rate each lender has quoted alongside its point charge. If a lender cannot show the rate with and without points, ask for both versions before treating the quoted point as a worthwhile purchase."
+      ]
+    },
+    {
+      "id": "compare-mortgage-offers-with-different-inputs",
+      "heading": "Compare Mortgage Offers with Different Inputs",
+      "content": [
+        "Change one offer's inputs only when its Loan Estimate gives you a reason to change them. A lender credit belongs in the credit field, where it reduces upfront cost. Points belong in the points field, expressed as a percent of the loan amount. Other upfront fees belong in their own field. On a $300,000 loan, the illustrated 1 point on Offer B costs $3,000; its separate $3,000 fee brings upfront cost to $6,000.",
+        "Offer C shows the reverse tradeoff. Its $3,000 in fees minus a $2,000 lender credit leaves $1,000 upfront in this calculation. The credit does not reduce the rate entered for C. Its illustrated rate is 6.75%, and its monthly principal-and-interest payment is $1,945.79. Keeping the credit and rate together matters because entering only the credit would make C look cheaper without accounting for its higher interest cost.",
+        "Use the number-of-offers control to compare two offers when those are the estimates you have. Add a third when you have a third estimate or a lender gives you another version with different points or credits. Keep the loan amount and term consistent when you want a clean comparison of rates and charges. If they differ, read the outputs as costs for different borrowing arrangements rather than a pure rate comparison.",
+        "Enter the period you expect to keep the loan, then run shorter and longer periods if your plans are uncertain. The modeled winner changes between 2 and 5 years. That makes the holding-period field a decision input, not a label describing the loan's full repayment term."
+      ]
+    },
+    {
+      "id": "who-this-is-not-for",
+      "heading": "Who This Is Not For",
+      "content": [
+        "This calculator is not a full monthly housing-budget estimate. It compares the stated financing inputs using principal and interest for the payment, then upfront charges and interest for the cost over your chosen period. It leaves out taxes, insurance and mortgage insurance. If your immediate question is how much cash you need at closing, read Estimated Cash to Close on each Loan Estimate and work through the charges with the [closing cost calculator](/mortgage/closing-cost-calculator/).",
+        "It is also a poor fit for choosing between offers with rates that may change during the period you enter. The illustration and its 31-month payment-based payback use the listed rates as inputs. A later rate change could change payments and the cost ranking. Check the product and loan type on each Loan Estimate before applying the illustrated fixed-rate comparison to your decision.",
+        "Do not use the modeled winner as a market recommendation. The three rates are illustrative, and the calculator does not supply lender quotes. Obtain Loan Estimates for the loans you are considering, enter their figures, and choose a holding period you can explain. If a fee or credit is unclear, ask the lender to identify the charge and its effect on the quoted rate before comparing results."
+      ]
+    },
+    {
+      "id": "what-would-change-our-answer",
+      "heading": "What Would Change Our Answer",
+      "content": [
+        "A different holding period can change the lowest-cost offer. In our model, C wins at 2 years and B wins at 5 and 10 years. Moving an expected sale or refinance earlier can favor the offer with less upfront cost; keeping the loan longer gives a lower rate more time to reduce interest. Run more than one plausible holding period when you cannot settle on one.",
+        "Different loan amounts, terms, fees, credits or quoted rate reductions can also change the result. Compare the figures on the Loan Estimates you receive rather than carrying over the illustration's 6.0%, 6.5% or 6.75% inputs. If a point buys a different quoted rate than Offer B's illustrated rate, recalculate both the payment difference and the cost at your holding period.",
+        "Finally, the model excludes taxes, insurance, mortgage insurance and the time value of money. An excluded monthly charge could change how affordable an offer feels even when the interest-plus-upfront ranking stays the same. If you plan to judge an extra upfront payment against another use for that cash, the simple break-even line does not price that alternative. Keep the calculator's narrower cost definition in view when you make the choice."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "Choose the lowest interest-plus-upfront cost at a holding period you can defend, while checking that the full payment and cash needed at closing work for you. In our internal calculation, Offer C costs least at 2 years and Offer B costs least at 5 and 10 years. The lower 6.0% rate does not win every time because Offer B requires more cash upfront.",
+      "The 31-month figure is a simple payment-based payback for B versus A, not a promise that B becomes the cheapest of all three offers in that month. A different quoted rate, point charge, lender credit or holding period can reverse the ranking. Put the figures from your Loan Estimates into the compare mortgage offers calculator and run your shortest and most likely holding periods."
+    ],
+    "conditions": "The illustrated ranking assumes a $300,000 loan with a 30-year term for each offer and uses upfront cost plus interest paid over the years kept. The rates, points, fees and credit are illustrative inputs.",
+    "whatWouldChange": "A shorter or longer holding period, a sale or refinance, an adjustable rate, different loan amounts or terms, or a different quoted rate reduction for points could change the lowest-cost offer."
+  },
+  "faqItems": [
+    {
+      "question": "How do I compare two mortgage offers?",
+      "answer": "Enter each offer's loan amount, rate, term, points, other upfront fees and lender credit. Set the years you expect to keep the loan, then compare monthly principal and interest, upfront cost and total interest-plus-upfront cost. Start by checking that both Loan Estimates describe the amount and type of loan you intend to compare. If the estimates use different terms or amounts, the cost difference includes those differences as well as the rate and fees."
+    },
+    {
+      "question": "What is a discount point?",
+      "answer": "A discount point is an upfront charge associated with a lower interest rate. One point equals 1% of the loan amount, so the illustrated point on a $300,000 loan costs $3,000. Enter the points shown for the offer and the rate quoted with those points. A point's effect on the rate varies; ask the lender for a version without points if you need to compare the tradeoff."
+    },
+    {
+      "question": "What is a lender credit?",
+      "answer": "A lender credit reduces closing costs upfront in exchange for a higher interest rate, as the CFPB explains for rate-related credits. Enter the credit separately from fees so it reduces the calculator's upfront cost. In the illustration, Offer C has $3,000 in fees and a $2,000 credit, leaving $1,000 upfront. Include C's quoted 6.75% rate too, since the credit alone does not describe its later interest cost."
+    },
+    {
+      "question": "How do I find the break-even month for mortgage points?",
+      "answer": "Divide the extra upfront cost of the points offer by its monthly payment saving. In the illustrated B-versus-A comparison, $3,000 divided by $97.55 equals 30.75 months, so the simple payment-based payback reaches month 31. Check the total cost at the years you expect to keep the loan as a separate step. That result counts interest paid rather than treating every dollar of the payment as a cost."
+    },
+    {
+      "question": "Should I pay points on a mortgage offer?",
+      "answer": "Consider points if the quoted lower rate reduces cost over a period you expect to keep the loan and you can cover the higher upfront charge. In the illustration, Offer B is cheapest at 5 and 10 years, but Offer C is cheapest at 2 years. If a sale or refinance could shorten your holding period, compare the shorter period too. Ask the lender to show the same loan with and without points so you can enter both quoted rates."
+    },
+    {
+      "question": "What should I enter from my Loan Estimate?",
+      "answer": "Enter the loan amount, rate and term from each Loan Estimate, followed by points, other upfront fees and any lender credit. Compare the calculator's principal-and-interest payment with the estimate. Review Estimated Total Monthly Payment and Estimated Cash to Close separately: the calculator does not treat either as a single fee input. If you cannot tell whether a charge is already included in another figure, ask the lender to identify it before entering it twice."
+    },
+    {
+      "question": "Why can the cheapest offer change when I change the years kept?",
+      "answer": "Upfront charges are paid at the start, while interest accumulates during the time you keep the loan. The illustrated lender credit gives Offer C the lowest upfront cost and the lowest modeled cost at 2 years. Offer B's lower rate produces the lowest modeled cost at 5 and 10 years despite its higher upfront charge. Change the holding-period field to reflect a possible sale or refinance rather than relying only on the loan's 30-year term."
+    }
+  ],
+  "ctaTitle": "Compare Your Loan Estimates",
+  "ctaText": "Enter the quoted rate and charges for each offer, then change the years you expect to keep the loan.",
+  "ctaButton": "Compare Offers",
+  "relatedLinks": [
+    {
+      "title": "Closing Cost Calculator",
+      "description": "Work through upfront charges before entering fees for each mortgage offer.",
+      "href": "/mortgage/closing-cost-calculator/",
+      "category": "Mortgage calculator"
+    },
+    {
+      "title": "Mortgage Amortization Calculator",
+      "description": "See how principal and interest change over a loan's repayment period.",
+      "href": "/mortgage/amortization-schedule/",
+      "category": "Mortgage calculator"
+    },
+    {
+      "title": "Refinance Calculator",
+      "description": "Compare a proposed refinance with an existing mortgage.",
+      "href": "/mortgage/refinance-calculator/",
+      "category": "Mortgage calculator"
+    }
+  ],
+  "sourceNote": "Primary sources: CFPB Loan Estimate Explainer and CFPB guidance on discount points and lender credits. The three-offer figures come from an internal standard-amortization calculation using the illustrative inputs shown on this page; they are not lender quotes.",
+  "pricingNote": "Rates and charges in the worked example are illustrative inputs, not market offers. Calculated cost is upfront charges plus interest paid during the selected holding period; it excludes principal repaid, taxes, insurance, mortgage insurance and the time value of money.",
+  "publishedDate": "2026-12-06",
+  "updatedDate": "2026-12-06",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "As a licensed Florida real estate agent, I'd compare the cash due at closing with the years you're likely to keep the loan before paying for a lower rate. If a sale or refinance could come before month 31, don't treat the point's monthly payment saving as money you've already recovered."
+  }
+}

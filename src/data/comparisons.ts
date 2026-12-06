@@ -5420,7 +5420,7 @@ export const COMPARISONS: ComparisonEntry[] = [
       {
         heading: "The interest cost difference is enormous",
         content:
-          "On a $300,000 home loan, the lifetime interest difference between a 15-year and 30-year mortgage is staggering. The 15-year loan (at 6.5%) pays about $170,000 in interest. The 30-year loan (at 7.0%) pays about $419,000. That's a $249,000 difference — nearly the cost of the original home.\n\nThe 15-year loan also typically carries a lower interest rate, usually 0.5–0.75% below the 30-year rate. That rate advantage is baked into the savings above. On a $300,000 loan, a 0.5% rate reduction alone saves over $30,000 in interest over the life of the loan.\n\nUse the [mortgage calculator](/mortgage/) to see the exact breakdown for your loan amount, rate, and term.",
+          "On a $300,000 home loan, the lifetime interest difference between a 15-year and 30-year mortgage is staggering. The 15-year loan (at 6.5%) pays about $170,000 in interest. The 30-year loan (at 7.0%) pays about $419,000. That's a $249,000 difference — nearly the cost of the original home.\n\nThe 15-year loan also typically carries a lower interest rate, usually 0.5–0.75% below the 30-year rate. That rate advantage is baked into the savings above. On a $300,000 loan, a 0.5% rate reduction alone saves over $30,000 in interest over the life of the loan.\n\nUse the [mortgage calculator](/mortgage/) to see the exact breakdown for your loan amount, rate, and term. See how even longer terms change the payment and interest with our [50-year mortgage calculator](/mortgage/50-year-mortgage-calculator/).",
       },
       {
         heading: "Can you beat the 15-year by investing the difference?",
@@ -8282,7 +8282,7 @@ export const COMPARISONS: ComparisonEntry[] = [
     segment: "Home financing",
     h1: "HELOC vs. Home Equity Loan: How to Choose",
     introText:
-      "Choose a HELOC if you want flexible, borrow-as-needed access at a variable rate. Choose a home equity loan if you want a fixed-rate lump sum with predictable payments. Both let you tap your home's equity, and both use your home as collateral. The right choice depends on whether you need one known amount now or ongoing access over time.",
+      "Choose a HELOC if you want flexible, borrow-as-needed access at a variable rate. Choose a home equity loan if you want a fixed-rate lump sum with predictable payments. Both let you tap your home's equity, and both use your home as collateral. The right choice depends on whether you need one known amount now or ongoing access over time. Estimate a fixed-rate loan with our [home equity loan calculator](/home-equity-loan-calculator/).",
     comparisonTable: {
       rows: [
         { dimension: "Rate type", a: "Variable, tied to the prime rate", b: "Fixed for the life of the loan" },
@@ -12564,7 +12564,7 @@ export const COMPARISONS: ComparisonEntry[] = [
       {
         question: "How is use tax different from sales tax if the rate is the same?",
         answer:
-          "The rate matches, but the responsibility flips. A retailer collects and remits sales tax for you; with use tax, you calculate and pay it yourself because no one collected it at the time of purchase.",
+          "The rate matches, but the responsibility flips. A retailer collects and remits sales tax for you; with use tax, you calculate and pay it yourself because no one collected it at the time of purchase. To see the tax on a price, use our [sales tax calculator](/sales-tax-calculator/).",
       },
       {
         question: "What happens if I don't pay use tax I owe?",
@@ -13450,7 +13450,7 @@ export const COMPARISONS: ComparisonEntry[] = [
     segment: "First-Time & Rural Buyers",
     h1: "USDA Loan vs FHA Loan: Which Mortgage Should You Choose?",
     introText:
-      "A USDA loan requires no down payment, but it's limited to eligible rural and suburban properties and households with income under 115% of the area median. An FHA loan, on the other hand, allows a down payment as low as 3.5% and can be used almost anywhere. The choice usually comes down to whether your property location and income qualify for USDA's more restrictive but cheaper terms.",
+      "A USDA loan requires no down payment, but it's limited to eligible rural and suburban properties and households with income under 115% of the area median. An FHA loan, on the other hand, allows a down payment as low as 3.5% and can be used almost anywhere. The choice usually comes down to whether your property location and income qualify for USDA's more restrictive but cheaper terms. Run your own numbers in our [USDA loan calculator](/mortgage/usda-loan-calculator/).",
     comparisonTable: {
       rows: [
         { dimension: "Minimum down payment", a: "0%", b: "3.5% (with a 580+ credit score)" },

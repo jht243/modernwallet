@@ -1,0 +1,60 @@
+{
+  "method": "Dates derived from the IRS rule; penalties from IRS failure-to-file and failure-to-pay pages. Interest not modeled.",
+  "units": "calendar dates; US dollars on a $5,000 unpaid balance",
+  "derived": {
+    "filingDue": "2027-04-15",
+    "filingDueWeekday": "Thursday",
+    "extendedDue": "2027-10-15",
+    "extendedWeekday": "Friday"
+  },
+  "scenarios": [
+    {
+      "scenario": "File and pay by the April deadline",
+      "balanceDue": 5000,
+      "fileDate": "2027-04-15",
+      "payDate": "2027-04-15",
+      "extended": false,
+      "monthsLateToFile": 0,
+      "monthsLateToPay": 0,
+      "failureToFile": 0.0,
+      "failureToPay": 0.0,
+      "penaltiesTotal": 0.0
+    },
+    {
+      "scenario": "Extend with Form 4868, pay by April, file by October",
+      "balanceDue": 5000,
+      "fileDate": "2027-10-15",
+      "payDate": "2027-04-15",
+      "extended": true,
+      "monthsLateToFile": 0,
+      "monthsLateToPay": 0,
+      "failureToFile": 0.0,
+      "failureToPay": 0.0,
+      "penaltiesTotal": 0.0
+    },
+    {
+      "scenario": "Extend, file and pay on the October extended date",
+      "balanceDue": 5000,
+      "fileDate": "2027-10-15",
+      "payDate": "2027-10-15",
+      "extended": true,
+      "monthsLateToFile": 0,
+      "monthsLateToPay": 6,
+      "failureToFile": 0.0,
+      "failureToPay": 150.0,
+      "penaltiesTotal": 150.0
+    },
+    {
+      "scenario": "No extension, file and pay on July 15, 2027",
+      "balanceDue": 5000,
+      "fileDate": "2027-07-15",
+      "payDate": "2027-07-15",
+      "extended": false,
+      "monthsLateToFile": 3,
+      "monthsLateToPay": 3,
+      "failureToFile": 675.0,
+      "failureToPay": 75.0,
+      "penaltiesTotal": 750.0
+    }
+  ]
+}

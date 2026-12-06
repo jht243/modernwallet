@@ -1,0 +1,36 @@
+Category,Planned,Actual,Difference (planned minus actual)
+"INCOME (take-home pay, after tax)",,,
+Paycheck 1,,,
+Paycheck 2 or other income,,,
+Total income,=SUM(B3:B4),=SUM(C3:C4),
+,,,
+FIXED COSTS,,,
+Rent or mortgage,,,=B8-C8
+Utilities,,,=B9-C9
+Insurance,,,=B10-C10
+Minimum debt payments,,,=B11-C11
+"Fixed transportation (car payment, pass)",,,=B12-C12
+Total fixed costs,=SUM(B8:B12),=SUM(C8:C12),=B13-C13
+,,,
+VARIABLE COSTS,,,
+Groceries,,,=B16-C16
+Dining out,,,=B17-C17
+Fuel and rides,,,=B18-C18
+Health and personal care,,,=B19-C19
+Fun and subscriptions,,,=B20-C20
+Total variable costs,=SUM(B16:B20),=SUM(C16:C20),=B21-C21
+,,,
+GOALS,,,
+Emergency fund,,,=B24-C24
+Retirement saving,,,=B25-C25
+Extra debt payment,,,=B26-C26
+Total goals,=SUM(B24:B26),=SUM(C24:C26),=B27-C27
+,,,
+Total spending and saving,=B13+B21+B27,=C13+C21+C27,=B29-C29
+Left to assign (income minus total),=B5-B29,=C5-C29,
+,,,
+HOW TO USE THIS SHEET,,,
+"Enter take-home pay, not gross pay. Use the lowest recent month if your income varies.",,,
+"Fill the Planned column first, then the Actual column at the end of each month. Blank cells count as zero.",,,
+Left to assign should reach zero in the Planned column. A negative number means planned spending is above income.,,,
+"Add a row inside a section if you need one, and copy the Difference formula down. Extend the SUM range if you add a row below the first or last line.",,,

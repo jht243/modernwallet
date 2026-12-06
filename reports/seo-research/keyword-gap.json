@@ -15,24 +15,24 @@
   ],
   "live_competitors": [],
   "our_keyword_count": 26,
-  "tracked_keyword_count": 271,
+  "tracked_keyword_count": 346,
   "competitor_rows_pulled": 1800,
-  "new_gap_count": 522,
-  "cluster_count": 444,
-  "core_count": 322,
-  "adjacent_count": 200,
+  "new_gap_count": 473,
+  "cluster_count": 411,
+  "core_count": 297,
+  "adjacent_count": 176,
   "cost": "DataForSEO: 0 calls, $0.00000 of $2.00 budget",
   "notes": [
-    "themodernwallet.com: fresh pull from semrush (27 rows)",
-    "calculator.net: fresh pull from semrush (200 rows)",
-    "bankrate.com: fresh pull from semrush (200 rows)",
-    "nerdwallet.com: fresh pull from semrush (200 rows)",
-    "smartasset.com: fresh pull from semrush (200 rows)",
-    "investopedia.com: fresh pull from semrush (200 rows)",
-    "mortgagecalculator.org: fresh pull from semrush (200 rows)",
-    "ramseysolutions.com: fresh pull from semrush (200 rows)",
-    "fidelity.com: fresh pull from semrush (200 rows)",
-    "themodestwallet.com: fresh pull from semrush (200 rows)"
+    "themodernwallet.com: cache (21d old, 27 rows)",
+    "calculator.net: cache (21d old, 200 rows)",
+    "bankrate.com: cache (21d old, 200 rows)",
+    "nerdwallet.com: cache (21d old, 200 rows)",
+    "smartasset.com: cache (21d old, 200 rows)",
+    "investopedia.com: cache (21d old, 200 rows)",
+    "mortgagecalculator.org: cache (21d old, 200 rows)",
+    "ramseysolutions.com: cache (21d old, 200 rows)",
+    "fidelity.com: cache (21d old, 200 rows)",
+    "themodestwallet.com: cache (21d old, 200 rows)"
   ],
   "clusters": [
     {
@@ -87,49 +87,6 @@
           "slug": "does-closing-a-credit-card-hurt-your-credit-score",
           "file": "src/data/guides.ts",
           "title": "Does Closing a Credit Card Hurt Your Credit Score?"
-        }
-      ]
-    },
-    {
-      "cluster_id": "how-to-budget--general",
-      "primary_keyword": "how to budget",
-      "primary_volume": 550000,
-      "total_volume": 1823000,
-      "min_kd": 59.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "fidelity.com",
-        "ramseysolutions.com",
-        "smartasset.com"
-      ],
-      "num_competitors": 3,
-      "score": 91150.0,
-      "member_count": 3,
-      "supporting_keywords": [
-        {
-          "keyword": "how to make a budget",
-          "volume": 823000,
-          "kd": 65,
-          "tier": "core"
-        },
-        {
-          "keyword": "budget",
-          "volume": 450000,
-          "kd": 91,
-          "tier": "core"
-        }
-      ],
-      "existing_coverage": [
-        {
-          "slug": "how-to-make-a-budget",
-          "file": "src/data/guides.ts",
-          "title": "How to Make a Budget in Four Steps (Beginner Guide)"
-        },
-        {
-          "slug": "how-to-budget-with-irregular-income",
-          "file": "src/data/guides.ts",
-          "title": "How to Budget With Irregular Income (Step by Step)"
         }
       ]
     },
@@ -193,106 +150,39 @@
       ]
     },
     {
-      "cluster_id": "tax-calculator--calculator",
-      "primary_keyword": "tax calculator",
-      "primary_volume": 1830000,
-      "total_volume": 1911300,
-      "min_kd": 68.0,
-      "tier": "adjacent",
-      "intent_format": "calculator",
-      "competitors": [
-        "calculator.net",
-        "smartasset.com"
-      ],
-      "num_competitors": 2,
-      "score": 55400.0,
-      "member_count": 4,
-      "supporting_keywords": [
-        {
-          "keyword": "tax calculator 2026",
-          "volume": 27100,
-          "kd": 68,
-          "tier": "adjacent"
-        },
-        {
-          "keyword": "tax calculator tax calculator tax calculator",
-          "volume": 27100,
-          "kd": 69,
-          "tier": "adjacent"
-        },
-        {
-          "keyword": "tax calculator 2025",
-          "volume": 27100,
-          "kd": 70,
-          "tier": "adjacent"
-        }
-      ],
-      "existing_coverage": [
-        {
-          "slug": "estate-tax-calculator",
-          "file": "src/data/spokes-estate-planning.ts",
-          "title": "Federal + State Estate Tax Calculator: All 50 States, 2026"
-        },
-        {
-          "slug": "roth-ira-calculator",
-          "file": "src/data/spokes-investing.ts",
-          "title": "Roth IRA Calculator: Project Tax-Free Growth"
-        }
-      ]
-    },
-    {
-      "cluster_id": "investment-strategies--general",
-      "primary_keyword": "investment strategies",
-      "primary_volume": 1220000,
-      "total_volume": 1220000,
-      "min_kd": 69.0,
+      "cluster_id": "how-to-budget--general",
+      "primary_keyword": "how to budget",
+      "primary_volume": 550000,
+      "total_volume": 1000000,
+      "min_kd": 59.0,
       "tier": "core",
       "intent_format": "general",
       "competitors": [
         "fidelity.com",
-        "investopedia.com",
-        "ramseysolutions.com"
+        "ramseysolutions.com",
+        "smartasset.com"
       ],
       "num_competitors": 3,
-      "score": 52285.7,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
-      "cluster_id": "real-estate-investing--general",
-      "primary_keyword": "real estate investing",
-      "primary_volume": 1220000,
-      "total_volume": 1220320,
-      "min_kd": 73.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "investopedia.com",
-        "smartasset.com",
-        "themodestwallet.com"
-      ],
-      "num_competitors": 3,
-      "score": 49472.4,
+      "score": 50000.0,
       "member_count": 2,
       "supporting_keywords": [
         {
-          "keyword": "real estate investing platforms",
-          "volume": 320,
-          "kd": 76,
+          "keyword": "budget",
+          "volume": 450000,
+          "kd": 91,
           "tier": "core"
         }
       ],
       "existing_coverage": [
         {
-          "slug": "real-estate-investment-options",
+          "slug": "how-to-make-a-budget",
           "file": "src/data/guides.ts",
-          "title": "Real Estate Investment Options: 5 Ways to Invest"
+          "title": "How to Make a Budget in Four Steps (Beginner Guide)"
         },
         {
-          "slug": "real-estate-transfer-tax-explained",
+          "slug": "how-to-budget-with-irregular-income",
           "file": "src/data/guides.ts",
-          "title": "Real Estate Transfer Tax Explained: Who Pays & How Much"
+          "title": "How to Budget With Irregular Income (Step by Step)"
         }
       ]
     },
@@ -394,7 +284,13 @@
       "score": 34366.2,
       "member_count": 1,
       "supporting_keywords": [],
-      "existing_coverage": []
+      "existing_coverage": [
+        {
+          "slug": "short-term-vs-long-term-disability-insurance",
+          "file": "src/data/comparisons.ts",
+          "title": "Short-Term vs Long-Term Disability Insurance Compared"
+        }
+      ]
     },
     {
       "cluster_id": "estate-planning-lawyer--general",
@@ -490,72 +386,6 @@
       "existing_coverage": []
     },
     {
-      "cluster_id": "tax-tips--general",
-      "primary_keyword": "tax tips",
-      "primary_volume": 823000,
-      "total_volume": 823000,
-      "min_kd": 70.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "fidelity.com",
-        "investopedia.com"
-      ],
-      "num_competitors": 2,
-      "score": 23183.1,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "tax-tips",
-          "file": "src/data/guides.ts",
-          "title": "Tax Tips: Planning Moves Individuals Often Miss"
-        }
-      ]
-    },
-    {
-      "cluster_id": "salary-calculator--calculator",
-      "primary_keyword": "salary calculator",
-      "primary_volume": 246000,
-      "total_volume": 339600,
-      "min_kd": 29.0,
-      "tier": "adjacent",
-      "intent_format": "calculator",
-      "competitors": [
-        "calculator.net",
-        "smartasset.com"
-      ],
-      "num_competitors": 2,
-      "score": 22640.0,
-      "member_count": 3,
-      "supporting_keywords": [
-        {
-          "keyword": "salary calculator salary calculator salary calculator",
-          "volume": 60500,
-          "kd": 29,
-          "tier": "adjacent"
-        },
-        {
-          "keyword": "salary calculator salary calculator",
-          "volume": 33100,
-          "kd": 49,
-          "tier": "adjacent"
-        }
-      ],
-      "existing_coverage": [
-        {
-          "slug": "s-corp-reasonable-salary-calculator",
-          "file": "src/data/spokes-s-corp.ts",
-          "title": "S Corp Reasonable Salary Calculator (2026)"
-        },
-        {
-          "slug": "1099-vs-w2-calculator",
-          "file": "src/data/spokes-freelance-rate.ts",
-          "title": "1099 vs W-2 Calculator: What Rate Matches a Salary"
-        }
-      ]
-    },
-    {
       "cluster_id": "mortgage-rates-today--general",
       "primary_keyword": "mortgage rates today",
       "primary_volume": 1000000,
@@ -619,30 +449,6 @@
       "existing_coverage": []
     },
     {
-      "cluster_id": "passive-income-ideas--general",
-      "primary_keyword": "passive income ideas",
-      "primary_volume": 823000,
-      "total_volume": 823000,
-      "min_kd": 83.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "fidelity.com",
-        "investopedia.com"
-      ],
-      "num_competitors": 2,
-      "score": 19595.2,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "passive-income-ideas",
-          "file": "src/data/guides.ts",
-          "title": "Passive Income Ideas: Realistic Streams That Actually Work"
-        }
-      ]
-    },
-    {
       "cluster_id": "travel-insurance--general",
       "primary_keyword": "travel insurance",
       "primary_volume": 1830000,
@@ -684,85 +490,6 @@
           "slug": "borrowing-against-life-insurance",
           "file": "src/data/guides.ts",
           "title": "Borrowing Against Life Insurance: How Policy Loans Work"
-        }
-      ]
-    },
-    {
-      "cluster_id": "car-loan-calculator--calculator",
-      "primary_keyword": "car loan calculator",
-      "primary_volume": 450000,
-      "total_volume": 450000,
-      "min_kd": 84.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net",
-        "investopedia.com"
-      ],
-      "num_competitors": 3,
-      "score": 15882.4,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "early-payoff-calculator",
-          "file": "src/data/spokes-auto.ts",
-          "title": "Pay Off Car Loan Early Calculator: Interest & Time Saved"
-        },
-        {
-          "slug": "personal-loan-vs-auto-loan",
-          "file": "src/data/comparisons.ts",
-          "title": "Personal Loan vs Auto Loan for Buying a Car"
-        }
-      ]
-    },
-    {
-      "cluster_id": "best-high-yield-savings-account--general",
-      "primary_keyword": "best high yield savings account",
-      "primary_volume": 110000,
-      "total_volume": 274100,
-      "min_kd": 51.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "bankrate.com",
-        "nerdwallet.com",
-        "smartasset.com"
-      ],
-      "num_competitors": 3,
-      "score": 15813.5,
-      "member_count": 4,
-      "supporting_keywords": [
-        {
-          "keyword": "best high yield savings accounts",
-          "volume": 90500,
-          "kd": 79,
-          "tier": "core"
-        },
-        {
-          "keyword": "best high yield savings account 2026",
-          "volume": 40500,
-          "kd": 67,
-          "tier": "core"
-        },
-        {
-          "keyword": "high yield savings accounts",
-          "volume": 33100,
-          "kd": 51,
-          "tier": "core"
-        }
-      ],
-      "existing_coverage": [
-        {
-          "slug": "high-yield-savings-account-for-kids-and-teens",
-          "file": "src/data/guides.ts",
-          "title": "High-Yield Savings Accounts for Kids and Teens"
-        },
-        {
-          "slug": "international-high-yield-savings-accounts",
-          "file": "src/data/guides.ts",
-          "title": "International High-Yield Savings Accounts: What to Know"
         }
       ]
     },
@@ -823,42 +550,6 @@
       "member_count": 1,
       "supporting_keywords": [],
       "existing_coverage": []
-    },
-    {
-      "cluster_id": "401k--general",
-      "primary_keyword": "401k",
-      "primary_volume": 246000,
-      "total_volume": 381000,
-      "min_kd": 60.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "fidelity.com",
-        "investopedia.com"
-      ],
-      "num_competitors": 2,
-      "score": 12491.8,
-      "member_count": 2,
-      "supporting_keywords": [
-        {
-          "keyword": "what is a 401k",
-          "volume": 135000,
-          "kd": 60,
-          "tier": "core"
-        }
-      ],
-      "existing_coverage": [
-        {
-          "slug": "what-to-do-with-401k-when-you-retire",
-          "file": "src/data/guides.ts",
-          "title": "What to Do With Your 401(k) When You Retire: 4 Choices"
-        },
-        {
-          "slug": "401k-loan-rules",
-          "file": "src/data/guides.ts",
-          "title": "401(k) Loan Rules: Limits, Repayment Terms, and Default"
-        }
-      ]
     },
     {
       "cluster_id": "tax-brackets-2025--general",
@@ -993,67 +684,6 @@
       ]
     },
     {
-      "cluster_id": "how-to-invest-in-stocks--general",
-      "primary_keyword": "how to invest in stocks",
-      "primary_volume": 550000,
-      "total_volume": 550000,
-      "min_kd": 63.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "fidelity.com"
-      ],
-      "num_competitors": 1,
-      "score": 8593.8,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
-      "cluster_id": "mortgage-payment-calculator--calculator",
-      "primary_keyword": "mortgage payment calculator",
-      "primary_volume": 165000,
-      "total_volume": 170500,
-      "min_kd": 79.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net",
-        "mortgagecalculator.org",
-        "ramseysolutions.com"
-      ],
-      "num_competitors": 4,
-      "score": 8525.0,
-      "member_count": 3,
-      "supporting_keywords": [
-        {
-          "keyword": "mortgage calculator payment",
-          "volume": 3600,
-          "kd": 83,
-          "tier": "core"
-        },
-        {
-          "keyword": "mortgage calculator payments",
-          "volume": 1900,
-          "kd": 79,
-          "tier": "core"
-        }
-      ],
-      "existing_coverage": [
-        {
-          "slug": "commercial-mortgage-calculator-explained",
-          "file": "src/data/guides.ts",
-          "title": "Commercial Mortgage Calculator: Payment & Balloon"
-        },
-        {
-          "slug": "piti-calculator",
-          "file": "src/data/spokes-mortgage.ts",
-          "title": "PITI Mortgage Calculator: All-In Monthly Payment"
-        }
-      ]
-    },
-    {
       "cluster_id": "loans-for-bad-credit--general",
       "primary_keyword": "loans for bad credit",
       "primary_volume": 246000,
@@ -1174,14 +804,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "medicare-noncitizen-eligibility-february-2027",
+          "file": "src/data/guides.ts",
+          "title": "Which Noncitizens Lose Medicare on February 1, 2027"
+        },
+        {
           "slug": "medicare-part-d-2027-premiums",
           "file": "src/data/guides.ts",
           "title": "Medicare Part D 2027: KFF Projects Premiums Up 50%"
-        },
-        {
-          "slug": "medicare-savings-programs",
-          "file": "src/data/guides.ts",
-          "title": "Medicare Savings Program 2026: Who Gets Premiums Paid"
         }
       ]
     },
@@ -1227,14 +857,14 @@
       ],
       "existing_coverage": [
         {
+          "slug": "retirement-contribution-limits-2027",
+          "file": "src/data/guides.ts",
+          "title": "2027 Retirement Contribution Limits: 401(k), IRA, TSP"
+        },
+        {
           "slug": "estate-as-ira-beneficiary",
           "file": "src/data/guides.ts",
           "title": "Estate as IRA Beneficiary Payout and Tax Rules (2026)"
-        },
-        {
-          "slug": "self-directed-ira",
-          "file": "src/data/guides.ts",
-          "title": "Self-Directed IRA Guide to Custodians and Prohibited Deals"
         }
       ]
     },
@@ -1257,7 +887,7 @@
         {
           "slug": "elon-musk-spacex-share-for-kids",
           "file": "src/data/guides.ts",
-          "title": "Elon Musk's SpaceX Share for Kids Can't Be Claimed Yet"
+          "title": "SpaceX Share and Trump Accounts: What Is Confirmed So Far"
         }
       ]
     },
@@ -1310,34 +940,6 @@
           "slug": "credit-union-vs-bank",
           "file": "src/data/comparisons.ts",
           "title": "Credit Union vs Bank: Which One Fits Your Money?"
-        }
-      ]
-    },
-    {
-      "cluster_id": "how-to-pay-off-debt--general",
-      "primary_keyword": "how to pay off debt",
-      "primary_volume": 450000,
-      "total_volume": 450000,
-      "min_kd": 83.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "ramseysolutions.com"
-      ],
-      "num_competitors": 1,
-      "score": 5357.1,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "pay-off-debt-or-invest",
-          "file": "src/data/guides.ts",
-          "title": "Pay Off Debt or Invest? A Simple Decision Framework"
-        },
-        {
-          "slug": "how-to-pay-off-debt",
-          "file": "src/data/guides.ts",
-          "title": "How to Pay Off Debt the Fastest Way for Your Situation"
         }
       ]
     },
@@ -1411,65 +1013,6 @@
           "slug": "does-closing-a-credit-card-hurt-your-credit-score",
           "file": "src/data/guides.ts",
           "title": "Does Closing a Credit Card Hurt Your Credit Score?"
-        }
-      ]
-    },
-    {
-      "cluster_id": "hysa--general",
-      "primary_keyword": "hysa",
-      "primary_volume": 74000,
-      "total_volume": 107100,
-      "min_kd": 47.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "nerdwallet.com",
-        "smartasset.com"
-      ],
-      "num_competitors": 2,
-      "score": 4462.5,
-      "member_count": 2,
-      "supporting_keywords": [
-        {
-          "keyword": "best hysa",
-          "volume": 33100,
-          "kd": 63,
-          "tier": "adjacent"
-        }
-      ],
-      "existing_coverage": [
-        {
-          "slug": "hysa-vs-money-market",
-          "file": "src/data/comparisons.ts",
-          "title": "HYSA vs Money Market Account: Which Pays You More?"
-        },
-        {
-          "slug": "hysa-vs-cd",
-          "file": "src/data/comparisons.ts",
-          "title": "HYSA vs CD: Which One Earns More Interest in 2024?"
-        }
-      ]
-    },
-    {
-      "cluster_id": "what-is-a-family-trust--general",
-      "primary_keyword": "what is a family trust",
-      "primary_volume": 110000,
-      "total_volume": 110000,
-      "min_kd": 24.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 4400.0,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "what-is-a-family-trust",
-          "file": "src/data/guides.ts",
-          "title": "What Is a Family Trust? (Explained Simply)"
         }
       ]
     },
@@ -1837,23 +1380,6 @@
       ]
     },
     {
-      "cluster_id": "investment-basics--general",
-      "primary_keyword": "investment basics",
-      "primary_volume": 135000,
-      "total_volume": 135000,
-      "min_kd": 42.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "investopedia.com"
-      ],
-      "num_competitors": 1,
-      "score": 3139.5,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
       "cluster_id": "salary--general",
       "primary_keyword": "salary",
       "primary_volume": 301000,
@@ -1973,60 +1499,38 @@
       ]
     },
     {
-      "cluster_id": "home-loan-calculator--calculator",
-      "primary_keyword": "home loan calculator",
-      "primary_volume": 74000,
-      "total_volume": 74000,
-      "min_kd": 80.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net",
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 3,
-      "score": 2740.7,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "home-equity-loan-vs-personal-loan",
-          "file": "src/data/comparisons.ts",
-          "title": "Home Equity Loan vs Personal Loan: How to Choose in 2026"
-        },
-        {
-          "slug": "heloc-vs-home-equity-loan",
-          "file": "src/data/comparisons.ts",
-          "title": "HELOC vs. Home Equity Loan: Which Is Better?"
-        }
-      ]
-    },
-    {
-      "cluster_id": "what-is-a-roth-ira--general",
-      "primary_keyword": "what is a roth ira",
-      "primary_volume": 165000,
-      "total_volume": 165000,
-      "min_kd": 60.0,
+      "cluster_id": "best-high-yield-savings-account-2026--general",
+      "primary_keyword": "best high yield savings account 2026",
+      "primary_volume": 40500,
+      "total_volume": 73600,
+      "min_kd": 51.0,
       "tier": "core",
       "intent_format": "general",
       "competitors": [
-        "fidelity.com"
+        "nerdwallet.com",
+        "smartasset.com"
       ],
-      "num_competitors": 1,
-      "score": 2704.9,
-      "member_count": 1,
-      "supporting_keywords": [],
+      "num_competitors": 2,
+      "score": 2830.8,
+      "member_count": 2,
+      "supporting_keywords": [
+        {
+          "keyword": "high yield savings accounts",
+          "volume": 33100,
+          "kd": 51,
+          "tier": "core"
+        }
+      ],
       "existing_coverage": [
         {
-          "slug": "custodial-roth-ira-for-kids",
+          "slug": "high-yield-savings-account-for-kids-and-teens",
           "file": "src/data/guides.ts",
-          "title": "Custodial Roth IRA for Kids: The Complete Guide"
+          "title": "High-Yield Savings Accounts for Kids and Teens"
         },
         {
-          "slug": "best-custodial-roth-ira-providers",
-          "file": "src/data/roundups.ts",
-          "title": "Best Custodial Roth IRA Providers for Kids (2026)"
+          "slug": "international-high-yield-savings-accounts",
+          "file": "src/data/guides.ts",
+          "title": "International High-Yield Savings Accounts: What to Know"
         }
       ]
     },
@@ -2238,6 +1742,34 @@
       ]
     },
     {
+      "cluster_id": "what-is-a-401k--general",
+      "primary_keyword": "what is a 401k",
+      "primary_volume": 135000,
+      "total_volume": 135000,
+      "min_kd": 60.0,
+      "tier": "core",
+      "intent_format": "general",
+      "competitors": [
+        "fidelity.com"
+      ],
+      "num_competitors": 1,
+      "score": 2213.1,
+      "member_count": 1,
+      "supporting_keywords": [],
+      "existing_coverage": [
+        {
+          "slug": "what-to-do-with-401k-when-you-retire",
+          "file": "src/data/guides.ts",
+          "title": "What to Do With Your 401(k) When You Retire: 4 Choices"
+        },
+        {
+          "slug": "401k-loan-rules",
+          "file": "src/data/guides.ts",
+          "title": "401(k) Loan Rules: Limits, Repayment Terms, and Default"
+        }
+      ]
+    },
+    {
       "cluster_id": "401k-contribution-limits-2026--general",
       "primary_keyword": "401k contribution limits 2026",
       "primary_volume": 135000,
@@ -2391,14 +1923,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "property-tax-appeal",
+          "file": "src/data/guides.ts",
+          "title": "How to Appeal Your Property Tax Assessment by the Deadline"
+        },
+        {
           "slug": "2026-tax-brackets",
           "file": "src/data/guides.ts",
           "title": "2026 Tax Brackets by Filing Status and Standard Deduction"
-        },
-        {
-          "slug": "common-tax-filing-mistakes",
-          "file": "src/data/guides.ts",
-          "title": "9 Common Tax Mistakes and How to Avoid Them This Filing Season"
         }
       ]
     },
@@ -2636,43 +2168,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "retirement-contribution-limits-2027",
+          "file": "src/data/guides.ts",
+          "title": "2027 Retirement Contribution Limits: 401(k), IRA, TSP"
+        },
+        {
           "slug": "ira-contribution-limits-2026",
           "file": "src/data/guides.ts",
           "title": "IRA Contribution Limits for 2026: The Complete Guide"
-        },
-        {
-          "slug": "spousal-ira",
-          "file": "src/data/guides.ts",
-          "title": "Spousal IRA Rules and 2026 Contribution Limits"
-        }
-      ]
-    },
-    {
-      "cluster_id": "savings-calculator--calculator",
-      "primary_keyword": "savings calculator",
-      "primary_volume": 49500,
-      "total_volume": 49500,
-      "min_kd": 59.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net"
-      ],
-      "num_competitors": 2,
-      "score": 1650.0,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "refinance-calculator",
-          "file": "src/data/spokes-auto.ts",
-          "title": "Auto Loan Refinance Calculator: New Payment & Savings"
-        },
-        {
-          "slug": "high-yield-savings-calculator",
-          "file": "src/data/spokes-investing.ts",
-          "title": "High Yield Savings (HYSA) Calculator: APY Earnings"
         }
       ]
     },
@@ -2720,34 +2223,6 @@
       "member_count": 1,
       "supporting_keywords": [],
       "existing_coverage": []
-    },
-    {
-      "cluster_id": "income-tax-calculator--calculator",
-      "primary_keyword": "income tax calculator",
-      "primary_volume": 110000,
-      "total_volume": 110000,
-      "min_kd": 66.0,
-      "tier": "adjacent",
-      "intent_format": "calculator",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 1641.8,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "rental-income-tax-calculator",
-          "file": "src/data/spokes-real-estate.ts",
-          "title": "Rental Income Tax Calculator: Net Profit After Tax"
-        },
-        {
-          "slug": "ordinary-income-vs-capital-gains-tax",
-          "file": "src/data/comparisons.ts",
-          "title": "Ordinary Income vs Capital Gains Tax Rates for 2026"
-        }
-      ]
     },
     {
       "cluster_id": "nerdwallet-mortgage-calculator--calculator",
@@ -2847,63 +2322,6 @@
           "slug": "how-to-get-a-business-loan-with-bad-credit",
           "file": "src/data/guides-business.ts",
           "title": "How to Get a Business Loan With Bad Credit in 2026"
-        }
-      ]
-    },
-    {
-      "cluster_id": "high-interest-savings-account--general",
-      "primary_keyword": "high interest savings account",
-      "primary_volume": 60500,
-      "total_volume": 60500,
-      "min_kd": 79.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "bankrate.com",
-        "nerdwallet.com"
-      ],
-      "num_competitors": 2,
-      "score": 1512.5,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "how-is-savings-account-interest-calculated",
-          "file": "src/data/guides.ts",
-          "title": "How Is Savings Account Interest Calculated? Worked Math"
-        },
-        {
-          "slug": "high-yield-savings-account-for-kids-and-teens",
-          "file": "src/data/guides.ts",
-          "title": "High-Yield Savings Accounts for Kids and Teens"
-        }
-      ]
-    },
-    {
-      "cluster_id": "30-year-mortgage-rates--general",
-      "primary_keyword": "30 year mortgage rates",
-      "primary_volume": 135000,
-      "total_volume": 135000,
-      "min_kd": 89.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "bankrate.com"
-      ],
-      "num_competitors": 1,
-      "score": 1500.0,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "15-year-vs-30-year-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "15-Year vs 30-Year Mortgage: Which Loan Saves More?"
-        },
-        {
-          "slug": "15-year-vs-20-year-vs-30-year-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "15-Year vs 20-Year vs 30-Year Mortgage: Which Wins?"
         }
       ]
     },
@@ -3041,71 +2459,6 @@
       "existing_coverage": []
     },
     {
-      "cluster_id": "car-loan-payment-calculator--calculator",
-      "primary_keyword": "car loan payment calculator",
-      "primary_volume": 49500,
-      "total_volume": 49500,
-      "min_kd": 81.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net"
-      ],
-      "num_competitors": 2,
-      "score": 1207.3,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "how-to-calculate-your-monthly-student-loan-payment",
-          "file": "src/data/guides.ts",
-          "title": "Student Loan Payment Calculator Formula With Worked Examples"
-        },
-        {
-          "slug": "extra-payment-calculator",
-          "file": "src/data/spokes-auto.ts",
-          "title": "Auto Loan Extra Payment Calculator: Biweekly vs Extra"
-        }
-      ]
-    },
-    {
-      "cluster_id": "mortgage-loan-calculator--calculator",
-      "primary_keyword": "mortgage loan calculator",
-      "primary_volume": 40500,
-      "total_volume": 48600,
-      "min_kd": 81.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "bankrate.com",
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 2,
-      "score": 1185.4,
-      "member_count": 2,
-      "supporting_keywords": [
-        {
-          "keyword": "loan calculator mortgage",
-          "volume": 8100,
-          "kd": 81,
-          "tier": "core"
-        }
-      ],
-      "existing_coverage": [
-        {
-          "slug": "15-year-vs-30-year-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "15-Year vs 30-Year Mortgage: Which Loan Saves More?"
-        },
-        {
-          "slug": "construction-loan-vs-traditional-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "Construction Loan vs Mortgage: The Key Differences"
-        }
-      ]
-    },
-    {
       "cluster_id": "balance-transfer-credit-card--general",
       "primary_keyword": "balance transfer credit card",
       "primary_volume": 49500,
@@ -3157,14 +2510,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
-          "slug": "capital-gains-tax-on-inherited-property",
+          "slug": "property-tax-appeal",
           "file": "src/data/guides.ts",
-          "title": "Capital Gains Tax on Inherited Property: The Stepped-Up Basis"
+          "title": "How to Appeal Your Property Tax Assessment by the Deadline"
         },
         {
-          "slug": "rental-property-tax-deductions",
+          "slug": "minnesota-truth-in-taxation-notice",
           "file": "src/data/guides.ts",
-          "title": "Rental Property Tax Deductions Landlords Can Claim"
+          "title": "Minnesota Truth-in-Taxation Notice for 2027 Property Tax"
         }
       ]
     },
@@ -3315,9 +2668,9 @@
           "title": "IUL vs Roth IRA Turns on Income and Contribution Caps"
         },
         {
-          "slug": "custodial-roth-ira-for-kids",
+          "slug": "retirement-contribution-limits-2027",
           "file": "src/data/guides.ts",
-          "title": "Custodial Roth IRA for Kids: The Complete Guide"
+          "title": "2027 Retirement Contribution Limits: 401(k), IRA, TSP"
         }
       ]
     },
@@ -3363,6 +2716,35 @@
           "slug": "does-closing-a-credit-card-hurt-your-credit-score",
           "file": "src/data/guides.ts",
           "title": "Does Closing a Credit Card Hurt Your Credit Score?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "best-hysa--general",
+      "primary_keyword": "best hysa",
+      "primary_volume": 33100,
+      "total_volume": 33100,
+      "min_kd": 63.0,
+      "tier": "adjacent",
+      "intent_format": "general",
+      "competitors": [
+        "nerdwallet.com",
+        "smartasset.com"
+      ],
+      "num_competitors": 2,
+      "score": 1034.4,
+      "member_count": 1,
+      "supporting_keywords": [],
+      "existing_coverage": [
+        {
+          "slug": "hysa-vs-money-market",
+          "file": "src/data/comparisons.ts",
+          "title": "HYSA vs Money Market Account: Which Pays You More?"
+        },
+        {
+          "slug": "hysa-vs-cd",
+          "file": "src/data/comparisons.ts",
+          "title": "HYSA vs CD: Which One Earns More Interest in 2024?"
         }
       ]
     },
@@ -4125,9 +3507,9 @@
           "title": "Assumable Mortgage vs Refinance: Which Saves More?"
         },
         {
-          "slug": "mortgage-refinance-lessons-learned",
-          "file": "src/data/guides.ts",
-          "title": "Mortgage Refinancing Lessons: When It's Actually Worth It"
+          "slug": "loan-modification-vs-refinance",
+          "file": "src/data/comparisons.ts",
+          "title": "Loan Modification vs Refinance for a Mortgage"
         }
       ]
     },
@@ -4345,23 +3727,6 @@
       ]
     },
     {
-      "cluster_id": "new-york-salary-calculator--calculator",
-      "primary_keyword": "new york salary calculator",
-      "primary_volume": 9900,
-      "total_volume": 9900,
-      "min_kd": 16.0,
-      "tier": "adjacent",
-      "intent_format": "calculator",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 582.4,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
       "cluster_id": "income-tax-estimator--general",
       "primary_keyword": "income tax estimator",
       "primary_volume": 49500,
@@ -4547,24 +3912,6 @@
       ]
     },
     {
-      "cluster_id": "mortgage-calc--general",
-      "primary_keyword": "mortgage calc",
-      "primary_volume": 22200,
-      "total_volume": 22200,
-      "min_kd": 84.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "bankrate.com",
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 2,
-      "score": 522.4,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
       "cluster_id": "hysa-calculator--calculator",
       "primary_keyword": "hysa calculator",
       "primary_volume": 22200,
@@ -4701,31 +4048,6 @@
       ]
     },
     {
-      "cluster_id": "home-mortgage-calculator--calculator",
-      "primary_keyword": "home mortgage calculator",
-      "primary_volume": 18100,
-      "total_volume": 19700,
-      "min_kd": 82.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "bankrate.com",
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 2,
-      "score": 474.7,
-      "member_count": 2,
-      "supporting_keywords": [
-        {
-          "keyword": "calculator home mortgage",
-          "volume": 1600,
-          "kd": 82,
-          "tier": "core"
-        }
-      ],
-      "existing_coverage": []
-    },
-    {
       "cluster_id": "car-refinance-calculator--calculator",
       "primary_keyword": "car refinance calculator",
       "primary_volume": 12100,
@@ -4739,24 +4061,6 @@
       ],
       "num_competitors": 2,
       "score": 465.4,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
-      "cluster_id": "debt-payoff-calculator--calculator",
-      "primary_keyword": "debt payoff calculator",
-      "primary_volume": 14800,
-      "total_volume": 14800,
-      "min_kd": 63.0,
-      "tier": "adjacent",
-      "intent_format": "calculator",
-      "competitors": [
-        "bankrate.com",
-        "ramseysolutions.com"
-      ],
-      "num_competitors": 2,
-      "score": 462.5,
       "member_count": 1,
       "supporting_keywords": [],
       "existing_coverage": []
@@ -4859,36 +4163,6 @@
           "slug": "business-line-of-credit-vs-sba-loan",
           "file": "src/data/comparisons-business.ts",
           "title": "Business Line of Credit vs SBA Loan: Which Fits?"
-        }
-      ]
-    },
-    {
-      "cluster_id": "california-tax-calculator--calculator",
-      "primary_keyword": "california tax calculator",
-      "primary_volume": 12100,
-      "total_volume": 17500,
-      "min_kd": 40.0,
-      "tier": "adjacent",
-      "intent_format": "calculator",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 426.8,
-      "member_count": 2,
-      "supporting_keywords": [
-        {
-          "keyword": "tax calculator california",
-          "volume": 5400,
-          "kd": 40,
-          "tier": "adjacent"
-        }
-      ],
-      "existing_coverage": [
-        {
-          "slug": "capital-gains-tax-on-real-estate-california",
-          "file": "src/data/guides.ts",
-          "title": "Capital Gains Tax on Real Estate in California"
         }
       ]
     },
@@ -5070,6 +4344,34 @@
       ]
     },
     {
+      "cluster_id": "tax-calculator-tax-calculator-tax-calculator--calculator",
+      "primary_keyword": "tax calculator tax calculator tax calculator",
+      "primary_volume": 27100,
+      "total_volume": 27100,
+      "min_kd": 69.0,
+      "tier": "adjacent",
+      "intent_format": "calculator",
+      "competitors": [
+        "smartasset.com"
+      ],
+      "num_competitors": 1,
+      "score": 387.1,
+      "member_count": 1,
+      "supporting_keywords": [],
+      "existing_coverage": [
+        {
+          "slug": "estate-tax-calculator",
+          "file": "src/data/spokes-estate-planning.ts",
+          "title": "Federal + State Estate Tax Calculator: All 50 States, 2026"
+        },
+        {
+          "slug": "roth-ira-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Roth IRA Calculator: Project Tax-Free Growth"
+        }
+      ]
+    },
+    {
       "cluster_id": "petrol-expense-calculator--calculator",
       "primary_keyword": "petrol expense calculator",
       "primary_volume": 22200,
@@ -5131,14 +4433,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
-          "slug": "capital-gains-tax-on-inherited-property",
+          "slug": "property-tax-appeal",
           "file": "src/data/guides.ts",
-          "title": "Capital Gains Tax on Inherited Property: The Stepped-Up Basis"
+          "title": "How to Appeal Your Property Tax Assessment by the Deadline"
         },
         {
-          "slug": "rental-property-tax-deductions",
+          "slug": "minnesota-truth-in-taxation-notice",
           "file": "src/data/guides.ts",
-          "title": "Rental Property Tax Deductions Landlords Can Claim"
+          "title": "Minnesota Truth-in-Taxation Notice for 2027 Property Tax"
         }
       ]
     },
@@ -5272,40 +4574,6 @@
       ]
     },
     {
-      "cluster_id": "reverse-mortgage-calculator--calculator",
-      "primary_keyword": "reverse mortgage calculator",
-      "primary_volume": 12100,
-      "total_volume": 12100,
-      "min_kd": 33.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 1,
-      "score": 355.9,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
-      "cluster_id": "nyc-tax-calculator--calculator",
-      "primary_keyword": "nyc tax calculator",
-      "primary_volume": 14800,
-      "total_volume": 14800,
-      "min_kd": 41.0,
-      "tier": "adjacent",
-      "intent_format": "calculator",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 352.4,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
       "cluster_id": "mortgage-affordability-calculator--calculator",
       "primary_keyword": "mortgage affordability calculator",
       "primary_volume": 27100,
@@ -5370,30 +4638,6 @@
           "slug": "does-closing-a-credit-card-hurt-your-credit-score",
           "file": "src/data/guides.ts",
           "title": "Does Closing a Credit Card Hurt Your Credit Score?"
-        }
-      ]
-    },
-    {
-      "cluster_id": "monthly-mortgage-calculator--calculator",
-      "primary_keyword": "monthly mortgage calculator",
-      "primary_volume": 14800,
-      "total_volume": 14800,
-      "min_kd": 86.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "bankrate.com",
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 2,
-      "score": 340.2,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "piti-calculator",
-          "file": "src/data/spokes-mortgage.ts",
-          "title": "PITI Mortgage Calculator: All-In Monthly Payment"
         }
       ]
     },
@@ -5565,47 +4809,6 @@
       ]
     },
     {
-      "cluster_id": "calculate-mortgage-payment--general",
-      "primary_keyword": "calculate mortgage payment",
-      "primary_volume": 18100,
-      "total_volume": 21600,
-      "min_kd": 70.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 1,
-      "score": 304.2,
-      "member_count": 3,
-      "supporting_keywords": [
-        {
-          "keyword": "calculate my mortgage payment",
-          "volume": 1900,
-          "kd": 70,
-          "tier": "core"
-        },
-        {
-          "keyword": "calculate this mortgage payment.",
-          "volume": 1600,
-          "kd": 81,
-          "tier": "core"
-        }
-      ],
-      "existing_coverage": [
-        {
-          "slug": "how-to-calculate-your-monthly-student-loan-payment",
-          "file": "src/data/guides.ts",
-          "title": "Student Loan Payment Calculator Formula With Worked Examples"
-        },
-        {
-          "slug": "commercial-mortgage-calculator-explained",
-          "file": "src/data/guides.ts",
-          "title": "Commercial Mortgage Calculator: Payment & Balloon"
-        }
-      ]
-    },
-    {
       "cluster_id": "property-taxes--general",
       "primary_keyword": "property taxes",
       "primary_volume": 22200,
@@ -5765,23 +4968,6 @@
       "existing_coverage": []
     },
     {
-      "cluster_id": "paycheck-tax-calculator--calculator",
-      "primary_keyword": "paycheck tax calculator",
-      "primary_volume": 18100,
-      "total_volume": 18100,
-      "min_kd": 65.0,
-      "tier": "adjacent",
-      "intent_format": "calculator",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 274.2,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
       "cluster_id": "personal-finance-personal-financial--general",
       "primary_keyword": "personal finance personal financial",
       "primary_volume": 18100,
@@ -5851,34 +5037,6 @@
           "slug": "does-closing-a-credit-card-hurt-your-credit-score",
           "file": "src/data/guides.ts",
           "title": "Does Closing a Credit Card Hurt Your Credit Score?"
-        }
-      ]
-    },
-    {
-      "cluster_id": "federal-income-tax-calculator--calculator",
-      "primary_keyword": "federal income tax calculator",
-      "primary_volume": 14800,
-      "total_volume": 14800,
-      "min_kd": 56.0,
-      "tier": "adjacent",
-      "intent_format": "calculator",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 259.6,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "estate-tax-calculator",
-          "file": "src/data/spokes-estate-planning.ts",
-          "title": "Federal + State Estate Tax Calculator: All 50 States, 2026"
-        },
-        {
-          "slug": "rental-income-tax-calculator",
-          "file": "src/data/spokes-real-estate.ts",
-          "title": "Rental Income Tax Calculator: Net Profit After Tax"
         }
       ]
     },
@@ -5956,23 +5114,6 @@
           "title": "Credit Card Cash Advances: Why They Cost So Much"
         }
       ]
-    },
-    {
-      "cluster_id": "tax-estimator--general",
-      "primary_keyword": "tax estimator",
-      "primary_volume": 18100,
-      "total_volume": 18100,
-      "min_kd": 72.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 247.9,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
     },
     {
       "cluster_id": "smartasset-retirement-calculator--calculator",
@@ -6151,9 +5292,9 @@
           "title": "States That Tax Social Security Benefits in 2026"
         },
         {
-          "slug": "529-plan-tax-deduction-by-state",
+          "slug": "property-tax-by-state-mortgage-payment",
           "file": "src/data/guides.ts",
-          "title": "529 Plan Tax Deduction by State: Rules and Limits"
+          "title": "Property Tax by State: What It Adds to Your Mortgage Payment"
         }
       ]
     },
@@ -6177,6 +5318,11 @@
           "slug": "compound-interest-calculator",
           "file": "src/data/spokes-investing.ts",
           "title": "Compound Interest Calculator: Grow Your Money"
+        },
+        {
+          "slug": "compound-interest-formula-excel-google-sheets",
+          "file": "src/data/guides.ts",
+          "title": "Compound Interest Formula in Excel and Google Sheets"
         }
       ]
     },
@@ -6382,6 +5528,35 @@
       "existing_coverage": []
     },
     {
+      "cluster_id": "loan-calculator-mortgage--calculator",
+      "primary_keyword": "loan calculator mortgage",
+      "primary_volume": 8100,
+      "total_volume": 8100,
+      "min_kd": 81.0,
+      "tier": "core",
+      "intent_format": "calculator",
+      "competitors": [
+        "bankrate.com",
+        "mortgagecalculator.org"
+      ],
+      "num_competitors": 2,
+      "score": 197.6,
+      "member_count": 1,
+      "supporting_keywords": [],
+      "existing_coverage": [
+        {
+          "slug": "15-year-vs-30-year-mortgage",
+          "file": "src/data/comparisons.ts",
+          "title": "15-Year vs 30-Year Mortgage: Which Loan Saves More?"
+        },
+        {
+          "slug": "construction-loan-vs-traditional-mortgage",
+          "file": "src/data/comparisons.ts",
+          "title": "Construction Loan vs Mortgage: The Key Differences"
+        }
+      ]
+    },
+    {
       "cluster_id": "nj-tax-calculator--calculator",
       "primary_keyword": "nj tax calculator",
       "primary_volume": 2900,
@@ -6397,29 +5572,6 @@
       "member_count": 1,
       "supporting_keywords": [],
       "existing_coverage": []
-    },
-    {
-      "cluster_id": "debt-snowball--general",
-      "primary_keyword": "debt snowball",
-      "primary_volume": 12100,
-      "total_volume": 12100,
-      "min_kd": 63.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "ramseysolutions.com"
-      ],
-      "num_competitors": 1,
-      "score": 189.1,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "debt-snowball-vs-avalanche",
-          "file": "src/data/comparisons.ts",
-          "title": "Debt Snowball vs Avalanche: Which Pays Off Faster?"
-        }
-      ]
     },
     {
       "cluster_id": "ramsey-mortgage-calculator--calculator",
@@ -6484,34 +5636,6 @@
       "existing_coverage": []
     },
     {
-      "cluster_id": "free-mortgage-calculator--free",
-      "primary_keyword": "free mortgage calculator",
-      "primary_volume": 14800,
-      "total_volume": 14800,
-      "min_kd": 83.0,
-      "tier": "core",
-      "intent_format": "free",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 1,
-      "score": 176.2,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "mortgage-broker-vs-lender",
-          "file": "src/data/comparisons.ts",
-          "title": "Mortgage Broker vs Lender: How Each Works and Gets Paid"
-        },
-        {
-          "slug": "15-year-vs-30-year-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "15-Year vs 30-Year Mortgage: Which Loan Saves More?"
-        }
-      ]
-    },
-    {
       "cluster_id": "tax-dates-for-refund--general",
       "primary_keyword": "tax dates for refund",
       "primary_volume": 8100,
@@ -6548,63 +5672,6 @@
       ],
       "num_competitors": 2,
       "score": 176.0,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
-      "cluster_id": "figure-out-salary-after-taxes--general",
-      "primary_keyword": "figure out salary after taxes",
-      "primary_volume": 12100,
-      "total_volume": 12100,
-      "min_kd": 68.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 175.4,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "1099-vs-w2",
-          "file": "src/data/comparisons.ts",
-          "title": "1099 vs W-2: Which Pays More After Taxes and Benefits?"
-        }
-      ]
-    },
-    {
-      "cluster_id": "salary-to-paycheck--general",
-      "primary_keyword": "salary to paycheck",
-      "primary_volume": 12100,
-      "total_volume": 12100,
-      "min_kd": 69.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 172.9,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
-      "cluster_id": "figuring-out-paycheck-from-salary--general",
-      "primary_keyword": "figuring out paycheck from salary",
-      "primary_volume": 12100,
-      "total_volume": 12100,
-      "min_kd": 73.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 163.5,
       "member_count": 1,
       "supporting_keywords": [],
       "existing_coverage": []
@@ -6837,23 +5904,6 @@
       "existing_coverage": []
     },
     {
-      "cluster_id": "mortgage-estimator--general",
-      "primary_keyword": "mortgage estimator",
-      "primary_volume": 12100,
-      "total_volume": 12100,
-      "min_kd": 84.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 1,
-      "score": 142.4,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
-    },
-    {
       "cluster_id": "mn-sales-tax-calculator--calculator",
       "primary_keyword": "mn sales tax calculator",
       "primary_volume": 2400,
@@ -7027,6 +6077,29 @@
       "member_count": 1,
       "supporting_keywords": [],
       "existing_coverage": []
+    },
+    {
+      "cluster_id": "tax-calculator-california--calculator",
+      "primary_keyword": "tax calculator california",
+      "primary_volume": 5400,
+      "total_volume": 5400,
+      "min_kd": 40.0,
+      "tier": "adjacent",
+      "intent_format": "calculator",
+      "competitors": [
+        "smartasset.com"
+      ],
+      "num_competitors": 1,
+      "score": 131.7,
+      "member_count": 1,
+      "supporting_keywords": [],
+      "existing_coverage": [
+        {
+          "slug": "capital-gains-tax-on-real-estate-california",
+          "file": "src/data/guides.ts",
+          "title": "Capital Gains Tax on Real Estate in California"
+        }
+      ]
     },
     {
       "cluster_id": "smartasset-income-tax-calculator--calculator",
@@ -7372,29 +6445,6 @@
       ]
     },
     {
-      "cluster_id": "after-tax--general",
-      "primary_keyword": "after tax",
-      "primary_volume": 8100,
-      "total_volume": 8100,
-      "min_kd": 76.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 105.2,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "rental-income-tax-calculator",
-          "file": "src/data/spokes-real-estate.ts",
-          "title": "Rental Income Tax Calculator: Net Profit After Tax"
-        }
-      ]
-    },
-    {
       "cluster_id": "salary-take-home-calculator--calculator",
       "primary_keyword": "salary take home calculator",
       "primary_volume": 6600,
@@ -7730,34 +6780,6 @@
       ]
     },
     {
-      "cluster_id": "30-year-mortgage-calculator--calculator",
-      "primary_keyword": "30 year mortgage calculator",
-      "primary_volume": 6600,
-      "total_volume": 6600,
-      "min_kd": 76.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 1,
-      "score": 85.7,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "15-year-vs-30-year-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "15-Year vs 30-Year Mortgage: Which Loan Saves More?"
-        },
-        {
-          "slug": "15-year-vs-20-year-vs-30-year-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "15-Year vs 20-Year vs 30-Year Mortgage: Which Wins?"
-        }
-      ]
-    },
-    {
       "cluster_id": "commercial-mortgage--general",
       "primary_keyword": "commercial mortgage",
       "primary_volume": 4400,
@@ -7925,6 +6947,41 @@
       "member_count": 1,
       "supporting_keywords": [],
       "existing_coverage": []
+    },
+    {
+      "cluster_id": "mortgage-calculator-payment--calculator",
+      "primary_keyword": "mortgage calculator payment",
+      "primary_volume": 3600,
+      "total_volume": 5500,
+      "min_kd": 79.0,
+      "tier": "core",
+      "intent_format": "calculator",
+      "competitors": [
+        "mortgagecalculator.org"
+      ],
+      "num_competitors": 1,
+      "score": 68.8,
+      "member_count": 2,
+      "supporting_keywords": [
+        {
+          "keyword": "mortgage calculator payments",
+          "volume": 1900,
+          "kd": 79,
+          "tier": "core"
+        }
+      ],
+      "existing_coverage": [
+        {
+          "slug": "commercial-mortgage-calculator-explained",
+          "file": "src/data/guides.ts",
+          "title": "Commercial Mortgage Calculator: Payment & Balloon"
+        },
+        {
+          "slug": "piti-calculator",
+          "file": "src/data/spokes-mortgage.ts",
+          "title": "PITI Mortgage Calculator: All-In Monthly Payment"
+        }
+      ]
     },
     {
       "cluster_id": "mortgage-quotation--general",
@@ -8287,9 +7344,9 @@
           "title": "PITI Mortgage Calculator: All-In Monthly Payment"
         },
         {
-          "slug": "how-to-calculate-your-monthly-student-loan-payment",
+          "slug": "property-tax-by-state-mortgage-payment",
           "file": "src/data/guides.ts",
-          "title": "Student Loan Payment Calculator Formula With Worked Examples"
+          "title": "Property Tax by State: What It Adds to Your Mortgage Payment"
         }
       ]
     },
@@ -8470,14 +7527,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "property-tax-by-state-mortgage-payment",
+          "file": "src/data/guides.ts",
+          "title": "Property Tax by State: What It Adds to Your Mortgage Payment"
+        },
+        {
           "slug": "commercial-mortgage-calculator-explained",
           "file": "src/data/guides.ts",
           "title": "Commercial Mortgage Calculator: Payment & Balloon"
-        },
-        {
-          "slug": "40-year-mortgage-explained",
-          "file": "src/data/guides.ts",
-          "title": "40-Year Mortgage Explained: Payment, Cost, and Who Qualifies"
         }
       ]
     },
@@ -8565,6 +7622,41 @@
       "member_count": 1,
       "supporting_keywords": [],
       "existing_coverage": []
+    },
+    {
+      "cluster_id": "calculate-my-mortgage-payment--general",
+      "primary_keyword": "calculate my mortgage payment",
+      "primary_volume": 1900,
+      "total_volume": 3500,
+      "min_kd": 70.0,
+      "tier": "core",
+      "intent_format": "general",
+      "competitors": [
+        "mortgagecalculator.org"
+      ],
+      "num_competitors": 1,
+      "score": 49.3,
+      "member_count": 2,
+      "supporting_keywords": [
+        {
+          "keyword": "calculate this mortgage payment.",
+          "volume": 1600,
+          "kd": 81,
+          "tier": "core"
+        }
+      ],
+      "existing_coverage": [
+        {
+          "slug": "property-tax-by-state-mortgage-payment",
+          "file": "src/data/guides.ts",
+          "title": "Property Tax by State: What It Adds to Your Mortgage Payment"
+        },
+        {
+          "slug": "how-to-calculate-your-monthly-student-loan-payment",
+          "file": "src/data/guides.ts",
+          "title": "Student Loan Payment Calculator Formula With Worked Examples"
+        }
+      ]
     },
     {
       "cluster_id": "retirement-investment-calculator--calculator",
@@ -8724,14 +7816,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
-          "slug": "capital-gains-tax-on-inherited-property",
+          "slug": "property-tax-appeal",
           "file": "src/data/guides.ts",
-          "title": "Capital Gains Tax on Inherited Property: The Stepped-Up Basis"
+          "title": "How to Appeal Your Property Tax Assessment by the Deadline"
         },
         {
-          "slug": "rental-property-tax-deductions",
+          "slug": "minnesota-truth-in-taxation-notice",
           "file": "src/data/guides.ts",
-          "title": "Rental Property Tax Deductions Landlords Can Claim"
+          "title": "Minnesota Truth-in-Taxation Notice for 2027 Property Tax"
         }
       ]
     },
@@ -8811,6 +7903,11 @@
           "slug": "mortgage-early-payoff-tax-implications",
           "file": "src/data/guides.ts",
           "title": "Tax Implications of Paying Off Your Mortgage Early"
+        },
+        {
+          "slug": "property-tax-by-state-mortgage-payment",
+          "file": "src/data/guides.ts",
+          "title": "Property Tax by State: What It Adds to Your Mortgage Payment"
         }
       ]
     },
@@ -9032,6 +8129,11 @@
           "slug": "retirement-income-calculator",
           "file": "src/data/spokes-retirement.ts",
           "title": "Retirement Income Calculator: How Long Savings Last"
+        },
+        {
+          "slug": "bonds-vs-bond-funds",
+          "file": "src/data/comparisons.ts",
+          "title": "Bonds vs Bond Funds for Your Savings and Income Goals"
         }
       ]
     },
@@ -9813,6 +8915,11 @@
           "slug": "mortgage-early-payoff-tax-implications",
           "file": "src/data/guides.ts",
           "title": "Tax Implications of Paying Off Your Mortgage Early"
+        },
+        {
+          "slug": "property-tax-by-state-mortgage-payment",
+          "file": "src/data/guides.ts",
+          "title": "Property Tax by State: What It Adds to Your Mortgage Payment"
         }
       ]
     },
@@ -9997,14 +9104,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "baaja-battery-program-payments",
+          "file": "src/data/guides-baaja.ts",
+          "title": "Battery Program Payments Under BAAJA Cannot Be Duplicated"
+        },
+        {
           "slug": "when-will-trump-account-be-funded",
           "file": "src/data/guides.ts",
           "title": "When Will My Child's Trump Account Be Funded?"
-        },
-        {
-          "slug": "fixed-vs-arm-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "Fixed vs ARM Mortgage: Which Rate Will Save You More?"
         }
       ]
     },
@@ -10048,16 +9155,33 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "property-tax-by-state-mortgage-payment",
+          "file": "src/data/guides.ts",
+          "title": "Property Tax by State: What It Adds to Your Mortgage Payment"
+        },
+        {
           "slug": "commercial-mortgage-calculator-explained",
           "file": "src/data/guides.ts",
           "title": "Commercial Mortgage Calculator: Payment & Balloon"
-        },
-        {
-          "slug": "40-year-mortgage-explained",
-          "file": "src/data/guides.ts",
-          "title": "40-Year Mortgage Explained: Payment, Cost, and Who Qualifies"
         }
       ]
+    },
+    {
+      "cluster_id": "calculator-home-mortgage--calculator",
+      "primary_keyword": "calculator home mortgage",
+      "primary_volume": 1600,
+      "total_volume": 1600,
+      "min_kd": 82.0,
+      "tier": "core",
+      "intent_format": "calculator",
+      "competitors": [
+        "mortgagecalculator.org"
+      ],
+      "num_competitors": 1,
+      "score": 19.3,
+      "member_count": 1,
+      "supporting_keywords": [],
+      "existing_coverage": []
     },
     {
       "cluster_id": "free-mortgage-estimator--free",
@@ -10339,6 +9463,11 @@
           "slug": "compound-interest-calculator",
           "file": "src/data/spokes-investing.ts",
           "title": "Compound Interest Calculator: Grow Your Money"
+        },
+        {
+          "slug": "compound-interest-formula-excel-google-sheets",
+          "file": "src/data/guides.ts",
+          "title": "Compound Interest Formula in Excel and Google Sheets"
         }
       ]
     },
@@ -10484,9 +9613,9 @@
           "title": "Is Possible Finance a Good Personal Loan Option?"
         },
         {
-          "slug": "dave-ramsey-12-percent-investment-return-explained",
+          "slug": "claude-personal-finance-bank-connection",
           "file": "src/data/guides.ts",
-          "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+          "title": "Claude Personal Finance: Should You Connect Your Bank?"
         }
       ]
     },
@@ -10637,6 +9766,34 @@
       "member_count": 1,
       "supporting_keywords": [],
       "existing_coverage": []
+    },
+    {
+      "cluster_id": "real-estate-investing-platforms--general",
+      "primary_keyword": "real estate investing platforms",
+      "primary_volume": 320,
+      "total_volume": 320,
+      "min_kd": 76.0,
+      "tier": "core",
+      "intent_format": "general",
+      "competitors": [
+        "themodestwallet.com"
+      ],
+      "num_competitors": 1,
+      "score": 4.2,
+      "member_count": 1,
+      "supporting_keywords": [],
+      "existing_coverage": [
+        {
+          "slug": "real-estate-investment-options",
+          "file": "src/data/guides.ts",
+          "title": "Real Estate Investment Options: 5 Ways to Invest"
+        },
+        {
+          "slug": "real-estate-transfer-tax-explained",
+          "file": "src/data/guides.ts",
+          "title": "Real Estate Transfer Tax Explained: Who Pays & How Much"
+        }
+      ]
     },
     {
       "cluster_id": "best-ira-account-for-beginners--general",
@@ -10986,35 +10143,6 @@
       "score": 63380.3
     },
     {
-      "keyword": "investment strategies",
-      "volume": 1220000,
-      "kd": 69,
-      "cpc": 3.99,
-      "tier": "core",
-      "competitors": [
-        "fidelity.com",
-        "investopedia.com",
-        "ramseysolutions.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 3,
-      "score": 52285.7
-    },
-    {
-      "keyword": "tax calculator",
-      "volume": 1830000,
-      "kd": 83,
-      "cpc": 1.26,
-      "tier": "adjacent",
-      "competitors": [
-        "calculator.net",
-        "smartasset.com"
-      ],
-      "best_pos": 4,
-      "num_competitors": 2,
-      "score": 43571.4
-    },
-    {
       "keyword": "credit karma",
       "volume": 3350000,
       "kd": 85,
@@ -11070,20 +10198,6 @@
       "score": 34366.2
     },
     {
-      "keyword": "real estate investing",
-      "volume": 1220000,
-      "kd": 73,
-      "cpc": 5.19,
-      "tier": "core",
-      "competitors": [
-        "investopedia.com",
-        "smartasset.com"
-      ],
-      "best_pos": 2,
-      "num_competitors": 2,
-      "score": 32973.0
-    },
-    {
       "keyword": "estate planning lawyer",
       "volume": 823000,
       "kd": 24,
@@ -11122,20 +10236,6 @@
       "best_pos": 2,
       "num_competitors": 2,
       "score": 28705.9
-    },
-    {
-      "keyword": "tax tips",
-      "volume": 823000,
-      "kd": 70,
-      "cpc": 2.74,
-      "tier": "adjacent",
-      "competitors": [
-        "fidelity.com",
-        "investopedia.com"
-      ],
-      "best_pos": 12,
-      "num_competitors": 2,
-      "score": 23183.1
     },
     {
       "keyword": "mortgage rates today",
@@ -11191,20 +10291,6 @@
       "score": 20109.9
     },
     {
-      "keyword": "passive income ideas",
-      "volume": 823000,
-      "kd": 83,
-      "cpc": 0.8,
-      "tier": "adjacent",
-      "competitors": [
-        "fidelity.com",
-        "investopedia.com"
-      ],
-      "best_pos": 7,
-      "num_competitors": 2,
-      "score": 19595.2
-    },
-    {
       "keyword": "travel insurance",
       "volume": 1830000,
       "kd": 97,
@@ -11245,21 +10331,6 @@
       "score": 16853.9
     },
     {
-      "keyword": "car loan calculator",
-      "volume": 450000,
-      "kd": 84,
-      "cpc": 0.47,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net",
-        "investopedia.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 3,
-      "score": 15882.4
-    },
-    {
       "keyword": "rocket mortgage",
       "volume": 1000000,
       "kd": 72,
@@ -11284,19 +10355,6 @@
       "best_pos": 10,
       "num_competitors": 1,
       "score": 13555.6
-    },
-    {
-      "keyword": "how to make a budget",
-      "volume": 823000,
-      "kd": 65,
-      "cpc": 2.45,
-      "tier": "core",
-      "competitors": [
-        "ramseysolutions.com"
-      ],
-      "best_pos": 7,
-      "num_competitors": 1,
-      "score": 12469.7
     },
     {
       "keyword": "mortgage rates",
@@ -11392,49 +10450,6 @@
       "score": 9569.8
     },
     {
-      "keyword": "how to invest in stocks",
-      "volume": 550000,
-      "kd": 63,
-      "cpc": 4.28,
-      "tier": "core",
-      "competitors": [
-        "fidelity.com"
-      ],
-      "best_pos": 2,
-      "num_competitors": 1,
-      "score": 8593.8
-    },
-    {
-      "keyword": "salary calculator",
-      "volume": 246000,
-      "kd": 61,
-      "cpc": 1.56,
-      "tier": "adjacent",
-      "competitors": [
-        "calculator.net",
-        "smartasset.com"
-      ],
-      "best_pos": 2,
-      "num_competitors": 2,
-      "score": 7935.5
-    },
-    {
-      "keyword": "mortgage payment calculator",
-      "volume": 165000,
-      "kd": 87,
-      "cpc": 0.55,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net",
-        "mortgagecalculator.org",
-        "ramseysolutions.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 4,
-      "score": 7500.0
-    },
-    {
       "keyword": "how to invest in index funds",
       "volume": 165000,
       "kd": 47,
@@ -11473,20 +10488,6 @@
       "best_pos": 8,
       "num_competitors": 1,
       "score": 6250.0
-    },
-    {
-      "keyword": "401k",
-      "volume": 246000,
-      "kd": 79,
-      "cpc": 4.32,
-      "tier": "core",
-      "competitors": [
-        "fidelity.com",
-        "investopedia.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 2,
-      "score": 6150.0
     },
     {
       "keyword": "universal credit",
@@ -11542,19 +10543,6 @@
       "score": 5583.3
     },
     {
-      "keyword": "how to pay off debt",
-      "volume": 450000,
-      "kd": 83,
-      "cpc": 6.54,
-      "tier": "adjacent",
-      "competitors": [
-        "ramseysolutions.com"
-      ],
-      "best_pos": 10,
-      "num_competitors": 1,
-      "score": 5357.1
-    },
-    {
       "keyword": "renters insurance quotes",
       "volume": 246000,
       "kd": 45,
@@ -11566,21 +10554,6 @@
       "best_pos": 6,
       "num_competitors": 1,
       "score": 5347.8
-    },
-    {
-      "keyword": "best high yield savings account",
-      "volume": 110000,
-      "kd": 71,
-      "cpc": 6.3,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "nerdwallet.com",
-        "smartasset.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 3,
-      "score": 4583.3
     },
     {
       "keyword": "roth ira calculator",
@@ -11620,19 +10593,6 @@
       "best_pos": 7,
       "num_competitors": 1,
       "score": 4455.4
-    },
-    {
-      "keyword": "what is a family trust",
-      "volume": 110000,
-      "kd": 24,
-      "cpc": 0.49,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 9,
-      "num_competitors": 1,
-      "score": 4400.0
     },
     {
       "keyword": "tax brackets 2025",
@@ -11846,19 +10806,6 @@
       "score": 3142.9
     },
     {
-      "keyword": "investment basics",
-      "volume": 135000,
-      "kd": 42,
-      "cpc": 2.02,
-      "tier": "core",
-      "competitors": [
-        "investopedia.com"
-      ],
-      "best_pos": 3,
-      "num_competitors": 1,
-      "score": 3139.5
-    },
-    {
       "keyword": "salary",
       "volume": 301000,
       "kd": 97,
@@ -11896,34 +10843,6 @@
       "best_pos": 3,
       "num_competitors": 1,
       "score": 2894.7
-    },
-    {
-      "keyword": "home loan calculator",
-      "volume": 74000,
-      "kd": 80,
-      "cpc": 1.06,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net",
-        "mortgagecalculator.org"
-      ],
-      "best_pos": 1,
-      "num_competitors": 3,
-      "score": 2740.7
-    },
-    {
-      "keyword": "what is a roth ira",
-      "volume": 165000,
-      "kd": 60,
-      "cpc": 0.54,
-      "tier": "core",
-      "competitors": [
-        "fidelity.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 2704.9
     },
     {
       "keyword": "hsa",
@@ -12019,20 +10938,6 @@
       "score": 2288.1
     },
     {
-      "keyword": "best high yield savings accounts",
-      "volume": 90500,
-      "kd": 79,
-      "cpc": 0,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "nerdwallet.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 2,
-      "score": 2262.5
-    },
-    {
       "keyword": "ira",
       "volume": 135000,
       "kd": 59,
@@ -12109,19 +11014,6 @@
       "best_pos": 12,
       "num_competitors": 1,
       "score": 2045.5
-    },
-    {
-      "keyword": "salary calculator salary calculator salary calculator",
-      "volume": 60500,
-      "kd": 29,
-      "cpc": 1.54,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 2,
-      "num_competitors": 1,
-      "score": 2016.7
     },
     {
       "keyword": "2026 tax brackets",
@@ -12293,20 +11185,6 @@
       "score": 1666.7
     },
     {
-      "keyword": "savings calculator",
-      "volume": 49500,
-      "kd": 59,
-      "cpc": 1.47,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net"
-      ],
-      "best_pos": 1,
-      "num_competitors": 2,
-      "score": 1650.0
-    },
-    {
       "keyword": "mortgage rates news",
       "volume": 165000,
       "kd": 99,
@@ -12331,19 +11209,6 @@
       "best_pos": 1,
       "num_competitors": 1,
       "score": 1644.4
-    },
-    {
-      "keyword": "income tax calculator",
-      "volume": 110000,
-      "kd": 66,
-      "cpc": 0,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 1641.8
     },
     {
       "keyword": "nerdwallet mortgage calculator",
@@ -12411,19 +11276,6 @@
       "score": 1551.3
     },
     {
-      "keyword": "hysa",
-      "volume": 74000,
-      "kd": 47,
-      "cpc": 6.68,
-      "tier": "adjacent",
-      "competitors": [
-        "nerdwallet.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 1541.7
-    },
-    {
       "keyword": "home insurance quotes",
       "volume": 135000,
       "kd": 88,
@@ -12437,20 +11289,6 @@
       "score": 1516.9
     },
     {
-      "keyword": "high interest savings account",
-      "volume": 60500,
-      "kd": 79,
-      "cpc": 5.22,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "nerdwallet.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 2,
-      "score": 1512.5
-    },
-    {
       "keyword": "fidelity roth ira",
       "volume": 74000,
       "kd": 48,
@@ -12462,19 +11300,6 @@
       "best_pos": 1,
       "num_competitors": 1,
       "score": 1510.2
-    },
-    {
-      "keyword": "30 year mortgage rates",
-      "volume": 135000,
-      "kd": 89,
-      "cpc": 1.51,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com"
-      ],
-      "best_pos": 6,
-      "num_competitors": 1,
-      "score": 1500.0
     },
     {
       "keyword": "wealth management",
@@ -12553,20 +11378,6 @@
       "best_pos": 2,
       "num_competitors": 1,
       "score": 1256.9
-    },
-    {
-      "keyword": "car loan payment calculator",
-      "volume": 49500,
-      "kd": 81,
-      "cpc": 0.45,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net"
-      ],
-      "best_pos": 1,
-      "num_competitors": 2,
-      "score": 1207.3
     },
     {
       "keyword": "best high yield savings account 2026",
@@ -12886,20 +11697,6 @@
       "score": 945.3
     },
     {
-      "keyword": "mortgage loan calculator",
-      "volume": 40500,
-      "kd": 85,
-      "cpc": 0.73,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "mortgagecalculator.org"
-      ],
-      "best_pos": 1,
-      "num_competitors": 2,
-      "score": 941.9
-    },
-    {
       "keyword": "interest rate calculator",
       "volume": 27100,
       "kd": 57,
@@ -13203,19 +12000,6 @@
       "score": 672.7
     },
     {
-      "keyword": "salary calculator salary calculator",
-      "volume": 33100,
-      "kd": 49,
-      "cpc": 1.56,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 2,
-      "num_competitors": 1,
-      "score": 662.0
-    },
-    {
       "keyword": "balance transfer credit card",
       "volume": 49500,
       "kd": 74,
@@ -13386,19 +12170,6 @@
       "score": 583.9
     },
     {
-      "keyword": "new york salary calculator",
-      "volume": 9900,
-      "kd": 16,
-      "cpc": 2.66,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 2,
-      "num_competitors": 1,
-      "score": 582.4
-    },
-    {
       "keyword": "income tax estimator",
       "volume": 49500,
       "kd": 86,
@@ -13516,20 +12287,6 @@
       "score": 528.6
     },
     {
-      "keyword": "mortgage calc",
-      "volume": 22200,
-      "kd": 84,
-      "cpc": 0.61,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "mortgagecalculator.org"
-      ],
-      "best_pos": 1,
-      "num_competitors": 2,
-      "score": 522.4
-    },
-    {
       "keyword": "best credit cards 2025",
       "volume": 40500,
       "kd": 79,
@@ -13622,20 +12379,6 @@
       "score": 465.4
     },
     {
-      "keyword": "debt payoff calculator",
-      "volume": 14800,
-      "kd": 63,
-      "cpc": 2.27,
-      "tier": "adjacent",
-      "competitors": [
-        "bankrate.com",
-        "ramseysolutions.com"
-      ],
-      "best_pos": 2,
-      "num_competitors": 2,
-      "score": 462.5
-    },
-    {
       "keyword": "fidelity 529",
       "volume": 18100,
       "kd": 39,
@@ -13673,20 +12416,6 @@
       "best_pos": 7,
       "num_competitors": 1,
       "score": 435.3
-    },
-    {
-      "keyword": "home mortgage calculator",
-      "volume": 18100,
-      "kd": 83,
-      "cpc": 0.66,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "mortgagecalculator.org"
-      ],
-      "best_pos": 1,
-      "num_competitors": 2,
-      "score": 431.0
     },
     {
       "keyword": "bank of america home equity line of credit calculator",
@@ -13794,19 +12523,6 @@
       "score": 392.8
     },
     {
-      "keyword": "tax calculator 2026",
-      "volume": 27100,
-      "kd": 68,
-      "cpc": 0.8,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 7,
-      "num_competitors": 1,
-      "score": 392.8
-    },
-    {
       "keyword": "tax calculator tax calculator tax calculator",
       "volume": 27100,
       "kd": 69,
@@ -13818,19 +12534,6 @@
       "best_pos": 2,
       "num_competitors": 1,
       "score": 387.1
-    },
-    {
-      "keyword": "tax calculator 2025",
-      "volume": 27100,
-      "kd": 70,
-      "cpc": 1.0,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 381.7
     },
     {
       "keyword": "california income tax calculator",
@@ -13976,32 +12679,6 @@
       "score": 356.6
     },
     {
-      "keyword": "reverse mortgage calculator",
-      "volume": 12100,
-      "kd": 33,
-      "cpc": 9.11,
-      "tier": "core",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 355.9
-    },
-    {
-      "keyword": "nyc tax calculator",
-      "volume": 14800,
-      "kd": 41,
-      "cpc": 2.21,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 352.4
-    },
-    {
       "keyword": "mortgage affordability calculator",
       "volume": 27100,
       "kd": 76,
@@ -14039,20 +12716,6 @@
       "best_pos": 1,
       "num_competitors": 1,
       "score": 345.7
-    },
-    {
-      "keyword": "monthly mortgage calculator",
-      "volume": 14800,
-      "kd": 86,
-      "cpc": 0.57,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "mortgagecalculator.org"
-      ],
-      "best_pos": 1,
-      "num_competitors": 2,
-      "score": 340.2
     },
     {
       "keyword": "refund from tax return",
@@ -14212,19 +12875,6 @@
       "score": 275.0
     },
     {
-      "keyword": "paycheck tax calculator",
-      "volume": 18100,
-      "kd": 65,
-      "cpc": 1.6,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 274.2
-    },
-    {
       "keyword": "personal finance personal financial",
       "volume": 18100,
       "kd": 65,
@@ -14264,19 +12914,6 @@
       "score": 267.6
     },
     {
-      "keyword": "federal income tax calculator",
-      "volume": 14800,
-      "kd": 56,
-      "cpc": 0.77,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 259.6
-    },
-    {
       "keyword": "best high yield savings",
       "volume": 18100,
       "kd": 69,
@@ -14314,32 +12951,6 @@
       "best_pos": 1,
       "num_competitors": 1,
       "score": 249.4
-    },
-    {
-      "keyword": "tax estimator",
-      "volume": 18100,
-      "kd": 72,
-      "cpc": 3.02,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 5,
-      "num_competitors": 1,
-      "score": 247.9
-    },
-    {
-      "keyword": "california tax calculator",
-      "volume": 12100,
-      "kd": 48,
-      "cpc": 2.17,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 2,
-      "num_competitors": 1,
-      "score": 246.9
     },
     {
       "keyword": "california income tax",
@@ -14473,19 +13084,6 @@
       "score": 220.0
     },
     {
-      "keyword": "calculate mortgage payment",
-      "volume": 18100,
-      "kd": 82,
-      "cpc": 0.65,
-      "tier": "core",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 218.1
-    },
-    {
       "keyword": "citi mortgage rates",
       "volume": 5400,
       "kd": 25,
@@ -14578,19 +13176,6 @@
       "score": 190.4
     },
     {
-      "keyword": "debt snowball",
-      "volume": 12100,
-      "kd": 63,
-      "cpc": 1.54,
-      "tier": "adjacent",
-      "competitors": [
-        "ramseysolutions.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 189.1
-    },
-    {
       "keyword": "ramsey mortgage calculator",
       "volume": 9900,
       "kd": 54,
@@ -14630,19 +13215,6 @@
       "score": 178.4
     },
     {
-      "keyword": "free mortgage calculator",
-      "volume": 14800,
-      "kd": 83,
-      "cpc": 0.63,
-      "tier": "core",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 176.2
-    },
-    {
       "keyword": "tax dates for refund",
       "volume": 8100,
       "kd": 45,
@@ -14670,32 +13242,6 @@
       "score": 176.0
     },
     {
-      "keyword": "figure out salary after taxes",
-      "volume": 12100,
-      "kd": 68,
-      "cpc": 1.73,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 2,
-      "num_competitors": 1,
-      "score": 175.4
-    },
-    {
-      "keyword": "salary to paycheck",
-      "volume": 12100,
-      "kd": 69,
-      "cpc": 2.2,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 2,
-      "num_competitors": 1,
-      "score": 172.9
-    },
-    {
       "keyword": "roth ira fidelity",
       "volume": 8100,
       "kd": 47,
@@ -14707,19 +13253,6 @@
       "best_pos": 1,
       "num_competitors": 1,
       "score": 168.8
-    },
-    {
-      "keyword": "figuring out paycheck from salary",
-      "volume": 12100,
-      "kd": 73,
-      "cpc": 2.2,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 3,
-      "num_competitors": 1,
-      "score": 163.5
     },
     {
       "keyword": "investment calc",
@@ -14890,19 +13423,6 @@
       "best_pos": 1,
       "num_competitors": 1,
       "score": 144.0
-    },
-    {
-      "keyword": "mortgage estimator",
-      "volume": 12100,
-      "kd": 84,
-      "cpc": 1.09,
-      "tier": "core",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 142.4
     },
     {
       "keyword": "mn sales tax calculator",
@@ -15244,19 +13764,6 @@
       "score": 105.2
     },
     {
-      "keyword": "after tax",
-      "volume": 8100,
-      "kd": 76,
-      "cpc": 0,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 105.2
-    },
-    {
       "keyword": "amortization calculator mortgage",
       "volume": 6600,
       "kd": 62,
@@ -15446,19 +13953,6 @@
       "tier": "core",
       "competitors": [
         "bankrate.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 85.7
-    },
-    {
-      "keyword": "30 year mortgage calculator",
-      "volume": 6600,
-      "kd": 76,
-      "cpc": 0.4,
-      "tier": "core",
-      "competitors": [
-        "mortgagecalculator.org"
       ],
       "best_pos": 1,
       "num_competitors": 1,

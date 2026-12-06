@@ -18177,3 +18177,19 @@ All 22 actionable rows are queued for execution (Phases 1–9 of `/autocomplete-
 |---|---|---|
 | /salary-calculator/ | salary calculator | salary calculator salary calculator salary calculator; salary calculator salary calculator |
 | /paycheck-calculator/ | salary to paycheck | figuring out paycheck from salary; figure out salary after taxes; after tax |
+
+## Keyword-gap 2026-12-06 shipped
+| Target URL | Primary Keyword | Supporting Keywords |
+|---|---|---|
+| /apr-calculator/ | apr calculator |  |
+| /sales-tax-calculator/ | sales tax calculator |  |
+| /social-security-payment-schedule-calculator/ | december 2025 social security |  |
+| /retirement/full-retirement-age-calculator/ | full retirement age |  |
+| /guides/tax-filing-deadline-2027/ | tax filing deadline |  |
+| /mortgage/usda-loan-calculator/ | calculate usda mortgage |  |
+| /mortgage/compare-mortgage-offers-calculator/ | compare home loan offers |  |
+| /home-equity-loan-calculator/ | home equity loan calculator |  |
+| /investing/dave-ramsey-investment-calculator/ | dave ramsey investment calculator |  |
+| /mortgage/50-year-mortgage-calculator/ | 50 year mortgage calculator |  |
+| /templates/budget-spreadsheet-template/ | create a budget spreadsheet |  |
+| /property-tax-calculator/ | property tax calculator |  |

@@ -1,0 +1,53 @@
+{
+  "method": "Loads the shipped CSV, fills sample values, evaluates its formulas independently and asserts the totals; 50/30/20 is arithmetic on take-home pay (a common rule of thumb, not a standard).",
+  "units": "US dollars per month",
+  "formulaCheck": {
+    "totalIncome": {
+      "planned": 4000.0,
+      "actual": 4000.0
+    },
+    "totalFixed": {
+      "planned": 2300.0,
+      "actual": 2310.0
+    },
+    "totalVariable": {
+      "planned": 1200.0,
+      "actual": 1290.0
+    },
+    "totalGoals": {
+      "planned": 900.0,
+      "actual": 900.0
+    },
+    "totalSpendingAndSaving": {
+      "planned": 4400.0,
+      "actual": 4500.0
+    },
+    "leftToAssign": {
+      "planned": -400.0,
+      "actual": -500.0
+    }
+  },
+  "formulaCheckPassed": true,
+  "csvRows": 36,
+  "splits": [
+    {
+      "takeHome": 3000,
+      "needs50": 1500.0,
+      "wants30": 900.0,
+      "savings20": 600.0
+    },
+    {
+      "takeHome": 4000,
+      "needs50": 2000.0,
+      "wants30": 1200.0,
+      "savings20": 800.0
+    },
+    {
+      "takeHome": 5000,
+      "needs50": 2500.0,
+      "wants30": 1500.0,
+      "savings20": 1000.0
+    }
+  ],
+  "counterexample": "If your income varies, a split of an average month overstates what you can commit; budget from your lowest recent month instead."
+}

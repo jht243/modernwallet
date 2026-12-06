@@ -1,0 +1,126 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b2",
+  "route": "/mortgage/usda-loan-calculator/",
+  "readerQuestion": "What would my monthly payment be on a USDA home loan? [PAA unread - no DataForSEO key; ac 38 question completions, how/what pattern: how usda loan calculator works, how much usda loan do i qualify for calculator]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A6"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Page top, directly under the opening answer",
+    "reason": "The reader's own inputs change the answer.",
+    "readerInputs": [
+      "See tool inputs in brief"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Price, rate and down payment change the payment and fee dollar amounts"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers cannot see on this site how the USDA guarantee fees change a monthly payment, or that the annual fee shrinks with the scheduled balance.",
+  "finding": "For a $250,000 loan at an illustrative 6.5% over 30 years with $3,000 a year of property tax and $1,200 of insurance, the payment before USDA fees is $1,580.17 of principal and interest. With the fiscal year 2027 fees (1.00% upfront, 0.35% annual), the upfront fee is $2,500 and the first-year annual fee is $72.55 a month on our scheduled-balance approximation (about $72.92 using the flat starting balance), falling to $54.01 in year 15. The first-year payment is $2,002.72 and the last-year payment is $1,933.09. If a lender adds the upfront fee to the loan, the loan is $252,500 and the first-year payment is $2,019.24. At the 0.5% statutory ceiling the first-year annual fee is $103.64 a month.",
+  "conditions": "Fixed rate, level principal-and-interest payment, fees as entered, annual fee on the average of the 12 monthly scheduled balances in each loan year (our approximation of the average annual scheduled unpaid principal balance in 7 CFR 3555.107(h)), reader-entered taxes and insurance. Fees are for fiscal year 2027 (October 1, 2026 to September 30, 2027) and can change.",
+  "whatWouldChange": "A new fiscal-year fee, a lender that structures or finances the fee differently, an actual USDA handbook method that differs from our approximation, or ineligibility for the program under USDA's location and income rules.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/usda-loan-calculator/cases.json",
+    "sha256": "42a3f938e3d0cdab40e72dc454ade1762aedc901cc0b1ee52f48c0581029082b"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/usda-bulletin2.txt",
+      "sha256": "f02c63e83537119978cba38fc1a4f76f5572635d8aaa145d2a8fa4dfc4cc3e1e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/usda-bulletin.txt",
+      "sha256": "de2f77b8ccad3b33ad4111b585f0069ba51a0ddd7fcfc09cb0c83e4e9b932d9e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfr-7-3555-107.txt",
+      "sha256": "dc48d175e32d72f0f0edb2ee5640164f6b279c081f5b5401818a9648d3dab6db"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/UsdaLoanCalculator.tsx",
+      "sha256": "18bc347c4f081d363805ce9496ea1f5473ea4eaaab25b76defad9acef08121d9"
+    },
+    {
+      "path": "src/lib/usda-loan.ts",
+      "sha256": "a9c410e7ba06942b2d1e6bd019a7dead92df45beb6eeb5a4ca5632ef8dc0ffdc"
+    },
+    {
+      "path": "scripts/test-usda-loan.mjs",
+      "sha256": "31ef0725051fd822a7e68c2b973533c46473003b144374b279918728de2e8257"
+    }
+  ],
+  "method": "Python model (model.py, independent of the TypeScript engine) amortizes the loan monthly, averages the 12 scheduled balances in each loan year, multiplies by the annual fee rate and divides by 12. scripts/test-usda-loan.mjs checks the TypeScript engine against it.",
+  "units": "US dollars per month; percent",
+  "limitations": "USDA's handbook method for the annual fee base was not captured, so the fee is labeled approximate. The bulletin does not say the upfront fee can be financed, so adding it to the loan is a reader scenario only. No income limits, eligibility areas or lender requirements are modeled. The 6.5% rate, taxes and insurance are illustrative inputs, not market data.",
+  "counterexample": "Walk away from the USDA payment if the property or your household income is outside USDA's eligibility rules, because the loan is then unavailable regardless of the lower payment; an FHA or conventional quote is the comparison to run.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/usda-loan-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/usda-loan-calculator/model.py",
+      "sha256": "59ec3a929bb139cda8219fb22dfdfef1c80e09793f1d45c2f19fe1617e989543"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/usda-bulletin2.txt",
+        "sha256": "f02c63e83537119978cba38fc1a4f76f5572635d8aaa145d2a8fa4dfc4cc3e1e"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfr-7-3555-107.txt",
+        "sha256": "dc48d175e32d72f0f0edb2ee5640164f6b279c081f5b5401818a9648d3dab6db"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/usda-loan-calculator/output.json",
+      "sha256": "f550ca362fbf4498566d5d8adc6322255ec5ed8006bf83c495dd32b06e0ffedf"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated from USDA's fiscal year 2027 fee bulletin and 7 CFR 3555.107; no lender, client or product test is claimed.",
+    "publicMethod": "In our internal calculation we modeled three USDA fee scenarios on a $250,000 loan using the fiscal year 2027 fees and 7 CFR 3555.107, with the annual fee charged on the scheduled balance each year. Readers can reproduce each row by entering the same price, rate, term and fees in the calculator above.",
+    "placement": "Top half, in the opening answer section, then repeated in Our Takeaway"
+  }
+}

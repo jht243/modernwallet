@@ -1,0 +1,73 @@
+{
+  "method": "add: tax = round(price x rate, cents), total = price + tax. remove: pre-tax = round(total / (1 + rate), cents), tax = total - pre-tax. Rate is the reader's combined state+local rate; no rates stored.",
+  "units": "US dollars; percent",
+  "sameItemThreeRates": [
+    {
+      "pricePerItem": "200",
+      "ratePct": "4",
+      "quantity": 1,
+      "preTax": "200.00",
+      "tax": "8.00",
+      "total": "208.00",
+      "taxIfRoundedPerItem": "8.00"
+    },
+    {
+      "pricePerItem": "200",
+      "ratePct": "7",
+      "quantity": 1,
+      "preTax": "200.00",
+      "tax": "14.00",
+      "total": "214.00",
+      "taxIfRoundedPerItem": "14.00"
+    },
+    {
+      "pricePerItem": "200",
+      "ratePct": "10",
+      "quantity": 1,
+      "preTax": "200.00",
+      "tax": "20.00",
+      "total": "220.00",
+      "taxIfRoundedPerItem": "20.00"
+    }
+  ],
+  "reverse": [
+    {
+      "totalPaid": "107",
+      "ratePct": "7",
+      "preTax": "100.00",
+      "tax": "7.00"
+    },
+    {
+      "totalPaid": "10",
+      "ratePct": "8.875",
+      "preTax": "9.18",
+      "tax": "0.82"
+    }
+  ],
+  "stackedRate": [
+    {
+      "pricePerItem": "19.99",
+      "ratePct": "8.875",
+      "quantity": 1,
+      "preTax": "19.99",
+      "tax": "1.77",
+      "total": "21.76",
+      "taxIfRoundedPerItem": "1.77"
+    }
+  ],
+  "roundingCase": [
+    {
+      "pricePerItem": "0.99",
+      "ratePct": "8.25",
+      "quantity": 3,
+      "preTax": "2.97",
+      "tax": "0.25",
+      "total": "3.22",
+      "taxIfRoundedPerItem": "0.24"
+    }
+  ],
+  "exemptCounterexample": {
+    "note": "A $200 purchase of an item exempt in the buyer's state owes $0 tax, so a calculator that applies the combined rate overstates the total by the tax shown above (e.g. $14.00 at 7%).",
+    "overstatementAt7Pct": "14.00"
+  }
+}

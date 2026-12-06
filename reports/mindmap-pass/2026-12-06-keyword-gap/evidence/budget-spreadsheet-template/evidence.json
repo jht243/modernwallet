@@ -1,0 +1,100 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/templates/budget-spreadsheet-template/",
+  "readerQuestion": "How do I make a budget spreadsheet, and where can I get a free template? [PAA unread - no DataForSEO key; ac 36 question completions, how-to pattern: how to make a simple budget spreadsheet, how to create a budget spreadsheet]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A11"
+  },
+  "presentation": {
+    "medium": "downloadable data",
+    "placement": "Page top after the opening answer",
+    "reason": "The deliverable is a downloadable file; the existing /budget/ calculators already provide interactive versions",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The deliverable is a downloadable file; the existing /budget/ calculators already provide interactive versions"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers who want a budget file cannot download one here that totals income, spending and what is left and can be opened in Excel or Google Sheets.",
+  "finding": "The shipped CSV has 4 columns (Category, Planned, Actual, Difference) and 30 formula-bearing rows. Filling sample values and evaluating its formulas independently gives total income $4,000, planned spending and saving $4,400 and left to assign -$400, which flags an overspent plan. A 50/30/20 starting split of take-home pay is $1,500/$900/$600 at $3,000, $2,000/$1,200/$800 at $4,000 and $2,500/$1,500/$1,000 at $5,000.",
+  "conditions": "Take-home pay, monthly amounts, USD. The 50/30/20 split is a common rule of thumb applied as arithmetic, not a standard or advice.",
+  "whatWouldChange": "Irregular income, annual bills not spread across months, or a household where needs exceed half of take-home pay would change the right split.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/budget-spreadsheet-template/cases.json",
+    "sha256": "62c8d446ec60044957d3b9fbd7788b827d5987a02e7c80fdc217aa977f4eec32"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    }
+  ],
+  "method": "Python model (model.py) loads the shipped CSV, fills sample numbers, evaluates its SUM and subtraction formulas with a small evaluator, and asserts the totals; the 50/30/20 splits are arithmetic.",
+  "units": "US dollars per month",
+  "limitations": "CSV, not XLSX: no formatting, no charts. Formulas are standard SUM and subtraction. No benchmark spending figures are stated.",
+  "counterexample": "If your income varies, a split of an average month overstates what you can commit; budget from your lowest recent month. A spreadsheet will not fix overspending by itself.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/budget-spreadsheet-template/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/budget-spreadsheet-template/model.py",
+      "sha256": "5ee5c7d492dce20a32b5816ead700aa58a1f2a380b0bcaa8fb5733bbbb018565"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/budget-spreadsheet-template/output.json",
+      "sha256": "5e18d96542ac9cb3b86c20773a2e1d965c55990140f667bf08e8d7522b6b1b6d"
+    }
+  },
+  "presentationArtifacts": [
+    {
+      "path": "scripts/build_templates.py",
+      "sha256": "c9ac2c4907ff93d904e4b1d80f3063e4488244aadc89b8e2e5a230e436b586bb"
+    },
+    {
+      "path": "public/downloads/budget-spreadsheet-template.csv",
+      "sha256": "88b26e3d271f86ba24a9ba8a699b59748d659b5471dd99f2fe4b3bfbb200f9b4"
+    }
+  ],
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated by running the file's own formulas; no benchmark data, product test or client observation is claimed.",
+    "publicMethod": "In our internal calculation we filled the template with sample figures and recomputed every total independently, then applied a 50/30/20 split to three take-home amounts. Readers can reproduce the totals by entering the same numbers in the downloaded file.",
+    "placement": "Top half, in the opening answer section, then repeated in Our Takeaway"
+  }
+}

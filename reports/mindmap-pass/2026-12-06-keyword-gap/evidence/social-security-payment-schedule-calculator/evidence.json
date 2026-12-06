@@ -1,0 +1,143 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/social-security-payment-schedule-calculator/",
+  "readerQuestion": "When will my Social Security payment arrive each month in 2027? [PAA unread - no DataForSEO key; ac 30 question completions, how/is pattern: how does social security payment schedule work, is social security payment schedule changing]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/approval-manifest.json",
+      "sha256": "cc9842849aa1d0ce7328848db9814002943ceae33a5c4faa1daf5234ad28d5f7"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/chart-review.json",
+      "sha256": "17e15adb46828564bb43d903ab72d846625bdfe37417129cdf8ad44ff1155c3d"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Page top, directly under the opening answer",
+    "reason": "The reader's own inputs change the answer.",
+    "readerInputs": [
+      "See tool inputs in brief"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Birth day and benefit type change every date; a single static table cannot answer for each reader"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence needs motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers searching for December 2025 or monthly Social Security payment dates cannot find, on this site, which Wednesday or day of the month applies to them and when a weekend or holiday moves the payment.",
+  "finding": "By 20 CFR 404.1807, Title II benefits go out on the second, third or fourth Wednesday for an insured worker born on days 1 to 10, 11 to 20 and 21 to 31. Benefits for applications filed before May 1, 1997, and several other groups are paid on the 3rd, and SSI is paid on the 1st under 20 CFR 416.502. In 2027 none of the 36 Wednesday dates is moved by a holiday. The 3rd moves in January (to Thursday, December 31, 2026), April (April 2), July (July 2) and October (October 1). SSI moves in January (December 31, 2026), May (April 30) and August (July 30).",
+  "conditions": "Rule-based dates from the regulations and the statutory holiday list, 5 U.S.C. 6103(a), by statutory date. The tool does not read SSA's published schedule, individual benefit amounts or eligibility, and covers the assigned payment day, not one-off early or late payments. Survivor and dependent benefits follow the insured worker's birth day.",
+  "whatWouldChange": "A different assigned payment day on the SSA notice, a new Federal holiday, a change to the regulations or a different SSA published schedule would change the dates. SSA's schedule prevails if it differs.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/social-security-payment-schedule-calculator/cases.json",
+    "sha256": "dec806994cd0f77bddefbdad8133c96b05db8f6518f5627d412e8f9418675fb3"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about this calculation or a tested outcome, so no named or anonymized client case is used in the page; the editorial 'we' is limited to the internal calculation described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+      "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "2a21cbc47acfb325baea71356cb4e1a53533a17342e3dc4554cf14fc767d273f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/cluster-dispositions.json",
+      "sha256": "d3d3c9fec0525cfe7b74fc8632a965fa644720f3816bdf0c39d47a1e6b0bc082"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/serp.json",
+      "sha256": "27faeef906646abd31d6bc60f959788bee6773d632f0593ce2f6a6f80759648b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/ssa-payment-dates.txt",
+      "sha256": "97c395fe6d3468d1a710742e69e3924c14b2713d0b186d554c5e9ed1a3250b42"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfr-404-1807.txt",
+      "sha256": "9c591baf3bc0e757e4d0eb53a79b641624692aff274630641b9243076da8dea4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfr-416-502.txt",
+      "sha256": "8fc0201cf772a8512b5ef9a7d48f25cc9bebde55b086c8212d7b5b81f2eb63f0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/poms-gn-02401-035.txt",
+      "sha256": "6a093fc62c75d716350e9ff07e4351dc0be725f3fd901de3ec6b75f6b65fbcbc"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/usc-5-6103.txt",
+      "sha256": "b820f0dff4bc09896109ca56aac3551b41c0a64e19b21d1f36f306b789734fe5"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/SocialSecurityPaymentDateCalculator.tsx",
+      "sha256": "9d6016baf2260577615d5b5d178ded2a56fa168d0dcdfcac799afccf16a9c593"
+    },
+    {
+      "path": "src/lib/ss-payment-dates.ts",
+      "sha256": "47eb43659b174b56ed2d10717c94e93af9f55154eef2c7dbe444e4a4a18b3ba7"
+    },
+    {
+      "path": "scripts/test-ss-payment-dates.mjs",
+      "sha256": "3424427fb907a7e7ccda324b6823111bbe3fd08e6be0f4ecb93a9ec3018f0fa4"
+    }
+  ],
+  "method": "Python model (model.py, independent of the TypeScript engine) builds the nth-Wednesday, 3rd and 1st dates for 2027, computes the statutory holiday dates and moves any weekend or holiday date to the first preceding day that is neither. scripts/test-ss-payment-dates.mjs checks the TypeScript engine against the same rule outputs and 2026 spot checks.",
+  "units": "calendar dates",
+  "limitations": "Not SSA's 2027 payment-schedule PDF (ssa.gov blocked automated capture in this run), so no claim is made that it was read. Does not cover Medicare Part B premium deduction, benefit amounts, SSI state supplements, representative-payee delays or direct-express timing.",
+  "counterexample": "If the SSA notice assigns a different payment day, or SSA's own schedule shows a different date for a month, follow SSA. The tool is also wrong for anyone whose payment day was reassigned for a reason it does not model.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/social-security-payment-schedule-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/social-security-payment-schedule-calculator/model.py",
+      "sha256": "ee2f88d9467ce8e1ff0c72d1dac508744ce12493294d35ea6d22b3b5eed47c50"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/brief.md",
+        "sha256": "013adf3fd252856e3da6e036a4685814cb42767592c0be250284beafa09a0ee4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfr-404-1807.txt",
+        "sha256": "9c591baf3bc0e757e4d0eb53a79b641624692aff274630641b9243076da8dea4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/cfr-416-502.txt",
+        "sha256": "8fc0201cf772a8512b5ef9a7d48f25cc9bebde55b086c8212d7b5b81f2eb63f0"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/poms-gn-02401-035.txt",
+        "sha256": "6a093fc62c75d716350e9ff07e4351dc0be725f3fd901de3ec6b75f6b65fbcbc"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-keyword-gap/research/sources/usc-5-6103.txt",
+        "sha256": "b820f0dff4bc09896109ca56aac3551b41c0a64e19b21d1f36f306b789734fe5"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-keyword-gap/evidence/social-security-payment-schedule-calculator/output.json",
+      "sha256": "de2a5b1bfa2bc1ab1e830170d57710daa7a7ba3a7f41796db00579b55186b590"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated from primary-source rules (20 CFR 404.1807, 20 CFR 416.502, SSA POMS GN 02401.035, 5 U.S.C. 6103); no testing of SSA systems or client observation is claimed.",
+    "publicMethod": "In our internal calculation we applied 20 CFR 404.1807 and 20 CFR 416.502 to every 2027 month for each payment group and checked the Federal holiday dates under 5 U.S.C. 6103. Readers can verify any month by selecting the same group and birth day in the calculator above.",
+    "placement": "Top half, in the opening answer section directly under the calculator, then repeated in Our Takeaway"
+  },
+  "takeaway": "Find your birth-day group and read your 2027 dates; if SSA schedule PDF differs for a month, SSA prevails. Not for individual benefit amounts or eligibility questions."
+}
