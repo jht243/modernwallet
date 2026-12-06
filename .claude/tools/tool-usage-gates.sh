@@ -86,8 +86,19 @@ if tool != "Bash":
     sys.exit(0)
 
 if "deploy-run-to-main.sh push" in cmd and not has("FINAL"):
-    deny("deploy is locked until every pre-deploy check passes.",
-         "`python3 scripts/tool_usage/tool_usage_gate.py build` then `... final` and fix what it lists.")
+    # Allow a zero-code-change persona-only run (where PERSONA.ok is passed and only reports/ changed)
+    # to push its persona walkthroughs and ledger.jsonl update to main before sending --status no-op.
+    only_reports = False
+    if has("PERSONA"):
+        try:
+            changed = subprocess.run(["git", "diff", "--name-only", "origin/main...HEAD"], capture_output=True, text=True, timeout=5).stdout.splitlines()
+            changed += subprocess.run(["git", "diff", "--name-only", "HEAD"], capture_output=True, text=True, timeout=5).stdout.splitlines()
+            only_reports = bool(changed) and all(c.startswith("reports/") for c in changed if c.strip())
+        except Exception:
+            only_reports = False
+    if not only_reports:
+        deny("deploy is locked until every pre-deploy check passes.",
+             "`python3 scripts/tool_usage/tool_usage_gate.py build` then `... final` and fix what it lists.")
 if "send-routine-email.py" in cmd and not has("LIVE") and not re.search(r"--status[\s=]+['\"]?(failure|no-op|no-changes)", cmd):
     deny("the owner email is locked until the live check passes.",
          "`python3 scripts/tool_usage/tool_usage_gate.py live` (after deploy), then put its live.md in the email.")

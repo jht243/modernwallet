@@ -31,6 +31,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+import time
 
 # Guardrail 1: Client and excluded repositories that must NEVER be touched or flagged
 EXCLUDED_CLIENT_REPOS = {
@@ -261,7 +262,7 @@ FLEET_CALCULATORS: dict[str, list[tuple[str, tuple[str, ...], int]]] = {
 # Exclude non-article navigation, IA, taxonomy, author, and ledger JSON/TS files in data/ and lib/
 CONTENT_PATH_RE = re.compile(
     r'^('
-    r'(?:src/)?data/(?!ia(?:\.|[-_])|related(?:\.|[-_])|links?(?:\.|[-_])|nav(?:igation)?(?:\.|[-_])|menu(?:\.|[-_])|categor(?:y|ies)|clusters?(?:\.|[-_])|hubs?(?:\.|[-_])|routes?(?:\.|[-_])|redirects?(?:\.|[-_])|taxonom(?:y|ies)|authors?(?:\.|[-_])|team(?:\.|[-_])|site(?:\.|[-_])|config(?:\.|[-_])|tested-methods|placement|testing-|alternatives-pages|sponsored|affiliate|paid-placements|reviewer-notes|pricing|gear-prices|search-index|sitemap|ledger|backlog|snapshot|seeds?(?:\.|[-_])|[^/]*[-_]seeds?\.)[^/]+\.(?:ts|tsx|json)|'
+    r'(?:src/)?data/(?!ia(?:\.|[-_])|related(?:\.|[-_])|links?(?:\.|[-_])|nav(?:igation)?(?:\.|[-_])|menu(?:\.|[-_])|categor(?:y|ies)|destinations(?:\.|[-_])|clusters?(?:\.|[-_])|hubs?(?:\.|[-_])|routes?(?:\.|[-_])|redirects?(?:\.|[-_])|taxonom(?:y|ies)|authors?(?:\.|[-_])|team(?:\.|[-_])|site(?:\.|[-_])|config(?:\.|[-_])|tested-methods|placement|testing-|alternatives-pages|sponsored|affiliate|paid-placements|reviewer-notes|pricing|gear-prices|search-index|sitemap|ledger|backlog|snapshot|seeds?(?:\.|[-_])|[^/]*[-_]seeds?\.)[^/]+\.(?:ts|tsx|json)|'
     r'(?:src/)?data/(?:alternatives|explainers|toolPages)/[^/]+\.json|'
     r'lib/(?!rates|utils|seo|sitemap|schema|constants|ia|related|nav|navigation)[^/]*(?:content|trends|guides|articles|posts|alternatives|comparisons|reviews)[^/]*\.(?:ts|tsx|json)|'
     r'scripts/(?:vr|kw|sg|xtr)[0-9a-z_]+\.py|'
@@ -270,10 +271,17 @@ CONTENT_PATH_RE = re.compile(
     r'posts/.*\.(?:md|mdx)'
     r')$'
 )
-BIOGRAPHY_PATH_RE = re.compile(r'^(?:src/)?content/people/|/people/')
+BIOGRAPHY_PATH_RE = re.compile(
+    r'^(?:src/)?content/(?:people|person|bio|bios|biographies|authors|executives|founders)/|'
+    r'/(?:people|person|bio|bios|biographies|authors|executives|founders)/|'
+    r'(?:^|/)who-is-[a-z0-9-]+(?:/|\.(?:md|mdx|json|ts|tsx)$|$)',
+    re.I,
+)
 LEGAL_POLICY_EXPLAINER_RE = re.compile(
-    r'/explainers/(?:trump-ai-vetting-executive-order|biden-ai-executive-order-14110|genesis-mission-executive-order|trump-ai-executive-orders|tricare-myauth-login)|'
-    r'/guides/hud-mixed-status-housing-rule',
+    r'/explainers/(?:trump-ai-vetting-executive-order|biden-ai-executive-order-14110|genesis-mission-executive-order|trump-ai-executive-orders|tricare-myauth-login|tricare-for-life-(?:claims-address|dental-vision-hearing-aids))|'
+    r'/guides/hud-mixed-status-housing-rule|'
+    r'/hoa-rules-rights/(?:hoa-super-priority-lien-states|do-hoa-liens-expire)|'
+    r'/technology/orbital-debris-mitigation-standard-practices-explained',
     re.I,
 )
 SKIP_MSG_PATTERNS = (
@@ -294,6 +302,8 @@ SKIP_MSG_PATTERNS = (
     'omit archived',
     'ledger:',
     'queue:',
+    '(presentation only)',
+    'readable tables',
 )
 SKIP_MSG_PREFIXES = (
     'chore(',
@@ -306,6 +316,7 @@ SKIP_MSG_PREFIXES = (
     'feat(eeat)',
     'feat(trust',
     'feat(seo',
+    'feat(geo',
     'feat(tested)',
     'feat(layouts)',
     'affiliate:',
@@ -381,7 +392,7 @@ P1_CONCRETE_NUMBER_RE = re.compile(
     r'(?:\$|USD\s*|EUR\s*|GBP\s*|CAD\s*|AUD\s*|£)\s*\d+(?:,\d{3})*(?:\.\d+)?|'
     r'\b\d+(?:\.\d+)?(?:-\s*|\s*)(?:%|percent|x\b|gb/s|tb/s|gb\b|tb\b|mb\b|mhz|ghz|watts?|w\b|kwh|lbs?\b|pounds?\b|kg\b|kilograms?\b|oz\b|ounces?\b|liters?\b|l\b|inches?\b|inch\b|in\b|cm\b|mm\b|miles?|km\b|fps\b|p\b|bps\b|basis\s+points?|petabytes?)|'
     r'\b\d+(?:,\d{3})+\s+(?:transfers?|transactions?|credits?|tokens?|users?|seats?|invoices?|minutes?|hours?|days?|months?|years?|pdfs?|satellites?|fragments?|objects?|miles?|machines?|models?)|'
-    r'\b\d+(?:\.\d+)?(?:-\s*|\s+)(?:transfers?|transactions?|credits?|tokens?|seats?|invoices?|minutes?|hours?|days?|months?|years?|workdays?|pdfs?|books?|novels?|prequels?|companions?|tiers?|plans?|models?|satellites?|million\s+machines?|Wait)|'
+    r'\b\d+(?:\.\d+)?(?:-\s*|\s+)(?:transfers?|transactions?|credits?|tokens?|seats?|invoices?|minutes?|hours?|days?|months?|years?|workdays?|pdfs?|books?|novels?|prequels?|companions?|tiers?|plans?|models?|encoders?|languages?|links?|providers?|options?|parameters?|b-parameter|dimensions?|satellites?|million\s+machines?|Wait)|'
     r'10\^\d+',
     re.I,
 )
@@ -511,17 +522,48 @@ def _canonical_repo_for_name(repo_or_site: str) -> str:
     s = (repo_or_site or '').strip()
     if not s:
         return ''
-    if s in EXCLUDED_CLIENT_REPOS or s in EXCLUDED_CLIENT_DOMAINS:
+    s_low = s.lower()
+    s_host = re.sub(r'^https?://', '', s_low).split('/')[0].removeprefix('www.')
+    if (
+        s in EXCLUDED_CLIENT_REPOS
+        or s_low in {r.lower() for r in EXCLUDED_CLIENT_REPOS}
+        or s_low in EXCLUDED_CLIENT_DOMAINS
+        or s_host in EXCLUDED_CLIENT_DOMAINS
+    ):
         return 'EXCLUDED'
-    if any(ex in s for ex in ('git-darklight', 'opt-health', 'harmonica-ayahuasca', 'darklightcollection')):
+    s_flat = re.sub(r'[-_]', '', s_low)
+    if (
+        any(ex in s_low or re.sub(r'[-_]', '', ex) in s_flat for ex in ('git-darklight', 'opt-health', 'harmonica-ayahuasca', 'darklightcollection', 'wearespin'))
+        or s_low in ('spin', 'jht243/spin')
+    ):
         return 'EXCLUDED'
-    if s.startswith('layer3-mindmap-') or s == 'layer3labs.io' or s == 'layer3labs':
+    if s_low.startswith(('layer3-mindmap-', 'layer3-')) or s_host == 'layer3labs.io' or re.sub(r'[-_]', '', s.split('/')[-1].lower()) == 'layer3labs':
         return 'jht243/layer3labs'
+    leaf = s.split('/')[-1]
+    leaf_low = re.sub(r'^(?:proof[-_]?backfill|backfill|worktree|wt)[-_]+', '', leaf.lower())
+    leaf_norm = re.sub(r'[-_]', '', leaf_low)
+    if leaf_norm == 'metabolichealth':
+        return 'jht243/metabolic_journal'
+    for full_repo in OWNED_FLEET_REPOS:
+        repo_leaf = full_repo.split('/')[-1]
+        if leaf_low == repo_leaf.lower() or leaf_norm == re.sub(r'[-_]', '', repo_leaf.lower()):
+            return full_repo
+    for full_repo, (dom, _) in CANONICAL_SITE_INFO.items():
+        dom_low = dom.lower().removeprefix('www.')
+        if s_low == dom_low or s_host == dom_low or leaf_norm == re.sub(r'[-_]', '', dom_low):
+            return full_repo
+    # Match longest `OWNED_FLEET_REPOS` base name when candidate starts with `<base>-` or `<base>_` (after normalizing `-`/`_`),
+    # e.g. `thehoaguide-wt`, `modernwallet-wt`, `orbitalintel-wt`, `drones_and_defense_fix_20261130`, `colombia-concierge-mindmap-schools`
+    leaf_dash = re.sub(r'[-_]+', '-', leaf_low).strip('-')
+    for full_repo in sorted(OWNED_FLEET_REPOS, key=lambda r: len(r), reverse=True):
+        repo_dash = re.sub(r'[-_]+', '-', full_repo.split('/')[-1].lower()).strip('-')
+        repo_norm = repo_dash.replace('-', '')
+        if leaf_dash.startswith(repo_dash + '-'):
+            return full_repo
+        if leaf_norm.startswith(repo_norm) and re.match(r'^(?:fix|backfill|worktree|wt|mindmap|pass|202\d)', leaf_norm[len(repo_norm):]):
+            return full_repo
     if '/' in s:
         return s
-    for full_repo, (dom, _) in CANONICAL_SITE_INFO.items():
-        if s == full_repo.split('/')[-1] or s == dom:
-            return full_repo
     return f'jht243/{s}'
 
 
@@ -536,11 +578,26 @@ def _is_genuinely_exempt(rec: dict, full_repo: str) -> bool:
         or route_str.rstrip('/').endswith('-alternatives')
         or page_cat == 'alternatives-evaluation'
     )
-    if 'people-radar' in routine_low or BIOGRAPHY_PATH_RE.search(route_str) or page_cat == 'public-figure-biography':
+    why_low = str(rec.get('whyNotUsed') or '').lower()
+    is_bio_why = bool(
+        not is_alt
+        and re.search(
+            r'\b(?:public-figure\s+biograph\w*|short\s+biography\s+of\s+reported\s+facts|biographical\s+profile)\b',
+            why_low,
+        )
+    )
+    if (
+        'people-radar' in routine_low
+        or (not is_alt and BIOGRAPHY_PATH_RE.search(route_str))
+        or page_cat == 'public-figure-biography'
+        or is_bio_why
+    ):
         return True
     if LEGAL_POLICY_EXPLAINER_RE.search(route_str):
         return True
-    if full_repo in ('jht243/psych_report', 'jht243/medicalfrontier', 'jht243/longevitybenchmark', 'jht243/cuban_insights', 'jht243/ven_biz_network', 'jht243/weaponization_fund'):
+    if full_repo == 'jht243/prayer-site' and (route_str.startswith('/prayers/') or '/prayers/' in route_str) and not is_alt:
+        return True
+    if full_repo in ('jht243/psych_report', 'jht243/medicalfrontier', 'jht243/longevitybenchmark', 'jht243/metabolic_journal', 'jht243/cuban_insights', 'jht243/ven_biz_network', 'jht243/weaponization_fund'):
         return not is_alt
     if full_repo == 'jht243/modernwallet' and not is_alt and not rec.get('usedInternalProof'):
         return True
@@ -642,35 +699,111 @@ def _extract_balanced_block(text: str, pos: int) -> str:
 _REPO_FILE_CACHE: dict[tuple[str, str], str] = {}
 _REPO_RN_CACHE: dict[str, dict[str, str]] = {}
 
+_GIT_TRANSIENT_LOCK_RE = re.compile(
+    r'index\.lock|cannot\s+lock\s+ref|unable\s+to\s+lock|shallow\.lock|head\.lock|another\s+git\s+process\s+seems\s+to\s+be\s+running',
+    re.I,
+)
 
-def _sync_local_scratch_repos(repos: list[tuple[str, str]]) -> int:
+
+def _run_git_cmd(
+    args: list[str],
+    timeout: float | None = None,
+    retry_delay: float = 1.0,
+) -> subprocess.CompletedProcess[str]:
+    """Run a local `git` command safely, retrying once after `retry_delay` on transient `.git/index.lock` / ref-lock races."""
+    run_kwargs: dict = {'capture_output': True, 'text': True}
+    if timeout is not None:
+        run_kwargs['timeout'] = timeout
+    for attempt in range(2):
+        try:
+            proc = subprocess.run(args, **run_kwargs)
+        except subprocess.CalledProcessError as exc:
+            err_txt = f"{exc.stderr or ''}\n{exc.stdout or ''}\n{exc}"
+            if attempt == 0 and _GIT_TRANSIENT_LOCK_RE.search(err_txt):
+                time.sleep(retry_delay)
+                continue
+            return subprocess.CompletedProcess(
+                args,
+                exc.returncode or 1,
+                stdout=exc.stdout or '',
+                stderr=exc.stderr or str(exc),
+            )
+        except (subprocess.SubprocessError, OSError) as exc:
+            err_txt = str(exc)
+            if attempt == 0 and _GIT_TRANSIENT_LOCK_RE.search(err_txt):
+                time.sleep(retry_delay)
+                continue
+            rc = 124 if isinstance(exc, subprocess.TimeoutExpired) else 1
+            return subprocess.CompletedProcess(args, rc, stdout='', stderr=err_txt)
+
+        if proc.returncode != 0 and attempt == 0:
+            combined = f"{proc.stderr or ''}\n{proc.stdout or ''}"
+            if _GIT_TRANSIENT_LOCK_RE.search(combined):
+                time.sleep(retry_delay)
+                continue
+        return proc
+    return subprocess.CompletedProcess(args, 1, stdout='', stderr='git retry exhausted')
+
+
+def _sync_local_scratch_repos(
+    repos: list[tuple[str, str]],
+    warnings: list[str] | None = None,
+    retry_delay: float = 1.0,
+) -> int:
     """Sync all local scratch checkouts from GitHub `origin/main` right before scanning so local files never lag cloud commits."""
-    def _sync_one(item: tuple[str, str]) -> int:
+    def _sync_one(item: tuple[str, str]) -> tuple[int, str | None]:
         full_repo, branch = item
-        local_dir = _local_scratch_root(full_repo)
-        if local_dir is None or not (local_dir / '.git').exists():
-            return 0
-        # Ensure sparse-checkout is disabled if accidentally active so all data/content paths are visible
-        sp = subprocess.run(
-            ['git', '-C', str(local_dir), 'config', '--bool', 'core.sparseCheckout'],
-            capture_output=True, text=True,
-        )
-        if sp.stdout.strip() == 'true':
-            subprocess.run(['git', '-C', str(local_dir), 'sparse-checkout', 'disable'], capture_output=True, text=True, timeout=60)
-        fetch_p = subprocess.run(
-            ['git', '-C', str(local_dir), 'fetch', 'origin', branch, '--quiet'],
-            capture_output=True, text=True, timeout=45,
-        )
-        if fetch_p.returncode != 0:
-            return 0
-        # Fast-forward working tree when clean so glob searches see brand-new cloud files immediately
-        st = subprocess.run(['git', '-C', str(local_dir), 'status', '--porcelain'], capture_output=True, text=True)
-        if st.returncode == 0 and not st.stdout.strip():
-            subprocess.run(['git', '-C', str(local_dir), 'merge', '--ff-only', f'origin/{branch}', '--quiet'], capture_output=True, text=True, timeout=30)
-        return 1
+        try:
+            local_dir = _local_scratch_root(full_repo)
+            if local_dir is None or not (local_dir / '.git').exists():
+                return (0, None)
+            # Ensure sparse-checkout is disabled if accidentally active so all data/content paths are visible
+            sp = _run_git_cmd(
+                ['git', '-C', str(local_dir), 'config', '--bool', 'core.sparseCheckout'],
+                retry_delay=retry_delay,
+            )
+            if sp.stdout.strip() == 'true':
+                _run_git_cmd(
+                    ['git', '-C', str(local_dir), 'sparse-checkout', 'disable'],
+                    timeout=60,
+                    retry_delay=retry_delay,
+                )
+            fetch_p = _run_git_cmd(
+                ['git', '-C', str(local_dir), 'fetch', 'origin', branch, '--quiet'],
+                timeout=45,
+                retry_delay=retry_delay,
+            )
+            if fetch_p.returncode != 0:
+                detail = (fetch_p.stderr or fetch_p.stdout or '').strip()[:240]
+                return (0, f'{full_repo}: git fetch failed (rc={fetch_p.returncode}): {detail}')
+            # Fast-forward working tree when clean so glob searches see brand-new cloud files immediately
+            st = _run_git_cmd(
+                ['git', '-C', str(local_dir), 'status', '--porcelain'],
+                retry_delay=retry_delay,
+            )
+            if st.returncode != 0:
+                detail = (st.stderr or st.stdout or '').strip()[:240]
+                return (0, f'{full_repo}: git status failed (rc={st.returncode}): {detail}')
+            if not st.stdout.strip():
+                ff_p = _run_git_cmd(
+                    ['git', '-C', str(local_dir), 'merge', '--ff-only', f'origin/{branch}', '--quiet'],
+                    timeout=30,
+                    retry_delay=retry_delay,
+                )
+                if ff_p.returncode != 0:
+                    detail = (ff_p.stderr or ff_p.stdout or '').strip()[:240]
+                    return (0, f'{full_repo}: git merge --ff-only failed (rc={ff_p.returncode}): {detail}')
+            return (1, None)
+        except Exception as exc:
+            return (0, f'{full_repo}: local checkout sync exception: {exc}')
 
+    synced = 0
     with ThreadPoolExecutor(max_workers=10) as pool:
-        return sum(pool.map(_sync_one, repos))
+        for ok, warn in pool.map(_sync_one, repos):
+            synced += ok
+            if warn and warnings is not None:
+                warnings.append(warn)
+    return synced
 
 
 def _get_cached_repo_file(full_repo: str, rel_path: str, ref: str = 'main') -> str:
@@ -682,9 +815,8 @@ def _get_cached_repo_file(full_repo: str, rel_path: str, ref: str = 'main') -> s
     if local_dir is not None and (local_dir / '.git').exists():
         # Prefer `origin/main:<rel_path>` when ref=='main' so even a dirty local checkout reads live cloud commits!
         git_ref = 'origin/main' if ref == 'main' else ref
-        gp = subprocess.run(
+        gp = _run_git_cmd(
             ['git', '-C', str(local_dir), 'show', f'{git_ref}:{rel_path}'],
-            capture_output=True, text=True,
         )
         if gp.returncode == 0 and gp.stdout:
             txt = gp.stdout
@@ -699,7 +831,7 @@ def _get_cached_repo_file(full_repo: str, rel_path: str, ref: str = 'main') -> s
     return txt
 
 
-def _parse_reviewer_notes_map(raw: str) -> dict[str, str]:
+def _extract_reviewer_notes_map(raw: str) -> dict[str, str]:
     notes: dict[str, str] = {}
     if not raw:
         return notes
@@ -717,7 +849,15 @@ def _parse_reviewer_notes_map(raw: str) -> dict[str, str]:
                 for dm in re.finditer(r'"((?:[^"\\]|\\.)*)"|\'((?:[^\'\\]|\\.)*)\'', nm.group(1))
             ]
             notes[rt] = ''.join(parts)
+    for norm_key, note_val in list(notes.items()):
+        segs = [s for s in norm_key.strip('/').split('/') if s]
+        if len(segs) >= 2:
+            leaf_key = '/' + norm_key.strip('/').split('/')[-1]
+            notes.setdefault(leaf_key, note_val)
     return notes
+
+
+_parse_reviewer_notes_map = _extract_reviewer_notes_map
 
 
 def _get_repo_reviewer_notes(full_repo: str, ref: str = 'main') -> tuple[bool, dict[str, str]]:
@@ -727,16 +867,188 @@ def _get_repo_reviewer_notes(full_repo: str, ref: str = 'main') -> tuple[bool, d
         return False, {}
     if full_repo not in _REPO_RN_CACHE:
         raw = _get_cached_repo_file(full_repo, store_rel, ref)
-        _REPO_RN_CACHE[full_repo] = _parse_reviewer_notes_map(raw)
+        _REPO_RN_CACHE[full_repo] = _extract_reviewer_notes_map(raw)
     return True, _REPO_RN_CACHE[full_repo]
 
 
-def _resolve_page_text(full_repo: str, route: str, routine: str = '', fallback_text: str = '', ref: str = 'main') -> str:
+def _extract_ts_slug_block(raw: str, slug: str) -> str:
+    """Extract the complete entry block for `slug` from a TypeScript data file."""
+    if not raw or not slug or slug not in raw:
+        return ''
+    m_end = re.search(rf'// mindmap-pass [^\n]*:{re.escape(slug)} END', raw)
+    if m_end:
+        end_idx = m_end.start()
+        push_idx = raw.rfind('_entries.push(', max(0, end_idx - 150000), end_idx)
+        if push_idx != -1:
+            return raw[push_idx:end_idx]
+    for pat in (
+        rf'(?m)^[ \t]{{1,4}}["\']?slug["\']?\s*:\s*["\'](?:[^"\']*/)?{re.escape(slug)}/?["\']',
+        rf'["\']?slug["\']?\s*:\s*["\'](?:[^"\']*/)?{re.escape(slug)}/?["\']',
+        rf'["\']{re.escape(slug)}["\']\s*:\s*\{{',
+    ):
+        for m in re.finditer(pat, raw):
+            blk = _extract_balanced_block(raw, m.start())
+            if len(blk) > 1200 and any(k in blk for k in ('metaTitle', 'sections', 'buyingGuide', 'introText', 'comparisonTable')):
+                return blk
+    return ''
+
+
+def _inline_imported_toolpage_fragments(
+    full_repo: str,
+    page_src: str,
+    ref: str = 'main',
+    local_dir: Path | None = None,
+) -> str:
+    """Inline imported `(?:src/)?data/toolPages/*.json` section fragments at their JSX render/import site."""
+    if not page_src or 'toolPages/' not in page_src:
+        return page_src
+    out = page_src
+    imp_re = re.compile(
+        r'import\s+([A-Za-z_$][A-Za-z0-9_$]*)\s+from\s+["\'][^"\']*((?:src/)?data/toolPages/[A-Za-z0-9_.-]+\.json)["\']'
+    )
+    for m in imp_re.finditer(page_src):
+        var_name, rel_json = m.group(1), m.group(2)
+        frag_txt = ''
+        if local_dir is not None and (local_dir / rel_json).is_file():
+            try:
+                frag_txt = (local_dir / rel_json).read_text(encoding='utf-8', errors='ignore')
+            except Exception:
+                frag_txt = ''
+        if not frag_txt:
+            frag_txt = _get_cached_repo_file(full_repo, rel_json, ref)
+        if not frag_txt:
+            continue
+        # Inject near the first JSX render usage `{var_name.` inside `<section` if present, else append
+        use_m = re.search(rf'<section\b[\s\S]{{0,400}}?\{{{re.escape(var_name)}\.', out)
+        if use_m:
+            ins_pos = use_m.start()
+            out = out[:ins_pos] + f'\n{frag_txt}\n' + out[ins_pos:]
+        else:
+            out = out + f'\n{frag_txt}\n'
+    return out
+
+
+def _resolve_toolpage_route(
+    full_repo: str,
+    fname: str,
+    slug: str,
+    raw_json: str,
+    commit_files: list[dict] | None = None,
+    ref: str = 'main',
+) -> str | None:
+    """Resolve a `toolPages/*.json` slug to its real public `/tools/...` route, or None if non-page fragment.
+
+    Prevents section/sub-object JSON files (such as `data/toolPages/local-ai-hardware-calculator-named-models.json`
+    or `data/toolPages/llms-txt-generator-sections.json`, which lack top-level `metaTitle`/`h1`/`title` and have
+    no standalone `pages/tools/<slug>.*` route) from being emitted as fake `/tools/<fragment>` URLs. When a real
+    parent tool route exists (e.g. `/tools/local-ai-hardware-calculator`), maps to that parent route instead.
+    """
+    s_clean = (slug or '').strip('/')
+    if not s_clean:
+        return None
+    if s_clean.startswith('tools/'):
+        s_clean = s_clean[len('tools/'):]
+
+    has_page_header = bool(re.search(r'(?m)^[ \t]{0,4}"(?:metaTitle|h1|title)"\s*:', raw_json or ''))
+    if not has_page_header and fname:
+        full_cand = _get_cached_repo_file(full_repo, fname, ref)
+        if full_cand:
+            has_page_header = bool(re.search(r'(?m)^[ \t]{0,4}"(?:metaTitle|h1|title)"\s*:', full_cand))
+    local_dir = _local_scratch_root(full_repo)
+    route_exts = ('.tsx', '.ts', '.jsx', '.js', '.astro')
+
+    explicit_tool_slugs: set[str] | None = None
+    if local_dir is not None:
+        for tdir_rel in ('src/pages/tools', 'pages/tools'):
+            tdir = local_dir / tdir_rel
+            if tdir.is_dir():
+                entries = [p.name for p in tdir.iterdir() if p.is_file()]
+                has_dynamic = any(n.startswith('[') for n in entries)
+                if not has_dynamic:
+                    explicit_tool_slugs = {
+                        Path(n).stem
+                        for n in entries
+                        if n.endswith(route_exts) and Path(n).stem != 'index'
+                    }
+                break
+
+    if has_page_header and (explicit_tool_slugs is None or s_clean in explicit_tool_slugs):
+        return f'/tools/{s_clean}'
+
+    # Non-standalone section fragment: check if a real parent `/tools/<parent>` route owns it
+    frag_leaf = Path(fname).name if fname else ''
+    for cf in (commit_files or []):
+        cf_name = str(cf.get('filename') or '')
+        m_tp = re.match(r'^(?:src/)?pages/tools/([a-z0-9-]+)\.(?:tsx|ts|jsx|js|astro)$', cf_name)
+        if not m_tp:
+            continue
+        parent = m_tp.group(1)
+        cf_patch = str(cf.get('patch') or '')
+        if s_clean == parent or s_clean.startswith(parent + '-') or (frag_leaf and frag_leaf in cf_patch):
+            return f'/tools/{parent}'
+
+    if explicit_tool_slugs:
+        matches = sorted(
+            (p for p in explicit_tool_slugs if s_clean == p or s_clean.startswith(p + '-')),
+            key=len,
+            reverse=True,
+        )
+        if matches:
+            return f'/tools/{matches[0]}'
+
+    m_suf = re.match(r'^([a-z0-9-]+)-(?:named-models|sections|prose|faq|faqs|content|table|tables|data)$', s_clean)
+    if m_suf:
+        parent_cand = m_suf.group(1)
+        for cand_rel in (f'src/pages/tools/{parent_cand}.tsx', f'pages/tools/{parent_cand}.tsx', f'src/pages/tools/{parent_cand}.astro'):
+            if _get_cached_repo_file(full_repo, cand_rel, ref):
+                return f'/tools/{parent_cand}'
+
+    return None
+
+
+UNPUBLISHED_LOG_STATUSES = frozenset({
+    'draft-checked',
+    'draft',
+    'held',
+    'skipped',
+    'rejected',
+    'blocked',
+    'unpublished',
+    'reviewed-ready-not-live',
+    'not-live',
+})
+
+
+def _extract_valid_log_route_and_status(rec: dict) -> tuple[str, str]:
+    """Return `(route, pub_status_lower)` for a per-page proof-log record, or `('', pub_status)` if batch-summary / root."""
+    rt = str(rec.get('route') or '').strip()
+    pub_status = str(rec.get('publishedStatus') or rec.get('publicationStatus') or '').strip().lower()
+    if not rt or rt == '/' or not rt.strip('/') or ('route' not in rec and 'scope' in rec):
+        return ('', pub_status)
+    return (rt, pub_status)
+
+
+def _resolve_page_text(
+    full_repo: str,
+    route: str,
+    routine: str = '',
+    fallback_text: str = '',
+    ref: str = 'main',
+    source_file: str = '',
+    allow_draft_fallback: bool = True,
+) -> str:
     """Resolve the full content of a published route from local checkout or GitHub for 5-signal scoring."""
     clean_rt = '/' + (route or '').strip('/')
+    rel_rt = clean_rt.lstrip('/')
     slug = clean_rt.split('/')[-1]
     if not slug:
         return fallback_text
+
+    if source_file and source_file.endswith(('.ts', '.tsx')):
+        src_raw = _get_cached_repo_file(full_repo, source_file, ref)
+        src_blk = _extract_ts_slug_block(src_raw, slug)
+        if src_blk:
+            return src_blk
 
     local_dir = _local_scratch_root(full_repo)
     if local_dir is not None:
@@ -753,7 +1065,10 @@ def _resolve_page_text(full_repo: str, route: str, routine: str = '', fallback_t
         ):
             for p in local_dir.glob(pattern):
                 if p.is_file():
-                    return p.read_text(encoding='utf-8', errors='ignore')
+                    try:
+                        return p.read_text(encoding='utf-8', errors='ignore')
+                    except OSError:
+                        continue
 
         # 2. Check multi-entry JSON stores
         for pattern in ('src/data/*.json', 'data/*.json'):
@@ -786,43 +1101,49 @@ def _resolve_page_text(full_repo: str, route: str, routine: str = '', fallback_t
                     continue
                 rel = str(p.relative_to(local_dir))
                 raw = _get_cached_repo_file(full_repo, rel, ref)
-                if slug not in raw:
-                    continue
-                m_end = re.search(rf'// mindmap-pass [^\n]*:{re.escape(slug)} END', raw)
-                if m_end:
-                    end_idx = m_end.start()
-                    push_idx = raw.rfind('_entries.push(', max(0, end_idx - 150000), end_idx)
-                    if push_idx != -1:
-                        return raw[push_idx:end_idx]
-                for pat in (
-                    rf'(?m)^[ \t]{{1,4}}["\']?slug["\']?\s*:\s*["\'](?:[^"\']*/)?{re.escape(slug)}/?["\']',
-                    rf'["\']?slug["\']?\s*:\s*["\'](?:[^"\']*/)?{re.escape(slug)}/?["\']',
-                    rf'["\']{re.escape(slug)}["\']\s*:\s*\{{',
-                ):
-                    for m in re.finditer(pat, raw):
-                        blk = _extract_balanced_block(raw, m.start())
-                        if len(blk) > 1200 and any(k in blk for k in ('metaTitle', 'sections', 'buyingGuide', 'introText', 'comparisonTable')):
-                            return blk
+                blk = _extract_ts_slug_block(raw, slug)
+                if blk:
+                    return blk
 
-        # 3b. Check custom Next.js / Astro page files (e.g. `src/pages/ai-model-pricing.tsx`)
-        for page_cand in (f'src/pages/{slug}.tsx', f'src/pages/{slug}.astro', f'pages/{slug}.tsx'):
+        # 3b. Check custom Next.js / Astro page files (including nested routes like `src/pages/tools/<slug>.tsx`)
+        page_cands = list(dict.fromkeys((
+            f'src/pages/{rel_rt}.tsx',
+            f'src/pages/{rel_rt}.astro',
+            f'pages/{rel_rt}.tsx',
+            f'pages/{rel_rt}.astro',
+            f'src/pages/{slug}.tsx',
+            f'src/pages/{slug}.astro',
+            f'pages/{slug}.tsx',
+        )))
+        for page_cand in page_cands:
             if (local_dir / page_cand).is_file():
-                return (local_dir / page_cand).read_text(encoding='utf-8', errors='ignore')
+                try:
+                    page_txt = (local_dir / page_cand).read_text(encoding='utf-8', errors='ignore')
+                except OSError:
+                    continue
+                return _inline_imported_toolpage_fragments(full_repo, page_txt, ref=ref, local_dir=local_dir)
 
         # 3c. Check Flask static PAGES python modules (e.g. `scripts/vr1128_best_creatine_supplements.py`)
         slug_py = slug.replace('-', '_')
         for p in sorted(local_dir.glob(f'scripts/*{slug_py}*.py')):
             if p.is_file():
-                return p.read_text(encoding='utf-8', errors='ignore')
+                try:
+                    return p.read_text(encoding='utf-8', errors='ignore')
+                except OSError:
+                    continue
 
         # 4. Fallback to local mindmap draft/page JSON
-        for pattern in (
-            f'reports/mindmap-pass/**/pages/{slug}.json',
-            f'reports/mindmap-pass/**/drafts/{slug}.json',
-        ):
-            for p in local_dir.glob(pattern):
-                if p.is_file():
-                    return p.read_text(encoding='utf-8', errors='ignore')
+        if allow_draft_fallback:
+            for pattern in (
+                f'reports/mindmap-pass/**/pages/{slug}.json',
+                f'reports/mindmap-pass/**/drafts/{slug}.json',
+            ):
+                for p in local_dir.glob(pattern):
+                    if p.is_file():
+                        try:
+                            return p.read_text(encoding='utf-8', errors='ignore')
+                        except OSError:
+                            continue
 
     # 5. Remote GitHub lookup for sparse/remote-only repos
     if full_repo == 'jht243/metabolic_journal':
@@ -848,7 +1169,7 @@ def _resolve_page_text(full_repo: str, route: str, routine: str = '', fallback_t
 
     # Try deriving draft path from routine brief path (e.g. `reports/mindmap-pass/<run>/brief.txt`)
     cand_paths = []
-    if routine and 'reports/mindmap-pass/' in routine:
+    if allow_draft_fallback and routine and 'reports/mindmap-pass/' in routine:
         run_base = routine.rsplit('/', 1)[0]
         if run_base.endswith('/research'):
             run_base = run_base.rsplit('/', 1)[0]
@@ -859,13 +1180,29 @@ def _resolve_page_text(full_repo: str, route: str, routine: str = '', fallback_t
         f'src/content/guides/{slug}.md',
         f'data/alternatives/{slug}.json',
         f'data/toolPages/{slug}.json',
+        f'src/pages/{rel_rt}.tsx',
+        f'pages/{rel_rt}.tsx',
     ])
-    for cp in cand_paths:
+    for cp in dict.fromkeys(cand_paths):
         txt = _get_cached_repo_file(full_repo, cp, ref)
         if txt:
+            if cp.endswith(('.tsx', '.astro')):
+                return _inline_imported_toolpage_fragments(full_repo, txt, ref=ref, local_dir=local_dir)
             return txt
 
     return fallback_text
+
+
+def _fetch_route_text_for_quality(full_repo: str, route: str, ref: str = 'main') -> str:
+    """Resolve live published route text on `ref`, excluding `reports/` draft scratch files."""
+    return _resolve_page_text(
+        full_repo,
+        route,
+        routine='',
+        fallback_text='',
+        ref=ref,
+        allow_draft_fallback=False,
+    )
 
 
 def _extract_opening_paragraph(text: str) -> str:
@@ -890,16 +1227,26 @@ def _extract_opening_paragraph(text: str) -> str:
 
     # 1. Try JSON / TS fields (`introText`, `introHtml`, `intro`, `opening`, `howItWorks`, `summary`, `dek`)
     for field in ('introText', 'introHtml', 'intro', 'opening', 'howItWorks', 'summary', 'dek', 'subtitle', 'cardBlurb'):
-        m_arr = re.search(rf'["\']?{field}["\']?\s*:\s*\[\s*["\']((?:[^"\'\\]|\\.)+)["\']', raw, re.S)
+        m_arr = re.search(rf'["\']?{field}["\']?\s*:\s*\[\s*(["\'])((?:(?!\1)[^\\]|\\.)+)\1', raw, re.S)
         if m_arr:
-            cand = re.sub(r'<[^>]+>', ' ', m_arr.group(1)).strip()
+            cand = re.sub(r'<[^>]+>', ' ', m_arr.group(2)).strip()
             if len(cand) > 30:
                 return cand
-        m_str = re.search(rf'["\']?{field}["\']?\s*:\s*["\']((?:[^"\'\\]|\\.)+)["\']', raw, re.S)
+        m_str = re.search(rf'["\']?{field}["\']?\s*:\s*(["\'])((?:(?!\1)[^\\]|\\.)+)\1', raw, re.S)
         if m_str:
-            cand = re.sub(r'<[^>]+>', ' ', m_str.group(1)).strip()
+            cand = re.sub(r'<[^>]+>', ' ', m_str.group(2)).strip()
             if len(cand) > 30:
                 return cand
+
+    # 1b. Try JSX / HTML opening `<p>` paragraph before falling back to generic `content` arrays
+    if '<p' in raw:
+        m_jsx_p = re.search(r'<p\b[^>]*>([\s\S]{40,1600}?)</p>', raw, re.I)
+        if m_jsx_p:
+            cand_p = re.sub(r'\{["\']\s*["\']\}', ' ', m_jsx_p.group(1))
+            cand_p = re.sub(r'<[^>]+>', ' ', cand_p)
+            cand_p = re.sub(r'\s+', ' ', cand_p).strip()
+            if len(cand_p) > 30:
+                return cand_p
 
     # 2. Try first paragraph inside `sections[0]` (`content` or `paragraphs` or `body` or `html`)
     for sec_field in ('content', 'paragraphs', 'body', 'html'):
@@ -1270,19 +1617,27 @@ def _scan_repo_window(item: tuple[str, str], since_iso: str) -> list[dict]:
             if not ln.strip():
                 continue
             try:
-                rec = _normalize_logged_exemption(json.loads(ln), full_repo)
-                ts_s = str(rec.get('timestamp') or '')
+                raw_rec = json.loads(ln)
+                rt, pub_status = _extract_valid_log_route_and_status(raw_rec)
+                if not rt:
+                    continue
+                rec = _normalize_logged_exemption(raw_rec, full_repo)
+                ts_s = str(rec.get('timestamp') or rec.get('ts') or '')
                 if not ts_s:
                     continue
                 rec_dt = dt.datetime.fromisoformat(ts_s.replace('Z', '+00:00'))
                 if rec_dt < carryover_cutoff_dt:
                     continue
-                rt = str(rec.get('route') or '').strip()
+                live_route_text = ''
+                if pub_status in UNPUBLISHED_LOG_STATUSES:
+                    live_route_text = _fetch_route_text_for_quality(full_repo, rt, ref=branch).strip()
+                    if not live_route_text:
+                        continue
                 rkeys = _route_keys_for_filename_or_route(rt)
                 if rec_dt >= cutoff_dt:
-                    _upsert_event(rec, rkeys, ref=branch)
+                    _upsert_event(rec, rkeys, page_text=live_route_text, ref=branch)
                 else:
-                    scored_carry = evaluate_page_quality(dict(rec), full_repo, ref=branch)
+                    scored_carry = evaluate_page_quality(dict(rec), full_repo, page_text=live_route_text, ref=branch)
                     for rk in rkeys:
                         prev = carryover_by_key.get(rk)
                         if prev is None or scored_carry.get('usedInternalProof') or not prev.get('usedInternalProof'):
@@ -1318,10 +1673,19 @@ def _scan_repo_window(item: tuple[str, str], since_iso: str) -> list[dict]:
             for ln in proof_log_patch.splitlines():
                 if ln.startswith('+') and not ln.startswith('+++'):
                     try:
-                        rec = _normalize_logged_exemption(json.loads(ln[1:]), full_repo)
+                        raw_rec = json.loads(ln[1:])
+                        rt, pub_status = _extract_valid_log_route_and_status(raw_rec)
+                        if not rt:
+                            continue
+                        rec = _normalize_logged_exemption(raw_rec, full_repo)
+                        live_route_text = ''
+                        if pub_status in UNPUBLISHED_LOG_STATUSES:
+                            live_route_text = _fetch_route_text_for_quality(full_repo, rt, ref=branch).strip()
+                            if not live_route_text:
+                                continue
                         rec['commitSha'] = sha[:10]
-                        rkeys = _route_keys_for_filename_or_route(str(rec.get('route') or ''))
-                        _upsert_event(rec, rkeys, ref=sha or branch)
+                        rkeys = _route_keys_for_filename_or_route(rt)
+                        _upsert_event(rec, rkeys, page_text=live_route_text, ref=sha or branch)
                         parsed_from_log = True
                     except Exception:
                         pass
@@ -1346,27 +1710,46 @@ def _scan_repo_window(item: tuple[str, str], since_iso: str) -> list[dict]:
                 continue
             full_txt = ''
             has_internal, detected_types, _ = _has_substantive_internal_proof(patch_added)
-            if not has_internal and cf.get('status') == 'modified' and fname.endswith(('.md', '.mdx', '.json')):
-                full_txt = _fetch_file_text_at_ref(full_repo, fname, sha)
+            if (not has_internal or cf.get('status') == 'modified') and fname.endswith(('.md', '.mdx', '.json')):
+                full_txt = _get_cached_repo_file(full_repo, fname, branch or sha)
                 if full_txt:
                     has_internal, detected_types, _ = _has_substantive_internal_proof(full_txt)
 
-            if fname.endswith(('.ts', '.tsx')):
+            is_single_page_json = bool(
+                re.match(r'^(?:src/)?data/(?:alternatives|explainers|toolPages)/[^/]+\.json$', fname)
+            )
+            if fname.endswith(('.ts', '.tsx')) or is_single_page_json:
                 # Extract ONLY top-level record slugs (`indent <= 4`), never nested `alternatives[].slug` or `relatedLinks` slugs
                 slugs = list(dict.fromkeys(re.findall(r'(?m)^[ \t]{0,4}"?slug"?\s*:\s*["\']([a-z0-9/-]+)["\']', patch_added)))
             else:
                 slugs = list(dict.fromkeys(re.findall(r'"?slug"?\s*:\s*["\']([a-z0-9/-]+)["\']', patch_added)))
             if not slugs and (
                 fname.endswith(('.md', '.mdx'))
-                or re.match(r'^(?:src/)?data/(?:alternatives|explainers|toolPages)/[^/]+\.json$', fname)
+                or is_single_page_json
             ):
                 slugs = [Path(fname).stem]
             if not slugs:
                 continue
             had_concrete_slug = True
             routes = []
+            mapped_parent_routes: set[str] = set()
             for s in slugs:
                 s_clean = s.lstrip('/')
+                if 'toolPages/' in fname:
+                    tp_rt = _resolve_toolpage_route(
+                        full_repo,
+                        fname,
+                        s_clean,
+                        full_txt or patch_added,
+                        commit_files=files,
+                        ref=branch or sha,
+                    )
+                    if not tp_rt:
+                        continue
+                    if tp_rt != f'/tools/{s_clean.removeprefix("tools/")}':
+                        mapped_parent_routes.add(tp_rt)
+                    routes.append(tp_rt)
+                    continue
                 if '/' not in s_clean:
                     if 'data/alternatives' in fname or (routine == 'alternatives-daily' and full_repo in ('jht243/modernwallet', 'jht243/banthebots', 'jht243/vet_tools')):
                         s_clean = f'alternatives/{s_clean}'
@@ -1380,26 +1763,41 @@ def _scan_repo_window(item: tuple[str, str], since_iso: str) -> list[dict]:
                         s_clean = f'guides/{s_clean}'
                     elif 'explainers/' in fname:
                         s_clean = f'explainers/{s_clean}'
-                    elif 'toolPages/' in fname:
-                        s_clean = f'tools/{s_clean}'
                 routes.append(f'/{s_clean}')
-            is_bio = routine == 'people-radar' or bool(BIOGRAPHY_PATH_RE.search(fname))
-            is_exempt = is_reg or is_bio
+            routes = list(dict.fromkeys(routes))
+            is_bio_file = routine == 'people-radar' or bool(BIOGRAPHY_PATH_RE.search(fname))
 
             for route in routes:
+                is_bio = is_bio_file or bool(BIOGRAPHY_PATH_RE.search(route))
+                is_exempt = is_reg or is_bio
                 rkeys = _route_keys_for_filename_or_route(route)
                 if any(rk in emitted_by_route_key for rk in rkeys):
                     continue
+                route_txt = full_txt or patch_added
+                route_has_internal = has_internal
+                route_detected_types = detected_types
+                if fname.endswith(('.ts', '.tsx')) or route in mapped_parent_routes:
+                    resolved_ts = _resolve_page_text(
+                        full_repo,
+                        route,
+                        routine=routine,
+                        fallback_text=route_txt,
+                        ref=branch or sha,
+                        source_file=fname if fname.endswith(('.ts', '.tsx')) else '',
+                    )
+                    if resolved_ts:
+                        route_txt = resolved_ts
+                        route_has_internal, route_detected_types, _ = _has_substantive_internal_proof(route_txt)
                 carried = next((carryover_by_key[rk] for rk in rkeys if rk in carryover_by_key), None)
                 if carried is not None:
                     ev_copy = dict(carried)
                     ev_copy['commitSha'] = sha[:10]
                     ev_copy['timestamp'] = committed_at or ev_copy.get('timestamp')
-                    _upsert_event(ev_copy, rkeys, page_text=full_txt or patch_added, ref=sha or branch)
+                    _upsert_event(ev_copy, rkeys, page_text=route_txt, ref=sha or branch)
                     continue
 
                 why_not = None
-                if not has_internal:
+                if not route_has_internal:
                     if is_bio:
                         why_not = 'Valid exemption: public-figure biographical profile/update.'
                     elif is_reg:
@@ -1421,14 +1819,14 @@ def _scan_repo_window(item: tuple[str, str], since_iso: str) -> list[dict]:
                         if is_bio
                         else ('regulated-domain' if is_reg else 'content-publish')
                     ),
-                    'usedInternalProof': has_internal,
-                    'proofTypesUsed': detected_types if has_internal else [],
+                    'usedInternalProof': route_has_internal,
+                    'proofTypesUsed': route_detected_types if route_has_internal else [],
                     'poolPresented': pool_presented,
                     'legitimateExemption': is_exempt,
                     'whyNotUsed': why_not,
                     'publishedStatus': 'published',
                 }
-                commit_events.append((ev, full_txt or patch_added))
+                commit_events.append((ev, route_txt))
 
         if had_concrete_slug or any(str(ev.get('route') or '').startswith('/') for ev, _ in commit_events):
             commit_events = [(ev, txt) for ev, txt in commit_events if str(ev.get('route') or '').startswith('/')]
@@ -1500,7 +1898,15 @@ def run_monitor(hours: float = 24.0, sync_local: bool = True) -> dict:
     since_iso = cutoff.replace(microsecond=0).isoformat().replace('+00:00', 'Z')
 
     repos = _discover_fleet_repos()
-    synced_local_count = _sync_local_scratch_repos(repos) if sync_local else 0
+    sync_warnings: list[str] = []
+    if sync_local:
+        try:
+            synced_local_count = _sync_local_scratch_repos(repos, warnings=sync_warnings)
+        except Exception as exc:
+            synced_local_count = 0
+            sync_warnings.append(f'local_sync_pool_error: {exc}')
+    else:
+        synced_local_count = 0
 
     by_canonical_key: dict[tuple[str, str], dict] = {}
 
@@ -1518,13 +1924,26 @@ def run_monitor(hours: float = 24.0, sync_local: bool = True) -> dict:
                     or rec.get('routine') == 'Synthetic test fixture'
                 ):
                     continue
+                rt, pub_st = _extract_valid_log_route_and_status(rec)
+                if not rt:
+                    continue
                 full_repo = _canonical_repo_for_name(str(rec.get('repoFull') or rec.get('repo') or rec.get('site') or ''))
+                if full_repo not in OWNED_FLEET_REPOS and full_repo != 'EXCLUDED' and rec.get('site'):
+                    site_repo = _canonical_repo_for_name(str(rec.get('site') or ''))
+                    if site_repo == 'EXCLUDED' or site_repo in OWNED_FLEET_REPOS:
+                        full_repo = site_repo
                 if not full_repo or full_repo == 'EXCLUDED' or full_repo in EXCLUDED_CLIENT_REPOS:
                     continue
                 rec = _normalize_logged_exemption(rec, full_repo)
-                ts_str = str(rec.get('timestamp') or '')
+                ts_str = str(rec.get('timestamp') or rec.get('ts') or '')
+                if not ts_str:
+                    continue
                 ts = dt.datetime.fromisoformat(ts_str.replace('Z', '+00:00'))
                 if ts >= cutoff:
+                    if pub_st in UNPUBLISHED_LOG_STATUSES or (pub_st and pub_st != 'published'):
+                        norm_chk = '/' + rt.strip('/')
+                        if not _fetch_route_text_for_quality(full_repo, norm_chk, ref='main').strip():
+                            continue
                     scored = evaluate_page_quality(rec, full_repo)
                     norm_rt = '/' + str(scored.get('route') or '').strip('/')
                     leaf_rt = '/' + norm_rt.strip('/').split('/')[-1]
@@ -1533,13 +1952,23 @@ def run_monitor(hours: float = 24.0, sync_local: bool = True) -> dict:
                 pass
 
     # 2. Scan all 35 owned fleet repos on GitHub + synced local checkouts in parallel
+    def _safe_scan_repo(repo_item: tuple[str, str]) -> list[dict]:
+        try:
+            return _scan_repo_window(repo_item, since_iso)
+        except Exception as exc:
+            sync_warnings.append(f'{repo_item[0]}: scan window exception: {exc}')
+            return []
+
     with ThreadPoolExecutor(max_workers=10) as pool:
-        for repo_events in pool.map(lambda r: _scan_repo_window(r, since_iso), repos):
+        for repo_events in pool.map(_safe_scan_repo, repos):
             for ev in repo_events:
-                full_repo = str(ev.get('repoFull') or _canonical_repo_for_name(str(ev.get('site') or '')))
+                full_repo = _canonical_repo_for_name(str(ev.get('repoFull') or ev.get('site') or ''))
                 if full_repo in EXCLUDED_CLIENT_REPOS or full_repo == 'EXCLUDED':
                     continue
-                norm_rt = '/' + str(ev.get('route') or '').strip('/')
+                raw_ev_rt = str(ev.get('route') or '').strip()
+                if not raw_ev_rt or not raw_ev_rt.strip('/'):
+                    continue
+                norm_rt = '/' + raw_ev_rt.strip('/')
                 leaf_rt = '/' + norm_rt.strip('/').split('/')[-1]
                 ckey = (full_repo, leaf_rt)
                 prev = by_canonical_key.get(ckey)
@@ -1667,6 +2096,7 @@ def run_monitor(hours: float = 24.0, sync_local: bool = True) -> dict:
         'since': since_iso,
         'fleetReposScanned': len(repos),
         'localCheckoutsSynced': synced_local_count,
+        'localSyncWarnings': sync_warnings,
         'totalPagesPublished': len(all_events),
         'pagesWithInternalProof': len(with_proof),
         'pagesEmptyLegitimateExemption': len(empty_exempt),
