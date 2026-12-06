@@ -15,9 +15,16 @@ Startup returns a fresh `runId` after verification; pass it via `--run-id` to th
 <!-- /workflow-source-freshness-v1 -->
 
 <!-- turn1-telemetry-opt-v1 -->
-> **⚡ TURN-1 GSC PULL PRECHECK & ZERO-EXTRA-TURN FAST-EXIT RULE (2026-12-06):** Immediately after `workflow-start.sh`, run `--check-creds` + `scripts/trend_pass/gsc_pull_24h.py` (passing `--window 7d` when invoked by `7-Day GSC Trend Pass`, else default `24h`) + `python3 .claude/tools/routine-fast-exit.py trend-pull-precheck --pull-json reports/trend-pass/<YYYY-MM-DD>.pull.json --site <BASE_URL> --post-collector` **BEFORE** reading `phase-*.md` files or running `mark` (`gsc_pull_24h.py` auto-installs `google-auth` + `requests` silently — never run `pip install` manually):
-> 1. If `trend-pull-precheck` returns `"fastExit": true` (`0` GSC queries/pages OR `<3` top queries/pages with 100% exact-covered queries and `0` modifier formulas), `/tmp/trend-pass-auto-<YYYY-MM-DD>.md` + collector `no-changes` are **already posted** — **STOP immediately in this turn**.
-> 2. If `trend-pull-precheck` returns `"fastExit": false` (writing `reports/trend-pass/<YYYY-MM-DD>.precheck.json` with slug/ledger pre-matches), read `trend-pass/phase-1-trend-detect.md`, `trend-pass/phase-1b-coverage.md`, and `trend-pass/phase-4-dedup.md` **in parallel in ONE turn** (preserve all 3 discovery lanes — Trend, Top-20 Uncovered Queries, and Wide View `rising`/`spillover`/`modifier_patterns`, with **ZERO candidate caps**), write `reports/trend-pass/<YYYY-MM-DD>.research.md`, and immediately run `python3 .claude/tools/routine-fast-exit.py trend-research-pack --research-md reports/trend-pass/<YYYY-MM-DD>.research.md --pull-json reports/trend-pass/<YYYY-MM-DD>.pull.json --site <BASE_URL> --post-collector` — stopping immediately in that turn when `"fastExit": true`!
+> **⚡ TURN-1 GSC PULL + PRECHECK & ZERO-EXTRA-TURN FAST-EXIT RULE (2026-12-06):** Immediately after `workflow-start.sh`, **DO NOT run `pip install`**, **DO NOT read `_workflow-checkpoints.md`, `_workflow-efficiency.md`, or `phase-*.md`**, and **DO NOT run `mark`** yet. Run the GSC pull + precheck in **one** deterministic command (`--run-pull` automatically selects `gsc_pull_7d.py` when `--window 7d` exists or `gsc_pull_24h.py`, checks creds, writes `--pull-json`, and builds `.precheck.json` with exact slug matches + `relatedSlugs` per query):
+> ```bash
+> GOOGLE_REPORTING_SA_JSON="$(echo '<SA_B64_FROM_PROMPT>' | base64 -d)" \
+> ROUTINE_INGEST_SECRET='<BEARER_TOKEN_FROM_CENTRAL_AUTOMATIC_REPORTING>' \
+> python3 .claude/tools/routine-fast-exit.py trend-pull-precheck \
+>   --run-pull --window <24h_OR_7d> --site <BASE_URL> --site-url <SC_DOMAIN_IF_KNOWN> \
+>   --pull-json reports/trend-pass/$(date -u +%Y-%m-%d).pull.json --run-id <RUN_ID> --post-collector
+> ```
+> 1. If `trend-pull-precheck` returns `"fastExit": true` (`"collectorPosted": true`), `/tmp/trend-pass-auto-<YYYY-MM-DD>.md` + collector `no-op` are **already posted** — **STOP IMMEDIATELY in this turn** with 0 further tool calls!
+> 2. If `trend-pull-precheck` returns `"fastExit": false`, read `reports/trend-pass/<YYYY-MM-DD>.precheck.json`, `trend-pass/phase-1-trend-detect.md`, `trend-pass/phase-1b-coverage.md`, and `trend-pass/phase-4-dedup.md` **in parallel in ONE turn** (preserve all 3 discovery lanes — Trend, Top-20 Uncovered Queries, and Wide View `rising`/`spillover`/`modifier_patterns`, with **ZERO candidate caps**), write `reports/trend-pass/<YYYY-MM-DD>.research.md`, and run `ROUTINE_INGEST_SECRET='<BEARER>' python3 .claude/tools/routine-fast-exit.py trend-research-pack --research-md reports/trend-pass/<YYYY-MM-DD>.research.md --pull-json reports/trend-pass/<YYYY-MM-DD>.pull.json --site <BASE_URL> --run-id <RUN_ID> --post-collector` — **STOP IMMEDIATELY in that turn** when `"fastExit": true` (`"collectorPosted": true`)!
 <!-- /turn1-telemetry-opt-v1 -->
 
 

@@ -762,6 +762,27 @@ class RoutineFastExitTests(unittest.TestCase):
         self.assertTrue(r_noop['fastExit'])
         self.assertEqual(r_noop['analyzedCount'], 1)
 
+        # Fresh cache.json (<30d, 0 pending actions) -> skips cached page & fast-exits on Turn 1!
+        today_iso = dt.datetime.now(dt.timezone.utc).date().isoformat()
+        (self.root / 'reports/question-gap-pass/cache.json').write_text(json.dumps({
+            '/guides/safety-razor-angles/': {'analyzed_at': today_iso, 'questions_covered': []},
+        }))
+        r_cached = self.mod.check_question_gap(self.root, site='https://shavingschool.com', pages_json=gsc_p, cache_days=30)
+        self.assertTrue(r_cached['fastExit'])
+
+        # Non-Layer3 trend-research-pack WITHOUT Tier-0 heading must STILL fast-exit cleanly!
+        rmd = self.root / 'reports/trend-pass/2026-12-06.research.md'
+        rmd.parent.mkdir(parents=True, exist_ok=True)
+        rmd.write_text(
+            '# Trend-pass research pack — 2026-12-06\n\n'
+            '## Trend (Lane A)\nVerdict: No clear trend\n- None this run\n\n'
+            '## Query check (Lane B)\nVerdict: All top-20 queries already covered\n- None this run\n\n'
+            '### Rising & spillover uncovered queries (additive)\n- None this run\n\n'
+            '### Sideways formula / pattern expansion candidates (additive)\n- None this run\n'
+        )
+        r_no_t0 = self.mod.check_trend_research_pack(self.root, research_md=rmd, site='https://www.shavingschool.com')
+        self.assertTrue(r_no_t0['fastExit'])
+
     def test_page_quality_affiliate_guard_only_flags_unmonetized_ai_models(self):
         (self.root / 'src/utils').mkdir(parents=True, exist_ok=True)
         (self.root / 'data/affiliate').mkdir(parents=True, exist_ok=True)

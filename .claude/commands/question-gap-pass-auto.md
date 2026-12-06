@@ -15,15 +15,17 @@ Startup returns a fresh `runId` after verification; pass it via `--run-id` to th
 <!-- /workflow-source-freshness-v1 -->
 
 <!-- turn1-telemetry-opt-v1 -->
-> **⚡ TURN-1 GSC PAGE SELECT & PHASE-3 FAST-EXIT RULE (2026-12-06):** Immediately after `workflow-start.sh`, run Phase 0 + Phase 1's GSC credential check, 90-day top-page pull, `AIO-defended`/quarantine/utility filter, and URL→source-file mapping in **one** command **BEFORE** reading `phase-0-discover.md` / `phase-1-select-pages.md` or running `deploy-run-to-main.sh mark` (prefixing inline `GOOGLE_REPORTING_SA_B64` / `GOOGLE_REPORTING_SA_JSON` from the routine prompt):
+> **⚡ TURN-1 GSC PAGE SELECT, CACHE CHECK & PHASE-3 FAST-EXIT RULE (2026-12-06):** Immediately after `workflow-start.sh`, **DO NOT run `pip install`**, **DO NOT read `_workflow-checkpoints.md`, `_workflow-efficiency.md`, `phase-0..1`, or `phase-4..6`**, and **DO NOT run `deploy-run-to-main.sh mark`** yet. Run Phase 0 + Phase 1 (GSC check, 90d top-page pull, `AIO-defended`/quarantine/30-day `cache.json` filter, and URL→source-file map) in **one** command (passing inline `GOOGLE_REPORTING_SA_JSON`, `ROUTINE_INGEST_SECRET` from `CENTRAL AUTOMATIC REPORTING`, and `--run-id <runId>`):
 > ```bash
-> GOOGLE_REPORTING_SA_B64='<SA_B64_IF_PROVIDED>' \
+> GOOGLE_REPORTING_SA_JSON="$(echo '<SA_B64_FROM_PROMPT>' | base64 -d)" \
+> ROUTINE_INGEST_SECRET='<BEARER_TOKEN_FROM_CENTRAL_AUTOMATIC_REPORTING>' \
 > python3 .claude/tools/routine-fast-exit.py question-gap-check \
->   --site <BASE_URL> --top-pages <N_DEFAULT_20> \
+>   --site <BASE_URL> --top-pages <N_DEFAULT_20> --cache-days 30 --run-id <RUN_ID> \
 >   --out reports/question-gap-pass/pages.json --post-collector
 > ```
-> - When `"fastExit": true` (`0` eligible GSC content pages or missing GSC credentials), `/tmp/question-gap-pass-auto-<YYYY-MM-DD>.md` + collector status are **already posted** and scratch files are cleaned — **STOP immediately in this turn** with 0 further tool calls.
-> - When `"fastExit": false` (`reports/question-gap-pass/pages.json` written with **ZERO extra caps**), read `.claude/commands/question-gap-pass/phase-2-questions.md` and `phase-3-coverage.md` **in parallel in a single turn**; if Phase 3 produces `0 Add + 0 Strengthen + 0 Link` actions (and `0` `MISSING:` Tier-0 model-launch rows), run `python3 .claude/tools/routine-fast-exit.py question-gap-noop --site <BASE_URL> --pages-json reports/question-gap-pass/pages.json --post-collector` and **STOP immediately** with 0 commits! Only run `deploy-run-to-main.sh mark` when `>= 1` enrichment action proceeds to Phase 4.
+> - When `"fastExit": true` (`"collectorPosted": true`), `0` uncached/stale content pages remain — collector report is **already posted** and scratch files are cleaned. **STOP IMMEDIATELY in this turn** with 0 commits and 0 further tool calls!
+> - When `"fastExit": false` (`reports/question-gap-pass/pages.json` written with all uncached/stale routes — **ZERO extra caps**), read **ONLY** `.claude/commands/question-gap-pass/phase-2-questions.md` and `phase-3-coverage.md` **in parallel** (**NEVER read `phase-4-enrich.md`, `phase-5-audit.md`, `phase-6-publish.md`, or run `mindmap-tracks.py evidence-pool` until Phase 3 approves `>= 1` `Add`/`Strengthen`/`Link` action!**).
+> - If Phase 3 yields `0 Add + 0 Strengthen + 0 Link` actions (and `0` `MISSING:` Tier-0 launch rows), **DO NOT commit or push a `cache.json`-only change** — run `ROUTINE_INGEST_SECRET='<BEARER>' python3 .claude/tools/routine-fast-exit.py question-gap-noop --site <BASE_URL> --run-id <RUN_ID> --pages-json reports/question-gap-pass/pages.json --post-collector` and **STOP IMMEDIATELY** with 0 commits! Only run `deploy-run-to-main.sh mark` and read `phase-4-enrich.md` when `>= 1` page edit proceeds to Phase 4.
 <!-- /turn1-telemetry-opt-v1 -->
 
 

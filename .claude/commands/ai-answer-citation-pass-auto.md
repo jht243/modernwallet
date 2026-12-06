@@ -15,16 +15,18 @@ Startup returns a fresh `runId` after verification; pass it via `--run-id` to th
 <!-- /workflow-source-freshness-v1 -->
 
 <!-- turn1-telemetry-opt-v1 -->
-> **⚡ TURN-1 GSC + SERP CITATION CLASSIFY & FAST-EXIT RULE (2026-12-06):** Immediately after `workflow-start.sh`, run Phase 0 + Phase 1 in **one** deterministic command **BEFORE** reading `phase-0-pull.md` / `phase-1-classify.md` or running `deploy-run-to-main.sh mark` (prefixing inline `GOOGLE_REPORTING_SA_B64` / `GOOGLE_REPORTING_SA_JSON` and `DATAFORSEO_B64` from the routine prompt):
+> **⚡ TURN-1 GSC + SERP CITATION CLASSIFY & FAST-EXIT RULE (2026-12-06):** Immediately after `workflow-start.sh`, **DO NOT run `pip install`**, **DO NOT read `_workflow-checkpoints.md`, `_workflow-efficiency.md`, `phase-0-pull.md`, or `phase-1-classify.md`**, and **DO NOT run `deploy-run-to-main.sh mark`** yet. Run Phase 0 + Phase 1 in **one** deterministic command (passing inline `GOOGLE_REPORTING_SA_JSON`, `DATAFORSEO_B64`, `ROUTINE_INGEST_SECRET` from `CENTRAL AUTOMATIC REPORTING`, and `--run-id <runId>` from `workflow-start.sh`):
 > ```bash
-> GOOGLE_REPORTING_SA_B64='<SA_B64_IF_PROVIDED>' DATAFORSEO_B64='<DATAFORSEO_B64_IF_PROVIDED>' \
+> GOOGLE_REPORTING_SA_JSON="$(echo '<SA_B64_FROM_PROMPT>' | base64 -d)" \
+> DATAFORSEO_B64='<DATAFORSEO_B64_FROM_PROMPT>' \
+> ROUTINE_INGEST_SECRET='<BEARER_TOKEN_FROM_CENTRAL_AUTOMATIC_REPORTING>' \
 > python3 .claude/tools/routine-fast-exit.py ai-citation-check \
->   --site <BASE_URL> --top-pages 25 \
+>   --site <BASE_URL> --top-pages 25 --run-id <RUN_ID> \
 >   --out reports/ai-answer-citation-pass/$(date -u +%Y-%m-%d).classified.json --post-collector
 > ```
-> (`gsc_search_analytics.py` auto-installs `google-auth` + `requests` silently — never run `pip install` manually.)
-> - When `"fastExit": true` (`0` eligible `STEAL` pages after refreshing `defended-pages.json` and applying 7-day cooldown + 48h buffer + quarantine, or GSC/SERP empty/unavailable), `defended-pages.json` is already landed if changed, `/tmp/ai-answer-citation-pass-<YYYY-MM-DD>.md` + collector `no-changes` are **already posted**, and scratch files are cleaned — **STOP immediately in this turn** with 0 further tool calls.
-> - When `"fastExit": false` (`>= 1` eligible `STEAL` page, with **ZERO candidate caps**), run `[ -f .claude/scripts/deploy-run-to-main.sh ] && .claude/scripts/deploy-run-to-main.sh mark` and jump straight to `ai-answer-citation-pass/phase-2-enrich.md` + `phase-3-audit-publish.md` using `stealCandidates` in `reports/ai-answer-citation-pass/<YYYY-MM-DD>.classified.json`!
+> (`gsc_search_analytics.py` auto-installs `google-auth` + `requests` silently if absent — NEVER run `pip install` manually.)
+> - When `"fastExit": true` (`"collectorPosted": true`), `defended-pages.json` is already landed if changed, `/tmp/ai-answer-citation-pass-<YYYY-MM-DD>.md` + collector `no-op` are **already posted** (including `Run ID` and `## Duplicate check`), and scratch files are cleaned — **STOP IMMEDIATELY in this turn** with 0 further tool calls (do NOT `cat` the digest or write a second collector script!).
+> - When `"fastExit": false` (`>= 1` eligible `STEAL` page, with **ZERO candidate caps**), run `[ -f .claude/scripts/deploy-run-to-main.sh ] && .claude/scripts/deploy-run-to-main.sh mark` and jump straight to `ai-answer-citation-pass/phase-2-enrich.md` + `phase-3-audit-publish.md` using `stealCandidates` in `reports/ai-answer-citation-pass/<YYYY-MM-DD>.classified.json`.
 <!-- /turn1-telemetry-opt-v1 -->
 
 

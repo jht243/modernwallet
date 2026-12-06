@@ -70,9 +70,66 @@ def _send_noop(
     status: str = 'no-op',
     details_file: Path | None = None,
     headline: str | None = None,
+    ingest_token: str = '',
+    run_id: str = '',
 ) -> bool:
+    import html as _html
+    import urllib.request
+
     repo = _repo_slug(root)
     branch = _branch_name(root)
+    secrets: dict[str, str] = {}
+    for sp in (root / '.claude/routines.config', root / '.claude/secrets.env', Path.home() / '.claude/secrets.env'):
+        if _safe_is_file(sp):
+            for raw in sp.read_text(errors='ignore').splitlines():
+                ln = raw.strip()
+                if ln and not ln.startswith('#') and '=' in ln:
+                    k, _, v = ln.partition('=')
+                    secrets[k.strip()] = v.strip().strip('"').strip("'")
+
+    # Prefer direct Central Automatic Reporting collector POST whenever an ingest token is available
+    url = (os.environ.get('ROUTINE_INGEST_URL') or secrets.get('ROUTINE_INGEST_URL') or 'https://layer3labs-web.onrender.com/api/routine-run').strip()
+    tok = (
+        ingest_token
+        or os.environ.get('ROUTINE_INGEST_SECRET')
+        or os.environ.get('NURTURE_CRON_SECRET')
+        or secrets.get('ROUTINE_INGEST_SECRET')
+        or secrets.get('NURTURE_CRON_SECRET')
+        or ''
+    ).strip()
+    eff_run_id = (run_id or os.environ.get('WORKFLOW_RUN_ID') or '').strip()
+    if url and tok:
+        raw_md = details_file.read_text(encoding='utf-8', errors='ignore') if (details_file and details_file.is_file()) else f'# {skill} fast check\n\n{summary}\n'
+        prefix_parts = []
+        if '## Duplicate check' not in raw_md:
+            prefix_parts.append('## Duplicate check\nnot applicable — 0 new pages built')
+        if eff_run_id and eff_run_id not in raw_md:
+            prefix_parts.append(f'Run ID: {eff_run_id}')
+        details_md = ('\n\n'.join(prefix_parts) + '\n\n' + raw_md) if prefix_parts else raw_md
+        details_html = '<pre>' + _html.escape(details_md) + '</pre>'
+        skill_label = headline or skill.replace('-auto', '').replace('-', ' ').title()
+        body = json.dumps({
+            'skill': skill,
+            'skill_label': skill_label,
+            'project': (repo.split('/')[-1] if repo else site),
+            'site': site,
+            'repo': repo,
+            'branch': branch,
+            'status': 'no-op' if status in ('no-op', 'no-changes') else status,
+            'summary': summary,
+            'details_md': details_md,
+            'details_html': details_html,
+            'commit_sha': '',
+            'commit_url': '',
+        }).encode('utf-8')
+        req = urllib.request.Request(url, data=body, method='POST', headers={'Content-Type': 'application/json', 'Authorization': f'Bearer {tok}'})
+        try:
+            with urllib.request.urlopen(req, timeout=20) as resp:
+                if 200 <= getattr(resp, 'status', 200) < 300:
+                    return True
+        except Exception:
+            pass
+
     sender = root / '.claude/scripts/send-routine-email.py'
     if sender.is_file():
         cmd = [
@@ -94,35 +151,7 @@ def _send_noop(
         res = subprocess.run(cmd, cwd=root, capture_output=True, text=True)
         if res.returncode == 0:
             return True
-    # Fallback direct collector POST when send-routine-email.py is absent or lacked RESEND_API_KEY
-    import urllib.request
-    secrets: dict[str, str] = {}
-    for sp in (root / '.claude/routines.config', root / '.claude/secrets.env', Path.home() / '.claude/secrets.env'):
-        if _safe_is_file(sp):
-            for raw in sp.read_text(errors='ignore').splitlines():
-                ln = raw.strip()
-                if ln and not ln.startswith('#') and '=' in ln:
-                    k, _, v = ln.partition('=')
-                    secrets[k.strip()] = v.strip().strip('"').strip("'")
-    url = (os.environ.get('ROUTINE_INGEST_URL') or secrets.get('ROUTINE_INGEST_URL') or 'https://layer3labs-web.onrender.com/api/routine-run').strip()
-    tok = (os.environ.get('ROUTINE_INGEST_SECRET') or os.environ.get('NURTURE_CRON_SECRET') or secrets.get('ROUTINE_INGEST_SECRET') or secrets.get('NURTURE_CRON_SECRET') or '').strip()
-    if not url or not tok:
-        return False
-    body = json.dumps({
-        'skill': skill,
-        'project': (repo.split('/')[-1] if repo else site),
-        'site': site,
-        'repo': repo,
-        'branch': branch,
-        'status': 'no-op' if status in ('no-op', 'no-changes') else status,
-        'summary': summary,
-    }).encode('utf-8')
-    req = urllib.request.Request(url, data=body, method='POST', headers={'Content-Type': 'application/json', 'Authorization': f'Bearer {tok}'})
-    try:
-        with urllib.request.urlopen(req, timeout=15) as resp:
-            return 200 <= getattr(resp, 'status', 200) < 300
-    except Exception:
-        return False
+    return False
 
 
 def _cleanup_untracked_report_file(root: Path, path: Path) -> None:
@@ -1192,13 +1221,13 @@ def check_trend_research_pack(
         return None
 
     sec_tier0 = _find_sec('tier-0')
-    sec_trend = _find_sec('trend gap')
+    sec_trend = _find_sec('trend gap') or _find_sec('trend (lane a)') or _find_sec('trend')
     sec_query = _find_sec('query check')
     sec_wide_rising = _find_sec('rising')
     sec_wide_sideways = _find_sec('sideways')
 
-    # Fail-safe: if any expected section (including Wide View!) is missing from research.md, run full Mindmap
-    if any(s is None for s in (sec_tier0, sec_trend, sec_query, sec_wide_rising, sec_wide_sideways)):
+    # Fail-safe: require Trend + Query Check + BOTH Wide View headings (Tier-0 is optional on non-AI-model sites)
+    if any(s is None for s in (sec_trend, sec_query, sec_wide_rising, sec_wide_sideways)):
         return {
             'fastExit': False,
             'reason': 'research_pack_missing_wide_view_or_core_heading',
@@ -1949,17 +1978,47 @@ def check_trend_pull_precheck(
     pull_json: Path,
     site: str,
     out_path: Path | None = None,
+    run_pull: bool = False,
+    site_url: str = '',
+    window: str = '24h',
     send_email: bool = False,
 ) -> dict:
-    """Turn-1 precheck on gsc_pull_24h.py output.
+    """Turn-1 GSC puller + precheck on gsc_pull_24h.py / gsc_pull_7d.py output.
 
     STRICT FAIL-SAFE: ONLY returns fastExit=True when:
-      (a) GSC pull returned 0 queries and 0 pages, OR
-      (b) Clear-Trend is mathematically impossible (<3 top queries AND <3 top pages)
+      (a) GSC creds missing/corrupt (exit 2/3/4 -> failure report), OR
+      (b) GSC pull returned 0 queries and 0 pages, OR
+      (c) Clear-Trend is mathematically impossible (<3 top queries AND <3 top pages)
           AND 100% of coverage_queries, rising_queries, and spillover_queries match an exact live slug/title or ledger KEPT/DROPPED
           AND modifier_patterns is empty.
-    Otherwise writes <pull>.precheck.json with slug/ledger pre-matches so Phases 1/1b/4 finish in 1-2 turns.
+    Otherwise writes <pull>.precheck.json with slug/ledger pre-matches + closest live files so Phases 1/1b/4 finish in 1-2 turns.
     """
+    if run_pull or not pull_json.is_file():
+        pull_7d = root / 'scripts/trend_pass/gsc_pull_7d.py'
+        pull_24h = root / 'scripts/trend_pass/gsc_pull_24h.py'
+        puller = pull_7d if (window.lower().startswith('7') and pull_7d.is_file()) else (pull_24h if pull_24h.is_file() else pull_7d)
+        if not puller.is_file():
+            return {'fastExit': False, 'reason': 'missing_gsc_pull_script'}
+        rc_creds = subprocess.run([sys.executable, str(puller), '--check-creds'], cwd=root, capture_output=True, text=True)
+        if rc_creds.returncode in (2, 3, 4):
+            reason = f'GSC service-account credentials missing or corrupt (exit {rc_creds.returncode}).'
+            posted = bool(_send_noop(
+                root,
+                'trend-pass-auto',
+                site,
+                reason,
+                status='failure',
+                headline='Trend (no) / Query (no) / Mindmap (no)',
+            )) if send_email else False
+            return {'fastExit': True, 'reason': f'gsc_creds_exit_{rc_creds.returncode}', 'summary': reason, 'collectorPosted': posted}
+        pull_json.parent.mkdir(parents=True, exist_ok=True)
+        cmd = [sys.executable, str(puller), '--base-url', site, '--json', str(pull_json)]
+        if site_url:
+            cmd.extend(['--site-url', site_url])
+        r_pull = subprocess.run(cmd, cwd=root, capture_output=True, text=True)
+        if r_pull.returncode != 0 or not pull_json.is_file():
+            return {'fastExit': False, 'reason': f'gsc_pull_failed_exit_{r_pull.returncode}', 'stderr': (r_pull.stderr or '')[-300:]}
+
     if not pull_json.is_file():
         return {'fastExit': False, 'reason': 'missing_pull_json'}
     try:
@@ -1974,7 +2033,7 @@ def check_trend_pull_precheck(
     spillover_queries = [r for r in (doc.get('spillover_queries') or []) if isinstance(r, dict) and str(r.get('query') or '').strip()]
     modifier_patterns = [r for r in (doc.get('modifier_patterns') or []) if r]
 
-    existing_slugs, norm_titles, _ = _collect_existing_site_slugs_and_titles(root)
+    existing_slugs, norm_titles, slug_to_file = _collect_existing_site_slugs_and_titles(root)
     decided_slugs = _collect_trend_ledger_decided(root / 'reports/trend-pass/ledger.md')
     host_stem = _extract_host(site).split('.', 1)[0].lower()
 
@@ -1992,6 +2051,20 @@ def check_trend_pull_precheck(
             return f'ledger:{q_slug}'
         return None
 
+    _stop = {'how', 'to', 'the', 'for', 'and', 'with', 'best', 'what', 'why', 'can', 'you', 'your', 'use', 'are', 'is', 'in', 'of', 'on', 'a', 'an'}
+
+    def _related_slugs(q_str: str) -> list[str]:
+        toks = [t for t in _slugify_query(q_str).split('-') if len(t) >= 3 and t not in _stop]
+        if not toks:
+            return []
+        scored = []
+        for sl in existing_slugs:
+            hits = sum(1 for t in toks if t in sl)
+            if hits >= min(2, len(toks)):
+                scored.append((hits, sl))
+        scored.sort(key=lambda x: (-x[0], x[1]))
+        return [sl for _, sl in scored[:5]]
+
     exact_cov_top20 = []
     uncovered_top20 = []
     for r in cov_queries:
@@ -2000,13 +2073,18 @@ def check_trend_pull_precheck(
         if hit:
             exact_cov_top20.append({'query': q_txt, 'matched': hit})
         else:
-            uncovered_top20.append(q_txt)
+            uncovered_top20.append({
+                'query': q_txt,
+                'clicks': r.get('clicks', 0),
+                'impressions': r.get('impressions', 0),
+                'relatedSlugs': _related_slugs(q_txt),
+            })
 
     uncovered_wide = []
     for r in rising_queries + spillover_queries:
         q_txt = str(r.get('query') or '').strip()
         if not _is_exact_covered(q_txt):
-            uncovered_wide.append(q_txt)
+            uncovered_wide.append({'query': q_txt, 'relatedSlugs': _related_slugs(q_txt)})
 
     clear_trend_impossible = len(top_queries) < 3 and len(top_pages) < 3
     zero_gsc_activity = not top_queries and not top_pages and not cov_queries and not rising_queries and not spillover_queries
@@ -2624,6 +2702,40 @@ def _write_question_gap_noop_digest(today_iso: str, pages: list[dict], gap_chart
     return digest_path
 
 
+def _load_question_gap_fresh_cache(root: Path, cache_days: int) -> dict[str, str]:
+    """Return {normalized_route: analyzed_at_iso} for routes already checked within cache_days with 0 pending actions."""
+    cache_p = root / 'reports/question-gap-pass/cache.json'
+    if not cache_p.is_file() or cache_days <= 0:
+        return {}
+    try:
+        doc = json.loads(cache_p.read_text(encoding='utf-8'))
+    except Exception:
+        return {}
+    if not isinstance(doc, dict):
+        return {}
+    today = dt.datetime.now(dt.timezone.utc).date()
+    fresh: dict[str, str] = {}
+    for raw_rt, info in doc.items():
+        if not isinstance(info, dict):
+            continue
+        dt_str = str(info.get('analyzed_at') or info.get('last_analyzed') or info.get('date') or '')[:10]
+        if not dt_str:
+            continue
+        try:
+            d = dt.date.fromisoformat(dt_str)
+        except ValueError:
+            continue
+        if (today - d).days >= cache_days:
+            continue
+        # Never skip a route if cache explicitly still lists unresolved pending actions
+        pending = info.get('actions_planned') or []
+        if isinstance(pending, list) and pending:
+            continue
+        rt = str(raw_rt).split('?', 1)[0].rstrip('/') or '/'
+        fresh[rt] = dt_str
+    return fresh
+
+
 def check_question_gap(
     root: Path,
     *,
@@ -2631,6 +2743,7 @@ def check_question_gap(
     top_pages: int = 20,
     out_path: Path | None = None,
     pages_json: Path | None = None,
+    cache_days: int = 30,
     send_email: bool = False,
 ) -> dict:
     """Turn-1 GSC check + page selector + URL->source-file mapper for question-gap-pass-auto."""
@@ -2671,6 +2784,7 @@ def check_question_gap(
         _cleanup_untracked_report_file(root, raw_pull)
 
     defended_routes = _load_defended_routes(root)
+    fresh_cached = _load_question_gap_fresh_cache(root, cache_days)
     _, _, slug_to_file = _collect_existing_site_slugs_and_titles(root)
     has_local_files = bool(slug_to_file)
 
@@ -2688,6 +2802,9 @@ def check_question_gap(
             continue
         if rt in defended_routes:
             skipped.append((rt, 'AIO-defended'))
+            continue
+        if rt in fresh_cached:
+            skipped.append((rt, f'cached_fresh({fresh_cached[rt]})'))
             continue
         if q.is_quarantined(root, 'question-gap-pass-auto', item_id=rt, route=rt):
             skipped.append((rt, 'quarantined'))
@@ -2773,6 +2890,8 @@ def check_question_gap_noop(
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description='Routine-scoped deterministic zero-work fast-exit helper')
     ap.add_argument('--root', default='.')
+    ap.add_argument('--run-id', default='')
+    ap.add_argument('--ingest-token', default='')
     sub = ap.add_subparsers(dest='cmd', required=True)
 
     p_cand = sub.add_parser('json-candidates')
@@ -2821,12 +2940,19 @@ def main(argv: list[str] | None = None) -> int:
     p_tp_pre.add_argument('--pull-json', required=True, type=Path)
     p_tp_pre.add_argument('--out', type=Path, default=None)
     p_tp_pre.add_argument('--site', required=True)
+    p_tp_pre.add_argument('--run-pull', action='store_true')
+    p_tp_pre.add_argument('--site-url', default='')
+    p_tp_pre.add_argument('--window', default='24h')
+    p_tp_pre.add_argument('--run-id', default='')
+    p_tp_pre.add_argument('--ingest-token', default='')
     p_tp_pre.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_tp = sub.add_parser('trend-research-pack')
     p_tp.add_argument('--research-md', required=True, type=Path)
     p_tp.add_argument('--pull-json', type=Path, default=None)
     p_tp.add_argument('--site', required=True)
+    p_tp.add_argument('--run-id', default='')
+    p_tp.add_argument('--ingest-token', default='')
     p_tp.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_aic = sub.add_parser('ai-citation-check')
@@ -2837,6 +2963,8 @@ def main(argv: list[str] | None = None) -> int:
     p_aic.add_argument('--pagequeries-json', type=Path, default=None)
     p_aic.add_argument('--serp-json', type=Path, default=None)
     p_aic.add_argument('--cooldown-days', type=int, default=7)
+    p_aic.add_argument('--run-id', default='')
+    p_aic.add_argument('--ingest-token', default='')
     p_aic.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_qgc = sub.add_parser('question-gap-check')
@@ -2844,12 +2972,17 @@ def main(argv: list[str] | None = None) -> int:
     p_qgc.add_argument('--top-pages', type=int, default=20)
     p_qgc.add_argument('--out', type=Path, default=None)
     p_qgc.add_argument('--pages-json', type=Path, default=None)
+    p_qgc.add_argument('--cache-days', type=int, default=30)
+    p_qgc.add_argument('--run-id', default='')
+    p_qgc.add_argument('--ingest-token', default='')
     p_qgc.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_qgn = sub.add_parser('question-gap-noop')
     p_qgn.add_argument('--site', required=True)
     p_qgn.add_argument('--pages-json', type=Path, default=None)
     p_qgn.add_argument('--gap-chart-md', type=Path, default=None)
+    p_qgn.add_argument('--run-id', default='')
+    p_qgn.add_argument('--ingest-token', default='')
     p_qgn.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_cmp = sub.add_parser('comparison-prefilter')
@@ -2888,6 +3021,10 @@ def main(argv: list[str] | None = None) -> int:
     p_xtt.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     args = ap.parse_args(argv)
+    if getattr(args, 'run_id', ''):
+        os.environ['WORKFLOW_RUN_ID'] = str(args.run_id).strip()
+    if getattr(args, 'ingest_token', ''):
+        os.environ['ROUTINE_INGEST_SECRET'] = str(args.ingest_token).strip()
     root = Path(args.root).resolve()
 
     def _abs(p: Path | None) -> Path | None:
@@ -2987,6 +3124,9 @@ def main(argv: list[str] | None = None) -> int:
             pull_json=_abs(args.pull_json),
             site=args.site,
             out_path=_abs(args.out),
+            run_pull=args.run_pull,
+            site_url=args.site_url,
+            window=args.window,
             send_email=args.send_email,
         )
         return _emit(res, send_email=args.send_email)
@@ -3022,6 +3162,7 @@ def main(argv: list[str] | None = None) -> int:
             top_pages=args.top_pages,
             out_path=_abs(args.out),
             pages_json=_abs(args.pages_json),
+            cache_days=args.cache_days,
             send_email=args.send_email,
         )
         return _emit(res, send_email=args.send_email)
