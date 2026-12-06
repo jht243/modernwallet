@@ -14,6 +14,18 @@ Run startup as a standalone command and inspect its actual exit code; never pipe
 Startup returns a fresh `runId` after verification; pass it via `--run-id` to this run's later startup checks and every `workflow-preflight.py prepare`. Never reuse an old run ID for a new routine, including in the same chat. A runner may instead supply a fresh per-invocation `WORKFLOW_RUN_ID` consistently.
 <!-- /workflow-source-freshness-v1 -->
 
+<!-- turn1-telemetry-opt-v1 -->
+> **⚡ TURN-1 GSC PAGE SELECT & PHASE-3 FAST-EXIT RULE (2026-12-06):** Immediately after `workflow-start.sh`, run Phase 0 + Phase 1's GSC credential check, 90-day top-page pull, `AIO-defended`/quarantine/utility filter, and URL→source-file mapping in **one** command **BEFORE** reading `phase-0-discover.md` / `phase-1-select-pages.md` or running `deploy-run-to-main.sh mark` (prefixing inline `GOOGLE_REPORTING_SA_B64` / `GOOGLE_REPORTING_SA_JSON` from the routine prompt):
+> ```bash
+> GOOGLE_REPORTING_SA_B64='<SA_B64_IF_PROVIDED>' \
+> python3 .claude/tools/routine-fast-exit.py question-gap-check \
+>   --site <BASE_URL> --top-pages <N_DEFAULT_20> \
+>   --out reports/question-gap-pass/pages.json --post-collector
+> ```
+> - When `"fastExit": true` (`0` eligible GSC content pages or missing GSC credentials), `/tmp/question-gap-pass-auto-<YYYY-MM-DD>.md` + collector status are **already posted** and scratch files are cleaned — **STOP immediately in this turn** with 0 further tool calls.
+> - When `"fastExit": false` (`reports/question-gap-pass/pages.json` written with **ZERO extra caps**), read `.claude/commands/question-gap-pass/phase-2-questions.md` and `phase-3-coverage.md` **in parallel in a single turn**; if Phase 3 produces `0 Add + 0 Strengthen + 0 Link` actions (and `0` `MISSING:` Tier-0 model-launch rows), run `python3 .claude/tools/routine-fast-exit.py question-gap-noop --site <BASE_URL> --pages-json reports/question-gap-pass/pages.json --post-collector` and **STOP immediately** with 0 commits! Only run `deploy-run-to-main.sh mark` when `>= 1` enrichment action proceeds to Phase 4.
+<!-- /turn1-telemetry-opt-v1 -->
+
 
 > **‼️ PROSE RULE FOR THIS RUN (2026-09-07) — READ BEFORE ANY PHASE FILE.** Every page this run
 > creates and every enrichment longer than ONE sentence (a section, an FAQ answer, body

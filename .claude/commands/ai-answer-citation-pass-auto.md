@@ -14,6 +14,19 @@ Run startup as a standalone command and inspect its actual exit code; never pipe
 Startup returns a fresh `runId` after verification; pass it via `--run-id` to this run's later startup checks and every `workflow-preflight.py prepare`. Never reuse an old run ID for a new routine, including in the same chat. A runner may instead supply a fresh per-invocation `WORKFLOW_RUN_ID` consistently.
 <!-- /workflow-source-freshness-v1 -->
 
+<!-- turn1-telemetry-opt-v1 -->
+> **⚡ TURN-1 GSC + SERP CITATION CLASSIFY & FAST-EXIT RULE (2026-12-06):** Immediately after `workflow-start.sh`, run Phase 0 + Phase 1 in **one** deterministic command **BEFORE** reading `phase-0-pull.md` / `phase-1-classify.md` or running `deploy-run-to-main.sh mark` (prefixing inline `GOOGLE_REPORTING_SA_B64` / `GOOGLE_REPORTING_SA_JSON` and `DATAFORSEO_B64` from the routine prompt):
+> ```bash
+> GOOGLE_REPORTING_SA_B64='<SA_B64_IF_PROVIDED>' DATAFORSEO_B64='<DATAFORSEO_B64_IF_PROVIDED>' \
+> python3 .claude/tools/routine-fast-exit.py ai-citation-check \
+>   --site <BASE_URL> --top-pages 25 \
+>   --out reports/ai-answer-citation-pass/$(date -u +%Y-%m-%d).classified.json --post-collector
+> ```
+> (`gsc_search_analytics.py` auto-installs `google-auth` + `requests` silently — never run `pip install` manually.)
+> - When `"fastExit": true` (`0` eligible `STEAL` pages after refreshing `defended-pages.json` and applying 7-day cooldown + 48h buffer + quarantine, or GSC/SERP empty/unavailable), `defended-pages.json` is already landed if changed, `/tmp/ai-answer-citation-pass-<YYYY-MM-DD>.md` + collector `no-changes` are **already posted**, and scratch files are cleaned — **STOP immediately in this turn** with 0 further tool calls.
+> - When `"fastExit": false` (`>= 1` eligible `STEAL` page, with **ZERO candidate caps**), run `[ -f .claude/scripts/deploy-run-to-main.sh ] && .claude/scripts/deploy-run-to-main.sh mark` and jump straight to `ai-answer-citation-pass/phase-2-enrich.md` + `phase-3-audit-publish.md` using `stealCandidates` in `reports/ai-answer-citation-pass/<YYYY-MM-DD>.classified.json`!
+<!-- /turn1-telemetry-opt-v1 -->
+
 
 > **‼️ PROSE RULE FOR THIS RUN (2026-09-07) — READ BEFORE ANY PHASE FILE.** Every page this run
 > creates and every enrichment longer than ONE sentence (a section, an FAQ answer, body

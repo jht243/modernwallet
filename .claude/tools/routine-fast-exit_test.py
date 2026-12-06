@@ -624,6 +624,173 @@ class RoutineFastExitTests(unittest.TestCase):
             else:
                 os.environ['CLAUDE_CODE_REMOTE'] = prev_remote
 
+    def test_trend_pull_precheck_strict_failsafe_and_precheck_json(self):
+        data_dir = self.root / 'data'
+        data_dir.mkdir(parents=True, exist_ok=True)
+        (data_dir / 'guides.ts').write_text("export const g = [{ slug: 'white-elephant-rules', title: 'White Elephant Rules' }];\n")
+        pull_p = self.root / 'reports/trend-pass/2026-12-06.pull.json'
+        pull_p.parent.mkdir(parents=True, exist_ok=True)
+
+        # 1. Empty GSC window -> fastExit True
+        pull_p.write_text(json.dumps({'top_queries': [], 'top_pages': [], 'coverage_queries': []}))
+        r_empty = self.mod.check_trend_pull_precheck(self.root, pull_json=pull_p, site='https://partygamekit.com')
+        self.assertTrue(r_empty['fastExit'])
+        self.assertEqual(r_empty['reason'], 'zero_gsc_activity')
+
+        # 2. <3 top queries & <3 top pages, 100% exact-covered, 0 rising/modifier -> fastExit True
+        pull_p.write_text(json.dumps({
+            'top_queries': [{'query': 'white elephant rules', 'clicks': 4}],
+            'top_pages': [{'page': '/white-elephant-rules', 'clicks': 4}],
+            'coverage_queries': [{'query': 'white elephant rules', 'clicks': 4}, {'query': 'partygamekit', 'clicks': 2}],
+            'rising_queries': [],
+            'spillover_queries': [],
+            'modifier_patterns': [],
+        }))
+        r_cov = self.mod.check_trend_pull_precheck(self.root, pull_json=pull_p, site='https://partygamekit.com')
+        self.assertTrue(r_cov['fastExit'])
+        self.assertEqual(r_cov['reason'], 'below_trend_bar_and_all_queries_exact_covered')
+
+        # 3. 1 uncovered rising query -> MUST NOT fast-exit (writes .precheck.json)
+        pull_p.write_text(json.dumps({
+            'top_queries': [{'query': 'white elephant rules', 'clicks': 4}],
+            'top_pages': [{'page': '/white-elephant-rules', 'clicks': 4}],
+            'coverage_queries': [{'query': 'white elephant rules', 'clicks': 4}],
+            'rising_queries': [{'query': 'secret santa generator for slack', 'clicks': 1, 'in_top20': False}],
+            'spillover_queries': [],
+            'modifier_patterns': [],
+        }))
+        r_rising = self.mod.check_trend_pull_precheck(self.root, pull_json=pull_p, site='https://partygamekit.com')
+        self.assertFalse(r_rising['fastExit'])
+        self.assertEqual(r_rising['candidateUncoveredWideCount'], 1)
+        self.assertTrue(Path(r_rising['precheckFile']).is_file())
+
+    def test_ai_citation_check_defend_cooldown_and_steal(self):
+        rep = self.root / 'reports/ai-answer-citation-pass'
+        rep.mkdir(parents=True, exist_ok=True)
+        today_iso = dt.datetime.now(dt.timezone.utc).date().isoformat()
+        recent_iso = (dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=3)).isoformat()
+        (rep / 'defended-pages.json').write_text(json.dumps({
+            'generated': '2026-11-20',
+            'pages': [{'route': '/guides/our-winner', 'cited_domains': ['partygamekit.com'], 'cited_since': '2026-11-01', 'top_query': 'white elephant rules'}],
+        }))
+        (rep / 'ai-answer-citation-audits.md').write_text(
+            f'| /guides/cooldown-steal | {recent_iso} | secret santa | STEAL | no | rival.com | rewrote intro | passed |\n'
+        )
+        serp_p = rep / 'test.serp.json'
+        # Run 1: 1 DEFEND + 1 STEAL on 7d cooldown + 1 ABSENT -> fastExit True, preserves cited_since
+        serp_p.write_text(json.dumps({
+            'pages': {
+                '/guides/our-winner': {
+                    'query': 'white elephant rules',
+                    'verdict': 'ok',
+                    'ai_overview_present': True,
+                    'ai_overview_cited_domains': ['www.partygamekit.com'],
+                    'top10_domains': ['partygamekit.com'],
+                },
+                '/guides/cooldown-steal': {
+                    'query': 'secret santa',
+                    'verdict': 'ok',
+                    'ai_overview_present': True,
+                    'ai_overview_cited_domains': ['rival.com'],
+                    'top10_domains': ['partygamekit.com', 'rival.com'],
+                },
+                '/guides/absent-topic': {
+                    'query': 'christmas trivia',
+                    'verdict': 'ok',
+                    'ai_overview_present': True,
+                    'ai_overview_cited_domains': ['other.com'],
+                    'top10_domains': ['other.com'],
+                },
+            }
+        }))
+        r1 = self.mod.check_ai_citation(self.root, site='https://www.partygamekit.com', serp_json=serp_p)
+        self.assertTrue(r1['fastExit'])
+        self.assertEqual(r1['defendCount'], 1)
+        self.assertEqual(r1['absentCount'], 1)
+        self.assertFalse(r1['defendLedgerChanged'])
+
+        # Run 2: add a fresh eligible STEAL page -> fastExit False + writes classified JSON
+        sdoc = json.loads(serp_p.read_text())
+        sdoc['pages']['/guides/fresh-steal'] = {
+            'query': 'office party games',
+            'verdict': 'ok',
+            'ai_overview_present': True,
+            'ai_overview_cited_domains': ['competitor.com'],
+            'top10_domains': ['competitor.com', 'www.partygamekit.com'],
+        }
+        serp_p.write_text(json.dumps(sdoc))
+        out_cls = rep / 'classified.json'
+        r2 = self.mod.check_ai_citation(self.root, site='https://www.partygamekit.com', serp_json=serp_p, out_path=out_cls)
+        self.assertFalse(r2['fastExit'])
+        self.assertEqual(r2['eligibleStealCount'], 1)
+        self.assertTrue(out_cls.is_file())
+        def_doc = json.loads((rep / 'defended-pages.json').read_text())
+        self.assertEqual(def_doc['pages'][0]['cited_since'], '2026-11-01')
+
+    def test_question_gap_check_and_noop(self):
+        content_dir = self.root / 'src/content/guides'
+        content_dir.mkdir(parents=True, exist_ok=True)
+        (content_dir / 'shaving-cream-guide.md').write_text('---\ntitle: Shaving Cream Guide\n---\nBody\n')
+        defend_dir = self.root / 'reports/ai-answer-citation-pass'
+        defend_dir.mkdir(parents=True, exist_ok=True)
+        (defend_dir / 'defended-pages.json').write_text(json.dumps({
+            'generated': '2026-12-05',
+            'pages': [{'route': '/guides/shaving-cream-guide', 'cited_domains': ['shavingschool.com']}],
+        }))
+        gsc_p = self.root / 'reports/question-gap-pass/raw.json'
+        gsc_p.parent.mkdir(parents=True, exist_ok=True)
+        # Only utility + AIO-defended routes -> fastExit True!
+        gsc_p.write_text(json.dumps({'top_pages': [
+            {'page': 'https://shavingschool.com/', 'clicks': 50},
+            {'page': 'https://shavingschool.com/guides/shaving-cream-guide', 'clicks': 30},
+        ]}))
+        r_def = self.mod.check_question_gap(self.root, site='https://shavingschool.com', pages_json=gsc_p)
+        self.assertTrue(r_def['fastExit'])
+
+        # Add an unlocked mapped content page -> fastExit False + writes pages.json; then noop fast-exits
+        (content_dir / 'safety-razor-angles.md').write_text('---\ntitle: Safety Razor Angles\n---\nBody\n')
+        gsc_p.write_text(json.dumps({'top_pages': [
+            {'page': 'https://shavingschool.com/guides/safety-razor-angles', 'clicks': 22, 'impressions': 400},
+        ]}))
+        out_pages = self.root / 'reports/question-gap-pass/pages.json'
+        r_sel = self.mod.check_question_gap(self.root, site='https://shavingschool.com', pages_json=gsc_p, out_path=out_pages)
+        self.assertFalse(r_sel['fastExit'])
+        self.assertEqual(r_sel['selectedCount'], 1)
+        self.assertTrue(out_pages.is_file())
+
+        r_noop = self.mod.check_question_gap_noop(self.root, site='https://shavingschool.com', pages_json=out_pages)
+        self.assertTrue(r_noop['fastExit'])
+        self.assertEqual(r_noop['analyzedCount'], 1)
+
+    def test_page_quality_affiliate_guard_only_flags_unmonetized_ai_models(self):
+        (self.root / 'src/utils').mkdir(parents=True, exist_ok=True)
+        (self.root / 'data/affiliate').mkdir(parents=True, exist_ok=True)
+        (self.root / 'data/affiliate/catalog.ts').write_text('export const C = {};\n')
+        (self.root / 'src/utils/affiliateInject.ts').write_text("export const AFFILIATE_INJECTIONS = { 'deepseek-v3-explained': {} };\n")
+        pages = self.root / 'reports/pq-l3.json'
+        pages.parent.mkdir(parents=True, exist_ok=True)
+        ledger = self.root / 'reports/page-quality-pass/pq.md'
+        ledger.parent.mkdir(parents=True, exist_ok=True)
+        ledger.write_text('')
+
+        # Non-model general/company/gear pages + covered model -> fastExit True
+        pages.write_text(json.dumps({'top_pages': [
+            {'page': '/gear/mac-studio-m4', 'sessions': 90, 'avg_eng_s': 65, 'engagement_rate': 0.72, 'bounce_rate': 0.25},
+            {'page': '/companies/anthropic', 'sessions': 80, 'avg_eng_s': 60, 'engagement_rate': 0.70, 'bounce_rate': 0.28},
+            {'page': '/ai-governance-policy-checklist', 'sessions': 70, 'avg_eng_s': 58, 'engagement_rate': 0.68, 'bounce_rate': 0.30},
+            {'page': '/deepseek-v3-explained', 'sessions': 110, 'avg_eng_s': 62, 'engagement_rate': 0.71, 'bounce_rate': 0.27},
+        ]}))
+        r_ok = self.mod.check_page_quality_pull(self.root, site='https://www.layer3labs.io', pages_json=pages, ledger_path=ledger)
+        self.assertTrue(r_ok['fastExit'])
+
+        # Unmonetized AI model slug -> fastExit False!
+        doc = json.loads(pages.read_text())
+        doc['top_pages'].append({'page': '/qwen-4-explained', 'sessions': 60, 'avg_eng_s': 60, 'engagement_rate': 0.70, 'bounce_rate': 0.28})
+        pages.write_text(json.dumps(doc))
+        r_unmon = self.mod.check_page_quality_pull(self.root, site='https://www.layer3labs.io', pages_json=pages, ledger_path=ledger)
+        self.assertFalse(r_unmon['fastExit'])
+        self.assertIn('unverified_affiliate_coverage:/qwen-4-explained', r_unmon['reason'])
+
 
 if __name__ == '__main__':
     unittest.main()

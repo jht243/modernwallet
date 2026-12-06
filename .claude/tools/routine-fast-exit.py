@@ -7,7 +7,10 @@ CRITICAL DESIGN BOUNDARY (owner rules 2026-11-14 & 2026-11-15):
   * 0 actionable paid orders / fixes / runnable upsells (`paid-publisher`)
   * 100% of substantive GA4 top pages on active cooldown with 0 undrained `DEFERRED` rows (`ga4-cooldown`)
   * 0 weak-engagement content pages clearing the 50-session floor, >=2 flags, `QUICK_ANSWER_OK`, and cooldowns (`page-quality-check`)
+  * 0 GSC queries/impressions OR `<3` top queries/pages with 100% exact-covered queries & 0 modifier formulas (`trend-pull-precheck`)
   * 0 Trend findings AND 0 Top-20 uncovered queries AND 0 Wide-View (`rising`/`spillover`/`modifier_patterns`) findings (`trend-research-pack`)
+  * 0 surviving `STEAL` AI-Overview citation pages after refreshing `defended-pages.json` and applying 7d cooldown + 48h buffer (`ai-citation-check`)
+  * 0 eligible GSC content pages (`question-gap-check`) or 0 Phase-3 `Add`/`Strengthen`/`Link` actions (`question-gap-noop`)
   * 0 surviving comparison candidates after exact live-slug + `cache.json` + quarantine pre-filtering, with ZERO candidate caps (`comparison-prefilter`)
   * 0 actionable GSC URL Inspection defects after checking recent git shipped-ledger + sitemap + internal link presence (`indexing-sweep`)
 - NEVER attempts fuzzy/semantic duplicate suppression in Python and NEVER caps surviving candidates.
@@ -935,6 +938,34 @@ def _float_metric(row: dict, keys: tuple[str, ...]) -> float | None:
     return None
 
 
+_AI_MODEL_SLUG_TOKENS = (
+    'gpt-', 'claude-', 'gemini-', 'grok-', 'llama-', 'deepseek-', 'qwen-', 'qwen3',
+    'mistral-', 'mixtral-', 'nemotron-', 'gemma-', 'kimi-', 'glm-', 'phi-', 'trinity-',
+    'open-weights', 'sonnet-', 'opus-', 'haiku-', 'o1-', 'o3-', 'o4-', 'codex-',
+)
+
+
+def _find_unmonetized_affiliate_route(root: Path, routes: list[str]) -> str | None:
+    """Return the first route needing an AFFILIATE_INJECTIONS entry on layer3labs, or None."""
+    aff_inject = root / 'src/utils/affiliateInject.ts'
+    aff_catalog = root / 'data/affiliate/catalog.ts'
+    if not (aff_inject.is_file() and aff_catalog.is_file()):
+        return None
+    aff_txt = aff_inject.read_text(encoding='utf-8', errors='ignore')
+    exempt_prefixes = ('/gear/', '/companies/', '/people/', '/tools/', '/calculators/', '/industries/', '/resources/')
+    for p in routes:
+        if _is_utility_route(p) or any(p.lower().startswith(pref) for pref in exempt_prefixes):
+            continue
+        slug = p.strip('/').rsplit('/', 1)[-1].lower()
+        if not slug or '-for-' in slug:
+            continue
+        if f"'{slug}'" in aff_txt or f'"{slug}"' in aff_txt:
+            continue
+        if any(tok in slug for tok in _AI_MODEL_SLUG_TOKENS):
+            return p
+    return None
+
+
 def check_page_quality_pull(
     root: Path,
     *,
@@ -955,20 +986,12 @@ def check_page_quality_pull(
     if rows is None:
         return {'fastExit': False, 'reason': 'invalid_pages_shape'}
 
-    # If the inline-affiliate engine exists (layer3labs), verify all content top pages are already covered before fast-exiting
-    aff_inject = root / 'src/utils/affiliateInject.ts'
-    aff_catalog = root / 'data/affiliate/catalog.ts'
-    if aff_inject.is_file() and aff_catalog.is_file():
-        aff_txt = aff_inject.read_text(encoding='utf-8', errors='ignore')
-        for r in rows:
-            if not isinstance(r, dict):
-                continue
-            p = _row_route(r)
-            if _is_utility_route(p):
-                continue
-            slug = p.strip('/').rsplit('/', 1)[-1]
-            if slug and f"'{slug}'" not in aff_txt and f'"{slug}"' not in aff_txt and '-for-' not in slug:
-                return {'fastExit': False, 'reason': f'unverified_affiliate_coverage:{p}'}
+    row_routes = [_row_route(r) for r in rows if isinstance(r, dict)]
+    unmonetized_route = _find_unmonetized_affiliate_route(root, row_routes)
+    if unmonetized_route:
+        return {'fastExit': False, 'reason': f'unverified_affiliate_coverage:{unmonetized_route}'}
+
+    defended_routes = _load_defended_routes(root)
 
     own_dates = _parse_ledger_dates(ledger_path)
     treatment_counts = _parse_treatment_counts(ledger_path)
@@ -1017,6 +1040,9 @@ def check_page_quality_pull(
     skipped_reasons: dict[str, str] = {}
 
     for p, r in content_rows:
+        if p in defended_routes:
+            skipped_reasons[p] = 'AIO-defended'
+            continue
         sess = _float_metric(r, ('sessions', 'views', 'screenPageViews')) or 0.0
         if sess < session_floor:
             skipped_reasons[p] = f'below_floor({int(sess)}<{session_floor})'
@@ -1266,7 +1292,7 @@ def _collect_existing_site_slugs(root: Path) -> set[str]:
         for p in root.glob(content_glob):
             if p.is_file() and not p.name.startswith('_'):
                 slugs.add(p.stem.lower())
-    slug_prop_re = re.compile(r'["\']slug["\']\s*:\s*["\']([a-z0-9][a-z0-9-_]+)["\']', re.I)
+    slug_prop_re = re.compile(r'(?:["\']|\b)slug(?:["\']|\b)\s*:\s*["\']([a-z0-9][a-z0-9-_]+)["\']', re.I)
     for data_glob in ('data/*.json', 'data/*.ts'):
         for p in root.glob(data_glob):
             if p.is_file():
@@ -1826,6 +1852,924 @@ def check_x_trends_triage_exit(
     }
 
 
+def _load_defended_routes(root: Path) -> set[str]:
+    dp = root / 'reports/ai-answer-citation-pass/defended-pages.json'
+    if not dp.is_file():
+        return set()
+    try:
+        doc = json.loads(dp.read_text(encoding='utf-8'))
+        pages = doc.get('pages') if isinstance(doc, dict) else []
+        out: set[str] = set()
+        for item in (pages or []):
+            if isinstance(item, dict) and item.get('route'):
+                out.add(str(item['route']).split('?', 1)[0].rstrip('/') or '/')
+        return out
+    except Exception:
+        return set()
+
+
+def _slugify_query(q: str) -> str:
+    return re.sub(r'[^a-z0-9]+', '-', str(q or '').strip().lower()).strip('-')
+
+
+def _collect_existing_site_slugs_and_titles(root: Path) -> tuple[set[str], set[str], dict[str, str]]:
+    """Return (slugs, normalized_titles, slug_to_rel_source_file)."""
+    slugs = _collect_existing_site_slugs(root)
+    norm_titles: set[str] = set()
+    slug_to_file: dict[str, str] = {}
+
+    fm_title_re = re.compile(r'^\s*title\s*:\s*["\']?(.+?)["\']?\s*$', re.M | re.I)
+    for content_glob in ('src/content/**/*.md', 'src/content/**/*.mdx', 'content/**/*.md', 'content/**/*.mdx'):
+        for p in root.glob(content_glob):
+            if p.is_file() and not p.name.startswith('_'):
+                sl = p.stem.lower()
+                slugs.add(sl)
+                slug_to_file.setdefault(sl, str(p.relative_to(root)))
+                txt = p.read_text(encoding='utf-8', errors='ignore')[:4000]
+                m = fm_title_re.search(txt)
+                if m:
+                    t_norm = _slugify_query(m.group(1))
+                    if t_norm:
+                        norm_titles.add(t_norm)
+
+    for page_glob in ('src/pages/**/*.astro', 'src/pages/**/*.tsx', 'app/**/page.tsx', 'pages/**/*.tsx'):
+        for p in root.glob(page_glob):
+            if not p.is_file() or '[' in p.name or p.name.startswith('_'):
+                continue
+            sl = p.parent.name.lower() if p.stem in ('index', 'page') else p.stem.lower()
+            if sl and sl not in ('pages', 'app', 'src'):
+                slugs.add(sl)
+                slug_to_file.setdefault(sl, str(p.relative_to(root)))
+
+    slug_prop_re = re.compile(r'(?:["\']|\b)slug(?:["\']|\b)\s*:\s*["\']([a-z0-9][a-z0-9-_]+)["\']', re.I)
+    title_prop_re = re.compile(r'(?:["\']|\b)title(?:["\']|\b)\s*:\s*["\']([^"\']{4,180})["\']', re.I)
+    for data_glob in ('data/*.json', 'data/*.ts', 'src/data/*.json', 'src/data/*.ts'):
+        for p in root.glob(data_glob):
+            if not p.is_file():
+                continue
+            rel = str(p.relative_to(root))
+            txt = p.read_text(encoding='utf-8', errors='ignore')
+            for m in slug_prop_re.finditer(txt):
+                sl = m.group(1).lower()
+                slugs.add(sl)
+                slug_to_file.setdefault(sl, rel)
+            for tm in title_prop_re.finditer(txt):
+                t_norm = _slugify_query(tm.group(1))
+                if t_norm:
+                    norm_titles.add(t_norm)
+    return slugs, norm_titles, slug_to_file
+
+
+def _collect_trend_ledger_decided(ledger_path: Path) -> set[str]:
+    decided: set[str] = set()
+    overrides: set[str] = set()
+    if not ledger_path.is_file():
+        return decided
+    for raw in ledger_path.read_text(encoding='utf-8', errors='ignore').splitlines():
+        if '|' not in raw:
+            continue
+        cells = [c.strip('`* ') for c in raw.strip().strip('|').split('|')]
+        if len(cells) < 2 or set(cells[0]) <= {'-', ':'}:
+            continue
+        row_upper = raw.upper()
+        for c in cells:
+            sl = c.strip('/').rsplit('/', 1)[-1].lower()
+            if not re.fullmatch(r'[a-z0-9][a-z0-9-_]{2,120}', sl):
+                continue
+            if 'OVERRIDE' in row_upper:
+                overrides.add(sl)
+            elif 'KEPT' in row_upper or 'DROPPED' in row_upper or 'SHIPPED' in row_upper:
+                decided.add(sl)
+    return decided - overrides
+
+
+def check_trend_pull_precheck(
+    root: Path,
+    *,
+    pull_json: Path,
+    site: str,
+    out_path: Path | None = None,
+    send_email: bool = False,
+) -> dict:
+    """Turn-1 precheck on gsc_pull_24h.py output.
+
+    STRICT FAIL-SAFE: ONLY returns fastExit=True when:
+      (a) GSC pull returned 0 queries and 0 pages, OR
+      (b) Clear-Trend is mathematically impossible (<3 top queries AND <3 top pages)
+          AND 100% of coverage_queries, rising_queries, and spillover_queries match an exact live slug/title or ledger KEPT/DROPPED
+          AND modifier_patterns is empty.
+    Otherwise writes <pull>.precheck.json with slug/ledger pre-matches so Phases 1/1b/4 finish in 1-2 turns.
+    """
+    if not pull_json.is_file():
+        return {'fastExit': False, 'reason': 'missing_pull_json'}
+    try:
+        doc = json.loads(pull_json.read_text(encoding='utf-8'))
+    except Exception as exc:
+        return {'fastExit': False, 'reason': f'invalid_pull_json:{exc}'}
+
+    top_queries = [r for r in (doc.get('top_queries') or []) if isinstance(r, dict) and str(r.get('query') or '').strip()]
+    top_pages = [r for r in (doc.get('top_pages') or []) if isinstance(r, dict) and str(r.get('page') or '').strip()]
+    cov_queries = [r for r in (doc.get('coverage_queries') or top_queries) if isinstance(r, dict) and str(r.get('query') or '').strip()]
+    rising_queries = [r for r in (doc.get('rising_queries') or []) if isinstance(r, dict) and str(r.get('query') or '').strip() and not r.get('in_top20')]
+    spillover_queries = [r for r in (doc.get('spillover_queries') or []) if isinstance(r, dict) and str(r.get('query') or '').strip()]
+    modifier_patterns = [r for r in (doc.get('modifier_patterns') or []) if r]
+
+    existing_slugs, norm_titles, _ = _collect_existing_site_slugs_and_titles(root)
+    decided_slugs = _collect_trend_ledger_decided(root / 'reports/trend-pass/ledger.md')
+    host_stem = _extract_host(site).split('.', 1)[0].lower()
+
+    def _is_exact_covered(q_str: str) -> str | None:
+        q_slug = _slugify_query(q_str)
+        if not q_slug:
+            return 'empty'
+        if host_stem and q_slug in (host_stem, f'{host_stem}-com', f'{host_stem}-io', f'{host_stem}-org'):
+            return 'brand_home'
+        if q_slug in existing_slugs:
+            return f'slug:{q_slug}'
+        if q_slug in norm_titles:
+            return f'title:{q_slug}'
+        if q_slug in decided_slugs:
+            return f'ledger:{q_slug}'
+        return None
+
+    exact_cov_top20 = []
+    uncovered_top20 = []
+    for r in cov_queries:
+        q_txt = str(r.get('query') or '').strip()
+        hit = _is_exact_covered(q_txt)
+        if hit:
+            exact_cov_top20.append({'query': q_txt, 'matched': hit})
+        else:
+            uncovered_top20.append(q_txt)
+
+    uncovered_wide = []
+    for r in rising_queries + spillover_queries:
+        q_txt = str(r.get('query') or '').strip()
+        if not _is_exact_covered(q_txt):
+            uncovered_wide.append(q_txt)
+
+    clear_trend_impossible = len(top_queries) < 3 and len(top_pages) < 3
+    zero_gsc_activity = not top_queries and not top_pages and not cov_queries and not rising_queries and not spillover_queries
+
+    if zero_gsc_activity or (clear_trend_impossible and not uncovered_top20 and not uncovered_wide and not modifier_patterns):
+        today_iso = dt.datetime.now(dt.timezone.utc).date().isoformat()
+        digest_path = Path(f'/tmp/trend-pass-auto-{today_iso}.md')
+        why_verdict = (
+            'GSC window returned 0 queries and 0 pages — no trend or uncovered query signal.'
+            if zero_gsc_activity
+            else f'No clear trend (<3 top queries/pages: {len(top_queries)} queries, {len(top_pages)} pages) and 100% of queries already covered.'
+        )
+        digest_md = (
+            f'# Trends\n## Trend verdict\nNo clear trend — {why_verdict}\n\n'
+            '## Trend findings sent to mindmap (0)\nNone this run\n\n'
+            '## Built from trend findings (0)\nNone this run\n\n'
+            '# Query check\n## Coverage verdict (top-20 queries)\n'
+            f'All {len(exact_cov_top20)} pulled queries covered (0 uncovered top-20, 0 rising/spillover, 0 modifier patterns).\n\n'
+            '## Built from query-check findings (0)\nNone this run\n\n'
+            '# Mindmap\n## Brief\n'
+            'Skipped Phase 4c cleanly on Turn-1 precheck — 0 trend possibilities, 0 uncovered queries, and 0 wide-view opportunities.\n\n'
+            '## Built from top-10 queries (0)\nNone this run\n\n'
+            '## Body enrichments (0)\nNone this run\n\n'
+            '## Over cap, not built (0)\nNone this run\n\n'
+            '## Dropped by mindmap (0)\nNone this run\n\n'
+            '## Cannibalization advisory\nNone this run\n\n'
+            '# Run details\n## Ledger deltas\ntrends.md: None — no new trend\nledger.md: None this run\n\n'
+            '## Keyword data\nSkipped (0 actionable candidates)\n\n'
+            '## Audit\nNone this run\n\n'
+            '## IndexNow\nskipped — no-changes\n'
+        )
+        digest_path.write_text(digest_md, encoding='utf-8')
+        summary = f'Trend: NO ({why_verdict}). Query check: NO (0 uncovered). Wide view: NO. Mindmap: NO — nothing built.'
+        posted = False
+        if send_email:
+            _cleanup_untracked_report_file(root, pull_json)
+            if out_path:
+                _cleanup_untracked_report_file(root, out_path)
+            posted = bool(_send_noop(
+                root,
+                'trend-pass-auto',
+                site,
+                summary,
+                status='no-changes',
+                details_file=digest_path,
+                headline='Trend (no) / Query (no) / Mindmap (no)',
+            ))
+        return {
+            'fastExit': True,
+            'reason': 'zero_gsc_activity' if zero_gsc_activity else 'below_trend_bar_and_all_queries_exact_covered',
+            'digestFile': str(digest_path),
+            'summary': summary,
+            'collectorPosted': posted,
+        }
+
+    dest = out_path or pull_json.with_suffix('.precheck.json')
+    precheck_payload = {
+        'site': site,
+        'existingSlugCount': len(existing_slugs),
+        'decidedLedgerSlugCount': len(decided_slugs),
+        'topQueriesCount': len(top_queries),
+        'topPagesCount': len(top_pages),
+        'clearTrendPossible': not clear_trend_impossible,
+        'exactCoveredTop20': exact_cov_top20,
+        'candidateUncoveredTop20': uncovered_top20,
+        'candidateUncoveredWide': uncovered_wide,
+        'modifierPatternsCount': len(modifier_patterns),
+    }
+    try:
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        dest.write_text(json.dumps(precheck_payload, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    except Exception:
+        pass
+    return {
+        'fastExit': False,
+        'reason': 'requires_phase1_phase1b_semantic_review',
+        'precheckFile': str(dest),
+        'clearTrendPossible': not clear_trend_impossible,
+        'candidateUncoveredTop20Count': len(uncovered_top20),
+        'candidateUncoveredWideCount': len(uncovered_wide),
+        'modifierPatternsCount': len(modifier_patterns),
+    }
+
+
+def _parse_ai_citation_rewrite_dates(ledger_path: Path) -> dict[str, dt.date]:
+    if not ledger_path.is_file():
+        return {}
+    out: dict[str, dt.date] = {}
+    date_re = re.compile(r'\b(20\d{2}-\d{2}-\d{2})\b')
+    path_re = re.compile(r'(/[A-Za-z0-9._/-]*)')
+    noop_re = re.compile(r'^\s*(?:none|—|-|skipped|defend|defended|absent|no[- ]?op|n/?a)\s*$', re.I)
+    for line in ledger_path.read_text(encoding='utf-8', errors='replace').splitlines():
+        if '|' not in line:
+            continue
+        cells = [c.strip('`* ') for c in line.strip().strip('|').split('|')]
+        if len(cells) < 7:
+            continue
+        action_cell = cells[6]
+        if noop_re.match(action_cell):
+            continue
+        dm = date_re.search(line)
+        pm = path_re.search(line)
+        if dm and pm:
+            try:
+                d = dt.date.fromisoformat(dm.group(1))
+                p = pm.group(1).rstrip('/') or '/'
+                if p not in out or d > out[p]:
+                    out[p] = d
+            except ValueError:
+                pass
+    return out
+
+
+def _has_dataforseo_creds(root: Path) -> bool:
+    if os.environ.get('DATAFORSEO_B64', '').strip():
+        return True
+    if os.environ.get('DATAFORSEO_LOGIN', '').strip() and os.environ.get('DATAFORSEO_PASSWORD', '').strip():
+        return True
+    for sp in (root / '.claude/secrets.env', root / '.claude/routines.config', Path.home() / '.claude/secrets.env'):
+        if _safe_is_file(sp):
+            txt = sp.read_text(errors='ignore')
+            if 'DATAFORSEO_B64=' in txt or ('DATAFORSEO_LOGIN=' in txt and 'DATAFORSEO_PASSWORD=' in txt):
+                return True
+    return False
+
+
+def _commit_and_land_defend_ledger(root: Path, defend_path: Path) -> bool:
+    """Commit and land ONLY defended-pages.json when its DEFEND set changed on a 0-STEAL run."""
+    if not (root / '.git').exists():
+        return False
+    rel_defend = str(defend_path.resolve().relative_to(root.resolve()))
+    diff_res = subprocess.run(['git', 'status', '--porcelain', '--', rel_defend], cwd=root, capture_output=True, text=True)
+    if not (diff_res.stdout or '').strip():
+        return False
+    deploy_sh = root / '.claude/scripts/deploy-run-to-main.sh'
+    land_sh = root / '.claude/scripts/land-run.sh'
+    if deploy_sh.is_file():
+        subprocess.run(['bash', str(deploy_sh), 'mark'], cwd=root, capture_output=True, text=True)
+    elif land_sh.is_file():
+        subprocess.run(['bash', str(land_sh), 'mark'], cwd=root, capture_output=True, text=True)
+    subprocess.run(['git', 'add', '--', rel_defend], cwd=root, capture_output=True, text=True)
+    c_res = subprocess.run(
+        ['git', 'commit', '-m', 'chore(ai-citation): refresh defended-pages.json'],
+        cwd=root,
+        capture_output=True,
+        text=True,
+    )
+    if c_res.returncode != 0:
+        return False
+    if deploy_sh.is_file():
+        p_res = subprocess.run(['bash', str(deploy_sh), 'push'], cwd=root, capture_output=True, text=True)
+        return p_res.returncode == 0
+    if land_sh.is_file():
+        p_res = subprocess.run(['bash', str(land_sh), 'land'], cwd=root, capture_output=True, text=True)
+        return p_res.returncode == 0
+    return False
+
+
+def _write_ai_citation_digest(
+    today_iso: str,
+    *,
+    citation_note: str,
+    defended: list[dict],
+    absent: list[dict],
+    lost: list[dict],
+    skipped: list[tuple[str, str]],
+    defend_delta_note: str,
+    blocker: str = '',
+) -> Path:
+    digest_path = Path(f'/tmp/ai-answer-citation-pass-{today_iso}.md')
+    if defended:
+        def_lines = ['| page | top query | our cited domain | cited since |', '|---|---|---|---|']
+        for d in defended:
+            dom_s = ', '.join(d.get('cited_domains') or [])
+            def_lines.append(f"| `{d['route']}` | {d.get('top_query', '')} | {dom_s} | {d.get('cited_since', today_iso)} |")
+        def_block = '\n'.join(def_lines)
+    else:
+        def_block = 'None this run'
+
+    if absent:
+        abs_lines = ['| page | query | who Google cites |', '|---|---|---|']
+        for a in absent:
+            abs_lines.append(f"| `{a['route']}` | {a.get('query', '')} | {', '.join(a.get('cited_domains') or [])} |")
+        abs_block = '\n'.join(abs_lines)
+    else:
+        abs_block = 'None this run'
+
+    if lost:
+        lost_lines = ['| page | query | who has it now |', '|---|---|---|']
+        for l_row in lost:
+            lost_lines.append(f"| `{l_row['route']}` | {l_row.get('top_query', '')} | {l_row.get('now_cited', 'no AI Overview / competitor')} |")
+        lost_block = '\n'.join(lost_lines)
+    else:
+        lost_block = 'None this run'
+
+    skip_block = '\n'.join(f'- `{rt}` — {why}' for rt, why in skipped[:40]) if skipped else 'None this run'
+    parts = [
+        f'## Citation scoreboard\n- {citation_note}\n',
+        f'## 🟢 Defended (Google cites us) ({len(defended)})\n{def_block}\n',
+        '## 🔴 Stolen-back this run (rewrote our answer to take the citation) (0)\nNone this run\n',
+        f'## ⚫ Absent (AI Overview exists, we\'re nowhere) — flagged for mindmap/trend ({len(absent)})\n{abs_block}\n',
+        f'## Citations lost since last run (dropped out of DEFEND) ({len(lost)})\n{lost_block}\n',
+        '## Monetization coverage (all pages checked)\nNone this run\n',
+        '## Affiliate sections added (0)\nNone this run\n',
+        f'## Skipped (cooldown / buffer / no-AI-Overview) ({len(skipped)})\n{skip_block}\n',
+        f'## Defend-ledger deltas (added / removed routes)\n{defend_delta_note}\n',
+        '## Ledger deltas\nNone this run\n',
+        '## Audit\nNone this run\n',
+        '## IndexNow\nskipped — no-changes\n',
+    ]
+    if blocker:
+        parts.append(f'## Blocker\n{blocker}\n')
+    digest_path.write_text('\n'.join(parts), encoding='utf-8')
+    return digest_path
+
+
+def check_ai_citation(
+    root: Path,
+    *,
+    site: str,
+    top_pages: int = 25,
+    out_path: Path | None = None,
+    pages_json: Path | None = None,
+    pagequeries_json: Path | None = None,
+    serp_json: Path | None = None,
+    cooldown_days: int = 7,
+    send_email: bool = False,
+) -> dict:
+    """Turn-1 Phase 0 + Phase 1 runner & fast-exit gate for ai-answer-citation-pass-auto."""
+    q = _load_quarantine(root)
+    today = dt.datetime.now(dt.timezone.utc).date()
+    today_iso = today.isoformat()
+    rep_dir = root / 'reports/ai-answer-citation-pass'
+    rep_dir.mkdir(parents=True, exist_ok=True)
+
+    p_json = pages_json or (rep_dir / f'{today_iso}.pages.json')
+    pq_json = pagequeries_json or (rep_dir / f'{today_iso}.pagequeries.json')
+    pairs_tsv = rep_dir / f'{today_iso}.pairs.tsv'
+    s_json = serp_json or (rep_dir / f'{today_iso}.serp.json')
+    gsc_tool = root / '.claude/tools/gsc-search-analytics/gsc_search_analytics.py'
+    serp_tool = root / 'scripts/lib/serp.py'
+
+    def _clean_scratch() -> None:
+        for cand in (p_json, pq_json, pairs_tsv, s_json):
+            if cand not in (pages_json, pagequeries_json, serp_json):
+                _cleanup_untracked_report_file(root, cand)
+
+    # Step A: Pull GSC top pages + per-page queries unless serp_json was pre-supplied
+    if serp_json is None or not serp_json.is_file():
+        if pages_json is None or not pages_json.is_file():
+            if not gsc_tool.is_file():
+                return {'fastExit': False, 'reason': 'missing_gsc_tool'}
+            rc_creds = subprocess.run([sys.executable, str(gsc_tool), '--check-creds'], cwd=root, capture_output=True, text=True)
+            if rc_creds.returncode in (2, 3, 4):
+                reason = f'GSC credentials unavailable or corrupt (exit {rc_creds.returncode}).'
+                digest = _write_ai_citation_digest(
+                    today_iso,
+                    citation_note='Citation share unavailable (GSC credentials missing)',
+                    defended=[], absent=[], lost=[], skipped=[],
+                    defend_delta_note='Unchanged',
+                    blocker=reason,
+                )
+                _clean_scratch()
+                posted = bool(_send_noop(root, 'ai-answer-citation-pass-auto', site, reason, status='failure', details_file=digest)) if send_email else False
+                return {'fastExit': True, 'reason': f'gsc_creds_exit_{rc_creds.returncode}', 'summary': reason, 'collectorPosted': posted}
+
+            r_top = subprocess.run(
+                [sys.executable, str(gsc_tool), '--base-url', site, '--top-pages', str(top_pages), '--json', str(p_json)],
+                cwd=root, capture_output=True, text=True,
+            )
+            if r_top.returncode != 0 or not p_json.is_file():
+                reason = f'GSC top-pages pull failed (exit {r_top.returncode}).'
+                digest = _write_ai_citation_digest(
+                    today_iso,
+                    citation_note='Citation share unavailable (GSC pull error)',
+                    defended=[], absent=[], lost=[], skipped=[],
+                    defend_delta_note='Unchanged',
+                    blocker=reason,
+                )
+                _clean_scratch()
+                st = 'failure' if r_top.returncode in (2, 3, 4) else 'no-changes'
+                posted = bool(_send_noop(root, 'ai-answer-citation-pass-auto', site, reason, status=st, details_file=digest)) if send_email else False
+                return {'fastExit': True, 'reason': f'gsc_pull_exit_{r_top.returncode}', 'summary': reason, 'collectorPosted': posted}
+
+        p_doc = json.loads(p_json.read_text(encoding='utf-8'))
+        raw_pages = p_doc if isinstance(p_doc, list) else (p_doc.get('top_pages') or p_doc.get('pages') or [])
+        content_urls: list[str] = []
+        for row in raw_pages:
+            if not isinstance(row, dict):
+                continue
+            u = str(row.get('page') or row.get('url') or '').strip()
+            if not u:
+                continue
+            rt = urllib.parse.urlparse(u).path.rstrip('/') or '/'
+            if _is_utility_route(rt):
+                continue
+            full_u = u if '://' in u else f"{site.rstrip('/')}{rt}"
+            content_urls.append(full_u)
+
+        if not content_urls:
+            summary = 'GSC window empty (0 substantive top pages); nothing to classify.'
+            digest = _write_ai_citation_digest(
+                today_iso,
+                citation_note='0 of 0 top queries cite us (GSC window empty)',
+                defended=[], absent=[], lost=[], skipped=[],
+                defend_delta_note='Unchanged',
+            )
+            _clean_scratch()
+            posted = bool(_send_noop(root, 'ai-answer-citation-pass-auto', site, summary, status='no-changes', details_file=digest)) if send_email else False
+            return {'fastExit': True, 'reason': 'gsc_window_empty', 'summary': summary, 'collectorPosted': posted}
+
+        if pagequeries_json is None or not pagequeries_json.is_file():
+            r_pq = subprocess.run(
+                [sys.executable, str(gsc_tool), '--base-url', site, '--stdin', '--json', str(pq_json)],
+                input='\n'.join(content_urls) + '\n',
+                cwd=root, capture_output=True, text=True,
+            )
+            if r_pq.returncode != 0 or not pq_json.is_file():
+                return {'fastExit': False, 'reason': 'gsc_pagequeries_failed'}
+
+        pq_doc = json.loads(pq_json.read_text(encoding='utf-8'))
+        pq_rows = pq_doc if isinstance(pq_doc, list) else (pq_doc.get('pages') or [])
+        pair_lines: list[str] = []
+        pre_skipped: list[tuple[str, str]] = []
+        for row in pq_rows:
+            if not isinstance(row, dict):
+                continue
+            u = str(row.get('page') or row.get('url') or '').strip()
+            rt = urllib.parse.urlparse(u).path.rstrip('/') or '/'
+            tqs = row.get('top_queries') or []
+            best_q = ''
+            for q_item in tqs:
+                cand_q = str(q_item.get('query') if isinstance(q_item, dict) else q_item or '').strip()
+                if not cand_q:
+                    continue
+                ascii_ratio = sum(1 for ch in cand_q if ord(ch) < 128) / max(len(cand_q), 1)
+                if ascii_ratio < 0.7:
+                    continue
+                best_q = cand_q
+                break
+            if not best_q:
+                pre_skipped.append((rt, 'no-ranked-English-query'))
+                continue
+            pair_lines.append(f'{rt}\t{best_q}')
+
+        if not pair_lines:
+            summary = f'0 top pages had a ranked English query ({len(pre_skipped)} skipped); nothing to SERP-check.'
+            digest = _write_ai_citation_digest(
+                today_iso,
+                citation_note='0 of 0 top queries cite us',
+                defended=[], absent=[], lost=[], skipped=pre_skipped,
+                defend_delta_note='Unchanged',
+            )
+            _clean_scratch()
+            posted = bool(_send_noop(root, 'ai-answer-citation-pass-auto', site, summary, status='no-changes', details_file=digest)) if send_email else False
+            return {'fastExit': True, 'reason': 'no_ranked_queries', 'summary': summary, 'collectorPosted': posted}
+
+        if not _has_dataforseo_creds(root) or not serp_tool.is_file():
+            summary = 'SERP read unavailable (DataForSEO credentials absent); skipping without guessing citations.'
+            digest = _write_ai_citation_digest(
+                today_iso,
+                citation_note='SERP read unavailable (DataForSEO)',
+                defended=[], absent=[], lost=[], skipped=pre_skipped,
+                defend_delta_note='Unchanged',
+            )
+            _clean_scratch()
+            posted = bool(_send_noop(root, 'ai-answer-citation-pass-auto', site, summary, status='no-changes', details_file=digest)) if send_email else False
+            return {'fastExit': True, 'reason': 'serp_unavailable', 'summary': summary, 'collectorPosted': posted}
+
+        pairs_tsv.write_text('\n'.join(pair_lines) + '\n', encoding='utf-8')
+        r_serp = subprocess.run(
+            [sys.executable, str(serp_tool), 'paa', '--pairs-file', str(pairs_tsv), '--out', str(s_json), '--cap', str(top_pages)],
+            cwd=root, capture_output=True, text=True,
+        )
+        if r_serp.returncode != 0 or not s_json.is_file():
+            summary = 'SERP read unavailable (DataForSEO error); skipping without guessing citations.'
+            digest = _write_ai_citation_digest(
+                today_iso,
+                citation_note='SERP read unavailable (DataForSEO)',
+                defended=[], absent=[], lost=[], skipped=pre_skipped,
+                defend_delta_note='Unchanged',
+            )
+            _clean_scratch()
+            posted = bool(_send_noop(root, 'ai-answer-citation-pass-auto', site, summary, status='no-changes', details_file=digest)) if send_email else False
+            return {'fastExit': True, 'reason': 'serp_failed', 'summary': summary, 'collectorPosted': posted}
+    else:
+        pre_skipped = []
+
+    s_doc = json.loads(s_json.read_text(encoding='utf-8'))
+    serp_pages = s_doc.get('pages') if isinstance(s_doc, dict) else {}
+    if not isinstance(serp_pages, dict) or not serp_pages:
+        summary = 'SERP read returned 0 page entries; nothing to classify.'
+        digest = _write_ai_citation_digest(
+            today_iso,
+            citation_note='0 of 0 top queries cite us',
+            defended=[], absent=[], lost=[], skipped=pre_skipped,
+            defend_delta_note='Unchanged',
+        )
+        _clean_scratch()
+        posted = bool(_send_noop(root, 'ai-answer-citation-pass-auto', site, summary, status='no-changes', details_file=digest)) if send_email else False
+        return {'fastExit': True, 'reason': 'empty_serp_pages', 'summary': summary, 'collectorPosted': posted}
+
+    if all(isinstance(v, dict) and str(v.get('verdict') or '').lower() == 'unread' for v in serp_pages.values()):
+        summary = 'SERP read unavailable (all routes returned verdict: unread); skipping without guessing citations.'
+        digest = _write_ai_citation_digest(
+            today_iso,
+            citation_note='SERP read unavailable (DataForSEO)',
+            defended=[], absent=[], lost=[], skipped=[(k, 'unread') for k in serp_pages],
+            defend_delta_note='Unchanged',
+        )
+        _clean_scratch()
+        posted = bool(_send_noop(root, 'ai-answer-citation-pass-auto', site, summary, status='no-changes', details_file=digest)) if send_email else False
+        return {'fastExit': True, 'reason': 'all_serp_unread', 'summary': summary, 'collectorPosted': posted}
+
+    our_domain = _extract_host(site)
+    defend_path = rep_dir / 'defended-pages.json'
+    prior_by_route: dict[str, dict] = {}
+    if defend_path.is_file():
+        try:
+            prior_doc = json.loads(defend_path.read_text(encoding='utf-8'))
+            for p_row in (prior_doc.get('pages') or []):
+                if isinstance(p_row, dict) and p_row.get('route'):
+                    rt_norm = str(p_row['route']).rstrip('/') or '/'
+                    prior_by_route[rt_norm] = p_row
+        except Exception:
+            prior_by_route = {}
+
+    def _matches_our_domain(dom_list: list[str]) -> list[str]:
+        hits = []
+        for d in dom_list:
+            nd = _extract_host(d)
+            if nd and (nd == our_domain or nd.endswith(f'.{our_domain}')):
+                hits.append(nd)
+        return hits
+
+    defended_list: list[dict] = []
+    steal_raw: list[dict] = []
+    absent_list: list[dict] = []
+    skipped_list: list[tuple[str, str]] = list(pre_skipped)
+
+    for raw_rt, info in serp_pages.items():
+        rt = str(raw_rt).split('?', 1)[0].rstrip('/') or '/'
+        if not isinstance(info, dict) or str(info.get('verdict') or '').lower() == 'unread':
+            skipped_list.append((rt, 'unread'))
+            continue
+        q_str = str(info.get('query') or '').strip()
+        if not info.get('ai_overview_present'):
+            skipped_list.append((rt, 'no-AI-Overview'))
+            continue
+        cited_raw = [str(x) for x in (info.get('ai_overview_cited_domains') or []) if x]
+        top10_raw = [str(x) for x in (info.get('top10_domains') or []) if x]
+        our_cited = _matches_our_domain(cited_raw)
+        in_top10 = bool(_matches_our_domain(top10_raw))
+        if our_cited:
+            prior_entry = prior_by_route.get(rt) or {}
+            defended_list.append({
+                'route': rt,
+                'cited_domains': sorted(set(our_cited)),
+                'cited_since': str(prior_entry.get('cited_since') or today_iso),
+                'top_query': q_str,
+            })
+        elif in_top10:
+            steal_raw.append({
+                'route': rt,
+                'query': q_str,
+                'cited_domains': [_extract_host(x) or x for x in cited_raw],
+                'top10_domains': [_extract_host(x) or x for x in top10_raw],
+                'paa': info.get('paa') or [],
+            })
+        else:
+            absent_list.append({
+                'route': rt,
+                'query': q_str,
+                'cited_domains': [_extract_host(x) or x for x in cited_raw],
+            })
+
+    defended_list.sort(key=lambda r: r['route'])
+    cur_defend_routes = {r['route'] for r in defended_list}
+    prior_defend_routes = set(prior_by_route.keys())
+    added_routes = sorted(cur_defend_routes - prior_defend_routes)
+    removed_routes = sorted(prior_defend_routes - cur_defend_routes)
+
+    lost_citations: list[dict] = []
+    for rem_rt in removed_routes:
+        p_info = prior_by_route[rem_rt]
+        s_now = serp_pages.get(rem_rt) or {}
+        now_cited = ', '.join(s_now.get('ai_overview_cited_domains') or []) or 'no AI Overview this run'
+        lost_citations.append({
+            'route': rem_rt,
+            'top_query': p_info.get('top_query', ''),
+            'now_cited': now_cited,
+        })
+
+    # Cooldown + buffer filter on STEAL candidates
+    own_dates = _parse_ai_citation_rewrite_dates(rep_dir / 'ai-answer-citation-audits.md')
+    pq_dates = _parse_ledger_dates(root / 'reports/page-quality-pass/page-quality-audits.md')
+    ga4_dates = _parse_ledger_dates(root / 'reports/trend-pass/ga4-page-audits.md')
+
+    eligible_steal: list[dict] = []
+    for cand in steal_raw:
+        rt = cand['route']
+        if q.is_quarantined(root, 'ai-answer-citation-pass-auto', item_id=rt, route=rt):
+            skipped_list.append((rt, 'quarantined'))
+            continue
+        d_own = own_dates.get(rt)
+        if d_own and (today - d_own).days < cooldown_days:
+            until_d = (d_own + dt.timedelta(days=cooldown_days)).isoformat()
+            skipped_list.append((rt, f'cooldown until {until_d}'))
+            continue
+        d_pq = pq_dates.get(rt)
+        if d_pq and (today - d_pq).days < 2:
+            skipped_list.append((rt, 'PQ-48h-buffer'))
+            continue
+        d_ga4 = ga4_dates.get(rt)
+        if d_ga4 and (today - d_ga4).days < 2:
+            skipped_list.append((rt, 'GA4-48h-buffer'))
+            continue
+        eligible_steal.append(cand)
+
+    all_checked_routes = [str(k).rstrip('/') or '/' for k in serp_pages.keys()]
+    unmonetized_route = _find_unmonetized_affiliate_route(root, all_checked_routes)
+
+    aio_total = len(defended_list) + len(steal_raw) + len(absent_list)
+    citation_note = f'Citation share this run: {len(defended_list)} of {aio_total} AI-Overview queries cite us (prior defended routes: {len(prior_defend_routes)})'
+    delta_note = (
+        f'Added ({len(added_routes)}): {", ".join(added_routes) or "none"} | '
+        f'Removed ({len(removed_routes)}): {", ".join(removed_routes) or "none"}'
+    )
+
+    defend_changed = bool(added_routes or removed_routes)
+    if defend_changed or eligible_steal or unmonetized_route:
+        defend_payload = {'generated': today_iso, 'pages': defended_list}
+        defend_path.write_text(json.dumps(defend_payload, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+
+    if eligible_steal or unmonetized_route:
+        dest = out_path or (rep_dir / f'{today_iso}.classified.json')
+        dest.parent.mkdir(parents=True, exist_ok=True)
+        classified_payload = {
+            'generated': today_iso,
+            'site': site,
+            'ourDomain': our_domain,
+            'citationShare': {'defended': len(defended_list), 'aioTotal': aio_total, 'priorDefended': len(prior_defend_routes)},
+            'defended': defended_list,
+            'stealCandidates': eligible_steal,
+            'absent': absent_list,
+            'lostCitations': lost_citations,
+            'skipped': [{'route': rt, 'reason': why} for rt, why in skipped_list],
+            'unmonetizedRoute': unmonetized_route,
+        }
+        dest.write_text(json.dumps(classified_payload, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+        return {
+            'fastExit': False,
+            'eligibleStealCount': len(eligible_steal),
+            'defendCount': len(defended_list),
+            'absentCount': len(absent_list),
+            'unmonetizedRoute': unmonetized_route,
+            'out': str(dest),
+        }
+
+    digest = _write_ai_citation_digest(
+        today_iso,
+        citation_note=citation_note,
+        defended=defended_list,
+        absent=absent_list,
+        lost=lost_citations,
+        skipped=skipped_list,
+        defend_delta_note=delta_note,
+    )
+    _clean_scratch()
+    if out_path:
+        _cleanup_untracked_report_file(root, out_path)
+    defend_landed = False
+    if defend_changed and send_email:
+        defend_landed = _commit_and_land_defend_ledger(root, defend_path)
+    summary = (
+        f'AI Answer Citation check: {len(defended_list)} DEFEND, 0 eligible STEAL '
+        f'({len(steal_raw)} on cooldown/buffer), {len(absent_list)} ABSENT'
+        + ('; refreshed defended-pages.json on main.' if defend_landed else '; nothing to rewrite.')
+    )
+    posted = bool(_send_noop(root, 'ai-answer-citation-pass-auto', site, summary, status='no-changes', details_file=digest)) if send_email else False
+    return {
+        'fastExit': True,
+        'defendCount': len(defended_list),
+        'eligibleStealCount': 0,
+        'absentCount': len(absent_list),
+        'defendLedgerChanged': defend_changed,
+        'defendLedgerLanded': defend_landed,
+        'digestFile': str(digest),
+        'summary': summary,
+        'collectorPosted': posted,
+    }
+
+
+def _write_question_gap_noop_digest(today_iso: str, pages: list[dict], gap_chart: str = '', blocker: str = '') -> Path:
+    digest_path = Path(f'/tmp/question-gap-pass-auto-{today_iso}.md')
+    if pages:
+        p_lines = [f"- `{p.get('route', '')}` ({p.get('clicks', 0)} clicks, `{p.get('source_file', '')}`)" for p in pages]
+        p_block = '\n'.join(p_lines)
+    else:
+        p_block = 'None this run'
+    chart_block = gap_chart.strip() or '0 Add, 0 Strengthen, 0 Link actions across analyzed pages.'
+    parts = [
+        f'## Pages analyzed ({len(pages)})\n{p_block}\n',
+        '## Sections added (0)\nNone this run\n',
+        '## Strengthened (0)\nNone this run\n',
+        '## Internal links added (0)\nNone this run\n',
+        '## Files changed\nNone this run\n',
+        '## Audit\nPhase 5 result: not required — 0 enrichment actions.\n',
+        f'## Gap chart\n{chart_block}\n',
+        '## IndexNow\nskipped — no-changes\n',
+    ]
+    if blocker:
+        parts.append(f'## Blocker\n{blocker}\n')
+    digest_path.write_text('\n'.join(parts), encoding='utf-8')
+    return digest_path
+
+
+def check_question_gap(
+    root: Path,
+    *,
+    site: str,
+    top_pages: int = 20,
+    out_path: Path | None = None,
+    pages_json: Path | None = None,
+    send_email: bool = False,
+) -> dict:
+    """Turn-1 GSC check + page selector + URL->source-file mapper for question-gap-pass-auto."""
+    q = _load_quarantine(root)
+    today_iso = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    rep_dir = root / 'reports/question-gap-pass'
+    rep_dir.mkdir(parents=True, exist_ok=True)
+    raw_pull = pages_json or (rep_dir / f'{today_iso}.gsc-top.json')
+    gsc_tool = root / '.claude/tools/gsc-search-analytics/gsc_search_analytics.py'
+
+    if pages_json is None or not pages_json.is_file():
+        if not gsc_tool.is_file():
+            return {'fastExit': False, 'reason': 'missing_gsc_tool'}
+        rc_creds = subprocess.run([sys.executable, str(gsc_tool), '--check-creds'], cwd=root, capture_output=True, text=True)
+        if rc_creds.returncode in (2, 3, 4):
+            reason = f'Direct GSC credentials unavailable or corrupt (exit {rc_creds.returncode}); skipping with $0 writer spend.'
+            digest = _write_question_gap_noop_digest(today_iso, [], blocker=reason)
+            _cleanup_untracked_report_file(root, raw_pull)
+            posted = bool(_send_noop(root, 'question-gap-pass-auto', site, reason, status='failure', details_file=digest)) if send_email else False
+            return {'fastExit': True, 'reason': f'gsc_creds_exit_{rc_creds.returncode}', 'summary': reason, 'collectorPosted': posted}
+
+        fetch_n = max(top_pages * 2, 40)
+        r_pull = subprocess.run(
+            [sys.executable, str(gsc_tool), '--base-url', site, '--top-pages', str(fetch_n), '--days', '90', '--json', str(raw_pull)],
+            cwd=root, capture_output=True, text=True,
+        )
+        if r_pull.returncode != 0 or not raw_pull.is_file():
+            reason = f'GSC 90-day top-pages pull failed (exit {r_pull.returncode}).'
+            digest = _write_question_gap_noop_digest(today_iso, [], blocker=reason)
+            _cleanup_untracked_report_file(root, raw_pull)
+            st = 'failure' if r_pull.returncode in (2, 3, 4) else 'no-changes'
+            posted = bool(_send_noop(root, 'question-gap-pass-auto', site, reason, status=st, details_file=digest)) if send_email else False
+            return {'fastExit': True, 'reason': f'gsc_pull_exit_{r_pull.returncode}', 'summary': reason, 'collectorPosted': posted}
+
+    doc = json.loads(raw_pull.read_text(encoding='utf-8'))
+    rows = doc if isinstance(doc, list) else (doc.get('top_pages') or doc.get('pages') or [])
+    if pages_json is None:
+        _cleanup_untracked_report_file(root, raw_pull)
+
+    defended_routes = _load_defended_routes(root)
+    _, _, slug_to_file = _collect_existing_site_slugs_and_titles(root)
+    has_local_files = bool(slug_to_file)
+
+    selected: list[dict] = []
+    skipped: list[tuple[str, str]] = []
+    for row in rows:
+        if not isinstance(row, dict):
+            continue
+        u = str(row.get('page') or row.get('url') or row.get('path') or '').strip()
+        if not u:
+            continue
+        rt = urllib.parse.urlparse(u).path.rstrip('/') or '/'
+        if _is_utility_route(rt):
+            skipped.append((rt, 'utility_or_home'))
+            continue
+        if rt in defended_routes:
+            skipped.append((rt, 'AIO-defended'))
+            continue
+        if q.is_quarantined(root, 'question-gap-pass-auto', item_id=rt, route=rt):
+            skipped.append((rt, 'quarantined'))
+            continue
+        slug = rt.strip('/').rsplit('/', 1)[-1].lower()
+        src_file = slug_to_file.get(slug, '')
+        if has_local_files and not src_file:
+            skipped.append((rt, 'unmapped_route'))
+            continue
+        full_u = u if '://' in u else f"{site.rstrip('/')}{rt}"
+        selected.append({
+            'route': rt,
+            'url': full_u,
+            'slug': slug,
+            'clicks': row.get('clicks', 0),
+            'impressions': row.get('impressions', 0),
+            'position': row.get('position'),
+            'source_file': src_file,
+        })
+        if len(selected) >= top_pages:
+            break
+
+    if not selected:
+        summary = f'Success Without Changes: 0 eligible GSC content pages to analyze ({len(skipped)} utility/defended/quarantined/unmapped skipped).'
+        digest = _write_question_gap_noop_digest(today_iso, [], gap_chart=summary)
+        if out_path:
+            _cleanup_untracked_report_file(root, out_path)
+        posted = bool(_send_noop(root, 'question-gap-pass-auto', site, summary, status='no-changes', details_file=digest)) if send_email else False
+        return {
+            'fastExit': True,
+            'selectedCount': 0,
+            'skippedCount': len(skipped),
+            'digestFile': str(digest),
+            'summary': summary,
+            'collectorPosted': posted,
+        }
+
+    dest = out_path or (rep_dir / 'pages.json')
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    dest.write_text(json.dumps(selected, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+    return {
+        'fastExit': False,
+        'selectedCount': len(selected),
+        'skippedCount': len(skipped),
+        'out': str(dest),
+    }
+
+
+def check_question_gap_noop(
+    root: Path,
+    *,
+    site: str,
+    pages_json: Path | None = None,
+    gap_chart_md: Path | None = None,
+    send_email: bool = False,
+) -> dict:
+    """Fast-exit helper when Question Gap Phase 3 produces 0 Add + 0 Strengthen + 0 Link actions."""
+    today_iso = dt.datetime.now(dt.timezone.utc).date().isoformat()
+    pages: list[dict] = []
+    p_file = pages_json or (root / 'reports/question-gap-pass/pages.json')
+    if p_file.is_file():
+        try:
+            raw = json.loads(p_file.read_text(encoding='utf-8'))
+            pages = raw if isinstance(raw, list) else (raw.get('pages') or [])
+        except Exception:
+            pages = []
+    chart_txt = gap_chart_md.read_text(encoding='utf-8', errors='ignore') if (gap_chart_md and gap_chart_md.is_file()) else ''
+    digest = _write_question_gap_noop_digest(today_iso, pages, gap_chart=chart_txt)
+    _cleanup_untracked_report_file(root, p_file)
+    if gap_chart_md:
+        _cleanup_untracked_report_file(root, gap_chart_md)
+    summary = f'Success Without Changes: analyzed {len(pages)} top GSC pages; all high-value follow-up questions already answered.'
+    posted = bool(_send_noop(root, 'question-gap-pass-auto', site, summary, status='no-changes', details_file=digest)) if send_email else False
+    return {
+        'fastExit': True,
+        'analyzedCount': len(pages),
+        'digestFile': str(digest),
+        'summary': summary,
+        'collectorPosted': posted,
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description='Routine-scoped deterministic zero-work fast-exit helper')
     ap.add_argument('--root', default='.')
@@ -1873,11 +2817,40 @@ def main(argv: list[str] | None = None) -> int:
     p_pq.add_argument('--session-floor', type=int, default=50)
     p_pq.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
+    p_tp_pre = sub.add_parser('trend-pull-precheck')
+    p_tp_pre.add_argument('--pull-json', required=True, type=Path)
+    p_tp_pre.add_argument('--out', type=Path, default=None)
+    p_tp_pre.add_argument('--site', required=True)
+    p_tp_pre.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
+
     p_tp = sub.add_parser('trend-research-pack')
     p_tp.add_argument('--research-md', required=True, type=Path)
     p_tp.add_argument('--pull-json', type=Path, default=None)
     p_tp.add_argument('--site', required=True)
     p_tp.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
+
+    p_aic = sub.add_parser('ai-citation-check')
+    p_aic.add_argument('--site', required=True)
+    p_aic.add_argument('--top-pages', type=int, default=25)
+    p_aic.add_argument('--out', type=Path, default=None)
+    p_aic.add_argument('--pages-json', type=Path, default=None)
+    p_aic.add_argument('--pagequeries-json', type=Path, default=None)
+    p_aic.add_argument('--serp-json', type=Path, default=None)
+    p_aic.add_argument('--cooldown-days', type=int, default=7)
+    p_aic.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
+
+    p_qgc = sub.add_parser('question-gap-check')
+    p_qgc.add_argument('--site', required=True)
+    p_qgc.add_argument('--top-pages', type=int, default=20)
+    p_qgc.add_argument('--out', type=Path, default=None)
+    p_qgc.add_argument('--pages-json', type=Path, default=None)
+    p_qgc.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
+
+    p_qgn = sub.add_parser('question-gap-noop')
+    p_qgn.add_argument('--site', required=True)
+    p_qgn.add_argument('--pages-json', type=Path, default=None)
+    p_qgn.add_argument('--gap-chart-md', type=Path, default=None)
+    p_qgn.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_cmp = sub.add_parser('comparison-prefilter')
     p_cmp.add_argument('--candidates-json', required=True, type=Path)
@@ -2008,12 +2981,57 @@ def main(argv: list[str] | None = None) -> int:
         )
         return _emit(res, send_email=args.send_email)
 
+    if args.cmd == 'trend-pull-precheck':
+        res = check_trend_pull_precheck(
+            root,
+            pull_json=_abs(args.pull_json),
+            site=args.site,
+            out_path=_abs(args.out),
+            send_email=args.send_email,
+        )
+        return _emit(res, send_email=args.send_email)
+
     if args.cmd == 'trend-research-pack':
         res = check_trend_research_pack(
             root,
             research_md=_abs(args.research_md),
             site=args.site,
             pull_json=_abs(args.pull_json),
+            send_email=args.send_email,
+        )
+        return _emit(res, send_email=args.send_email)
+
+    if args.cmd == 'ai-citation-check':
+        res = check_ai_citation(
+            root,
+            site=args.site,
+            top_pages=args.top_pages,
+            out_path=_abs(args.out),
+            pages_json=_abs(args.pages_json),
+            pagequeries_json=_abs(args.pagequeries_json),
+            serp_json=_abs(args.serp_json),
+            cooldown_days=args.cooldown_days,
+            send_email=args.send_email,
+        )
+        return _emit(res, send_email=args.send_email)
+
+    if args.cmd == 'question-gap-check':
+        res = check_question_gap(
+            root,
+            site=args.site,
+            top_pages=args.top_pages,
+            out_path=_abs(args.out),
+            pages_json=_abs(args.pages_json),
+            send_email=args.send_email,
+        )
+        return _emit(res, send_email=args.send_email)
+
+    if args.cmd == 'question-gap-noop':
+        res = check_question_gap_noop(
+            root,
+            site=args.site,
+            pages_json=_abs(args.pages_json),
+            gap_chart_md=_abs(args.gap_chart_md),
             send_email=args.send_email,
         )
         return _emit(res, send_email=args.send_email)
