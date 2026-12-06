@@ -1,0 +1,39 @@
+{
+  "site": "https://www.themodernwallet.com",
+  "existingSlugCount": 945,
+  "decidedLedgerSlugCount": 171,
+  "topQueriesCount": 10,
+  "topPagesCount": 10,
+  "clearTrendPossible": true,
+  "exactCoveredTop20": [
+    {
+      "query": "401k vs 529",
+      "matched": "slug:401k-vs-529"
+    },
+    {
+      "query": "investment growth calculator",
+      "matched": "slug:investment-growth-calculator"
+    }
+  ],
+  "candidateUncoveredTop20": [
+    "is trump account legit",
+    "trump account for kids a scam",
+    "trump accounts legit",
+    "401k vs 529 plan",
+    "529 vs 401k",
+    "walletburst coast fire",
+    "401k for small business less than 10 employees",
+    "72t calculator",
+    "roth basic vs 401k",
+    "roth v 401k",
+    "roth vs standard 401k",
+    "tax deferred calculator",
+    "trump accounts are they a scam",
+    "wealthability cost",
+    "why trump accounts are a scam",
+    "windfall elimination calculator",
+    "worth tracker"
+  ],
+  "candidateUncoveredWide": [],
+  "modifierPatternsCount": 0
+}
