@@ -1,0 +1,5 @@
+# Unified Mindmap Scout Intake (alternatives) — mindmap-alternatives-2026-12-06
+
+1. Target `/alternatives/prosper/` — Prosper Alternatives 2026: Rates and Fees Compared: What can I use instead of Prosper for a personal loan? [verb-only — no PAA, no completions]
+2. Target `/alternatives/upgrade/` — Upgrade Alternatives 2026: Rates and Fees Compared: What can I use instead of Upgrade for a personal loan? [verb-only — no PAA, no completions]
+3. Target `/alternatives/lendio/` — Lendio Alternatives 2026: Rates and Terms Compared: What can I use instead of Lendio for a small business loan? [verb-only — no PAA, no completions]

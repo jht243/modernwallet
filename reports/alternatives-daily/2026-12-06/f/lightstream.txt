@@ -1,0 +1,34 @@
+{"url": "https://www.lightstream.com/personal-loans", "method": "plain", "status": 200, "chars": 13466, "errors": [], "grep_matches": 0}
+[no lines matched --grep; showing page preview]
+LightStream Loans- Customer Sign In
+Skip to main content
+We are no longer accepting applications.
+Clients who have an active LightStream account can still sign in to manage their account.
+For security purposes (yours and ours), you need to enable javascript in order to sign in. Thank you.
+My Account | Sign In
+User ID
+This field is required.
+forgot user ID?
+Password
+This field is required.
+forgot password?
+Account Services
+How do I manage my LightStream loan?
+LightStream's online account services area enables our customers with funded loans to virtually manage all aspects of their relationship with us. Here you can:
+Review your loan(s) and payment history.
+Make extra payments or pay off your loan.
+Update your contact information.
+Update your security information (user id, password, security question and answer).
+Conveniently apply for another loan.
+If you have a funded loan - just
+sign in
+to begin.
+Credit Bureaus
+Which credit agency do you use to get my credit score?
+The LightStream loan application process pulls a hard inquiry from TransUnion or Equifax. Credit scores often vary by agency and scoring models. For more information regarding how your credit score was calculated you may contact either of the credit agencies directly. It should be noted again that each individual profile is different and that we make our credit decision based on the specific facts of that profile.
+How do I submit a credit reporting notice of dispute?
+If you think the information provided to credit reporting agencies for your account(s) is inaccurate, please follow these steps:
+Submit in writing the following, which is required by LightStream by Truist in order to conduct an investigation:
+Identifying information such as your name, address, and telephone number
+LightStream Account number(s) and/or type(s) of product(s), which you are disputing
+Specific information regarding your dispute (Incorrect Status, Incorrect Payment History, Unsolicited Account, etc.) and an explanation of the basi

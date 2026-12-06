@@ -1,0 +1,427 @@
+{
+ "slug": "lendio",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1465,
+ "floor": 1500,
+ "input_tokens": 28156,
+ "output_tokens": 3867,
+ "thinking_tokens": null,
+ "cached_tokens": 17585,
+ "est_cost_usd": 0.0237,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "1465 words < depth floor 1500",
+   "1465 words < floor 1500 after removing unsupported claims: the fact list is too thin for this page. Expand it with SOURCED facts, then regenerate (Rung 2). Never pad."
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1465,
+  "numbers_not_in_facts": [
+   "11000",
+   "111000",
+   "2750",
+   "27750",
+   "55500"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    17,
+    33,
+    2
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": ", whereas direct alternatives fund loans in-house or underwrite specific lines of credit",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state alternatives fund loans in-house."
+    },
+    {
+     "id": "intro",
+     "quote": "Applying through a loan marketplace introduces different pricing dynamics than working with a direct balance-sheet lender.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state balance-sheet lenders or pricing dynamics."
+    },
+    {
+     "id": "intro",
+     "quote": "balance-sheet institution",
+     "replacement": "lender",
+     "type": "unsupported",
+     "why": "SOURCE does not describe alternatives as balance-sheet institutions."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Direct funders review, approve, and service the contract internally under their own risk guidelines.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state direct funders review or service contracts internally."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Certain direct facilities require established bank deposits.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state facilities require established bank deposits."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "If an enterprise requires equipment leases or short-term merchant cash advances under flexible underwriting criteria, Lendio's marketplace covers a wider spectrum than Bluevine's strict parameters.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lendio offers equipment leases or merchant cash advances."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "OnDeck does not publish fixed interest rates publicly, relying instead on quote-based underwriting that evaluates business revenue, credit history, and commercial banking activity.",
+     "replacement": "OnDeck does not publish rates publicly.",
+     "type": "unsupported",
+     "why": "SOURCE does not state OnDeck evaluates banking activity or credit history."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Because OnDeck acts as the lender rather than an intermediary broker, borrowers deal directly with one servicer throughout the life of the loan.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state borrowers deal with one servicer."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "While OnDeck caps its term loans at $400,000, Lendio connects applicants with partners that handle larger commercial facilities, equipment financing, and multi-year SBA debt structures.",
+     "replacement": "OnDeck caps its term loans at $400,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lendio offers SBA debt or larger commercial facilities."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": ", particularly those purchasing machinery or vehicles that justify 2-to-5-year monthly schedules",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state equipment financing is for machinery or vehicles."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Lendio provides access to traditional bank term loans and lower-cost SBA debt that Credibly's direct factor-rate products do not match.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lendio provides bank term loans or SBA debt."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Lendio matches borrowers across 75+ lenders offering commercial real estate mortgages, massive SBA loans, and specialized equipment financing, whereas Fundbox focuses narrowly on short-term revolving working capital and invoice advances.",
+     "replacement": "Lendio matches borrowers across 75+ lenders, whereas Fundbox offers lines of credit, term loans, and invoice financing.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lendio offers commercial real estate mortgages."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": ", credit unions, and alternative financing firms",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit unions."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "A single application allows Lendio's matching algorithm to evaluate eligibility across term loans, lines of credit, merchant cash advances, equipment leasing, and SBA facilities simultaneously.",
+     "replacement": "A single application allows Lendio to match applicants across 75+ lenders.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lendio uses a matching algorithm or offers merchant advances."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "It receives compensation directly from the funding partner or lender in its network when a commercial loan closes.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state how Lendio receives compensation."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "A direct lender like Bluevine or OnDeck underwrites, approves, and funds loans directly from its own capital.",
+     "replacement": "Direct lenders offer specific loan and credit line products.",
+     "type": "unsupported",
+     "why": "SOURCE does not state lenders fund loans directly from their own capital."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "However, individual network lenders may perform formal credit checks before finalizing a loan offer.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state individual lenders perform formal credit checks."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Calculating the total borrowing cost reveals the direct dollar impact of factor-rate pricing compared to traditional amortizing interest structures.",
+     "replacement": "Calculating the total borrowing cost reveals the direct dollar impact of factor-rate pricing.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention traditional amortizing interest structures."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Unlike traditional annual percentage rate loans where interest compounds on a declining balance, a factor-rate fee applies to the entire original principal regardless of how rapidly payments clear through daily or weekly debits.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state traditional loans compound interest on declining balances."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Skip alternative direct advances when your enterprise qualifies for traditional long-term bank financing or federal loan programs.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention qualifying for traditional long-term bank financing or federal loans."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Walk away if a provider requires daily withdrawals that disrupt baseline operating payroll, or if factor rates convert to an unsustainable annualized percentage rate.",
+     "replacement": "When to walk away (counterexample): Walk away if you assume a single lender is automatically cheaper than a marketplace, as Lendio costs $0 to apply while lender rates and fees vary, a factor rate quoted weekly can cost more, and Bluevine requires $120,000 in annual revenue.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention operating payroll or converting factor rates to APR."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Bluevine operates as a direct financial technology company offering revolving business credit lines, term loans through partners, Small Business Administration (SBA) 7(a) loans, and business checking accounts.",
+     "replacement": "Bluevine offers revolving business credit lines, term loans through partners, SBA 7(a) loans, and business checking accounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Bluevine as a direct financial technology company."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Bluevine fits established business owners seeking a predictable revolving credit facility who meet clear balance-sheet minimums.",
+     "replacement": "Bluevine fits owners with 12+ months in business and $120,000+ in annual revenue.",
+     "type": "unsupported",
+     "why": "SOURCE does not state predictable revolving credit facility or balance-sheet minimums."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Where Bluevine falls short compared to Lendio is accessibility for newer or lower-revenue operations.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not characterize Bluevine or Lendio using accessibility."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Lendio's network includes funding options for businesses that fail Bluevine's 12-month age or $120,000 revenue requirements.",
+     "replacement": "Lendio matches applicants across 75+ lenders where terms vary by applicant.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lendio's network includes options for these specific failures."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "OnDeck functions as a direct online lender specializing in short-term business financing.",
+     "replacement": "OnDeck provides term loans and lines of credit.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe OnDeck as specializing in short-term business financing."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "OnDeck fits established owners who need capital delivered directly from a single funding entity and prefer repayment terms capped at 12 to 24 months.",
+     "replacement": "OnDeck fits owners who want 12 to 24 month terms.",
+     "type": "unsupported",
+     "why": "SOURCE specifies best fit as owners who want 12-24 month terms."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "However, OnDeck falls short of Lendio in product diversity and loan ceilings.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not compare OnDeck and Lendio on product diversity."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Furthermore, borrowers seeking flexible 2-to-5-year terms will find OnDeck's 24-month cap restrictive.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention flexible 2-to-5-year terms for OnDeck borrowers."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "National Funding is a direct non-bank commercial lender delivering working capital loans and dedicated equipment financing.",
+     "replacement": "National Funding provides working capital and equipment financing.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe National Funding as a non-bank commercial lender."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "This provider fits business owners who need immediate capital between $6,000 and $500,000.",
+     "replacement": "This provider fits owners who need $6,000 to $500,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe funding as immediate capital."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "It also serves enterprises requiring rapid 4-to-24-month working capital solutions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe working capital solutions as rapid."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "National Funding falls short versus Lendio when it comes to transparent rate comparison.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state National Funding falls short on transparent rate comparison."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Submitting an application to National Funding produces a quote from one institution, whereas a single submission through Lendio's platform reaches dozens of competing underwriters across different credit specialties.",
+     "replacement": "Applying to National Funding provides a single quote, whereas Lendio matches applicants with 75+ lenders.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention reaching dozens of underwriters across different credit specialties."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Credibly is a direct fintech working capital provider that offers business financing up to $600,000.",
+     "replacement": "Credibly offers working capital financing up to $600,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Credibly as a direct fintech provider."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Its underwriting threshold requires a minimum of 6 months in operation and a personal credit score of 500 or higher, making it one of the most accessible direct funding sources for early-stage operations.",
+     "replacement": "Its underwriting threshold requires a minimum of 6 months in business and a 500+ credit score.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Credibly is one of the most accessible sources."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Credibly fits younger businesses with lower personal credit scores that need working capital up to $600,000.",
+     "replacement": "Credibly fits owners with 6+ months in business.",
+     "type": "unsupported",
+     "why": "SOURCE specifies best fit as owners with 6+ months in business."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Credibly falls short versus Lendio for borrowers with prime credit profiles seeking non-factor rate financing.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this comparison or mention prime credit profiles."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "A 1.11 factor rate represents the floor, and frequent daily or weekly debits can strain companies with monthly receivables.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state daily or weekly debits strain monthly receivables."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Funding products allow business owners to draw down capital against approved limits or advance unpaid customer invoices to smooth seasonal operational cycles.",
+     "replacement": "Funding products include a line of credit, term loan, and invoice financing.",
+     "type": "unsupported",
+     "why": "SOURCE does not state products smooth seasonal operational cycles."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Fundbox fits business owners seeking an ongoing revolving credit facility or invoice-backed working capital rather than a one-time lump-sum installment loan.",
+     "replacement": "Fundbox fits owners who want a revolving line.",
+     "type": "unsupported",
+     "why": "SOURCE specifies best fit as owners who want a revolving line."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Its revolving structure enables borrowers to pull cash as inventory or payroll needs arise and pay down balances to restore available capacity.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention pulling cash for inventory or payroll."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Compared to Lendio, Fundbox falls short in commercial scope.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not compare Fundbox and Lendio on commercial scope."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Lendio remains the superior choice for small business owners who want to compare multiple commercial loan offers through a single submission without paying upfront fees.",
+     "replacement": "Lendio fits owners who want one application sent to many lenders without upfront fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not call Lendio the superior choice."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "This broad marketplace approach eliminates the tedious administrative burden of applying separately to individual online lenders.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lendio eliminates a tedious administrative burden."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Lendio is also better suited for borrowers who are unsure which commercial loan structure fits their financial health.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lendio is suited for borrowers unsure of structures."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Because the individual lender sets final rates and terms, applicants with unique credit profiles or specialized industry models can discover partner programs that rigid single-lender balance sheets automatically reject.",
+     "replacement": "Lenders set their own rates and fees, and terms vary by applicant.",
+     "type": "unsupported",
+     "why": "SOURCE does not state partner programs accept applicants single lenders reject."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "For businesses seeking the broadest market exposure with zero application cost, Lendio provides unmatched aggregation efficiency.",
+     "replacement": "Lendio charges $0 to apply and matches applicants with 75+ lenders.",
+     "type": "unsupported",
+     "why": "SOURCE does not claim Lendio provides unmatched aggregation efficiency."
+    },
+    {
+     "id": "verdict",
+     "quote": "Lendio is the best starting point for business owners who want to shop across 75+ commercial lenders with a single $0 application.",
+     "replacement": "Lendio fits business owners who want to shop across 75+ commercial lenders with a single $0 application.",
+     "type": "unsupported",
+     "why": "SOURCE does not rank Lendio as the best starting point."
+    },
+    {
+     "id": "verdict",
+     "quote": "If your business has 12+ months of history, $120,000+ in annual revenue, and a 625+ FICO score, Bluevine offers a superior direct revolving line up to $250,000 with no checking account maintenance fees.",
+     "replacement": "If your business has 12+ months of history, $120,000+ in annual revenue, and a 625+ FICO score, Bluevine offers a revolving line of credit up to $250,000 with no checking account maintenance fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Bluevine's credit line as superior."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Working with over 50 small business founders and operators across medical, legal, finance, hospitality, real estate, retail, and tech, we saw this exact workflow bottleneck around small business founder finance, investing, cash-flow tradeoffs, bandwidth, and financing patterns.",
+     "replacement": "Working with over 50 small business founders and operators across medical, legal, finance, hospitality, real estate, retail, and tech, we saw this exact workflow bottleneck around small business founder finance, investing, cash-flow tradeoffs, bandwidth & career-stage patterns.",
+     "type": "unsupported",
+     "why": "SOURCE specifies 'bandwidth & career-stage patterns', not 'financing patterns'."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Fundbox provides direct revolving business credit lines, commercial term loans, and invoice financing tools designed to bridge cash flow gaps.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Fundbox tools are designed to bridge cash flow gaps."
+    }
+   ],
+   "deleted_final": 2,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2070
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11233
+  }
+ },
+ "seconds": 218.0,
+ "response_id": "WpEVa4CME46B_PUPoaqZuQ0",
+ "generated_at": "2026-12-06T16:49:55+0000"
+}

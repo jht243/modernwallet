@@ -1,0 +1,76 @@
+{
+  "reviewer": "audit-subagent",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "id": "F1",
+      "quote": "| Small project loan | $5,000 | 0.99% (Best Egg) ... | Mid-balance loan | $10,000 | 1.00% (Prosper) ... | Major consolidation | $25,000 | 1.85% (Upgrade) | $462.50 | $24,537.50 | 10.00% (OneMain Financial) | $2,500.00 | $22,500.00",
+      "problem": "Scenario table is internally inconsistent. The column is labeled 'Lowest Published Fee Rate' but names a different lender per row: at $10,000 Best Egg's 0.99% ($99) is lower than the 1.00% shown, and at $25,000 both Prosper (1%, $250) and Best Egg (0.99%, $247.50) are lower than the 1.85% shown. The 'Highest' column shows 9.99% for two rows and 10.00% (OneMain) for the third. Replay of the math shows the arithmetic per cell is right but the lowest/highest selection is wrong, so the 3-scenario model misstates the market floor and ceiling.",
+      "fix": "Use one consistent definition: lowest published percentage fee across the compared lenders (0.99% Best Egg) and highest (10.00% OneMain) in all three rows, or switch to Upgrade-vs-Prosper columns like the Prosper page. Recompute: $5,000 at 0.99% = $49.50 / $4,950.50; $10,000 = $99 / $9,901; $25,000 = $247.50 / $24,752.50; at 10% = $500 / $1,000 / $2,500.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F2",
+      "quote": "| LendingClub | APRs as low as 6.53% on homepage; upper range not readable; banking features available | ... LendingClub falls short versus Upgrade in terms of fee and pricing visibility.",
+      "problem": "False against lendingclub.com today: the footnote publishes APR 5.96% to 35.99% including origination fee, origination fees mostly 0% to 8%, loans $1,000 to $75,000, terms 24 to 84 months, and the site is 'Happen Bank, formerly LendingClub'. 'Not readable' is a writer limitation presented as a vendor fact. The section's argument and the FAQ 'highest limit is Upstart' (LendingClub also lists $75,000) rely on this.",
+      "fix": "Rewrite the LendingClub entry from lendingclub.com as checked today: the site now brands itself 'Happen Bank, formerly LendingClub', lists 'APRs as low as 6.53%', and its footer states APR 5.96% to 35.99% including origination fee, most origination fees 0% to 8%, loans $1,000 to $75,000, terms 24 to 84 months. Replace the 'upper range not published' wording in the table row, the section, the verdict/FAQ comparisons and the transparency argument; name the brand as the site does.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F3",
+      "quote": "- **Origination Fee Deductions**: ... - **Maximum Term Length**: ... - **Maximum Borrowing Limits**: ... - **Rate Reductions**: ...",
+      "problem": "Rendered HTML contains literal '**' markers in all four list items; readers see raw markdown. Mid-sentence bold labels are formatting slop.",
+      "fix": "Remove the ** markers, rebuild, and confirm dist/alternatives/upgrade/index.html has no '**'.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F4",
+      "quote": "The platform charges no prepayment penalties. / The lender does not display its full upper APR range / Platforms like SoFi provide rate discounts",
+      "problem": "Coy abstractions ('the platform', 'the lender', 'Platforms') where the product name belongs. Single-instance hard fail.",
+      "fix": "Use Best Egg, LendingClub and SoFi by name.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F5",
+      "quote": "Upgrade remains the superior option for borrowers who require extended repayment horizons ... / whereas Upgrade remains the top option when an 84-month term is required ... / Upgrade delivers straightforward terms.",
+      "problem": "Ranking/recommendation language ('superior option', 'top option') violates the ModernWallet adapter: pages list products and published fees and never rank ('fits people who...'). 'remains'/'still' also presupposes a prior state for readers who arrived cold.",
+      "fix": "Rewrite as 'Upgrade fits borrowers who need a repayment term longer than 72 months; Prosper tops out at 72 months and Upstart and OneMain at 60.' Remove 'top', 'superior', 'remains'.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F6",
+      "quote": "Upgrade page has no 'Who This Is Not For' or 'What Would Change Our Answer' section",
+      "problem": "Required by page rule 5 and the Required Page Elements gate on a page that picks a winner. Rendered page contains no 'change our answer' or 'not for' text. The walk-away sentence ('Walk away if an 84-month term lowers your monthly payment but raises total interest') covers only part.",
+      "fix": "Add short 'Who This Is Not For' and 'What Would Change Our Answer' passages using verified figures (for example, Best Egg dropping its 4.99% floor for 4-year-plus terms, or Upgrade's fee floor changing).",
+      "hard_blocker": true
+    },
+    {
+      "id": "F7",
+      "quote": "Borrowers looking at alternatives find different fee floors... / Origination fees reduce the actual cash disbursed to your bank account, meaning that a borrower needing an exact dollar amount for home improvements or debt payoff must request a larger gross loan amount",
+      "problem": "GATE Sentence rhythm: measured run of 13 consecutive long-band sentences (band distribution short 4 / medium 9 / long 59 of 72) and several 35 to 42 word chained sentences, including the P1 sentence of 41 words and the Upgrade example sentence of 42 words.",
+      "fix": "Split the chained sentences at their joints and mix lengths; do not pad.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F8",
+      "quote": "OneMain Financial fits borrowers who value fixed monthly payments and flexible origination structures, particularly on smaller loans where a flat fee of $25 to $100 may represent a smaller deduction",
+      "problem": "Invented range. OneMain's own page says the flat fee ranges from $25 to $500; '$25 to $100' is not published. The example '$5,000 loan with a $100 flat fee = 2%' is arithmetic on an assumed number, not a published figure.",
+      "fix": "Say 'a flat fee of $25 to $500' and label the $100 case 'for example, a $100 flat fee on a $5,000 loan is 2%'.",
+      "hard_blocker": false
+    },
+    {
+      "id": "F9",
+      "quote": "Before signing loan agreements, test your monthly cash flow with a personal loan calculator ... Key criteria to evaluate when selecting among side-by-side comparisons include:",
+      "problem": "Verify/test directive with a vague link, and 'Key' as filler per the inflated-word list; the body-prose 'Check whether the fee is taken from proceeds upfront' is an unlinked directive. Closing line of the page has no concrete next action with the keyword.",
+      "fix": "Replace with 'Enter a loan amount and fee in the personal loan calculator to see the cash you receive.' and end the verdict with a concrete next step naming 'Upgrade alternative'.",
+      "hard_blocker": false
+    },
+    {
+      "id": "F10",
+      "quote": "Evidence packet output.json for upgrade",
+      "problem": "Packet output is empty (N/A, zero quotes) and evidence.json has stale API-token/seat boilerplate, so no artifact backs the page's table. My replay: Upgrade example (13.94% over 36 months on $10,000) yields $341.48/month and $12,293.46 total, matching Upgrade's own disclosure; Prosper $357.97 matches; 5% fee gross-up $10,526 is correct; Best Egg 4.99% on $10,000 is $499. Other cells in the table reproduce except the selection issue in F1.",
+      "fix": "Update benchmark-inputs.json so output.json reproduces the corrected table.",
+      "hard_blocker": false
+    }
+  ]
+}

@@ -453,6 +453,27 @@
       "officialHosts": [
         "www.keepertax.com"
       ]
+    },
+    {
+      "route": "/alternatives/prosper/",
+      "vendorHost": "prosper.com",
+      "officialHosts": [
+        "www.prosper.com"
+      ]
+    },
+    {
+      "route": "/alternatives/upgrade/",
+      "vendorHost": "upgrade.com",
+      "officialHosts": [
+        "www.upgrade.com"
+      ]
+    },
+    {
+      "route": "/alternatives/lendio/",
+      "vendorHost": "lendio.com",
+      "officialHosts": [
+        "www.lendio.com"
+      ]
     }
   ]
 }

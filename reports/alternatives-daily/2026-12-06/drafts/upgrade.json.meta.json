@@ -1,0 +1,133 @@
+{
+ "slug": "upgrade",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2151,
+ "floor": 1500,
+ "input_tokens": 28541,
+ "output_tokens": 4489,
+ "thinking_tokens": null,
+ "cached_tokens": 17585,
+ "est_cost_usd": 0.0264,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2151,
+  "numbers_not_in_facts": [
+   "0.5",
+   "10527",
+   "22500",
+   "24537.5",
+   "2500",
+   "4500.5",
+   "462.5",
+   "49.5",
+   "4950.5",
+   "499",
+   "499.5",
+   "72",
+   "9001",
+   "99",
+   "9900",
+   "9901"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    9,
+    0
+   ],
+   "applied": [
+    {
+     "id": "chooseSection.body",
+     "quote": "Walk away if you have prime credit and can secure loans without upfront deductions from platforms offering no origination fees.",
+     "replacement": "Walk away if an 84-month term lowers your monthly payment but raises total interest.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention prime credit or platforms offering no origination fees."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "With entry rates as low as 6.53%, borrowers qualifying for top-tier credit profiles can secure a lower starting APR than Upgrade's baseline rate of 7.74%.",
+     "replacement": "With entry rates as low as 6.53%, borrowers can secure a lower starting APR than Upgrade's baseline rate of 7.74%.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit profiles or top-tier credit."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "OneMain Financial's minimum APR is 11.99%, significantly higher than Upgrade's 7.74% entry rate.",
+     "replacement": "OneMain Financial's minimum APR is 11.99%, higher than Upgrade's 7.74% entry rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not state significantly."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "SoFi offers personal installment loans designed for prime borrowers, featuring relationship discounts including a 0.25% autopay discount and an additional 0.25% member discount.",
+     "replacement": "SoFi offers personal installment loans featuring relationship discounts including a 0.25% autopay discount and an additional 0.25% member discount.",
+     "type": "unsupported",
+     "why": "SOURCE does not state SoFi is designed for prime borrowers."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Most personal loan competitors, including Upstart (capped at 60 months), OneMain Financial (capped at 60 months), and Prosper (capped at 72 months), do not offer 7-year terms.",
+     "replacement": "Personal loan competitors including Upstart (capped at 60 months), OneMain Financial (capped at 60 months), and Prosper (capped at 72 months) do not offer 7-year terms.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what most personal loan competitors offer."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "An 84-month term allows borrowers to spread principal repayment over seven years, resulting in a substantially lower monthly payment compared to standard 36-month or 60-month schedules.",
+     "replacement": "An 84-month term allows borrowers to spread principal repayment over seven years, resulting in a lower monthly payment compared to standard 36-month or 60-month schedules.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the degree word substantially."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "For borrowers seeking unsecured loans up to $50,000 with no prepayment fees and predictable fixed rates, Upgrade delivers straightforward terms.",
+     "replacement": "For borrowers seeking personal loans up to $50,000 with no prepayment fees and predictable fixed rates, Upgrade delivers straightforward terms.",
+     "type": "unsupported",
+     "why": "SOURCE does not state the loans are unsecured."
+    },
+    {
+     "id": "verdict",
+     "quote": "Upgrade provides fixed-rate personal loans from $1,000 to $50,000 with APRs of 7.74% to 35.99% and terms up to 84 months, but its 1.85% to 9.99% origination fee reduces disbursed funds.",
+     "replacement": "Upgrade provides fixed-rate personal loans up to $50,000 with APRs of 7.74% to 35.99% and terms up to 84 months, but its 1.85% to 9.99% origination fee reduces disbursed funds.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a $1,000 minimum loan amount for Upgrade."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Upgrade offers personal loan terms ranging from 24 to 84 months (2 to 7 years), making it one of the few platforms providing an 84-month repayment schedule.",
+     "replacement": "Upgrade offers personal loan terms ranging from 24 to 84 months (2 to 7 years).",
+     "type": "unsupported",
+     "why": "SOURCE does not state Upgrade is one of few platforms offering 84 months."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2182
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11373
+  }
+ },
+ "seconds": 137.9,
+ "response_id": "WpEVa9-NCPaD-8YPq56vgAM",
+ "generated_at": "2026-12-06T16:48:35+0000"
+}

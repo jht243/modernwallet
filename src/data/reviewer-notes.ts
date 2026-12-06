@@ -330,6 +330,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 6, 2026",
     note: "Don't trust a clean estimate built on the wrong inputs: a $2,750 result means little if your exemption or local rate doesn't match the bill. Walk away from an appeal over a calculator mismatch and compare your assessment with comparable homes first.",
   },
+  "/alternatives/prosper/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "The origination fee comes out of your proceeds, so a $10,000 loan can land in your account as $9,101 while you repay the full amount. Skip any lender where that shortfall would leave you under what the debt payoff actually needs.",
+  },
+  "/alternatives/upgrade/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "An 84-month term shrinks the monthly payment but keeps interest running for years, and the fee is taken before you see the money. Walk away from the longest term if you can handle the payment on a shorter one.",
+  },
+  "/alternatives/lendio/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "A marketplace application can trigger calls from several lenders, and the rate you are quoted is set by the lender, not by Lendio. Skip it when you already know the one lender you will use, since it adds nothing to that decision.",
+  },
 
 };
 

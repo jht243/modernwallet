@@ -1,0 +1,123 @@
+{
+  "retrievedAt": "2026-12-06T00:00:00Z",
+  "subject": "Prosper",
+  "officialUrl": "https://www.prosper.com/",
+  "vendors": [
+    {
+      "name": "Prosper",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who want a 2-to-6-year fixed-rate loan",
+      "notes": "APRs 8.99%-35.99%; origination fee 1%-9.99% deducted from proceeds; terms 2-6 years; $2,000-$50,000; example: $10,000 over 3 years at 17.29% with an 8.99% fee is a 24.19% APR, $9,101 received, $357.97 a month",
+      "limits": "",
+      "sourceUrl": "https://www.prosper.com/personal-loans",
+      "modeled": false
+    },
+    {
+      "name": "Upgrade",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who want terms up to 84 months",
+      "notes": "APRs 7.74%-35.99%; origination fee 1.85%-9.99% deducted from proceeds; terms 24-84 months; up to $50,000; no prepayment fees",
+      "limits": "",
+      "sourceUrl": "https://www.upgrade.com/personal-loans/",
+      "modeled": false
+    },
+    {
+      "name": "Best Egg",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers comparing mid-size loans",
+      "notes": "APRs 6.99%-35.99%; origination fee 0.99%-9.99% (at least 4.99% on terms of 4 years or longer); $2,000-$50,000; no prepayment fees",
+      "limits": "",
+      "sourceUrl": "https://www.bestegg.com/personal-loans/",
+      "modeled": false
+    },
+    {
+      "name": "Upstart",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who want a large ceiling",
+      "notes": "APRs 6.1%-35.99%; borrow $1,000-$75,000; 3 or 5 year terms; origination fee varies by state and loan; no prepayment fees",
+      "limits": "",
+      "sourceUrl": "https://www.upstart.com/personal-loans",
+      "modeled": false
+    },
+    {
+      "name": "LendingClub",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who also want banking",
+      "notes": "APRs as low as 6.53% as published on its homepage; upper range not readable",
+      "limits": "",
+      "sourceUrl": "https://www.lendingclub.com/",
+      "modeled": false
+    },
+    {
+      "name": "OneMain Financial",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who want fixed rates and 24-60 month terms",
+      "notes": "fixed APRs 11.99%-35.99%; terms 24-60 months; origination fee flat $25-$500 or 1%-10%",
+      "limits": "",
+      "sourceUrl": "https://www.onemainfinancial.com/personal-loans",
+      "modeled": false
+    },
+    {
+      "name": "SoFi",
+      "planName": "Personal loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who qualify for rate discounts",
+      "notes": "APR range not published on page; 0.25% autopay discount and 0.25% member discount available",
+      "limits": "",
+      "sourceUrl": "https://www.sofi.com/personal-loans/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$5,000 loan",
+      "seats": 1,
+      "monthlyVolume": 5
+    },
+    {
+      "name": "$10,000 loan",
+      "seats": 1,
+      "monthlyVolume": 10
+    },
+    {
+      "name": "$25,000 loan",
+      "seats": 1,
+      "monthlyVolume": 25
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,60 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/lendio/",
+  "readerQuestion": "What can I use instead of Lendio for a small business loan? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-06/mindmap/approval-manifest.json",
+      "sha256": "7a614987281ff4c6df571354c9faf03043cb3d126c50c9a0a2ede4ead188ef03"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-06/mindmap/chart-review.json",
+      "sha256": "9a164601616603a1098c89325d6b79bea69b3c7405fd629fcb61b1cbb4fb9b21"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Lendio options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Lendio, Bluevine, OnDeck.",
+  "finding": "Bluevine, OnDeck, National Funding, Credibly and Fundbox are Lendio alternatives. Lendio charges $0 to apply and matches owners with 75+ lenders, while Credibly lists factor rates as low as 1.11, which costs $5,500 on a $50,000 advance.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-06.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Lendio, Bluevine, OnDeck shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "A single lender is not automatically cheaper than a marketplace: Lendio costs $0 to apply and the lender sets the price, a factor rate of 1.11 costs $5,500 on $50,000 but a rate quoted weekly can cost more, and Bluevine's line needs $120,000 in annual revenue.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-06/mindmap/evidence/lendio/cases.json",
+    "sha256": "5eaa1e0c218b827b08a36f5ffb1af0b70080d5845fca5f98208d3156178b731a"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-06/mindmap/research/sources/lendio-benchmark-vendors.json",
+      "sha256": "3147684417ea5b007edea92b0f982e4ad8b2ea1f2521d2c46b2099c590de165b"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-06/mindmap/evidence/lendio/benchmark-inputs.json",
+      "sha256": "208b90a28a4a3cf0c788d1c70ac39dcdd771190b80c90d4de3b472be2c429b9f"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "Fewer than two options publish comparable self-serve numerical pricing/rates; stepping down cleanly to Rung 4 primary-source capability scenario evaluation without fabricating unpriced dollar numbers.",
+  "reasoning": "Compared documented primary-source capabilities, deployment tiers, and procurement trade-offs across three buyer scenarios (Scenario 1: pilot/small-team evaluation, Scenario 2: mid-market production deployment, Scenario 3: enterprise/regulated boundary) paired with an explicit walk-away counterexample grounded in verified vendor documentation."
+}

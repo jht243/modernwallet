@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-06T00:00:00Z",
+  "subject": "Lendio",
+  "officialUrl": "https://www.lendio.com/",
+  "vendors": [
+    {
+      "name": "Lendio",
+      "planName": "Loan marketplace",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who want one application sent to many lenders",
+      "notes": "free to apply and no credit impact to apply; matches with 75+ lenders on its loan page (100+ on its homepage); lender sets rate and fees; terms vary by applicant",
+      "limits": "",
+      "sourceUrl": "https://www.lendio.com/small-business-loans/",
+      "modeled": false
+    },
+    {
+      "name": "Bluevine",
+      "planName": "Line of credit and term loans",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners with 12+ months and $120,000+ revenue",
+      "notes": "line of credit up to $250,000; partner term loans up to $500,000 with terms up to 24 months; SBA 7(a) up to $350,000; needs 12+ months, $120,000 annual revenue, 625+ FICO; no monthly fees on its checking account",
+      "limits": "",
+      "sourceUrl": "https://www.bluevine.com/business-line-of-credit",
+      "modeled": false
+    },
+    {
+      "name": "OnDeck",
+      "planName": "Term loan and line of credit",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who want 12-24 month terms",
+      "notes": "loans $5,000-$400,000; lines of credit $6,000-$200,000; terms 12, 18 or 24 months; rates not published",
+      "limits": "",
+      "sourceUrl": "https://www.ondeck.com/",
+      "modeled": false
+    },
+    {
+      "name": "National Funding",
+      "planName": "Working capital and equipment",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who need $6,000 to $500,000",
+      "notes": "$6,000-$500,000; working capital terms 4-24 months with daily or weekly payments; equipment financing 2-5 years with monthly payments; rates not published",
+      "limits": "",
+      "sourceUrl": "https://www.nationalfunding.com/",
+      "modeled": false
+    },
+    {
+      "name": "Credibly",
+      "planName": "Working capital",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners with 6+ months in business",
+      "notes": "up to $600,000; factor rates as low as 1.11; needs 6+ months in business and 500+ credit score; daily, weekly or monthly payments",
+      "limits": "",
+      "sourceUrl": "https://www.credibly.com/",
+      "modeled": false
+    },
+    {
+      "name": "Fundbox",
+      "planName": "Line of credit and term loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who want a revolving line",
+      "notes": "Quote-based; no public price; products include line of credit, term loan and invoice financing",
+      "limits": "",
+      "sourceUrl": "https://fundbox.com/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$25,000 advance",
+      "seats": 1,
+      "monthlyVolume": 25
+    },
+    {
+      "name": "$50,000 advance",
+      "seats": 1,
+      "monthlyVolume": 50
+    },
+    {
+      "name": "$100,000 advance",
+      "seats": 1,
+      "monthlyVolume": 100
+    }
+  ],
+  "notes": []
+}

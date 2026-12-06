@@ -1,0 +1,383 @@
+{
+ "track": "alternatives",
+ "jobId": "mindmap-alternatives-2026-12-06",
+ "canonicalBase": "https://www.themodernwallet.com",
+ "candidates": [
+  {
+   "target": "/alternatives/prosper/",
+   "subject": "Prosper",
+   "title": "Prosper Alternatives 2026: Rates and Fees Compared",
+   "officialUrl": "https://www.prosper.com/",
+   "officialHosts": [
+    "www.prosper.com"
+   ],
+   "primaryKeyword": "prosper alternatives",
+   "readerQuestion": "What can I use instead of Prosper for a personal loan? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Upgrade, Best Egg, Upstart, LendingClub, OneMain Financial and SoFi are Prosper alternatives. Prosper lists APRs of 8.99% to 35.99% with a 1% to 9.99% origination fee, so $10,000 loses $100 to $999 at funding, against 1.85% to 9.99% at Upgrade and 0.99% to 9.99% at Best Egg.",
+   "counterexample": "A lower fee percentage is not the whole price: on $10,000 the fee gap between Prosper's 1% floor and Upgrade's 1.85% floor is $85, but a 5-year term raises total interest far more than that, and the lowest published APRs go only to the strongest applicants.",
+   "scenarios": [
+    {
+     "name": "$5,000 loan",
+     "seats": 1,
+     "monthlyVolume": 5
+    },
+    {
+     "name": "$10,000 loan",
+     "seats": 1,
+     "monthlyVolume": 10
+    },
+    {
+     "name": "$25,000 loan",
+     "seats": 1,
+     "monthlyVolume": 25
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Prosper",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want a 2-to-6-year fixed-rate loan",
+     "notes": "APRs 8.99%-35.99%; origination fee 1%-9.99% deducted from proceeds; terms 2-6 years; $2,000-$50,000; example: $10,000 over 3 years at 17.29% with an 8.99% fee is a 24.19% APR, $9,101 received, $357.97 a month",
+     "limits": "",
+     "sourceUrl": "https://www.prosper.com/personal-loans",
+     "modeled": false
+    },
+    {
+     "name": "Upgrade",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want terms up to 84 months",
+     "notes": "APRs 7.74%-35.99%; origination fee 1.85%-9.99% deducted from proceeds; terms 24-84 months; up to $50,000; no prepayment fees",
+     "limits": "",
+     "sourceUrl": "https://www.upgrade.com/personal-loans/",
+     "modeled": false
+    },
+    {
+     "name": "Best Egg",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers comparing mid-size loans",
+     "notes": "APRs 6.99%-35.99%; origination fee 0.99%-9.99% (at least 4.99% on terms of 4 years or longer); $2,000-$50,000; no prepayment fees",
+     "limits": "",
+     "sourceUrl": "https://www.bestegg.com/personal-loans/",
+     "modeled": false
+    },
+    {
+     "name": "Upstart",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want a large ceiling",
+     "notes": "APRs 6.1%-35.99%; borrow $1,000-$75,000; 3 or 5 year terms; origination fee varies by state and loan; no prepayment fees",
+     "limits": "",
+     "sourceUrl": "https://www.upstart.com/personal-loans",
+     "modeled": false
+    },
+    {
+     "name": "LendingClub",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who also want banking",
+     "notes": "APRs as low as 6.53% as published on its homepage; upper range not readable",
+     "limits": "",
+     "sourceUrl": "https://www.lendingclub.com/",
+     "modeled": false
+    },
+    {
+     "name": "OneMain Financial",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want fixed rates and 24-60 month terms",
+     "notes": "fixed APRs 11.99%-35.99%; terms 24-60 months; origination fee flat $25-$500 or 1%-10%",
+     "limits": "",
+     "sourceUrl": "https://www.onemainfinancial.com/personal-loans",
+     "modeled": false
+    },
+    {
+     "name": "SoFi",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who qualify for rate discounts",
+     "notes": "APR range not published on page; 0.25% autopay discount and 0.25% member discount available",
+     "limits": "",
+     "sourceUrl": "https://www.sofi.com/personal-loans/",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/upgrade/",
+   "subject": "Upgrade",
+   "title": "Upgrade Alternatives 2026: Rates and Fees Compared",
+   "officialUrl": "https://www.upgrade.com/",
+   "officialHosts": [
+    "www.upgrade.com"
+   ],
+   "primaryKeyword": "upgrade alternatives",
+   "readerQuestion": "What can I use instead of Upgrade for a personal loan? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Prosper, Best Egg, Upstart, LendingClub, OneMain Financial and SoFi are Upgrade alternatives. Upgrade lists APRs of 7.74% to 35.99% and a 1.85% to 9.99% origination fee, so $10,000 loses $185 to $999 at funding, against 1% to 9.99% at Prosper and $25 to $500 or 1% to 10% at OneMain.",
+   "counterexample": "A cheaper published fee floor does not decide the loan: Upgrade's 84-month terms lower the payment but raise total interest, a 5% fee on $10,000 is $500 at any of these lenders, and the lowest rates require autopay and paying off existing debt directly.",
+   "scenarios": [
+    {
+     "name": "$5,000 loan",
+     "seats": 1,
+     "monthlyVolume": 5
+    },
+    {
+     "name": "$10,000 loan",
+     "seats": 1,
+     "monthlyVolume": 10
+    },
+    {
+     "name": "$25,000 loan",
+     "seats": 1,
+     "monthlyVolume": 25
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Upgrade",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want terms up to 84 months",
+     "notes": "APRs 7.74%-35.99%; origination fee 1.85%-9.99% deducted from proceeds; terms 24-84 months; up to $50,000; example: $10,000 over 36 months at 17.59% APR (13.94% rate, 5% fee) is $9,500 received, $341.48 a month, $12,293.46 total",
+     "limits": "",
+     "sourceUrl": "https://www.upgrade.com/personal-loans/",
+     "modeled": false
+    },
+    {
+     "name": "Prosper",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want a 2-to-6-year term",
+     "notes": "APRs 8.99%-35.99%; origination fee 1%-9.99%; terms 2-6 years; $2,000-$50,000",
+     "limits": "",
+     "sourceUrl": "https://www.prosper.com/personal-loans",
+     "modeled": false
+    },
+    {
+     "name": "Best Egg",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers comparing mid-size loans",
+     "notes": "APRs 6.99%-35.99%; origination fee 0.99%-9.99% (at least 4.99% on terms of 4 years or longer); $2,000-$50,000; no prepayment fees",
+     "limits": "",
+     "sourceUrl": "https://www.bestegg.com/personal-loans/",
+     "modeled": false
+    },
+    {
+     "name": "Upstart",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want a large ceiling",
+     "notes": "APRs 6.1%-35.99%; borrow $1,000-$75,000; 3 or 5 year terms; origination fee varies by state and loan; no prepayment fees",
+     "limits": "",
+     "sourceUrl": "https://www.upstart.com/personal-loans",
+     "modeled": false
+    },
+    {
+     "name": "LendingClub",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who also want banking",
+     "notes": "APRs as low as 6.53% as published on its homepage; upper range not readable",
+     "limits": "",
+     "sourceUrl": "https://www.lendingclub.com/",
+     "modeled": false
+    },
+    {
+     "name": "OneMain Financial",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want fixed rates and 24-60 month terms",
+     "notes": "fixed APRs 11.99%-35.99%; terms 24-60 months; origination fee flat $25-$500 or 1%-10%",
+     "limits": "",
+     "sourceUrl": "https://www.onemainfinancial.com/personal-loans",
+     "modeled": false
+    },
+    {
+     "name": "SoFi",
+     "planName": "Personal loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who qualify for rate discounts",
+     "notes": "APR range not published on page; 0.25% autopay discount and 0.25% member discount available",
+     "limits": "",
+     "sourceUrl": "https://www.sofi.com/personal-loans/",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/lendio/",
+   "subject": "Lendio",
+   "title": "Lendio Alternatives 2026: Rates and Terms Compared",
+   "officialUrl": "https://www.lendio.com/",
+   "officialHosts": [
+    "www.lendio.com"
+   ],
+   "primaryKeyword": "lendio alternatives",
+   "readerQuestion": "What can I use instead of Lendio for a small business loan? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Bluevine, OnDeck, National Funding, Credibly and Fundbox are Lendio alternatives. Lendio charges $0 to apply and matches owners with 75+ lenders, while Credibly lists factor rates as low as 1.11, which costs $5,500 on a $50,000 advance.",
+   "counterexample": "A single lender is not automatically cheaper than a marketplace: Lendio costs $0 to apply and the lender sets the price, a factor rate of 1.11 costs $5,500 on $50,000 but a rate quoted weekly can cost more, and Bluevine's line needs $120,000 in annual revenue.",
+   "scenarios": [
+    {
+     "name": "$25,000 advance",
+     "seats": 1,
+     "monthlyVolume": 25
+    },
+    {
+     "name": "$50,000 advance",
+     "seats": 1,
+     "monthlyVolume": 50
+    },
+    {
+     "name": "$100,000 advance",
+     "seats": 1,
+     "monthlyVolume": 100
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Lendio",
+     "planName": "Loan marketplace",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners who want one application sent to many lenders",
+     "notes": "free to apply and no credit impact to apply; matches with 75+ lenders on its loan page (100+ on its homepage); lender sets rate and fees; terms vary by applicant",
+     "limits": "",
+     "sourceUrl": "https://www.lendio.com/small-business-loans/",
+     "modeled": false
+    },
+    {
+     "name": "Bluevine",
+     "planName": "Line of credit and term loans",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners with 12+ months and $120,000+ revenue",
+     "notes": "line of credit up to $250,000; partner term loans up to $500,000 with terms up to 24 months; SBA 7(a) up to $350,000; needs 12+ months, $120,000 annual revenue, 625+ FICO; no monthly fees on its checking account",
+     "limits": "",
+     "sourceUrl": "https://www.bluevine.com/business-line-of-credit",
+     "modeled": false
+    },
+    {
+     "name": "OnDeck",
+     "planName": "Term loan and line of credit",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners who want 12-24 month terms",
+     "notes": "loans $5,000-$400,000; lines of credit $6,000-$200,000; terms 12, 18 or 24 months; rates not published",
+     "limits": "",
+     "sourceUrl": "https://www.ondeck.com/",
+     "modeled": false
+    },
+    {
+     "name": "National Funding",
+     "planName": "Working capital and equipment",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners who need $6,000 to $500,000",
+     "notes": "$6,000-$500,000; working capital terms 4-24 months with daily or weekly payments; equipment financing 2-5 years with monthly payments; rates not published",
+     "limits": "",
+     "sourceUrl": "https://www.nationalfunding.com/",
+     "modeled": false
+    },
+    {
+     "name": "Credibly",
+     "planName": "Working capital",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners with 6+ months in business",
+     "notes": "up to $600,000; factor rates as low as 1.11; needs 6+ months in business and 500+ credit score; daily, weekly or monthly payments",
+     "limits": "",
+     "sourceUrl": "https://www.credibly.com/",
+     "modeled": false
+    },
+    {
+     "name": "Fundbox",
+     "planName": "Line of credit and term loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners who want a revolving line",
+     "notes": "Quote-based; no public price; products include line of credit, term loan and invoice financing",
+     "limits": "",
+     "sourceUrl": "https://fundbox.com/",
+     "modeled": false
+    }
+   ]
+  }
+ ]
+}

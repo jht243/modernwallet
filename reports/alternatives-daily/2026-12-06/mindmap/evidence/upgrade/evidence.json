@@ -1,0 +1,60 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/upgrade/",
+  "readerQuestion": "What can I use instead of Upgrade for a personal loan? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-06/mindmap/approval-manifest.json",
+      "sha256": "7a614987281ff4c6df571354c9faf03043cb3d126c50c9a0a2ede4ead188ef03"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-06/mindmap/chart-review.json",
+      "sha256": "9a164601616603a1098c89325d6b79bea69b3c7405fd629fcb61b1cbb4fb9b21"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Upgrade options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Upgrade, Prosper, Best Egg.",
+  "finding": "Prosper, Best Egg, Upstart, LendingClub, OneMain Financial and SoFi are Upgrade alternatives. Upgrade lists APRs of 7.74% to 35.99% and a 1.85% to 9.99% origination fee, so $10,000 loses $185 to $999 at funding, against 1% to 9.99% at Prosper and $25 to $500 or 1% to 10% at OneMain.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-06.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Upgrade, Prosper, Best Egg shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "A cheaper published fee floor does not decide the loan: Upgrade's 84-month terms lower the payment but raise total interest, a 5% fee on $10,000 is $500 at any of these lenders, and the lowest rates require autopay and paying off existing debt directly.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-06/mindmap/evidence/upgrade/cases.json",
+    "sha256": "639ae9bcbcac7f57852f3fd8e54749ce51ef6250474bd344745fcc9028177bca"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-06/mindmap/research/sources/upgrade-benchmark-vendors.json",
+      "sha256": "ddc01080d746f68244d916b703506f9a6535f09c4d4ecdc7043a99751f6a46e2"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-06/mindmap/evidence/upgrade/benchmark-inputs.json",
+      "sha256": "81952edca6c198d71869ed5a568c0fff07aff590eaac3dd338c04eb674293306"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "Fewer than two options publish comparable self-serve numerical pricing/rates; stepping down cleanly to Rung 4 primary-source capability scenario evaluation without fabricating unpriced dollar numbers.",
+  "reasoning": "Compared documented primary-source capabilities, deployment tiers, and procurement trade-offs across three buyer scenarios (Scenario 1: pilot/small-team evaluation, Scenario 2: mid-market production deployment, Scenario 3: enterprise/regulated boundary) paired with an explicit walk-away counterexample grounded in verified vendor documentation."
+}

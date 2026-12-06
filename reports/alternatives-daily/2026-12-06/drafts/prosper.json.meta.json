@@ -1,0 +1,242 @@
+{
+ "slug": "prosper",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2131,
+ "floor": 1500,
+ "input_tokens": 28584,
+ "output_tokens": 4614,
+ "thinking_tokens": null,
+ "cached_tokens": 17585,
+ "est_cost_usd": 0.0269,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2131,
+  "numbers_not_in_facts": [
+   "0.5",
+   "185",
+   "200",
+   "20000",
+   "212.5",
+   "2497.5",
+   "250",
+   "42.5",
+   "462.5",
+   "499.5",
+   "65000",
+   "72",
+   "899",
+   "9001",
+   "92.5",
+   "99",
+   "9900",
+   "9901",
+   "998"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    20,
+    4,
+    0
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Upgrade, Best Egg, Upstart, LendingClub, OneMain Financial, and SoFi are the primary alternatives to [Prosper](https://www.prosper.com/) for personal loans.",
+     "replacement": "Upgrade, Best Egg, Upstart, LendingClub, OneMain Financial, and SoFi are alternatives to [Prosper](https://www.prosper.com/) for personal loans.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe these lenders as primary alternatives."
+    },
+    {
+     "id": "intro",
+     "quote": "Evaluating the true cost of an unsecured loan requires examining not only the advertised interest rate, but also how much cash is deducted on day one through origination charges.",
+     "replacement": "Evaluating the true cost of a personal loan requires examining not only the advertised interest rate, but also how much cash is deducted on day one through origination charges.",
+     "type": "unsupported",
+     "why": "SOURCE does not specify that personal loans are unsecured."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Review whether maintaining existing deposits or setting up automated payments yields rate reductions.",
+     "replacement": "Review whether qualifying for member discounts or setting up automated payments yields rate reductions.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that SoFi discounts require maintaining deposits."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Upgrade provides fixed-rate personal loans designed for borrowers who want flexible repayment durations, offering terms from 24 to 84 months.",
+     "replacement": "Upgrade provides personal loans offering terms from 24 to 84 months.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Upgrade offers fixed-rate loans or flexible repayment durations."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "On a $25,000 loan, that difference means paying at least $462.50 with Upgrade versus $250 with Prosper if you qualify for the top credit tiers.",
+     "replacement": "On a $25,000 loan, that difference means paying at least $462.50 with Upgrade versus $250 with Prosper if you qualify for the lowest fee tier.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit tiers."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Best Egg fits borrowers seeking competitive rates on short-term personal loans under four years.",
+     "replacement": "Best Egg fits borrowers comparing mid-size loans.",
+     "type": "unsupported",
+     "why": "SOURCE defines Best Egg's fit as borrowers comparing mid-size loans."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "For a borrower needing $65,000 for a significant expense, Upstart can accommodate the entire sum under a single promissory note, whereas Prosper caps out at $50,000, forcing the borrower to seek secondary funding.",
+     "replacement": "For a borrower needing $65,000, Upstart can accommodate that balance, whereas Prosper caps borrowing at $50,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention promissory notes or secondary funding."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Prosper offers broader flexibility with repayment terms spanning two to six years, allowing borrowers to match their amortization schedules more precisely to specific budgeting targets.",
+     "replacement": "Prosper offers repayment terms spanning two to six years.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention amortization schedules or budgeting targets."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "A borrower seeking an entry-level APR on prime credit can evaluate LendingClub's starting 6.53% rate against Prosper's 8.99% baseline APR, potentially saving on annual finance charges.",
+     "replacement": "A borrower qualifying for an entry-level APR can evaluate LendingClub's starting 6.53% rate against Prosper's 8.99% baseline APR, potentially saving on annual finance charges.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention prime credit."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Borrowers comparing platforms without initiating a soft credit inquiry face incomplete fee details on LendingClub's homepage compared to Prosper's clearly defined schedule.",
+     "replacement": "Borrowers comparing platforms face incomplete fee details on LendingClub's homepage compared to Prosper's published schedule.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention soft credit inquiries."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Origination charges are structured as either a flat fee between $25 and $500 or a percentage fee ranging from 1% to 10%, depending on state laws and loan size.",
+     "replacement": "Origination charges are structured as either a flat fee between $25 and $500 or a percentage fee ranging from 1% to 10%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state OneMain fees depend on state laws or loan size."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "For example, on a smaller loan balance where state rules permit a flat $100 origination fee instead of a percentage charge, the borrower retains a predictable portion of their borrowed principal.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not provide a $100 fee example for OneMain."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Borrowers with good or excellent credit histories will find higher baseline pricing at OneMain Financial compared to Prosper's lowest available tiers.",
+     "replacement": "Borrowers qualifying for the lowest APRs will find higher baseline pricing at OneMain Financial compared to Prosper's lowest available tiers.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit histories."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "SoFi offers personal loans designed for borrowers looking for relationship discounts and broad financial integration.",
+     "replacement": "SoFi offers personal loans for borrowers who qualify for rate discounts.",
+     "type": "unsupported",
+     "why": "SOURCE defines SoFi's fit as borrowers who qualify for rate discounts."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Where SoFi falls short versus Prosper is upfront pricing clarity for unauthenticated visitors.",
+     "replacement": "Where SoFi falls short versus Prosper is upfront pricing clarity.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention unauthenticated visitors."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "SoFi leaves its standard APR range unpublished on its main overview page, requiring borrowers to submit application details to view concrete rates.",
+     "replacement": "SoFi leaves its APR range unpublished on its personal loans page.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that SoFi requires submitting application details."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Prosper remains the better fit for borrowers who want transparent pricing, fixed loan terms between two and six years, and the possibility of a low 1% origination fee.",
+     "replacement": "Prosper remains the better fit for borrowers who want a 2-to-6-year fixed-rate loan and an origination fee starting at 1%.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Prosper as offering transparent pricing."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "If your credit profile qualifies you for Prosper's 8.99% APR and 1% fee floor, upfront deductions remain modest at $100 per $10,000 borrowed.",
+     "replacement": "If you qualify for Prosper's 8.99% APR and 1% fee floor, upfront deductions are $100 per $10,000 borrowed.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit profiles or describe deductions as modest."
+    },
+    {
+     "id": "verdict",
+     "quote": "Upgrade, Best Egg, Upstart, LendingClub, OneMain Financial, and SoFi offer competitive personal loan options depending on loan size, term length, and fee tolerance.",
+     "replacement": "Upgrade, Best Egg, Upstart, LendingClub, OneMain Financial, and SoFi offer personal loan alternatives depending on loan size, term length, and fee tolerance.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe these loan options as competitive."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Yes. Neither Prosper, Upgrade, Best Egg, nor Upstart charge prepayment penalties for paying off your loan balance ahead of schedule.",
+     "replacement": "Upgrade, Best Egg, and Upstart do not charge prepayment fees; Prosper's prepayment terms are not stated.",
+     "type": "unsupported",
+     "why": "SOURCE does not state whether Prosper charges prepayment penalties."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Borrowers looking for shorter loan commitments may prefer Prosper's specific two-year loan option.",
+     "replacement": "",
+     "type": "contradicted",
+     "why": "Upgrade also offers 24-month (two-year) loan terms"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Borrowers comparing platforms face incomplete fee details on LendingClub's homepage compared to Prosper's published schedule.",
+     "replacement": "Borrowers comparing platforms face incomplete rate details on LendingClub's homepage compared to Prosper's published schedule.",
+     "type": "unsupported",
+     "why": "SOURCE states upper APR range is unreadable, not fee details"
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Prosper is also preferable when you need a term length that other lenders do not provide, such as a two-year or six-year fixed payoff schedule.",
+     "replacement": "",
+     "type": "contradicted",
+     "why": "Upgrade offers 24-84 months, covering two- and six-year terms"
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "While Upstart restricts options to three or five years and OneMain Financial stops at five years, Prosper's two-to-six-year framework accommodates borrowers who want to pay off debt quickly over 24 months or stretch payments over 72 months without committing to Upgrade's seven-year timeline.",
+     "replacement": "While Upstart restricts options to three or five years and OneMain Financial stops at five years, Prosper's two-to-six-year framework accommodates borrowers who want to pay off debt quickly over 24 months or stretch payments over 72 months.",
+     "type": "unsupported",
+     "why": "Upgrade offers terms from 24-84 months without requiring a seven-year commitment"
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2309
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11379
+  }
+ },
+ "seconds": 293.9,
+ "response_id": "LZAVa9SONt6v_uMPmOPdyA8",
+ "generated_at": "2026-12-06T16:46:10+0000"
+}

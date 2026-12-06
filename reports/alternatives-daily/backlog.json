@@ -8041,10 +8041,114 @@
           "at": "2026-12-04T16:40:44+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-04"
+        },
+        {
+          "at": "2026-12-06T16:38:38+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.prosper.com/)"
+        },
+        {
+          "at": "2026-12-06T16:38:48+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-06"
+        },
+        {
+          "at": "2026-12-06T16:57:10+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-06T17:00:39+00:00",
+          "status": "in_progress",
+          "note": "drafted; audited; fixed",
+          "fields": [
+            "slug",
+            "writer"
+          ]
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-04T16:40:44+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-06T17:00:39+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-06T16:38:38+00:00",
+        "checkedUrl": "https://www.prosper.com/",
+        "chars": 9250
+      },
+      "claimedOn": "2026-12-06",
+      "attempts": 1,
+      "lastNextAt": "2026-12-06T16:38:48+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "| LendingClub | APRs as low as 6.53%; upper APR range not published on homepage | ... Where LendingClub falls short versus Prosper is transparency around upper-tier rates on its primary landing page.",
+            "problem": "False against the vendor's own site (cache of https://www.lendingclub.com/ today): the page footnote publishes APR 5.96% to 35.99% including origination fee, origination fees mostly 0% to 8%, loans $1,000 to $75,000 and 24 to 84 month terms, and the site is branded 'Happen Bank, formerly LendingClub'. The 'falls short on transparency' argument and the table row rest on the false premise. Also makes the FAQ 'highest borrowing limit is Upstart $75,000' incomplete, since LendingClub/Happen Bank also lists $75,000.",
+            "fix": "Rewrite the LendingClub entry from lendingclub.com as checked today: the site now brands itself 'Happen Bank, formerly LendingClub', lists 'APRs as low as 6.53%', and its footer states APR 5.96% to 35.99% including origination fee, most origination fees 0% to 8%, loans $1,000 to $75,000, terms 24 to 84 months. Replace the 'upper range not published' wording in the table row, the section, the verdict/FAQ comparisons and the transparency argument; name the brand as the site does. Update the highest-limit FAQ to say Upstart and LendingClub both list up to $75,000.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Upgrade, Best Egg, and Upstart do not charge prepayment fees; Prosper's prepayment terms are not stated.",
+            "problem": "Contradicted by Prosper's own pages (prosper.com/personal-loans: 'Never a prepayment penalty'; rate page: 'No prepayment penalties'). The subject's own fact is stated wrongly, and the FAQ title asks about Prosper.",
+            "fix": "Answer: 'Prosper, Upgrade, Best Egg and Upstart each state no prepayment penalty.' Also fix the matching claims in the Upgrade/Upstart sections if they imply Prosper differs.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "- **Origination Fee Structure:** Determine whether ... | - **Repayment Term Windows:** ...",
+            "problem": "Rendered HTML shows literal asterisks ('<li>**Origination Fee Structure:** ...') in all four list items. The site renderer does not convert bold markers in this list context, so readers see raw markdown. Mid-sentence bold labels are also formatting slop under _anti-ai-language.md.",
+            "fix": "Remove the ** markers and write the four criteria as plain list items (or short prose sentences) with the label followed by a colon, then rebuild and confirm no '**' in dist/alternatives/prosper/index.html.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "The platform assesses no prepayment penalties if you choose to pay down the balance early. / the platform assesses no prepayment penalties for early payoff. / The platform does not publish its full upper APR range / Borrowers comparing platforms face incomplete rate details",
+            "problem": "Coy abstraction ('the platform', 'platforms') where the product name belongs, on a page that names its subject. Single-instance hard fail under _anti-ai-language.md. Four occurrences (Upgrade, Upstart, LendingClub sections, intro P2 'online lending platforms', criteria list 'Platforms charging').",
+            "fix": "Replace each with the lender's name (Upgrade, Upstart, LendingClub) or 'lenders'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Prosper Alternatives page has no 'Who This Is Not For' or 'What Would Change Our Answer' section",
+            "problem": "Page rule 5 and the Required Page Elements gate require both on a page that picks winners ('Upgrade is better for extended terms', 'Prosper remains the better fit'). Grep of the rendered page for 'change our answer' and 'not for' returns 0 hits. The walk-away sentence covers only part of 'who is not served'.",
+            "fix": "Add a short 'Who This Is Not For' passage and a 'What Would Change Our Answer' passage (for example, a Prosper fee floor rising above Upgrade's 1.85%, or Prosper changing its 6-year term cap), inside stillBetterFit or the verdict, in plain prose with the figures already verified.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "Sentences 1-19 of body prose all fall in the long (15+ words) band; many exceed 30 words (e.g. 'Prosper provides terms from 2 to 6 years, whereas Upgrade offers terms from 24 to 84 months, and OneMain Financial restricts terms between 24 and 60 months.')",
+            "problem": "GATE Sentence rhythm: a run of 10+ consecutive sentences in one length band fails (measured run: 19; band distribution short 3 / medium 16 / long 62 of 81). Several overloaded sentences of 35 to 42 words chain three ideas.",
+            "fix": "Break the longest chained sentences at their natural joints and vary lengths; do not pad. Priority: intro P1, the two Prosper/Upgrade worked-example sentences in chooseSection, and the term-window criteria.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F7",
+            "quote": "Evaluating the true cost of a personal loan requires examining not only the advertised interest rate ... upfront origination charges dramatically alter the usable capital disbursed to your bank account.",
+            "problem": "Nominalized subject ('Evaluating ... requires examining'), inflated hype adverb ('dramatically', 'substantial differences'), abstract 'usable capital'. Fails the say-it-out-loud and meaning-bar tests. Also 'Upgrade is better for extended terms ... Upstart accommodates higher loan balances' in the verdict is ranking language, which the site adapter forbids ('fits people who...').",
+            "fix": "Rewrite as plain statements: 'The advertised rate is half the cost. The origination fee comes out of the loan before you receive it.' Change verdict to 'fits borrowers who...' phrasing.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "Verdict ends: '...and Upstart accommodates higher loan balances up to $75,000.' / page closes on FAQ and disclaimer",
+            "problem": "Page rule 5 requires closing on a concrete next action carrying the primary keyword. No next-action sentence with 'Prosper alternative' exists after the verdict.",
+            "fix": "End the verdict with one sentence such as: 'Enter your loan amount and each lender's fee range in the personal loan calculator to see your cash at funding for any Prosper alternative.'",
+            "hard_blocker": false
+          },
+          {
+            "id": "F9",
+            "quote": "Evidence packet reports/alternatives-daily/2026-12-06/mindmap/evidence/prosper/output.json",
+            "problem": "The packet's model output is empty ('lowestCostVendor: N/A', zero quotes) and evidence.json carries stale boilerplate ('API token rates', 'seat, cap, and overage'), so no deterministic artifact backs the page's 3-scenario table. I replayed the table independently: 1% vs 1.85% of $5,000/$10,000/$25,000 gives fee gaps $42.50/$85/$212.50; 9.99% gives $499.50/$999/$2,497.50; $10,000 less 8.99% is $9,101; Prosper's published payment $357.97 and Upgrade's $341.48 and total $12,293.46 reproduce from the stated rates. Math on the page is correct.",
+            "fix": "Record the corrected scenario inputs in evidence/prosper/benchmark-inputs.json so output.json reproduces the table. No page change.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-06T16:57:10+00:00"
+      },
+      "writer": "content_gen",
+      "slug": "prosper"
     },
     {
       "vendor": "Upgrade",
@@ -8066,10 +8170,121 @@
           "at": "2026-12-04T16:40:44+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-04"
+        },
+        {
+          "at": "2026-12-06T16:38:38+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.upgrade.com/)"
+        },
+        {
+          "at": "2026-12-06T16:38:48+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-06"
+        },
+        {
+          "at": "2026-12-06T16:57:10+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-06T17:00:39+00:00",
+          "status": "in_progress",
+          "note": "drafted; audited; fixed",
+          "fields": [
+            "slug",
+            "writer"
+          ]
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-04T16:40:44+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-06T17:00:39+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-06T16:38:38+00:00",
+        "checkedUrl": "https://www.upgrade.com/",
+        "chars": 40685
+      },
+      "claimedOn": "2026-12-06",
+      "attempts": 1,
+      "lastNextAt": "2026-12-06T16:38:48+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "| Small project loan | $5,000 | 0.99% (Best Egg) ... | Mid-balance loan | $10,000 | 1.00% (Prosper) ... | Major consolidation | $25,000 | 1.85% (Upgrade) | $462.50 | $24,537.50 | 10.00% (OneMain Financial) | $2,500.00 | $22,500.00",
+            "problem": "Scenario table is internally inconsistent. The column is labeled 'Lowest Published Fee Rate' but names a different lender per row: at $10,000 Best Egg's 0.99% ($99) is lower than the 1.00% shown, and at $25,000 both Prosper (1%, $250) and Best Egg (0.99%, $247.50) are lower than the 1.85% shown. The 'Highest' column shows 9.99% for two rows and 10.00% (OneMain) for the third. Replay of the math shows the arithmetic per cell is right but the lowest/highest selection is wrong, so the 3-scenario model misstates the market floor and ceiling.",
+            "fix": "Use one consistent definition: lowest published percentage fee across the compared lenders (0.99% Best Egg) and highest (10.00% OneMain) in all three rows, or switch to Upgrade-vs-Prosper columns like the Prosper page. Recompute: $5,000 at 0.99% = $49.50 / $4,950.50; $10,000 = $99 / $9,901; $25,000 = $247.50 / $24,752.50; at 10% = $500 / $1,000 / $2,500.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "| LendingClub | APRs as low as 6.53% on homepage; upper range not readable; banking features available | ... LendingClub falls short versus Upgrade in terms of fee and pricing visibility.",
+            "problem": "False against lendingclub.com today: the footnote publishes APR 5.96% to 35.99% including origination fee, origination fees mostly 0% to 8%, loans $1,000 to $75,000, terms 24 to 84 months, and the site is 'Happen Bank, formerly LendingClub'. 'Not readable' is a writer limitation presented as a vendor fact. The section's argument and the FAQ 'highest limit is Upstart' (LendingClub also lists $75,000) rely on this.",
+            "fix": "Rewrite the LendingClub entry from lendingclub.com as checked today: the site now brands itself 'Happen Bank, formerly LendingClub', lists 'APRs as low as 6.53%', and its footer states APR 5.96% to 35.99% including origination fee, most origination fees 0% to 8%, loans $1,000 to $75,000, terms 24 to 84 months. Replace the 'upper range not published' wording in the table row, the section, the verdict/FAQ comparisons and the transparency argument; name the brand as the site does.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "- **Origination Fee Deductions**: ... - **Maximum Term Length**: ... - **Maximum Borrowing Limits**: ... - **Rate Reductions**: ...",
+            "problem": "Rendered HTML contains literal '**' markers in all four list items; readers see raw markdown. Mid-sentence bold labels are formatting slop.",
+            "fix": "Remove the ** markers, rebuild, and confirm dist/alternatives/upgrade/index.html has no '**'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "The platform charges no prepayment penalties. / The lender does not display its full upper APR range / Platforms like SoFi provide rate discounts",
+            "problem": "Coy abstractions ('the platform', 'the lender', 'Platforms') where the product name belongs. Single-instance hard fail.",
+            "fix": "Use Best Egg, LendingClub and SoFi by name.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Upgrade remains the superior option for borrowers who require extended repayment horizons ... / whereas Upgrade remains the top option when an 84-month term is required ... / Upgrade delivers straightforward terms.",
+            "problem": "Ranking/recommendation language ('superior option', 'top option') violates the ModernWallet adapter: pages list products and published fees and never rank ('fits people who...'). 'remains'/'still' also presupposes a prior state for readers who arrived cold.",
+            "fix": "Rewrite as 'Upgrade fits borrowers who need a repayment term longer than 72 months; Prosper tops out at 72 months and Upstart and OneMain at 60.' Remove 'top', 'superior', 'remains'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "Upgrade page has no 'Who This Is Not For' or 'What Would Change Our Answer' section",
+            "problem": "Required by page rule 5 and the Required Page Elements gate on a page that picks a winner. Rendered page contains no 'change our answer' or 'not for' text. The walk-away sentence ('Walk away if an 84-month term lowers your monthly payment but raises total interest') covers only part.",
+            "fix": "Add short 'Who This Is Not For' and 'What Would Change Our Answer' passages using verified figures (for example, Best Egg dropping its 4.99% floor for 4-year-plus terms, or Upgrade's fee floor changing).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F7",
+            "quote": "Borrowers looking at alternatives find different fee floors... / Origination fees reduce the actual cash disbursed to your bank account, meaning that a borrower needing an exact dollar amount for home improvements or debt payoff must request a larger gross loan amount",
+            "problem": "GATE Sentence rhythm: measured run of 13 consecutive long-band sentences (band distribution short 4 / medium 9 / long 59 of 72) and several 35 to 42 word chained sentences, including the P1 sentence of 41 words and the Upgrade example sentence of 42 words.",
+            "fix": "Split the chained sentences at their joints and mix lengths; do not pad.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F8",
+            "quote": "OneMain Financial fits borrowers who value fixed monthly payments and flexible origination structures, particularly on smaller loans where a flat fee of $25 to $100 may represent a smaller deduction",
+            "problem": "Invented range. OneMain's own page says the flat fee ranges from $25 to $500; '$25 to $100' is not published. The example '$5,000 loan with a $100 flat fee = 2%' is arithmetic on an assumed number, not a published figure.",
+            "fix": "Say 'a flat fee of $25 to $500' and label the $100 case 'for example, a $100 flat fee on a $5,000 loan is 2%'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F9",
+            "quote": "Before signing loan agreements, test your monthly cash flow with a personal loan calculator ... Key criteria to evaluate when selecting among side-by-side comparisons include:",
+            "problem": "Verify/test directive with a vague link, and 'Key' as filler per the inflated-word list; the body-prose 'Check whether the fee is taken from proceeds upfront' is an unlinked directive. Closing line of the page has no concrete next action with the keyword.",
+            "fix": "Replace with 'Enter a loan amount and fee in the personal loan calculator to see the cash you receive.' and end the verdict with a concrete next step naming 'Upgrade alternative'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F10",
+            "quote": "Evidence packet output.json for upgrade",
+            "problem": "Packet output is empty (N/A, zero quotes) and evidence.json has stale API-token/seat boilerplate, so no artifact backs the page's table. My replay: Upgrade example (13.94% over 36 months on $10,000) yields $341.48/month and $12,293.46 total, matching Upgrade's own disclosure; Prosper $357.97 matches; 5% fee gross-up $10,526 is correct; Best Egg 4.99% on $10,000 is $499. Other cells in the table reproduce except the selection issue in F1.",
+            "fix": "Update benchmark-inputs.json so output.json reproduces the corrected table.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-06T16:57:10+00:00"
+      },
+      "writer": "content_gen",
+      "slug": "upgrade"
     },
     {
       "vendor": "Lendio",
@@ -8091,10 +8306,142 @@
           "at": "2026-12-04T16:40:44+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-04"
+        },
+        {
+          "at": "2026-12-06T16:38:38+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.lendio.com/)"
+        },
+        {
+          "at": "2026-12-06T16:38:48+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-06"
+        },
+        {
+          "at": "2026-12-06T16:57:10+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-06T17:00:39+00:00",
+          "status": "in_progress",
+          "note": "drafted; audited; fixed",
+          "fields": [
+            "slug",
+            "writer"
+          ]
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-04T16:40:44+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-06T17:00:39+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-06T16:38:38+00:00",
+        "checkedUrl": "https://www.lendio.com/",
+        "chars": 9077
+      },
+      "claimedOn": "2026-12-06",
+      "attempts": 1,
+      "lastNextAt": "2026-12-06T16:38:48+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Equipment financing ... a $500,000 equipment financing over the 5-year maximum is about $8,333 a month in principal before cost.",
+            "problem": "National Funding's own site (nationalfunding.com) lists Equipment Financing and Leasing 'Up to $150,000'; the $6,000 to $500,000 range belongs to Working Capital Loans only. The page's worked example combines the $500,000 working-capital ceiling with the 5-year equipment term, a product that does not exist. The table row and bestFit 'owners who need $6,000 to $500,000' also blend the two products.",
+            "fix": "Split the row: working capital $6,000 to $500,000 with 4 to 24 month terms; equipment financing up to $150,000 with 2 to 5 year terms. Replace the example with $150,000 over 60 months (about $2,500 a month in principal before cost).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Credibly requires a minimum of 6 months in business and a personal credit score of at least 500. / Credibly provides direct working capital up to $600,000 ... for owners with at least 6 months in operation and a 500+ credit score.",
+            "problem": "Omits Credibly's published $15,000+ monthly revenue requirement ($180,000 a year), which is higher than the $120,000 annual floor the page criticizes at Bluevine. The FAQ asks for 'minimum qualification criteria' and the page says Bluevine's revenue floor 'excludes early-stage enterprises' and that Credibly suits 'lower credit scores or shorter histories'. Readers get the opposite impression from Credibly's own page.",
+            "fix": "Add '$15,000+ in monthly revenue' to the table row, section, FAQ and verdict, and drop the framing that Credibly has the lower revenue bar.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "| OnDeck | ... rates not published (quote-based) | / OnDeck does not publish rates publicly.",
+            "problem": "False against ondeck.com today: the page states 'The average rate for term loans is 53.2% APR and the average rate for lines of credit is 59.8% APR' (half-year ending June 30, 2026). The page also loses that only select customers qualify for the $400K loan amount and that OnDeck's lowest rates are for the strongest applicants.",
+            "fix": "State: 'Quote-based pricing; OnDeck publishes average rates of 53.2% APR on term loans and 59.8% APR on lines of credit (half-year ending June 30, 2026). Loans of $400K go to select customers with strong credit and verified revenue.' Update the table row and OnDeck section; revisit 'quote matters more than headline limit' accordingly.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Because Fundbox publishes no price, there is no published number to model, and an honest comparison stops at product type",
+            "problem": "'honest' is a single-instance hard ban in _anti-ai-language.md applied to a comparison. Also unsupported and inverted logic: it is the page's own comparison, not honesty, that stops.",
+            "fix": "Rewrite: 'Fundbox publishes no price, so there is no number to model; the comparison stops at product type.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "This provider fits owners who need $6,000 to $500,000. / The company provides term loans ranging from $5,000 to $400,000",
+            "problem": "Coy abstractions ('This provider', 'The company') where National Funding and OnDeck belong. Single-instance hard fail on a page that names its subjects.",
+            "fix": "Name National Funding and OnDeck in those sentences.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "**Marketplace vs. Direct Funding Models** Lendio submits ... **Minimum Time in Business Hurdles** ... **Annual Revenue Thresholds** ... **Credit Score Floors** ... **Payment Frequency and Cash Flow Impact**",
+            "problem": "Literal '**' markers render on the page in five paragraphs (confirmed in dist/alternatives/lendio/index.html: '<p>**Marketplace vs. Direct Funding ...'). Raw markdown is visible, and bold run-in labels with no blank line are not headings. Also 'Marketplace vs. Direct Funding Models' paragraph is a single sentence under a label.",
+            "fix": "Convert the five labels to plain sentences or a real list without ** markers, merge the one-sentence marketplace paragraph into the next, rebuild and confirm no '**' in the output.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F7",
+            "quote": "| FAQ: How does Lendio make money if it is free to apply? | Lendio charges $0 to applicants.",
+            "problem": "The answer does not answer the question and leaves the reader with the problem. Lendio's own footer discloses 'Compensation may be received from lenders for referrals or funded loans, which may impact the placement of financing offers.' Omitting this on a page that tells readers the marketplace is the lower-friction route is a material omission.",
+            "fix": "Answer from the vendor's disclosure: Lendio does not make loans; its lender partners pay it for referrals or funded loans, and Lendio states that compensation may affect which offers appear first.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F8",
+            "quote": "1.11 factor rate ... Credibly's baseline published factor rate of 1.11 ... a factor rate quoted weekly can cost more",
+            "problem": "Credibly's site says 'Factor rates as low as 1.11' and 'Best factor rates are available to merchants with excellent credit and financial strength.' The page calls the best-case rate a 'baseline', so the 3-scenario table shows the cheapest possible payback as if typical. 'A factor rate quoted weekly can cost more' has no source on Credibly's or Lendio's site. Arithmetic itself is right (27,750 / 55,500 / 111,000).",
+            "fix": "Label the column 'Lowest Published Factor Rate (1.11, best credit only)' and say the figures are a floor. Remove the weekly-quote claim or source it.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F9",
+            "quote": "Bluevine: Pricing, Caps, and Tradeoffs vs. Lendio (and the same formula on four other H2s)",
+            "problem": "Headline tells: colon splicing a topic to a second promise plus a three-item list ('Pricing, Caps, and Tradeoffs') repeated verbatim on five headings. Fails the headline-tell scan; also the heading lists 'Pricing' where the body admits no price exists.",
+            "fix": "Use 'Bluevine' / 'OnDeck' etc. as the Prosper and Upgrade pages do, or one clause such as 'Bluevine Requirements and Loan Sizes'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F10",
+            "quote": "Bluevine's SBA 7(a) ... FICO credit score of 625 ... annual revenue",
+            "problem": "Acronyms SBA, FICO (and 7(a)) are never defined on first use, which the SEO standard requires for every acronym.",
+            "fix": "Write 'Small Business Administration (SBA) 7(a) loans' and 'Fair Isaac Corporation (FICO) score' on first use.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F11",
+            "quote": "Lendio page has no 'Who This Is Not For' or 'What Would Change Our Answer' section",
+            "problem": "Required by page rule 5 and the Required Page Elements gate. Rendered page has no 'change our answer' or 'not for' text. The walk-away sentence exists but is a muddled claim ('Walk away if you assume a single lender is automatically cheaper').",
+            "fix": "Add the two passages with verified figures (for example, what changes the verdict if Lendio's lender count or credit-impact policy changes, or if Credibly publishes a higher floor).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F12",
+            "quote": "Lendio matches owners across a network of 75+ lenders on its loan page ... Lendio charges $0 to apply and operates as an online marketplace matching applicants with 75+ lenders.",
+            "problem": "Lendio's loan-page FAQ says 'We work with more than 100 lenders and funders' and its homepage says '100+ lenders' while its loan page says '75+ lenders'. The page repeats '75+' 11 times and the second intro paragraph restates the first paragraph. Counts are as published but the restatement and repetition (intro P2, 'A single application allows Lendio to match ... 75+ lenders. ... Lendio charges $0 ... 75+ lenders.') fail the restatement check.",
+            "fix": "State both counts once ('75+ on its loan page, 100+ on its homepage') and delete the repeated sentences in stillBetterFit.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F13",
+            "quote": "Evidence packet output.json for lendio",
+            "problem": "Packet output is empty (N/A, zero quotes) and evidence.json carries stale 'API token'/'seat' boilerplate, so no deterministic artifact backs the page's table. My replay of the table reproduces: $25,000 x 1.11 = $27,750 ($2,750), $50,000 = $55,500 ($5,500), $100,000 = $111,000 ($11,000). Principal-per-month figures ($20,833, $417, $16,667, $1,500, $2,313) are correct arithmetic. Body prose measured 1,571 words, which clears the 1,500 floor by 5%.",
+            "fix": "Update benchmark-inputs.json so output.json reproduces the table. No page change needed beyond F1/F8.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-06T16:57:10+00:00"
+      },
+      "writer": "content_gen",
+      "slug": "lendio"
     },
     {
       "vendor": "Capital One 360",

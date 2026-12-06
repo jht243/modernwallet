@@ -1,0 +1,49 @@
+{
+  "mode": "saas-tco",
+  "subject": "Lendio",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "N/A"
+  ],
+  "scenarios": [
+    {
+      "scenario": "$25,000 advance",
+      "lowestCostVendor": "N/A",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {}
+    },
+    {
+      "scenario": "$50,000 advance",
+      "lowestCostVendor": "N/A",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {}
+    },
+    {
+      "scenario": "$100,000 advance",
+      "lowestCostVendor": "N/A",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {}
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "$25,000 advance",
+        "N/A ($0.00/mo)"
+      ],
+      [
+        "$50,000 advance",
+        "N/A ($0.00/mo)"
+      ],
+      [
+        "$100,000 advance",
+        "N/A ($0.00/mo)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,81 @@
+{"url": "https://fundbox.com/", "method": "plain", "status": 200, "chars": 7030, "errors": [], "grep_matches": 0}
+[no lines matched --grep; showing page preview]
+Embedded Financing built for Platforms | Fundbox
+Skip to main content
+For Platforms
+For Businesses
+Products
+Resources
+Log in
+Apply now
+Log in
+Apply now
+For Platforms
+For Businesses
+Products
+Working Capital
+Line of Credit
+Term Loan
+Spend Capital
+Purchase Financing
+SMB Card
+Receivables Capital
+Invoice Financing
+Revenue Based Financing
+Resources
+Company
+About us
+Blogs
+Careers
+Contact
+Get Support
+(opens in new tab)
+Partner with Fundbox
+Developers
+API docs
+(opens in new tab)
+Apply now
+Fundbox — The capital layer behind the small business economy
+Global capital funded
+$7,000,000,000
+Fast, flexible funding
+backed by 12+ years of proven experience
+backed by 12+ years of proven experience
+powered by modular capital infrastructure
+trusted by hundreds of thousands of businesses
+backed by 12+ years of proven experience
+Partner with Fundbox
+Apply now
+Trusted by our partners & small business customers
+Unlock growth with built-in capital
+Expand what your platform can offer with capital products designed around how your businesses operate.
+Product Suite
+Products across the cash-flow cycle
+Capital infrastructure
+End-to-end capabilities, right out of the box
+$7B+
+total capital funded
+99%
+automated underwriting
+40+
+partners supported
+PRODUCTS
+Make capital a
+core
+offering in your platform
+6+
+products
+to meet your customers’ needs
+Launch with Fundbox
+Line of Credit
+Customers draw what they need, and every payment frees up credit to draw again.
+Term Loan
+A one-time loan with a fixed term and fixed payments. The full cost is clear before they accept.
+Invoice Financing
+Customers draw against eligible open invoices up to their credit limit. Repayment terms are chosen per invoice, so funding lines up with when that invoice actually gets paid.
+Revenue Based Financing
+A one-time advance repaid as a share of ongoing sales, so payments move with the business.
+Purchase Financing
+Funding that offers businesses the ability to cover any purchase or expense, from inventory to payroll.
+SMB Card
+A card

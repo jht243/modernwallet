@@ -1,0 +1,97 @@
+{
+  "reviewer": "audit-subagent",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "id": "F1",
+      "quote": "Equipment financing ... a $500,000 equipment financing over the 5-year maximum is about $8,333 a month in principal before cost.",
+      "problem": "National Funding's own site (nationalfunding.com) lists Equipment Financing and Leasing 'Up to $150,000'; the $6,000 to $500,000 range belongs to Working Capital Loans only. The page's worked example combines the $500,000 working-capital ceiling with the 5-year equipment term, a product that does not exist. The table row and bestFit 'owners who need $6,000 to $500,000' also blend the two products.",
+      "fix": "Split the row: working capital $6,000 to $500,000 with 4 to 24 month terms; equipment financing up to $150,000 with 2 to 5 year terms. Replace the example with $150,000 over 60 months (about $2,500 a month in principal before cost).",
+      "hard_blocker": true
+    },
+    {
+      "id": "F2",
+      "quote": "Credibly requires a minimum of 6 months in business and a personal credit score of at least 500. / Credibly provides direct working capital up to $600,000 ... for owners with at least 6 months in operation and a 500+ credit score.",
+      "problem": "Omits Credibly's published $15,000+ monthly revenue requirement ($180,000 a year), which is higher than the $120,000 annual floor the page criticizes at Bluevine. The FAQ asks for 'minimum qualification criteria' and the page says Bluevine's revenue floor 'excludes early-stage enterprises' and that Credibly suits 'lower credit scores or shorter histories'. Readers get the opposite impression from Credibly's own page.",
+      "fix": "Add '$15,000+ in monthly revenue' to the table row, section, FAQ and verdict, and drop the framing that Credibly has the lower revenue bar.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F3",
+      "quote": "| OnDeck | ... rates not published (quote-based) | / OnDeck does not publish rates publicly.",
+      "problem": "False against ondeck.com today: the page states 'The average rate for term loans is 53.2% APR and the average rate for lines of credit is 59.8% APR' (half-year ending June 30, 2026). The page also loses that only select customers qualify for the $400K loan amount and that OnDeck's lowest rates are for the strongest applicants.",
+      "fix": "State: 'Quote-based pricing; OnDeck publishes average rates of 53.2% APR on term loans and 59.8% APR on lines of credit (half-year ending June 30, 2026). Loans of $400K go to select customers with strong credit and verified revenue.' Update the table row and OnDeck section; revisit 'quote matters more than headline limit' accordingly.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F4",
+      "quote": "Because Fundbox publishes no price, there is no published number to model, and an honest comparison stops at product type",
+      "problem": "'honest' is a single-instance hard ban in _anti-ai-language.md applied to a comparison. Also unsupported and inverted logic: it is the page's own comparison, not honesty, that stops.",
+      "fix": "Rewrite: 'Fundbox publishes no price, so there is no number to model; the comparison stops at product type.'",
+      "hard_blocker": true
+    },
+    {
+      "id": "F5",
+      "quote": "This provider fits owners who need $6,000 to $500,000. / The company provides term loans ranging from $5,000 to $400,000",
+      "problem": "Coy abstractions ('This provider', 'The company') where National Funding and OnDeck belong. Single-instance hard fail on a page that names its subjects.",
+      "fix": "Name National Funding and OnDeck in those sentences.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F6",
+      "quote": "**Marketplace vs. Direct Funding Models** Lendio submits ... **Minimum Time in Business Hurdles** ... **Annual Revenue Thresholds** ... **Credit Score Floors** ... **Payment Frequency and Cash Flow Impact**",
+      "problem": "Literal '**' markers render on the page in five paragraphs (confirmed in dist/alternatives/lendio/index.html: '<p>**Marketplace vs. Direct Funding ...'). Raw markdown is visible, and bold run-in labels with no blank line are not headings. Also 'Marketplace vs. Direct Funding Models' paragraph is a single sentence under a label.",
+      "fix": "Convert the five labels to plain sentences or a real list without ** markers, merge the one-sentence marketplace paragraph into the next, rebuild and confirm no '**' in the output.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F7",
+      "quote": "| FAQ: How does Lendio make money if it is free to apply? | Lendio charges $0 to applicants.",
+      "problem": "The answer does not answer the question and leaves the reader with the problem. Lendio's own footer discloses 'Compensation may be received from lenders for referrals or funded loans, which may impact the placement of financing offers.' Omitting this on a page that tells readers the marketplace is the lower-friction route is a material omission.",
+      "fix": "Answer from the vendor's disclosure: Lendio does not make loans; its lender partners pay it for referrals or funded loans, and Lendio states that compensation may affect which offers appear first.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F8",
+      "quote": "1.11 factor rate ... Credibly's baseline published factor rate of 1.11 ... a factor rate quoted weekly can cost more",
+      "problem": "Credibly's site says 'Factor rates as low as 1.11' and 'Best factor rates are available to merchants with excellent credit and financial strength.' The page calls the best-case rate a 'baseline', so the 3-scenario table shows the cheapest possible payback as if typical. 'A factor rate quoted weekly can cost more' has no source on Credibly's or Lendio's site. Arithmetic itself is right (27,750 / 55,500 / 111,000).",
+      "fix": "Label the column 'Lowest Published Factor Rate (1.11, best credit only)' and say the figures are a floor. Remove the weekly-quote claim or source it.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F9",
+      "quote": "Bluevine: Pricing, Caps, and Tradeoffs vs. Lendio (and the same formula on four other H2s)",
+      "problem": "Headline tells: colon splicing a topic to a second promise plus a three-item list ('Pricing, Caps, and Tradeoffs') repeated verbatim on five headings. Fails the headline-tell scan; also the heading lists 'Pricing' where the body admits no price exists.",
+      "fix": "Use 'Bluevine' / 'OnDeck' etc. as the Prosper and Upgrade pages do, or one clause such as 'Bluevine Requirements and Loan Sizes'.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F10",
+      "quote": "Bluevine's SBA 7(a) ... FICO credit score of 625 ... annual revenue",
+      "problem": "Acronyms SBA, FICO (and 7(a)) are never defined on first use, which the SEO standard requires for every acronym.",
+      "fix": "Write 'Small Business Administration (SBA) 7(a) loans' and 'Fair Isaac Corporation (FICO) score' on first use.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F11",
+      "quote": "Lendio page has no 'Who This Is Not For' or 'What Would Change Our Answer' section",
+      "problem": "Required by page rule 5 and the Required Page Elements gate. Rendered page has no 'change our answer' or 'not for' text. The walk-away sentence exists but is a muddled claim ('Walk away if you assume a single lender is automatically cheaper').",
+      "fix": "Add the two passages with verified figures (for example, what changes the verdict if Lendio's lender count or credit-impact policy changes, or if Credibly publishes a higher floor).",
+      "hard_blocker": true
+    },
+    {
+      "id": "F12",
+      "quote": "Lendio matches owners across a network of 75+ lenders on its loan page ... Lendio charges $0 to apply and operates as an online marketplace matching applicants with 75+ lenders.",
+      "problem": "Lendio's loan-page FAQ says 'We work with more than 100 lenders and funders' and its homepage says '100+ lenders' while its loan page says '75+ lenders'. The page repeats '75+' 11 times and the second intro paragraph restates the first paragraph. Counts are as published but the restatement and repetition (intro P2, 'A single application allows Lendio to match ... 75+ lenders. ... Lendio charges $0 ... 75+ lenders.') fail the restatement check.",
+      "fix": "State both counts once ('75+ on its loan page, 100+ on its homepage') and delete the repeated sentences in stillBetterFit.",
+      "hard_blocker": false
+    },
+    {
+      "id": "F13",
+      "quote": "Evidence packet output.json for lendio",
+      "problem": "Packet output is empty (N/A, zero quotes) and evidence.json carries stale 'API token'/'seat' boilerplate, so no deterministic artifact backs the page's table. My replay of the table reproduces: $25,000 x 1.11 = $27,750 ($2,750), $50,000 = $55,500 ($5,500), $100,000 = $111,000 ($11,000). Principal-per-month figures ($20,833, $417, $16,667, $1,500, $2,313) are correct arithmetic. Body prose measured 1,571 words, which clears the 1,500 floor by 5%.",
+      "fix": "Update benchmark-inputs.json so output.json reproduces the table. No page change needed beyond F1/F8.",
+      "hard_blocker": false
+    }
+  ]
+}

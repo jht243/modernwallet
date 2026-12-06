@@ -1,0 +1,69 @@
+{
+  "reviewer": "audit-subagent",
+  "verdict": "FAIL",
+  "findings": [
+    {
+      "id": "F1",
+      "quote": "| LendingClub | APRs as low as 6.53%; upper APR range not published on homepage | ... Where LendingClub falls short versus Prosper is transparency around upper-tier rates on its primary landing page.",
+      "problem": "False against the vendor's own site (cache of https://www.lendingclub.com/ today): the page footnote publishes APR 5.96% to 35.99% including origination fee, origination fees mostly 0% to 8%, loans $1,000 to $75,000 and 24 to 84 month terms, and the site is branded 'Happen Bank, formerly LendingClub'. The 'falls short on transparency' argument and the table row rest on the false premise. Also makes the FAQ 'highest borrowing limit is Upstart $75,000' incomplete, since LendingClub/Happen Bank also lists $75,000.",
+      "fix": "Rewrite the LendingClub entry from lendingclub.com as checked today: the site now brands itself 'Happen Bank, formerly LendingClub', lists 'APRs as low as 6.53%', and its footer states APR 5.96% to 35.99% including origination fee, most origination fees 0% to 8%, loans $1,000 to $75,000, terms 24 to 84 months. Replace the 'upper range not published' wording in the table row, the section, the verdict/FAQ comparisons and the transparency argument; name the brand as the site does. Update the highest-limit FAQ to say Upstart and LendingClub both list up to $75,000.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F2",
+      "quote": "Upgrade, Best Egg, and Upstart do not charge prepayment fees; Prosper's prepayment terms are not stated.",
+      "problem": "Contradicted by Prosper's own pages (prosper.com/personal-loans: 'Never a prepayment penalty'; rate page: 'No prepayment penalties'). The subject's own fact is stated wrongly, and the FAQ title asks about Prosper.",
+      "fix": "Answer: 'Prosper, Upgrade, Best Egg and Upstart each state no prepayment penalty.' Also fix the matching claims in the Upgrade/Upstart sections if they imply Prosper differs.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F3",
+      "quote": "- **Origination Fee Structure:** Determine whether ... | - **Repayment Term Windows:** ...",
+      "problem": "Rendered HTML shows literal asterisks ('<li>**Origination Fee Structure:** ...') in all four list items. The site renderer does not convert bold markers in this list context, so readers see raw markdown. Mid-sentence bold labels are also formatting slop under _anti-ai-language.md.",
+      "fix": "Remove the ** markers and write the four criteria as plain list items (or short prose sentences) with the label followed by a colon, then rebuild and confirm no '**' in dist/alternatives/prosper/index.html.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F4",
+      "quote": "The platform assesses no prepayment penalties if you choose to pay down the balance early. / the platform assesses no prepayment penalties for early payoff. / The platform does not publish its full upper APR range / Borrowers comparing platforms face incomplete rate details",
+      "problem": "Coy abstraction ('the platform', 'platforms') where the product name belongs, on a page that names its subject. Single-instance hard fail under _anti-ai-language.md. Four occurrences (Upgrade, Upstart, LendingClub sections, intro P2 'online lending platforms', criteria list 'Platforms charging').",
+      "fix": "Replace each with the lender's name (Upgrade, Upstart, LendingClub) or 'lenders'.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F5",
+      "quote": "Prosper Alternatives page has no 'Who This Is Not For' or 'What Would Change Our Answer' section",
+      "problem": "Page rule 5 and the Required Page Elements gate require both on a page that picks winners ('Upgrade is better for extended terms', 'Prosper remains the better fit'). Grep of the rendered page for 'change our answer' and 'not for' returns 0 hits. The walk-away sentence covers only part of 'who is not served'.",
+      "fix": "Add a short 'Who This Is Not For' passage and a 'What Would Change Our Answer' passage (for example, a Prosper fee floor rising above Upgrade's 1.85%, or Prosper changing its 6-year term cap), inside stillBetterFit or the verdict, in plain prose with the figures already verified.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F6",
+      "quote": "Sentences 1-19 of body prose all fall in the long (15+ words) band; many exceed 30 words (e.g. 'Prosper provides terms from 2 to 6 years, whereas Upgrade offers terms from 24 to 84 months, and OneMain Financial restricts terms between 24 and 60 months.')",
+      "problem": "GATE Sentence rhythm: a run of 10+ consecutive sentences in one length band fails (measured run: 19; band distribution short 3 / medium 16 / long 62 of 81). Several overloaded sentences of 35 to 42 words chain three ideas.",
+      "fix": "Break the longest chained sentences at their natural joints and vary lengths; do not pad. Priority: intro P1, the two Prosper/Upgrade worked-example sentences in chooseSection, and the term-window criteria.",
+      "hard_blocker": true
+    },
+    {
+      "id": "F7",
+      "quote": "Evaluating the true cost of a personal loan requires examining not only the advertised interest rate ... upfront origination charges dramatically alter the usable capital disbursed to your bank account.",
+      "problem": "Nominalized subject ('Evaluating ... requires examining'), inflated hype adverb ('dramatically', 'substantial differences'), abstract 'usable capital'. Fails the say-it-out-loud and meaning-bar tests. Also 'Upgrade is better for extended terms ... Upstart accommodates higher loan balances' in the verdict is ranking language, which the site adapter forbids ('fits people who...').",
+      "fix": "Rewrite as plain statements: 'The advertised rate is half the cost. The origination fee comes out of the loan before you receive it.' Change verdict to 'fits borrowers who...' phrasing.",
+      "hard_blocker": false
+    },
+    {
+      "id": "F8",
+      "quote": "Verdict ends: '...and Upstart accommodates higher loan balances up to $75,000.' / page closes on FAQ and disclaimer",
+      "problem": "Page rule 5 requires closing on a concrete next action carrying the primary keyword. No next-action sentence with 'Prosper alternative' exists after the verdict.",
+      "fix": "End the verdict with one sentence such as: 'Enter your loan amount and each lender's fee range in the personal loan calculator to see your cash at funding for any Prosper alternative.'",
+      "hard_blocker": false
+    },
+    {
+      "id": "F9",
+      "quote": "Evidence packet reports/alternatives-daily/2026-12-06/mindmap/evidence/prosper/output.json",
+      "problem": "The packet's model output is empty ('lowestCostVendor: N/A', zero quotes) and evidence.json carries stale boilerplate ('API token rates', 'seat, cap, and overage'), so no deterministic artifact backs the page's 3-scenario table. I replayed the table independently: 1% vs 1.85% of $5,000/$10,000/$25,000 gives fee gaps $42.50/$85/$212.50; 9.99% gives $499.50/$999/$2,497.50; $10,000 less 8.99% is $9,101; Prosper's published payment $357.97 and Upgrade's $341.48 and total $12,293.46 reproduce from the stated rates. Math on the page is correct.",
+      "fix": "Record the corrected scenario inputs in evidence/prosper/benchmark-inputs.json so output.json reproduces the table. No page change.",
+      "hard_blocker": false
+    }
+  ]
+}
