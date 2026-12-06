@@ -1,0 +1,171 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/guides/fed-rate-hike-savings-investments/",
+  "readerQuestion": "What does the expected Dec 9 Fed hike change for credit card APRs, HELOCs, adjustable-rate loans and high-yield savings, and what should I do before November CPI on Dec 10? [PAA unavailable (no SERP key); ac 0/0 verb-only \u2014 no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/approval-manifest.json",
+      "sha256": "98381854877d4d57a2529cc2442c0ebadd1fb93c0c95414e047f8a600da29a07"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/chart-review.json",
+      "sha256": "5403f95643b1c705d76a1eac97e6b5a8e6c4946bbdbaf806f9f5aab393122828"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Existing guide, new section directly after the opening Oct hold section (top 40% of page)",
+    "reason": "Finite scenarios (hold, +25bp, +50bp) across four fixed balances answer the reader's decision; a static table keeps the answer readable and the existing calculators handle personal balances",
+    "readerInputs": [
+      "Loan or deposit balance",
+      "Variable vs fixed rate"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Finite scenarios across fixed balances are fully answered by a static table; readers with their own balance are sent to the existing HELOC, credit card interest and high-yield savings calculators by link, so no new widget is built"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static table answers faster; no sequence to animate"
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers who see 'Fed hike expected December 9' headlines cannot tell how many dollars a 25 or 50 basis point move changes on a card, HELOC, adjustable-rate mortgage or savings balance, which of those balances reprice at all, or what to do before the December 10 CPI release. The existing guide stops at the October hold.",
+  "finding": "At full pass-through, a 25 bp move adds about $15 a year per $6,000 card balance, $50 per $20,000 HELOC balance, $25 of yield per $10,000 high-yield savings balance and $750 per $300,000 ARM balance only after that loan resets; a 50 bp move doubles each. Fixed-rate loans and already-opened CDs do not change.",
+  "conditions": "Illustrative balances; full pass-through of the benchmark change at once; ARMs change only at an adjustment date and subject to caps; banks set their own deposit and card rates; the hike itself is a market expectation reported by secondary commentary, with no Fed decision posted as of 2026-12-06 (press release URL returned HTTP 404).",
+  "whatWouldChange": "The Fed statement on Wednesday, December 9 (a hold or a larger move replaces the 25 bp scenario), a bank that passes through less than 100 percent, a card balance repaid within weeks, or an ARM still inside its fixed period.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-06-xtrends-run/evidence/fed-rate-hike-savings-investments/cases.json",
+    "sha256": "b4bce43f40e9f96905c2c653fd94d004027e318df82e964c3197501a570e610b"
+  },
+  "caseDecisions": "Retrieved records in cases.json were reviewed. None is a client observation about Fed-rate pass-through on these products, and nothing in them is a tested outcome, so no named or anonymized client case is used on the page; the page's 'we' is limited to the internal cost modeling described in provenance.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/brief.txt",
+      "sha256": "e2b8e1536d17f35ed30d5539793d7b823ac2ebae8a4d47ad963e9714fcc06213"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "03ab1573cd251e4d31c564de9e2f793ae2021563a5df27035bee18589619b08c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/autocomplete-fed.csv",
+      "sha256": "3997e17ef345bf216e20d1ca4ef22e4a3b029086ccbfb9e1373c62ec24bef863"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/fomc-calendar.txt",
+      "sha256": "2ea833548a3b1d0e910f683ae9bb83e78e22ebe24f4a6bbf300e5cd6c8e008cf"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/bls-cpi-schedule.txt",
+      "sha256": "731ad3dd405edb59146db2896227a3255880bdeed94654c94c6c153559555307"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/fomc-20261028.txt",
+      "sha256": "3d25cdf9f035c2050038bbdc233b15aea98a11eec067fd76a016ca15e96872d4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/marctomarket.txt",
+      "sha256": "f57d11019b077edce28cd5f2824bc0c7fa50021283b610071092293d2b998d80"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/fed-h15.txt",
+      "sha256": "1d62d893ca9b1ddf64332d16926613993b0c79d9c08e28de9f0591a43694bcaf"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/cfpb-arm-cards.txt",
+      "sha256": "26b2e35b0fe3cb2f23dafcff69cc919c127d449922226827541488f6d936a679"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/evidence/fed-rate-hike-savings-investments/model.py",
+      "sha256": "dae24478ae93a5876da80a50334e42c86f3853e10f9a5063483441454b900699"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/evidence/fed-rate-hike-savings-investments/model-output.json",
+      "sha256": "ce170d3585b98ca006c016f47725baf5ff7f0f2ad93172234270dc7f9ec79431"
+    }
+  ],
+  "method": "Extra annual interest = balance x (basis points / 10,000), at full pass-through, for a hold (0 bp), a 25 bp and a 50 bp scenario on four illustrative balances (HYSA $10,000, HELOC $20,000, credit card $6,000, ARM $300,000). Counterexamples: HYSA at 50 percent pass-through, card repaid over 3 months (average balance about half), ARM inside its fixed period.",
+  "units": "USD per year of interest or yield; basis points (bp), where 100 bp = 1 percentage point",
+  "limitations": "Balances are illustrative, not average U.S. balances. Pass-through is assumed at 100 percent for the headline row. No bank, lender, product or client was tested. The model does not forecast the Fed decision, CPI or any bank's actual rates. Marc to Market commentary is secondary and unverified.",
+  "counterexample": "Walk away from the table if your HYSA bank passes through only half of the move ($12.50 instead of $25 on $10,000), if your card balance is repaid in about 3 months ($1.88 instead of $15 on $6,000), or if your ARM is still in its fixed period ($0 extra).",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-06-xtrends-run/evidence/fed-rate-hike-savings-investments/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/evidence/fed-rate-hike-savings-investments/model.py",
+      "sha256": "dae24478ae93a5876da80a50334e42c86f3853e10f9a5063483441454b900699"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/fomc-calendar.txt",
+        "sha256": "2ea833548a3b1d0e910f683ae9bb83e78e22ebe24f4a6bbf300e5cd6c8e008cf"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/bls-cpi-schedule.txt",
+        "sha256": "731ad3dd405edb59146db2896227a3255880bdeed94654c94c6c153559555307"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/fed-h15.txt",
+        "sha256": "1d62d893ca9b1ddf64332d16926613993b0c79d9c08e28de9f0591a43694bcaf"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/cfpb-arm-cards.txt",
+        "sha256": "26b2e35b0fe3cb2f23dafcff69cc919c127d449922226827541488f6d936a679"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/marctomarket.txt",
+        "sha256": "f57d11019b077edce28cd5f2824bc0c7fa50021283b610071092293d2b998d80"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/evidence/fed-rate-hike-savings-investments/model-output.json",
+      "sha256": "ce170d3585b98ca006c016f47725baf5ff7f0f2ad93172234270dc7f9ec79431"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Modeled from stated illustrative balances and basis-point scenarios; no product, bank, lender or client was tested and the Fed decision is not forecast.",
+    "publicMethod": "In our internal cost modeling, we applied a 0, 25 and 50 basis point change to four illustrative balances (HYSA $10,000, HELOC $20,000, card $6,000, ARM $300,000) at full pass-through, then reran each with a counterexample. Readers can reproduce any row with the HELOC, credit card interest and high-yield savings calculators linked beside the table.",
+    "placement": "Top half, section 2 directly after the October hold section, repeated in Our Takeaway"
+  },
+  "takeaway": "Variable-rate balances (cards, HELOCs, ARMs after reset) are the ones a 25 bp move touches; fixed loans and already-opened CDs are not. Per dollar the cost is small, so paying down the card or HELOC beats guessing the decision, and nothing should move off a headline before the Fed statement on Wednesday, December 9. It changes if your bank passes through less, your balance is repaid soon, or the Fed holds or moves by 50 bp.",
+  "caseUses": [],
+  "sourceUrls": [
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+      "checked": "2026-12-06",
+      "use": "Dec 8-9, 2026 FOMC meeting dates; Summary of Economic Projections"
+    },
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "checked": "2026-12-06",
+      "use": "Dec 9 statement; HTTP 404, no decision posted"
+    },
+    {
+      "url": "https://www.bls.gov/schedule/news_release/cpi.htm",
+      "checked": "2026-12-06",
+      "use": "November 2026 CPI release Dec 10, 2026 8:30 AM ET (saved capture; live re-fetch blocked 403)"
+    },
+    {
+      "url": "https://www.federalreserve.gov/releases/h15/",
+      "checked": "2026-12-06",
+      "use": "Dec 3 2026: prime 7.00%, effective fed funds 3.89%"
+    },
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/",
+      "checked": "2026-12-06",
+      "use": "ARM index plus margin and caps"
+    },
+    {
+      "url": "https://www.marctomarket.com/2026/12/week-ahead-fed-to-hike-after-economy.html",
+      "checked": "2026-12-06",
+      "use": "Secondary market commentary: expected 25 bp hike to 4.00%-4.25%; not a primary source"
+    }
+  ]
+}

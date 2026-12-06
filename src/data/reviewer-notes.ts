@@ -345,7 +345,11 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 6, 2026",
     note: "A marketplace application can trigger calls from several lenders, and the rate you are quoted is set by the lender, not by Lendio. Skip it when you already know the one lender you will use, since it adds nothing to that decision.",
   },
-
+  "/guides/fed-rate-hike-savings-investments/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 6, 2026",
+    note: "A quarter-point move costs about $50 a year on a $20,000 HELOC balance, so paying that balance down beats guessing what the Fed does on Wednesday. Run your own balances through the calculators before CPI lands Thursday, and don't move money off a headline.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

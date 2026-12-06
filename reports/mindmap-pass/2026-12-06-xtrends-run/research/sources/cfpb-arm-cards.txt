@@ -1,0 +1,6 @@
+CFPB ARM index and margin (via search extract)
+URL: https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/
+Retrieved: 2026-12-06T16:51:25Z
+
+Index + Margin = interest rate (subject to caps). Index moves with market conditions; margin fixed at closing. Caps: initial, subsequent, lifetime. Fixed-rate loans unaffected.
+CFPB credit card agreement database: https://www.consumerfinance.gov/credit-cards/agreements/ (agreement explains how rate is set and when it can change).

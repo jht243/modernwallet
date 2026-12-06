@@ -1,0 +1,5 @@
+Federal Reserve H.15 Selected Interest Rates
+URL: https://www.federalreserve.gov/releases/h15/
+Retrieved: 2026-12-06T16:51:25Z
+
+Dec 3 2026: bank prime loan rate 7.00%; effective fed funds 3.89%. Prime footnote: rate posted by a majority of top 25 insured US-chartered commercial banks.

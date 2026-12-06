@@ -1,0 +1,64 @@
++00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/fomc-20261028.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/blobs/f57d11019b077edce28cd5f2824bc0c7fa50021283b610071092293d2b998d80/marctomarket.txt",
+      "sha256": "f57d11019b077edce28cd5f2824bc0c7fa50021283b610071092293d2b998d80",
+      "checkedAt": "2026-12-06T17:02:04.668027+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/marctomarket.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/blobs/1d62d893ca9b1ddf64332d16926613993b0c79d9c08e28de9f0591a43694bcaf/fed-h15.txt",
+      "sha256": "1d62d893ca9b1ddf64332d16926613993b0c79d9c08e28de9f0591a43694bcaf",
+      "checkedAt": "2026-12-06T17:02:04.668027+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/fed-h15.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/blobs/26b2e35b0fe3cb2f23dafcff69cc919c127d449922226827541488f6d936a679/cfpb-arm-cards.txt",
+      "sha256": "26b2e35b0fe3cb2f23dafcff69cc919c127d449922226827541488f6d936a679",
+      "checkedAt": "2026-12-06T17:02:04.668027+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/cfpb-arm-cards.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/blobs/dae24478ae93a5876da80a50334e42c86f3853e10f9a5063483441454b900699/model.py",
+      "sha256": "dae24478ae93a5876da80a50334e42c86f3853e10f9a5063483441454b900699",
+      "checkedAt": "2026-12-06T17:02:04.668027+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-06-xtrends-run/evidence/fed-rate-hike-savings-investments/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/blobs/ce170d3585b98ca006c016f47725baf5ff7f0f2ad93172234270dc7f9ec79431/model-output.json",
+      "sha256": "ce170d3585b98ca006c016f47725baf5ff7f0f2ad93172234270dc7f9ec79431",
+      "checkedAt": "2026-12-06T17:02:04.668027+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-06-xtrends-run/evidence/fed-rate-hike-savings-investments/model-output.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-06-xtrends-run/blobs/e0ca241a10f0012e2cff8a0c0c65c90d9c71c45a8bb3c229ab453cb10737818b/preview-snapshot.json",
+    "sha256": "e0ca241a10f0012e2cff8a0c0c65c90d9c71c45a8bb3c229ab453cb10737818b",
+    "originPath": "reports/mindmap-pass/2026-12-06-xtrends-run/audit/preview-snapshot.json"
+  },
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-06-xtrends-run/audit-handoff.json",
+    "sha256": "464d18f181d513156cba08ee8c7f2f3e2414186ad66f0a8fe7df529ada363cb8"
+  }
+}
+

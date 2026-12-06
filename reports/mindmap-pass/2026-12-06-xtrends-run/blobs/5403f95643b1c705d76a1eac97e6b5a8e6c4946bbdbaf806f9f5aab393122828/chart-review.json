@@ -1,0 +1,61 @@
+{
+  "jobId": "xtrends-20261206-fed-rate-hike",
+  "reviewer": "mindmap-chart-reviewer",
+  "round": 1,
+  "manifestSha256": "9e389671603c6d527e5a94e4f06b715eb8ec70a2421fd0e377e85c604c94c451",
+  "manifestFileSha256": "98381854877d4d57a2529cc2442c0ebadd1fb93c0c95414e047f8a600da29a07",
+  "readinessSha256": "753b47de44ea48102349ddb639d396f5607c7393dee8d796d001c7e87539846d",
+  "verdict": "PASS",
+  "evidence": "Independent review from disk sources and my own live fetches. (1) federalreserve.gov FOMC calendar re-fetched live: Dec 8-9, 2026 with SEP, matches research/sources/fomc-calendar.txt; Dec 9 2026 is a Wednesday (date -d), so the bullet's 'Tuesday' is correctly dropped (Dec 8 is the Tuesday first day). Live fetch of federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm returned HTTP 404 on 2026-12-06, so no Dec 9 decision exists yet and the hike is only a market expectation. (2) 'Hike to 4.00-4.25%' has no primary source; sole support is the secondary Marc to Market commentary (research/sources/marctomarket.txt). The manifest (interpretedBrief, REQ-2, exclusions, answer) frames it only as expectation attributed to that commentary; it is consistent with the Oct 28 range 3-3/4 to 4 (fomc-20261028.txt, H.15 effective FFR 3.89%, prime 7.00% = upper bound + 3). BLS Dec 10 8:30 AM CPI release verified in bls-cpi-schedule.txt; payroll, CPI-consensus, Warsh and dollar claims correctly excluded. MarketWatch X post not fetched and not relied on. (3) Duplicate check: coverage-lookup.txt shows exact-slug page exists (src/data/guides.ts, slug fed-rate-hike-savings-investments, updated 2026-10-29), no redirects/commits/same-run overlap, so enrich-not-new-page is correct; the existing Oct hold section already points readers to the Dec 8-9 statement and the new section slots directly after it (section 2, top 40%). (4) Modeling: model.py/model-output.json arithmetic recomputed (HELOC $20k x 0.25% = $50, card $6k = $15, HYSA $10k = $25, ARM $300k = $750 if reset, +50bp doubles; counterexamples $12.50 HYSA half pass-through, $1.88 card repaid in 3 months, ARM fixed period $0). Basis modeled, no tested/hands-on claim, finance excluded from TESTED format, attribution 'internal cost modeling'. Risk profile HIGH (consequential financial claims, max 2 content audits per content-review-policy) recorded in readiness. 5-signal plan present: numeric P1 hook, top-half 180-240w 3-scenario table with walk-away counterexample, matched calculators, registered Publisher's Take, intent-based takeaway. Link targets /heloc-calculator/, /credit-card-interest-calculator/, /investing/high-yield-savings-calculator/ and /compare/fixed-vs-arm-mortgage/ all exist in src/data (calculators.ts, guides.ts). Keyword demand honestly labeled not measured; SERP honestly labeled unread. PASS is conditional on WRITE/AUDIT honoring the advisory findings below.",
+  "findings": [
+    {
+      "id": "CR-1",
+      "severity": "advisory",
+      "status": "open",
+      "summary": "Dec 9 press-release re-check lives only in readiness.md; manifest reviewerGuardrails is empty.",
+      "fix": "WRITE and AUDIT must re-fetch federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm (and the Fed calendar) immediately before writing and again before publishing. If a decision has posted, replace the expectation framing with the actual outcome and range; if still 404, keep 'market expectation per Marc to Market commentary' and never write that the Fed has hiked or 'is set to hike'. Weekday must be Wednesday; never 'Tuesday'."
+    },
+    {
+      "id": "CR-2",
+      "severity": "advisory",
+      "status": "open",
+      "summary": "Visible attribution: hike/4.00-4.25% must be attributed on-page to Marc to Market (secondary market commentary) with a link, and ARM/HELOC/card pass-through labeled as modeled assumptions (ARM index may not track the funds rate one-for-one; card agreement governs).",
+      "fix": "Cite Fed calendar, BLS schedule, H.15 and CFPB as primary; label the table 'internal cost modeling (modeled, illustrative balances)'; no 'tested'/'we tested' wording; do not use payroll, CPI-consensus, Warsh or dollar figures."
+    },
+    {
+      "id": "CR-3",
+      "severity": "advisory",
+      "status": "open",
+      "summary": "Inherited page contradictions/overlap: the existing September section contains a dangling unsupported sentence ('the 0.38 percent average sits well below the 3.7 percent CPI') and already states the $10,000 HYSA = $25 and $20,000 HELOC = $50 examples, which the new table repeats.",
+      "fix": "Rendered-page audit must check the whole page for inherited contradictions affecting the answer; WRITE should cross-reference rather than duplicate the September example and, because the page is HIGH risk, repair or remove the unsupported 0.38 percent / 3.7 percent CPI sentence only if it can be verified from a primary source. Add a dated note so the 'October 2026 Fed Hold' heading is not read as current; bump updated and dateModified."
+    },
+    {
+      "id": "CR-4",
+      "severity": "mechanical",
+      "status": "resolved",
+      "summary": "Reader-question evidence tag says 'ac 0/0 verb-only — no completions' but research/autocomplete-fed.csv shows question completions for the 'fed rate hike' seed (what/how/why).",
+      "fix": "Keep the exact approved reader_question string for packet lookup, but note in the digest that completions exist for the seed; no public copy uses the tag."
+    }
+  ],
+  "resolvedFindingIds": [
+    "CR-4"
+  ],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "A1 adds a section in the section-2 slot of the existing guide covering HYSA, HELOC, card and ARM with modeled dollar effects (hold/+25bp/+50bp) and a pre-Dec 10 CPI checklist; calculators and slot verified; acceptance is testable on the render."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Dates verified on live Fed calendar and BLS schedule; Wednesday Dec 9 confirmed; 4.00-4.25% hike is attributed as market expectation (Marc to Market) and Dec 9 press release returns 404 today; guardrail CR-1 requires re-check at write/audit time."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "Five signals planned with modeled basis, no tested claims; calculator routes exist in repo; Publisher's Take registration planned via mindmap-tracks.py; intent-based takeaway is the conditional answer by product type."
+    }
+  ],
+  "atReviewLimit": true
+}

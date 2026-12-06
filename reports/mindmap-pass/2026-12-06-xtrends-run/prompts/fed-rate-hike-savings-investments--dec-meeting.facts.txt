@@ -1,0 +1,22 @@
+CLOSED FACT LIST (use only these facts and numbers; no others)
+Dates and status (checked 2026-12-06):
+- The Federal Open Market Committee (FOMC) meets December 8-9, 2026. The December 9 decision day is a Wednesday. The meeting comes with a Summary of Economic Projections. Source: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+- As of December 6, 2026 the Federal Reserve has posted no December 9 statement. The current target range is 3-3/4 to 4 percent, set by the September 16 increase and held on October 28 (https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm).
+- A hike to 4.00 to 4.25 percent is a market expectation only. The only source in this packet is the market commentary blog Marc to Market (secondary, not a primary source): https://www.marctomarket.com/2026/12/week-ahead-fed-to-hike-after-economy.html . Attribute it to that blog as commentary, with the link. Never write that the Fed has hiked, will hike, or is set to hike. Say "expected by", "market commentary expects".
+- The Bureau of Labor Statistics (BLS) releases November 2026 Consumer Price Index (CPI) data on Thursday, December 10, 2026 at 8:30 AM. Source: https://www.bls.gov/schedule/news_release/cpi.htm
+- Federal Reserve H.15 release, December 3, 2026: bank prime loan rate 7.00 percent; effective federal funds rate 3.89 percent. Source: https://www.federalreserve.gov/releases/h15/
+- Consumer Financial Protection Bureau (CFPB): an adjustable-rate mortgage (ARM) rate equals an index plus a margin, subject to caps (initial, subsequent, lifetime). The index moves with market conditions; the margin is fixed at closing. Fixed-rate loans are unaffected. Source: https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/ . A credit card agreement explains how its rate is set and when it can change: https://www.consumerfinance.gov/credit-cards/agreements/
+Internal cost modeling (basis: modeled; illustrative balances; full pass-through; extra annual interest or yield = balance x basis points / 10,000):
+| Balance | Hold (0 bp) | +25 bp | +50 bp |
+| High-yield savings, $10,000 (extra yield) | $0 | $25 | $50 |
+| HELOC, $20,000 (extra interest) | $0 | $50 | $100 |
+| Credit card, $6,000 (extra interest) | $0 | $15 | $30 |
+| ARM, $300,000 (extra interest, only after a reset) | $0 | $750 | $1,500 |
+- 100 basis points (bp) = 1 percentage point; 25 bp = 0.25 percentage point.
+- Walk-away counterexamples: high-yield savings bank passes through half the move: $12.50 instead of $25 on $10,000. Card repaid in about 3 months: about $1.88 instead of $15 on $6,000. ARM still inside its fixed-rate period: $0 extra.
+- Fixed-rate loans and certificates of deposit (CDs) you already opened do not change.
+- Basis wording to use beside the table: "internal cost modeling (modeled, illustrative balances)". Do NOT say tested, testing, "we tested", or imply any bank, lender or product was tested. No client observations are used.
+Existing page cross-reference: the section "The September 2026 Rate Increase in Practice" already shows the $10,000 deposit ($25) and $20,000 HELOC ($50) examples. Do not repeat that prose; say the table reuses those two balances and adds a card, an ARM and a 50 bp case.
+Internal links allowed (markdown): [HELOC calculator](/heloc-calculator/), [credit card interest calculator](/credit-card-interest-calculator/), [high-yield savings calculator](/investing/high-yield-savings-calculator/), [fixed vs. ARM mortgage comparison](/compare/fixed-vs-arm-mortgage/), [CD calculator](/cd-calculator/), [HYSA vs. CD comparison](/compare/hysa-vs-cd/)
+Planned takeaway: Variable-rate balances (cards, HELOCs, ARMs after a reset) are what a 25 bp move touches; fixed loans and opened CDs are not. Per dollar the cost is small, so paying down a card or HELOC balance beats guessing the decision; do not move money off a headline before the Fed statement on Wednesday, December 9. It changes if your bank passes through less, your balance is repaid soon, your ARM has not reset, or the Fed holds or moves 50 bp.
+Do NOT use: payroll figures, CPI forecasts or consensus, dollar index, any person's name at the Fed, the MarketWatch post, any survey percentages.

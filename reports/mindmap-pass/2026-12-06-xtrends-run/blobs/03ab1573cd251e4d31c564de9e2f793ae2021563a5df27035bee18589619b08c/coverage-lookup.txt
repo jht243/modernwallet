@@ -1,0 +1,23 @@
+coverage_lookup: 1 candidate(s) vs 948 repo pages / 979 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1472 past-chart lines
+
+### /guides/fed-rate-hike-savings-investments/  — row - · create new content
+keyword: fed rate hike december 2026; fed december 9 meeting; what a fed rate hike means for credit card apr heloc
+reader question (new page intent): What does the Dec 9 Fed hike change for credit card APRs, HELOCs, ARMs and savings?
+lookup terms: fed rate hike saving investment december v9 meeting mean credit card apr heloc   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/fed-rate-hike-savings-investments  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.38 on fed rate hike saving investment]
+    title: Fed Rate Hike Savings and Investments Explained
+    desc:  How a Federal Reserve (Fed) rate hike affects savings and investments, from bank deposit rates and bond prices to yields on newly issued debt.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: a More Perfect Union exposé (Dec 2) on rent-splitting apps went viral; NCLC's 2026 comments report Flex charges a $5.99 subscription, a 0.5% processing fee on all rent and a 3% split fee on 
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/factor-rate-vs-interest-rate (reader goal: converting MCA factor rates to APR for business financing; different reader, no general loan APR tool)). Cluster evidence: Prima
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/home-equity-loan-vs-personal-loan and /compare/heloc-vs-home-equity-loan are comparisons; /heloc-calculator/ models a variable line of credit (draw/repay), not a fixed-rat
+- 2026-12-06-keyword-gap.md [exclusions] - Dropped: celebrity net worth (off-mission, living-person biography), insurance product heads (off-mission per brief; none has a decision-tool fit), retailer/issuer credit-card brand queries, credit karma/rocket mortgag
+- 2026-12-06-keyword-gap.md [exclusions] - Already served: fidelity aarp 401k warning (early 401k withdrawal cost; /retirement/401k-early-withdrawal-calculator/ and guides), us inflation calculator (/inflation-calculator/), salary/paycheck/tax-bracket tools liv
+Commits naming the topic: none
+Same run overlap: none
+

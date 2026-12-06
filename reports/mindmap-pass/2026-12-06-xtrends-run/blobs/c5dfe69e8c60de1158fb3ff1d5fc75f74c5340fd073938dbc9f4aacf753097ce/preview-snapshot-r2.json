@@ -1,0 +1,3612 @@
+{
+  "capturedAt": "2026-12-06T17:06:01.542605+00:00",
+  "baseUrl": "http://127.0.0.1:42877",
+  "domDir": null,
+  "manifest": {
+    "workflowKind": "mindmap-pass",
+    "author": "mindmap-write",
+    "canonicalBase": "https://www.themodernwallet.com",
+    "routes": [
+      {
+        "path": "/guides/fed-rate-hike-savings-investments/",
+        "claimCategories": [
+          "ordinary"
+        ]
+      }
+    ],
+    "jobId": "xtrends-20261206-fed-rate-hike"
+  },
+  "routes": [
+    {
+      "path": "/guides/fed-rate-hike-savings-investments/",
+      "status": 200,
+      "fingerprint": "7be687d90b4bd9e228a1347bdda6db200d6a858313a987daba146fcb67164a2b",
+      "semantic": {
+        "text": "ModernWallet Free Financial Calculators Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover FERS Retirement Monte Carlo Retirement Retirement Countdown Wedding Budget APR Sales Tax Social Security Payment Dates Home Equity Loan Property Tax × ModernWallet / Guides / Fed Rate Hike Savings and Investments Fed Rate Hike Savings and Investments By ModernWallet Research Desk · Reviewed by Jonathan Teplitsky, MBA · Updated December 6, 2026 · How we review Publisher's Take — Jonathan Teplitsky, MBA · December 6, 2026 A quarter-point move costs about $50 a year on a $20,000 HELOC balance, so paying that balance down beats guessing what the Fed does on Wednesday. Run your own balances through the calculators before CPI lands Thursday, and don't move money off a headline. A Federal Reserve rate hike increases returns on newly opened cash deposits. It also lowers the market value of bonds you already own. At ModernWallet, we see savers rethink their fed rate hike savings and investments strategy the moment a policy meeting concludes. When the central bank raises interest rates, the financial effects split in two directions: new yields rise, but existing fixed-rate securities drop in resale value. Your time horizon determines whether to act or hold steady. In our internal cost modeling, a 25 basis point (0.25 percentage point) hike adds about $50 a year in interest on a $20,000 variable home equity line of credit (HELOC) balance. Tools for this journey High-yield savings calculator → HELOC calculator → Credit card interest calculator → What the October 2026 Fed Hold Means for Savings, CDs and Mortgages This section reports the October 28 decision. The next decision is due after the December 8-9 meeting, covered in the next section. The Federal Open Market Committee (FOMC) held the federal funds target range at 3-3/4 to 4 percent on October 28, 2026. That hold changes no rate you already have. The Federal Reserve's statement reports a 10 to 2 vote. Lisa D. Cook and Beth M. Hammack dissented because they preferred a 1/4 percentage point increase at this meeting. The statement says \"Inflation remains elevated\" and describes economic activity as expanding at a strong pace, with the unemployment rate little changed. A certificate of deposit (CD) you already opened keeps its rate for the full term, as the CD section below explains. Each bank sets its own rates on new CDs and savings accounts. Enter a bank's quote in the CD calculator or read the high-yield savings account (HYSA) vs CD comparison before you pick one. The two dissenting votes are not a decision, and the target range stayed where the September 16 hike put it. A fixed-rate loan you already have is unaffected by the hold. Lenders set new mortgage quotes themselves, so compare your own quote using the mortgage rates guide . The statement gives no explicit guidance about the next meeting. If you hold bonds, the sections below explain how a rate change affects their price. Before you lock a CD term, compare current bank quotes. Then read the Federal Reserve statement after the December 8-9, 2026 meeting , which comes with a Summary of Economic Projections. What the December 8-9 Fed Meeting Could Change Market commentary from Marc to Market expects a 25 basis point (bp), or 0.25 percentage point, rate hike to a 4.00 to 4.25 percent target range at the Wednesday, December 9 decision, which would add about $50 a year to a $20,000 variable home equity line of credit balance and about $15 to a $6,000 credit card balance. As of December 6, 2026, the Federal Reserve has posted no December 9 policy statement, leaving the federal funds target range at 3-3/4 to 4 percent as recorded in the Federal Reserve release after holding steady on October 28. The Federal Reserve H.15 selected interest rates release from December 3, 2026, shows the bank prime loan rate at 7.00 percent and the effective federal funds rate at 3.89 percent. In our internal cost modeling (modeled, illustrative balances), we applied full pass-through by multiplying balance by basis points divided by 10,000 to project annual interest changes. This analysis reuses the $10,000 deposit and $20,000 credit line balances from the September example later on this page, while adding a credit card balance, an adjustable-rate mortgage (ARM), and an alternative 50 bp scenario. One hundred basis points equal 1 percentage point, so a 25 bp shift represents a 0.25 percentage point move in annual percentage rate (APR) or deposit yield. Internal cost modeling (modeled, illustrative balances), extra interest or yield per year Balance Hold (0 bp) +25 bp +50 bp High-yield savings, $10,000 (extra yield) $0 $25 $50 HELOC, $20,000 (extra interest) $0 $50 $100 Credit card, $6,000 (extra interest) $0 $15 $30 ARM, $300,000 (extra interest, only after a reset) $0 $750 $1,500 Walk away from this table if your bank passes through only half of the policy shift, because a $10,000 savings deposit then earns $12.50 instead of $25 per year. Skip these full-year estimates if you repay a $6,000 card balance in about 3 months, which cuts the extra interest cost to roughly $1.88 instead of $15. You should also disregard these mortgage figures if your ARM remains inside its initial fixed-rate period, since your extra cost stays at $0 until that rate resets. You can price your exact loan terms and cash balances with our HELOC calculator , credit card interest calculator , and high-yield savings calculator . Identify which debts carry variable rates, keeping in mind that fixed loans and existing certificates of deposit (CDs) do not change, while an ARM adjusts only after a scheduled reset date under rules explained by the Consumer Financial Protection Bureau (CFPB), and a credit card agreement explains when a card rate can change. Price your own balances in the three calculators above before you compare them with the table. Read the official Federal Reserve statement and the accompanying Summary of Economic Projections after the December 8-9 meeting concludes on Wednesday before you transfer cash, lock a new deposit, or consult a CD calculator . Treat the November Consumer Price Index (CPI) release from the Bureau of Labor Statistics (BLS) on Thursday, December 10, 2026, at 8:30 AM as general macroeconomic context rather than a reason to trade or rearrange accounts. Based on our internal cost modeling, variable-rate balances such as cards, credit lines, and reset-eligible ARMs are the balances a 25 bp move changes fastest, while fixed loans and existing CDs remain unaffected. Because the annual dollar impact on typical consumer balances is modest, paying down revolving credit card or credit line principal beats trying to guess monetary policy decisions. Our recommendation changes if your bank passes through less, if you eliminate debt balances quickly, if your ARM has not reached its adjustment date, or if policymakers decide to hold rates or implement a 50 bp adjustment. The Federal Funds Rate Mechanism and Borrowing Costs The Federal Open Market Committee (FOMC) sets a target range for the federal funds rate at eight scheduled meetings each year. This benchmark governs the interest rate commercial banks charge one another for overnight loans. While the central bank does not set retail loan rates directly, adjustments to this benchmark ripple quickly through the broader financial system. When the policy rate rises, banks face higher costs for short-term liquidity. Lenders pass those expenses to borrowers by lifting the prime rate and short-term indices tied to consumer debt. According to the Federal Reserve , these higher financing costs help cool economic activity by making borrowing more expensive across the economy. The immediate impact lands on variable-rate credit cards, home equity lines of credit (HELOCs), and newly issued auto loans. Mortgage rates also respond to broader monetary policy and inflation expectations, as detailed in our guide on current mortgage rates . Higher rates increase monthly debt service for households carrying revolving balances. The September 2026 Rate Increase in Practice On September 16, 2026, the Federal Open Market Committee (FOMC) raised the target range for the federal funds rate by 25 basis points to 3-3/4 to 4 percent. The vote was unanimous at 12-0. The Federal Reserve's official policy statement stated the decision supports a return to its 2 percent inflation target, while updated projections signaled another potential rate hike in 2026. A 25-basis-point hike lifts cash returns modestly. For example, an illustrative $10,000 deposit receiving the full 0.25 percentage point rise in annual percentage yield (APY) generates an additional $25 in interest over one year. Because retail institutions rarely pass through the complete hike, calculate realistic returns on your balance with our high-yield savings calculator . Borrowing costs react much faster when benchmark rates climb. For example, an illustrative $20,000 variable home equity line of credit (HELOC) balance incurs $50 in extra annual interest after a full 25-basis-point adjustment. Existing fixed loans remain insulated from these rate moves, as detailed in our mortgage rates guide . Existing Bond Prices and the Maturity Distinction An interest rate hike reduces the market price of bonds you already own if you sell them before maturity. Bond prices and yields move in opposite directions. As the Securities and Exchange Commission (SEC) notes, when prevailing interest rates rise, existing bonds paying lower fixed coupon rates become less attractive to secondary-market buyers. Consider a concrete example. Suppose you own a $1,000 bond paying a fixed 3% coupon, which delivers $30 in annual interest. If the central bank raises rates and comparable newly issued bonds pay 5% ($50 annually), no buyer will pay $1,000 for your 3% bond. To attract a buyer, your bond's resale price must fall until its total return matches the prevailing 5% market yield. That decline represents a paper loss on your brokerage statement. This drop in resale value only affects you if you liquidate the position early. If you hold an individual bond to maturity, you still receive your promised interest payments and full principal repayment, assuming the issuer does not default. The rate hike changes its interim market quote, not its contractual cash flow. However, duration risk influences how far that interim price falls. Bonds with longer maturities carry higher duration risk because their fixed payments remain locked below market rates for more years. A 20-year bond drops substantially more in price than a 2-year note during a rate shock. Shorter-duration debt protects capital better when rates climb. New Debt Purchases and Bond Yield Timing A Federal Reserve rate hike increases the yields available on newly issued fixed-income securities. Issuers of corporate debt, municipal bonds, and government obligations must offer higher payouts to compete with prevailing market rates. According to TreasuryDirect , newly auctioned Treasury bills, notes, and bonds reflect these higher benchmark rates directly at auction. For investors with unallocated cash, higher coupon rates present a stronger income stream than was available before the rate adjustment. Locking in a higher yield today provides guaranteed cash flow for the life of the security. Yet yield timing carries an inherent tradeoff. If the central bank raises rates multiple times, debt purchased today will see its market value decline as subsequent issues offer even higher yields. Conversely, waiting for peak rates risks leaving cash in lower-yielding instruments if the central bank pauses or reverses course sooner than expected. Savers evaluating newly issued fixed-income options often compare certificates of deposit (CDs) against short-term government debt, a tradeoff we examine in our CD vs. Treasury bill comparison. Fed Rate Hike Savings and Investments in Cash Deposits Commercial bank deposit rates tend to rise after a policy hike, but they rarely match the Federal Reserve's rate change in size or speed. The central bank does not set retail deposit rates. As the Consumer Financial Protection Bureau (CFPB) explains, individual banks establish their own savings and money market interest rates based on their balance-sheet needs and funding requirements. Online banks and high-yield institutions generally raise yields faster than traditional brick-and-mortar lenders to attract customer deposits. Even then, deposit pass-through remains well below 100%. Savers comparing flexible cash options can review our HYSA vs. money market account breakdown or run projections using our high-yield savings calculator . Certificates of deposit introduce a different timing dynamic because they lock in a fixed yield for a specified period. Opening a CD immediately before a hike locks your capital into a lower pre-hike rate for the entire term. Waiting until after the hike allows you to capture the higher return for the duration of the agreement. The tradeoff balances rate certainty against opportunity cost. A locked CD guarantees your return if rates tumble, but it leaves you behind if the central bank continues tightening. Our guide comparing a HYSA vs. CD details how to weigh this flexibility against guaranteed term yields. Federal Reserve Projections and Rate Paths Financial markets evaluate whether a rate hike is an isolated event or the start of an extended tightening cycle by studying central bank projections. Every quarter, the Federal Open Market Committee publishes its Summary of Economic Projections . This release includes the dot plot, which visualizes where each committee member expects the federal funds rate to settle over the coming years. The dot plot serves as a gauge of policy sentiment rather than a formal guarantee. Policymakers do not pre-commit to future rate moves. Instead, the committee adjusts policy meeting by meeting based on incoming data on inflation, employment, and economic output. When the dot plot indicates several additional hikes ahead, fixed-income yields across all maturities often adjust upward before those meetings even occur. If projections point toward a pause, bond markets tend to stabilize. Monitoring these official forecasts helps investors avoid assuming that a single rate increase will immediately be followed by another. Equity Valuations and the Discount Rate A Federal Reserve rate hike exerts downward valuation pressure on stocks by increasing the discount rate applied to future corporate earnings. Equity valuation models calculate the present value of a business by discounting its projected future cash flows back to today's dollars. When interest rates rise, that mathematical discount factor increases, reducing the calculated present worth of distant profits. This discount mechanism affects fast-growing companies particularly hard because much of their expected profit sits years in the future. Higher yields on cash and government bonds also provide investors with viable alternatives to equities. Capital that previously pursued stock market returns can find acceptable yields in safer debt instruments. Rate increases can also cause stocks and bonds to decline simultaneously. While balanced portfolios rely on bonds to cushion equity declines, an inflation shock can depress both asset classes together. We examine this shifting relationship in our guide on stocks vs. bonds . Who Should Not Reallocate After a Policy Shift Investors with long-term horizons who hold individual bonds to maturity should not alter their asset allocation in response to a rate hike. If your objective is predictable income and capital preservation at redemption, interim secondary-market price fluctuations do not diminish your final payout. Selling seasoned bonds at a paper loss to chase slightly higher yields on new issues incurs transaction costs and locks in an otherwise temporary decline. Similarly, systematic equity index investors should avoid shifting into cash. Attempting to time interest rate cycles requires predicting both policy moves and market reactions. Investors with time horizons exceeding seven years should maintain their existing contribution schedules rather than reacting to short-term Federal Reserve headlines. Conditions That Would Change This Guidance Our perspective on portfolio positioning would change if economic indicators trigger a rapid shift toward monetary easing. If inflation slows abruptly and unemployment rises, the Federal Open Market Committee could pause hikes or cut rates. Under those conditions, the yield advantage on cash and short-term paper would vanish quickly. In an easing environment, longer-duration bonds would gain strong capital appreciation as their fixed payments become more valuable. A shift in your personal timeline would also alter this advice. If you transition from accumulating wealth to needing immediate liquidity for a home purchase, prioritizing capital preservation in insured cash accounts outweighs long-term asset positioning. Action Steps for Fed Rate Hike Savings and Investments You can optimize your portfolio after a policy adjustment by auditing your cash yields and reviewing the duration of your debt holdings. Begin by verifying the current annual percentage yield (APY) on your primary savings account. If your bank has not adjusted its rates upward, transfer surplus emergency reserves to a competitive high-yield account or short-term Treasury bills. Next, review the average duration of any bond mutual funds or exchange-traded funds (ETFs) in your portfolio. Confirm that your fixed-income allocation aligns with your tolerance for short-term price volatility. Check your bank's latest rate schedule and the Federal Reserve's policy calendar before making any final portfolio changes to your fed rate hike savings and investments. Frequently asked questions What does a Fed rate hike mean for my savings account? It usually raises the annual percentage yield (APY) on your savings account. Commercial banks set their own rates independently. Because of that flexibility, institutions adjust yields at varying speeds and rarely match the full Federal Reserve rate move. Does a Fed rate hike hurt bonds I already own? It hurts their resale price if you sell before maturity. New debt arrives with higher coupons, which makes older, lower-paying bonds less attractive to secondary-market buyers. If you hold a bond to its maturity date, you still receive all scheduled coupon payments and your full principal back. Is now a good time to buy bonds? It can be an attractive entry point for newly issued debt. New issues pay higher coupons than older issues. However, if the central bank raises rates again later, market prices on those new purchases will drop temporarily. Will a Fed rate hike raise my CD rate? A rate hike will not change the yield on a certificate of deposit (CD) you already opened. The rate is locked for the entire term. New certificates of deposit issued after the hike, however, will generally offer higher fixed yields than older issues. How does a Fed rate hike affect the stock market? Higher interest rates often create headwinds for equity valuations. They increase the discount rate analysts apply to future corporate earnings, which depresses the present value of those cash flows. Rising yields on cash and bonds also create stiffer competition for investor dollars. How do I know if the Fed will keep raising rates? You cannot know with certainty. The Federal Open Market Committee (FOMC) publishes its Summary of Economic Projections quarterly, which contains the dot plot showing member rate forecasts. The central bank evaluates economic data before each meeting and never guarantees future rate adjustments in advance. Sources We prioritize primary sources for rules, formulas, rates, limits, and definitions. See our calculator methodology and editorial policy . Federal Reserve, Federal Open Market Committee Federal Reserve, Monetary Policy SEC Investor.gov, Bonds TreasuryDirect, Treasury Bills CFPB, Saving Federal Reserve, Summary of Economic Projections ModernWallet Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results. 📣 Advertise With Us Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover FERS Retirement Monte Carlo Retirement Retirement Countdown Wedding Budget APR Sales Tax Social Security Payment Dates Home Equity Loan Property Tax Comparisons All comparisons 401(k) vs Roth IRA Roth vs Traditional 401(k) 529 vs Roth IRA ETF vs Mutual Fund HSA vs FSA VA Loan vs Conventional 15 vs 30-Year Mortgage Fixed vs ARM Mortgage HYSA vs Money Market Stocks vs Bonds Free Templates All templates Freelance Invoice Freelance Contract Statement of Work Retainer Agreement Mileage Log Expense Report S-Corp Tax Calculator QBI Deduction Explained LLC vs S Corp Guides & Best-of All best-of roundups First-Time Home Buyer How to Buy a Car Best 401(k) Providers Best Budgeting Apps Best Money Market Accounts Best Net Worth Trackers Best Retirement Accounts Best Mileage Tracker Apps Best Freelance Accounting Software Best Invoicing Apps © 2026 ModernWallet · For educational purposes — not financial advice. Guides · About · Contact · Advertise · Editorial Policy · Methodology · Privacy Policy · Powered by Layer3Labs Some links on this site are referral or affiliate links, including our Robinhood and American Express referral links — we may earn a reward or commission at no cost to you. This never affects our rankings or editorial coverage.",
+        "h1": "Fed Rate Hike Savings and Investments",
+        "title": "Fed Rate Hike Savings and Investments Explained for 2026",
+        "canonical": "https://www.themodernwallet.com/guides/fed-rate-hike-savings-investments/",
+        "meta": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "generator": "Astro v4.16.19",
+          "description": "How a Federal Reserve (Fed) rate hike affects savings and investments, from bank deposit rates and bond prices to yields on newly issued debt.",
+          "og:type": "website",
+          "og:site_name": "ModernWallet",
+          "og:title": "Fed Rate Hike Savings and Investments Explained for 2026",
+          "og:description": "How a Federal Reserve (Fed) rate hike affects savings and investments, from bank deposit rates and bond prices to yields on newly issued debt.",
+          "og:url": "https://www.themodernwallet.com/guides/fed-rate-hike-savings-investments/",
+          "og:image": "https://www.themodernwallet.com/favicon-192.png",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "Fed Rate Hike Savings and Investments Explained for 2026",
+          "twitter:description": "How a Federal Reserve (Fed) rate hike affects savings and investments, from bank deposit rates and bond prices to yields on newly issued debt.",
+          "twitter:image": "https://www.themodernwallet.com/favicon-192.png"
+        },
+        "links": [
+          "/",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/fers-retirement-calculator/",
+          "/monte-carlo-retirement-calculator/",
+          "/retirement-countdown-calculator/",
+          "/wedding-budget-calculator/",
+          "/apr-calculator/",
+          "/sales-tax-calculator/",
+          "/social-security-payment-schedule-calculator/",
+          "/home-equity-loan-calculator/",
+          "/property-tax-calculator/",
+          "/",
+          "/guides/",
+          "/editorial-policy/",
+          "/about/jonathan-teplitsky/",
+          "/editorial-policy/",
+          "/about/jonathan-teplitsky/",
+          "/investing/high-yield-savings-calculator/",
+          "/heloc-calculator/",
+          "/credit-card-interest-calculator/",
+          "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "/cd-calculator/",
+          "/compare/hysa-vs-cd/",
+          "/guides/current-mortgage-rates-guide/",
+          "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "https://www.marctomarket.com/2026/12/week-ahead-fed-to-hike-after-economy.html",
+          "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+          "https://www.federalreserve.gov/releases/h15/",
+          "/heloc-calculator/",
+          "/credit-card-interest-calculator/",
+          "/investing/high-yield-savings-calculator/",
+          "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/",
+          "https://www.consumerfinance.gov/credit-cards/agreements/",
+          "/cd-calculator/",
+          "https://www.bls.gov/schedule/news_release/cpi.htm",
+          "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
+          "https://www.federalreserve.gov/monetarypolicy.htm",
+          "/guides/current-mortgage-rates-guide/",
+          "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+          "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl.htm",
+          "/investing/high-yield-savings-calculator/",
+          "/guides/current-mortgage-rates-guide/",
+          "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+          "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+          "/compare/cd-vs-treasury-bill/",
+          "https://www.consumerfinance.gov/consumer-tools/save/",
+          "/compare/hysa-vs-money-market/",
+          "/investing/high-yield-savings-calculator/",
+          "/compare/hysa-vs-cd/",
+          "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl.htm",
+          "/compare/stocks-vs-bonds/",
+          "/methodology/",
+          "/editorial-policy/",
+          "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
+          "https://www.federalreserve.gov/monetarypolicy.htm",
+          "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+          "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+          "https://www.consumerfinance.gov/consumer-tools/save/",
+          "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl.htm",
+          "/",
+          "/advertise/?src=footer_advertise",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/fers-retirement-calculator/",
+          "/monte-carlo-retirement-calculator/",
+          "/retirement-countdown-calculator/",
+          "/wedding-budget-calculator/",
+          "/apr-calculator/",
+          "/sales-tax-calculator/",
+          "/social-security-payment-schedule-calculator/",
+          "/home-equity-loan-calculator/",
+          "/property-tax-calculator/",
+          "/compare/",
+          "/compare/401k-vs-roth-ira/",
+          "/compare/roth-401k-vs-traditional-401k/",
+          "/compare/529-vs-roth-ira/",
+          "/compare/etf-vs-mutual-fund/",
+          "/compare/hsa-vs-fsa/",
+          "/compare/va-loan-vs-conventional-loan/",
+          "/compare/15-year-vs-30-year-mortgage/",
+          "/compare/fixed-vs-arm-mortgage/",
+          "/compare/hysa-vs-money-market/",
+          "/compare/stocks-vs-bonds/",
+          "/templates/",
+          "/templates/freelance-invoice-template/",
+          "/templates/freelance-contract-template/",
+          "/templates/statement-of-work-template/",
+          "/templates/retainer-agreement-template/",
+          "/templates/mileage-log-template/",
+          "/templates/expense-report-template/",
+          "/s-corp-tax/",
+          "/guides/qbi-deduction-explained/",
+          "/compare/llc-vs-s-corp/",
+          "/roundup/",
+          "/guides/first-time-home-buyer-guide/",
+          "/guides/how-to-buy-a-car/",
+          "/roundup/best-401k-providers-for-small-business/",
+          "/roundup/best-budgeting-apps-for-couples/",
+          "/roundup/best-money-market-accounts/",
+          "/roundup/best-net-worth-tracker/",
+          "/roundup/best-retirement-accounts-for-self-employed/",
+          "/roundup/best-mileage-tracker-apps/",
+          "/roundup/best-accounting-software-for-freelancers/",
+          "/roundup/best-invoicing-apps-for-freelancers/",
+          "/guides/",
+          "/about/",
+          "/contact/",
+          "/advertise/?src=footer_advertise",
+          "/editorial-policy/",
+          "/methodology/",
+          "/privacy-policy/",
+          "https://www.layer3labs.io"
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://www.themodernwallet.com/#organization",
+            "name": "ModernWallet",
+            "url": "https://www.themodernwallet.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon-192.png",
+              "width": 192,
+              "height": 192
+            },
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results.",
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://www.themodernwallet.com/#website",
+            "url": "https://www.themodernwallet.com/",
+            "name": "ModernWallet",
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results."
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ModernWallet",
+                "item": "https://www.themodernwallet.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Guides",
+                "item": "https://www.themodernwallet.com/guides/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Fed Rate Hike Savings and Investments",
+                "item": "https://www.themodernwallet.com/guides/fed-rate-hike-savings-investments/"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "What does a Fed rate hike mean for my savings account?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It usually raises the annual percentage yield (APY) on your savings account. Commercial banks set their own rates independently. Because of that flexibility, institutions adjust yields at varying speeds and rarely match the full Federal Reserve rate move."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does a Fed rate hike hurt bonds I already own?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It hurts their resale price if you sell before maturity. New debt arrives with higher coupons, which makes older, lower-paying bonds less attractive to secondary-market buyers. If you hold a bond to its maturity date, you still receive all scheduled coupon payments and your full principal back."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Is now a good time to buy bonds?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "It can be an attractive entry point for newly issued debt. New issues pay higher coupons than older issues. However, if the central bank raises rates again later, market prices on those new purchases will drop temporarily."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Will a Fed rate hike raise my CD rate?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "A rate hike will not change the yield on a certificate of deposit (CD) you already opened. The rate is locked for the entire term. New certificates of deposit issued after the hike, however, will generally offer higher fixed yields than older issues."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How does a Fed rate hike affect the stock market?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Higher interest rates often create headwinds for equity valuations. They increase the discount rate analysts apply to future corporate earnings, which depresses the present value of those cash flows. Rising yields on cash and bonds also create stiffer competition for investor dollars."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How do I know if the Fed will keep raising rates?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "You cannot know with certainty. The Federal Open Market Committee (FOMC) publishes its Summary of Economic Projections quarterly, which contains the dot plot showing member rate forecasts. The central bank evaluates economic data before each meeting and never guarantees future rate adjustments in advance."
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "@id": "https://www.jonathanteplitsky.com/#person",
+            "name": "Jonathan Teplitsky",
+            "honorificSuffix": "MBA",
+            "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+            "image": "https://www.themodernwallet.com/images/jonathan-teplitsky.png",
+            "jobTitle": "Publisher & Editorial Reviewer",
+            "description": "Jonathan Teplitsky is the Publisher and Editorial Reviewer of ModernWallet and Founder & CEO of Layer3Labs. He holds an MBA from Harvard Business School (2014–2016), previously led marketing for a $200M+ business at Amazon and product launches at Uber, and served as a Former U.S. Army Captain (Military Intelligence). He oversees ModernWallet's editorial standards, formula verification rules, and primary-source review process.",
+            "sameAs": [
+              "https://www.jonathanteplitsky.com/",
+              "https://www.linkedin.com/in/jonathanteplitsky/"
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Harvard Business School",
+                "sameAs": "https://www.hbs.edu/"
+              }
+            ],
+            "hasCredential": {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "license",
+              "name": "Licensed Florida Real Estate Agent (#3440355)",
+              "recognizedBy": {
+                "@type": "GovernmentOrganization",
+                "name": "Florida Department of Business and Professional Regulation (DBPR)",
+                "url": "https://www.myfloridalicense.com/"
+              }
+            },
+            "knowsAbout": [
+              "Personal finance",
+              "Loan amortization",
+              "Interest rates and APR",
+              "Mortgage and auto financing",
+              "Retirement and investment math",
+              "Debt payoff strategies"
+            ],
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "Fed Rate Hike Savings and Investments",
+            "description": "How a Federal Reserve (Fed) rate hike affects savings and investments, from bank deposit rates and bond prices to yields on newly issued debt.",
+            "url": "https://www.themodernwallet.com/guides/fed-rate-hike-savings-investments/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon.svg"
+            },
+            "datePublished": "2026-12-06",
+            "dateModified": "2026-12-06",
+            "author": {
+              "@type": "Organization",
+              "name": "ModernWallet Research Desk",
+              "url": "https://www.themodernwallet.com/editorial-policy/"
+            },
+            "editor": {
+              "@type": "Person",
+              "@id": "https://www.jonathanteplitsky.com/#person",
+              "name": "Jonathan Teplitsky",
+              "honorificSuffix": "MBA",
+              "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+              "sameAs": [
+                "https://www.jonathanteplitsky.com/",
+                "https://www.linkedin.com/in/jonathanteplitsky/"
+              ]
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "ModernWallet",
+              "url": "https://www.themodernwallet.com",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.themodernwallet.com/favicon.svg"
+              }
+            },
+            "citation": [
+              {
+                "@type": "CreativeWork",
+                "name": "Federal Reserve, Federal Open Market Committee",
+                "url": "https://www.federalreserve.gov/monetarypolicy/fomc.htm"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Federal Reserve, Monetary Policy",
+                "url": "https://www.federalreserve.gov/monetarypolicy.htm"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "SEC Investor.gov, Bonds",
+                "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "TreasuryDirect, Treasury Bills",
+                "url": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "CFPB, Saving",
+                "url": "https://www.consumerfinance.gov/consumer-tools/save/"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "Federal Reserve, Summary of Economic Projections",
+                "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl.htm"
+              }
+            ]
+          }
+        ],
+        "structure": [
+          [
+            "html",
+            {}
+          ],
+          [
+            "body",
+            {}
+          ],
+          [
+            "header",
+            {
+              "class": "site-header"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "hdr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "brand-group"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "26",
+              "height": "26",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "19.8",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "22",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-name"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-divider",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-tagline"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "primary-nav",
+              "aria-label": "Primary"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-dd"
+            }
+          ],
+          [
+            "button",
+            {
+              "type": "button",
+              "class": "nav-trigger"
+            }
+          ],
+          [
+            "svg",
+            {
+              "class": "chev",
+              "viewbox": "0 0 24 24",
+              "width": "16",
+              "height": "16",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "polyline",
+            {
+              "points": "6 9 12 15 18 9"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-menu",
+              "role": "menu"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "menu-all",
+              "href": "/calculators/",
+              "role": "menuitem"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "menu-cols"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/fers-retirement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/monte-carlo-retirement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement-countdown-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/wedding-budget-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/apr-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sales-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-payment-schedule-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/home-equity-loan-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/property-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__toggle",
+              "type": "button",
+              "aria-label": "Search"
+            }
+          ],
+          [
+            "svg",
+            {
+              "width": "18",
+              "height": "18",
+              "viewbox": "0 0 24 24",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "11",
+              "cy": "11",
+              "r": "7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "m20 20-3.5-3.5"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__panel",
+              "hidden": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__box"
+            }
+          ],
+          [
+            "input",
+            {
+              "class": "ns__input",
+              "type": "search",
+              "placeholder": "Search calculators, guides…",
+              "aria-label": "Search the site",
+              "role": "combobox"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__close",
+              "type": "button",
+              "aria-label": "Close search"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__results",
+              "role": "listbox"
+            }
+          ],
+          [
+            "main",
+            {
+              "class": "page"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "crumb",
+              "aria-label": "Breadcrumb"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "crumb-current"
+            }
+          ],
+          [
+            "header",
+            {
+              "class": "hero"
+            }
+          ],
+          [
+            "h1",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "byline-wrap"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "byline"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "by"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/jonathan-teplitsky/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "policy-link",
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "aside",
+            {
+              "class": "reviewer-note",
+              "aria-label": "Editorial reviewer note"
+            }
+          ],
+          [
+            "img",
+            {
+              "src": "/images/jonathan-teplitsky.png",
+              "alt": "Jonathan Teplitsky, MBA",
+              "width": "44",
+              "height": "44",
+              "class": "rn-avatar"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "rn-body"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "rn-head"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/about/jonathan-teplitsky/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rn-date"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "rn-text"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "tools",
+              "aria-label": "Tools for this journey"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "tools-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "tool-pills"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "tool-pill",
+              "href": "/investing/high-yield-savings-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "tool-pill",
+              "href": "/heloc-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "tool-pill",
+              "href": "/credit-card-interest-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hysa-vs-cd/"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/current-mortgage-rates-guide/"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.marctomarket.com/2026/12/week-ahead-fed-to-hike-after-economy.html",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/releases/h15/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "table-wrap"
+            }
+          ],
+          [
+            "table",
+            {
+              "class": "prose-table"
+            }
+          ],
+          [
+            "thead",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "tbody",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/high-yield-savings-calculator/"
+            }
+          ],
+          [
+            "ol",
+            {
+              "class": "prose-list"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.consumerfinance.gov/ask-cfpb/for-an-adjustable-rate-mortgage-arm-what-are-the-index-and-margin-and-how-do-they-work-en-1949/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.consumerfinance.gov/credit-cards/agreements/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.bls.gov/schedule/news_release/cpi.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/monetarypolicy.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/current-mortgage-rates-guide/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260916a.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/high-yield-savings-calculator/"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/current-mortgage-rates-guide/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/cd-vs-treasury-bill/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.consumerfinance.gov/consumer-tools/save/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hysa-vs-money-market/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/high-yield-savings-calculator/"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hysa-vs-cd/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/stocks-vs-bonds/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "faqs"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section sources"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "source-note"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/monetarypolicy/fomc.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/monetarypolicy.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/bonds-or-fixed-income-products/bonds",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.treasurydirect.gov/marketable-securities/treasury-bills/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.consumerfinance.gov/consumer-tools/save/",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl.htm",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "footer",
+            {
+              "class": "site-footer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-left"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "22",
+              "height": "22",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "tagline"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "sponsor-pill",
+              "href": "/advertise/?src=footer_advertise",
+              "rel": "nofollow"
+            }
+          ],
+          [
+            "span",
+            {
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-navs"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer calculators"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/calculators/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/fers-retirement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/monte-carlo-retirement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement-countdown-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/wedding-budget-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/apr-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sales-tax-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-payment-schedule-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/home-equity-loan-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/property-tax-calculator/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer comparisons"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/401k-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/roth-401k-vs-traditional-401k/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/529-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/etf-vs-mutual-fund/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hsa-vs-fsa/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/va-loan-vs-conventional-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/15-year-vs-30-year-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/fixed-vs-arm-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hysa-vs-money-market/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/stocks-vs-bonds/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer templates"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-invoice-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-contract-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/statement-of-work-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/retainer-agreement-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/mileage-log-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/expense-report-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/qbi-deduction-explained/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/llc-vs-s-corp/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer guides"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/first-time-home-buyer-guide/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/how-to-buy-a-car/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-401k-providers-for-small-business/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-budgeting-apps-for-couples/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-money-market-accounts/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-net-worth-tracker/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-retirement-accounts-for-self-employed/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-mileage-tracker-apps/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-accounting-software-for-freelancers/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-invoicing-apps-for-freelancers/"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-legal"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "legal-left"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "legal-right"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/contact/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/advertise/?src=footer_advertise"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/privacy-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.layer3labs.io",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-disclosure"
+            }
+          ],
+          [
+            "p",
+            {}
+          ]
+        ]
+      },
+      "failures": [],
+      "htmlSha256": "48057126d070d4828b773f34f233d75a678ed263d9e6e9e86433b438a5185661",
+      "htmlFile": "reports/mindmap-pass/2026-12-06-xtrends-run/audit/preview-snapshot-r2/ebcef0a26429786fe8ed.html",
+      "textFile": "reports/mindmap-pass/2026-12-06-xtrends-run/audit/preview-snapshot-r2/ebcef0a26429786fe8ed.txt",
+      "textSha256": "e8617b162471f3ff2572a94c16e18ffe2294c37785b7bfbb081d7fcc3742f5f8"
+    }
+  ],
+  "previewProvenance": {
+    "runId": "0989cccc5b2f47a4ab0db2347f9ef340",
+    "baseUrl": "http://127.0.0.1:42877",
+    "framework": "astro",
+    "buildId": "b737a94ae85446f0bfdeedf98df6a3e102ed5a1a0e322d0639629c4e05dfa354",
+    "sourceSha256": "54560d332ed7c6407ed699718af72d94ba78a6b3565b1847be12dd2e8bb2ab53",
+    "pid": 5416,
+    "processStart": "Sun Dec  6 17:06:00 2026"
+  },
+  "contentReviewPolicy": {
+    "version": "risk-review-budget-2026-11-08.1",
+    "sha256": "de554987f25e8df4b4343f369f30adb20004be02f10d08346a56761f7efc7879"
+  },
+  "correctionBoundary": {
+    "path": "reports/mindmap-pass/2026-12-06-xtrends-run/audit/preview-snapshot-r2/correction-boundary.json",
+    "sha256": "0317ea01419ddb52f709b42802c0e6446301f46ae88fa9c6427c2bfad8bf9aa5",
+    "version": "targeted-corrections-2026-11-08.1"
+  },
+  "snapshotSha256": "6894f246fea556290235a111ad427ab1797d40a62da01d8bdad3a823a64e39fc"
+}

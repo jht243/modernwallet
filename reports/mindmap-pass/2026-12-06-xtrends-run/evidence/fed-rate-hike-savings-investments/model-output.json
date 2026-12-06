@@ -1,0 +1,36 @@
+{
+ "balances": {
+  "hysa": 10000,
+  "heloc": 20000,
+  "card": 6000,
+  "arm": 300000
+ },
+ "scenarios": {
+  "hold": {
+   "bp": 0,
+   "hysa_extra_interest_full_passthrough": 0.0,
+   "heloc_extra_interest": 0.0,
+   "card_extra_interest": 0.0,
+   "arm_extra_interest_if_reset": 0.0
+  },
+  "hike25": {
+   "bp": 25,
+   "hysa_extra_interest_full_passthrough": 25.0,
+   "heloc_extra_interest": 50.0,
+   "card_extra_interest": 15.0,
+   "arm_extra_interest_if_reset": 750.0
+  },
+  "hike50": {
+   "bp": 50,
+   "hysa_extra_interest_full_passthrough": 50.0,
+   "heloc_extra_interest": 100.0,
+   "card_extra_interest": 30.0,
+   "arm_extra_interest_if_reset": 1500.0
+  },
+  "counterexample": {
+   "hysa_half_passthrough_25bp": 12.5,
+   "card_6000_paid_in_3_months_25bp_extra": 1.88,
+   "arm_fixed_period_extra": 0
+  }
+ }
+}

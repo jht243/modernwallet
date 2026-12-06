@@ -1,0 +1,6 @@
+FOMC statement Oct 28 2026
+URL: https://www.federalreserve.gov/newsevents/pressreleases/monetary20261028a.htm
+Retrieved: 2026-12-06T16:50:35Z
+NOTE: WebFetch returns extracted content (verbatim copy limited); this is the fetched extract.
+
+Target range kept at 3-3/4 to 4 percent. Vote 10-2; Cook and Hammack dissented preferring 1/4 pt increase. Inflation remains elevated; activity expanding at strong pace; unemployment little changed.

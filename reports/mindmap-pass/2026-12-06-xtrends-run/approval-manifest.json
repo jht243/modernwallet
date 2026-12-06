@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 1,
+  "preparationMode": "full",
+  "jobId": "xtrends-20261206-fed-rate-hike",
+  "author": "mindmap-build",
+  "date": "2026-12-06",
+  "source": "reports/mindmap-pass/2026-12-06-xtrends-run/brief.txt",
+  "interpretedBrief": "Enrich the existing Fed rate hike guide with a section on the Dec 8-9, 2026 FOMC meeting: what a 25bp move (market expectation, not fact) changes for credit card APRs, HELOCs, ARMs and HYSAs, and what to do before the Dec 10 November CPI release. Bullet claims verified against Fed calendar, BLS schedule, Fed H.15; hike outcome framed as expectation only.",
+  "chartPath": "reports/mindmap-pass/2026-12-06-xtrends.md",
+  "request": {
+    "source": {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/brief.txt",
+      "sha256": "e2b8e1536d17f35ed30d5539793d7b823ac2ebae8a4d47ad963e9714fcc06213"
+    },
+    "goal": "Give readers a decision-useful, correctly hedged section on the Dec 9 FOMC meeting and Dec 10 CPI inside the existing guide, with 5-signal internal proof, no tested claims.",
+    "requirements": [
+      {
+        "id": "REQ-1",
+        "description": "Add a section on the upcoming Dec 9 FOMC meeting covering credit card APRs, HELOCs, adjustable-rate loans and high-yield savings, and what to do before Dec 10 CPI",
+        "acceptance": "Section sits in slot section 1 or 2 of /guides/fed-rate-hike-savings-investments/, names each product type with a modeled dollar effect and an action before Dec 10",
+        "actionIds": [
+          "A1"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "description": "Hike and 4.00-4.25% range stated only as market expectation attributed to its source unless verified; dates (Dec 8-9 meeting, Dec 10 CPI) verified from Fed and BLS",
+        "acceptance": "Rendered page says expected/market-priced, cites federalreserve.gov calendar and bls.gov schedule, never says the Fed has hiked; weekday is Wednesday",
+        "actionIds": [
+          "A1"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "description": "5-signal proof: numeric P1 hook, top-half 180-240w 3-scenario modeled table with walk-away counterexample, matched calculator link, registered Publisher's Take, intent-based takeaway, honest modeled labels",
+        "acceptance": "Rendered page shows all five signals with basis modeled and no tested claims; calculator links to /heloc-calculator/, /credit-card-interest-calculator/, /investing/high-yield-savings-calculator/",
+        "actionIds": [
+          "A1"
+        ]
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "problem": "lookup: /guides/fed-rate-hike-savings-investments — reader goal: how a Fed hike affects savings, bonds and deposits; its Oct hold section stops at the Dec 8-9 meeting and has no credit card/HELOC/ARM pricing or pre-CPI action list. Trend bullet: Dec 9 hike expectation (market commentary), Dec 10 CPI. Direct-intent (Lens 1) enrichment; Lens 3 n/a (no vendor entity). Keyword: fed rate hike est 500-5000/mo autocomplete, NOT measured (no SEMRUSH/DataForSEO key). Commits: git log on guides.ts checked via coverage lookup, no prior commit covers the Dec meeting.",
+      "solution": "Add a section 'What the December 8-9 Fed Meeting Could Change' in the section 1-2 slot of the existing guide (additive, no rewrite), with modeled 3-scenario table, walk-away counterexample, calculator links and a pre-CPI checklist; register Publisher's Take; bump updated date",
+      "bucket": "update existing body text",
+      "target": "/guides/fed-rate-hike-savings-investments/",
+      "format": "article",
+      "best_medium": "text + comparison table",
+      "resolved_deliverable": "text + comparison table",
+      "serp_verdict": "unread (DataForSEO unavailable)",
+      "serp_evidence": "SERP unread: no DataForSEO credentials; autocomplete only (research/autocomplete-fed.csv)",
+      "reader_question": "What does the expected Dec 9 Fed hike change for credit card APRs, HELOCs, adjustable-rate loans and high-yield savings, and what should I do before November CPI on Dec 10? [PAA unavailable (no SERP key); ac 0/0 verb-only — no PAA, no completions]",
+      "answer": "Variable-rate debt (cards, HELOCs, ARMs after reset) reprices with the benchmark; a 25bp move costs about $50 a year per $20,000 HELOC balance and $15 per $6,000 card balance, while fixed loans are unchanged; the hike is a market expectation until the Fed statement posts. Shape: verdict with break-even.",
+      "answer_placement": "section 2: What the December 8-9 Fed Meeting Could Change",
+      "presentation": {
+        "medium": "text + comparison table",
+        "placement": "Existing guide, new section directly after the opening Oct hold section (top 40% of page)",
+        "reason": "Finite scenarios (hold, +25bp, +50bp) across four fixed balances answer the reader's decision; a static table keeps the answer readable and the existing calculators handle personal balances",
+        "readerInputs": [
+          "Loan or deposit balance",
+          "Variable vs fixed rate"
+        ],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Finite scenarios across fixed balances are fully answered by a static table; readers with their own balance are sent to the existing HELOC, credit card interest and high-yield savings calculators by link, so no new widget is built"
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static table answers faster; no sequence to animate"
+        }
+      }
+    }
+  ],
+  "emergingClusters": [
+    "No emerging clusters detected this run. Autocomplete sweep of 'fed rate hike' questions saved at research/autocomplete-fed.csv; sibling intents (HELOC rates after Fed hike, credit card APR after Fed hike) are served by this same enrichment."
+  ],
+  "exclusions": [
+    "Bullet claim 'decision is Tuesday' dropped: Fed calendar shows Dec 8-9, decision Wednesday Dec 9.",
+    "Bullet claim that Fed 'is set to hike' kept only as market expectation (Marc to Market commentary); no primary source can confirm.",
+    "'Soft jobs report' and payroll/CPI consensus figures, Warsh and dollar commentary excluded: unverified secondary data.",
+    "No new page: exact-slug page exists (coverage lookup), duplicate risk if created."
+  ],
+  "preparation": {
+    "status": "PASS",
+    "readiness": {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/readiness.md",
+      "sha256": "753b47de44ea48102349ddb639d396f5607c7393dee8d796d001c7e87539846d"
+    }
+  },
+  "evidenceFiles": [
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/brief.txt",
+      "sha256": "e2b8e1536d17f35ed30d5539793d7b823ac2ebae8a4d47ad963e9714fcc06213"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "03ab1573cd251e4d31c564de9e2f793ae2021563a5df27035bee18589619b08c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/autocomplete-fed.csv",
+      "sha256": "3997e17ef345bf216e20d1ca4ef22e4a3b029086ccbfb9e1373c62ec24bef863"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/fomc-calendar.txt",
+      "sha256": "2ea833548a3b1d0e910f683ae9bb83e78e22ebe24f4a6bbf300e5cd6c8e008cf"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/bls-cpi-schedule.txt",
+      "sha256": "731ad3dd405edb59146db2896227a3255880bdeed94654c94c6c153559555307"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/fomc-20261028.txt",
+      "sha256": "3d25cdf9f035c2050038bbdc233b15aea98a11eec067fd76a016ca15e96872d4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/marctomarket.txt",
+      "sha256": "f57d11019b077edce28cd5f2824bc0c7fa50021283b610071092293d2b998d80"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/fed-h15.txt",
+      "sha256": "1d62d893ca9b1ddf64332d16926613993b0c79d9c08e28de9f0591a43694bcaf"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/research/sources/cfpb-arm-cards.txt",
+      "sha256": "26b2e35b0fe3cb2f23dafcff69cc919c127d449922226827541488f6d936a679"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/evidence/fed-rate-hike-savings-investments/model.py",
+      "sha256": "dae24478ae93a5876da80a50334e42c86f3853e10f9a5063483441454b900699"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-06-xtrends-run/evidence/fed-rate-hike-savings-investments/model-output.json",
+      "sha256": "ce170d3585b98ca006c016f47725baf5ff7f0f2ad93172234270dc7f9ec79431"
+    }
+  ],
+  "executionPlan": [
+    {
+      "phase": 1,
+      "action": "Record advisory cannibalization check (no destructive merges)."
+    },
+    {
+      "phase": 2,
+      "action": "Apply any approved metadata updates (or N/A when none in chart)."
+    },
+    {
+      "phase": 3,
+      "action": "Generate net-new approved routes with verified evidence packets."
+    },
+    {
+      "phase": 4,
+      "action": "Run independent Phase 4 rendered-page audit on all changed routes."
+    },
+    {
+      "phase": 5,
+      "action": "Apply any approved existing-page body enrichments (or N/A when none)."
+    },
+    {
+      "phase": 6,
+      "action": "Add approved inbound and outbound internal links across inspected routes."
+    },
+    {
+      "phase": 7,
+      "action": "Update sitemaps and prepare IndexNow URL list without pre-deploy ping."
+    },
+    {
+      "phase": 8,
+      "action": "Compile Phase 8 execution and cluster summary."
+    },
+    {
+      "phase": 9,
+      "action": "Commit, deploy to main, verify HTTP 200 live renders, and submit IndexNow."
+    }
+  ],
+  "publicationScope": {
+    "commit": true,
+    "push": true,
+    "liveVerification": true,
+    "indexNow": true
+  },
+  "newPageBriefs": [],
+  "reviewerGuardrails": [
+    "CR-1 (advisory): WRITE and AUDIT must re-fetch federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm (and the Fed calendar) immediately before writing and again before publishing. If a decision has posted, replace the expectation framing with the actual outcome and range; if still 404, keep 'market expectation per Marc to Market commentary' and never write that the Fed has hiked or 'is set to hike'. Weekday must be Wednesday; never 'Tuesday'.",
+    "CR-2 (advisory): Cite Fed calendar, BLS schedule, H.15 and CFPB as primary; label the table 'internal cost modeling (modeled, illustrative balances)'; no 'tested'/'we tested' wording; do not use payroll, CPI-consensus, Warsh or dollar figures.",
+    "CR-3 (advisory): Rendered-page audit must check the whole page for inherited contradictions affecting the answer; WRITE should cross-reference rather than duplicate the September example and, because the page is HIGH risk, repair or remove the unsupported 0.38 percent / 3.7 percent CPI sentence only if it can be verified from a primary source. Add a dated note so the 'October 2026 Fed Hold' heading is not read as current; bump updated and dateModified."
+  ]
+}

@@ -1,0 +1,6 @@
+FOMC calendar 2026
+URL: https://www.federalreserve.gov/monetarypolicy/fomccalendars.htm
+Retrieved: 2026-12-06T16:50:35Z
+NOTE: WebFetch returns extracted content (verbatim copy limited); this is the fetched extract.
+
+2026 FOMC meetings: Jan 27-28; Mar 17-18*; Apr 28-29; Jun 16-17*; Jul 28-29; Sep 15-16*; Oct 27-28; Dec 8-9*. Footnote: * Meeting associated with a Summary of Economic Projections.

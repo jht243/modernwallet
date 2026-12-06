@@ -1,0 +1,7 @@
+# Write report: /guides/fed-rate-hike-savings-investments/ (run 0989cccc5b2f47a4ab0db2347f9ef340)
+- Writer model: gemini-3.8-flash (FALLBACK; both Anthropic keys returned "credit balance too low" HTTP 400). Section generated with content_gen.py section; draft drafts/fed-rate-hike-savings-investments--dec-meeting.md (+ .meta.json); spliced copy drafts/section-spliced.md. No `fix` run.
+- Small in-context edits at splice: restored list item 2 (claim check had emptied it), added "4.00 to 4.25 percent" expectation wording, removed one redundant generic sentence. P1 hook sentence added to introText; dated note added to October hold section; unsupported 0.38/3.7 CPI sentence removed (not verifiable from a primary source); updated bumped to 2026-12-06; HELOC and credit card calculators added to tools.
+- CR-1: federalreserve.gov monetary20261209a.htm returned 404 before writing and at the end (no decision; expectation framing kept); FOMC calendar live shows Dec 8-9; Dec 9 is a Wednesday. BLS CPI schedule live re-fetch returned 403, saved capture (Dec 10 8:30 AM) relied on.
+- Publisher's Take registered in src/data/reviewer-notes.ts for "/guides/fed-rate-hike-savings-investments/" (single route key; getReviewerNote resolves slash/no-slash).
+- precheck-drafts PASS, check-write-scope PASS, check_data_files.mjs rc 0, build + capture-local OK.
+- Snapshot: audit/preview-snapshot.json sha256 dd05424bd73ae6bd152809bbee6b81a4ba92a5b0c274ed5743d349699d709348

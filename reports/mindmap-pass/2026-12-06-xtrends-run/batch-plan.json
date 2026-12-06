@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "jobId": "xtrends-20261206-fed-rate-hike",
+  "subBatchingRecommended": false,
+  "batchCount": 1,
+  "totalNewPages": 0,
+  "totalEnrichments": 1,
+  "totalSubstantiveRoutes": 1,
+  "totalRoutes": 1,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1"
+      ],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/guides/fed-rate-hike-savings-investments/"
+      ],
+      "routes": [
+        "/guides/fed-rate-hike-savings-investments/"
+      ],
+      "routeFlags": "--route /guides/fed-rate-hike-savings-investments/"
+    }
+  ]
+}
