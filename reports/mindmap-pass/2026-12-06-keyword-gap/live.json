@@ -1,0 +1,116 @@
+{
+  "status": "all-live",
+  "attempts": 11,
+  "verifiedCount": 12,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/apr-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/apr-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/apr-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/sales-tax-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/sales-tax-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/sales-tax-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/social-security-payment-schedule-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/social-security-payment-schedule-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/social-security-payment-schedule-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/retirement/full-retirement-age-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/retirement/full-retirement-age-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/retirement/full-retirement-age-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/tax-filing-deadline-2027/",
+      "finalUrl": "https://www.themodernwallet.com/guides/tax-filing-deadline-2027/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/tax-filing-deadline-2027/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/usda-loan-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/usda-loan-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/usda-loan-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/compare-mortgage-offers-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/compare-mortgage-offers-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/compare-mortgage-offers-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/home-equity-loan-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/home-equity-loan-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/home-equity-loan-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/investing/dave-ramsey-investment-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/investing/dave-ramsey-investment-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/investing/dave-ramsey-investment-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/50-year-mortgage-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/50-year-mortgage-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/50-year-mortgage-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/templates/budget-spreadsheet-template/",
+      "finalUrl": "https://www.themodernwallet.com/templates/budget-spreadsheet-template/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/templates/budget-spreadsheet-template/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/property-tax-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/property-tax-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/property-tax-calculator/"
+    }
+  ]
+}

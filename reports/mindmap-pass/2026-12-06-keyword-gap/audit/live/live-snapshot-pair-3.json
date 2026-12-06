@@ -1,0 +1,3966 @@
+{
+  "capturedAt": "2026-12-06T10:05:17.568130+00:00",
+  "baseUrl": "https://www.themodernwallet.com",
+  "domDir": null,
+  "manifest": {
+    "workflowKind": "mindmap-pass",
+    "author": "mindmap-write-b1",
+    "canonicalBase": "https://www.themodernwallet.com",
+    "routes": [
+      {
+        "path": "/mortgage/usda-loan-calculator/",
+        "claimCategories": [
+          "ordinary"
+        ]
+      }
+    ],
+    "jobId": "keyword-gap-2026-12-06"
+  },
+  "routes": [
+    {
+      "path": "/mortgage/usda-loan-calculator/",
+      "status": 200,
+      "fingerprint": "a57c414a08b414df5656f15dc0e4dea2214050acc725662de020adbcfb75a46c",
+      "semantic": {
+        "text": "ModernWallet Free Financial Calculators Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover FERS Retirement Monte Carlo Retirement Retirement Countdown Wedding Budget APR Sales Tax Social Security Payment Dates Home Equity Loan Property Tax × ModernWallet / Mortgage / USDA Loan Calculator USDA Loan Calculator By ModernWallet Research Desk · Reviewed by Jonathan Teplitsky, MBA · Updated December 6, 2026 · How we review Publisher's Take — Jonathan Teplitsky, MBA · December 6, 2026 Don't compare this payment with an FHA quote until you've asked your lender how the $2,500 upfront fee would be collected. Walk away from the USDA number if your property or income falls outside USDA's rules, since a lower payment won't matter then. For a $250,000 loan at an illustrative 6.5% rate over 30 years, the United States Department of Agriculture (USDA) loan payment is approximately $2,002.72 a month in the first year. That estimate includes $350.00 a month for taxes and insurance and an approximately $72.55 monthly annual guarantee fee. The $2,500 upfront fee is paid separately in this example. Enter your own price, down payment, rate, term, taxes and insurance in the calculator below to see how the payment changes. Share Interactive — edit any field Financial provider or lender? Update your rates Sponsor this tool USDA Loan Calculator A USDA loan payment includes principal, interest, the annual guarantee fee, and the property tax and insurance amounts you enter. The calculator also shows the upfront guarantee fee separately. Enter a home price and down payment to set the starting loan amount, then enter an interest rate and term to calculate principal and interest. The displayed 6.5% rate is an illustrative input, not a market rate or a loan offer. In our internal calculation, we modeled three fee scenarios on a $250,000 loan at 6.5% over 30 years. Each uses $3,000 a year in property tax and $1,200 a year in insurance. We calculated each loan year's annual fee from the average of its 12 scheduled monthly balances, then divided that fee into monthly amounts. This is our approximation of the average annual scheduled unpaid principal balance described in 7 Code of Federal Regulations (CFR) 3555.107 , rather than a lender quote. With the upfront fee paid separately, principal and interest are $1,580.17 a month and the first-year payment is $2,002.72. Adding the $2,500 upfront fee to the loan raises the first-year estimate to $2,019.24; that row is a hypothetical lender scenario, not a claim that USDA permits financing the fee. Raising the annual fee input to the 0.5% federal ceiling produces $2,033.81. The ceiling is not the published fiscal year 2027 fee. Run the same home price through the Federal Housing Administration (FHA) loan calculator to compare payment estimates. Walk away from this result if the property or your household income falls outside USDA eligibility rules; check USDA's program information and ask a USDA-approved lender about eligibility before using this payment to make a decision. Fee scenario Upfront fee Loan amount First-year monthly annual fee First-year monthly payment Last-year monthly payment Fiscal year 2027 fees; upfront fee paid separately $2,500 $250,000 Approximately $72.55 Approximately $2,002.72 Approximately $1,933.09 Fiscal year 2027 fees; hypothetical upfront fee added to loan $2,500 $252,500 Approximately $73.27 Approximately $2,019.24 Approximately $1,948.92 Upfront fee paid separately; annual fee input at 0.5% federal ceiling $2,500 $250,000 Approximately $103.64 Approximately $2,033.81 Approximately $1,934.34 How to Use the USDA Loan Calculator The USDA loan calculator uses your entries to estimate a payment; its default entries are an example rather than an eligibility finding. Home price and down payment determine the base loan amount. Interest rate and term determine the level monthly principal-and-interest amount. Enter property tax and insurance as yearly amounts so the calculator can include their monthly shares in the payment. The fee fields let you replace the defaults when you have figures for the transaction you are considering. The upfront guarantee fee defaults to 1.00%, and the annual fee defaults to 0.35%. Those are the rates in USDA's fiscal year 2027 bulletin for purchase and refinance transactions. If you change either field, read the result as a scenario using your entered rate, not as a statement that USDA has changed its published fee. Use the checkbox labeled \"Scenario: my lender adds the upfront fee to the loan\" only to explore that arrangement. With the default $250,000 base loan, checking it makes the illustrated loan amount $252,500. It changes principal and interest as well as the annual-fee estimate because both calculations use the higher loan amount. The USDA fee bulletin does not establish whether the upfront charge may be financed. Ask a USDA-approved lender how the fee would be collected before treating the checked result as an available loan structure. Read the first-year and last-year payment outputs together. Principal and interest stay level under the calculator's fixed-rate assumption, while its estimated annual fee follows the declining scheduled balance. The last-year figure therefore answers a different question from the first-year figure. Neither output predicts a change in the property tax or insurance amounts you entered; those amounts are held constant in this estimate. The total annual-fees output adds the modeled annual charges over the entered term. It does not include the upfront guarantee fee in that total. For the default scenario with the upfront fee paid separately, modeled annual fees total $17,169.45 over 30 years. Look at that amount alongside the separate $2,500 upfront charge when comparing fee arrangements. USDA Guarantee Fees USDA's fiscal year 2027 fee bulletin sets a 1.00% upfront guarantee fee and a 0.35% annual fee for both purchase and refinance transactions. Fiscal year 2027 runs from October 1, 2026, through September 30, 2027. On the example $250,000 loan, 1.00% produces a $2,500 upfront fee. Treat that charge separately from the monthly payment unless a lender confirms another collection arrangement. The federal rule describes who owes the charges to USDA and how their cost can reach a borrower. Under 7 CFR 3555.107(g), the lender pays a nonrefundable upfront guarantee fee and may pass its cost to the borrower. The rule caps that fee at 3.5% of the principal obligation and says the current fee may change periodically. The cap is a limit on the charge, not the fiscal year 2027 rate. For a payment estimate using the published rate, keep the calculator's upfront field at 1.00%. Under 7 CFR 3555.107(h), USDA may impose an annual fee on the lender for the life of the loan. The rule caps it at 0.5% of the average annual scheduled unpaid principal balance and allows the lender to pass the cost to the borrower. The published fiscal year 2027 rate is 0.35%. Entering 0.5% in the calculator shows a ceiling scenario; it does not describe the fee USDA announced for that fiscal year. The annual fee in this calculator falls as the scheduled balance falls. For the default example, our scheduled-balance approximation puts it at about $72.55 a month in the first year, $54.01 a month in year 15 and $2.92 a month in the last year. A quicker calculation, 0.35% of the starting $250,000 balance divided by 12, gives $72.92 a month. That $72.92 is a flat-starting-balance approximation for the first year. Repeating it for every year would miss the declining balance used in our estimate. The exact annual-fee amount a lender collects may differ from this model's approximation. Keep the fee year in view as well: if USDA publishes different fees for a later fiscal year, replace the defaults with the applicable published figures rather than carrying the fiscal year 2027 example forward. Who Qualifies for a USDA Loan USDA loan eligibility depends in part on property location and household income. The payment calculator does not determine either. Its $0 down default is an input for estimating a payment, not a finding that a particular applicant qualifies for a loan with that down payment. Use USDA's Single Family Housing Guaranteed Loan Program page for program eligibility information, then ask a USDA-approved lender to assess the property and household you have in mind. Do that before relying on a favorable payment comparison. A calculated monthly amount cannot make an ineligible property or household eligible. Keep the eligibility question separate from the payment question when you use the tool. For the payment question, you can enter a price, rate, term, taxes and insurance and see the effect of each. For the eligibility question, the calculator has no household-income or property-location result. A lower displayed payment cannot settle a question the inputs do not address. A useful comparison begins with the same home price across the payment tools. If USDA eligibility remains uncertain, keep the USDA figure as a conditional estimate and calculate another loan option as well. That gives you a payment figure to discuss with a lender without assuming the USDA program is available for the property. USDA vs FHA vs Conventional Payments Compare USDA, Federal Housing Administration (FHA) and conventional payment figures using the same home price and the same tax and insurance assumptions. Otherwise, a change in the home or its entered costs can obscure the loan difference you meant to examine. Use this USDA loan calculator for the USDA fee estimate and the linked FHA loan calculator for a separate FHA estimate. A payment comparison needs more than the first displayed monthly number. In the USDA example, the $2,500 upfront fee is outside the $2,002.72 first-year monthly estimate. The alternative checkbox puts that fee into the hypothetical loan amount and raises the first-year estimate to $2,019.24. If you compare those rows with another payment, state which upfront-fee arrangement each USDA number assumes. For the program-level choice between USDA and FHA, read USDA loan vs FHA loan after calculating the payments. If you want another payment estimate with property tax and insurance entered explicitly, use the mortgage payment calculator with taxes and insurance . Neither comparison replaces a lender's eligibility determination or a quote for the loan you are considering. A conventional payment should likewise use the same price and entered housing costs. This calculator does not supply conventional-loan terms or fees, so do not treat the USDA result alone as proof that USDA costs less. The narrower conclusion supported by the model is that changing the treatment of the upfront fee or the annual fee changes the USDA estimate, even when the example home price and rate stay fixed. What Would Change Our USDA Payment Answer A different USDA fee for a later fiscal year would change the fee portion of this estimate. The fiscal year 2027 bulletin supplies the calculator's default 1.00% upfront and 0.35% annual rates; the regulation says the upfront fee may change periodically. Check USDA's fee bulletin and the applicable USDA fee notice before using these defaults for a transaction in another fiscal year. A lender's treatment of the upfront fee would change both the amount due separately and, in the hypothetical add-to-loan scenario, the calculated monthly payment. On the stated example inputs, those first-year monthly estimates are $2,002.72 and $2,019.24 respectively. A lender's annual-fee calculation may also differ from our scheduled-balance approximation. Compare the lender's payment breakdown with the calculator's principal-and-interest, annual-fee, tax and insurance amounts to locate the difference. If the property or household fails USDA eligibility rules, stop using a USDA payment as the basis for choosing that loan and compare available alternatives. Our Takeaway Our internal calculation puts the first-year payment at approximately $2,002.72 on the stated $250,000 example when the $2,500 upfront fee is paid separately. The annual-fee estimate follows the declining scheduled balance, so the modeled last-year payment is approximately $1,933.09 with the entered taxes and insurance held constant. The estimate applies only to the inputs and fee arrangement shown. USDA eligibility, a lender's fee collection arrangement, a different annual-fee method or a later fiscal year's published fees can change which payment is relevant. Check the property and household against USDA's program information and discuss the fee arrangement with a USDA-approved lender. Enter the applicable fee figures and your loan inputs in the USDA loan calculator, then compare the result with a lender's payment breakdown. Conditions: The example assumes a fixed 6.5% rate, a 30-year term, $3,000 a year in tax, $1,200 a year in insurance, fiscal year 2027 fees, and an annual fee approximated from each loan year's 12 scheduled monthly balances. What would change this answer: Different published fiscal-year fees, a lender's fee calculation or collection arrangement, or failure to meet USDA property-location or household-income rules would change the answer. Who This Is Not For Do not use the USDA estimate as your only payment figure if you have not established whether the property and household meet USDA's location and income rules. Start with USDA's program page and a USDA-approved lender. If the loan is unavailable, compare an FHA or conventional option instead of adjusting the calculator until the USDA payment looks affordable. The estimate also does not settle how an upfront fee would be collected. The published bulletin states the fiscal year 2027 fee rates, while the cited regulation says the lender may pass the upfront cost to the borrower. Neither source cited here establishes that adding the fee to the loan is available for your transaction. Leave the checkbox off for a fee-paid-separately estimate. If you need a payment based on a lender's terms, replace the illustrative 6.5% rate and the example tax and insurance entries with figures for the home and loan you are evaluating. A payment calculated from example entries answers what those entries produce. It does not answer what a lender will offer you. Frequently asked questions How is the USDA monthly payment calculated? The calculator adds monthly principal and interest, its estimated monthly annual guarantee fee, and the monthly shares of the property tax and insurance amounts you enter. It shows the upfront fee separately unless you select the hypothetical checkbox for adding that fee to the loan. For the default example with the fee paid separately, $1,580.17 of principal and interest, about $72.55 of annual fee, and $350.00 of tax and insurance produce a first-year estimate of about $2,002.72. What are the USDA guarantee fees for fiscal year 2027? USDA's fiscal year 2027 bulletin sets a 1.00% upfront guarantee fee and a 0.35% annual fee for purchase and refinance transactions. That fiscal year runs from October 1, 2026, through September 30, 2027. On the example $250,000 base loan, the 1.00% upfront charge is $2,500. Use the published rates applicable to the transaction you are evaluating. Does the USDA annual fee go down over time? The calculator's estimated annual-fee amount falls as the scheduled unpaid principal balance falls. Its calculation approximates the balance measure described in 7 CFR 3555.107(h). On the default example, the estimated monthly fee is $72.55 in the first year, $54.01 in year 15 and $2.92 in the last year. Can I enter a $0 down payment? Yes. The calculator accepts $0 down, and its default example uses that input. A $0 entry calculates a payment scenario; it does not establish loan eligibility or the terms a lender would offer. Check USDA's eligibility information and ask a USDA-approved lender about the property and household before relying on the estimate. How much house can I afford with a USDA loan? This calculator estimates a payment from the home price and other figures you enter; it does not calculate an affordable home price or determine USDA eligibility. Enter a candidate price to see its payment, then check property-location and household-income eligibility through USDA's program page and a USDA-approved lender. Do not read a displayed payment as an approval amount. Can the upfront USDA fee be rolled into the loan? The cited USDA bulletin gives the upfront fee rate but does not say the fee can be financed. Under 7 CFR 3555.107(g), the lender pays the fee and may pass its cost to the borrower. The calculator's add-to-loan checkbox is a hypothetical scenario, not a statement that the arrangement is available. Ask a USDA-approved lender how the fee would be collected for your transaction. Why does the first-year annual fee differ from 0.35% of the starting balance divided by 12? Using the flat starting balance on the $250,000 example gives $72.92 a month, which is a first-year shortcut. Our calculation instead uses the average of 12 scheduled monthly balances in the first loan year, producing approximately $72.55 a month. The same scheduled-balance approach makes the estimated fee decline in later years. Should I compare the USDA estimate with an FHA payment? Yes, if both are options you are considering. Enter the same home price, tax and insurance assumptions in this calculator and the linked FHA loan calculator. Keep the USDA upfront-fee arrangement clear when comparing monthly figures, and check USDA's program information and ask a USDA-approved lender about eligibility before treating the USDA estimate as an available offer. Sources We prioritize primary sources for rules, formulas, rates, limits, and definitions. See our calculator methodology and editorial policy . USDA Rural Development: Fiscal Year 2027 Conditional Commitment Notice (SFH Guaranteed bulletin, Sept. 16, 2026) 7 CFR 3555.107: Guarantee fees and loan note guarantee (Cornell Legal Information Institute) USDA Rural Development: Single Family Housing Guaranteed Loan Program Related mortgage calculators FHA Loan Calculator Free · instant VA Loan Calculator Free · instant Mortgage Calculator With Taxes And Insurance Free · instant See all mortgage calculators , or browse every ModernWallet calculator . Plan the bigger picture Should you rent or buy? Find the break-even year → How to calculate your debt-to-income ratio → Buying commercial property? Model the balloon and DSCR → Borrowing against your equity? Model a HELOC → How much house can I afford? → Build a monthly budget → Check if you're financially ready → Stay on track for retirement → What actually sets your rate → What the 2008 crash still teaches buyers → Considering a 40-year term? → ModernWallet Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results. 📣 Advertise With Us Calculators All calculators Auto Loan Mortgage Retirement Investing Portfolio Real Estate Net Worth Budget Tax Resolution Estate Planning Probate Elder Care Trump Account 529 College Savings Coast FIRE Business Loan Payoff Personal Loan Interest Per Day Taxable vs. Tax-Deferred Credit Card Payoff IUL Merchant Cash Advance Invoice Factoring Business Line of Credit PTO Cash-Out Zakat Life Insurance Needs Self-Employment Tax Operating Cash Flow Mileage Deduction Cash Conversion Cycle Freelance Rate HELOC S-Corp Tax Commercial Mortgage CD Calculator Emergency Fund Debt Consolidation Inflation Expense Ratio Social Security Break-Even Mileage Reimbursement Portfolio Rebalancing Hurricane Deductible Annuity Credit Card Interest Loan Payment HYSA vs CD Trump Account vs 529 Mortgage Recast Social Security COLA Biweekly Mortgage Roth vs Traditional 401(k) Pay Off Mortgage or Invest Florida Amendment 3 Student Loan Garnishment Tax Bracket Debt-to-Income Ratio Taxable Social Security Checklists Charitable Donation Deduction Salary Car Loan Interest Deduction Paycheck Rent vs Buy Rule of 78 Stock Capital Gains Tax Debt Payoff Hidden Cost of Owning a Home SEP IRA & Solo 401(k) Limits Social Security Withholding Capital Loss Carryover FERS Retirement Monte Carlo Retirement Retirement Countdown Wedding Budget APR Sales Tax Social Security Payment Dates Home Equity Loan Property Tax Comparisons All comparisons 401(k) vs Roth IRA Roth vs Traditional 401(k) 529 vs Roth IRA ETF vs Mutual Fund HSA vs FSA VA Loan vs Conventional 15 vs 30-Year Mortgage Fixed vs ARM Mortgage HYSA vs Money Market Stocks vs Bonds Free Templates All templates Freelance Invoice Freelance Contract Statement of Work Retainer Agreement Mileage Log Expense Report S-Corp Tax Calculator QBI Deduction Explained LLC vs S Corp Guides & Best-of All best-of roundups First-Time Home Buyer How to Buy a Car Best 401(k) Providers Best Budgeting Apps Best Money Market Accounts Best Net Worth Trackers Best Retirement Accounts Best Mileage Tracker Apps Best Freelance Accounting Software Best Invoicing Apps © 2026 ModernWallet · For educational purposes — not financial advice. Guides · About · Contact · Advertise · Editorial Policy · Methodology · Privacy Policy · Powered by Layer3Labs Some links on this site are referral or affiliate links, including our Robinhood and American Express referral links — we may earn a reward or commission at no cost to you. This never affects our rankings or editorial coverage.",
+        "h1": "USDA Loan Calculator",
+        "title": "USDA Loan Calculator: Monthly Payment With Guarantee Fees",
+        "canonical": "https://www.themodernwallet.com/mortgage/usda-loan-calculator/",
+        "meta": {
+          "viewport": "width=device-width, initial-scale=1.0",
+          "generator": "Astro v4.16.19",
+          "description": "Estimate a USDA loan payment with the upfront guarantee fee, declining annual fee, property tax and insurance. Compare three fee scenarios.",
+          "og:type": "website",
+          "og:site_name": "ModernWallet",
+          "og:title": "USDA Loan Calculator: Monthly Payment With Guarantee Fees",
+          "og:description": "Estimate a USDA loan payment with the upfront guarantee fee, declining annual fee, property tax and insurance. Compare three fee scenarios.",
+          "og:url": "https://www.themodernwallet.com/mortgage/usda-loan-calculator/",
+          "og:image": "https://www.themodernwallet.com/favicon-192.png",
+          "twitter:card": "summary_large_image",
+          "twitter:title": "USDA Loan Calculator: Monthly Payment With Guarantee Fees",
+          "twitter:description": "Estimate a USDA loan payment with the upfront guarantee fee, declining annual fee, property tax and insurance. Compare three fee scenarios.",
+          "twitter:image": "https://www.themodernwallet.com/favicon-192.png"
+        },
+        "links": [
+          "/",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/fers-retirement-calculator/",
+          "/monte-carlo-retirement-calculator/",
+          "/retirement-countdown-calculator/",
+          "/wedding-budget-calculator/",
+          "/apr-calculator/",
+          "/sales-tax-calculator/",
+          "/social-security-payment-schedule-calculator/",
+          "/home-equity-loan-calculator/",
+          "/property-tax-calculator/",
+          "/",
+          "/mortgage/",
+          "/editorial-policy/",
+          "/about/jonathan-teplitsky/",
+          "/editorial-policy/",
+          "/about/jonathan-teplitsky/",
+          "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+          "/update-listing/?src=tool_update_rates_pill&from=%2Fmortgage%2Fusda-loan-calculator%2F",
+          "/sponsor/?intent=sponsor&src=tool_sponsor_pill&from=%2Fmortgage%2Fusda-loan-calculator%2F",
+          "https://www.law.cornell.edu/cfr/text/7/3555.107",
+          "/mortgage/fha-calculator/",
+          "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+          "https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054",
+          "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+          "/compare/usda-loan-vs-fha-loan/",
+          "/mortgage/piti-calculator/",
+          "https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054",
+          "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+          "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+          "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+          "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+          "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+          "/methodology/",
+          "/editorial-policy/",
+          "https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054",
+          "https://www.law.cornell.edu/cfr/text/7/3555.107",
+          "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+          "/mortgage/fha-calculator/",
+          "/mortgage/va-loan-calculator/",
+          "/mortgage/piti-calculator/",
+          "/mortgage/",
+          "/calculators/",
+          "/rent-vs-buy-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/commercial-mortgage-calculator/",
+          "/heloc-calculator/",
+          "/mortgage/home-affordability-calculator/",
+          "/budget/",
+          "/net-worth/",
+          "/retirement/",
+          "/guides/current-mortgage-rates-guide/",
+          "/guides/lessons-from-2008-housing-crash/",
+          "/guides/40-year-mortgage-explained/",
+          "/",
+          "/advertise/?src=footer_advertise",
+          "/calculators/",
+          "/auto-loan/",
+          "/mortgage/",
+          "/retirement/",
+          "/investing/",
+          "/portfolio/",
+          "/real-estate/",
+          "/net-worth/",
+          "/budget/",
+          "/tax-resolution/",
+          "/estate-planning/",
+          "/probate/",
+          "/elder-care/",
+          "/trump-account/",
+          "/529-savings-calculator/",
+          "/coast-fire/",
+          "/business-loan-payoff/",
+          "/personal-loan/",
+          "/interest-per-day/",
+          "/taxable-vs-tax-deferred/",
+          "/credit-card-payoff/",
+          "/iul-calculator/",
+          "/merchant-cash-advance/",
+          "/invoice-factoring/",
+          "/business-line-of-credit/",
+          "/pto-cashout/",
+          "/zakat/",
+          "/life-insurance-needs/",
+          "/self-employment-tax/",
+          "/operating-cash-flow/",
+          "/mileage-deduction/",
+          "/cash-conversion-cycle/",
+          "/freelance-rate/",
+          "/heloc-calculator/",
+          "/s-corp-tax/",
+          "/commercial-mortgage-calculator/",
+          "/cd-calculator/",
+          "/emergency-fund-calculator/",
+          "/debt-consolidation-calculator/",
+          "/inflation-calculator/",
+          "/expense-ratio-calculator/",
+          "/social-security-break-even-calculator/",
+          "/mileage-reimbursement-calculator/",
+          "/portfolio-rebalancing-calculator/",
+          "/hurricane-deductible-calculator/",
+          "/annuity-calculator/",
+          "/credit-card-interest-calculator/",
+          "/loan-payment-calculator/",
+          "/hysa-vs-cd-calculator/",
+          "/trump-account-vs-529-calculator/",
+          "/mortgage-recast-calculator/",
+          "/social-security-cola-calculator/",
+          "/biweekly-mortgage-calculator/",
+          "/roth-vs-traditional-401k-calculator/",
+          "/pay-off-mortgage-or-invest-calculator/",
+          "/florida-amendment-3-calculator/",
+          "/student-loan-wage-garnishment-calculator/",
+          "/tax-bracket-calculator/",
+          "/debt-to-income-ratio-calculator/",
+          "/social-security-taxable-benefits-calculator/",
+          "/checklists/",
+          "/charitable-donation-tax-deduction-calculator/",
+          "/salary-calculator/",
+          "/car-loan-interest-deduction-calculator/",
+          "/paycheck-calculator/",
+          "/rent-vs-buy-calculator/",
+          "/rule-of-78-calculator/",
+          "/stock-capital-gains-tax-calculator/",
+          "/debt-payoff-calculator/",
+          "/hidden-cost-of-owning-a-home-calculator/",
+          "/sep-ira-solo-401k-contribution-calculator/",
+          "/social-security-withholding-calculator/",
+          "/capital-loss-carryover-calculator/",
+          "/fers-retirement-calculator/",
+          "/monte-carlo-retirement-calculator/",
+          "/retirement-countdown-calculator/",
+          "/wedding-budget-calculator/",
+          "/apr-calculator/",
+          "/sales-tax-calculator/",
+          "/social-security-payment-schedule-calculator/",
+          "/home-equity-loan-calculator/",
+          "/property-tax-calculator/",
+          "/compare/",
+          "/compare/401k-vs-roth-ira/",
+          "/compare/roth-401k-vs-traditional-401k/",
+          "/compare/529-vs-roth-ira/",
+          "/compare/etf-vs-mutual-fund/",
+          "/compare/hsa-vs-fsa/",
+          "/compare/va-loan-vs-conventional-loan/",
+          "/compare/15-year-vs-30-year-mortgage/",
+          "/compare/fixed-vs-arm-mortgage/",
+          "/compare/hysa-vs-money-market/",
+          "/compare/stocks-vs-bonds/",
+          "/templates/",
+          "/templates/freelance-invoice-template/",
+          "/templates/freelance-contract-template/",
+          "/templates/statement-of-work-template/",
+          "/templates/retainer-agreement-template/",
+          "/templates/mileage-log-template/",
+          "/templates/expense-report-template/",
+          "/s-corp-tax/",
+          "/guides/qbi-deduction-explained/",
+          "/compare/llc-vs-s-corp/",
+          "/roundup/",
+          "/guides/first-time-home-buyer-guide/",
+          "/guides/how-to-buy-a-car/",
+          "/roundup/best-401k-providers-for-small-business/",
+          "/roundup/best-budgeting-apps-for-couples/",
+          "/roundup/best-money-market-accounts/",
+          "/roundup/best-net-worth-tracker/",
+          "/roundup/best-retirement-accounts-for-self-employed/",
+          "/roundup/best-mileage-tracker-apps/",
+          "/roundup/best-accounting-software-for-freelancers/",
+          "/roundup/best-invoicing-apps-for-freelancers/",
+          "/guides/",
+          "/about/",
+          "/contact/",
+          "/advertise/?src=footer_advertise",
+          "/editorial-policy/",
+          "/methodology/",
+          "/privacy-policy/",
+          "https://www.layer3labs.io"
+        ],
+        "schema": [
+          {
+            "@context": "https://schema.org",
+            "@type": "Organization",
+            "@id": "https://www.themodernwallet.com/#organization",
+            "name": "ModernWallet",
+            "url": "https://www.themodernwallet.com/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon-192.png",
+              "width": 192,
+              "height": 192
+            },
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results.",
+            "parentOrganization": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebSite",
+            "@id": "https://www.themodernwallet.com/#website",
+            "url": "https://www.themodernwallet.com/",
+            "name": "ModernWallet",
+            "description": "Free, accurate financial calculators — auto loans, mortgages, retirement, investing, rentals, and net worth. No signup, instant results."
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "FAQPage",
+            "mainEntity": [
+              {
+                "@type": "Question",
+                "name": "How is the USDA monthly payment calculated?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The calculator adds monthly principal and interest, its estimated monthly annual guarantee fee, and the monthly shares of the property tax and insurance amounts you enter. It shows the upfront fee separately unless you select the hypothetical checkbox for adding that fee to the loan. For the default example with the fee paid separately, $1,580.17 of principal and interest, about $72.55 of annual fee, and $350.00 of tax and insurance produce a first-year estimate of about $2,002.72."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "What are the USDA guarantee fees for fiscal year 2027?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "USDA's fiscal year 2027 bulletin sets a 1.00% upfront guarantee fee and a 0.35% annual fee for purchase and refinance transactions. That fiscal year runs from October 1, 2026, through September 30, 2027. On the example $250,000 base loan, the 1.00% upfront charge is $2,500. Use the published rates applicable to the transaction you are evaluating."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Does the USDA annual fee go down over time?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The calculator's estimated annual-fee amount falls as the scheduled unpaid principal balance falls. Its calculation approximates the balance measure described in 7 CFR 3555.107(h). On the default example, the estimated monthly fee is $72.55 in the first year, $54.01 in year 15 and $2.92 in the last year."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can I enter a $0 down payment?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes. The calculator accepts $0 down, and its default example uses that input. A $0 entry calculates a payment scenario; it does not establish loan eligibility or the terms a lender would offer. Check USDA's eligibility information and ask a USDA-approved lender about the property and household before relying on the estimate."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "How much house can I afford with a USDA loan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "This calculator estimates a payment from the home price and other figures you enter; it does not calculate an affordable home price or determine USDA eligibility. Enter a candidate price to see its payment, then check property-location and household-income eligibility through USDA's program page and a USDA-approved lender. Do not read a displayed payment as an approval amount."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Can the upfront USDA fee be rolled into the loan?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "The cited USDA bulletin gives the upfront fee rate but does not say the fee can be financed. Under 7 CFR 3555.107(g), the lender pays the fee and may pass its cost to the borrower. The calculator's add-to-loan checkbox is a hypothetical scenario, not a statement that the arrangement is available. Ask a USDA-approved lender how the fee would be collected for your transaction."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Why does the first-year annual fee differ from 0.35% of the starting balance divided by 12?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Using the flat starting balance on the $250,000 example gives $72.92 a month, which is a first-year shortcut. Our calculation instead uses the average of 12 scheduled monthly balances in the first loan year, producing approximately $72.55 a month. The same scheduled-balance approach makes the estimated fee decline in later years."
+                }
+              },
+              {
+                "@type": "Question",
+                "name": "Should I compare the USDA estimate with an FHA payment?",
+                "acceptedAnswer": {
+                  "@type": "Answer",
+                  "text": "Yes, if both are options you are considering. Enter the same home price, tax and insurance assumptions in this calculator and the linked FHA loan calculator. Keep the USDA upfront-fee arrangement clear when comparing monthly figures, and check USDA's program information and ask a USDA-approved lender about eligibility before treating the USDA estimate as an available offer."
+                }
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "ModernWallet",
+                "item": "https://www.themodernwallet.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Mortgage",
+                "item": "https://www.themodernwallet.com/mortgage/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "USDA loan calculator",
+                "item": "https://www.themodernwallet.com/mortgage/usda-loan-calculator/"
+              }
+            ]
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "USDA Loan Calculator: Monthly Payment With Guarantee Fees",
+            "description": "Estimate a USDA loan payment with the upfront guarantee fee, declining annual fee, property tax and insurance. Compare three fee scenarios.",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Any (web)",
+            "offers": {
+              "@type": "Offer",
+              "price": 0,
+              "priceCurrency": "USD"
+            },
+            "url": "https://www.themodernwallet.com/mortgage/usda-loan-calculator/"
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Person",
+            "@id": "https://www.jonathanteplitsky.com/#person",
+            "name": "Jonathan Teplitsky",
+            "honorificSuffix": "MBA",
+            "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+            "image": "https://www.themodernwallet.com/images/jonathan-teplitsky.png",
+            "jobTitle": "Publisher & Editorial Reviewer",
+            "description": "Jonathan Teplitsky is the Publisher and Editorial Reviewer of ModernWallet and Founder & CEO of Layer3Labs. He holds an MBA from Harvard Business School (2014–2016), previously led marketing for a $200M+ business at Amazon and product launches at Uber, and served as a Former U.S. Army Captain (Military Intelligence). He oversees ModernWallet's editorial standards, formula verification rules, and primary-source review process.",
+            "sameAs": [
+              "https://www.jonathanteplitsky.com/",
+              "https://www.linkedin.com/in/jonathanteplitsky/"
+            ],
+            "alumniOf": [
+              {
+                "@type": "CollegeOrUniversity",
+                "name": "Harvard Business School",
+                "sameAs": "https://www.hbs.edu/"
+              }
+            ],
+            "hasCredential": {
+              "@type": "EducationalOccupationalCredential",
+              "credentialCategory": "license",
+              "name": "Licensed Florida Real Estate Agent (#3440355)",
+              "recognizedBy": {
+                "@type": "GovernmentOrganization",
+                "name": "Florida Department of Business and Professional Regulation (DBPR)",
+                "url": "https://www.myfloridalicense.com/"
+              }
+            },
+            "knowsAbout": [
+              "Personal finance",
+              "Loan amortization",
+              "Interest rates and APR",
+              "Mortgage and auto financing",
+              "Retirement and investment math",
+              "Debt payoff strategies"
+            ],
+            "worksFor": {
+              "@type": "Organization",
+              "name": "Layer3Labs",
+              "url": "https://www.layer3labs.io"
+            }
+          },
+          {
+            "@context": "https://schema.org",
+            "@type": "Article",
+            "headline": "USDA Loan Calculator",
+            "description": "Estimate a USDA loan payment with the upfront guarantee fee, declining annual fee, property tax and insurance. Compare three fee scenarios.",
+            "url": "https://www.themodernwallet.com/mortgage/usda-loan-calculator/",
+            "image": {
+              "@type": "ImageObject",
+              "url": "https://www.themodernwallet.com/favicon.svg"
+            },
+            "datePublished": "2026-12-06",
+            "dateModified": "2026-12-06",
+            "author": {
+              "@type": "Organization",
+              "name": "ModernWallet Research Desk",
+              "url": "https://www.themodernwallet.com/editorial-policy/"
+            },
+            "editor": {
+              "@type": "Person",
+              "@id": "https://www.jonathanteplitsky.com/#person",
+              "name": "Jonathan Teplitsky",
+              "honorificSuffix": "MBA",
+              "url": "https://www.themodernwallet.com/about/jonathan-teplitsky/",
+              "sameAs": [
+                "https://www.jonathanteplitsky.com/",
+                "https://www.linkedin.com/in/jonathanteplitsky/"
+              ]
+            },
+            "publisher": {
+              "@type": "Organization",
+              "name": "ModernWallet",
+              "url": "https://www.themodernwallet.com",
+              "logo": {
+                "@type": "ImageObject",
+                "url": "https://www.themodernwallet.com/favicon.svg"
+              }
+            },
+            "citation": [
+              {
+                "@type": "CreativeWork",
+                "name": "USDA Rural Development: Fiscal Year 2027 Conditional Commitment Notice (SFH Guaranteed bulletin, Sept. 16, 2026)",
+                "url": "https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "7 CFR 3555.107: Guarantee fees and loan note guarantee (Cornell Legal Information Institute)",
+                "url": "https://www.law.cornell.edu/cfr/text/7/3555.107"
+              },
+              {
+                "@type": "CreativeWork",
+                "name": "USDA Rural Development: Single Family Housing Guaranteed Loan Program",
+                "url": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans"
+              }
+            ]
+          }
+        ],
+        "structure": [
+          [
+            "html",
+            {}
+          ],
+          [
+            "body",
+            {}
+          ],
+          [
+            "header",
+            {
+              "class": "site-header"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "hdr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "brand-group"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "26",
+              "height": "26",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "19.8",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "22",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-name"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-divider",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "brand-tagline"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "primary-nav",
+              "aria-label": "Primary"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-dd"
+            }
+          ],
+          [
+            "button",
+            {
+              "type": "button",
+              "class": "nav-trigger active"
+            }
+          ],
+          [
+            "svg",
+            {
+              "class": "chev",
+              "viewbox": "0 0 24 24",
+              "width": "16",
+              "height": "16",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "polyline",
+            {
+              "points": "6 9 12 15 18 9"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "nav-menu",
+              "role": "menu"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "menu-all",
+              "href": "/calculators/",
+              "role": "menuitem"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "menu-cols"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/",
+              "role": "menuitem",
+              "class": "active"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/fers-retirement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/monte-carlo-retirement-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement-countdown-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/wedding-budget-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/apr-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sales-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-payment-schedule-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/home-equity-loan-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/property-tax-calculator/",
+              "role": "menuitem",
+              "class": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__toggle",
+              "type": "button",
+              "aria-label": "Search"
+            }
+          ],
+          [
+            "svg",
+            {
+              "width": "18",
+              "height": "18",
+              "viewbox": "0 0 24 24",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "11",
+              "cy": "11",
+              "r": "7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "m20 20-3.5-3.5"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__panel",
+              "hidden": ""
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__box"
+            }
+          ],
+          [
+            "input",
+            {
+              "class": "ns__input",
+              "type": "search",
+              "placeholder": "Search calculators, guides…",
+              "aria-label": "Search the site",
+              "role": "combobox"
+            }
+          ],
+          [
+            "button",
+            {
+              "class": "ns__close",
+              "type": "button",
+              "aria-label": "Close search"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ns__results",
+              "role": "listbox"
+            }
+          ],
+          [
+            "main",
+            {
+              "class": "page"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "crumb",
+              "aria-label": "Breadcrumb"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "crumb-current"
+            }
+          ],
+          [
+            "header",
+            {
+              "class": "hero"
+            }
+          ],
+          [
+            "h1",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "byline-wrap"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "byline"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "by"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/jonathan-teplitsky/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rev"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "sep",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "policy-link",
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "aside",
+            {
+              "class": "reviewer-note",
+              "aria-label": "Editorial reviewer note"
+            }
+          ],
+          [
+            "img",
+            {
+              "src": "/images/jonathan-teplitsky.png",
+              "alt": "Jonathan Teplitsky, MBA",
+              "width": "44",
+              "height": "44",
+              "class": "rn-avatar"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "rn-body"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "rn-head"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/about/jonathan-teplitsky/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "rn-date"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "rn-text"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "lede"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "tool-wrap"
+            }
+          ],
+          [
+            "button",
+            {
+              "type": "button",
+              "class": "share-btn",
+              "aria-label": "Share this tool"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "16",
+              "height": "16",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M12 3v12M7.5 7.5 12 3l4.5 4.5",
+              "fill": "none",
+              "stroke": "currentColor"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5 12v7a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-7",
+              "fill": "none",
+              "stroke": "currentColor"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "share-label"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "share-status",
+              "role": "status"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "tool-section",
+              "aria-label": "Interactive calculator"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "tool-badge"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "astro-island",
+            {}
+          ],
+          [
+            "aside",
+            {
+              "class": "vpb vpb--compact",
+              "aria-label": "Vendor and sponsorship options"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "vpb__prompt"
+            }
+          ],
+          [
+            "strong",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "vpb__actions"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/update-listing/?src=tool_update_rates_pill&from=%2Fmortgage%2Fusda-loan-calculator%2F",
+              "rel": "nofollow",
+              "class": "vpb__pill vpb__pill--outline"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sponsor/?intent=sponsor&src=tool_sponsor_pill&from=%2Fmortgage%2Fusda-loan-calculator%2F",
+              "rel": "nofollow",
+              "class": "vpb__pill vpb__pill--primary"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section benefits-prose"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.law.cornell.edu/cfr/text/7/3555.107",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/fha-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "table-wrap"
+            }
+          ],
+          [
+            "table",
+            {
+              "class": "prose-table"
+            }
+          ],
+          [
+            "thead",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "tbody",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "tr",
+            {}
+          ],
+          [
+            "th",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "td",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section benefits-prose"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section benefits-prose"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section benefits-prose"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section benefits-prose"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/usda-loan-vs-fha-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/piti-calculator/"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section benefits-prose"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section benefits-prose"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "ul",
+            {
+              "class": "mistakes"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "faqs"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "details",
+            {
+              "class": "faq"
+            }
+          ],
+          [
+            "summary",
+            {}
+          ],
+          [
+            "h3",
+            {}
+          ],
+          [
+            "p",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section sources"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "source-note"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "ul",
+            {}
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://content.govdelivery.com/accounts/USDARD/bulletins/42b1054",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.law.cornell.edu/cfr/text/7/3555.107",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "li",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.rd.usda.gov/programs-services/single-family-housing-programs/single-family-housing-guaranteed-loans",
+              "target": "_blank",
+              "rel": "noopener"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "section"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "related-grid"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/fha-calculator/",
+              "class": "card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-icon",
+              "style": "background:linear-gradient(135deg, #EAF1FB, #D6E5F7)"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "icon-chip",
+              "style": "color:#2F6FB0"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "26",
+              "height": "26",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3 11l9-7 9 7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5 10v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 20v-5h5v5"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-body"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-title"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-meta"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/va-loan-calculator/",
+              "class": "card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-icon",
+              "style": "background:linear-gradient(135deg, #EAF1FB, #D6E5F7)"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "icon-chip",
+              "style": "color:#2F6FB0"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "26",
+              "height": "26",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3 11l9-7 9 7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5 10v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 20v-5h5v5"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-body"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-title"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-meta"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/piti-calculator/",
+              "class": "card"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-icon",
+              "style": "background:linear-gradient(135deg, #EAF1FB, #D6E5F7)"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "icon-chip",
+              "style": "color:#2F6FB0"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 24 24",
+              "width": "26",
+              "height": "26",
+              "fill": "none",
+              "stroke": "currentColor",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M3 11l9-7 9 7"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M5 10v9a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1v-9"
+            }
+          ],
+          [
+            "path",
+            {
+              "d": "M9.5 20v-5h5v5"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-body"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-title"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "card-meta"
+            }
+          ],
+          [
+            "p",
+            {
+              "class": "related-all"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/calculators/"
+            }
+          ],
+          [
+            "section",
+            {
+              "class": "cross"
+            }
+          ],
+          [
+            "h2",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "pills"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/rent-vs-buy-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/debt-to-income-ratio-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/commercial-mortgage-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/heloc-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/mortgage/home-affordability-calculator/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/budget/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/net-worth/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/retirement/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/guides/current-mortgage-rates-guide/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/guides/lessons-from-2008-housing-crash/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "pill",
+              "href": "/guides/40-year-mortgage-explained/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "arrow",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "footer",
+            {
+              "class": "site-footer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-inner"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-left"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "brand",
+              "href": "/",
+              "aria-label": "ModernWallet home"
+            }
+          ],
+          [
+            "svg",
+            {
+              "viewbox": "0 0 32 32",
+              "width": "22",
+              "height": "22",
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "rect",
+            {
+              "width": "32",
+              "height": "32",
+              "fill": "var(--primary)"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "8",
+              "y": "6",
+              "width": "16",
+              "height": "20",
+              "fill": "none",
+              "stroke": "#fff"
+            }
+          ],
+          [
+            "rect",
+            {
+              "x": "11",
+              "y": "9.5",
+              "width": "10",
+              "height": "4",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "12.2",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "circle",
+            {
+              "cx": "16",
+              "cy": "18",
+              "r": "1.3",
+              "fill": "#fff"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "p",
+            {
+              "class": "tagline"
+            }
+          ],
+          [
+            "a",
+            {
+              "class": "sponsor-pill",
+              "href": "/advertise/?src=footer_advertise",
+              "rel": "nofollow"
+            }
+          ],
+          [
+            "span",
+            {
+              "aria-hidden": "true"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-navs"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer calculators"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/calculators/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/auto-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/investing/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/real-estate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/net-worth/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/budget/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-resolution/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/estate-planning/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/probate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/elder-care/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/529-savings-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/coast-fire/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-loan-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/personal-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/interest-per-day/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/taxable-vs-tax-deferred/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-payoff/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/iul-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/merchant-cash-advance/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/invoice-factoring/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/business-line-of-credit/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pto-cashout/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/zakat/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/life-insurance-needs/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/self-employment-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/operating-cash-flow/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-deduction/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cash-conversion-cycle/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/freelance-rate/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/heloc-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/commercial-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/emergency-fund-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-consolidation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/inflation-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/expense-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-break-even-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mileage-reimbursement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/portfolio-rebalancing-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hurricane-deductible-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/annuity-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/credit-card-interest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/loan-payment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hysa-vs-cd-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/trump-account-vs-529-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/mortgage-recast-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-cola-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/biweekly-mortgage-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roth-vs-traditional-401k-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/pay-off-mortgage-or-invest-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/florida-amendment-3-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/student-loan-wage-garnishment-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/tax-bracket-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-to-income-ratio-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-taxable-benefits-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/checklists/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/charitable-donation-tax-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/salary-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/car-loan-interest-deduction-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/paycheck-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rent-vs-buy-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/rule-of-78-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/stock-capital-gains-tax-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/debt-payoff-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/hidden-cost-of-owning-a-home-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sep-ira-solo-401k-contribution-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-withholding-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/capital-loss-carryover-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/fers-retirement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/monte-carlo-retirement-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/retirement-countdown-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/wedding-budget-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/apr-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/sales-tax-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/social-security-payment-schedule-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/home-equity-loan-calculator/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/property-tax-calculator/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer comparisons"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/401k-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/roth-401k-vs-traditional-401k/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/529-vs-roth-ira/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/etf-vs-mutual-fund/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hsa-vs-fsa/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/va-loan-vs-conventional-loan/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/15-year-vs-30-year-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/fixed-vs-arm-mortgage/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/hysa-vs-money-market/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/stocks-vs-bonds/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer templates"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-invoice-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/freelance-contract-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/statement-of-work-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/retainer-agreement-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/mileage-log-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/templates/expense-report-template/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/s-corp-tax/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/qbi-deduction-explained/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/compare/llc-vs-s-corp/"
+            }
+          ],
+          [
+            "nav",
+            {
+              "class": "ftr-links",
+              "aria-label": "Footer guides"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "grp-title"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "links-grid links-grid--cmp links-grid--single"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/first-time-home-buyer-guide/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/how-to-buy-a-car/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-401k-providers-for-small-business/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-budgeting-apps-for-couples/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-money-market-accounts/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-net-worth-tracker/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-retirement-accounts-for-self-employed/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-mileage-tracker-apps/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-accounting-software-for-freelancers/"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/roundup/best-invoicing-apps-for-freelancers/"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-legal"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "legal-left"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "div",
+            {
+              "class": "legal-right"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/guides/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/about/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/contact/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/advertise/?src=footer_advertise"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/editorial-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/methodology/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "a",
+            {
+              "href": "/privacy-policy/"
+            }
+          ],
+          [
+            "span",
+            {
+              "class": "dot"
+            }
+          ],
+          [
+            "span",
+            {}
+          ],
+          [
+            "a",
+            {
+              "href": "https://www.layer3labs.io",
+              "target": "_blank",
+              "rel": "noopener noreferrer"
+            }
+          ],
+          [
+            "div",
+            {
+              "class": "ftr-disclosure"
+            }
+          ],
+          [
+            "p",
+            {}
+          ]
+        ]
+      },
+      "failures": [],
+      "htmlSha256": "949795d2d583ee3b81ba2754a826835940596735871a1d11669f190977b7173e",
+      "htmlFile": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/live/live-snapshot-pair-3/664186ac6df3a674d1d9.html",
+      "textFile": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/live/live-snapshot-pair-3/664186ac6df3a674d1d9.txt",
+      "textSha256": "380fddb45bc5a9a313fb61ded428a6d723a6c84712dbf98ecbe2a6b56653bb22"
+    }
+  ],
+  "contentReviewPolicy": {
+    "version": "risk-review-budget-2026-11-08.1",
+    "sha256": "de554987f25e8df4b4343f369f30adb20004be02f10d08346a56761f7efc7879"
+  },
+  "correctionBoundary": {
+    "path": "reports/mindmap-pass/2026-12-06-keyword-gap/audit/live/live-snapshot-pair-3/correction-boundary.json",
+    "sha256": "f690fc77b4b56d31931f2713ba12a15fc85b204fd2b74fc98a498108a36fd7a5",
+    "version": "targeted-corrections-2026-11-08.1"
+  },
+  "snapshotSha256": "bd1f69f0b6a87dbe3913139a305ebaafe0954d663af14c8bc774cec84ae7fefb"
+}
