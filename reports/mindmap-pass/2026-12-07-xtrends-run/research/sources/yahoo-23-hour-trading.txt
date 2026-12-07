@@ -1,0 +1,127 @@
+SOURCE: https://finance.yahoo.com/personal-finance/investing/article/235-stock-trading-arrives-dec-6-what-changes-for-investors-130000643.html
+RETRIEVED_UTC: 2026-12-07T16:54:56Z
+---
+
+23-hour stock trading has begun. What it means for investors.
+Oops, something went wrong
+Skip to navigation  
+Skip to main content  
+ADVERTISEMENT 
+Some offers on this page are from advertisers who pay us, which may affect which products we write about, but not our recommendations. See our 
+Advertiser Disclosure
+.
+23-hour stock trading has begun. What it means for investors.
+Yahia Barakah   
+·
+ Personal finance writer
+Mon, December 7, 2026 at 6:25 AM PST
+9 min read
+The Nasdaq and several other U.S. stock exchanges moved to 23/5 trading, a schedule that runs 23 hours a day, five days a week, beginning Sunday, Dec. 6, at 9 p.m. ET. The new schedule adds an overnight session from 9 p.m. to about 4 a.m. ET. Regular hours stay the same, from 9:30 a.m. to 4 p.m. ET.
+The overnight session allows for more time to respond to news that could move stock prices before the next trading day. But brokers decide whether to offer that session and which stocks can trade in it.
+How 23/5 trading works
+As of Dec. 6, the trading week at participating exchanges will begin at 9 p.m. ET on Sundays and end at 8 p.m. ET on Fridays. From Monday through Thursday, the schedule leaves a one-hour break between the end of after-hours trading and the start of the next trading day.
+When the exchanges reopen at 9 p.m. ET, trades in the overnight session will count toward the next trading day. For example, Tuesday's trading day begins on Monday night at NYSE Arca, an exchange in the New York Stock Exchange (NYSE) group. Here's how it works:
+Session
+Hours (ET)
+Overnight (Tuesday trading begins)
+9 p.m. Monday to 4 a.m. Tuesday
+Premarket
+Tuesday, 4 a.m. to 9:30 a.m.
+Regular
+Tuesday, 9:30 a.m. to 4 p.m.
+After-hours
+Tuesday, 4 p.m. to 8 p.m.
+Daily break
+Tuesday, 8 p.m. to 9 p.m.
+Nasdaq will end overnight trading at 3:55 a.m. ET, five minutes before its premarket session begins.
+Say a company reports earnings at 8:30 p.m. ET on a Monday. That's during the break. On a participating exchange, the first chance to trade on that news is at 9 p.m. ET, during the overnight session. Those first trades show how investors react to the report before more buyers and sellers enter the market on Tuesday morning.
+Which exchanges are moving to 23/5?
+Five U.S. stock exchanges have announced or are targeting a Dec. 6 start for their 23/5 schedules:
+Nasdaq Stock Market:
+ Nasdaq's main U.S. stock exchange plans to move to a 23/5 schedule on Dec. 6.
+NYSE Arca:
+ Not to be confused with the main NYSE exchange, NYSE Arca is a separate exchange that lists many exchange-traded funds (ETFs). Arca will switch to 23/5 on Dec. 6, while the main NYSE will keep its current hours.
+Cboe EDGX:
+Options
+ are Cboe's biggest business, but EDGX is one of its stock exchanges. On Dec. 6, EDGX plans to switch to 23/5 for the stocks and ETFs it already trades.
+MEMX:
+ MEMX is another place to buy and sell stocks and ETFs listed on exchanges like Nasdaq or the NYSE. It's targeting Dec. 6 for the start of its 23/5 schedule.
+24X National Exchange:
+ 24X is a U.S. stock exchange built for nearly round-the-clock trading. It already trades stocks and ETFs during the day and plans to move to a 23/5 schedule on Dec. 6.
+Learn more: 
+How to trade options in 7 steps
+Which brokers will support 23/5?
+Several brokers plan to offer 23/5 trading on Dec. 6. Others will keep their current hours.
+Some brokers already offer overnight trading outside the exchanges. With Robinhood, for example, you could place a limit order to buy a stock at 8:30 p.m. ET on a Monday. If a seller meets your price, you could buy the stock before the exchanges reopen at 9 p.m. ET.
+Here's what brokers have announced about Dec. 6 and beyond.
+Broker
+23/5 plans
+Interactive Brokers
+Plans to offer access to the new 23/5 trading on Dec. 6
+TradeStation
+Plans to offer access to the new 23/5 trading on Dec. 6
+Fidelity
+Plans to start with 22/5 by summer 2027 before moving to 23/5
+Robinhood (
+HOOD
+), Charles Schwab (
+SCHW
+), Webull (
+BULL
+), and Public already offer 24/5 trading for some stocks and ETFs, while E-trade offers overnight trading. These brokers use off-exchange trading systems to match overnight buy and sell orders. As of Dec. 2, none had announced whether customers could trade on the stock exchanges during the new overnight sessions starting Dec. 6.
+SoFi Invest and Merrill Edge offer premarket and after-hours trading but haven't announced 23/5 trading plans.
+Even if your broker offers 23/5 trading, check which stocks and ETFs you can trade during the new trading hours.
+Read more: 
+Create a stock investing strategy in 3 steps
+What 23/5 trading changes behind the scenes
+A 23/5 schedule requires more than keeping exchanges open longer. The systems that process trades and report prices also need to stay open. For investors, the new schedule can mean two trades made on the same evening settle on different days. 
+How trades clear
+The National Securities Clearing Corporation (NSCC), which helps make sure buyers and sellers meet their obligations after a trade, extended its hours on June 28. The NSCC can now process trades from 8 p.m. ET Sunday to 8 p.m. ET Friday.
+How brokers get overnight prices
+Starting Dec. 6, the shared U.S. stock market data feeds will include quotes and trades from participating exchanges during the overnight session. That gives brokers and financial sites a way to show what buyers are offering, what sellers are asking, and what prices trades actually go through at.
+Keep in mind that overnight trades don't count toward a stock's high, low, or closing price for the regular session. That's why you should check the time of the last trade to see which session it came from.
+How trades settle
+A stock trade settles when the buyer gets the shares and the seller gets paid. That still happens one business day after the trade date. Under the 23/5 schedule, the next trading day starts at 9 p.m. ET, so two trades on the same Monday evening can settle on different days:
+Monday at 7 p.m. ET:
+ The exchange records it as a Monday trade, so it settles Tuesday.
+Monday at 10 p.m. ET:
+ The exchange records it as a Tuesday trade, so it settles Wednesday.
+Why exchanges are moving to a 23/5 schedule
+Nasdaq says investors around the world want more time to trade U.S. stocks. A longer schedule lets them trade during more of their own workday and respond to news after U.S. exchanges would normally close.
+Demand from investors abroad
+When the overnight session opens at 9 p.m. ET in December, it's already 11 a.m. the next day in Seoul. That lets investors there trade U.S. stocks on an exchange during their workday, rather than waiting until late at night for the regular session.
+Staff at the Securities and Exchange Commission (SEC) found that foreign accounts made up a larger share of overnight trading than of regular-hours trading. In South Korea, for example, retail investors have shown interest in trading U.S. artificial intelligence stocks during their own workday, according to the Financial Times.
+Market-moving news outside regular hours
+News that moves U.S. stocks can come from anywhere. Say another country announces new limits on exports of a material that U.S. chipmakers use. Investors with access to the exchange's overnight session can react before the regular session opens.
+Off-exchange overnight volume
+In August 2026, trades between 8 p.m. and 4 a.m. ET accounted for 0.9% of U.S. exchange-listed share volume on an average trading day, according to the SEC. The 10 most active stocks made up 43% of that overnight volume, compared with about 10% during regular hours.
+Even if overnight volume stays low, 23/5 changes where trades can happen. Brokers have largely relied on off-exchange systems to match overnight orders. With longer hours for trade processing and price reporting, participating exchanges can now match those orders too.
+The new overnight sessions give you more places to trade but fewer order options than during regular market hours. Nasdaq, NYSE Arca, and Cboe EDGX won't execute market orders overnight. You can use a limit order instead, setting the most you'll pay to buy or the least you'll accept to sell.
+Learn more: 
+When is the stock market open? Holidays in 2026 and 2027.
+What are the risks of overnight trading?
+Trading outside regular market hours can give you a share price without telling you how many shares are available at that price. Here's what fewer buyers and sellers can mean for your order:
+A wider spread:
+ The spread is the gap between the highest price a buyer is offering and the lowest price a seller will accept. Say buyers are offering $49 per share, and the lowest price a seller will accept is $51 per share. If you buy at $51 and immediately sell at $49, you lose $2 per share even though neither quote changed.
+Fewer shares at the quoted price:
+ A seller might offer only 10 shares at $51. An order for 50 shares could fill in part, fill at more than one price, or sit unfilled, depending on the order and what else is available.
+A price that moves after news:
+ With fewer orders to absorb a rush of buying or selling, a surprise in the news can send a stock price sharply higher or lower. The price can shift again when more investors return for the regular session.
+The SEC approved limits on how high or low stocks can trade from 9 p.m. to 4 a.m. ET. For most stocks, the limits start with the official closing price and the last qualifying reported trade as of 7:30 p.m. ET. Stocks can trade up to 20% below the cheaper of those two prices or 20% above the more expensive one.
+Trading can continue when a stock reaches one of those limits. The limits block trades outside the range, but you still need someone willing to trade with you at a price within that range.
+»
+Track your portfolio using AlphaSpace
+and
+track your finances with My Money
+The Nasdaq MarketSite stands at 4 Times Square on November 30, 2026, in New York City. The stock market index has announced that it will expand trading in U.S. equities to 23 hours a day, five days a week, beginning Dec. 6.
+·
+Spencer Platt via Getty Images
+What comes next
+The exchanges plan to open their new sessions on Dec. 6, but brokers will add access on different timelines. As more investors get a chance to trade overnight on exchanges, here's what to watch:
+Will more shares trade overnight?
+ Exchange volume could rise because brokers move orders they already sent to off-exchange systems. Total overnight volume across both would show whether more shares actually change hands.
+Will it get easier to buy or sell?
+ If more buyers and sellers show up, the gap between what buyers offer and sellers ask could shrink. Watch whether that happens across a wider range of stocks or only in the most active names.
+Will the price limits change?
+ A night with major news could show how the limits work when prices move quickly, and give exchanges and regulators a reason to revisit the rules.
+

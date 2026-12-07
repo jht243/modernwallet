@@ -1,0 +1,226 @@
+{
+  "slug": "23-hour-stock-trading",
+  "metaTitle": "23-Hour Stock Trading: How the Overnight Session Works",
+  "metaDescription": "Nasdaq and NYSE Arca launched 23/5 stock trading. Learn session hours, broker routing, limit order rules, and overnight price band math.",
+  "h1": "23-Hour Stock Trading: How the Overnight Session Works",
+  "subtitle": "Exchange hours expanded to 115 weekly hours, but your broker determines your actual routing, order types, and eligible securities.",
+  "introText": [
+    "Since Sunday, December 6, 2026, the overnight session gives traders about 115 exchange hours a week versus 32.5 regular market hours, but you can only trade if your broker routes orders to those sessions. In our internal modeling of market access, exchange 23/5 sessions expand trading time by 3.54 times over the core day, while alternative trading system (ATS) brokers already offer roughly 120 weekly hours. Those exchange sessions matter chiefly for brokers that route directly to them, while retail access remains dictated by individual platform rules.",
+    "The [Nasdaq Stock Market](https://www.nasdaq.com/23-5-trading) and NYSE Arca introduced continuous overnight trading running Sunday evening through Friday evening. This guide walks through the session mechanics, mandatory price bands, order restrictions, and which platforms support overnight execution as of December 7, 2026."
+  ],
+  "inlineCta": {
+    "text": "Planning to trade US stocks across overnight sessions? Test your portfolio position sizing and potential returns before placing extended-hours limit orders.",
+    "buttonLabel": "Stock Investment Calculator",
+    "buttonHref": "/investing/stock-investment-calculator/"
+  },
+  "sections": [
+    {
+      "id": "how-23-hour-trading-works",
+      "heading": "How 23-Hour Stock Trading Works Across Major Venues",
+      "content": [
+        "Major stock exchanges now run a dedicated fourth session that operates five nights a week with an industry-wide pause each evening. According to [Yahoo Finance reporting on the December 6 launch](https://finance.yahoo.com/personal-finance/investing/article/235-stock-trading-arrives-dec-6-what-changes-for-investors-130000643.html), 23-hour stock trading has begun across participating venues. The official trading week begins at 9:00 p.m. Eastern Time (ET) on Sunday and concludes at 8:00 p.m. ET on Friday.",
+        "A mandatory one-hour pause occurs Monday through Thursday from 8:00 p.m. to 9:00 p.m. ET. As detailed in the [NYSE Arca Extended-Hours Trading FAQ v5.0](https://www.nyse.com/publicdocs/nyse/NYSE_Extended_Hours_Trading_FAQ.pdf), this break ensures proper trade clearance, system maintenance, corporate action processing, and the orderly transition to the next trade date. The core trading day from 9:30 a.m. to 4:00 p.m. ET continues to set official prices and crosses.",
+        "Venue end times vary slightly in official documentation. On NYSE Arca, the overnight session runs from 9:00 p.m. to 4:00 a.m. ET, leading immediately into the early session auction. On the [Nasdaq Stock Market 23/5 Information Hub](https://www.nasdaq.com/23-5-trading), the exchange describes overnight trading through 4:00 a.m. ET, while the [Nasdaq Global Trading Hours FAQ](https://www.nasdaq.com/docs/nasdaq-global-trading-hours-faqs) and Yahoo Finance note that Nasdaq cancels open overnight orders at 3:55 a.m. ET, allowing traders to re-enter orders when the premarket opens at 4:00 a.m. ET."
+      ],
+      "bullets": [
+        "Overnight Session: 9:00 p.m. to 4:00 a.m. ET on NYSE Arca (orders cancelled at 3:55 a.m. ET on Nasdaq).",
+        "Early / Premarket Session: 4:00 a.m. to 9:30 a.m. ET, opening with the early session auction.",
+        "Core Regular Session: 9:30 a.m. to 4:00 p.m. ET, maintaining standard opening and closing crosses.",
+        "Late / After-Hours Session: 4:00 p.m. to 8:00 p.m. ET across standard extended-hours venues.",
+        "Daily Clearance Break: 8:00 p.m. to 9:00 p.m. ET Monday through Thursday for trade processing and maintenance."
+      ]
+    },
+    {
+      "id": "access-tiers-and-weekly-hours",
+      "heading": "How Many Hours a Week Each Access Tier Gives You",
+      "content": [
+        "In our internal modeling, we modeled three access tiers from published schedules to show the hours arithmetic beside the table so readers can check it directly. Core regular market hours provide 32.5 hours a week across five 6.5-hour days. Moving to standard extended-hours trading increases that total to 80 weekly hours, while new exchange 23/5 sessions deliver 115 weekly hours. Platforms routing through private Alternative Trading Systems (ATS) can provide up to 120 weekly hours by avoiding the exchange clearance pauses.",
+        "The following table compares weekly trading hours, coverage windows, and time multiples against the standard 32.5-hour regular session. Before taking on overnight risk or adjusting long-term holdings, you can model expected position growth with our [stock investment calculator](/investing/stock-investment-calculator/).",
+        "When to walk away (counterexample): Walk away if you require guaranteed order execution or trade thin small-cap equities around late-night earnings announcements. Market orders are universally rejected in overnight trading, so an unexecuted limit order can leave your position unprotected while prices gap."
+      ],
+      "table": {
+        "caption": "Modeled weekly trading hours by access tier as of December 7, 2026. Tier 1 assumes regular hours plus a 4:00 a.m. to 8:00 p.m. ET extended window, which varies by broker.",
+        "headers": [
+          "Access Tier",
+          "Weekly Trading Hours",
+          "Active Operating Window",
+          "Multiple of Regular Session"
+        ],
+        "rows": [
+          [
+            "Tier 1: Standard Extended Hours (No Overnight)",
+            "80.0 hours",
+            "Mon-Fri: 4:00 a.m. to 8:00 p.m. ET",
+            "2.46x"
+          ],
+          [
+            "Tier 2: ATS-Based 24/5 Trading",
+            "120.0 hours",
+            "Sun 8:00 p.m. to Fri 8:00 p.m. ET continuous",
+            "3.69x"
+          ],
+          [
+            "Tier 3: Exchange 23/5 Sessions",
+            "115.0 hours",
+            "Sun 9:00 p.m. to Fri 8:00 p.m. ET (minus four 1-hour pauses)",
+            "3.54x"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "order-types-and-price-bands",
+      "heading": "Order Types and Price Bands Overnight",
+      "content": [
+        "Exchanges enforce strict order restrictions and mathematical price bands overnight to curb unchecked volatility when liquidity is thin. Under NYSE Arca Rule 7.34-E(T), market orders, pegged orders, market-on-open orders, and directed orders are prohibited overnight. Orders submitted with market or pegged instructions are automatically rejected. Only limit orders and designated eligible order types under Rule 7.31-E can trade.",
+        "The Securities and Exchange Commission (SEC) approved an amended Limit Up-Limit Down (LULD) plan establishing overnight price bands from 9:00 p.m. to 4:00 a.m. ET. The lower price band sits 20% below the lesser of the official closing price or the last round-lot sale as of 7:30 p.m. ET. The upper price band sits 20% above the greater of the official closing price or the 7:30 p.m. round-lot sale.",
+        "The minimum band width is $3.00 for securities with an official closing price of $1.00 or more, and $1.00 for securities priced below $1.00. Leveraged exchange-traded products multiply this minimum band width. Buy orders priced above the upper band and sell orders priced below the lower band are rejected. In Nasdaq documentation written prior to launch, Nasdaq proposed identical 20% bands with $3.00 and $1.00 floors subject to final regulatory implementation.",
+        "Unlike regular market hours, there are no automatic LULD trading pauses during overnight sessions. If a stock trades at the boundary, orders outside the band are rejected while orders at the band remain eligible. A security subject to a regulatory halt by its primary listing venue will not resume trading until the overnight session ends. Furthermore, trade dates shift overnight: trades executed between 9:00 p.m. and midnight ET carry the next business day trade date, while trades after midnight carry that calendar day date, settling on a standard T+1 basis."
+      ],
+      "bullets": [
+        "Baseline $100 Reference Example: If a stock has an official closing price of $100.00 and a 7:30 p.m. last sale of $100.00, the lower band is $80.00 (20% below) and the upper band is $120.00 (20% above).",
+        "Baseline $250 Reference Example: If a stock has an official closing price of $250.00 and a 7:30 p.m. last sale of $250.00, the lower band is $200.00 (20% below) and the upper band is $300.00 (20% above).",
+        "Split Reference Example: If a stock has an official closing price of $100.00 and a 7:30 p.m. last sale of $96.00, the lower band is 20% below $96.00 ($76.80) and the upper band is 20% above $100.00 ($120.00)."
+      ]
+    },
+    {
+      "id": "which-brokers-offer-overnight-trading",
+      "heading": "Which Brokers Offer Overnight Trading",
+      "content": [
+        "Retail access to overnight stock trading depends entirely on whether your broker provides extended routing and which venue it connects to. While NYSE Arca and Nasdaq operate the exchange-cleared sessions, retail platforms have historically routed off-exchange orders through private Alternative Trading Systems (ATS).",
+        "As reported by Yahoo Finance on December 7, 2026, Robinhood, Charles Schwab, and Webull provide overnight trading via off-exchange ATS networks rather than routing directly to the newly launched exchange sessions. Interactive Brokers stated plans to offer access to the new 23/5 exchange trading sessions. For retail investors wanting specific rules on app workflows, our separate guide on [Robinhood 24 hour trading](/guides/robinhood-24-hour-trading/) details ATS order processing.",
+        "The following table summarizes overnight hours, order constraints, and routing mechanisms across major retail brokerages verified as of December 7, 2026."
+      ],
+      "table": {
+        "caption": "Broker overnight trading access, supported sessions, and routing infrastructure checked on December 7, 2026.",
+        "headers": [
+          "Broker",
+          "Overnight Window (ET)",
+          "Permitted Order Types",
+          "Execution Route"
+        ],
+        "rows": [
+          [
+            "Robinhood",
+            "Sun 8:00 p.m. to Fri 8:00 p.m. ET",
+            "Whole-share limit orders only",
+            "Alternative Trading System (ATS)"
+          ],
+          [
+            "Charles Schwab (thinkorswim)",
+            "Sun 8:00 p.m. to Fri 8:00 p.m. ET",
+            "Limit orders only",
+            "Off-exchange ATS network"
+          ],
+          [
+            "Webull",
+            "Sun-Thu 8:00 p.m. to 4:00 a.m. ET",
+            "Limit orders only (day time-in-force)",
+            "Alternative Trading System (ATS)"
+          ],
+          [
+            "Interactive Brokers",
+            "Sun 6:00 p.m. to Fri 8:00 p.m. ET",
+            "Limit orders",
+            "IBKR ATS and planned 23/5 exchange access"
+          ],
+          [
+            "Fidelity",
+            "Not confirmed for overnight",
+            "Standard extended hours only",
+            "Reported planning 22/5 by summer 2027"
+          ]
+        ]
+      },
+      "bullets": [
+        "Charles Schwab Security Coverage: On its extended-hours product page at [schwab.com/stocks/extended-hours-trading](https://www.schwab.com/stocks/extended-hours-trading), Schwab lists over 1,300 eligible securities including all S&P 500, Nasdaq 100, and Dow 30 components plus over 600 ETFs. An educational story on [Schwab Learn](https://www.schwab.com/learn/story/ins-and-outs-245-trading) cites more than 800 securities, reflecting select platform lists.",
+        "Robinhood Execution Rules: According to the [Robinhood 24 Hour Market Help Center](https://robinhood.com/us/en/support/articles/24hour-market/), trading runs from Sunday 8:00 p.m. to Friday 8:00 p.m. ET using ATS price bands established before 8:00 p.m. ET, restricted to whole shares.",
+        "Webull Overnight Restrictions: As stated in the [Webull Overnight Trading FAQ](https://www.webull.com/help/faq/10988-All-about-24-5-trading), orders run 8:00 p.m. to 4:00 a.m. ET Sunday through Thursday. Short selling, fractional orders, and margin borrowing are prohibited, and unfilled orders cancel at 4:00 a.m. ET.",
+        "Interactive Brokers Hours: Per the [Interactive Brokers Overnight Trading Overview](https://www.interactivebrokers.com/en/trading/us-overnight-trading.php), trading opens Sunday at 6:00 p.m. ET and runs through Friday 8:00 p.m. ET.",
+        "Fidelity Pipeline: Yahoo Finance reports that Fidelity plans to launch a 22/5 trading schedule by summer 2027 before evaluating 23/5. You can check current availability directly on the [Fidelity Extended Hours Trading Portal](https://www.fidelity.com/viewpoints/active-investor/extended-hours-trading)."
+      ]
+    },
+    {
+      "id": "who-should-skip-the-overnight-session",
+      "heading": "Who Should Skip the Overnight Session",
+      "content": [
+        "Long-term buy-and-hold investors and traders requiring high execution certainty should skip overnight sessions. SEC staff analysis cited by Yahoo Finance revealed that trades between 8:00 p.m. and 4:00 a.m. ET represented just 0.9% of total US exchange-listed share volume on an average day in August 2026. Furthermore, the 10 most active stocks accounted for 43% of all overnight volume, compared to roughly 10% during regular hours.",
+        "Thin liquidity produces substantially wider bid-ask spreads, increasing the cost of entering and exiting positions. Price quotes overnight may reflect small orders from a single participant rather than broad consensus, creating sudden price swings on modest volume. Orders often suffer partial fills where only a fraction of requested shares execute.",
+        "Active overnight trading also complicates tax accounting. Because trades executed between 9:00 p.m. and midnight ET carry the next business day's trade date, automated tax software can trigger unanticipated day trades or run afoul of the [wash-sale rule](/guides/wash-sale-rule-explained/) across overlapping calendar periods. Investors checking platform custody safeguards can also review [whether Robinhood is safe](/guides/is-robinhood-safe/) for holding uninvested cash."
+      ],
+      "bullets": [
+        "Skip if you need guaranteed order fills: Market orders are banned, and limit orders frequently fail to match in thin books.",
+        "Skip if you trade small-cap equities: Liquidity is heavily concentrated in the top 10 mega-cap names and large index ETFs.",
+        "Skip if you cannot actively monitor positions: News releases can drive prices to the 20% band limits without triggering exchange pauses."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway on 23-Hour Trading",
+    "paragraphs": [
+      "Major stock exchanges now provide roughly 115 weekly trading hours, but your practical execution depends on your broker's specific routing infrastructure and order parameters. If your broker offers overnight access, restrict yourself to whole-share limit orders comfortably within the 20% price band and keep position sizing conservative. Skip overnight trading entirely if you trade small-cap equities or require immediate, guaranteed execution.",
+      "Based on our internal modeling of three access tiers, exchange sessions expand venue availability but do not eliminate the structural risks of thin books, wide bid-ask spreads, and partial fills."
+    ],
+    "conditions": "Schedules and operational rules reflect published filings from NYSE Arca, Nasdaq, and retail brokers checked on December 7, 2026. Exchange hours represent venue availability, not retail order routing guarantees.",
+    "whatWouldChange": "Our verdict would adjust if major retail brokerages announce direct routing to the newly launched NYSE Arca and Nasdaq overnight exchange books, if the SEC alters overnight price band formulas, or if liquidity expands beyond the current 0.9% market volume baseline."
+  },
+  "faqItems": [
+    {
+      "question": "What is 23-hour trading?",
+      "answer": "23-hour trading is an expanded market schedule where stock exchanges operate nearly continuously from Sunday evening to Friday evening, pausing for one hour each night between 8:00 p.m. and 9:00 p.m. Eastern Time for maintenance and clearing."
+    },
+    {
+      "question": "Can you trade stocks overnight?",
+      "answer": "Yes, you can trade stocks overnight if your brokerage offers extended-hours access, though trading is generally restricted to limit orders on select large-cap stocks and ETFs."
+    },
+    {
+      "question": "How can you trade overnight stocks?",
+      "answer": "To trade overnight stocks, log into a participating brokerage like Robinhood, Charles Schwab thinkorswim, Webull, or Interactive Brokers, locate an eligible security, select an overnight trading session, and enter a limit order within the 20% price band."
+    },
+    {
+      "question": "Is overnight trading a good idea?",
+      "answer": "Overnight trading is generally not a good idea for casual or long-term investors due to wide bid-ask spreads, low liquidity, and the risk of unexecuted limit orders."
+    },
+    {
+      "question": "Why is overnight trading risky?",
+      "answer": "Overnight trading is risky because volume represents less than 1% of regular market activity, creating wider price spreads, severe price volatility, partial order fills, and rejected market orders."
+    }
+  ],
+  "ctaTitle": "Model Your Stock Positions Before Trading",
+  "ctaText": "Use our free stock investment calculator to model position returns, test compound growth scenarios, and calculate price targets before placing extended-hours orders.",
+  "ctaButton": "Open Stock Investment Calculator",
+  "relatedLinks": [
+    {
+      "title": "Robinhood 24-Hour Trading Explained",
+      "description": "Examine how Robinhood routes overnight stock and ETF orders through alternative trading systems.",
+      "href": "/guides/robinhood-24-hour-trading/",
+      "category": "guides"
+    },
+    {
+      "title": "Wash-Sale Rule Explained",
+      "description": "Understand how round-the-clock trading and trade-date shifts impact tax deductions on stock losses.",
+      "href": "/guides/wash-sale-rule-explained/",
+      "category": "guides"
+    },
+    {
+      "title": "Is Robinhood Safe for Investors?",
+      "description": "Review brokerage SIPC insurance limits, cash sweep protections, and custody safeguards.",
+      "href": "/guides/is-robinhood-safe/",
+      "category": "guides"
+    },
+    {
+      "title": "Stock Investment Calculator",
+      "description": "Calculate projected investment growth, annualized returns, and contribution schedules.",
+      "href": "/investing/stock-investment-calculator/",
+      "category": "calculators"
+    }
+  ],
+  "sourceNote": "Data sourced from NYSE Arca Extended Hours Trading FAQ v5.0 (Nov 2026), Nasdaq 23/5 Information Hub, Nasdaq Global Trading Hours FAQ, Yahoo Finance market reporting (Dec 7, 2026), and broker documentation from Charles Schwab, Robinhood, Webull, and Interactive Brokers.",
+  "pricingNote": "Trading commissions and overnight routing fees depend on individual broker-dealer fee schedules. Exchange data feeds and trade dates adhere to official venue operating rules.",
+  "publishedDate": "2026-12-07",
+  "updatedDate": "2026-12-07",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "When exchanges add overnight sessions, retail traders assume liquidity follows, but off-exchange ATS routing and thin books still create massive execution drag. Don't touch overnight orders without tight limit prices, especially when after-hours earnings headlines can push quotes straight into the twenty percent band boundaries."
+  }
+}

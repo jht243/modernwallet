@@ -1,0 +1,61 @@
+110097bc7a7d7d4fbac48f9a241ee303/schwab-extended-hours.txt",
+      "sha256": "59bb57bdc20e9b84cd1d669b9cc61da0110097bc7a7d7d4fbac48f9a241ee303",
+      "checkedAt": "2026-12-07T16:59:55.753823+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/schwab-extended-hours.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/c9cebb71bcbb1e36b97af8e00fd2f52592b85e42fd33d08b9b12ffbef0d6b338/webull-overnight-faq.txt",
+      "sha256": "c9cebb71bcbb1e36b97af8e00fd2f52592b85e42fd33d08b9b12ffbef0d6b338",
+      "checkedAt": "2026-12-07T16:59:55.753823+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/webull-overnight-faq.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/3549cada68cd8e06e35eb40fb6e22da59d0db85f8dabd1906fe603b5a4021a9d/ibkr-overnight.txt",
+      "sha256": "3549cada68cd8e06e35eb40fb6e22da59d0db85f8dabd1906fe603b5a4021a9d",
+      "checkedAt": "2026-12-07T16:59:55.753823+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/ibkr-overnight.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/cb287f61a999cf2b5c7e59de54fef10a206b20b591598966ddf9a5c0ce4a462d/ac.23hour.csv",
+      "sha256": "cb287f61a999cf2b5c7e59de54fef10a206b20b591598966ddf9a5c0ce4a462d",
+      "checkedAt": "2026-12-07T16:59:55.753823+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/ac.23hour.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/904a059351f9ffdc8b048e2b26bcef9c5fae17ab143bc3110a47d751017e5e01/hours_model.py",
+      "sha256": "904a059351f9ffdc8b048e2b26bcef9c5fae17ab143bc3110a47d751017e5e01",
+      "checkedAt": "2026-12-07T16:59:55.753823+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/hours_model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/dc0ad9c6bebd7f9ddf6249cbf6cfbf90711e296e7d89d86f80b5f1f73172578a/hours_output.json",
+      "sha256": "dc0ad9c6bebd7f9ddf6249cbf6cfbf90711e296e7d89d86f80b5f1f73172578a",
+      "checkedAt": "2026-12-07T16:59:55.753823+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/hours_output.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-07-xtrends-run/handoff-write.json",
+    "sha256": "6a2c0c7d40f46b09cc8342ba74492114190c1c75b292d1edc0b2c90af2ea94c7"
+  }
+}
+

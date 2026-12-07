@@ -1,0 +1,38 @@
+coverage_lookup: 2 candidate(s) vs 962 repo pages / 993 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1497 past-chart lines
+
+### /retirement/principal-401k-outage  — row - · create new content
+keyword: principal 401k outage; principal 401k login not working; principal financial outage
+reader question (new page intent): Is my Principal 401(k) money safe during the outage and what should I do?
+lookup terms: principal 401k outage login not working financial   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-01-xtrends.md [table] | Reader gap, news-driven plus evergreen: Apple Cash had an Apple-listed issue Nov 30 4:00-7:12 p.m. PST (resolved) and readers search 'apple cash not working', 'apple cash pending', 'cancel apple cash payment' (autocomp
+- 2026-12-01-xtrends.md [exclusions] - Double-charge/outage-chatter claims from the IBTimes AU article: not verified by Apple's status feed; not asserted.
+- 2026-12-02-tool-usage.md [table] | 529-savings-calculator (12 people, 12 uses). Persona 2026-12-02: mother, phone, $300/mo into a 529 gets $116,206 at 18 and a shortfall line when she enters a college cost, but no next step on aid. Verdict fit, books on
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/usda-loan-vs-fha-loan is a comparison (reader goal: choose between loans), not a payment tool). Cluster evidence: Primary: calculate usda mortgage 3,600 (KD 53); usda home
+- 2026-12-07-comparison.md [table] | Lens 1/3 comparison: 'simple vs compound interest' 3600/mo KD 43 (semrush, 2026-12-07). lookup: no dedicated /compare/ page; closest pages cover it in passing or not at all. SERP winnable, AI Overview present. | Create
+Commits naming the topic: none
+Same run overlap: none
+
+### /investing/23-hour-stock-trading  — row - · create new content
+keyword: 23 hour stock trading; overnight stock trading; nasdaq 23 hour trading brokers
+reader question (new page intent): How does 23-hour stock trading work and which brokers offer it?
+lookup terms: v23 hour stock trading overnight nasdaq broker   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-09-30-robinhood.md [exclusions] - **Already shipped (f28f0e2, 2026-09-09):** "robinhood agentic trading" (2,900) → `/guides/robinhood-agentic-trading-explained` (enriched by row 1, not recreated); "robinhood ai alternatives" → `/roundup/robinhood-agent
+- 2026-10-19.md [table] | Lens 2 (adjacent, highest measured demand). Cluster "how to buy SpaceX stock": `how to buy spacex stock` 7,400/KD 22 (ahrefs), `how to buy stock in spacex` 800/KD 0, `how to buy spacex stock 2026` 500, `how to buy spac
+- 2026-10-27-xtrends.md [table] | 2 | Lens 2 (news-driven, scout bullet "Can you buy Anthropic IPO shares?"). `anthropic stock` 110,000/mo KD 10 and `anthropic ipo` 74,000/mo KD 20 (DataForSEO measured); `how to buy anthropic stock` est. 250-2,500 (ban
+- 2026-11-09-competitor-9031ce2b2c89.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet questions-ask-financial-advisor). Head 'questions to ask a financial advisor': autocomplete estimate only, NOT measured (no provider keys). lookup: /guides/how-to-ch
+- 2026-11-23-comparison.md [table] | Lens 1 direct intent (brief candidate). 'bonds vs bond funds': 480/mo KD 6 (DataForSEO 2026-11-23, us). lookup: no same-intent page; Closest existing: /compare/stocks-vs-bonds (asset-class question), /compare/i-bonds-v
+- 2026-11-25-xtrends.md [table] | lookup: /guides/how-to-buy-anthropic-stock exact slug (updated 2026-10-27) says 'You cannot buy Anthropic stock today' and 'no shares trade'; stale since Nasdaq listing 2026-11-19 (424B4 filed). Does not cover post-IPO
+Commits naming the topic: none
+Same run overlap: none
+

@@ -1,0 +1,200 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-writer",
+  "route": "/guides/23-hour-stock-trading/",
+  "readerQuestion": "How does 23-hour stock trading work, and which brokers let me use it? [PAA 2/6 on-topic (What is 23 hour trading?; Can you trade stock overnight / How can you trade overnight stocks?); 4/6 off-topic: day-trading income; ac 6/12 question completions on-topic: how 23 hour stock trading works, can you trade stocks 24 hours a day]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/approval-manifest.json",
+      "sha256": "b3cd3d4c55c8828d379a11267b25e95f6c8f15bd9934f03afe293d91c380a9c3"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/chart-review.json",
+      "sha256": "4ece0537615d2382cc19fe171abe01afaa0d7447d7f200ae42ef119f5b57ab17"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured guide with comparison table",
+    "placement": "Opening answer in section 1; modeled weekly-hours table in section 2 (top 40%); order-rules and price-band worked examples in section 3; broker table in section 4",
+    "reason": "Readers choose among a finite set of access tiers and brokers; tables let them find theirs. Broker pages change, so the table carries check dates and links.",
+    "readerInputs": [
+      "Broker",
+      "Order type",
+      "Stock price"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Finite broker and tier cases are answered by a static table; there is no broker-specific input our tool could verify, so a widget would only restate assumptions."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static tables answer faster; no sequence or changing values that motion would explain."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers hear that stocks now trade 23 hours a day but cannot tell whether their broker reaches the exchange session, what order types work overnight, or what the price bands are.",
+  "finding": "Since Sunday Dec 6, 2026 Nasdaq and NYSE Arca run an overnight session from 9 p.m. ET (NYSE Arca to 4 a.m.; Nasdaq's hub says 4 a.m. while its trading-hours FAQ cancels open orders at 3:55 a.m.), about 115 exchange hours a week versus 32.5 regular hours (3.54x), but only broker-dealers that are members of the exchange can route there. ATS-based 24/5 brokers already offer about 120 weekly hours (3.69x). Market and pegged orders are rejected overnight; overnight price bands sit 20% beyond the lesser/greater of the official close and the 7:30 p.m. last sale.",
+  "conditions": "Hours are modeled from published schedules; NYSE Arca FAQ v5.0 (Nov 2026), Nasdaq 23/5 hub (re-fetched 2026-12-07) and Nasdaq trading-hours FAQ; broker routes and eligible lists change; none of the brokers confirmed exchange routing as of Yahoo Finance's Dec 7 article; Tier 1 assumes regular plus 4 a.m.-8 p.m. extended only.",
+  "whatWouldChange": "Brokers announcing routing to the exchange sessions; SEC changes to the overnight price bands; a broker widening or narrowing its overnight eligible list; Fidelity moving from its reported 22/5 plan.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/cases.json",
+    "sha256": "e7cfd4f6ab9196ab138c53ce60a1afc23fed624cb25a3ee997cc57d433b0cbc9"
+  },
+  "caseDecisions": "Retrieved cases.json candidates (marketplace, hospitality, media, games, medical-practice and small-business-founder groups) rejected: topic matches are generic words ('work', 'trading' in a sneaker marketplace); none documents securities trading or broker routing. No client record used.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/nyse-arca-extended-hours-faq.txt",
+      "sha256": "35c31783ab8cdb6b27697865a74c0896f8e238868cbc7de982b5a840e4b1dd36"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/nasdaq-trading-hours-faq.txt",
+      "sha256": "a1dae7ef0cea3482cfdf281aed4b209b87626c477653ce7361986796da14625d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/quotedaddy-nasdaq-pr.txt",
+      "sha256": "208634e8f6f99d935d2fa76fbafbca06850eab259543b4248008d670a84b5bea"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/yahoo-23-hour-trading.txt",
+      "sha256": "0cd50b41e5ef6fd5cc73e6db8c11ba90536170a2b2a5e28002a5f728517603e5"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/robinhood-24hour-market.txt",
+      "sha256": "1c93effadfd1e4d526bac05e17fe06e5d860d02c782840e8adc5d7241c554f73"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/schwab-24-5.txt",
+      "sha256": "fe87306f4777bd468021ef10f1ff95c4c314730ad3c9907663e8872b56795b76"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/schwab-extended-hours.txt",
+      "sha256": "59bb57bdc20e9b84cd1d669b9cc61da0110097bc7a7d7d4fbac48f9a241ee303"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/webull-overnight-faq.txt",
+      "sha256": "c9cebb71bcbb1e36b97af8e00fd2f52592b85e42fd33d08b9b12ffbef0d6b338"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/ibkr-overnight.txt",
+      "sha256": "3549cada68cd8e06e35eb40fb6e22da59d0db85f8dabd1906fe603b5a4021a9d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/websearch-notes.txt",
+      "sha256": "0680386d7a2d6203a62cf576e259e5e411d7ec43dfa49fa5490d6e02caea77c1"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/ac.23hour.csv",
+      "sha256": "cb287f61a999cf2b5c7e59de54fef10a206b20b591598966ddf9a5c0ce4a462d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/hours_model.py",
+      "sha256": "904a059351f9ffdc8b048e2b26bcef9c5fae17ab143bc3110a47d751017e5e01"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/hours_output.json",
+      "sha256": "dc0ad9c6bebd7f9ddf6249cbf6cfbf90711e296e7d89d86f80b5f1f73172578a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/brief.txt",
+      "sha256": "69a0f7659395657f1d68298637db2e1bd80a4b482109b2af8271f97242c98beb"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "77f4335a679acbc2d8645e079df8df4c3d609af316609903b4936b0145503316"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/volumes.json",
+      "sha256": "2d9a826dfbf36f93f62f784ee95c7482cb23962918946735cad6d356def26a1a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/serp.json",
+      "sha256": "2bb847758f5ecbe68128568d1f425e903506ec0585580ad3a3c1acc4bd76e98a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/nasdaq-23-5-refetch.txt",
+      "sha256": "111e73d07a95503d3216295ec47b73f10e4219dc5138188f3e75a23b6fb2ad90"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/fidelity-extended-hours.txt",
+      "sha256": "783947ce7768989c013974a8421dfd52f31d634ea7e7b2cddad4a785bc62e185"
+    }
+  ],
+  "method": "Deterministic Python calculation (hours_model.py): weekly hours by access tier from published schedules (regular 5 x 6.5 = 32.5; extended 5 x 16 = 80; ATS 24/5 Sun 8 p.m. to Fri 8 p.m. = 120; exchange 23/5 Sun 9 p.m. to Fri 8 p.m. minus four 1-hour pauses = 115) and band arithmetic (reference x 0.8 and x 1.2).",
+  "units": "hours per week; USD per share; multiple of regular session",
+  "limitations": "Exchange hours are venue hours, not what a given broker lets a retail customer trade. Liquidity overnight is thin (SEC staff figure reported by Yahoo: 0.9% of exchange-listed volume 8 p.m.-4 a.m. in August 2026). Does not model spreads or fills. Band minimum width rules differ in wording between NYSE Arca FAQ and Nasdaq FAQ and are quoted, not derived.",
+  "counterexample": "Skip overnight if you need a guaranteed fill (market orders are rejected) or you trade a thin small-cap after an after-hours earnings release: a limit order may never fill. Supplemental arithmetic on the page: with a $100 official close and a $96 last sale at 7:30 p.m., the lower band is 20% below $96 = $76.80 and the upper band is 20% above $100 = $120.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/hours_model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/hours_model.py",
+      "sha256": "904a059351f9ffdc8b048e2b26bcef9c5fae17ab143bc3110a47d751017e5e01"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/nyse-arca-extended-hours-faq.txt",
+        "sha256": "35c31783ab8cdb6b27697865a74c0896f8e238868cbc7de982b5a840e4b1dd36"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/nasdaq-trading-hours-faq.txt",
+        "sha256": "a1dae7ef0cea3482cfdf281aed4b209b87626c477653ce7361986796da14625d"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/quotedaddy-nasdaq-pr.txt",
+        "sha256": "208634e8f6f99d935d2fa76fbafbca06850eab259543b4248008d670a84b5bea"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/yahoo-23-hour-trading.txt",
+        "sha256": "0cd50b41e5ef6fd5cc73e6db8c11ba90536170a2b2a5e28002a5f728517603e5"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/robinhood-24hour-market.txt",
+        "sha256": "1c93effadfd1e4d526bac05e17fe06e5d860d02c782840e8adc5d7241c554f73"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/schwab-24-5.txt",
+        "sha256": "fe87306f4777bd468021ef10f1ff95c4c314730ad3c9907663e8872b56795b76"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/schwab-extended-hours.txt",
+        "sha256": "59bb57bdc20e9b84cd1d669b9cc61da0110097bc7a7d7d4fbac48f9a241ee303"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/webull-overnight-faq.txt",
+        "sha256": "c9cebb71bcbb1e36b97af8e00fd2f52592b85e42fd33d08b9b12ffbef0d6b338"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/ibkr-overnight.txt",
+        "sha256": "3549cada68cd8e06e35eb40fb6e22da59d0db85f8dabd1906fe603b5a4021a9d"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/websearch-notes.txt",
+        "sha256": "0680386d7a2d6203a62cf576e259e5e411d7ec43dfa49fa5490d6e02caea77c1"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/nasdaq-23-5-refetch.txt",
+        "sha256": "111e73d07a95503d3216295ec47b73f10e4219dc5138188f3e75a23b6fb2ad90"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/fidelity-extended-hours.txt",
+        "sha256": "783947ce7768989c013974a8421dfd52f31d634ea7e7b2cddad4a785bc62e185"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/hours_output.json",
+      "sha256": "dc0ad9c6bebd7f9ddf6249cbf6cfbf90711e296e7d89d86f80b5f1f73172578a"
+    }
+  },
+  "caseUses": [],
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Reported schedule and rule facts attributed to NYSE Arca, Nasdaq and each broker's own page (checked 2026-12-07); our modeled weekly hours by access tier; no testing of any broker.",
+    "publicMethod": "In our internal modeling, we modeled three access tiers from published schedules and show the hours arithmetic beside the table so readers can check it.",
+    "placement": "Section 2 table (top 40%) and the takeaway after the broker table"
+  },
+  "takeaway": "The exchanges now offer about 115 hours a week, but what you can use depends on your broker's route and order types; if your broker offers overnight trading, use limit orders inside the price band and keep size small, and skip overnight if you need a certain fill or trade thin names around news. Based on our internal modeling of three access tiers; changes if brokers announce routing to the exchange sessions or the SEC alters the bands."
+}

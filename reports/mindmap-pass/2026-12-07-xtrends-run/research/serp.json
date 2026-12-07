@@ -1,0 +1,174 @@
+{
+ "rows": [
+  {
+   "keyword": "principal 401k outage",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "finimize.com",
+    "news.orx.org",
+    "www.actionnews5.com",
+    "www.threads.com",
+    "beyondmachines.net",
+    "www.reddit.com",
+    "app.benefitevent.retirement.workforce.dev.principal.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [
+    "www.reddit.com"
+   ],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "images": 1,
+    "organic": 8,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "Is the principal website down?",
+    "Why is my online banking not working?",
+    "Is Fifth Third Bank having problems today?",
+    "Is Wells Fargo online system down?",
+    "Is there a glitch with Wells Fargo?",
+    "Why does Wells Fargo say online access is currently unavailable?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present",
+   "se_results_count": 91
+  },
+  {
+   "keyword": "principal financial outage",
+   "verdict": "winnable",
+   "forum_dominated": true,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.facebook.com",
+    "www.gjsentinel.com",
+    "www.instagram.com",
+    "www.allpoliticsnow.com",
+    "www.facebook.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [
+    "www.facebook.com",
+    "www.facebook.com"
+   ],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "images": 1,
+    "organic": 8,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "Is the principal website down?",
+    "Is FCB online banking down?",
+    "Is Morgan Stanley experiencing an outage?",
+    "Why is my online banking not working?",
+    "Is current Online Banking down today?",
+    "Is there a banking crisis today?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "experience-led / operator-voice or interactive tool \u2014 a vendor explainer will not outrank first-person community answers",
+   "evidence": "forum/community results own the SERP (www.facebook.com) incl. #1; AI Overview present",
+   "se_results_count": 98
+  },
+  {
+   "keyword": "23 hour stock trading",
+   "verdict": "winnable",
+   "forum_dominated": true,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.youtube.com",
+    "www.facebook.com",
+    "www.instagram.com",
+    "www.indexbox.io",
+    "edition.cnn.com",
+    "www.facebook.com",
+    "daytradingtoolkit.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [
+    "www.youtube.com",
+    "www.facebook.com",
+    "www.facebook.com"
+   ],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 7,
+    "people_also_ask": 1,
+    "perspectives": 1,
+    "video": 1
+   },
+   "paa": [
+    "Is the US market open now?",
+    "Who owns 90% of the US stock market?",
+    "How much money do day traders with $100,000 accounts make per day on average?",
+    "What is 23 hour trading?",
+    "Can you make $1000 a day with day. Trading?",
+    "Is it better to trade on the 24 hour market?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "experience-led / operator-voice or interactive tool \u2014 a vendor explainer will not outrank first-person community answers",
+   "evidence": "forum/community results own the SERP (www.youtube.com, www.facebook.com) incl. #1; AI Overview present",
+   "se_results_count": 90
+  },
+  {
+   "keyword": "overnight stock trading",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.cnn.com",
+    "finance.yahoo.com",
+    "www.interactivebrokers.com",
+    "robinhood.com",
+    "www.schwab.com",
+    "www.nasdaq.com",
+    "www.commsec.com.au",
+    "en.wikipedia.org"
+   ],
+   "major_domains": [
+    "en.wikipedia.org"
+   ],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 8,
+    "people_also_ask": 1,
+    "perspectives": 1,
+    "related_searches": 1
+   },
+   "paa": [
+    "How can you trade overnight stocks?",
+    "Is it good to do overnight trading?",
+    "Can I make $100 a day daytrading?",
+    "Can we trade stock overnight?",
+    "Why is overnight trading risky?",
+    "Can you make $1000 a day day trading?"
+   ],
+   "related_searches": [
+    "Overnight trading stocks list",
+    "After hours stock market today",
+    "Robinhood 24 Hour trading stock list today",
+    "Overnight trading quotes",
+    "US stock market overnight trading hours",
+    "Interactive Brokers' overnight trading",
+    "When did overnight trading start",
+    "After hours stock market today live"
+   ],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "1/10 major platforms (en.wikipedia.org); AI Overview present",
+   "se_results_count": 137
+  }
+ ],
+ "cost": "DataForSEO: 4 calls, $0.00860 of $2.00 budget"
+}

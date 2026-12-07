@@ -1,0 +1,596 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-20261207-principal-23hour",
+  "producer": "mindmap-main",
+  "routes": [
+    "/guides/principal-401k-outage/",
+    "/guides/23-hour-stock-trading/",
+    "/guides/how-to-check-your-401k-balance/",
+    "/guides/401k-loan-rules/",
+    "/guides/what-happens-to-unvested-401k-money/",
+    "/guides/robinhood-24-hour-trading/",
+    "/guides/is-robinhood-safe/",
+    "/guides/robinhood-agentic-trading-explained/"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/b3cd3d4c55c8828d379a11267b25e95f6c8f15bd9934f03afe293d91c380a9c3/approval-manifest.json",
+      "sha256": "b3cd3d4c55c8828d379a11267b25e95f6c8f15bd9934f03afe293d91c380a9c3",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/81be9737929f07bc58fd143656f8e09b321cd17f6aa1e0b2c70eb377155724a5/2026-12-07-xtrends.md",
+      "sha256": "81be9737929f07bc58fd143656f8e09b321cd17f6aa1e0b2c70eb377155724a5",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/7c701049e9c434b862efb2d16d8cef7d4314bd52b324f2ee5dfe3fb33be57a5d/preview-snapshot-r2.json",
+      "sha256": "7c701049e9c434b862efb2d16d8cef7d4314bd52b324f2ee5dfe3fb33be57a5d",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/audit/preview-snapshot-r2.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/9374632dd1a979365555e0ed3586b0cfddac60b58cb94140587a183f50416b9e/readiness.md",
+      "sha256": "9374632dd1a979365555e0ed3586b0cfddac60b58cb94140587a183f50416b9e",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/4ece0537615d2382cc19fe171abe01afaa0d7447d7f200ae42ef119f5b57ab17/chart-review.json",
+      "sha256": "4ece0537615d2382cc19fe171abe01afaa0d7447d7f200ae42ef119f5b57ab17",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/69a0f7659395657f1d68298637db2e1bd80a4b482109b2af8271f97242c98beb/brief.txt",
+      "sha256": "69a0f7659395657f1d68298637db2e1bd80a4b482109b2af8271f97242c98beb",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/77f4335a679acbc2d8645e079df8df4c3d609af316609903b4936b0145503316/coverage-lookup.txt",
+      "sha256": "77f4335a679acbc2d8645e079df8df4c3d609af316609903b4936b0145503316",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/2d9a826dfbf36f93f62f784ee95c7482cb23962918946735cad6d356def26a1a/volumes.json",
+      "sha256": "2d9a826dfbf36f93f62f784ee95c7482cb23962918946735cad6d356def26a1a",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/2bb847758f5ecbe68128568d1f425e903506ec0585580ad3a3c1acc4bd76e98a/serp.json",
+      "sha256": "2bb847758f5ecbe68128568d1f425e903506ec0585580ad3a3c1acc4bd76e98a",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/4e6e73e63c931bee03e1eda172116ff2cdd3e8ac0c021001fffb804a42dffe8d/principal-home.txt",
+      "sha256": "4e6e73e63c931bee03e1eda172116ff2cdd3e8ac0c021001fffb804a42dffe8d",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-home.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/b9583291e83a794a303a8b622180b0c70fb0df3cb0ae4cf1803f97e157000e95/principal-guarantee.txt",
+      "sha256": "b9583291e83a794a303a8b622180b0c70fb0df3cb0ae4cf1803f97e157000e95",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-guarantee.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/97ee854740ca1f2718a7a46da72bcd760f0b17b7aaa9aefd040b5848805f28ef/kcci.txt",
+      "sha256": "97ee854740ca1f2718a7a46da72bcd760f0b17b7aaa9aefd040b5848805f28ef",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/kcci.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/5076ee39e65c301c0d49c5384f72cb2d7d28b4ce4de41ab37589a831e930f2b7/dol-ebsa-contact-and-erisa-faq.txt",
+      "sha256": "5076ee39e65c301c0d49c5384f72cb2d7d28b4ce4de41ab37589a831e930f2b7",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/dol-ebsa-contact-and-erisa-faq.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/2a2b0fcf10e5edab7f1df6395718e7b888057e74a3a442a256b30e087f10f8ef/dol-ebsa-online-security-tips.txt",
+      "sha256": "2a2b0fcf10e5edab7f1df6395718e7b888057e74a3a442a256b30e087f10f8ef",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/dol-ebsa-online-security-tips.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/0680386d7a2d6203a62cf576e259e5e411d7ec43dfa49fa5490d6e02caea77c1/websearch-notes.txt",
+      "sha256": "0680386d7a2d6203a62cf576e259e5e411d7ec43dfa49fa5490d6e02caea77c1",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/websearch-notes.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/d0a2fedfe3ec8d4098f86c5f4de7a1348f8aaa9a8461331ce69d61d9e7d9fc59/ac.principal.csv",
+      "sha256": "d0a2fedfe3ec8d4098f86c5f4de7a1348f8aaa9a8461331ce69d61d9e7d9fc59",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/ac.principal.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/92542ffa5bf2b692462cf5f8f403c64aaf7432fd8ce9c6331ecb1bfb0780c878/outage_model.py",
+      "sha256": "92542ffa5bf2b692462cf5f8f403c64aaf7432fd8ce9c6331ecb1bfb0780c878",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/principal-401k-outage/outage_model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/f836fd10d43f96cae450a40fd3b55b653966df77e81b0cab2ae48b8a0af9b813/outage_output.json",
+      "sha256": "f836fd10d43f96cae450a40fd3b55b653966df77e81b0cab2ae48b8a0af9b813",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/principal-401k-outage/outage_output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/35c31783ab8cdb6b27697865a74c0896f8e238868cbc7de982b5a840e4b1dd36/nyse-arca-extended-hours-faq.txt",
+      "sha256": "35c31783ab8cdb6b27697865a74c0896f8e238868cbc7de982b5a840e4b1dd36",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/nyse-arca-extended-hours-faq.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/a1dae7ef0cea3482cfdf281aed4b209b87626c477653ce7361986796da14625d/nasdaq-trading-hours-faq.txt",
+      "sha256": "a1dae7ef0cea3482cfdf281aed4b209b87626c477653ce7361986796da14625d",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/nasdaq-trading-hours-faq.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/208634e8f6f99d935d2fa76fbafbca06850eab259543b4248008d670a84b5bea/quotedaddy-nasdaq-pr.txt",
+      "sha256": "208634e8f6f99d935d2fa76fbafbca06850eab259543b4248008d670a84b5bea",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/quotedaddy-nasdaq-pr.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/0cd50b41e5ef6fd5cc73e6db8c11ba90536170a2b2a5e28002a5f728517603e5/yahoo-23-hour-trading.txt",
+      "sha256": "0cd50b41e5ef6fd5cc73e6db8c11ba90536170a2b2a5e28002a5f728517603e5",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/yahoo-23-hour-trading.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/1c93effadfd1e4d526bac05e17fe06e5d860d02c782840e8adc5d7241c554f73/robinhood-24hour-market.txt",
+      "sha256": "1c93effadfd1e4d526bac05e17fe06e5d860d02c782840e8adc5d7241c554f73",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/robinhood-24hour-market.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/fe87306f4777bd468021ef10f1ff95c4c314730ad3c9907663e8872b56795b76/schwab-24-5.txt",
+      "sha256": "fe87306f4777bd468021ef10f1ff95c4c314730ad3c9907663e8872b56795b76",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/schwab-24-5.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/59bb57bdc20e9b84cd1d669b9cc61da0110097bc7a7d7d4fbac48f9a241ee303/schwab-extended-hours.txt",
+      "sha256": "59bb57bdc20e9b84cd1d669b9cc61da0110097bc7a7d7d4fbac48f9a241ee303",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/schwab-extended-hours.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/c9cebb71bcbb1e36b97af8e00fd2f52592b85e42fd33d08b9b12ffbef0d6b338/webull-overnight-faq.txt",
+      "sha256": "c9cebb71bcbb1e36b97af8e00fd2f52592b85e42fd33d08b9b12ffbef0d6b338",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/webull-overnight-faq.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/3549cada68cd8e06e35eb40fb6e22da59d0db85f8dabd1906fe603b5a4021a9d/ibkr-overnight.txt",
+      "sha256": "3549cada68cd8e06e35eb40fb6e22da59d0db85f8dabd1906fe603b5a4021a9d",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/ibkr-overnight.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/cb287f61a999cf2b5c7e59de54fef10a206b20b591598966ddf9a5c0ce4a462d/ac.23hour.csv",
+      "sha256": "cb287f61a999cf2b5c7e59de54fef10a206b20b591598966ddf9a5c0ce4a462d",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/ac.23hour.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/904a059351f9ffdc8b048e2b26bcef9c5fae17ab143bc3110a47d751017e5e01/hours_model.py",
+      "sha256": "904a059351f9ffdc8b048e2b26bcef9c5fae17ab143bc3110a47d751017e5e01",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/hours_model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/dc0ad9c6bebd7f9ddf6249cbf6cfbf90711e296e7d89d86f80b5f1f73172578a/hours_output.json",
+      "sha256": "dc0ad9c6bebd7f9ddf6249cbf6cfbf90711e296e7d89d86f80b5f1f73172578a",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/hours_output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/b06d82e39d3fb9168a84b29608ccaf309732f0e7d2b1cec2ce03d41f73251700/review.json",
+      "sha256": "b06d82e39d3fb9168a84b29608ccaf309732f0e7d2b1cec2ce03d41f73251700",
+      "checkedAt": "2026-12-07T17:27:18.146919+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/audit/review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/9374632dd1a979365555e0ed3586b0cfddac60b58cb94140587a183f50416b9e/readiness.md",
+      "sha256": "9374632dd1a979365555e0ed3586b0cfddac60b58cb94140587a183f50416b9e",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/4ece0537615d2382cc19fe171abe01afaa0d7447d7f200ae42ef119f5b57ab17/chart-review.json",
+      "sha256": "4ece0537615d2382cc19fe171abe01afaa0d7447d7f200ae42ef119f5b57ab17",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/69a0f7659395657f1d68298637db2e1bd80a4b482109b2af8271f97242c98beb/brief.txt",
+      "sha256": "69a0f7659395657f1d68298637db2e1bd80a4b482109b2af8271f97242c98beb",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/77f4335a679acbc2d8645e079df8df4c3d609af316609903b4936b0145503316/coverage-lookup.txt",
+      "sha256": "77f4335a679acbc2d8645e079df8df4c3d609af316609903b4936b0145503316",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/2d9a826dfbf36f93f62f784ee95c7482cb23962918946735cad6d356def26a1a/volumes.json",
+      "sha256": "2d9a826dfbf36f93f62f784ee95c7482cb23962918946735cad6d356def26a1a",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/2bb847758f5ecbe68128568d1f425e903506ec0585580ad3a3c1acc4bd76e98a/serp.json",
+      "sha256": "2bb847758f5ecbe68128568d1f425e903506ec0585580ad3a3c1acc4bd76e98a",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/4e6e73e63c931bee03e1eda172116ff2cdd3e8ac0c021001fffb804a42dffe8d/principal-home.txt",
+      "sha256": "4e6e73e63c931bee03e1eda172116ff2cdd3e8ac0c021001fffb804a42dffe8d",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-home.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/b9583291e83a794a303a8b622180b0c70fb0df3cb0ae4cf1803f97e157000e95/principal-guarantee.txt",
+      "sha256": "b9583291e83a794a303a8b622180b0c70fb0df3cb0ae4cf1803f97e157000e95",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-guarantee.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/97ee854740ca1f2718a7a46da72bcd760f0b17b7aaa9aefd040b5848805f28ef/kcci.txt",
+      "sha256": "97ee854740ca1f2718a7a46da72bcd760f0b17b7aaa9aefd040b5848805f28ef",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/kcci.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/5076ee39e65c301c0d49c5384f72cb2d7d28b4ce4de41ab37589a831e930f2b7/dol-ebsa-contact-and-erisa-faq.txt",
+      "sha256": "5076ee39e65c301c0d49c5384f72cb2d7d28b4ce4de41ab37589a831e930f2b7",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/dol-ebsa-contact-and-erisa-faq.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/2a2b0fcf10e5edab7f1df6395718e7b888057e74a3a442a256b30e087f10f8ef/dol-ebsa-online-security-tips.txt",
+      "sha256": "2a2b0fcf10e5edab7f1df6395718e7b888057e74a3a442a256b30e087f10f8ef",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/dol-ebsa-online-security-tips.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/0680386d7a2d6203a62cf576e259e5e411d7ec43dfa49fa5490d6e02caea77c1/websearch-notes.txt",
+      "sha256": "0680386d7a2d6203a62cf576e259e5e411d7ec43dfa49fa5490d6e02caea77c1",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/websearch-notes.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/d0a2fedfe3ec8d4098f86c5f4de7a1348f8aaa9a8461331ce69d61d9e7d9fc59/ac.principal.csv",
+      "sha256": "d0a2fedfe3ec8d4098f86c5f4de7a1348f8aaa9a8461331ce69d61d9e7d9fc59",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/ac.principal.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/92542ffa5bf2b692462cf5f8f403c64aaf7432fd8ce9c6331ecb1bfb0780c878/outage_model.py",
+      "sha256": "92542ffa5bf2b692462cf5f8f403c64aaf7432fd8ce9c6331ecb1bfb0780c878",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/principal-401k-outage/outage_model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/f836fd10d43f96cae450a40fd3b55b653966df77e81b0cab2ae48b8a0af9b813/outage_output.json",
+      "sha256": "f836fd10d43f96cae450a40fd3b55b653966df77e81b0cab2ae48b8a0af9b813",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/principal-401k-outage/outage_output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/35c31783ab8cdb6b27697865a74c0896f8e238868cbc7de982b5a840e4b1dd36/nyse-arca-extended-hours-faq.txt",
+      "sha256": "35c31783ab8cdb6b27697865a74c0896f8e238868cbc7de982b5a840e4b1dd36",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/nyse-arca-extended-hours-faq.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/a1dae7ef0cea3482cfdf281aed4b209b87626c477653ce7361986796da14625d/nasdaq-trading-hours-faq.txt",
+      "sha256": "a1dae7ef0cea3482cfdf281aed4b209b87626c477653ce7361986796da14625d",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/nasdaq-trading-hours-faq.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/208634e8f6f99d935d2fa76fbafbca06850eab259543b4248008d670a84b5bea/quotedaddy-nasdaq-pr.txt",
+      "sha256": "208634e8f6f99d935d2fa76fbafbca06850eab259543b4248008d670a84b5bea",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/quotedaddy-nasdaq-pr.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/0cd50b41e5ef6fd5cc73e6db8c11ba90536170a2b2a5e28002a5f728517603e5/yahoo-23-hour-trading.txt",
+      "sha256": "0cd50b41e5ef6fd5cc73e6db8c11ba90536170a2b2a5e28002a5f728517603e5",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/yahoo-23-hour-trading.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/1c93effadfd1e4d526bac05e17fe06e5d860d02c782840e8adc5d7241c554f73/robinhood-24hour-market.txt",
+      "sha256": "1c93effadfd1e4d526bac05e17fe06e5d860d02c782840e8adc5d7241c554f73",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/robinhood-24hour-market.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/fe87306f4777bd468021ef10f1ff95c4c314730ad3c9907663e8872b56795b76/schwab-24-5.txt",
+      "sha256": "fe87306f4777bd468021ef10f1ff95c4c314730ad3c9907663e8872b56795b76",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/schwab-24-5.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/59bb57bdc20e9b84cd1d669b9cc61da0110097bc7a7d7d4fbac48f9a241ee303/schwab-extended-hours.txt",
+      "sha256": "59bb57bdc20e9b84cd1d669b9cc61da0110097bc7a7d7d4fbac48f9a241ee303",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/schwab-extended-hours.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/c9cebb71bcbb1e36b97af8e00fd2f52592b85e42fd33d08b9b12ffbef0d6b338/webull-overnight-faq.txt",
+      "sha256": "c9cebb71bcbb1e36b97af8e00fd2f52592b85e42fd33d08b9b12ffbef0d6b338",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/webull-overnight-faq.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/3549cada68cd8e06e35eb40fb6e22da59d0db85f8dabd1906fe603b5a4021a9d/ibkr-overnight.txt",
+      "sha256": "3549cada68cd8e06e35eb40fb6e22da59d0db85f8dabd1906fe603b5a4021a9d",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/ibkr-overnight.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/cb287f61a999cf2b5c7e59de54fef10a206b20b591598966ddf9a5c0ce4a462d/ac.23hour.csv",
+      "sha256": "cb287f61a999cf2b5c7e59de54fef10a206b20b591598966ddf9a5c0ce4a462d",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/research/ac.23hour.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/904a059351f9ffdc8b048e2b26bcef9c5fae17ab143bc3110a47d751017e5e01/hours_model.py",
+      "sha256": "904a059351f9ffdc8b048e2b26bcef9c5fae17ab143bc3110a47d751017e5e01",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/hours_model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/dc0ad9c6bebd7f9ddf6249cbf6cfbf90711e296e7d89d86f80b5f1f73172578a/hours_output.json",
+      "sha256": "dc0ad9c6bebd7f9ddf6249cbf6cfbf90711e296e7d89d86f80b5f1f73172578a",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/23-hour-stock-trading/hours_output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/b06d82e39d3fb9168a84b29608ccaf309732f0e7d2b1cec2ce03d41f73251700/review.json",
+      "sha256": "b06d82e39d3fb9168a84b29608ccaf309732f0e7d2b1cec2ce03d41f73251700",
+      "checkedAt": "2026-12-07T17:30:56.238075+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/audit/review.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-07-xtrends-run/blobs/7c701049e9c434b862efb2d16d8cef7d4314bd52b324f2ee5dfe3fb33be57a5d/preview-snapshot-r2.json",
+    "sha256": "7c701049e9c434b862efb2d16d8cef7d4314bd52b324f2ee5dfe3fb33be57a5d",
+    "originPath": "reports/mindmap-pass/2026-12-07-xtrends-run/audit/preview-snapshot-r2.json"
+  },
+  "findings": [
+    {
+      "id": "A1-1",
+      "status": "open",
+      "evidence": "Replace with: 'If Principal cannot process a loan or hardship request before that deadline, the request may not complete in time; Principal has not said whether those requests are being processed.' Change table cell '100% processing blockage for required liquid funds' to 'Possible miss of the deadline if requests are not processed (status unpublished)'. Also in evidence takeaway/sentence 'only a deadline-bound need ... is blocked outright' keep consistent."
+    },
+    {
+      "id": "A1-2",
+      "status": "open",
+      "evidence": "Replace with: 'The Employee Benefits Security Administration (EBSA) has Benefits Advisors who help participants. Call 1-866-444-3272 or use the online form at askebsa.dol.gov. Keep your written requests and any replies.' Add (EBSA) at first use and expand ERISA as 'Employee Retirement Income Security Act (ERISA)' at first use."
+    },
+    {
+      "id": "A1-3",
+      "status": "open",
+      "evidence": "Append: 'To report suspected unauthorized activity, call Principal at 800-547-7754 (Monday to Friday, 7 a.m. to 9 p.m. CT) or use the online contact form on its guarantee page. If you cannot reach either during the outage, write to your plan sponsor and keep a dated record of each attempt.' Link the guarantee page for this sentence."
+    },
+    {
+      "id": "A1-4",
+      "status": "open",
+      "evidence": "Start the answer: 'The published guarantee does not say it covers outage delays. It covers losses from unauthorized activity ...' ."
+    },
+    {
+      "id": "A1-5",
+      "status": "open",
+      "evidence": "Open with 'Start with your employer's plan sponsor, then escalate in this order.' Define EBSA and ERISA at first use."
+    },
+    {
+      "id": "A1-6",
+      "status": "open",
+      "evidence": "Add 'Principal says its investigation to date has found no impact to customer accounts, so your money should remain in place' ."
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Scenario C row says '100% processing blockage' and body says a recordkeeper outage 'blocks execution entirely' but the packet rule is conditional ('blocked entirely IF the plan cannot process the loan before the deadline') and the page itself later says Principal has not said whether loans or disbursements are processing. Also 'regional benefits advisors' is not in the saved EBSA source (it says 'Benefits Advisors'), and 'establishes an objective evidentiary record under federal ERISA protections' is not in any saved source."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Top answer, table and takeaway tell the reader a deadline-bound loan is blocked outright, while the 'Has and Has Not Said' table says loan processing status is unconfirmed. The fraud section also says prompt notice to Principal is required but never tells a reader who sees unauthorized activity how to report it while Principal call centers are disrupted (Principal's own page gives 800-547-7754 and a 24/7 online contact channel)."
+    },
+    {
+      "id": "R1-1-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Two consequential claims run past the source: the 'blocks execution entirely' loan claim (source silence turned into a universal) and the FAQ answer that opens 'No, the published Customer Protection Guarantee ...' to whether outage delays are covered; the guarantee page is silent on delays, so the answer should say it does not state coverage rather than answer No."
+    },
+    {
+      "id": "R1-1-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "Escalate-in-writing-to-employer advice is reasonable and conditioned, but the stated rationale that written inquiries 'establish an objective evidentiary record under federal ERISA protections' and that EBSA 'maintains regional benefits advisors' are not supported by the saved DOL pages, and the escalation ladder omits the EBSA phone 1-866-444-3272 and askebsa.dol.gov that the saved EBSA source provides (prior chart finding CR1-F9 still unresolved)."
+    },
+    {
+      "id": "R1-1-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title 55 chars, meta description present, H1 matches, headings Title Case. Acronyms undefined on first use: EBSA appears in the FAQ and escalation text without '(EBSA)' after the full name, and ERISA appears without its expansion. Sentence rhythm not exhaustively measured. Also a nominalized opener ('Navigating a recordkeeper service disruption requires a structured escalation ladder')."
+    },
+    {
+      "id": "A2-adv1",
+      "status": "open",
+      "evidence": "Optional: add 'pre-launch' before 'FAQ' in that sentence."
+    },
+    {
+      "id": "A2-adv2",
+      "status": "open",
+      "evidence": "Optional: rephrase to 'Fidelity has not published overnight hours as of December 7, 2026' to avoid an unlinked directive."
+    },
+    {
+      "id": "L1",
+      "status": "open",
+      "evidence": "Replace with: 'If your recordkeeper's systems are offline when you need a loan, see [what the Principal 401(k) outage means for loans](/guides/principal-401k-outage/) for what to ask your plan sponsor.'"
+    },
+    {
+      "id": "R1-4-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Anchor text 'Principal 401(k) outage and loan delays' asserts delays; the linked guide and Principal's notice say loan processing status is unpublished. Unsupported implication on a loan-rules page."
+    },
+    {
+      "id": "R1-4-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "The added sentence implies documented loan delays while /guides/principal-401k-outage/ says Principal has not said whether loan requests are being processed; the two pages disagree."
+    },
+    {
+      "id": "R1-4-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "'Loan delays' is a current-status claim not in Principal's notice (it says nothing about loans); KCCI says only that some services may be delayed."
+    },
+    {
+      "id": "R1",
+      "status": "open",
+      "evidence": "Replace with: 'Regulators have also cleared the 24X National Exchange to run an overnight session starting January 24, 2027.' and replace 'Their status in September 2026 is unverified.' with 'Both exchanges began overnight sessions on December 6, 2026.' keeping the existing link sentence."
+    },
+    {
+      "id": "R1-6-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "The paragraph directly above the new sentence says 'Regulators have cleared one exchange to run an overnight session, starting in 2027' (24X) and that Nasdaq and NYSE Arca status 'in September 2026 is unverified', then the new sentence says Nasdaq and NYSE Arca began overnight sessions on December 6, 2026. A reader cannot tell which exchanges are live; the inherited sentence now misstates the market and sits in the answer about which venues allow overnight trading."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-07-xtrends-run/handoff-audit-r2.json",
+    "sha256": "b2349e36e493c8fb4f8f5edde1a511d3fd61b1fc54ef4a68450bc3c0fc720ab4"
+  }
+}

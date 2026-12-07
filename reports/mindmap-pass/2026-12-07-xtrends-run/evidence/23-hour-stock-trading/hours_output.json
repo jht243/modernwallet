@@ -1,0 +1,38 @@
+{
+  "regular_session_hours": 32.5,
+  "tiers": [
+    {
+      "id": "1",
+      "tier": "No overnight access (regular + 4a-8p extended only)",
+      "weekly_hours": 80,
+      "multiple_of_regular_session": 2.46
+    },
+    {
+      "id": "2",
+      "tier": "ATS-based 24/5 (Sun 8pm-Fri 8pm ET, Robinhood/Schwab style)",
+      "weekly_hours": 120,
+      "multiple_of_regular_session": 3.69
+    },
+    {
+      "id": "3",
+      "tier": "Exchange 23/5 (NYSE Arca/Nasdaq, Sun 9pm-Fri 8pm minus 4 one-hour pauses)",
+      "weekly_hours": 115,
+      "multiple_of_regular_session": 3.54
+    }
+  ],
+  "price_band_examples": [
+    {
+      "reference_price": 100.0,
+      "lower": 80.0,
+      "upper": 120.0,
+      "min_width_floor_dollars": 3.0
+    },
+    {
+      "reference_price": 250.0,
+      "lower": 200.0,
+      "upper": 300.0,
+      "min_width_floor_dollars": 3.0
+    }
+  ],
+  "counterexample": "A buyer who needs a guaranteed fill (market order) or trades a thin small-cap after an after-hours earnings release should skip overnight: market orders are rejected and a limit may never fill."
+}

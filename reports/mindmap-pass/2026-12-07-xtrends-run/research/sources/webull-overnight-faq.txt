@@ -1,0 +1,197 @@
+SOURCE: https://www.webull.com/help/faq/10988-All-about-24-5-trading
+RETRIEVED_UTC: 2026-12-07T16:52:32Z
+HTTP: 200
+---
+
+All About Overnight Trading - Webull
+Help Center
+Trading and Investing
+Equities Trading
+All About Overnight Trading
+Category
+About Us
+Account and Login
+Bank Transfer
+Account Transfer
+Trading and Investing
+Equities Trading
+Options Trading
+Margin Trading
+Futures Trading
+Perps Trading
+Event Trading
+Fixed Income Trading
+Mutual Funds
+Capital Markets
+Corporate Actions
+Webull Advisors
+Market Closures
+Crypto
+Retirement
+Documents and Taxes
+Webull Premium
+Promotions
+Market Data and Analysis
+Platform Navigation and Features 
+All About Overnight Trading
+What is overnight trading?
+Overnight trading offers access to an extended trading session, which operates from 8:00 PM to 4:00 AM ET, Sunday through Thursday. The addition of this overnight session enables trading 24 hours a day, 5 days a week (for select securities).
+How does overnight trading work?
+Overnight trading executions and quote data are provided by overnight alternative trading systems. This alternative trading system functions outside of traditional stock exchanges, linking buyers and sellers to facilitate trades. Major price fluctuations, corporate actions, and modifications to internal risk controls can temporarily or permanently affect the securities available for trading.
+How does overnight trading affect settlement?
+Trades placed during regular trading hours will settle in the same night's overnight trading session. While the trades are considered settled, the funds will not be available for withdrawal until the following morning.
+How do I place an overnight trade?
+Make sure you read and understand the Extended Hours Trading Disclosure before placing a trade. You can find it at 
+https://www.webull.com/policy
+. No additional permissions or applications are needed to enable overnight trading on your account.
+Mobile App:
+Confirm that the stock you are trading is tradeable in the overnight session (
+24H 
+icon).
+Navigate to
+ Trade ➝ Buy
+ or 
+Sell
+.
+Tap
+ Order Type
+: 
+Limit
+.
+Specify a 
+Limit Price
+ and 
+Quantity
+.
+Select
+ Trading Hours: Overnight
+.
+Select
+ Time-in-Force: Day
+.
+Tap
+ Confirm 
+to submit your order.
+Desktop App:
+Confirm that the stock you are trading is tradeable in the overnight session (
+24H
+ icon).
+Right click on the chart 
+➝ Create New Order
+Click 
+Order Type: Limit.
+Specify a
+ Limit Price 
+and
+ Quantity.
+Select 
+Trading Hours: Overnight.
+Place Order
+Overnight trading and Overnight market data are not supported on the iPad HD version of the app.
+What rules should I be aware of?
+Shorting is not available in the overnight session.
+Only LIMIT orders are available. Market, Stop, Stop Limit and Trailing Stop orders are not available in the overnight session.
+Fractional orders are not available.
+Only day orders are supported in the overnight session. Day orders will remain open until the end of the overnight trading session. If un-filled, the order will be automatically cancelled at 4:00 AM ET.
+Margin usage is not available in the overnight session. If your order’s dollar amount exceeds your Cash Buying Power, the order will be rejected.
+Selecting overnight hours will ensure your trade is active between 8:00 PM and 4:00 AM ET. Your trade will not be active in the extended or regular trading session (4:00 AM to 8:00 PM ET).
+If your account holds any short position, including covered options, your buying power for the overnight session will be $0.
+How is buying power calculated during the overnight session?
+Overnight trading buying power varies by account type:
+Cash Account:
+ Buying power is based on the Available to Withdraw amount. Proceeds from intraday sales cannot be used during the same night's overnight session.
+Margin Account:
+ Buying power is based on the cash balance (excluding pending deposits). Proceeds from intraday sales can be used during the same night's overnight session.
+How are day trades counted in overnight trading?
+Trades placed in the overnight session between 8:00 PM and 11:59:59 PM ET are marked with a trade date of the next business day (T+1). Trades placed in the overnight session between 12:00 AM and 3:59:59 AM ET are marked with a trade date of the current business day (T). For examples, please see below:
+BUY 1 XYZ @ 9:00 PM ET on Tuesday
+SELL 1 XYZ @ 10:00 AM ET on Wednesday
+= 1 day trade
+Because the buy order was placed between 8:00 PM and 11:59:59 PM in the overnight session, it was marked with a trade date of T+1 (Wednesday). The sell order was placed in the regular trading session, so it is marked with the typical trade date of T (Wednesday). Since both the buy and sell order are marked with a trade date of Wednesday, a day trade is incurred.
+BUY 1 XYZ @ 10:00 AM ET on Wednesday
+SELL 1 XYZ @ 10:00 PM ET on Wednesday
+= Not a day trade
+The buy order was placed in the regular trading session, so it is marked with a trade date of T (Wednesday). Because the sell order was placed between 8:00 PM and 11:59:59 PM in the overnight session, it was marked with a trade date of T+1 (Thursday). Selling the share in the same day’s overnight trading session does not incur a day trade.
+BUY 1 XYZ @ 10:00 PM ET on Thursday
+SELL 1 XYZ @ 11:00 PM ET on Thursday
+= 1 day trade
+Because both the buy and sell orders were placed between 8:00 PM and 11:59:59 PM in the overnight session, both are marked with a trade date of T+1 (Friday). Buying and selling the share in the overnight session incurs a day trade.
+BUY 1 XYZ @ 2:00 AM ET on Friday
+SELL 1 XYZ @ 3:00 AM ET on Friday
+= 1 day trade
+Because both the buy and sell orders were placed between 12:00 AM and 3:59:59 AM in the overnight session, both are marked with a trade date of T (Friday). Buying and selling the share in the overnight session incurs a day trade.
+Why is my account restricted?
+If your account is not in good standing, you may be restricted from trading in the overnight session. This is meant to protect your account from further violations as a result of trading with pending/active margin calls. These specific trading restrictions will only apply in the overnight session. However, any new/existing margin calls placed on the account will still apply. More information about margin call restrictions can be found 
+here
+.
+How do I display overnight data?
+By default, chart and position data will display the day’s 4:00 PM ET closing prices. To include data from the overnight session in your chart display, navigate to your trading session settings.
+What are the risk considerations?
+Participating in extended hours trading comes with specific risks, including those related to liquidity, volatility, trading costs, and more. Please take a moment to review the Extended Hours Trading Disclosure at 
+https://www.webull.com/policy
+.
+What can I trade in the overnight session?
+Select stocks and ETFs are available to trade in the overnight session, determined in part by Blue Ocean internal risk controls. Please note, options and bonds are not tradeable in the overnight session.
+How can I find what is traded in the overnight session?
+An up-to-date list of 24H tradeable securities is available within the 
+Markets 
+tab of our mobile app.
+What types of orders can I submit in the overnight session?
+In the overnight session, you can submit LIMIT orders for whole-share amounts. You can choose to keep your order active for only one overnight session (day order).
+Why did my order not fill?
+An order submitted into the overnight session follows the same 
+order-filling procedures
+ that exist in the regular and extended trading sessions. Your order will only be filled if it meets the specified criteria and can be executed according to those conditions.
+How will corporate actions affect trading in the overnight session?
+A pending corporate action may temporarily halt a security from trading. This is a typical response to ensure the action is processed correctly. Please note, dividends are issued to individuals who have purchased a stock on or before the ex-dividend date. Because transactions made in the overnight session are marked as T+1, purchasing a stock in the overnight session on the ex-dividend date will not entitle you to that stock’s upcoming dividend.
+How do I include data from the overnight session on my chart?
+By default, chart and position data will display the day’s 4:00 PM ET closing prices. To include data from the overnight session in your chart display, navigate to your trading session settings.
+Mobile App
+:
+Select the desired symbol to trade.
+Tap on the currently displayed trading session (bottom left).
+Tap
+the
+ Settings 
+icon in the top right.
+Toggle 
+Overnight
+.
+In the Chart Display Settings, choose 
+Night
+ to view only the overnight session or 
+24H
+ to see all trading data combined.
+To incorporate data from the overnight session in the My Positions display, please use the following instruction:
+Mobile App
+:
+Tap 
+Account
+ (bottom center).
+Tap on 
+My Positions 
+to edit your 
+Positions List Settings
+.
+Check 
+Display Overnight Prices
+ under the Display Data.
+Level 2 Quotes
+Overnight Consolidated Level 2 provides the 50 best bid and offer quotes, along with order details and transaction data, for U.S.-listed stocks during the overnight trading session (8:00 PM - 4:00 AM ET, Sunday through Thursday). This data offers insight into the availability or demand for a stock at specific price levels. The subscription is available for $4.99 per month.
+How to Subscribe:
+Mobile App
+:
+Select 
+Menu.
+Under Shortcuts, tap 
+Market Quotes
+.
+Choose 
+Overnight Consolidated Level 2
+.
+Select 
+$4.99 Subscribe Now.
+Was this helpful?  
+Yes
+No
+

@@ -1,0 +1,5 @@
+RETRIEVED_UTC: 2026-12-07T16:54:56Z
+Secondary/aggregator corroboration via WebSearch (not primary; used only for context, never as sole support):
+- Principal outage: Neowin, BleepingComputer (quote "Our investigation has not found any impact to customer data or customer accounts"), TheStreet; law-firm notice says employers may have had trouble submitting payroll contributions (UNCONFIRMED, not a Principal statement; not asserted).
+- Brokers: Webull help center says overnight 8 PM-4 AM ET Sun-Thu via ATS (page text in webull-overnight-faq.txt). Fidelity primary pages blocked (HTTP 403 to curl; WebFetch returned a landing page with no extended-hours content): NO Fidelity claim is made beyond "verify with Fidelity".
+- Reuters (via Fidelity news, 403): ~0.9% of prior average daily volume in overnight so far. NOT used (primary unreadable).

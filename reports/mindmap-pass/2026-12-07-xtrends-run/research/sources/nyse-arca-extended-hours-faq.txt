@@ -1,0 +1,317 @@
+SOURCE: https://www.nyse.com/publicdocs/nyse/NYSE_Extended_Hours_Trading_FAQ.pdf
+RETRIEVED_UTC: 2026-12-07T16:51:52Z
+---
+Extended-hours trading
+Frequently asked questions
+Updated November 2026
+All times in this document refer to Eastern Time (ET).
+
+
+
+General
+
+Q: What will be the operating hours for NYSE Arca’s extended-hours trading?
+A: Beginning Sunday, December 6, 2026, NYSE Arca will operate nearly continuously, offering trading 23
+hours a day from 9:00 PM through 8:00 PM, five days a week. The trading week will begin at 9:00 PM on
+Sunday and end at 8:00 PM on Friday. A 1-hour pause from 8:00 PM to 9:00 PM, Monday through
+Thursday, will ensure proper trade clearance, system maintenance, processing of corporate actions, and
+the transition to the next trade date. The governing rule is NYSE Arca Rule 7.34-E(T), which is
+summarized in Regulatory Memo NYSE Arca RM-26-08 (November 10, 2026).
+
+Q: What is changing with extended-hours trading?
+A: NYSE Arca will introduce a new fourth trading session, the Overnight Trading Session (“Overnight
+Session”), which will begin at 9:00 PM and end at 4:00 AM the following day. The timing of the existing
+Early, Core and Late Sessions will not change. The Overnight Session will not have an opening auction;
+the Early Session will continue to open at 4:00 AM with the Early Open Auction. Orders routed to the
+Overnight Session will use a new TradingSessionID value.
+
+Q: When will the new extended-hours trading be available on NYSE Arca?
+A: The first Overnight Session will begin at 9:00 PM on Sunday, December 6, 2026, and trades in that
+session will carry a trade date of Monday, December 7, 2026. Any updates will be shared via Trader
+Update.
+
+Q: Will other NYSE Group exchanges offer additional extended-hours trading?
+A: No. NYSE, NYSE American, NYSE National and NYSE Texas will continue to operate within their
+current trading hours. Securities listed on those exchanges, and on other listing exchanges, will be
+eligible to trade on NYSE Arca during the Overnight Session.
+
+Q: Will options be available for extended-hours trading?
+A: NYSE American Options began extended trading hours on October 19, 2026, opening at 7:30 AM for a
+select list of eligible symbols. For more information see the NYSE American Options extended hours
+FAQ.
+
+Q: Who will be able to trade on NYSE Arca during the extended hours?
+A: US broker-dealers that are members of NYSE Arca (ETP Holders) will be the only entities allowed to
+trade during the extended hours. All other firms will need to establish a relationship with an NYSE Arca
+member to trade. A list of NYSE Arca members can be found here.
+
+
+
+New York Stock Exchange                  Extended-hours FAQs for members | v 5.0 | November 2026   1
+© 2026 Intercontinental Exchange, Inc.
+Q: What symbols will be available during the Overnight Session?
+A: All National Market System (NMS) securities will be eligible, including all US exchange-listed common
+stocks, American Depositary Receipts (ADRs) and exchange-traded products (ETPs). Securities subject
+to a regulatory halt or a corporate action halt will not trade until the halt is lifted (see “Price protections,
+halts and clearly erroneous executions” below).
+
+Q: Are there testing opportunities remaining before launch?
+A: The final NYSE Arca industry test is scheduled for Friday, December 4, 2026. Firms may also continue
+to test using test symbols in the production environment, which have been available since November 22.
+The Securities Information Processors (SIPs) will also hold their final industry test on December 4, 2026.
+
+
+Trading hours and support
+
+Q: How will NYSE Arca’s trading sessions change?
+A: NYSE Arca will operate four distinct trading sessions. The Overnight Session will begin at 9:00 PM
+Sunday through Thursday evenings, and the timing of the Early, Core and Late Sessions will not change.
+The result will be nearly continuous trading 23 hours per day, from 9:00 PM through 8:00 PM the
+following day.
+
+ Session                      Trading hours               Session opens with                   Status
+
+ Overnight                    9:00 PM - 4:00 AM           Continuous trading (no auction)      New
+
+ Early                        4:00 AM - 9:30 AM           Early Open Auction                   Unchanged
+
+ Core                         9:30 AM - 4:00 PM           Core Open Auction                    Unchanged
+
+ Late                         4:00 PM - 8:00 PM           Continuous trading                   Unchanged
+
+
+
+Q: Will extended-hours trading be available on holidays?
+A: Yes. If a US exchange holiday falls between Monday and Friday, NYSE Arca will conclude its Late
+Session (abbreviated in some cases) the evening before the holiday, and the next Overnight Session will
+begin at 9:00 PM on the evening of the holiday. When a holiday falls on a Friday or a Monday, the
+weekend schedule applies. Upcoming examples:
+
+ Holiday                                      Last session before holiday            Trading resumes
+
+ Christmas Day, Friday,                       Late Session through 5:00 PM on        Overnight Session at 9:00
+ December 25, 2026                            Thursday, December 24 (early close)    PM on Sunday, December
+                                                                                     27
+
+ New Year’s Day, Friday, January              Late Session through 8:00 PM on        Overnight Session at 9:00
+ 1, 2027                                      Thursday, December 31                  PM on Sunday, January 3
+
+ Martin Luther King Jr. Day,                  Late Session through 8:00 PM on        Overnight Session at 9:00
+ Monday, January 18, 2027                     Friday, January 15 (no Overnight       PM on Monday, January 18
+                                              Session on Sunday, January 17)
+
+
+
+Q: Will firms need to do anything different to connect for Overnight Session trading?
+A: Firms will use their existing NYSE Pillar Gateway connections but will need to send the new
+TradingSessionID value for orders designated for the Overnight Session.
+
+
+
+New York Stock Exchange                  Extended-hours FAQs for members | v 5.0 | November 2026                 2
+© 2026 Intercontinental Exchange, Inc.
+Q: Will trade support be available during extended-hours trading?
+A: Yes. NYSE Trading Operations’ live hotline and email support will be available from 9:00 PM Sunday
+to 8:00 PM Friday, using the existing hotline number and email address. Operational questions regarding
+the Overnight Session may also be directed to NYSE Relationship Management at RMTeam@nyse.com.
+
+Q: How will Overnight Session trades on the last day of the month be counted for trading tiers?
+A: Trades in the Overnight Session on the last calendar day of the month will be included in the following
+month’s trading tiers, as the trade date will reflect the first day of the next month.
+
+Q: What pricing will apply to executions in the Overnight Session?
+A: Executions in the Overnight Session will be subject to the NYSE Arca Equities Fee Schedule.
+Members should refer to the current fee schedule for applicable rates.
+
+
+Orders and order handling
+
+Q: When will NYSE Arca start accepting orders for the Overnight Session?
+A: 8:59 PM. Continuous trading begins at 9:00 PM.
+
+Q: Do orders need to designate a trading session?
+A: Yes. Every order entered on NYSE Arca must include a designation for the trading session or sessions
+in which it will remain in effect. Orders entered without a session designation will be rejected, as will
+orders designated solely for a session that has already ended. Orders participate only in the session or
+sessions for which they are designated. Orders designated for a later session will be accepted but will not
+be eligible to trade until that session begins.
+
+Q: Which order types are not permitted in the Overnight Session?
+A: Market Orders, Pegged Orders, Market-on-Open Orders and Directed Orders, among others, are not
+permitted in the Overnight or Early Sessions. Market Orders and Pegged Orders that include an
+Overnight or Early Session designation will be rejected. Note: Market Pegged Orders and Discretionary
+Pegged Orders entered before the Overnight or Early Session will be rejected, even if designated only for
+the Core or Late Session. All other order types and modifiers defined in Rule 7.31-E are eligible in the
+sessions for which they are designated.
+
+Q: Will NYSE Arca route to other markets during the Overnight Session?
+A: Yes. NYSE Arca will continue to route to away markets that are operational during the Overnight
+Session. The NYSE Arca broker-dealer (Arca Securities) will continue to apply credit limits and price
+checks, and no additional thresholds will be implemented for the Overnight Session. Firms should note
+that session hours and structures on other markets may differ from those on NYSE Arca.
+
+Q: What checks are applied by the Exchange to orders during the Overnight Session?
+A: NYSE Arca will continue to apply Limit Order Price Protection, which is not adjusted for the Overnight,
+Early or Late Sessions. Firms may elect, within NYSE Pillar Risk Controls, to apply double-wide
+percentages (20% / 10% / 6%) in the Overnight, Early or Late Sessions. Entering Firms and Clearing
+Firms will also have access to a risk control that prohibits orders from executing during the Overnight
+Session. Orders priced outside the Overnight Price Bands will be handled as described below.
+
+
+
+
+New York Stock Exchange                  Extended-hours FAQs for members | v 5.0 | November 2026   3
+© 2026 Intercontinental Exchange, Inc.
+Q: What disclosures must members provide before accepting customer orders?
+A: Updated Rule 7.34-E(d) prohibits members from accepting a customer order for execution during
+extended-hours trading without first disclosing material risks of the Overnight, Early and Late Sessions,
+including lower liquidity, higher volatility, changing prices, an exaggerated effect from news
+announcements and wider spreads. Members may use the disclosure as stated in the rule or another
+format containing substantially similar information. Members should also review their supervisory
+procedures and their obligations under the Market Access Rule (Exchange Act Rule 15c3-5), including
+pre-trade erroneous order and risk management controls.
+
+
+Price protections, halts and clearly erroneous executions
+
+Q: Will Limit Up/Limit Down (LULD) price bands apply in the Overnight Session?
+A: Yes. In August 2026, the SEC approved an amendment to the LULD Plan establishing static Overnight
+Price Bands that apply from 9:00 PM to 4:00 AM. The primary listing exchange for each security will
+calculate the bands and transmit them to the SIPs no later than 8:55 PM, and the SIPs will disseminate
+them before the Overnight Session begins. The traditional Price Bands remain in place during the Core
+Session. The bands are calculated as follows:
+▪    Lower band: 20% below the lesser of the official closing price or the last round lot sale as of 7:30
+     PM. Upper band: 20% above the greater of the two.
+▪    Minimum band width: $1.00 for securities with an official closing price below $1.00 (lower band
+     floored at $0.00), and $3.00 for securities priced at $1.00 or more.
+▪    Leveraged ETPs: the minimum band amounts are multiplied by the product’s leverage ratio.
+The performance of the Overnight Price Bands will be evaluated after implementation, and modifications
+may be proposed in the future.
+
+Q: How will NYSE Arca handle orders priced outside the Overnight Price Bands?
+A: NYSE Arca will reject incoming buy (sell) orders that are priced or could trade above (below) the Upper
+(Lower) Overnight Price Band. Orders priced at the band remain eligible for execution. An incoming buy
+order priced below the Lower band, or a sell order priced above the Upper band (“passive orders”), will be
+displayed but will not be executable unless the bands are corrected or replaced and the order is then at or
+within the corrected or replacement bands. At this time, such passive orders will not be marked as non-
+executable by the Processor.
+
+Q: Will there be a trading pause if a security reaches an Overnight Price Band?
+A: No. There are no automatic Trading Pauses during the Overnight Session. However, the primary listing
+exchange may declare a regulatory halt if it determines one is warranted, for example when orders are
+consistently entered outside the bands or the bands are otherwise limiting price discovery. A security
+halted during the Overnight Session will not resume trading during that session; trading will resume after
+the Overnight Session concludes.
+
+Q: Will Clearly Erroneous Execution (CEE) rules apply in the Overnight Session?
+A: Yes. Under amended Rule 7.10-E, CEE review will apply to Overnight Session transactions in a
+manner similar to the Core Session. When Overnight Price Bands are available and correct, executions
+will generally not be eligible for review, except in limited circumstances such as transactions in securities
+not subject to the LULD Plan (for example, rights and warrants) or executions that occurred when trading
+should have been halted. Current CEE rules for the Early and Late Sessions will remain in place.
+
+
+
+
+New York Stock Exchange                  Extended-hours FAQs for members | v 5.0 | November 2026    4
+© 2026 Intercontinental Exchange, Inc.
+Q: In the event of a Market-Wide Circuit Breaker Level 3 halt, when would trading resume?
+A: Trading would resume at 4:00 AM on the following trading day.
+
+
+Trade dates, clearing and settlement
+
+Q: What trade date will be assigned to trades executed during the Overnight Session?
+A: Trades executed after 9:00 PM and before 12:00 AM (midnight) will carry the trade date of the
+following calendar day. Trades executed between 12:00 AM and 4:00 AM will carry the trade date of the
+same calendar day. This is consistent with the SIPs’ trade date, which runs from 8:00 PM on the prior day
+to 8:00 PM on the current day.
+
+Q: When will trades clear and settle?
+A: Trades executed after 9:00 PM and before midnight will be sent to DTCC with a clearing date of the
+next calendar day. Trades executed between midnight and 4:00 AM will be sent with a clearing date of
+the same calendar day. All trades settle regular-way one business day after the clearing date (T+1).
+NSCC has operated on a 24x5 clearing schedule, from 8:00 PM Sunday to 8:00 PM Friday, since June
+2026.
+
+ Session             Trade time                   Calendar        Trade date    Clearing date      Settlement
+                                                  date                                             date
+
+ Overnight           Sun 9:00 PM - 11:59          12/6/2026       12/7/2026     12/7/2026          12/8/2026
+                     PM
+
+ Late                4:00 PM - 8:00 PM            12/7/2026       12/7/2026     12/7/2026          12/8/2026
+
+ Overnight           9:00 PM - 11:59 PM           12/7/2026       12/8/2026     12/8/2026          12/9/2026
+
+ Overnight           12:00 AM - 4:00 AM           12/8/2026       12/8/2026     12/8/2026          12/9/2026
+
+
+
+
+Sale conditions, corporate actions, market data and CAT
+
+Q: Will NYSE Arca still publish the NYSE Arca Official Closing Price (OCP)?
+A: Yes. NYSE Arca will continue to publish the OCP following the Core Closing Auction at 4:00 PM with a
+sale condition of ‘M’.
+
+Q: What sale conditions will be used in the Overnight Session?
+A: Trades executed during the Overnight, Early and Late Sessions will use the ‘T’ sale condition and will
+not be Last Sale eligible.
+
+Q: Will Overnight Session activity be reported to the consolidated tape and count toward
+consolidated volume?
+A: Yes. The SIPs will disseminate quotes and trades in real time from 9:00 PM Sunday to 8:00 PM Friday,
+with a maintenance window from 8:00 PM to 9:00 PM each evening, and Overnight Session trades will
+count toward consolidated volume. FINRA’s Trade Reporting Facilities are also extending their hours
+beginning December 6, 2026.
+
+Q: Will NYSE Arca proprietary market data be available during the Overnight Session?
+A: Yes. NYSE Arca proprietary market data will be available during the Overnight Session.
+
+
+
+New York Stock Exchange                  Extended-hours FAQs for members | v 5.0 | November 2026                5
+© 2026 Intercontinental Exchange, Inc.
+Q: Which corporate actions will result in a halt before the Overnight Session?
+A: For securities listed on an NYSE Group exchange, the listing exchange will initiate a Corporate Action
+Halt after the Late Session ends, and before the Overnight Session begins, on the day immediately
+before the market effective date of any of the following:
+▪    Trading symbol changes, CUSIP changes and security-type changes (including ADR to ordinary
+     share conversions)
+▪    Large dividends with an aggregate value of at least 25% of the prior day’s Official Closing Price, and
+     forward or reverse stock splits
+▪    De-SPAC transactions, spin-offs, and mergers or mandatory exchanges
+▪    Any other corporate action or issuer-related event for which the Exchange determines a halt is
+     necessary or appropriate
+Halts will be disseminated to the SIPs at or around 8:55 PM and displayed on the NYSE Trading Halts
+page; firms are encouraged to subscribe through the NYSE Subscription Center. A security subject to a
+Corporate Action Halt, whether declared by an NYSE Group exchange or another listing exchange, will
+not trade during the Overnight Session. NYSE American, NYSE Arca and NYSE Texas listed securities
+will resume trading at 8:00 AM with a Trading Halt Auction, and NYSE-listed securities will resume after
+9:30 AM with a Trading Halt Auction.
+
+Q: How will firms be notified about corporate actions before the Overnight Session begins?
+A: NYSE Group provides advance notification of corporate actions in its Corporate Actions Data Products
+as the Exchange becomes aware of them. Corporate actions and adjusted closing prices will also be
+provided to the SIPs for dissemination in the start-of-day Symbol Reference Data message (available on
+CQS and CTS outputs) and the CTA Symbol File. For more information, see the Corporate Actions FAQ.
+
+Q: Are there changes to Consolidated Audit Trail (CAT) reporting?
+A: Yes. Effective December 6, 2026, the CAT definition of Trade Date for Industry Members will change to
+accommodate 23/5 trading. Firms should review the latest CAT guidance to confirm their reporting logic
+for Overnight Session activity.
+
+
+Additional information
+
+Q: Where can additional information about extended-hours trading be found?
+A: For the most up-to-date information, visit www.nyse.com/extended-hours-trading. Regulatory questions
+may be directed to nyse-regulation@nyse.com and operational questions to RMTeam@nyse.com.
+
+
+
+
+New York Stock Exchange                  Extended-hours FAQs for members | v 5.0 | November 2026   6
+© 2026 Intercontinental Exchange, Inc.
+

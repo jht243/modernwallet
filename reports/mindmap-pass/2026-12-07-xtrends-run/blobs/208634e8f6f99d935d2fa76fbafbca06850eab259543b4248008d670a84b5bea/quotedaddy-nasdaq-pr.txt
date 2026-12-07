@@ -1,0 +1,230 @@
+SOURCE: https://www.nasdaq.com/press-release/us-stock-trading-now-runs-23-hours-day-five-days-week-2026-12-07
+RETRIEVED_UTC: 2026-12-07T16:51:30Z
+---
+
+U.S. Stock Trading Now Runs 23 Hours a Day, Five Days a Week | Nasdaq
+      Skip to main content
+U.S. Stock Trading Now Runs 23 Hours a Day, Five Days a Week
+Published
+Dec 7, 2026 9:45am EST
+linkedin
+facebook
+x
+email
+reddit
+NEW YORK
+, 
+Dec. 7, 2026
+ /PRNewswire/ -- 
+Quote Daddy
+ News Commentary - 
+U.S
+. stock exchanges did not close for the night on Sunday. At 
+9:00 p.m. ET
+ on 
+Sunday, December 6
+, the 
+Nasdaq Stock Market
+ and NYSE Arca opened overnight sessions that keep 
+U.S
+. equities trading 23 hours a day, five days a week, with a one-hour pause each weeknight from 
+8:00 p.m. to 9:00 p.m. ET
+. For the exchanges, brokers and data providers that produce and deliver the market's prices, Monday's open is the first full trading day under the new clock. 
+Companies active in the market-quotation and trading-venue space this week include 
+Nasdaq, Inc.
+ (
+Nasdaq
+: NDAQ)
+, 
+Intercontinental Exchange, Inc.
+ (NYSE: ICE)
+, Cboe Global Markets, Inc. 
+(Cboe: CBOE)
+, 
+CME Group Inc.
+(
+Nasdaq
+: 
+CME
+)
+, and 
+Interactive Brokers Group, Inc.
+(
+Nasdaq
+: IBKR)
+.
+A New Overnight Session, Built on Its Own Rules
+The 
+SEC
+ approved 
+Nasdaq
+'s 23/5 proposal on 
+April 10, 2026
+, and NYSE Arca filed its rule change on 
+May 12, 2026
+, effective upon filing. On NYSE Arca the day is now split into four sessions, with the new overnight session running from 
+9:00 p.m. to 4:00 a.m. ET
+. 
+Nasdaq
+ runs a night session over the same hours, followed by a day session from 
+4:00 a.m. to 8:00 p.m. ET
+.
+The overnight hours come with guardrails. Overnight trading is limited to orders carrying a limit price, with temporary price bands of 20% above and below reference prices, and mandatory overnight halts for certain corporate actions such as splits, mergers and symbol changes. The NYSE itself is keeping its hours, while NYSE-listed stocks can trade overnight on NYSE Arca and other venues. Trade dates shift too: trades from 
+9:00 p.m. to midnight ET
+ carry the next calendar day's trade date.
+…. CONTINUED. For more in-depth information on this sector, please visit us at 
+https://QuoteDaddy.com
+The Exchanges Wiring the Night Session
+Nasdaq, Inc.
+ (
+Nasdaq
+: NDAQ)
+ built its night session on a second independent matching engine inside the 
+Nasdaq Stock Exchange
+, an approach the company 
+said
+ creates an extended trading day while minimizing the potential for disruption to the existing market model. 
+Nasdaq
+ TotalView, 
+Nasdaq
+ Basic and 
+Nasdaq
+ Last Sale all support the 
+9:00 p.m. to 4:00 a.m. ET
+ session, and its new 
+Nasdaq
+ Plus suite consolidates market data from 
+Nasdaq
+, 
+Nasdaq
+ PSX and 
+Nasdaq
+ Texas into a single solution built for the 23-hour day.
+Intercontinental Exchange, Inc.
+ (NYSE: ICE)
+ owns NYSE Arca, the electronic exchange that opened its overnight session alongside 
+Nasdaq
+ on Sunday night. ICE 
+reported
+ on 
+December 3
+ that total average daily volume across its markets rose 12% year over year in November, with NYSE cash equities ADV up 10% and NYSE equity options ADV up 22%.
+Cboe Global Markets, Inc. (Cboe: CBOE)
+ moved its Cboe EDGX Equities Exchange to a 23x5 schedule effective 
+December 6, 2026
+, trade date 
+December 7
+, according to an exchange 
+notice
+. Cboe already runs overnight trading in its own index options: in November, its proprietary index options set a monthly average daily volume record of 8.0 million contracts, and its Global Trading Hours session, from 
+8:15 p.m. to 9:25 a.m. ET
+, set a monthly record of 379 thousand contracts a day.
+Record Activity Across Futures and Brokerage
+CME Group Inc.
+ (
+Nasdaq
+: 
+CME
+)
+reported
+ a November record average daily volume of 39.5 million contracts, up 19% from 
+November 2025
+. Equity index volume rose 29% to a record 11.5 million contracts a day, and on 
+November 23
+ the exchange set an all-time single-day record of 71,457,000 contracts.
+Interactive Brokers Group, Inc.
+ (
+Nasdaq
+: IBKR)
+reported
+ 5.162 million Daily Average Revenue Trades in November, 21% higher than a year earlier and 20% higher than October. Client accounts reached 5.830 million, up 35% year over year, and ending client equity was 
+$899.5 billion
+, up 17%.
+What Changes for Anyone Watching a Quote
+Until Sunday, the hours between the evening close and the early pre-market belonged largely to off-exchange venues. Now national exchanges are publishing overnight prices from their own order books, and the opening bell at 
+9:30 a.m. ET
+ is no longer the first look at how a stock is trading. The core 
+9:30 a.m. to 4:00 p.m. ET
+ session and its opening and closing auctions remain in place.
+Looking for more information? Visit 
+https://QuoteDaddy.com
+ for a much more in-depth look ate every company mentioned in this article
+Contact Information:
+quotedaddy.com
+Media Contact: 
+info@quotedaddy.com
+DISCLAIMER:
+Nothing in this publication should be considered personalized financial advice. We are not licensed under securities laws to address your particular financial situation, and no communication from us should be deemed personalized financial advice. Please consult a licensed financial advisor before making any investment decision. This is a market commentary and is not a paid advertisement. It is neither an offer nor a recommendation to buy or sell any security. We hold no investment licenses and are thus neither licensed nor qualified to provide investment advice. The content in this report or email is not provided to any individual with a view toward their individual circumstances.
+This article is being distributed by Quote Daddy, which is wholly owned and operated by 
+Market Equities Limited
+ ("MEL"), a company incorporated under the laws of 
+Ireland
+. This is an independent market commentary published on a non-paid basis. MEL has not been paid any fee by any company mentioned in this article for its production or distribution. Quote Daddy is a stock-quotation platform wholly owned and operated by MEL. Quote Daddy is not a broker-dealer, and nothing in it or in this article is investment advice.
+MEL and/or its owners, operators, directors, and affiliates may, from time to time, hold positions in the securities of companies mentioned in this article, and reserve the right to, and will, buy and sell shares of any company mentioned in this article at any time without further notice, commencing immediately and ongoing, in the open market, through private placements, and/or through other investment vehicles.
+Information in this article was obtained from company news releases, regulatory filings and other public sources believed to be reliable, but it is not guaranteed by us to be accurate. Individuals should assume that all information contained in this publication is not trustworthy unless verified by their own independent research. Also, because events and circumstances frequently do not occur as expected, there will likely be differences between any predictions and actual results. Always consult a licensed investment professional before making any investment decision. Be extremely careful: investing in securities carries a high degree of risk, and you may lose some or all of your investment.
+ View original content to download multimedia:
+https://www.prnewswire.com/news-releases/us-stock-trading-now-runs-23-hours-a-day-five-days-a-week-302959255.html
+SOURCE Quote Daddy
+The views and opinions expressed herein are the views and opinions of the author and do not necessarily reflect those of Nasdaq, Inc.
+In This Story
+CME
+IBKR
+NDAQ
+ICE
+My Quotes
+My Quotes
+My European Quotes
+Watchlist
++ Add symbols
+ now or see the quotes that matter to you, anywhere on Nasdaq.com. Start browsing 
+Stocks
+, 
+Funds
+, 
+ETFs
+ and 
+more asset classes.
+/
++ Add instruments
+ now or see the quotes that matter to you, anywhere on Nasdaq.com. Start browsing 
+Shares
+, 
+Indexes
+, 
+ETP
+ and 
+more asset classes.
+/
+                    Your Watchlist is empty.
++ Add/Edit Symbols
+Create your Watchlist to save your favorite quotes on Nasdaq.com. 
+Log in
+ or 
+create a free account
+ to get started.
+/
+Edit My Quotes
+Add up to 25 symbols
+To add symbols:
+Type a symbol or company name. When the symbol you want to add appears, add it to My Quotes by selecting it and pressing Enter/Return.
+These symbols will be available throughout the site during your session.
+Save Data
+Edit My European Quotes
+Add up to 25 instruments
+To add instruments:
+Type a instrument or company name. When the instrument you want to add appears, add it to My European Quotes by selecting it and pressing Enter/Return.
+These instruments will be available throughout the site during your session.
+Save Data
+Edit Watchlist
+Add up to 20 symbols
+To add symbols:
+Type a symbol or company name. When the symbol you want to add appears, add it to Watchlist by selecting it and pressing Enter/Return.
+These symbols will be available throughout the site during your session.
+Save Data
+By clicking “Accept All Cookies”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.
+Cookie Policy
+Cookies Settings
+Accept All Cookies
+Search Nasdaq.com
+Data is currently not available
+

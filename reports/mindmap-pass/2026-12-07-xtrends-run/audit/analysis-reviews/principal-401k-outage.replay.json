@@ -1,0 +1,70 @@
+{
+  "assumptions": {
+    "weekly_move": 0.05,
+    "deferral": 0.06,
+    "pay_periods": 26,
+    "annual_return": 0.07,
+    "delay_days": 30,
+    "loan_need": 20000
+  },
+  "scenarios": [
+    {
+      "id": "A",
+      "name": "Can't view or change a 401(k) for one week; money stays invested",
+      "rows": [
+        {
+          "balance": 25000,
+          "swing_dollars": 1250.0
+        },
+        {
+          "balance": 100000,
+          "swing_dollars": 5000.0
+        },
+        {
+          "balance": 250000,
+          "swing_dollars": 12500.0
+        }
+      ],
+      "action_needed": "none unless you planned a trade or withdrawal this week"
+    },
+    {
+      "id": "B",
+      "name": "One paycheck's deferral lands 30 days late",
+      "rows": [
+        {
+          "salary": 60000,
+          "deferral_per_paycheck": 138.46,
+          "foregone_earnings_if_30_days_late": 0.8
+        },
+        {
+          "salary": 100000,
+          "deferral_per_paycheck": 230.77,
+          "foregone_earnings_if_30_days_late": 1.33
+        },
+        {
+          "salary": 150000,
+          "deferral_per_paycheck": 346.15,
+          "foregone_earnings_if_30_days_late": 1.99
+        }
+      ],
+      "note": "foregone earnings are cents-to-dollars; the real question is whether the deposit and any employer match are credited at all"
+    },
+    {
+      "id": "C",
+      "name": "Time-bound cash need (loan, hardship, rollover)",
+      "rows": [
+        {
+          "loan_need": 20000,
+          "fraction_of_100k_balance": 0.2,
+          "days_until_deadline_examples": [
+            30,
+            10,
+            3
+          ],
+          "rule": "A $20,000 need is blocked entirely if the plan cannot process the loan before the deadline; this is the case to escalate first"
+        }
+      ]
+    }
+  ],
+  "counterexample": "Walk away from escalating if you only need to look at a balance and are in a diversified or target-date fund: the exposure is market risk you already carry, not outage risk."
+}

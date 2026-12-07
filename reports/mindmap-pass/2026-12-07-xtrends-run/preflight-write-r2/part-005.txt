@@ -1,0 +1,60 @@
+": "Two consequential claims run past the source: the 'blocks execution entirely' loan claim (source silence turned into a universal) and the FAQ answer that opens 'No, the published Customer Protection Guarantee ...' to whether outage delays are covered; the guarantee page is silent on delays, so the answer should say it does not state coverage rather than answer No."
+    },
+    {
+      "id": "R1-1-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "Escalate-in-writing-to-employer advice is reasonable and conditioned, but the stated rationale that written inquiries 'establish an objective evidentiary record under federal ERISA protections' and that EBSA 'maintains regional benefits advisors' are not supported by the saved DOL pages, and the escalation ladder omits the EBSA phone 1-866-444-3272 and askebsa.dol.gov that the saved EBSA source provides (prior chart finding CR1-F9 still unresolved)."
+    },
+    {
+      "id": "R1-1-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title 55 chars, meta description present, H1 matches, headings Title Case. Acronyms undefined on first use: EBSA appears in the FAQ and escalation text without '(EBSA)' after the full name, and ERISA appears without its expansion. Sentence rhythm not exhaustively measured. Also a nominalized opener ('Navigating a recordkeeper service disruption requires a structured escalation ladder')."
+    },
+    {
+      "id": "A2-adv1",
+      "status": "open",
+      "evidence": "Optional: add 'pre-launch' before 'FAQ' in that sentence."
+    },
+    {
+      "id": "A2-adv2",
+      "status": "open",
+      "evidence": "Optional: rephrase to 'Fidelity has not published overnight hours as of December 7, 2026' to avoid an unlinked directive."
+    },
+    {
+      "id": "L1",
+      "status": "open",
+      "evidence": "Replace with: 'If your recordkeeper's systems are offline when you need a loan, see [what the Principal 401(k) outage means for loans](/guides/principal-401k-outage/) for what to ask your plan sponsor.'"
+    },
+    {
+      "id": "R1-4-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Anchor text 'Principal 401(k) outage and loan delays' asserts delays; the linked guide and Principal's notice say loan processing status is unpublished. Unsupported implication on a loan-rules page."
+    },
+    {
+      "id": "R1-4-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "The added sentence implies documented loan delays while /guides/principal-401k-outage/ says Principal has not said whether loan requests are being processed; the two pages disagree."
+    },
+    {
+      "id": "R1-4-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "'Loan delays' is a current-status claim not in Principal's notice (it says nothing about loans); KCCI says only that some services may be delayed."
+    },
+    {
+      "id": "R1",
+      "status": "open",
+      "evidence": "Replace with: 'Regulators have also cleared the 24X National Exchange to run an overnight session starting January 24, 2027.' and replace 'Their status in September 2026 is unverified.' with 'Both exchanges began overnight sessions on December 6, 2026.' keeping the existing link sentence."
+    },
+    {
+      "id": "R1-6-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "The paragraph directly above the new sentence says 'Regulators have cleared one exchange to run an overnight session, starting in 2027' (24X) and that Nasdaq and NYSE Arca status 'in September 2026 is unverified', then the new sentence says Nasdaq and NYSE Arca began overnight sessions on December 6, 2026. A reader cannot tell which exchanges are live; the inherited sentence now misstates the market and sits in the answer about which venues allow overnight trading."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-07-xtrends-run/handoff-write-r2.json",
+    "sha256": "6014acf48ecdada8141d847e095d165402035bab0f59c1a590a2f783e1870c12"
+  }
+}
+

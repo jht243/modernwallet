@@ -1,0 +1,44 @@
+{
+  "status": "PASS",
+  "jobId": "xtrends-20261207-principal-23hour",
+  "subBatchingRecommended": false,
+  "batchCount": 1,
+  "totalNewPages": 2,
+  "totalEnrichments": 0,
+  "totalSubstantiveRoutes": 2,
+  "totalRoutes": 8,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2"
+      ],
+      "newPageRoutes": [
+        "/guides/principal-401k-outage/",
+        "/guides/23-hour-stock-trading/"
+      ],
+      "existingRoutes": [
+        "/guides/how-to-check-your-401k-balance/",
+        "/guides/401k-loan-rules/",
+        "/guides/what-happens-to-unvested-401k-money/",
+        "/guides/robinhood-24-hour-trading/",
+        "/guides/is-robinhood-safe/",
+        "/guides/robinhood-agentic-trading-explained/"
+      ],
+      "routes": [
+        "/guides/principal-401k-outage/",
+        "/guides/23-hour-stock-trading/",
+        "/guides/how-to-check-your-401k-balance/",
+        "/guides/401k-loan-rules/",
+        "/guides/what-happens-to-unvested-401k-money/",
+        "/guides/robinhood-24-hour-trading/",
+        "/guides/is-robinhood-safe/",
+        "/guides/robinhood-agentic-trading-explained/"
+      ],
+      "routeFlags": "--route /guides/principal-401k-outage/ --route /guides/23-hour-stock-trading/ --route /guides/how-to-check-your-401k-balance/ --route /guides/401k-loan-rules/ --route /guides/what-happens-to-unvested-401k-money/ --route /guides/robinhood-24-hour-trading/ --route /guides/is-robinhood-safe/ --route /guides/robinhood-agentic-trading-explained/"
+    }
+  ]
+}

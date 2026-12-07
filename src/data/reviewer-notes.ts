@@ -420,7 +420,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 7, 2026",
     note: "Rippling publishes no price, so you can't compare it with a published payroll price until you've shared your headcount and sat through a quote request. If you only need payroll for a handful of people, skip it and start with a published price like Gusto's $49 plus $6 per person.",
   },
-
+  "/guides/principal-401k-outage/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "When a major 401(k) recordkeeper takes systems offline, participants confuse losing portal access with losing their actual underlying money. Keep copies of your latest pay stubs and prior quarterly statements, and let the company complete its forensic security work before attempting duplicate password changes.",
+  },
+  "/guides/23-hour-stock-trading/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "When exchanges add overnight sessions, retail traders assume liquidity follows, but off-exchange ATS routing and thin books still create massive execution drag. Don't touch overnight orders without tight limit prices, especially when after-hours earnings headlines can push quotes straight into the twenty percent band boundaries.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

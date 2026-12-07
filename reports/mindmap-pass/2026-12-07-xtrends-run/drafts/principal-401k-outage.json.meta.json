@@ -1,0 +1,157 @@
+{
+ "slug": "principal-401k-outage",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2925,
+ "floor": 1800,
+ "input_tokens": 44498,
+ "output_tokens": 5503,
+ "thinking_tokens": 480,
+ "cached_tokens": 17053,
+ "est_cost_usd": 0.0443,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2925,
+  "numbers_not_in_facts": [],
+  "fact_budget": {
+   "fact_words": 1233,
+   "floor": 1800,
+   "ratio": 0.69,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    10,
+    4
+   ],
+   "applied": [
+    {
+     "id": "sections[0].content[2]",
+     "quote": "Under federal employee benefits law, defined contribution assets do not sit on a corporate balance sheet as general operating funds. ",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention corporate balance sheets or operating funds."
+    },
+    {
+     "id": "sections[0].content[2]",
+     "quote": "The Employee Retirement Income Security Act of 1974 requires that plan assets be held in trust or invested in qualified insurance contracts specifically to shield employee retirement savings from corporate liabilities.",
+     "replacement": "The Employee Retirement Income Security Act requires that plan funds must be held in trust or invested in an insurance contract.",
+     "type": "unsupported",
+     "why": "SOURCE does not state the purpose of shielding savings from corporate liabilities."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "When systems are taken offline, employers continue to process payroll and withhold retirement deferrals from employee paychecks.",
+     "replacement": "Principal has not published whether elective payroll contributions are currently being processed.",
+     "type": "unsupported",
+     "why": "SOURCE forbids asserting payroll processing status beyond Principal not publishing it."
+    },
+    {
+     "id": "sections[2].content[1]",
+     "quote": "Whether those payroll files are successfully transmitted and held in suspense or delayed at the payroll provider level depends on the specific electronic interchange used by your employer. ",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention file transmission in suspense or electronic interchanges."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "Similarly, participants with pending loan requests cannot verify whether approval workflows or automated clearing house transfers are moving forward.",
+     "replacement": "Similarly, participants with pending loan requests cannot verify whether processing workflows are moving forward.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention automated clearing house transfers."
+    },
+    {
+     "id": "sections[4].content[0]",
+     "quote": "Under federal law, your employer serves as the plan sponsor and named plan fiduciary, bearing primary legal responsibility for plan administration.",
+     "replacement": "Your employer's plan sponsor is the primary contact for plan administration.",
+     "type": "unsupported",
+     "why": "SOURCE does not define employers as named plan fiduciaries under federal law."
+    },
+    {
+     "id": "sections[4].content[0]",
+     "quote": "If you have an urgent distribution, loan closing, or qualified domestic relations order deadline, you should submit a formal inquiry to your company human resources or benefits coordinator before attempting external outreach.",
+     "replacement": "If you have an urgent distribution or loan closing deadline, you should submit a formal inquiry to your company human resources or benefits coordinator before attempting external outreach.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention qualified domestic relations orders."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "Your employer benefits administrator maintains direct corporate communication channels with Principal account representatives that bypass consumer call centers.",
+     "replacement": "Your employer benefits administrator can reach out to Principal on behalf of the plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that employers have channels bypassing call centers."
+    },
+    {
+     "id": "faqItems[2].answer",
+     "quote": "Employers continue to deduct contributions through standard payroll processing. ",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE forbids asserting payroll processing status beyond Principal not publishing it."
+    },
+    {
+     "id": "faqItems[3].answer",
+     "quote": "Because Principal customer service phone lines and web portals were reported disrupted by KCCI on December 6, your employer plan sponsor must use administrative channels to request emergency processing for deadline-bound transactions.",
+     "replacement": "Because Principal call centers and web platforms were reported disrupted by KCCI on December 6, your employer plan sponsor should be contacted first to document and escalate deadline-bound transactions.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that employers must use administrative channels for emergency processing."
+    },
+    {
+     "id": "sections[3].bullets[4]",
+     "quote": "Report suspected cyber incidents or fraudulent phishing schemes directly to the Cybersecurity and Infrastructure Security Agency at cisa.gov/reporting-cyber-incidents.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to an outside URL without a markdown link."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "You can submit an online intake form through askebsa.dol.gov under their retirement plan inquiry section or contact an advisor toll-free by calling 1-866-444-3272.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to an outside URL without a markdown link."
+    },
+    {
+     "id": "sections[4].bullets[3]",
+     "quote": "Step 4: Contact the Department of Labor Employee Benefits Security Administration at 1-866-444-3272 or submit an inquiry at askebsa.dol.gov if the plan administrator remains unreachable.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to an outside URL without a markdown link."
+    },
+    {
+     "id": "faqItems[5].answer",
+     "quote": "You can contact the Department of Labor Employee Benefits Security Administration toll-free at 1-866-444-3272 or submit an online assistance request at askebsa.dol.gov.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to an outside URL without a markdown link."
+    }
+   ],
+   "deleted_final": 4,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 3111
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 25271
+  }
+ },
+ "seconds": 203.7,
+ "response_id": "RucWa9rBO9XhytMPurqskQQ",
+ "generated_at": "2026-12-07T17:08:32+0000"
+}

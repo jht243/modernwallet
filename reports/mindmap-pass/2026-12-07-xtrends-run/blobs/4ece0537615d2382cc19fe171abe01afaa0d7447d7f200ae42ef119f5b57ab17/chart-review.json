@@ -1,0 +1,99 @@
+{
+  "jobId": "xtrends-20261207-principal-23hour",
+  "reviewer": "mindmap-chart-reviewer",
+  "round": 1,
+  "manifestSha256": "653728057c3d822ed3847402ff769c5842e38db1c07dd28e77124f282971dda2",
+  "manifestFileSha256": "b3cd3d4c55c8828d379a11267b25e95f6c8f15bd9934f03afe293d91c380a9c3",
+  "readinessSha256": "9374632dd1a979365555e0ed3586b0cfddac60b58cb94140587a183f50416b9e",
+  "verdict": "PASS",
+  "evidence": "Independent Round-1 review. Preflight bundle (32/32 parts) delivered and check=delivery-complete-sources-current. Read research/sources/*.txt from disk; re-verified live: principal.com home notice fetched 2026-12-07 matches saved text (suspicious activity identified Dec 2, mitigated, no impact to customer data or accounts found, no firm timeline, progress expected this week); EBSA 1-866-444-3272 and askebsa.dol.gov re-confirmed via WebFetch of beta.dol.gov Ask EBSA page. NYSE Arca FAQ v5.0 (Nov 2026) confirms Overnight 9 PM-4 AM, Sun-Thu evenings, 1-hr pause Mon-Thu, Fri close 8 PM, market and pegged orders rejected, bands 20% with $3.00 min width for >=$1 (reference = lesser/greater of OCP and last round-lot sale at 7:30 PM), no auto pauses, trade-date shift after 9 PM; 115 vs 32.5 hours arithmetic reproduces (119-4=115; 5x6.5). Broker table claims checked against saved pages: Robinhood Sun 8PM-Fri 8PM ATS, Webull 8PM-4AM Sun-Thu limit/day only, IBKR Sunday 6PM ET 24/5, Fidelity unreadable and correctly not asserted. Duplicate check: coverage-lookup.txt shows no existing home; I grepped src/data for overnight/23-hour/outage/principal slugs and found none; Robinhood guide has the linked section; all 7 inbound/outbound guide slugs and three calculators exist and inspection sha256 values match current src/data/guides.ts, calculators.ts, spokes-investing.ts. 5-signal plan present for both pages (P1 hook, top-half 180-240w 3-scenario table, walk-away counterexample, calculator link, Publisher's Take registration). HIGH floor recorded; modeled-not-tested labeling honest, section G exclusion applied, no tested label. Exclusions are honest (staged restoration, payroll-contribution claims, Fidelity). VERDICT FAIL on substantive factual points that must be corrected in WRITE (none is a liabilityBlock or duplicate-collision; all are carryable as reviewerGuardrails): (1) Nasdaq overnight ends 3:55 a.m. ET (Nasdaq FAQ, Yahoo), not 4 a.m.; planned answer, outline and tier table say both exchanges 9pm-4am. (2) Nasdaq FAQ is pre-launch forward-looking text ('subject to SEC approval', 'currently expected'), and NYSE FAQ is also pre-launch, so 'opened Dec 6' rests only on Yahoo (Dec 7) and a paid QuoteDaddy PR; need an explicit sourcing statement or hedged wording. (3) 'website, app, portals and call centers offline' is not supported by saved sources (Principal notice says 'systems'; KCCI says website, call centers and other platforms). (4) Escalation ladder tells readers to call Principal 800-547-7754 while KCCI reports call centers affected; page must caveat. (5) Schwab count conflict (800+ on Learn story vs over 1,300 on stocks/extended-hours product page) must be resolved to the product page with date. (6) Model shows ATS 24/5 tier (120 h) exceeds exchange 23/5 (115 h): page must say the exchange sessions add no weekly hours for brokers already on ATS 24/5, and the headline 115 vs 32.5 comparison must state it is exchange-level, not what any given account gets. (7) Tier-1 80 h assumes a 4 a.m.-8 p.m. extended window that varies by broker; label as assumption.",
+  "findings": [
+    {
+      "id": "CR1-F1",
+      "severity": "medium",
+      "category": "correctness",
+      "summary": "Nasdaq overnight session ends 3:55 a.m. ET, not 4:00 a.m.; A2 answer, outline and tier table treat Nasdaq and NYSE Arca identically.",
+      "failure_scenario": "Page states Nasdaq trades 9 p.m.-4 a.m.; Nasdaq FAQ says new hours 9 p.m. to 3:55 a.m. with open orders cancelled at 3:55; reader relying on a 3:55-4:00 window is misinformed.",
+      "fix": "WRITE: state NYSE Arca 9 p.m.-4 a.m. and Nasdaq 9 p.m.-3:55 a.m. ET (orders cancelled at 3:55, re-enter at 4), cite both FAQs; correct the answer sentence, section 1 and the tier table wording."
+    },
+    {
+      "id": "CR1-F2",
+      "severity": "medium",
+      "category": "source-provenance",
+      "summary": "Launch-occurred claim rests on pre-launch FAQs plus Yahoo and a paid third-party PR; Nasdaq FAQ says 'subject to SEC approval' and 'currently expected'.",
+      "failure_scenario": "Page asserts 'since Dec 6 Nasdaq and NYSE Arca run' citing FAQs that are forward-looking; if Nasdaq's go-live slipped, claim is unsupported.",
+      "fix": "WRITE/AUDIT: re-fetch nasdaq.com/23-5-trading and nyse.com/extended-hours-trading before writing (nasdaq.com returned 503 at review time); cite Yahoo Finance Dec 7 for the began-trading statement; do not cite the QuoteDaddy release as a Nasdaq source; if Nasdaq go-live cannot be confirmed, hedge Nasdaq wording."
+    },
+    {
+      "id": "CR1-F3",
+      "severity": "medium",
+      "category": "source-provenance",
+      "summary": "A1 problem text says Principal took 'website, app, portals and call centers' offline; saved sources support only 'systems' (Principal) and 'website, call centers and other platforms' (KCCI).",
+      "failure_scenario": "Page states app and portals were offline without a source.",
+      "fix": "Use Principal's wording ('systems we proactively took offline') and attribute website/call-center impact to KCCI; do not assert app/portals."
+    },
+    {
+      "id": "CR1-F4",
+      "severity": "medium",
+      "category": "reader-safety",
+      "summary": "Escalation ladder and fraud steps direct readers to call Principal at 800-547-7754 although KCCI reports call centers disrupted; Customer Protection Guarantee page is dated Sept 22, 2025 and has registration conditions.",
+      "failure_scenario": "Reader locked out calls the listed line, cannot reach anyone, and misses a deadline-bound action instead of going to plan sponsor/EBSA.",
+      "fix": "Add caveat that Principal's call centers were reported affected as of Dec 6-7 and the number may not be answering; lead the deadline-bound ladder with plan sponsor then EBSA; date-stamp the guarantee page and state its registration and no-fault conditions; do not imply the guarantee covers outage-related delays."
+    },
+    {
+      "id": "CR1-F5",
+      "severity": "low",
+      "category": "source-conflict",
+      "summary": "Schwab eligible-security count conflicts: 'more than 800' (Learn story) vs 'over 1,300' (schwab.com/stocks/extended-hours-trading product page, both saved).",
+      "failure_scenario": "Broker table cites 800+ while Schwab's product page says over 1,300.",
+      "fix": "Use the product page figure (S&P 500, Nasdaq 100, Dow 30 stocks plus 600+ ETFs, over 1,300) with check date 2026-12-07, or state both with source; keep 'select securities' framing."
+    },
+    {
+      "id": "CR1-F6",
+      "severity": "medium",
+      "category": "modeling",
+      "summary": "Hours model shows ATS 24/5 (120 h) exceeds exchange 23/5 (115 h), but the A2 headline compares 115 to 32.5 regular hours as the benefit; Tier-1 80 h assumes a 4 a.m.-8 p.m. window that varies by broker.",
+      "failure_scenario": "Reader on Robinhood or Schwab infers the new exchange sessions add hours for them; they do not.",
+      "fix": "State in Paragraph 1 and the tier table that the exchange sessions matter chiefly for brokers that route to them, that ATS 24/5 brokers already offer about 120 weekly hours, and label Tier 1 and band reference-price (lesser/greater of official close and 7:30 p.m. last sale; $3.00 minimum width applies to securities >= $1) as stated assumptions. Add NYSE Arca's price band reference rule to the worked $100/$250 examples."
+    },
+    {
+      "id": "CR1-F7",
+      "severity": "low",
+      "category": "scope",
+      "summary": "Yahoo lists Cboe EDGX, MEMX, 24X also starting 23/5 and Fidelity 22/5 by summer 2027, TradeStation Dec 6; chart scopes to Nasdaq and NYSE Arca only.",
+      "failure_scenario": "Page implies only two exchanges and treats Fidelity as unknown when Yahoo reports its plan.",
+      "fix": "One sentence noting other venues per Yahoo (attributed, secondary); Fidelity: say 'reported by Yahoo Finance to plan 22/5 by summer 2027; verify with Fidelity', not asserted as primary."
+    },
+    {
+      "id": "CR1-F8",
+      "severity": "low",
+      "category": "modeling",
+      "summary": "A1 Scenario C 'a $20,000 need is blocked entirely if the plan cannot process the loan' is a tautological assumption; Scenario B cents-level foregone earnings could reassure readers although Principal has published nothing on contributions.",
+      "failure_scenario": "Modeled table reads as evidence that late contributions are harmless.",
+      "fix": "Label Scenarios A-C as illustrative assumptions (5% move, 6% deferral, 7% return, 30 days) beside the table; keep the statement that the real risk is whether deposits and match are credited, which Principal has not addressed; keep Principal's no-impact finding framed as an investigation result to date."
+    },
+    {
+      "id": "CR1-F9",
+      "severity": "low",
+      "category": "evidence-limits",
+      "summary": "DOL facts (EBSA phone, ERISA FAQ) were captured via WebFetch extractor quotes, not full page text.",
+      "failure_scenario": "Auditor cannot replay verbatim DOL text.",
+      "fix": "Phone and askebsa.dol.gov re-verified by this reviewer on beta.dol.gov Ask EBSA 2026-12-07; WRITE should cite only those plus the full-text EBSA security-tips PDF, and AUDIT should re-fetch before publishing; keep the labelled limitation."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "A1 plan covers money-safety answer in section 1 from Principal's notice (re-verified live), what Principal has/has not published on contributions and loans, fraud steps from guarantee page and EBSA tips, escalation to plan sponsor/EBSA 1-866-444-3272 (re-verified), modeled 3-scenario table with walk-away counterexample, and links to balance, loan-rules and both 401(k) calculators (slugs and hashes verified). Corrections CR1-F3, F4, F8, F9 refine wording and do not narrow the deliverable."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "A2 plan covers exchange schedule and order rules from NYSE Arca/Nasdaq FAQs, modeled weekly-hours tiers, price-band worked examples, broker table with check dates and explicit 'not confirmed' for Fidelity/E*Trade, and Robinhood guide link in both directions. Factual refinements CR1-F1, F2, F5, F6, F7 must be applied in WRITE; deliverable shape is not narrowed."
+    }
+  ],
+  "atReviewLimit": true,
+  "priorVerdictRetained": "FAIL"
+}

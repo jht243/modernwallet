@@ -1,0 +1,14 @@
+[keyword_data] volume: using semrush (quality order semrush > dataforseo)
+[keyword_data] kd: using semrush (quality order semrush > dataforseo)
+[keyword_data] expand: using semrush (quality order semrush > dataforseo)
+{
+ "dataforseo": "ok (balance $31.32072900000003)",
+ "semrush": "ok",
+ "ahrefs": "off: reserved for technical site audits and weekly winner/loser only",
+ "autocomplete": "ok",
+ "selected": {
+  "volume": "semrush",
+  "kd": "semrush",
+  "expand": "semrush"
+ }
+}

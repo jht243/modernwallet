@@ -1,0 +1,7 @@
+SOURCE: https://beta.dol.gov/about/agencies/ebsa/ask-ebsa and http://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/retirement-plans-and-erisa
+RETRIEVED_UTC: 2026-12-07T16:54:56Z
+NOTE: dol.gov blocks curl (403); fetched via WebFetch, which returns model-extracted quotes, not full page text. Quotes below are the extractor's verbatim quotes.
+---
+EBSA Ask EBSA page: Toll-free phone "(866) 444-3272" under "Call Us". Online intake forms on askebsa.dol.gov: "I have a question about my retirement plan" (also health plan, employee benefit plan). Benefits Advisors "available to assist you" if you can't find what you need. No hours listed.
+ERISA FAQ: "The funds must be held in trust or invested in an insurance contract." "You must ask the plan if you want other information, such as a copy of the written plan document." You can sue to "obtain plan documents that you previously requested in writing but did not receive." Claim appeals: "60 days to request a full and fair review of your denied claim." EBSA: 1-866-444-3272 (toll free); 200 Constitution Ave NW, Washington, DC 20210; askebsa.dol.gov.
+What You Should Know About Your Retirement Plan (EBSA publication): "If you are entitled to benefits and are unable to contact the plan administrator," contact EBSA electronically or by phone (1-866-444-3272). Summary Plan Description within 90 days of becoming a participant; benefit claims decided within 90 days, or 180 days with extension notice.

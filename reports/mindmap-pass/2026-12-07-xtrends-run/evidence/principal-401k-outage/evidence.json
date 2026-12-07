@@ -1,0 +1,168 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-writer",
+  "route": "/guides/principal-401k-outage/",
+  "readerQuestion": "Is my Principal 401(k) money safe during the outage, and what should I do until access is restored? [PAA 1/6 on-topic (Is the principal website down?); 5/6 off-topic: other banks' online banking; ac 4/4 'is principal 401k outage fixed' question completions on-topic]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/approval-manifest.json",
+      "sha256": "b3cd3d4c55c8828d379a11267b25e95f6c8f15bd9934f03afe293d91c380a9c3"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/chart-review.json",
+      "sha256": "4ece0537615d2382cc19fe171abe01afaa0d7447d7f200ae42ef119f5b57ab17"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured guide with comparison table",
+    "placement": "Opening answer in section 1; modeled 3-scenario table in section 2 (top 40%); what-is-affected table in section 3; fraud steps and escalation in sections 4-5",
+    "reason": "Readers are in one of three finite situations (just looking, a late paycheck deferral, a deadline-bound cash need); a static table maps each to what to do, and our existing 401(k) calculators handle personal numbers by link.",
+    "readerInputs": [
+      "Account balance",
+      "Salary and deferral rate",
+      "Cash-need deadline"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three finite situations at fixed balances answer the decision; readers with their own numbers are sent to the existing 401(k) calculators by link, so no new widget is built."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static tables answer faster; no sequence or changing values that motion would explain."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers locked out of a Principal-recordkept 401(k) cannot tell from the news whether to act or wait, and whether the outage touches deposits, loans or fraud exposure.",
+  "finding": "Principal says it took systems offline as a precaution after spotting suspicious activity on Dec 2, has mitigated it, and its investigation to date has found no impact to customer data or customer accounts; it gives no firm restoration timeline. For an invested balance with no dated cash need, a week without a view changes visibility, not holdings. In our modeled cases the dollar exposure is the market move you already carry (about $5,000 on $100,000 at an assumed 5% week), a 30-day-late deferral costs cents to a few dollars in foregone earnings, and only a deadline-bound need such as a $20,000 loan is at risk of missing its deadline if Principal cannot process the request in time; Principal has not said whether loan or hardship requests are being processed.",
+  "conditions": "Applies to employer plans recordkept by Principal; Principal's no-impact statement is an investigation result to date and may change; call centers were reported affected on Dec 6-7 so the guarantee phone number may not answer; assumptions are illustrative (5% weekly move, 6% deferral, 26 pay periods, 7% annual return, 30-day delay, $20,000 need). Principal has not published payroll-deposit, loan, withdrawal or rollover processing status.",
+  "whatWouldChange": "Principal reporting an impact to accounts or data; Principal confirming that deposits or employer match are not being credited; a plan-sponsor notice of delayed loan or distribution processing; restoration (the page must switch to past tense with Principal's date).",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/principal-401k-outage/cases.json",
+    "sha256": "041ae1634267b12deb98088c4407f0cf98c3e87aa8f8ec202a78f7a5461082a3"
+  },
+  "caseDecisions": "Retrieved cases.json candidates (app-is_it_safe_travel, example-037, example-055, example-068, fleet-safety) rejected: topic matches are only the words 'safe' and 'access'; none documents recordkeeper outages or retirement-plan operations. No client or app record is used; a forced mention would be a force-fit.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-home.txt",
+      "sha256": "4e6e73e63c931bee03e1eda172116ff2cdd3e8ac0c021001fffb804a42dffe8d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-guarantee.txt",
+      "sha256": "b9583291e83a794a303a8b622180b0c70fb0df3cb0ae4cf1803f97e157000e95"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/kcci.txt",
+      "sha256": "97ee854740ca1f2718a7a46da72bcd760f0b17b7aaa9aefd040b5848805f28ef"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/dol-ebsa-contact-and-erisa-faq.txt",
+      "sha256": "5076ee39e65c301c0d49c5384f72cb2d7d28b4ce4de41ab37589a831e930f2b7"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/dol-ebsa-online-security-tips.txt",
+      "sha256": "2a2b0fcf10e5edab7f1df6395718e7b888057e74a3a442a256b30e087f10f8ef"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/websearch-notes.txt",
+      "sha256": "0680386d7a2d6203a62cf576e259e5e411d7ec43dfa49fa5490d6e02caea77c1"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/ac.principal.csv",
+      "sha256": "d0a2fedfe3ec8d4098f86c5f4de7a1348f8aaa9a8461331ce69d61d9e7d9fc59"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/principal-401k-outage/outage_model.py",
+      "sha256": "92542ffa5bf2b692462cf5f8f403c64aaf7432fd8ce9c6331ecb1bfb0780c878"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/principal-401k-outage/outage_output.json",
+      "sha256": "f836fd10d43f96cae450a40fd3b55b653966df77e81b0cab2ae48b8a0af9b813"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/brief.txt",
+      "sha256": "69a0f7659395657f1d68298637db2e1bd80a4b482109b2af8271f97242c98beb"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "77f4335a679acbc2d8645e079df8df4c3d609af316609903b4936b0145503316"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/volumes.json",
+      "sha256": "2d9a826dfbf36f93f62f784ee95c7482cb23962918946735cad6d356def26a1a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/serp.json",
+      "sha256": "2bb847758f5ecbe68128568d1f425e903506ec0585580ad3a3c1acc4bd76e98a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-home-refetch.txt",
+      "sha256": "fe99dc82ad829be3bca866793364e46713851f8905b868757979d4964b3fb4e9"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-guarantee-refetch.txt",
+      "sha256": "af707748254547506b40caeb10b6745750f5773b74abb44b90b16dff0588ca7f"
+    }
+  ],
+  "method": "Deterministic Python calculation (outage_model.py). Scenario A: balance x assumed 5% weekly move. Scenario B: salary x 6% deferral / 26 pay periods, foregone earnings = deferral x 7% x 30/365. Scenario C: $20,000 need as 20% of a $100,000 balance, with 30/10/3-day deadline examples. Inputs are illustrative assumptions labeled as such on the page.",
+  "units": "USD; days; percent",
+  "limitations": "Illustrative assumptions, not forecasts or advice. Does not know any plan's loan processing rules, employer match formula, payroll timing or blackout terms. Principal has not said whether deposits are being credited. Market moves are symmetric assumptions, not predictions.",
+  "counterexample": "Walk away from escalating if you only need to look at a balance and hold a diversified or target-date fund: the exposure is market risk you already carry, not outage risk. Escalate immediately if a loan, withdrawal or rollover has a deadline inside the next few weeks.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/principal-401k-outage/outage_model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/principal-401k-outage/outage_model.py",
+      "sha256": "92542ffa5bf2b692462cf5f8f403c64aaf7432fd8ce9c6331ecb1bfb0780c878"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-home.txt",
+        "sha256": "4e6e73e63c931bee03e1eda172116ff2cdd3e8ac0c021001fffb804a42dffe8d"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-guarantee.txt",
+        "sha256": "b9583291e83a794a303a8b622180b0c70fb0df3cb0ae4cf1803f97e157000e95"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/kcci.txt",
+        "sha256": "97ee854740ca1f2718a7a46da72bcd760f0b17b7aaa9aefd040b5848805f28ef"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/dol-ebsa-contact-and-erisa-faq.txt",
+        "sha256": "5076ee39e65c301c0d49c5384f72cb2d7d28b4ce4de41ab37589a831e930f2b7"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/dol-ebsa-online-security-tips.txt",
+        "sha256": "2a2b0fcf10e5edab7f1df6395718e7b888057e74a3a442a256b30e087f10f8ef"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/websearch-notes.txt",
+        "sha256": "0680386d7a2d6203a62cf576e259e5e411d7ec43dfa49fa5490d6e02caea77c1"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-home-refetch.txt",
+        "sha256": "fe99dc82ad829be3bca866793364e46713851f8905b868757979d4964b3fb4e9"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-xtrends-run/research/sources/principal-guarantee-refetch.txt",
+        "sha256": "af707748254547506b40caeb10b6745750f5773b74abb44b90b16dff0588ca7f"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-07-xtrends-run/evidence/principal-401k-outage/outage_output.json",
+      "sha256": "f836fd10d43f96cae450a40fd3b55b653966df77e81b0cab2ae48b8a0af9b813"
+    }
+  },
+  "caseUses": [],
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Reported facts attributed to Principal.com (checked 2026-12-07 17:01 UTC), KCCI (Dec 6, 2026), DOL EBSA; our modeled three-scenario exposure uses illustrative assumptions only; no testing of Principal or any service.",
+    "publicMethod": "In our internal modeling, we modeled three situations using stated assumptions beside the table; the assumptions are listed on the page so readers can rerun them with their own numbers in the linked 401(k) calculators.",
+    "placement": "Section 2 table (top 40%) and the takeaway after the escalation ladder"
+  },
+  "takeaway": "If your plan is invested and no loan, withdrawal or rollover is due soon, the outage changes your visibility, not your holdings: wait for Principal's restoration and watch for phishing. If a dated cash need falls inside the next few weeks, contact your plan sponsor now, then the Department of Labor's EBSA if you cannot reach the administrator. Based on our internal modeling of three situations; changes if Principal reports an impact to accounts or data."
+}
