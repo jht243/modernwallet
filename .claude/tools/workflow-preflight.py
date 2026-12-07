@@ -342,8 +342,6 @@ def _auto_discover_reuse_dir(root, directory, phase, actor, context_id, context_
     candidates.sort(key=lambda c: (c / 'manifest.json').stat().st_mtime, reverse=True)
     fallback_cand = None
     fallback_m = None
-    phase_fallback_cand = None
-    phase_fallback_m = None
     for cand in candidates:
         try:
             m = load(cand)
@@ -363,14 +361,9 @@ def _auto_discover_reuse_dir(root, directory, phase, actor, context_id, context_
                 if fallback_cand is None:
                     fallback_cand = cand
                     fallback_m = m
-            elif run_id and m.get('runId') == run_id and phase_fallback_cand is None:
-                phase_fallback_cand = cand
-                phase_fallback_m = m
         except Exception:
             continue
-    if fallback_cand is not None:
-        return fallback_cand, fallback_m
-    return phase_fallback_cand, phase_fallback_m
+    return fallback_cand, fallback_m
 
 
 def prepare(root, phase, instructions, directory, cloud=False, reuse=None, actor="worker", run_id=None,
@@ -382,8 +375,6 @@ def prepare(root, phase, instructions, directory, cloud=False, reuse=None, actor
         if auto_cand is not None:
             reuse = auto_cand
             if isinstance(auto_m, dict):
-                if auto_m.get('actor') and os.environ.get('STRICT_CLI_REUSE_EPOCH') != '1':
-                    actor = auto_m['actor']
                 if auto_m.get('contextId'):
                     context_id = auto_m['contextId']
                 if auto_m.get('contextEpoch'):
@@ -551,11 +542,9 @@ def main():
                     pm = load(reuse_dir)
                     if (
                         pm.get('phase') == args.phase
-                        and (pm.get('actor') == args.actor or (args.run_id and pm.get('runId') == args.run_id))
+                        and pm.get('actor') == args.actor
                         and (not args.run_id or not pm.get('runId') or pm.get('runId') == args.run_id)
                     ):
-                        if pm.get('actor'):
-                            args.actor = pm['actor']
                         if pm.get('contextId'):
                             args.context_id = pm['contextId']
                         if pm.get('contextEpoch'):
