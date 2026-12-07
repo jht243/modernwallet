@@ -1,0 +1,158 @@
+URL: https://www.usps.com/shop/money-orders.htm
+Final: 200 https://www.usps.com/shop/money-orders.htm
+Retrieved: 2026-12-07T08:07:30.083816Z
+
+ 
+ Money Orders | USPS 
+ Skip to Main Content 
+ English Use arrow key to access related widget. 
+ English 
+ Español 
+ Customer Service 
+ My USPS 
+ › 
+ Skip to Main Content 
+ Skip All Utility Navigation 
+ Current language: 
+ English
+ English 
+ Español 
+ Chinese 
+ Locations 
+ Support 
+ Informed Delivery 
+ Register / Sign In 
+ Skip all category navigation links 
+ Enter Search term for Search USPS.com 
+ Top Searches 
+ PO BOXES 
+ PASSPORTS 
+ FREE BOXES 
+ Alert: Some of our applications will be unavailable on November 12th between 9 and 10 PM ET for routine maintenance. 
+ Alert: USPS.com is undergoing routine maintenance from 10 PM ET, Saturday, September 19 through 4 AM ET, Sunday, September 20, 2026. During this time, you may not be able to sign-in to your USPS.com account and payment transactions on some applications may be temporarily unavailable. The USPS API Platform may also be unavailable during this time. We apologize for any inconvenience. 
+ Alert: We are currently experiencing technical issues and are working to resolve them. We apologize for the inconvenience. 
+ Alert: USPS.com is undergoing routine maintenance from 11 PM ET, Saturday, July 11 through 3 AM ET, Sunday, July 12, 2026. During this time, payment transactions on some applications will be temporarily unavailable. We apologize for any inconvenience. 
+ Alert: USPS.com is undergoing routine maintenance from 11 pm ET, Saturday, May 9th through 3 am ET, Sunday, May 10th, 2026. During this time, payment transactions on some applications will be temporarily unavailable. We apologize for any inconvenience. 
+ Alert: Severe weather conditions across the U.S. may delay processing, transport and final delivery of your mail and packages. Read more › 
+ Alert: USPS.com is undergoing routine maintenance from 10 PM ET, Saturday, January 24 through 4 AM ET, Sunday, January 25, 2026. During this time, you may not be able to sign-in to your USPS.com account and payment transactions on some applications may be temporarily unavailable. We apologize for any inconvenience. 
+ Alert: Some of our applications will be unavailable on November 13th between 9 and 10 PM ET for routine maintenance. 
+-->
+ Sending Money Orders 
+ When sending money by mail, use money orders as a safe alternative to cash and personal checks. U.S. Postal Service ® money orders are affordable, widely accepted, and never expire. Your money order receipt will help you track your payment and show proof of value in case the money order gets lost, stolen, or damaged. 
+ You can buy or cash postal money orders at any Post Office ™ location . 
+ Check Money Order Status 
+ ALERT : Starting June 20, the Money Order Inquiry System will be temporarily unavailable as we upgrade to a new system. Read More › 
+--> 
+ How to Send Domestic Money Orders 
+ Decide on the money order amount. You can send up to $1,000 in a single order anywhere in the United States. 
+ Go to any Post Office location . 
+ Take cash or a debit card. You cannot pay with a credit card. 
+ Fill out the money order at the counter with a retail associate. 
+ Pay the dollar value of the money order plus the issuing fee. 
+ Keep your receipt to track the money order. 
+ Money Order Standards and Guidelines (DMM 509.3) 
+ Money Order Fees 
+ Fees are based on the money order dollar amount. 
+ Dollar Amount 
+ Fee 
+ $0.01 to $500.00 
+ $2.65 
+ $500.01 to $1,000.00 
+ $3.75 
+ Postal Military Money Orders (issued by military facilities) 
+ $0.85 
+ Receiving Postal Money Orders – How to Spot a Fake 
+ Before you accept a money order, make sure it's real. Real postal money orders have specific marks and designs to prevent fraud. There are 4 valid designs. Here are the key things to look for on each one when you examine the paper: 
+ Red, Blue, & Red Postal Money Order (July 2025) 
+ Design Features & Watermarks 
+ This version has a red, blue, and red color pattern with: 
+ Subtle design features of an eagle head and an American flag 
+ A QR Code ® 1 in the center—scan this with your smartphone to go to the Check Money Order Status tool . 
+ See More Security Features 
+ Red & Blue Postal Money Order (February 2025) 
+ Design Features & Watermarks 
+ This version has a red and blue color pattern with: 
+ Subtle design features of an eagle head and an American flag 
+ A QR Code ® 1 in the center—scan this with your smartphone to go to the Check Money Order Status tool . 
+ See More Security Features 
+ Green & Purple Postal Money Order (Point-of-Sale Version) 
+ Design Features & Watermarks 
+ This version has: 
+ Green and purple color pattern 
+ A U.S. Mail 1970 eagle logo in the center 
+ See More Security Features 
+ Green & Purple Postal Money Order (Paymaster Version) 
+ Design Features & Watermarks 
+ This version has: 
+ Green and purple color pattern 
+ A U.S. Mail 1970 eagle logo in the center 
+ See More Security Features 
+ Suspect a Fake? 
+ Check the dollar amount:
+ Domestic money orders can’t be more than $1,000. 
+ The words and numbers for the amount should match. 
+ Discoloration or paper fiber disturbance around the dollar amounts may show the amounts were changed. 
+ If you can easily see watermarks without holding them up to the light, it may mean fraud. 
+ If you think you’ve been given a fake money order: 
+ Verify the money order online by scanning the QR code, visiting tools.usps.com/money-orders.htm , or calling the Money Order Verification System at 1-866-459-7822. 
+ If you suspect fraud, contact the U.S. Postal Inspection Service (USPIS) at 1-877-876-2455 or www.uspis.gov/report . 
+ Helpful Links 
+ Money Orders - The Basics FAQ 
+ USPIS - How to Spot a Fake PDF 
+ How to Cash Domestic Money Orders 
+ Domestic money orders never expire and they do not accrue interest. Money orders are cashed for the exact amount on the order. 
+ You can cash a USPS money order at a Post Office for free. You can also cash them at most banks and some stores. Rural carriers may cash money orders if they have enough money on hand. 
+ Cashing a Money Order at the Post Office 
+ Do not sign the money order. 
+ Take a primary photo ID with the money order to any Post Office location . 
+ Sign the money order at the counter in front of a retail associate. 
+ See additional requirements for money orders made out to organizations, more than one person, and minors. 
+ Cashing Money Orders (DMM 509.3.3) 
+ Check the Status of a Money Order 
+ You can check the status of a money order you've purchased from the U.S. Postal Service at any time by visiting the Money Orders Application . Make sure you have the following information for the postal money order you want to check: 
+ Serial number 
+ Post Office number 
+ Dollar amount 
+ Replacing Lost, Stolen, or Damaged Money Orders 
+ Lost or Stolen Money Orders 
+ You cannot stop payment on postal money orders, but a lost or stolen money order can be replaced. 
+ Money order loss or theft may take up to 30 days to confirm. 
+ Investigating a money order's lost or stolen status may take up to 60 days. 
+ There is a $23.00 processing fee to replace a lost or stolen money order. 
+ Requesting a Refund 
+ Take your money order receipt to any Post Office location . 
+ Talk to a retail associate at the counter to start a Money Order Inquiry. 
+ After starting the inquiry, you will be able to check the status of your money order and inquiry progress by visiting the Money Orders Application . 
+ When your money order is confirmed lost or stolen, we’ll issue you a replacement money order. 
+ Damaged Money Orders 
+ We'll replace money orders that are defective or damaged. Take the damaged money order and your receipt to your local Post Office location to get a replacement. 
+ Need More Help? 
+ View FAQs 
+ 1. QR Code ® is a registered trademark of Denso Wave Incorporated.  Back ^ 
+ Red, Blue, & Red Postal Money Order (July 2025) 
+ × 
+ If you look closely and hold the money order up to the light, you should see: 
+ Circle 1: A watermark image of a Pony Express ® rider down the left side. 
+ Circle 2: A watermark with the words "United States Postal Service" in a rectangular box down the right side. 
+ Circle 3: An embedded security thread that runs from the top to the bottom of the money order, just to the right of the Pony Express rider watermark. When held to the light, the thread reveals the letters "USPS" alternating right side up and upside down throughout the thread. 
+ Circle 4: QR Code linking to the Check Money Order Status tool. 
+ Red, Blue, & Red Postal Money Order (February 2025) 
+ × 
+ If you look closely and hold the money order up to the light, you should see: 
+ Circle 1: A watermark image of a Pony Express ® rider down the left side. 
+ Circle 2: A watermark with the words "United States Postal Service" in a rectangular box down the right side. 
+ Circle 3: An embedded security thread that runs from the top to the bottom of the money order, just to the right of the Pony Express rider watermark. When held to the light, the thread reveals the letters "USPS" alternating right side up and upside down throughout the thread. 
+ Circle 4: QR Code linking to the Check Money Order Status tool. 
+ Green & Purple Postal Money Order (Point-of-Sale Version) 
+ × 
+ If you look closely and hold the money order up to the light, you should see: 
+ Circle 5: A U.S. Mail eagle 1970 logo in the center. 
+ Circle 6: Watermarks of Ben Franklin on the left side repeat top to bottom. 
+ Circle 7: On the right of the Franklin watermark, a vertical, multicolored security thread with the letters "USPS" weaves in and out of the paper. 
+ Green & Purple Postal Money Order (Paymaster Version) 
+ × 
+ If you look closely and hold the money order up to the light, you should see: 
+ Circle 5: A U.S. Mail eagle 1970 logo in the center. 
+ Circle 6: Watermarks of Ben Franklin on the left side repeat top to bottom. 
+ Circle 7: On the right of the Franklin watermark, a vertical, multicolored security thread with the letters "USPS" weaves in and out of the paper. 
+ 

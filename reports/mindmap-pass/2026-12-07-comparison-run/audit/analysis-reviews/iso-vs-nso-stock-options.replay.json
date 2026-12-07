@@ -1,0 +1,47 @@
+{
+  "assumptions": {
+    "units": 1000,
+    "strike_usd": 10.0,
+    "fmv_at_exercise_usd": 40.0,
+    "later_sale_price_usd": 55.0,
+    "ordinary_rates_pct": [
+      22,
+      24
+    ],
+    "note": "Illustrative. Ordinary income taxed at 22% or 24% for comparison only; capital gains tax not computed; AMT adjustment shown but AMT tax not computed; federal only."
+  },
+  "spread_at_exercise_usd": 30000.0,
+  "scenario_nso_exercise_then_sell": {
+    "wage_income_at_exercise_usd": 30000.0,
+    "ordinary_tax_on_that_income": {
+      "at_22pct_usd": 6600.0,
+      "at_24pct_usd": 7200.0
+    },
+    "later_capital_gain_usd": 15000.0,
+    "basis_after_wages_usd": 40.0
+  },
+  "scenario_iso_qualifying_sale": {
+    "regular_tax_income_at_exercise_usd": 0,
+    "ordinary_income_usd": 0,
+    "capital_gain_usd": 45000.0,
+    "ordinary_tax": {
+      "at_22pct_usd": 0.0,
+      "at_24pct_usd": 0.0
+    },
+    "amt_adjustment_at_exercise_usd": 30000.0,
+    "holding_rule": "sell after the later of 1 year from transfer to you or 2 years from grant"
+  },
+  "scenario_iso_disqualifying_sale": {
+    "ordinary_income_usd": 30000.0,
+    "ordinary_tax_on_that_income": {
+      "at_22pct_usd": 6600.0,
+      "at_24pct_usd": 7200.0
+    },
+    "capital_gain_usd": 15000.0
+  },
+  "ordinary_income_avoided_by_qualifying_iso_usd": 30000.0,
+  "ordinary_tax_avoided_by_qualifying_iso": {
+    "at_22pct_usd": 6600.0,
+    "at_24pct_usd": 7200.0
+  }
+}

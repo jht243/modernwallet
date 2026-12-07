@@ -1,0 +1,281 @@
+{
+ "slug": "ach-vs-wire-transfer",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2705,
+ "floor": 1500,
+ "input_tokens": 36812,
+ "output_tokens": 5302,
+ "thinking_tokens": 1122,
+ "cached_tokens": 16744,
+ "est_cost_usd": 0.0404,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2705,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    31,
+    0
+   ],
+   "applied": [
+    {
+     "id": "introText",
+     "quote": "In contrast, banks use the Fedwire Funds Service primarily for high-dollar, time-critical transactions where immediate delivery matters more than transaction fees.",
+     "replacement": "In contrast, depository institutions use the Fedwire Funds Service primarily for large-value, time-critical payments.",
+     "type": "unsupported",
+     "why": "SOURCE does not state immediate delivery matters more than transaction fees."
+    },
+    {
+     "id": "introText",
+     "quote": "Because an ACH transaction can be returned for nonpayment if an account lacks sufficient funds, it provides operational safeguards that wire transfers lack.",
+     "replacement": "An ACH transaction can be returned for nonpayment if an account lacks sufficient funds.",
+     "type": "unsupported",
+     "why": "SOURCE does not state ACH returns provide operational safeguards wire transfers lack."
+    },
+    {
+     "id": "verdict",
+     "quote": "Based on our internal modeling of settlement deadlines and transaction exposure, ACH is the practical choice for routine, recurring, and low-cost payments where operational reversibility protects against accounting errors, while wire transfers are necessary for time-critical, high-value disbursements to thoroughly verified recipients.",
+     "replacement": "Based on our internal modeling of settlement deadlines and transaction exposure, ACH is the practical choice for routine, recurring, and low-cost payments, while wire transfers are necessary for time-critical, high-value disbursements to verified recipients.",
+     "type": "unsupported",
+     "why": "SOURCE does not state operational reversibility protects against accounting errors."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "The [Federal Reserve Automated Clearinghouse Services](https://www.federalreserve.gov/paymentsystems/fedach_about.htm) handle batches of electronic credits and debits, allowing low-friction recurring payments but leaving windows where transfers can bounce or return for nonpayment.",
+     "replacement": "The [Federal Reserve Automated Clearinghouse Services](https://www.federalreserve.gov/paymentsystems/fedach_about.htm) handle batches of electronic credits and debits, allowing recurring payments while leaving windows where transfers can bounce or return for nonpayment.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe ACH payments as low-friction."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Choose ACH when you manage recurring payroll, standard vendor invoices, or personal utility bills where low transaction costs and fraud return mechanisms take priority.",
+     "replacement": "Choose ACH when you manage recurring payroll or utility bills where low-cost payments take priority.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention vendor invoices or fraud return mechanisms."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Choose a wire transfer when closing on real estate, purchasing commercial equipment, or fulfilling contractual payment obligations that require immediate legal settlement and proof of good funds.",
+     "replacement": "Choose a wire transfer when closing on real estate or making large-value, time-critical payments that require immediate settlement.",
+     "type": "unsupported",
+     "why": "SOURCE does not state commercial equipment, contractual obligations, or proof of good funds."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "A hypothetical bank ACH transfer threshold of $25,000 is applied as an illustrative operational assumption based on the [CFPB money transfer guidance](https://www.consumerfinance.gov/consumer-tools/money-transfers-revisions-sept-2023/money-transfer-frequently-asked-questions/) stating that institutions frequently cap single ACH payment volumes.",
+     "replacement": "A hypothetical bank ACH transfer threshold of $25,000 is applied as an illustrative operational assumption based on CFPB guidance stating that a bank or credit union might limit the transfer amount.",
+     "type": "unsupported",
+     "why": "SOURCE does not state institutions frequently cap single ACH payment volumes."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Single batch transfer that risks delayed settlement or return for administrative errors",
+     "replacement": "Single batch transfer that risks delayed settlement or return for nonpayment",
+     "type": "unsupported",
+     "why": "SOURCE does not state ACH returns for administrative errors."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Walk away from a wire transfer and refuse to initiate funds if you have not independently authenticated the payee account details through a known, verified verbal phone channel.",
+     "replacement": "Walk away from a wire transfer and refuse to initiate funds if you have not verified the payee account details.",
+     "type": "unsupported",
+     "why": "SOURCE does not specify authenticating details through a verified verbal phone channel."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "The ACH network is a store-and-forward batch processing system.",
+     "replacement": "The ACH network is a nationwide batch processing system.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe the ACH network as store-and-forward."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "When you submit an ACH payment, your originating bank aggregates that instruction alongside thousands of other customer transactions into an electronic clearing file.",
+     "replacement": "When you submit an ACH payment, your originating bank sends payment files to an ACH operator.",
+     "type": "unsupported",
+     "why": "SOURCE does not state originating banks aggregate instructions alongside thousands of customer transactions."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "This delay exists partly because participating institutions must evaluate inbound files for sufficient account balances, match account numbers, and guard against fraud and money laundering.",
+     "replacement": "This delay exists because of how ACH transactions are processed and because the network must guard against fraud and money laundering.",
+     "type": "unsupported",
+     "why": "SOURCE does not state institutions evaluate inbound files for sufficient balances or match account numbers."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "This gross settlement mechanism eliminates credit risk between institutions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state gross settlement eliminates credit risk between institutions."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "The recipient bank receives immediate credit, making the funds available for instant withdrawal or redistribution.",
+     "replacement": "The recipient bank receives immediate credit once the transfer is processed.",
+     "type": "unsupported",
+     "why": "SOURCE does not state funds are available for instant withdrawal or redistribution."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Depository institutions may continue sending interbank settlement transfers until 7:00 p.m. ET, but customer orders submitted after 6:45 p.m. ET are rejected or queued for the next operating cycle.",
+     "replacement": "Depository institutions operate until 7:00 p.m. ET, but the deadline for initiating third-party transfers is 6:45 p.m. ET.",
+     "type": "unsupported",
+     "why": "SOURCE does not state orders after 6:45 p.m. are rejected or queued for the next cycle."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "However, standard ACH batches clear across one to three business days.",
+     "replacement": "However, ACH payments can take several business days to complete.",
+     "type": "unsupported",
+     "why": "SOURCE does not state standard ACH batches clear across one to three business days."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Because clearing operators do not settle standard ACH files on weekends or federal holidays, an ACH batch transmitted late on a Friday afternoon will typically not settle into the recipient's bank account until Tuesday morning.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Friday ACH batches typically settle Tuesday morning."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "If an account has insufficient funds, incorrect account details, or a stop-payment order on file, the receiving institution returns the item through the clearing operator.",
+     "replacement": "If an account has insufficient funds, an ACH transaction can bounce or be returned for nonpayment.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention incorrect account details or stop-payment orders."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Consumers also possess specific dispute rights under federal rules to reverse unauthorized electronic fund transfers if reported promptly.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state dispute rights to reverse unauthorized transfers."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "The receiving institution possesses no authority to freeze or return the funds without the explicit consent of the account holder or a court order.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state receiving institutions require consent or court orders to freeze funds."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Everyday examples include automated monthly mortgage withdrawals, utility bill auto-payments, and recurring subscription fees.",
+     "replacement": "Everyday examples include automated monthly mortgage debits and utility bill payments.",
+     "type": "unsupported",
+     "why": "SOURCE does not list recurring subscription fees as an example."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "This dual capability allows businesses and consumers to establish automated, hands-off billing workflows. Once a recurring ACH debit authorization is signed, the billing company pulls the required balance automatically each month without manual intervention by the customer.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state automated hands-off billing workflows or signed debit authorizations."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Because every wire transfer requires an affirmative push instruction from the account holder, wires cannot be configured to automatically pull variable monthly utility charges or credit card payments. Attempting to use wires for recurring personal expenses would require drafting, validating, and submitting distinct transfer authorizations every billing cycle.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state drafting distinct transfer authorizations every billing cycle for recurring expenses."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Card rails operate under separate payment network operating rules and federal regulations that provide distinct purchase protection rights.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state card rails operate under regulations providing distinct purchase protection rights."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "It is also not designed for users sending peer-to-peer microtransactions to personal acquaintances, where closed-loop payment applications or card-linked clearing provide instantaneous small-dollar settlement.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention closed-loop payment applications or card-linked clearing."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Similarly, parties executing cross-border commercial trade finance requiring letters of credit or documentary collections should consult international trade banking specialists rather than standard domestic clearing networks.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Unlinked directive to consult outside specialists; SOURCE also lacks trade finance terms."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "As noted in [CFPB consumer resources](https://www.consumerfinance.gov/ask-cfpb/what-is-an-ach-transaction-en-1065/), depository institutions have discretionary authority to limit the dollar amount an individual customer can transfer across the ACH network within a single day or monthly billing statement cycle.",
+     "replacement": "As noted in [CFPB consumer resources](https://www.consumerfinance.gov/ask-cfpb/what-is-an-ach-transaction-en-1065/), your bank or credit union might have a limit on the amount you can transfer.",
+     "type": "unsupported",
+     "why": "SOURCE does not state limits are set per single day or monthly statement cycle."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "If you must execute a time-sensitive $60,000 disbursement, such as a legal settlement, a tax payment, or commercial equipment purchase, and your originating bank enforces an illustrative $25,000 daily ACH transfer cap, you cannot execute that obligation as a single ACH transfer.",
+     "replacement": "If you must execute a time-sensitive $60,000 disbursement and your originating bank enforces an illustrative $25,000 ACH transfer cap, you cannot execute that obligation as a single ACH transfer.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention legal settlements or commercial equipment purchases."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "You would be forced to break the transaction into 3 separate daily payments spanning multiple business days, introducing substantial delivery friction and contract risk.",
+     "replacement": "You would need 3 separate ACH payments under that illustrative limit to transfer the full amount.",
+     "type": "unsupported",
+     "why": "SOURCE does not state substantial delivery friction and contract risk."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "An electronic funds transfer (EFT) is an umbrella regulatory term that covers electronic money transfers across consumer accounts, which the CFPB specifically identifies as including the Automated Clearing House (ACH) network.",
+     "replacement": "The CFPB defines an ACH transaction as an electronic fund transfer made between banks and credit unions across the Automated Clearing House network.",
+     "type": "unsupported",
+     "why": "SOURCE does not define EFT as an umbrella regulatory term covering consumer accounts."
+    },
+    {
+     "id": "faqs[5].answer",
+     "quote": "Additionally, banks and credit unions frequently establish restrictive daily or monthly transfer limits and may assess service fees per transaction.",
+     "replacement": "Additionally, your bank or credit union might have a limit on the amount you can transfer and might charge a fee for each transaction.",
+     "type": "unsupported",
+     "why": "SOURCE does not state banks frequently establish restrictive daily or monthly limits."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 3073
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 18922
+  }
+ },
+ "seconds": 259.2,
+ "response_id": "g30Wa9rfC6iuytMPsv6X-Ag",
+ "generated_at": "2026-12-07T09:38:14+0000"
+}

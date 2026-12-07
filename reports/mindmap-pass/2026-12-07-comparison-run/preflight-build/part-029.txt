@@ -1,0 +1,79 @@
+aude/tools/workflow-start.sh` from each active repository. In cloud runs use `bash .claude/tools/workflow-start.sh --cloud`. Local isolated checkouts must include current uncommitted/unpushed source instructions, code, configuration and dependencies; cloud checkouts must match the live published default branch, not a cached remote reference. Cloud cannot see unpublished laptop files: ship reviewed workflow changes before expecting cloud to use them. Missing helpers, failed verification or stale inputs block the affected repository; resolve/integrate the listed dependencies while preserving unrelated work, then recheck. Never bulk-copy dirty files, bypass the check, invent a passing receipt or publish inherited changes without their required review. The check permits this run's own edits after a verified start. Preserve all existing scope, exclusions, schedules, approvals and publication rules. Non-repository tasks have no checkout to check. No new human approval gate.
+Run startup as a standalone command and inspect its actual exit code; never pipe it through head/tail/tee or continue after failure.
+Startup returns a fresh `runId` after verification; pass it via `--run-id` to this run's later startup checks and every `workflow-preflight.py prepare`. Never reuse an old run ID for a new routine, including in the same chat. A runner may instead supply a fresh per-invocation `WORKFLOW_RUN_ID` consistently.
+<!-- /workflow-source-freshness-v1 -->
+
+
+# /comparison-content-auto — comparison candidates → /mindmap-pass
+
+[Repeated passage at this position: .claude/commands/mindmap-pass.md, paragraph 7. Use its exact text under this source/section context.]
+
+[Repeated passage at this position: .claude/commands/mindmap-pass.md, paragraph 8. Use its exact text under this source/section context.]
+
+[Repeated passage at this position: .claude/commands/mindmap-pass.md, paragraph 10. Use its exact text under this source/section context.]
+
+
+**Topic-selection priority:** Relevant organic-click growth is the default; do not infer a lead-generation goal from services, commercial intent, CPC, or audience segments. Commercial value only breaks close ties unless the user explicitly requests lead generation. Carry this priority into the mindmap brief when this routine delegates selection; do not add a separate scoring or filtering step to a candidate-only miner. This applies to scheduled runs as well as manual runs.
+
+
+> **‼️ AUTONOMOUS.** No human checkpoint. Never print "Approve?". Nothing new → email a Success Without Changes report, exit 0.
+> Run `.claude/scripts/deploy-run-to-main.sh mark` FIRST, before any commit.
+
+## STEP 1 — Harvest
+Read and follow, in order (free, local only — no paid keyword calls in this step):
+1. `.claude/commands/comparison-content-creator/phase-0-discover.md` — entities, categories, segments, slug conventions. A hard blocker → email a failure report, exit 0.
+2. `.claude/commands/comparison-content-creator/phase-1-candidates.md` — every lane: versus pairs, `X vs Y for <segment>`, successor-vs-predecessor, and roundups expanded into angle × audience variants per `.claude/commands/_roundup-blend.md`. Prune cache losers (`reports/comparison-content-creator/cache.json`) as that file says.
+3. `.claude/commands/comparison-content-creator/phase-1b-coverage-check.md` — tag every candidate NEW / PARTIAL / DUPLICATE against the site's existing pages.
+
+0 NEW + 0 PARTIAL → send the Success Without Changes email (below), exit 0.
+
+Keep the first N (`$ARGUMENTS`, default all); the rest re-surface next run.
+
+## STEP 2 — Send them all
+Every NEW and PARTIAL candidate goes into the brief as returned: format (`versus` / `alternatives` / `roundup`), option A / option B or category + angle, segment, primary keyword, proposed slug, and — for PARTIAL — the existing route that covers it in passing. No filtering, no scoring, no judging.
+
+## STEP 3 — Run /mindmap-pass with that brief
+Start the brief with these lines, verbatim, then the candidates:
+
+> Source: comparison candidate miner for <BASE_URL>. Each item is an X-vs-Y, alternatives, successor-vs-predecessor or objective roundup candidate mined from entities this site already covers, and already checked against the site's pages: NEW = no page covers it; PARTIAL = an existing page covers it in passing (enrich that page, never a duplicate). Comparison rows use the `comparison table/database` format; roundups are objective and the business is never a ranked option (`.claude/commands/_roundup-blend.md` §3).
+> Unattended run: save the chart to `reports/mindmap-pass/<YYYY-MM-DD>-comparison.md` (this exact name, so it never collides with another mindmap run today), treat the Phase 0 manifest as approved, and continue to Phase 9 without stopping.
+
+```
+/mindmap-pass <the brief>
+```
+Mindmap validates demand, builds, audits, publishes and emails the report — this routine does not score or write anything.
+
+## STEP 4 — Cache
+From the finished chart, add every candidate mindmap dropped (weak demand, duplicate, off-mission, failed audit) to `reports/comparison-content-creator/cache.json` (its `dropped` list, with the reason and today's date) so the next run skips it. Commit the cache and deploy with `.claude/scripts/deploy-run-to-main.sh push`.
+
+## Success Without Changes email
+```bash
+REPO="$(git remote get-url origin | sed -E 's#(git@github.com:|https://[^/]*/)##; s#\.git$##')"
+.claude/scripts/send-routine-email.py --status no-changes --skill comparison-content-auto \
+  --site "<BASE_URL>" --repo "$REPO" --branch "$(git rev-parse --abbrev-ref HEAD)" \
+  --summary "All <M> candidates already covered or cached; nothing sent to mindmap." \
+  --commit-sha "" --commit-url ""
+```
+Best-effort: a failed email never fails the run.
+
+[Source: .claude/commands/_vendor-research.md]
+# Coverage-first vendor research
+
+Owner instruction, 2026-11-08. Applies across Mindmap Pass and vendor-producing callers. Remove repeated vendor investigation when the current task is already covered; preserve every applicable SEO, evidence, testing, professional, exclusion, risk-profile, review-budget and release requirement. This is research allocation inside existing preparation/chart review, not another review stage or a replacement for Mindmap deduplication.
+
+## Resolve the task before opening vendor sites
+
+Keep the COMPLETE original intake, canonical job and each original candidate ID. Identify the actual company/product and ORIGINAL target page/reader intent. Inspect current own-page coverage first. The same company on a different page, a footer link, another vendor sharing a hosting domain, an unrelated mention, or a prior cut never proves coverage. A new product/model/version, launch, news item, price update, consequential claim, contradictory evidence or explicit refresh is not covered merely because the company was previously listed.
+
+For a genuine vendor-addition task, an exact current first-column vendor row on the original roundup can support an independently reviewed no-addition decision without reopening its homepage/pricing page. The current own-page capture must be complete canonical HTTPS output, not a preview/shell or an old cached page. Preserve existing source identity and link-policy checks, including any genuine policy that intentionally suppresses an outbound link. No-link exceptions must use the site's actual existing verifier; do not infer identity from unlinked names alone.
+
+## Layer3 native Vertical entry
+
+`vertical-run.local.py prepare` now mechanically reads prior completed, independently reviewed identity evidence, batches current source table-identity queries and captures only relevant own roundups. This operational evidence check occurs before BUILD starts deep vendor research; MAIN still does not make editorial decisions. The returned `vendorResearchPlan` references an immutable internal plan with every original ID and one research allocation:
+
+- `none-covered`: exact original vendor/target has current source/render coverage. BUILD inspects that evidence and records the ordinary candidate-specific covered decision, `canonicalDomain` if appropriate, and the provided `coveredSnapshot`. Do not re-read vendor pricing or research its whole business merely to prove the row already exists.
+- `identity-only`: saved alias evidence is stale. Verify only that identity/redirect/rebrand first. If current coverage then resolves, use the ordinary covered decision. Do not automatically expand this into a new price/capability investigation.
+- `changed-claims-only`: new/unknown intent, product, announcement or refresh signal. Reuse only established identity where valid; research the actual new claims from appropriate current primary sources. Existing coverage does not authorize skipping them.
+- `normal`: coverage is unproven or the vendor is missing. Complete the normal applicable research and existing workflow.
+
+Saved aliases preserve the exact prior independently reviewed chart, decisions, vendor identity record and primary-sourc

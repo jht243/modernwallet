@@ -1,0 +1,42 @@
+{
+ "keyword": "rsu vs stock options",
+ "verdict": "winnable",
+ "forum_dominated": false,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [
+  "www.reddit.com",
+  "www.jpmorgan.com",
+  "carta.com",
+  "www.nerdwallet.com",
+  "wise.com",
+  "ficarious.com",
+  "www.empower.com"
+ ],
+ "featured_snippet": null,
+ "top10_domains": [
+  "www.taxfyle.com",
+  "www.pleasantstreetwealth.com",
+  "www.levelupfinancialplanning.com",
+  "finance.yahoo.com"
+ ],
+ "major_domains": [],
+ "forum_domains": [],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "images": 1,
+  "organic": 8,
+  "people_also_ask": 1
+ },
+ "paa": [
+  "How are stock options taxed?",
+  "Which is better, ESOP or RSU?",
+  "What is the $100,000 rule for stock options?",
+  "Do I get taxed twice on RSUs?",
+  "Is it better to take RSU or stock options?",
+  "Is it better to sell RSU immediately?"
+ ],
+ "related_searches": [],
+ "recommended_shape": "standard article/guide is viable",
+ "evidence": "AI Overview present, cites www.reddit.com, www.jpmorgan.com, carta.com, www.nerdwallet.com",
+ "se_results_count": 75
+}

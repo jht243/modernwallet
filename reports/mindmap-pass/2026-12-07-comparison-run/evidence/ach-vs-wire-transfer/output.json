@@ -1,0 +1,44 @@
+{
+  "assumptions": {
+    "fedwire_third_party_deadline_et": "18:45",
+    "fedwire_close_et": "19:00",
+    "fedwire_opens_for_monday_et": "Sunday 21:00",
+    "bank_fees": "bank-specific, not sourced, not modeled",
+    "note": "Only the Federal Reserve deadline is modeled; a bank can set its own earlier deadline."
+  },
+  "rent_1800_monthly": {
+    "payment_usd": 1800,
+    "payments_per_year": 12,
+    "annual_total_usd": 21600,
+    "network": "ACH",
+    "wire_instructions_needed_per_year": 12
+  },
+  "payroll_batch": {
+    "employees": 25,
+    "net_pay_each_usd": 2400,
+    "batch_total_usd": 60000,
+    "ach_instructions": 1,
+    "wire_instructions": 25,
+    "wire_instructions_per_year_biweekly": 650,
+    "ach_instructions_per_year_biweekly": 26
+  },
+  "closing_wire_60000": {
+    "amount_usd": 60000,
+    "initiated_friday_1830_before_deadline": true,
+    "settles_same_business_day": true,
+    "initiated_friday_1850_after_deadline": true,
+    "next_fedwire_opening": "Sunday 21:00 ET (for Monday business day)",
+    "hours_from_1850_friday_to_sunday_open": 50.17,
+    "minutes_late_vs_deadline": 5
+  },
+  "exposure": {
+    "unverified_payee_wire_exposure_usd": 60000,
+    "note": "A wire is final and irrevocable once processed (Federal Reserve); the OCC says a wire cannot be recovered by the bank."
+  },
+  "limit_flip": {
+    "example_ach_limit_usd": 25000,
+    "payment_usd": 60000,
+    "payments_needed_under_limit": 3,
+    "note": "CFPB says a bank may set an ACH amount limit; the $25,000 limit is an illustrative assumption, not a published bank limit."
+  }
+}

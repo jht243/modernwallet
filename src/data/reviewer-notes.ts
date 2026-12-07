@@ -350,6 +350,62 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 6, 2026",
     note: "A quarter-point move costs about $50 a year on a $20,000 HELOC balance, so paying that balance down beats guessing what the Fed does on Wednesday. Run your own balances through the calculators before CPI lands Thursday, and don't move money off a headline.",
   },
+  "/compare/apr-vs-apy/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "A 1% origination fee on a $10,000 loan adds $100 to your cost and lifts a 6.00% note rate to a 6.419% APR, so the headline rate alone understates what you pay. On the deposit side, a $12 monthly fee turns a 5.00% APY into a $94 loss on a $1,000 balance, so read the fee schedule before you read the rate.",
+  },
+  "/compare/tax-credit-vs-tax-deduction/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "Don't let the gross dollar size of an itemized deduction fool you into expecting an equal refund check. Run the math against your actual marginal bracket and verify whether your deductions exceed the standard deduction threshold before spending money just for a tax write-off.",
+  },
+  "/compare/marginal-vs-effective-tax-rate/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "Don't turn down extra income out of fear that a higher bracket will shrink your paycheck, because under the bracket rules alone each rate touches only the dollars inside its tier. Check any credit you claim for an income phase-out before you decide a raise is free money.",
+  },
+  "/compare/rsu-vs-stock-options/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "At a $50 share price with a $40 strike, our model shows 1,000 RSUs yield $39,000 after 22% tax while 1,000 options yield only $7,800 and tie up $40,000 if you pay the strike in cash. At that price the options need five times the units to match, and the break-even multiple falls to 1.67 at $100.",
+  },
+  "/compare/iso-vs-nso-stock-options/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "On a $30,000 spread, an ISO skips $6,600 to $7,200 of wage tax at exercise, but the AMT bill on that spread is not modeled and can land before you sell a single share. If you cannot cover that bill without selling, walk away from exercising early and run Form 6251 first.",
+  },
+  "/compare/cashiers-check-vs-money-order/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "For an $8,000 down payment, eight postal money orders cost $30.00 in fees and eight trips through the line. If your bank's cashier's check fee is lower, skip the post office and buy one check.",
+  },
+  "/compare/sep-ira-vs-roth-ira/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "If you have eligible employees, a SEP means contributing the same percentage for them, so your own deduction comes with a matching cost. At a 32% retirement tax rate, $7,500 of pre-tax SEP money leaves $5,100 versus $5,850 in a Roth, so walk away from the SEP if you expect higher rates later.",
+  },
+  "/compare/credit-freeze-vs-fraud-alert/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "Six credit applications a year take 9 to 21 freeze requests depending on whether you lift one bureau or all three, so lift only at the bureau your lender checks. An initial alert fits only if you suspect identity theft, so if you borrow often, keep the freeze and walk away from lifting all three each time.",
+  },
+  "/compare/ach-vs-wire-transfer/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "Missing the 6:45 p.m. ET Fedwire deadline on a Friday leaves a $60,000 closing waiting at least 50.17 hours, and bank cutoffs are usually earlier, so start closing wires early in the day. Walk away from the wire if you cannot verify the payee, because your bank cannot recall a processed wire on its own.",
+  },
+  "/compare/home-equity-loan-vs-cash-out-refinance/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "At assumed rates, keeping a 3.5% first mortgage and adding an 8.5% second loan costs $124,765.56 of interest over 25 years versus $304,811.42 for a 6.5% cash-out refinance. Walk away from refinancing a low-rate mortgage only to lower the payment, because at 4.5% the payment drops $354.47 a month only in years 1 to 10 while interest rises $73,194.14.",
+  },
+  "/compare/simple-vs-compound-interest/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "At 5% over 30 years, $10,000 earns $33,219.42 compounded annually versus $15,000 simple, but a $10,000 card balance at 24% costs $282.42 more a year when it compounds monthly. If a contract does not state how often interest compounds, walk away until you confirm how it is added.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

@@ -1,0 +1,176 @@
+{
+ "slug": "home-equity-loan-vs-cash-out-refinance",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: RuntimeError: every anthropic key in the pool failed: CONTENT_ANTHROPIC_KEY: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. ",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2843,
+ "floor": 1500,
+ "input_tokens": 36073,
+ "output_tokens": 5575,
+ "thinking_tokens": null,
+ "cached_tokens": 16744,
+ "est_cost_usd": 0.0367,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "claim check: 1 claim(s) still unsupported after 2 pass(es) \u2014 auditor must cut or source: 'Lastly, personal timeline horizons can shift this decision. If a homeowner has o'"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2843,
+  "numbers_not_in_facts": [
+   "1239.86",
+   "180000",
+   "250"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    11,
+    3
+   ],
+   "applied": [
+    {
+     "id": "introText",
+     "quote": "how the [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf) regulates liens secured by your residential property.",
+     "replacement": "how the [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf) explains borrowing against home equity.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that the CFPB regulates liens."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Homeowners who refinance repeatedly into new 30-year terms often find that even after decades of continuous payments, their outstanding mortgage debt remains high because the amortization cycle was repeatedly restarted.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe homeowner refinancing habits or experiences over decades."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "With a cash-out refinance, closing costs resemble those paid during a home purchase.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not compare refinance closing costs to home purchase costs."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Lenders charge for underwriting, origination, property appraisals, title searches, title insurance policies, and local recording fees.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list these specific closing fee categories."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Some lenders offer reduced upfront charges or promotional structures on second mortgages, though specific charges vary by lender and are not standardized across the industry.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention reduced upfront charges or promotional structures."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "If you use funds from a home equity loan or cash-out refinance to consolidate high-interest credit card balances, buy a vehicle, or cover education expenses, that interest is non-deductible on your federal tax return.",
+     "replacement": "If you use funds from a home equity loan or cash-out refinance for other purposes, that interest is non-deductible on your federal tax return.",
+     "type": "unsupported",
+     "why": "SOURCE does not list credit card debt, vehicles, or education expenses."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Furthermore, total qualifying home indebtedness is capped at $750,000 for single filers and married couples filing jointly, or $375,000 for married individuals filing separately.",
+     "replacement": "Furthermore, total qualifying home indebtedness is capped at $750,000 ($375,000 if married filing separately).",
+     "type": "unsupported",
+     "why": "SOURCE does not specify single filers or married couples filing jointly."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "During this draw phase, lenders often permit interest-only payments before the loan enters a mandatory repayment phase.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention interest-only payments or a mandatory repayment phase."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "However, personal loans carry shorter repayment terms and higher interest rates because the lender takes on higher underwriting risk.",
+     "replacement": "However, personal borrowing options may carry higher interest rates than loans using your home as collateral.",
+     "type": "unsupported",
+     "why": "SOURCE does not cite shorter terms or higher underwriting risk."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "This guide is also not intended for borrowers who intend to sell their property within the next 12 to 24 months.",
+     "replacement": "This guide is also not intended for borrowers who intend to sell their property soon.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a 12 to 24 month timeframe."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "If a lender charges a punitive rate on a subordinate lien due to high loan-to-value caps, consolidating into a single primary mortgage might minimize total monthly debt service despite the loss of a lower original rate.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention punitive rates or loan-to-value caps."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "For example, if you hold an existing primary mortgage at an older rate of 8.0% and prevailing refinance rates sit at 6.0%, executing a cash-out refinance allows you to lower the interest rate across your entire primary debt balance while simultaneously obtaining needed cash.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state illustrative numbers 8.0% or 6.0% for this example."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Our verdict would also change if the market interest rate for second mortgages climbed to extreme levels relative to first mortgages, or if your required borrowing amount exceeded standard equity lending thresholds.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE specifies different conditions: a different remaining term or a lower second-loan rate."
+    }
+   ],
+   "deleted_final": 2,
+   "unapplied": [
+    {
+     "quote": "Lastly, personal timeline horizons can shift this decision. If a homeowner has only three or four years left until their primary mortgage is completely paid off, adding a cash-out refinance that resets the clock back to 30 years would destroy years of accumulated equity. In that scenario, taking a short-term second mortgage or exploring non-collateralized borrowing prevents resetting decades of debt amortization.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention having three or four years left or destroying accumulated equity.",
+     "replacement": "",
+     "id": "sections[7].heading",
+     "reason": "delete pass: quote spans several sentences; left for the auditor"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "sections[7].heading",
+     "quote": "Lastly, personal timeline horizons can shift this decision. If a homeowner has only three or four years left until their primary mortgage is completely paid off, adding a cash-out refinance that resets the clock back to 30 years would destroy years of accumulated equity. In that scenario, taking a short-term second mortgage or exploring non-collateralized borrowing prevents resetting decades of debt amortization.",
+     "type": "unsupported",
+     "reason": "delete pass: quote spans several sentences; left for the auditor"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 3087
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 17485
+  }
+ },
+ "seconds": 147.8,
+ "response_id": "aIMWa7umFIKMytMP8fXf4Ag",
+ "generated_at": "2026-12-07T10:01:31+0000"
+}

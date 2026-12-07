@@ -1,0 +1,153 @@
+{
+  "jobId": "comparison-2026-12-07",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "dcc14d013ccc629e738cfdb39d906d54b83018908ca4c99a8de1d0d873c4fe5b",
+  "manifestFileSha256": "3a10f09ffc6122c85cb218f9cd59014766585e759a294aacb7e99d086342de5e",
+  "readinessSha256": "8be95361bd25b6a63fe84bf8705ea30d98150112b65806610a7cd2801cd7d523",
+  "verdict": "PASS",
+  "evidence": "Independent Round-1 chart review (disk sources first, no live fetch needed). (1) Intake accounting: all 16 brief candidates accounted for (11 kept as A1-A11 / REQ-1..11, 5 dropped with written reasons); brief sha256 95f25450... and every evidenceFiles / inbound / outbound inspection sha256 in the manifest re-hashed and matched on disk (0 mismatches). (2) Duplicates: re-ran slug scans of src/data; none of the 11 kept slugs exist as routes (nearest neighbours sep-ira-vs-solo-401k, home-equity-loan-vs-personal-loan, heloc-vs-home-equity-loan, cash-out-refinance-vs-heloc, standard-vs-itemized-deduction, 401k-vs-roth-ira are different pairings/intents); rsu-vs-stock-options and iso-vs-nso overlap only at 0.5-0.67 within the same run and serve distinct reader questions (value/risk vs tax-treatment); no duplicate collision. Dropped debt-settlement-vs-bankruptcy confirmed as an exact existing slug at src/data/comparisons.ts:2034. (3) Demand: keyword-volumes.json (semrush, 16/16 volumes, 15/16 autocomplete corroborated) matches brief figures; kept heads 480-8100/mo, KD 8-47, SERPs read winnable. (4) Primary sources re-checked against saved text: USPS money order cap $1,000 and fees $2.65/$3.75 (usps-money-orders.txt); Fedwire 6:45 p.m. ET customer cutoff and irrevocability (fed-wire.txt); CFPB fraud alert up to one year, free freeze at each of three bureaus, credit locks no more effective than freezes (cfpb-credit-freeze.txt); IRS 2026 IRA limit $7,500 (irs-2026-retirement-limits.txt); SEP up to 25 percent of pay (irs-sep-plan.txt); Rev. Proc. 2025-32 single brackets 12,400/50,400/105,700 (irs-rp-2025-32.txt); ISO 2-year/1-year holding periods (irs-p525.txt). Recomputed arithmetic: $100,000 single taxable income = $16,712 tax, 16.7% effective, 22% marginal (correct); 5% nominal monthly compounding = 5.116% APY, $511.62 on $10,000 (correct); 24% monthly = 26.82% effective (correct); $10,000 at 5% for 10y = $5,000 simple / $6,288.95 annual / $6,470.09 monthly (correct). (5) YMYL/testing honesty: every brief declares basis modeled, no TESTED label, no hands-on test, finance excluded from experience section G, visible attribution 'internal analysis we modeled', no individualized advice; no fabricated clinical/lab testing, no liability block. (6) 5-signal plan present in all 11 briefs (P1 hook, top-half 3-scenario model + table, walk-away, Publisher's Take registration, calculator link); calculator-link gaps and unsourced/unreproducible items are recorded as non-blocking findings F1-F6 for reviewerGuardrails. (7) Drops: #7 exact duplicate (valid); #10 employee-vs-independent-contractor valid but weaker (see F6); #9, #11, #15 deferred on demand/KD/source grounds, consistent with 'no source, no page' (see F7). No duplicate collision and no liability block, so no second BUILD round is requested.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "medium",
+      "category": "source-gap",
+      "status": "open",
+      "routes": [
+        "/compare/cashiers-check-vs-money-order/",
+        "/compare/credit-freeze-vs-fraud-alert/"
+      ],
+      "finding": "A6 and A7 briefs contain claims not supported by saved primary text: 'fake cashier's checks are a common scam' (USPS text covers fake money orders only), 'one bureau request covers all three' and 'fraud alert is free' (not in cfpb-credit-freeze.txt; the CFPB text says a freeze needs a request to each bureau).",
+      "fix": "Source these from the FTC/CFPB pages (save to research/sources/ with URL and retrieval date) or omit; keep bank cashier's check fees as 'bank-specific'."
+    },
+    {
+      "id": "F2",
+      "severity": "medium",
+      "category": "modeling-honesty",
+      "status": "open",
+      "routes": [
+        "all A1-A11"
+      ],
+      "finding": "Briefs cite 'a saved script' for scenario figures (A1, A3, A4, A5, A10) but no script or output file exists under the run dir or evidence/ (evidence/*/cases.json holds only experience-catalog records).",
+      "fix": "WRITE must save a deterministic script plus output beside the run, list inputs/assumptions on-page, mark rates and prices as illustrative assumptions (basis modeled), and compute every published figure from it. No TESTED label, no 'we tested' wording."
+    },
+    {
+      "id": "F3",
+      "severity": "medium",
+      "category": "five-signal",
+      "status": "open",
+      "routes": [
+        "/compare/marginal-vs-effective-tax-rate/",
+        "/compare/tax-credit-vs-tax-deduction/",
+        "/compare/home-equity-loan-vs-cash-out-refinance/"
+      ],
+      "finding": "Signal 4 (matched calculator link) is missing or weak in several briefs although matching site tools exist: A3 and A2 should link /tax-bracket-calculator/; A10 links a guide, not /home-equity-loan-calculator/ or /refinance-calculator/. A6, A7, A8 have no matching calculator on the site (acceptable, but record that none exists).",
+      "fix": "Add the named calculator links in WRITE; keep inbound links (2 per route) as inspected."
+    },
+    {
+      "id": "F4",
+      "severity": "medium",
+      "category": "ymyl-accuracy",
+      "status": "open",
+      "routes": [
+        "/compare/sep-ira-vs-roth-ira/"
+      ],
+      "finding": "A9: SEP '25 percent of pay' does not apply to a self-employed owner's net earnings; saved IRS text says compensation is net earnings less half of SE tax and the plan contribution itself. SEP dollar cap is unsourced. Roth IRA phase-out must come from the saved 2026 limits release.",
+      "fix": "Use the Pub 560 self-employed calculation (effective rate 20 percent of net earnings after half of SE tax) only if Pub 560 is saved as a source; otherwise state 'up to 25 percent of eligible compensation, lower for owners' without a derived figure and omit the dollar cap. Quote Roth phase-outs from irs-2026-retirement-limits.txt."
+    },
+    {
+      "id": "F5",
+      "severity": "medium",
+      "category": "p1-hook",
+      "status": "open",
+      "routes": [
+        "/compare/home-equity-loan-vs-cash-out-refinance/"
+      ],
+      "finding": "A10 P1 hook ('costs less as a second loan unless the new refinance rate is within about 1 point of 3.5%') is not reproducible from the stated inputs; the remaining term of the existing mortgage is not defined, and equal-term comparisons favour the second loan at any refi rate at or above 3.5 percent.",
+      "fix": "Replace with a hook computed from the saved script (e.g. total interest and monthly payment for $50,000 under each path, stated term and rate assumptions), labelled illustrative. Do not state a breakeven rate unless the script derives it."
+    },
+    {
+      "id": "F6",
+      "severity": "low",
+      "category": "drop-justification",
+      "status": "open",
+      "routes": [
+        "employee-vs-independent-contractor"
+      ],
+      "finding": "Drop #10 employee-vs-independent-contractor (1300/mo, KD32) rests on /compare/1099-vs-w2/; that page has a classification FAQ (control test) but no dedicated common-law/IRS classification section, and the IRS worker-classification source was already saved (irs-worker-class.txt). Defensible but the weakest drop.",
+      "fix": "No change this run. Carry into the next comparison cycle as an enrichment of /compare/1099-vs-w2/ (add classification section) rather than a new route; do not re-propose the slug as a new page."
+    },
+    {
+      "id": "F7",
+      "severity": "low",
+      "category": "drop-justification",
+      "status": "open",
+      "routes": [
+        "prequalification-vs-preapproval",
+        "cosigner-vs-co-borrower",
+        "growth-vs-value-stocks"
+      ],
+      "finding": "Drops #9 prequalification-vs-preapproval and #15 cosigner-vs-co-borrower cite 'no retrievable primary source'; CFPB covers both topics, so the source gap is a retrieval limit, not absence of sources. Deferral is acceptable under no-source-no-page, but the cache entry should say 'deferred, retry CFPB ask URLs', not 'unsourced'.",
+      "fix": "Record as deferred (not permanently dropped) in the comparison cache; retry sourcing next cycle. #11 growth-vs-value (KD46, thin sources) and #7 (exact duplicate) are sound drops."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "PASS. A1 apr-vs-apy: no existing route; 4400/mo KD28; CFPB APR, Reg DD APY, Investor.gov sources saved; model arithmetic re-verified (5.116% APY, 26.82% effective); calculator links /apr-calculator/ and HYSA calculator exist."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "PASS. A2 tax-credit-vs-tax-deduction: no existing route (standard-vs-itemized-deduction is a different pairing); IRS credits/deductions + Rev. Proc. 2025-32 saved; 12/22/24 percent bracket scenarios consistent with source. Add tax-bracket-calculator link (F3)."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "PASS with guardrail. A3 marginal-vs-effective: no existing route; $16,712 / 16.7% hook recomputed and correct from Rev. Proc. 2025-32 thresholds saved on disk. Matched /tax-bracket-calculator/ not linked (F3); 40,000/250,000 scenarios must be computed from the saved thresholds (F2)."
+    },
+    {
+      "requirementId": "REQ-4",
+      "status": "PASS",
+      "evidence": "PASS. A4 rsu-vs-stock-options: no existing route; IRS stock-options + Pub 525 saved; illustrative $40 strike/price scenarios are labelled as assumptions; general education, no individualized advice. Script must be saved (F2)."
+    },
+    {
+      "requirementId": "REQ-5",
+      "status": "PASS",
+      "evidence": "PASS. A5 iso-vs-nso: no existing route; ISO/NSO definitions and 2y/1y holding periods verified in IRS text; AMT claims must stay tied to Pub 525/Form 6251 wording (F2)."
+    },
+    {
+      "requirementId": "REQ-6",
+      "status": "PASS",
+      "evidence": "PASS with guardrail. A6 cashiers-check-vs-money-order: no existing route, highest demand (8100/mo KD36); USPS cap/fees and 12 CFR 229.10 saved. 'Fake cashier checks are a common scam' is not in the saved sources, and bank cashier's check fees are unsourced (F1)."
+    },
+    {
+      "requirementId": "REQ-7",
+      "status": "PASS",
+      "evidence": "PASS with guardrail. A7 credit-freeze-vs-fraud-alert: no existing route; CFPB source supports 1-year initial alert, free freeze, locks no better. 'One bureau request covers all three' and 'fraud alert is free' are not in the saved CFPB text; source from FTC/CFPB fraud-alert page or omit (F1). Lowest demand (480/mo) but CPC and YMYL value justify keeping."
+    },
+    {
+      "requirementId": "REQ-8",
+      "status": "PASS",
+      "evidence": "PASS. A8 ach-vs-wire-transfer: no existing route; Fedwire 6:45 p.m. ET cutoff and irrevocability verified; bank fees correctly left 'bank-specific'."
+    },
+    {
+      "requirementId": "REQ-9",
+      "status": "PASS",
+      "evidence": "PASS with guardrail. A9 sep-ira-vs-roth-ira: no existing route (sep-ira-vs-solo-401k is a distinct pairing); $7,500 IRA limit and 25 percent SEP verified. SEP dollar cap unsourced and the self-employed effective-rate formula (net earnings less half SE tax, divided by 1+rate) must be computed from Pub 560 or omitted; Roth phase-out must be quoted from irs-2026-retirement-limits.txt (F4)."
+    },
+    {
+      "requirementId": "REQ-10",
+      "status": "PASS",
+      "evidence": "PASS with guardrail. A10 home-equity-loan-vs-cash-out-refinance: no existing route (neighbours cover HEL vs personal loan, HELOC vs HEL, cash-out vs HELOC). P1 hook claim 'within about 1 point of 3.5%' is not reproducible from the stated inputs (remaining term of the $200,000 mortgage undefined) and no script is saved; rewrite from computed output (F2/F5). Link /home-equity-loan-calculator/ and /refinance-calculator/ (F3)."
+    },
+    {
+      "requirementId": "REQ-11",
+      "status": "PASS",
+      "evidence": "PASS. A11 simple-vs-compound-interest: no existing route (compound-interest-calculator is a tool, not a comparison); $5,000 / $6,288.95 / $6,470.09 recomputed and correct; Investor.gov and CFPB sources saved."
+    }
+  ],
+  "atReviewLimit": true
+}

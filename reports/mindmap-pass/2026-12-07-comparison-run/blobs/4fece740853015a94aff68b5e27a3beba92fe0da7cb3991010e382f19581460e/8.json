@@ -1,0 +1,50 @@
+{
+ "keyword": "ach vs wire transfer",
+ "verdict": "winnable",
+ "forum_dominated": false,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [
+  "www.reddit.com",
+  "plaid.com",
+  "www.chase.com",
+  "www.citi.com",
+  "quickbooks.intuit.com",
+  "agcu.org",
+  "www.investopedia.com"
+ ],
+ "featured_snippet": null,
+ "top10_domains": [
+  "www.patriotsoftware.com",
+  "gocardless.com",
+  "www.cnbtn.com",
+  "trustpair.com",
+  "blog.mscu.net",
+  "www.linkedin.com",
+  "corp.sertifi.com"
+ ],
+ "major_domains": [],
+ "forum_domains": [
+  "www.linkedin.com"
+ ],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "organic": 9,
+  "people_also_ask": 1,
+  "related_searches": 1
+ },
+ "paa": [
+  "What is the difference between an electronic funds transfer (EFT) and a bank wire transfer?",
+  "Can wire transfers be reversed?",
+  "Is Zelle considered a wire transfer?",
+  "What is a wire transfer?",
+  "Is a wire transfer the same as ACH?",
+  "What are the disadvantages of wire transfer?"
+ ],
+ "related_searches": [
+  "Ibt vs ach crowncoins",
+  "Skrill"
+ ],
+ "recommended_shape": "standard article/guide is viable",
+ "evidence": "AI Overview present, cites www.reddit.com, plaid.com, www.chase.com, www.citi.com",
+ "se_results_count": 68
+}

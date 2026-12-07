@@ -1,0 +1,38 @@
+{
+ "keyword": "iso vs nso",
+ "verdict": "winnable",
+ "forum_dominated": false,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [],
+ "featured_snippet": null,
+ "top10_domains": [
+  "franklinmadisonadvisors.com",
+  "www.instagram.com",
+  "www.wiztax.com",
+  "westaway.com",
+  "mystartuplawyer.com",
+  "archerim.com",
+  "www.mezzi.com"
+ ],
+ "major_domains": [],
+ "forum_domains": [],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "discussions_and_forums": 1,
+  "images": 1,
+  "organic": 7,
+  "people_also_ask": 1
+ },
+ "paa": [
+  "Are ISO and NSO the same?",
+  "What is an ISO grant?",
+  "Are stock options taxed as ordinary income?",
+  "Is ISO different from ESPP?",
+  "Are NSO or ISO better?",
+  "How to convert ISO to NSO?"
+ ],
+ "related_searches": [],
+ "recommended_shape": "standard article/guide is viable",
+ "evidence": "AI Overview present",
+ "se_results_count": 95
+}

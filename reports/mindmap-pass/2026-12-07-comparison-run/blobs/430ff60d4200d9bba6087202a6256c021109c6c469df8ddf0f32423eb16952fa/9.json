@@ -1,0 +1,45 @@
+{
+ "keyword": "sep ira vs roth ira",
+ "verdict": "winnable",
+ "forum_dominated": false,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [
+  "www.thrivent.com",
+  "www.irs.gov",
+  "www.acorns.com",
+  "www.fidelity.com",
+  "www.employeefiduciary.com"
+ ],
+ "featured_snippet": null,
+ "top10_domains": [
+  "www.preferredtrustcompany.com",
+  "verifiedinvesting.com",
+  "www.robertprussocpa.com",
+  "seekingalpha.com",
+  "blog.symsolutionscpa.com"
+ ],
+ "major_domains": [],
+ "forum_domains": [],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "discussions_and_forums": 1,
+  "organic": 8,
+  "people_also_ask": 1,
+  "related_searches": 1
+ },
+ "paa": [
+  "Can you do both SEP and Roth?",
+  "What kind of IRA should a self-employed person have?",
+  "What are the disadvantages of a self-directed IRA?",
+  "What are the key differences between a Roth IRA and a self-directed IRA?",
+  "What are 11 mistakes to avoid when using a Roth IRA?",
+  "What does Dave Ramsey say about Roth IRAs?"
+ ],
+ "related_searches": [
+  "Sep ira vs roth ira reddit",
+  "Sep ira vs roth ira fidelity"
+ ],
+ "recommended_shape": "standard article/guide is viable",
+ "evidence": "AI Overview present, cites www.thrivent.com, www.irs.gov, www.acorns.com, www.fidelity.com",
+ "se_results_count": 58
+}

@@ -1,0 +1,148 @@
+{
+ "slug": "simple-vs-compound-interest",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2549,
+ "floor": 1500,
+ "input_tokens": 37048,
+ "output_tokens": 4947,
+ "thinking_tokens": null,
+ "cached_tokens": 16744,
+ "est_cost_usd": 0.035,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2549,
+  "numbers_not_in_facts": [
+   "0.09",
+   "0.12",
+   "1.09",
+   "10800",
+   "11664",
+   "181.14",
+   "18219.42",
+   "2.5",
+   "250",
+   "43219.42",
+   "6272",
+   "72",
+   "864"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    9,
+    1
+   ],
+   "applied": [
+    {
+     "id": "comparisonTable.rows[4].b",
+     "quote": "High-yield savings accounts, traditional bank CDs, credit cards, investment portfolios",
+     "replacement": "Bank savings accounts, bank certificates of deposit, credit cards",
+     "type": "unsupported",
+     "why": "High-yield savings accounts and investment portfolios are not in source."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Most standard deposit accounts at commercial banks and credit unions compound interest daily or monthly, crediting the earnings directly back to the balance.",
+     "replacement": "Traditional bank certificates of deposit compound interest over time, crediting earnings back to the balance.",
+     "type": "unsupported",
+     "why": "Commercial banks and credit unions compounding claims are not in source."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "In retail banking, institutions publish the Annual Percentage Yield (APY) alongside the nominal rate to reflect the true effect of compounding over twelve months.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Retail banking APY publishing practices are not in source."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "This comparison is not intended for consumers evaluating structured financial transactions where interest mechanics are determined by statutory amortization schedules rather than discretionary account structures.",
+     "replacement": "This comparison is not intended for consumers evaluating accounts with ongoing deposits, withdrawals, or changing interest rates.",
+     "type": "unsupported",
+     "why": "Statutory amortization schedules and discretionary account structures are not in source."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Fixed-rate residential mortgages, for instance, calculate monthly interest based on the remaining amortized balance rather than open-ended daily compounding or single-period simple interest equations.",
+     "replacement": "Our calculations do not model account fees, taxes, or auto-loan amortization schedules.",
+     "type": "unsupported",
+     "why": "Mortgage calculation rules and statutory amortization schedules are not in source."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "In addition, this analysis does not serve borrowers using a home equity line of credit (HELOC) or personal line of credit with fluctuating variable benchmark rates, where rate movements outweigh basic compounding differences.",
+     "replacement": "In addition, our modeled scenarios do not cover loans with precomputed interest charges.",
+     "type": "unsupported",
+     "why": "HELOC and personal line of credit mechanics are not in source."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Finally, individuals managing active margin debt or complex commercial revolving credit facilities should consult their loan agreements directly, as margin contracts feature daily capitalization rules that require distinct portfolio cash-flow modeling.",
+     "replacement": "Finally, this analysis does not provide individualized financial advice or account-specific recommendations.",
+     "type": "unsupported",
+     "why": "Margin debt, capitalization rules, and unlinked directives are not in source."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "If a saver requires consistent liquid cash flow to fund living expenses, purchasing a brokered certificate of deposit that pays non-compounding simple interest directly into a checking account may serve the saver better than an illiquid compounding account.",
+     "replacement": "If a saver requires regular cash payouts, purchasing a brokered certificate of deposit that pays simple interest in cash at intervals may serve the saver better than a compounding account.",
+     "type": "unsupported",
+     "why": "Checking account and living expenses claims are not in source."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "For borrowers, our verdict would shift if a simple interest loan carries substantial origination fees, prepayment penalties, or a substantially higher nominal APR than an alternative financing vehicle.",
+     "replacement": "For borrowers, our verdict would shift if a simple interest loan carries a substantially higher interest rate than an alternative financing vehicle.",
+     "type": "unsupported",
+     "why": "Origination fees and prepayment penalties are not in source."
+    },
+    {
+     "id": "disclaimerText",
+     "quote": "Consult a qualified professional before making major financial commitments.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to an outside professional without a markdown link."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2664
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 18428
+  }
+ },
+ "seconds": 178.0,
+ "response_id": "_YMWa9HxCI-_xdIPptiDiAo",
+ "generated_at": "2026-12-07T10:04:30+0000"
+}

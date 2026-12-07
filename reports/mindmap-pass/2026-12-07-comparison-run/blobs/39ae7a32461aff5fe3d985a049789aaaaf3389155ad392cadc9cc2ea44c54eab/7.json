@@ -1,0 +1,48 @@
+{
+ "keyword": "credit freeze vs fraud alert",
+ "verdict": "winnable",
+ "forum_dominated": false,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [
+  "consumer.ftc.gov",
+  "www.experian.com",
+  "www.equifax.com",
+  "www.myfico.com",
+  "finances.extension.wisc.edu",
+  "www.youtube.com"
+ ],
+ "featured_snippet": null,
+ "top10_domains": [
+  "tildify.com",
+  "www.youtube.com",
+  "identitytheft13.weebly.com",
+  "diff.wiki",
+  "www.facebook.com",
+  "prizecaravan.com",
+  "fightcybercrime.org",
+  "consumerattorneys.com"
+ ],
+ "major_domains": [],
+ "forum_domains": [
+  "www.youtube.com",
+  "www.facebook.com"
+ ],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "discussions_and_forums": 1,
+  "organic": 8,
+  "people_also_ask": 1
+ },
+ "paa": [
+  "Do I need a fraud alert and a credit freeze?",
+  "How can I lock my Experian credit report?",
+  "What's the downside of freezing your credit?",
+  "Can people steal your identity if your credit is frozen?",
+  "Does freezing my credit protect my SSN?",
+  "Do I need lifelock if my credit is frozen?"
+ ],
+ "related_searches": [],
+ "recommended_shape": "standard article/guide is viable",
+ "evidence": "AI Overview present, cites consumer.ftc.gov, www.experian.com, www.equifax.com, www.myfico.com",
+ "se_results_count": 96
+}

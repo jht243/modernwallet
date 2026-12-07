@@ -1,0 +1,139 @@
+{
+ "slug": "tax-credit-vs-tax-deduction",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1562,
+ "floor": 1500,
+ "input_tokens": 33813,
+ "output_tokens": 3525,
+ "thinking_tokens": null,
+ "cached_tokens": 16744,
+ "est_cost_usd": 0.0273,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1562,
+  "numbers_not_in_facts": [
+   "2472",
+   "30000",
+   "3352",
+   "600"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    7,
+    3
+   ],
+   "applied": [
+    {
+     "id": "comparisonTable.rows[0].b",
+     "quote": "Reduces your gross taxable income before tax rates apply",
+     "replacement": "Reduces your taxable income before tax rates apply",
+     "type": "unsupported",
+     "why": "SOURCE states a deduction reduces taxable income, not gross taxable income."
+    },
+    {
+     "id": "comparisonTable.rows[5].a",
+     "quote": "Claimed on Form 1040 regardless of itemization status",
+     "replacement": "Claimed regardless of itemization status if you qualify",
+     "type": "unsupported",
+     "why": "SOURCE does not state credits are claimed on Form 1040."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "A tax deduction reduces your adjusted gross income before your tax is computed, which means its actual cash value depends entirely on your top marginal tax bracket.",
+     "replacement": "A tax deduction reduces your taxable income before your tax is computed, which means its actual cash value depends entirely on your top marginal tax bracket.",
+     "type": "contradicted",
+     "why": "SOURCE states a deduction reduces taxable income, not adjusted gross income."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Across every income bracket, the credit significantly outpaces the deduction because no federal income tax bracket reaches 100%.",
+     "replacement": "Across every income bracket, the credit beats the deduction because no federal income tax bracket reaches 100%.",
+     "type": "unsupported",
+     "why": "SOURCE does not use \"significantly\" to describe credit savings."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Filers should consult official IRS releases rather than relying on unverified deduction proposals.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to IRS releases without a markdown link in the sentence."
+    },
+    {
+     "id": "faqs[5].answer",
+     "quote": "Taxpayers can review eligible above-the-line and itemized write-offs on the IRS website or review our tax deductions checklist to ensure they capture all qualifying expenses.",
+     "replacement": "Taxpayers can review eligible deductions on the [IRS credits and deductions](https://www.irs.gov/credits-and-deductions-for-individuals) page or review our [tax deductions checklist](/guides/tax-deductions-checklist/).",
+     "type": "unlinked-directive",
+     "why": "Directs reader to IRS website without a markdown link in the sentence."
+    },
+    {
+     "id": "disclaimerText",
+     "quote": "Tax laws and bracket thresholds change annually; verify your specific eligibility and calculations with official IRS guidance or a qualified tax professional.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to IRS guidance and professional without a markdown link."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Because federal tax rates range from 10% to 37%, a deduction saves between 10 cents and 37 cents per dollar claimed, whereas a fully usable credit saves a full 100 cents per dollar claimed.",
+     "replacement": "A deduction saves an amount equal to your marginal tax bracket per dollar claimed, whereas a fully usable credit saves a full 100 cents per dollar claimed.",
+     "type": "unsupported",
+     "why": "SOURCE brackets list 10% to 24% for 2026; 37% is not in 2026 facts."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "If you fall in the 10% bracket, a $500 deduction saves $50; in the 24% bracket, that same $500 deduction saves $120.",
+     "replacement": "In the 12% bracket, a $1,000 deduction saves $120; in the 24% bracket, that same $1,000 deduction saves $240.",
+     "type": "unsupported",
+     "why": "SOURCE output.json and facts model $1,000 and $4,000 claims, not $500 amounts."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "A credit of $500 saves the full $500 in either bracket, provided you have at least $500 in tax liability or the credit is fully refundable.",
+     "replacement": "A credit of $1,000 saves the full $1,000 in either bracket, provided you have at least $1,000 in tax liability or the credit is fully refundable.",
+     "type": "unsupported",
+     "why": "SOURCE output.json and facts model $1,000 claims, not $500."
+    }
+   ],
+   "deleted_final": 3,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 1617
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 15618
+  }
+ },
+ "seconds": 162.6,
+ "response_id": "lm0Wa4fMCsWDuMYPj9zC-Q4",
+ "generated_at": "2026-12-07T08:28:40+0000"
+}

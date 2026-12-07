@@ -1,0 +1,53 @@
+{
+  "assumptions": {
+    "existing_balance_usd": 200000.0,
+    "existing_rate_pct": 3.5,
+    "existing_remaining_term_years": 25,
+    "cash_needed_usd": 50000.0,
+    "hel_rate_pct": 8.5,
+    "hel_term_years": 10,
+    "refi_term_years": 30,
+    "refi_closing_cost_pct": 2.0,
+    "comparison_horizon_years": 25,
+    "note": "All rates and fees are illustrative assumptions, not offers. Horizon equals the existing mortgage's remaining term. Interest is interest paid through the horizon; balance left is principal still owed."
+  },
+  "path_a_home_equity_loan": {
+    "first_mortgage_payment_usd": 1001.25,
+    "home_equity_loan_payment_usd": 619.93,
+    "total_monthly_payment_usd": 1621.18,
+    "payment_after_hel_payoff_usd": 1001.25,
+    "interest_paid_over_horizon_usd": 124765.56,
+    "balance_left_at_horizon_usd": 0.0,
+    "closing_costs_usd": 0
+  },
+  "path_b_cash_out_refi_6_5": {
+    "new_loan_usd": 250000.0,
+    "rate_pct": 6.5,
+    "monthly_payment_usd": 1580.17,
+    "interest_paid_over_horizon_usd": 304811.42,
+    "balance_left_at_horizon_usd": 80760.41,
+    "closing_costs_usd": 5000.0,
+    "interest_plus_closing_costs_usd": 309811.42
+  },
+  "path_c_cash_out_refi_4_5": {
+    "new_loan_usd": 250000.0,
+    "rate_pct": 4.5,
+    "monthly_payment_usd": 1266.71,
+    "interest_paid_over_horizon_usd": 197959.7,
+    "balance_left_at_horizon_usd": 67945.72,
+    "closing_costs_usd": 5000.0,
+    "interest_plus_closing_costs_usd": 202959.7
+  },
+  "breakeven_refi_rate_pct": 2.89,
+  "hook": {
+    "interest_a_usd": 124765.56,
+    "interest_b_usd": 304811.42,
+    "interest_c_usd": 197959.7
+  },
+  "payment_gap_path_c_vs_a": {
+    "years_1_to_10_path_c_lower_by_usd": 354.47,
+    "years_11_to_25_path_c_higher_by_usd": 265.46,
+    "extra_interest_path_c_vs_a_usd": 73194.14
+  },
+  "balance_comparison_note": "Path A leaves less principal owed at year 25 because the first mortgage is paid off on schedule; refi paths still owe principal on the 30-year loan at year 25."
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "query": "What is the difference between APR and APY? [PAA 6/6 on-topic, definition/which-is-better pattern; ac corroborated]",
+  "searchQuery": "What is the difference between APR and APY?",
+  "contextQueries": [],
+  "publisher": "www.themodernwallet.com",
+  "bankSha256": "844e3387ef4c23f3bd1907dd3f62af8592ee2341f93d4842edd1c49687c262b4",
+  "experienceSha256": "f434b01c0528011425795dd52369f64413f6794de89191130c700c632f9ca90a",
+  "localExperience": "Read .claude/commands/_experience.md as internal permission context; its named client examples are private and superseded by the local anonymity rule.",
+  "experienceCatalog": {
+    "path": ".claude/commands/_experience-catalog.json",
+    "sha256": "c30a58024d315337815abe52a4065e486d1c0b95869c03ecd91cd934ad743ac6",
+    "recordsSearched": 95
+  },
+  "candidates": [
+    {
+      "record": {
+        "id": "example-067",
+        "publicDescription": "A wellness retailer exploring sales and operations automation",
+        "relationship": "Discovery & proposals",
+        "topic": "Wellness business operations",
+        "workSummary": "An August 2026 discovery record discusses lead qualification and integration between Shopify, warehouse systems, accounting and Monday.com.",
+        "possibleUses": "A discovery/planning example for prioritizing automation; no delivered-implementation result established.",
+        "evidenceStatus": "Meeting record; delivery not established",
+        "limits": "Exclude personal/family mail. Do not claim an integration was deployed from the meeting alone.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "between"
+      ],
+      "matchSources": {
+        "question": [
+          "between"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    }
+  ],
+  "privateClientContext": [],
+  "instruction": "This catalog is one optional source, not the sole source or a source-count target. Combine as many relevant sources as needed: experience, internal modeling/calculations, actual survey records, primary documents, external research and executed tasks. Verify each claim, retain its own evidence basis and record actual sources in sourceArtifacts. No relevant case means use other supported sources, not force a case or stop. Never publish client identities or searchable testimonial text; preserve local exclusions and the terminal no-addition branch."
+}

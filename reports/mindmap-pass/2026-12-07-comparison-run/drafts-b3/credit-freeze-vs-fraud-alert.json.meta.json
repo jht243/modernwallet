@@ -1,0 +1,261 @@
+{
+ "slug": "credit-freeze-vs-fraud-alert",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: RuntimeError: every anthropic key in the pool failed: CONTENT_ANTHROPIC_KEY: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. ",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2766,
+ "floor": 1500,
+ "input_tokens": 33082,
+ "output_tokens": 4519,
+ "thinking_tokens": null,
+ "cached_tokens": 16744,
+ "est_cost_usd": 0.0305,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2766,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    19,
+    8,
+    1
+   ],
+   "applied": [
+    {
+     "id": "comparisonTable.rows[3].b",
+     "quote": "Promptly placed upon electronic or phone notification",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state phone or online placement speed for fraud alerts."
+    },
+    {
+     "id": "comparisonTable.rows[4].b",
+     "quote": "Processed upon mail verification",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state mail placement speed for fraud alerts."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Both protections cost $0 under federal oversight.",
+     "replacement": "A credit freeze costs $0 by law, while the CFPB lists no fee for alerts.",
+     "type": "unsupported",
+     "why": "Addendum specifies alert cost is not listed as $0, but no fee listed."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "When a freeze is active, any lender querying your file receives a notice that access is blocked, preventing unauthorized approvals even if a criminal has your Social Security number.",
+     "replacement": "When a freeze is active, prospective creditors cannot access your file, preventing unauthorized account openings even if a criminal has your Social Security number.",
+     "type": "unsupported",
+     "why": "SOURCE states freeze prevents access, not that lenders receive a blocked notice."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "You can permanently lift the freeze or request a temporary lift for a specific timeframe or specific creditor.",
+     "replacement": "You can permanently lift the freeze or request a temporary lift for a specific timeframe specified by you.",
+     "type": "unsupported",
+     "why": "SOURCE mentions lifting for a specified period of time, not a specific creditor."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Creditors must take reasonable steps to confirm that you are the person submitting the application, such as contacting you at a designated telephone number.",
+     "replacement": "Creditors must take reasonable steps to confirm your identity before opening an account, issuing a card, or raising a limit.",
+     "type": "unsupported",
+     "why": "SOURCE does not state phone contact for initial fraud alerts."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "For servicemembers deploying overseas, an active-duty alert offers 12 months of protection and removes your name from prescreened credit card offers for two years.",
+     "replacement": "For servicemembers, an active-duty alert offers 12 months of protection.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention deploying overseas or removing prescreened offers for two years."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Government entities, including child support agencies and law enforcement operating under court orders, retain access to your report.",
+     "replacement": "Certain government entities, such as child support agencies, retain access to your report.",
+     "type": "unsupported",
+     "why": "SOURCE mentions child support agencies, not law enforcement under court orders."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "If an employer or prospective landlord requests your credit history, an active security freeze may not automatically block them, or they may request that you unfreeze the report so their third-party screening vendors can complete their reviews.",
+     "replacement": "The federal law requiring free security freezes does not apply to requests for employment, tenant-screening, or insurance purposes.",
+     "type": "unsupported",
+     "why": "SOURCE only states the free-freeze law excludes employment, tenant, or insurance purposes."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Bureaus market locks through mobile apps that allow users to toggle file access on and off with a single tap.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention mobile apps or toggling file access on and off."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Proprietary lock services are subject to the terms of service drafted by the bureaus themselves, which may include binding arbitration clauses and liability limits.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention terms of service, arbitration clauses, or liability limits."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Neither a freeze nor a fraud alert hides, suppresses, or eliminates late payments, collection accounts, or public records that are legally reported.",
+     "replacement": "Neither a freeze nor a fraud alert alters existing entries on your credit file.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention late payments, collection accounts, or public records."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Those looking to fix factual errors must navigate the formal credit dispute process rather than relying on security freezes.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention a formal credit dispute process."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Our general recommendation to prefer a credit freeze for long-term security would change if you are an active-duty servicemember deploying abroad.",
+     "replacement": "Our general recommendation to prefer a credit freeze for long-term security would change if you are a servicemember eligible for an active-duty alert.",
+     "type": "unsupported",
+     "why": "SOURCE states servicemember, not deploying abroad."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "It lasts 12 months, requires only one contact, exempts you from prescreened credit card offers for two years, and places a legal duty on lenders to verify identity without requiring you to manage multiple unfreeze PINs while stationed in areas with limited internet access.",
+     "replacement": "An active-duty alert lasts 12 months and requires contacting only one nationwide bureau.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention prescreened offers for active duty, PINs, or limited internet."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "While electronic and telephone lift requests must take effect within 1 hour, managing temporary lifts takes planning and requires keeping track of your authentication credentials for all 3 nationwide bureaus.",
+     "replacement": "While electronic and telephone lift requests must take effect within 1 hour, managing temporary lifts requires submitting separate lift requests to each nationwide bureau.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention tracking authentication credentials."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "It does not stop a thief from making unauthorized charges on your existing credit card accounts, raiding your checking account, filing a fraudulent tax return in your name, or using your medical insurance information.",
+     "replacement": "It does not stop a thief from making unauthorized charges on your existing credit card accounts or taking over existing accounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention tax returns or medical insurance information."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "However, it does not stop criminals from attempting to use your Social Security number for tax fraud, employment fraud, or government benefits scams.",
+     "replacement": "However, it does not stop thieves from misusing your existing accounts.",
+     "type": "unsupported",
+     "why": "Addendum specifies not to claim more than stopping existing-account fraud; tax/benefits scams unmentioned."
+    },
+    {
+     "id": "faqs[5].answer",
+     "quote": "You do not need a paid identity protection subscription like LifeLock simply because you have a credit freeze in place.",
+     "replacement": "You do not need a paid subscription service simply because you have a credit freeze in place.",
+     "type": "unsupported",
+     "why": "Addendum directs not to name or evaluate any paid service."
+    },
+    {
+     "id": "introText",
+     "quote": "A fraud alert lasts up to 1 year and takes 1 request, while a credit freeze takes 3 requests and stays until you lift it, and both cost $0.",
+     "replacement": "A fraud alert lasts up to 1 year and takes 1 request, while a credit freeze takes 3 requests and stays until you lift it, costing $0 while the CFPB lists no fee for an alert.",
+     "type": "unsupported",
+     "why": "SOURCE forbids claiming alert costs $0; states CFPB lists no fee"
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "If managing 21 separate bureau interactions creates too much friction for your financing schedule, an initial fraud alert is the superior operational choice.",
+     "replacement": "If managing 21 separate bureau interactions creates too much friction for your financing schedule, an initial fraud alert requires only 1 request.",
+     "type": "unsupported",
+     "why": "SOURCE does not call an initial fraud alert the superior operational choice"
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "This protection is designed for individuals who have already suffered measurable compromises of their personal data.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state extended alerts are designed for measurable compromises"
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "While a credit lock functions through a private contract between you and the specific credit bureau, a security freeze is guaranteed and protected by federal statute.",
+     "replacement": "While credit locks are offered for a fee, a security freeze is free and you have a right to it by law.",
+     "type": "unsupported",
+     "why": "SOURCE does not state credit locks function through private contracts"
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "This analysis also does not apply to individuals attempting to remove accurate, negative historical entries from their credit histories.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state rules for removing accurate negative historical entries"
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Neither a freeze nor a fraud alert alters existing entries on your credit file.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state freezes or alerts leave historical entries unaltered"
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "In that situation, an active-duty fraud alert is the superior tool.",
+     "replacement": "In that situation, an active-duty fraud alert applies.",
+     "type": "unsupported",
+     "why": "SOURCE does not call an active-duty fraud alert a superior tool"
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Under those conditions, filing an extended fraud alert provides deep, specialized legal remedies that surpass an initial one-year alert.",
+     "replacement": "Under those conditions, an extended fraud alert provides seven years of protection and two free credit reports per bureau.",
+     "type": "unsupported",
+     "why": "SOURCE does not state extended alerts provide deep remedies that surpass initial alerts"
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "You can protect your Experian file for free by requesting a statutory security freeze through the Experian website or by calling their phone service.",
+     "replacement": "You can protect your credit files for free by requesting a statutory security freeze at each nationwide credit reporting company through their websites.",
+     "type": "unsupported",
+     "why": "SOURCE forbids giving Experian URLs or steps beyond freezing through company websites generally."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2997
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 15536
+  }
+ },
+ "seconds": 327.5,
+ "response_id": "O3wWa5SqJv7mytMPqZjO6AQ",
+ "generated_at": "2026-12-07T09:33:53+0000"
+}

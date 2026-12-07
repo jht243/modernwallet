@@ -22144,6 +22144,1584 @@ export const COMPARISONS: ComparisonEntry[] = [
       }
     ],
     "relatedComparisons": []
+  },
+  // ── mindmap-pass 2026-12-07-comparison: apr-vs-apy ──
+  {
+    "updated": "2026-12-07",
+    "slug": "apr-vs-apy",
+    "title": "APR vs APY: Which Rate Shows the Real Cost or Yield?",
+    "metaDescription": "APR measures borrowing costs before compounding while APY measures deposit earnings with compounding. See formulas, side-by-side math, and modeled scenarios.",
+    "targetKeyword": "apr vs apy",
+    "optionA": "APR (Annual Percentage Rate)",
+    "optionB": "APY (Annual Percentage Yield)",
+    "segment": "Banking & Lending",
+    "h1": "APR vs APY: Which Rate Shows the Real Cost or Yield?",
+    "introText": "Annual Percentage Rate (APR) measures the simple annual cost of borrowing credit, while Annual Percentage Yield (APY) measures the total return earned on a deposit including the effect of interest compounding. On a $10,000 balance at a 5.00% nominal rate compounded monthly, an account earns $511.62 in one year, which produces a 5.116% APY.\n\nWhenever interest compounds more than once a year, APY is strictly higher than the nominal rate. For credit cards and loans, lenders publish APR to state the annualized cost under disclosure rules from the [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/). For savings accounts and certificates of deposit, financial institutions state APY so depositors can evaluate actual annual returns.\n\nEvaluating financial products requires knowing which rate standard governs the transaction. A borrower looking only at a nominal interest rate misses mandatory loan fees rolled into the APR, while a saver ignoring compounding frequency underestimates the total yield.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Primary Role",
+          "a": "Measures the cost of borrowing credit, including required finance charges and fees",
+          "b": "Measures the real investment return on deposited funds over a one-year period"
+        },
+        {
+          "dimension": "Compounding Effect",
+          "a": "Excludes compounding growth over time in its base annual rate formula",
+          "b": "Includes compounding frequency (annual, monthly, or daily) directly in the yield"
+        },
+        {
+          "dimension": "Federal Regulatory Rule",
+          "a": "Governed by CFPB Regulation Z (section 1026.22)",
+          "b": "Governed by CFPB Regulation DD (12 CFR Part 1030) Truth in Savings disclosures"
+        },
+        {
+          "dimension": "Associated Account Types",
+          "a": "Credit cards, auto loans, and personal loans",
+          "b": "High-yield savings accounts, money market accounts, checking accounts, and CDs"
+        },
+        {
+          "dimension": "Relative Size for Same Rate",
+          "a": "Lower than APY whenever interest compounds more than once per calendar year",
+          "b": "Higher than APR whenever interest compounds more than once per calendar year"
+        },
+        {
+          "dimension": "Fee Inclusion",
+          "a": "Reflects upfront origination fees and prepaid finance charges on consumer loans",
+          "b": "Excludes general deposit account maintenance fees"
+        }
+      ]
+    },
+    "verdict": "Before you open a savings account or sign a loan, convert every deposit quote to APY and read the Regulation Z finance charge disclosure, then compare APR vs APY only within the same product type.",
+    "verdictHeading": "Your Next Step",
+    "tableHeading": "Key Differences: APR vs. APY",
+    "disclaimerText": "This material is for educational purposes only and does not constitute individualized financial, investment, or legal advice. All calculations reflect illustrative modeled assumptions rather than specific promotional offers. Federal disclosure standards are set by the [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/).",
+    "sections": [
+      {
+        "heading": "Quick Answer: How APR and APY Differ",
+        "content": "APR reflects the simple annual cost of borrowing money, whereas APY reflects the effective annual return earned on savings with compounding interest included. Federal disclosure rules require financial institutions to separate these two metrics by product type. [CFPB Regulation Z 1026.22](https://www.consumerfinance.gov/rules-policy/regulations/1026/22/) defines APR as a measure of the cost of credit, expressed as a yearly rate, that relates the amount and timing of value received by the consumer to the amount and timing of payments made. In contrast, [CFPB Regulation DD](https://www.consumerfinance.gov/rules-policy/regulations/1030/) governs deposit accounts under Truth in Savings rules, requiring banks to disclose annual percentage yield, interest rates, minimum-balance requirements, and fee schedules so consumers can compare yields on an identical footing.\n\nThe difference becomes clear when comparing identical nominal numbers. If a savings account advertises a 5.00% nominal rate without compounding, it generates exactly $500.00 on a $10,000 balance over twelve months. Once that same 5.00% rate compounds monthly, the balance generates $511.62 over the year, establishing an effective APY of 5.116%. If compounding occurs daily across 365 days, total earned interest reaches $512.67, producing a 5.127% APY."
+      },
+      {
+        "heading": "Three Scenarios Compared: Deposit Yields, Credit Cards, and Installment Loans",
+        "content": "In our internal analysis, we modeled three scenarios using CFPB Regulation Z, CFPB Regulation DD, and Investor.gov sources and saved the script and output. Inputs: a $10,000 balance, illustrative nominal rates (not current offers), no deposits or withdrawals, and no penalty fees. The deposit uses APY = (1 + r/n)^n - 1. The card compounds a 2.00% monthly rate. The loan has a 6.00% note rate, a 1.00% origination fee ($100) deducted from proceeds so you receive $9,900, and 60 monthly payments of $193.33. Read the formulas and method on our [methodology page](/methodology/).\n\n| Product & Scenario | Stated Rate | Compounding / Terms | Effective Rate / APY / APR | Interest Earned or Paid |\n| :--- | :--- | :--- | :--- | :--- |\n| Deposit ($10,000) | 5.00% nominal | Annual (n=1) | 5.000% APY | $500.00 earned |\n| Deposit ($10,000) | 5.00% nominal | Monthly (n=12) | 5.116% APY | $511.62 earned |\n| Deposit ($10,000) | 5.00% nominal | Daily (n=365) | 5.127% APY | $512.67 earned |\n| Credit card ($10,000) | 24.00% APR | Monthly (2.00% periodic rate) | 26.82% effective | $2,682.42 paid (vs $2,400 simple) |\n| Credit card ($10,000) | 29.00% APR | Monthly (2.42% periodic rate) | 33.18% effective | $3,318.26 paid (vs $2,900 simple) |\n| Personal loan ($10,000) | 6.00% note rate, 1.00% fee ($100) | 60 payments of $193.33, $9,900 received | 6.419% APR | $11,599.68 paid in total |\n\nMonthly compounding adds $11.62 over annual compounding on the deposit, the card costs 26.82 percent instead of 24 percent, and the $100 fee lifts the loan from 6.00 percent to a 6.419 percent APR. You can test your own fee and term with our [APR calculator](/apr-calculator/).\n\nWhen to walk away (counterexample): Walk away from any comparison that sets a nominal rate against an APY. Account A pays 4.95% compounded daily, which is a 5.074% APY. Account B quotes a flat 5.000% APY. A saver who compares 4.95% with 5.000% picks Account B, yet Account A earns $7.42 more per $10,000 each year."
+      },
+      {
+        "heading": "APR vs APY Side by Side: How the Math Operates",
+        "content": "The mathematical foundation separating APR and APY centers on the compounding frequency formula and fee adjustments. Referencing the [Investor.gov APY glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary/annual-percentage-yield-apy) entry, annual percentage yield is modeled in our own calculation using the formula APY = (1 + r/n)^n - 1, where r represents the nominal stated interest rate and n represents the number of compounding periods in a single year. Because the term (1 + r/n)^n raises the periodic interest multiplier to an exponent greater than one, the resulting yield exceeds the nominal rate whenever n is greater than one.\n\nFor consumer installment credit, APR performs an additional task beyond measuring nominal interest: it incorporates upfront financing charges. Under Regulation Z, the APR relates the net funds disbursed to the required schedule of periodic payments. When a lender charges an origination fee, that fee is deducted from the loan proceeds delivered to the borrower, but the monthly payment schedule remains based on the full initial face amount. This lowers the net value received by the consumer and pushes the true actuarial APR above the contract note rate.\n\nFor deposit accounts, Regulation DD helps consumers comparison-shop deposit accounts. Regulation DD requires institutions to disclose annual percentage yield, interest rates, minimum-balance requirements, account-opening disclosures, and fee schedules.\n\nThe spread between simple APR and compounding APY changes across rate environments. At a 1.00% nominal rate with monthly compounding, the effective APY is 1.005%, a gap of 0.005 percentage points. At 5.00% the APY is 5.116%, a gap of 0.116 points. At 10.00% it is 10.471%, a gap of 0.471 points. At 24.00% the effective rate is 26.82%, a gap of about 2.82 points. You can project deposit earnings with our [high yield savings calculator](/investing/high-yield-savings-calculator/)."
+      },
+      {
+        "heading": "When to Walk Away and What Would Change Our Answer",
+        "content": "Understanding the limits of APR and APY keeps you from making costly financial errors. While APR standardizes credit comparisons and APY standardizes deposit comparisons, neither figure captures the complete legal picture of an account on its own.\n\nFirst, skip relying on APY when an account assesses ongoing administrative maintenance fees or balance penalties. Regulation DD requires institutions to publish comprehensive fee schedules alongside the APY disclosure. A deposit with a lower APY can still win if fees or minimums change the net result.\n\nSecond, skip relying solely on APR if you intend to carry revolving credit card balances month to month. Credit card APR disclosures represent nominal annualized figures rather than compounding interest totals. Because credit card issuers apply interest charges on daily or monthly billing cycles, carrying balances over extended periods forces you to pay interest on interest. The actual annual cost of revolving card debt matches the effective annual rate rather than the nominal APR.\n\nWhat would change our answer: fees. A $1,000 balance at a 5.00% APY earns $50.00 a year. If that account charges a $12 monthly fee ($144 a year), you lose $94.00 net, while a fee-free account at 4.50% APY nets $45.00. Read the fee schedule that [Regulation DD](https://www.consumerfinance.gov/rules-policy/regulations/1030/) requires before you compare APY figures."
+      },
+      {
+        "heading": "Our Takeaway: How to Choose the Right Metric",
+        "content": "Based on our internal cost modeling and regulatory analysis, use APY whenever evaluating where to put your money, and use APR whenever evaluating where to borrow it. APY provides the single reliable benchmark for deposit accounts because it accounts for the compound interest schedule. APR provides the standard for personal loans, auto loans, and credit cards because it wraps upfront origination fees into an annualized percentage.\n\nWhen reviewing deposit options, never compare a nominal APR-style base rate directly against an APY quote. Standardize every option to its underlying APY using compounding math. When reviewing consumer loans, examine the finance charges disclosed under Regulation Z to identify whether origination fees explain why the loan APR exceeds the note rate. To explore current credit card financing ranges and understand benchmark pricing, review our overview on [what counts as a good APR for a credit card](/guides/good-apr-for-credit-card/)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is APY APR?",
+        "answer": "APY APR refers to the two main regulatory standards used in banking to express interest rates. APR measures the annualized borrowing cost of a loan or credit card without compounding, while APY measures the total annual return earned on a savings or deposit account with compounding interest included."
+      },
+      {
+        "question": "What is the difference between rate of interest and APR?",
+        "answer": "The interest rate is the base percentage a lender charges on the borrowed principal balance. The APR includes both that base interest rate and required finance charges, such as origination fees, expressing the total annual borrowing expense."
+      },
+      {
+        "question": "What is 5% APY on $1000?",
+        "answer": "A 5% APY on a $1,000 deposit earns exactly $50.00 in interest over one year. Because APY already includes the mathematical effect of compounding interest, you multiply the initial principal by 0.05 to find the final annual return of $1,050.00."
+      },
+      {
+        "question": "Which APR is good?",
+        "answer": "A good credit card APR sits at or below the market average, which our [good APR for credit card guide](/guides/good-apr-for-credit-card/) puts at about 21% as of 2026, citing the Federal Reserve G.19 report. That guide treats anything below 15% as strong and anything above the high 20s as expensive. Our model prices a 24% APR at an effective 26.82% when the balance compounds monthly."
+      },
+      {
+        "question": "Is 29% APR really high?",
+        "answer": "Yes. Our [good APR for credit card guide](/guides/good-apr-for-credit-card/) calls anything above the high 20s expensive and cites a market average near 21%. At 29% APR with monthly compounding, our model gives an effective annual rate of 33.18%, so a $10,000 balance carried for 12 months accrues $3,318.26 in interest instead of the $2,900.00 the nominal rate suggests. Paying the balance in full each month avoids that interest."
+      },
+      {
+        "question": "What bank has the best APR?",
+        "answer": "Interest rates and promotional terms change frequently across commercial banks and credit unions. Under CFPB Regulation DD, every bank is legally required to disclose its current annual percentage yield, fee schedule, and minimum balance requirements, so you should compare active Truth in Savings disclosure tables to locate the most competitive yield."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CFPB Regulation Z 12 CFR § 1026.22 - Determination of Annual Percentage Rate",
+        "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/22/"
+      },
+      {
+        "label": "CFPB Regulation DD 12 CFR Part 1030 - Truth in Savings",
+        "url": "https://www.consumerfinance.gov/rules-policy/regulations/1030/"
+      },
+      {
+        "label": "Investor.gov Glossary: Annual Percentage Yield (APY)",
+        "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/annual-percentage-yield-apy"
+      }
+    ],
+    "relatedComparisons": [],
+    "calculatorLinks": [
+      {
+        "label": "APR Calculator",
+        "href": "/apr-calculator/"
+      },
+      {
+        "label": "High Yield Savings Calculator",
+        "href": "/investing/high-yield-savings-calculator/"
+      }
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "note": "A 1% origination fee on a $10,000 loan adds $100 to your cost and lifts a 6.00% note rate to a 6.419% APR, so the headline rate alone understates what you pay. On the deposit side, a $12 monthly fee turns a 5.00% APY into a $94 loss on a $1,000 balance, so read the fee schedule before you read the rate.",
+      "reviewedDate": "December 7, 2026"
+    }
+  },
+  // ── mindmap-pass 2026-12-07-comparison: tax-credit-vs-tax-deduction ──
+  {
+    "updated": "2026-12-07",
+    "slug": "tax-credit-vs-tax-deduction",
+    "title": "Tax Credit vs Tax Deduction: Which Saves More in 2026?",
+    "metaDescription": "A tax credit cuts your tax bill dollar for dollar, while a tax deduction only lowers taxable income. See exact 2026 dollar savings and compare both.",
+    "targetKeyword": "tax credit vs tax deduction",
+    "optionA": "Tax Credit",
+    "optionB": "Tax Deduction",
+    "segment": "Taxes",
+    "h1": "Tax Credit vs Tax Deduction: Which Saves More in 2026?",
+    "introText": "A tax credit cuts your final tax bill dollar for dollar, whereas a tax deduction lowers your taxable income so it only saves your marginal tax rate times the deduction amount. For a single filer in 2026, a $1,000 tax credit lowers your bill by $1,000, while a $1,000 deduction lowers it by $120 in the 12% bracket. Because a credit directly wipes out tax you owe rather than just shielding a slice of your earnings from calculation, a credit delivers more cash savings than an equal-sized deduction in every tax bracket below 100%, as long as you owe at least that much tax or the credit is refundable.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Direct Target",
+          "a": "Reduces your final tax liability dollar for dollar",
+          "b": "Reduces your taxable income before tax rates apply"
+        },
+        {
+          "dimension": "Dollar Value of a $1,000 Claim (12% Bracket)",
+          "a": "$1,000 reduction in tax owed",
+          "b": "$120 reduction in tax owed"
+        },
+        {
+          "dimension": "Dollar Value of a $1,000 Claim (22% Bracket)",
+          "a": "$1,000 reduction in tax owed",
+          "b": "$220 reduction in tax owed"
+        },
+        {
+          "dimension": "Dollar Value of a $1,000 Claim (24% Bracket)",
+          "a": "$1,000 reduction in tax owed",
+          "b": "$240 reduction in tax owed"
+        },
+        {
+          "dimension": "Dollar Value of a $1,000 Claim (Married Filing Jointly, $151,000)",
+          "a": "$1,000 reduction in tax owed",
+          "b": "$220 reduction in tax owed (single filers at the same income save $240)"
+        },
+        {
+          "dimension": "Refundability",
+          "a": "Refundable credits can pay out cash even if tax owed is zero; nonrefundable credits stop at zero",
+          "b": "Cannot produce a refund on their own beyond wiping out taxable income"
+        },
+        {
+          "dimension": "Filing Dependency",
+          "a": "Claimed regardless of itemization status if you qualify",
+          "b": "Itemized deductions must beat the standard deduction ($16,100 single for 2026), while above-the-line deductions such as IRA or HSA contributions do not"
+        }
+      ]
+    },
+    "verdict": "Based on our internal modeling, a tax credit beats a tax deduction of equal size in every federal income tax bracket below 100%, provided you owe at least that much tax or the credit is refundable. Credits are also limited by eligibility rules, income phase-outs and refundability ceilings, and an itemized deduction saves nothing unless your itemized total beats the $16,100 standard deduction for single filers ($32,200 for joint filers). Before you file, list each credit you qualify for and each deduction you can claim, then compare the dollars each one saves at your bracket using our tax credit vs tax deduction table.",
+    "verdictHeading": "Our Takeaway",
+    "tableHeading": "Key Differences: Tax Credit vs. Tax Deduction",
+    "disclaimerText": "This article is for informational purposes only and does not constitute individual tax, legal, or financial advice.",
+    "sections": [
+      {
+        "heading": "Tax Credit vs. Tax Deduction: Direct Mechanical Differences",
+        "content": "A tax credit subtracts directly from the total tax bill you owe the federal government after applying all statutory brackets. According to the [Internal Revenue Service (IRS) credits and deductions](https://www.irs.gov/credits-and-deductions-for-individuals) page, you claim credits and deductions when you file your tax return to lower your tax liability. A tax deduction reduces your taxable income before your tax is computed, which means its actual cash value depends entirely on your top marginal tax bracket. For example, if you claim the [2026 Child Tax Credit](/guides/child-tax-credit-explained/), that credit directly offsets your calculated tax balance dollar for dollar. In contrast, if you claim a deduction such as an itemized gift using a [charitable donation tax deduction calculator](/charitable-donation-tax-deduction-calculator/), the deduction only trims the volume of earnings subject to bracket rates. A deduction saves an amount equal to your marginal tax bracket per dollar claimed, whereas a fully usable credit saves a full 100 cents per dollar claimed."
+      },
+      {
+        "heading": "Three Scenarios Compared: Exact Dollar Savings in 2026",
+        "content": "In our internal analysis, we modeled three scenarios using IRS sources and saved the script and output. Inputs: a single filer, the 2026 brackets in the [Rev. Proc. 2025-32 tables](https://www.irs.gov/irb/2025-45_IRB), a $1,000 claim, and federal income tax only. Read the method on our [methodology page](/methodology/) or test your own numbers with our [tax bracket calculator](/tax-bracket-calculator/).\n\n| Filer Scenario | Taxable Income Before | Tax Before Claim | Saved by $1,000 Deduction | Saved by $1,000 Credit | Credit Advantage |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| Single, 12% bracket | $31,000 | $3,472.00 | $120.00 | $1,000.00 | $880.00 |\n| Single, 22% bracket | $81,000 | $12,532.00 | $220.00 | $1,000.00 | $780.00 |\n| Single, 24% bracket | $151,000 | $28,838.00 | $240.00 | $1,000.00 | $760.00 |\n| Married filing jointly, 22% bracket | $151,000 | $22,644.00 | $220.00 | $1,000.00 | $780.00 |\n\nThe deduction saves your bracket rate times $1,000, so it saves $120, $220 or $240 for a single filer. The credit saves $1,000 in every row. A married couple filing jointly at the same $151,000 sits in the 22% bracket, which runs to $211,400, so its deduction saves $220 instead of $240.\n\nWhen to walk away (counterexample): Walk away from the idea that a credit always pays its full face value. If you owe $400 in federal income tax and claim a $1,000 nonrefundable credit, you save $400 and the other $600 goes unused. Only a refundable credit pays the rest as cash. In the same way, a $1,000 itemized deduction saves $0 when your itemized total of $13,000 stays below the $16,100 standard deduction."
+      },
+      {
+        "heading": "Above-the-Line Deductions Skip the Itemizing Test",
+        "content": "The IRS lists deductions you can take whether you take the standard deduction or itemize, including IRA contributions, health savings account (HSA) contributions, student loan interest, teacher expenses and penalties on early withdrawals from savings. These are often called above-the-line deductions because they reduce your income before you choose between the standard and itemized methods.\n\nIn our model, a $1,000 IRA or HSA deduction at $31,000 of taxable income saves $120, and at $81,000 it saves $220, even for a filer who takes the standard deduction. The same $1,000 given to charity saves $0 when your itemized deductions stay below the standard deduction. If you only itemize in some years, check which of your deductions belong above the line first, and review the longer list in our [tax deductions checklist](/guides/tax-deductions-checklist/)."
+      },
+      {
+        "heading": "Partly Refundable Credits and Income Phase-Outs",
+        "content": "Credits are not always all-or-nothing. For 2026 the adoption credit can reach $17,670, but only $5,120 of it can be refunded, according to the [IRS 2026 inflation adjustments](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill). In our model, a filer who owes $3,000 in tax and claims the full credit offsets the $3,000 and receives the $5,120 refundable portion, a modeled benefit of $8,120. We did not model any leftover credit.\n\nIncome phase-outs also limit both tools. The [Rev. Proc. 2025-32 tables](https://www.irs.gov/irb/2025-45_IRB) begin phasing out the adoption credit at modified adjusted gross income (MAGI) above $265,080 and end it at $305,080. The $6,000 senior deduction for people age 65 and older phases out above $75,000 of MAGI, or $150,000 for joint filers. A credit or deduction that looks large on paper can shrink to nothing at higher incomes."
+      },
+      {
+        "heading": "When to Walk Away: The Standard Deduction Test",
+        "content": "Itemized deductions are worthless if your total itemized deductions do not exceed the basic standard deduction. In 2026, the standard deduction is $16,100 for single filers and $32,200 for married couples filing jointly. In our counterexample model, a single filer with $12,000 in existing itemized deductions who donates an extra $1,000 to charity reaches $13,000 in itemized deductions. Because $13,000 remains below the $16,100 standard deduction, the taxpayer claims the standard deduction, so that extra $1,000 saves exactly $0. Read our guide comparing [standard vs itemized deduction](/compare/standard-vs-itemized-deduction/) to see whether tracking itemized expenses saves anything at your income level.\n\nWhat would change our answer: a refundable credit, an above-the-line deduction, or a different filing status would shift the dollars saved in each row."
+      },
+      {
+        "heading": "Who This Comparison Is Not For",
+        "content": "This comparison does not fit a filer with no federal tax liability who hopes a deduction will help. A deduction saves $0 when there is no tax to reduce, while a refundable credit can still pay out. It also does not fit anyone comparing state taxes, the alternative minimum tax (AMT), or business owners whose credits and deductions follow separate rules. Married couples and heads of household should use their own brackets from Rev. Proc. 2025-32, because the dollar savings in our single-filer rows change with filing status. If you are weighing several credits at once, read the IRS instructions or ask a tax professional."
+      },
+      {
+        "heading": "2026 Federal Brackets and What Moves Your True Savings",
+        "content": "Your marginal tax rate dictates the exact value of every deduction you take. Under the 2026 tax rate schedules from Rev. Proc. 2025-32, the federal single filer tax brackets apply progressively: 10% on income up to $12,400; 12% on income over $12,400 up to $50,400; 22% on income over $50,400 up to $105,700; and 24% on income over $105,700 up to $201,775. A deduction always saves an amount equal to your marginal bracket multiplied by the deduction. In the 12% bracket, a $1,000 deduction saves $120; in the 24% bracket, that same $1,000 deduction saves $240. A credit of $1,000 saves the full $1,000 in either bracket, provided you have at least $1,000 in tax liability or the credit is fully refundable."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How does the new $6000 tax deduction work?",
+        "answer": "The $6,000 figure most likely refers to the senior deduction. Under the [IRS summary of the One Big Beautiful Bill Act deductions](https://www.irs.gov/newsroom/one-big-beautiful-bill-act-tax-deductions-for-working-americans-and-seniors), individuals age 65 and older may claim an additional $6,000 deduction for 2025 through 2028, per eligible person ($12,000 for a married couple where both qualify). It phases out above $75,000 of modified adjusted gross income ($150,000 for joint filers), and you can claim it whether you itemize or not. In our model, $6,000 saves up to $720 at a 12% bracket and up to $1,320 at 22%, before any phase-out."
+      },
+      {
+        "question": "What does a $4,000 tax deduction mean?",
+        "answer": "A $4,000 tax deduction reduces your taxable income by $4,000 rather than cutting your tax bill by $4,000. Based on our 2026 bracket modeling, a $4,000 deduction saves $480 in the 12% bracket (12% of $4,000), $880 in the 22% bracket (22% of $4,000), and $960 in the 24% bracket (24% of $4,000)."
+      },
+      {
+        "question": "What are the tax credits and deductions for individuals in 2026?",
+        "answer": "Official individual tax provisions for 2026 are detailed on the IRS credits and deductions portal and in IRS Revenue Procedure 2025-32. Key figures include a standard deduction of $16,100 for single filers and $32,200 for joint filers, alongside targeted credits such as the adoption credit with a maximum of $17,670 and a refundable portion capped at $5,120."
+      },
+      {
+        "question": "What are all the different types of tax credits available?",
+        "answer": "The IRS sorts tax credits into refundable and nonrefundable credits. Nonrefundable credits reduce your tax down to zero but cannot trigger a refund of the remaining balance, while refundable credits pay out the excess even if you owe zero tax. The IRS credits and deductions page names examples such as the Earned Income Tax Credit (refundable), credits for children and dependents, adoption, child care, education credits, the saver's credit, clean vehicle and home energy credits, and the Premium Tax Credit."
+      },
+      {
+        "question": "What is the difference between a tax credit and a tax deduction?",
+        "answer": "A tax credit is subtracted directly from the total tax balance you owe, lowering your payment dollar for dollar. A tax deduction reduces your taxable gross income before calculations begin, resulting in tax savings that equal the deduction amount multiplied by your marginal tax rate."
+      },
+      {
+        "question": "What is the most overlooked tax deduction?",
+        "answer": "The IRS does not publish a ranking, but it does list deductions you can take whether or not you itemize, and these are easy to miss: IRA contributions, health savings account contributions, student loan interest and teacher expenses. Each one reduces taxable income even if you take the standard deduction. See the [IRS credits and deductions](https://www.irs.gov/credits-and-deductions-for-individuals) page and our [tax deductions checklist](/guides/tax-deductions-checklist/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IRS: Credits and Deductions for Individuals",
+        "url": "https://www.irs.gov/credits-and-deductions-for-individuals"
+      },
+      {
+        "label": "IRS: Tax Inflation Adjustments for Tax Year 2026 (Rev. Proc. 2025-32)",
+        "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+      },
+      {
+        "label": "IRS: Revenue Procedure 2025-32 Rate Schedules",
+        "url": "https://www.irs.gov/irb/2025-45_IRB"
+      }
+    ],
+    "relatedComparisons": [
+      "standard-vs-itemized-deduction"
+    ],
+    "calculatorLinks": [
+      {
+        "label": "Tax Bracket Calculator",
+        "href": "/tax-bracket-calculator/"
+      },
+      {
+        "label": "Charitable Donation Tax Deduction Calculator",
+        "href": "/charitable-donation-tax-deduction-calculator/"
+      }
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "reviewedDate": "December 7, 2026",
+      "note": "Don't let the gross dollar size of an itemized deduction fool you into expecting an equal refund check. Run the math against your actual marginal bracket and verify whether your deductions exceed the standard deduction threshold before spending money just for a tax write-off."
+    }
+  },
+  // ── mindmap-pass 2026-12-07-comparison: marginal-vs-effective-tax-rate ──
+  {
+    "updated": "2026-12-07",
+    "slug": "marginal-vs-effective-tax-rate",
+    "title": "Marginal vs Effective Tax Rate: 2026 Examples and Math",
+    "metaDescription": "Marginal vs effective tax rate compared with 2026 IRS brackets, worked layer math, scenario models, and clear rules for raises and deductions.",
+    "targetKeyword": "marginal vs effective tax rate",
+    "optionA": "Marginal Tax Rate",
+    "optionB": "Effective Tax Rate",
+    "segment": "Taxes",
+    "h1": "Marginal vs Effective Tax Rate: 2026 Examples and Math",
+    "introText": "The marginal tax rate is the percentage owed on your next dollar of income, while the effective tax rate is total tax divided by total taxable income. For example, a single filer with $100,000 of 2026 taxable income sits in the 22% bracket but pays $16,712, an effective rate of 16.71%. Moving into a higher bracket never taxes the income already earned below that threshold.\n\nUnder the [Internal Revenue Service (IRS) tax rates and brackets](https://www.irs.gov/filing/federal-income-tax-rates-and-brackets), federal income tax functions through progressive brackets rather than a flat percentage on your entire balance. Each rate applies only to the specific dollars that fall within that layer. Confusing these two figures causes taxpayers to either overestimate their overall tax burden or underestimate the tax due on new income.\n\nUse your marginal rate to calculate the tax impact of an extra dollar, such as a salary raise, deduction, or Roth conversion. Use your effective rate to measure your overall federal tax burden against your total taxable income.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Core Definition",
+          "a": "The tax rate applied strictly to the highest dollar of taxable income earned.",
+          "b": "The blended percentage of taxable income paid in federal income tax."
+        },
+        {
+          "dimension": "Calculation Formula",
+          "a": "Tax rate of the top active tax bracket containing your last dollar.",
+          "b": "Total federal income tax owed divided by total taxable income."
+        },
+        {
+          "dimension": "2026 Single Filer ($100,000 Taxable)",
+          "a": "22% bracket (covers dollars between $50,401 and $105,700).",
+          "b": "16.71% effective rate ($16,712 total tax divided by $100,000)."
+        },
+        {
+          "dimension": "Tax on a $1,000 Raise ($100,000 Base)",
+          "a": "$220 ($1,000 multiplied by the 22% marginal bracket).",
+          "b": "Cannot be used directly; using 16.71% yields $167.10, understating tax by $52.90."
+        },
+        {
+          "dimension": "Value of a $1,000 Deduction",
+          "a": "Saves $220 in tax by reducing income in the 22% bracket.",
+          "b": "Does not measure the dollar savings of incremental deductions."
+        },
+        {
+          "dimension": "Primary Planning Purpose",
+          "a": "Deciding on raises, deductions, and Roth conversions.",
+          "b": "Describing and evaluating your overall tax burden."
+        }
+      ]
+    },
+    "verdict": "Based on our internal modeling, use your marginal rate for decisions about your next dollar of income and your effective rate to describe your total tax burden. A single filer with $100,000 of 2026 taxable income faces a 22% marginal rate on a raise or deduction but pays an effective 16.71% on the whole bill. Under the bracket rules alone, moving into a higher bracket never lowers your net income, though credit phase-outs can change that. Find your taxable income on your latest Form 1040 and look up your marginal rate in the bracket table before you estimate the tax on a raise, bonus or deduction.",
+    "verdictHeading": "Our Takeaway",
+    "tableHeading": "Marginal vs Effective Tax Rate Comparison",
+    "disclaimerText": "This article is for educational purposes only and does not constitute individual tax, legal, or accounting advice. Calculations reflect 2026 federal ordinary income tax schedules for single filers and exclude state taxes, FICA payroll taxes, alternative minimum tax, and tax credits.",
+    "sections": [
+      {
+        "heading": "Three Scenarios Compared: Marginal and Effective Rates in 2026",
+        "content": "In our internal analysis, we modeled three scenarios using IRS sources and saved the script and output. Inputs: a single filer, the 2026 brackets in the [Rev. Proc. 2025-32 tables](https://www.irs.gov/irb/2025-45_IRB), and federal income tax on taxable income only, with no state tax, Federal Insurance Contributions Act (FICA) payroll tax, credits or alternative minimum tax (AMT). Read the method on our [methodology page](/methodology/) or test your own numbers with our [tax bracket calculator](/tax-bracket-calculator/).\n\n| Taxable Income | Federal Tax | Marginal Rate | Effective Rate | Tax on Next $1,000 |\n| :--- | :--- | :--- | :--- | :--- |\n| $40,000 (single) | $4,552.00 | 12.00% | 11.38% | $120.00 |\n| $100,000 (single) | $16,712.00 | 22.00% | 16.71% | $220.00 |\n| $250,000 (single) | $56,456.00 | 32.00% | 22.58% | $320.00 |\n| $200,000 (married filing jointly) | $33,424.00 | 22.00% | 16.71% | $220.00 |\n\nThe next $1,000 costs exactly the marginal rate times $1,000, while the effective rate stays lower in every row because each rate hits only the dollars inside its bracket. A married couple filing jointly with $200,000 of taxable income has the same 22% marginal and 16.71% effective rates as a single filer with $100,000, because joint brackets are twice as wide through the 22% bracket.\n\nWhen to walk away (counterexample): Walk away if you apply your marginal rate to your whole income. 22% of $100,000 is $22,000, which overstates the actual $16,712 by $5,288. Walk away from your effective rate when you price a raise: 16.71% of a $1,000 raise is $167.10, but that raise is taxed at 22%, or $220."
+      },
+      {
+        "heading": "How Federal Tax Brackets Work in Layers",
+        "content": "Federal tax brackets operate as ascending income tiers rather than an all-or-nothing tax on your entire earnings. According to the Internal Revenue Service, you pay tax as a percentage of your income in layers. As taxable earnings increase, the tax rate on the next layer of income is higher. When your income enters a higher bracket, you pay the higher rate only on the portion that falls within that specific bracket.\n\nTaxable income is determined after subtracting deductions. For tax year 2026, the standard deduction for single filers is $16,100, established in the [IRS 2026 inflation adjustments](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill). Filers choose between the [standard vs itemized deduction](/compare/standard-vs-itemized-deduction/) to establish their final taxable income base. Dollars below the deduction line are not taxed at all.\n\nUnder [Rev. Proc. 2025-32 tables](https://www.irs.gov/irb/2025-45_IRB), the 2026 single-filer tax brackets start at 10% on taxable income up to $12,400. Income from $12,401 to $50,400 is taxed at 12%. Income from $50,401 to $105,700 is taxed at 22%. The 24% bracket spans from $105,701 to $201,775, followed by 32% up to $256,225, 35% up to $640,600, and 37% on taxable income above $640,600. Every single filer fills these lower brackets first, regardless of whether their final income reaches $40,000 or $250,000."
+      },
+      {
+        "heading": "Worked Example: The $100,000 Layer Math",
+        "content": "A single filer with $100,000 of taxable income in 2026 pays taxes across three separate brackets rather than one flat rate. In our worked example using the official [2026 tax brackets](/guides/2026-tax-brackets/), the first $12,400 is taxed at 10%, generating $1,240 in tax. The next layer between $12,400 and $50,400 totals $38,000 of income taxed at 12%, producing $4,560 in tax.\n\nThe final layer from $50,400 to $100,000 contains $49,600 of taxable income taxed at 22%, which adds $10,912 in tax. Summing these three layers ($1,240 plus $4,560 plus $10,912) gives a total federal income tax liability of $16,712. Because the taxpayer's final dollar sits between $50,401 and $105,700, their marginal tax rate is 22%.\n\nCalculating the effective tax rate requires dividing that $16,712 tax bill by the $100,000 taxable income base. This yields an effective tax rate of 16.71%. The effective rate is more than five percentage points lower than the 22% marginal rate because the filer's first $50,400 of income was taxed at 10% and 12%."
+      },
+      {
+        "heading": "How Filing Status Moves the Bracket Lines",
+        "content": "Your marginal rate depends on where your taxable income sits relative to the bracket lines for your filing status. The [Rev. Proc. 2025-32 tables](https://www.irs.gov/irb/2025-45_IRB) put the 2026 joint-return 10% bracket up to $24,800, the 12% bracket up to $100,800 and the 22% bracket up to $211,400. Heads of household reach 10% up to $17,700, 12% up to $67,450 and 22% up to $105,700. Single filers reach those lines at $12,400, $50,400 and $105,700.\n\nThe same $100,000 of taxable income therefore lands in different brackets. A joint filer pays 12% on the next dollar, not 22%, so the marginal rate you read for one status does not transfer to another. Look up your own filing status table before you estimate the tax on a raise, and then compute your effective rate by dividing the total tax by your taxable income."
+      },
+      {
+        "heading": "The Threshold Check: Crossing into a Higher Bracket",
+        "content": "A common fear among taxpayers is that earning an extra dollar will push their entire income into a higher bracket and reduce their take-home pay. A mathematical threshold check disproves this myth. For a single filer in 2026, the boundary between the 22% and 24% tax brackets sits at exactly $105,700 of taxable income.\n\nOur model confirms that tax on $105,700 of taxable income equals exactly $17,966.00. If that taxpayer earns one additional dollar, bringing their taxable income to $105,701, total tax increases to $17,966.24. The extra dollar is taxed at the new 24% marginal rate, adding exactly $0.24 in tax.\n\nThe taxpayer keeps $0.76 of that additional dollar. The previous $105,700 of income remains taxed at the identical lower rates (10%, 12%, and 22%). Under the federal income tax brackets alone, crossing a bracket boundary never causes your net income to drop. Credits and deductions that phase out as income rises can add to the real cost of the next dollar, and this model leaves them out."
+      },
+      {
+        "heading": "Strategic Financial Decisions for Each Rate",
+        "content": "Marginal tax rates dictate short-term financial choices involving incremental cash flow. When evaluating additional income such as a raise, multiplying that amount by your marginal rate shows the tax impact on the next dollar. It also determines the immediate value of tax deductions, where every dollar contributed to a pretax account reduces taxable income at the highest applicable percentage.\n\nEffective tax rates describe your overall tax burden. Your effective rate tells you what share of your total taxable income went to the federal government. Comparing your effective rate across tax years reveals whether changes in deductions, filing status, or income levels altered your true tax weight.\n\nTake a $5,000 pretax contribution for a single filer with $100,000 of taxable income, assuming it reduces taxable income dollar for dollar. It lowers taxable income to $95,000 and cuts tax by $1,100, which is 22% of $5,000. Using the 16.71% effective rate would estimate only $835.50 and understate the savings by $264.50. Skip the effective rate whenever you weigh a deduction or a pretax contribution."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "What would change our answer: your filing status, your definition of taxable income, and any credits or other taxes you add. Income-based phase-outs can also make the next dollar cost more than the bracket rate. For example, Rev. Proc. 2025-32 phases the adoption credit out for modified adjusted gross income between $265,080 and $305,080. Our model leaves those out, and the marginal rate also differs for capital gains."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which of the following best defines a marginal tax rate?",
+        "answer": "A marginal tax rate is the tax rate applied to the highest dollar of taxable income you earn. In a progressive tax system, it represents the percentage owed on any additional income or saved through an additional deduction."
+      },
+      {
+        "question": "How do I calculate my effective marginal tax rate?",
+        "answer": "Calculating your effective tax rate and identifying your marginal tax rate are two distinct steps. First, find your marginal rate by locating your taxable income within the official IRS tax bracket tables. Second, calculate your effective rate by taking your total federal tax owed and dividing it by your total taxable income."
+      },
+      {
+        "question": "What is the marginal tax rate on $100,000?",
+        "answer": "For a single filer in 2026 with $100,000 of taxable income, the marginal tax rate is 22%. This rate applies to taxable income between $50,401 and $105,700 under IRS Revenue Procedure 2025-32. Marginal rates vary if your filing status is married filing jointly or head of household."
+      },
+      {
+        "question": "How do you avoid the 22% tax bracket?",
+        "answer": "A filer with $60,000 of taxable income has $9,600 above the $50,400 top of the 12% bracket. A $9,600 deduction, such as a pretax retirement contribution, moves all of that income out of the 22% bracket and saves $2,112, which is 22% of $9,600. Filing status changes the threshold: for married couples filing jointly the 22% bracket starts at $100,800. Reduce taxable income only through deductions and contributions you actually qualify for."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IRS Federal Income Tax Rates and Brackets",
+        "url": "https://www.irs.gov/filing/federal-income-tax-rates-and-brackets"
+      },
+      {
+        "label": "IRS Revenue Procedure 2025-32 (2026 Inflation Adjustments)",
+        "url": "https://www.irs.gov/irb/2025-45_IRB"
+      },
+      {
+        "label": "IRS Newsroom: 2026 Annual Inflation Adjustments",
+        "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+      }
+    ],
+    "relatedComparisons": [
+      "standard-vs-itemized-deduction"
+    ],
+    "calculatorLinks": [
+      {
+        "label": "Tax Bracket Calculator",
+        "href": "/tax-bracket-calculator/"
+      }
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "note": "Don't turn down extra income out of fear that a higher bracket will shrink your paycheck, because under the bracket rules alone each rate touches only the dollars inside its tier. Check any credit you claim for an income phase-out before you decide a raise is free money.",
+      "reviewedDate": "December 7, 2026"
+    }
+  },
+  // ── mindmap-pass 2026-12-07-comparison: rsu-vs-stock-options ──
+  {
+    "updated": "2026-12-07",
+    "slug": "rsu-vs-stock-options",
+    "title": "RSU vs Stock Options: How Each Is Taxed and Valued",
+    "metaDescription": "RSU vs stock options compared on taxation, cash exercise costs, and net value across three share price scenarios with clear break-even rules.",
+    "targetKeyword": "rsu vs stock options",
+    "optionA": "RSUs (Restricted Stock Units)",
+    "optionB": "Stock Options",
+    "segment": "Equity Compensation",
+    "h1": "RSU vs Stock Options: How Each Is Taxed and Valued",
+    "introText": "RSUs deliver shares worth the full market price at vest and get taxed as wage income immediately, while stock options only hold value when the share price tops your strike price and require cash to exercise. At $50 per share, 1,000 RSUs are worth $50,000 at vest, while 1,000 options with a $40 strike are worth $10,000 before tax.\n\nThe [Internal Revenue Service (IRS)](https://www.irs.gov/) taxes the two awards at different moments. Restricted stock units transfer actual shares to you once vesting requirements finish, so they never lose all value unless the share price hits zero. Stock options grant you a legal contract to buy shares at a predetermined strike price, which creates leverage if the company grows rapidly but leaves you with nothing if the share price stays below that strike.\n\nCompare after-tax proceeds rather than top-line unit counts. A grant of 1,000 restricted stock units is not equivalent to 1,000 option contracts, because options require paying the strike price, either in cash or through a cashless exercise.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Core Value Mechanism",
+          "a": "Full share value at vest",
+          "b": "Spread value between market price and strike price"
+        },
+        {
+          "dimension": "Out-of-Pocket Purchase Cost",
+          "a": "$0 required to receive shares",
+          "b": "Must pay the strike price per share to exercise"
+        },
+        {
+          "dimension": "Downside Risk Profile",
+          "a": "Retains value unless share price drops to $0.00",
+          "b": "Expires worthless if share price remains below strike"
+        },
+        {
+          "dimension": "Tax Trigger Event",
+          "a": "Vesting date (taxed as wage income)",
+          "b": "Exercise date for NSOs (wages on spread) or sale date for ISOs"
+        },
+        {
+          "dimension": "Alternative Minimum Tax (AMT) Exposure",
+          "a": "None",
+          "b": "Applies to the spread on ISO exercises"
+        },
+        {
+          "dimension": "Post-Vest / Post-Exercise Holding Tax",
+          "a": "Capital gains on growth above vesting fair market value",
+          "b": "Capital gains on growth above exercise price"
+        }
+      ]
+    },
+    "verdict": "Based on our internal cost modeling, RSUs suit employees who want certain value and simple taxation without spending personal cash, while stock options suit workers who accept risk for upside and can fund the exercise cost and tax. Walk away from equal-unit option offers when the required cash to exercise and ordinary income tax burden outweigh the prospective spread. Before you sign, divide the option grant by the RSU grant and compare it with the break-even multiple, then run your sale numbers through our [stock capital gains tax calculator](/stock-capital-gains-tax-calculator/) to decide on RSU vs stock options.",
+    "verdictHeading": "Our Takeaway",
+    "tableHeading": "Side-by-Side Grant and Tax Comparison",
+    "disclaimerText": "This guide provides educational analysis based on federal tax rules and published IRS documentation. It does not constitute individualized legal, investment, or tax advice. Equity taxation varies based on employer plan terms, state tax brackets, and individual financial circumstances. Consult a qualified certified public accountant or financial advisor before making exercise or share-sale decisions.",
+    "sections": [
+      {
+        "heading": "Quick Answer",
+        "content": "RSUs are better for employees who prefer certain value and simple wage taxation at vest, whereas stock options are better for employees who receive substantially higher unit counts and want maximum leverage on share-price growth. A restricted stock unit (RSU) gives you actual shares once you satisfy your vesting requirements, meaning the award holds positive dollar value as long as the company equity trades above zero dollars. A stock option gives you the right to purchase shares at a fixed strike price, creating zero value if the market price remains below that strike.\n\nThe core trade-off rests on certainty versus unit leverage. When an employer offers you an equity grant, equal unit counts heavily favor the RSU because the employee does not have to pay cash to acquire the underlying shares. To make a stock option grant financially equivalent to an RSU grant, the company must award significantly more option contracts to offset the strike price cost.\n\nTaxation rules also diverge sharply. RSUs trigger ordinary income taxes on their full fair market value (FMV) on the exact date they vest. Stock options do not create taxable income upon vesting, but nonqualified stock options (NSOs) trigger ordinary wage taxes on the spread when you exercise them, while incentive stock options (ISOs) can trigger alternative minimum tax (AMT) liabilities during the exercise tax year."
+      },
+      {
+        "heading": "Three Scenarios Compared",
+        "content": "In our internal analysis, we modeled three scenarios using [IRS Publication 525](https://www.irs.gov/publications/p525) and [Topic no. 427, Stock options](https://www.irs.gov/taxtopics/tc427) and saved the script and output (see our [methodology page](/methodology/)). All three scenarios assume an equity grant of 1,000 units, an option strike price of $40 per share, an illustrative ordinary income tax rate of 22%, and federal income tax only without state taxes, payroll taxes, or withholding timing differences. The model assumes you pay the $40 strike in cash. A same-day sale or cashless exercise changes the cash you need but not the after-tax spread.\n\n| Metric / Scenario | Scenario 1 ($30 Share Price) | Scenario 2 ($50 Share Price) | Scenario 3 ($100 Share Price) |\n| :--- | :--- | :--- | :--- |\n| Share Fair Market Value | $30.00 | $50.00 | $100.00 |\n| Option Strike Price | $40.00 | $40.00 | $40.00 |\n| RSU Gross Value at Vest | $30,000.00 | $50,000.00 | $100,000.00 |\n| RSU Ordinary Tax (22%) | $6,600.00 | $11,000.00 | $22,000.00 |\n| RSU Net Value After Tax | $23,400.00 | $39,000.00 | $78,000.00 |\n| Cash Needed to Exercise Options (if paid in cash) | $40,000.00 | $40,000.00 | $40,000.00 |\n| Option Pre-Tax Spread Value | $0.00 | $10,000.00 | $60,000.00 |\n| NSO Ordinary Tax at Exercise (22%) | $0.00 | $2,200.00 | $13,200.00 |\n| NSO Net Gain After Tax | $0.00 | $7,800.00 | $46,800.00 |\n| Break-Even Option Grant Multiple | N/A (Underwater) | 5.00x (5,000 options) | 1.67x (1,667 options) |\n\nWhen to walk away (counterexample): Walk away from stock options if an employer offers you equal or near-equal unit counts compared to an RSU offer, or if you lack the cash to pay the strike and your plan offers no cashless exercise. At a $50 share price, 1,000 RSUs deliver $39,000 in net value after a 22% ordinary tax rate, while 1,000 options deliver only $7,800 after tax and require $40,000 in upfront cash to exercise. In this scenario, an option grant must provide 5.00 times as many units (5,000 options) just to match the dollar proceeds of the 1,000 RSUs. If a company does not offer the necessary unit multiple to compensate for the strike price drag, skip the options and take the restricted stock."
+      },
+      {
+        "heading": "How RSUs Work and How the IRS Taxes Them",
+        "content": "A restricted stock unit represents an unsecured promise from an employer to deliver shares of company stock or cash equivalent once you satisfy designated vesting conditions.\n\nRSUs generally become wage income when the shares are delivered at vest, equal to their fair market value on that date. [IRS Publication 525](https://www.irs.gov/publications/p525) covers the related restricted-property rule: property you receive for services that is subject to a substantial risk of forfeiture is not included in income until it becomes substantially vested. Example 12 in that publication is a purchase of 100 restricted shares at $10 per share that are worth $200 per share at vest, and it produces $19,000 of income after subtracting the $10 paid. It follows the same income-at-vest arithmetic, but it is a share purchase, not an RSU. An RSU has no purchase price, so the full value is wage income.\n\nBecause vest income is taxed as wages, review the current [2026 tax brackets](/guides/2026-tax-brackets/) to see how that compensation stacks on your income."
+      },
+      {
+        "heading": "How Stock Options Work and How the IRS Taxes Them",
+        "content": "Stock options provide the contract right to buy a specific number of company shares at a fixed strike price, regardless of the stock's future market value. If a company issues you an option grant with a $40 strike price and the stock value rises to $100, your option contract allows you to buy those shares at the original $40 figure, capturing a $60 pre-tax spread per share. If the stock falls to $30, the option is underwater and you have no financial incentive to exercise the contract.\n\nThe tax treatment depends entirely on whether your award is a nonqualified stock option (NSO) or an incentive stock option (ISO). Under IRS [Topic no. 427, Stock options](https://www.irs.gov/taxtopics/tc427), nonstatutory stock options without a readily determinable fair market value create no taxable income at grant. When you exercise an NSO, you include the difference between the fair market value of the shares and the strike price you paid in your gross income as ordinary wages for that tax year. This spread is subject to ordinary income taxes for that tax year.\n\nStatutory stock options, which include ISOs and employee stock purchase plans, function under different tax rules. You generally recognize no gross income when you receive or exercise an ISO. However, the spread between the exercise price and the fair market value on the exercise date represents an alternative minimum tax preference item that can trigger alternative minimum tax (AMT) liability on Form 6251 for that tax year. To evaluate the exact tax mechanics and rules between both option structures, review our detailed guide on [ISO vs NSO stock options](/compare/iso-vs-nso-stock-options/)."
+      },
+      {
+        "heading": "Holding Shares After Vest or Exercise",
+        "content": "Once RSUs vest or stock options are exercised, you become an outright shareholder in the company, which begins the holding period for capital gains taxation. Any gain or loss after vest is measured from the value you included in income. Any subsequent growth or decline in share price from that date forward is treated under capital gains rules rather than wage income rules, which you can evaluate in our [ordinary income vs capital gains tax](/compare/ordinary-income-vs-capital-gains-tax/) comparison.\n\n For ISOs, you must satisfy statutory holding periods to retain preferential tax treatment: you must hold the stock until the later of two years from the option grant date or one year from the date the shares were transferred to you. If you sell the shares before meeting these holding periods, the spread at exercise is treated as ordinary income, up to your gain, and any remaining gain is capital gain.\n\nHolding shares after vesting or exercise exposes your personal balance sheet to sharp single-stock volatility. Employees who leave large equity positions unmanaged face significant downside exposure if the employer experiences operational headwinds. Before electing to hold vested shares across multiple tax years, read our breakdown of [concentrated stock position risk](/guides/concentrated-stock-position-risk/) to evaluate portfolio concentration and risk mitigation strategies."
+      },
+      {
+        "heading": "Who This Comparison Is Not For",
+        "content": "This comparison does not fit anyone who cannot pay the exercise cost. Exercising 1,000 options at a $40 strike takes $40,000 in cash, and the spread is wage income in the same year for an NSO. It also does not fit workers evaluating employee stock ownership plans (ESOPs), which are a different benefit that we did not model. If your offer mixes RSUs, ISOs and NSOs, or your plan has unusual vesting terms, read the plan documents and ask a tax professional before you decide."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "Our recommendation to prioritize RSUs over options flips if a grant provides several times more options than RSUs or if the company experiences a steep share-price rise. Similarly, receiving an ISO with a qualifying sale where the holding period is met avoids ordinary income tax, which also changes the pick."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How are stock options taxed?",
+        "answer": "Stock options are taxed based on whether they are nonqualified stock options (NSOs) or incentive stock options (ISOs). NSOs trigger ordinary wage income tax on the spread between the fair market value and the strike price at the time of exercise. ISOs do not trigger ordinary income tax at exercise, but the spread is an alternative minimum tax (AMT) preference item in the exercise year; selling ISO shares after holding them for at least two years from grant and one year from exercise qualifies the entire profit for long-term capital gains tax."
+      },
+      {
+        "question": "Which is better, ESOP or RSU?",
+        "answer": "This page compares RSUs with stock options only. An employee stock ownership plan (ESOP) is a different benefit that we did not model, so ask your plan administrator how your ESOP is taxed. If you hold RSUs and options, the break-even multiples in the table (5.00 times at $50, 1.67 times at $100) show how many options match 1,000 RSUs."
+      },
+      {
+        "question": "Do I get taxed twice on RSUs?",
+        "answer": "You do not get taxed twice on the same dollar of RSU value. When your RSUs vest, the full fair market value of the shares is taxed as ordinary wage income and establishes your cost basis. If you hold the shares and sell them later at a higher price, you only pay capital gains tax on the difference between the final sale price and the vesting cost basis."
+      },
+      {
+        "question": "Is it better to take RSUs or stock options?",
+        "answer": "RSUs are generally better for workers seeking certain value and simple wage taxation, while stock options suit those who accept risk for upside and receive substantially higher unit counts. Because options require paying the strike price, an option grant must offer multiple times more units than an RSU grant, such as 5.00 times more units at a $50 share price with a $40 strike, to achieve financial parity."
+      },
+      {
+        "question": "Is it better to sell RSUs immediately?",
+        "answer": "Selling RSUs immediately upon vesting locks in their cash value and eliminates the downside risk of holding a concentrated single-stock position. In our modeled scenario at a $50 share price, selling immediately retains $39,000 in net value after an illustrative 22% tax rate, whereas holding the shares exposes your funds to subsequent market drops."
+      },
+      {
+        "question": "What is the difference between an RSU and a stock option?",
+        "answer": "An RSU is an award of actual company stock delivered to you once vesting requirements are met, requiring zero purchase cash and retaining value unless the company share price drops to zero. A stock option is a contract giving you the right to buy shares at a predetermined strike price, requiring an upfront cash payment to exercise and expiring worthless if the stock trades below that strike price."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IRS Publication 525 (Taxable and Nontaxable Income)",
+        "url": "https://www.irs.gov/publications/p525"
+      },
+      {
+        "label": "IRS Topic no. 427 (Stock Options)",
+        "url": "https://www.irs.gov/taxtopics/tc427"
+      }
+    ],
+    "relatedComparisons": [
+      "iso-vs-nso-stock-options",
+      "ordinary-income-vs-capital-gains-tax"
+    ],
+    "calculatorLinks": [
+      {
+        "label": "Stock Capital Gains Tax Calculator",
+        "href": "/stock-capital-gains-tax-calculator/"
+      }
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "note": "At a $50 share price with a $40 strike, our model shows 1,000 RSUs yield $39,000 after 22% tax while 1,000 options yield only $7,800 and tie up $40,000 if you pay the strike in cash. At that price the options need five times the units to match, and the break-even multiple falls to 1.67 at $100.",
+      "reviewedDate": "December 7, 2026"
+    }
+  },
+  // ── mindmap-pass 2026-12-07-comparison: iso-vs-nso-stock-options ──
+  {
+    "updated": "2026-12-07",
+    "slug": "iso-vs-nso-stock-options",
+    "title": "ISO vs NSO Stock Options: Taxes, AMT and Holding Rules",
+    "metaDescription": "Compare ISO vs NSO stock options tax treatment. See how the $30,000 spread triggers ordinary wage tax or AMT, and when each option fits.",
+    "targetKeyword": "iso vs nso",
+    "optionA": "Incentive Stock Options (ISO)",
+    "optionB": "Nonqualified Stock Options (NSO)",
+    "segment": "Equity Compensation",
+    "h1": "ISO vs NSO Stock Options: Taxes, AMT and Holding Rules",
+    "introText": "An incentive stock option (ISO) creates no regular taxable income at exercise but triggers an alternative minimum tax (AMT) calculation, while a nonqualified stock option (NSO) treats the entire spread at exercise as taxable wages. Exercising 1,000 options at a $10 strike when shares trade at $40 creates a $30,000 spread, which is wages for an NSO and an AMT item for an ISO. An ISO rewards patience by converting future gains into long-term capital gains if you hold the shares long enough, whereas an NSO creates an immediate tax bill on the exercise date regardless of when you sell.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Statutory Classification",
+          "a": "Statutory stock option under an employee stock option plan per the [Internal Revenue Service (IRS)](https://www.irs.gov/taxtopics/tc427)",
+          "b": "Nonstatutory stock option granted outside statutory incentive plans per [IRS Topic no. 427, Stock options](https://www.irs.gov/taxtopics/tc427)"
+        },
+        {
+          "dimension": "Eligible Recipients",
+          "a": "Employees only; you must be an employee at all times from grant until 3 months before exercise (or 1 year if disabled) per [IRS Publication 525](https://www.irs.gov/publications/p525)",
+          "b": "Anyone whose option fails the employee or transferability tests; the IRS treats those options as nonstatutory"
+        },
+        {
+          "dimension": "Transferability Rules",
+          "a": "Nontransferable except at death per [IRS Publication 525](https://www.irs.gov/publications/p525)",
+          "b": "Not restricted by statutory transferability rules"
+        },
+        {
+          "dimension": "Tax on Grant Date",
+          "a": "Generally no gross income inclusion at grant",
+          "b": "No taxable event at grant if without a readily determinable fair market value"
+        },
+        {
+          "dimension": "Tax at Exercise",
+          "a": "No regular tax; difference between FMV and strike is an AMT adjustment reported on Form 6251 line 2i",
+          "b": "Ordinary wage income on the spread (FMV less strike price)"
+        },
+        {
+          "dimension": "Employer Reporting",
+          "a": "Employer provides Form 3921 after exercise per [IRS Topic no. 427, Stock options](https://www.irs.gov/taxtopics/tc427)",
+          "b": "Spread is reported as wages on Form W-2"
+        },
+        {
+          "dimension": "Holding Period Requirement",
+          "a": "Must hold shares until the later of 1 year after transfer to you or 2 years after option grant date",
+          "b": "No statutory holding period for the exercise spread, which is wages at exercise"
+        },
+        {
+          "dimension": "Tax on Qualifying Sale",
+          "a": "Entire gain above the original strike price is treated as capital gain",
+          "b": "Gain above the exercise-date FMV is treated as capital gain"
+        },
+        {
+          "dimension": "Disqualifying Sale Treatment",
+          "a": "Spread at exercise becomes ordinary income up to the gain; any excess is capital gain",
+          "b": "Not applicable; exercise spread was already taxed as ordinary wage income"
+        }
+      ]
+    },
+    "verdict": "In our internal modeling, an ISO avoids $30,000 of wage income at exercise, which is $6,600 to $7,200 of ordinary tax at 22% or 24%, but it adds a $30,000 AMT adjustment whose tax we did not model, so it can cost more than it saves. An NSO is simpler and taxes the spread as wages on day one. Run Form 6251 or ask a tax professional to run your AMT numbers before you exercise, then settle the ISO vs NSO stock options choice.",
+    "verdictHeading": "Our Takeaway",
+    "tableHeading": "ISO vs NSO Core Comparison",
+    "disclaimerText": "This guide provides educational analysis based on IRS documentation and illustrative figures. It does not constitute individualized tax, legal, or investment advice. Equity taxation depends on your plan terms, state tax and personal circumstances, so consult a qualified tax professional before exercising or selling.",
+    "sections": [
+      {
+        "heading": "Quick Answer",
+        "content": "The central difference between an incentive stock option (ISO) and a nonqualified stock option (NSO) lies in when the Internal Revenue Service (IRS) taxes the spread between your strike price and the share value. Exercising 1,000 options at a $10 strike when shares trade at a fair market value (FMV) of $40 creates a $30,000 spread, which is wages for an NSO and an AMT item for an ISO.\n\nUnder an NSO, that $30,000 spread is treated as regular wage income on the exercise date, creating an immediate ordinary tax liability. Your cost basis in the stock becomes the exercise-date FMV of $40 per share.\n\nUnder an ISO, you report zero regular taxable income when you exercise, but you must report that same $30,000 spread as an alternative minimum tax (AMT) adjustment on Form 6251 line 2i. If you hold the stock for the statutory holding period, your entire growth from the $10 strike is taxed as capital gain when you sell, eliminating regular ordinary income on the spread entirely."
+      },
+      {
+        "heading": "Three Scenarios Compared",
+        "content": "In our internal analysis, we modeled three scenarios using [IRS Topic no. 427, Stock options](https://www.irs.gov/taxtopics/tc427) and [IRS Publication 525](https://www.irs.gov/publications/p525) and saved the script and output (method on our [methodology page](/methodology/)). Inputs: 1,000 options, a $10 strike, a $40 fair market value at exercise, and a later $55 sale price. Ordinary tax is shown at 22% and 24% for comparison. Capital gains tax and the AMT bill itself are not computed. The spread is ($40 minus $10) times 1,000, or $30,000. In scenario 1, an NSO turns that $30,000 into wages at exercise, with a $15,000 later capital gain. In scenario 2, a qualifying ISO sale has no ordinary income and a $45,000 capital gain, plus a $30,000 AMT adjustment at exercise. In scenario 3, a disqualifying ISO sale makes the $30,000 wages again, with a $15,000 capital gain.\n\n| Scenario | Exercise Spread | Ordinary Income at Exercise | Federal Ordinary Tax (22% / 24%) | Capital Gain at $55 Sale | AMT Adjustment at Exercise |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 1. NSO Exercise and Later Sale | $30,000 | $30,000 | $6,600 / $7,200 | $15,000 | $0 |\n| 2. ISO Qualifying Sale (Held to Term) | $30,000 | $0 | $0 / $0 | $45,000 | $30,000 |\n| 3. ISO Disqualifying Sale (Sold Early) | $30,000 | $30,000 | $6,600 / $7,200 | $15,000 | $0 (if sold in exercise year) |\n\nYou can test your own sale with our [stock capital gains tax calculator](/stock-capital-gains-tax-calculator/) or check your bracket in our [2026 tax brackets](/guides/2026-tax-brackets/) guide.\n\nWhen to walk away (counterexample): Walk away from an ISO plan if you must sell soon after exercise. A sale at $55 in the exercise year turns the $30,000 spread into wages ($6,600 at 22%) plus a $15,000 capital gain, taxed like an NSO."
+      },
+      {
+        "heading": "Statutory Eligibility and Employment Rules",
+        "content": "An incentive stock option requires strict adherence to federal employment and transferability rules to maintain its statutory classification. Per [IRS Publication 525](https://www.irs.gov/publications/p525), you must remain an employee at all times from the date the option is granted until three months before the date you exercise. If you leave your employer and wait longer than three months to exercise, your options forfeit their ISO status.\n\nIf you are disabled, your exercise window extends to one year. In addition, [IRS Publication 525](https://www.irs.gov/publications/p525) mandates that statutory options must be completely nontransferable by the employee, except in the event of death.\n\nNonqualified stock options carry none of these statutory employee constraints. Nonqualified stock options can be granted to independent contractors as well as employees. If an option grant fails the employment continuity test or violates nontransferability rules, the IRS automatically treats the award as a nonstatutory option."
+      },
+      {
+        "heading": "Alternative Minimum Tax Mechanics for ISOs",
+        "content": "Alternative minimum tax applies to incentive stock options because the tax code requires you to treat the transaction as if statutory option rules did not apply. When you exercise an ISO, the difference between the stock FMV and your option strike price is an AMT preference item. You report this adjustment on Form 6251 line 2i in the tax year you acquire the shares.\n\nThe timing of this adjustment depends on when the shares become transferable and free from substantial risk of forfeiture. As illustrated in Example 7 of [IRS Publication 525](https://www.irs.gov/publications/p525), if an employee receives an ISO with an option price of $9, exercises when the fair market value is $14, and the rights become transferable when the value reaches $16, the AMT adjustment is calculated using the $16 value, creating a $700 adjustment on 100 shares.\n\nYou receive Form 3921 after exercising an ISO."
+      },
+      {
+        "heading": "Holding Periods and Disqualifying Dispositions",
+        "content": "To secure long-term capital gains rates on the entire gain from an ISO, you must fulfill two distinct holding requirements defined in [IRS Publication 525](https://www.irs.gov/publications/p525). You cannot sell the stock until the later of two years from the date the option was granted or one year from the date the shares were transferred to you.\n\nSelling before satisfying both conditions results in a disqualifying disposition. If you sell early, the gain up to the spread at exercise (FMV at exercise minus your strike price) is taxed as ordinary wage income. Any remaining profit above the exercise FMV is treated as capital gain.\n\nIf you sell the shares at a loss relative to your exercise price, your loss is treated as a capital loss rather than an ordinary deduction. You can also review our guides on [concentrated stock position risk](/guides/concentrated-stock-position-risk/) and [ordinary income vs capital gains tax](/compare/ordinary-income-vs-capital-gains-tax/) to evaluate these tradeoffs."
+      },
+      {
+        "heading": "Nonqualified Stock Option Tax Timing and Withholding",
+        "content": "Nonqualified stock options operate under straightforward compensation rules governed by [IRS Topic no. 427, Stock options](https://www.irs.gov/taxtopics/tc427). For nonstatutory stock options without a readily determinable fair market value, there is no taxable event at grant.\n\nThe taxable event occurs immediately upon exercise. You must include the difference between the stock FMV on the exercise date and the exercise price in your gross income. Because the IRS treats this spread as compensation for services, it constitutes ordinary wage income.\n\n Your stock basis then becomes the full exercise FMV, because the wages are added to what you paid, so any subsequent movement until final sale is treated purely as an investment gain or loss."
+      },
+      {
+        "heading": "Who This Comparison Is Not For",
+        "content": "This comparison between ISO and NSO options does not apply to employees receiving outright equity grants such as restricted stock units. If your company awards restricted stock units, consult our guide comparing [RSU vs stock options](/compare/rsu-vs-stock-options/) to see how they differ.\n\nThis comparison also does not apply to independent contractors seeking ISO grants. IRS Publication 525 requires you to be an employee for statutory options, so an option granted to an independent contractor is nonstatutory. If that is your situation, the NSO column applies to you."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "Our view of the ISO tradeoff would change if the company's underlying share price falls significantly below the exercise-date valuation before you reach the one-year holding mark. \n\nDisposing of the stock in the exercise year eliminates the AMT adjustment entirely under [IRS Publication 525](https://www.irs.gov/publications/p525). In that scenario, your ordinary income is capped at the actual gain realized upon sale, negating the standard holding rule and flipping the optimal strategy from patient holding to an immediate disqualifying sale."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Are ISO and NSO the same?",
+        "answer": "No, ISOs and NSOs are not the same because they fall under different tax classifications with distinct timing rules. An incentive stock option is a statutory option that triggers no regular tax at exercise but creates an AMT adjustment, while a nonqualified stock option is a nonstatutory option that taxes the exercise spread immediately as ordinary wages."
+      },
+      {
+        "question": "What is an ISO grant?",
+        "answer": "An ISO grant is a statutory stock option award governed by [IRS Publication 525](https://www.irs.gov/publications/p525) that can only be issued to employees. To maintain this status, you must remain an employee continuously from the grant date until three months before exercise, and the option agreement must strictly prohibit transfers to other parties except upon death."
+      },
+      {
+        "question": "Are stock options taxed as ordinary income?",
+        "answer": "Nonqualified stock options are taxed as ordinary income on the spread between fair market value and strike price immediately upon exercise. Incentive stock options are not taxed as ordinary income at exercise, but they will generate ordinary wage income if you sell the shares before meeting the statutory holding period."
+      },
+      {
+        "question": "Is ISO different from ESPP?",
+        "answer": "Yes, an ISO is different from an employee stock purchase plan (ESPP), although the IRS classifies both as statutory stock options. Per [IRS Publication 525](https://www.irs.gov/publications/p525), both are statutory options, but an ESPP involves options granted at a discount with specific holding period rules, while an ISO is granted under an incentive stock option plan."
+      },
+      {
+        "question": "Are NSO or ISO better?",
+        "answer": "It depends on an AMT bill that we did not model. In our model an ISO avoids $30,000 of wage income at exercise, which is $6,600 to $7,200 of ordinary tax at 22% or 24%, and taxes the gain as capital gain if you hold through both holding periods. The $30,000 AMT adjustment can create its own tax bill, and that bill could exceed the wage tax avoided, so run Form 6251 before you exercise. An NSO is simpler: it taxes the spread as wages at exercise and has no statutory holding period. It also fits contractors and anyone who plans to sell right away."
+      },
+      {
+        "question": "How to convert ISO to NSO?",
+        "answer": "An ISO automatically converts to an NSO if it fails federal statutory rules, such as exercising more than three months after leaving your employer or modifying the agreement to allow transfers. If you are seeking to modify or disqualify your existing options intentionally, consult your company plan administrator and a qualified tax professional before taking action."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IRS Topic no. 427, Stock Options",
+        "url": "https://www.irs.gov/taxtopics/tc427"
+      },
+      {
+        "label": "IRS Publication 525, Taxable and Nontaxable Income",
+        "url": "https://www.irs.gov/publications/p525"
+      }
+    ],
+    "relatedComparisons": [
+      "rsu-vs-stock-options",
+      "ordinary-income-vs-capital-gains-tax"
+    ],
+    "calculatorLinks": [
+      {
+        "label": "Stock Capital Gains Tax Calculator",
+        "href": "/stock-capital-gains-tax-calculator/"
+      }
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "note": "On a $30,000 spread, an ISO skips $6,600 to $7,200 of wage tax at exercise, but the AMT bill on that spread is not modeled and can land before you sell a single share. If you cannot cover that bill without selling, walk away from exercising early and run Form 6251 first.",
+      "reviewedDate": "December 7, 2026"
+    }
+  },
+  // ── mindmap-pass 2026-12-07-comparison: cashiers-check-vs-money-order ──
+  {
+    "updated": "2026-12-07",
+    "slug": "cashiers-check-vs-money-order",
+    "title": "Cashier's Check vs Money Order: Limits, Fees, Rules",
+    "metaDescription": "Cashier's check vs money order compared on fees, maximum amounts, availability under Regulation CC, and safety rules from the USPS and CFPB.",
+    "targetKeyword": "cashier's check vs money order",
+    "optionA": "Cashier's Check",
+    "optionB": "Money Order",
+    "segment": "Banking",
+    "h1": "Cashier's Check vs Money Order: Limits, Fees and Safety",
+    "introText": "Use a money order for small transactions up to $1,000 and a cashier's check for larger payments. A United States Postal Service (USPS) money order tops out at $1,000 and costs $2.65 up to $500 or $3.75 up to $1,000. Cashier's checks are checks issued directly by a bank, and their fees and issuance limits are set by your bank.\n\n Under Regulation CC, USPS money orders and cashier's checks follow the same next-business-day fund availability schedule when deposited in person into an account owned by the payee. The decision comes down to the payment total, where you purchase the instrument, and the fees set by your bank.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Issuing Entity",
+          "a": "A check issued and sold by a bank, and a direct obligation of the bank (OCC)",
+          "b": "Issued by the United States Postal Service (USPS), banks, credit unions, or retail stores"
+        },
+        {
+          "dimension": "Maximum Dollar Limit",
+          "a": "Varies by bank (not published)",
+          "b": "Domestic USPS money orders are capped at $1,000 per order"
+        },
+        {
+          "dimension": "Purchase Fee",
+          "a": "Varies by bank (not published)",
+          "b": "USPS charges $2.65 for $0.01 to $500.00 and $3.75 for $500.01 to $1,000.00"
+        },
+        {
+          "dimension": "Accepted Payment Methods",
+          "a": "Varies by bank (not published)",
+          "b": "Cash or debit card at post offices (no credit cards accepted)"
+        },
+        {
+          "dimension": "Regulation CC Availability",
+          "a": "Next business day when deposited in person into payee account",
+          "b": "Next business day for USPS money orders deposited in person into payee account"
+        },
+        {
+          "dimension": "Personal Account Privacy",
+          "a": "Varies by bank (not published)",
+          "b": "No personal banking information appears on it"
+        },
+        {
+          "dimension": "Tracking and Recovery",
+          "a": "A fraudulent cashier's check you deposit is reversed and you owe the bank (OCC)",
+          "b": "The receipt helps track it; hard or impossible to recover if lost or stolen (CFPB)"
+        }
+      ]
+    },
+    "verdict": "Based on our internal cost modeling and regulatory analysis of payment limits, use a money order for sub-$1,000 payments to a known payee and a cashier's check for larger sums issued by a bank. Before you purchase an instrument, ask your financial institution for its cashier's check fee schedule to find the most economical cashier's check vs money order payment method.",
+    "disclaimerText": "This guide is for educational purposes only and does not constitute individualized financial or legal advice. Fees and limits for cashier's checks are set by your bank, and USPS fees and rules can change, so confirm current terms with the issuer before you buy.",
+    "sections": [
+      {
+        "heading": "Quick Answer: Cashier's Check vs Money Order",
+        "content": "A money order works best for payments of $1,000 or less when you want to avoid sharing personal checking account details, while a cashier's check is necessary for larger transactions that exceed money order caps. For domestic postal money orders, the [United States Postal Service (USPS)](https://www.usps.com/shop/money-orders.htm) caps a domestic order at $1,000. In contrast, cashier's check limits are set by your bank. \n\nAccording to the [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_ways-to-pay-your-bills_2022-08.pdf), a money order can be bought from a bank, credit union, post office, or retail store. A money order has no personal banking information on it.\n\n USPS money orders and cashier's checks follow the same next-business-day schedule when the payee deposits them in person. Understanding the exact fee schedule, dollar caps, and deposit regulations ensures you do not waste money buying multiple money orders or paying unnecessary bank charges."
+      },
+      {
+        "heading": "Three Scenarios Compared: Modeled Costs and Limits",
+        "content": "In our internal analysis, we modeled three scenarios using [USPS money order pricing](https://www.usps.com/shop/money-orders.htm) and federal deposit availability standards under [12 CFR 229.10](https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=229&section=229.10), and saved the script and output (see our [methodology page](/methodology/)). Every calculation uses deterministic pricing tiers published by the postal service: $2.65 for amounts from $0.01 to $500.00, and $3.75 for amounts from $500.01 to $1,000.00. Each scenario assumes domestic purchase at a postal branch using cash or a debit card, an in-person deposit into an account held by the designated payee, and bank-specific cashier's check terms set by your financial institution.\n\n| Scenario | Total Amount | USPS Orders Needed | Total USPS Fees | Cashier's Check Availability |\n| :--- | :--- | :--- | :--- | :--- |\n| Rent Deposit | $400.00 | 1 order | $2.65 | Next business day (in person) |\n| Security Deposit | $1,000.00 | 1 order | $3.75 | Next business day (in person) |\n| Car Down Payment | $8,000.00 | 8 orders | $30.00 | Next business day (in person) |\n\nFor the $400.00 rent deposit, a single postal money order covers the entire bill at the lower tier fee of $2.65. For the $1,000.00 security deposit, one money order covers the payment at the higher tier fee of $3.75. For the $8,000.00 vehicle down payment, a single postal money order cannot be issued because federal rules cap domestic orders at $1,000.00 each. Funding that $8,000.00 balance through the postal service requires eight separate orders at $3.75 each, generating $30.00 in total transaction fees.\n\nWhen to walk away (counterexample): Walk away from postal money orders for the $8,000 car down payment. Each order is capped at $1,000, so you would need eight orders and pay $30.00 in fees, and a bank cashier's check priced under $30.00 is the better tool."
+      },
+      {
+        "heading": "Dollar Limits and Where to Buy Each Instrument",
+        "content": "Domestic money orders purchased through the postal service have an absolute ceiling of $1,000 per order. The CFPB notes that money orders can be purchased from post offices, banks, credit unions, and retail stores. At postal counters, you can only pay with cash or a debit card. The postal service prohibits using credit cards to buy money orders.\n\nThe maximum dollar limit for a cashier's check is set by your bank. A cashier's check is an instrument issued and sold by a bank, so you buy one from a bank. Its limit and fee vary by bank (not published), and the $30.00 break-even in the scenarios is the number to compare against."
+      },
+      {
+        "heading": "Matching the Instrument to the Payment Size",
+        "content": "For a $400 rent deposit, one USPS money order costs $2.65 and you keep the receipt as proof of payment. The CFPB warns that a money order can be hard to prove without receipts, so keep both the money order receipt and the receipt for the bill.\n\nFor a $1,000 security deposit, one order still works and costs $3.75, which is the top of the postal fee schedule. A $1,001 payment no longer fits in one order, so the same logic that applies to the $8,000 down payment starts to apply.\n\nFor an $8,000 car down payment, ask your bank for its cashier's check fee and compare it with $30.00. Whichever you choose, keep every receipt, and if you accept a postal money order, verify it by scanning its QR code or calling 1-866-459-7822 before you release anything of value."
+      },
+      {
+        "heading": "Fee Structures: Postal Service Tiers vs Bank Charges",
+        "content": "Postal money order fees follow a strict two-tier published structure. An order between $0.01 and $500.00 costs $2.65, while an order between $500.01 and $1,000.00 costs $3.75. If you are eligible for Postal Military Money Orders, the fee drops to $0.85 regardless of the dollar amount. \n\n Cashier's check fees are set by your bank and vary by bank. Because cashier's check fees are bank-specific, you must confirm the exact cost directly with your financial institution.\n\nWhen comparing total costs, calculate the cumulative fee rather than looking at a single price tag."
+      },
+      {
+        "heading": "Funds Availability Rules Under Federal Regulation CC",
+        "content": "Federal Reserve rules set strict deposit availability standards under 12 CFR 229.10, commonly known as Regulation CC. USPS money orders and cashier's checks are classified as next-business-day availability items when specific deposit conditions are met. A depositary bank must make funds available for withdrawal not later than the business day after the banking day of deposit if the item is deposited in person to an employee of the bank into an account held by the named payee.\n\nIf a cashier's check or USPS money order is not deposited in person to an employee of the depositary bank, funds must be made available not later than the second business day after deposit. Furthermore, under 12 CFR 229.10(c)(3), a bank may require a special deposit slip or special deposit envelope for a cashier's check to qualify for next-day treatment.\n\nThe saved text of 12 CFR 229.10 sets no specific statutory dollar ceiling on this next-day availability rule for cashier's checks or postal money orders deposited in person by the payee. You should ask your bank about its own deposit holds."
+      },
+      {
+        "heading": "Safety, Verification, and Recovering Lost Funds",
+        "content": "No personal banking information appears on a money order. However, a money order carries recovery risks if it is lost or stolen.\n\nAccording to the CFPB, a money order is like cash. Recovering lost funds from a misplaced money order can be hard or impossible without the original purchase receipt. Your money order receipt will help you track your payment and show proof of value if lost, stolen, or damaged.\n\nTo detect fraudulent or altered postal money orders, the postal service advises inspecting key security features. A genuine domestic postal money order never exceeds $1,000.00, and the dollar amount printed in words must match the numerical digits exactly. If you can easily see watermarks without holding them up to the light, it may mean fraud. Payees can verify a postal money order by scanning its QR code, checking online at tools.usps.com, or calling the automated verification line at 1-866-459-7822. Suspected postal fraud should be reported to the U.S. Postal Inspection Service at 1-877-876-2455 or through uspis.gov/report. To understand what protects your funds during broader financial disruptions, review our [bank failure guide](/guides/what-happens-when-your-bank-fails/)."
+      },
+      {
+        "heading": "Cashier's Check Risks and Fraud Warnings",
+        "content": "A cashier's check is an instrument issued and sold by a bank, and it is a direct obligation of the bank, according to the [Office of the Comptroller of the Currency (OCC)](https://www.occ.gov/news-issuances/news-releases/2007/nr-occ-2007-3.html). The risk comes when you receive one from someone you do not know. Funds can be made available the next business day, but availability is not a determination that the check is genuine, and it can take weeks for a fraudulent check to be returned.\n\nWhen a bad check is returned, the bank reverses the deposit and takes the money back out of your account. If you already wired part of it to someone else, the bank cannot recover a wire. The OCC advises you to verify a check by calling or visiting the bank on which it is written, never to accept a check for more than your selling price if you are expected to pay the excess to someone else, and to ask for a check drawn on a bank with a branch in your area when you can. When you sell online, consider escrow services or online payment systems instead. The OCC advisory dates from 2007, so confirm any current bank procedure with the issuing bank."
+      },
+      {
+        "heading": "Who This Comparison Is Not For",
+        "content": "This comparison does not fit someone whose payee accepts an electronic transfer, because neither paper instrument is needed. It also does not fit a payment above $1,000 that you hope to cover with one postal money order, since USPS caps a domestic order at $1,000. Finally, we did not model any non-USPS money order, so a bank or retail store order can have a different fee and limit. Ask the issuer for its terms before you buy."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "What would change our answer: how your payee deposits the item. Under 12 CFR 229.10, next business day availability applies to in-person deposits into the payee's account, and a deposit that is not made in person is available by the second business day for USPS money orders and cashier's checks. A payee who deposits by mail or mobile app should plan for the later date. A bank that sets a cashier's check cap below your payment amount would also change the pick."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How do I get a cashier's check?",
+        "answer": "A cashier's check is an instrument issued and sold by a bank, according to the OCC, so you get one from a bank. The identification requirement, funding method, limit and fee vary by bank (not published), so compare your bank's fee with the $30.00 break-even for an $8,000 payment."
+      },
+      {
+        "question": "What are the disadvantages of using a cashier's check?",
+        "answer": "The main risk is fraud when you receive a cashier's check. The OCC says funds can be available the next business day, but that does not mean the check is genuine, and a fraudulent check can take weeks to be returned, after which the bank reverses the deposit and you owe it the money. Verify a check by calling or visiting the bank on which it is written. Fees and limits vary by bank (not published), and a receiving bank may require a special deposit slip under 12 CFR 229.10."
+      },
+      {
+        "question": "Can a money order be used as a cashier's check?",
+        "answer": "No, a money order cannot be used as a cashier's check because they are different legal instruments issued by different entities. A cashier's check is a check issued by a bank, whereas a money order can be bought from a post office, bank, credit union, or retail store, and domestic postal orders are capped at $1,000."
+      },
+      {
+        "question": "Is it better to get a cashier's check or a money order?",
+        "answer": "A money order is better for payments of $1,000 or less because you can buy one with cash or a debit card at any post office for $2.65 or $3.75. A cashier's check is better for larger payments because your bank sets the limit instead of the $1,000 postal cap, but you must ask your bank for its fee."
+      },
+      {
+        "question": "Can I deposit a cashier's check of $30,000?",
+        "answer": "Yes, you can deposit a cashier's check of $30,000 into your bank account. Under 12 CFR 229.10, in-person deposits of cashier's checks into an account held by the payee qualify for next-business-day availability, though you should ask your bank about its own holds."
+      },
+      {
+        "question": "Where can I cash a USPS money order?",
+        "answer": "You can cash a USPS money order for free at any United States Post Office location. You can also cash one at most banks and some stores."
+      }
+    ],
+    "sources": [
+      {
+        "label": "USPS Money Orders: Sending and Verification",
+        "url": "https://www.usps.com/shop/money-orders.htm"
+      },
+      {
+        "label": "12 CFR 229.10: Next-Day Availability (Regulation CC)",
+        "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=229&section=229.10"
+      },
+      {
+        "label": "CFPB: Ways to Pay Your Bills",
+        "url": "https://files.consumerfinance.gov/f/documents/cfpb_ways-to-pay-your-bills_2022-08.pdf"
+      },
+      {
+        "label": "OCC: Tips to Avoid Cashier's Check Fraud",
+        "url": "https://www.occ.gov/news-issuances/news-releases/2007/nr-occ-2007-3.html"
+      }
+    ],
+    "relatedComparisons": [],
+    "calculatorLinks": [],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "note": "For an $8,000 down payment, eight postal money orders cost $30.00 in fees and eight trips through the line. If your bank's cashier's check fee is lower, skip the post office and buy one check.",
+      "reviewedDate": "December 7, 2026"
+    }
+  },
+  // ── mindmap-pass 2026-12-07-comparison: credit-freeze-vs-fraud-alert ──
+  {
+    "updated": "2026-12-07",
+    "slug": "credit-freeze-vs-fraud-alert",
+    "title": "Credit Freeze vs Fraud Alert: Which Should You Use?",
+    "metaDescription": "Credit freeze vs fraud alert compared on setup requests, duration, lift speeds, and legal protections under federal rules to secure your credit file.",
+    "targetKeyword": "credit freeze vs fraud alert",
+    "optionA": "Credit Freeze",
+    "optionB": "Fraud Alert",
+    "segment": "Credit Reports & Scores",
+    "h1": "Credit Freeze vs Fraud Alert: Which Should You Use?",
+    "introText": "A fraud alert lasts up to 1 year and takes 1 request, while a credit freeze takes 3 requests and stays until you lift it. A freeze costs $0, while the CFPB page lists no fee for an alert.\n\nChoosing between a credit freeze and a fraud alert comes down to whether you want to block access to your credit file entirely or simply tell lenders to verify your identity before opening a line of credit. Under federal law, placing a security freeze completely stops prospective creditors from reviewing your credit file, preventing identity thieves from establishing new accounts in your name. In contrast, an initial fraud alert leaves your file open to inquiries but signals creditors to take affirmative steps to confirm who you are before granting credit.\n\nWhile a security freeze requires contacting each nationwide credit reporting agency individually, placing an initial fraud alert at any one bureau obligates that bureau to notify the other two. Deciding between a credit freeze vs fraud alert depends on your upcoming borrowing plans, your exposure to data breaches or active identity theft, and your willingness to manage temporary lifts whenever an application requires a fresh credit check.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Cost by Law",
+          "a": "$0, free under federal law",
+          "b": "$0 (CFPB lists no fee for placement)"
+        },
+        {
+          "dimension": "Setup Requests Needed",
+          "a": "3 requests (you must contact [Equifax](https://www.equifax.com/personal/credit-report-services/credit-freeze/), [Experian](https://www.experian.com/freeze/center.html) and [TransUnion](https://www.transunion.com/credit-freeze) separately)",
+          "b": "1 request (the contacted bureau must notify the other two)"
+        },
+        {
+          "dimension": "Duration",
+          "a": "Stays on your file indefinitely until you temporarily or permanently lift it",
+          "b": "Up to 1 year (initial alert), 7 years (extended alert with an identity theft report)"
+        },
+        {
+          "dimension": "Creditor Access Barrier",
+          "a": "Blocks prospective creditors from accessing your credit file entirely",
+          "b": "Creditors can see your file but must verify your identity before approval"
+        },
+        {
+          "dimension": "Temporary Lift Speed",
+          "a": "Within 1 hour (online or phone), within 3 business days (mail)",
+          "b": "Nothing to lift, the alert ends after 1 year"
+        },
+        {
+          "dimension": "Free Credit Reports Granted",
+          "a": "None listed by the CFPB",
+          "b": "1 additional free report from each nationwide bureau per initial alert"
+        },
+        {
+          "dimension": "Existing Account Protection",
+          "a": "Does not stop fraudulent charges on existing open accounts",
+          "b": "Does not stop fraudulent charges on existing open accounts"
+        }
+      ]
+    },
+    "verdict": "In our internal modeling, a freeze takes 3 requests and stays until you lift it, while an initial fraud alert takes 1 request and ends after 1 year. If you borrow often, keep the freeze and lift it only at the bureau the lender checks, which takes 9 requests a year for 6 applications instead of 21. Use an initial alert if you suspect or expect identity theft, and note that neither stops misuse of existing accounts. Count the credit applications you expect this year, then place your credit freeze vs fraud alert choice with the bureaus today.",
+    "verdictHeading": "Our Takeaway",
+    "disclaimerText": "This comparison is for educational purposes only and does not constitute individualized legal or financial advice. Bureau procedures and fees can change, so confirm current terms on each nationwide credit reporting company's website.",
+    "sections": [
+      {
+        "heading": "Quick Answer",
+        "content": "A credit freeze blocks prospective lenders from accessing your credit report completely until you lift it, requiring 3 separate requests to set up, whereas an initial fraud alert requires only 1 request, lasts up to 1 year, and directs lenders to verify your identity before extending new credit.\n\nA credit freeze costs $0 by law, while the CFPB lists no fee for alerts. A freeze stops new accounts because creditors typically will not offer credit if they cannot see your credit file. That applies to you as well, meaning you must lift it at the bureau the lender will check before you apply for a mortgage, auto loan, or new credit card.\n\nAn initial fraud alert has no unfreezing steps. If you believe you are or are about to become a victim of identity theft, place an alert at one bureau and it must notify the other two."
+      },
+      {
+        "heading": "Three Scenarios Compared",
+        "content": "In our internal analysis, we modeled three scenarios using [Consumer Financial Protection Bureau guidance on credit freezes](https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-freeze-or-security-freeze-on-my-credit-report-en-1341/) and [CFPB identity theft victim directives](https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-am-a-victim-of-identity-theft-en-31/) and saved the script and output (see our [methodology page](/methodology/)).\n\nOur analysis relies on explicit baseline assumptions derived directly from federal standards: three nationwide consumer reporting bureaus (Equifax, Experian, and TransUnion), an initial fraud alert duration of 12 months (1 year), freeze placement time limits of 1 business day for phone or online requests and 3 business days for mail, temporary freeze lift time limits of 1 hour for phone or online requests and 3 business days for mail, $0 statutory fees for all freezes and alerts, and the requirement that a freeze needs 3 separate requests while an alert needs 1 because the bureau you contact must notify the other two. A lift is counted at 1 bureau (the one the lender checks) or at all 3, which gives the ranges below.\n\n| Scenario | Protection Selected | Setup Requests | Annual Lift Requests | Total First-Year Requests | Out-of-Pocket Cost | Alert Expiration |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Lost Wallet Precaution | Initial Fraud Alert | 1 | 0 | 1 | $0 | 12 months |\n| Post-Breach Defensive Lock | Credit Freeze | 3 | 0 | 3 | $0 | Indefinite (until lifted) |\n| Homebuyer Applying Soon | Credit Freeze with 1 Temporary Lift | 3 | 1 to 3 | 4 to 6 | $0 | Indefinite (until lifted) |\n| Frequent Applicant (6 Applications) | Credit Freeze with Frequent Lifts | 3 | 6 to 18 | 9 to 21 | $0 | Indefinite (until lifted) |\n| Stolen Identity Recovery | Freeze plus Initial Fraud Alert | 4 | 0 | 4 | $0 | 12 months (alert) / Indefinite (freeze) |\n\nWhen to walk away (counterexample): Walk away from lifting the freeze at all three bureaus every time you apply. With 6 applications a year, lifting all three takes 3 placement plus 18 lift requests, or 21 in total. Lifting only at the bureau the lender checks takes 3 plus 6, or 9. An initial fraud alert takes 1 request, but the CFPB describes it for people who believe they are or are about to become identity theft victims, so frequent borrowers keep the freeze and lift it selectively."
+      },
+      {
+        "heading": "How a Credit Freeze Works in Practice",
+        "content": "A security freeze stops prospective creditors from reviewing your credit file, which effectively halts new fraudulent accounts before they open. Most banks, card issuers, and lenders will not approve a line of credit without evaluating the applicant's credit history. When a freeze is active, prospective creditors cannot access your file, preventing unauthorized account openings even if a criminal has your Social Security number.\n\nUnder federal law, setting up a credit freeze requires you to contact Equifax, Experian, and TransUnion individually, by website, telephone or mail. If you submit your request online or by phone, the bureau must put the freeze in place within one business day. If you make the request by mail, the company has up to three business days after receipt to place the freeze. The bureau must also send you a written confirmation within five business days.\n\nA freeze remains on your profile until you choose to remove it. You can permanently lift the freeze or request a temporary lift for a specific timeframe specified by you. When requested by phone or online, credit bureaus must lift a freeze within one hour. Mail requests for temporary lifts take up to three business days. A freeze has zero effect on your credit scores and does not prevent you from pulling your own reports."
+      },
+      {
+        "heading": "How a Fraud Alert Works in Practice",
+        "content": "A fraud alert informs prospective creditors that you may be a victim of identity theft and directs them to verify your identity before opening new accounts. Instead of shutting down all access to your file, an alert permits lenders to view your report while adding an extra verification layer. Creditors must take reasonable steps to confirm your identity before opening an account, issuing a card, or raising a limit.\n\nPlacing an initial fraud alert requires reaching out to just one nationwide credit bureau. The bureau you contact must notify the other two companies. This setup reduces your administrative burden to a single request while securing all three files simultaneously. An initial alert remains active for one year and can be renewed when that term expires.\n\nPlacing an initial fraud alert also entitles you to one free credit report from each of the three nationwide reporting agencies. These reports do not count against your free annual report from each company. For servicemembers, an active-duty alert offers 12 months of protection."
+      },
+      {
+        "heading": "Exceptions and What Neither Tool Can Prevent",
+        "content": "Neither a credit freeze nor a fraud alert can prevent a criminal from misusing your existing financial accounts. If an identity thief acquires your active credit card credentials, debit card PIN, or online banking passwords, they can execute unauthorized transactions regardless of your credit report status. Freezes and alerts only govern new inquiries and new credit applications. Reviewing monthly statements, setting transaction alerts, and monitoring open accounts remain necessary.\n\nFederal freeze statutes also feature notable exceptions regarding who can view your credit report while a freeze is active. Companies you currently hold accounts with can access your file. Certain government entities, such as child support agencies, retain access to your report. Furthermore, credit monitoring services you hire can continue to pull your files to supply alerting services.\n\nThe federal law requiring free security freezes does not apply to requests for employment, tenant-screening, or insurance purposes. To recognize impersonation schemes that lead to identity theft, read our [Trump Account scams guide](/guides/trump-account-scams/)."
+      },
+      {
+        "heading": "Extended Fraud Alerts for Confirmed Identity Theft Victims",
+        "content": "If you have already experienced identity theft and possess an official report, you qualify for an extended fraud alert lasting seven full years. To place an extended alert, you must first file an identity theft report at IdentityTheft.gov. \n\nAn extended fraud alert requires creditors to contact you in person, by phone or another contact method of your choosing to make sure it is you before approving new credit. Placing an extended alert at one nationwide reporting bureau obligates that bureau to notify the other two companies, mirroring the simple setup of an initial alert.\n\nIn addition to the seven-year verification protection, an extended fraud alert entitles you to two free credit reports from each bureau during the initial twelve-month period following placement. It also mandates that nationwide credit bureaus exclude your name from prescreened credit and insurance marketing lists for five years. When you submit an identity theft report to the bureaus, they must also block fraudulent information from your file within four business days of receiving your request."
+      },
+      {
+        "heading": "Credit Locks vs Statutory Freezes",
+        "content": "Credit reporting companies frequently advertise proprietary credit locks as convenient alternatives to statutory security freezes. However, these proprietary tools often come bundled with monthly subscription packages and paid monitoring services that carry recurring fees.\n\nThe Consumer Financial Protection Bureau says that paid credit locks are no more effective at preventing new-account fraud than statutory credit freezes. While credit locks are offered for a fee, a security freeze is free and you have a right to it by law. Federal law mandates that freezes and unfreezes remain $0 for all consumers.\n\nA statutory freeze also comes with deadlines for the companies: they must lift one within one hour of a phone or secure electronic request."
+      },
+      {
+        "heading": "Who This Comparison Is Not For",
+        "content": "This comparison between a credit freeze and a fraud alert is not intended for consumers dealing exclusively with fraudulent charges on an existing, open bank or card account. If someone has stolen your physical credit card or compromised your existing checking account, placing a freeze or an alert on your credit bureau files will not stop those unauthorized charges. In that situation, you must contact your bank or card issuer directly to cancel the compromised card and dispute the fraudulent line items."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "Our pick of a freeze, with selective lifts when you borrow, would change if you are a servicemember eligible for an active-duty alert. In that situation, an active-duty fraud alert applies. An active-duty alert lasts 12 months and requires contacting only one nationwide bureau.\n\nOur verdict would also flip if you possess an identity theft report from IdentityTheft.gov. Having a formal report grants you access to an extended fraud alert lasting seven years, along with two free credit reports per bureau and statutory trade-line blocking within four business days."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do I need a fraud alert and a credit freeze?",
+        "answer": "You can use both together, and placing both takes 4 requests. A freeze stops new creditors from seeing your file until you lift it, while an initial fraud alert requires creditors to verify your identity and lasts up to 1 year. The CFPB says to place an initial alert if you believe you are, or are about to become, a victim of fraud or identity theft."
+      },
+      {
+        "question": "How can I lock my Experian credit report?",
+        "answer": "You can protect your credit files for free by requesting a statutory security freeze at each nationwide credit reporting company through their websites. Credit reporting companies also sell credit locks for a fee, and the Consumer Financial Protection Bureau notes that paid credit locks are no more effective than free security freezes. To protect your full profile, submit freeze requests separately to Equifax, Experian, and TransUnion."
+      },
+      {
+        "question": "What's the downside of freezing your credit?",
+        "answer": "The main downside of a credit freeze is that prospective creditors cannot view your credit file, meaning you must remember to lift the freeze before applying for any new credit card, mortgage, auto loan, or utility service. Lifting the freeze requires contacting each bureau where the creditor pulls data. While electronic and telephone lift requests must take effect within 1 hour, managing temporary lifts requires submitting separate lift requests to each nationwide bureau."
+      },
+      {
+        "question": "Can people steal your identity if your credit is frozen?",
+        "answer": "Yes, identity thieves can still misuse your information even when your credit reports are frozen. A security freeze only prevents criminals from opening new credit accounts in your name. It does not stop a thief from making unauthorized charges on your existing credit card accounts or taking over existing accounts."
+      },
+      {
+        "question": "Does freezing my credit protect my SSN?",
+        "answer": "Freezing your credit report does not hide, encrypt, or protect your Social Security number itself. If bad actors obtain your Social Security number, a credit freeze prevents them from using that number to open new credit cards, personal loans, or retail financing lines. However, it does not stop thieves from misusing your existing accounts."
+      },
+      {
+        "question": "Do I need LifeLock if my credit is frozen?",
+        "answer": "A freeze already blocks new accounts at no cost, and the CFPB says paid credit locks are no more effective than free freezes. A freeze does not stop misuse of existing accounts, so paid monitoring covers different ground, which we did not evaluate. Compare any paid service with what the free freeze and alert already do."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Consumer Financial Protection Bureau: What is a credit freeze or security freeze on my credit report?",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-freeze-or-security-freeze-on-my-credit-report-en-1341/"
+      },
+      {
+        "label": "Consumer Financial Protection Bureau: What do I do if I am a victim of identity theft?",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-am-a-victim-of-identity-theft-en-31/"
+      }
+    ],
+    "relatedComparisons": [],
+    "calculatorLinks": [],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "note": "Six credit applications a year take 9 to 21 freeze requests depending on whether you lift one bureau or all three, so lift only at the bureau your lender checks. An initial alert fits only if you suspect identity theft, so if you borrow often, keep the freeze and walk away from lifting all three each time.",
+      "reviewedDate": "December 7, 2026"
+    }
+  },
+  // ── mindmap-pass 2026-12-07-comparison: ach-vs-wire-transfer ──
+  {
+    "updated": "2026-12-07",
+    "slug": "ach-vs-wire-transfer",
+    "title": "ACH vs Wire Transfer: Speed, Limits and Reversibility",
+    "metaDescription": "ACH vs wire transfer compared on speed, cutoff times, reversibility, and settlement rules, with modeled scenarios for rent, payroll, and real estate.",
+    "targetKeyword": "ach vs wire transfer",
+    "optionA": "ACH Transfer",
+    "optionB": "Wire Transfer",
+    "segment": "Banking",
+    "h1": "ACH vs Wire Transfer: Speed, Limits and Reversibility",
+    "introText": "The difference between Automated Clearing House (ACH) and a wire transfer comes down to settlement timing, finality, and batching. An ACH payment moves through a batch processing system that can take days to clear, whereas a Federal Reserve wire transfer settles individually in real time and is final and irrevocable once processed, subject to a daily third-party initiation deadline of 6:45 p.m. Eastern Time (ET).\n\nDepository financial institutions use ACH for high-volume routine payments such as employer direct deposits and monthly utility bills. In contrast, depository institutions use the Fedwire Funds Service primarily for large-value, time-critical payments.\n\nAn ACH transaction can be returned for nonpayment if an account lacks sufficient funds. A processed wire cannot be recalled by your bank on its own, and getting money back from a wrong account depends on the receiving bank and often fails, so verify the payee first and call your bank immediately if something goes wrong.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Settlement Network",
+          "a": "Automated Clearing House (operated by Federal Reserve Banks and Electronic Payments Network)",
+          "b": "Fedwire Funds Service (operated by Federal Reserve Banks)"
+        },
+        {
+          "dimension": "Processing Mechanism",
+          "a": "Batched electronic credit and debit transfers",
+          "b": "Real-time gross settlement for individual credit transfers"
+        },
+        {
+          "dimension": "Speed and Clearing Window",
+          "a": "Can clear the same day on business days during business hours, or take days (CFPB)",
+          "b": "Immediate settlement during operating hours"
+        },
+        {
+          "dimension": "Third-Party Transfer Cutoff",
+          "a": "Varies by bank (not published)",
+          "b": "6:45 p.m. ET each business day"
+        },
+        {
+          "dimension": "Reversibility and Returns",
+          "a": "Can bounce or be returned for nonpayment or insufficient funds",
+          "b": "Final and irrevocable once processed, bank cannot recover"
+        },
+        {
+          "dimension": "Transfer Direction",
+          "a": "Both credit transfers (deposits) and debit transfers (withdrawals)",
+          "b": "Credit transfer only (sender instructs bank to push funds)"
+        },
+        {
+          "dimension": "Transaction Fees",
+          "a": "Your bank or credit union might charge a fee per transaction (CFPB)",
+          "b": "Varies by bank (not published)"
+        },
+        {
+          "dimension": "Amount Limits",
+          "a": "Your bank or credit union might set an amount limit (CFPB)",
+          "b": "Varies by bank (not published)"
+        }
+      ]
+    },
+    "verdict": "Based on our internal modeling, ACH fits routine, recurring payments such as the $1,800 rent and the 25-employee payroll, while a wire fits a time-critical $60,000 closing to a payee you have verified. Before the 6:45 p.m. ET deadline, confirm the payee's account details through a channel you already trust, then choose ACH vs wire transfer for the payment.",
+    "verdictHeading": "Our Takeaway",
+    "tableHeading": "Side-by-Side Network Comparison",
+    "disclaimerText": "This comparison provides general consumer information and analysis based on published Federal Reserve, Consumer Financial Protection Bureau (CFPB), and Office of the Comptroller of the Currency (OCC) documentation. It does not constitute legal, tax, or individualized financial advice. Individual depository institutions establish their own cutoffs, account limits, and fee schedules.",
+    "sections": [
+      {
+        "heading": "Quick Answer",
+        "content": "An ACH payment is an electronic batch transfer that moves funds between financial institutions and can take days, while a wire transfer is an immediate gross settlement transfer that is final and irrevocable upon processing.\n\nThe [Federal Reserve Automated Clearinghouse Services](https://www.federalreserve.gov/paymentsystems/fedach_about.htm) handle batches of electronic credits and debits, which suits recurring payments but lets a transfer be returned for nonpayment. The [Federal Reserve Fedwire Funds Service](https://www.federalreserve.gov/paymentsystems/fedfunds_about.htm) operates on an individual real-time basis, enforcing a 6:45 p.m. ET deadline for third-party transfers and preventing banks from recalling settled funds.\n\nChoose ACH for recurring payments such as payroll and monthly bills. Choose a wire transfer when closing on real estate or making large-value, time-critical payments that require immediate settlement."
+      },
+      {
+        "heading": "Three Scenarios Compared",
+        "content": "In our internal analysis, we modeled three scenarios using [Federal Reserve Fedwire documentation](https://www.federalreserve.gov/paymentsystems/fedfunds_about.htm), [Federal Reserve ACH documentation](https://www.federalreserve.gov/paymentsystems/fedach_about.htm) and [CFPB guidance on ACH](https://www.consumerfinance.gov/ask-cfpb/what-is-an-ach-transaction-en-1065/) and saved the script and output (see our [methodology page](/methodology/)). Inputs: rent of $1,800 a month, a biweekly payroll of 25 employees at $2,400 net each ($60,000 per run), and a $60,000 closing payment. The Fedwire third-party deadline is 6:45 p.m. ET, and Fedwire reopens for Monday at 9:00 p.m. ET Sunday. Fees are not modeled, and bank cutoffs are usually earlier than the Federal Reserve deadline.\n\n| Scenario | Annual Volume | ACH Instructions | Wire Instructions | Timing or Exposure |\n| :--- | :--- | :--- | :--- | :--- |\n| Rent, $1,800 monthly | $21,600 in 12 payments | 12 | 12 | Each wire is final once processed |\n| Payroll, 25 employees | $60,000 per run, 26 runs | 26 batches | 650 wires | One ACH batch replaces 25 wires per run |\n| Closing, $60,000 | One payment | 1 | 1 | A wire at 6:50 p.m. ET Friday waits at least 50.17 hours |\n\nRent works out to 12 ACH payments and $21,600 a year, and nothing in it is time-critical. Payroll shows the batch advantage: one ACH batch pays all 25 people, while wires would need 25 instructions every pay date, or 650 a year. The closing is the only case where speed matters, and a payment that is 5 minutes late for the 6:45 p.m. ET deadline waits at least 50.17 hours until Fedwire reopens Sunday at 9:00 p.m. ET, and most banks send it Monday.\n\nWhen to walk away (counterexample): Walk away from a wire to a payee you have not verified. A processed wire cannot be recalled by your bank on its own, and the OCC says a bank cannot recover funds you already wired to a third party. Recovery from a wrong account depends on the receiving bank and often fails, so a $60,000 wire to the wrong account may be a $60,000 loss. Call your bank immediately if it happens."
+      },
+      {
+        "heading": "Network Architecture and Settlement Mechanics",
+        "content": "The mechanical differences between ACH and wire transfers begin with how the underlying networks process transaction instructions between participating depository institutions.\n\nThe ACH network is a nationwide batch processing system. In the United States, two central clearing operators handle ACH transactions: the Federal Reserve Banks and the Electronic Payments Network (EPN). When you submit an ACH payment, your originating bank sends payment files to an ACH operator. The clearing operator receives these batch files, edits and sorts the entries, delivers the payment instructions to the receiving institutions, and settles the transactions by adjusting the reserve accounts maintained by those financial institutions.\n\nBecause ACH transactions are processed in scheduled batches rather than individual streams, the transfer is not instantaneous. The CFPB says ACH payments can clear the same day on business days during business hours, but they can also take days. This delay exists because of how ACH transactions are processed and because the network must guard against fraud and money laundering.\n\nFedwire operates on an entirely different settlement architecture known as real-time gross settlement (RTGS). Operated directly by the Federal Reserve Banks, the Fedwire Funds Service processes each payment instruction individually as it arrives. When a participating bank transmits a Fedwire transfer instruction, the Federal Reserve immediately debits the reserve account of the originating depository institution and simultaneously credits the reserve account of the receiving institution.\n\nThe Federal Reserve describes Fedwire transfers as immediate, final and irrevocable once processed."
+      },
+      {
+        "heading": "Speed, Cutoff Windows, and Weekend Timing",
+        "content": "The Fedwire Funds Service maintains a continuous operating schedule that spans twenty-two hours per business day. According to official Federal Reserve operating schedules, the Fedwire business day opens at 9:00 p.m. ET on the preceding calendar day and concludes at 7:00 p.m. ET, Monday through Friday, excluding official federal holidays. For example, processing for a Monday business day opens at 9:00 p.m. ET on Sunday evening.\n\nFor bank customers, the most critical Fedwire operating threshold is the third-party transfer initiation deadline. The Federal Reserve closes the window for third-party transfers, transactions sent on behalf of bank retail and commercial customers, at exactly 6:45 p.m. ET each business day. Depository institutions operate until 7:00 p.m. ET, but the deadline for initiating third-party transfers is 6:45 p.m. ET.\n\nThis strict cutoff creates substantial weekend delays for late transfers. If a homebuyer initiates a $60,000 real estate purchase wire at 6:50 p.m. ET on a Friday, the payment misses the third-party window by exactly 5 minutes. The funds cannot clear through Fedwire until the network reopens for the Monday business day at 9:00 p.m. ET on Sunday evening. That 5-minute oversight means a wait of at least 50.17 elapsed hours until the network resumes, and most banks send the wire Monday. Your own bank's cutoff is usually earlier than 6:45 p.m. ET, so start early.\n\nThe [CFPB notes that ACH transfers can clear quickly](https://www.consumerfinance.gov/ask-cfpb/what-is-an-ach-transaction-en-1065/), including same-day processing when initiated early during business hours. ACH payments can also take days to complete."
+      },
+      {
+        "heading": "Reversibility, Fraud Recovery, and Legal Finality",
+        "content": "The legal finality of a transaction determines what happens when an instruction contains an error, an account lacks sufficient funds, or a transaction involves a fraudulent counterparty.\n\nACH transfers are structured with built-in return mechanisms. If an account has insufficient funds, an ACH transaction can bounce or be returned for nonpayment. \n\nWire transfers have no comparable return for nonpayment. As documented by the [Office of the Comptroller of the Currency in its consumer protection releases](https://www.occ.gov/news-issuances/news-releases/2007/nr-occ-2007-3.html), wire transfers are an instantaneous and irreversible transfer of funds. Once the sending bank transmits the message through the Fedwire Funds Service and the Federal Reserve adjusts the settlement accounts, the sending bank cannot recall it.\n\nIf you wire funds to the wrong account, your bank cannot recall them on its own. Recovery depends on the receiving bank and often fails, so call your bank immediately and verify the payee before you send. For international remittance wire transfers, the [CFPB outlines specific remittance protections](https://www.consumerfinance.gov/consumer-tools/money-transfers-revisions-sept-2023/money-transfer-frequently-asked-questions/) that grant consumers a 30-minute window to cancel transfers and 180 days to report errors, but that right applies to international remittance transfers, so do not rely on it for a domestic closing payment.\n\nFor paper alternatives, see our [cashier's check vs money order](/compare/cashiers-check-vs-money-order/) comparison, and for what happens to money held at a failed bank, read our [bank failure guide](/guides/what-happens-when-your-bank-fails/)."
+      },
+      {
+        "heading": "Transfer Directions: Push vs Pull Transactions",
+        "content": "A fundamental functional difference between ACH and wire networks is the direction in which instructions can pull or push liquidity.\n\nThe ACH network supports two directional operations: ACH credits and ACH debits. In an ACH credit transaction, the originator instructs their bank to push funds from their account into the recipient's account. Standard examples include employer payroll direct deposits, federal Social Security benefit disbursements, and government income tax refunds. In an ACH debit transaction, the originator instructs their bank to pull funds from a counterparty's account. Everyday examples include automated monthly mortgage debits and utility bill payments.\n\nIn contrast, the Fedwire Funds Service operates strictly as a credit transfer system. The Federal Reserve describes Fedwire as a credit transfer service. A customer or commercial entity must explicitly instruct their depository institution to debit their own account and credit the designated beneficiary's account."
+      },
+      {
+        "heading": "Who This Comparison Is Not For",
+        "content": "This comparison evaluates domestic electronic interbank transfers between U.S. depository institutions and is not applicable to all payment scenarios.\n\nThis analysis is not intended for consumers making point-of-sale retail purchases, where debit and credit card networks handle clearing and chargeback protections.\n\nIt also does not fit anyone who needs to cancel a payment after sending it. A wire is final once processed, and an ACH payment can only be returned in the cases the CFPB describes, such as insufficient funds. International remittance transfers have their own CFPB rules and are outside our scenarios."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "Our general recommendation to prefer ACH for recurring disbursements flips when an originating institution imposes restrictive single-transaction or daily transfer dollar caps.\n\nWhile the underlying Federal Reserve clearing systems support high-volume payment batches, individual banks and credit unions might impose account-level limits on outbound ACH transactions. As noted in [CFPB consumer resources](https://www.consumerfinance.gov/ask-cfpb/what-is-an-ach-transaction-en-1065/), your bank or credit union might have a limit on the amount you can transfer.\n\nIf you must execute a time-sensitive $60,000 disbursement and your originating bank enforces an illustrative $25,000 ACH transfer cap, you cannot execute that obligation as a single ACH transfer. You would need 3 separate ACH payments under that illustrative limit to transfer the full amount. Under those strict institutional account limits, a single wire transfer becomes the only viable payment mechanism, overriding our default preference for ACH."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the difference between an electronic funds transfer (EFT) and a bank wire transfer?",
+        "answer": "The CFPB defines an ACH transaction as an electronic fund transfer made between banks and credit unions across the Automated Clearing House network. A bank wire transfer is a distinct electronic credit service that routes through specialized real-time gross settlement networks like the Fedwire Funds Service, providing immediate, non-batch finality rather than multi-day batch processing."
+      },
+      {
+        "question": "Can wire transfers be reversed?",
+        "answer": "A processed wire cannot be recalled by your bank on its own. The Federal Reserve describes Fedwire transfers as final and irrevocable once processed, and the OCC says a bank cannot recover funds you wired to a third party. Getting money back from a wrong account depends on the receiving bank and often fails, so call your bank immediately and verify the payee before you send."
+      },
+      {
+        "question": "What is a wire transfer?",
+        "answer": "A wire transfer is an electronic credit transfer that moves money directly from one depository financial institution to another across a real-time settlement network. The Federal Reserve says Fedwire transfers settle individually and immediately and are generally used for large-value, time-critical payments."
+      },
+      {
+        "question": "Is a wire transfer the same as ACH?",
+        "answer": "No, a wire transfer is not the same as an ACH transfer. ACH transactions are batched electronic credit and debit transfers that can clear the same day or take days through operators like the Federal Reserve Banks and EPN, subject to return mechanisms for nonpayment. Wire transfers are individual, real-time push payments that settle immediately through the Fedwire Funds Service and are legally final and irrevocable once executed."
+      },
+      {
+        "question": "What are the disadvantages of wire transfer?",
+        "answer": "The main disadvantages of a wire transfer are finality, cutoff times and fraud exposure. A processed wire cannot be recalled by your bank on its own, and recovery from a wrong account depends on the receiving bank and often fails. The Federal Reserve deadline for third-party wires is 6:45 p.m. ET and your bank's cutoff is usually earlier, so a late wire waits at least 50.17 hours over a weekend. Verify the payee before you send."
+      },
+      {
+        "question": "What are the disadvantages of ACH?",
+        "answer": "The main disadvantages of ACH are timing, returns and bank-set limits. Per the CFPB, ACH payments can clear the same day on business days during business hours, but they can also take days, and they can be returned for nonpayment if an account lacks funds. Your bank or credit union might also limit the amount you can transfer and might charge a fee for each transaction."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Reserve Board: Automated Clearinghouse Services",
+        "url": "https://www.federalreserve.gov/paymentsystems/fedach_about.htm"
+      },
+      {
+        "label": "Federal Reserve Board: Fedwire Funds Services",
+        "url": "https://www.federalreserve.gov/paymentsystems/fedfunds_about.htm"
+      },
+      {
+        "label": "Consumer Financial Protection Bureau: What is an ACH transaction?",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-an-ach-transaction-en-1065/"
+      },
+      {
+        "label": "Consumer Financial Protection Bureau: Money Transfer Frequently Asked Questions",
+        "url": "https://www.consumerfinance.gov/consumer-tools/money-transfers-revisions-sept-2023/money-transfer-frequently-asked-questions/"
+      },
+      {
+        "label": "Office of the Comptroller of the Currency: Tips to Help Consumers Avoid Cashier's Check Fraud",
+        "url": "https://www.occ.gov/news-issuances/news-releases/2007/nr-occ-2007-3.html"
+      }
+    ],
+    "relatedComparisons": [
+      "cashiers-check-vs-money-order"
+    ],
+    "calculatorLinks": [],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "reviewedDate": "December 7, 2026",
+      "note": "Missing the 6:45 p.m. ET Fedwire deadline on a Friday leaves a $60,000 closing waiting at least 50.17 hours, and bank cutoffs are usually earlier, so start closing wires early in the day. Walk away from the wire if you cannot verify the payee, because your bank cannot recall a processed wire on its own."
+    }
+  },
+  // ── mindmap-pass 2026-12-07-comparison: sep-ira-vs-roth-ira ──
+  {
+    "updated": "2026-12-07",
+    "slug": "sep-ira-vs-roth-ira",
+    "title": "SEP IRA vs Roth IRA: Rules, Limits and Scenarios for 2026",
+    "metaDescription": "SEP IRA vs Roth IRA compared on 2026 contribution limits, tax treatment, income phase-outs, and withdrawals for self-employed individuals.",
+    "targetKeyword": "sep ira vs roth ira",
+    "optionA": "SEP IRA",
+    "optionB": "Roth IRA",
+    "segment": "Investing",
+    "h1": "SEP IRA vs Roth IRA for Self-Employed Savers",
+    "introText": "For 2026 a [Roth IRA](https://www.irs.gov/retirement-plans/roth-iras) caps contributions at $7,500, while a [SEP-IRA](https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep) allows employer contributions up to 25 percent of eligible compensation.\n\nA self-employed saver choosing between them decides whether to take an upfront deduction on larger sums or lock in tax-free qualified distributions later. Because SEP contributions count as employer contributions, eligible savers can fund both accounts in the same tax year.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Account Structure",
+          "a": "Employer-sponsored plan funded strictly by employer contributions into traditional IRAs",
+          "b": "Individual retirement arrangement funded with personal after-tax dollars"
+        },
+        {
+          "dimension": "2026 Contribution Limit",
+          "a": "Lesser of 25% of eligible compensation or $72,000, counting at most $360,000 of compensation",
+          "b": "$7,500 ($8,600 if age 50 or older with the $1,100 catch-up)"
+        },
+        {
+          "dimension": "Upfront Tax Treatment",
+          "a": "Tax-deductible employer contribution, not subject to federal income tax withholding, Social Security, Medicare, or FUTA",
+          "b": "No tax deduction"
+        },
+        {
+          "dimension": "Retirement Distributions",
+          "a": "Taxable as ordinary income, 10 percent additional tax on withdrawals before age 59½ unless an exception applies",
+          "b": "Qualified distributions are tax-free (after the 5-year period and at age 59½, disability, death or a first-home exception up to $10,000)"
+        },
+        {
+          "dimension": "Income Eligibility Restrictions",
+          "a": "Based on eligible compensation, and the IRS SEP page describes no income phase-out",
+          "b": "Phases out between $153,000 and $168,000 for single filers, $242,000 to $252,000 for married filing jointly"
+        },
+        {
+          "dimension": "Employee Coverage Rules",
+          "a": "Must contribute the same percentage for all eligible employees (age 21, worked 3 of the last 5 years, at least $800 of compensation in 2026)",
+          "b": "Individual account only, zero employee coverage obligations"
+        },
+        {
+          "dimension": "Loans and Early Withdrawals",
+          "a": "Loans are not permitted, and withdrawals before age 59½ generally add a 10% tax",
+          "b": "Qualified distributions are tax-free"
+        }
+      ]
+    },
+    "verdict": "Based on our internal modeling, pick a SEP IRA when you want to shelter income now and have no eligible employees to cover, and pick a Roth IRA when you expect a higher tax rate in retirement. You can fund both accounts in the same year if you qualify. Work out your eligible compensation from IRS Publication 560, then size your SEP IRA vs Roth IRA split before the filing deadline.",
+    "verdictHeading": "Our Takeaway",
+    "tableHeading": "SEP IRA vs Roth IRA: Key Differences for 2026",
+    "disclaimerText": "This comparison is for informational and educational purposes only and does not constitute tax, legal, or investment advice. Retirement plan limits, phase-outs, and tax rules are subject to change by the Internal Revenue Service.",
+    "sections": [
+      {
+        "heading": "Quick Answer",
+        "content": "A self-employed worker should pick a SEP IRA to shelter the lesser of 25 percent of eligible compensation or $72,000 for 2026 with deductible contributions, or a Roth IRA to build tax-free qualified distributions with up to $7,500 for 2026.\n\nA Simplified Employee Pension (SEP) plan functions as an employer-funded vehicle. Its limit depends on eligible compensation, and the IRS SEP page describes no income phase-out. A Roth IRA accepts after-tax contributions and delivers tax-free qualified distributions, but it enforces strict income eligibility thresholds and a lower annual cap.\n\nYou do not have to choose only one. The [Internal Revenue Service (IRS)](https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep) describes SEP contributions as employer contributions to a SEP-IRA, and the $7,500 limit applies to your own Roth and traditional IRA contributions, so you can use both if your income allows a Roth contribution."
+      },
+      {
+        "heading": "Three Scenarios Compared",
+        "content": "In our internal analysis, we modeled three scenarios using [IRS, SEP plans](https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep), [IRS, Roth IRAs](https://www.irs.gov/retirement-plans/roth-iras) and the [IRS 2026 limits notice](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500) and saved the script and output (see our [methodology page](/methodology/)). Inputs: a single filer, federal tax only, marginal rates of 22% and 24% as illustrations, eligible compensation as a direct input (we do not convert net profit), a SEP limit of the lesser of 25% or $72,000, a $7,500 Roth limit and a single Roth phase-out of $153,000 to $168,000. Test your own numbers with our [SEP IRA and solo 401(k) contribution calculator](/sep-ira-solo-401k-contribution-calculator/) and [Roth IRA calculator](/investing/roth-ira-calculator/).\n\n| Scenario Metric | Scenario 1 | Scenario 2 | Scenario 3 | Scenario 4 |\n| :--- | :--- | :--- | :--- | :--- |\n| Eligible Compensation (Input) | $40,000 | $80,000 | $160,000 | $300,000 |\n| Marginal Tax Rate | 22% | 22% | 24% | 24% |\n| SEP Maximum | $10,000 | $20,000 | $40,000 | $72,000 (25% is $75,000, so the ceiling applies) |\n| SEP Tax Saved Now | $2,200 | $4,400 | $9,600 | $17,280 |\n| Roth IRA Limit | $7,500 | $7,500 | $7,500 | $7,500 |\n| Roth Eligibility at Assumed Income | Full | Full | Reduced (inside $153,000 to $168,000) | None (above $168,000) |\n| Roth Tax Saved Now | $0 | $0 | $0 | $0 |\n\nThe SEP column grows with eligible compensation, while the Roth column stays at $7,500 and gives no deduction. At $160,000 the Roth is already reduced, so the SEP is the larger tool for that saver.\n\nWhen to walk away (counterexample): Walk away from a SEP if you expect a higher tax rate in retirement than your deduction rate today. Take $7,500 of pre-tax SEP money with a 22% deduction, which costs $5,850 of take-home pay, against $5,850 in a Roth. At a 12% retirement rate the SEP leaves $6,600, at 22% both leave $5,850, and at 32% the SEP leaves $5,100."
+      },
+      {
+        "heading": "How the SEP IRA Works for Self-Employed Individuals",
+        "content": "A Simplified Employee Pension lets a business of any size, even a self-employed person, set aside money for themselves and their employees, with no filing requirement for the employer. Only the employer contributes to a SEP plan, directing deposits into traditional individual retirement accounts (SEP-IRAs) created for each eligible participant.\n\nThe [IRS SEP plans page](https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep) says an employer can contribute up to 25 percent of each employee's eligible compensation. For an unincorporated self-employed individual, eligible compensation is defined specifically as net earnings from self-employment less one-half of self-employment tax and less contributions made to your own SEP-IRA, as described in IRS Publication 560. Because of this required deduction, the effective contribution rate against raw net profit is lower than 25 percent.\n\nSEP contributions provide an immediate tax deduction for the business. For your employees, these deposits are not subject to federal income tax withholding, Social Security, Medicare or FUTA taxes. As an owner, your own self-employment tax is figured on your net earnings before the SEP deduction, so the SEP does not reduce it. Contributions are completely discretionary from year to year, meaning you do not have to fund the plan during leaner cash-flow cycles. Furthermore, you can set up and fund a SEP as late as the due date of your business income tax return, including extensions.\n\nHere is a converted example. At $80,000 of net profit, self-employment tax is $11,303.64 (15.3% on 92.35% of net earnings, per the [IRS self-employment tax page](https://www.irs.gov/businesses/small-businesses-self-employed/self-employment-tax-social-security-and-medicare-taxes) and [IRS Topic 554](https://www.irs.gov/taxtopics/tc554)), so half is $5,651.82. Solving for the 25% rule on eligible compensation gives a SEP maximum of about $14,870, or 18.6% of net profit, not $20,000. The 2026 dollar ceiling is $72,000 under the [IRS SEP contribution limits](https://www.irs.gov/retirement-plans/plan-participant-employee/sep-contribution-limits-including-grandfathered-sarseps), and [Notice 2025-67](https://www.irs.gov/pub/irs-drop/n-25-67.pdf) limits counted compensation to $360,000."
+      },
+      {
+        "heading": "Roth IRA Rules, Limits, and Income Caps for 2026",
+        "content": "A Roth IRA is an individual retirement account funded entirely with after-tax personal income, meaning you receive no upfront tax deduction. In exchange, qualified distributions are tax-free. [IRS Publication 590-B](https://www.irs.gov/publications/p590b) defines a qualified distribution as one made after the 5-year period beginning with the first tax year for which you contributed to a Roth IRA, and made on or after age 59½, because you are disabled, to a beneficiary after your death, or for a first home up to a $10,000 lifetime limit.\n\nAccording to the [IRS 2026 limits notice](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500), the annual contribution limit across all of an individual's traditional and Roth IRAs increases to $7,500 for the 2026 tax year. Individuals age 50 or older can contribute an additional $1,100 catch-up amount, bringing their personal ceiling to $8,600. Contributions to a Roth IRA remain permissible after age 70½.\n\nEligibility to contribute directly to a Roth IRA is governed by your modified adjusted gross income (MAGI). For single filers and heads of household in 2026, the direct contribution phase-out range is $153,000 to $168,000. For married couples filing jointly, the phase-out spans $242,000 to $252,000, while the range for married individuals filing separately is $0 to $10,000. If your MAGI exceeds these brackets, direct contributions are prohibited. You can read our detailed breakdown of [Roth IRA vs traditional IRA](/compare/roth-ira-vs-traditional-ira/) to explore deduction trade-offs."
+      },
+      {
+        "heading": "Employee Coverage Rules and Operational Friction",
+        "content": "A critical structural difference between a SEP IRA and a Roth IRA involves the treatment of employees. A Roth IRA is an entirely personal account tied to an individual's tax return, meaning your workforce has zero connection to your Roth contributions.\n\nIn contrast, if your small business employs eligible workers, a SEP IRA requires you to contribute on their behalf at the exact same percentage of pay that you contribute for yourself. According to official guidelines, an eligible employee is someone who has reached age 21, has worked for the business in at least 3 of the last 5 years, and has received at least $800 of compensation in 2026, the SEP minimum under [Notice 2025-67](https://www.irs.gov/pub/irs-drop/n-25-67.pdf). Employers can establish less restrictive eligibility criteria, but they cannot be more restrictive.\n\nEmployees are immediately 100 percent vested in all employer contributions placed in their SEP-IRAs. If you have eligible team members, your contribution rate must be uniform for all eligible employees. For businesses with staff, this mandatory uniform contribution rule raises your cost, and our [SEP IRA vs solo 401(k)](/compare/sep-ira-vs-solo-401k/) comparison shows the alternative."
+      },
+      {
+        "heading": "Withdrawal Mechanics, Tax Drag, and Liquidity",
+        "content": "The withdrawal rules for a SEP IRA follow standard traditional IRA requirements. Every dollar withdrawn from a SEP-IRA in retirement is taxable, and withdrawals taken before reaching age 59½ generally incur an additional 10 percent early distribution tax.\n\nRoth IRAs operate under distinct distribution mechanics. Because you funded the account with after-tax money, qualified distributions are tax-free. \n\nA SEP IRA does not permit participant loans. If your business experiences an unexpected liquidity crunch, you cannot borrow against your accumulated balances in a SEP-IRA. Check the updated [2026 tax brackets](/guides/2026-tax-brackets/) to understand how ordinary income rates impact traditional withdrawals."
+      },
+      {
+        "heading": "Who This Comparison Is Not For",
+        "content": "This comparison is not intended for small business owners who employ eligible staff members and want to maximize their own personal retirement savings without funding employee accounts. Because a SEP IRA legally mandates equal percentage contributions for all eligible employees, maintaining a SEP with full-time staff can become prohibitively expensive.\n\nIt also does not fit someone whose Roth eligibility has ended. Above $168,000 of modified adjusted gross income for a single filer, the IRS phase-out removes direct Roth contributions, so the SEP column is the one that applies to you."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "What would change our answer: your first eligible employee. A SEP requires the same contribution percentage for every eligible employee, so your own deduction now comes with a matching cost for that worker. The employee must be age 21, have worked for you in 3 of the last 5 years and have earned at least the SEP minimum compensation, unless you choose looser rules.\n\nOur answer would also change if your modified adjusted gross income passes $168,000 as a single filer or $252,000 married filing jointly. At that point the IRS phase-out removes direct Roth contributions, and the SEP comparison no longer has a Roth side."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can you do both SEP and Roth?",
+        "answer": "Yes, you can contribute to both a SEP IRA and a Roth IRA in the same tax year. SEP contributions are treated as employer contributions deposited into a SEP-IRA, whereas a Roth IRA is a separate personal account subject to the annual $7,500 contribution limit for 2026. As long as your modified adjusted gross income falls within the IRS eligibility limits for a Roth IRA, you can fund both."
+      },
+      {
+        "question": "What kind of IRA should a self-employed person have?",
+        "answer": "A self-employed person should choose a SEP IRA if they want an immediate tax deduction and have the cash flow to shelter the lesser of 25 percent of eligible compensation or $72,000 for 2026 without covering non-owner employees. A self-employed person should choose a Roth IRA if their income is below the 2026 phase-out limits ($153,000 to $168,000 for single filers) and they want tax-free withdrawals in retirement. Many savers choose to fund both."
+      },
+      {
+        "question": "What is the SEP contribution limit for 2026?",
+        "answer": "The limit is the lesser of 25 percent of eligible compensation or $72,000 for 2026, per the IRS, and the compensation counted is limited to $360,000. For a self-employed owner, eligible compensation is net earnings less half of self-employment tax and less your own SEP contribution, so $80,000 of net profit supports about $14,870, not $20,000. Employers also owe the same percentage for eligible employees."
+      },
+      {
+        "question": "What are the disadvantages of a SEP?",
+        "answer": "The main disadvantage of a SEP plan is that employers must contribute a uniform percentage of compensation for all eligible employees who are at least 21 years old and have worked in 3 of the past 5 years. In addition, SEP plans do not permit participant loans, all retirement withdrawals are taxed as ordinary income, and distributions taken before age 59½ generally trigger a 10 percent early distribution tax."
+      },
+      {
+        "question": "What are the key limits for a Roth IRA in 2026?",
+        "answer": "For 2026, the annual Roth IRA contribution limit is $7,500, with an additional $1,100 catch-up contribution permitted for individuals age 50 and older. Direct contributions begin phasing out at a modified adjusted gross income between $153,000 and $168,000 for single filers, and between $242,000 and $252,000 for married couples filing jointly."
+      },
+      {
+        "question": "Is a Roth IRA better than a SEP?",
+        "answer": "It depends on your tax rate in retirement compared with your deduction rate today. In our model per $7,500 at an illustrative 22% rate today, a 32% retirement rate leaves $5,100 in a SEP versus $5,850 in a Roth, a 22% rate leaves $5,850 in both, and a 12% rate leaves $6,600 in the SEP. The Roth also gives no deduction now and is limited to $7,500, and direct contributions end above $168,000 for a single filer."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Simplified Employee Pension Plan (SEP) | Internal Revenue Service",
+        "url": "https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep"
+      },
+      {
+        "label": "Roth IRAs | Internal Revenue Service",
+        "url": "https://www.irs.gov/retirement-plans/roth-iras"
+      },
+      {
+        "label": "401(k) Limit Increases to $24,500 for 2026, IRA Limit Increases to $7,500 | Internal Revenue Service",
+        "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+      },
+      {
+        "label": "IRS: SEP contribution limits",
+        "url": "https://www.irs.gov/retirement-plans/plan-participant-employee/sep-contribution-limits-including-grandfathered-sarseps"
+      },
+      {
+        "label": "IRS Notice 2025-67: 2026 retirement plan amounts",
+        "url": "https://www.irs.gov/pub/irs-drop/n-25-67.pdf"
+      },
+      {
+        "label": "IRS Publication 590-B",
+        "url": "https://www.irs.gov/publications/p590b"
+      }
+    ],
+    "relatedComparisons": [
+      "sep-ira-vs-solo-401k",
+      "roth-ira-vs-traditional-ira"
+    ],
+    "calculatorLinks": [
+      {
+        "label": "SEP IRA and Solo 401(k) Contribution Calculator",
+        "href": "/sep-ira-solo-401k-contribution-calculator/"
+      },
+      {
+        "label": "Roth IRA Calculator",
+        "href": "/investing/roth-ira-calculator/"
+      }
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "reviewedDate": "December 7, 2026",
+      "note": "If you have eligible employees, a SEP means contributing the same percentage for them, so your own deduction comes with a matching cost. At a 32% retirement tax rate, $7,500 of pre-tax SEP money leaves $5,100 versus $5,850 in a Roth, so walk away from the SEP if you expect higher rates later."
+    }
+  },
+  // ── mindmap-pass 2026-12-07-comparison: home-equity-loan-vs-cash-out-refinance ──
+  {
+    "updated": "2026-12-07",
+    "slug": "home-equity-loan-vs-cash-out-refinance",
+    "title": "Home Equity Loan vs Cash-Out Refinance: Which Costs Less?",
+    "metaDescription": "Compare home equity loans and cash-out refinances on monthly payments, total interest, closing costs, and tax rules to see which option costs less.",
+    "targetKeyword": "home equity loan vs cash out refinance",
+    "optionA": "Home Equity Loan",
+    "optionB": "Cash-Out Refinance",
+    "segment": "Mortgages & Home Equity",
+    "h1": "Home Equity Loan vs Cash-Out Refinance: Which Costs Less?",
+    "introText": "A home equity loan is better if your primary mortgage carries a low interest rate, while a cash-out refinance is better if market rates have dropped below your existing note rate. On a $200,000 mortgage at an assumed 3.5% with 25 years left, borrowing $50,000 as a home equity loan costs $124,765.56 of interest over 25 years, versus $304,811.42 for a cash-out refinance at an assumed 6.5%.\n\nAll rates, fees and the 25-year term on this page are illustrative assumptions, not offers or current market rates. For borrowing rules, see the [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf) guide to using home equity.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Core Loan Structure",
+          "a": "Second mortgage that sits behind your first mortgage with a separate monthly payment",
+          "b": "Brand-new first mortgage that replaces your existing loan and pays out the difference in cash"
+        },
+        {
+          "dimension": "Impact on Existing Mortgage",
+          "a": "Leaves your existing interest rate, loan balance, and repayment schedule untouched",
+          "b": "Extinguishes your original mortgage entirely, replacing its interest rate and remaining term"
+        },
+        {
+          "dimension": "Typical Repayment Term",
+          "a": "Usually repaid over a shorter period than 30-year mortgages, such as 10 years",
+          "b": "Usually paid back over a full 30 years, resetting your amortization timeline"
+        },
+        {
+          "dimension": "Monthly Payment Mechanics",
+          "a": "Fixed monthly payment made in addition to your existing primary mortgage payment",
+          "b": "Single consolidated monthly payment that may be smaller or larger depending on loan terms"
+        },
+        {
+          "dimension": "Upfront Closing Costs",
+          "a": "Upfront costs reduce equity, modeled at $0 for baseline comparison, but lender fees vary",
+          "b": "Full mortgage closing costs, modeled as an illustrative 2% ($5,000 on a $250,000 total balance)"
+        },
+        {
+          "dimension": "Foreclosure Risk",
+          "a": "Property acts as collateral, failure to make payments creates a risk of foreclosure",
+          "b": "Property acts as collateral, failure to make payments creates a risk of foreclosure"
+        },
+        {
+          "dimension": "Tax Deductibility Requirement",
+          "a": "Interest deductible only if used to buy, build, or substantially improve the securing home",
+          "b": "Interest deductible only if used to buy, build, or substantially improve the securing home"
+        }
+      ]
+    },
+    "verdict": "In our internal modeling, keeping a 3.5% first mortgage and adding an 8.5% home equity loan cost $124,765.56 of interest over 25 years and left no balance, against $304,811.42 plus $5,000 for a 6.5% cash-out refinance. That result depends on our illustrative rates, so rerun it with your own rates and remaining term. Compare quotes for both options in our calculators before you decide on a home equity loan vs cash-out refinance.",
+    "disclaimerText": "This comparison is for educational purposes only and does not constitute individualized lending, tax, or legal advice. Rates, fees and terms here are illustrative assumptions, not offers, and tax treatment depends on how you use the loan proceeds.",
+    "sections": [
+      {
+        "heading": "Quick Answer",
+        "content": "A home equity loan is better when you already have a low interest rate on your primary mortgage, because it leaves that favorable loan in place and adds a second, fixed monthly payment only on the money you pull out. A cash-out refinance replaces your existing primary mortgage with an entirely new, larger loan, which means your entire debt balance takes on the new market interest rate.\n\nAccording to the [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf), a cash-out refinance replaces your current mortgage with a larger loan, uses some proceeds to pay off the existing balance, and provides the remainder as a lump sum of cash. This transaction changes your note rate and loan terms across the entire balance, and because cash-out refinances are usually repaid over 30 years, your debt balance falls more slowly over time.\n\nIn contrast, a home equity loan functions as a second mortgage secured by your residential property. You borrow a lump sum up front and repay it through regular monthly payments over a designated term that is usually shorter than a standard 30-year mortgage. If your existing primary mortgage carries an interest rate well below current market offerings, taking out a second mortgage protects that low rate from being refinanced into a higher financing cost."
+      },
+      {
+        "heading": "Three Scenarios Compared",
+        "content": "In our internal analysis, we modeled three scenarios using [CFPB guidance on home equity borrowing](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf) and saved the script and output (see our [methodology page](/methodology/)). Inputs, all illustrative: a $200,000 first mortgage at 3.5% with 25 years left ($1,001.25 a month) and $50,000 of cash needed. Path A keeps it and adds an 8.5%, 10-year home equity loan with no closing costs modeled. Paths B and C refinance to $250,000 over 30 years with 2% closing costs ($5,000), at 6.5% and 4.5%. We count interest through month 300. Test your own numbers with our [home equity loan calculator](/home-equity-loan-calculator/) and [refinance calculator](/mortgage/refinance-calculator/).\n\n| Metric | Path A: Keep 3.5% First Mortgage + Add $50k Home Equity Loan at 8.5% | Path B: Cash-Out Refinance to $250k at 6.5% (30-Year Term) | Path C: Cash-Out Refinance to $250k at 4.5% (30-Year Term) |\n| :--- | :--- | :--- | :--- |\n| Monthly Payment (Years 1 to 10) | $1,621.18 ($1,001.25 first + $619.93 second) | $1,580.17 | $1,266.71 |\n| Monthly Payment (Years 11 to 25) | $1,001.25 (second mortgage fully paid off) | $1,580.17 | $1,266.71 |\n| Upfront Closing Costs Modeled | $0 | $5,000.00 (2.0%) | $5,000.00 (2.0%) |\n| Total Interest Paid Over 25 Years | $124,765.56 | $304,811.42 | $197,959.70 |\n| Interest Plus Closing Costs (25 Years) | $124,765.56 | $309,811.42 | $202,959.70 |\n| Principal Balance Remaining at Year 25 | $0.00 | $80,760.41 | $67,945.72 |\n\nPath A pays $124,765.56 of interest and owes nothing at year 25. Path B pays $304,811.42 plus $5,000 and still owes $80,760.41. Path C pays $197,959.70 plus $5,000 and owes $67,945.72. Through year 25, and not counting the principal a refinance still owes, the refinance rate would have to fall to about 2.89% to match Path A's interest plus closing costs. The home equity loan has $0 closing costs modeled.\n\nWhen to walk away (counterexample): Walk away from Path C just because its $1,266.71 payment looks affordable. It cuts your payment by $354.47 a month in years 1 to 10, but from year 11 Path A pays only $1,001.25, so Path C costs $265.46 more a month. You also pay $73,194.14 more interest than Path A, plus $5,000 of closing costs, and still owe $67,945.72 after 25 years."
+      },
+      {
+        "heading": "How Loan Mechanics and Amortization Schedules Work",
+        "content": "A home equity loan operates as a second mortgage that leaves your original mortgage untouched. When you take out a home equity loan, you receive the borrowed funds as a single lump sum, and your original lender continues collecting your regular monthly payment under your established note rate. The new lender establishes a subordinate lien against your property, requiring a separate monthly payment calculated over a distinct amortization period. Because home equity loans typically run across shorter terms such as 10 years, the monthly payment on the borrowed funds is higher than it would be on an extended 30-year note, but the principal balance clears rapidly without dragging out your interest exposure.\n\nA cash-out refinance dissolves your original mortgage completely. Your new lender calculates an entirely new loan balance that combines the remaining payoff balance of your original loan, the cash payout you requested, and any closing fees rolled into the debt. Because this new mortgage replaces your prior note, your entire home debt becomes subject to whatever prevailing interest rate you negotiate. This structure resets the amortization clock back to year one of a new 30-year term unless you select a shorter amortization timeline. Resetting the schedule means a larger portion of your early monthly payments goes directly toward interest charges rather than reducing principal.\n\nWhen evaluating these two loans, tracking the speed of principal reduction is just as essential as tracking the monthly payment. As highlighted in [CFPB educational materials](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf), a loan repaid over 30 years causes your balance to decrease far more slowly than a shorter mortgage."
+      },
+      {
+        "heading": "Upfront Closing Costs and Fee Structures",
+        "content": "Closing costs directly diminish the net financial benefit of borrowing against your home equity. The [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf) warns borrowers that all property-secured loans generally feature upfront fees that reduce the total equity you can convert into spendable cash. Reviewing the fee sheet before closing prevents surprises from eroding your net proceeds.\n\n Because these expenses are calculated against the entire new loan balance rather than just the cashed-out portion, the total closing bill is substantial. In our modeled scenario of a $250,000 refinance, an illustrative 2% closing cost fee amounts to $5,000. If you roll that $5,000 fee into the loan balance instead of paying it out of pocket, you pay ongoing mortgage interest on those transaction fees for up to 30 years.\n\nHome equity loans also involve closing costs, but because lenders calculate fees against a much smaller principal balance, the absolute dollar cost is usually lower. Borrowers must also avoid predatory lending practices. The CFPB cautions homeowners to watch out for scams that demand high upfront fees or make unrealistic financial promises before closing."
+      },
+      {
+        "heading": "Tax Rules Under IRS Publication 936",
+        "content": "Federal tax law places strict limits on the deductibility of interest paid on loans secured by your home. The [Internal Revenue Service (IRS)](https://www.irs.gov/publications/p936) does not let you deduct interest just because the debt uses your home as collateral.\n\nAccording to [IRS Publication 936](https://www.irs.gov/publications/p936), interest on home equity loans and lines of credit is deductible only if the borrowed funds are used to buy, build, or substantially improve the home that secures the loan. The publication adds that how much mortgage interest you can deduct depends on the date of the mortgage, its amount and how you use the proceeds, so a cash-out refinance needs the same use-of-proceeds test.\n\nTo claim any qualifying interest deduction, taxpayers must itemize deductions on Schedule A rather than claiming the standard deduction. The publication allows interest on the first $750,000 of indebtedness ($375,000 if married filing separately), with higher limits for debt incurred before December 16, 2017. "
+      },
+      {
+        "heading": "Comparing Home Equity Lines of Credit and Other Alternatives",
+        "content": "Homeowners exploring secondary financing are not limited to fixed-rate products. A home equity line of credit (HELOC) provides a revolving alternative to a standard fixed home equity loan. As detailed in our [HELOC calculator guide](/guides/heloc-calculator-explained/), a HELOC acts as an open-ended credit line where you draw funds as needed during a designated draw period, which typically lasts 10 years. \n\nAccording to the [CFPB](https://www.consumerfinance.gov/ask-cfpb/what-other-types-of-loans-are-similar-to-a-heloc-en-253/), HELOCs often have adjustable interest rates, while a home equity loan usually has a fixed rate. When broader interest rates fluctuate, your HELOC monthly payment adjusts, introducing payment variability that can strain a household budget. Homeowners who want certainty around their monthly expenditures often compare a [HELOC vs home equity loan](/compare/heloc-vs-home-equity-loan/) or evaluate a [cash-out refinance vs HELOC](/compare/cash-out-refinance-vs-heloc/) to weigh fixed borrowing terms against open-ended withdrawal flexibility.\n\nBorrowers who lack sufficient equity or who wish to avoid putting their residence up as collateral can explore an unsecured alternative. In our analysis of a [home equity loan vs personal loan](/compare/home-equity-loan-vs-personal-loan/), personal loans do not use your home as security, meaning default does not trigger direct foreclosure proceedings. However, personal borrowing options may carry higher interest rates than loans using your home as collateral."
+      },
+      {
+        "heading": "Who This Comparison Is Not For",
+        "content": "This comparison is not for homeowners who own their residential properties free and clear without an existing primary mortgage. If you have no underlying first mortgage note to preserve, you do not face the dilemma of choosing between keeping a low primary interest rate and refinancing your entire debt structure. In that situation, any new mortgage you secure functions simply as a primary lien rather than a second mortgage or a replacement loan.\n\nThis comparison is also not intended for borrowers who intend to sell their property soon. Paying substantial closing costs on a cash-out refinance or establishing a subordinate lien requires sufficient time in the property for the interest savings or project improvements to offset upfront fees. If you plan an immediate move, the transaction fees will outweigh your borrowing benefits.\n\nFinally, this analysis does not serve individuals looking for open-ended, revolving borrowing capacity to draw funds sporadically over several years. Homeowners managing phased remodeling projects or unpredictable cash-flow needs should evaluate a revolving line of credit instead of taking on the fixed lump sums associated with standard home equity loans and cash-out refinances."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "What would change our answer: your first mortgage rate. Under our assumptions the refinance rate would need to fall to about 2.89% to match Path A on interest plus closing costs through year 25, not counting the principal a refinance still owes, and the CFPB says to compare the new rate carefully against your current mortgage rate. If your existing rate were above the best refinance rate you can get, the case for replacing it grows.\n\nThe remaining term also matters. With only 3 or 4 years left on the first mortgage, a refinance that resets the clock to 30 years adds years of interest, so a short second loan or an unsecured option may fit better. Our model assumes 25 years left."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is a cash-out refinance mortgage loan?",
+        "answer": "A cash-out refinance is a brand-new mortgage that replaces your existing mortgage with a larger balance, using part of the money to pay off the old note and delivering the remaining difference to you as a cash payout."
+      },
+      {
+        "question": "How much a month is a $100,000 home equity loan?",
+        "answer": "The payment depends on the rate and term. In our model, a $50,000 home equity loan at an assumed 8.5% for 10 years costs $619.93 a month, so a $100,000 loan under the same assumptions would cost about $1,239.86 a month. Use our [home equity loan calculator](/home-equity-loan-calculator/) with your own rate and term."
+      },
+      {
+        "question": "Which is better, refinance or equity?",
+        "answer": "It depends on your first mortgage rate and the refinance rate you can get. Under our illustrative assumptions, a home equity loan cost $124,765.56 of interest over 25 years versus $197,959.70 to $304,811.42 plus $5,000 of closing costs for a cash-out refinance at 4.5% to 6.5%. In our model, through year 25 and not counting the principal a refinance still owes, a refinance matches the home equity loan only if its rate falls to about 2.89%."
+      },
+      {
+        "question": "Is home equity loan interest tax deductible?",
+        "answer": "According to IRS Publication 936, home equity loan interest is deductible only if the borrowed funds are spent to buy, build, or substantially improve the home securing the loan, and you must itemize deductions on Schedule A."
+      },
+      {
+        "question": "What are the risks of borrowing against your home?",
+        "answer": "Because your home serves as collateral, failing to make required loan payments puts you at risk of losing your property through foreclosure, as outlined in CFPB guidance."
+      },
+      {
+        "question": "How is a home equity loan different from a HELOC?",
+        "answer": "A home equity loan provides a single lump-sum payout with a fixed interest rate and fixed monthly payments, whereas a HELOC provides an open-ended revolving credit line, often with an adjustable interest rate and a designated draw period."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CFPB: Using Home Equity to Meet Financial Needs",
+        "url": "https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf"
+      },
+      {
+        "label": "CFPB: What Other Types of Loans Are Similar to a HELOC?",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/what-other-types-of-loans-are-similar-to-a-heloc-en-253/"
+      },
+      {
+        "label": "IRS Publication 936: Home Mortgage Interest Deduction",
+        "url": "https://www.irs.gov/publications/p936"
+      }
+    ],
+    "relatedComparisons": [
+      "heloc-vs-home-equity-loan",
+      "cash-out-refinance-vs-heloc"
+    ],
+    "calculatorLinks": [
+      {
+        "label": "Home Equity Loan Calculator",
+        "href": "/home-equity-loan-calculator/"
+      },
+      {
+        "label": "Refinance Calculator",
+        "href": "/mortgage/refinance-calculator/"
+      }
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "reviewedDate": "December 7, 2026",
+      "note": "At assumed rates, keeping a 3.5% first mortgage and adding an 8.5% second loan costs $124,765.56 of interest over 25 years versus $304,811.42 for a 6.5% cash-out refinance. Walk away from refinancing a low-rate mortgage only to lower the payment, because at 4.5% the payment drops $354.47 a month only in years 1 to 10 while interest rises $73,194.14."
+    }
+  },
+  // ── mindmap-pass 2026-12-07-comparison: simple-vs-compound-interest ──
+  {
+    "updated": "2026-12-07",
+    "slug": "simple-vs-compound-interest",
+    "title": "Simple vs Compound Interest: Formulas and Examples",
+    "metaDescription": "Simple vs compound interest compared with exact formulas, 10-year and 30-year savings models, borrower costs, and key rules for deposits and loans.",
+    "targetKeyword": "simple vs compound interest",
+    "optionA": "Simple Interest",
+    "optionB": "Compound Interest",
+    "segment": "Investing",
+    "h1": "Simple vs Compound Interest: Formulas and Examples",
+    "introText": "Simple interest is calculated strictly on the original principal balance, while compound interest is calculated on the principal plus all accumulated interest. On an illustrative $10,000 balance at a 5% nominal rate over 10 years, simple interest yields exactly $5,000 in total earnings, whereas annual compounding yields $6,288.95 and monthly compounding produces $6,470.09.\n\nFor savers and investors, compounding builds wealth faster because every dollar earned begins generating its own return in subsequent periods. For borrowers carrying revolving balances, compounding increases total borrowing costs over time, so a card balance that compounds costs more than one that does not.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Calculation Base",
+          "a": "Original principal balance only",
+          "b": "Principal plus accumulated interest"
+        },
+        {
+          "dimension": "Standard Formula",
+          "a": "Interest = P × r × t",
+          "b": "Ending Balance = P × (1 + r/n)^(n × t)"
+        },
+        {
+          "dimension": "10-Year Growth on $10,000 at 5%",
+          "a": "$5,000 interest earned ($15,000 ending balance)",
+          "b": "$6,288.95 interest earned annually ($16,288.95 ending balance)"
+        },
+        {
+          "dimension": "30-Year Growth on $10,000 at 5%",
+          "a": "$15,000 interest earned ($25,000 ending balance)",
+          "b": "$33,219.42 interest earned annually ($43,219.42 ending balance)"
+        },
+        {
+          "dimension": "Common Financial Products",
+          "a": "Brokered CDs that pay interest out in cash, and auto loans that charge interest on the outstanding balance (CFPB's meaning of simple interest)",
+          "b": "Bank CDs and savings accounts that add interest to the balance, and card balances in our monthly-compounding model"
+        },
+        {
+          "dimension": "Impact on Borrowers",
+          "a": "Charges do not snowball if payments stay on schedule",
+          "b": "Unpaid finance charges compound and increase total interest"
+        },
+        {
+          "dimension": "Early Payoff Advantage",
+          "a": "Reduces ongoing balance subject to periodic rate on simple interest loans",
+          "b": "Halts future exponential interest accumulation"
+        }
+      ]
+    },
+    "verdict": "In our internal modeling, compounding adds $1,288.95 over 10 years on $10,000 at 5%, and $282.42 to a $10,000 card balance at 24% over a year. If interest stays in your account it works for you, and if it is added to a balance you owe it works against you. Check your agreement for its calculation method, then run your balance through our [compound interest calculator](/investing/compound-interest-calculator/) to compare simple vs compound interest for your own numbers.",
+    "verdictHeading": "Our Takeaway",
+    "tableHeading": "Simple vs Compound Interest Comparison",
+    "disclaimerText": "This comparison is for informational and educational purposes only and does not constitute personalized financial, tax, or legal advice. All calculations represent illustrative mathematical models based on stated assumptions.",
+    "sections": [
+      {
+        "heading": "Quick Answer",
+        "content": "Simple interest applies only to the original principal amount deposited or borrowed, while compound interest applies to the principal plus interest earned or accumulated along the way. A $10,000 deposit earning an illustrative 5% interest rate over 10 years generates $5,000 in simple interest, ending at $15,000. That identical deposit generates $6,288.95 with annual compounding to end at $16,288.95, and $6,470.09 with monthly compounding to reach $16,470.09.\n\nAccording to the [Investor.gov glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest), compound interest represents interest paid on principal and on accumulated interest. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/) explains that compound interest occurs when you earn interest on money you saved and on interest earned along the way. Because your earnings produce secondary earnings, your balance accelerates upward over extended horizons.\n\nFor consumers, the general decision rule is straightforward. Compounding works for you when interest stays in a savings account, and it works against you when it is added to a balance you owe. When evaluating any deposit or credit contract, verify whether the institution compounds interest daily, monthly, or annually, or distributes earnings directly as cash."
+      },
+      {
+        "heading": "Three Scenarios Compared",
+        "content": "In our internal analysis, we modeled three scenarios using the [Investor.gov brokered CDs bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/brokered-cds-investor-bulletin) and [CFPB compound interest guidance](https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/) and saved the script and output (see our [methodology page](/methodology/)). Inputs: a $10,000 balance, an illustrative 5% nominal saver rate for 10 and 30 years, and a 24% card rate for 12 months with no paydown. We assume no deposits, withdrawals, fees or taxes. Simple interest is principal times rate times years. Compound interest is principal times (1 + rate per period) to the number of periods, minus principal.\n\n| Scenario and Parameters | Simple Interest Calculation | Compounded Calculation | Net Compounding Advantage (or Cost) |\n| :--- | :--- | :--- | :--- |\n| $10,000 at 5% for 10 Years (Saver) | $5,000.00 total interest ($15,000.00 balance) | $6,288.95 (annual) / $6,470.09 (monthly) | +$1,288.95 (annual) / +$1,470.09 (monthly) |\n| $10,000 at 5% for 30 Years (Saver) | $15,000.00 total interest ($25,000.00 balance) | $33,219.42 total interest ($43,219.42 balance) | +$18,219.42 extra earned via annual compounding |\n| $10,000 at 24% for 12 Months (Borrower) | $2,400.00 interest on principal alone | $2,682.42 interest via monthly compounding | +$282.42 extra finance charges paid by borrower |\n\nOver 10 years, monthly compounding adds $1,470.09 over simple interest. Over 30 years, annual compounding earns $33,219.42 against $15,000. On the card, monthly compounding turns $2,400.00 into $2,682.42, an extra $282.42. Try your own numbers with our [compound interest calculator](/investing/compound-interest-calculator/) or [credit card interest calculator](/credit-card-interest-calculator/).\n\nWhen to walk away (counterexample): Walk away from the idea that compounding always pays more. In year 1 at 5% with annual compounding, simple and compound interest are both $500.00 on $10,000, so the gap starts in year 2. A brokered CD that pays interest out in cash behaves like simple interest: $1,000 at 5% pays $50 a year, $250 over 5 years, versus $276.28 compounded in our arithmetic."
+      },
+      {
+        "heading": "How Simple Interest Formulas Function",
+        "content": "The simple interest formula determines earnings or financing costs solely on the original principal sum. The formula is expressed as Interest = P × r × t, where P represents the principal amount, r represents the annual interest rate expressed as a decimal, and t represents the time duration in years. Because the calculation never adds accumulated interest back to the base, the interest generated in year one is identical to the interest generated in year ten.\n\nFor example, if you place $10,000 into a simple interest vehicle earning 5% per year for 10 years, the annual interest generated each year remains static at $500.00. Over 10 years, the total interest is $10,000 × 0.05 × 10 = $5,000.00, resulting in an ending value of $15,000.00. The principal balance never shifts unless you manually deposit or withdraw funds.\n\nOn auto loans, the [CFPB](https://www.consumerfinance.gov/ask-cfpb/whats-the-difference-between-a-simple-interest-rate-and-precomputed-interest-on-an-auto-loan-en-841/) says a simple interest rate calculates interest based on the actual outstanding principal balance on a daily or monthly basis. This operational definition in credit differs from savings simple interest, because reducing your loan principal through regular or early payments lowers the ongoing balance subject to interest charges."
+      },
+      {
+        "heading": "How Compound Interest Formulas Accelerate Growth",
+        "content": "The standard compound interest formula accounts for reinvested earnings across recurring periods. The mathematical formula for future value is A = P × (1 + r/n)^(n × t), where A is the final balance, P is the starting principal, r is the annual nominal interest rate, n is the number of times interest compounds per year, and t is the total duration in years. To find net interest earned, you subtract the principal from the total accumulated value.\n\nAs published by the Consumer Financial Protection Bureau, a baseline example involves starting with $1,000 at a 5% interest rate compounded once per year. In the first year, 5% of $1,000 produces $50.00, resulting in an ending balance of $1,050.00. In the second year, the 5% rate applies to the new $1,050.00 balance, yielding $52.50 in interest and bringing the balance to $1,102.50. The second-year interest exceeds the first-year interest by $2.50 because of the interest earned on prior earnings.\n\nWhen compounding frequency increases from annual to monthly, or daily, the balance accumulates even faster. On a $10,000 deposit at 5% over 10 years, annual compounding delivers $6,288.95 in interest, while monthly compounding delivers $6,470.09, capturing an additional $181.14 due strictly to twelve compounding cycles per year instead of one. Readers setting up investment tracking spreadsheets can review the exact syntax in our guide to the [compound interest formula in Excel and Google Sheets](/guides/compound-interest-formula-excel-google-sheets/)."
+      },
+      {
+        "heading": "Simple vs Compound Interest in Deposit Accounts",
+        "content": "Traditional bank certificates of deposit compound interest over time, crediting earnings back to the balance. The [Investor.gov bulletin on brokered CDs](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/brokered-cds-investor-bulletin) highlights a notable exception in the fixed-income sector. Brokered certificates of deposit often pay simple interest, meaning interest is calculated purely on the original principal and distributed out to the investor as periodic cash payments rather than compounding inside the certificate.\n\nIn our arithmetic, $1,000 at 5% for 5 years is $1,250.00 with simple interest, which is $250.00 of cash interest plus your principal. The same $1,000 compounding annually is $1,276.28, an extra $26.28 because earnings stay invested.\n\nWhen evaluating deposit products, comparing nominal interest rates alone can mislead you regarding real yields. You can explore how compounding frequencies alter stated returns in our guide comparing [APR vs APY](/compare/apr-vs-apy/) and examine daily accrual mechanics in our review of [how savings account interest is calculated](/guides/how-is-savings-account-interest-calculated/)."
+      },
+      {
+        "heading": "Borrowing Costs: Simple Interest vs Precomputed and Compounding Loans",
+        "content": "For borrowers, the mathematical method used to calculate loan charges dictates whether early payments save money. Under a simple interest installment loan, such as a conventional auto loan, interest accrues daily on the unpaid principal balance. If you submit payments ahead of schedule or pay extra principal, you immediately reduce the balance subject to the daily interest factor, lowering total financing charges.\n\nThe Consumer Financial Protection Bureau contrasts this structure with precomputed interest loans. Under a precomputed loan, the lender calculates the total finance charge across the entire original term on day one and adds that fixed sum to the principal before establishing equal monthly installments. If you attempt to pay off a precomputed loan early, making extra payments does not reduce the scheduled principal and interest allocation in the same direct manner as a simple interest loan, although you may qualify for a partial refund of unearned interest.\n\nIn our model, unpaid card interest is added to the balance each month, and actual card statements can differ in how they accrue interest. Over a 12-month period, carrying $10,000 at a 24% rate with monthly compounding costs $2,682.42 in finance fees compared to $2,400.00 on principal alone, transferring $282.42 in extra cash directly to the card issuer."
+      },
+      {
+        "heading": "Who This Comparison Is Not For",
+        "content": "This comparison is not intended for consumers evaluating accounts with ongoing deposits, withdrawals, or changing interest rates. Our calculations do not model account fees, taxes, or auto-loan amortization schedules. In addition, our modeled scenarios do not cover loans with precomputed interest charges. Finally, this analysis does not provide individualized financial advice or account-specific recommendations."
+      },
+      {
+        "heading": "What Would Change Our Answer",
+        "content": "Our takeaway that compounding helps savers and hurts borrowers assumes that accrued earnings remain locked within the account to reinvest automatically. If a saver requires regular cash payouts, purchasing a brokered certificate of deposit that pays simple interest in cash at intervals may serve the saver better than a compounding account. In that scenario, forfeiting compound accumulation is a deliberate tradeoff to secure immediate liquidity.\n\nFor borrowers, our verdict would shift if a simple interest loan carries a substantially higher interest rate than an alternative financing vehicle. If a lender offers a compounding credit facility at an exceptionally low rate, the lower interest rate can produce a smaller total dollar financing charge than a simple interest loan with a higher nominal rate. Always compare total net borrowing costs rather than selecting loan contracts based purely on calculation terminology."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can simple interest and compound interest be the same?",
+        "answer": "Yes, simple interest and compound interest produce the exact same dollar return during the first compounding period when interest compounds annually. For example, a $10,000 deposit at a 5% rate generates exactly $500.00 in interest under both simple interest and annual compound interest over year one. They also remain equal if all accumulated interest is paid out in cash at the end of each period rather than reinvested."
+      },
+      {
+        "question": "What is the 8% interest of $10,000 compound interest?",
+        "answer": "On a $10,000 principal at an 8% annual rate compounded annually, the compound interest earned is $800.00 after year one, bringing the total balance to $10,800.00. After year two, the balance earns 8% on $10,800.00, generating $864.00 in second-year interest for a cumulative two-year total of $1,664.00 in compound interest and an ending balance of $11,664.00."
+      },
+      {
+        "question": "How do you differentiate between simple and compound interest?",
+        "answer": "You differentiate between simple and compound interest by identifying whether interest accrues only on the initial principal or also on accumulated earnings. Simple interest uses the formula Interest = Principal × Rate × Time and stays constant each period. Compound interest applies the interest rate to the growing balance of principal plus past interest, causing dollar growth to expand over time."
+      },
+      {
+        "question": "What is the difference between simple interest and compound interest on $5,000 for 2 years at 9%?",
+        "answer": "On a $5,000 balance at 9% for 2 years, simple interest generates $900.00 ($5,000 × 0.09 × 2), while annual compound interest generates $940.50 ($5,000 × 1.09^2 - $5,000). The difference between simple and compound interest over those two years is exactly $40.50 in favor of compounding."
+      },
+      {
+        "question": "Which pays more interest, simple or compound?",
+        "answer": "Compound interest pays more interest than simple interest whenever accumulated earnings remain inside the account and the timeframe extends beyond a single compounding period. As shown in our modeled 10-year analysis at 5%, compound interest yields $6,288.95 annually and $6,470.09 monthly on $10,000, compared to $5,000.00 for simple interest."
+      },
+      {
+        "question": "What will be the compound interest on $5,000 for 2 years at 12%?",
+        "answer": "The compound interest on $5,000 for 2 years at 12% compounded annually is $1,272.00, resulting in an ending balance of $6,272.00. In comparison, simple interest on that same principal and term would produce $1,200.00 ($5,000 × 0.12 × 2), meaning annual compounding provides an additional $72.00 in total interest."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Investor.gov: Compound Interest",
+        "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest"
+      },
+      {
+        "label": "CFPB: How does compound interest work?",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/"
+      },
+      {
+        "label": "CFPB: Simple interest vs precomputed interest on an auto loan",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/whats-the-difference-between-a-simple-interest-rate-and-precomputed-interest-on-an-auto-loan-en-841/"
+      },
+      {
+        "label": "Investor.gov: Brokered CDs Investor Bulletin",
+        "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/brokered-cds-investor-bulletin"
+      }
+    ],
+    "relatedComparisons": [
+      "apr-vs-apy"
+    ],
+    "calculatorLinks": [
+      {
+        "label": "Compound Interest Calculator",
+        "href": "/investing/compound-interest-calculator/"
+      },
+      {
+        "label": "Credit Card Interest Calculator",
+        "href": "/credit-card-interest-calculator/"
+      }
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "note": "At 5% over 30 years, $10,000 earns $33,219.42 compounded annually versus $15,000 simple, but a $10,000 card balance at 24% costs $282.42 more a year when it compounds monthly. If a contract does not state how often interest compounds, walk away until you confirm how it is added.",
+      "reviewedDate": "December 7, 2026"
+    }
   }
 ];
 

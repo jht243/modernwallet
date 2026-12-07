@@ -1,0 +1,85 @@
+{
+  "assumptions": {
+    "filer": "single",
+    "tax_year": 2026,
+    "amount_usd": 1000,
+    "deduction_treated_as_reducing_taxable_income_when_itemized_or_above_the_line": true
+  },
+  "scenarios": {
+    "12pct_bracket": {
+      "taxable_income_before_usd": 31000,
+      "tax_before_usd": 3472.0,
+      "saved_by_1000_deduction_usd": 120.0,
+      "saved_by_1000_credit_usd": 1000,
+      "credit_minus_deduction_usd": 880.0
+    },
+    "22pct_bracket": {
+      "taxable_income_before_usd": 81000,
+      "tax_before_usd": 12532.0,
+      "saved_by_1000_deduction_usd": 220.0,
+      "saved_by_1000_credit_usd": 1000,
+      "credit_minus_deduction_usd": 780.0
+    },
+    "24pct_bracket": {
+      "taxable_income_before_usd": 151000,
+      "tax_before_usd": 28838.0,
+      "saved_by_1000_deduction_usd": 240.0,
+      "saved_by_1000_credit_usd": 1000,
+      "credit_minus_deduction_usd": 760.0
+    }
+  },
+  "nonrefundable_cap": {
+    "tax_owed_usd": 400,
+    "credit_usd": 1000,
+    "saved_if_nonrefundable_usd": 400,
+    "saved_if_fully_refundable_usd": 1000
+  },
+  "standard_deduction_counterexample": {
+    "standard_deduction_single_2026_usd": 16100,
+    "itemized_total_usd": 12000,
+    "extra_charity_usd": 1000,
+    "itemized_after_extra_usd": 13000,
+    "benefit_of_itemizing_usd": 0,
+    "note": "itemized total stays below standard deduction, so a $1,000 itemized deduction saves $0"
+  },
+  "breakeven_rate_for_equal_savings_pct": 100.0,
+  "mfj_row": {
+    "taxable_income_before_usd": 151000,
+    "tax_before_usd": 22644.0,
+    "saved_by_1000_deduction_usd": 220.0,
+    "same_income_single_saved_usd": 240.0,
+    "saved_by_1000_credit_usd": 1000
+  },
+  "above_the_line_vs_itemized": {
+    "standard_deduction_single_2026_usd": 16100,
+    "itemized_total_usd": 12000,
+    "extra_itemized_usd": 1000,
+    "extra_itemized_saves_usd": 0,
+    "above_the_line_ira_or_hsa_usd": 1000,
+    "taxable_income_before_usd": 31000,
+    "above_the_line_saves_at_12pct_usd": 120.0,
+    "above_the_line_saves_at_22pct_usd": 220.0
+  },
+  "partly_refundable_credit": {
+    "credit_max_usd": 17670,
+    "refundable_portion_usd": 5120,
+    "tax_owed_usd": 3000,
+    "nonrefundable_portion_usd": 12550,
+    "benefit_modeled_usd": 8120,
+    "note": "nonrefundable portion offsets tax owed only; any leftover credit is not modeled"
+  },
+  "phaseouts": {
+    "adoption_credit_magi_start_usd": 265080,
+    "adoption_credit_magi_end_usd": 305080,
+    "senior_deduction_usd": 6000,
+    "senior_deduction_phaseout_start_single_usd": 75000,
+    "senior_deduction_phaseout_start_joint_usd": 150000,
+    "senior_deduction_saves_at_12pct_usd": 720,
+    "senior_deduction_saves_at_22pct_usd": 1320
+  },
+  "four_thousand_deduction": {
+    "saves_12pct_usd": 480,
+    "saves_22pct_usd": 880,
+    "saves_24pct_usd": 960
+  }
+}

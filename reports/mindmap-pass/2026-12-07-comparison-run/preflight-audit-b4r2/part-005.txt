@@ -1,0 +1,134 @@
+un/research/sources/irs-brackets.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/e262195a119d274e5520425278e719780e80c94dc252571432e4c03439e56fe8/irs-credits-deductions.txt",
+      "sha256": "e262195a119d274e5520425278e719780e80c94dc252571432e4c03439e56fe8",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-credits-deductions.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/a5d714e3df0bd96683c345d2a87f35ab58fd0f6dc3f8a11e6c366afc8e4107cf/irs-p525.txt",
+      "sha256": "a5d714e3df0bd96683c345d2a87f35ab58fd0f6dc3f8a11e6c366afc8e4107cf",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-p525.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/9ad5a76879146bed21099429ad70a0aeb1f74a26126a2c30b08d6edffc7607f6/irs-p936.txt",
+      "sha256": "9ad5a76879146bed21099429ad70a0aeb1f74a26126a2c30b08d6edffc7607f6",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-p936.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/e557be0c530bed18fa81b125ee3621596dd0543b66a23ca6879dde71c98aae81/irs-roth.txt",
+      "sha256": "e557be0c530bed18fa81b125ee3621596dd0543b66a23ca6879dde71c98aae81",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-roth.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/d85230336240f6f0a63b8c5edaaead21ca0dc8220ad5c20ca3c4a8abf6c497ca/irs-rp-2025-32.txt",
+      "sha256": "d85230336240f6f0a63b8c5edaaead21ca0dc8220ad5c20ca3c4a8abf6c497ca",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-rp-2025-32.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/f3f3b3ca10770a9aabc215bff85b3a0261c4f64babecf06c80ae923b707e6faf/irs-sep-plan.txt",
+      "sha256": "f3f3b3ca10770a9aabc215bff85b3a0261c4f64babecf06c80ae923b707e6faf",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-sep-plan.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/026bec040182e8b76eac60153b0abdc34e4997ce2be9215140f0eeffbed2b0cb/irs-stock-options.txt",
+      "sha256": "026bec040182e8b76eac60153b0abdc34e4997ce2be9215140f0eeffbed2b0cb",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-stock-options.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/33dcc92afbfb1eb4c1a862e6522582a3303034382738022105bb71d71cc428fd/irs-worker-class.txt",
+      "sha256": "33dcc92afbfb1eb4c1a862e6522582a3303034382738022105bb71d71cc428fd",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-worker-class.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/6ff5fec86b937ece1ed2e083a7b1b30ad1df3b0a634a1e0f591836ab0a2807c1/usps-ach.txt",
+      "sha256": "6ff5fec86b937ece1ed2e083a7b1b30ad1df3b0a634a1e0f591836ab0a2807c1",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/usps-ach.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/f5d417b8c70c875c6bacb509ebaefb4a44407b28c1b958dccfc945531804d67d/usps-money-orders.txt",
+      "sha256": "f5d417b8c70c875c6bacb509ebaefb4a44407b28c1b958dccfc945531804d67d",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/usps-money-orders.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/12024b313714929f5ad25bdab6e9dde9335ca6ccce8f8b7420f43acb68a7e756/1.json",
+      "sha256": "12024b313714929f5ad25bdab6e9dde9335ca6ccce8f8b7420f43acb68a7e756",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/1.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/64815f1808508fafe290e5de9067499ae2829873899a448b8a260928dac4d117/10.json",
+      "sha256": "64815f1808508fafe290e5de9067499ae2829873899a448b8a260928dac4d117",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/10.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/0e30fb164e85807db1c0ec47933ce26d44c3cdc912b391e9914128339524263b/11.json",
+      "sha256": "0e30fb164e85807db1c0ec47933ce26d44c3cdc912b391e9914128339524263b",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/11.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/8c6b868e9f3a34bc2707426a54bc87b2e070e48c7d7c2a16ebb1316dc61e5615/2.json",
+      "sha256": "8c6b868e9f3a34bc2707426a54bc87b2e070e48c7d7c2a16ebb1316dc61e5615",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/2.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/a308a2ad226bbc4e11b12969a0ae022f6dff1cf1995f8067f84eab4285d7c535/3.json",
+      "sha256": "a308a2ad226bbc4e11b12969a0ae022f6dff1cf1995f8067f84eab4285d7c535",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/3.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/b7c762877210dd65ad51def7e114c628d0b792caab15d0aabf9c668c6a212144/4.json",
+      "sha256": "b7c762877210dd65ad51def7e114c628d0b792caab15d0aabf9c668c6a212144",
+      "checkedAt": "2026-12-07T10:12:33.036764+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/4.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/8085b52b1d4a83add2aa9681cdf344720658c3e12c987c95f0fb71d7f352f377/5.json",
+      "sha256": "8085b52b1d4a83add2aa9681cdf344720658c3e12c987c95f0fb71d7f352f377",
+      "checkedAt": "2026-12-07T10:12:

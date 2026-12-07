@@ -1,0 +1,153 @@
+{
+ "updated": "2026-12-07",
+ "slug": "sep-ira-vs-roth-ira",
+ "title": "SEP IRA vs Roth IRA: Rules, Limits and Scenarios for 2026",
+ "metaDescription": "SEP IRA vs Roth IRA compared on 2026 contribution limits, tax treatment, income phase-outs, and withdrawals for self-employed individuals.",
+ "targetKeyword": "sep ira vs roth ira",
+ "optionA": "SEP IRA",
+ "optionB": "Roth IRA",
+ "segment": "Investing",
+ "h1": "SEP IRA vs Roth IRA for Self-Employed Savers",
+ "introText": "For 2026 a [Roth IRA](https://www.irs.gov/retirement-plans/roth-iras) caps contributions at $7,500, while a [SEP-IRA](https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep) allows employer contributions up to 25 percent of eligible compensation.\n\nA self-employed saver choosing between them decides whether to take an upfront deduction on larger sums or lock in tax-free qualified distributions later. Because SEP contributions count as employer contributions, eligible savers can fund both accounts in the same tax year.",
+ "comparisonTable": {
+  "rows": [
+   {
+    "dimension": "Account Structure",
+    "a": "Employer-sponsored plan funded strictly by employer contributions into traditional IRAs",
+    "b": "Individual retirement arrangement funded with personal after-tax dollars"
+   },
+   {
+    "dimension": "2026 Contribution Limit",
+    "a": "Up to 25 percent of eligible compensation",
+    "b": "$7,500 ($8,600 if age 50 or older with the $1,100 catch-up)"
+   },
+   {
+    "dimension": "Upfront Tax Treatment",
+    "a": "Tax-deductible employer contribution, not subject to federal income tax withholding, Social Security, Medicare, or FUTA",
+    "b": "No tax deduction"
+   },
+   {
+    "dimension": "Retirement Distributions",
+    "a": "Taxable as ordinary income, 10 percent additional tax on withdrawals before age 59½ unless an exception applies",
+    "b": "Qualified distributions are completely tax-free"
+   },
+   {
+    "dimension": "Income Eligibility Restrictions",
+    "a": "Based on eligible compensation, and the IRS SEP page describes no income phase-out",
+    "b": "Phases out between $153,000 and $168,000 for single filers, $242,000 to $252,000 for married filing jointly"
+   },
+   {
+    "dimension": "Employee Coverage Rules",
+    "a": "Must contribute the same percentage for all eligible employees (age 21, worked 3 of the last 5 years, minimum compensation)",
+    "b": "Individual account only, zero employee coverage obligations"
+   },
+   {
+    "dimension": "Loans and Early Withdrawals",
+    "a": "Loans are not permitted, and withdrawals before age 59½ generally add a 10% tax",
+    "b": "Qualified distributions are tax-free"
+   }
+  ]
+ },
+ "verdict": "Based on our internal modeling, pick a SEP IRA when you want to shelter income now and have no eligible employees to cover, and pick a Roth IRA when you expect a higher tax rate in retirement. You can fund both accounts in the same year if you qualify. Work out your eligible compensation from IRS Publication 560, then size your SEP IRA vs Roth IRA split before the filing deadline.",
+ "verdictHeading": "Our Takeaway",
+ "tableHeading": "SEP IRA vs Roth IRA: Key Differences for 2026",
+ "disclaimerText": "This comparison is for informational and educational purposes only and does not constitute tax, legal, or investment advice. Retirement plan limits, phase-outs, and tax rules are subject to change by the Internal Revenue Service.",
+ "reviewerNote": {
+  "label": "Publisher's Take",
+  "reviewedDate": "2026-12-07",
+  "note": "If you have eligible employees, a SEP means contributing the same percentage for them, so your own deduction comes with a matching cost. At a 32% retirement tax rate, $7,500 of pre-tax SEP money leaves $5,100 versus $5,850 in a Roth, so walk away from the SEP if you expect higher rates later."
+ },
+ "sections": [
+  {
+   "heading": "Quick Answer",
+   "content": "A self-employed worker should pick a SEP IRA to shelter up to 25 percent of eligible compensation with deductible contributions, or a Roth IRA to lock in tax-free distributions on up to $7,500 for 2026.\n\nA Simplified Employee Pension (SEP) plan functions as an employer-funded vehicle. Its limit depends on eligible compensation, and the IRS SEP page describes no income phase-out. A Roth IRA accepts after-tax contributions and delivers tax-free qualified distributions, but it enforces strict income eligibility thresholds and a lower annual cap.\n\nYou do not have to choose only one. The [Internal Revenue Service (IRS)](https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep) describes SEP contributions as employer contributions to a SEP-IRA, and the $7,500 limit applies to your own Roth and traditional IRA contributions, so you can use both if your income allows a Roth contribution."
+  },
+  {
+   "heading": "Three Scenarios Compared",
+   "content": "In our internal analysis, we modeled three scenarios using [IRS, SEP plans](https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep), [IRS, Roth IRAs](https://www.irs.gov/retirement-plans/roth-iras) and the [IRS 2026 limits notice](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500) and saved the script and output (see our [methodology page](/methodology/)). Inputs: a single filer, federal tax only, marginal rates of 22% and 24% as illustrations, eligible compensation as a direct input (we do not convert net profit), a 25% SEP cap, a $7,500 Roth limit and a single Roth phase-out of $153,000 to $168,000. Test your own numbers with our [SEP IRA and solo 401(k) contribution calculator](/sep-ira-solo-401k-contribution-calculator/) and [Roth IRA calculator](/roth-ira-calculator/).\n\n| Scenario Metric | Scenario 1 | Scenario 2 | Scenario 3 |\n| :--- | :--- | :--- | :--- |\n| Eligible Compensation (Input) | $40,000 | $80,000 | $160,000 |\n| Marginal Tax Rate | 22% | 22% | 24% |\n| SEP Maximum (25%) | $10,000 | $20,000 | $40,000 |\n| SEP Tax Saved Now | $2,200 | $4,400 | $9,600 |\n| Roth IRA Limit | $7,500 | $7,500 | $7,500 |\n| Roth Eligibility at Assumed Income | Full | Full | Reduced (inside $153,000 to $168,000) |\n| Roth Tax Saved Now | $0 | $0 | $0 |\n\nThe SEP column grows with eligible compensation, while the Roth column stays at $7,500 and gives no deduction. At $160,000 the Roth is already reduced, so the SEP is the larger tool for that saver.\n\nWhen to walk away (counterexample): Walk away from a SEP if you expect a higher tax rate in retirement than your deduction rate today. Take $7,500 of pre-tax SEP money with a 22% deduction, which costs $5,850 of take-home pay, against $5,850 in a Roth. At a 12% retirement rate the SEP leaves $6,600, at 22% both leave $5,850, and at 32% the SEP leaves $5,100."
+  },
+  {
+   "heading": "How the SEP IRA Works for Self-Employed Individuals",
+   "content": "A Simplified Employee Pension lets a business of any size, even a self-employed person, set aside money for themselves and their employees, with no filing requirement for the employer. Only the employer contributes to a SEP plan, directing deposits into traditional individual retirement accounts (SEP-IRAs) created for each eligible participant.\n\nThe [IRS SEP plans page](https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep) says an employer can contribute up to 25 percent of each employee's eligible compensation. For an unincorporated self-employed individual, eligible compensation is defined specifically as net earnings from self-employment less one-half of self-employment tax and less contributions made to your own SEP-IRA, as described in IRS Publication 560. Because of this required deduction, the effective contribution rate against raw net profit is lower than 25 percent.\n\nSEP contributions provide an immediate tax deduction for the business. These deposits are not subject to federal income tax withholding, Social Security taxes, Medicare taxes, or FUTA taxes. Contributions are completely discretionary from year to year, meaning you do not have to fund the plan during leaner cash-flow cycles. Furthermore, you can set up and fund a SEP as late as the due date of your business income tax return, including extensions."
+  },
+  {
+   "heading": "Roth IRA Rules, Limits, and Income Caps for 2026",
+   "content": "A Roth IRA is an individual retirement account funded entirely with after-tax personal income, meaning you receive no upfront tax deduction. In exchange, all future qualified distributions from the account are 100 percent tax-free, protecting your investment earnings from income tax down the road.\n\nAccording to the [IRS 2026 limits notice](https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500), the annual contribution limit across all of an individual's traditional and Roth IRAs increases to $7,500 for the 2026 tax year. Individuals age 50 or older can contribute an additional $1,100 catch-up amount, bringing their personal ceiling to $8,600. Contributions to a Roth IRA remain permissible after age 70½.\n\nEligibility to contribute directly to a Roth IRA is governed by your modified adjusted gross income (MAGI). For single filers and heads of household in 2026, the direct contribution phase-out range is $153,000 to $168,000. For married couples filing jointly, the phase-out spans $242,000 to $252,000, while the range for married individuals filing separately is $0 to $10,000. If your MAGI exceeds these brackets, direct contributions are prohibited. You can read our detailed breakdown of [Roth IRA vs traditional IRA](/compare/roth-ira-vs-traditional-ira/) to explore deduction trade-offs."
+  },
+  {
+   "heading": "Employee Coverage Rules and Operational Friction",
+   "content": "A critical structural difference between a SEP IRA and a Roth IRA involves the treatment of employees. A Roth IRA is an entirely personal account tied to an individual's tax return, meaning your workforce has zero connection to your Roth contributions.\n\nIn contrast, if your small business employs eligible workers, a SEP IRA requires you to contribute on their behalf at the exact same percentage of pay that you contribute for yourself. According to official guidelines, an eligible employee is someone who has reached age 21, has worked for the business in at least 3 of the last 5 years, and has received at least the statutory SEP minimum compensation amount. Employers can establish less restrictive eligibility criteria, but they cannot be more restrictive.\n\nEmployees are immediately 100 percent vested in all employer contributions placed in their SEP-IRAs. If you have eligible team members, your contribution rate must be uniform for all eligible employees. For businesses with staff, this mandatory uniform contribution rule raises your cost, and our [SEP IRA vs solo 401(k)](/compare/sep-ira-vs-solo-401k/) comparison shows the alternative."
+  },
+  {
+   "heading": "Withdrawal Mechanics, Tax Drag, and Liquidity",
+   "content": "The withdrawal rules for a SEP IRA follow standard traditional IRA requirements. Every dollar withdrawn from a SEP-IRA in retirement is taxable, and withdrawals taken before reaching age 59½ generally incur an additional 10 percent early distribution tax.\n\nRoth IRAs operate under distinct distribution mechanics. Because you funded the account with after-tax money, qualified distributions are tax-free. \n\nA SEP IRA does not permit participant loans. If your business experiences an unexpected liquidity crunch, you cannot borrow against your accumulated balances in a SEP-IRA. Check the updated [2026 tax brackets](/guides/2026-tax-brackets/) to understand how ordinary income rates impact traditional withdrawals."
+  },
+  {
+   "heading": "Who This Comparison Is Not For",
+   "content": "This comparison is not intended for small business owners who employ eligible staff members and want to maximize their own personal retirement savings without funding employee accounts. Because a SEP IRA legally mandates equal percentage contributions for all eligible employees, maintaining a SEP with full-time staff can become prohibitively expensive.\n\nIt also does not fit someone whose Roth eligibility has ended. Above $168,000 of modified adjusted gross income for a single filer, the IRS phase-out removes direct Roth contributions, so the SEP column is the one that applies to you."
+  },
+  {
+   "heading": "What Would Change Our Answer",
+   "content": "What would change our answer: your first eligible employee. A SEP requires the same contribution percentage for every eligible employee, so your own deduction now comes with a matching cost for that worker. The employee must be age 21, have worked for you in 3 of the last 5 years and have earned at least the SEP minimum compensation, unless you choose looser rules.\n\nOur answer would also change if your modified adjusted gross income passes $168,000 as a single filer or $252,000 married filing jointly. At that point the IRS phase-out removes direct Roth contributions, and the SEP comparison no longer has a Roth side."
+  }
+ ],
+ "faqs": [
+  {
+   "question": "Can you do both SEP and Roth?",
+   "answer": "Yes, you can contribute to both a SEP IRA and a Roth IRA in the same tax year. SEP contributions are treated as employer contributions deposited into a SEP-IRA, whereas a Roth IRA is a separate personal account subject to the annual $7,500 contribution limit for 2026. As long as your modified adjusted gross income falls within the IRS eligibility limits for a Roth IRA, you can fund both."
+  },
+  {
+   "question": "What kind of IRA should a self-employed person have?",
+   "answer": "A self-employed person should choose a SEP IRA if they want an immediate tax deduction and have the cash flow to shelter up to 25 percent of eligible compensation without covering non-owner employees. A self-employed person should choose a Roth IRA if their income is below the 2026 phase-out limits ($153,000 to $168,000 for single filers) and they want tax-free withdrawals in retirement. Many savers choose to fund both."
+  },
+  {
+   "question": "What are the disadvantages of a SEP?",
+   "answer": "The main disadvantage of a SEP plan is that employers must contribute a uniform percentage of compensation for all eligible employees who are at least 21 years old and have worked in 3 of the past 5 years. In addition, SEP plans do not permit participant loans, all retirement withdrawals are taxed as ordinary income, and distributions taken before age 59½ generally trigger a 10 percent early distribution tax."
+  },
+  {
+   "question": "What are the key limits for a Roth IRA in 2026?",
+   "answer": "For 2026, the annual Roth IRA contribution limit is $7,500, with an additional $1,100 catch-up contribution permitted for individuals age 50 and older. Direct contributions begin phasing out at a modified adjusted gross income between $153,000 and $168,000 for single filers, and between $242,000 and $252,000 for married couples filing jointly."
+  },
+  {
+   "question": "Is a Roth IRA better than a SEP?",
+   "answer": "It depends on your tax rate in retirement compared with your deduction rate today. In our model per $7,500 at an illustrative 22% rate today, a 32% retirement rate leaves $5,100 in a SEP versus $5,850 in a Roth, a 22% rate leaves $5,850 in both, and a 12% rate leaves $6,600 in the SEP. The Roth also gives no deduction now and is limited to $7,500, and direct contributions end above $168,000 for a single filer."
+  }
+ ],
+ "sources": [
+  {
+   "title": "Simplified Employee Pension Plan (SEP) | Internal Revenue Service",
+   "url": "https://www.irs.gov/retirement-plans/plan-sponsor/simplified-employee-pension-plan-sep"
+  },
+  {
+   "title": "Roth IRAs | Internal Revenue Service",
+   "url": "https://www.irs.gov/retirement-plans/roth-iras"
+  },
+  {
+   "title": "401(k) Limit Increases to $24,500 for 2026, IRA Limit Increases to $7,500 | Internal Revenue Service",
+   "url": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+  }
+ ],
+ "relatedComparisons": [
+  "sep-ira-vs-solo-401k",
+  "roth-ira-vs-traditional-ira"
+ ],
+ "calculatorLinks": [
+  {
+   "label": "SEP IRA and Solo 401(k) Contribution Calculator",
+   "href": "/sep-ira-solo-401k-contribution-calculator/"
+  },
+  {
+   "label": "Roth IRA Calculator",
+   "href": "/roth-ira-calculator/"
+  }
+ ],
+ "metaTitle": "",
+ "subtitle": "",
+ "optionAName": "",
+ "optionBName": "",
+ "ctaTitle": "",
+ "ctaText": "",
+ "ctaButton": "",
+ "faqItems": [],
+ "relatedLinks": []
+}

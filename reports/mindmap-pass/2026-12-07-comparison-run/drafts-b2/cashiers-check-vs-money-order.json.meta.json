@@ -1,0 +1,450 @@
+{
+ "slug": "cashiers-check-vs-money-order",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1916,
+ "floor": 1500,
+ "input_tokens": 34009,
+ "output_tokens": 4566,
+ "thinking_tokens": 1120,
+ "cached_tokens": 16744,
+ "est_cost_usd": 0.0355,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1916,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    41,
+    7,
+    7
+   ],
+   "applied": [
+    {
+     "id": "introText",
+     "quote": "Use a money order for small transactions up to $1,000 and a cashier's check for larger payments that require an official bank guarantee.",
+     "replacement": "Use a money order for small transactions up to $1,000 and a cashier's check for larger payments.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that larger payments require an official bank guarantee."
+    },
+    {
+     "id": "introText",
+     "quote": "Both payment options require upfront funding before the paper instrument gets printed, so neither option can bounce due to insufficient funds in a personal checking account.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state these funding mechanisms or that neither option can bounce."
+    },
+    {
+     "id": "introText",
+     "quote": "and whether your recipient requires an official bank check.",
+     "replacement": "and the fees set by your bank.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention recipient requirements for an official bank check."
+    },
+    {
+     "id": "comparisonTable.rows[0].a",
+     "quote": "Issued directly by a commercial bank or credit union",
+     "replacement": "Issued directly by a bank",
+     "type": "unsupported",
+     "why": "SOURCE states cashier's checks are checks issued by a bank only."
+    },
+    {
+     "id": "comparisonTable.rows[3].a",
+     "quote": "Withdrawn from your bank account or paid with cash at your bank",
+     "replacement": "Set by your bank",
+     "type": "unsupported",
+     "why": "SOURCE states cashier's check process and fee are set by your bank."
+    },
+    {
+     "id": "comparisonTable.rows[5].a",
+     "quote": "Drawn on bank funds; personal bank account number is not printed on check",
+     "replacement": "Check issued by a bank",
+     "type": "unsupported",
+     "why": "SOURCE does not state what information appears on a cashier's check."
+    },
+    {
+     "id": "comparisonTable.rows[5].b",
+     "quote": "Carries purchaser name and address; no bank account information appears",
+     "replacement": "No personal banking information appears on it",
+     "type": "unsupported",
+     "why": "SOURCE states no personal banking information appears; does not state name and address."
+    },
+    {
+     "id": "comparisonTable.rows[6].a",
+     "quote": "Tracked through the issuing bank branch or customer service",
+     "replacement": "Set by your bank",
+     "type": "unsupported",
+     "why": "SOURCE does not state tracking methods for cashier's checks."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "making them the standard choice for vehicle purchases, real estate earnest money, and apartment move-in costs.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state cashier's checks are standard for these specific uses."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "According to the [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_ways-to-pay-your-bills_2022-08.pdf), both options provide guaranteed payment because you pay for them upfront with cash, a debit card, or cleared bank deposits.",
+     "replacement": "According to the [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_ways-to-pay-your-bills_2022-08.pdf), a money order can be bought from a bank, credit union, post office, or retail store.",
+     "type": "unsupported",
+     "why": "CFPB source text does not state both provide guaranteed payment or upfront deposits."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Neither payment type displays your personal bank account number on its face, which protects your private financial details when paying an unfamiliar landlord or private party.",
+     "replacement": "A money order has no personal banking information on it.",
+     "type": "unsupported",
+     "why": "SOURCE states no personal banking information appears on money orders, not cashier's checks."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Many consumers mistakenly believe that a cashier's check clears faster than a money order.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what consumers believe."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Buying eight separate postal money orders wastes time at the counter and costs more in total fees than a single bank check.",
+     "replacement": "A bank cashier's check fee under $30.00 is cheaper than eight postal money orders.",
+     "type": "unsupported",
+     "why": "SOURCE does not state buying eight money orders wastes time at the counter."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Furthermore, handling eight individual serial numbers increases the paperwork burden if an order gets misplaced.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that handling eight serial numbers increases paperwork burden."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "The CFPB notes that money orders can be purchased from post offices, commercial banks, credit unions, and retail stores like supermarkets or convenience stores.",
+     "replacement": "The CFPB notes that money orders can be purchased from post offices, banks, credit unions, and retail stores.",
+     "type": "unsupported",
+     "why": "SOURCE states retail stores without naming supermarkets or convenience stores."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "At postal counters, you can only pay with cash, traveler's checks, or a PIN-based debit card.",
+     "replacement": "At postal counters, you can only pay with cash or a debit card.",
+     "type": "unsupported",
+     "why": "SOURCE states cash or a debit card; traveler's checks are not in SOURCE."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Instead, the maximum dollar limit for a cashier's check is set by your bank based on your cleared account balance and internal branch policies.",
+     "replacement": "Instead, the maximum dollar limit for a cashier's check is set by your bank.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention cleared account balances or internal branch policies."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "A customer can obtain a single cashier's check for $5,000, $50,000, or more than $100,000, provided the funds are present and cleared in their account.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list these specific amounts or accountholder balance requirements."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Cashier's checks must be purchased directly from a bank or credit union where the institution acts as the issuer and drawer.",
+     "replacement": "Cashier's checks must be purchased directly from a bank.",
+     "type": "unsupported",
+     "why": "SOURCE defines a cashier's check as issued by a bank only."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Because money orders are sold at grocery stores and post offices, they are accessible to individuals who do not maintain a traditional bank account.",
+     "replacement": "Money orders can be bought at a post office, bank, credit union, or retail store.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention grocery stores or maintaining traditional bank accounts."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "While some banks sell cashier's checks to non-accountholders paying in physical cash, the vast majority of institutions require you to maintain an active checking or savings account with them.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state whether banks sell to non-accountholders or require accounts."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "These fees are non-refundable once the postal clerk prints the document.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that fees are non-refundable."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Many institutions charge a flat fee per check, while others waive the fee entirely for customers who maintain premium tier checking packages, mortgage relationships, or higher minimum average balances.",
+     "replacement": "Cashier's check fees are set by your bank and vary by bank.",
+     "type": "unsupported",
+     "why": "SOURCE does not state fee waivers, premium tiers, or mortgage relationships."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "If your bank charges a flat fee under $11.25 for a cashier's check, the cashier's check is both cheaper and simpler to process.",
+     "replacement": "If your bank charges a fee under $11.25 for a cashier's check, the cashier's check is cheaper.",
+     "type": "unsupported",
+     "why": "SOURCE does not characterize cashier's checks as simpler to process."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "If you deposit either a cashier's check or a USPS money order through an off-site automated teller machine, mobile deposit app, or drop box rather than handing it to a teller in person, the bank is permitted to make funds available on the second business day after deposit.",
+     "replacement": "If a cashier's check or USPS money order is not deposited in person to an employee of the depositary bank, funds must be made available not later than the second business day after deposit.",
+     "type": "unsupported",
+     "why": "SOURCE says if not deposited in person; does not mention ATMs or mobile apps."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "However, receiving banks retain the right to place statutory exception holds under other sections of Regulation CC if they have reasonable cause to doubt collectibility or if the total check deposits exceed large-deposit thresholds.",
+     "replacement": "You should ask your bank about its own deposit holds.",
+     "type": "unsupported",
+     "why": "SOURCE does not state collectibility doubts or large-deposit threshold exceptions under Regulation CC."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Neither a cashier's check nor a money order displays your personal checking account number or bank routing details.",
+     "replacement": "No personal banking information appears on a money order.",
+     "type": "unsupported",
+     "why": "SOURCE states no personal banking information appears on money orders, not cashier's checks."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "This prevents recipients from using your routing information to initiate unauthorized electronic debits.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this consequence about unauthorized electronic debits."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "However, both instruments carry substantial recovery risks if they are lost or stolen before reaching the payee.",
+     "replacement": "However, a money order carries recovery risks if it is lost or stolen.",
+     "type": "unsupported",
+     "why": "SOURCE explicitly specifies recovery difficulty applies only to money orders, not cashier's checks."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "If a blank money order is lost or stolen before you write the payee name, anyone can write their own name on the slip and attempt to cash it.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention blank money orders or writing names on slips."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "USPS money order receipts include an eleven-digit serial number that serves as legal proof of purchase and allows tracking.",
+     "replacement": "Your money order receipt will help you track your payment and show proof of value if lost, stolen, or damaged.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that the serial number is eleven digits."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "If your recipient accepts an automated clearing house transfer, a direct peer-to-peer bank payment, or a corporate debit card transaction, using electronic channels avoids physical travel, paper receipts, and counter fees entirely.",
+     "replacement": "If your recipient accepts electronic transfers, you can compare payment options in our other guides.",
+     "type": "unsupported",
+     "why": "SOURCE does not state these specific electronic alternatives or avoiding physical travel."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "and designated postal territories, and domestic cashier's checks are intended for clearance through United States financial institutions.",
+     "replacement": ".",
+     "type": "unsupported",
+     "why": "SOURCE does not mention designated postal territories or cashier's check clearance rules."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Sending money overseas requires international wire services, specialized foreign postal exchange agreements, or global remittance platforms.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state requirements for sending money overseas."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Opening a checking account solely to purchase a cashier's check introduces minimum balance rules, monthly maintenance charges, and initial deposit hold times.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention minimum balance rules, maintenance charges, or deposit hold times."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "For an unbanked consumer needing to pay $1,500, paying $7.50 for two postal money orders remains more practical than navigating bank account underwriting.",
+     "replacement": "For an individual without a bank account needing to pay $1,500, paying $7.50 for two postal money orders remains an option.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention navigating bank account underwriting."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "You obtain a cashier's check by visiting a branch of your bank or credit union and requesting one from a teller. The bank verifies that you have cleared funds to cover the check amount plus the fee set by your bank, withdraws the money immediately from your account, and prints an official check drawn on the bank's own funds.",
+     "replacement": "Ask your bank how to obtain a cashier's check, as the process and fees are set by your bank.",
+     "type": "unsupported",
+     "why": "SOURCE specifies: ask your bank, process and fee set by the bank, no other claims."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "The primary disadvantages include fees set by your bank and the fact that you generally must maintain an active checking or savings account with the issuing financial institution.",
+     "replacement": "Disadvantages include that cashier's check fees and limits vary by bank and are set by your bank.",
+     "type": "unsupported",
+     "why": "SOURCE does not include maintaining an active account as a cited disadvantage."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "or a money transmitter,",
+     "replacement": "a bank, or a credit union,",
+     "type": "unsupported",
+     "why": "SOURCE mentions banks, credit unions, post offices, or retail stores, not money transmitters."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "though you should confirm with your bank whether internal exception holds or large-deposit verification rules apply to your transaction.",
+     "replacement": "though you should ask your bank about its own holds.",
+     "type": "unsupported",
+     "why": "SOURCE says: ask the bank about its own holds."
+    },
+    {
+     "id": "faqs[5].answer",
+     "quote": "provided the facility has sufficient cash on hand. You can also deposit or cash a postal money order at most commercial banks and credit unions where you hold an account, as well as at select retail grocery and check-cashing stores.",
+     "replacement": "You can also cash one at most banks and some stores.",
+     "type": "unsupported",
+     "why": "SOURCE says: free at a Post Office, and at most banks and some stores."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Cashier's check pricing is set by your bank and varies widely across the banking industry.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE specifies cashier's check fees are set by your bank and vary by bank."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "If watermarks are too easily visible without backlighting, the item may be counterfeit.",
+     "replacement": "If watermarks are easily visible, the item may be fraudulent.",
+     "type": "unsupported",
+     "why": "SOURCE states easily visible watermarks may mean fraud, without mentioning backlighting."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Conversely, our recommendation would flip in favor of money orders for larger balances if you do not have an active bank account.",
+     "replacement": "Our recommendation would also change if an issuing bank sets a lower cap or a higher cashier's check fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention whether the buyer holds an active bank account."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "For an individual without a bank account needing to pay $1,500, paying $7.50 for two postal money orders remains an option.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention unbanked individuals, a $1,500 payment scenario, or $7.50 in fees."
+    },
+    {
+     "id": "verdict",
+     "quote": "Based on our internal cost modeling and regulatory analysis of payment limits, use a money order for transactions up to $1,000 when paying an individual or vendor from cash, and choose a cashier's check for larger payments to secure a single document drawn directly on a bank.",
+     "replacement": "Based on our internal cost modeling and regulatory analysis of payment limits, use a money order for sub-$1,000 payments to a known payee and a cashier's check for larger sums issued by a bank.",
+     "type": "unsupported",
+     "why": "SOURCE states only that a cashier's check is a check issued by a bank."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "A cashier's check is drawn directly on bank funds, whereas a money order is a prepaid certificate issued by the postal service, a retail store, a bank, or a credit union, and domestic postal orders carry a strict $1,000 limit.",
+     "replacement": "A cashier's check is a check issued by a bank, whereas a money order can be bought from a post office, bank, credit union, or retail store, and domestic postal orders are capped at $1,000.",
+     "type": "unsupported",
+     "why": "SOURCE specifies to state only that a cashier's check is issued by a bank."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "A money order is better for small payments of $1,000 or less because it is easily purchased with cash or a debit card at any post office for $2.65 or $3.75 without requiring a bank account.",
+     "replacement": "A money order is better for small payments of $1,000 or less because it is easily purchased with cash or a debit card at any post office for $2.65 or $3.75.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that purchasing a money order does not require a bank account."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "In contrast, cashier's check limits are set by your bank,",
+     "replacement": "In contrast, cashier's check limits are set by your bank.",
+     "type": "unsupported",
+     "why": "Typo punctuation/clause; SOURCE says limits are set by your bank and vary by bank."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "If you need to pay $2,500, you must buy three separate money orders: two for $1,000 each and one for $500.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not model or state this $2,500 three-order example."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "A $3,000 payment made with money orders requires three $1,000 slips, resulting in $11.25 in USPS charges (three fees of $3.75).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not model or list a $3,000 payment scenario."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "If your bank charges a fee under $11.25 for a cashier's check, the cashier's check is cheaper.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE only models $8,000 at $30.00 for breakeven comparison."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "That recommendation changes if your banking institution waives all cashier's check fees for accountholders.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state banks waive cashier's check fees for accountholders."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "If your bank provides free cashier's checks, getting a single bank check is cheaper than paying a $2.65 or $3.75 postal fee, even for small amounts like $200 or $500.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state free cashier's checks exist or model $200."
+    },
+    {
+     "id": "faqs[5].answer",
+     "quote": "You can cash a USPS money order for free at any United States Post Office location, You can also cash one at most banks and some stores.",
+     "replacement": "You can cash a USPS money order for free at any United States Post Office location. You can also cash one at most banks and some stores.",
+     "type": "unsupported",
+     "why": "Comma splice typo."
+    }
+   ],
+   "deleted_final": 7,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2600
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 16195
+  }
+ },
+ "seconds": 267.6,
+ "response_id": "SHcWa6C-K4_cytMPgsKa2AY",
+ "generated_at": "2026-12-07T09:11:48+0000"
+}

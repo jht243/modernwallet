@@ -1,0 +1,41 @@
+{
+  "assumptions": {
+    "usps_cap_per_order_usd": 1000.0,
+    "usps_fee_tiers_usd": {
+      "0.01-500.00": 2.65,
+      "500.01-1000.00": 3.75
+    },
+    "bank_cashiers_check_fee": "bank-specific, not sourced, not modeled",
+    "note": "Fees from usps.com/shop/money-orders.htm retrieved 2026-12-07."
+  },
+  "scenarios": {
+    "rent_deposit_400": {
+      "amount_usd": 400.0,
+      "single_usps_order_possible": true,
+      "usps_orders_needed": 1,
+      "usps_total_fees_usd": 2.65
+    },
+    "security_deposit_1000": {
+      "amount_usd": 1000.0,
+      "single_usps_order_possible": true,
+      "usps_orders_needed": 1,
+      "usps_total_fees_usd": 3.75
+    },
+    "car_down_payment_8000": {
+      "amount_usd": 8000.0,
+      "single_usps_order_possible": false,
+      "usps_orders_needed": 8,
+      "usps_total_fees_usd": 30.0
+    }
+  },
+  "breakeven": {
+    "car_down_payment_8000_usps_fees_usd": 30.0,
+    "note": "A bank cashier's check fee under this total would be cheaper; bank fees are bank-specific."
+  },
+  "regulation_cc_availability": {
+    "usps_money_order_in_person_payee_account": "next business day",
+    "cashiers_check_in_person_payee_account": "next business day",
+    "not_in_person": "second business day",
+    "source": "12 CFR 229.10(c)(1)(ii),(v) and (c)(2)"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "writer-1",
+  "route": "/compare/simple-vs-compound-interest/",
+  "readerQuestion": "What is the difference between simple and compound interest, and which pays more? [PAA 5/6 on-topic; ac corroborated]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/approval-manifest.json",
+      "sha256": "3a10f09ffc6122c85cb218f9cd59014766585e759a294aacb7e99d086342de5e"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/chart-review.json",
+      "sha256": "0bf4bd233ae7cbda9ee57380874cb79524b6d0f577a929384c5acdec55d56925"
+    },
+    "actionId": "A11"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Opening answer in section 1, table and 3-scenario model above the 40% mark",
+    "reason": "Reader needs a decision between two defined options; a finite scenario table decides it faster than a widget",
+    "readerInputs": [
+      "Principal",
+      "Rate",
+      "Years"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Compound interest calculator already exists and is linked; a static scenario table answers the comparison"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static table answers faster; no changing sequence to explain"
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers know compound interest earns more but not how much more, when the two are equal, or what it costs a borrower.",
+  "finding": "$10,000 at 5% for 10 years earns $5,000 simple, $6,288.95 compounded annually and $6,470.09 compounded monthly. Over 30 years simple interest is $15,000 versus $33,219.42 compounded annually. A $10,000 card balance at 24% costs $2,400 on principal alone but $2,682.42 with monthly compounding.",
+  "conditions": "Illustrative 5% nominal rate and 24% card rate, no deposits or withdrawals, no taxes or fees; compounded values use (1 + r/n)^(nt).",
+  "whatWouldChange": "A product that pays interest out in cash (like a brokered CD) or a loan that charges interest only on the outstanding balance changes which method applies.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-07-comparison-run/evidence/simple-vs-compound-interest/cases.json",
+    "sha256": "a7e78ec64a6ddfe277832b728d07756a858b57f3d814c6dee8c34949569a741a"
+  },
+  "caseDecisions": "Retrieved cases.json candidates reviewed: none has honest topical overlap with this consumer-finance question; no client or operator record is used or claimed.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/comparison-content-creator/2026-12-07-brief.md",
+      "sha256": "95f25450fa2611e4790776a8ff1a0b7f34fa2fea0f8b8558fa1b34c864e61428"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/coverage-lookup.txt",
+      "sha256": "99d35d89b2a3114aa17ddcb90c72d8765afb5c66b0663aa9d8dc0a787521d8d6"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/keyword-volumes.json",
+      "sha256": "47a40fd1ad2defc1deb9ea9f60cd9b81c345750ac089526eacb91836addfc9e0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/investor-compound.txt",
+      "sha256": "068b6b645f929e4419565b8e8bf9a59115a6ec0c4fd689f75fecf4c984b74cf5"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-apr.txt",
+      "sha256": "a20b0a94ebda7d13f4214a1637f51d78e46e2fbbc7f68673431c3a3dfc47cb46"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/11.json",
+      "sha256": "0e30fb164e85807db1c0ec47933ce26d44c3cdc912b391e9914128339524263b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-compound-interest.txt",
+      "sha256": "52516eb08a50b1624f92c86bd98129d499b7b3e2615317f7c7e58c615902fc75"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-simple-vs-precomputed.txt",
+      "sha256": "ba60a2a245e381f4785773e5c0b445909df083b657ae763e5965b2d8d7eb923d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/investor-brokered-cds.txt",
+      "sha256": "5fa0e139b14bf403df4237ea9ed29d9f7891aafaea586b917dd4e8cf76807eb4"
+    }
+  ],
+  "method": "Simple = P x r x t; compound = P x (1 + r/n)^(n x t) minus P.",
+  "units": "USD; percent; years",
+  "limitations": "Does not model deposits, taxes, fees, changing rates or auto-loan amortization.",
+  "counterexample": "For the first year at 5% with annual compounding, simple and compound interest are equal at $500.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-07-comparison-run/evidence/simple-vs-compound-interest/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/evidence/simple-vs-compound-interest/model.py",
+      "sha256": "a7e9c8918dbea229888b2302fa1772ac6cd8793ef3431afed0a68832c3f6ef52"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/investor-compound.txt",
+        "sha256": "068b6b645f929e4419565b8e8bf9a59115a6ec0c4fd689f75fecf4c984b74cf5"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-compound-interest.txt",
+        "sha256": "52516eb08a50b1624f92c86bd98129d499b7b3e2615317f7c7e58c615902fc75"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-simple-vs-precomputed.txt",
+        "sha256": "ba60a2a245e381f4785773e5c0b445909df083b657ae763e5965b2d8d7eb923d"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/investor-brokered-cds.txt",
+        "sha256": "5fa0e139b14bf403df4237ea9ed29d9f7891aafaea586b917dd4e8cf76807eb4"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/evidence/simple-vs-compound-interest/output.json",
+      "sha256": "9217b79b745aa3fe2c5661f8984157af2ec2fd248a71770f24b63dd1e39f27ed"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Does not model deposits, taxes, fees, changing rates or auto-loan amortization.",
+    "publicMethod": "In our internal analysis, we modeled three scenarios from the cited sources using a saved deterministic script; inputs and assumptions are listed beside the table.",
+    "placement": "Top-half section Three Scenarios Compared, repeated in Our Takeaway"
+  },
+  "takeaway": "Savers want compounding and borrowers want simple interest; check each product statement for its method.",
+  "exclusions": "No TESTED label or testing claim; finance topics excluded from section G; no individualized advice.",
+  "unknowns": "Current market rates, personal eligibility.",
+  "selectedMedium": "text + comparison table"
+}

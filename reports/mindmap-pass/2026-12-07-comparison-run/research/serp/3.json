@@ -1,0 +1,42 @@
+{
+ "keyword": "marginal vs effective tax rate",
+ "verdict": "winnable",
+ "forum_dominated": false,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [
+  "www.jacksonhewitt.com",
+  "www.raisin.com",
+  "www.fidelity.com",
+  "global.morningstar.com",
+  "taxpolicycenter.org",
+  "turbotax.intuit.com"
+ ],
+ "featured_snippet": null,
+ "top10_domains": [
+  "www.morningstar.com",
+  "adviceonly.com",
+  "advorahq.com",
+  "www.arete-wa.com",
+  "www.mavencostseg.com",
+  "www.bluechippartners.com"
+ ],
+ "major_domains": [],
+ "forum_domains": [],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "organic": 9,
+  "people_also_ask": 1
+ },
+ "paa": [
+  "Which of the following best defines a marginal tax rate?",
+  "What is the difference between property tax rate and effective property tax rate?",
+  "How do I calculate my effective marginal tax rate?",
+  "What is the marginal tax rate on $100,000?",
+  "How do you avoid the 22% tax bracket?",
+  "Which billionaires paid no federal taxes?"
+ ],
+ "related_searches": [],
+ "recommended_shape": "standard article/guide is viable",
+ "evidence": "AI Overview present, cites www.jacksonhewitt.com, www.raisin.com, www.fidelity.com, global.morningstar.com",
+ "se_results_count": 66
+}

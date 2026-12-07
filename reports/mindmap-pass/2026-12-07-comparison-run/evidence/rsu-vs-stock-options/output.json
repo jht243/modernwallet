@@ -1,0 +1,55 @@
+{
+  "assumptions": {
+    "units": 1000,
+    "strike_usd": 40.0,
+    "ordinary_rate_pct": 22,
+    "note": "Illustrative. RSU and NSO income taxed as wages at vest/exercise; federal income tax only; no withholding, FICA, state tax or AMT; options exercised when shares are valued at the stated price."
+  },
+  "scenarios": {
+    "price_30": {
+      "share_price_usd": 30.0,
+      "rsu_value_at_vest_usd": 30000.0,
+      "rsu_wage_income_usd": 30000.0,
+      "rsu_tax_at_22pct_usd": 6600.0,
+      "rsu_after_tax_value_usd": 23400.0,
+      "option_spread_usd": 0.0,
+      "option_cash_to_exercise_usd": 40000.0,
+      "nso_wage_income_at_exercise_usd": 0.0,
+      "nso_tax_at_22pct_usd": 0.0,
+      "nso_after_tax_gain_usd": 0.0
+    },
+    "price_50": {
+      "share_price_usd": 50.0,
+      "rsu_value_at_vest_usd": 50000.0,
+      "rsu_wage_income_usd": 50000.0,
+      "rsu_tax_at_22pct_usd": 11000.0,
+      "rsu_after_tax_value_usd": 39000.0,
+      "option_spread_usd": 10000.0,
+      "option_cash_to_exercise_usd": 40000.0,
+      "nso_wage_income_at_exercise_usd": 10000.0,
+      "nso_tax_at_22pct_usd": 2200.0,
+      "nso_after_tax_gain_usd": 7800.0
+    },
+    "price_100": {
+      "share_price_usd": 100.0,
+      "rsu_value_at_vest_usd": 100000.0,
+      "rsu_wage_income_usd": 100000.0,
+      "rsu_tax_at_22pct_usd": 22000.0,
+      "rsu_after_tax_value_usd": 78000.0,
+      "option_spread_usd": 60000.0,
+      "option_cash_to_exercise_usd": 40000.0,
+      "nso_wage_income_at_exercise_usd": 60000.0,
+      "nso_tax_at_22pct_usd": 13200.0,
+      "nso_after_tax_gain_usd": 46800.0
+    }
+  },
+  "breakeven_option_multiple": {
+    "price_50": 5.0,
+    "price_100": 1.67
+  },
+  "breakeven_note": "Options match RSU value at equal tax rate only when the grant has price/(price-strike) times as many units as the RSU grant.",
+  "hook": {
+    "rsu_value_at_50_usd": 50000.0,
+    "option_spread_at_50_usd": 10000.0
+  }
+}

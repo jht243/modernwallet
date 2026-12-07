@@ -1,0 +1,153 @@
+{
+  "slug": "home-equity-loan-vs-cash-out-refinance",
+  "title": "Home Equity Loan vs Cash-Out Refinance: Which Costs Less?",
+  "metaDescription": "Compare home equity loans and cash-out refinances on monthly payments, total interest, closing costs, and tax rules to see which option costs less.",
+  "targetKeyword": "home equity loan vs cash out refinance",
+  "optionA": "Home Equity Loan",
+  "optionB": "Cash-Out Refinance",
+  "segment": "Mortgages & Home Equity",
+  "h1": "Home Equity Loan vs Cash-Out Refinance: Which Costs Less?",
+  "introText": "A home equity loan is better if your primary mortgage carries a low interest rate, while a cash-out refinance is better if market rates have dropped below your existing note rate. On a $200,000 mortgage at an assumed 3.5% with 25 years left, borrowing $50,000 as a home equity loan costs $124,765.56 of interest over 25 years, versus $304,811.42 for a cash-out refinance at an assumed 6.5%.\n\nChoosing between these two borrowing methods depends on whether keeping your existing mortgage terms intact saves more money than consolidating your debt into one single loan. Both products let you turn home equity into cash, but they structure your underlying mortgage debt in completely different ways.\n\nBefore signing loan disclosures, you need to understand how the new interest rate affects your existing debt balance, what fees reduce your net cash payout, and how the [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf) regulates liens secured by your residential property.",
+  "comparisonTable": {
+    "rows": [
+      {
+        "dimension": "Core Loan Structure",
+        "a": "Second mortgage that sits behind your first mortgage with a separate monthly payment",
+        "b": "Brand-new first mortgage that replaces your existing loan and pays out the difference in cash"
+      },
+      {
+        "dimension": "Impact on Existing Mortgage",
+        "a": "Leaves your existing interest rate, loan balance, and repayment schedule untouched",
+        "b": "Extinguishes your original mortgage entirely, replacing its interest rate and remaining term"
+      },
+      {
+        "dimension": "Typical Repayment Term",
+        "a": "Usually repaid over a shorter period than 30-year mortgages, such as 10 years",
+        "b": "Usually paid back over a full 30 years, resetting your amortization timeline"
+      },
+      {
+        "dimension": "Monthly Payment Mechanics",
+        "a": "Fixed monthly payment made in addition to your existing primary mortgage payment",
+        "b": "Single consolidated monthly payment that may be smaller or larger depending on loan terms"
+      },
+      {
+        "dimension": "Upfront Closing Costs",
+        "a": "Upfront costs reduce equity; modeled at $0 for baseline comparison, but lender fees vary",
+        "b": "Full mortgage closing costs, modeled as an illustrative 2% ($5,000 on a $250,000 total balance)"
+      },
+      {
+        "dimension": "Foreclosure Risk",
+        "a": "Property acts as collateral; failure to make payments creates a risk of foreclosure",
+        "b": "Property acts as collateral; failure to make payments creates a risk of foreclosure"
+      },
+      {
+        "dimension": "Tax Deductibility Requirement",
+        "a": "Interest deductible only if used to buy, build, or substantially improve the securing home",
+        "b": "Interest deductible only if used to buy, build, or substantially improve the securing home"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "heading": "Quick Answer",
+      "content": "A home equity loan is better when you already have a low interest rate on your primary mortgage, because it leaves that favorable loan in place and adds a second, fixed monthly payment only on the money you pull out. A cash-out refinance replaces your existing primary mortgage with an entirely new, larger loan, which means your entire debt balance takes on the new market interest rate.\n\nAccording to the [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf), a cash-out refinance replaces your current mortgage with a larger loan, uses some proceeds to pay off the existing balance, and provides the remainder as a lump sum of cash. This transaction changes your note rate and loan terms across the entire balance, and because cash-out refinances are usually repaid over 30 years, your debt balance falls more slowly over time.\n\nIn contrast, a home equity loan functions as a second mortgage secured by your residential property. You borrow a lump sum up front and repay it through regular monthly payments over a designated term that is usually shorter than a standard 30-year mortgage. If your existing primary mortgage carries an interest rate well below current market offerings, taking out a second mortgage protects that low rate from being refinanced into a higher financing cost."
+    },
+    {
+      "heading": "Three Scenarios Compared",
+      "content": "In our internal analysis, we modeled three scenarios using [CFPB guidance on home equity borrowing](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf) and [CFPB loan comparison standards](https://www.consumerfinance.gov/ask-cfpb/what-other-types-of-loans-are-similar-to-a-heloc-en-253/), and saved the script and output (see our [methodology page](/methodology/)). Readers can evaluate their own borrowing scenarios using our [home equity loan calculator](/home-equity-loan-calculator/) and [refinance calculator](/mortgage/refinance-calculator/) to project monthly payments and interest charges.\n\nEvery figure in this model is based on specific, explicit illustrative assumptions rather than commercial loan quotes. The baseline assumption starts with a primary mortgage balance of $200,000 at a 3.5% interest rate with exactly 25 years remaining on its repayment schedule, producing a monthly payment of $1,001.25. The homeowner requires $50,000 in net cash out. Path A keeps the first mortgage intact and adds a $50,000 home equity loan at an assumed 8.5% interest rate over a 10-year term, with upfront closing costs modeled at $0 for simple comparison. Path B executes a cash-out refinance into a new $250,000 loan balance at an assumed 6.5% interest rate over a 30-year term, with closing costs modeled at an illustrative 2% ($5,000). Path C executes the same $250,000 cash-out refinance over a 30-year term with $5,000 in closing costs, but at a lower assumed 4.5% interest rate. The comparison horizon is set to 25 years to match the remaining life of the original mortgage. Total interest reflects payments through month 300, and ending balances show the remaining principal owed at year 25.\n\n| Metric | Path A: Keep 3.5% First Mortgage + Add $50k Home Equity Loan at 8.5% | Path B: Cash-Out Refinance to $250k at 6.5% (30-Year Term) | Path C: Cash-Out Refinance to $250k at 4.5% (30-Year Term) |\n| :--- | :--- | :--- | :--- |\n| Monthly Payment (Years 1 to 10) | $1,621.18 ($1,001.25 first + $619.93 second) | $1,580.17 | $1,266.71 |\n| Monthly Payment (Years 11 to 25) | $1,001.25 (second mortgage fully paid off) | $1,580.17 | $1,266.71 |\n| Upfront Closing Costs Modeled | $0 | $5,000.00 (2.0%) | $5,000.00 (2.0%) |\n| Total Interest Paid Over 25 Years | $124,765.56 | $304,811.42 | $197,959.70 |\n| Interest Plus Closing Costs (25 Years) | $124,765.56 | $309,811.42 | $202,959.70 |\n| Principal Balance Remaining at Year 25 | $0.00 | $80,760.41 | $67,945.72 |\n\nExamining the table shows that Path A requires a combined monthly payment of $1,621.18 for the first 10 years, which drops back down to $1,001.25 once the home equity loan is fully retired. Because the 3.5% rate on the primary loan is preserved, the homeowner pays only $124,765.56 in cumulative interest and owes $0 at the 25-year mark. In Path B, refinancing the entire $250,000 balance at 6.5% yields a slightly lower initial payment of $1,580.17, but it generates $304,811.42 in interest plus $5,000 in closing costs, while leaving $80,760.41 in unpaid principal at year 25 because the 30-year amortization schedule stretches repayment out further. To achieve parity on interest and closing costs against Path A over this 25-year horizon, our script determined that the cash-out refinance rate would need to fall to approximately 2.89%.\n\nWhen to walk away (counterexample): Walk away if you are tempted to pick Path C simply because its $1,266.71 monthly payment looks affordable. While Path C reduces your monthly outlay by $354.47 compared to Path A's initial $1,621.18 obligation, you end up paying $73,194.14 more in cumulative interest ($197,959.70 versus $124,765.56), absorb $5,000 in upfront closing costs, and still owe $67,945.72 in unpaid principal after 25 years."
+    },
+    {
+      "heading": "How Loan Mechanics and Amortization Schedules Work",
+      "content": "A home equity loan operates as a second mortgage that leaves your original mortgage untouched. When you take out a home equity loan, you receive the borrowed funds as a single lump sum, and your original lender continues collecting your regular monthly payment under your established note rate. The new lender establishes a subordinate lien against your property, requiring a separate monthly payment calculated over a distinct amortization period. Because home equity loans typically run across shorter terms such as 10 years, the monthly payment on the borrowed funds is higher than it would be on an extended 30-year note, but the principal balance clears rapidly without dragging out your interest exposure.\n\nA cash-out refinance dissolves your original mortgage completely. Your new lender calculates an entirely new loan balance that combines the remaining payoff balance of your original loan, the cash payout you requested, and any closing fees rolled into the debt. Because this new mortgage replaces your prior note, your entire home debt becomes subject to whatever prevailing interest rate you negotiate. This structure resets the amortization clock back to year one of a new 30-year term unless you select a shorter amortization timeline. Resetting the schedule means a larger portion of your early monthly payments goes directly toward interest charges rather than reducing principal.\n\nWhen evaluating a [home equity loan vs cash out refinance](/compare/home-equity-loan-vs-cash-out-refinance/), tracking the speed of principal reduction is just as essential as tracking the monthly payment. As highlighted in [CFPB educational materials](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf), a loan repaid over 30 years causes your balance to decrease far more slowly than a shorter mortgage. Homeowners who refinance repeatedly into new 30-year terms often find that even after decades of continuous payments, their outstanding mortgage debt remains high because the amortization cycle was repeatedly restarted."
+    },
+    {
+      "heading": "Upfront Closing Costs and Fee Structures",
+      "content": "Closing costs directly diminish the net financial benefit of borrowing against your home equity. The [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf) warns borrowers that all property-secured loans generally feature upfront fees that reduce the total equity you can convert into spendable cash. Reviewing the fee sheet before closing prevents surprises from eroding your net proceeds.\n\nWith a cash-out refinance, closing costs resemble those paid during a home purchase. Lenders charge for underwriting, origination, property appraisals, title searches, title insurance policies, and local recording fees. Because these expenses are calculated against the entire new loan balance rather than just the cashed-out portion, the total closing bill is substantial. In our modeled scenario of a $250,000 refinance, an illustrative 2% closing cost fee amounts to $5,000. If you roll that $5,000 fee into the loan balance instead of paying it out of pocket, you pay ongoing mortgage interest on those transaction fees for up to 30 years.\n\nHome equity loans also involve closing costs, but because lenders calculate fees against a much smaller principal balance, the absolute dollar cost is usually lower. Some lenders offer reduced upfront charges or promotional structures on second mortgages, though specific charges vary by lender and are not standardized across the industry. Borrowers must also avoid predatory lending practices. The CFPB cautions homeowners to watch out for scams that demand high upfront fees or make unrealistic financial promises before closing."
+    },
+    {
+      "heading": "Tax Rules Under Internal Revenue Service Publication 936",
+      "content": "Federal tax law places strict limits on the deductibility of interest paid on loans secured by your home. Under [IRS Publication 936](https://www.irs.gov/publications/p936), you cannot automatically deduct interest simply because the debt uses your primary residence as collateral. The deductibility of mortgage interest depends entirely on how you spend the loan proceeds, not the type of mortgage document you sign.\n\nAccording to [IRS Publication 936](https://www.irs.gov/publications/p936), interest paid on home equity loans, cash-out refinances, and second mortgages is deductible only if the borrowed funds are used to buy, build, or substantially improve the home that secures the debt. If you use funds from a home equity loan or cash-out refinance to consolidate high-interest credit card balances, buy a vehicle, or cover education expenses, that interest is non-deductible on your federal tax return.\n\nTo claim any qualifying interest deduction, taxpayers must itemize deductions on Schedule A rather than claiming the standard deduction. Furthermore, total qualifying home indebtedness is capped at $750,000 for single filers and married couples filing jointly, or $375,000 for married individuals filing separately. Higher indebtedness caps apply only to mortgage debts established on or before December 16, 2017. If your total debt across your primary mortgage and your equity borrowing exceeds these thresholds, the deductible portion of your interest is reduced accordingly."
+    },
+    {
+      "heading": "Comparing Home Equity Lines of Credit and Other Alternatives",
+      "content": "Homeowners exploring secondary financing are not limited to fixed-rate products. A home equity line of credit (HELOC) provides a revolving alternative to a standard fixed home equity loan. As detailed in our [HELOC calculator guide](/guides/heloc-calculator-explained/), a HELOC acts as an open-ended credit line where you draw funds as needed during a designated draw period, which typically lasts 10 years. During this draw phase, lenders often permit interest-only payments before the loan enters a mandatory repayment phase.\n\nAccording to the [CFPB](https://www.consumerfinance.gov/ask-cfpb/what-other-types-of-loans-are-similar-to-a-heloc-en-253/), HELOCs usually feature adjustable interest rates rather than the fixed interest rates common to home equity loans. When broader interest rates fluctuate, your HELOC monthly payment adjusts, introducing payment variability that can strain a household budget. Homeowners who want certainty around their monthly expenditures often compare a [HELOC vs home equity loan](/compare/heloc-vs-home-equity-loan/) or evaluate a [cash-out refinance vs HELOC](/compare/cash-out-refinance-vs-heloc/) to weigh fixed borrowing terms against open-ended withdrawal flexibility.\n\nBorrowers who lack sufficient equity or who wish to avoid putting their residence up as collateral can explore an unsecured alternative. In our analysis of a [home equity loan vs personal loan](/compare/home-equity-loan-vs-personal-loan/), personal loans do not use your home as security, meaning default does not trigger direct foreclosure proceedings. However, personal loans carry shorter repayment terms and higher interest rates because the lender takes on higher underwriting risk. You can also review your broader debt planning with our [auto loan interest calculator](/auto-loan/interest-calculator), [probate cost calculator](/probate/cost-vs-trust-calculator), or [long-term care cost calculator](/elder-care/long-term-care-cost-calculator) to align your property borrowing with overall household obligations."
+    },
+    {
+      "heading": "Who This Comparison Is Not For",
+      "content": "This comparison is not for homeowners who own their residential properties free and clear without an existing primary mortgage. If you have no underlying first mortgage note to preserve, you do not face the dilemma of choosing between keeping a low primary interest rate and refinancing your entire debt structure. In that situation, any new mortgage you secure functions simply as a primary lien rather than a second mortgage or a replacement loan.\n\nThis guide is also not intended for borrowers who intend to sell their property within the next 12 to 24 months. Paying substantial closing costs on a cash-out refinance or establishing a subordinate lien requires sufficient time in the property for the interest savings or project improvements to offset upfront fees. If you plan an immediate move, the transaction fees will outweigh your borrowing benefits.\n\nFinally, this analysis does not serve individuals looking for open-ended, revolving borrowing capacity to draw funds sporadically over several years. Homeowners managing phased remodeling projects or unpredictable cash-flow needs should evaluate a revolving line of credit instead of taking on the fixed lump sums associated with standard home equity loans and cash-out refinances."
+    },
+    {
+      "heading": "What Would Change Our Answer",
+      "content": "Our general preference for keeping a low primary mortgage intact and using a second loan would flip if your existing first mortgage carries an interest rate that is higher than current market refinancing rates. For example, if you hold an existing primary mortgage at an older rate of 8.0% and prevailing refinance rates sit at 6.0%, executing a cash-out refinance allows you to lower the interest rate across your entire primary debt balance while simultaneously obtaining needed cash.\n\nOur verdict would also change if the market interest rate for second mortgages climbed to extreme levels relative to first mortgages, or if your required borrowing amount exceeded standard equity lending thresholds. If a lender charges a punitive rate on a subordinate lien due to high loan-to-value caps, consolidating into a single primary mortgage might minimize total monthly debt service despite the loss of a lower original rate.\n\nLastly, personal timeline horizons can shift this decision. If a homeowner has only three or four years left until their primary mortgage is completely paid off, adding a cash-out refinance that resets the clock back to 30 years would destroy years of accumulated equity. In that scenario, taking a short-term second mortgage or exploring non-collateralized borrowing prevents resetting decades of debt amortization."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is a cash-out refinance mortgage loan?",
+      "answer": "A cash-out refinance is a brand-new mortgage that replaces your existing mortgage with a larger balance, using part of the money to pay off the old note and delivering the remaining difference to you as a cash payout."
+    },
+    {
+      "question": "How much a month is a $100,000 home equity loan?",
+      "answer": "Monthly payments depend on your interest rate and repayment term. Under our modeled illustrative 8.5% rate on a 10-year term, borrowing $50,000 requires a payment of $619.93, meaning a $100,000 loan under those exact assumptions would require approximately double that amount, or $1,239.86 per month."
+    },
+    {
+      "question": "Which is better, refinance or equity?",
+      "answer": "A home equity loan is better if your current primary mortgage carries a low interest rate that you want to preserve. A cash-out refinance is better if prevailing mortgage rates have fallen near or below your existing first mortgage rate, letting you lower borrowing costs across your entire debt balance."
+    },
+    {
+      "question": "Is home equity loan interest tax deductible?",
+      "answer": "According to IRS Publication 936, home equity loan interest is deductible only if the borrowed funds are spent to buy, build, or substantially improve the home securing the loan, and you must itemize deductions on Schedule A."
+    },
+    {
+      "question": "What are the risks of borrowing against your home?",
+      "answer": "Because your home serves as collateral, failing to make required loan payments puts you at risk of losing your property through foreclosure, as outlined in CFPB guidance."
+    },
+    {
+      "question": "How is a home equity loan different from a HELOC?",
+      "answer": "A home equity loan provides a single lump-sum payout with a fixed interest rate and fixed monthly payments, whereas a HELOC provides an open-ended revolving credit line, typically with an adjustable interest rate and a designated draw period."
+    }
+  ],
+  "verdict": "Based on our internal cost modeling, preserving an existing low-rate primary mortgage and taking a separate home equity loan minimizes total 25-year interest expenses and eliminates principal debt five years faster than resetting your debt into a 30-year cash-out refinance. Homeowners considering either option should calculate their blended interest rate and verify whether their planned use of proceeds qualifies for tax deductions before committing to a home equity loan vs cash out refinance.",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-12-07",
+    "note": "Borrowers often gravitate toward a cash-out refinance because stretching debt over 30 years shows a lower monthly payment on paper. When you preserve a 3.5% primary rate and take an 8.5% second loan instead, you save over $180,000 in total interest and avoid paying transaction fees on your entire mortgage balance."
+  },
+  "calculatorLinks": [
+    {
+      "label": "Home Equity Loan Calculator",
+      "href": "/home-equity-loan-calculator/"
+    },
+    {
+      "label": "Refinance Calculator",
+      "href": "/mortgage/refinance-calculator/"
+    }
+  ],
+  "relatedComparisons": [
+    "heloc-vs-home-equity-loan",
+    "cash-out-refinance-vs-heloc"
+  ],
+  "sources": [
+    {
+      "title": "CFPB: Using Home Equity to Meet Financial Needs",
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_jith-using-home-equity-guide.pdf"
+    },
+    {
+      "title": "CFPB: What Other Types of Loans Are Similar to a HELOC?",
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-other-types-of-loans-are-similar-to-a-heloc-en-253/"
+    },
+    {
+      "title": "IRS Publication 936: Home Mortgage Interest Deduction",
+      "url": "https://www.irs.gov/publications/p936"
+    }
+  ],
+  "metaTitle": "",
+  "subtitle": "",
+  "optionAName": "",
+  "optionBName": "",
+  "ctaTitle": "",
+  "ctaText": "",
+  "ctaButton": "",
+  "faqItems": [],
+  "relatedLinks": []
+}

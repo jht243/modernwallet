@@ -1,0 +1,47 @@
+{
+ "keyword": "tax credit vs tax deduction",
+ "verdict": "winnable",
+ "forum_dominated": false,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [
+  "www.irs.gov",
+  "taxpolicycenter.org",
+  "www.nerdwallet.com",
+  "www.fidelity.com",
+  "www.hrblock.com",
+  "blog.turbotax.intuit.com"
+ ],
+ "featured_snippet": null,
+ "top10_domains": [
+  "trybeem.com",
+  "molentax-com-669875.hostingersite.com",
+  "www.harness.co",
+  "www.facebook.com",
+  "www.consumertaxreviews.org",
+  "marcus.com"
+ ],
+ "major_domains": [],
+ "forum_domains": [
+  "www.facebook.com"
+ ],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "discussions_and_forums": 1,
+  "images": 1,
+  "organic": 6,
+  "people_also_ask": 1,
+  "video": 1
+ },
+ "paa": [
+  "How does the new $6000 tax deduction work?",
+  "What does a $4,000 tax deduction mean?",
+  "What are the tax credits and deductions for individuals in 2026?",
+  "What are all the different types of tax credits available?",
+  "What is the difference between a tax credit and a tax deduction?",
+  "What is the most overlooked tax deduction?"
+ ],
+ "related_searches": [],
+ "recommended_shape": "text page with a how-to / step structure \u2014 video results present",
+ "evidence": "AI Overview present, cites www.irs.gov, taxpolicycenter.org, www.nerdwallet.com, www.fidelity.com",
+ "se_results_count": 99
+}

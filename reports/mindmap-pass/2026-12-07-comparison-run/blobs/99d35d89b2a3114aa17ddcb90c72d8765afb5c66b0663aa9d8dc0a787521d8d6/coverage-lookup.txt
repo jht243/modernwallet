@@ -1,0 +1,362 @@
+coverage_lookup: 16 candidate(s) vs 951 repo pages / 982 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1479 past-chart lines
+
+### /compare/apr-vs-apy/  — row - · create new content
+keyword: apr vs apy
+reader question (new page intent): What is the difference between APR and APY
+lookup terms: apr apy   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /apr-calculator  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on apr]
+    title: APR Calculator: Find the True Cost of a Loan With Fees
+    desc:  Calculate the true APR on a loan with fees. A $10,000 loan at 6% with a $300 fee has an 8.06% APR. Solve for the rate from a monthly payment.
+- /guides/payday-loan-calculator-explained  [in sitemap · src/data/guides.ts · topic match 0.5 on apr]
+    title: Payday Loan Calculator Math for the True APR and Fees
+    desc:  Calculate the true APR on a payday loan. See how a $15 fee becomes a 391% APR, how rollovers compound borrowing costs, and compare cheaper alternatives.
+- /guides/axos-bank-review  [in sitemap · src/data/guides.ts · topic match 0.5 on apy]
+    title: Axos Bank Review 2026: High APYs and No Monthly Fees
+    desc:  Our Axos Bank review breaks down the Summit Savings APY, Axos Checking fees, FDIC insurance limits, and who should bank somewhere with a branch instead.
+- /guides/good-apr-for-credit-card  [in sitemap · src/data/guides.ts · topic match 0.5 on apr]
+    title: What Counts as a Good APR for a Credit Card in 2026?
+    desc:  What's a good APR for a credit card? See the current average APR, how issuers set your rate, the different APR types, and how to qualify for a lower one.
+- /investing/high-yield-savings-calculator  [in sitemap · src/data/spokes-investing.ts · topic match 0.5 on apy]
+    title: High Yield Savings (HYSA) Calculator: APY Earnings
+    desc:  Use this high yield savings calculator to see how much your money earns over time at a given APY, with monthly deposits and compounding.
+- /guides/credit-score-for-0-apr-credit-card  [in sitemap · src/data/guides.ts · topic match 0.5 on apr]
+    title: What Credit Score Do You Need for a 0% APR Card?
+    desc:  0% intro APR cards generally need good-to-excellent credit, but income matters too. See the score range to expect and the deferred-interest trap to avoid.
+- /guides/0-percent-apr-car-loan-explained  [in sitemap · src/data/guides.ts · topic match 0.5 on apr]
+    title: When 0% APR Isn't the Best Car Loan Deal
+    desc:  How 0% APR car financing works, why it usually requires top-tier credit, and the worked math on when a cash rebate beats it instead.
+- /guides/is-splash-financial-a-good-personal-loan-lender  [in sitemap · src/data/guides.ts · topic match 0.5 on apr]
+    title: Is Splash Financial a Good Personal Loan Lender? APR & Fees
+    desc:  Splash Financial personal loans explained: the real 8.99%-35.99% APR range, the 0%-15% origination fee, the 680 credit score guideline, and cheaper picks.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-23-xtrends.md [table] | Lens 1 direct intent + news-driven (brief bullet 2). Autocomplete (estimate, NOT measured): 'credit card interest cap trump', 'credit card interest cap when does it start' (31 completions). lookup: EXACT SLUG /credit-c
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'debt payoff calculator' cluster, 181 completions + 65 template/planner variants (avalanche, snowball, multiple loans/cards, extra payments, biweekly, lump sum, how long, payoff date). Source: estimate (autoc
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: a More Perfect Union exposé (Dec 2) on rent-splitting apps went viral; NCLC's 2026 comments report Flex charges a $5.99 subscription, a 0.5% processing fee on all rent and a 3% split fee on 
+- 2026-12-03-xtrends.md [exclusions] - Intake claim that Flex costs 'about 98% APR if used every month': not reproduced from any retrievable primary source; page uses NCLC's reported ~60% and our own calculation instead.
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/factor-rate-vs-interest-rate (reader goal: converting MCA factor rates to APR for business financing; different reader, no general loan APR tool)). Cluster evidence: Prima
+- 2026-12-06-xtrends.md [table] | lookup: /guides/fed-rate-hike-savings-investments — reader goal: how a Fed hike affects savings, bonds and deposits; its Oct hold section stops at the Dec 8-9 meeting and has no credit card/HELOC/ARM pricing or pre-CPI
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/tax-credit-vs-tax-deduction/  — row - · create new content
+keyword: tax credit vs tax deduction
+reader question (new page intent): Is a tax credit better than a deduction
+lookup terms: tax credit deduction   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/tax-deductions-checklist  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.67 on tax deduction]
+    title: 2026 Tax Deductions Checklist: What You Can Claim
+    desc:  A tax deductions checklist for 2026: compare the standard deduction to itemizing, then check mortgage interest, SALT, medical, and retirement write-offs.
+- /guides/2026-tax-brackets  [in sitemap · src/data/guides.ts · topic match 0.67 on tax deduction]
+    title: 2026 Tax Brackets by Filing Status and Standard Deduction
+    desc:  The 2026 tax brackets run from 10% to 37%. See thresholds for all four filing statuses, the 2026 standard deduction, and a worked $85,000 example.
+- /guides/tax-deductions-for-homeowners  [in sitemap · src/data/guides.ts · topic match 0.67 on tax deduction]
+    title: Tax Deductions for Homeowners and the Itemizing Test in 2026
+    desc:  Learn which tax deductions for homeowners qualify in 2026, how the standard deduction test works, and whether itemizing saves you more money.
+- /guides/child-tax-credit-explained  [in sitemap · src/data/guides.ts · topic match 0.67 on tax credit]
+    title: The 2026 Child Tax Credit Is $2,200 per Child
+    desc:  The 2026 Child Tax Credit pays up to $2,200 per qualifying child, with up to $1,700 refundable. Here's who qualifies, the phase-out, and how to claim it.
+- /compare/standard-vs-itemized-deduction  [in sitemap · src/data/comparisons.ts · topic match 0.67 on tax deduction · same format: vs]
+    title: Standard Deduction vs Itemized Deductions on Form 1040
+    desc:  Standard deduction vs itemized deduction: add up your Schedule A items, compare the total to the flat amount for your filing status, and take the larger.
+- /guides/self-employed-tax-deductions  [in sitemap · src/data/guides-self-employed.ts · topic match 0.67 on tax deduction]
+    title: Self-Employed Tax Deductions: The Schedule C List
+    desc:  A practical list of self-employed tax deductions by Schedule C category, the ordinary-and-necessary test, and an honest answer to 'write off everything'.
+- /guides/rental-property-tax-deductions  [in sitemap · src/data/guides.ts · topic match 0.67 on tax deduction]
+    title: Rental Property Tax Deductions Landlords Can Claim
+    desc:  Discover the top rental property tax deductions for landlords, including mortgage interest, depreciation, repairs, insurance, and mileage rules.
+- /charitable-donation-tax-deduction-calculator  [in sitemap · (sitemap only) · title fetched live · topic match 0.67 on tax deduction]
+    title: Charitable Donation Tax Deduction Calculator 2026
+    desc:  Charitable donation tax deduction calculator for 2026. See if your gifts beat the standard deduction, model bunching, and find your federal tax savings.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+- 2026-11-25-tool-usage.md [table] | Inbound links to the SEP/solo 401(k) calculator are missing (new route). | Add 'How much can you shelter in a SEP or solo 401(k)?' to the self-employment-tax and mileage-deduction cross-link lists and to the SEP-IRA vs
+- 2026-11-29-xtrends.md [table] | Readers whose property tax bill jumped have no appeal guide on the site; property-tax-by-state and rental deductions pages cover rates and deductions, not contesting the assessed value. Earlier chart 2026-11-04-podcast
+- 2026-12-02-tool-usage.md [table] | charitable-donation-tax-deduction-calculator (10 people, 10 uses). Persona 2026-12-02: retired couple gives $12,000, gets 'standard deduction wins, $440 saved' and bunching comparison, but nothing about filing it corre
+- 2026-12-06-keyword-gap.md [exclusions] - Dropped: celebrity net worth (off-mission, living-person biography), insurance product heads (off-mission per brief; none has a decision-tool fit), retailer/issuer credit-card brand queries, credit karma/rocket mortgag
+- 2026-12-06-keyword-gap.md [exclusions] - Already served: fidelity aarp 401k warning (early 401k withdrawal cost; /retirement/401k-early-withdrawal-calculator/ and guides), us inflation calculator (/inflation-calculator/), salary/paycheck/tax-bracket tools liv
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/marginal-vs-effective-tax-rate/  — row - · create new content
+keyword: marginal vs effective tax rate
+reader question (new page intent): difference marginal and effective tax rate
+lookup terms: marginal effective tax rate   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/trust-tax-rates-explained  [in sitemap · src/data/guides.ts · topic match 0.5 on tax rate]
+    title: Trust Tax Rates Hit 37% at Just $16,000 in 2026
+    desc:  A trust hits the top 37% federal bracket at just $16,000 of income in 2026. Here's how trust taxation actually works and what lowers the bill.
+- /compare/ordinary-income-vs-capital-gains-tax  [in sitemap · src/data/comparisons.ts · topic match 0.5 on tax rate · same format: vs]
+    title: Ordinary Income vs Capital Gains Tax Rates for 2026
+    desc:  See how ordinary income and capital gains tax differ for 2026, with real bracket math on a $10,000 wages vs. gains example and ways to cut what you owe.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-tool-usage.md [table] | lookup: no same-intent page; nearest /social-security-taxable-benefits-calculator/ (how much of benefits is taxable, existing tool, no W-4V step; its 2026-11-04 persona flagged 'no withholding next step') and /guides/s
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+- 2026-11-29-xtrends.md [table] | Readers whose property tax bill jumped have no appeal guide on the site; property-tax-by-state and rental deductions pages cover rates and deductions, not contesting the assessed value. Earlier chart 2026-11-04-podcast
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/sales-tax-vs-use-tax (reader goal: understand use tax) and /guides/sales-tax-holidays-guide (reader goal: save during holidays)). Cluster evidence: Primary: sales tax calc
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /guides/property-tax-appeal (reader goal: contest assessment) and /florida-amendment-3-calculator (Florida-only)). Cluster evidence: Primary: property tax calculator 14,800 (KD 12)
+- 2026-12-06-keyword-gap.md [exclusions] - Dropped: celebrity net worth (off-mission, living-person biography), insurance product heads (off-mission per brief; none has a decision-tool fit), retailer/issuer credit-card brand queries, credit karma/rocket mortgag
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/rsu-vs-stock-options/  — row - · create new content
+keyword: rsu vs stock options
+reader question (new page intent): RSU or stock options
+lookup terms: rsu stock option   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-11-tool-usage.md [table] | 10 | Lens 2 (adjacent to portfolio persona — the action after seeing their mix). Cluster "portfolio rebalancing": `portfolio rebalancing calculator` 170/mo KD 0; `rebalance portfolio calculator` 170 KD 0; `rebalancing 
+- 2026-10-23-search-gap.md [table] | Lens 1 (the asker's own page). The visitor was on /guides/what-to-do-with-an-inheritance/ when they searched; the guide never mentions charitable giving or DAFs as an inheritance option. lookup: that page itself — what
+- 2026-10-28-autocomplete.md [table] | 2 | Lens 1 (seed "capital gains tax calculator", 281 completions). `capital gains tax calculator stocks` 480/mo KD 18 CPC $7.02 and `stock capital gains tax calculator` 480/mo KD 18 (DataForSEO measured); completions "
+Commits naming the topic: none
+Same run overlap: row - /compare/iso-vs-nso-stock-options/ (0.67)
+
+### /compare/iso-vs-nso-stock-options/  — row - · create new content
+keyword: iso vs nso
+reader question (new page intent): ISO vs NSO
+lookup terms: iso nso stock option   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-11-tool-usage.md [table] | 10 | Lens 2 (adjacent to portfolio persona — the action after seeing their mix). Cluster "portfolio rebalancing": `portfolio rebalancing calculator` 170/mo KD 0; `rebalance portfolio calculator` 170 KD 0; `rebalancing 
+- 2026-10-23-search-gap.md [table] | Lens 1 (the asker's own page). The visitor was on /guides/what-to-do-with-an-inheritance/ when they searched; the guide never mentions charitable giving or DAFs as an inheritance option. lookup: that page itself — what
+Commits naming the topic: none
+Same run overlap: row - /compare/rsu-vs-stock-options/ (0.5)
+
+### /compare/cashiers-check-vs-money-order/  — row - · create new content
+keyword: cashier's check vs money order
+reader question (new page intent): cashier check or money order
+lookup terms: cashier check money order   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-10-competitor-18b9b55e45cc.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet when and how to switch advisors). Head 'switch financial advisors': autocomplete estimate 75-750/mo, NOT measured. lookup: /guides/financial-advisor-conflicts-of-int
+- 2026-11-10-competitor-18b9b55e45cc.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet use Form ADV to check an advisor). Head 'how to read form adv': autocomplete estimate 10-100/mo; 'form adv' 50-500/mo, NOT measured; many 'form adv' completions are 
+- 2026-11-25-tool-usage.md [table] | retirement (188 people, 228 uses, 495 views). Persona walkthrough 2026-11-25: married couple, phone, got 'On track' and found no next step; no data-tool-picks block renders although the 2026-10-14 ledger says it shippe
+- 2026-11-25-xtrends.md [table] | lookup: no match; no HUD/rental-assistance page on site (closest: /guides/how-much-should-i-spend-on-rent/). Demand inferred - fresh news trend, no tool volume. | Create /guides/hud-mixed-status-housing-rule/ [article 
+- 2026-11-29-xtrends.md [table] | The page (updated 2026-10-19) explains who qualifies but not why many parents see no $250: it says no application is needed yet gives no checklist for a missing deposit. It also rounds the income cutoff to 'about $118,
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/debt-settlement-vs-bankruptcy/  — row - · create new content
+keyword: debt settlement vs bankruptcy
+reader question (new page intent): settlement or bankruptcy
+lookup terms: debt settlement bankruptcy   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/debt-settlement-vs-bankruptcy  [EXACT SLUG · in sitemap · src/data/comparisons.ts · topic match 1.0 on debt settlement bankruptcy · same format: vs]
+    title: Debt Settlement vs Bankruptcy for Getting Out of Debt
+    desc:  Debt settlement vs bankruptcy compared on upfront fees, lawsuits, tax on forgiven debt, and how long each stays on your credit report, plus when each fits.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-10.md [table] | Lens 2 (adjacent — getting out of debt through bankruptcy). `how to file chapter 7` (12,100, KD 34), `how to file bankruptcy` (8,100, KD 27), `should i file bankruptcy` (est.); PAA: "Can I file Chapter 7 myself?", "Wha
+- 2026-10-10.md [table] | Lens 3 (alternatives). `bankruptcy alternatives` (720, KD 36, CPC $34.95), `debt management plan vs bankruptcy` (50, KD 0), `alternatives to bankruptcy` / `how to get out of debt without bankruptcy` / `how to get out o
+- 2026-10-10.md [table] | Lens 3 (versus). `debt settlement vs bankruptcy` (480, KD 5, CPC $23.14); 5 live Autocomplete completions on the head (question-mode sweep 0); PAA adjacent "What's the difference between debt consolidation and debt set
+- 2026-10-10.md [table] | Lens 2 (adjacent — buying a car after bankruptcy). `buying a car after chapter 7` (390, KD 25), `car loan after bankruptcy` (est.); PAA "Does CarMax work with chapter 13?"; AIO cites reddit.com, creditacceptance.com, c
+- 2026-10-10.md [table] | Bankruptcy alternatives | bankruptcy alternatives (720); debt management plan vs bankruptcy (50); how to get out of debt without bankruptcy (est.) | partial coverage — /guides/how-to-pay-off-debt/ mentions DMPs/consoli
+- 2026-10-10.md [table] | Debt settlement vs bankruptcy comparison | debt settlement vs bankruptcy (480) | coverage gap — no head-to-head | none | create new content | /compare/debt-settlement-vs-bankruptcy/ | comparison table/database | text |
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/credit-freeze-vs-fraud-alert/  — row - · create new content
+keyword: credit freeze vs fraud alert
+reader question (new page intent): freeze or fraud alert
+lookup terms: credit freeze fraud alert   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-10.md [table] | Lens 2 (adjacent — the credit-report entry). `how long does bankruptcy stay on credit report` (880, KD 61), `how to remove bankruptcy from credit report` (390, KD 29), `how to get bankruptcy off credit report` (50, KD 
+- 2026-10-10.md [table] | Lens 2 (adjacent — getting out of debt through bankruptcy). `how to file chapter 7` (12,100, KD 34), `how to file bankruptcy` (8,100, KD 27), `should i file bankruptcy` (est.); PAA: "Can I file Chapter 7 myself?", "Wha
+- 2026-10-10.md [table] | Lens 3 (alternatives). `bankruptcy alternatives` (720, KD 36, CPC $34.95), `debt management plan vs bankruptcy` (50, KD 0), `alternatives to bankruptcy` / `how to get out of debt without bankruptcy` / `how to get out o
+- 2026-10-10.md [table] | Lens 3 (versus). `debt settlement vs bankruptcy` (480, KD 5, CPC $23.14); 5 live Autocomplete completions on the head (question-mode sweep 0); PAA adjacent "What's the difference between debt consolidation and debt set
+- 2026-10-25.md [table] | 2 | **Lens 1 (direct intent — brief item 1, house buying).** `home buying checklist` **1,600/KD 5** (primary), `home buying process checklist` 1,000/KD 7, `what to look for when buying a house` 1,700/KD 0 (secondary on
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/prequalification-vs-preapproval/  — row - · create new content
+keyword: prequalification vs preapproval
+reader question (new page intent): prequalified vs preapproved
+lookup terms: prequalification preapproval   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms: none
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/employee-vs-independent-contractor/  — row - · create new content
+keyword: employee vs independent contractor
+reader question (new page intent): employee or contractor
+lookup terms: employee independent contractor   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-09-05.md [table] | **Lens 2 — an existing page carries the SE-tax intent but predates the QBI news.** /compare/1099-vs-w2/ already explains the 15.3% SE tax in depth (comparisons.ts:9317) but never mentions QBI, which is the single large
+- 2026-10-08-ai-money.md [table] | Lens 2 (tax gap) — **AI-training gig taxes**: `dataannotation taxes` (70, KD 21), `outlier ai taxes` (20); PAA (13 questions) "Do I have to pay taxes on dataannotation?", "Do you get a 1099 from data annotation?". Fits
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/growth-vs-value-stocks/  — row - · create new content
+keyword: growth vs value stocks
+reader question (new page intent): growth or value
+lookup terms: growth value stock   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /investing/stock-investment-calculator  [in sitemap · src/data/spokes-investing.ts · topic match 0.67 on growth stock]
+    title: Stock Investment Calculator: Project Ticker Growth
+    desc:  Project growth for a specific stock or ETF with this stock investment calculator. See the compounding math and why past returns aren't a guarantee.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-07-04.md [table] | **Lens 1 — direct intent.** Tool cluster: "trump account calculator" (110/mo, KD 29) + latent growth-decision demand ("how much will it be worth at 18", "$1000 match", "should i open … for my child" 4,400/mo). Searcher
+- 2026-09-21.md [table] | 4 | **Lens 1 — the existing home is missing the news angle.** The GRAT section of `/guides/advanced-estate-planning-strategies/` (guides.ts, slug `advanced-estate-planning-strategies`) explains the mechanic and mortali
+- 2026-10-11-tool-usage.md [table] | 10 | Lens 2 (adjacent to portfolio persona — the action after seeing their mix). Cluster "portfolio rebalancing": `portfolio rebalancing calculator` 170/mo KD 0; `rebalance portfolio calculator` 170 KD 0; `rebalancing 
+- 2026-10-14-autocomplete.md [table] | Lens 1/2, seed "annuity calculator": `annuity calculator` 33,100/mo KD 32 CPC $5.24; `annuity payout calculator` 9,900 KD 23; `present value of annuity calculator` 1,900 KD 22; `future value of annuity calculator` 1,30
+- 2026-11-23-xtrends.md [table] | Lens 1 direct intent + news-driven (brief bullet 1; X posts about 401(k) drops rose after the Nov 20 market close, per brief, unverified). Autocomplete (estimate, NOT measured, no provider keys): 'should i sell my 401k
+- 2026-11-25-search-gap.md [table] | Direct intent (6 search events from /investing/, one visitor refining one question). Cluster: dividend stock vs S&P 500 index stock; members 'dividend stocks vs s&p 500', 'dividend stock vs index fund', 'are dividend s
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/ach-vs-wire-transfer/  — row - · create new content
+keyword: ach vs wire transfer
+reader question (new page intent): ACH or wire
+lookup terms: ach wire transfer   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms: none
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/sep-ira-vs-roth-ira/  — row - · create new content
+keyword: sep ira vs roth ira
+reader question (new page intent): SEP IRA or Roth IRA
+lookup terms: sep ira roth   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /investing/roth-ira-calculator  [PARENT PAGE · in sitemap · src/data/spokes-investing.ts · topic match 0.67 on ira roth]
+    title: Roth IRA Calculator: Project Tax-Free Growth
+    desc:  Project your Roth IRA balance using 2026 contribution limits. See how post-tax contributions grow tax-free over decades. Includes income phase-out info.
+- /compare/annuity-vs-roth-ira  [in sitemap · src/data/comparisons.ts · topic match 0.67 on ira roth · same format: vs]
+    title: Annuity vs Roth IRA: How to Choose for Retirement
+    desc:  Compare an annuity vs Roth IRA on tax rules, contribution caps, income guarantees, and withdrawal flexibility to see which belongs in your retirement plan.
+- /compare/401k-vs-roth-ira  [in sitemap · src/data/comparisons.ts · topic match 0.67 on ira roth · same format: vs]
+    title: 401(k) vs Roth IRA: Which Retirement Account Wins?
+    desc:  401(k) vs Roth IRA compared: contribution limits, tax rules, employer match, and which account saves you more in retirement.
+- /compare/529-vs-roth-ira  [in sitemap · src/data/comparisons.ts · topic match 0.67 on ira roth · same format: vs]
+    title: 529 vs Roth IRA: Which Saves More for College?
+    desc:  529 plan vs Roth IRA for college: see which wins on tax breaks, financial aid impact, and flexibility if your child skips college, plus the rollover rule.
+- /compare/roth-ira-vs-traditional-ira  [in sitemap · src/data/comparisons.ts · topic match 0.67 on ira roth · same format: vs]
+    title: Roth IRA vs Traditional IRA: 2025 Comparison
+    desc:  Roth IRA vs Traditional IRA: compare tax treatment, contribution limits, income rules, RMDs, and early withdrawals to pick the right retirement account.
+- /compare/roth-ira-vs-roth-401k  [in sitemap · src/data/comparisons.ts · topic match 0.67 on ira roth · same format: vs]
+    title: Roth IRA vs Roth 401(k): Which Should You Max First?
+    desc:  Roth IRA vs Roth 401(k) compared: contribution limits, income caps, employer match, and which to prioritize when you can't max both in 2026.
+- /compare/rollover-ira-vs-roth-ira  [in sitemap · src/data/comparisons.ts · topic match 0.67 on ira roth · same format: vs]
+    title: Rollover IRA vs. Roth IRA: Which One Should You Pick?
+    desc:  Rollover IRA vs Roth IRA compared: whether converting an old 401(k) triggers tax now, how it changes RMDs, and the Medicare premium trap few mention.
+- /compare/457b-vs-roth-ira  [in sitemap · src/data/comparisons.ts · topic match 0.67 on ira roth · same format: vs]
+    title: 457(b) vs Roth IRA: Which Gets Your Next Dollar?
+    desc:  457(b) vs Roth IRA compared: separate contribution limits, no 10% penalty after you leave a public job, and which dollars you can actually touch early.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-15-trend-lane-c.md [exclusions] - 401k contribution roth vs traditional / roth or regular 401k: DROP, exist (/compare/roth-401k-vs-traditional-401k, /roth-vs-traditional-401k-calculator, /compare/401k-vs-roth-ira).
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent plus fresh news (IRS IR-2026-136, Nov 12 2026). lookup: /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 serve a 2026-limits reader, not a 2027 one; /compare/tsp-vs-40
+- 2026-11-25-tool-usage.md [table] | lookup: /compare/sep-ira-vs-solo-401k - reader intent: choose between two plans, not compute own maximum; /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 - generic limits for employees. N
+- 2026-11-25-tool-usage.md [table] | Inbound links to the SEP/solo 401(k) calculator are missing (new route). | Add 'How much can you shelter in a SEP or solo 401(k)?' to the self-employment-tax and mileage-deduction cross-link lists and to the SEP-IRA vs
+- 2026-11-30-comparison.md [exclusions] - Candidate 12 HSA vs IRA (hsa vs ira 140/mo KD 13): dropped as duplicate intent; /compare/hsa-vs-roth-ira and /compare/brokerage-vs-ira already cover the head-to-head; enrich existing page instead.
+- 2026-12-06-keyword-gap.md [exclusions] - Already served: fidelity aarp 401k warning (early 401k withdrawal cost; /retirement/401k-early-withdrawal-calculator/ and guides), us inflation calculator (/inflation-calculator/), salary/paycheck/tax-bracket tools liv
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/home-equity-loan-vs-cash-out-refinance/  — row - · create new content
+keyword: home equity loan vs cash out refinance
+reader question (new page intent): HEL or cash-out refi
+lookup terms: home equity loan cash out refinance   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /home-equity-loan-calculator  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on home equity loan]
+    title: Home Equity Loan Calculator: How Much Can You Borrow?
+    desc:  Estimate how much you can borrow against your home and the fixed monthly payment. Adjust home value, mortgage balance, lender cap, rate, term, and costs.
+- /compare/home-equity-loan-vs-personal-loan  [in sitemap · src/data/comparisons.ts · topic match 0.5 on home equity loan · same format: vs]
+    title: Home Equity Loan vs Personal Loan: How to Choose in 2026
+    desc:  Compare a home equity loan vs personal loan on interest rates, closing costs, collateral risk, and tax rules to pick the right borrowing route.
+- /compare/heloc-vs-home-equity-loan  [in sitemap · src/data/comparisons.ts · topic match 0.5 on home equity loan · same format: vs]
+    title: HELOC vs. Home Equity Loan: Which Is Better?
+    desc:  HELOC vs home equity loan: a HELOC is a variable-rate revolving line; a home equity loan is a fixed-rate lump sum. See rates, costs, and which to pick.
+- /compare/cash-out-refinance-vs-heloc  [in sitemap · src/data/comparisons.ts · topic match 0.5 on cash out refinance · same format: vs]
+    title: Cash-Out Refinance vs HELOC: 2026 Comparison
+    desc:  Cash-out refinance vs HELOC: a refi replaces your whole mortgage at a new rate, while a HELOC adds a second loan. See which fits your 2026 goals.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-05-xtrends.md [table] | No page on the site answers FHA loan limits. Lens 1 direct intent plus news-driven (HUD no. 26-103, Dec 4, 2026). Cluster: fha loan limits 2027 / fha loan limit by county / does fha loan limit include ufmip (autocomple
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/usda-loan-vs-fha-loan is a comparison (reader goal: choose between loans), not a payment tool). Cluster evidence: Primary: calculate usda mortgage 3,600 (KD 53); usda home
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/fixed-vs-arm-mortgage and /guides/mortgage-mistakes-before-applying differ (product choice, application mistakes)). Cluster evidence: Primary: compare home loan offers 8,1
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/home-equity-loan-vs-personal-loan and /compare/heloc-vs-home-equity-loan are comparisons; /heloc-calculator/ models a variable line of credit (draw/repay), not a fixed-rat
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: no 50-year page (lookup found none); /compare/15-year-vs-30-year-mortgage compares two terms; /guides/40-year-mortgage-explained covers 40 years). Cluster evidence: Primary: 50 yea
+- 2026-12-06-keyword-gap.md [exclusions] - Already served: fidelity aarp 401k warning (early 401k withdrawal cost; /retirement/401k-early-withdrawal-calculator/ and guides), us inflation calculator (/inflation-calculator/), salary/paycheck/tax-bracket tools liv
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/cosigner-vs-co-borrower/  — row - · create new content
+keyword: cosigner vs co-borrower
+reader question (new page intent): cosigner or co-borrower
+lookup terms: cosigner co borrower   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms: none
+Commits naming the topic: none
+Same run overlap: none
+
+### /compare/simple-vs-compound-interest/  — row - · create new content
+keyword: simple vs compound interest
+reader question (new page intent): simple or compound
+lookup terms: simple compound interest   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /investing/compound-interest-calculator  [PARENT PAGE · in sitemap · src/data/spokes-investing.ts · topic match 0.67 on compound interest]
+    title: Compound Interest Calculator: Grow Your Money
+    desc:  Use this compound interest calculator to see how your money grows over time and how compounding frequency affects your returns. Free and simple.
+- /guides/compound-interest-formula-excel-google-sheets  [in sitemap · src/data/guides.ts · topic match 0.67 on compound interest]
+    title: Compound Interest Formula in Excel and Google Sheets
+    desc:  Calculate compound interest in Excel and Google Sheets. Copy verified FV and mathematical power formulas for lump sums and recurring monthly deposits.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-23-trend-lane-c.md [table] | 1 | source: coverage + top-10 (Lens 2 adjacent to the top-20 query "investment calculator with increasing contributions", pos 17, 1 impr). Cluster: investment calculator with increasing contributions 320/mo KD 21 (meas
+- 2026-10-23-trend-lane-c.md [table] | Increasing-contribution investment projection | investment calculator with increasing contributions; compound interest calculator with increasing contributions; investment growth calculator increasing contributions | i
+- 2026-11-23-trend-lane-c.md [table] | [coverage / top-10] Lane B: 'rule of 78 calculator' (0 clicks, 3 impr, pos 64.33) is UNCOVERED. Lens 1 direct intent; Lens 2 cluster 'Rule of 78 loan interest': rule of 78 1,000/mo; what is the rule of 78 210; rule of 
+- 2026-11-25-autocomplete.md [table] | lens 1/2: 'compound interest calculator excel / google sheets / formula / spreadsheet / template' 28 completions. Source: estimate (autocomplete) NOT measured. lookup: /investing/compound-interest-calculator/ is a web 
+- 2026-11-25-autocomplete.md [exclusions] - 659 covered completions: existing mortgage spokes, compound-interest/investing tools, 401k loan/early-withdrawal/RMD/Roth tools, /guides/pay-off-debt-or-invest/, /credit-card-payoff/ (see candidate-dispositions.csv for
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /guides/dave-ramsey-12-percent-investment-return-explained (reader goal: understand whether 12% is realistic; match 1). Cluster evidence: Primary: dave ramsey investment calculator
+Commits naming the topic: none
+Same run overlap: none
+

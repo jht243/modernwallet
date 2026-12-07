@@ -1,0 +1,49 @@
+{
+ "keyword": "apr vs apy",
+ "verdict": "winnable",
+ "forum_dominated": false,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [
+  "us.cibc.com",
+  "www.fidelity.com",
+  "www.investopedia.com",
+  "www.capitalone.com"
+ ],
+ "featured_snippet": null,
+ "top10_domains": [
+  "www.blockchain-council.org",
+  "www.coolcredit.com",
+  "www.calculators.place",
+  "docs.vires.finance",
+  "moneyopes.com",
+  "raisingdebtfree.com",
+  "www.getmarketpro.app",
+  "www.youtube.com",
+  "www.ratesbazar.com"
+ ],
+ "major_domains": [],
+ "forum_domains": [
+  "www.youtube.com"
+ ],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "organic": 9,
+  "people_also_ask": 1,
+  "related_searches": 1
+ },
+ "paa": [
+  "What is APY APR?",
+  "What is the difference between rate of interest and APR?",
+  "What is 5% APY on $1000?",
+  "Which APR is good?",
+  "Is 29% APR really high?",
+  "What bank has the best APR?"
+ ],
+ "related_searches": [
+  "Apr vs apy calculator",
+  "Apr vs apy savings account"
+ ],
+ "recommended_shape": "standard article/guide is viable",
+ "evidence": "AI Overview present, cites us.cibc.com, www.fidelity.com, www.investopedia.com, www.capitalone.com",
+ "se_results_count": 82
+}

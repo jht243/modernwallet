@@ -1,0 +1,56 @@
+,
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/5.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/72543d59601281ab71c63eaaa98152cc1d32706bbc1522604e64541024dbcf0a/6.json",
+      "sha256": "72543d59601281ab71c63eaaa98152cc1d32706bbc1522604e64541024dbcf0a",
+      "checkedAt": "2026-12-07T10:07:48.336688+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/6.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/39ae7a32461aff5fe3d985a049789aaaaf3389155ad392cadc9cc2ea44c54eab/7.json",
+      "sha256": "39ae7a32461aff5fe3d985a049789aaaaf3389155ad392cadc9cc2ea44c54eab",
+      "checkedAt": "2026-12-07T10:07:48.336688+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/7.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/4fece740853015a94aff68b5e27a3beba92fe0da7cb3991010e382f19581460e/8.json",
+      "sha256": "4fece740853015a94aff68b5e27a3beba92fe0da7cb3991010e382f19581460e",
+      "checkedAt": "2026-12-07T10:07:48.336688+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/8.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/430ff60d4200d9bba6087202a6256c021109c6c469df8ddf0f32423eb16952fa/9.json",
+      "sha256": "430ff60d4200d9bba6087202a6256c021109c6c469df8ddf0f32423eb16952fa",
+      "checkedAt": "2026-12-07T10:07:48.336688+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/9.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/09cc53bee62ea39bac6e91d8aa0b9c199e24d093db63e52cadb40a58982ff94b/preview-snapshot-b4.json",
+    "sha256": "09cc53bee62ea39bac6e91d8aa0b9c199e24d093db63e52cadb40a58982ff94b",
+    "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/audit/preview-snapshot-b4.json"
+  },
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-07-comparison-run/handoff-audit-b4.json",
+    "sha256": "50ec0f5d40f9adb5b4e2954064b16ef067ab0467dba7f8fc0758e0383af35dbb"
+  }
+}
+

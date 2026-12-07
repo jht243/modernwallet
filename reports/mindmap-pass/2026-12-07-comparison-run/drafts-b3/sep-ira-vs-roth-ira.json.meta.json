@@ -1,0 +1,179 @@
+{
+ "slug": "sep-ira-vs-roth-ira",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2328,
+ "floor": 1500,
+ "input_tokens": 35247,
+ "output_tokens": 4832,
+ "thinking_tokens": null,
+ "cached_tokens": 16744,
+ "est_cost_usd": 0.0333,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2328,
+  "numbers_not_in_facts": [
+   "8600"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    13,
+    3,
+    0
+   ],
+   "applied": [
+    {
+     "id": "comparisonTable.rows[6].b",
+     "quote": "Must be funded by the annual individual tax filing deadline",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state the Roth IRA funding deadline."
+    },
+    {
+     "id": "comparisonTable.rows[7].b",
+     "quote": "Loans are not allowed",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state whether Roth IRAs allow participant loans."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Unlike traditional plans, contributions to a Roth IRA remain permissible after age 70\u00bd as long as you have taxable earned income.",
+     "replacement": "Contributions to a Roth IRA remain permissible after age 70\u00bd.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention traditional plan age rules or earned income."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Every dollar withdrawn from a SEP-IRA in retirement is taxed as ordinary income at your future federal and state tax rates, and withdrawals taken before reaching age 59\u00bd generally incur an additional 10 percent early distribution tax.",
+     "replacement": "Every dollar withdrawn from a SEP-IRA in retirement is taxable, and withdrawals taken before reaching age 59\u00bd generally incur an additional 10 percent early distribution tax.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that withdrawals are taxed at state tax rates."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Because you funded the account with after-tax money, qualified distributions taken after age 59\u00bd and after meeting the statutory five-year holding period are completely exempt from federal income tax.",
+     "replacement": "Because you funded the account with after-tax money, qualified distributions are tax-free.",
+     "type": "unsupported",
+     "why": "SOURCE does not state age 59\u00bd or five-year rules for Roth."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "In addition, original direct contributions to a Roth IRA can be withdrawn at any time and at any age without taxes or penalties.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state rules for withdrawing original Roth contributions."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Neither a SEP IRA nor a Roth IRA permits participant loans under any circumstances.",
+     "replacement": "A SEP IRA does not permit participant loans.",
+     "type": "unsupported",
+     "why": "SOURCE does not state loan rules for Roth IRAs."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "If your business experiences an unexpected liquidity crunch, you cannot borrow against your accumulated balances in either account.",
+     "replacement": "If your business experiences an unexpected liquidity crunch, you cannot borrow against your accumulated balances in a SEP-IRA.",
+     "type": "unsupported",
+     "why": "SOURCE does not state loan rules for Roth IRAs."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "This comparison is not intended for incorporated business owners drawing substantial W-2 salaries who want to combine both employee salary deferrals and employer profit-sharing contributions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention W-2 salaries or profit-sharing contributions."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Those business owners should explore a Solo 401(k), which allows both an employee deferral up to $24,500 in 2026 and an employer profit-sharing contribution.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Solo 401(k) profit-sharing contributions."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "This comparison is also not for small business owners who employ non-owner, non-spouse staff members and want to maximize their own personal retirement savings without funding staff accounts.",
+     "replacement": "This comparison is not intended for small business owners who employ eligible staff members and want to maximize their own personal retirement savings without funding employee accounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention non-spouse staff rules."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Those business owners should consult a retirement plan administrator about traditional 401(k) plans with safe harbor provisions or vesting schedules.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Directs reader to professional without link; mentions unlisted plan features."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "The moment an employee reaches age 21 and works for you in 3 of the last 5 years, maintaining a high contribution percentage triggers substantial mandatory cash outlays for that worker, shifting the preferred option to an individual Roth IRA or a structured small-business 401(k).",
+     "replacement": "The moment an employee reaches age 21 and works for you in 3 of the last 5 years, maintaining a high contribution percentage triggers substantial mandatory cash outlays for that worker, shifting the preferred option to an individual Roth IRA.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention structured small-business 401(k) plans."
+    },
+    {
+     "id": "verdict",
+     "quote": "Based on our internal cost modeling, pick a SEP IRA when you need to shelter tens of thousands of dollars from high current tax brackets, and pick a Roth IRA when you prioritize tax-free withdrawals in retirement.",
+     "replacement": "Based on our internal cost modeling, pick a SEP IRA when you need to shelter large income now, and pick a Roth IRA when you prioritize tax-free withdrawals in retirement.",
+     "type": "unsupported",
+     "why": "SOURCE takeaway says pick SEP to shelter large income now, not tens of thousands."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "These deposits are not subject to federal income tax withholding, Social Security taxes, Medicare taxes, or Federal Unemployment Tax Act (FUTA) taxes.",
+     "replacement": "These deposits are not subject to federal income tax withholding, Social Security taxes, Medicare taxes, or FUTA taxes.",
+     "type": "unsupported",
+     "why": "SOURCE does not expand FUTA to Federal Unemployment Tax Act."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "If you have three eligible team members and decide to contribute 15 percent of your eligible compensation to your own SEP account, you must deposit 15 percent of each eligible employee's compensation into their respective accounts.",
+     "replacement": "If you have eligible team members, your contribution rate must be uniform for all eligible employees.",
+     "type": "unsupported",
+     "why": "SOURCE never specifies three team members or 15 percent contribution rates."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2512
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 16879
+  }
+ },
+ "seconds": 214.3,
+ "response_id": "h34Wa5OxPJTk0_gPoNTzeQ",
+ "generated_at": "2026-12-07T09:41:49+0000"
+}

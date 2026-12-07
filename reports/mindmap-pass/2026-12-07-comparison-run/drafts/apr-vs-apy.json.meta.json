@@ -1,0 +1,216 @@
+{
+ "slug": "apr-vs-apy",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2146,
+ "floor": 1500,
+ "input_tokens": 33074,
+ "output_tokens": 4075,
+ "thinking_tokens": null,
+ "cached_tokens": 16744,
+ "est_cost_usd": 0.0288,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2146,
+  "numbers_not_in_facts": [
+   "0.05",
+   "1050",
+   "365"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    15,
+    6,
+    0
+   ],
+   "applied": [
+    {
+     "id": "comparisonTable.rows[2].a",
+     "quote": "Governed by CFPB Regulation Z (12 CFR Part 1026) Truth in Lending disclosures",
+     "replacement": "Governed by CFPB Regulation Z (section 1026.22)",
+     "type": "unsupported",
+     "why": "SOURCE cites Regulation Z section 1026.22, not Truth in Lending disclosures."
+    },
+    {
+     "id": "comparisonTable.rows[3].a",
+     "quote": "Credit cards, auto loans, mortgages, personal loans, and lines of credit",
+     "replacement": "Credit cards, auto loans, and personal loans",
+     "type": "unsupported",
+     "why": "SOURCE does not include lines of credit."
+    },
+    {
+     "id": "comparisonTable.rows[5].b",
+     "quote": "Excludes general deposit account maintenance fees or early withdrawal penalties",
+     "replacement": "Excludes general deposit account maintenance fees",
+     "type": "unsupported",
+     "why": "SOURCE does not mention early withdrawal penalties."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "As outlined in the [Investor.gov APY glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary/annual-percentage-yield-apy), annual percentage yield is calculated using the formula APY = (1 + r/n)^n - 1, where r represents the nominal stated interest rate and n represents the number of compounding periods in a single year.",
+     "replacement": "As referenced in the [Investor.gov APY glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary/annual-percentage-yield-apy), annual percentage yield is calculated using the formula APY = (1 + r/n)^n - 1, where r represents the nominal stated interest rate and n represents the number of compounding periods in a single year.",
+     "type": "contradicted",
+     "why": "SOURCE states the APY formula is our own calculation, not in Investor.gov."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "For deposit accounts, Regulation DD standardizes earnings statements by preventing institutions from cherry-picking compounding schedules in advertising headlines.",
+     "replacement": "For deposit accounts, Regulation DD helps consumers comparison-shop deposit accounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Regulation DD prevents cherry-picking compounding schedules in headlines."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "An institution cannot merely display a nominal rate and require depositors to compute the final dollar return.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state institutions cannot merely display a nominal rate."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "By forcing all banks to calculate and display APY, savers can directly compare an account that compounds daily against one that compounds quarterly.",
+     "replacement": "Regulation DD requires institutions to disclose annual percentage yield, interest rates, minimum-balance requirements, account-opening disclosures, and fee schedules.",
+     "type": "unsupported",
+     "why": "SOURCE does not state forcing all banks prevents quarterly vs daily confusion."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "If a deposit account delivers a 5.12% APY on a $1,000 balance but charges a $5 monthly account service fee, the account loses $60.00 each year to administrative charges while generating only $51.20 in interest, resulting in a net negative yield.",
+     "replacement": "A deposit with a lower APY can still win if fees or minimums change the net result.",
+     "type": "unsupported",
+     "why": "SOURCE does not contain 5.12% APY, $1,000 balance, or $5 fee figures."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Our recommendation to prioritize APY over nominal rate flips whenever account qualification thresholds or balance caps restrict interest earnings.",
+     "replacement": "A deposit quoting an APR-style rate with daily compounding can beat a higher-looking APY.",
+     "type": "unsupported",
+     "why": "SOURCE says daily compounding, fees, or minimum balances change the net result."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "If an institution offers a promotional 6.00% APY that only applies to balances up to $500, any excess balance earning a standard 0.05% rate quickly dilutes the net blended return.",
+     "replacement": "For example, 4.95% nominal compounded daily equals 5.074% APY, which beats a 5.00% APY.",
+     "type": "unsupported",
+     "why": "SOURCE does not contain 6.00% APY, $500 cap, or 0.05% rate figures."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "In that scenario, an account paying an uncompounded 4.50% rate on an entire $50,000 balance provides substantially greater annual income.",
+     "replacement": "Fees, minimum balances, or a different compounding schedule change the net result.",
+     "type": "unsupported",
+     "why": "SOURCE does not contain 4.50% rate or $50,000 balance figures."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "When reviewing consumer loans, examine the itemized finance charges disclosed under Regulation Z to identify whether prepaid points or origination fees explain why the loan APR exceeds the note rate.",
+     "replacement": "When reviewing consumer loans, examine the itemized finance charges disclosed under Regulation Z to identify whether origination fees explain why the loan APR exceeds the note rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention prepaid points."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "We have no single sourced benchmark for what qualifies as a good APR, because lending rates vary by loan product, collateral requirements, and economic cycles.",
+     "replacement": "We have no sourced benchmark for what qualifies as a good APR.",
+     "type": "unsupported",
+     "why": "SOURCE does not state lending rates vary by collateral or economic cycles."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Yes, a 29% APR represents an expensive form of consumer borrowing.",
+     "replacement": "We have no sourced benchmark for whether 29% APR is high.",
+     "type": "contradicted",
+     "why": "SOURCE instructs to state we have no sourced benchmark for 'good'."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Carrying balances at rates near 30% significantly increases the total interest paid over time.",
+     "replacement": "To review credit card interest rates, see our guide on [what counts as a good APR for a credit card](/guides/good-apr-for-credit-card/).",
+     "type": "unsupported",
+     "why": "SOURCE instructs to link to the good APR guide instead."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": " The APY reflects the full return you receive in your pocket.",
+     "replacement": "",
+     "type": "contradicted",
+     "why": "SOURCE states APY ignores deposit fees, taxes, and balance changes"
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "As referenced in the [Investor.gov APY glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary/annual-percentage-yield-apy), annual percentage yield is calculated using the formula APY = (1 + r/n)^n - 1, where r represents the nominal stated interest rate and n represents the number of compounding periods in a single year.",
+     "replacement": "Referencing the [Investor.gov APY glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary/annual-percentage-yield-apy) entry, annual percentage yield is modeled in our own calculation using the formula APY = (1 + r/n)^n - 1, where r represents the nominal stated interest rate and n represents the number of compounding periods in a single year.",
+     "type": "contradicted",
+     "why": "SOURCE states APY formula is our own calculation, not from Investor.gov"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "In our internal analysis, we modeled three scenarios using CFPB Regulation Z, CFPB Regulation DD, and Investor.gov formulas and saved the script and output.",
+     "replacement": "In our internal analysis, we modeled three scenarios using CFPB Regulation Z, CFPB Regulation DD, and Investor.gov sources and saved the script and output.",
+     "type": "contradicted",
+     "why": "Investor.gov does not publish formulas; APY formula is our own calculation"
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "APR provides the standard for personal loans, auto financing, and mortgages because it wraps upfront origination fees into an annualized percentage.",
+     "replacement": "APR provides the standard for personal loans, auto loans, and credit cards because it wraps upfront origination fees into an annualized percentage.",
+     "type": "unsupported",
+     "why": "Mortgages are not listed in SOURCE for APR"
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "When reviewing consumer loans, examine the itemized finance charges disclosed under Regulation Z to identify whether origination fees explain why the loan APR exceeds the note rate.",
+     "replacement": "When reviewing consumer loans, examine the finance charges disclosed under Regulation Z to identify whether origination fees explain why the loan APR exceeds the note rate.",
+     "type": "unsupported",
+     "why": "SOURCE specifies finance charges rather than itemized finance charges"
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "The APR includes both that base interest rate and any mandatory financing fees, such as origination charges or loan processing costs, expressing the total annual borrowing expense.",
+     "replacement": "The APR includes both that base interest rate and required finance charges, such as origination fees, expressing the total annual borrowing expense.",
+     "type": "unsupported",
+     "why": "SOURCE does not list loan processing costs"
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2266
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 14928
+  }
+ },
+ "seconds": 380.6,
+ "response_id": "GmwWa8qXBteA1sgP5KGo4Qg",
+ "generated_at": "2026-12-07T08:25:57+0000"
+}

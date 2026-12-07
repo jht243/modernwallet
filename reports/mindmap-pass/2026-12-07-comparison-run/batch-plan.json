@@ -1,0 +1,151 @@
+{
+  "status": "PASS",
+  "jobId": "comparison-2026-12-07",
+  "subBatchingRecommended": true,
+  "batchCount": 6,
+  "totalNewPages": 11,
+  "totalEnrichments": 0,
+  "totalSubstantiveRoutes": 11,
+  "totalRoutes": 28,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "newPageRoutes": [
+        "/compare/apr-vs-apy/",
+        "/compare/tax-credit-vs-tax-deduction/",
+        "/compare/marginal-vs-effective-tax-rate/"
+      ],
+      "existingRoutes": [],
+      "routes": [
+        "/compare/apr-vs-apy/",
+        "/compare/tax-credit-vs-tax-deduction/",
+        "/compare/marginal-vs-effective-tax-rate/"
+      ],
+      "routeFlags": "--route /compare/apr-vs-apy/ --route /compare/tax-credit-vs-tax-deduction/ --route /compare/marginal-vs-effective-tax-rate/"
+    },
+    {
+      "batchIndex": 2,
+      "label": "batch-2",
+      "actionIds": [
+        "A4",
+        "A5",
+        "A6"
+      ],
+      "newPageRoutes": [
+        "/compare/rsu-vs-stock-options/",
+        "/compare/iso-vs-nso-stock-options/",
+        "/compare/cashiers-check-vs-money-order/"
+      ],
+      "existingRoutes": [],
+      "routes": [
+        "/compare/rsu-vs-stock-options/",
+        "/compare/iso-vs-nso-stock-options/",
+        "/compare/cashiers-check-vs-money-order/"
+      ],
+      "routeFlags": "--route /compare/rsu-vs-stock-options/ --route /compare/iso-vs-nso-stock-options/ --route /compare/cashiers-check-vs-money-order/"
+    },
+    {
+      "batchIndex": 3,
+      "label": "batch-3",
+      "actionIds": [
+        "A7",
+        "A8",
+        "A9"
+      ],
+      "newPageRoutes": [
+        "/compare/credit-freeze-vs-fraud-alert/",
+        "/compare/ach-vs-wire-transfer/",
+        "/compare/sep-ira-vs-roth-ira/"
+      ],
+      "existingRoutes": [],
+      "routes": [
+        "/compare/credit-freeze-vs-fraud-alert/",
+        "/compare/ach-vs-wire-transfer/",
+        "/compare/sep-ira-vs-roth-ira/"
+      ],
+      "routeFlags": "--route /compare/credit-freeze-vs-fraud-alert/ --route /compare/ach-vs-wire-transfer/ --route /compare/sep-ira-vs-roth-ira/"
+    },
+    {
+      "batchIndex": 4,
+      "label": "batch-4",
+      "actionIds": [
+        "A10",
+        "A11"
+      ],
+      "newPageRoutes": [
+        "/compare/home-equity-loan-vs-cash-out-refinance/",
+        "/compare/simple-vs-compound-interest/"
+      ],
+      "existingRoutes": [
+        "/guides/good-apr-for-credit-card/",
+        "/guides/how-is-savings-account-interest-calculated/",
+        "/compare/standard-vs-itemized-deduction/",
+        "/guides/tax-deductions-checklist/",
+        "/guides/2026-tax-brackets/",
+        "/compare/ordinary-income-vs-capital-gains-tax/"
+      ],
+      "routes": [
+        "/compare/home-equity-loan-vs-cash-out-refinance/",
+        "/compare/simple-vs-compound-interest/",
+        "/guides/good-apr-for-credit-card/",
+        "/guides/how-is-savings-account-interest-calculated/",
+        "/compare/standard-vs-itemized-deduction/",
+        "/guides/tax-deductions-checklist/",
+        "/guides/2026-tax-brackets/",
+        "/compare/ordinary-income-vs-capital-gains-tax/"
+      ],
+      "routeFlags": "--route /compare/home-equity-loan-vs-cash-out-refinance/ --route /compare/simple-vs-compound-interest/ --route /guides/good-apr-for-credit-card/ --route /guides/how-is-savings-account-interest-calculated/ --route /compare/standard-vs-itemized-deduction/ --route /guides/tax-deductions-checklist/ --route /guides/2026-tax-brackets/ --route /compare/ordinary-income-vs-capital-gains-tax/"
+    },
+    {
+      "batchIndex": 5,
+      "label": "batch-5",
+      "actionIds": [],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/guides/concentrated-stock-position-risk/",
+        "/guides/credit-card-cash-advance-guide/",
+        "/guides/what-happens-when-your-bank-fails/",
+        "/guides/trump-account-scams/",
+        "/guides/ai-financial-advice-chatbots-guide/",
+        "/guides/gift-tax-limit-2026/",
+        "/compare/sep-ira-vs-solo-401k/",
+        "/compare/simple-ira-vs-sep-ira/"
+      ],
+      "routes": [
+        "/guides/concentrated-stock-position-risk/",
+        "/guides/credit-card-cash-advance-guide/",
+        "/guides/what-happens-when-your-bank-fails/",
+        "/guides/trump-account-scams/",
+        "/guides/ai-financial-advice-chatbots-guide/",
+        "/guides/gift-tax-limit-2026/",
+        "/compare/sep-ira-vs-solo-401k/",
+        "/compare/simple-ira-vs-sep-ira/"
+      ],
+      "routeFlags": "--route /guides/concentrated-stock-position-risk/ --route /guides/credit-card-cash-advance-guide/ --route /guides/what-happens-when-your-bank-fails/ --route /guides/trump-account-scams/ --route /guides/ai-financial-advice-chatbots-guide/ --route /guides/gift-tax-limit-2026/ --route /compare/sep-ira-vs-solo-401k/ --route /compare/simple-ira-vs-sep-ira/"
+    },
+    {
+      "batchIndex": 6,
+      "label": "batch-6",
+      "actionIds": [],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/compare/cash-out-refinance-vs-heloc/",
+        "/compare/heloc-vs-home-equity-loan/",
+        "/guides/car-loan-mistakes/"
+      ],
+      "routes": [
+        "/compare/cash-out-refinance-vs-heloc/",
+        "/compare/heloc-vs-home-equity-loan/",
+        "/guides/car-loan-mistakes/"
+      ],
+      "routeFlags": "--route /compare/cash-out-refinance-vs-heloc/ --route /compare/heloc-vs-home-equity-loan/ --route /guides/car-loan-mistakes/"
+    }
+  ]
+}

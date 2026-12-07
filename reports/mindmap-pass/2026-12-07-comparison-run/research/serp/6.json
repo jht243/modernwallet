@@ -1,0 +1,47 @@
+{
+ "keyword": "cashier's check vs money order",
+ "verdict": "winnable",
+ "forum_dominated": false,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [],
+ "featured_snippet": null,
+ "top10_domains": [
+  "www.huntington.com",
+  "www.chase.com",
+  "www.pnc.com",
+  "www.citizensbank.com",
+  "gosunward.org",
+  "www.barharbor.bank",
+  "www.experian.com"
+ ],
+ "major_domains": [],
+ "forum_domains": [],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "images": 1,
+  "organic": 8,
+  "people_also_ask": 1,
+  "related_searches": 1
+ },
+ "paa": [
+  "How do I get a cashier's check?",
+  "What are the disadvantages of using a cashier's check?",
+  "Does a cashier's check have your account number on it?",
+  "Can a money order be used as a cashier's check?",
+  "Is it better to get a cashier's check or money order?",
+  "Can I deposit a cashier's check from someone that is $30,000?"
+ ],
+ "related_searches": [
+  "Cashier's check vs money order vs certified check",
+  "Which is more secure money order or cashier's check",
+  "Cashier's check or money order where to get",
+  "Cashier's check vs money order which is cheaper",
+  "Cashier's check vs money order for rent",
+  "Cashier's check vs certified check",
+  "Cashier's check vs money order vs personal check",
+  "Cashier's check vs money order for passport"
+ ],
+ "recommended_shape": "standard article/guide is viable",
+ "evidence": "AI Overview present",
+ "se_results_count": 141
+}

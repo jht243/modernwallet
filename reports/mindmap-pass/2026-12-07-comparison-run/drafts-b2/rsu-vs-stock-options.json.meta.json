@@ -1,0 +1,313 @@
+{
+ "slug": "rsu-vs-stock-options",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: RuntimeError: every anthropic key in the pool failed: CONTENT_ANTHROPIC_KEY: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. ",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2300,
+ "floor": 1500,
+ "input_tokens": 33196,
+ "output_tokens": 4729,
+ "thinking_tokens": 2605,
+ "cached_tokens": 16744,
+ "est_cost_usd": 0.0411,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2300,
+  "numbers_not_in_facts": [
+   "1667",
+   "5000"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    31,
+    4,
+    0
+   ],
+   "applied": [
+    {
+     "id": "comparisonTable.rows[4].dimension",
+     "quote": "Typical Company Stage",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state or compare typical company stages."
+    },
+    {
+     "id": "comparisonTable.rows[4].a",
+     "quote": "Late-stage private and publicly traded companies",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state typical company stages for RSUs."
+    },
+    {
+     "id": "comparisonTable.rows[4].b",
+     "quote": "Early-stage startups and high-growth firms",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state typical company stages for stock options."
+    },
+    {
+     "id": "verdict",
+     "quote": "Based on our internal cost modeling, RSUs suit employees who want predictable equity value and automated tax withholding without spending personal cash, while stock options suit workers joining early-stage companies who accept the risk of zero payout in exchange for higher share counts and asymmetric growth.",
+     "replacement": "Based on our internal cost modeling, RSUs suit employees who want certain value and simple taxation without spending personal cash, while stock options suit workers who accept risk for upside and can fund the exercise cost and tax.",
+     "type": "unsupported",
+     "why": "SOURCE specifies certain value, simple taxation, and funding exercise costs without company stages."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "RSUs are better for employees who prefer guaranteed cash value and simple wage taxation at vest, whereas stock options are better for employees who receive substantially higher unit counts at early-stage companies and want maximum leverage on share-price growth.",
+     "replacement": "RSUs are better for employees who prefer guaranteed cash value and simple wage taxation at vest, whereas stock options are better for employees who receive substantially higher unit counts and want maximum leverage on share-price growth.",
+     "type": "unsupported",
+     "why": "SOURCE does not limit stock options to early-stage companies."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "RSUs trigger ordinary income taxes on their full fair market value (FMV) on the exact date they vest, and employers typically sell a portion of the shares automatically to cover that tax withholding.",
+     "replacement": "RSUs trigger ordinary income taxes on their full fair market value (FMV) on the exact date they vest.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that employers typically sell shares automatically for tax withholding."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Vesting schedules are generally service-based, such as a four-year schedule with a one-year cliff where 25% of the shares vest after twelve months, followed by quarterly vesting increments thereafter.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list vesting schedules, cliffs, or quarterly increments."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Private companies may also attach performance milestones or liquidity conditions, requiring an initial public offering or corporate acquisition before the units vest.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention performance milestones, liquidity conditions, IPOs, or acquisitions."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "For example, if you vest 100 shares with an FMV of $200 per share and paid nothing, you recognize $20,000 of ordinary wage income on your Form W-2.",
+     "replacement": "For example, under IRS Publication 525 Example 12, if you bought 100 shares at $10 and their FMV is $200 at vest, you include $19,000 in income.",
+     "type": "contradicted",
+     "why": "SOURCE Pub 525 Example 12 specifies 100 shares bought at $10 with $19,000 income."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Employers handle this income event through statutory tax withholding.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state employer tax withholding practices."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Because the IRS classifies RSU vesting income as supplemental wages, companies usually execute a net settlement or sell-to-cover transaction.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state supplemental wages or sell-to-cover transactions."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "The plan administrator withholds a specific percentage of your vested shares to satisfy federal and state obligations, depositing the remaining shares into your brokerage account.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state plan administrator withholding mechanics."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "If your marginal income bracket exceeds the default supplemental withholding rate, you can face an unexpected tax bill when filing your annual tax return, making it necessary to review the current [2026 tax brackets](/guides/2026-tax-brackets/) to prepare sufficient cash reserves.",
+     "replacement": "Because vest income is taxed as wages, review the current [2026 tax brackets](/guides/2026-tax-brackets/) to see how that compensation stacks on your income.",
+     "type": "unsupported",
+     "why": "SOURCE does not state supplemental withholding rates or unexpected tax bills."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "This spread is subject to ordinary income taxes and payroll taxes, and your employer reports it on your Form W-2.",
+     "replacement": "This spread is subject to ordinary income taxes for that tax year.",
+     "type": "unsupported",
+     "why": "SOURCE excludes payroll taxes and Form W-2 reporting for NSO exercises."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Disposing of ISO shares before meeting these holding requirements results in a disqualifying disposition, converting the spread at exercise into ordinary wage income.",
+     "replacement": "If you sell the shares before meeting these holding periods, the gain is generally treated as ordinary income.",
+     "type": "unsupported",
+     "why": "SOURCE states sale gain is otherwise ordinary income without mentioning disqualifying dispositions."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "This comparison does not apply to employees receiving equity through profits interests in limited liability companies, carried interest grants in investment partnerships, or phantom stock arrangements that settle exclusively in cash bonuses without issuing corporate stock.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention profits interests, carried interest, or phantom stock."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Those instruments operate under distinct partnership tax rules and deferred compensation regulations rather than statutory stock option or restricted property provisions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention partnership tax rules or deferred compensation regulations."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "This analysis is also not structured for founders receiving restricted stock at company inception.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention founder restricted stock."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Founders typically acquire common shares for nominal consideration and execute an 83(b) election within 30 days of grant to accelerate income recognition to the formation date when fair market value equals zero.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Section 83(b) elections or 30-day deadlines."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "RSUs do not permit an 83(b) election because they represent an unfunded promise to deliver property in the future rather than a present transfer of restricted property under [IRS Publication 525](https://www.irs.gov/publications/p525).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention 83(b) election rules for RSUs."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "ESOPs are qualified retirement plans regulated under federal pension statutes where company contributions are held in a trust until retirement or separation, requiring a completely different analytical framework.",
+     "replacement": "Employee stock ownership plans (ESOPs) are a different benefit not modeled here.",
+     "type": "unsupported",
+     "why": "SOURCE forbids invented ESOP facts; state ESOPs are not modeled here."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Our recommendation to prioritize RSUs over options flips if an early-stage company issues you an incentive stock option grant with an exercise strike price of pennies per share and a grant size exceeding ten times the equivalent RSU volume.",
+     "replacement": "Our recommendation to prioritize RSUs over options flips if a grant provides several times more options than RSUs or if the company experiences a steep share-price rise.",
+     "type": "unsupported",
+     "why": "SOURCE specifies a grant with several times more options or steep rise."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Under those specific conditions, the cash cost to exercise is minimal, the AMT preference spread at exercise remains negligible if exercised early, and meeting the two-year grant and one-year transfer holding periods allows the entire upside to be taxed at favorable long-term capital gains rates upon eventual sale.",
+     "replacement": "Similarly, receiving an ISO with a qualifying sale where the holding period is met avoids ordinary income tax, which also changes the pick.",
+     "type": "unsupported",
+     "why": "SOURCE specifies an ISO with a qualifying sale (no ordinary income)."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Our verdict would also change if the company in question is a publicly traded enterprise with stable dividend yields and moderate volatility.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not discuss dividend yields or stock volatility."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "In that environment, the leverage of stock options provides little benefit because share prices rarely experience the exponential multiples required to overcome strike price drag.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention stock volatility or exponential multiples."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "In mature public companies, RSUs consistently win by delivering full share equity that can be liquidated immediately at vest to fund diversified investments.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state mature company investment strategies."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "NSOs trigger ordinary income tax and payroll taxes on the spread between the fair market value and the strike price at the time of exercise, reported as wages on Form W-2.",
+     "replacement": "NSOs trigger ordinary wage income tax on the spread between the fair market value and the strike price at the time of exercise.",
+     "type": "unsupported",
+     "why": "SOURCE does not include payroll taxes or Form W-2 reporting for NSOs."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "Employee stock ownership plans (ESOPs) are broad-based qualified retirement plans held in a trust for retirement distributions, whereas RSUs are direct equity compensation grants that vest into transferable company shares.",
+     "replacement": "Employee stock ownership plans (ESOPs) are a different benefit not modeled here.",
+     "type": "unsupported",
+     "why": "SOURCE instructs not to invent ESOP facts; state ESOPs are not modeled."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "RSUs provide immediate personal liquidity upon vesting if the company is public, while ESOP benefits remain inside a qualified retirement vehicle until you retire or leave the employer.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE forbids invented ESOP details."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "Neither is universally better because they serve entirely different financial functions.",
+     "replacement": "This comparison evaluates RSUs versus stock options only.",
+     "type": "unsupported",
+     "why": "SOURCE instructs to compare RSU vs options only."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "RSUs are generally better for workers seeking guaranteed dollar value and simple wage taxation, while stock options are better for early-stage startup employees who receive substantially higher unit counts and want leveraged upside.",
+     "replacement": "RSUs are generally better for workers seeking certain value and simple wage taxation, while stock options suit those who accept risk for upside and receive substantially higher unit counts.",
+     "type": "unsupported",
+     "why": "SOURCE does not restrict stock options to early-stage startup employees."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "The cost basis for your shares equals the fair market value recognized as taxable income at the vesting or exercise event.",
+     "replacement": "Any gain or loss after vest is measured from the value you included in income.",
+     "type": "unsupported",
+     "why": "SOURCE specifies no other tax facts and ISOs recognize no income at exercise."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "If you hold the shares for one year or less from the date of acquisition before selling, any gain or loss is classified as short-term capital gain, taxed at ordinary income rates.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE explicitly specifies 'No other tax facts' and omits short-term capital gains rules."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "If you hold the shares for more than one year, any growth above your basis qualifies for lower long-term capital gains tax rates.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE explicitly specifies 'No other tax facts' and omits long-term capital gains rules."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Finally, workers evaluating broad-based retirement profit-sharing plans such as employee stock ownership plans (ESOPs) should not use this guide to measure their awards.",
+     "replacement": "Finally, workers evaluating employee stock ownership plans (ESOPs) should not use this guide to measure their awards.",
+     "type": "unsupported",
+     "why": "SOURCE forbids invented ESOP facts and omits plan description."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2854
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 15290
+  }
+ },
+ "seconds": 324.4,
+ "response_id": "qHQWa-DhPOu2xdIP5by4wQU",
+ "generated_at": "2026-12-07T09:01:32+0000"
+}

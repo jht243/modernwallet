@@ -1,0 +1,50 @@
+{
+  "assumptions": {
+    "principal_usd": 10000.0,
+    "rate_pct": 5.0,
+    "years": 10,
+    "note": "Illustrative nominal rate, not an offer. Compounded values use (1 + r/n)^(n*t)."
+  },
+  "saver_5pct_10yr": {
+    "annual": {
+      "ending_balance_usd": 16288.95,
+      "interest_usd": 6288.95
+    },
+    "monthly": {
+      "ending_balance_usd": 16470.09,
+      "interest_usd": 6470.09
+    },
+    "simple": {
+      "ending_balance_usd": 15000.0,
+      "interest_usd": 5000.0
+    }
+  },
+  "compounding_edge_usd": {
+    "annual_vs_simple": 1288.95,
+    "monthly_vs_simple": 1470.09
+  },
+  "horizon_30yr_5pct": {
+    "simple_interest_usd": 15000.0,
+    "annual_compound_interest_usd": 33219.42
+  },
+  "borrower_card_24pct_12mo": {
+    "simple_on_principal_usd": 2400.0,
+    "monthly_compounding_interest_usd": 2682.42,
+    "extra_cost_usd": 282.42
+  },
+  "short_horizon_counterexample": {
+    "one_year_5pct_simple_usd": 500.0,
+    "one_year_5pct_annual_compound_usd": 500.0,
+    "difference_usd": 0.0,
+    "note": "With annual compounding the two methods are equal for the first year."
+  },
+  "faq_figures": {
+    "8pct_10000_1yr_annual_usd": 800.0,
+    "8pct_10000_2yr_annual_usd": 1664.0,
+    "5000_2yr_12pct_annual_compound_interest_usd": 1272.0,
+    "5000_2yr_12pct_simple_interest_usd": 1200.0,
+    "5000_2yr_9pct_simple_usd": 900.0,
+    "5000_2yr_9pct_compound_usd": 940.5,
+    "5000_2yr_9pct_difference_usd": 40.5
+  }
+}

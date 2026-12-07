@@ -1,0 +1,157 @@
+{
+  "updated": "2026-12-07",
+  "slug": "iso-vs-nso-stock-options",
+  "title": "ISO vs NSO Stock Options: Tax Treatment Compared",
+  "metaDescription": "Compare ISO vs NSO stock options tax treatment. See how the $30,000 spread triggers ordinary wage tax or AMT, and when each option fits.",
+  "targetKeyword": "iso vs nso",
+  "optionA": "Incentive Stock Options (ISO)",
+  "optionB": "Nonqualified Stock Options (NSO)",
+  "segment": "Equity Compensation",
+  "h1": "ISO vs NSO Stock Options: Tax Treatment Compared",
+  "introText": "An incentive stock option (ISO) creates no regular taxable income at exercise but triggers an alternative minimum tax (AMT) calculation, while a nonqualified stock option (NSO) treats the entire spread at exercise as taxable wages. Exercising 1,000 options at a $10 strike when shares trade at $40 creates a $30,000 spread, which is wages for an NSO and an AMT item for an ISO. An ISO rewards patience by converting future gains into long-term capital gains if you hold the shares long enough, whereas an NSO creates an immediate tax bill on the exercise date regardless of when you sell.",
+  "comparisonTable": {
+    "rows": [
+      {
+        "dimension": "Statutory Classification",
+        "a": "Statutory stock option under an employee stock option plan per the [Internal Revenue Service (IRS)](https://www.irs.gov/taxtopics/tc427)",
+        "b": "Nonstatutory stock option granted outside statutory incentive plans per [IRS Topic no. 427, Stock options](https://www.irs.gov/taxtopics/tc427)"
+      },
+      {
+        "dimension": "Eligible Recipients",
+        "a": "Employees only; you must be an employee at all times from grant until 3 months before exercise (or 1 year if disabled) per [IRS Publication 525](https://www.irs.gov/publications/p525)",
+        "b": "Employees, independent contractors, directors, and vendors"
+      },
+      {
+        "dimension": "Transferability Rules",
+        "a": "Nontransferable except at death per [IRS Publication 525](https://www.irs.gov/publications/p525)",
+        "b": "Determined by employer plan terms"
+      },
+      {
+        "dimension": "Tax on Grant Date",
+        "a": "Generally no gross income inclusion at grant",
+        "b": "No taxable event at grant if without a readily determinable fair market value"
+      },
+      {
+        "dimension": "Tax at Exercise",
+        "a": "No regular tax; difference between FMV and strike is an AMT adjustment reported on Form 6251 line 2i",
+        "b": "Ordinary wage income on the spread (FMV less strike price), reported on Form W-2"
+      },
+      {
+        "dimension": "Employer Reporting",
+        "a": "Employer provides Form 3921 after exercise per [IRS Topic no. 427, Stock options](https://www.irs.gov/taxtopics/tc427)",
+        "b": "Employer reports spread as wages on Form W-2"
+      },
+      {
+        "dimension": "Holding Period Requirement",
+        "a": "Must hold shares until the later of 1 year after transfer to you or 2 years after option grant date",
+        "b": "No statutory holding period for exercise; normal capital gains holding periods apply after purchase"
+      },
+      {
+        "dimension": "Tax on Qualifying Sale",
+        "a": "Entire gain above the original strike price is treated as capital gain",
+        "b": "Gain above the exercise-date FMV is treated as capital gain"
+      },
+      {
+        "dimension": "Disqualifying Sale Treatment",
+        "a": "Spread at exercise becomes ordinary income up to the gain; any excess is capital gain",
+        "b": "Not applicable; exercise spread was already taxed as ordinary wage income"
+      }
+    ]
+  },
+  "tableHeading": "ISO vs NSO Core Comparison",
+  "verdictHeading": "Our Takeaway",
+  "verdict": "In our internal modeling, an incentive stock option avoids immediate regular wage tax on a $30,000 exercise spread, saving $6,600 to $7,200 in upfront tax across standard brackets at the expense of an AMT adjustment. An NSO offers immediate certainty by taxing the spread as ordinary wages on day one, freeing you from statutory holding requirements and complex AMT tracking. Review your grant documents and consult a qualified tax professional before exercising a large block to decide your strategy for iso vs nso.",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Exercising 1,000 options with a $30,000 spread saves up to $7,200 in immediate wage tax under an ISO, but an unexpected AMT bill can catch you off guard if shares drop before you sell. Take the time to check your cash reserves and model the tax brackets before you fund any exercise."
+  },
+  "sections": [
+    {
+      "heading": "Quick Answer",
+      "content": "The central difference between an incentive stock option (ISO) and a nonqualified stock option (NSO) lies in when the Internal Revenue Service (IRS) taxes the spread between your strike price and the share value. Exercising 1,000 options at a $10 strike when shares trade at a fair market value (FMV) of $40 creates a $30,000 spread, which is wages for an NSO and an AMT item for an ISO.\n\nUnder an NSO, that $30,000 spread is treated as regular wage income on the exercise date, creating an immediate ordinary tax liability. Your employer includes the amount on Form W-2, and your cost basis in the stock becomes the exercise-date FMV of $40 per share.\n\nUnder an ISO, you report zero regular taxable income when you exercise, but you must report that same $30,000 spread as an alternative minimum tax (AMT) adjustment on Form 6251 line 2i. If you hold the stock for the statutory holding period, your entire growth from the $10 strike is taxed as capital gain when you sell, eliminating regular ordinary income on the spread entirely."
+    },
+    {
+      "heading": "Three Scenarios Compared",
+      "content": "In our internal analysis, we modeled three scenarios using [IRS Topic no. 427, Stock options](https://www.irs.gov/taxtopics/tc427) and [IRS Publication 525](https://www.irs.gov/publications/p525) and saved the script and output on our [methodology page](/methodology/). Our deterministic model uses a standard baseline of 1,000 option units with a $10 strike price, an exercise-date FMV of $40, and a eventual sale price of $55 per share. We evaluate federal ordinary income tax rates of 22% and 24% for direct comparison, while capital gains tax and exact AMT tax totals are not computed. The total spread at exercise equals ($40 minus $10) multiplied by 1,000 units, producing a $30,000 exercise spread. In Scenario 1, the NSO exercise generates $30,000 in immediate wage income, incurring $6,600 in ordinary tax at 22% or $7,200 at 24%, establishing a $40 cost basis with a later $15,000 capital gain at sale. In Scenario 2, an ISO qualifying sale incurs $0 in regular tax and $0 in ordinary income at exercise, creating a $30,000 AMT adjustment and yielding a $45,000 capital gain upon final sale. In Scenario 3, a disqualifying ISO sale turns that $30,000 spread back into ordinary wage income, incurring the same $6,600 or $7,200 tax bill alongside a $15,000 capital gain.\n\n| Scenario | Exercise Spread | Ordinary Income at Exercise | Federal Ordinary Tax (22% / 24%) | Capital Gain at $55 Sale | AMT Adjustment at Exercise |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| 1. NSO Exercise and Later Sale | $30,000 | $30,000 | $6,600 / $7,200 | $15,000 | $0 |\n| 2. ISO Qualifying Sale (Held to Term) | $30,000 | $0 | $0 / $0 | $45,000 | $30,000 |\n| 3. ISO Disqualifying Sale (Sold Early) | $30,000 | $30,000 | $6,600 / $7,200 | $15,000 | $0 (if sold in exercise year) |\n\nYou can test how these share gains translate to final tax liabilities with our [stock capital gains tax calculator](/stock-capital-gains-tax-calculator/) or examine your current bracket with our guide to [2026 tax brackets](/guides/2026-tax-brackets/).\n\nWhen to walk away (counterexample): Walk away from holding an ISO for qualifying treatment if you need cash immediately to fund the exercise or cannot afford to hold the stock through market downturns. Selling ISO shares before meeting the statutory holding period triggers a disqualifying disposition, turning the $30,000 spread straight into ordinary wage income and removing the preferential capital gains advantage you sought to preserve."
+    },
+    {
+      "heading": "Statutory Eligibility and Employment Rules",
+      "content": "An incentive stock option requires strict adherence to federal employment and transferability rules to maintain its statutory classification. Per [IRS Publication 525](https://www.irs.gov/publications/p525), you must remain an employee at all times from the date the option is granted until three months before the date you exercise. If you leave your employer and wait longer than three months to exercise, your options forfeit their ISO status.\n\nThe single exception to the three-month employment rule applies to permanent disability, which extends your exercise window to one year. In addition, [IRS Publication 525](https://www.irs.gov/publications/p525) mandates that statutory options must be completely nontransferable by the employee, except in the event of death where options pass to an estate or beneficiary.\n\nNonqualified stock options carry none of these statutory employee constraints. An employer can grant NSOs to contractors, outside directors, advisory board members, and full-time employees alike. If an option grant fails the employment continuity test or violates nontransferability rules, the IRS automatically treats the award as a nonstatutory option."
+    },
+    {
+      "heading": "Alternative Minimum Tax Mechanics for ISOs",
+      "content": "Alternative minimum tax applies to incentive stock options because the tax code requires you to treat the transaction as if statutory option rules did not apply. When you exercise an ISO, the difference between the stock FMV and your option strike price is an AMT preference item. You report this adjustment on Form 6251 line 2i in the tax year you acquire the shares.\n\nThe timing of this adjustment depends on when the shares become transferable and free from substantial risk of forfeiture. As illustrated in Example 7 of [IRS Publication 525](https://www.irs.gov/publications/p525), if an employee receives an ISO with an option price of $9, exercises when the fair market value is $14, and the rights become transferable when the value reaches $16, the AMT adjustment is calculated using the $16 value, creating a $700 adjustment on 100 shares.\n\nYour employer reports the exercise details to both you and the IRS on Form 3921. This document records the grant date, the exercise date, the exercise price per share, and the FMV per share on the date of exercise. Keep this form securely in your records because it provides the exact figures needed to calculate your AMT adjustment and determine your separate AMT cost basis."
+    },
+    {
+      "heading": "Holding Periods and Disqualifying Dispositions",
+      "content": "To secure long-term capital gains rates on the entire gain from an ISO, you must fulfill two distinct holding requirements defined in [IRS Publication 525](https://www.irs.gov/publications/p525). You cannot sell the stock until the later of two years from the date the option was granted or one year from the date the shares were transferred to you.\n\nSelling before satisfying both conditions results in a disqualifying disposition. If you sell early, the gain up to the spread at exercise (FMV at exercise minus your strike price) is taxed as ordinary wage income. Any remaining profit above the exercise FMV is treated as short-term or long-term capital gain, depending on how long you held the actual stock.\n\nIf you sell the shares at a loss relative to your exercise price, your loss is treated as a capital loss rather than an ordinary deduction. Managing this exposure is critical, which is why operators track [concentrated stock position risk](/guides/concentrated-stock-position-risk/) and review [ordinary income vs capital gains tax](/compare/ordinary-income-vs-capital-gains-tax/) before exercising unvested or vested equity."
+    },
+    {
+      "heading": "Nonqualified Stock Option Tax Timing and Withholding",
+      "content": "Nonqualified stock options operate under straightforward compensation rules governed by [IRS Topic no. 427, Stock options](https://www.irs.gov/taxtopics/tc427). Most compensatory options do not have a readily determinable fair market value at grant, meaning you face zero tax liability when the company issues the award.\n\nThe taxable event occurs immediately upon exercise. You must include the difference between the stock FMV on the exercise date and the exercise price in your gross income. Because the IRS treats this spread as compensation for services, it constitutes wages subject to federal income tax withholding, Social Security, and Medicare.\n\nYour employer typically withholds taxes from your paycheck, requires cash payment, or conducts a cashless exercise where a portion of your shares are sold instantly to cover withholding. The stock basis then steps up to the full exercise FMV of $40 per share, so any subsequent movement until final sale is treated purely as an investment gain or loss."
+    },
+    {
+      "heading": "Who This Comparison Is Not For",
+      "content": "This comparison between ISO and NSO options does not apply to employees receiving outright equity grants such as restricted stock units. If your company awards direct equity that vests on a calendar schedule without requiring you to purchase shares, consult our guide comparing [RSU vs stock options](/compare/rsu-vs-stock-options/) to understand how vested shares are taxed.\n\nThis guide also does not apply to contractors or corporate board members seeking ISO grants. Federal tax statutes strictly prohibit non-employees from receiving statutory incentive stock options. If you provide services as an independent contractor or vendor, your equity awards are nonstatutory options by law, leaving NSOs as your sole stock option compensation path."
+    },
+    {
+      "heading": "What Would Change Our Answer",
+      "content": "Our assessment of ISO preference over NSO awards would change if the company's underlying share price falls significantly below the exercise-date valuation before you reach the one-year holding mark. When shares decline after an ISO exercise, you risk paying alternative minimum tax based on a high paper valuation that no longer exists in your brokerage account.\n\nIf the market price plummets within the same calendar year as your exercise, disposing of the stock before December 31 eliminates the AMT adjustment entirely under [IRS Publication 525](https://www.irs.gov/publications/p525). In that scenario, your ordinary income is capped at the actual gain realized upon sale, negating the standard holding rule and flipping the optimal strategy from patient holding to an immediate disqualifying sale."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Are ISO and NSO the same?",
+      "answer": "No, ISOs and NSOs are not the same because they fall under different tax classifications with distinct timing rules. An incentive stock option is a statutory option that triggers no regular tax at exercise but creates an AMT adjustment, while a nonqualified stock option is a nonstatutory option that taxes the exercise spread immediately as ordinary wages."
+    },
+    {
+      "question": "What is an ISO grant?",
+      "answer": "An ISO grant is a statutory stock option award governed by [IRS Publication 525](https://www.irs.gov/publications/p525) that can only be issued to employees. To maintain this status, you must remain an employee continuously from the grant date until three months before exercise, and the option agreement must strictly prohibit transfers to other parties except upon death."
+    },
+    {
+      "question": "Are stock options taxed as ordinary income?",
+      "answer": "Nonqualified stock options are taxed as ordinary income on the spread between fair market value and strike price immediately upon exercise. Incentive stock options are not taxed as ordinary income at exercise, but they will generate ordinary wage income if you sell the shares before meeting the statutory holding period."
+    },
+    {
+      "question": "Is ISO different from ESPP?",
+      "answer": "Yes, an ISO is different from an employee stock purchase plan (ESPP), although the IRS classifies both as statutory stock options. As outlined in [IRS Publication 525](https://www.irs.gov/publications/p525), an ESPP allows employees to purchase company stock at an established discount through payroll deductions, whereas an ISO provides an individual contractual option to purchase shares at a fixed strike price."
+    },
+    {
+      "question": "Are NSO or ISO better?",
+      "answer": "An ISO is generally better for full-time employees who have the cash flow to manage potential AMT and can hold the stock through the statutory holding period, saving $6,600 to $7,200 in ordinary taxes on a $30,000 spread at typical rates. An NSO is better for contractors who are legally barred from ISOs, or for employees who intend to sell shares immediately at exercise and want to avoid complex AMT calculations."
+    },
+    {
+      "question": "How to convert ISO to NSO?",
+      "answer": "An ISO automatically converts to an NSO if it fails federal statutory rules, such as exercising more than three months after leaving your employer or modifying the agreement to allow transfers. If you are seeking to modify or disqualify your existing options intentionally, consult your company plan administrator and a qualified tax professional before taking action."
+    }
+  ],
+  "calculatorLinks": [
+    {
+      "label": "Stock Capital Gains Tax Calculator",
+      "href": "/stock-capital-gains-tax-calculator/"
+    }
+  ],
+  "relatedComparisons": [
+    "rsu-vs-stock-options",
+    "ordinary-income-vs-capital-gains-tax"
+  ],
+  "sources": [
+    {
+      "name": "IRS Topic no. 427, Stock Options",
+      "url": "https://www.irs.gov/taxtopics/tc427"
+    },
+    {
+      "name": "IRS Publication 525, Taxable and Nontaxable Income",
+      "url": "https://www.irs.gov/publications/p525"
+    }
+  ],
+  "metaTitle": "",
+  "subtitle": "",
+  "optionAName": "",
+  "optionBName": "",
+  "ctaTitle": "",
+  "ctaText": "",
+  "ctaButton": "",
+  "faqItems": [],
+  "relatedLinks": []
+}

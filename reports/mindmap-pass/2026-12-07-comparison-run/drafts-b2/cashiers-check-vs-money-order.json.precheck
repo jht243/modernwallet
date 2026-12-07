@@ -1,0 +1,141 @@
+{
+  "updated": "2026-12-07",
+  "slug": "cashiers-check-vs-money-order",
+  "title": "Cashier's Check vs Money Order: Limits, Fees, Rules",
+  "metaDescription": "Cashier's check vs money order compared on fees, maximum amounts, availability under Regulation CC, and safety rules from the USPS and CFPB.",
+  "targetKeyword": "cashier's check vs money order",
+  "optionA": "Cashier's Check",
+  "optionB": "Money Order",
+  "segment": "Banking",
+  "h1": "Cashier's Check vs Money Order: Limits, Fees and Safety",
+  "introText": "Use a money order for small transactions up to $1,000 and a cashier's check for larger payments that require an official bank guarantee. A United States Postal Service (USPS) money order tops out at $1,000 and costs $2.65 up to $500 or $3.75 up to $1,000. Cashier's checks are checks issued directly by a bank, and their fees and issuance limits are set by your bank.\n\nBoth payment options require upfront funding before the paper instrument gets printed, so neither option can bounce due to insufficient funds in a personal checking account. Under federal banking rules, both also share the exact same next-business-day fund availability schedule when deposited in person into an account owned by the payee. The decision comes down to the payment total, where you purchase the instrument, and whether your recipient requires an official bank check.",
+  "comparisonTable": {
+    "rows": [
+      {
+        "dimension": "Issuing Entity",
+        "a": "Issued directly by a commercial bank or credit union",
+        "b": "Issued by the United States Postal Service (USPS), banks, credit unions, or retail stores"
+      },
+      {
+        "dimension": "Maximum Dollar Limit",
+        "a": "Limit is bank-specific and set by your bank",
+        "b": "Domestic USPS money orders are capped at $1,000 per order"
+      },
+      {
+        "dimension": "Purchase Fee",
+        "a": "Fee is bank-specific and set by your bank",
+        "b": "USPS charges $2.65 for $0.01 to $500.00 and $3.75 for $500.01 to $1,000.00"
+      },
+      {
+        "dimension": "Accepted Payment Methods",
+        "a": "Withdrawn from your bank account or paid with cash at your bank",
+        "b": "Cash or debit card at post offices (no credit cards accepted)"
+      },
+      {
+        "dimension": "Regulation CC Availability",
+        "a": "Next business day when deposited in person into payee account",
+        "b": "Next business day for USPS money orders deposited in person into payee account"
+      },
+      {
+        "dimension": "Personal Account Privacy",
+        "a": "Drawn on bank funds; personal bank account number is not printed on check",
+        "b": "Carries purchaser name and address; no bank account information appears"
+      },
+      {
+        "dimension": "Tracking and Recovery",
+        "a": "Tracked through the issuing bank branch or customer service",
+        "b": "Tracked via paper receipt number online or by phone; hard to recover if lost"
+      }
+    ]
+  },
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "For any purchase over $1,000, buying multiple postal money orders gets expensive and clunky because each $1,000 slice costs $3.75 in fees. If you need to make an $8,000 payment, eight postal orders run $30.00 in fees, so check if your bank cashier's check fee beats that total before standing in line."
+  },
+  "sections": [
+    {
+      "heading": "Quick Answer: Cashier's Check vs Money Order",
+      "content": "A money order works best for payments of $1,000 or less when you want to avoid sharing personal checking account details, while a cashier's check is necessary for larger transactions that exceed money order caps. For domestic postal money orders, the [United States Postal Service (USPS)](https://www.usps.com/shop/money-orders.htm) sets a strict legal maximum of $1,000 per instrument. In contrast, cashier's check limits are set by your bank, making them the standard choice for vehicle purchases, real estate earnest money, and apartment move-in costs.\n\nAccording to the [Consumer Financial Protection Bureau (CFPB)](https://files.consumerfinance.gov/f/documents/cfpb_ways-to-pay-your-bills_2022-08.pdf), both options provide guaranteed payment because you pay for them upfront with cash, a debit card, or cleared bank deposits. Neither payment type displays your personal bank account number on its face, which protects your private financial details when paying an unfamiliar landlord or private party. For larger digital transfers where paper checks are not accepted, you can compare electronic routing methods in our guide to [ACH vs wire transfer](/compare/ach-vs-wire-transfer/).\n\nMany consumers mistakenly believe that a cashier's check clears faster than a money order. Under federal law, both instruments follow identical fund availability timetables when deposited in person. Understanding the exact fee schedule, dollar caps, and deposit regulations ensures you do not waste money buying multiple money orders or paying unnecessary bank charges."
+    },
+    {
+      "heading": "Three Scenarios Compared: Modeled Costs and Limits",
+      "content": "In our internal analysis, we modeled three scenarios using [USPS money order pricing](https://www.usps.com/shop/money-orders.htm) and federal deposit availability standards under [12 CFR 229.10](https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=229&section=229.10), and saved the script and output to our verified research repository. You can review how we evaluate payment instruments on our [methodology page](/methodology/). Every calculation uses deterministic pricing tiers published by the postal service: $2.65 for amounts from $0.01 to $500.00, and $3.75 for amounts from $500.01 to $1,000.00. Each scenario assumes domestic purchase at a postal branch using cash or a debit card, an in-person deposit into an account held by the designated payee, and bank-specific cashier's check terms set by your financial institution.\n\n| Scenario | Total Amount | USPS Orders Needed | Total USPS Fees | Cashier's Check Availability |\n| :--- | :--- | :--- | :--- | :--- |\n| Rent Deposit | $400.00 | 1 order | $2.65 | Next business day (in person) |\n| Security Deposit | $1,000.00 | 1 order | $3.75 | Next business day (in person) |\n| Car Down Payment | $8,000.00 | 8 orders | $30.00 | Next business day (in person) |\n\nFor the $400.00 rent deposit, a single postal money order covers the entire bill at the lower tier fee of $2.65. For the $1,000.00 security deposit, one money order covers the payment at the higher tier fee of $3.75. For the $8,000.00 vehicle down payment, a single postal money order cannot be issued because federal rules cap domestic orders at $1,000.00 each. Funding that $8,000.00 balance through the postal service requires eight separate orders at $3.75 each, generating $30.00 in total transaction fees.\n\nWhen to walk away (counterexample): Walk away if you are making an $8,000 payment and your bank charges a cashier's check fee of less than $30.00. Buying eight separate postal money orders wastes time at the counter and costs more in total fees than a single bank check. Furthermore, handling eight individual serial numbers increases the paperwork burden if an order gets misplaced."
+    },
+    {
+      "heading": "Dollar Limits and Where to Buy Each Instrument",
+      "content": "Domestic money orders purchased through the postal service have an absolute ceiling of $1,000 per order. If you need to pay $2,500, you must buy three separate money orders: two for $1,000 each and one for $500. The CFPB notes that money orders can be purchased from post offices, commercial banks, credit unions, and retail stores like supermarkets or convenience stores. At postal counters, you can only pay with cash, traveler's checks, or a PIN-based debit card. The postal service prohibits using credit cards to buy money orders.\n\nCashier's checks have no uniform federal dollar ceiling. Instead, the maximum dollar limit for a cashier's check is set by your bank based on your cleared account balance and internal branch policies. A customer can obtain a single cashier's check for $5,000, $50,000, or more than $100,000, provided the funds are present and cleared in their account. Cashier's checks must be purchased directly from a bank or credit union where the institution acts as the issuer and drawer.\n\nBecause money orders are sold at grocery stores and post offices, they are accessible to individuals who do not maintain a traditional bank account. Cashier's checks, however, are banking products. While some banks sell cashier's checks to non-accountholders paying in physical cash, the vast majority of institutions require you to maintain an active checking or savings account with them."
+    },
+    {
+      "heading": "Fee Structures: Postal Service Tiers vs Bank Charges",
+      "content": "Postal money order fees follow a strict two-tier published structure. An order between $0.01 and $500.00 costs $2.65, while an order between $500.01 and $1,000.00 costs $3.75. If you are eligible for Postal Military Money Orders, the fee drops to $0.85 regardless of the dollar amount. These fees are non-refundable once the postal clerk prints the document.\n\nCashier's check pricing is set by your bank and varies widely across the banking industry. Many institutions charge a flat fee per check, while others waive the fee entirely for customers who maintain premium tier checking packages, mortgage relationships, or higher minimum average balances. Because cashier's check fees are bank-specific, you must confirm the exact cost directly with your financial institution.\n\nWhen comparing total costs, calculate the cumulative fee rather than looking at a single price tag. A $3,000 payment made with money orders requires three $1,000 slips, resulting in $11.25 in USPS charges (three fees of $3.75). If your bank charges a flat fee under $11.25 for a cashier's check, the cashier's check is both cheaper and simpler to process."
+    },
+    {
+      "heading": "Funds Availability Rules Under Federal Regulation CC",
+      "content": "Federal Reserve rules set strict deposit availability standards under 12 CFR 229.10, commonly known as Regulation CC. Both USPS money orders and cashier's checks are classified as next-business-day availability items when specific deposit conditions are met. A depositary bank must make funds available for withdrawal not later than the business day after the banking day of deposit if the item is deposited in person to an employee of the bank into an account held by the named payee.\n\nIf you deposit either a cashier's check or a USPS money order through an off-site automated teller machine, mobile deposit app, or drop box rather than handing it to a teller in person, the bank is permitted to make funds available on the second business day after deposit. Furthermore, under 12 CFR 229.10(c)(3), a bank may require a special deposit slip or special deposit envelope for a cashier's check to qualify for next-day treatment.\n\nThe saved text of 12 CFR 229.10 sets no specific statutory dollar ceiling on this next-day availability rule for cashier's checks or postal money orders deposited in person by the payee. However, receiving banks retain the right to place statutory exception holds under other sections of Regulation CC if they have reasonable cause to doubt collectibility or if the total check deposits exceed large-deposit thresholds."
+    },
+    {
+      "heading": "Safety, Verification, and Recovering Lost Funds",
+      "content": "Neither a cashier's check nor a money order displays your personal checking account number or bank routing details. This prevents recipients from using your routing information to initiate unauthorized electronic debits. However, both instruments carry substantial recovery risks if they are lost or stolen before reaching the payee.\n\nAccording to the CFPB, a money order is similar to cash. If a blank money order is lost or stolen before you write the payee name, anyone can write their own name on the slip and attempt to cash it. Recovering lost funds from a misplaced money order can be hard or impossible without the original purchase receipt. USPS money order receipts include an eleven-digit serial number that serves as legal proof of purchase and allows tracking.\n\nTo detect fraudulent or altered postal money orders, the postal service advises inspecting key security features. A genuine domestic postal money order never exceeds $1,000.00, and the dollar amount printed in words must match the numerical digits exactly. If watermarks are too easily visible without backlighting, the item may be counterfeit. Payees can verify a postal money order by scanning its QR code, checking online at tools.usps.com, or calling the automated verification line at 1-866-459-7822. Suspected postal fraud should be reported to the U.S. Postal Inspection Service at 1-877-876-2455 or through uspis.gov/report. To understand what protects your funds during broader financial disruptions, review our [bank failure guide](/guides/what-happens-when-your-bank-fails/)."
+    },
+    {
+      "heading": "Who This Comparison Is Not For",
+      "content": "This payment comparison does not apply to individuals who can complete their transactions using standard commercial electronic payment networks. If your recipient accepts an automated clearing house transfer, a direct peer-to-peer bank payment, or a corporate debit card transaction, using electronic channels avoids physical travel, paper receipts, and counter fees entirely.\n\nThis guide is also not intended for international wire transfers or payments to foreign vendors. Domestic postal money orders are valid only within the United States and designated postal territories, and domestic cashier's checks are intended for clearance through United States financial institutions. Sending money overseas requires international wire services, specialized foreign postal exchange agreements, or global remittance platforms."
+    },
+    {
+      "heading": "What Would Change Our Answer",
+      "content": "Our general recommendation prioritizes money orders for payments under $1,000 and cashier's checks for payments exceeding $1,000. That recommendation changes if your banking institution waives all cashier's check fees for accountholders. If your bank provides free cashier's checks, getting a single bank check is cheaper than paying a $2.65 or $3.75 postal fee, even for small amounts like $200 or $500.\n\nConversely, our recommendation would flip in favor of money orders for larger balances if you do not have an active bank account. Opening a checking account solely to purchase a cashier's check introduces minimum balance rules, monthly maintenance charges, and initial deposit hold times. For an unbanked consumer needing to pay $1,500, paying $7.50 for two postal money orders remains more practical than navigating bank account underwriting."
+    }
+  ],
+  "verdict": "Based on our internal cost modeling and regulatory analysis of payment limits, use a money order for transactions up to $1,000 when paying an individual or vendor from cash, and choose a cashier's check for larger payments to secure a single document drawn directly on a bank. Before you purchase an instrument, ask your financial institution for its cashier's check fee schedule to find the most economical cashier's check vs money order payment method.",
+  "faqs": [
+    {
+      "question": "How do I get a cashier's check?",
+      "answer": "You obtain a cashier's check by visiting a branch of your bank or credit union and requesting one from a teller. The bank verifies that you have cleared funds to cover the check amount plus the fee set by your bank, withdraws the money immediately from your account, and prints an official check drawn on the bank's own funds."
+    },
+    {
+      "question": "What are the disadvantages of using a cashier's check?",
+      "answer": "The primary disadvantages include fees set by your bank and the fact that you generally must maintain an active checking or savings account with the issuing financial institution. Additionally, under 12 CFR 229.10, the receiving bank may require the payee to use a special deposit slip or special envelope for the check to receive next-business-day fund availability."
+    },
+    {
+      "question": "Can a money order be used as a cashier's check?",
+      "answer": "No, a money order cannot be used as a cashier's check because they are different legal instruments issued by different entities. A cashier's check is drawn directly on bank funds, whereas a money order is a prepaid certificate issued by the postal service, a retail store, or a money transmitter, and domestic postal orders carry a strict $1,000 limit."
+    },
+    {
+      "question": "Is it better to get a cashier's check or a money order?",
+      "answer": "A money order is better for small payments of $1,000 or less because it is easily purchased with cash or a debit card at any post office for $2.65 or $3.75 without requiring a bank account. A cashier's check is better for larger transactions because it handles amounts well over $1,000 in a single check without requiring multiple money orders."
+    },
+    {
+      "question": "Can I deposit a cashier's check of $30,000?",
+      "answer": "Yes, you can deposit a cashier's check of $30,000 into your bank account. Under 12 CFR 229.10, in-person deposits of cashier's checks into an account held by the payee qualify for next-business-day availability, though you should confirm with your bank whether internal exception holds or large-deposit verification rules apply to your transaction."
+    },
+    {
+      "question": "Where can I cash a USPS money order?",
+      "answer": "You can cash a USPS money order for free at any United States Post Office location, provided the facility has sufficient cash on hand. You can also deposit or cash a postal money order at most commercial banks and credit unions where you hold an account, as well as at select retail grocery and check-cashing stores."
+    }
+  ],
+  "sources": [
+    {
+      "title": "USPS Money Orders: Sending and Verification",
+      "url": "https://www.usps.com/shop/money-orders.htm"
+    },
+    {
+      "title": "12 CFR 229.10: Next-Day Availability (Regulation CC)",
+      "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=229&section=229.10"
+    },
+    {
+      "title": "CFPB: Ways to Pay Your Bills",
+      "url": "https://files.consumerfinance.gov/f/documents/cfpb_ways-to-pay-your-bills_2022-08.pdf"
+    }
+  ],
+  "calculatorLinks": [],
+  "relatedComparisons": [],
+  "metaTitle": "",
+  "subtitle": "",
+  "optionAName": "",
+  "optionBName": "",
+  "ctaTitle": "",
+  "ctaText": "",
+  "ctaButton": "",
+  "faqItems": [],
+  "relatedLinks": []
+}

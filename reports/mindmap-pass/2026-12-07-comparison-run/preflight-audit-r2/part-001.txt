@@ -1,0 +1,148 @@
+[Source: reports/mindmap-pass/2026-12-07-comparison-run/preflight-audit-r2/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "comparison-2026-12-07",
+  "producer": "mindmap-write-batch1",
+  "routes": [
+    "/compare/apr-vs-apy/",
+    "/compare/tax-credit-vs-tax-deduction/",
+    "/compare/marginal-vs-effective-tax-rate/",
+    "/compare/rsu-vs-stock-options/",
+    "/compare/iso-vs-nso-stock-options/",
+    "/compare/cashiers-check-vs-money-order/",
+    "/compare/credit-freeze-vs-fraud-alert/",
+    "/compare/ach-vs-wire-transfer/",
+    "/compare/sep-ira-vs-roth-ira/",
+    "/compare/home-equity-loan-vs-cash-out-refinance/",
+    "/compare/simple-vs-compound-interest/",
+    "/guides/good-apr-for-credit-card/",
+    "/guides/how-is-savings-account-interest-calculated/",
+    "/compare/standard-vs-itemized-deduction/",
+    "/guides/tax-deductions-checklist/",
+    "/guides/2026-tax-brackets/",
+    "/compare/ordinary-income-vs-capital-gains-tax/",
+    "/guides/concentrated-stock-position-risk/",
+    "/guides/credit-card-cash-advance-guide/",
+    "/guides/what-happens-when-your-bank-fails/",
+    "/guides/trump-account-scams/",
+    "/guides/ai-financial-advice-chatbots-guide/",
+    "/guides/gift-tax-limit-2026/",
+    "/compare/sep-ira-vs-solo-401k/",
+    "/compare/simple-ira-vs-sep-ira/",
+    "/compare/cash-out-refinance-vs-heloc/",
+    "/compare/heloc-vs-home-equity-loan/",
+    "/guides/car-loan-mistakes/"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/3a10f09ffc6122c85cb218f9cd59014766585e759a294aacb7e99d086342de5e/approval-manifest.json",
+      "sha256": "3a10f09ffc6122c85cb218f9cd59014766585e759a294aacb7e99d086342de5e",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/5f6ad453261d0ed6159150c4aa1b0e3240b3d654ef3eae0b612f6f2b792b285c/2026-12-07-comparison.md",
+      "sha256": "5f6ad453261d0ed6159150c4aa1b0e3240b3d654ef3eae0b612f6f2b792b285c",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/cf53852299bd7976abc9e987c8728e91d30bc6ed729bd2d9aab0f5150ecb8bca/preview-snapshot-round2.json",
+      "sha256": "cf53852299bd7976abc9e987c8728e91d30bc6ed729bd2d9aab0f5150ecb8bca",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/audit/preview-snapshot-round2.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/8be95361bd25b6a63fe84bf8705ea30d98150112b65806610a7cd2801cd7d523/readiness.md",
+      "sha256": "8be95361bd25b6a63fe84bf8705ea30d98150112b65806610a7cd2801cd7d523",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/0bf4bd233ae7cbda9ee57380874cb79524b6d0f577a929384c5acdec55d56925/chart-review.json",
+      "sha256": "0bf4bd233ae7cbda9ee57380874cb79524b6d0f577a929384c5acdec55d56925",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/95f25450fa2611e4790776a8ff1a0b7f34fa2fea0f8b8558fa1b34c864e61428/2026-12-07-brief.md",
+      "sha256": "95f25450fa2611e4790776a8ff1a0b7f34fa2fea0f8b8558fa1b34c864e61428",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/comparison-content-creator/2026-12-07-brief.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/99d35d89b2a3114aa17ddcb90c72d8765afb5c66b0663aa9d8dc0a787521d8d6/coverage-lookup.txt",
+      "sha256": "99d35d89b2a3114aa17ddcb90c72d8765afb5c66b0663aa9d8dc0a787521d8d6",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/47a40fd1ad2defc1deb9ea9f60cd9b81c345750ac089526eacb91836addfc9e0/keyword-volumes.json",
+      "sha256": "47a40fd1ad2defc1deb9ea9f60cd9b81c345750ac089526eacb91836addfc9e0",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/a20b0a94ebda7d13f4214a1637f51d78e46e2fbbc7f68673431c3a3dfc47cb46/cfpb-apr.txt",
+      "sha256": "a20b0a94ebda7d13f4214a1637f51d78e46e2fbbc7f68673431c3a3dfc47cb46",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-apr.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/85da93d4d6071895646d1ae7e54b469cd43533ff19aea79ba803e640d2518a6e/cfpb-credit-freeze.txt",
+      "sha256": "85da93d4d6071895646d1ae7e54b469cd43533ff19aea79ba803e640d2518a6e",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-credit-freeze.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/6700f71144caa6f851afa5ba0ea7515f5c880414e0b6c34de745ec61bee2710c/cfpb-reg-dd-apy.txt",
+      "sha256": "6700f71144caa6f851afa5ba0ea7515f5c880414e0b6c34de745ec61bee2710c",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-reg-dd-apy.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/ebfe647b07278d522c13fcac6ce51ab42f87097460f69c25671d789a4a41a720/ecfr-229-10.txt",
+      "sha256": "ebfe647b07278d522c13fcac6ce51ab42f87097460f69c25671d789a4a41a720",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/ecfr-229-10.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/fbc49039e544345ed11c19e6d73d5e2b398ec87c4a73fddc3fc8eb307e6b6beb/fed-ach.txt",
+      "sha256": "fbc49039e544345ed11c19e6d73d5e2b398ec87c4a73fddc3fc8eb307e6b6beb",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/fed-ach.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/8e7839d9815c5ed5db715e77451ebea32931508314bb8c4082289d4a41f4797d/fed-wire.txt",
+      "sha256": "8e7839d9815c5ed5db715e77451ebea32931508314bb8c4082289d4a41f4797d",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/fed-wire.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/blobs/b72c8ad6bca280132a4f74daa835978d4eb4af1c3f194382b3de65bf667bf2ec/investor-apy.txt",
+      "sha256": "b72c8ad6bca280132a4f74daa835978d4eb4af1c3f194382b3de65bf667bf2ec",
+      "checkedAt": "2026-12-07T08:35:31.852119+00:00",
+      "refreshWhen": "Whenever primary evidence o

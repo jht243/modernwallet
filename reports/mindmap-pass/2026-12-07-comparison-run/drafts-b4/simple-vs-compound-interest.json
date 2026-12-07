@@ -1,0 +1,158 @@
+{
+ "slug": "simple-vs-compound-interest",
+ "title": "Simple vs Compound Interest: Formulas and Examples",
+ "metaDescription": "Simple vs compound interest compared with exact formulas, 10-year and 30-year savings models, borrower costs, and key rules for deposits and loans.",
+ "targetKeyword": "simple vs compound interest",
+ "optionA": "Simple Interest",
+ "optionB": "Compound Interest",
+ "segment": "Investing",
+ "h1": "Simple vs Compound Interest: Formulas and Examples",
+ "introText": "Simple interest is calculated strictly on the original principal balance, while compound interest is calculated on the principal plus all accumulated interest. On an illustrative $10,000 balance at a 5% nominal rate over 10 years, simple interest yields exactly $5,000 in total earnings, whereas annual compounding yields $6,288.95 and monthly compounding produces $6,470.09.\n\nFor savers and investors, compounding builds wealth faster because every dollar earned begins generating its own return in subsequent periods. For borrowers carrying revolving balances, compounding increases total borrowing costs over time, so a card balance that compounds costs more than one that does not.",
+ "comparisonTable": {
+  "rows": [
+   {
+    "dimension": "Calculation Base",
+    "a": "Original principal balance only",
+    "b": "Principal plus accumulated interest"
+   },
+   {
+    "dimension": "Standard Formula",
+    "a": "Interest = P × r × t",
+    "b": "Ending Balance = P × (1 + r/n)^(n × t)"
+   },
+   {
+    "dimension": "10-Year Growth on $10,000 at 5%",
+    "a": "$5,000 interest earned ($15,000 ending balance)",
+    "b": "$6,288.95 interest earned annually ($16,288.95 ending balance)"
+   },
+   {
+    "dimension": "30-Year Growth on $10,000 at 5%",
+    "a": "$15,000 interest earned ($25,000 ending balance)",
+    "b": "$33,219.42 interest earned annually ($43,219.42 ending balance)"
+   },
+   {
+    "dimension": "Common Financial Products",
+    "a": "Brokered CDs that pay interest out in cash, and auto loans that charge interest on the outstanding balance (CFPB's meaning of simple interest)",
+    "b": "Bank CDs and savings accounts that add interest to the balance, and card balances in our monthly-compounding model"
+   },
+   {
+    "dimension": "Impact on Borrowers",
+    "a": "Charges do not snowball if payments stay on schedule",
+    "b": "Unpaid finance charges compound and increase total interest"
+   },
+   {
+    "dimension": "Early Payoff Advantage",
+    "a": "Reduces ongoing balance subject to periodic rate on simple interest loans",
+    "b": "Halts future exponential interest accumulation"
+   }
+  ]
+ },
+ "sections": [
+  {
+   "heading": "Quick Answer",
+   "content": "Simple interest applies only to the original principal amount deposited or borrowed, while compound interest applies to the principal plus interest earned or accumulated along the way. A $10,000 deposit earning an illustrative 5% interest rate over 10 years generates $5,000 in simple interest, ending at $15,000. That identical deposit generates $6,288.95 with annual compounding to end at $16,288.95, and $6,470.09 with monthly compounding to reach $16,470.09.\n\nAccording to the [Investor.gov glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest), compound interest represents interest paid on principal and on accumulated interest. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/) explains that compound interest occurs when you earn interest on money you saved and on interest earned along the way. Because your earnings produce secondary earnings, your balance accelerates upward over extended horizons.\n\nFor consumers, the general decision rule is straightforward. Compounding works for you when interest stays in a savings account, and it works against you when it is added to a balance you owe. When evaluating any deposit or credit contract, verify whether the institution compounds interest daily, monthly, or annually, or distributes earnings directly as cash."
+  },
+  {
+   "heading": "Three Scenarios Compared",
+   "content": "In our internal analysis, we modeled three scenarios using the [Investor.gov brokered CDs bulletin](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/brokered-cds-investor-bulletin) and [CFPB compound interest guidance](https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/) and saved the script and output (see our [methodology page](/methodology/)). Inputs: a $10,000 balance, an illustrative 5% nominal saver rate for 10 and 30 years, and a 24% card rate for 12 months with no paydown. We assume no deposits, withdrawals, fees or taxes. Simple interest is principal times rate times years. Compound interest is principal times (1 + rate per period) to the number of periods, minus principal.\n\n| Scenario and Parameters | Simple Interest Calculation | Compounded Calculation | Net Compounding Advantage (or Cost) |\n| :--- | :--- | :--- | :--- |\n| $10,000 at 5% for 10 Years (Saver) | $5,000.00 total interest ($15,000.00 balance) | $6,288.95 (annual) / $6,470.09 (monthly) | +$1,288.95 (annual) / +$1,470.09 (monthly) |\n| $10,000 at 5% for 30 Years (Saver) | $15,000.00 total interest ($25,000.00 balance) | $33,219.42 total interest ($43,219.42 balance) | +$18,219.42 extra earned via annual compounding |\n| $10,000 at 24% for 12 Months (Borrower) | $2,400.00 interest on principal alone | $2,682.42 interest via monthly compounding | +$282.42 extra finance charges paid by borrower |\n\nOver 10 years, monthly compounding adds $1,470.09 over simple interest. Over 30 years, annual compounding earns $33,219.42 against $15,000. On the card, monthly compounding turns $2,400.00 into $2,682.42, an extra $282.42. Try your own numbers with our [compound interest calculator](/investing/compound-interest-calculator/) or [credit card interest calculator](/credit-card-interest-calculator/).\n\nThe saver rows show the compounding edge growing with time, while the card row shows the same arithmetic as a cost. Month by month, interest-on-interest is small at first and large after many periods.\n\nWhen to walk away (counterexample): Walk away from the idea that compounding always pays more. In year 1 at 5% with annual compounding, simple and compound interest are both $500.00 on $10,000, so the gap starts in year 2."
+  },
+  {
+   "heading": "How Simple Interest Formulas Function",
+   "content": "The simple interest formula determines earnings or financing costs solely on the original principal sum. The formula is expressed as Interest = P × r × t, where P represents the principal amount, r represents the annual interest rate expressed as a decimal, and t represents the time duration in years. Because the calculation never adds accumulated interest back to the base, the interest generated in year one is identical to the interest generated in year ten.\n\nFor example, if you place $10,000 into a simple interest vehicle earning 5% per year for 10 years, the annual interest generated each year remains static at $500.00. Over 10 years, the total interest is $10,000 × 0.05 × 10 = $5,000.00, resulting in an ending value of $15,000.00. The principal balance never shifts unless you manually deposit or withdraw funds.\n\nOn auto loans, the [CFPB](https://www.consumerfinance.gov/ask-cfpb/whats-the-difference-between-a-simple-interest-rate-and-precomputed-interest-on-an-auto-loan-en-841/) says a simple interest rate calculates interest based on the actual outstanding principal balance on a daily or monthly basis. This operational definition in credit differs from savings simple interest, because reducing your loan principal through regular or early payments lowers the ongoing balance subject to interest charges."
+  },
+  {
+   "heading": "How Compound Interest Formulas Accelerate Growth",
+   "content": "The standard compound interest formula accounts for reinvested earnings across recurring periods. The mathematical formula for future value is A = P × (1 + r/n)^(n × t), where A is the final balance, P is the starting principal, r is the annual nominal interest rate, n is the number of times interest compounds per year, and t is the total duration in years. To find net interest earned, you subtract the principal from the total accumulated value.\n\nAs published by the Consumer Financial Protection Bureau, a baseline example involves starting with $1,000 at a 5% interest rate compounded once per year. In the first year, 5% of $1,000 produces $50.00, resulting in an ending balance of $1,050.00. In the second year, the 5% rate applies to the new $1,050.00 balance, yielding $52.50 in interest and bringing the balance to $1,102.50. The second-year interest exceeds the first-year interest by $2.50 because of the interest earned on prior earnings.\n\nWhen compounding frequency increases from annual to monthly, or daily, the balance accumulates even faster. On a $10,000 deposit at 5% over 10 years, annual compounding delivers $6,288.95 in interest, while monthly compounding delivers $6,470.09, capturing an additional $181.14 due strictly to twelve compounding cycles per year instead of one. Readers setting up investment tracking spreadsheets can review the exact syntax in our guide to the [compound interest formula in Excel and Google Sheets](/guides/compound-interest-formula-excel-google-sheets/)."
+  },
+  {
+   "heading": "Simple vs Compound Interest in Deposit Accounts",
+   "content": "Traditional bank certificates of deposit compound interest over time, crediting earnings back to the balance. The [Investor.gov bulletin on brokered CDs](https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/brokered-cds-investor-bulletin) highlights a notable exception in the fixed-income sector. Brokered certificates of deposit often pay simple interest, meaning interest is calculated purely on the original principal and distributed out to the investor as periodic cash payments rather than compounding inside the certificate.\n\nAccording to the Securities and Exchange Commission bulletin, a $1,000 certificate of deposit earning 5% simple interest over 5 years yields $1,250.00 in total value, consisting of $250.00 in total distributed cash interest plus return of principal. In contrast, a traditional bank certificate of deposit compounding interest at 5% yields $1,276.28 over that same 5-year period, generating an extra $26.28 because accrued earnings remain invested.\n\nWhen evaluating deposit products, comparing nominal interest rates alone can mislead you regarding real yields. You can explore how compounding frequencies alter stated returns in our guide comparing [APR vs APY](/compare/apr-vs-apy/) and examine daily accrual mechanics in our review of [how savings account interest is calculated](/guides/how-is-savings-account-interest-calculated/)."
+  },
+  {
+   "heading": "Borrowing Costs: Simple Interest vs Precomputed and Compounding Loans",
+   "content": "For borrowers, the mathematical method used to calculate loan charges dictates whether early payments save money. Under a simple interest installment loan, such as a conventional auto loan, interest accrues daily on the unpaid principal balance. If you submit payments ahead of schedule or pay extra principal, you immediately reduce the balance subject to the daily interest factor, lowering total financing charges.\n\nThe Consumer Financial Protection Bureau contrasts this structure with precomputed interest loans. Under a precomputed loan, the lender calculates the total finance charge across the entire original term on day one and adds that fixed sum to the principal before establishing equal monthly installments. If you attempt to pay off a precomputed loan early, making extra payments does not reduce the scheduled principal and interest allocation in the same direct manner as a simple interest loan, although you may qualify for a partial refund of unearned interest.\n\nIn our model, unpaid card interest is added to the balance each month, and actual card statements can differ in how they accrue interest. Over a 12-month period, carrying $10,000 at a 24% rate with monthly compounding costs $2,682.42 in finance fees compared to $2,400.00 on principal alone, transferring $282.42 in extra cash directly to the card issuer."
+  },
+  {
+   "heading": "Who This Comparison Is Not For",
+   "content": "This comparison is not intended for consumers evaluating accounts with ongoing deposits, withdrawals, or changing interest rates. Our calculations do not model account fees, taxes, or auto-loan amortization schedules. In addition, our modeled scenarios do not cover loans with precomputed interest charges. Finally, this analysis does not provide individualized financial advice or account-specific recommendations."
+  },
+  {
+   "heading": "What Would Change Our Answer",
+   "content": "Our recommendation to prioritize compound interest for savings and simple interest for borrowing assumes that accrued earnings remain locked within the account to reinvest automatically. If a saver requires regular cash payouts, purchasing a brokered certificate of deposit that pays simple interest in cash at intervals may serve the saver better than a compounding account. In that scenario, forfeiting compound accumulation is a deliberate tradeoff to secure immediate liquidity.\n\nFor borrowers, our verdict would shift if a simple interest loan carries a substantially higher interest rate than an alternative financing vehicle. If a lender offers a compounding credit facility at an exceptionally low rate, the lower interest rate can produce a smaller total dollar financing charge than a simple interest loan with a higher nominal rate. Always compare total net borrowing costs rather than selecting loan contracts based purely on calculation terminology."
+  }
+ ],
+ "faqs": [
+  {
+   "question": "Can simple interest and compound interest be the same?",
+   "answer": "Yes, simple interest and compound interest produce the exact same dollar return during the first compounding period when interest compounds annually. For example, a $10,000 deposit at a 5% rate generates exactly $500.00 in interest under both simple interest and annual compound interest over year one. They also remain equal if all accumulated interest is paid out in cash at the end of each period rather than reinvested."
+  },
+  {
+   "question": "What is the 8% interest of $10,000 compound interest?",
+   "answer": "On a $10,000 principal at an 8% annual rate compounded annually, the compound interest earned is $800.00 after year one, bringing the total balance to $10,800.00. After year two, the balance earns 8% on $10,800.00, generating $864.00 in second-year interest for a cumulative two-year total of $1,664.00 in compound interest and an ending balance of $11,664.00."
+  },
+  {
+   "question": "How do you differentiate between simple and compound interest?",
+   "answer": "You differentiate between simple and compound interest by identifying whether interest accrues only on the initial principal or also on accumulated earnings. Simple interest uses the formula Interest = Principal × Rate × Time and stays constant each period. Compound interest applies the interest rate to the growing balance of principal plus past interest, causing dollar growth to expand over time."
+  },
+  {
+   "question": "What is the difference between simple interest and compound interest on $5,000 for 2 years at 9%?",
+   "answer": "On a $5,000 balance at 9% for 2 years, simple interest generates $900.00 ($5,000 × 0.09 × 2), while annual compound interest generates $940.50 ($5,000 × 1.09^2 - $5,000). The difference between simple and compound interest over those two years is exactly $40.50 in favor of compounding."
+  },
+  {
+   "question": "Which pays more interest, simple or compound?",
+   "answer": "Compound interest pays more interest than simple interest whenever accumulated earnings remain inside the account and the timeframe extends beyond a single compounding period. As shown in our modeled 10-year analysis at 5%, compound interest yields $6,288.95 annually and $6,470.09 monthly on $10,000, compared to $5,000.00 for simple interest."
+  },
+  {
+   "question": "What will be the compound interest on $5,000 for 2 years at 12%?",
+   "answer": "The compound interest on $5,000 for 2 years at 12% compounded annually is $1,272.00, resulting in an ending balance of $6,272.00. In comparison, simple interest on that same principal and term would produce $1,200.00 ($5,000 × 0.12 × 2), meaning annual compounding provides an additional $72.00 in total interest."
+  }
+ ],
+ "verdict": "In our internal modeling, compounding adds $1,288.95 over 10 years on $10,000 at 5%, and $282.42 to a $10,000 card balance at 24% over a year. If interest stays in your account it works for you, and if it is added to a balance you owe it works against you. Check your agreement for its calculation method, then run your balance through our [compound interest calculator](/investing/compound-interest-calculator/) to compare simple vs compound interest for your own numbers.",
+ "verdictHeading": "Our Takeaway",
+ "tableHeading": "Simple vs Compound Interest Comparison",
+ "disclaimerText": "This comparison is for informational and educational purposes only and does not constitute personalized financial, tax, or legal advice. All calculations represent illustrative mathematical models based on stated assumptions.",
+ "calculatorLinks": [
+  {
+   "label": "Compound Interest Calculator",
+   "href": "/investing/compound-interest-calculator/"
+  },
+  {
+   "label": "Credit Card Interest Calculator",
+   "href": "/credit-card-interest-calculator/"
+  }
+ ],
+ "relatedComparisons": [
+  "apr-vs-apy"
+ ],
+ "reviewerNote": {
+  "label": "Publisher's Take",
+  "note": "At 5% over 30 years, $10,000 earns $33,219.42 compounded annually versus $15,000 simple, but a $10,000 card balance at 24% costs $282.42 more a year when it compounds monthly. If a contract does not state how often interest compounds, walk away until you confirm how it is added."
+ },
+ "metaTitle": "",
+ "subtitle": "",
+ "optionAName": "",
+ "optionBName": "",
+ "ctaTitle": "",
+ "ctaText": "",
+ "ctaButton": "",
+ "faqItems": [],
+ "relatedLinks": [],
+ "sources": [
+  {
+   "label": "Investor.gov: Compound Interest",
+   "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/compound-interest"
+  },
+  {
+   "label": "CFPB: How does compound interest work?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/"
+  },
+  {
+   "label": "CFPB: Simple interest vs precomputed interest on an auto loan",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/whats-the-difference-between-a-simple-interest-rate-and-precomputed-interest-on-an-auto-loan-en-841/"
+  },
+  {
+   "label": "Investor.gov: Brokered CDs Investor Bulletin",
+   "url": "https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/brokered-cds-investor-bulletin"
+  }
+ ]
+}

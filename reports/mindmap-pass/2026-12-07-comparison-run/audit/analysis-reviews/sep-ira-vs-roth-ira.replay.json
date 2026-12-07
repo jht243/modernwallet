@@ -1,0 +1,93 @@
+{
+  "assumptions": {
+    "sep_cap_pct_of_eligible_compensation": 25,
+    "roth_limit_2026_usd": 7500,
+    "single_roth_phaseout_2026_usd": [
+      153000,
+      168000
+    ],
+    "note": "Eligible compensation is an input, not derived from net profit. Marginal rates 22% and 24% are illustrative. Single filer. Federal only."
+  },
+  "scenarios": {
+    "s1": {
+      "eligible_compensation_usd": 40000,
+      "sep_max_contribution_usd": 10000.0,
+      "marginal_rate_pct": 22,
+      "sep_tax_saved_now_usd": 2200.0,
+      "roth_limit_usd": 7500,
+      "roth_eligibility_at_magi": "full",
+      "roth_tax_saved_now_usd": 0,
+      "roth_magi_assumed_usd": 40000
+    },
+    "s2": {
+      "eligible_compensation_usd": 80000,
+      "sep_max_contribution_usd": 20000.0,
+      "marginal_rate_pct": 22,
+      "sep_tax_saved_now_usd": 4400.0,
+      "roth_limit_usd": 7500,
+      "roth_eligibility_at_magi": "full",
+      "roth_tax_saved_now_usd": 0,
+      "roth_magi_assumed_usd": 80000
+    },
+    "s3": {
+      "eligible_compensation_usd": 160000,
+      "sep_max_contribution_usd": 40000.0,
+      "marginal_rate_pct": 24,
+      "sep_tax_saved_now_usd": 9600.0,
+      "roth_limit_usd": 7500,
+      "roth_eligibility_at_magi": "reduced (inside phase-out range)",
+      "roth_tax_saved_now_usd": 0,
+      "roth_magi_assumed_usd": 160000
+    }
+  },
+  "rate_flip_per_7500": {
+    "deduction_rate_now_pct": 22,
+    "take_home_cost_usd": 5850.0,
+    "cases": {
+      "retirement_rate_12": {
+        "sep_after_tax_value_usd": 6600.0,
+        "roth_value_for_same_take_home_cost_usd": 5850.0
+      },
+      "retirement_rate_22": {
+        "sep_after_tax_value_usd": 5850.0,
+        "roth_value_for_same_take_home_cost_usd": 5850.0
+      },
+      "retirement_rate_32": {
+        "sep_after_tax_value_usd": 5100.0,
+        "roth_value_for_same_take_home_cost_usd": 5850.0
+      }
+    },
+    "note": "Same take-home cost today. Values shown before any investment growth; growth multiplies both sides equally."
+  },
+  "dollar_ceiling_2026": {
+    "annual_limit_usd": 72000,
+    "compensation_cap_usd": 360000,
+    "sep_minimum_compensation_usd": 800,
+    "rule": "lesser of 25% of compensation or $72,000 (IRS SEP contribution limits page); compensation counted is limited to $360,000 (Notice 2025-67)"
+  },
+  "high_earner_row": {
+    "eligible_compensation_usd": 300000,
+    "twenty_five_pct_usd": 75000.0,
+    "sep_max_contribution_usd": 72000,
+    "sep_tax_saved_now_at_24pct_usd": 17280.0,
+    "capped_by": "dollar ceiling"
+  },
+  "converted_self_employed_example": {
+    "net_profit_usd": 80000,
+    "se_tax_usd": 11303.64,
+    "half_se_tax_usd": 5651.82,
+    "eligible_compensation_usd": 59478.54,
+    "sep_max_contribution_usd": 14869.64,
+    "effective_pct_of_net_profit": 18.59,
+    "naive_25pct_of_net_usd": 20000.0
+  },
+  "converted_self_employed_example_160k": {
+    "net_profit_usd": 160000,
+    "se_tax_usd": 22607.28,
+    "half_se_tax_usd": 11303.64,
+    "eligible_compensation_usd": 118957.09,
+    "sep_max_contribution_usd": 29739.27,
+    "effective_pct_of_net_profit": 18.59,
+    "naive_25pct_of_net_usd": 40000.0
+  }
+}

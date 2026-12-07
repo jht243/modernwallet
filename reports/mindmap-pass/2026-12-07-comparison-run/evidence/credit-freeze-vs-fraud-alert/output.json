@@ -1,0 +1,75 @@
+{
+  "assumptions": {
+    "bureaus": 3,
+    "initial_fraud_alert_months": 12,
+    "freeze_placement_business_days_max_phone_or_online": 1,
+    "freeze_placement_business_days_max_mail": 3,
+    "temporary_lift_hours_max_phone_or_online": 1,
+    "temporary_lift_business_days_max_mail": 3,
+    "note": "Rules from CFPB pages retrieved 2026-12-07. Fees are $0 for freezes and alerts per CFPB. Request counts are modeled from the rules."
+  },
+  "scenarios": {
+    "lost_wallet_alert_only": {
+      "freeze": false,
+      "fraud_alert": true,
+      "placement_requests": 1,
+      "lift_requests_per_year_min": 0,
+      "lift_requests_per_year_max": 0,
+      "total_requests_first_year_min": 1,
+      "total_requests_first_year_max": 1,
+      "cost_usd": 0,
+      "alert_expires_after_months": 12
+    },
+    "data_breach_freeze": {
+      "freeze": true,
+      "fraud_alert": false,
+      "placement_requests": 3,
+      "lift_requests_per_year_min": 0,
+      "lift_requests_per_year_max": 0,
+      "total_requests_first_year_min": 3,
+      "total_requests_first_year_max": 3,
+      "cost_usd": 0,
+      "alert_expires_after_months": null
+    },
+    "mortgage_next_week_temporary_lift": {
+      "freeze": true,
+      "fraud_alert": false,
+      "placement_requests": 3,
+      "lift_requests_per_year_min": 1,
+      "lift_requests_per_year_max": 3,
+      "total_requests_first_year_min": 4,
+      "total_requests_first_year_max": 6,
+      "cost_usd": 0,
+      "alert_expires_after_months": null
+    },
+    "frequent_applicant_freeze_6_lifts": {
+      "freeze": true,
+      "fraud_alert": false,
+      "placement_requests": 3,
+      "lift_requests_per_year_min": 6,
+      "lift_requests_per_year_max": 18,
+      "total_requests_first_year_min": 9,
+      "total_requests_first_year_max": 21,
+      "cost_usd": 0,
+      "alert_expires_after_months": null
+    },
+    "freeze_plus_alert_after_theft": {
+      "freeze": true,
+      "fraud_alert": true,
+      "placement_requests": 4,
+      "lift_requests_per_year_min": 0,
+      "lift_requests_per_year_max": 0,
+      "total_requests_first_year_min": 4,
+      "total_requests_first_year_max": 4,
+      "cost_usd": 0,
+      "alert_expires_after_months": 12
+    }
+  },
+  "counterexample": {
+    "applications_per_year": 6,
+    "freeze_requests_total_min": 9,
+    "freeze_requests_total_max": 21,
+    "alert_requests_total": 1,
+    "note": "Six applications per year means 3 placement requests plus 6 to 18 lift requests (9 to 21) on a freeze, depending on whether the lender checks one bureau or all three. An initial alert takes 1 request but is meant for suspected or imminent identity theft."
+  }
+}

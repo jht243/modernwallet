@@ -1,0 +1,169 @@
+{
+ "slug": "marginal-vs-effective-tax-rate",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1817,
+ "floor": 1500,
+ "input_tokens": 33791,
+ "output_tokens": 4098,
+ "thinking_tokens": 1852,
+ "cached_tokens": 16744,
+ "est_cost_usd": 0.0364,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1817,
+  "numbers_not_in_facts": [
+   "12401",
+   "167.1",
+   "38000",
+   "49600",
+   "50401",
+   "52.9"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    11,
+    3
+   ],
+   "applied": [
+    {
+     "id": "introText",
+     "quote": "Use your marginal rate to calculate the tax impact of an extra dollar, such as a salary raise, bonus, or retirement deduction.",
+     "replacement": "Use your marginal rate to calculate the tax impact of an extra dollar, such as a salary raise, deduction, or Roth conversion.",
+     "type": "unsupported",
+     "why": "SOURCE does not list bonuses as an approved use case."
+    },
+    {
+     "id": "comparisonTable.rows[5].a",
+     "quote": "Deciding on raises, overtime, side gigs, bonuses, and pretax retirement contributions.",
+     "replacement": "Deciding on raises, deductions, and Roth conversions.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention overtime, side gigs, or bonuses."
+    },
+    {
+     "id": "comparisonTable.rows[5].b",
+     "quote": "Annual tax liability budgeting, withholding checks, and multi-year burden comparisons.",
+     "replacement": "Describing and evaluating your overall tax burden.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention budgeting, withholding checks, or multi-year comparisons."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Taxable income is determined after subtracting deductions from your adjusted gross income.",
+     "replacement": "Taxable income is determined after subtracting deductions.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention adjusted gross income."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Every single filer fills these lower brackets first, regardless of whether their final income reaches $40,000 or $400,000.",
+     "replacement": "Every single filer fills these lower brackets first, regardless of whether their final income reaches $40,000 or $250,000.",
+     "type": "unsupported",
+     "why": "SOURCE lists $250,000, not $400,000."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Similarly, walk away if you are using your effective tax rate to price a raise, bonus, or overtime assignment.",
+     "replacement": "Similarly, walk away if you are using your effective tax rate to price a raise.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention bonuses or overtime assignments."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "When considering a consulting project, bonus opportunity, or year-end overtime, multiplying the extra earnings by your marginal rate tells you exactly how much cash reaches your pocket.",
+     "replacement": "When evaluating additional income such as a raise, multiplying that amount by your marginal rate shows the tax impact on the next dollar.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention consulting projects, bonuses, or overtime."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Effective tax rates guide broader annual budgeting and financial health assessments.",
+     "replacement": "Effective tax rates describe your overall tax burden.",
+     "type": "unsupported",
+     "why": "SOURCE does not state budgeting or financial health assessments."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Retirement planning frequently involves comparing your current marginal rate against your projected future effective rate.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state comparing current marginal rate to future effective rate."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "If you contribute to a traditional retirement plan today, you avoid tax at your current marginal rate.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state avoiding tax on traditional retirement contributions."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "When you withdraw those funds in retirement, the distributions fill lower tax brackets first, meaning they are taxed at your future effective rate.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state how retirement distributions are taxed."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "What would change our answer is if Congress establishes a single flat tax rate on all ordinary income, eliminating progressive bracket layers entirely.",
+     "replacement": "What would change our answer is using a different filing status, taxable-income definition, or adding credits and other taxes, as the marginal rate also differs for capital gains.",
+     "type": "unsupported",
+     "why": "SOURCE states specific conditions that change rates (filing status, definition, credits, capital gains)."
+    },
+    {
+     "id": "disclaimerText",
+     "quote": "Consult a qualified tax professional for personal tax planning.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to an outside professional without a markdown link in the sentence."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Pretax contributions to traditional 401(k) accounts, individual retirement arrangements, health savings accounts, or taking the standard deduction can lower your taxable earnings below the bracket boundary.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE specifies reducing taxable income legitimately via deductions, without naming 401(k), IRA, or HSA accounts."
+    }
+   ],
+   "deleted_final": 3,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 1925
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 15599
+  }
+ },
+ "seconds": 202.5,
+ "response_id": "OW4Wa6PxFsCOytMPzo_12Qg",
+ "generated_at": "2026-12-07T08:32:03+0000"
+}

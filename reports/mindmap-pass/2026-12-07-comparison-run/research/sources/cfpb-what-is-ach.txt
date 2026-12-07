@@ -1,0 +1,140 @@
+URL: https://www.consumerfinance.gov/ask-cfpb/what-is-an-ach-transaction-en-1065/
+Final: 200 https://www.consumerfinance.gov/ask-cfpb/what-is-an-ach-transaction-en-1065/
+Retrieved: 2026-12-07T09:25:53.126697+00:00
+
+What is an ACH transaction? | Consumer Financial Protection Bureau
+Skip to main content
+An official website of the
+United States government
+(855) 411-2372
+Submit a Complaint
+Search
+Search
+Close
+Search
+Open the main menu
+Close the main menu
+Submit a Complaint
+Consumer Education
+Back
+Resources for Yourself
+Resources for Helping Others
+Consumer Advisories
+Money Topics
+Auto Loans
+Bank Accounts & Services
+Credit Cards
+Credit Reports & Scores
+Debt Collection
+Fraud & Scams
+Money Topics
+Money Transfers
+Mortgages
+Payday Loans
+Prepaid Cards
+Private Student Loans
+Reverse Mortgages
+Additional Resources
+Submit a Complaint
+Plain Writing
+Browse Ask CFPB
+Rules & Policy
+Back
+Rules & Policy Overview
+Final Rules
+Interactive Regulations
+Rules Under Development
+Notices and Opportunities to Comment
+Regulatory Agenda
+Competition and Innovation
+Advisory Committees
+Enforcement
+Back
+Enforcement Overview
+Payments to Harmed Consumers
+2025 Enforcement Lookback
+Enforcement Actions
+Investigatory Authority
+Life Cycle of an Enforcement Action
+Enforcement Principles
+Supervision and Enforcement Priorities
+Supervision
+Back
+Supervision Overview
+Compliance overview
+Compliance resources
+Guidance
+Registration & Submission Programs
+Consumer Complaint Program
+Data & Research
+Back
+Data & Research Overview
+Reports
+Research Hub
+Consumer Complaint Database
+Mortgage Database (HMDA)
+Small Business Lending Database
+Public Data Inventory
+Consumer Credit Trends
+Mortgage Performance Trends
+Financial Well-Being Survey
+Credit Card Surveys & Agreements
+Prepaid Account Agreements
+National Age-Friendly Banking Survey
+Featured
+Help advance financial well-being
+About Us
+Back
+About Us
+Recent Updates
+Careers
+Advisory Committees
+Newsroom
+Contact Us
+Events
+(855) 411-2372
+/
+Money transfers
+last reviewed: AUG 28, 2026
+What is an ACH transaction?
+An ACH transaction is an electronic money transfer made between banks and credit unions across a network called the Automated Clearing House (ACH).
+ACH is used for all kinds of money transfers, including direct deposit of paychecks and monthly debits for routine payments. Businesses often allow you to pay bills via ACH by providing your account number and bank routing number. Some online payment services also conduct transactions via ACH, including online bill payment services through banks and credit unions.
+Are ACH payments faster than other payment types?
+It’s possible for ACH payments to clear quickly, even on the same day they are entered, on business days during business hours. That might not mean a transaction you make through ACH is completed on the same day you enter it. Because of the way ACH transactions are processed and because the network must guard against fraud and money laundering, payments can take days to complete.
+Your bank or credit union might have a limit on the amount you can transfer, and they might charge you a fee for each transaction. ACH transactions can “bounce,” or be returned for nonpayment, if there is not enough money in the account.
+Don't see what you're looking for?
+Browse related questions
+Can I use the Automated Clearing House (ACH) network to transfer funds abroad?
+What is a demand draft, telephone check, or preauthorized draft?
+How do I get my money back after I discover an unauthorized transaction or money missing from my bank account?
+Learn more about
+money transfers
+Search for your question
+Search
+Searches are limited to 75
+characters.
+Page last modified
+Aug. 31, 2026
+@
+12:05 PM EDT
+About us
+The Consumer Financial Protection Bureau is a 21st century agency that implements and enforces Federal consumer financial law and ensures that markets for consumer financial products are transparent, fair, and competitive.
+Learn how the CFPB can help you
+Legal disclaimer
+The content on this page provides general consumer information. It is not legal advice or regulatory guidance. The CFPB updates this information periodically. This information may include links or references to third-party resources or content. We do not endorse the third-party or guarantee the accuracy of this third-party information. There may be other resources that also serve your needs.
+Back to top
+About Us
+Contact Us
+Careers
+Events
+Industry Whistleblowers
+CFPB Ombudsman
+FOIA
+Website Privacy Policy & Legal Notices
+Accessibility
+No FEAR Act & Cummings Act
+USA.gov
+Office of Inspector General
+Public Archive
+An official website of the
+United States government

@@ -1,0 +1,106 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "writer-1",
+  "route": "/compare/iso-vs-nso-stock-options/",
+  "readerQuestion": "What is the difference between ISO and NSO stock options? [PAA 4/6 on-topic; ac corroborated]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/approval-manifest.json",
+      "sha256": "3a10f09ffc6122c85cb218f9cd59014766585e759a294aacb7e99d086342de5e"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/chart-review.json",
+      "sha256": "0bf4bd233ae7cbda9ee57380874cb79524b6d0f577a929384c5acdec55d56925"
+    },
+    "actionId": "A5"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Opening answer in section 1, table and 3-scenario model above the 40% mark",
+    "reason": "Reader needs a decision between two defined options; a finite scenario table decides it faster than a widget",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Finite tax-treatment cases fit a table"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static table answers faster; no changing sequence to explain"
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers cannot see how much ordinary income the same $30,000 spread creates under each option type or how the holding period and AMT change the result.",
+  "finding": "Exercising 1,000 options at a $10 strike when shares trade at $40 creates a $30,000 spread. An NSO makes that $30,000 wage income at exercise ($6,600 of ordinary tax at 22%, $7,200 at 24%). An ISO creates no regular income at exercise but a $30,000 alternative minimum tax adjustment, and a qualifying sale makes the whole gain capital gain. A disqualifying ISO sale turns the same $30,000 into wages.",
+  "conditions": "Illustrative strike, exercise price $40 and sale at $55; ordinary rates 22% and 24% shown for comparison only; federal only; capital gains tax and AMT tax not computed; holding period is the later of 1 year after transfer to you or 2 years after grant (IRS Pub. 525).",
+  "whatWouldChange": "Selling in the exercise year removes the AMT adjustment; a sale before the holding period ends turns ISO spread into wages; a stock price below the exercise-date value changes the ordinary income amount.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-07-comparison-run/evidence/iso-vs-nso-stock-options/cases.json",
+    "sha256": "04e7091850b21fd704dd93d1b0cbd7bfdeaba93f3f8c3552ee3f72a6a4e4c372"
+  },
+  "caseDecisions": "Retrieved cases.json candidates reviewed: none has honest topical overlap with this consumer-finance question; no client or operator record is used or claimed.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/comparison-content-creator/2026-12-07-brief.md",
+      "sha256": "95f25450fa2611e4790776a8ff1a0b7f34fa2fea0f8b8558fa1b34c864e61428"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/coverage-lookup.txt",
+      "sha256": "99d35d89b2a3114aa17ddcb90c72d8765afb5c66b0663aa9d8dc0a787521d8d6"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/keyword-volumes.json",
+      "sha256": "47a40fd1ad2defc1deb9ea9f60cd9b81c345750ac089526eacb91836addfc9e0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-stock-options.txt",
+      "sha256": "026bec040182e8b76eac60153b0abdc34e4997ce2be9215140f0eeffbed2b0cb"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-p525.txt",
+      "sha256": "a5d714e3df0bd96683c345d2a87f35ab58fd0f6dc3f8a11e6c366afc8e4107cf"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/5.json",
+      "sha256": "8085b52b1d4a83add2aa9681cdf344720658c3e12c987c95f0fb71d7f352f377"
+    }
+  ],
+  "method": "Spread = (FMV at exercise - strike) x units; NSO wages = spread; ISO qualifying sale = no ordinary income, capital gain on (sale - strike); ISO disqualifying sale = spread as ordinary income, remainder capital gain.",
+  "units": "USD; shares; percent",
+  "limitations": "Does not compute AMT or capital gains tax; ignores the $100,000 ISO limit, state tax and employer plan terms.",
+  "counterexample": "Selling ISO shares before the holding period ends turns the $30,000 spread into wages, taxed the same as an NSO.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-07-comparison-run/evidence/iso-vs-nso-stock-options/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/evidence/iso-vs-nso-stock-options/model.py",
+      "sha256": "c5bffa1da2640d97e5da143b4b1e050dccc35aca5c28dad3fed570dac9fc1bb3"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-stock-options.txt",
+        "sha256": "026bec040182e8b76eac60153b0abdc34e4997ce2be9215140f0eeffbed2b0cb"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/irs-p525.txt",
+        "sha256": "a5d714e3df0bd96683c345d2a87f35ab58fd0f6dc3f8a11e6c366afc8e4107cf"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/evidence/iso-vs-nso-stock-options/output.json",
+      "sha256": "a0ba41bd9b7ae6f35adf88ef3ff78530b32ea7fae8b770c27a1a3dfc8e899691"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Does not compute AMT or capital gains tax; ignores the $100,000 ISO limit, state tax and employer plan terms.",
+    "publicMethod": "In our internal analysis, we modeled three scenarios from the cited sources using a saved deterministic script; inputs and assumptions are listed beside the table.",
+    "placement": "Top-half section Three Scenarios Compared, repeated in Our Takeaway"
+  },
+  "takeaway": "ISOs reward patience and cost AMT risk; NSOs are simpler but taxed sooner; seek a CPA before exercising a large grant.",
+  "exclusions": "No TESTED label or testing claim; finance topics excluded from section G; no individualized advice.",
+  "unknowns": "Employer plan terms, future prices, bank fees.",
+  "selectedMedium": "text + comparison table"
+}

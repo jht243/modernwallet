@@ -1,0 +1,64 @@
+{
+  "assumptions": {
+    "filer": "single",
+    "tax_year": 2026,
+    "scope": "federal ordinary income tax on taxable income only; excludes FICA, state tax, credits, capital gains"
+  },
+  "scenarios": {
+    "40000": {
+      "tax_usd": 4552.0,
+      "effective_pct": 11.38,
+      "marginal_pct": 12.0,
+      "tax_on_next_1000_usd": 120.0
+    },
+    "100000": {
+      "tax_usd": 16712.0,
+      "effective_pct": 16.71,
+      "marginal_pct": 22.0,
+      "tax_on_next_1000_usd": 220.0
+    },
+    "250000": {
+      "tax_usd": 56456.0,
+      "effective_pct": 22.58,
+      "marginal_pct": 32.0,
+      "tax_on_next_1000_usd": 320.0
+    }
+  },
+  "threshold_check": {
+    "tax_at_105700_usd": 17966.0,
+    "tax_at_105701_usd": 17966.24,
+    "increase_usd": 0.24
+  },
+  "counterexample": {
+    "naive_22pct_times_100000_usd": 22000.0,
+    "actual_tax_usd": 16712.0,
+    "overstatement_usd": 5288.0
+  },
+  "mfj_row": {
+    "taxable_income_usd": 200000,
+    "tax_usd": 33424.0,
+    "effective_pct": 16.71,
+    "marginal_pct": 22.0,
+    "tax_on_next_1000_usd": 220.0
+  },
+  "pretax_contribution_5000": {
+    "taxable_income_usd": 100000,
+    "contribution_usd": 5000,
+    "tax_saved_actual_usd": 1100.0,
+    "estimate_using_effective_rate_usd": 835.5,
+    "effective_rate_used_pct": 16.71,
+    "understatement_usd": 264.5
+  },
+  "avoid_22pct_bracket": {
+    "taxable_income_usd": 60000,
+    "deduction_usd": 9600,
+    "taxable_after_usd": 50400,
+    "tax_before_usd": 7912.0,
+    "tax_after_usd": 5800.0,
+    "tax_saved_usd": 2112.0
+  },
+  "phaseout_note": {
+    "adoption_credit_magi_start_usd": 265080,
+    "adoption_credit_magi_end_usd": 305080
+  }
+}

@@ -1,0 +1,142 @@
+{
+ "slug": "credit-freeze-vs-fraud-alert",
+ "title": "Credit Freeze vs Fraud Alert: Which Should You Use?",
+ "metaDescription": "Credit freeze vs fraud alert compared on setup requests, duration, lift speeds, and legal protections under federal rules to secure your credit file.",
+ "targetKeyword": "credit freeze vs fraud alert",
+ "optionA": "Credit Freeze",
+ "optionB": "Fraud Alert",
+ "segment": "Credit Reports & Scores",
+ "h1": "Credit Freeze vs Fraud Alert: Which Should You Use?",
+ "introText": "A fraud alert lasts up to 1 year and takes 1 request, while a credit freeze takes 3 requests and stays until you lift it. A freeze costs $0, while the CFPB page lists no fee for an alert.\n\nChoosing between a credit freeze and a fraud alert comes down to whether you want to block access to your credit file entirely or simply tell lenders to verify your identity before opening a line of credit. Under federal law, placing a security freeze completely stops prospective creditors from reviewing your credit file, preventing identity thieves from establishing new accounts in your name. In contrast, an initial fraud alert leaves your file open to inquiries but signals creditors to take affirmative steps to confirm who you are before granting credit.\n\nWhile a security freeze requires contacting each nationwide credit reporting agency individually, placing an initial fraud alert at any one bureau obligates that bureau to notify the other two. Deciding between a credit freeze vs fraud alert depends on your upcoming borrowing plans, your exposure to data breaches or active identity theft, and your willingness to manage temporary lifts whenever an application requires a fresh credit check.",
+ "reviewerNote": {
+  "label": "Publisher's Take",
+  "note": "Six credit applications a year means 21 freeze requests against 1 for an initial alert, so if you borrow often, walk away from a permanent freeze and use the alert. If you will not borrow this year, freeze all three files and add an alert only after a suspected theft."
+ },
+ "comparisonTable": {
+  "rows": [
+   {
+    "dimension": "Cost by Law",
+    "a": "$0, free under federal law",
+    "b": "$0 (CFPB lists no fee for placement)"
+   },
+   {
+    "dimension": "Setup Requests Needed",
+    "a": "3 requests (you must contact [Equifax](https://www.equifax.com/), [Experian](https://www.experian.com/) and [TransUnion](https://www.transunion.com/) separately)",
+    "b": "1 request (the contacted bureau must notify the other two)"
+   },
+   {
+    "dimension": "Duration",
+    "a": "Stays on your file indefinitely until you temporarily or permanently lift it",
+    "b": "Up to 1 year (initial alert), 7 years (extended alert with an identity theft report)"
+   },
+   {
+    "dimension": "Creditor Access Barrier",
+    "a": "Blocks prospective creditors from accessing your credit file entirely",
+    "b": "Creditors can see your file but must verify your identity before approval"
+   },
+   {
+    "dimension": "Temporary Lift Speed",
+    "a": "Within 1 hour (online or phone), within 3 business days (mail)",
+    "b": "Nothing to lift, the alert ends after 1 year"
+   },
+   {
+    "dimension": "Free Credit Reports Granted",
+    "a": "None listed by the CFPB",
+    "b": "1 additional free report from each nationwide bureau per initial alert"
+   },
+   {
+    "dimension": "Existing Account Protection",
+    "a": "Does not stop fraudulent charges on existing open accounts",
+    "b": "Does not stop fraudulent charges on existing open accounts"
+   }
+  ]
+ },
+ "verdictHeading": "Our Takeaway",
+ "verdict": "In our internal modeling, a freeze takes 3 requests and stays until you lift it, while an initial fraud alert takes 1 request and ends after 1 year. If you will not apply for credit soon, freeze all three files, and add an initial alert if you believe you are a victim. If you apply for credit 6 times a year, an alert avoids 18 lift requests. Neither stops misuse of existing accounts. Count the credit applications you expect this year, then place your credit freeze vs fraud alert choice with the bureaus today.",
+ "sections": [
+  {
+   "heading": "Quick Answer",
+   "content": "A credit freeze blocks prospective lenders from accessing your credit report completely until you lift it, requiring 3 separate requests to set up, whereas an initial fraud alert requires only 1 request, lasts up to 1 year, and directs lenders to verify your identity before extending new credit.\n\nA credit freeze costs $0 by law, while the CFPB lists no fee for alerts. A freeze stops new accounts because creditors typically will not offer credit if they cannot see your credit file. That applies to you as well, meaning you must contact each credit bureau whenever you want to apply for a mortgage, auto loan, or new credit card.\n\nAn initial fraud alert has no unfreezing steps. If you believe you are or are about to become a victim of identity theft, place an alert at one bureau and it must notify the other two."
+  },
+  {
+   "heading": "Three Scenarios Compared",
+   "content": "In our internal analysis, we modeled three scenarios using [Consumer Financial Protection Bureau guidance on credit freezes](https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-freeze-or-security-freeze-on-my-credit-report-en-1341/) and [CFPB identity theft victim directives](https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-am-a-victim-of-identity-theft-en-31/) and saved the script and output (see our [methodology page](/methodology/)).\n\nOur analysis relies on explicit baseline assumptions derived directly from federal standards: three nationwide consumer reporting bureaus (Equifax, Experian, and TransUnion), an initial fraud alert duration of 12 months (1 year), freeze placement time limits of 1 business day for phone or online requests and 3 business days for mail, temporary freeze lift time limits of 1 hour for phone or online requests and 3 business days for mail, $0 statutory fees for all freezes and alerts, and the requirement that a freeze requires 3 separate requests while an alert requires 1 request because the recipient bureau must inform the remaining two.\n\n| Scenario | Protection Selected | Setup Requests | Annual Lift Requests | Total First-Year Requests | Out-of-Pocket Cost | Alert Expiration |\n| :--- | :--- | :--- | :--- | :--- | :--- | :--- |\n| Lost Wallet Precaution | Initial Fraud Alert | 1 | 0 | 1 | $0 | 12 months |\n| Post-Breach Defensive Lock | Credit Freeze | 3 | 0 | 3 | $0 | Indefinite (until lifted) |\n| Homebuyer Applying Soon | Credit Freeze with 1 Temporary Lift | 3 | 3 | 6 | $0 | Indefinite (until lifted) |\n| Frequent Applicant (6 Applications) | Credit Freeze with Frequent Lifts | 3 | 18 | 21 | $0 | Indefinite (until lifted) |\n| Stolen Identity Recovery | Freeze plus Initial Fraud Alert | 4 | 0 | 4 | $0 | 12 months (alert) / Indefinite (freeze) |\n\nWhen to walk away (counterexample): Walk away if you apply for new credit frequently throughout the year. For a borrower completing 6 credit applications across twelve months, maintaining a credit freeze across all three bureaus requires 3 placement requests plus 18 lift requests, resulting in 21 total administrative transactions in year one, compared to just 1 request for an initial fraud alert. If managing 21 separate bureau interactions creates too much friction for your financing schedule, an initial fraud alert requires only 1 request."
+  },
+  {
+   "heading": "How a Credit Freeze Works in Practice",
+   "content": "A security freeze stops prospective creditors from reviewing your credit file, which effectively halts new fraudulent accounts before they open. Most banks, card issuers, and lenders will not approve a line of credit without evaluating the applicant's credit history. When a freeze is active, prospective creditors cannot access your file, preventing unauthorized account openings even if a criminal has your Social Security number.\n\nUnder federal law, setting up a credit freeze requires you to contact Equifax, Experian, and TransUnion individually, by website, telephone or mail. If you submit your request online or by phone, the bureau must put the freeze in place within one business day. If you make the request by mail, the company has up to three business days after receipt to place the freeze. The bureau must also send you a written confirmation within five business days.\n\nA freeze remains on your profile until you choose to remove it. You can permanently lift the freeze or request a temporary lift for a specific timeframe specified by you. When requested by phone or online, credit bureaus must lift a freeze within one hour. Mail requests for temporary lifts take up to three business days. A freeze has zero effect on your credit scores and does not prevent you from pulling your own reports."
+  },
+  {
+   "heading": "How a Fraud Alert Works in Practice",
+   "content": "A fraud alert informs prospective creditors that you may be a victim of identity theft and directs them to verify your identity before opening new accounts. Instead of shutting down all access to your file, an alert permits lenders to view your report while adding an extra verification layer. Creditors must take reasonable steps to confirm your identity before opening an account, issuing a card, or raising a limit.\n\nPlacing an initial fraud alert requires reaching out to just one nationwide credit bureau. The bureau you contact must notify the other two companies. This setup reduces your administrative burden to a single request while securing all three files simultaneously. An initial alert remains active for one year and can be renewed when that term expires.\n\nPlacing an initial fraud alert also entitles you to one free credit report from each of the three nationwide reporting agencies. These reports do not count against your free annual report from each company. For servicemembers, an active-duty alert offers 12 months of protection."
+  },
+  {
+   "heading": "Exceptions and What Neither Tool Can Prevent",
+   "content": "Neither a credit freeze nor a fraud alert can prevent a criminal from misusing your existing financial accounts. If an identity thief acquires your active credit card credentials, debit card PIN, or online banking passwords, they can execute unauthorized transactions regardless of your credit report status. Freezes and alerts only govern new inquiries and new credit applications. Reviewing monthly statements, setting transaction alerts, and monitoring open accounts remain necessary.\n\nFederal freeze statutes also feature notable exceptions regarding who can view your credit report while a freeze is active. Companies you currently hold accounts with can access your file. Certain government entities, such as child support agencies, retain access to your report. Furthermore, credit monitoring services you hire can continue to pull your files to supply alerting services.\n\nThe federal law requiring free security freezes does not apply to requests for employment, tenant-screening, or insurance purposes. To recognize impersonation schemes that lead to identity theft, read our [Trump Account scams guide](/guides/trump-account-scams/)."
+  },
+  {
+   "heading": "Extended Fraud Alerts for Confirmed Identity Theft Victims",
+   "content": "If you have already experienced identity theft and possess an official report, you qualify for an extended fraud alert lasting seven full years. To place an extended alert, you must first file an identity theft report at IdentityTheft.gov. \n\nAn extended fraud alert requires creditors to contact you in person, by phone or another contact method of your choosing to make sure it is you before approving new credit. Placing an extended alert at one nationwide reporting bureau obligates that bureau to notify the other two companies, mirroring the simple setup of an initial alert.\n\nIn addition to the seven-year verification protection, an extended fraud alert entitles you to two free credit reports from each bureau during the initial twelve-month period following placement. It also mandates that nationwide credit bureaus exclude your name from prescreened credit and insurance marketing lists for five years. When you submit an identity theft report to the bureaus, they must also block fraudulent information from your file within four business days of receiving your request."
+  },
+  {
+   "heading": "Credit Locks vs Statutory Freezes",
+   "content": "Credit reporting companies frequently advertise proprietary credit locks as convenient alternatives to statutory security freezes. However, these proprietary tools often come bundled with monthly subscription packages and paid monitoring services that carry recurring fees.\n\nThe Consumer Financial Protection Bureau says that paid credit locks are no more effective at preventing new-account fraud than statutory credit freezes. While credit locks are offered for a fee, a security freeze is free and you have a right to it by law. Federal law mandates that freezes and unfreezes remain $0 for all consumers.\n\nA statutory freeze also comes with deadlines for the companies: they must lift one within one hour of a phone or secure electronic request."
+  },
+  {
+   "heading": "Who This Comparison Is Not For",
+   "content": "This comparison between a credit freeze and a fraud alert is not intended for consumers dealing exclusively with fraudulent charges on an existing, open bank or card account. If someone has stolen your physical credit card or compromised your existing checking account, placing a freeze or an alert on your credit bureau files will not stop those unauthorized charges. In that situation, you must contact your bank or card issuer directly to cancel the compromised card and dispute the fraudulent line items."
+  },
+  {
+   "heading": "What Would Change Our Answer",
+   "content": "Our pick of a freeze for people who are not applying for credit would change if you are a servicemember eligible for an active-duty alert. In that situation, an active-duty fraud alert applies. An active-duty alert lasts 12 months and requires contacting only one nationwide bureau.\n\nOur verdict would also flip if you possess an official identity theft report from law enforcement or IdentityTheft.gov. Having a formal report grants you access to an extended fraud alert lasting seven years, along with two free credit reports per bureau and statutory trade-line blocking within four business days."
+  }
+ ],
+ "faqs": [
+  {
+   "question": "Do I need a fraud alert and a credit freeze?",
+   "answer": "You can use both together, and placing both takes 4 requests. A freeze stops new creditors from seeing your file until you lift it, while an initial fraud alert requires creditors to verify your identity and lasts up to 1 year. The CFPB says to place an initial alert if you believe you are, or are about to become, a victim of fraud or identity theft."
+  },
+  {
+   "question": "How can I lock my Experian credit report?",
+   "answer": "You can protect your credit files for free by requesting a statutory security freeze at each nationwide credit reporting company through their websites. Credit reporting companies also sell credit locks for a fee, and the Consumer Financial Protection Bureau notes that paid credit locks are no more effective than free security freezes. To protect your full profile, submit freeze requests separately to Equifax, Experian, and TransUnion."
+  },
+  {
+   "question": "What's the downside of freezing your credit?",
+   "answer": "The main downside of a credit freeze is that prospective creditors cannot view your credit file, meaning you must remember to lift the freeze before applying for any new credit card, mortgage, auto loan, or utility service. Lifting the freeze requires contacting each bureau where the creditor pulls data. While electronic and telephone lift requests must take effect within 1 hour, managing temporary lifts requires submitting separate lift requests to each nationwide bureau."
+  },
+  {
+   "question": "Can people steal your identity if your credit is frozen?",
+   "answer": "Yes, identity thieves can still misuse your information even when your credit reports are frozen. A security freeze only prevents criminals from opening new credit accounts in your name. It does not stop a thief from making unauthorized charges on your existing credit card accounts or taking over existing accounts."
+  },
+  {
+   "question": "Does freezing my credit protect my SSN?",
+   "answer": "Freezing your credit report does not hide, encrypt, or protect your Social Security number itself. If bad actors obtain your Social Security number, a credit freeze prevents them from using that number to open new credit cards, personal loans, or retail financing lines. However, it does not stop thieves from misusing your existing accounts."
+  },
+  {
+   "question": "Do I need LifeLock if my credit is frozen?",
+   "answer": "A freeze already blocks new accounts at no cost, and the CFPB says paid credit locks are no more effective than free freezes. A freeze does not stop misuse of existing accounts, so paid monitoring covers different ground, which we did not evaluate. Compare any paid service with what the free freeze and alert already do."
+  }
+ ],
+ "sources": [
+  {
+   "name": "Consumer Financial Protection Bureau: What is a credit freeze or security freeze on my credit report?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-freeze-or-security-freeze-on-my-credit-report-en-1341/"
+  },
+  {
+   "name": "Consumer Financial Protection Bureau: What do I do if I am a victim of identity theft?",
+   "url": "https://www.consumerfinance.gov/ask-cfpb/what-do-i-do-if-i-am-a-victim-of-identity-theft-en-31/"
+  }
+ ],
+ "relatedComparisons": [],
+ "calculatorLinks": [],
+ "metaTitle": "",
+ "subtitle": "",
+ "optionAName": "",
+ "optionBName": "",
+ "ctaTitle": "",
+ "ctaText": "",
+ "ctaButton": "",
+ "faqItems": [],
+ "relatedLinks": [],
+ "disclaimerText": "This comparison is for educational purposes only and does not constitute individualized legal or financial advice. Bureau procedures and fees can change, so confirm current terms on each nationwide credit reporting company's website."
+}

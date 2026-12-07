@@ -1,0 +1,87 @@
+{
+  "assumptions": {
+    "deposit_principal_usd": 10000,
+    "note": "Illustrative nominal rates; not current bank offers."
+  },
+  "savings_5pct_nominal": {
+    "annual": {
+      "apy_pct": 5.0,
+      "interest_year_usd": 500.0
+    },
+    "monthly": {
+      "apy_pct": 5.116,
+      "interest_year_usd": 511.62
+    },
+    "daily_365": {
+      "apy_pct": 5.127,
+      "interest_year_usd": 512.67
+    }
+  },
+  "card_24pct_apr_monthly": {
+    "monthly_rate_pct": 2.0,
+    "effective_annual_pct": 26.82,
+    "interest_on_10000_carried_12_months_usd": 2682.42,
+    "interest_if_apr_taken_literally_usd": 2400.0
+  },
+  "loan_6pct_rate_1pct_fee_5yr": {
+    "monthly_payment_usd": 193.33,
+    "fee_usd": 100.0,
+    "amount_received_usd": 9900.0,
+    "total_paid_usd": 11599.68,
+    "stated_rate_pct": 6.0,
+    "apr_pct_nominal_actuarial": 6.419
+  },
+  "gap_by_rate_monthly": {
+    "1pct": {
+      "apy_monthly_pct": 1.005,
+      "gap_pct_points": 0.005
+    },
+    "5pct": {
+      "apy_monthly_pct": 5.116,
+      "gap_pct_points": 0.116
+    },
+    "10pct": {
+      "apy_monthly_pct": 10.471,
+      "gap_pct_points": 0.471
+    },
+    "24pct": {
+      "apy_monthly_pct": 26.824,
+      "gap_pct_points": 2.824
+    }
+  },
+  "counterexample_compare_like_with_like": {
+    "account_a_apr_style_rate_pct": 4.95,
+    "account_a_compounding": "daily",
+    "account_a_apy_pct": 5.074,
+    "account_b_quoted_apy_pct": 5.0,
+    "winner_by_apy": "A",
+    "naive_winner_if_comparing_4.95_apr_to_5.00_apy_as_same_thing": "B",
+    "interest_gap_on_10000_usd": -7.42
+  },
+  "card_29pct_apr_monthly": {
+    "monthly_rate_pct": 2.4167,
+    "effective_annual_pct": 33.18,
+    "interest_on_10000_carried_12_months_usd": 3318.26,
+    "interest_if_apr_taken_literally_usd": 2900.0
+  },
+  "loan_fee_disclosure": {
+    "origination_fee_pct": 1.0,
+    "origination_fee_usd": 100.0,
+    "principal_usd": 10000,
+    "proceeds_usd": 9900.0,
+    "term_months": 60,
+    "note_rate_pct": 6.0,
+    "payment_usd": 193.33
+  },
+  "fee_flip_condition": {
+    "balance_usd": 1000,
+    "account_a_apy_pct": 5.0,
+    "account_a_monthly_fee_usd": 12,
+    "account_a_interest_usd": 50.0,
+    "account_a_fees_usd": 144,
+    "account_a_net_usd": -94.0,
+    "account_b_apy_pct": 4.5,
+    "account_b_fees_usd": 0,
+    "account_b_net_usd": 45.0
+  }
+}

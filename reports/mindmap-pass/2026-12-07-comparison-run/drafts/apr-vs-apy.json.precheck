@@ -1,0 +1,134 @@
+{
+  "slug": "apr-vs-apy",
+  "title": "APR vs APY: Which Rate Shows the Real Cost or Yield?",
+  "metaDescription": "APR measures borrowing costs before compounding while APY measures deposit earnings with compounding. See the formulas, side-by-side math, and modeled scenarios.",
+  "targetKeyword": "apr vs apy",
+  "optionA": "APR (Annual Percentage Rate)",
+  "optionB": "APY (Annual Percentage Yield)",
+  "segment": "Banking & Lending",
+  "h1": "APR vs APY: Which Rate Shows the Real Cost or Yield?",
+  "introText": "Annual Percentage Rate (APR) measures the simple annual cost of borrowing credit, while Annual Percentage Yield (APY) measures the total return earned on a deposit including the effect of interest compounding. On a $10,000 balance at a 5.00% nominal rate compounded monthly, an account earns $511.62 in one year, which produces a 5.116% APY.\n\nWhenever interest compounds more than once a year, APY is strictly higher than the nominal rate. For credit cards and loans, lenders publish APR to state the annualized cost under federal disclosure rules. For savings accounts and certificates of deposit, financial institutions state APY so depositors can evaluate actual annual returns.\n\nEvaluating financial products requires knowing which rate standard governs the transaction. A borrower looking only at a nominal interest rate misses mandatory loan fees rolled into the APR, while a saver ignoring compounding frequency underestimates the total yield.",
+  "comparisonTable": {
+    "rows": [
+      {
+        "dimension": "Primary Role",
+        "a": "Measures the cost of borrowing credit, including required finance charges and fees",
+        "b": "Measures the real investment return on deposited funds over a one-year period"
+      },
+      {
+        "dimension": "Compounding Effect",
+        "a": "Excludes compounding growth over time in its base annual rate formula",
+        "b": "Includes compounding frequency (annual, monthly, or daily) directly in the yield"
+      },
+      {
+        "dimension": "Federal Regulatory Rule",
+        "a": "Governed by CFPB Regulation Z (12 CFR Part 1026) Truth in Lending disclosures",
+        "b": "Governed by CFPB Regulation DD (12 CFR Part 1030) Truth in Savings disclosures"
+      },
+      {
+        "dimension": "Associated Account Types",
+        "a": "Credit cards, auto loans, mortgages, personal loans, and lines of credit",
+        "b": "High-yield savings accounts, money market accounts, checking accounts, and CDs"
+      },
+      {
+        "dimension": "Relative Size for Same Rate",
+        "a": "Lower than APY whenever interest compounds more than once per calendar year",
+        "b": "Higher than APR whenever interest compounds more than once per calendar year"
+      },
+      {
+        "dimension": "Fee Inclusion",
+        "a": "Reflects upfront origination fees and prepaid finance charges on consumer loans",
+        "b": "Excludes general deposit account maintenance fees or early withdrawal penalties"
+      }
+    ]
+  },
+  "verdict": "Use APY to compare what a deposit earns and APR to compare what credit costs. The numerical gap between the two measurements widens as nominal rates and compounding frequencies rise, and a deposit quoting an APR-style nominal rate with frequent daily compounding can outperform an account quoting a seemingly higher flat APY.",
+  "verdictHeading": "The Bottom Line on APR vs. APY",
+  "tableHeading": "Key Differences: APR vs. APY",
+  "disclaimerText": "This material is for educational purposes only and does not constitute individualized financial, investment, or legal advice. All calculations reflect illustrative modeled assumptions rather than specific promotional offers. Federal disclosure standards are set by the Consumer Financial Protection Bureau.",
+  "sections": [
+    {
+      "heading": "Quick Answer: How APR and APY Differ",
+      "content": "APR reflects the simple annual cost of borrowing money, whereas APY reflects the effective annual return earned on savings with compounding interest included. Federal disclosure rules require financial institutions to separate these two metrics by product type. [CFPB Regulation Z 1026.22](https://www.consumerfinance.gov/rules-policy/regulations/1026/22/) defines APR as a measure of the cost of credit, expressed as a yearly rate, that relates the amount and timing of value received by the consumer to the amount and timing of payments made. In contrast, [CFPB Regulation DD](https://www.consumerfinance.gov/rules-policy/regulations/1030/) governs deposit accounts under Truth in Savings rules, requiring banks to disclose annual percentage yield, interest rates, minimum-balance requirements, and fee schedules so consumers can compare yields on an identical footing.\n\nThe difference becomes clear when comparing identical nominal numbers. If a savings account advertises a 5.00% nominal rate without compounding, it generates exactly $500.00 on a $10,000 balance over twelve months. Once that same 5.00% rate compounds monthly, the balance generates $511.62 over the year, establishing an effective APY of 5.116%. If compounding occurs daily across 365 days, total earned interest reaches $512.67, producing a 5.127% APY. The APY reflects the full return you receive in your pocket.\n\nOn the borrowing side, the omission of compounding from the headline APR can obscure the actual total interest charged on revolving balances. A credit card with a 24% APR divides that rate into a monthly periodic rate of 2.00%. If you carry a $10,000 balance for twelve months without principal reduction, unpaid interest accrues on prior interest charges. That creates an effective annual borrowing cost of 26.82%, accumulating $2,682.42 in total interest charges rather than the simple $2,400.00 that an uncompounded 24% rate suggests."
+    },
+    {
+      "heading": "APR vs APY Side by Side: How the Math Operates",
+      "content": "The mathematical foundation separating APR and APY centers on the compounding frequency formula and fee adjustments. As outlined in the [Investor.gov APY glossary](https://www.investor.gov/introduction-investing/investing-basics/glossary/annual-percentage-yield-apy), annual percentage yield is calculated using the formula APY = (1 + r/n)^n - 1, where r represents the nominal stated interest rate and n represents the number of compounding periods in a single year. Because the term (1 + r/n)^n raises the periodic interest multiplier to an exponent greater than one, the resulting yield exceeds the nominal rate whenever n is greater than one.\n\nFor consumer installment credit, APR performs an additional task beyond measuring nominal interest: it incorporates upfront financing charges. Under Regulation Z, the APR relates the net funds disbursed to the required schedule of periodic payments. When a lender charges an origination fee, that fee is deducted from the loan proceeds delivered to the borrower, but the monthly payment schedule remains based on the full initial face amount. This lowers the net value received by the consumer and pushes the true actuarial APR above the contract note rate.\n\nFor deposit accounts, Regulation DD standardizes earnings statements by preventing institutions from cherry-picking compounding schedules in advertising headlines. An institution cannot merely display a nominal rate and require depositors to compute the final dollar return. By forcing all banks to calculate and display APY, savers can directly compare an account that compounds daily against one that compounds quarterly. You can evaluate projected earnings across various compounding frequencies with our [high yield savings calculator](/investing/high-yield-savings-calculator/)."
+    },
+    {
+      "heading": "Three Scenarios Compared: Deposit Yields, Credit Cards, and Installment Loans",
+      "content": "In our internal analysis, we modeled three scenarios using CFPB Regulation Z, CFPB Regulation DD, and Investor.gov formulas and saved the script and output. All scenario figures reflect an illustrative starting balance of $10,000 over a twelve-month or five-year schedule, assuming zero subsequent deposits, zero withdrawals, and no account-level penalty fees.\n\n| Product & Scenario | Stated Contract Rate | Compounding Frequency / Terms | Fee-Inclusive Effective Rate / APY | Total Interest Earned or Paid |\n| :--- | :--- | :--- | :--- | :--- |\n| Scenario 1: Deposit Account ($10,000) | 5.00% Nominal | Annual Compounding (n=1) | 5.000% APY | $500.00 earned |\n| Scenario 1: Deposit Account ($10,000) | 5.00% Nominal | Monthly Compounding (n=12) | 5.116% APY | $511.62 earned |\n| Scenario 1: Deposit Account ($10,000) | 5.00% Nominal | Daily Compounding (n=365) | 5.127% APY | $512.67 earned |\n| Scenario 2: Credit Card Debt ($10,000) | 24.00% APR | Monthly (2.00% periodic rate) | 26.820% Effective Annual Rate | $2,682.42 paid (vs $2,400 simple) |\n| Scenario 3: Personal Loan ($10,000) | 6.00% Stated Rate | 60 monthly payments of $193.33 | 6.419% Fee-Inclusive APR | $11,599.68 paid ($9,900 proceeds) |\n\nThe spread between simple APR and compounding APY changes drastically across interest rate environments. At a 1.00% nominal rate with monthly compounding, the effective APY is 1.005%, creating a negligible gap of 0.005 percentage points. At a 5.00% rate, the monthly APY rises to 5.116%, widening the gap to 0.116 percentage points. At a 10.00% rate, monthly compounding generates a 10.471% APY, creating a 0.471 percentage point gap. At a 24.00% rate, monthly compounding creates a 26.824% effective yield, opening a wide gap of 2.824 percentage points. You can inspect how loan origination fees elevate nominal borrowing costs using our [APR calculator](/apr-calculator/).\n\nWhen to walk away (counterexample): Walk away if you evaluate competing deposit accounts by contrasting a nominal rate against an APY without standardizing the terms. For instance, Account A offers a 4.95% nominal rate compounded daily. Using the APY formula, Account A delivers an effective 5.074% APY. Account B quotes a flat 5.000% APY. A saver who naively compares the raw 4.95% rate against the 5.000% rate would choose Account B. In reality, Account A earns $7.42 more per $10,000 each year than Account B. Skip evaluating accounts solely by nominal interest rates whenever compounding terms vary."
+    },
+    {
+      "heading": "When to Walk Away and What Would Change Our Answer",
+      "content": "Understanding the limits of APR and APY keeps you from making costly financial errors. While APR standardizes credit comparisons and APY standardizes deposit comparisons, neither figure captures the complete legal picture of an account on its own.\n\nFirst, skip relying on APY when an account assesses ongoing administrative maintenance fees or balance penalties. Regulation DD requires institutions to publish comprehensive fee schedules alongside the APY disclosure. If a deposit account delivers a 5.12% APY on a $1,000 balance but charges a $5 monthly account service fee, the account loses $60.00 each year to administrative charges while generating only $51.20 in interest, resulting in a net negative yield.\n\nSecond, skip relying solely on APR if you intend to carry revolving credit card balances month to month. Credit card APR disclosures represent nominal annualized figures rather than compounding interest totals. Because credit card issuers apply interest charges on daily or monthly billing cycles, carrying balances over extended periods forces you to pay interest on interest. The actual annual cost of revolving card debt matches the effective annual rate rather than the nominal APR.\n\nWhat would change our answer: Our recommendation to prioritize APY over nominal rate flips whenever account qualification thresholds or balance caps restrict interest earnings. If an institution offers a promotional 6.00% APY that only applies to balances up to $500, any excess balance earning a standard 0.05% rate quickly dilutes the net blended return. In that scenario, an account paying an uncompounded 4.50% rate on an entire $50,000 balance provides substantially greater annual income."
+    },
+    {
+      "heading": "Our Takeaway: How to Choose the Right Metric",
+      "content": "Based on our internal cost modeling and regulatory analysis, use APY whenever evaluating where to put your money, and use APR whenever evaluating where to borrow it. APY provides the single reliable benchmark for deposit accounts because it accounts for the compound interest schedule. APR provides the standard for personal loans, auto financing, and mortgages because it wraps upfront origination fees into an annualized percentage.\n\nWhen reviewing deposit options, never compare a nominal APR-style base rate directly against an APY quote. Standardize every option to its underlying APY using compounding math. When reviewing consumer loans, examine the itemized finance charges disclosed under Regulation Z to identify whether prepaid points or origination fees explain why the loan APR exceeds the note rate. To explore current credit card financing ranges and understand benchmark pricing, review our overview on [what counts as a good APR for a credit card](/guides/good-apr-for-credit-card/)."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "What is APY APR?",
+      "answer": "APY APR refers to the two main regulatory standards used in banking to express interest rates. APR measures the annualized borrowing cost of a loan or credit card without compounding, while APY measures the total annual return earned on a savings or deposit account with compounding interest included."
+    },
+    {
+      "question": "What is the difference between rate of interest and APR?",
+      "answer": "The interest rate is the base percentage a lender charges on the borrowed principal balance. The APR includes both that base interest rate and any mandatory financing fees, such as origination charges or loan processing costs, expressing the total annual borrowing expense."
+    },
+    {
+      "question": "What is 5% APY on $1000?",
+      "answer": "A 5% APY on a $1,000 deposit earns exactly $50.00 in interest over one year. Because APY already includes the mathematical effect of compounding interest, you multiply the initial principal by 0.05 to find the final annual return of $1,050.00."
+    },
+    {
+      "question": "Which APR is good?",
+      "answer": "We have no single sourced benchmark for what qualifies as a good APR, because lending rates vary by loan product, collateral requirements, and economic cycles. In revolving consumer credit, our scenario models show that a 24% credit card APR creates an effective borrowing cost of 26.82% when balances compound monthly. To review historical credit card distributions and benchmarks, see our guide on [what counts as a good APR for a credit card](/guides/good-apr-for-credit-card/)."
+    },
+    {
+      "question": "Is 29% APR really high?",
+      "answer": "Yes, a 29% APR represents an expensive form of consumer borrowing. When a revolving balance at a high rate compounds monthly, unpaid charges capitalize rapidly, turning a nominal 24% card APR into a 26.82% effective annual cost, and a 29% rate produces an even steeper compounding expense. Carrying balances at rates near 30% significantly increases the total interest paid over time."
+    },
+    {
+      "question": "What bank has the best APR?",
+      "answer": "Interest rates and promotional terms change frequently across commercial banks and credit unions. Under CFPB Regulation DD, every bank is legally required to disclose its current annual percentage yield, fee schedule, and minimum balance requirements, so you should compare active Truth in Savings disclosure tables to locate the most competitive yield."
+    }
+  ],
+  "sources": [
+    {
+      "title": "CFPB Regulation Z 12 CFR § 1026.22 - Determination of Annual Percentage Rate",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1026/22/"
+    },
+    {
+      "title": "CFPB Regulation DD 12 CFR Part 1030 - Truth in Savings",
+      "url": "https://www.consumerfinance.gov/rules-policy/regulations/1030/"
+    },
+    {
+      "title": "Investor.gov Glossary: Annual Percentage Yield (APY)",
+      "url": "https://www.investor.gov/introduction-investing/investing-basics/glossary/annual-percentage-yield-apy"
+    }
+  ],
+  "calculatorLinks": [
+    {
+      "label": "APR Calculator",
+      "href": "/apr-calculator/"
+    },
+    {
+      "label": "High Yield Savings Calculator",
+      "href": "/investing/high-yield-savings-calculator/"
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "When comparing consumer financing or deposit offers, looking only at the headline interest rate often hides hundreds of dollars in capitalized charges or missed yield. Check whether the quoted figure includes compounding periods and upfront origination fees before committing capital to a lending contract or savings account."
+  },
+  "metaTitle": "",
+  "subtitle": "",
+  "optionAName": "",
+  "optionBName": "",
+  "ctaTitle": "",
+  "ctaText": "",
+  "ctaButton": "",
+  "faqItems": [],
+  "relatedLinks": []
+}

@@ -1,0 +1,122 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "writer-1",
+  "route": "/compare/credit-freeze-vs-fraud-alert/",
+  "readerQuestion": "Do I need a fraud alert and a credit freeze? [PAA 4/6 on-topic; ac corroborated]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/approval-manifest.json",
+      "sha256": "3a10f09ffc6122c85cb218f9cd59014766585e759a294aacb7e99d086342de5e"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/chart-review.json",
+      "sha256": "0bf4bd233ae7cbda9ee57380874cb79524b6d0f577a929384c5acdec55d56925"
+    },
+    "actionId": "A7"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Opening answer in section 1, table and 3-scenario model above the 40% mark",
+    "reason": "Reader needs a decision between two defined options; a finite scenario table decides it faster than a widget",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Finite protection options fit a table"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static table answers faster; no changing sequence to explain"
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers cannot tell how many requests, how long and what cost each protection takes, or how a freeze affects applying for credit.",
+  "finding": "A freeze needs a request to each of 3 bureaus and stays until you lift it; a lift is needed at the bureau the lender checks (1) or at all 3. With 6 applications a year a freeze takes 9 to 21 requests (3 placement plus 6 to 18 lifts) versus 1 for an initial alert, which the CFPB describes for suspected or imminent identity theft.",
+  "conditions": "CFPB pages retrieved 2026-12-07; request counts modeled from those rules; fees $0; a freeze does not stop misuse of existing accounts.",
+  "whatWouldChange": "A reader who applies for credit often, or who is a servicemember (active-duty alert), or an identity theft report holder (extended alert, 7 years) would change the pick.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-07-comparison-run/evidence/credit-freeze-vs-fraud-alert/cases.json",
+    "sha256": "964c5d6147d46c263cb930d1d16bad8cca23c1ed3ba227de08d3e497f08ed57e"
+  },
+  "caseDecisions": "Retrieved cases.json candidates reviewed: none has honest topical overlap with this consumer-finance question; no client or operator record is used or claimed.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/comparison-content-creator/2026-12-07-brief.md",
+      "sha256": "95f25450fa2611e4790776a8ff1a0b7f34fa2fea0f8b8558fa1b34c864e61428"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/coverage-lookup.txt",
+      "sha256": "99d35d89b2a3114aa17ddcb90c72d8765afb5c66b0663aa9d8dc0a787521d8d6"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/keyword-volumes.json",
+      "sha256": "47a40fd1ad2defc1deb9ea9f60cd9b81c345750ac089526eacb91836addfc9e0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-credit-freeze.txt",
+      "sha256": "85da93d4d6071895646d1ae7e54b469cd43533ff19aea79ba803e640d2518a6e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/serp/7.json",
+      "sha256": "39ae7a32461aff5fe3d985a049789aaaaf3389155ad392cadc9cc2ea44c54eab"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-identity-theft-victim.txt",
+      "sha256": "c5e4c5ce42651217b97ab9dbc3a9ef7e56393030217cbf4377fd77c0e96b470b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/equifax-freeze.txt",
+      "sha256": "90315a471a7fc5185217397e11178af8b7d4b427c502dc69d606c0fc05898952"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/experian-freeze.txt",
+      "sha256": "aefd108860856a1356260a2d7408a4f097058c87b557f1e366c4287026a9836a"
+    }
+  ],
+  "method": "Requests = bureaus x freezes + 1 per alert + bureaus x temporary lifts.",
+  "units": "requests; months; USD",
+  "limitations": "Does not model bureau website friction, prescreen opt-outs or employment/insurance checks, which the freeze law does not cover.",
+  "counterexample": "Six applications take 9 requests if you lift only at the bureau the lender checks, and 21 if you lift all three each time.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-07-comparison-run/evidence/credit-freeze-vs-fraud-alert/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/evidence/credit-freeze-vs-fraud-alert/model.py",
+      "sha256": "c145985b3c48f829401021a80a4775d0a98eb4afa8a9be26061206f9f75ce8b8"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-credit-freeze.txt",
+        "sha256": "85da93d4d6071895646d1ae7e54b469cd43533ff19aea79ba803e640d2518a6e"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/cfpb-identity-theft-victim.txt",
+        "sha256": "c5e4c5ce42651217b97ab9dbc3a9ef7e56393030217cbf4377fd77c0e96b470b"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/equifax-freeze.txt",
+        "sha256": "90315a471a7fc5185217397e11178af8b7d4b427c502dc69d606c0fc05898952"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-07-comparison-run/research/sources/experian-freeze.txt",
+        "sha256": "aefd108860856a1356260a2d7408a4f097058c87b557f1e366c4287026a9836a"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-07-comparison-run/evidence/credit-freeze-vs-fraud-alert/output.json",
+      "sha256": "314c7dd979a8eb1418f49120a714ddefd5428cf43c5d7166ff3cf0a0d6cdc00c"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Does not model bureau website friction, prescreen opt-outs or employment/insurance checks, which the freeze law does not cover.",
+    "publicMethod": "In our internal analysis, we modeled three scenarios from the cited sources using a saved deterministic script; inputs and assumptions are listed beside the table.",
+    "placement": "Top-half section Three Scenarios Compared, repeated in Our Takeaway"
+  },
+  "takeaway": "Freeze for lasting protection, add an alert after a suspected theft; neither stops existing-account fraud.",
+  "exclusions": "No TESTED label or testing claim; finance topics excluded from section G; no individualized advice.",
+  "unknowns": "Bank terms, personal eligibility.",
+  "selectedMedium": "text + comparison table"
+}
