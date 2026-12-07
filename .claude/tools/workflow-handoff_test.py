@@ -519,6 +519,38 @@ class Tests(unittest.TestCase):
         self.assertNotIn('--reuse', res['workerPrepareCommand'])
         self.assertNotIn('old-run-id', res['workerPrepareCommand'])
 
+    def test_auto_seal_does_not_leak_preflight_reuse_across_distinct_actors_in_same_run(self):
+        (self.root / '.claude/content-review-policy.json').write_text(json.dumps({
+            'version': 'risk-review-budget-2026-11-08.1',
+            'siteId': 'fixture',
+            'defaultProfile': 'standard',
+            'minimumProfile': 'standard',
+            'roundLimits': {'light': 1, 'standard': 2, 'high': 3},
+            'releaseAtAuditLimit': True,
+            'canonicalHosts': ['fixture.example'],
+        }))
+        run_dir = self.root / 'reports/search-gap/run-mb'
+        b1_pf = run_dir / 'batch-1/preflight-write'
+        b1_pf.mkdir(parents=True)
+        (b1_pf / 'manifest.json').write_text(json.dumps({
+            'phase': 'write', 'actor': 'sg-writer-b1', 'runId': 'run-mb-1',
+            'contextId': 'ctx-b1', 'contextEpoch': '1',
+            'parts': ['p1'], 'delivered': [1],
+        }))
+        (run_dir / 'readiness.md').write_text('# Ready\n')
+        manifest = run_dir / 'approval-manifest.json'
+        manifest.write_text(json.dumps({
+            'jobId': 'job-mb-1',
+            'actions': [{'id': 'A1', 'bucket': 'create new content', 'target': '/guides/new-one', 'resolved_deliverable': 'text'}],
+        }))
+        res = h.auto_seal(
+            self.root, phase='write', manifest_path=manifest, producer='sg-chart-rev', actor='sg-writer-b2',
+            out_path=run_dir / 'handoff-write-b2.json', readiness_path=run_dir / 'readiness.md',
+        )
+        self.assertNotIn('autoDetectedReuseDir', res)
+        self.assertNotIn('--reuse', res['workerPrepareCommand'])
+        self.assertIn('--actor sg-writer-b2', res['workerPrepareCommand'])
+
     def test_auto_seal_publish_resolves_repair_pending_and_partial_r2_routes(self):
         crp_src = Path(__file__).with_name('content-review-policy.py')
         ren_src = Path(__file__).with_name('rendered-audit.py')
