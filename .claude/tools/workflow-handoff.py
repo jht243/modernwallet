@@ -1166,8 +1166,6 @@ def auto_seal(root, phase, manifest_path, producer, out_path, job_id=None, previ
         pf_cands.extend(sdir.glob(f'preflight-{phase}*'))
         if sdir.parent != reports_root and sdir.name != 'reports':
             pf_cands.extend(sdir.glob(f'*/preflight-{phase}*'))
-    fallback_pf = None
-    fallback_mdoc = None
     for cand in sorted(set(pf_cands), key=lambda p: p.stat().st_mtime if p.exists() else 0):
         mfile = cand / 'manifest.json'
         if mfile.is_file():
@@ -1183,16 +1181,11 @@ def auto_seal(root, phase, manifest_path, producer, out_path, job_id=None, previ
                         if str(hdoc.get('jobId') or '') and str(hdoc.get('jobId')) != resolved_job:
                             continue
                 if actor and str(mdoc.get('actor') or '') != actor:
-                    fallback_pf = cand
-                    fallback_mdoc = mdoc
                     continue
                 prior_preflight = cand
                 prior_mdoc = mdoc
             except Exception:
                 pass
-    if prior_preflight is None and fallback_pf is not None:
-        prior_preflight = fallback_pf
-        prior_mdoc = fallback_mdoc
     next_pf_name = f'preflight-{phase}'
     if (run_parent / next_pf_name).exists():
         idx = 2
