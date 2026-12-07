@@ -373,3 +373,9 @@
 | /guides/trump-accounts/ | 2026-11-30 | 14 | 0/0/0/0/0 | 0 |
 | /trump-account/ | 2026-11-30 | 13 | 0/0/0/0/0 | 0 |
 | /guides/how-to-make-money-with-claude/ | 2026-11-30 | 12 | 0/0/0/0/0 | 0 |
+| / | 2026-12-07 | 14 | 0/0/0/0/0 | 0 |
+| /update-listing | 2026-12-07 | 8 | 0/0/0/0/0 | 0 |
+| /guides/how-to-open-a-trump-account/ | 2026-12-07 | 6 | 0/0/0/0/0 | 0 |
+| /guides/trump-account-worth-it/ | 2026-12-07 | 6 | 0/0/0/0/0 | 0 |
+| /roundup/best-business-bank-accounts | 2026-12-07 | 5 | 0/0/0/0/0 | 0 |
+| /guides/elon-musk-spacex-share-for-kids/ | 2026-12-07 | 4 | 0/0/0/0/0 | 0 |
