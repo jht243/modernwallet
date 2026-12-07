@@ -1,0 +1,115 @@
+{
+  "property_id": "543459487",
+  "data_date": "2026-12-06",
+  "source": "ga4",
+  "top_pages": [
+    {
+      "page": "/",
+      "views": 14,
+      "sessions": 14,
+      "active_users": 14,
+      "clicks": 14
+    },
+    {
+      "page": "/update-listing",
+      "views": 8,
+      "sessions": 8,
+      "active_users": 8,
+      "clicks": 8
+    },
+    {
+      "page": "/guides/how-to-open-a-trump-account/",
+      "views": 6,
+      "sessions": 5,
+      "active_users": 5,
+      "clicks": 6
+    },
+    {
+      "page": "/guides/trump-account-worth-it/",
+      "views": 6,
+      "sessions": 6,
+      "active_users": 5,
+      "clicks": 6
+    },
+    {
+      "page": "/roundup/best-business-bank-accounts",
+      "views": 5,
+      "sessions": 5,
+      "active_users": 5,
+      "clicks": 5
+    },
+    {
+      "page": "/guides/elon-musk-spacex-share-for-kids/",
+      "views": 4,
+      "sessions": 4,
+      "active_users": 4,
+      "clicks": 4
+    },
+    {
+      "page": "/investing/high-yield-savings-calculator/",
+      "views": 3,
+      "sessions": 3,
+      "active_users": 1,
+      "clicks": 3
+    },
+    {
+      "page": "/compare/401k-vs-brokerage-account",
+      "views": 2,
+      "sessions": 2,
+      "active_users": 2,
+      "clicks": 2
+    },
+    {
+      "page": "/compare/403b-vs-401k",
+      "views": 2,
+      "sessions": 2,
+      "active_users": 2,
+      "clicks": 2
+    },
+    {
+      "page": "/compare/chase-freedom-flex-vs-unlimited",
+      "views": 2,
+      "sessions": 2,
+      "active_users": 2,
+      "clicks": 2
+    }
+  ],
+  "top10_pages_total_views": 52,
+  "top10_pages_total_clicks": 52,
+  "channel_split": {
+    "/": {
+      "Direct": 11,
+      "Referral": 3
+    },
+    "/update-listing": {
+      "Direct": 8
+    },
+    "/guides/trump-account-worth-it/": {
+      "Organic Search": 5,
+      "Direct": 1
+    },
+    "/roundup/best-business-bank-accounts": {
+      "Direct": 5
+    },
+    "/guides/elon-musk-spacex-share-for-kids/": {
+      "Direct": 4
+    },
+    "/guides/how-to-open-a-trump-account/": {
+      "Direct": 4,
+      "Organic Search": 1,
+      "Unassigned": 1
+    },
+    "/investing/high-yield-savings-calculator/": {
+      "Organic Search": 3
+    },
+    "/compare/401k-vs-brokerage-account": {
+      "Direct": 2
+    },
+    "/compare/403b-vs-401k": {
+      "Direct": 2
+    },
+    "/compare/chase-freedom-flex-vs-unlimited": {
+      "Direct": 2
+    }
+  }
+}
