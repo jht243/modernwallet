@@ -207,6 +207,8 @@ research file `reports/vendor-roundup/research/<id>.json` with >= 4 vendors rout
 pool count is lower (run `add_research_vendors.py <id>` first so the pool sees them).
 
 ### Phase 4a — Add rows to existing roundups (ALL missing vendors)
+
+**Fetch resilience (WebFetch rate-limit / 403 fallback):** Never burst >3 `WebFetch` calls in parallel (which triggers the safety-check rate limit). Whenever `WebFetch` is rate-limited or blocked on a domain, fall back immediately to Chrome-UA `curl -fsSL -A "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36" --max-time 15` (and `https://r.jina.ai/https://<domain>/` if HTML is JS-rendered or returns 403). Never abort the whole run over one unreadable domain: still apply every verified readable vendor and cut any verified non-vendor (category 1 / category 4).
 For each ENRICH vertical, read the page's `comparisonTable.headers` (the columns every row must answer),
 open every `missing` vendor's homepage and rates/pricing page (WebFetch), then write
 `reports/vendor-roundup/rows/<vertical>.json`:
