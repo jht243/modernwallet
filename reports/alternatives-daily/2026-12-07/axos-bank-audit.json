@@ -1,0 +1,69 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Axos Checking ... provides up to 1.00% APY ... compared to $1,052.50 in the Axos ONE Savings account; table columns 'Axos Checking (1.00% APY)' beside 'Axos ONE Savings (4.21% APY)'; verdict 'checking yields up to 1.00% paired with a 4.21% savings account'",
+   "problem": "Two different Axos products are blended. Axos's own page says the 1.00% promotional APY (base 0.00%) applies only to the product titled 'Axos Checking' and that accounts under any other Axos product are not eligible. The 4.21% savings rate requires the Axos ONE bundle, whose ONE Checking pays only 0.51% boosted (0.00% base) and must meet Option 1 ($1,500 qualifying direct deposits plus $1,500 average daily balance) or Option 2 ($5,000 and $5,000). No single Axos account pairs 1.00% checking with 4.21% savings. The intro, table row, scenario table, still-better-fit and verdict all imply it.",
+   "fix": "Separate the two products everywhere: Axos Checking (1.00% promo with a $1 direct deposit, 0.00% base) and the Axos ONE bundle (0.51% checking, 4.21% savings, 5.00% promo). Remove the 'paired with' wording from the verdict and state Option 2. Interest arithmetic itself is correct.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "- **Deposit qualification rules:** Review the exact direct deposit sum...",
+   "problem": "Rendered HTML shows literal asterisks (**) in the criteria bullet list (confirmed in dist/alternatives/<slug>/index.html as '<li>**Label:** ...'). The list renderer does not parse bold, so readers see raw markdown, which also breaks the no-raw-markup rule.",
+   "fix": "Remove the ** markers from every '- **Label:** text' bullet in chooseSection.body (use 'Label: text'), then rebuild and confirm no literal ** remains in the rendered page.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "(absent from page)",
+   "problem": "Page rule 5 requires 'Who This Is Not For' and 'What Would Change Our Answer' sections. Neither phrase nor an equivalent section exists; only one 'Walk away if' sentence is present.",
+   "fix": "Add a short 'Who This Is Not For' passage and a 'What Would Change Our Answer' passage (naming a concrete price or threshold) inside stillBetterFit.body or chooseSection.body, using fees already on the page.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Sentences 23 to 45 of the body prose (alternatives sections)",
+   "problem": "Sentence-rhythm gate: 23 consecutive sentences are all 15+ words (78 long, 17 medium, 1 short of 96).",
+   "fix": "Vary sentence length through the five provider sections; split the 30+ word sentences.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "provides up to 1.00% APY (intro); 70,000 fee-free ATMs; FDIC insurance coverage",
+   "problem": "APY is used in the meta description, table and intro before any expansion; ATM and FDIC are never expanded.",
+   "fix": "Expand Annual Percentage Yield (APY), Automated Teller Machine (ATM) and Federal Deposit Insurance Corporation (FDIC) on first use.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "adding the 0.79% promotional increase delivers 5.00% on the first $49,999.99 of savings",
+   "problem": "Axos limits the promotion to new customers who open an Axos ONE bundle between October 1, 2026 and February 1, 2027, for the first six statement cycles only, and excludes anyone who held any Axos or UFB Direct account. The page omits the six-cycle limit and the opening window, so 5.00% reads as ongoing.",
+   "fix": "Add 'for the first six statement cycles' and the opening window to this sentence.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "SoFi ... up to 4.40% APY through a limited-time 1.10% promotional boost",
+   "problem": "SoFi's terms limit the 1.10% boost to up to six months for new members, and its rates are stated as 'current as of 10/20/26', earlier than the page's December 7 check date.",
+   "fix": "Add 'for up to six months' and 'rate current as of 10/20/2026 per SoFi'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "FDIC insurance coverage up to $250,000 per depositor; applicants must open both products together",
+   "problem": "Cited Schwab page says only that Investor Checking is FDIC-insured; the $250,000 figure is not on it. The page also says applicants must open both products together, which conflicts with Schwab's 'new or existing Schwab One' and with the page's own 'already hold' wording.",
+   "fix": "Drop the $250,000 figure or cite it from a page that states it; change to 'linked to a new or existing Schwab One account'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F9",
+   "quote": "The following breakdown compares verified yields, account rules, and balance tiers to clarify where your cash fits best.; Moreover, ...; In contrast, ...; Without those qualifying activities, the Axos ONE savings base rate drops up to 1.00%",
+   "problem": "Style: closing intro sentence is page self-reference signposting (banned); 'Moreover' and 'In contrast' are phrasing tells. 'Drops up to 1.00%' is garbled: Axos says the base rate is 'up to 1.00%', so the $802.50 loss is a minimum, not exact. FAQ 1 answers 'which alternatives charge no monthly fees' with two of five providers.",
+   "fix": "Delete the signpost sentence, rewrite the transitions, say 'base rate of up to 1.00% (loss of at least $802.50)', and list all five providers in FAQ 1.",
+   "hard_blocker": false
+  }
+ ]
+}

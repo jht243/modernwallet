@@ -1,0 +1,657 @@
+{
+  "schemaVersion": 1,
+  "query": "What can I use instead of Melio to pay business bills? [verb-only — no PAA, no completions]",
+  "searchQuery": "What can I use instead of Melio to pay business bills?",
+  "contextQueries": [],
+  "publisher": "themodernwallet.com",
+  "bankSha256": "844e3387ef4c23f3bd1907dd3f62af8592ee2341f93d4842edd1c49687c262b4",
+  "experienceSha256": "f434b01c0528011425795dd52369f64413f6794de89191130c700c632f9ca90a",
+  "localExperience": "Read .claude/commands/_experience.md as internal permission context; its named client examples are private and superseded by the local anonymity rule.",
+  "experienceCatalog": {
+    "path": ".claude/commands/_experience-catalog.json",
+    "sha256": "c30a58024d315337815abe52a4065e486d1c0b95869c03ecd91cd934ad743ac6",
+    "recordsSearched": 95
+  },
+  "candidates": [
+    {
+      "record": {
+        "id": "example-035",
+        "publicDescription": "A merchant-cash-advance investment business",
+        "relationship": "Client projects",
+        "topic": "Finance operations",
+        "workSummary": "Accounting engine for merchant-cash-advance data: uploads, validation, journal entries and QuickBooks export. Signed project agreements and sign-off folders are present.",
+        "possibleUses": "Keeping accounting calculations predictable; converting different vendors’ files into consistent QuickBooks entries, with checks and a record of each step.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-037",
+        "publicDescription": "A financial-management and professional-referral business",
+        "relationship": "Client projects",
+        "topic": "Professional referral & client workflows",
+        "workSummary": "A client-intake application and a proposed professional-network search and referral tool. Project code and a referral-tool proposal/invoice trail are present.",
+        "possibleUses": "Client onboarding, controlled-access workflows, referral matching and turning an existing professional network into searchable records.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-038",
+        "publicDescription": "A business advisory firm identifying distressed-company opportunities",
+        "relationship": "Client projects",
+        "topic": "Business-development intelligence",
+        "workSummary": "A distress-intelligence dashboard with a signed engagement, source integrations, company matching, prioritization and contact enrichment.",
+        "possibleUses": "Joining signals about the same company, prioritizing actionable opportunities and using lower-cost data sources.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "Use the exact agreed and delivered work. The engagement letter excludes bankruptcy court-filing monitoring; do not claim that feature from an earlier broader vision.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-039",
+        "publicDescription": "A wellness business selling courses and consultations",
+        "relationship": "Client projects",
+        "topic": "Email marketing & website integration",
+        "workSummary": "A Wix-to-Mailchimp project with a dated work log covering signup forms, redirects, email sequences, campaign scheduling and contact-status reconciliation.",
+        "possibleUses": "Form-to-email reliability, consent-state mismatches, recovery workflows and keeping welcome sequences aligned with purchases.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-040",
+        "publicDescription": "A hospitality business offering nature-based stays",
+        "relationship": "Client projects",
+        "topic": "Hospitality & search growth",
+        "workSummary": "A hospitality website, glamping content, local attraction data and continuing SEO/content work. Present in the active client-update registry.",
+        "possibleUses": "Hospitality SEO, destination content, booking journeys and source-based local guides.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-041",
+        "publicDescription": "An executive managing several businesses",
+        "relationship": "Client projects",
+        "topic": "Executive operations",
+        "workSummary": "An executive dashboard that connects email accounts, sorts messages by business and turns relevant mail into tasks.",
+        "possibleUses": "Multi-business inbox routing, task extraction, separating user accounts and reducing cross-client mix-ups.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-043",
+        "publicDescription": "A membership-based healthcare business",
+        "relationship": "Client projects",
+        "topic": "Healthcare website & acquisition",
+        "workSummary": "A website migration plan and rebuilt site, membership/signup integration and continuing SEO work. Present in the active client-update registry.",
+        "possibleUses": "Migrating a health site, preserving page structure and URLs, connecting signup flows and running content operations.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-044",
+        "publicDescription": "A retreat business with a founder-led brand",
+        "relationship": "Client projects",
+        "topic": "Hospitality & sensitive-topic publishing",
+        "workSummary": "A source-based writing style built from the host’s videos, website content work and local SEO production records.",
+        "possibleUses": "Preserving a founder’s voice, connecting video and written content and maintaining sensitive-topic editorial rules.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-047",
+        "publicDescription": "A CRM consultancy building its own AI writing system",
+        "relationship": "Client projects",
+        "topic": "CRM & branded AI writing",
+        "workSummary": "A writing system using the business’s existing articles to produce drafts in its own style, with a local search-quality checker.",
+        "possibleUses": "Using a business’s past articles to draft in its own style, with repeatable content checks.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-048",
+        "publicDescription": "A community fitness business producing a recurring newsletter",
+        "relationship": "Client projects",
+        "topic": "Community publishing",
+        "workSummary": "A newsletter-building prototype covering brand voice, fitness news, recipes, event recaps, playlists and an approval/assembly workspace.",
+        "possibleUses": "Assembling recurring newsletters from approved material and separating content collection from editorial approval.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-050",
+        "publicDescription": "A private-equity firm evaluating its portfolio companies’ websites",
+        "relationship": "Client projects",
+        "topic": "Private-equity portfolio research",
+        "workSummary": "SEO snapshots, meeting notes and supporting growth case-study material. The inspected notes discuss evaluation and planning; a wider implementation contract was not verified.",
+        "possibleUses": "Portfolio-company search audits, translating findings into business opportunities and evaluating a site-growth program.",
+        "evidenceStatus": "Research delivered; implementation not established",
+        "limits": "Research and sales/discovery work is documented. Do not describe a portfolio-wide implementation as completed.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-051",
+        "publicDescription": "A bowling and entertainment business with a professional sports brand",
+        "relationship": "Client projects",
+        "topic": "Sports & loyalty",
+        "workSummary": "Digital asset marketplace, league-bowler certification, collectibles, loyalty and rewards. the bowling business and the professional bowling brand refer to the same recorded engagement.",
+        "possibleUses": "Sports loyalty, digital ownership, rewards and gamification.",
+        "evidenceStatus": "Existing approved engagement or testimonial",
+        "limits": "Approved description and exact quotes only. Do not add new measurements, dates, performance results or a current operating scale.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-054",
+        "publicDescription": "A gaming business combining digital wallets and rewards",
+        "relationship": "Client projects",
+        "topic": "Gaming & acquisition",
+        "workSummary": "Digital-wallet lead-generation platform using gaming and rewards. Existing public collaboration testimonial.",
+        "possibleUses": "Wallet onboarding, lead generation and gamified acquisition.",
+        "evidenceStatus": "Existing approved engagement or testimonial",
+        "limits": "Approved description and exact quotes only. Do not add new measurements, dates, performance results or a current operating scale.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 1,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-062",
+        "publicDescription": "A gaming business commissioning game development",
+        "relationship": "Client projects",
+        "topic": "Game development",
+        "workSummary": "Approved record identifies a game-development engagement.",
+        "possibleUses": "Game-development implementation, without invented project results.",
+        "evidenceStatus": "Existing approved engagement or testimonial",
+        "limits": "Approved description and exact quotes only. Do not add new measurements, dates, performance results or a current operating scale.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-063",
+        "publicDescription": "A fractional-loan investment business",
+        "relationship": "Client projects",
+        "topic": "Financial services",
+        "workSummary": "Approved record identifies a finance-sector engagement; detailed deliverables are not specified.",
+        "possibleUses": "Finance-sector implementation experience, only at the supported level of detail.",
+        "evidenceStatus": "Existing approved engagement or testimonial",
+        "limits": "Approved description and exact quotes only. Do not add new measurements, dates, performance results or a current operating scale.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-064",
+        "publicDescription": "An entertainment business developing games around licensed brands",
+        "relationship": "Client projects",
+        "topic": "Branded games",
+        "workSummary": "An existing public testimonial describes work building large-scale games based on intellectual property.",
+        "possibleUses": "Branded game development and making game entry easier.",
+        "evidenceStatus": "Existing approved engagement or testimonial",
+        "limits": "Approved description and exact quotes only. Do not add new measurements, dates, performance results or a current operating scale.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 1,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-067",
+        "publicDescription": "A wellness retailer exploring sales and operations automation",
+        "relationship": "Discovery & proposals",
+        "topic": "Wellness business operations",
+        "workSummary": "An August 2026 discovery record discusses lead qualification and integration between Shopify, warehouse systems, accounting and Monday.com.",
+        "possibleUses": "A discovery/planning example for prioritizing automation; no delivered-implementation result established.",
+        "evidenceStatus": "Meeting record; delivery not established",
+        "limits": "Exclude personal/family mail. Do not claim an integration was deployed from the meeting alone.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-086",
+        "publicDescription": "An amusement-industry technology business reviewed for a portfolio investor",
+        "relationship": "Research subjects",
+        "topic": "the private-equity firm portfolio research",
+        "workSummary": "A local SEO snapshot report exists as part of the private-equity firm portfolio-company research.",
+        "possibleUses": "A sourced audit example once its specific findings are extracted and checked.",
+        "evidenceStatus": "Research report found; not a verified direct client",
+        "limits": "Do not present the company as an implementation client or claim our work improved its performance.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-087",
+        "publicDescription": "A healthcare business reviewed for a portfolio investor",
+        "relationship": "Research subjects",
+        "topic": "the private-equity firm portfolio research",
+        "workSummary": "A local SEO snapshot report exists as part of the private-equity firm portfolio-company research.",
+        "possibleUses": "A sourced audit example once its specific findings are extracted and checked.",
+        "evidenceStatus": "Research report found; not a verified direct client",
+        "limits": "Do not present the company as an implementation client or claim our work improved its performance.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-088",
+        "publicDescription": "A mobile-technology services business reviewed for a portfolio investor",
+        "relationship": "Research subjects",
+        "topic": "the private-equity firm portfolio research",
+        "workSummary": "A local SEO snapshot report exists as part of the private-equity firm portfolio-company research.",
+        "possibleUses": "A sourced audit example once its specific findings are extracted and checked.",
+        "evidenceStatus": "Research report found; not a verified direct client",
+        "limits": "Do not present the company as an implementation client or claim our work improved its performance.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-089",
+        "publicDescription": "A medical-staffing business reviewed for a portfolio investor",
+        "relationship": "Research subjects",
+        "topic": "the private-equity firm portfolio research",
+        "workSummary": "A local SEO snapshot report exists as part of the private-equity firm portfolio-company research.",
+        "possibleUses": "A sourced audit example once its specific findings are extracted and checked.",
+        "evidenceStatus": "Research report found; not a verified direct client",
+        "limits": "Do not present the company as an implementation client or claim our work improved its performance.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "fleet-layer3labs",
+        "publicDescription": "Layer3Labs",
+        "relationship": "Fleet sites",
+        "topic": "AI implementation & business software",
+        "workSummary": "AI-tool guides, comparisons, business calculators and automated publishing. Existing growth case-study source data.",
+        "possibleUses": "Automating research and publishing; AI-tool cost modeling; operating a content portfolio.",
+        "evidenceStatus": "Public portfolio + local project",
+        "limits": "This supports experience building and operating the site, not a claim that we personally tested every product or performed the professional service it describes.",
+        "outcomeLeads": [
+          {
+            "metric": "Organic Search sessions",
+            "periods": [
+              "June 2026",
+              "September 2026"
+            ],
+            "values": [
+              655,
+              115644
+            ],
+            "basis": "Existing local case-study data. These are search sessions, not unique people or AI citations. The data alone do not show which change caused the growth."
+          }
+        ],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "fleet-military",
+        "publicDescription": "Rank and Pay",
+        "relationship": "Fleet sites",
+        "topic": "Military benefits",
+        "workSummary": "Military pay, housing allowances, disability and retirement information and tools.",
+        "possibleUses": "Calculations based on official tables; keeping benefits information current.",
+        "evidenceStatus": "Public portfolio + local project",
+        "limits": "This supports experience building and operating the site, not a claim that we personally tested every product or performed the professional service it describes.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "pay"
+      ],
+      "matchSources": {
+        "question": [
+          "pay"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "group-smb-founders",
+        "publicDescription": "Over 50 small business founders and operators across medical, legal, finance, hospitality, real estate, retail, and tech",
+        "relationship": "Unnamed client groups",
+        "topic": "Small business founder finance, investing, cash-flow tradeoffs, bandwidth & career-stage patterns",
+        "workSummary": "Owner-supplied experience (2026-11-25): direct operational, automation, and advisory work with over 50 small business founders and operators across independent doctor's offices, law firms, finance and lending firms, hospitality, construction/HOA boards, wellness/retail, multi-business executives, and tech/gaming companies.",
+        "possibleUses": "Wide-and-deep personal-finance, investing, dividend stocks vs S&P 500 index fund, ETF, tax-drag, retirement, cash-flow, and tool-selection commentary comparing how different business types (such as time-poor high-bracket doctors and lawyers vs. seasonal/lumpy-cash-flow owners vs. multi-business executives) and career/age stages (accumulation-phase founders vs. exit-minded or near-retiree owners) weigh simplicity, cash yield, concentration risk, and total return.",
+        "evidenceStatus": "Approved anonymous group (owner-supplied 2026-11-25)",
+        "limits": "Keep all clients and founders strictly anonymous (never invent client names, fake survey percentages, or unstated portfolio returns). Frame patterns as qualitative operator observations paired with transparent educational math, never individualized investment, tax, or legal advice.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Owner-supplied experience (2026-11-25). State only the approved scale (over 50 small business founders across industries) and grounded qualitative/operational patterns; never invent survey percentages, client identities, or personal investment advice."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "product-slimbooks",
+        "publicDescription": "SlimBooks",
+        "relationship": "Owned apps",
+        "topic": "Bookkeeping",
+        "workSummary": "A local bookkeeping application using bank/card integrations and AI categorization for profit-and-loss and Schedule C summaries.",
+        "possibleUses": "Account selection, transaction categorization and separating business from personal records.",
+        "evidenceStatus": "Local product project",
+        "limits": "Project files establish implementation experience; do not infer customers, adoption or performance. Private personal records and underlying case files remain excluded.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "business"
+      ],
+      "matchSources": {
+        "question": [
+          "business"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    }
+  ],
+  "privateClientContext": [],
+  "instruction": "This catalog is one optional source, not the sole source or a source-count target. Combine as many relevant sources as needed: experience, internal modeling/calculations, actual survey records, primary documents, external research and executed tasks. Verify each claim, retain its own evidence basis and record actual sources in sourceArtifacts. No relevant case means use other supported sources, not force a case or stop. Never publish client identities or searchable testimonial text; preserve local exclusions and the terminal no-addition branch."
+}

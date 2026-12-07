@@ -8764,5 +8764,412 @@
         "href": "/compare/"
       }
     ]
+  },
+  {
+    "slug": "melio",
+    "product": "Melio",
+    "officialUrl": "https://melio.com/",
+    "title": "Melio Alternatives 2026: Pricing and Fees Compared",
+    "h1": "Melio Alternatives 2026: Pricing and Fees Compared",
+    "metaDescription": "Compare Melio alternatives including BILL, Ramp, Mercury, Brex, and Airwallex on bill pay fees, monthly plans, and ACH payment costs.",
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "intro": "BILL, Ramp, Mercury, Brex and Airwallex are alternatives to [Melio](https://melio.com/) for paying business bills. Melio's Go (free) plan is limited to one user. It includes 5 free Automated Clearing House (ACH) payments each month and charges $0.50 for each one after that, which is $27.50 for 60 payments.\n\nBILL charges a monthly per-user fee plus a fee per transaction. Ramp, a corporate spend platform, and Mercury, a business bank account, include domestic bill payments without a per-payment software fee.\n\nThe right setup depends on three things. They are your monthly invoice volume, the number of people who need approval permissions, and whether you want to keep your current business checking account or run payments through a card or banking product.",
+    "tableTitle": "Melio and Alternatives: 2026 Fee and Plan Comparison",
+    "tableNote": "Fees and prices from each provider's own website, checked December 7, 2026.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Melio",
+        "pricing": "Go (free) plan $0/mo, one user (5 free ACH, then $0.50); Core $25/mo (20 free ACH) ($20 annual); Boost $55/mo (50 free ACH) ($44 annual); Unlimited $80/mo ($64 annual)",
+        "bestFit": "owners who want to pay vendors from an existing bank account without moving it",
+        "subject": true
+      },
+      {
+        "product": "BILL",
+        "pricing": "Essentials $49/user/mo plus $0.59 per ACH; Team $65/user/mo; Corporate $89/user/mo; Enterprise by quote",
+        "bestFit": "teams that want accounts payable software with 2-way accounting sync on higher plans"
+      },
+      {
+        "product": "Ramp",
+        "pricing": "Free plan $0/user/mo; Plus $15/user/mo (20% off annual) plus platform fee; Enterprise by quote",
+        "bestFit": "businesses that will also run corporate cards and spend management on one platform"
+      },
+      {
+        "product": "Mercury",
+        "pricing": "Mercury plan $0/mo; Plus $29.90/mo billed annually (15% off the $35 monthly rate); Books $35/mo and Payroll $100/mo + $50/person waived until Dec 31, 2026",
+        "bestFit": "owners who also want a business bank account with bill pay included"
+      },
+      {
+        "product": "Brex",
+        "pricing": "Essentials $0/user/mo; Premium $12/user/mo; Enterprise by quote; per-payment bill pay fees not listed on pricing page",
+        "bestFit": "startups that want cards, travel and bill pay under one platform"
+      },
+      {
+        "product": "Airwallex",
+        "pricing": "Explore $0/user/mo with domestic and international bill pay; Grow $12/user/mo plus platform fee; Accelerate by quote; foreign exchange 0.5% above interbank rates on major currencies, 1% on others",
+        "bestFit": "businesses paying overseas vendors from multi-currency accounts"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose a Melio Alternative",
+      "body": "In our internal cost modeling across three scenarios, total monthly software and domestic payment costs vary based on transaction counts and seat pricing.\n\n| Workload Scenario | Melio | BILL | Ramp | Mercury |\n| :--- | :--- | :--- | :--- | :--- |\n| 20 ACH payments a month, 1 user | $7.50/mo | $60.80/mo | $0.00/mo | $0.00/mo |\n| 60 ACH payments a month, 1 user | $27.50/mo | $84.40/mo | $0.00/mo | $0.00/mo |\n| 150 ACH payments a month, 1 user | $72.50/mo | $137.50/mo | $0.00/mo | $0.00/mo |\n\nFor 20 ACH payments a month, Melio's Go (free) plan costs $7.50. That is 15 billable payments at $0.50 after the 5 free ones. BILL Essentials costs $60.80 for the same volume, which is a $49 seat fee plus 20 payments at $0.59. Ramp and Mercury charge $0.00.\n\nAt 60 payments, Melio totals $27.50 and BILL Essentials totals $84.40. At 150 payments, Melio totals $72.50 and BILL Essentials totals $137.50, which is the $49 seat fee plus $88.50 in payment fees.\n\nWalk away if you send fewer than 165 ACH payments a month and are weighing Melio's Unlimited plan. At $80 a month it only beats the Free plan above 165 payments. Billed annually at $64, it breaks even at 133 payments. Ramp and Mercury charge $0 in recurring platform fees for standard domestic ACH.\n\nWho this is not for: anyone who sends more than 165 ACH payments a month, needs several approvers on Melio's Free plan, which is limited to one user, or wants every payment in one banking product. Melio's Core plan at $25 a month includes 20 free ACH payments and Boost at $55 a month includes 50, with $10 a month for each extra user, so a small team can pay more than the one-user table shows.\n\nWhat would change our answer: Melio raising its $0.50 per-payment fee, Ramp or Mercury adding a per-payment fee, or BILL cutting its $49 per-user Essentials price would move these break-even points.\n\nWhen comparing options, weigh three criteria:\n\n- Software subscription versus transaction fees: Some platforms charge a monthly rate per seat plus per-item charges. Others omit base subscription fees.\n- Bank account portability: Standalone bill pay software connects to an existing commercial checking account without disrupting your banking setup, while Mercury and Ramp run fee-free payments through accounts you open with them.\n- Card funding surcharges: Paying business bills with a credit card incurs a 2.9% fee on both Melio and BILL, which is $290 on a $10,000 vendor invoice.\n\nReaders who also wait on customer invoices can cost that side with the [free financial calculators](/calculators/) and the [factoring fee calculator](/invoice-factoring/factoring-fee-calculator/)."
+    },
+    "alternatives": [
+      {
+        "heading": "BILL",
+        "body": "BILL is an accounts payable platform with tiered subscription pricing. Published pricing for BILL begins at $49 per user per month on the Essentials plan, moving to $65 per user per month on Team, $89 per user per month on Corporate, and custom pricing on Enterprise. Domestic ACH payments cost $0.59 each, and mailed paper checks cost $1.99. Instant payments carry a 1.0% charge with a $9.99 minimum and $100 maximum. Pay faster ACH costs $11.99, credit card payments carry a 2.9% fee, and international wires in U.S. dollars (USD) cost $19.99. BILL offers a free tier that covers corporate cards and expense management, but bill pay features require a paid subscription.\n\nBILL fits teams that want accounts payable software with two-way accounting synchronization on higher plans. Handling 60 ACH payments with one user costs $84.40 a month on BILL Essentials, which is $49 plus 60 payments at $0.59. Melio's Go plan costs $27.50 for the same 60, which is 5 free plus 55 at $0.50. Over 12 months, this represents $1,012.80 on BILL Essentials versus $330.00 on Melio Free."
+      },
+      {
+        "heading": "Ramp",
+        "body": "Ramp is a spend management platform that provides accounts payable and corporate cards. Ramp provides a Free plan at $0 per user per month that includes accounts payable via ACH, card, check, and wire, alongside approval workflows and unlimited corporate cards. The Free plan includes free domestic wires and same-day ACH via its Bill Pay tool. Ramp also publishes a Plus plan at $15 per user per month (with a 20% discount when billed annually) plus an additional platform fee scaled to team size, with Enterprise tiers available by custom quote.\n\nRamp fits businesses that want to run corporate cards and spend management alongside bill pay on a unified platform. At 20, 60 and 150 ACH payments, Ramp costs $0.00 a month on its Free plan, against $7.50, $27.50 and $72.50 on Melio. Ramp charges $0 for ACH bill pay but runs it through its own accounts. Melio pays vendors from an existing bank account without moving it."
+      },
+      {
+        "heading": "Mercury",
+        "body": "Mercury offers a business bank account with built-in bill pay tools. The core Mercury plan costs $0 per month and includes unlimited bill payments, free ACH transactions, free wire transfers, free real-time payments, and USD check disbursements. For teams seeking specialized workflows, Mercury Plus costs $29.90 per month billed annually (15% off the $35 monthly rate). Mercury Books ($35 per month) and Mercury Payroll ($100 per month plus $50 per person) have fees waived until Dec 31, 2026.\n\nMercury fits owners who want bill pay built into their business checking and savings account. At volumes of 20, 60, and 150 payments per month, Mercury's platform cost remains $0.00, whereas Melio Free incurs $7.50, $27.50, and $72.50 respectively. Mercury runs bill pay through its own accounts. Melio lets owners pay vendors from an existing bank account without moving it."
+      },
+      {
+        "heading": "Brex",
+        "body": "Brex provides corporate cards, travel booking, and bill pay under one platform. Brex offers an Essentials plan at $0 per user per month that includes bill pay, employee reimbursements, global card acceptance, a single local card program, local currency wires, accounting integrations, and travel booking. Brex limits Essentials to two business entities. Brex publishes a Premium plan at $12 per user per month, which introduces dynamic expense review chains, customizable expense policies, and multi-entity architecture, while Enterprise plans require a custom quote. Specific per-payment bill pay fees are not listed on the public pricing page.\n\nBrex fits startups that want cards, travel and bill pay under one platform. Melio publishes explicit fees across all tiers. The Go plan is $0 with 5 included ACH payments. Core is $25 ($20 billed annually), Boost is $55 ($44 billed annually), and Unlimited is $80 ($64 billed annually)."
+      },
+      {
+        "heading": "Airwallex",
+        "body": "Airwallex provides multi-currency accounts holding 20+ currencies, unlimited multi-currency corporate cards, and free batch transfers to 120+ countries. Its Explore plan costs $0 per user per month with domestic and international bill pay, AI coding, and sync for Xero and QuickBooks, listing no per-payment bill pay fee. Higher tiers include Grow at $12 per user per month plus a platform fee based on team size, while Accelerate is by quote.\n\nForeign exchange (FX) carries a markup of 0.5% above interbank rates for major currencies and 1% for others. Airwallex fits teams paying cross-border invoices across multiple currencies and sending batch transfers. For domestic bill pay, Melio publishes US fees of $0.50 per ACH after 5 free payments each month on its Free plan.\n\nMelio also charges a flat $20 fee for international ACH payments. Teams weighing cross-border capabilities against domestic payables can evaluate other providers through [Airwallex alternatives](/alternatives/airwallex/)."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Melio Is Still the Better Fit",
+      "body": "Melio fits owners who want to pay vendors from an existing bank account without moving it.\n\nMelio's Go (free) plan is limited to one user. It carries no base monthly fee, includes 5 free ACH payments every month, and bills additional domestic ACH payments at $0.50 each. Standard check delivery costs $1.50, and domestic wires cost $10. International ACH payments cost a flat $20. Melio also provides free ACH invoicing and accounts receivable tools, so small firms can collect customer payments alongside vendor payments.\n\nPaying for 20 ACH transfers in a given month costs $7.50 on Melio Free, whereas BILL Essentials costs $60.80 for 20 ACH payments ($49 per user plus $0.59 per ACH).\n\nThe Core plan at $25 a month adds 20 free ACH payments, and Boost at $55 a month adds 50. Both charge $10 a month for each extra user."
+    },
+    "verdict": "Melio fits owners who want to pay vendors from an existing bank account without moving it. Melio's Go plan includes 5 ACH payments monthly and charges $0.50 per transfer after that, totaling $27.50 monthly for 60 payments. BILL fits teams that want accounts payable software with two-way accounting sync on higher plans, starting at $49 per user monthly plus $0.59 per ACH ($84.40 monthly for 60 payments). Ramp and Mercury fit businesses willing to run payments through a corporate card platform or a business bank account, with $0 domestic ACH fees. To compare your own volume, start with the [free financial calculators](/calculators/).",
+    "faqs": [
+      {
+        "question": "What is the cheapest way to send 20 ACH business payments a month?",
+        "answer": "Sending 20 domestic ACH payments costs $0.00 in software and payment fees on Ramp's Free plan or Mercury's core banking plan. On Melio's Free plan, 20 ACH payments cost $7.50 per month, calculated as 5 free payments plus 15 billable transfers at $0.50 each. On BILL Essentials, 20 payments cost $60.80 per month, reflecting a $49 user fee plus 20 transactions at $0.59 each."
+      },
+      {
+        "question": "How much does Melio charge for credit card payments?",
+        "answer": "Melio charges a 2.9% fee when a business funds a vendor payment using a credit card. On a $10,000 vendor invoice, this processing fee equals $290. BILL charges the identical 2.9% fee for credit-card-funded bill disbursements."
+      },
+      {
+        "question": "When does Melio Unlimited cost less than Melio Free?",
+        "answer": "Melio Unlimited costs $80 per month ($64 per month when billed annually) and provides unlimited ACH payments and unlimited user seats. Melio Free provides 5 free ACH payments monthly and charges $0.50 per payment thereafter. Based on per-transaction charges, the $80 monthly Unlimited plan becomes cheaper than the Free plan once monthly volume exceeds 165 ACH payments."
+      },
+      {
+        "question": "Does BILL offer a free plan for bill pay?",
+        "answer": "BILL provides a free tier that covers corporate cards and basic expense tracking, but it does not support bill pay capabilities. Managing accounts payable on BILL requires a paid subscription starting at the Essentials plan for $49 per user per month, plus $0.59 for each domestic ACH payment."
+      },
+      {
+        "question": "What fees does Melio charge for checks and wires?",
+        "answer": "Melio charges $1.50 for standard mailed paper checks, $20 for fast checks, and $50 for overnight delivery. Domestic wires cost $10 per transfer, international ACH costs a flat $20, and instant bank transfers or same-day ACH carry a 1% fee capped at a maximum of $75."
+      }
+    ],
+    "related": [
+      {
+        "label": "Bill Alternatives",
+        "href": "/alternatives/bill/"
+      },
+      {
+        "label": "Ramp Alternatives",
+        "href": "/alternatives/ramp/"
+      },
+      {
+        "label": "Mercury Alternatives",
+        "href": "/alternatives/mercury/"
+      },
+      {
+        "label": "Brex Alternatives",
+        "href": "/alternatives/brex/"
+      },
+      {
+        "label": "Airwallex Alternatives",
+        "href": "/alternatives/airwallex/"
+      },
+      {
+        "label": "Factoring Fee Calculator",
+        "href": "/invoice-factoring/factoring-fee-calculator/"
+      }
+    ]
+  },
+  {
+    "slug": "axos-bank",
+    "product": "Axos Bank",
+    "officialUrl": "https://www.axosbank.com/",
+    "title": "Axos Bank Alternatives 2026: Rates and Fees Compared",
+    "h1": "Axos Bank Alternatives: Rates and Fees Compared",
+    "metaDescription": "Axos Bank alternatives for checking and savings compared on Annual Percentage Yield (APY), fees, Automated Teller Machine (ATM) access and deposit rules.",
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "intro": "Capital One 360 Checking, SoFi, Charles Schwab Bank, Fidelity Cash Management, and LendingClub are Axos Bank alternatives for checking and savings. Axos Checking charges $0 in monthly maintenance, overdraft, and opening fees. It lists up to 1.00% Annual Percentage Yield (APY) in a statement cycle with direct deposits of at least $1, which is $250 a year on $25,000.\n\n[Axos Bank](https://www.axosbank.com/) is a separate product from its Axos ONE bundle. Axos ONE Savings lists a 4.21% boosted APY, or $1,052.50 a year on $25,000, while SoFi lists 3.30%, or $825. Axos's top rates need monthly deposit and balance thresholds, and its Automated Teller Machine (ATM) fee reimbursements cover domestic withdrawals only.\n\nAlternatives offer comparable yields or wider ATM access without those thresholds. The table below lists published terms, and the sections after it work through each provider.",
+    "tableTitle": "Axos Bank and Alternative Accounts at a Glance",
+    "tableNote": "Fees and prices from each provider's own website, checked December 7, 2026.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Axos Bank",
+        "pricing": "$0 monthly fee; 1.00% checking APY with $1 direct deposit; Axos ONE savings up to 4.21% boosted APY with $1,500 direct deposit and checking balance",
+        "bestFit": "savers who want a no-fee checking account plus a high-rate savings account at one bank",
+        "subject": true
+      },
+      {
+        "product": "Capital One 360 Checking",
+        "pricing": "$0 monthly fee; tiered balance interest; 70,000+ fee-free ATMs",
+        "bestFit": "people who want a no-fee account with 70,000+ fee-free ATMs and in-person cafes"
+      },
+      {
+        "product": "SoFi",
+        "pricing": "$0 monthly fee; 3.30% savings APY with direct deposit; up to 4.40% APY with limited-time 1.10% boost",
+        "bestFit": "people who will route direct deposit to one app for checking and savings"
+      },
+      {
+        "product": "Charles Schwab Bank",
+        "pricing": "$0 monthly fee; $0 foreign transaction fees; unlimited worldwide ATM fee rebates",
+        "bestFit": "investors who already hold or want a Schwab One brokerage account"
+      },
+      {
+        "product": "Fidelity Cash Management",
+        "pricing": "$0 monthly fee; $0 foreign debit transaction fees; unlimited global ATM fee reimbursements",
+        "bestFit": "investors who want a checking-style account inside a Fidelity brokerage relationship"
+      },
+      {
+        "product": "LendingClub",
+        "pricing": "4.20% savings APY with $250 in deposits per evaluation period, otherwise 3.00%; checking with no fees or minimums",
+        "bestFit": "savers who want a 4.20% savings APY with a lower $250 deposit hurdle"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose an Axos Bank Alternative",
+      "body": "In our internal cost modeling across three scenarios, we calculated annual interest on $5,000, $25,000, and $100,000 balances. The Axos Checking and Axos ONE columns are separate products, not a pair.\n\n| Scenario Balance | Axos Checking (1.00% APY) | Axos ONE Savings (4.21% APY) | SoFi Savings (3.30% APY) | LendingClub Savings (4.20% APY) |\n| :--- | :--- | :--- | :--- | :--- |\n| Scenario 1: $5,000 cash balance | $50.00 | $210.50 | $165.00 | $210.00 |\n| Scenario 2: $25,000 cash balance | $250.00 | $1,052.50 | $825.00 | $1,050.00 |\n| Scenario 3: $100,000 cash balance | $1,000.00 | $4,210.00 | $3,300.00 | $4,200.00 |\n\nAll quoted yields are variable and need monthly qualifications. Axos Checking pays 1.00% only with a direct deposit of at least $1 per statement cycle, and its base rate is 0.00%. Axos says other Axos products do not qualify for that rate.\n\nAxos ONE is the bundle. Its checking pays 0.51% and its savings pays 4.21% on balances up to $249,999.99 (3.50% above that). Option 1 needs $1,500 in monthly qualifying direct deposits and a $1,500 average daily checking balance. Option 2 needs $5,000 in monthly qualifying deposits and a $5,000 average daily balance. Without them, the savings base rate is up to 1.00%.\n\nSoFi pays 3.30% on savings with an eligible direct deposit. LendingClub pays 4.20% when the account receives at least $250 in deposits per evaluation period.\n\nWalk away if your monthly cash flow cannot sustain the $1,500 direct deposit and $1,500 daily checking balance that Axos ONE needs. Axos says its base savings rate is up to 1.00%, which cuts annual interest on $25,000 from $1,052.50 to at most $250. That is a loss of at least $802.50. LendingClub's 4.20% needs only $250 in deposits per evaluation period.\n\nBefore picking a provider, model your projected growth using our [savings goal calculator](/investing/savings-goal-calculator/), then compare a fixed-term option with the [CD calculator](/cd-calculator/) and the [compound interest calculator](/investing/compound-interest-calculator/).\n\nWho this is not for: savers with more than $249,999.99 in one account, because Axos pays 3.50% above that cap, and anyone who wants a branch counter, because Axos is an online bank. Capital One offers cafes for in-person help.\n\nWhat would change our answer: Axos dropping the $1,500 deposit threshold, SoFi or LendingClub moving their published 3.30% and 4.20% rates by a full point, or Axos ending the 5.00% new-customer promotion would shift the ranking of yields above.\n\nWhen evaluating these options, review four practical criteria:\n\n- Deposit qualification rules: Review the exact direct deposit sum required each month. While Axos Bank requires $1,500 in monthly direct deposits and a $1,500 average daily checking balance for its top yield, LendingClub asks for $250 in deposits per evaluation period.\n- ATM network access and fee rebates: Axos Bank provides unlimited domestic ATM fee reimbursements across 95,000+ ATMs. Charles Schwab Bank and Fidelity provide unlimited worldwide ATM fee rebates, while Capital One provides access to over 70,000 fee-free ATMs.\n- Balance caps on top yields: Axos ONE pays its 4.21% boosted rate on the first $249,999.99, shifting to 3.50% above that threshold. Verify whether an account drops its rate after reaching a certain balance tier.\n- Brokerage integration: Accounts from Charles Schwab Bank and Fidelity are offered alongside brokerage relationships."
+    },
+    "alternatives": [
+      {
+        "heading": "Capital One 360 Checking: Fee-Free Network and In-Person Cafes",
+        "body": "Capital One 360 Checking is an online account with access to Capital One Cafes. The account charges $0 in monthly service fees, requires no minimum opening deposit, and levies no overdraft fees, with an optional no-fee overdraft coverage feature. Account holders can use more than 70,000 fee-free Capital One, MoneyPass, and Allpoint ATMs nationwide.\n\nCapital One tiers its checking interest across balances of $0 to $9,999.99, $10,000 to $24,999.99, $25,000 to $49,999.99, $50,000 to $99,999.99, and $100,000 or more. Its checking rate depends on the balance tier and is listed on its own page. The account fits people who want a no-fee account with 70,000+ fee-free ATMs and in-person cafes.\n\nCapital One 360 falls short of Axos Bank on out-of-network ATMs and on a single published checking rate. Axos reimburses domestic out-of-network ATM fees without limit. Capital One offers its 70,000+ fee-free network. Axos Checking lists 1.00% APY with a $1 direct deposit, while Capital One lists its rate by balance tier."
+      },
+      {
+        "heading": "SoFi: Checking and Savings in a Single Direct-Deposit App",
+        "body": "SoFi delivers checking and savings inside a single app. The account charges $0 in account, service, or maintenance fees. Fees apply to outgoing wire transfers, Instant Transfers, and global remittances.\n\nSoFi pays a 3.30% savings APY when you establish an eligible direct deposit or deposit $5,000 every 31 days. New members can earn up to 4.40% APY through a 1.10% boost that SoFi limits to up to six months, with rates current as of 10/20/2026 per SoFi. On a $25,000 savings balance, the standard 3.30% APY yields $825.00 in annual interest, while a $100,000 balance earns $3,300.00. For a smaller $5,000 deposit, the account generates $165.00 per year. SoFi fits people who route their primary paycheck directly into one mobile app to manage everyday spending and cash reserves together.\n\nSoFi falls short of Axos Bank on ongoing yield. Axos ONE Savings pays a boosted 4.21% APY on the first $249,999.99 with qualifying deposits. That earns $1,052.50 a year on $25,000, which is $227.50 more than SoFi's standard $825.00. Axos Bank reimburses domestic ATM fees, while SoFi charges fees on outgoing wires, Instant Transfers, and global remittances."
+      },
+      {
+        "heading": "Charles Schwab Bank: Investor Checking with Global ATM Rebates",
+        "body": "Charles Schwab Bank offers its Investor Checking account for investors who already hold or want a Schwab One brokerage account. The account carries $0 in monthly service fees, requires no minimum balance, and charges no overdraft fees. The account also waives all foreign transaction fees on international debit card purchases and cash withdrawals. Schwab describes the account as insured by the Federal Deposit Insurance Corporation (FDIC).\n\nSchwab Investor Checking rebates unlimited ATM fees on cash withdrawals worldwide. The account fits investors who already hold or want a Schwab One brokerage account.\n\nCharles Schwab Bank falls short of Axos Bank on availability. Schwab Investor Checking is offered only as a linked account alongside a new or existing Schwab One brokerage account. The brokerage account has no minimum balance requirement."
+      },
+      {
+        "heading": "Fidelity Cash Management: Brokerage Flexibility with Worldwide Rebates",
+        "body": "Fidelity Cash Management is an account offered by Fidelity, which is not a bank. Banking services are provided through Leader Bank, member FDIC. The account carries $0 in monthly account maintenance fees and no foreign debit transaction fees. It includes fee-free checkwriting, online bill pay, direct deposit, and a Fidelity debit card.\n\nThe account provides unlimited global ATM fee reimbursements for debit card cash withdrawals. Interest rates are not stated on the overview page. The account fits investors who want a checking-style account inside a Fidelity brokerage relationship.\n\nFidelity Cash Management falls short of Axos Bank on published rates. Fidelity is not a bank and provides banking services through Leader Bank, whereas Axos Bank is a bank. Axos publishes cash rates such as 1.00% on Axos Checking and 4.21% on Axos ONE savings. Fidelity's overview page states no interest rate."
+      },
+      {
+        "heading": "LendingClub: High-Yield Savings with Lower Monthly Requirements",
+        "body": "LendingClub provides checking with no fees or minimums alongside its LevelUp Savings account. The savings tier yields 4.20% APY on the full balance when an account receives at least $250 in deposits during the evaluation period, dropping to a standard 3.00% APY otherwise. At the 4.20% rate, annual interest reaches $210 on $5,000, $1,050 on $25,000, and $4,200 on $100,000.\n\nThis structure fits savers who can deposit $250 each evaluation period using any deposit method, as interest payments, credits, and bonuses do not qualify. Accounts earn the 4.20% rate from opening until the first evaluation period in the third statement cycle without requiring a minimum opening deposit.\n\nLendingClub falls short of Axos ONE by a small margin. Axos ONE pays 4.21% APY on savings up to $249,999.99. On $25,000, LendingClub earns $1,050 a year, which is $2.50 less than Axos ONE's $1,052.50. Axos Checking also pays up to 1.00% APY with a $1 direct deposit and reimburses domestic ATM fees across 95,000 or more ATMs."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Axos Bank Is Still the Better Fit",
+      "body": "Axos Bank fits depositors who want checking and savings housed together at one institution while meeting specific monthly activity thresholds. Qualifying for the boosted rates requires at least $1,500 in monthly direct deposits alongside a $1,500 average daily checking balance. Meeting both requirements earns a 4.21% boosted APY on the first $249,999.99 of savings balances through the Axos ONE bundle.\n\nThis setup also fits new customers. Those who open an Axos ONE bundle between October 1, 2026 and February 1, 2027, and have never held an Axos or UFB Direct account, can add a 0.79% promotional increase for 5.00% on the first $49,999.99 of savings for the first six statement cycles. At the boosted 4.21% savings rate, a balance of $25,000 earns $1,052.50 in annual interest. That return structure fits savers who keep cash reserves in a single bank rather than splitting deposits across separate providers.\n\nAxos Checking also fits account holders who want unlimited domestic ATM fee reimbursements across a network of 95,000+ ATMs. Axos Checking carries a $0 monthly maintenance fee and pays 1.00% APY in any statement cycle with direct deposits of at least $1. Those account terms fit people seeking an everyday checking account that charges no minimum balance, opening, or overdraft fees."
+    },
+    "verdict": "Capital One 360 Checking fits depositors who value access to over 70,000 fee-free ATMs and physical Capital One Cafes. SoFi fits customers who want checking and high-yield savings grouped in one direct-deposit application earning 3.30% APY. Charles Schwab Bank and Fidelity Cash Management fit investors and international travelers requiring worldwide ATM fee rebates and zero foreign transaction fees. LendingClub fits savers who want 4.20% APY with $250 in deposits per evaluation period. Axos Bank fits depositors who want either Axos Checking at up to 1.00% APY or the Axos ONE bundle with 4.21% savings APY, plus unlimited domestic ATM refunds.",
+    "faqs": [
+      {
+        "question": "Which Axos Bank alternatives charge no monthly checking fees?",
+        "answer": "Capital One 360 Checking, SoFi, LendingClub, and Fidelity Cash Management charge no monthly fees on the pages checked, and Charles Schwab Bank Investor Checking charges no monthly service fees. Capital One fits people who want 70,000+ fee-free ATMs and in-person cafes. Schwab fits people who want unlimited worldwide ATM fee rebates and no foreign transaction fees, though it requires a linked Schwab One brokerage account."
+      },
+      {
+        "question": "How does SoFi compare to Axos Bank for savings interest?",
+        "answer": "SoFi pays 3.30% APY on savings with an eligible direct deposit, which earns $825 annually on a $25,000 balance. Axos ONE Savings pays a boosted 4.21% APY on balances up to $249,999.99 when you meet the Option 1 test of $1,500 in monthly deposits and a $1,500 average daily checking balance, earning $1,052.50 annually on $25,000."
+      },
+      {
+        "question": "Do any Axos Bank alternatives offer unlimited ATM fee reimbursements?",
+        "answer": "Charles Schwab Bank and Fidelity Cash Management both provide unlimited ATM fee reimbursements globally with no foreign transaction fees. Axos Bank provides unlimited ATM fee reimbursements exclusively on domestic withdrawals, while Capital One 360 Checking provides 70,000+ fee-free partner network ATMs."
+      },
+      {
+        "question": "Does Capital One 360 Checking charge monthly account maintenance fees?",
+        "answer": "Capital One 360 Checking charges $0 in monthly maintenance fees and has no minimum balance requirement. It also provides fee-free access to 70,000+ Capital One, MoneyPass, and Allpoint ATMs."
+      },
+      {
+        "question": "What deposit requirements does LendingClub have for its high-yield savings?",
+        "answer": "LendingClub pays 4.20% APY on savings balances when you deposit at least $250 per evaluation period. This requirement is lower than the $1,500 monthly direct deposit and $1,500 checking balance required by Axos ONE to earn its 4.21% boosted APY."
+      }
+    ],
+    "related": [
+      {
+        "label": "Axos Bank Review",
+        "href": "/guides/axos-bank-review/"
+      },
+      {
+        "label": "Savings Goal Calculator",
+        "href": "/investing/savings-goal-calculator/"
+      },
+      {
+        "label": "CD Calculator",
+        "href": "/cd-calculator/"
+      },
+      {
+        "label": "Compound Interest Calculator",
+        "href": "/investing/compound-interest-calculator/"
+      },
+      {
+        "label": "Capital One 360 Alternatives",
+        "href": "/alternatives/capital-one-360/"
+      },
+      {
+        "label": "Charles Schwab Alternatives",
+        "href": "/alternatives/charles-schwab/"
+      },
+      {
+        "label": "Fidelity Alternatives",
+        "href": "/alternatives/fidelity/"
+      },
+      {
+        "label": "Checking vs. Savings Account",
+        "href": "/compare/checking-vs-savings-account/"
+      }
+    ]
+  },
+  {
+    "slug": "rippling",
+    "product": "Rippling",
+    "officialUrl": "https://www.rippling.com/",
+    "title": "Rippling Alternatives: Payroll and HR Costs Compared",
+    "h1": "Rippling Alternatives for Payroll and HR Software",
+    "metaDescription": "Compare Rippling alternatives like Gusto, OnPay and Justworks on published per-person payroll prices at 5, 25 and 75 employees.",
+    "published": "2026-12-07",
+    "updated": "2026-12-07",
+    "intro": "Gusto, OnPay, Justworks, Deel, ADP, and Paychex are alternatives to [Rippling](https://www.rippling.com/). Rippling publishes no standard rate card and requires a sales quote, while Gusto Simple charges a $49 monthly base fee plus $6 per worker, which is $199 each month for 25 people.\n\nRippling bundles human resources (HR), benefits administration, payroll, global payroll, and information technology (IT) and device management under one quote. The alternatives below split those products up, and some add a Professional Employer Organization (PEO) or Employer of Record (EOR) service.\n\nThe right choice depends on whether you employ people in one state, hire overseas contractors, or need IT and device management. The table lists published base rates and per-worker fees.",
+    "tableTitle": "Rippling vs. Payroll and HR Alternatives",
+    "tableNote": "Fees and prices from each provider's own website, checked December 7, 2026.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Rippling",
+        "pricing": "Quote-based; no public price",
+        "bestFit": "teams that want payroll, HR and IT priced as one quote",
+        "subject": true
+      },
+      {
+        "product": "Gusto",
+        "pricing": "Simple is $49/mo plus $6/person; Plus is $80/mo plus $12/person; Premium is $180/mo plus $22/person",
+        "bestFit": "small teams that want published per-person payroll prices"
+      },
+      {
+        "product": "OnPay",
+        "pricing": "Payroll Essentials is $49/mo base plus $6/worker/mo",
+        "bestFit": "small teams that want one flat base plus a per-worker fee"
+      },
+      {
+        "product": "Justworks",
+        "pricing": "Payroll is $50/mo base plus $8/employee/mo; PEO Basic is $79/employee/mo",
+        "bestFit": "teams that want payroll with the option to move to a PEO later"
+      },
+      {
+        "product": "Deel",
+        "pricing": "Contractors from $49/mo; US PEO from $125/employee/mo; EOR from $599/employee/mo",
+        "bestFit": "teams hiring contractors or employees in other countries"
+      },
+      {
+        "product": "ADP",
+        "pricing": "Quote-based; no public price",
+        "bestFit": "owners who want a large provider and a salesperson-built quote"
+      },
+      {
+        "product": "Paychex",
+        "pricing": "Quote-based; no public price",
+        "bestFit": "owners who want quotes for payroll, PEO and insurance from one provider"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose a Rippling Alternative",
+      "body": "In our internal cost modeling across three scenarios, we calculated the total monthly and annual software fees across published standard entry tiers.\n\n| Workload Scenario | Gusto | OnPay | Justworks | Rippling |\n| :--- | :--- | :--- | :--- | :--- |\n| 5 employees | $79.00/mo ($948/yr) | $79.00/mo ($948/yr) | $90.00/mo ($1,080/yr) | Quote-based; no public price |\n| 25 employees | $199.00/mo ($2,388/yr) | $199.00/mo ($2,388/yr) | $250.00/mo ($3,000/yr) | Quote-based; no public price |\n| 75 employees | $499.00/mo ($5,988/yr) | $499.00/mo ($5,988/yr) | $650.00/mo ($7,800/yr) | Quote-based; no public price |\n\nThis model uses entry-tier payroll prices for domestic teams without add-on modules. Gusto Simple and OnPay Payroll Essentials give identical totals: $79 a month for 5 employees, $199 for 25, and $499 for 75.\n\nJustworks Payroll has a higher $50 base fee and an $8 per-person charge. That gives $90 a month for 5 employees, $250 for 25, and $650 for 75.\n\nRippling publishes no rate card. It builds quotes from the products chosen, such as the human resources information system (HRIS), benefits administration, and device management. Teams can use the [free financial calculators](/calculators/) to compare cash commitments before signing.\n\nWalk away if a published price looks cheaper before you count multi-state or PEO fees. Gusto Simple covers basic payroll in one state at $49 a month plus $6 per person. Its multi-state Plus plan is $80 plus $12 per person, which is $380 for 25 people. Justworks PEO Basic is $79 per employee, which is $1,975 for 25. Only Rippling's quote shows what its bundle costs for your headcount.\n\nWho this is not for: teams with employees in several states, since Gusto Simple covers one state, and teams that want a PEO, where costs start at $79 per employee. Companies that only need payroll for a handful of people can skip a quote-based bundle.\n\nWhat would change our answer: a published Rippling price below $199 a month for 25 employees, or Gusto raising its $6 per-person Simple fee, would change the comparison above.\n\nKey decision criteria when evaluating payroll and workforce options include:\n\n- Pricing Transparency: Decide whether your team prefers published per-seat pricing or custom proposals.\n- Multi-State Tax Filings: Confirm whether state tax registrations and filings outside your primary location incur extra plan upgrade fees.\n- Contractor Support: Check contractor costs if you pay independent workers. The [1099 tax calculator](/self-employment-tax/1099-tax-calculator/) helps compare them with payroll line items.\n- Device and IT Needs: Review whether your organization requires centralized laptop provisioning and device management alongside core human resources tools."
+    },
+    "alternatives": [
+      {
+        "heading": "Gusto: Transparent Monthly Pricing for Growing Businesses",
+        "body": "Gusto provides payroll, benefits administration, and HR tools. Gusto publishes clear plan rates. Simple costs $49 per month plus $6 per person, Plus costs $80 plus $12 per person, and Premium costs $180 plus $22 per person. All plans include unlimited payroll runs and automated local, state, and federal tax filings with no long-term contracts and free account setup.\n\nGusto fits employers seeking predictable per-person billing without custom sales engagements. For a business with 25 workers, Gusto Simple costs $199 per month ($2,388 annually), while Gusto Plus costs $380 per month ($4,560 annually). At 75 workers, Simple costs $499 per month while Plus reaches $980 per month. Gusto Plus includes multi-state payroll, automated time tracking, and next-day direct deposit.\n\nGusto falls short of Rippling on IT, since Rippling includes device management. See [Gusto alternatives](/alternatives/gusto/) or browse [all comparisons](/compare/) for more."
+      },
+      {
+        "heading": "OnPay: Streamlined Payroll with Transparent Per-Worker Pricing",
+        "body": "OnPay delivers full-service payroll and tax filing through a straightforward fee structure. The core Payroll Essentials tier charges a $49 monthly base fee plus $6 per worker per month. OnPay also publishes add-on pricing. HR adds a $15 monthly base fee plus $2 per worker. Time Tracking adds $15 plus $4 per worker. The HR plus Time Tracking bundle adds $21 plus $4 per worker.\n\nOnPay fits small teams that want one flat base plus a per-worker fee. Running payroll for a team of 5 workers costs $79 per month ($948 per year). For a staff of 25 workers, the base Payroll Essentials fee comes to $199 per month ($2,388 per year). Adding HR functionality to a 25-person team increases monthly software cost by $65 ($15 base plus $50 worker fee), bringing the total to $264 per month. For a 75-worker company, Payroll Essentials costs $499 per month.\n\nOnPay's pricing page lists payroll, HR, benefits and time tracking, while Rippling's product list adds global payroll and device management."
+      },
+      {
+        "heading": "Justworks: Direct Payroll with Professional Employer Organization Flexibility",
+        "body": "Justworks offers standalone payroll software and PEO plans. Justworks Payroll costs a $50 monthly base fee plus $8 per employee per month, while paid contractor payments cost $39 per paid contractor. For companies seeking a PEO, Justworks PEO Basic charges $79 per employee per month with no base fee, and PEO Plus costs $124 per employee per month. International Employer of Record (EOR) services start at $599 per employee per month.\n\nJustworks fits companies that want simple payroll now and a co-employment PEO later. For a business with 5 employees, Justworks Payroll costs $90 per month ($1,080 per year), whereas Justworks PEO Basic costs $395 per month ($4,740 per year). At 25 employees, Payroll costs $250 per month ($3,000 per year) and PEO Basic costs $1,975 ($23,700 per year). At 75 employees, Payroll costs $650 and PEO Basic costs $5,925.\n\nJustworks' pricing page lists payroll, PEO and EOR plans rather than IT and device management."
+      },
+      {
+        "heading": "Deel: Cross-Border Contractor and Global Workforce Management",
+        "body": "Deel specializes in international workforce management and cross-border contractor payments. Deel publishes starting rates. Contractor management starts at $49 per contractor per month, and Contractor of Record protection starts at $325. The US PEO starts at $125 per employee per month, and EOR hiring starts at $599. Global payroll is quote-based.\n\nDeel fits distributed companies employing remote contractors or international staff in multiple countries. A business managing 5 domestic or international independent contractors pays $245 per month ($2,940 per year) on Deel's starting contractor plan. Supporting 25 contractors requires $1,225 per month ($14,700 per year). If an employer hires 5 full-time international workers through Deel's EOR tier, the monthly baseline cost starts at $2,995 ($35,940 per year).\n\nDeel's pricing page lists hiring, contractor, PEO and EOR services rather than IT and device management."
+      },
+      {
+        "heading": "ADP: Scalable Enterprise Payroll and Dedicated Account Management",
+        "body": "ADP is a large payroll and human resources service provider, serving 1 to 49 and 50 to 1,000 or more employees. ADP calculates and files payroll taxes on the employer's behalf. Its pricing is Quote-based; no public price. A current promotion offers up to 6 months of free payroll for switching by December 24, under ADP's stated terms.\n\nADP fits owners who want a large provider and a salesperson-built quote. ADP publishes no per-worker rate sheet, so a monthly cost needs a conversation with its sales team."
+      },
+      {
+        "heading": "Paychex: Full-Service Payroll and Comprehensive Human Resources",
+        "body": "Paychex lists products for payroll, time and attendance, benefits, insurance, HR services, and PEO through Paychex Flex PEO. Its pricing is Quote-based; no public price. Buyers select Request Pricing to receive a free quote.\n\nPaychex falls short of Gusto on price visibility. Gusto publishes Simple payroll at $49 a month plus $6 per person. Gusto also publishes Plus pricing at $140 for 5 people and $380 for 25 people with no contracts and free account setup. Rippling's product list adds IT and device management alongside payroll, HRIS, and global payroll.\n\nTo evaluate other platforms with transparent pricing models or different service scopes, review [Paychex alternatives](/alternatives/paychex/)."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Rippling Is Still the Better Fit",
+      "body": "Rippling fits businesses that want HRIS, payroll, IT, and device management combined under a single quote across the specific products picked. It also fits organizations that need global payroll or global HRIS alongside benefits administration and HR services. On its pricing page, Rippling presents an example of payroll and benefits for 150 employees priced as one quote.\n\nRippling asks for a work email, company name, employee and contractor count, and headquarters country on its pricing page. Buyers choose the items they want from a product list covering HRIS, HR services, and device management.\n\nBecause Rippling publishes no price, its quote must be requested directly. At 25 employees, published payroll-only options include Gusto Simple at $199 a month and Justworks Payroll at $250 a month, while Justworks PEO Basic costs $1,975 a month. Rippling fits operations that need IT, global HRIS, and global payroll together."
+    },
+    "verdict": "Gusto and OnPay have the lowest modeled payroll price for small domestic teams, at $49 per month plus $6 per worker, or $199 a month for 25 people. Justworks offers standalone payroll at $50 plus $8 per employee with the option to move to a PEO at $79 per worker. For global contractors or remote international staff, Deel offers contractor plans from $49 per contractor. Rippling fits teams requiring payroll, global HRIS, and IT and device management under one custom quote.",
+    "faqs": [
+      {
+        "question": "Why does Rippling require a custom quote instead of publishing prices?",
+        "answer": "Rippling's pricing page builds a quote from the products you pick and your headcount, and its form asks for headquarters country. Its product list spans HRIS, payroll, benefits administration, global payroll, and IT and device management. Its example is payroll and benefits for 150 employees priced as one quote."
+      },
+      {
+        "question": "Which Rippling alternative has the lowest published monthly price for small teams?",
+        "answer": "Gusto Simple and OnPay Payroll Essentials share the lowest published entry price among modeled competitors, each charging a $49 monthly base fee plus $6 per worker. For a 5-person team, both services cost $79 per month ($948 annually). For a 25-person team, both cost $199 per month ($2,388 annually)."
+      },
+      {
+        "question": "How do multi-state payroll fees differ between Gusto and other alternatives?",
+        "answer": "Gusto Simple handles payroll in a single state for $49 per month plus $6 per person. To run payroll across multiple states, Gusto requires upgrading to its Plus tier, which costs $80 per month plus $12 per person ($380 per month for 25 employees). Employers with remote workers in several states must account for tier differences when comparing providers."
+      },
+      {
+        "question": "When does a PEO like Justworks fit better than standalone payroll software?",
+        "answer": "A business fits Justworks PEO when the team wants payroll with the option to move to a PEO later. Justworks PEO Basic charges $79 per employee per month with no base fee ($1,975 per month for 25 workers), whereas its standalone payroll software costs $50 base plus $8 per worker ($250 per month for 25 workers)."
+      },
+      {
+        "question": "Can alternatives like Gusto or OnPay manage company laptops and IT permissions?",
+        "answer": "Gusto's and OnPay's published plans list payroll, HR and benefits features rather than IT and device management. Rippling's product list includes IT and device management, and its quote is built from the products you pick."
+      }
+    ],
+    "related": [
+      {
+        "label": "Gusto Alternatives",
+        "href": "/alternatives/gusto/"
+      },
+      {
+        "label": "Paychex Alternatives",
+        "href": "/alternatives/paychex/"
+      },
+      {
+        "label": "Zenefits Alternatives",
+        "href": "/alternatives/zenefits/"
+      },
+      {
+        "label": "1099 Tax Calculator",
+        "href": "/self-employment-tax/1099-tax-calculator/"
+      },
+      {
+        "label": "Financial Calculators",
+        "href": "/calculators/"
+      },
+      {
+        "label": "All Comparisons",
+        "href": "/compare/"
+      }
+    ]
   }
 ]

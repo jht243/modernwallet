@@ -1,0 +1,107 @@
+{
+  "mode": "saas-tco",
+  "subject": "Melio",
+  "items": [
+    {
+      "name": "Melio",
+      "planName": "Free plan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 5,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.5,
+      "bestFit": "owners who want to pay vendors from an existing bank account without moving it",
+      "notes": "Free plan $0 per month, one user, 5 free ACH payments a month then $0.50 per ACH; Core $25/month ($20 billed annually) with 20 free ACH and $10/month per additional user; Boost $55/month ($44 annual) with 50 free ACH and $10 per extra user; Unlimited $80/month ($64 annual) with unlimited ACH and unlimited users; paid plans show $0 for the first 90 days; card payments 2.9%; check $1.50; fast check $20; overnight check $50; wire $10; instant bank transfer and same-day ACH 1% ($75 max); international ACH $20 flat; free ACH invoicing and AR; Free plan monthly cost at 20, 60 and 150 ACH payments: $7.50, $27.50, $72.50; Core at 60 payments for one user: $45; Unlimited $80 beats the Free plan above 165 ACH payments a month; a $10,000 card-funded payment costs $290 at 2.9%",
+      "limits": "",
+      "sourceUrl": "https://melio.com/pricing/",
+      "modeled": true
+    },
+    {
+      "name": "BILL",
+      "planName": "Essentials",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 49,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.59,
+      "bestFit": "teams that want accounts payable software with 2-way accounting sync on higher plans",
+      "notes": "Essentials $49 per user per month, Team $65 per user per month, Corporate $89 per user per month; Enterprise by quote; ACH $0.59, mailed check $1.99, instant payment 1.0% ($9.99 min, $100 max), pay faster ACH $11.99, card payments 2.9%, international USD wire $19.99; free plan covers corporate cards and expense tracking, not bill pay; Essentials monthly cost at 20, 60 and 150 ACH payments for one user: $60.80, $84.40, $137.50; a $10,000 card-funded payment costs $290 at 2.9%",
+      "limits": "",
+      "sourceUrl": "https://www.bill.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Ramp",
+      "planName": "Free",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "businesses that will also run corporate cards and spend management on one platform",
+      "notes": "Free plan $0 per month per user with accounts payable (ACH, card, check, wire), approval workflows and unlimited cards; free wires and same-day ACH via Bill Pay; Plus $15 per user per month (20% off billed annually) plus a platform fee based on team size; Enterprise by quote",
+      "limits": "",
+      "sourceUrl": "https://ramp.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Mercury",
+      "planName": "Mercury free plan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who also want a business bank account with bill pay included",
+      "notes": "Mercury plan $0 per month with unlimited bill payments, free ACH, wires, real-time payments and checks in USD; Plus $29.90 per month with annual pricing (15% off); Mercury Books $35/month and Mercury Payroll $100/month plus $50 per person, both waived until Dec 31, 2026",
+      "limits": "",
+      "sourceUrl": "https://mercury.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Brex",
+      "planName": "Essentials",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "startups that want cards, travel and bill pay under one platform",
+      "notes": "Essentials $0 per user per month including bill pay, reimbursements, global card acceptance, one local card program, local currency wires, accounting integrations and travel booking (free on Essentials), up to two entities; Premium adds multiple customizable expense policies, dynamic expense review chains and multi-entity support; Premium $12 per user per month; Enterprise by quote; per-payment bill pay fees not listed on the pricing page",
+      "limits": "",
+      "sourceUrl": "https://www.brex.com/pricing",
+      "modeled": false
+    },
+    {
+      "name": "Airwallex",
+      "planName": "Explore",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "businesses paying overseas vendors from multi-currency accounts",
+      "notes": "Explore $0 per user per month with domestic and international bill pay with AI coding, batched bill payments, sync of bank feeds, expenses and bills with Xero and QuickBooks, multi-currency accounts holding 20+ currencies, unlimited multi-currency corporate cards and free batch transfers to 120+ countries; Airwallex's page lists no per-payment bill pay fee for Explore; Grow $12 per user per month plus a platform fee based on team size; Accelerate by quote; FX at 0.5% above interbank rates for major currencies, 1% for others",
+      "limits": "",
+      "sourceUrl": "https://www.airwallex.com/us/pricing",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "20 ACH payments a month, 1 user",
+      "seats": 1,
+      "monthlyVolume": 20
+    },
+    {
+      "name": "60 ACH payments a month, 1 user",
+      "seats": 1,
+      "monthlyVolume": 60
+    },
+    {
+      "name": "150 ACH payments a month, 1 user",
+      "seats": 1,
+      "monthlyVolume": 150
+    }
+  ]
+}

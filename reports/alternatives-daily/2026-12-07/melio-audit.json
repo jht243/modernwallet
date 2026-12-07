@@ -1,0 +1,62 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Mercury Plus costs $29.90 per month (with a 15% discount on annual billing); table: Plus $29.90/mo (15% off annual)",
+   "problem": "Mercury's pricing page loads with the 'Annual Pricing (15% off)' switch ON (aria-checked=true). $29.90 is therefore the annual-billing monthly rate, not a 15%-discounted price on top of it. The page's own structured data lists Plus at $35.00 per month on monthly billing (and Pro at $350). The sentence reads as if $29.90 is the base price and a further 15% applies, and the table cell gives no billing basis.",
+   "fix": "Write 'Plus $29.90/mo billed annually (15% off; $35/mo billed monthly)' in the Mercury row and the Mercury section. Keep $0 core plan, Books $35 and Payroll $100 + $50/person waived until Dec 31, 2026 (verified).",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "- **Software subscription versus transaction fees:** Some platforms charge...",
+   "problem": "Rendered HTML shows literal asterisks (**) in the criteria bullet list (confirmed in dist/alternatives/<slug>/index.html as '<li>**Label:** ...'). The list renderer does not parse bold, so readers see raw markdown, which also breaks the no-raw-markup rule.",
+   "fix": "Remove the ** markers from every '- **Label:** text' bullet in chooseSection.body (use 'Label: text'), then rebuild and confirm no literal ** remains in the rendered page.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "(absent from page)",
+   "problem": "Page rule 5 requires 'Who This Is Not For' and 'What Would Change Our Answer' sections. Neither phrase nor an equivalent section exists; only one 'Walk away if' sentence is present.",
+   "fix": "Add a short 'Who This Is Not For' passage and a 'What Would Change Our Answer' passage (naming a concrete price or threshold) inside stillBetterFit.body or chooseSection.body, using fees already on the page.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "In the chooseSection and alternatives bodies (sentences 11 to 23 of the body prose)",
+   "problem": "Sentence-rhythm gate: 13 consecutive sentences are all 15+ words; the body has 57 long, 16 medium and 1 short sentence of 74. Several run 40 to 50 words (the 'For a business handling 20 ACH payments' and 'Walk away if' sentences).",
+   "fix": "Split the 40+ word sentences and vary lengths in the chooseSection narration and the BILL/Ramp/Mercury sections without adding padding.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "ACH payments ... (intro, first use); USD checks",
+   "problem": "Acronyms not defined on first use: ACH (Automated Clearing House) is used from sentence 2 of the intro and never expanded; USD also undefined.",
+   "fix": "Expand ACH on first use in the intro: 'Automated Clearing House (ACH)'; define or spell out USD.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "Melio provides a Free plan ... ; row: Free plan $0/mo",
+   "problem": "Melio's pricing page names the free tier 'Go' ('Go (Free plan)', limited to one user). The page calls it 'Free plan' throughout and never gives the plan name; the one-user limit is only implied by the '1 user' scenarios.",
+   "fix": "Name it 'Go (free) plan' on first mention and note it is limited to one user. Also state Core includes 20 free ACH payments and Boost 50, since the table gives paid-tier prices without those caps.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "The platform limits Essentials to a maximum of two business entities; ... require establishing accounts ... to unlock fee-free payments; Melio fits owners who want to pay vendors from an existing bank account without moving it (4 repeats)",
+   "problem": "Style: 'The platform' is a coy stand-in (refers to Brex), 'unlock' is on the banned filler list, 'In contrast' opener, and the identical sentence 'Melio fits owners who want to pay vendors from an existing bank account without moving it' is repeated in the table, still-better-fit, verdict and Ramp/Mercury sections.",
+   "fix": "Name Brex in that sentence, replace 'unlock', and vary or cut the repeated sentence.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "Walk away if you send fewer than 165 ACH payments a month and are weighing Melio's Unlimited plan",
+   "problem": "Math verified (Free cost = 0.50 x (n-5) = $80 at n = 165). The $64 annual price breaks even at 133 payments, which the page omits, and the counterexample is about Melio's own tiers, not about leaving for an alternative.",
+   "fix": "Add the annual break-even (133 payments) and one sentence on when staying on Melio beats moving to Ramp or Mercury.",
+   "hard_blocker": false
+  }
+ ]
+}

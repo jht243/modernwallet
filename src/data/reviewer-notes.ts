@@ -405,6 +405,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 7, 2026",
     note: "At 5% over 30 years, $10,000 earns $33,219.42 compounded annually versus $15,000 simple, but a $10,000 card balance at 24% costs $282.42 more a year when it compounds monthly. If a contract does not state how often interest compounds, walk away until you confirm how it is added.",
   },
+  "/alternatives/melio/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "Melio's five free ACH payments a month disappear fast once your vendor list grows, and every extra payment is another $0.50 you won't notice until the statement. If you already bank at Mercury or run Ramp, skip Melio, because bill pay there adds no per-payment fee.",
+  },
+  "/alternatives/axos-bank/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "Axos's 4.21% savings rate depends on hitting the direct deposit and balance test every statement cycle, so one skipped paycheck drops you to the base rate. If your income is lumpy or you won't park $1,500 in checking, walk away from building a plan around that headline number.",
+  },
+  "/alternatives/rippling/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 7, 2026",
+    note: "Rippling publishes no price, so you can't compare it with a published payroll price until you've shared your headcount and sat through a quote request. If you only need payroll for a handful of people, skip it and start with a published price like Gusto's $49 plus $6 per person.",
+  },
 
 };
 

@@ -8844,6 +8844,1599 @@
       "indexnow": "200",
       "seoUpgraded": "2026-12-05",
       "bodyWords": 1721
+    },
+    {
+      "vendor": "Rippling",
+      "product": "Rippling",
+      "officialUrl": "https://www.rippling.com/pricing",
+      "targetQuery": "rippling alternatives",
+      "demand": {
+        "volume": 880,
+        "kd": "12",
+        "source": "semrush"
+      },
+      "category": "small-business",
+      "priority": 880,
+      "source": "discovery 2026-12-07",
+      "id": "alt-rippling-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-07T16:40:28+00:00",
+          "status": "eligible",
+          "note": "auto-promoted qualified pending row on claim"
+        },
+        {
+          "at": "2026-12-07T16:40:28+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-07"
+        },
+        {
+          "at": "2026-12-07T17:04:30+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-07T17:16:37+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        }
+      ],
+      "status": "in_progress",
+      "updatedAt": "2026-12-07T17:04:30+00:00",
+      "claimedOn": "2026-12-07",
+      "attempts": 1,
+      "lastNextAt": "2026-12-07T16:40:28+00:00",
+      "writer": "content_gen",
+      "slug": "rippling",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Gusto, which publishes Simple payroll at $49 a month plus $6 per person, plus $6 per person.",
+            "problem": "Paychex section contains a duplicated, garbled price clause ('plus $6 per person, plus $6 per person'), reading as a second $6 fee. Gusto Simple is $49 + $6 per person (verified).",
+            "fix": "Delete the duplicate clause: '...Simple payroll at $49 a month plus $6 per person.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "- **Pricing Transparency:** Determine whether your administrative team...",
+            "problem": "Rendered HTML shows literal asterisks (**) in the criteria bullet list (confirmed in dist/alternatives/<slug>/index.html as '<li>**Label:** ...'). The list renderer does not parse bold, so readers see raw markdown, which also breaks the no-raw-markup rule.",
+            "fix": "Remove the ** markers from every '- **Label:** text' bullet in chooseSection.body (use 'Label: text'), then rebuild and confirm no literal ** remains in the rendered page.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "(absent from page)",
+            "problem": "Page rule 5 requires 'Who This Is Not For' and 'What Would Change Our Answer' sections. Neither phrase nor an equivalent section exists; only one 'Walk away if' sentence is present.",
+            "fix": "Add a short 'Who This Is Not For' passage and a 'What Would Change Our Answer' passage (naming a concrete price or threshold) inside stillBetterFit.body or chooseSection.body, using fees already on the page.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Walk away if a published price looks cheaper before counting multi-state or PEO fees: Gusto Simple covers ... Rippling's quote is the only way to see what its bundle costs for your headcount.",
+            "problem": "Sentence-rhythm gate: 10 consecutive sentences all 15+ words (sentences 13 to 22), and the walk-away sentence runs about 70 words, which fails the overloaded-sentence rule. Body is 67 long, 22 medium and 1 short of 90.",
+            "fix": "Split the walk-away sentence into three and vary length across the chooseSection narration.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "...PEO Basic is $79/employee/mo (table); EOR from $599; HRIS; IT and device management",
+            "problem": "PEO and EOR are used in the table and chooseSection before their definitions (in the Justworks and Deel sections); HRIS, HR and IT are never expanded.",
+            "fix": "Define Professional Employer Organization (PEO), Employer of Record (EOR), human resources information system (HRIS), human resources (HR) and information technology (IT) on first use.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "Rippling customizes pricing based on each organization's headcount, geographic distribution, and selected software modules.",
+            "problem": "Rippling's pricing page asks for work email, company name, number of employees plus contractors, and headquarters country, and shows 'Payroll and benefits x 150 employees -> one quote'. It does not say pricing depends on geographic distribution or explain why it does not publish prices.",
+            "fix": "Reword to what the page shows: the quote is built from the products you pick and your headcount, and the form asks for headquarters country.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "meta: '...with verified pricing tiers, multi-state payroll costs, and headcount break-even math'",
+            "problem": "The page has three headcount scenarios (5, 25, 75) but no break-even calculation, and Rippling has no price to break even against. 'Verified' appears three times as filler ('a verified $49').",
+            "fix": "Change the meta to 'Compare Rippling alternatives like Gusto, OnPay and Justworks on published per-person payroll prices at 5, 25 and 75 employees.' and drop 'verified' from the intro.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "The platform publishes clear plan rates; In contrast, at 25 employees",
+            "problem": "'The platform' is a coy stand-in for Gusto; 'In contrast' is a transition tell.",
+            "fix": "Name Gusto; rewrite the transition.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-07T17:16:37+00:00"
+      }
+    },
+    {
+      "vendor": "Melio",
+      "product": "Melio",
+      "officialUrl": "https://melio.com/pricing/",
+      "targetQuery": "melio alternatives",
+      "demand": {
+        "volume": 390,
+        "kd": "9",
+        "source": "semrush"
+      },
+      "category": "small-business",
+      "priority": 390,
+      "source": "discovery 2026-12-07",
+      "id": "alt-melio-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-07T16:40:28+00:00",
+          "status": "eligible",
+          "note": "auto-promoted qualified pending row on claim"
+        },
+        {
+          "at": "2026-12-07T16:40:28+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-07"
+        },
+        {
+          "at": "2026-12-07T17:04:30+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-07T17:16:37+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        }
+      ],
+      "status": "in_progress",
+      "updatedAt": "2026-12-07T17:04:30+00:00",
+      "claimedOn": "2026-12-07",
+      "attempts": 1,
+      "lastNextAt": "2026-12-07T16:40:28+00:00",
+      "writer": "content_gen",
+      "slug": "melio",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Mercury Plus costs $29.90 per month (with a 15% discount on annual billing); table: Plus $29.90/mo (15% off annual)",
+            "problem": "Mercury's pricing page loads with the 'Annual Pricing (15% off)' switch ON (aria-checked=true). $29.90 is therefore the annual-billing monthly rate, not a 15%-discounted price on top of it. The page's own structured data lists Plus at $35.00 per month on monthly billing (and Pro at $350). The sentence reads as if $29.90 is the base price and a further 15% applies, and the table cell gives no billing basis.",
+            "fix": "Write 'Plus $29.90/mo billed annually (15% off; $35/mo billed monthly)' in the Mercury row and the Mercury section. Keep $0 core plan, Books $35 and Payroll $100 + $50/person waived until Dec 31, 2026 (verified).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "- **Software subscription versus transaction fees:** Some platforms charge...",
+            "problem": "Rendered HTML shows literal asterisks (**) in the criteria bullet list (confirmed in dist/alternatives/<slug>/index.html as '<li>**Label:** ...'). The list renderer does not parse bold, so readers see raw markdown, which also breaks the no-raw-markup rule.",
+            "fix": "Remove the ** markers from every '- **Label:** text' bullet in chooseSection.body (use 'Label: text'), then rebuild and confirm no literal ** remains in the rendered page.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "(absent from page)",
+            "problem": "Page rule 5 requires 'Who This Is Not For' and 'What Would Change Our Answer' sections. Neither phrase nor an equivalent section exists; only one 'Walk away if' sentence is present.",
+            "fix": "Add a short 'Who This Is Not For' passage and a 'What Would Change Our Answer' passage (naming a concrete price or threshold) inside stillBetterFit.body or chooseSection.body, using fees already on the page.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "In the chooseSection and alternatives bodies (sentences 11 to 23 of the body prose)",
+            "problem": "Sentence-rhythm gate: 13 consecutive sentences are all 15+ words; the body has 57 long, 16 medium and 1 short sentence of 74. Several run 40 to 50 words (the 'For a business handling 20 ACH payments' and 'Walk away if' sentences).",
+            "fix": "Split the 40+ word sentences and vary lengths in the chooseSection narration and the BILL/Ramp/Mercury sections without adding padding.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "ACH payments ... (intro, first use); USD checks",
+            "problem": "Acronyms not defined on first use: ACH (Automated Clearing House) is used from sentence 2 of the intro and never expanded; USD also undefined.",
+            "fix": "Expand ACH on first use in the intro: 'Automated Clearing House (ACH)'; define or spell out USD.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "Melio provides a Free plan ... ; row: Free plan $0/mo",
+            "problem": "Melio's pricing page names the free tier 'Go' ('Go (Free plan)', limited to one user). The page calls it 'Free plan' throughout and never gives the plan name; the one-user limit is only implied by the '1 user' scenarios.",
+            "fix": "Name it 'Go (free) plan' on first mention and note it is limited to one user. Also state Core includes 20 free ACH payments and Boost 50, since the table gives paid-tier prices without those caps.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "The platform limits Essentials to a maximum of two business entities; ... require establishing accounts ... to unlock fee-free payments; Melio fits owners who want to pay vendors from an existing bank account without moving it (4 repeats)",
+            "problem": "Style: 'The platform' is a coy stand-in (refers to Brex), 'unlock' is on the banned filler list, 'In contrast' opener, and the identical sentence 'Melio fits owners who want to pay vendors from an existing bank account without moving it' is repeated in the table, still-better-fit, verdict and Ramp/Mercury sections.",
+            "fix": "Name Brex in that sentence, replace 'unlock', and vary or cut the repeated sentence.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "Walk away if you send fewer than 165 ACH payments a month and are weighing Melio's Unlimited plan",
+            "problem": "Math verified (Free cost = 0.50 x (n-5) = $80 at n = 165). The $64 annual price breaks even at 133 payments, which the page omits, and the counterexample is about Melio's own tiers, not about leaving for an alternative.",
+            "fix": "Add the annual break-even (133 payments) and one sentence on when staying on Melio beats moving to Ramp or Mercury.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-07T17:16:37+00:00"
+      }
+    },
+    {
+      "vendor": "Fundrise",
+      "product": "Fundrise",
+      "officialUrl": "https://fundrise.com/",
+      "targetQuery": "fundrise alternatives",
+      "demand": {
+        "volume": 90,
+        "kd": "9",
+        "source": "semrush"
+      },
+      "category": "investing",
+      "priority": 90,
+      "source": "discovery 2026-12-07",
+      "id": "alt-fundrise-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Bank of America",
+      "product": "Bank of America",
+      "officialUrl": "https://www.bankofamerica.com/deposits/checking/",
+      "targetQuery": "bank of america alternatives",
+      "demand": {
+        "volume": 50,
+        "kd": "38",
+        "source": "semrush"
+      },
+      "category": "banking",
+      "priority": 50,
+      "source": "discovery 2026-12-07",
+      "id": "alt-bankofamerica-com-deposits-checking",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Merrill Edge",
+      "product": "Merrill Edge",
+      "officialUrl": "https://www.merrilledge.com/",
+      "targetQuery": "merrill edge alternatives",
+      "demand": {
+        "volume": 50,
+        "kd": "",
+        "source": "estimate"
+      },
+      "category": "investing",
+      "priority": 50,
+      "source": "discovery 2026-12-07",
+      "id": "alt-merrilledge-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Toast",
+      "product": "Toast",
+      "officialUrl": "https://pos.toasttab.com/pricing",
+      "targetQuery": "toast pos alternatives",
+      "demand": {
+        "volume": 50,
+        "kd": "7",
+        "source": "semrush"
+      },
+      "category": "small-business",
+      "priority": 50,
+      "source": "discovery 2026-12-07",
+      "id": "alt-pos-toasttab-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "E.Trade",
+      "product": "E.Trade",
+      "officialUrl": "https://us.etrade.com/what-we-offer/pricing",
+      "targetQuery": "etrade alternatives",
+      "demand": {
+        "volume": 40,
+        "kd": "18",
+        "source": "semrush"
+      },
+      "category": "investing",
+      "priority": 40,
+      "source": "discovery 2026-12-07",
+      "id": "alt-us-etrade-com-what-we-offer-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Kikoff",
+      "product": "Kikoff",
+      "officialUrl": "https://kikoff.com/",
+      "targetQuery": "kikoff alternatives",
+      "demand": {
+        "volume": 40,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "credit",
+      "priority": 40,
+      "source": "discovery 2026-12-07",
+      "id": "alt-kikoff-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Divvy",
+      "product": "Divvy",
+      "officialUrl": "https://www.bill.com/product/spend-and-expense",
+      "targetQuery": "divvy alternatives",
+      "demand": {
+        "volume": 40,
+        "kd": "5",
+        "source": "semrush"
+      },
+      "category": "small-business",
+      "priority": 40,
+      "source": "discovery 2026-12-07",
+      "id": "alt-bill-com-product-spend-and-expense",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Chase",
+      "product": "Chase",
+      "officialUrl": "https://www.chase.com/personal/checking",
+      "targetQuery": "chase alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "banking",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-chase-com-personal-checking",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Goodbudget",
+      "product": "Goodbudget",
+      "officialUrl": "https://goodbudget.com/pricing/",
+      "targetQuery": "goodbudget alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "budgeting",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-goodbudget-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "TradeStation",
+      "product": "TradeStation",
+      "officialUrl": "https://www.tradestation.com/pricing/",
+      "targetQuery": "tradestation alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "investing",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-tradestation-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Ally Invest",
+      "product": "Ally Invest",
+      "officialUrl": "https://www.ally.com/invest/",
+      "targetQuery": "ally invest alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "",
+        "source": "estimate"
+      },
+      "category": "investing",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-ally-com-invest",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Apple Cash",
+      "product": "Apple Cash",
+      "officialUrl": "https://support.apple.com/en-us/apple-cash",
+      "targetQuery": "apple cash alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "payments",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-support-apple-com-en-us-apple-cash",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "OFX",
+      "product": "OFX",
+      "officialUrl": "https://www.ofx.com/en-us/",
+      "targetQuery": "ofx alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "transfers",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-ofx-com-en-us",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Self Financial",
+      "product": "Self Financial",
+      "officialUrl": "https://www.self.inc/",
+      "targetQuery": "self credit builder alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "credit",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-self-inc",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Happy Money",
+      "product": "Happy Money",
+      "officialUrl": "https://www.happymoney.com/",
+      "targetQuery": "happy money alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "",
+        "source": "estimate"
+      },
+      "category": "lending",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-happymoney-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Earnest",
+      "product": "Earnest",
+      "officialUrl": "https://www.earnest.com/",
+      "targetQuery": "earnest alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "",
+        "source": "estimate"
+      },
+      "category": "lending",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-earnest-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "H&R Block",
+      "product": "H&R Block",
+      "officialUrl": "https://www.hrblock.com/online-tax-filing/",
+      "targetQuery": "h&r block alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "tax",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-hrblock-com-online-tax-filing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "FreeTaxUSA",
+      "product": "FreeTaxUSA",
+      "officialUrl": "https://www.freetaxusa.com/",
+      "targetQuery": "freetaxusa alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "tax",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-freetaxusa-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Trust & Will",
+      "product": "Trust & Will",
+      "officialUrl": "https://trustandwill.com/pricing",
+      "targetQuery": "trust and will alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "estate",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-trustandwill-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Found",
+      "product": "Found",
+      "officialUrl": "https://found.com/pricing",
+      "targetQuery": "found banking alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "",
+        "source": "estimate"
+      },
+      "category": "business-banking",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-found-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "OnDeck",
+      "product": "OnDeck",
+      "officialUrl": "https://www.ondeck.com/",
+      "targetQuery": "ondeck alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "business-lending",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-ondeck-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Qapital",
+      "product": "Qapital",
+      "officialUrl": "https://www.qapital.com/pricing",
+      "targetQuery": "qapital alternatives",
+      "demand": {
+        "volume": 20,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "budgeting",
+      "priority": 20,
+      "source": "discovery 2026-12-07",
+      "id": "alt-qapital-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Wells Fargo",
+      "product": "Wells Fargo",
+      "officialUrl": "https://www.wellsfargo.com/checking/",
+      "targetQuery": "wells fargo alternatives",
+      "demand": {
+        "volume": 10,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "banking",
+      "priority": 10,
+      "source": "discovery 2026-12-07",
+      "id": "alt-wellsfargo-com-checking",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "EveryDollar",
+      "product": "EveryDollar",
+      "officialUrl": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+      "targetQuery": "everydollar alternatives",
+      "demand": {
+        "volume": 10,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "budgeting",
+      "priority": 10,
+      "source": "discovery 2026-12-07",
+      "id": "alt-ramseysolutions-com-ramseyplus-everydollar",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Xoom",
+      "product": "Xoom",
+      "officialUrl": "https://www.xoom.com/",
+      "targetQuery": "xoom alternatives",
+      "demand": {
+        "volume": 10,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "transfers",
+      "priority": 10,
+      "source": "discovery 2026-12-07",
+      "id": "alt-xoom-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "MoneyGram",
+      "product": "MoneyGram",
+      "officialUrl": "https://www.moneygram.com/mgo/us/en/",
+      "targetQuery": "moneygram alternatives",
+      "demand": {
+        "volume": 10,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "transfers",
+      "priority": 10,
+      "source": "discovery 2026-12-07",
+      "id": "alt-moneygram-com-mgo-us-en",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Experian Boost",
+      "product": "Experian Boost",
+      "officialUrl": "https://www.experian.com/consumer-products/experian-boost.html",
+      "targetQuery": "experian boost alternatives",
+      "demand": {
+        "volume": 10,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "credit",
+      "priority": 10,
+      "source": "discovery 2026-12-07",
+      "id": "alt-experian-com-consumer-products-experian-boost-html",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Best Egg",
+      "product": "Best Egg",
+      "officialUrl": "https://www.bestegg.com/",
+      "targetQuery": "best egg alternatives",
+      "demand": {
+        "volume": 10,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "lending",
+      "priority": 10,
+      "source": "discovery 2026-12-07",
+      "id": "alt-bestegg-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "TaxAct",
+      "product": "TaxAct",
+      "officialUrl": "https://www.taxact.com/",
+      "targetQuery": "taxact alternatives",
+      "demand": {
+        "volume": 10,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "tax",
+      "priority": 10,
+      "source": "discovery 2026-12-07",
+      "id": "alt-taxact-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Optima Tax Relief",
+      "product": "Optima Tax Relief",
+      "officialUrl": "https://optimataxrelief.com/",
+      "targetQuery": "optima tax relief alternatives",
+      "demand": {
+        "volume": 10,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "tax",
+      "priority": 10,
+      "source": "discovery 2026-12-07",
+      "id": "alt-optimataxrelief-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Rho",
+      "product": "Rho",
+      "officialUrl": "https://www.rho.co/pricing",
+      "targetQuery": "rho alternatives",
+      "demand": {
+        "volume": 10,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "business-banking",
+      "priority": 10,
+      "source": "discovery 2026-12-07",
+      "id": "alt-rho-co-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Kabbage",
+      "product": "Kabbage",
+      "officialUrl": "https://www.kabbage.com/",
+      "targetQuery": "kabbage alternatives",
+      "demand": {
+        "volume": 10,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "business-lending",
+      "priority": 10,
+      "source": "discovery 2026-12-07",
+      "id": "alt-kabbage-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Clover",
+      "product": "Clover",
+      "officialUrl": "https://www.clover.com/pricing",
+      "targetQuery": "clover pos alternatives",
+      "demand": {
+        "volume": 10,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "small-business",
+      "priority": 10,
+      "source": "discovery 2026-12-07",
+      "id": "alt-clover-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-07T16:40:11+00:00",
+          "status": "held",
+          "note": "zero-cost precheck: official site unreadable (unrendered_js_shell)"
+        }
+      ],
+      "status": "held",
+      "updatedAt": "2026-12-07T16:40:11+00:00"
+    },
+    {
+      "vendor": "Discover Bank",
+      "product": "Discover Bank",
+      "officialUrl": "https://www.discover.com/online-banking/",
+      "targetQuery": "discover bank alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "banking",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-discover-com-online-banking",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Marcus by Goldman Sachs",
+      "product": "Marcus by Goldman Sachs",
+      "officialUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
+      "targetQuery": "marcus alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "banking",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-marcus-com-us-en-savings-high-yield-savings",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Axos Bank",
+      "product": "Axos Bank",
+      "officialUrl": "https://www.axosbank.com/Personal/Checking",
+      "targetQuery": "axos bank alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "banking",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-axosbank-com-personal-checking",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-07T16:40:11+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.axosbank.com/Personal/Checking)"
+        },
+        {
+          "at": "2026-12-07T16:40:28+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-07"
+        },
+        {
+          "at": "2026-12-07T17:04:30+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-07T17:16:37+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
+        }
+      ],
+      "status": "in_progress",
+      "updatedAt": "2026-12-07T17:04:30+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-07T16:40:11+00:00",
+        "checkedUrl": "https://www.axosbank.com/Personal/Checking",
+        "chars": 36145
+      },
+      "claimedOn": "2026-12-07",
+      "attempts": 1,
+      "lastNextAt": "2026-12-07T16:40:28+00:00",
+      "writer": "content_gen",
+      "slug": "axos-bank",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Axos Checking ... provides up to 1.00% APY ... compared to $1,052.50 in the Axos ONE Savings account; table columns 'Axos Checking (1.00% APY)' beside 'Axos ONE Savings (4.21% APY)'; verdict 'checking yields up to 1.00% paired with a 4.21% savings account'",
+            "problem": "Two different Axos products are blended. Axos's own page says the 1.00% promotional APY (base 0.00%) applies only to the product titled 'Axos Checking' and that accounts under any other Axos product are not eligible. The 4.21% savings rate requires the Axos ONE bundle, whose ONE Checking pays only 0.51% boosted (0.00% base) and must meet Option 1 ($1,500 qualifying direct deposits plus $1,500 average daily balance) or Option 2 ($5,000 and $5,000). No single Axos account pairs 1.00% checking with 4.21% savings. The intro, table row, scenario table, still-better-fit and verdict all imply it.",
+            "fix": "Separate the two products everywhere: Axos Checking (1.00% promo with a $1 direct deposit, 0.00% base) and the Axos ONE bundle (0.51% checking, 4.21% savings, 5.00% promo). Remove the 'paired with' wording from the verdict and state Option 2. Interest arithmetic itself is correct.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "- **Deposit qualification rules:** Review the exact direct deposit sum...",
+            "problem": "Rendered HTML shows literal asterisks (**) in the criteria bullet list (confirmed in dist/alternatives/<slug>/index.html as '<li>**Label:** ...'). The list renderer does not parse bold, so readers see raw markdown, which also breaks the no-raw-markup rule.",
+            "fix": "Remove the ** markers from every '- **Label:** text' bullet in chooseSection.body (use 'Label: text'), then rebuild and confirm no literal ** remains in the rendered page.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "(absent from page)",
+            "problem": "Page rule 5 requires 'Who This Is Not For' and 'What Would Change Our Answer' sections. Neither phrase nor an equivalent section exists; only one 'Walk away if' sentence is present.",
+            "fix": "Add a short 'Who This Is Not For' passage and a 'What Would Change Our Answer' passage (naming a concrete price or threshold) inside stillBetterFit.body or chooseSection.body, using fees already on the page.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Sentences 23 to 45 of the body prose (alternatives sections)",
+            "problem": "Sentence-rhythm gate: 23 consecutive sentences are all 15+ words (78 long, 17 medium, 1 short of 96).",
+            "fix": "Vary sentence length through the five provider sections; split the 30+ word sentences.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "provides up to 1.00% APY (intro); 70,000 fee-free ATMs; FDIC insurance coverage",
+            "problem": "APY is used in the meta description, table and intro before any expansion; ATM and FDIC are never expanded.",
+            "fix": "Expand Annual Percentage Yield (APY), Automated Teller Machine (ATM) and Federal Deposit Insurance Corporation (FDIC) on first use.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "adding the 0.79% promotional increase delivers 5.00% on the first $49,999.99 of savings",
+            "problem": "Axos limits the promotion to new customers who open an Axos ONE bundle between October 1, 2026 and February 1, 2027, for the first six statement cycles only, and excludes anyone who held any Axos or UFB Direct account. The page omits the six-cycle limit and the opening window, so 5.00% reads as ongoing.",
+            "fix": "Add 'for the first six statement cycles' and the opening window to this sentence.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "SoFi ... up to 4.40% APY through a limited-time 1.10% promotional boost",
+            "problem": "SoFi's terms limit the 1.10% boost to up to six months for new members, and its rates are stated as 'current as of 10/20/26', earlier than the page's December 7 check date.",
+            "fix": "Add 'for up to six months' and 'rate current as of 10/20/2026 per SoFi'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "FDIC insurance coverage up to $250,000 per depositor; applicants must open both products together",
+            "problem": "Cited Schwab page says only that Investor Checking is FDIC-insured; the $250,000 figure is not on it. The page also says applicants must open both products together, which conflicts with Schwab's 'new or existing Schwab One' and with the page's own 'already hold' wording.",
+            "fix": "Drop the $250,000 figure or cite it from a page that states it; change to 'linked to a new or existing Schwab One account'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F9",
+            "quote": "The following breakdown compares verified yields, account rules, and balance tiers to clarify where your cash fits best.; Moreover, ...; In contrast, ...; Without those qualifying activities, the Axos ONE savings base rate drops up to 1.00%",
+            "problem": "Style: closing intro sentence is page self-reference signposting (banned); 'Moreover' and 'In contrast' are phrasing tells. 'Drops up to 1.00%' is garbled: Axos says the base rate is 'up to 1.00%', so the $802.50 loss is a minimum, not exact. FAQ 1 answers 'which alternatives charge no monthly fees' with two of five providers.",
+            "fix": "Delete the signpost sentence, rewrite the transitions, say 'base rate of up to 1.00% (loss of at least $802.50)', and list all five providers in FAQ 1.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-07T17:16:37+00:00"
+      }
+    },
+    {
+      "vendor": "Varo",
+      "product": "Varo",
+      "officialUrl": "https://www.varomoney.com/",
+      "targetQuery": "varo alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "banking",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-varomoney-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Aspiration",
+      "product": "Aspiration",
+      "officialUrl": "https://www.aspiration.com/pricing",
+      "targetQuery": "aspiration alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "banking",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-aspiration-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-07T16:40:11+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.aspiration.com/)"
+        }
+      ],
+      "status": "eligible",
+      "updatedAt": "2026-12-07T16:40:11+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-07T16:40:11+00:00",
+        "checkedUrl": "https://www.aspiration.com/",
+        "chars": 3266
+      }
+    },
+    {
+      "vendor": "Public.com",
+      "product": "Public.com",
+      "officialUrl": "https://public.com/",
+      "targetQuery": "public.com alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "",
+        "source": "estimate"
+      },
+      "category": "investing",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-public-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "PocketGuard",
+      "product": "PocketGuard",
+      "officialUrl": "https://pocketguard.com/",
+      "targetQuery": "pocketguard alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "budgeting",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-pocketguard-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Tastytrade",
+      "product": "Tastytrade",
+      "officialUrl": "https://tastytrade.com/pricing/",
+      "targetQuery": "tastytrade alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "investing",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-tastytrade-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Firstrade",
+      "product": "Firstrade",
+      "officialUrl": "https://www.firstrade.com/",
+      "targetQuery": "firstrade alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "",
+        "source": "estimate"
+      },
+      "category": "investing",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-firstrade-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Moomoo",
+      "product": "Moomoo",
+      "officialUrl": "https://www.moomoo.com/us",
+      "targetQuery": "moomoo alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "investing",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-moomoo-com-us",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Taptap Send",
+      "product": "Taptap Send",
+      "officialUrl": "https://www.taptapsend.com/",
+      "targetQuery": "taptap send alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "transfers",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-taptapsend-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Better Mortgage",
+      "product": "Better Mortgage",
+      "officialUrl": "https://better.com/",
+      "targetQuery": "better mortgage alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "",
+        "source": "estimate"
+      },
+      "category": "mortgage",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-better-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-07T16:40:11+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://better.com/)"
+        }
+      ],
+      "status": "eligible",
+      "updatedAt": "2026-12-07T16:40:11+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-07T16:40:11+00:00",
+        "checkedUrl": "https://better.com/",
+        "chars": 1262
+      }
+    },
+    {
+      "vendor": "Nolo",
+      "product": "Nolo",
+      "officialUrl": "https://www.nolo.com/",
+      "targetQuery": "nolo alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "estate",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-nolo-com",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-07T16:40:11+00:00",
+          "status": "excluded",
+          "note": "zero-cost precheck: official site unreadable (anti_bot_gate)"
+        }
+      ],
+      "status": "excluded",
+      "updatedAt": "2026-12-07T16:40:11+00:00"
+    },
+    {
+      "vendor": "Lili",
+      "product": "Lili",
+      "officialUrl": "https://lili.co/",
+      "targetQuery": "lili alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "0",
+        "source": "semrush"
+      },
+      "category": "business-banking",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-lili-co",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Relay",
+      "product": "Relay",
+      "officialUrl": "https://relayfi.com/pricing",
+      "targetQuery": "relay financial alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "",
+        "source": "estimate"
+      },
+      "category": "business-banking",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-relayfi-com-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
+    },
+    {
+      "vendor": "Patriot Software",
+      "product": "Patriot Software",
+      "officialUrl": "https://www.patriotsoftware.com/payroll/pricing/",
+      "targetQuery": "patriot software alternatives",
+      "demand": {
+        "volume": 0,
+        "kd": "",
+        "source": "estimate"
+      },
+      "category": "small-business",
+      "priority": 0,
+      "source": "discovery 2026-12-07",
+      "id": "alt-patriotsoftware-com-payroll-pricing",
+      "createdAt": "2026-12-07T16:40:04+00:00",
+      "history": [
+        {
+          "at": "2026-12-07T16:40:04+00:00",
+          "status": "pending",
+          "note": "added: discovery 2026-12-07"
+        }
+      ],
+      "status": "pending",
+      "updatedAt": "2026-12-07T16:40:04+00:00"
     }
   ]
 }

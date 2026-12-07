@@ -1,0 +1,5 @@
+Airwallex provides multi-currency accounts holding 20+ currencies, unlimited multi-currency corporate cards, and free batch transfers to 120+ countries. Its Explore plan costs $0 per user per month with domestic and international bill pay, AI coding, and sync for Xero and QuickBooks, listing no per-payment bill pay fee. Higher tiers include Grow at $12 per user per month plus a platform fee based on team size, while Accelerate is by quote.
+
+Foreign exchange carries an FX markup of 0.5% above interbank rates for major currencies and 1% for others. Airwallex fits teams paying cross-border invoices across multiple currencies and sending batch transfers. For domestic bill pay, Melio publishes US fees of $0.50 per ACH after 5 free payments each month on its Free plan.
+
+Melio also charges a flat $20 fee for international ACH payments. Teams weighing cross-border capabilities against domestic payables can evaluate other providers through [Airwallex alternatives](/alternatives/airwallex/).

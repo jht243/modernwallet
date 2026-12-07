@@ -1,0 +1,5 @@
+Paychex lists products for payroll, time and attendance, benefits, insurance, HR services, and PEO through Paychex Flex PEO. Its pricing model is Quote-based; no public price, requiring prospective buyers to select Request Pricing to receive a free quote.
+
+Where Paychex falls short is pricing visibility compared to Gusto, which publishes Simple payroll at $49 a month plus $6 per person, plus $6 per person. Gusto also publishes Plus pricing at $140 for 5 people and $380 for 25 people with no contracts and free account setup. Against Rippling, Paychex lacks the unified IT and device management that Rippling packages alongside payroll, HRIS, and global payroll.
+
+ To evaluate other platforms with transparent pricing models or different service scopes, review [Paychex alternatives](/alternatives/paychex/).

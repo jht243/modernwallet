@@ -1,0 +1,160 @@
+{
+  "slug": "melio",
+  "product": "Melio",
+  "officialUrl": "https://melio.com/",
+  "title": "Melio Alternatives 2026: Pricing and Fees Compared",
+  "h1": "Melio Alternatives 2026: Pricing and Fees Compared",
+  "metaDescription": "Compare Melio alternatives including BILL, Ramp, Mercury, Brex, and Airwallex on transaction fees, monthly plans, and payment caps.",
+  "published": "2026-12-07",
+  "updated": "2026-12-07",
+  "intro": "BILL, Ramp, Mercury, Brex and Airwallex are alternatives to [Melio](https://melio.com/) for handling business payments. Melio provides a Free plan that includes 5 free ACH payments each month and charges $0.50 for each ACH payment after that, which results in a monthly total of $27.50 for 60 payments.\n\nSoftware like BILL charges monthly per-user subscription fees in addition to per-transaction fees, while corporate spend platforms like Ramp and business banking accounts like Mercury bundle domestic payment processing directly without per-transaction software fees.\n\nEvaluating the right bill pay setup comes down to your monthly invoice volume, the number of team members who need approval permissions, and whether you want to keep your existing commercial checking account intact or run payments through a dedicated card or banking product.",
+  "tableTitle": "Melio and Alternatives: 2026 Fee and Plan Comparison",
+  "tableNote": "Fees and prices from each provider's own website, checked December 7, 2026.",
+  "tableColumns": [
+    "Product",
+    "Fees and pricing",
+    "Best fit"
+  ],
+  "rows": [
+    {
+      "product": "Melio",
+      "pricing": "Free plan $0/mo (5 free ACH, then $0.50); Core $25/mo ($20 annual); Boost $55/mo ($44 annual); Unlimited $80/mo ($64 annual)",
+      "bestFit": "owners who want to pay vendors from an existing bank account without moving it",
+      "subject": true
+    },
+    {
+      "product": "BILL",
+      "pricing": "Essentials $49/user/mo plus $0.59 per ACH; Team $65/user/mo; Corporate $89/user/mo; Enterprise by quote",
+      "bestFit": "teams that want accounts payable software with 2-way accounting sync on higher plans"
+    },
+    {
+      "product": "Ramp",
+      "pricing": "Free plan $0/user/mo; Plus $15/user/mo (20% off annual) plus platform fee; Enterprise by quote",
+      "bestFit": "businesses that will also run corporate cards and spend management on one platform"
+    },
+    {
+      "product": "Mercury",
+      "pricing": "Mercury plan $0/mo; Plus $29.90/mo (15% off annual); Books $35/mo and Payroll $100/mo + $50/person waived until Dec 31, 2026",
+      "bestFit": "owners who also want a business bank account with bill pay included"
+    },
+    {
+      "product": "Brex",
+      "pricing": "Essentials $0/user/mo; Premium $12/user/mo; Enterprise by quote; per-payment bill pay fees not listed on pricing page",
+      "bestFit": "startups that want cards, travel and bill pay under one platform"
+    },
+    {
+      "product": "Airwallex",
+      "pricing": "Explore $0/user/mo with domestic and international bill pay; Grow $12/user/mo plus platform fee; Accelerate by quote; foreign exchange 0.5% above interbank rates on major currencies, 1% on others",
+      "bestFit": "businesses paying overseas vendors from multi-currency accounts"
+    }
+  ],
+  "chooseSection": {
+    "heading": "How to Choose a Melio Alternative",
+    "body": "In our internal cost modeling across three scenarios, total monthly software and domestic payment costs vary based on transaction counts and seat pricing.\n\n| Workload Scenario | Melio | BILL | Ramp | Mercury |\n| :--- | :--- | :--- | :--- | :--- |\n| 20 ACH payments a month, 1 user | $7.50/mo | $60.80/mo | $0.00/mo | $0.00/mo |\n| 60 ACH payments a month, 1 user | $27.50/mo | $84.40/mo | $0.00/mo | $0.00/mo |\n| 150 ACH payments a month, 1 user | $72.50/mo | $137.50/mo | $0.00/mo | $0.00/mo |\n\nFor a business handling 20 ACH payments monthly with a single user, Melio costs $7.50 on its Free plan, calculated as 15 billable transactions at $0.50 after the 5 included free payments. That same volume costs $60.80 on BILL Essentials ($49 base seat fee plus 20 ACH transactions at $0.59 each), while Ramp and Mercury incur $0.00 in platform and transaction fees. When monthly volume scales to 60 payments, Melio totals $27.50 (55 billable payments at $0.50) while BILL Essentials totals $84.40 ($49 seat fee plus 60 payments at $0.59). At 150 payments, Melio Free totals $72.50 ($0.50 across 145 billable transfers), whereas BILL Essentials totals $137.50 ($49 seat fee plus $88.50 across 150 payments).\n\nWalk away if you send fewer than 165 ACH payments a month and are weighing Melio's Unlimited plan, because its $80 per month ($64 billed annually) only beats the Free plan above 165 ACH payments, and Ramp and Mercury charge $0 in recurring platform fees for standard domestic ACH disbursements.\n\n\n\nWhen comparing options, weigh three criteria:\n\n- **Software subscription versus transaction fees:** Some platforms charge a fixed monthly rate per seat alongside per-item charges, while others omit base subscription fees.\n- **Bank account portability:** Standalone bill pay software connects to an existing commercial checking account without disrupting your banking setup, while banking and spend platforms require establishing accounts directly within their ecosystem to unlock fee-free payments.\n- **Card funding surcharges:** Paying business bills with a credit card incurs a 2.9% fee on both Melio and BILL, which is $290 on a $10,000 vendor invoice.\n\nReaders who also wait on customer invoices can cost that side with the [free financial calculators](/calculators/) and the [factoring fee calculator](/invoice-factoring/factoring-fee-calculator/)."
+  },
+  "alternatives": [
+    {
+      "heading": "BILL",
+      "body": "BILL is an accounts payable platform with tiered subscription pricing. Published pricing for BILL begins at $49 per user per month on the Essentials plan, moving to $65 per user per month on Team, $89 per user per month on Corporate, and custom pricing on Enterprise. Domestic ACH payments cost $0.59 each, mailed paper checks cost $1.99 each, instant payments carry a 1.0% charge with a $9.99 minimum and $100 maximum, pay faster ACH costs $11.99, credit card payments carry a 2.9% fee, and international USD wire transfers cost $19.99. BILL offers a free tier that covers corporate cards and expense management, but bill pay features require a paid subscription.\n\nBILL fits teams that want accounts payable software with two-way accounting synchronization on higher plans. In terms of cost comparison, handling 60 ACH transactions with one user costs $84.40 per month on BILL Essentials ($49 per seat plus 60 transactions at $0.59), whereas Melio's Free plan costs $27.50 per month for the same 60 transactions (5 free transfers plus 55 transfers at $0.50). Over 12 months, this represents $1,012.80 on BILL Essentials versus $330.00 on Melio Free."
+    },
+    {
+      "heading": "Ramp",
+      "body": "Ramp is a spend management platform that provides accounts payable and corporate cards. Ramp provides a Free plan at $0 per user per month that includes accounts payable via ACH, card, check, and wire, alongside approval workflows and unlimited corporate cards. The Free plan includes free domestic wires and same-day ACH via its Bill Pay tool. Ramp also publishes a Plus plan at $15 per user per month (with a 20% discount when billed annually) plus an additional platform fee scaled to team size, with Enterprise tiers available by custom quote.\n\nRamp fits businesses that want to run corporate cards and spend management alongside bill pay on a unified platform. In monthly cost modeling across 20, 60, and 150 ACH disbursements, Ramp costs $0.00 per month on its Free plan compared to $7.50, $27.50, and $72.50 on Melio's Free plan. Mercury and Ramp charge $0 for ACH bill pay but run it through their own accounts, whereas Melio allows paying vendors from an existing bank account without moving it."
+    },
+    {
+      "heading": "Mercury",
+      "body": "Mercury offers a business bank account with built-in bill pay tools. The core Mercury plan costs $0 per month and includes unlimited bill payments, free ACH transactions, free wire transfers, free real-time payments, and USD check disbursements. For teams seeking specialized workflows, Mercury Plus costs $29.90 per month (with a 15% discount on annual billing), while add-on products like Mercury Books ($35 per month) and Mercury Payroll ($100 per month plus $50 per person) have fees waived until Dec 31, 2026.\n\nMercury fits business owners who want a business bank account that has bill pay functionality built directly into the core checking and savings interface. At volumes of 20, 60, and 150 payments per month, Mercury's platform cost remains $0.00, whereas Melio Free incurs $7.50, $27.50, and $72.50 respectively. However, Mercury runs bill pay through its own accounts. In contrast, Melio lets owners pay vendors from an existing bank account without moving it."
+    },
+    {
+      "heading": "Brex",
+      "body": "Brex provides corporate cards, travel booking, and bill pay under one platform. Brex offers an Essentials plan at $0 per user per month that includes bill pay, employee reimbursements, global card acceptance, a single local card program, local currency wires, accounting integrations, and travel booking. The platform limits Essentials to a maximum of two business entities. Brex publishes a Premium plan at $12 per user per month, which introduces dynamic expense review chains, customizable expense policies, and multi-entity architecture, while Enterprise plans require a custom quote. Specific per-payment bill pay fees are not listed on the public pricing page.\n\nBrex fits startups that want cards, travel and bill pay under one platform. Compared to Melio, per-payment bill pay fees for Brex are not listed on its public pricing page. Melio publishes explicit fees across all tiers, including a $0 Free plan with 5 included ACH payments, a $25 Core tier ($20 billed annually), a $55 Boost tier ($44 billed annually), and an $80 Unlimited plan ($64 billed annually)."
+    },
+    {
+      "heading": "Airwallex",
+      "body": "Airwallex provides multi-currency accounts holding 20+ currencies, unlimited multi-currency corporate cards, and free batch transfers to 120+ countries. Its Explore plan costs $0 per user per month with domestic and international bill pay, AI coding, and sync for Xero and QuickBooks, listing no per-payment bill pay fee. Higher tiers include Grow at $12 per user per month plus a platform fee based on team size, while Accelerate is by quote.\n\nForeign exchange carries an FX markup of 0.5% above interbank rates for major currencies and 1% for others. Airwallex fits teams paying cross-border invoices across multiple currencies and sending batch transfers. For domestic bill pay, Melio publishes US fees of $0.50 per ACH after 5 free payments each month on its Free plan.\n\nMelio also charges a flat $20 fee for international ACH payments. Teams weighing cross-border capabilities against domestic payables can evaluate other providers through [Airwallex alternatives](/alternatives/airwallex/)."
+    }
+  ],
+  "stillBetterFit": {
+    "heading": "When Melio Is Still the Better Fit",
+    "body": "Melio fits owners who want to pay vendors from an existing bank account without moving it.\n\nMelio's Free plan carries no base monthly subscription fee, includes 5 free ACH payments every month, and bills additional domestic ACH payments at $0.50 each. Standard check delivery costs $1.50, domestic wires cost $10, and international ACH payments cost a flat $20. Melio also provides free ACH invoicing and accounts receivable tools on its Free plan, allowing small firms to receive customer payments alongside their vendor disbursements.\n\nPaying for 20 ACH transfers in a given month costs $7.50 on Melio Free, whereas BILL Essentials costs $60.80 for 20 ACH payments ($49 per user plus $0.59 per ACH)."
+  },
+  "verdict": "Melio fits owners who want to pay vendors from an existing bank account without moving it. Melio's Free plan includes 5 ACH payments monthly and charges $0.50 per transfer after that, totaling $27.50 monthly for 60 payments. BILL fits teams requiring accounts payable software with 2-way accounting sync on higher plans, starting at $49 per user monthly plus $0.59 per ACH ($84.40 monthly for 60 payments). Ramp and Mercury fit businesses willing to run payments through integrated corporate cards or dedicated business bank accounts, delivering $0 domestic ACH fees without per-transaction software surcharges.",
+  "faqs": [
+    {
+      "question": "What is the cheapest way to send 20 ACH business payments a month?",
+      "answer": "Sending 20 domestic ACH payments costs $0.00 in software and payment fees on Ramp's Free plan or Mercury's core banking plan. On Melio's Free plan, 20 ACH payments cost $7.50 per month, calculated as 5 free payments plus 15 billable transfers at $0.50 each. On BILL Essentials, 20 payments cost $60.80 per month, reflecting a $49 user fee plus 20 transactions at $0.59 each."
+    },
+    {
+      "question": "How much does Melio charge for credit card payments?",
+      "answer": "Melio charges a 2.9% fee when a business funds a vendor payment using a credit card. On a $10,000 vendor invoice, this processing fee equals $290. BILL charges the identical 2.9% fee for credit-card-funded bill disbursements."
+    },
+    {
+      "question": "When does Melio Unlimited cost less than Melio Free?",
+      "answer": "Melio Unlimited costs $80 per month ($64 per month when billed annually) and provides unlimited ACH payments and unlimited user seats. Melio Free provides 5 free ACH payments monthly and charges $0.50 per payment thereafter. Based on per-transaction charges, the $80 monthly Unlimited plan becomes cheaper than the Free plan once monthly volume exceeds 165 ACH payments."
+    },
+    {
+      "question": "Does BILL offer a free plan for bill pay?",
+      "answer": "BILL provides a free tier that covers corporate cards and basic expense tracking, but it does not support bill pay capabilities. Managing accounts payable on BILL requires a paid subscription starting at the Essentials plan for $49 per user per month, plus $0.59 for each domestic ACH payment."
+    },
+    {
+      "question": "What fees does Melio charge for checks and wires?",
+      "answer": "Melio charges $1.50 for standard mailed paper checks, $20 for fast checks, and $50 for overnight delivery. Domestic wires cost $10 per transfer, international ACH costs a flat $20, and instant bank transfers or same-day ACH carry a 1% fee capped at a maximum of $75."
+    }
+  ],
+  "related": [
+    {
+      "label": "Bill Alternatives",
+      "href": "/alternatives/bill/"
+    },
+    {
+      "label": "Ramp Alternatives",
+      "href": "/alternatives/ramp/"
+    },
+    {
+      "label": "Mercury Alternatives",
+      "href": "/alternatives/mercury/"
+    },
+    {
+      "label": "Brex Alternatives",
+      "href": "/alternatives/brex/"
+    },
+    {
+      "label": "Airwallex Alternatives",
+      "href": "/alternatives/airwallex/"
+    },
+    {
+      "label": "Factoring Fee Calculator",
+      "href": "/invoice-factoring/factoring-fee-calculator/"
+    }
+  ],
+  "scenarioTable": [
+    [
+      "Workload Scenario",
+      "Melio",
+      "BILL",
+      "Ramp",
+      "Mercury"
+    ],
+    [
+      "20 ACH payments a month, 1 user",
+      "$7.50/mo",
+      "$60.80/mo",
+      "$0.00/mo",
+      "$0.00/mo"
+    ],
+    [
+      "60 ACH payments a month, 1 user",
+      "$27.50/mo",
+      "$84.40/mo",
+      "$0.00/mo",
+      "$0.00/mo"
+    ],
+    [
+      "150 ACH payments a month, 1 user",
+      "$72.50/mo",
+      "$137.50/mo",
+      "$0.00/mo",
+      "$0.00/mo"
+    ]
+  ]
+}

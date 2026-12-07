@@ -1,0 +1,337 @@
+{
+ "slug": "axos-bank",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2229,
+ "floor": 1500,
+ "input_tokens": 29794,
+ "output_tokens": 4800,
+ "thinking_tokens": 943,
+ "cached_tokens": 18765,
+ "est_cost_usd": 0.0312,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "claim check: 1 claim(s) still unsupported after 3 pass(es) \u2014 auditor must cut or source: 'Checking vs Savings Account'"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2229,
+  "numbers_not_in_facts": [
+   "1050",
+   "210",
+   "227.5",
+   "4200",
+   "802.5"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    14,
+    19,
+    5
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Every alternative in this review delivers Federal Deposit Insurance Corporation (FDIC) coverage or equivalent protections, $0 monthly maintenance options, and fee-free transaction tools.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state every alternative provides FDIC coverage or equivalent protections."
+    },
+    {
+     "id": "rows[5].pricing",
+     "quote": "$0 monthly fee; 4.20% savings APY with $250 monthly deposits",
+     "replacement": "4.20% savings APY with $250 in deposits per evaluation period",
+     "type": "unsupported",
+     "why": "SOURCE does not state LendingClub's monthly fee or describe deposits as monthly."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "The specific rate figures vary by balance and are published on the provider's own website.",
+     "replacement": "Rate figures are not readable on the page.",
+     "type": "unlinked-directive",
+     "why": "SOURCE states rate figures are not readable on page; unlinked referral to website."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "The account fits depositors who want the flexibility of visiting an in-person location to resolve account questions or deposit physical cash while avoiding recurring monthly maintenance charges.",
+     "replacement": "The account fits people who want a no-fee account with 70,000+ fee-free ATMs and in-person cafes.",
+     "type": "unsupported",
+     "why": "SOURCE does not state visiting in-person locations to resolve questions or deposit cash."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Charles Schwab Bank offers its Investor Checking account designed specifically for travelers and self-directed investors.",
+     "replacement": "Charles Schwab Bank offers its Investor Checking account for investors who already hold or want a Schwab One brokerage account.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Investor Checking is designed for travelers and self-directed investors."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Rather than limiting cardholders to a specific domestic terminal network, Schwab reimburses third-party ATM surcharges charged by foreign and domestic operators directly to your account at the end of each billing cycle.",
+     "replacement": "Schwab provides unlimited ATM fee rebates for cash withdrawals worldwide.",
+     "type": "unsupported",
+     "why": "SOURCE does not state rebates occur at the end of each billing cycle."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Specific checking interest rate figures vary and are published on Schwab's website.",
+     "replacement": "The checking interest rate is not readable on the page.",
+     "type": "unlinked-directive",
+     "why": "SOURCE states checking interest rate is not readable; unlinked reference to website."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "The account fits travelers and active brokerage clients who want fluid access to cash without foreign transaction costs.",
+     "replacement": "The account fits investors who already hold or want a Schwab One brokerage account.",
+     "type": "unsupported",
+     "why": "SOURCE states best fit is investors who hold or want a Schwab One brokerage account."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The account provides unlimited global ATM fee reimbursements for debit card cash withdrawals at any terminal displaying the Visa, Plus, or Star logos.",
+     "replacement": "The account provides unlimited global ATM fee reimbursements for debit card cash withdrawals.",
+     "type": "unsupported",
+     "why": "SOURCE does not state terminals displaying Visa, Plus, or Star logos."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Standard cash yield figures vary over time and are published on the provider's official account pages.",
+     "replacement": "Interest rates are not stated on the overview page.",
+     "type": "unlinked-directive",
+     "why": "SOURCE states rates are not stated on overview page; unlinked reference to account pages."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The account fits investors who want everyday transactional checking capabilities directly inside their broader investment ecosystem, allowing seamless cash movements into equities or fixed-income assets.",
+     "replacement": "The account fits investors who want a checking-style account inside a Fidelity brokerage relationship.",
+     "type": "unsupported",
+     "why": "SOURCE does not state cash movements into equities or fixed-income assets."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Moreover, Axos Bank publishes explicit cash rates, such as 1.00% on checking and 4.21% on boosted Axos ONE savings, offering transparent returns for depositors prioritizing guaranteed yield schedules over brokerage-linked settlement tools.",
+     "replacement": "Moreover, Axos Bank publishes explicit cash rates, such as 1.00% on checking and 4.21% on boosted Axos ONE savings, offering transparent returns for depositors prioritizing published rates over brokerage-linked settlement tools.",
+     "type": "contradicted",
+     "why": "SOURCE states Axos APYs are variable, not guaranteed."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "The account charges $0 in monthly service charges and maintenance fees.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state LendingClub's monthly service charges or maintenance fees."
+    },
+    {
+     "id": "verdict",
+     "quote": "LendingClub fits savers who want a 4.20% APY with a low $250 monthly deposit threshold.",
+     "replacement": "LendingClub fits savers who want a 4.20% APY with a $250 deposit per evaluation period.",
+     "type": "unsupported",
+     "why": "SOURCE states deposit is per evaluation period, not monthly."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "depositors seeking high savings yield with lower monthly deposit minimums",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit for LendingClub."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Charles Schwab Bank and Fidelity provide unlimited worldwide ATM fee rebates, while Capital One provides access to over 70,000 fee-free ATMs without refunds on out-of-network machines.",
+     "replacement": "Charles Schwab Bank and Fidelity provide unlimited worldwide ATM fee rebates, while Capital One provides access to over 70,000 fee-free ATMs.",
+     "type": "unsupported",
+     "why": "SOURCE does not state out-of-network rebate terms for Capital One."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Accounts linked directly to investment platforms allow uninvested cash to move quickly into market positions without waiting for multi-day external bank transfers.",
+     "replacement": "Accounts from Charles Schwab Bank and Fidelity are offered alongside brokerage relationships.",
+     "type": "unsupported",
+     "why": "SOURCE does not state transfer speeds or investment trading mechanics."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Capital One 360 Checking is an online checking account that combines digital banking tools with access to physical Capital One Cafes and branches.",
+     "replacement": "Capital One 360 Checking is an account that combines digital banking tools with access to physical Capital One Cafes.",
+     "type": "unsupported",
+     "why": "SOURCE mentions in-person cafes, not bank branches."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "In contrast, Capital One restricts fee-free access to its 70,000 network terminals and does not provide out-of-network domestic rebates.",
+     "replacement": "In contrast, Capital One provides access to 70,000+ fee-free ATMs.",
+     "type": "unsupported",
+     "why": "SOURCE does not state out-of-network rebate terms for Capital One."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Furthermore, while Axos Bank publishes a 1.00% checking APY with a $1 direct deposit, Capital One does not publish a comparable checking yield on its overview page, making Axos more lucrative for liquid checking cash.",
+     "replacement": "Furthermore, while Axos Bank publishes a 1.00% checking APY with a $1 direct deposit, Capital One does not publish readable checking rate figures on its overview page.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Axos is more lucrative than Capital One checking."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "SoFi is a financial technology platform and digital bank that delivers checking and high-yield savings inside a unified dashboard.",
+     "replacement": "SoFi delivers checking and savings inside a single app.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe SoFi as a financial technology platform."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "While domestic debit activity and account maintenance carry zero charges, fees apply to outgoing wire transfers, Instant Transfers, and global remittances.",
+     "replacement": "While account maintenance carries zero charges, fees apply to outgoing wire transfers, Instant Transfers, and global remittances.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention domestic debit activity terms for SoFi."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Axos Bank also reimburses domestic ATM fees from any third-party terminal, whereas SoFi limits free withdrawals to in-network machines and charges for select external transfer services.",
+     "replacement": "Axos Bank reimburses domestic ATM fees, while SoFi charges fees on outgoing wires, Instant Transfers, and global remittances.",
+     "type": "unsupported",
+     "why": "SOURCE does not state ATM terms or network limits for SoFi."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Additionally, Axos Bank publishes an accessible 1.00% checking APY on balances up to full scale with a simple $1 direct deposit, whereas Schwab targets account utility and international fee absorption rather than aggressive cash yield.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Schwab targets account utility over aggressive cash yield."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Fidelity Cash Management is an online cash account offered by Fidelity Brokerage Services LLC, which is not an FDIC-insured bank.",
+     "replacement": "Fidelity Cash Management is an account offered by Fidelity, which is not a bank.",
+     "type": "unsupported",
+     "why": "SOURCE names Fidelity, not Fidelity Brokerage Services LLC."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Instead, banking services and sweep capabilities are provided through Leader Bank, member FDIC.",
+     "replacement": "Banking services are provided through Leader Bank, member FDIC.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention sweep capabilities."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Because Fidelity is a brokerage entity that routes sweep deposits through partner banks like Leader Bank, customers seeking a direct, single-institution relationship with a chartered bank may prefer Axos Bank.",
+     "replacement": "Fidelity is not a bank and provides banking services through Leader Bank, whereas Axos Bank is a bank.",
+     "type": "unsupported",
+     "why": "SOURCE does not state sweep deposit routing or customer institution preferences."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "LendingClub is an online banking institution providing high-yield savings products with low qualifying hurdles.",
+     "replacement": "LendingClub is an Axos Bank alternative offering savings yields.",
+     "type": "unsupported",
+     "why": "SOURCE does not state LendingClub's institution type or product description."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "The account fits individuals who want top-tier yield on their emergency funds or general savings without committing to large monthly direct deposits or high active checking balances.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit or use case for LendingClub."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Where LendingClub falls short versus Axos Bank is in checking integration and the maximum promotional yield ceiling.",
+     "replacement": "Where LendingClub differs from Axos Bank is in the maximum promotional yield ceiling.",
+     "type": "unsupported",
+     "why": "SOURCE does not state LendingClub checking features or promotional ceilings."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Axos also integrates its high-yield savings with a no-fee checking account that earns up to 1.00% APY and provides unlimited domestic ATM fee refunds, whereas LendingClub's core strength remains centered on standalone savings balances.",
+     "replacement": "Axos also integrates its high-yield savings with a no-fee checking account that earns up to 1.00% APY and provides unlimited domestic ATM fee refunds.",
+     "type": "unsupported",
+     "why": "SOURCE does not state LendingClub's core strength or account focus."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Axos Bank provides unlimited ATM fee reimbursements exclusively on domestic withdrawals, while Capital One 360 Checking relies on 70,000+ fee-free partner network ATMs without offering out-of-network fee rebates.",
+     "replacement": "Axos Bank provides unlimited ATM fee reimbursements exclusively on domestic withdrawals, while Capital One 360 Checking provides 70,000+ fee-free partner network ATMs.",
+     "type": "unsupported",
+     "why": "SOURCE does not state out-of-network rebate terms for Capital One."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "It also provides fee-free access to 70,000+ Capital One, MoneyPass, and Allpoint ATMs, but does not provide domestic or international fee refunds when using non-network ATM terminals.",
+     "replacement": "It also provides fee-free access to 70,000+ Capital One, MoneyPass, and Allpoint ATMs.",
+     "type": "unsupported",
+     "why": "SOURCE does not state non-network fee refund terms for Capital One."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Before picking a provider, model your projected growth using our [savings goal calculator](/investing/savings-goal-calculator/) and explore fixed-term returns through our [CD calculator](/cd-calculator/) or the [compound interest calculator](/investing/compound-interest-calculator/).",
+     "replacement": "Before picking a provider, model your projected growth using our [savings goal calculator](/investing/savings-goal-calculator/).",
+     "type": "unsupported",
+     "why": "SOURCE does not include CD calculator or compound interest calculator in approved links."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "You can also compare account structures directly in our guide on [checking vs savings account](/compare/checking-vs-savings-account/) fundamentals or review full institution details in our [Axos Bank review](/guides/axos-bank-review/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list checking vs savings account guide or Axos Bank review link."
+    },
+    {
+     "id": "related[2].label",
+     "quote": "Compound Interest Calculator",
+     "replacement": "Day Rate Calculator: What to Charge Per Day",
+     "type": "unsupported",
+     "why": "SOURCE does not include Compound Interest Calculator in approved matched links."
+    },
+    {
+     "id": "related[3].label",
+     "quote": "Axos Bank Review",
+     "replacement": "How Much Can I Withdraw in Retirement?",
+     "type": "unsupported",
+     "why": "SOURCE does not include Axos Bank Review."
+    }
+   ],
+   "deleted_final": 4,
+   "unapplied": [
+    {
+     "quote": "Checking vs Savings Account",
+     "type": "unsupported",
+     "why": "SOURCE does not include Checking vs Savings Account.",
+     "replacement": "",
+     "id": "related[4].label",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "related[4].label",
+     "quote": "Checking vs Savings Account",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2552
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11783
+  }
+ },
+ "seconds": 289.3,
+ "response_id": "ZeQWa4OEF7Dd_uMPs5ix4QM",
+ "generated_at": "2026-12-07T16:57:41+0000"
+}

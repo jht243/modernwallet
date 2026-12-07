@@ -1,0 +1,123 @@
+{
+  "retrievedAt": "2026-12-07T16:52:51Z",
+  "route": "/alternatives/rippling/",
+  "subject": "Rippling",
+  "officialUrl": "https://www.rippling.com/",
+  "vendors": [
+    {
+      "name": "Rippling",
+      "planName": "Quote-based",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "teams that want payroll, HR and IT priced as one quote",
+      "notes": "Quote-based; no public price; the product list on its site covers HRIS, HR services, benefits administration, payroll, global payroll, global HRIS, IT and device management, and its pricing page example is payroll and benefits for 150 employees priced as one quote; its pricing page asks for work email, company name, headcount and headquarters country to produce a custom per-employee quote across the products you pick",
+      "limits": "",
+      "sourceUrl": "https://www.rippling.com/pricing",
+      "modeled": false
+    },
+    {
+      "name": "Gusto",
+      "planName": "Simple",
+      "baseMonthlyUsd": 49,
+      "perSeatMonthlyUsd": 6,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small teams that want published per-person payroll prices",
+      "notes": "Simple $49/month plus $6/month per person (basic payroll in one state, unlimited payrolls, tax filings); Plus $80/month plus $12 per person (multi-state payroll, time tracking, next day pay); Premium $180/month plus $22 per person; no contracts, free account setup; Plus pricing at 5, 25 and 75 people: $140, $380, $980 a month",
+      "limits": "",
+      "sourceUrl": "https://gusto.com/product/pricing",
+      "modeled": true
+    },
+    {
+      "name": "OnPay",
+      "planName": "Payroll Essentials",
+      "baseMonthlyUsd": 49,
+      "perSeatMonthlyUsd": 6,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small teams that want one flat base plus a per-worker fee",
+      "notes": "Payroll Essentials $49 base plus $6 per worker per month; HR add-on $15 base plus $2 per worker; HR plus Time Tracking $21 base plus $4 per worker; Time Tracking $15 base plus $4 per worker",
+      "limits": "",
+      "sourceUrl": "https://onpay.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Justworks",
+      "planName": "Payroll",
+      "baseMonthlyUsd": 50,
+      "perSeatMonthlyUsd": 8,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "teams that want payroll with the option to move to a PEO later",
+      "notes": "Payroll $8 per employee per month plus a $50 monthly base fee; PEO Basic $79 per employee per month with no base fee; PEO Plus $124 per employee per month; EOR $599 per employee per month; $39 per paid contractor; PEO Basic at 5, 25 and 75 employees: $395, $1,975, $5,925; Payroll plan at 5, 25 and 75 employees: $90, $250, $650",
+      "limits": "",
+      "sourceUrl": "https://www.justworks.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Deel",
+      "planName": "Global payroll and PEO",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "teams hiring contractors or employees in other countries",
+      "notes": "Contractors from $49 per contractor per month; contractor of record from $325; US PEO from $125 per employee per month; EOR from $599 per employee per month; all starting-at prices",
+      "limits": "",
+      "sourceUrl": "https://www.deel.com/pricing/",
+      "modeled": false
+    },
+    {
+      "name": "ADP",
+      "planName": "Payroll for 1-49 employees",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who want a large provider and a salesperson-built quote",
+      "notes": "Quote-based; no public price; the site offers Get Pricing and says pricing is specific to your business; payroll services for 1-49 employees and for 50-1000+ employees, with payroll taxes calculated and filed on the customer's behalf; promotion offers up to 6 months free payroll for switching by December 24 with terms",
+      "limits": "",
+      "sourceUrl": "https://www.adp.com/what-we-offer/payroll.aspx",
+      "modeled": false
+    },
+    {
+      "name": "Paychex",
+      "planName": "Paychex Flex",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who want quotes for payroll, PEO and insurance from one provider",
+      "notes": "Quote-based; no public price; the site offers Request Pricing and a free quote; products listed include payroll, time and attendance, benefits, insurance, HR services and PEO (Paychex Flex PEO)",
+      "limits": "",
+      "sourceUrl": "https://www.paychex.com/payroll",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "5 employees",
+      "seats": 5,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "25 employees",
+      "seats": 25,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "75 employees",
+      "seats": 75,
+      "monthlyVolume": 0
+    }
+  ]
+}

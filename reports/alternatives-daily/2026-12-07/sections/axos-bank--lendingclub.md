@@ -1,0 +1,5 @@
+LendingClub provides checking with no fees or minimums alongside its LevelUp Savings account. The savings tier yields 4.20% APY on the full balance when an account receives at least $250 in deposits during the evaluation period, dropping to a standard 3.00% APY otherwise. At the 4.20% rate, annual interest reaches $210 on $5,000, $1,050 on $25,000, and $4,200 on $100,000.
+
+This structure fits savers who can deposit $250 each evaluation period using any deposit method, as interest payments, credits, and bonuses do not qualify. Accounts earn the 4.20% rate from opening until the first evaluation period in the third statement cycle without requiring a minimum opening deposit.
+
+LendingClub falls short for depositors comparing yields against Axos Bank, where the Axos ONE bundle delivers 4.21% APY on savings up to $249,999.99. On a $25,000 balance, LendingClub earns $1,050 annually, which is $2.50 lower than the $1,052.50 earned through Axos Bank. Axos Checking also pays up to 1.00% APY with a $1 direct deposit and reimburses domestic ATM fees across 95,000 or more ATMs.

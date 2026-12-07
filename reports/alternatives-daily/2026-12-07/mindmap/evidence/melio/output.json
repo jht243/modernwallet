@@ -1,0 +1,152 @@
+{
+  "mode": "saas-tco",
+  "subject": "Melio",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Ramp"
+  ],
+  "scenarios": [
+    {
+      "scenario": "20 ACH payments a month, 1 user",
+      "lowestCostVendor": "Ramp",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Melio": {
+          "monthlyUsd": 7.5,
+          "annualUsd": 90.0,
+          "plan": "Free plan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "BILL": {
+          "monthlyUsd": 60.8,
+          "annualUsd": 729.6,
+          "plan": "Essentials",
+          "savingsVsSubjectMonthlyUsd": -53.3,
+          "savingsVsSubjectAnnualUsd": -639.6
+        },
+        "Ramp": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free",
+          "savingsVsSubjectMonthlyUsd": 7.5,
+          "savingsVsSubjectAnnualUsd": 90.0
+        },
+        "Mercury": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Mercury free plan",
+          "savingsVsSubjectMonthlyUsd": 7.5,
+          "savingsVsSubjectAnnualUsd": 90.0
+        }
+      }
+    },
+    {
+      "scenario": "60 ACH payments a month, 1 user",
+      "lowestCostVendor": "Ramp",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Melio": {
+          "monthlyUsd": 27.5,
+          "annualUsd": 330.0,
+          "plan": "Free plan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "BILL": {
+          "monthlyUsd": 84.4,
+          "annualUsd": 1012.8,
+          "plan": "Essentials",
+          "savingsVsSubjectMonthlyUsd": -56.9,
+          "savingsVsSubjectAnnualUsd": -682.8
+        },
+        "Ramp": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free",
+          "savingsVsSubjectMonthlyUsd": 27.5,
+          "savingsVsSubjectAnnualUsd": 330.0
+        },
+        "Mercury": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Mercury free plan",
+          "savingsVsSubjectMonthlyUsd": 27.5,
+          "savingsVsSubjectAnnualUsd": 330.0
+        }
+      }
+    },
+    {
+      "scenario": "150 ACH payments a month, 1 user",
+      "lowestCostVendor": "Ramp",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Melio": {
+          "monthlyUsd": 72.5,
+          "annualUsd": 870.0,
+          "plan": "Free plan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "BILL": {
+          "monthlyUsd": 137.5,
+          "annualUsd": 1650.0,
+          "plan": "Essentials",
+          "savingsVsSubjectMonthlyUsd": -65.0,
+          "savingsVsSubjectAnnualUsd": -780.0
+        },
+        "Ramp": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Free",
+          "savingsVsSubjectMonthlyUsd": 72.5,
+          "savingsVsSubjectAnnualUsd": 870.0
+        },
+        "Mercury": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Mercury free plan",
+          "savingsVsSubjectMonthlyUsd": 72.5,
+          "savingsVsSubjectAnnualUsd": 870.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Melio",
+      "BILL",
+      "Ramp",
+      "Mercury",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "20 ACH payments a month, 1 user",
+        "$7.50/mo",
+        "$60.80/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Ramp ($0.00/mo)"
+      ],
+      [
+        "60 ACH payments a month, 1 user",
+        "$27.50/mo",
+        "$84.40/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Ramp ($0.00/mo)"
+      ],
+      [
+        "150 ACH payments a month, 1 user",
+        "$72.50/mo",
+        "$137.50/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Ramp ($0.00/mo)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "status": "FAIL",
+  "checked": 3,
+  "fixedPipeTables": 0,
+  "issues": [
+    {
+      "slug": "melio",
+      "kind": "missing-reviewer-note",
+      "detail": "Missing or short (<18w) Publisher's Take / Editor's Note in site reviewer-notes store for /alternatives/melio/. Register a fresh 2-sentence plain-English note (>=18 words, numbers optional, zero em-dashes) via: python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route \"/alternatives/melio/\" --note \"<2 sentences naming post-month-1 friction and who should walk away>\""
+    },
+    {
+      "slug": "axos-bank",
+      "kind": "missing-reviewer-note",
+      "detail": "Missing or short (<18w) Publisher's Take / Editor's Note in site reviewer-notes store for /alternatives/axos-bank/. Register a fresh 2-sentence plain-English note (>=18 words, numbers optional, zero em-dashes) via: python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route \"/alternatives/axos-bank/\" --note \"<2 sentences naming post-month-1 friction and who should walk away>\""
+    },
+    {
+      "slug": "rippling",
+      "kind": "missed-matching-calculator",
+      "detail": "Draft /alternatives/rippling/ omitted this site's matching calculator/tool `/real-estate/cap-rate-calculator` (Cap Rate Calculator). Add a contextual internal link to `/real-estate/cap-rate-calculator` near the top-half scenario comparison."
+    },
+    {
+      "slug": "rippling",
+      "kind": "missing-reviewer-note",
+      "detail": "Missing or short (<18w) Publisher's Take / Editor's Note in site reviewer-notes store for /alternatives/rippling/. Register a fresh 2-sentence plain-English note (>=18 words, numbers optional, zero em-dashes) via: python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route \"/alternatives/rippling/\" --note \"<2 sentences naming post-month-1 friction and who should walk away>\""
+    }
+  ],
+  "informationGainAdvisory": [
+    {
+      "slug": "rippling",
+      "route": "/alternatives/rippling/",
+      "qualityTier": "thin",
+      "qualityFlags": [
+        "missed-matching-site-calculator"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": true,
+      "round1ReworkSuggestions": [
+        "Include a prominent link/callout to this site's matching interactive calculator `/real-estate/cap-rate-calculator` (Cap Rate Calculator)."
+      ]
+    }
+  ],
+  "zeroBlockPolicy": "informationGainAdvisory triggers at most 1 Round-1 edit pass and NEVER blocks publication."
+}

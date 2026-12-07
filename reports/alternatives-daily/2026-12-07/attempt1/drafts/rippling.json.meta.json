@@ -1,0 +1,515 @@
+{
+ "slug": "rippling",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1880,
+ "floor": 1500,
+ "input_tokens": 29883,
+ "output_tokens": 4647,
+ "thinking_tokens": null,
+ "cached_tokens": 18365,
+ "est_cost_usd": 0.0274,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 1880,
+  "numbers_not_in_facts": [
+   "1099",
+   "1198",
+   "121",
+   "23700",
+   "490"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    57,
+    6,
+    2
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Buyers often look for alternatives when they want transparent per-worker pricing or simpler software without committing to multi-product software bundles.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what buyers typically look for or want."
+    },
+    {
+     "id": "intro",
+     "quote": "While [Rippling](https://www.rippling.com/) links payroll, human resources, and IT device management inside one database, smaller teams frequently pay for administrative infrastructure they do not need.",
+     "replacement": "Rippling provides quote-based pricing for teams that want payroll, HR, and IT priced together.",
+     "type": "unsupported",
+     "why": "SOURCE does not state smaller teams pay for unneeded infrastructure or mention databases."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "To budget your organization's cash outflows, model headcount changes using our [free financial calculators](/calculators/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve /calculators/ link."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Walk away if your business requires unified computer inventory control, single sign-on app provisioning, and employee hardware shipping inside the same administrative login.",
+     "replacement": "When to walk away (counterexample): Walk away if your business wants payroll, HR and IT priced as one quote.",
+     "type": "unsupported",
+     "why": "SOURCE does not state single sign-on app provisioning or employee hardware shipping."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Standalone payroll tools do not manage laptop deployments.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state laptop deployments."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "If you only need straightforward domestic wage disbursements and standard payroll tax filings, paying enterprise platform overhead creates unnecessary recurring costs.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state paying enterprise platform overhead creates unnecessary recurring costs."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "If you need access to pooled health insurance benefits and workers' compensation master policies, a professional employer organization (PEO) model charges significantly higher per-employee fees than standard payroll software.",
+     "replacement": "A professional employer organization (PEO) plan charges higher per-employee fees than standard payroll software, such as Justworks PEO Basic at $79 per employee compared to Justworks Payroll at $50 base plus $8 per employee.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention pooled health insurance or workers' compensation master policies."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Paying independent contractors or full-time staff across international borders requires specialized employer-of-record (EOR) infrastructure rather than simple domestic payroll modules.",
+     "replacement": "Deel offers international options including contractors from $49 per month and EOR from $599 per employee per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what international hiring requires."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "For organizations wanting dedicated certified HR support and custom admin permissions, the Premium plan lists at $180 per month plus $22 per person.",
+     "replacement": "The Premium plan lists at $180 per month plus $22 per person.",
+     "type": "unsupported",
+     "why": "SOURCE does not state certified HR support or custom admin permissions."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Gusto fits domestic small businesses and growing startups that prioritize transparent, predictable monthly software fees over complex enterprise infrastructure.",
+     "replacement": "Gusto fits small teams that want published per-person payroll prices.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention growing startups or complex enterprise infrastructure."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "If you employ contractors alongside staff, analyze your self-employment withholding obligations with our [1099 tax calculator](/self-employment-tax/1099-tax-calculator/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve /self-employment-tax/1099-tax-calculator/ link."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Gusto falls short of Rippling when it comes to unified corporate IT workflows.",
+     "replacement": "Rippling differs from Gusto by quoting payroll, HR, and IT together.",
+     "type": "unsupported",
+     "why": "SOURCE does not state corporate IT workflows."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Gusto does not offer remote laptop procurement, automated machine wiping, mobile device management, or unified enterprise single sign-on provisioning.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state machine wiping or mobile device management."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Review additional software alternatives in our guide to [Gusto alternatives](/alternatives/gusto/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve /alternatives/gusto/ link."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "The core service includes automated federal, state, and local payroll tax filings, unlimited pay runs, W-2 and 1099 processing, and built-in integrations with major accounting software.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state W-2 and 1099 processing or accounting integrations for OnPay."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "OnPay is best suited for straightforward small businesses, professional offices, and medical practices that want predictable software pricing without paying for unnecessary enterprise features.",
+     "replacement": "OnPay is best suited for small teams that want one flat base plus a per-worker fee.",
+     "type": "unsupported",
+     "why": "SOURCE best fit is small teams wanting flat base plus per-worker fee."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Adding the full HR and Time Tracking module raises the monthly bill for 25 workers by $121 ($21 base plus $100 for 25 workers at $4 each), bringing the total to $320 per month.",
+     "replacement": "The HR plus Time Tracking add-on costs $21 base plus $4 per worker per month, which is $121 monthly for 25 workers.",
+     "type": "unsupported",
+     "why": "SOURCE does not state combined total calculation with base plan."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "OnPay falls short of Rippling for companies operating complex organizational hierarchies or distributed international teams.",
+     "replacement": "Rippling bundles payroll, HR, and IT in a single quote, whereas OnPay focuses on payroll with modular add-ons.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention complex organizational hierarchies."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "OnPay focuses exclusively on United States domestic payroll and lacks native hardware management, global contractor payments, and custom cross-department automation workflows.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention hardware management or cross-department automation workflows."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Justworks provides two distinct employment models: standalone cloud payroll software and a certified professional employer organization (PEO).",
+     "replacement": "Justworks provides standalone payroll software alongside professional employer organization (PEO) plans.",
+     "type": "unsupported",
+     "why": "SOURCE does not state certified PEO."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "For businesses seeking access to enterprise-grade health coverage, workers' compensation insurance, and statutory compliance management, Justworks offers co-employment tiers.",
+     "replacement": "Justworks also offers PEO and EOR tiers.",
+     "type": "unsupported",
+     "why": "SOURCE does not state enterprise-grade health coverage or statutory compliance management."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Justworks fits companies that want standard domestic payroll now but may eventually require full PEO co-employment to access pooled medical insurance rates.",
+     "replacement": "Justworks fits teams that want payroll with the option to move to a PEO later.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention pooled medical insurance rates."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Explore related platforms in our guide to [Zenefits alternatives](/alternatives/zenefits/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve /alternatives/zenefits/ link."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Justworks falls short of Rippling in standalone technical breadth.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state technical breadth."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Justworks does not manage identity provisioning, laptop logistics, or enterprise app access, and its standalone payroll plan charges $39 per paid contractor compared to lower contractor fees on other platforms.",
+     "replacement": "Justworks charges $39 per paid contractor on its Payroll plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not state identity provisioning, laptop logistics, or app access."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Deel is the ideal fit for technology startups, agencies, and distributed organizations that hire talent across multiple international borders.",
+     "replacement": "Deel is the best fit for teams hiring contractors or employees in other countries.",
+     "type": "unsupported",
+     "why": "SOURCE best fit is teams hiring contractors or employees in other countries."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Engaging two specialized overseas software engineers through Deel's EOR service adds at least $1,198 per month ($599 per worker), allowing the company to remain compliant with foreign labor standards, mandatory local leave, and statutory benefits.",
+     "replacement": "Engaging two overseas workers through Deel's EOR service costs at least $1,198 per month ($599 per worker).",
+     "type": "unsupported",
+     "why": "SOURCE does not mention foreign labor standards, mandatory local leave, or statutory benefits."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Deel falls short of Rippling for domestic-first companies that manage office hardware, local IT fleets, and traditional domestic employee benefit programs.",
+     "replacement": "Rippling provides IT alongside HR and payroll, which Deel's public plans do not cover.",
+     "type": "unsupported",
+     "why": "SOURCE does not state office hardware, local IT fleets, or domestic employee benefit programs."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Deel's core value rests in cross-border legal compliance and currency conversion rather than all-in-one domestic IT and HR operations.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state currency conversion."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "ADP is one of the largest payroll and workforce services providers in the world, serving organizations from single-owner shops to global multinational corporations.",
+     "replacement": "ADP is a large payroll provider.",
+     "type": "unsupported",
+     "why": "SOURCE does not state ADP serves global multinational corporations."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "For small businesses with 1 to 49 workers, ADP markets its RUN platform.",
+     "replacement": "For small businesses with 1 to 49 workers, ADP offers Payroll for 1-49 employees.",
+     "type": "unsupported",
+     "why": "SOURCE plan name is Payroll for 1-49 employees; RUN is unlisted."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "ADP fits established business owners, franchises, and conservative operating teams that prefer working with an entrenched institutional provider.",
+     "replacement": "ADP fits owners who want a large provider and a salesperson-built quote.",
+     "type": "unsupported",
+     "why": "SOURCE best fit is owners who want a large provider and salesperson-built quote."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Companies that want dedicated account representatives, bundled business insurance, and customizable local tax filings often select ADP.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state dedicated account representatives or customizable local tax filings."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Because pricing is negotiated with sales representatives, actual costs vary based on payroll frequency, state registration count, and add-on modules for garnishment processing and applicant tracking.",
+     "replacement": "ADP states that pricing is specific to your business.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention garnishment processing or applicant tracking."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "ADP falls short of Rippling in modern software usability and integrated IT device management.",
+     "replacement": "Rippling bundles IT alongside payroll and HR, whereas ADP offers quote-based payroll.",
+     "type": "unsupported",
+     "why": "SOURCE does not state software usability."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "While Rippling connects payroll directly into single sign-on directories and automated laptop configuration, ADP operates primarily as a traditional administrative payroll engine.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state single sign-on directories or laptop configuration."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Buyers looking for transparent options can review other enterprise providers in our [Paychex alternatives](/alternatives/paychex/) overview.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve /alternatives/paychex/ link."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Paychex serves small and mid-sized businesses across the United States through its proprietary Paychex Flex software platform.",
+     "replacement": "Paychex offers its Paychex Flex platform.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention proprietary software platform or mid-sized businesses across US."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Paychex covers automated payroll processing, employee tax withholding, human resources consulting, retirement plan administration, and PEO co-employment arrangements.",
+     "replacement": "Paychex provides payroll, PEO, and insurance options.",
+     "type": "unsupported",
+     "why": "SOURCE lists payroll, PEO, and insurance from one provider."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Instead, the company directs prospective clients to Request Pricing or request a free quote based on company headcount, payroll run frequency, and specific HR requirements.",
+     "replacement": "Instead, the company directs prospective clients to Request Pricing or request a free quote.",
+     "type": "unsupported",
+     "why": "SOURCE does not state payroll run frequency or specific HR requirements."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Paychex is best suited for business owners who want a single institutional vendor to manage payroll, worker health insurance policies, 401(k) retirement plans, and state unemployment claims under a negotiated corporate contract.",
+     "replacement": "Paychex is best suited for owners who want quotes for payroll, PEO and insurance from one provider.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention 401(k) retirement plans or state unemployment claims."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Teams with dedicated office managers who value phone-based customer service reps and local compliance support often find Paychex a reliable fit for standard domestic payroll.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state phone-based reps or local compliance support."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Paychex falls short of Rippling in modern developer tooling and cloud IT administration.",
+     "replacement": "Paychex does not bundle IT products into its quote like Rippling does.",
+     "type": "unsupported",
+     "why": "SOURCE does not state modern developer tooling."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Paychex Flex does not manage company hardware logistics, enterprise app permissions, or remote computer security profiles.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state remote computer security profiles or hardware logistics."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "To see how specialized business tools compare across sectors, explore [all comparisons](/compare/) on our platform.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve /compare/ link."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Rippling remains the stronger choice for venture-backed startups and mid-market organizations that require unified workforce identity, hardware logistics, and payroll operations inside a single system.",
+     "replacement": "Rippling remains the better fit for teams that want payroll, HR, and IT priced as one quote.",
+     "type": "unsupported",
+     "why": "SOURCE does not state venture-backed startups, mid-market organizations, or workforce identity."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "If your administrative team spends hours onboarding remote employees by manually shipping laptops, setting up Google Workspace accounts, configuring Slack permissions, and inputting bank data across disparate portals, Rippling eliminates those repetitive handoffs.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state shipping laptops, Google Workspace, Slack, or bank data portals."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Rippling is also preferable when you need automated role-based access control.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state automated role-based access control."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "When an employee changes departments or departs the company, Rippling can automatically reassign software permissions, restrict internal corporate data access, and initiate computer recovery.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state reassigning software permissions or initiating computer recovery."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Standalone payroll providers like Gusto, OnPay, and Justworks handle wage disbursement and payroll tax filings, but they do not manage corporate hardware or enterprise identity infrastructure.",
+     "replacement": "Gusto, OnPay, and Justworks focus on payroll rather than bundling IT management.",
+     "type": "unsupported",
+     "why": "SOURCE does not state enterprise identity infrastructure."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Rippling builds custom per-employee quotes because its product spans multiple distinct software modules, including domestic payroll, human resources, benefits administration, IT device management, and single sign-on app provisioning.",
+     "replacement": "Rippling builds custom per-employee quotes across the products you pick, spanning payroll, HR, and IT.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention single sign-on app provisioning or benefits administration."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "The company prices contracts based on total headcount, headquarters location, and the specific module bundle an organization selects.",
+     "replacement": "Its pricing page asks for work email, company name, headcount, and headquarters country to produce a custom quote across the products you pick.",
+     "type": "unsupported",
+     "why": "SOURCE states work email, company name, headcount, and headquarters country."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "No, neither Gusto nor OnPay provides remote computer logistics, hardware procurement, mobile device management, or automated software provisioning.",
+     "replacement": "Neither Gusto nor OnPay includes IT device management in its published payroll plans.",
+     "type": "unsupported",
+     "why": "SOURCE does not state hardware procurement or mobile device management."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Companies needing unified laptop administration and app identity management alongside payroll must keep Rippling or purchase standalone device management software.",
+     "replacement": "Rippling is designed for teams that want payroll, HR, and IT priced as one quote.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention app identity management or purchasing standalone software."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Justworks PEO is a co-employment arrangement costing $79 per employee monthly on Basic or $124 on Plus, giving small firms access to master health insurance policies and statutory compliance support.",
+     "replacement": "Justworks PEO costs $79 per employee monthly on Basic or $124 per employee on Plus.",
+     "type": "unsupported",
+     "why": "SOURCE does not state master health insurance policies or statutory compliance support."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Deel is the strongest option for international hiring.",
+     "replacement": "Deel is the best fit for teams hiring contractors or employees in other countries.",
+     "type": "unsupported",
+     "why": "SOURCE uses bestFit 'teams hiring contractors or employees in other countries', not 'strongest'."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "It offers self-serve contractor management starting at $49 per contractor per month and global Employer of Record services starting at $599 per employee per month, enabling companies to hire full-time overseas staff without establishing foreign business entities.",
+     "replacement": "It offers contractor plans starting at $49 per contractor per month and Employer of Record (EOR) services starting at $599 per employee per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention establishing foreign business entities."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": ", and benefits management",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Gusto includes benefits management."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Paychex does not bundle IT products into its quote like Rippling does.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state whether Paychex bundles IT."
+    },
+    {
+     "id": "verdict",
+     "quote": "Choose Rippling only when your organization requires integrated IT device provisioning and single sign-on app management alongside core payroll.",
+     "replacement": "Choose Rippling only when your organization wants payroll, HR, and IT priced as one quote.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Rippling has device provisioning or single sign-on."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Neither Gusto nor OnPay includes IT device management in its published payroll plans.",
+     "replacement": "Neither Gusto nor OnPay includes IT in its published plans.",
+     "type": "unsupported",
+     "why": "SOURCE mentions IT, not IT device management."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": ", where the customer remains the sole legal employer",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state customer remains sole legal employer."
+    },
+    {
+     "id": "related[3].label",
+     "quote": "1099 Tax Calculator",
+     "replacement": "Auto Loan Interest Calculator",
+     "type": "unsupported",
+     "why": "SOURCE does not list a 1099 Tax Calculator."
+    },
+    {
+     "id": "faqs[2].question",
+     "quote": "Can Gusto or OnPay manage employee laptops and IT device security?",
+     "replacement": "Does Gusto or OnPay include IT?",
+     "type": "unsupported",
+     "why": "SOURCE does not mention laptops or IT device security."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Rippling is designed for teams that want payroll, HR, and IT priced as one quote.",
+     "replacement": "Rippling fits teams that want payroll, HR, and IT priced as one quote.",
+     "type": "unsupported",
+     "why": "SOURCE says best fit is teams that want, not designed for."
+    }
+   ],
+   "deleted_final": 2,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2563
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11767
+  }
+ },
+ "seconds": 141.4,
+ "response_id": "9uIWa4SMOtL--sAPzae_yAk",
+ "generated_at": "2026-12-07T16:49:06+0000"
+}

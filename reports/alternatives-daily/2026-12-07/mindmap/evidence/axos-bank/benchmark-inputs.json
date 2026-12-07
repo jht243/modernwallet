@@ -1,0 +1,107 @@
+{
+  "mode": "saas-tco",
+  "subject": "Axos Bank",
+  "items": [
+    {
+      "name": "Axos Bank",
+      "planName": "Axos Checking and Axos ONE",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "savers who want a no-fee checking account plus a high-rate savings account at one bank",
+      "notes": "Axos Checking: no monthly maintenance, minimum balance, opening or overdraft fees; 1.00% APY in a statement cycle with direct deposits of at least $1 (base 0.00%); unlimited domestic ATM fee reimbursements; 95,000+ ATMs. Axos ONE bundle: checking 0.51% and savings 4.21% boosted APY on the first $249,999.99 (3.50% above) when monthly direct deposits and average daily checking balance are each at least $1,500, or $5,000 each; savings base up to 1.00%; new customers can add a 0.79% promotional increase for 5.00% on the first $49,999.99 of savings. APYs accurate as of 12/7/2026 and variable. Annual interest at 4.21% savings: $5,000 earns $210.50, $25,000 earns $1,052.50, $100,000 earns $4,210. At 1.00% checking: $50, $250, $1,000",
+      "limits": "",
+      "sourceUrl": "https://www.axosbank.com/Personal/Checking",
+      "modeled": false
+    },
+    {
+      "name": "Capital One 360 Checking",
+      "planName": "360 Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want a no-fee account with 70,000+ fee-free ATMs and in-person cafes",
+      "notes": "No monthly fees, no minimums, no overdraft fees; no-fee Overdraft option; 70,000+ fee-free Capital One, MoneyPass and Allpoint ATMs; interest is tiered by balance ($0-$9,999.99, $10,000-$24,999.99, $25,000-$49,999.99, $50,000-$99,999.99, $100,000+); rate figures not readable on the page",
+      "limits": "",
+      "sourceUrl": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+      "modeled": false
+    },
+    {
+      "name": "SoFi",
+      "planName": "SoFi Checking and Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who will route direct deposit to one app for checking and savings",
+      "notes": "No account, service or maintenance fees on SoFi Checking and Savings; fees on outgoing wires, Instant Transfers and global remittances; savings 3.30% APY with Eligible Direct Deposit (as of 10/20/2026); new members can earn up to 4.40% APY with a limited-time 1.10% boost; Qualifying Deposits of $5,000 every 31 days also qualify for the boost; annual interest at 3.30%: $5,000 earns $165, $25,000 earns $825, $100,000 earns $3,300",
+      "limits": "",
+      "sourceUrl": "https://www.sofi.com/banking/",
+      "modeled": false
+    },
+    {
+      "name": "Charles Schwab Bank",
+      "planName": "Investor Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors who already hold or want a Schwab One brokerage account",
+      "notes": "No monthly service fees; no overdraft fees; no foreign transaction fees; unlimited ATM fee rebates for cash withdrawals worldwide; Investor Checking is offered only as a linked account with a Schwab One brokerage account, which has no minimum balance requirements; FDIC insurance up to $250,000 per depositor; checking interest rate not readable on the page",
+      "limits": "",
+      "sourceUrl": "https://www.schwab.com/checking",
+      "modeled": false
+    },
+    {
+      "name": "Fidelity Cash Management",
+      "planName": "Cash Management account",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors who want a checking-style account inside a Fidelity brokerage relationship",
+      "notes": "Unlimited global ATM fee reimbursements; no foreign debit transaction fees; fee-free checkwriting, bill pay and direct deposit; offered by Fidelity, which is not a bank, with banking services through Leader Bank, member FDIC; a Fidelity debit card; rates not stated on the overview page",
+      "limits": "",
+      "sourceUrl": "https://www.fidelity.com/cash-management/overview",
+      "modeled": false
+    },
+    {
+      "name": "LendingClub",
+      "planName": "Checking and LevelUp Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "savers who want a no-fee checking account and a savings rate near Axos ONE",
+      "notes": "Checking with no fees or minimums; LevelUp Savings earns 4.20% APY on the full balance when the account receives at least $250 in deposits (any deposits, not only direct deposits) during the Evaluation Period, otherwise the standard rate of 3.00% APY (both accurate as of 12/04/2026); accounts earn the LevelUp rate from opening until the first Evaluation Period, which is the third statement cycle after opening; interest payments, bonuses and credits do not count as deposits; no minimum opening deposit; annual interest at 4.20%: $5,000 earns $210, $25,000 earns $1,050, $100,000 earns $4,200",
+      "limits": "",
+      "sourceUrl": "https://www.lendingclub.com/banking/rewards-checking",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$5,000 balance",
+      "seats": 1,
+      "monthlyVolume": 5
+    },
+    {
+      "name": "$25,000 balance",
+      "seats": 1,
+      "monthlyVolume": 25
+    },
+    {
+      "name": "$100,000 balance",
+      "seats": 1,
+      "monthlyVolume": 100
+    }
+  ]
+}

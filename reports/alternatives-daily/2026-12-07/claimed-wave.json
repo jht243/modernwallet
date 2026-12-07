@@ -1,0 +1,5 @@
+{"day":"2026-12-07","rows":[
+{"id":"alt-melio-com-pricing","vendor":"Melio","product":"Melio","slug":"melio","officialUrl":"https://melio.com/pricing/","category":"small-business payments"},
+{"id":"alt-axosbank-com-personal-checking","vendor":"Axos Bank","product":"Axos Bank","slug":"axos-bank","officialUrl":"https://www.axosbank.com/Personal/Checking","category":"banking"},
+{"id":"alt-rippling-com-pricing","vendor":"Rippling","product":"Rippling","slug":"rippling","officialUrl":"https://www.rippling.com/pricing","category":"payroll and HR"}
+],"note":"Rippling pricing is largely quote-based: state 'Quote-based; no public price' where unpublished."}

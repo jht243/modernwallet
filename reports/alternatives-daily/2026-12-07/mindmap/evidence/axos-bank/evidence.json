@@ -1,0 +1,60 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/axos-bank/",
+  "readerQuestion": "What can I use instead of Axos Bank for checking and savings? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-07/mindmap/approval-manifest.json",
+      "sha256": "1fe21c64263874c9342c733a88ff4bb18e965f53fe8332176ed7d7e945a99e66"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-07/mindmap/chart-review.json",
+      "sha256": "7fd5f898ceb22f7bd17d9689aef1c01575e4e3a418fe940b6c263ffe8165da64"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Axos Bank options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Axos Bank, Capital One 360 Checking, SoFi.",
+  "finding": "Capital One 360 Checking, SoFi, Charles Schwab Bank, Fidelity Cash Management and LendingClub are Axos Bank alternatives. Axos Checking charges $0 in monthly maintenance, overdraft and opening fees and lists up to 1.00% APY with a $1 direct deposit, which earns $250 a year on $25,000, against $1,052.50 at Axos ONE Savings' 4.21% boosted APY and $825 at SoFi's 3.30%.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-07.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Axos Bank, Capital One 360 Checking, SoFi shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "Axos's highest rates are conditional: the 4.21% boosted APY on Axos ONE Savings needs $1,500 in monthly direct deposits plus a $1,500 average checking balance, its base savings rate is up to 1.00% ($250 a year on $25,000), and LendingClub's 4.20% with $250 in deposits per evaluation period differs by only $2.50 a year on $25,000.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-07/mindmap/evidence/axos-bank/cases.json",
+    "sha256": "5f41f68f7a61ba51c691380b291c68bd1fe43ac0fca257f14024043d4908e579"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-07/mindmap/research/sources/axos-bank-benchmark-vendors.json",
+      "sha256": "37e8f19b936edc9ac64fee0b794267944c9696a0f45f8d1ddbf57f97dad879e7"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-07/mindmap/evidence/axos-bank/benchmark-inputs.json",
+      "sha256": "a1e3e2320e8939cd1fcd219095a2685db41a08cb6ec3e539dc489abbffd8407a"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "Fewer than two options publish comparable self-serve numerical pricing/rates; stepping down cleanly to Rung 4 primary-source capability scenario evaluation without fabricating unpriced dollar numbers.",
+  "reasoning": "Compared documented primary-source capabilities, deployment tiers, and procurement trade-offs across three buyer scenarios (Scenario 1: pilot/small-team evaluation, Scenario 2: mid-market production deployment, Scenario 3: enterprise/regulated boundary) paired with an explicit walk-away counterexample grounded in verified vendor documentation."
+}

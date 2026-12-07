@@ -1,0 +1,322 @@
+{
+ "slug": "melio",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2267,
+ "floor": 1500,
+ "input_tokens": 31619,
+ "output_tokens": 4783,
+ "thinking_tokens": null,
+ "cached_tokens": 18365,
+ "est_cost_usd": 0.0293,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2267,
+  "numbers_not_in_facts": [
+   "88.5"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    14,
+    22,
+    2
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Businesses looking to replace [Melio](https://melio.com/) typically want either deeper enterprise accounting workflows or zero-fee bill pay tied directly to corporate cards and business accounts.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what businesses looking to replace Melio typically want."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "businesses paying overseas vendors across international payment corridors",
+     "replacement": "businesses paying overseas vendors",
+     "type": "unsupported",
+     "why": "SOURCE does not state international payment corridors."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "The total cost varies significantly depending on whether a provider uses a transaction-fee model, a per-seat software subscription, or an integrated zero-fee account framework.",
+     "replacement": "The total cost varies depending on whether a provider uses a transaction-fee model, a per-seat software subscription, or an integrated zero-fee account framework.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the degree word significantly for cost variance."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "BILL is dedicated accounts payable and accounts receivable automation software designed for growing finance teams, accounting practices, and mid-market organizations.",
+     "replacement": "BILL provides accounts payable and accounts receivable software.",
+     "type": "unsupported",
+     "why": "SOURCE does not state BILL is designed for accounting practices or mid-market organizations."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "BILL fits established accounting teams and midsize organizations that require two-way accounting synchronization, complex departmental approval routings, and dedicated accounts receivable workflows.",
+     "replacement": "BILL fits teams that want accounts payable software with 2-way accounting sync on higher plans.",
+     "type": "unsupported",
+     "why": "SOURCE does not state BILL fits established accounting teams or provides complex approval routings."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "BILL becomes significantly more expensive when multiple users need system access, as each Essentials seat adds $49 per month.",
+     "replacement": "BILL adds $49 per month for each additional user on Essentials.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the degree word significantly for BILL seat costs."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Businesses needing advanced procurement, custom roles, and multi-entity support can upgrade to Ramp Plus at $15 per user per month (with a 20% discount on annual billing) plus a platform fee determined by team size, or request custom Enterprise pricing.",
+     "replacement": "Businesses can upgrade to Ramp Plus at $15 per user per month (with a 20% discount on annual billing) plus a platform fee determined by team size, or request custom Enterprise pricing.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ramp Plus includes advanced procurement, custom roles, or multi-entity support."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Mercury is a financial technology platform providing business banking accounts and treasury services built specifically for startups, digital companies, and tech firms.",
+     "replacement": "Mercury provides business bank accounts with bill pay included.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury is built specifically for startups or digital companies."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Teams requiring advanced financial controls can upgrade to Mercury Plus at $29.90 per month (with a 15% discount for annual billing).",
+     "replacement": "Teams can upgrade to Mercury Plus at $29.90 per month (with a 15% discount for annual billing).",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury Plus provides advanced financial controls."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Teams needing custom approval flows, ERP integrations, and global spend rules can upgrade to Brex Premium at $12 per user per month, or contact Brex for customized Enterprise pricing.",
+     "replacement": "Teams can upgrade to Brex Premium at $12 per user per month, or contact Brex for customized Enterprise pricing.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Brex Premium includes custom approval flows, ERP integrations, or global spend rules."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Airwallex is a cross-border financial operations platform designed to help companies manage multi-currency business accounts, foreign exchange, corporate cards, and international vendor disbursements.",
+     "replacement": "Airwallex is an alternative for businesses paying overseas vendors.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Airwallex is designed to manage corporate cards or foreign exchange."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Melio remains the superior choice for independent small businesses, professional practices, and solo operators who want to automate accounts payable without switching banks, applying for corporate credit lines, or paying recurring subscription fees.",
+     "replacement": "Melio fits owners who want to pay vendors from an existing bank account without moving it.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Melio as the superior choice."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Additionally, Melio Free provides 5 included ACH transfers each month at zero cost, with subsequent transactions priced at an affordable $0.50 each.",
+     "replacement": "Additionally, Melio Free provides 5 included ACH transfers each month at zero cost, with subsequent transactions priced at $0.50 each.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the evaluative word affordable for Melio transaction fees."
+    },
+    {
+     "id": "verdict",
+     "quote": "Melio offers an accessible accounts payable solution for small businesses that want to pay suppliers directly from an existing bank account without paying recurring seat fees.",
+     "replacement": "Melio offers an accounts payable solution for small businesses that want to pay suppliers directly from an existing bank account without paying recurring seat fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the evaluative word accessible for Melio."
+    },
+    {
+     "id": "intro",
+     "quote": "BILL, Ramp, Mercury, Brex, and Airwallex are primary Melio alternatives for handling business bill payments.",
+     "replacement": "BILL, Ramp, Mercury, Brex, and Airwallex are Melio alternatives for handling business bill payments.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe these vendors as primary alternatives."
+    },
+    {
+     "id": "intro",
+     "quote": "While Melio lets companies pay suppliers using existing commercial bank accounts without opening a new checking account, competing tools package automated approval hierarchies, expense management, or multi-currency transfers differently.",
+     "replacement": "While Melio lets companies pay suppliers using existing commercial bank accounts without opening a new checking account, competing tools package approval workflows, expense management, or multi-currency transfers differently.",
+     "type": "unsupported",
+     "why": "SOURCE states approval workflows, not automated approval hierarchies."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "To assess how processing expenses and self-employment deductions affect bottom-line business cash flow, examine our [free financial calculators](/calculators/) alongside our [1099 tax calculator](/self-employment-tax/1099-tax-calculator/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention self-employment deductions or a 1099 tax calculator."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Walk away if you need to keep your current commercial bank account untouched and avoid moving operational balances, because Mercury requires banking through its partner financial institutions and Ramp centers bill pay around its corporate charge card ecosystem.",
+     "replacement": "Walk away if you need to keep your current commercial bank account untouched and avoid moving operational balances, because Mercury and Ramp run bill pay through their own accounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury uses partner financial institutions."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "BILL provides accounts payable and accounts receivable software.",
+     "replacement": "BILL provides accounts payable software.",
+     "type": "unsupported",
+     "why": "SOURCE does not state BILL provides accounts receivable software."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Ramp offers a Free tier at $0 per user per month, which includes accounts payable tools supporting ACH payments, checks, credit card payments, and wire disbursements alongside approval workflows and unlimited physical and virtual corporate cards.",
+     "replacement": "Ramp offers a Free tier at $0 per user per month, which includes accounts payable tools supporting ACH payments, checks, credit card payments, and wire disbursements alongside approval workflows and unlimited cards.",
+     "type": "unsupported",
+     "why": "SOURCE states unlimited cards, not physical and virtual corporate cards."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Ramp falls short for organizations that want standalone AP software without issuing corporate cards, or companies that prefer keeping accounts payable isolated from their credit lines.",
+     "replacement": "Ramp falls short for organizations that want standalone AP software without issuing corporate cards.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ramp bill pay uses credit lines."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Mercury fits founders and small businesses that want built-in bill pay inside their primary business checking and treasury accounts.",
+     "replacement": "Mercury fits founders and small businesses that want built-in bill pay inside their primary business bank accounts.",
+     "type": "unsupported",
+     "why": "SOURCE states business bank account, not checking and treasury accounts."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Where Mercury falls short compared to Melio is operational flexibility: Melio functions as a payment layer across existing external bank accounts, whereas Mercury requires moving funds and maintaining operating capital inside Mercury's partner bank accounts.",
+     "replacement": "Where Mercury falls short compared to Melio is operational flexibility: Melio functions as a payment layer across existing external bank accounts, whereas Mercury runs payments through its own accounts.",
+     "type": "unsupported",
+     "why": "SOURCE states Mercury runs payments through its own accounts, not partner bank accounts."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Brex is a spend management platform delivering corporate credit cards, travel booking, expense tracking, and accounts payable processing for venture-backed startups and growing businesses.",
+     "replacement": "Brex is a spend management platform delivering cards, travel, and bill pay under one platform.",
+     "type": "unsupported",
+     "why": "SOURCE states startups, not venture-backed startups and growing businesses."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Brex fits high-growth companies and startups that want to centralize travel booking, corporate purchasing, employee expense reimbursements, and invoice payments on a single balance sheet.",
+     "replacement": "Brex fits startups that want cards, travel and bill pay under one platform.",
+     "type": "unsupported",
+     "why": "SOURCE states startups that want cards, travel and bill pay under one platform."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "For teams utilizing corporate cards, Brex simplifies payment matching and receipt reconciliation.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Brex simplifies payment matching and receipt reconciliation."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "However, Brex falls short for traditional small businesses, local service providers, or solo operators who do not qualify for venture-focused underwriting or who prefer a standalone AP tool linked to a local community bank account without corporate card commitments.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention venture-focused underwriting or local community bank accounts."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "The platform focuses on enabling businesses to hold multi-currency balances, convert funds, and settle invoices with overseas suppliers using local clearing rails rather than costly international wire networks.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state multi-currency balances or local clearing rails."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Airwallex fits import-export businesses, digital agencies, and global e-commerce brands that regularly pay overseas suppliers and contractors across different countries.",
+     "replacement": "Airwallex fits businesses paying overseas vendors.",
+     "type": "unsupported",
+     "why": "SOURCE best fit is businesses paying overseas vendors."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "While Melio charges a flat $20 fee for international ACH payments and $10 for domestic wire transfers, Airwallex provides specialized foreign exchange rails.",
+     "replacement": "Melio charges a flat $20 fee for international ACH payments and $10 for domestic wire transfers.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Airwallex provides specialized foreign exchange rails."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Airwallex falls short for domestic-focused small businesses that only need to send a dozen local ACH transfers each month to domestic suppliers, where Melio Free's 5 included transactions and $0.50 overage fee deliver a simpler, zero-commitment domestic workflow.",
+     "replacement": "Airwallex falls short for businesses that only need domestic bill pay, where Melio Free includes 5 ACH payments and charges $0.50 per transaction after.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Melio Free as a zero-commitment domestic workflow."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Melio is also uniquely practical for businesses that utilize credit cards to optimize working capital.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Melio is uniquely practical or optimizes working capital."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Melio delivers the payment to the vendor via ACH or mailed check ($1.50 per check), while the business earns card rewards and defers cash outlay.",
+     "replacement": "Melio delivers the payment to the vendor via ACH or mailed check ($1.50 per check).",
+     "type": "unsupported",
+     "why": "SOURCE does not state card payments earn rewards or defer cash outlay."
+    },
+    {
+     "id": "verdict",
+     "quote": "If your company is open to consolidating checking, treasury, and bill pay within a single partner bank account, Mercury eliminates bill payment transaction fees entirely.",
+     "replacement": "If your company is open to consolidating banking and bill pay within a single account, Mercury eliminates bill payment transaction fees entirely.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury offers treasury or partner bank accounts."
+    },
+    {
+     "id": "verdict",
+     "quote": "Switch to BILL when your finance department demands complex approval chains and advanced two-way accounting sync, and select Airwallex for cross-border foreign currency disbursements.",
+     "replacement": "Switch to BILL when your team wants accounts payable software with 2-way accounting sync on higher plans, and select Airwallex for paying overseas vendors.",
+     "type": "unsupported",
+     "why": "SOURCE states 2-way accounting sync, not complex approval chains."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Companies seeking standalone accounts payable software that connects to an external bank account without issuing charge cards generally find Melio or BILL to be a more direct operational fit.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Melio or BILL as a more direct operational fit."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Ramp falls short for organizations that want standalone AP software without issuing corporate cards.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Ramp falls short without issuing corporate cards."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Airwallex falls short for businesses that only need domestic bill pay, where Melio Free includes 5 ACH payments and charges $0.50 per transaction after.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not claim Airwallex falls short for businesses needing only domestic bill pay."
+    }
+   ],
+   "deleted_final": 2,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2683
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12806
+  }
+ },
+ "seconds": 247.9,
+ "response_id": "9uIWa_ydNdiV_uMP98SHoQM",
+ "generated_at": "2026-12-07T16:50:53+0000"
+}

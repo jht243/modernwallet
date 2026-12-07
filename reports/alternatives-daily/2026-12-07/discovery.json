@@ -1,0 +1,716 @@
+[
+ {
+  "vendor": "Rippling",
+  "product": "Rippling",
+  "officialUrl": "https://www.rippling.com/pricing",
+  "targetQuery": "rippling alternatives",
+  "demand": {
+   "volume": 880,
+   "kd": "12",
+   "source": "semrush"
+  },
+  "category": "small-business",
+  "priority": 880,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Melio",
+  "product": "Melio",
+  "officialUrl": "https://melio.com/pricing/",
+  "targetQuery": "melio alternatives",
+  "demand": {
+   "volume": 390,
+   "kd": "9",
+   "source": "semrush"
+  },
+  "category": "small-business",
+  "priority": 390,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Fundrise",
+  "product": "Fundrise",
+  "officialUrl": "https://fundrise.com/",
+  "targetQuery": "fundrise alternatives",
+  "demand": {
+   "volume": 90,
+   "kd": "9",
+   "source": "semrush"
+  },
+  "category": "investing",
+  "priority": 90,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Bank of America",
+  "product": "Bank of America",
+  "officialUrl": "https://www.bankofamerica.com/deposits/checking/",
+  "targetQuery": "bank of america alternatives",
+  "demand": {
+   "volume": 50,
+   "kd": "38",
+   "source": "semrush"
+  },
+  "category": "banking",
+  "priority": 50,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Merrill Edge",
+  "product": "Merrill Edge",
+  "officialUrl": "https://www.merrilledge.com/",
+  "targetQuery": "merrill edge alternatives",
+  "demand": {
+   "volume": 50,
+   "kd": "",
+   "source": "estimate"
+  },
+  "category": "investing",
+  "priority": 50,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Toast",
+  "product": "Toast",
+  "officialUrl": "https://pos.toasttab.com/pricing",
+  "targetQuery": "toast pos alternatives",
+  "demand": {
+   "volume": 50,
+   "kd": "7",
+   "source": "semrush"
+  },
+  "category": "small-business",
+  "priority": 50,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "E.Trade",
+  "product": "E.Trade",
+  "officialUrl": "https://us.etrade.com/what-we-offer/pricing",
+  "targetQuery": "etrade alternatives",
+  "demand": {
+   "volume": 40,
+   "kd": "18",
+   "source": "semrush"
+  },
+  "category": "investing",
+  "priority": 40,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Kikoff",
+  "product": "Kikoff",
+  "officialUrl": "https://kikoff.com/",
+  "targetQuery": "kikoff alternatives",
+  "demand": {
+   "volume": 40,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "credit",
+  "priority": 40,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Divvy",
+  "product": "Divvy",
+  "officialUrl": "https://www.bill.com/product/spend-and-expense",
+  "targetQuery": "divvy alternatives",
+  "demand": {
+   "volume": 40,
+   "kd": "5",
+   "source": "semrush"
+  },
+  "category": "small-business",
+  "priority": 40,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Chase",
+  "product": "Chase",
+  "officialUrl": "https://www.chase.com/personal/checking",
+  "targetQuery": "chase alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "banking",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Goodbudget",
+  "product": "Goodbudget",
+  "officialUrl": "https://goodbudget.com/pricing/",
+  "targetQuery": "goodbudget alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "budgeting",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "TradeStation",
+  "product": "TradeStation",
+  "officialUrl": "https://www.tradestation.com/pricing/",
+  "targetQuery": "tradestation alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "investing",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Ally Invest",
+  "product": "Ally Invest",
+  "officialUrl": "https://www.ally.com/invest/",
+  "targetQuery": "ally invest alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "",
+   "source": "estimate"
+  },
+  "category": "investing",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Apple Cash",
+  "product": "Apple Cash",
+  "officialUrl": "https://support.apple.com/en-us/apple-cash",
+  "targetQuery": "apple cash alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "payments",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "OFX",
+  "product": "OFX",
+  "officialUrl": "https://www.ofx.com/en-us/",
+  "targetQuery": "ofx alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "transfers",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Self Financial",
+  "product": "Self Financial",
+  "officialUrl": "https://www.self.inc/",
+  "targetQuery": "self credit builder alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "credit",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Happy Money",
+  "product": "Happy Money",
+  "officialUrl": "https://www.happymoney.com/",
+  "targetQuery": "happy money alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "",
+   "source": "estimate"
+  },
+  "category": "lending",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Earnest",
+  "product": "Earnest",
+  "officialUrl": "https://www.earnest.com/",
+  "targetQuery": "earnest alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "",
+   "source": "estimate"
+  },
+  "category": "lending",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "H&R Block",
+  "product": "H&R Block",
+  "officialUrl": "https://www.hrblock.com/online-tax-filing/",
+  "targetQuery": "h&r block alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "tax",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "FreeTaxUSA",
+  "product": "FreeTaxUSA",
+  "officialUrl": "https://www.freetaxusa.com/",
+  "targetQuery": "freetaxusa alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "tax",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Trust & Will",
+  "product": "Trust & Will",
+  "officialUrl": "https://trustandwill.com/pricing",
+  "targetQuery": "trust and will alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "estate",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Found",
+  "product": "Found",
+  "officialUrl": "https://found.com/pricing",
+  "targetQuery": "found banking alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "",
+   "source": "estimate"
+  },
+  "category": "business-banking",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "OnDeck",
+  "product": "OnDeck",
+  "officialUrl": "https://www.ondeck.com/",
+  "targetQuery": "ondeck alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "business-lending",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Qapital",
+  "product": "Qapital",
+  "officialUrl": "https://www.qapital.com/pricing",
+  "targetQuery": "qapital alternatives",
+  "demand": {
+   "volume": 20,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "budgeting",
+  "priority": 20,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Wells Fargo",
+  "product": "Wells Fargo",
+  "officialUrl": "https://www.wellsfargo.com/checking/",
+  "targetQuery": "wells fargo alternatives",
+  "demand": {
+   "volume": 10,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "banking",
+  "priority": 10,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "EveryDollar",
+  "product": "EveryDollar",
+  "officialUrl": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+  "targetQuery": "everydollar alternatives",
+  "demand": {
+   "volume": 10,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "budgeting",
+  "priority": 10,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Xoom",
+  "product": "Xoom",
+  "officialUrl": "https://www.xoom.com/",
+  "targetQuery": "xoom alternatives",
+  "demand": {
+   "volume": 10,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "transfers",
+  "priority": 10,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "MoneyGram",
+  "product": "MoneyGram",
+  "officialUrl": "https://www.moneygram.com/mgo/us/en/",
+  "targetQuery": "moneygram alternatives",
+  "demand": {
+   "volume": 10,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "transfers",
+  "priority": 10,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Experian Boost",
+  "product": "Experian Boost",
+  "officialUrl": "https://www.experian.com/consumer-products/experian-boost.html",
+  "targetQuery": "experian boost alternatives",
+  "demand": {
+   "volume": 10,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "credit",
+  "priority": 10,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Best Egg",
+  "product": "Best Egg",
+  "officialUrl": "https://www.bestegg.com/",
+  "targetQuery": "best egg alternatives",
+  "demand": {
+   "volume": 10,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "lending",
+  "priority": 10,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "TaxAct",
+  "product": "TaxAct",
+  "officialUrl": "https://www.taxact.com/",
+  "targetQuery": "taxact alternatives",
+  "demand": {
+   "volume": 10,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "tax",
+  "priority": 10,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Optima Tax Relief",
+  "product": "Optima Tax Relief",
+  "officialUrl": "https://optimataxrelief.com/",
+  "targetQuery": "optima tax relief alternatives",
+  "demand": {
+   "volume": 10,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "tax",
+  "priority": 10,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Rho",
+  "product": "Rho",
+  "officialUrl": "https://www.rho.co/pricing",
+  "targetQuery": "rho alternatives",
+  "demand": {
+   "volume": 10,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "business-banking",
+  "priority": 10,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Kabbage",
+  "product": "Kabbage",
+  "officialUrl": "https://www.kabbage.com/",
+  "targetQuery": "kabbage alternatives",
+  "demand": {
+   "volume": 10,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "business-lending",
+  "priority": 10,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Clover",
+  "product": "Clover",
+  "officialUrl": "https://www.clover.com/pricing",
+  "targetQuery": "clover pos alternatives",
+  "demand": {
+   "volume": 10,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "small-business",
+  "priority": 10,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Discover Bank",
+  "product": "Discover Bank",
+  "officialUrl": "https://www.discover.com/online-banking/",
+  "targetQuery": "discover bank alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "banking",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Marcus by Goldman Sachs",
+  "product": "Marcus by Goldman Sachs",
+  "officialUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
+  "targetQuery": "marcus alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "banking",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Axos Bank",
+  "product": "Axos Bank",
+  "officialUrl": "https://www.axosbank.com/Personal/Checking",
+  "targetQuery": "axos bank alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "banking",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Varo",
+  "product": "Varo",
+  "officialUrl": "https://www.varomoney.com/",
+  "targetQuery": "varo alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "banking",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Aspiration",
+  "product": "Aspiration",
+  "officialUrl": "https://www.aspiration.com/pricing",
+  "targetQuery": "aspiration alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "banking",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Public.com",
+  "product": "Public.com",
+  "officialUrl": "https://public.com/",
+  "targetQuery": "public.com alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "",
+   "source": "estimate"
+  },
+  "category": "investing",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "PocketGuard",
+  "product": "PocketGuard",
+  "officialUrl": "https://pocketguard.com/",
+  "targetQuery": "pocketguard alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "budgeting",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Tastytrade",
+  "product": "Tastytrade",
+  "officialUrl": "https://tastytrade.com/pricing/",
+  "targetQuery": "tastytrade alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "investing",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Firstrade",
+  "product": "Firstrade",
+  "officialUrl": "https://www.firstrade.com/",
+  "targetQuery": "firstrade alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "",
+   "source": "estimate"
+  },
+  "category": "investing",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Moomoo",
+  "product": "Moomoo",
+  "officialUrl": "https://www.moomoo.com/us",
+  "targetQuery": "moomoo alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "investing",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Taptap Send",
+  "product": "Taptap Send",
+  "officialUrl": "https://www.taptapsend.com/",
+  "targetQuery": "taptap send alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "transfers",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Better Mortgage",
+  "product": "Better Mortgage",
+  "officialUrl": "https://better.com/",
+  "targetQuery": "better mortgage alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "",
+   "source": "estimate"
+  },
+  "category": "mortgage",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Nolo",
+  "product": "Nolo",
+  "officialUrl": "https://www.nolo.com/",
+  "targetQuery": "nolo alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "estate",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Lili",
+  "product": "Lili",
+  "officialUrl": "https://lili.co/",
+  "targetQuery": "lili alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "0",
+   "source": "semrush"
+  },
+  "category": "business-banking",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Relay",
+  "product": "Relay",
+  "officialUrl": "https://relayfi.com/pricing",
+  "targetQuery": "relay financial alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "",
+   "source": "estimate"
+  },
+  "category": "business-banking",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ },
+ {
+  "vendor": "Patriot Software",
+  "product": "Patriot Software",
+  "officialUrl": "https://www.patriotsoftware.com/payroll/pricing/",
+  "targetQuery": "patriot software alternatives",
+  "demand": {
+   "volume": 0,
+   "kd": "",
+   "source": "estimate"
+  },
+  "category": "small-business",
+  "priority": 0,
+  "source": "discovery 2026-12-07"
+ }
+]

@@ -1,0 +1,34 @@
+{
+  "status": "PASS",
+  "checked": 3,
+  "fixedPipeTables": 0,
+  "issues": [],
+  "informationGainAdvisory": [
+    {
+      "slug": "rippling",
+      "route": "/alternatives/rippling/",
+      "qualityTier": "thin",
+      "qualityFlags": [
+        "missed-matching-site-calculator"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": true,
+      "round1ReworkSuggestions": [
+        "Include a prominent link/callout to this site's matching interactive calculator `/real-estate/cap-rate-calculator` (Cap Rate Calculator)."
+      ]
+    },
+    {
+      "slug": "rippling",
+      "route": "/alternatives/rippling/",
+      "round2ZeroBlockPass": true,
+      "deferredRound1Coaching": [
+        {
+          "slug": "rippling",
+          "kind": "missed-matching-calculator",
+          "detail": "Draft /alternatives/rippling/ omitted this site's matching calculator/tool `/real-estate/cap-rate-calculator` (Cap Rate Calculator). Add a contextual internal link to `/real-estate/cap-rate-calculator` near the top-half scenario comparison."
+        }
+      ]
+    }
+  ],
+  "zeroBlockPolicy": "informationGainAdvisory triggers at most 1 Round-1 edit pass and NEVER blocks publication."
+}

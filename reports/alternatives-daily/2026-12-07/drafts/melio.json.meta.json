@@ -1,0 +1,323 @@
+{
+ "slug": "melio",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1997,
+ "floor": 1500,
+ "input_tokens": 31992,
+ "output_tokens": 4368,
+ "thinking_tokens": null,
+ "cached_tokens": 18765,
+ "est_cost_usd": 0.0277,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 1997,
+  "numbers_not_in_facts": [
+   "145",
+   "88.5"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    18,
+    14,
+    6
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Businesses looking for options beyond [Melio](https://melio.com/) often compare whether paying per transaction on an accounts payable platform costs less than moving payment processing into an all-in-one corporate card or modern business bank account.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what businesses looking beyond Melio often compare."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "businesses operating across multiple currencies with international payment needs",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit for Airwallex."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Some platforms charge a fixed monthly rate per seat alongside per-item charges, while others omit base subscription fees and monetize through card interchange or add-on modules.",
+     "replacement": "Some platforms charge a fixed monthly rate per seat alongside per-item charges, while others omit base subscription fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that platforms monetize through card interchange."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "BILL is an accounts payable and accounts receivable automation platform designed for growing businesses and accounting departments.",
+     "replacement": "BILL is an accounts payable platform with tiered subscription pricing.",
+     "type": "unsupported",
+     "why": "SOURCE does not state BILL is designed for growing businesses and accounting departments."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "BILL fits teams that want accounts payable software with two-way accounting synchronization on higher plans and formal multi-tier approval workflows.",
+     "replacement": "BILL fits teams that want accounts payable software with two-way accounting synchronization on higher plans.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention formal multi-tier approval workflows for BILL."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Ramp is a finance automation and spend management platform that combines accounts payable, corporate purchasing cards, expense reporting, and vendor management.",
+     "replacement": "Ramp is a spend management platform that provides accounts payable and corporate cards.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention expense reporting or vendor management for Ramp."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Mercury is a financial technology company offering business banking services, treasury accounts, and built-in bill pay tools.",
+     "replacement": "Mercury offers a business bank account with built-in bill pay tools.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention treasury accounts for Mercury."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "However, Mercury requires opening and maintaining a business deposit account with its banking partners.",
+     "replacement": "However, Mercury runs bill pay through its own accounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury uses banking partners."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Brex is a corporate card, spend management, and cash management platform built primarily for venture-backed startups and growing companies.",
+     "replacement": "Brex provides corporate cards, travel booking, and bill pay under one platform.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Brex is built for venture-backed startups."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Brex fits venture-backed startups and high-growth organizations that want corporate cards, corporate travel booking, and bill pay operating within a single centralized platform.",
+     "replacement": "Brex fits startups that want cards, travel and bill pay under one platform.",
+     "type": "unsupported",
+     "why": "SOURCE states best fit is startups, not venture-backed or high-growth organizations."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Compared to Melio, Brex requires adoption of its card and cash ecosystem to maximize functionality, and per-transaction fees for payments are not published openly on its pricing page.",
+     "replacement": "Compared to Melio, per-payment bill pay fees for Brex are not listed on its public pricing page.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Brex requires adopting a card and cash ecosystem."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Airwallex is a global financial operations platform offering multi-currency business accounts, international transfers, foreign exchange management, and global bill pay.",
+     "replacement": "Airwallex is another alternative to Melio.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Airwallex features beyond quote-based custom enterprise pricing."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Businesses negotiate fee structures based on payment destinations, cross-border currency conversion volume, and administrative seat counts.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state how Airwallex negotiates fee structures."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Airwallex fits international businesses and e-commerce enterprises that pay suppliers across different countries and manage operations in multiple foreign currencies.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not define a best fit for Airwallex."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Compared to Melio, Airwallex requires custom sales quoting and account onboarding rather than immediate self-serve online setup.",
+     "replacement": "Compared to Melio, Airwallex relies on quote-based custom enterprise pricing rather than published self-serve rates.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Airwallex requires account onboarding over self-serve setup."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "See our analysis of [Airwallex alternatives](/alternatives/airwallex/) for more international treasury options.",
+     "replacement": "See our analysis of [Airwallex alternatives](/alternatives/airwallex/) for additional options.",
+     "type": "unsupported",
+     "why": "SOURCE does not state international treasury options for Airwallex."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "When managing independent contractor payments, you can calculate self-employment withholding using our [1099 tax calculator](/self-employment-tax/1099-tax-calculator/) or explore invoice advances using our [factoring fee calculator](/invoice-factoring/factoring-fee-calculator/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SITE SELF-DESCRIPTION does not support 1099 tax or factoring fee calculators."
+    },
+    {
+     "id": "verdict",
+     "quote": "BILL fits accounting departments requiring complex approval chains and 2-way sync, starting at $49 per user monthly plus $0.59 per ACH ($84.40 monthly for 60 payments).",
+     "replacement": "BILL fits teams requiring accounts payable software with 2-way accounting sync on higher plans, starting at $49 per user monthly plus $0.59 per ACH ($84.40 monthly for 60 payments).",
+     "type": "unsupported",
+     "why": "SOURCE does not mention complex approval chains for BILL."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "In our internal cost modeling across three scenarios, total monthly software and domestic payment costs diverge substantially based on transaction counts and seat pricing.",
+     "replacement": "In our internal cost modeling across three scenarios, total monthly software and domestic payment costs vary based on transaction counts and seat pricing.",
+     "type": "unsupported",
+     "why": "SOURCE does not state diverge substantially."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Factoring in both fixed user seats and variable invoice volume determines actual cost efficiency.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state actual cost efficiency."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Paying business bills with a credit card to extend payment terms incurs a 2.9% fee on both Melio and BILL.",
+     "replacement": "Paying business bills with a credit card incurs a 2.9% fee on both Melio and BILL.",
+     "type": "unsupported",
+     "why": "SOURCE does not state extending payment terms."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "On a $10,000 vendor invoice, this fee amounts to $290, which quickly outweighs basic platform seat costs.",
+     "replacement": "On a $10,000 vendor invoice, this fee amounts to $290.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that fee outweighs platform seat costs."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Over 12 months, this represents $1,012.80 on BILL Essentials versus $330.00 on Melio Free, making BILL more expensive for low-volume teams.",
+     "replacement": "Over 12 months, this represents $1,012.80 on BILL Essentials versus $330.00 on Melio Free.",
+     "type": "unsupported",
+     "why": "SOURCE does not state for low-volume teams."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Where Ramp falls short versus Melio is portability: Melio allows a business to connect and disburse funds directly from an existing third-party checking account without switching primary banking or corporate card providers.",
+     "replacement": "Mercury and Ramp charge $0 for ACH bill pay but run it through their own accounts, whereas Melio allows paying vendors from an existing bank account without moving it.",
+     "type": "unsupported",
+     "why": "SOURCE does not state portability or where Ramp falls short."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "In contrast, Melio operates as an independent accounts payable overlay that connects to any existing commercial bank account without moving operational funds.",
+     "replacement": "In contrast, Melio lets owners pay vendors from an existing bank account without moving it.",
+     "type": "unsupported",
+     "why": "SOURCE does not state independent accounts payable overlay."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "For domestic U.S. payments, Melio offers transparent self-serve options: $0 per month with $0.50 ACH transfers after 5 free payments, $1.50 per standard check, $10 for domestic wires, $20 flat for international ACH, and a 2.9% fee for credit card funding.",
+     "replacement": "For domestic U.S. payments, Melio offers self-serve options: $0 per month with $0.50 ACH transfers after 5 free payments, $1.50 per standard check, $10 for domestic wires, $20 flat for international ACH, and a 2.9% fee for credit card funding.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Melio options as transparent."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Melio also features free ACH invoicing and accounts receivable capabilities, which are available without enterprise sales discussions.",
+     "replacement": "Melio also features free ACH invoicing and accounts receivable capabilities.",
+     "type": "unsupported",
+     "why": "SOURCE does not state without enterprise sales discussions."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Melio remains a practical fit for small business owners and solo operators who want to pay vendors directly from their existing commercial bank accounts without opening a new checking account or adopting an enterprise spend management system.",
+     "replacement": "Melio fits owners who want to pay vendors from an existing bank account without moving it.",
+     "type": "unsupported",
+     "why": "SOURCE does not state practical fit, solo operators, or enterprise spend management."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Because Melio connects to existing bank accounts, you do not need to redirect deposits or issue company credit cards to handle digital accounts payable.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state redirecting deposits or issuing company credit cards."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "For businesses with fluctuating or seasonal payment schedules, Melio avoids fixed overhead.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state fluctuating schedules or avoiding fixed overhead."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Paying for 20 ACH transfers in a given month costs $7.50 on Melio Free, whereas a dedicated AP software platform like BILL Essentials costs $60.80 every month regardless of whether you send zero bills or 20 bills.",
+     "replacement": "Paying for 20 ACH transfers in a given month costs $7.50 on Melio Free, whereas BILL Essentials costs $60.80 for 20 ACH payments ($49 per user plus $0.59 per ACH).",
+     "type": "contradicted",
+     "why": "Contradicted by SOURCE: BILL Essentials charges $49 base plus per-ACH fees."
+    },
+    {
+     "id": "verdict",
+     "quote": "Melio fits small businesses that want low-cost, self-serve bill pay from an existing bank account without paying mandatory monthly software subscription fees.",
+     "replacement": "Melio fits owners who want to pay vendors from an existing bank account without moving it.",
+     "type": "unsupported",
+     "why": "SOURCE does not state low-cost, self-serve, or mandatory monthly fees."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "To evaluate how recurring operational expenses shape your broader company cash flow alongside contractor obligations, run your business figures through our [free financial calculators](/calculators/) and review [all comparisons](/compare/) across commercial tools.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not include /calculators/ or /compare/ links; approved links are /alternatives and /benefits-comparisons."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "For teams reviewing options in this category, our guide to [Bill alternatives](/alternatives/bill/) examines alternative billing workflows.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve /alternatives/bill/ link or guide."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Readers comparing unified spend tools can review our guide to [Ramp alternatives](/alternatives/ramp/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve /alternatives/ramp/ link or guide."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Explore our overview of [Mercury alternatives](/alternatives/mercury/) for related digital banking choices.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve /alternatives/mercury/ link or guide."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Readers evaluating startup spend tools can read our guide to [Brex alternatives](/alternatives/brex/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve /alternatives/brex/ link or guide."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "See our analysis of [Airwallex alternatives](/alternatives/airwallex/) for additional options.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not approve /alternatives/airwallex/ link or guide."
+    }
+   ],
+   "deleted_final": 6,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2391
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12806
+  }
+ },
+ "seconds": 267.6,
+ "response_id": "ZeQWa9r2FL7i_uMPua-0QQ",
+ "generated_at": "2026-12-07T16:57:19+0000"
+}

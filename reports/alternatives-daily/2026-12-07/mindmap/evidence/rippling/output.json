@@ -1,0 +1,109 @@
+{
+  "mode": "saas-tco",
+  "subject": "Rippling",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Gusto"
+  ],
+  "scenarios": [
+    {
+      "scenario": "5 employees",
+      "lowestCostVendor": "Gusto",
+      "lowestMonthlyUsd": 79.0,
+      "quotes": {
+        "Gusto": {
+          "monthlyUsd": 79.0,
+          "annualUsd": 948.0,
+          "plan": "Simple"
+        },
+        "OnPay": {
+          "monthlyUsd": 79.0,
+          "annualUsd": 948.0,
+          "plan": "Payroll Essentials"
+        },
+        "Justworks": {
+          "monthlyUsd": 90.0,
+          "annualUsd": 1080.0,
+          "plan": "Payroll"
+        }
+      }
+    },
+    {
+      "scenario": "25 employees",
+      "lowestCostVendor": "Gusto",
+      "lowestMonthlyUsd": 199.0,
+      "quotes": {
+        "Gusto": {
+          "monthlyUsd": 199.0,
+          "annualUsd": 2388.0,
+          "plan": "Simple"
+        },
+        "OnPay": {
+          "monthlyUsd": 199.0,
+          "annualUsd": 2388.0,
+          "plan": "Payroll Essentials"
+        },
+        "Justworks": {
+          "monthlyUsd": 250.0,
+          "annualUsd": 3000.0,
+          "plan": "Payroll"
+        }
+      }
+    },
+    {
+      "scenario": "75 employees",
+      "lowestCostVendor": "Gusto",
+      "lowestMonthlyUsd": 499.0,
+      "quotes": {
+        "Gusto": {
+          "monthlyUsd": 499.0,
+          "annualUsd": 5988.0,
+          "plan": "Simple"
+        },
+        "OnPay": {
+          "monthlyUsd": 499.0,
+          "annualUsd": 5988.0,
+          "plan": "Payroll Essentials"
+        },
+        "Justworks": {
+          "monthlyUsd": 650.0,
+          "annualUsd": 7800.0,
+          "plan": "Payroll"
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Gusto",
+      "OnPay",
+      "Justworks",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "5 employees",
+        "$79.00/mo",
+        "$79.00/mo",
+        "$90.00/mo",
+        "Gusto ($79.00/mo)"
+      ],
+      [
+        "25 employees",
+        "$199.00/mo",
+        "$199.00/mo",
+        "$250.00/mo",
+        "Gusto ($199.00/mo)"
+      ],
+      [
+        "75 employees",
+        "$499.00/mo",
+        "$499.00/mo",
+        "$650.00/mo",
+        "Gusto ($499.00/mo)"
+      ]
+    ]
+  }
+}

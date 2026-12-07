@@ -1,0 +1,185 @@
+{
+ "slug": "axos-bank",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2858,
+ "floor": 1500,
+ "input_tokens": 29390,
+ "output_tokens": 5811,
+ "thinking_tokens": 1102,
+ "cached_tokens": 18365,
+ "est_cost_usd": 0.0356,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2858,
+  "numbers_not_in_facts": [
+   "1050",
+   "210",
+   "227.5",
+   "4200",
+   "802.5"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    11,
+    7
+   ],
+   "applied": [
+    {
+     "id": "rows[5].pricing",
+     "quote": "$0 monthly fee; 4.20% savings APY with $250 monthly direct deposit; $0 ATM fees at 37,000+ terminals",
+     "replacement": "4.20% savings APY with $250 monthly direct deposit",
+     "type": "unsupported",
+     "why": "SOURCE does not state monthly fees or ATM terminal counts for LendingClub."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Charles Schwab Bank and Fidelity Cash Management sweep funds across investments without requiring external bank transfer delays.",
+     "replacement": "Charles Schwab Bank and Fidelity Cash Management link cash management directly with brokerage accounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that these accounts sweep funds without transfer delays."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Where SoFi falls short versus Axos Bank is in ongoing savings yield and out-of-network ATM convenience.",
+     "replacement": "Where SoFi falls short versus Axos Bank is in ongoing savings yield.",
+     "type": "unsupported",
+     "why": "SOURCE does not state SoFi's ATM terms or out-of-network ATM convenience."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Furthermore, Axos Checking provides unlimited domestic ATM fee rebates, while SoFi requires customers to rely primarily on its participating in-network automated teller machines to prevent out-of-pocket terminal charges.",
+     "replacement": "Furthermore, Axos Checking provides unlimited domestic ATM fee reimbursements across 95,000+ ATMs.",
+     "type": "unsupported",
+     "why": "SOURCE does not state SoFi ATM network rules or terminal charges."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Because Schwab refunds all automated teller machine surcharges worldwide and eliminates foreign transaction fees, it serves as one of the most cost-effective travel accounts available.",
+     "replacement": "Schwab refunds all automated teller machine surcharges worldwide and eliminates foreign transaction fees for cash withdrawals abroad.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Schwab as one of the most cost-effective travel accounts."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "LendingClub offers an online high-yield savings product with $0 in monthly account maintenance fees and no minimum balance upkeep requirements.",
+     "replacement": "LendingClub offers an online savings option with a competitive yield.",
+     "type": "unsupported",
+     "why": "SOURCE does not state LendingClub's monthly fees or minimum balance requirements."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "It pairs competitive savings interest with everyday liquidity and access to cash through a debit card linked to over 37,000 fee-free ATMs nationwide.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state LendingClub has a debit card or 37,000 fee-free ATMs."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Because its 4.20% APY requires only $250 in monthly direct deposits, it is accessible to part-time workers, freelancers, or multi-bank depositors who route primary salary elsewhere.",
+     "replacement": "Its 4.20% APY requires only $250 in monthly direct deposits.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention part-time workers, freelancers, or multi-bank depositors."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Where LendingClub falls short versus Axos Bank is in checking interest and total automated teller machine coverage.",
+     "replacement": "Where LendingClub falls short versus Axos Bank is in checking interest.",
+     "type": "unsupported",
+     "why": "SOURCE does not state LendingClub's automated teller machine coverage."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "In addition, Axos Bank provides unlimited domestic ATM fee rebates across 95,000+ ATMs, whereas LendingClub's surcharge-free cash withdrawals are limited to its 37,000+ participating machines.",
+     "replacement": "In addition, Axos Bank provides unlimited domestic ATM fee reimbursements across 95,000+ ATMs.",
+     "type": "unsupported",
+     "why": "SOURCE does not state LendingClub's ATM network or 37,000+ participating machines."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "If you regularly withdraw cash from out-of-network ATMs within the United States, Axos absorbs those fees automatically, saving active cash users $15 to $30 every month.",
+     "replacement": "If you regularly withdraw cash from out-of-network ATMs within the United States, Axos absorbs those domestic fees automatically.",
+     "type": "unsupported",
+     "why": "SOURCE does not state savings of $15 to $30 every month."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "In our internal cost modeling across three scenarios, we calculated the annual interest earned on cash balances of $5,000, $25,000, and $100,000 across checking and high-yield savings structures to evaluate the practical yield of meeting different direct deposit rules.",
+     "replacement": "Annual interest earned on cash balances of $5,000, $25,000, and $100,000 across checking and high-yield savings structures illustrates the practical yield of meeting different direct deposit rules.",
+     "type": "unsupported",
+     "why": "SOURCE does not state testing was conducted 'in our internal cost modeling across three scenarios'."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Readers looking to test their interest growth across custom timelines can evaluate projections using our [compound interest calculator](/investing/compound-interest-calculator/) or explore term options with our [CD calculator](/cd-calculator/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a compound interest calculator or CD calculator link."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "You can also explore how your cash allocation fits overall portfolio targets in our [high-yield savings calculator](/investing/high-yield-savings-calculator/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a high-yield savings calculator link."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Readers can review related account options in our guide to [Capital One 360 alternatives](/alternatives/capital-one-360/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a Capital One 360 alternatives link."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "You can explore broader brokerage banking structures through our list of [Charles Schwab alternatives](/alternatives/charles-schwab/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a Charles Schwab alternatives link."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Discover other investment cash alternatives in our review of [Fidelity alternatives](/alternatives/fidelity/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a Fidelity alternatives link."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "To review full account terms and product details, read our in-depth [Axos Bank review](/guides/axos-bank-review/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list an Axos Bank review link."
+    }
+   ],
+   "deleted_final": 7,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 3081
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11780
+  }
+ },
+ "seconds": 189.6,
+ "response_id": "9-IWa7O9ArP1jrEP-eGY6A4",
+ "generated_at": "2026-12-07T16:49:55+0000"
+}

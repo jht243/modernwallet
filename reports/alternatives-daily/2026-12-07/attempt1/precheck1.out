@@ -1,0 +1,110 @@
+{
+  "status": "FAIL",
+  "checked": 3,
+  "fixedPipeTables": 0,
+  "issues": [
+    {
+      "slug": "melio",
+      "kind": "missing-scenario-table",
+      "detail": "Track 'alternatives' with basis='modeled' requires a structured scenario/cost table in sections[]."
+    },
+    {
+      "slug": "rippling",
+      "kind": "missing-scenario-table",
+      "detail": "Track 'alternatives' with basis='modeled' requires a structured scenario/cost table in sections[]."
+    }
+  ],
+  "informationGainAdvisory": [
+    {
+      "slug": "melio",
+      "route": "/alternatives/melio/",
+      "qualityTier": "thin",
+      "qualityFlags": [
+        "missed-matching-site-calculator"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": false,
+      "round1ReworkSuggestions": [
+        "Include a prominent link/callout to this site's matching interactive calculator `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State)."
+      ]
+    },
+    {
+      "slug": "melio",
+      "route": "/alternatives/melio/",
+      "round2ZeroBlockPass": true,
+      "deferredRound1Coaching": [
+        {
+          "slug": "melio",
+          "kind": "missed-matching-calculator",
+          "detail": "Draft /alternatives/melio/ omitted this site's matching calculator/tool `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State). Add a contextual internal link to `/estate-planning/prenup-cost-calculator` near the top-half scenario comparison."
+        },
+        {
+          "slug": "melio",
+          "kind": "missing-reviewer-note",
+          "detail": "Missing or short (<18w) Publisher's Take / Editor's Note in site reviewer-notes store for /alternatives/melio/. Register a fresh 2-sentence plain-English note (>=18 words, numbers optional, zero em-dashes) via: python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route \"/alternatives/melio/\" --note \"<2 sentences naming post-month-1 friction and who should walk away>\""
+        }
+      ]
+    },
+    {
+      "slug": "axos-bank",
+      "route": "/alternatives/axos-bank/",
+      "qualityTier": "thin",
+      "qualityFlags": [
+        "missing-para1-numeric-hook"
+      ],
+      "para1NumericHook": false,
+      "topHalfProof": false,
+      "round1ReworkSuggestions": [
+        "Surface a concrete verified number WITH unit (matching P1_CONCRETE_NUMBER_RE, e.g. $40,000, 30 days, 2-year, 10%, 8B parameter; bare years 19xx/20xx and U.S.C./C.F.R. citations do not count) right in Paragraph 1."
+      ]
+    },
+    {
+      "slug": "axos-bank",
+      "route": "/alternatives/axos-bank/",
+      "round2ZeroBlockPass": true,
+      "deferredRound1Coaching": [
+        {
+          "slug": "axos-bank",
+          "kind": "missing-para1-numeric-hook",
+          "detail": "Non-exempt draft /alternatives/axos-bank/ is missing a concrete Paragraph-1 numeric hook WITH unit (`P1_CONCRETE_NUMBER_RE`) in intro. Include a verified concrete number + unit (e.g. $40,000, 30 days, 2-year, 10%, 8B parameter; bare U.S.C./C.F.R. citations and 19xx/20xx years do NOT count)."
+        },
+        {
+          "slug": "axos-bank",
+          "kind": "missing-reviewer-note",
+          "detail": "Missing or short (<18w) Publisher's Take / Editor's Note in site reviewer-notes store for /alternatives/axos-bank/. Register a fresh 2-sentence plain-English note (>=18 words, numbers optional, zero em-dashes) via: python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route \"/alternatives/axos-bank/\" --note \"<2 sentences naming post-month-1 friction and who should walk away>\""
+        }
+      ]
+    },
+    {
+      "slug": "rippling",
+      "route": "/alternatives/rippling/",
+      "qualityTier": "thin",
+      "qualityFlags": [
+        "missed-matching-site-calculator"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": false,
+      "round1ReworkSuggestions": [
+        "Include a prominent link/callout to this site's matching interactive calculator `/real-estate/cap-rate-calculator` (Cap Rate Calculator)."
+      ]
+    },
+    {
+      "slug": "rippling",
+      "route": "/alternatives/rippling/",
+      "round2ZeroBlockPass": true,
+      "deferredRound1Coaching": [
+        {
+          "slug": "rippling",
+          "kind": "missed-matching-calculator",
+          "detail": "Draft /alternatives/rippling/ omitted this site's matching calculator/tool `/real-estate/cap-rate-calculator` (Cap Rate Calculator). Add a contextual internal link to `/real-estate/cap-rate-calculator` near the top-half scenario comparison."
+        },
+        {
+          "slug": "rippling",
+          "kind": "missing-reviewer-note",
+          "detail": "Missing or short (<18w) Publisher's Take / Editor's Note in site reviewer-notes store for /alternatives/rippling/. Register a fresh 2-sentence plain-English note (>=18 words, numbers optional, zero em-dashes) via: python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route \"/alternatives/rippling/\" --note \"<2 sentences naming post-month-1 friction and who should walk away>\""
+        }
+      ]
+    }
+  ],
+  "zeroBlockPolicy": "informationGainAdvisory triggers at most 1 Round-1 edit pass and NEVER blocks publication."
+}

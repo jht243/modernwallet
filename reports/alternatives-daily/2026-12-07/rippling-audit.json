@@ -1,0 +1,62 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Gusto, which publishes Simple payroll at $49 a month plus $6 per person, plus $6 per person.",
+   "problem": "Paychex section contains a duplicated, garbled price clause ('plus $6 per person, plus $6 per person'), reading as a second $6 fee. Gusto Simple is $49 + $6 per person (verified).",
+   "fix": "Delete the duplicate clause: '...Simple payroll at $49 a month plus $6 per person.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "- **Pricing Transparency:** Determine whether your administrative team...",
+   "problem": "Rendered HTML shows literal asterisks (**) in the criteria bullet list (confirmed in dist/alternatives/<slug>/index.html as '<li>**Label:** ...'). The list renderer does not parse bold, so readers see raw markdown, which also breaks the no-raw-markup rule.",
+   "fix": "Remove the ** markers from every '- **Label:** text' bullet in chooseSection.body (use 'Label: text'), then rebuild and confirm no literal ** remains in the rendered page.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "(absent from page)",
+   "problem": "Page rule 5 requires 'Who This Is Not For' and 'What Would Change Our Answer' sections. Neither phrase nor an equivalent section exists; only one 'Walk away if' sentence is present.",
+   "fix": "Add a short 'Who This Is Not For' passage and a 'What Would Change Our Answer' passage (naming a concrete price or threshold) inside stillBetterFit.body or chooseSection.body, using fees already on the page.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Walk away if a published price looks cheaper before counting multi-state or PEO fees: Gusto Simple covers ... Rippling's quote is the only way to see what its bundle costs for your headcount.",
+   "problem": "Sentence-rhythm gate: 10 consecutive sentences all 15+ words (sentences 13 to 22), and the walk-away sentence runs about 70 words, which fails the overloaded-sentence rule. Body is 67 long, 22 medium and 1 short of 90.",
+   "fix": "Split the walk-away sentence into three and vary length across the chooseSection narration.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "...PEO Basic is $79/employee/mo (table); EOR from $599; HRIS; IT and device management",
+   "problem": "PEO and EOR are used in the table and chooseSection before their definitions (in the Justworks and Deel sections); HRIS, HR and IT are never expanded.",
+   "fix": "Define Professional Employer Organization (PEO), Employer of Record (EOR), human resources information system (HRIS), human resources (HR) and information technology (IT) on first use.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "Rippling customizes pricing based on each organization's headcount, geographic distribution, and selected software modules.",
+   "problem": "Rippling's pricing page asks for work email, company name, number of employees plus contractors, and headquarters country, and shows 'Payroll and benefits x 150 employees -> one quote'. It does not say pricing depends on geographic distribution or explain why it does not publish prices.",
+   "fix": "Reword to what the page shows: the quote is built from the products you pick and your headcount, and the form asks for headquarters country.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "meta: '...with verified pricing tiers, multi-state payroll costs, and headcount break-even math'",
+   "problem": "The page has three headcount scenarios (5, 25, 75) but no break-even calculation, and Rippling has no price to break even against. 'Verified' appears three times as filler ('a verified $49').",
+   "fix": "Change the meta to 'Compare Rippling alternatives like Gusto, OnPay and Justworks on published per-person payroll prices at 5, 25 and 75 employees.' and drop 'verified' from the intro.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "The platform publishes clear plan rates; In contrast, at 25 employees",
+   "problem": "'The platform' is a coy stand-in for Gusto; 'In contrast' is a transition tell.",
+   "fix": "Name Gusto; rewrite the transition.",
+   "hard_blocker": false
+  }
+ ]
+}

@@ -474,6 +474,27 @@
       "officialHosts": [
         "www.lendio.com"
       ]
+    },
+    {
+      "route": "/alternatives/melio/",
+      "vendorHost": "melio.com",
+      "officialHosts": [
+        "melio.com"
+      ]
+    },
+    {
+      "route": "/alternatives/axos-bank/",
+      "vendorHost": "axosbank.com",
+      "officialHosts": [
+        "www.axosbank.com"
+      ]
+    },
+    {
+      "route": "/alternatives/rippling/",
+      "vendorHost": "rippling.com",
+      "officialHosts": [
+        "www.rippling.com"
+      ]
     }
   ]
 }
