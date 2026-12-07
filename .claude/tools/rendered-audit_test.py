@@ -777,5 +777,32 @@ class RelatedCardsLiveCompareTests(_UnconfiguredRootTestCase):
    with self.assertRaisesRegex(ValueError, 'Rendered content differs'):
     a.compare(approved, live_ext, review)
 
+ def test_site_footer_link_map_swap_passes_compare_but_body_change_still_fails(self):
+  import tempfile
+  foot = '<footer class="ft"><nav class="ft__map"><h2><a href="/how-to-read/">How to read</a></h2><ul>{items}<li><a class="ft__all" href="/how-to-read/">All &rarr;</a></li></ul></nav><p>Book links may earn us a commission.</p></footer>'
+  li_a = '<li><a href="/how-to-read/kindle-unlimited-audiobooks/">Does Kindle Unlimited Have Audiobooks?</a></li>'
+  li_b = '<li><a href="/how-to-read/deepstash-review/">Deepstash Review: Free vs Pro</a></li>'
+  li_ext = '<li><a href="https://partner.example/x">Partner deal</a></li>'
+  with tempfile.TemporaryDirectory() as td:
+   approved = self._build_snap(td, 'ft_app', HTML.replace('</main>', '</main>' + foot.format(items=li_a)))
+   live = self._build_snap(td, 'ft_live', HTML.replace('</main>', '</main>' + foot.format(items=li_b)))
+   review = {
+    'reviewer': 'independent-auditor',
+    'snapshotSha256': approved['snapshotSha256'],
+    'routes': [{
+     'path': '/guide',
+     'fingerprint': approved['routes'][0]['fingerprint'],
+     'verdict': 'PASS',
+     'checks': {k: {'status': 'PASS', 'evidence': 'Verified full-page audit evidence.'} for k in a.CHECKS},
+    }],
+   }
+   a.compare(approved, live, review)
+   live_ext = self._build_snap(td, 'ft_ext', HTML.replace('</main>', '</main>' + foot.format(items=li_ext)))
+   with self.assertRaisesRegex(ValueError, 'Rendered content differs'):
+    a.compare(approved, live_ext, review)
+   live_text = self._build_snap(td, 'ft_txt', HTML.replace('</main>', '</main>' + foot.format(items=li_b).replace('earn us a commission', 'earn us money')))
+   with self.assertRaisesRegex(ValueError, 'Rendered content differs'):
+    a.compare(approved, live_text, review)
+
 
 if __name__=='__main__': unittest.main()

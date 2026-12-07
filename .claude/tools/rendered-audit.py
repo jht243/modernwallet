@@ -733,8 +733,48 @@ def _matches_ignoring_related_cards(approved, live, path):
                 if valid_cards:
                     extra_b.extend(card_entries)
                     b_html = b_html[:rnb.start(2)] + ''.join(a_cards) + b_html[rnb.end(2):]
+        # Owner decision 2026-12-07: the site-wide <footer> link map (e.g. "top
+        # guides per hub") is navigation that changes whenever any page publishes,
+        # independent of the reviewed page. Differing footer <li> items that are a
+        # plain internal link are ignored on both sides; every other footer byte
+        # (and the whole page body) stays in the fingerprint, and added live items
+        # are still screened below for forbiddenText / testing / affiliate labels.
+        footer_re = re.compile(r'<footer\b[^>]*>.*?</footer>', re.S | re.I)
+        fa = footer_re.search(a_html)
+        fb = footer_re.search(b_html)
+        a_footer_stripped = []
+        if fa and fb and fa.group(0) != fb.group(0):
+            fa_items = set(li_re.findall(fa.group(0)))
+            fb_items = set(li_re.findall(fb.group(0)))
+            def _safe_footer_li(item):
+                tags = re.findall(r'<\s*/?\s*([a-z0-9]+)\b', item, re.I)
+                if any(t.lower() not in {'li', 'a', 'span', 'strong', 'em', 'b', 'i', 'small'} for t in tags):
+                    return None
+                links = re.findall(r'href=["\']([^"\']+)["\']', item, re.I)
+                if len(links) != 1 or not (links[0].startswith('/') and not links[0].startswith('//') and '..' not in links[0]):
+                    return None
+                return {'text': clean(re.sub(r'<[^>]+>', ' ', item)), 'links': links}
+            def _footer_filter(keep, sink):
+                def _f(m_li):
+                    item = m_li.group(0)
+                    if item in keep:
+                        return item
+                    entry = _safe_footer_li(item)
+                    if entry is None:
+                        return item
+                    sink.append(entry)
+                    return ''
+                return _f
+            new_fa = li_re.sub(_footer_filter(fb_items, a_footer_stripped), fa.group(0))
+            footer_extra_b = []
+            new_fb = li_re.sub(_footer_filter(fa_items, footer_extra_b), fb.group(0))
+            a_html = a_html[:fa.start()] + new_fa + a_html[fa.end():]
+            fb2 = footer_re.search(b_html)
+            b_html = b_html[:fb2.start()] + new_fb + b_html[fb2.end():]
+            extra_b.extend(footer_extra_b)
         a_sem, a_rel = _parse_stripping_related_cards(a_html, m_route, approved['baseUrl'], approved['manifest']['canonicalBase'])
         b_sem, b_rel = _parse_stripping_related_cards(b_html, m_route, live['baseUrl'], live['manifest']['canonicalBase'])
+        a_rel.extend(a_footer_stripped)
         b_rel.extend(extra_b)
     except (OSError, UnicodeDecodeError, ValueError):
         return False

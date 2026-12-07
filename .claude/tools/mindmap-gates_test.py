@@ -1360,6 +1360,31 @@ class Gates(unittest.TestCase):
         g.chart(self.root, saved_plan, saved_rev)
         g.saved_chart(self.root, saved_plan)
 
+    def test_rebind_mechanical_blocks_zero_action_manifest_when_round1_review_fails(self):
+        self.bind_plan()
+        zero_plan = g.read(self.root / 'plan.json')
+        zero_plan['actions'] = []
+        zero_plan['newPageBriefs'] = []
+        zero_plan['request'] = {'source': zero_plan['request']['source'], 'goal': 'No addition', 'requirements': []}
+        g.refresh_manifest_hashes(self.root, zero_plan)
+        (self.root / 'plan.json').write_text(json.dumps(zero_plan, indent=2) + '\n')
+
+        fail_rev = self.review()
+        fail_rev['verdict'] = 'FAIL'
+        fail_rev['round'] = 1
+        fail_rev['requestCoverage'] = []
+        fail_rev['findings'] = [
+            {'id': 'CR-1', 'severity': 'substantive', 'status': 'open', 'fix': 'Enrich /guides/existing instead of dropping C0001'},
+        ]
+        (self.root / 'review.json').write_text(json.dumps(fail_rev))
+        with self.assertRaisesRegex(ValueError, 'zero actionable routes'):
+            g.rebind_mechanical(self.root, 'plan.json', 'review.json', carry_round1_guardrails=True)
+
+        pass_rev = dict(fail_rev, verdict='PASS', findings=[])
+        (self.root / 'review.json').write_text(json.dumps(pass_rev))
+        res_ok = g.rebind_mechanical(self.root, 'plan.json', 'review.json', render_chart_flag=False, carry_round1_guardrails=True)
+        self.assertEqual(res_ok['status'], 'PASS')
+
     def test_precheck_drafts_scans_all_split_data_ts_files_without_false_positives_and_catches_broken_slugs(self):
         self.bind_plan()
         # Add split data/*.ts files (like guides-fable-5-2.ts and comparisons-alternatives-20261113.ts)

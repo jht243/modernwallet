@@ -1669,6 +1669,16 @@ def rebind_mechanical(root, manifest_path, review_path, out=None, render_chart_f
             or any(_finding_is_hard_block(f, check_duplicate=True) for f in open_findings)
         )
         require(not hard_block, 'Round-1 chart review found a duplicate-collision or liabilityBlock; prune or drop that route first')
+        actionable_rows = [
+            a for a in (plan.get('actions') or [])
+            if isinstance(a, dict) and str(a.get('bucket') or '').strip().lower() != 'consolidation advisory'
+        ]
+        if review.get('verdict') != 'PASS' and not actionable_rows:
+            require(
+                False,
+                'Round-1 chart review failed on a manifest with zero actionable routes; '
+                'run 1 corrective BUILD Round 2 + CHART-REVIEW Round 2 pass to add missing actions instead of carrying guardrails',
+            )
         review['atReviewLimit'] = True
     refresh_manifest_hashes(root, plan)
 
