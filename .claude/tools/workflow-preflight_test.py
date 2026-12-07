@@ -138,5 +138,31 @@ class PreflightTests(unittest.TestCase):
                 'audit', 'auditor-1', run_id='run-old', context_id='ctx-1', context_epoch='1',
             )
             self.assertEqual(same_run, old_pf.resolve())
+            diff_actor, _ = m._auto_discover_reuse_dir(
+                self.root, self.root / 'reports/search-gap/run-old/preflight-audit-2',
+                'audit', 'auditor-2', run_id='run-old', context_id='ctx-2', context_epoch='1',
+            )
+            self.assertIsNone(diff_actor)
+
+    def test_independent_chart_reviewer_cannot_auto_reuse_build_bundle_on_same_run(self):
+        build_pf = self.root / 'reports/search-gap/run-1/preflight-build'
+        with patch.object(m.subprocess, 'run'):
+            bm = m.prepare(
+                self.root, 'build', self.instruction, build_pf,
+                actor='mindmap-build-1', run_id='run-1', context_id='ctx-build', context_epoch='1',
+            )
+        for _ in bm['parts']:
+            with contextlib.redirect_stdout(io.StringIO()):
+                m.emit(self.root, build_pf)
+        m.validate(self.root, build_pf)
+        rev_pf = self.root / 'reports/search-gap/run-1/preflight-chart-review'
+        with patch.object(m.subprocess, 'run'):
+            rm = m.prepare(
+                self.root, 'build', self.instruction, rev_pf,
+                actor='chart-reviewer-1', run_id='run-1', context_id='ctx-review', context_epoch='1',
+            )
+        self.assertIsNone(rm['reuse'])
+        self.assertEqual(rm['reused'], [])
+        self.assertEqual(rm['actor'], 'chart-reviewer-1')
 
 if __name__ == '__main__': unittest.main()
