@@ -8889,10 +8889,21 @@
           "at": "2026-12-07T17:16:37+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-07T17:29:47+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-07T17:04:30+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-07T17:29:47+00:00",
       "claimedOn": "2026-12-07",
       "attempts": 1,
       "lastNextAt": "2026-12-07T16:40:28+00:00",
@@ -8960,7 +8971,11 @@
           }
         ],
         "recordedAt": "2026-12-07T17:16:37+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/rippling/",
+      "commit": "2016060a",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-07"
     },
     {
       "vendor": "Melio",
@@ -9006,10 +9021,21 @@
           "at": "2026-12-07T17:16:37+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-07T17:29:47+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-07T17:04:30+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-07T17:29:47+00:00",
       "claimedOn": "2026-12-07",
       "attempts": 1,
       "lastNextAt": "2026-12-07T16:40:28+00:00",
@@ -9077,7 +9103,11 @@
           }
         ],
         "recordedAt": "2026-12-07T17:16:37+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/melio/",
+      "commit": "2016060a",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-07"
     },
     {
       "vendor": "Fundrise",
@@ -10003,10 +10033,21 @@
           "at": "2026-12-07T17:16:37+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-07T17:29:47+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-07T17:04:30+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-07T17:29:47+00:00",
       "precheck": {
         "checkedAt": "2026-12-07T16:40:11+00:00",
         "checkedUrl": "https://www.axosbank.com/Personal/Checking",
@@ -10086,7 +10127,11 @@
           }
         ],
         "recordedAt": "2026-12-07T17:16:37+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/axos-bank/",
+      "commit": "2016060a",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-07"
     },
     {
       "vendor": "Varo",
