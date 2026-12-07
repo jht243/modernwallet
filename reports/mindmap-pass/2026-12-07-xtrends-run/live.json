@@ -1,0 +1,26 @@
+{
+  "status": "all-live",
+  "attempts": 1,
+  "verifiedCount": 2,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/guides/principal-401k-outage/",
+      "finalUrl": "https://www.themodernwallet.com/guides/principal-401k-outage/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/principal-401k-outage/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/23-hour-stock-trading/",
+      "finalUrl": "https://www.themodernwallet.com/guides/23-hour-stock-trading/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/23-hour-stock-trading/"
+    }
+  ]
+}

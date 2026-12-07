@@ -1,0 +1,14 @@
+{
+  "status": "live",
+  "commit": "fbbccec7da95fbc22cf060fad0829b273e625036",
+  "hostRuntimeCommit": "fbbccec7da95fbc22cf060fad0829b273e625036",
+  "expectedPublicationCommit": "fbbccec7da95fbc22cf060fad0829b273e625036",
+  "includesPublicationCommit": true,
+  "verifiedAt": "2026-12-07T17:38:34.101894+00:00",
+  "evidenceUrl": "https://www.themodernwallet.com/.well-known/fleet-deployment.json",
+  "provider": "render",
+  "repository": "jht243/modernwallet",
+  "builtAt": "2026-12-07T17:36:25.427Z",
+  "runtimeVerifiedAt": null,
+  "source": "Canonical HTTPS host reports its actual provider-bound source commit; repository ancestry verified. No owner credential used."
+}
