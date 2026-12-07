@@ -1,0 +1,107 @@
+{
+  "status": "all-live",
+  "attempts": 11,
+  "verifiedCount": 11,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/compare/apr-vs-apy/",
+      "finalUrl": "https://www.themodernwallet.com/compare/apr-vs-apy/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/apr-vs-apy/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/tax-credit-vs-tax-deduction/",
+      "finalUrl": "https://www.themodernwallet.com/compare/tax-credit-vs-tax-deduction/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/tax-credit-vs-tax-deduction/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/marginal-vs-effective-tax-rate/",
+      "finalUrl": "https://www.themodernwallet.com/compare/marginal-vs-effective-tax-rate/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/marginal-vs-effective-tax-rate/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/rsu-vs-stock-options/",
+      "finalUrl": "https://www.themodernwallet.com/compare/rsu-vs-stock-options/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/rsu-vs-stock-options/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/iso-vs-nso-stock-options/",
+      "finalUrl": "https://www.themodernwallet.com/compare/iso-vs-nso-stock-options/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/iso-vs-nso-stock-options/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/cashiers-check-vs-money-order/",
+      "finalUrl": "https://www.themodernwallet.com/compare/cashiers-check-vs-money-order/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/cashiers-check-vs-money-order/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/credit-freeze-vs-fraud-alert/",
+      "finalUrl": "https://www.themodernwallet.com/compare/credit-freeze-vs-fraud-alert/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/credit-freeze-vs-fraud-alert/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/ach-vs-wire-transfer/",
+      "finalUrl": "https://www.themodernwallet.com/compare/ach-vs-wire-transfer/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/ach-vs-wire-transfer/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/sep-ira-vs-roth-ira/",
+      "finalUrl": "https://www.themodernwallet.com/compare/sep-ira-vs-roth-ira/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/sep-ira-vs-roth-ira/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/home-equity-loan-vs-cash-out-refinance/",
+      "finalUrl": "https://www.themodernwallet.com/compare/home-equity-loan-vs-cash-out-refinance/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/home-equity-loan-vs-cash-out-refinance/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/simple-vs-compound-interest/",
+      "finalUrl": "https://www.themodernwallet.com/compare/simple-vs-compound-interest/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/simple-vs-compound-interest/"
+    }
+  ]
+}

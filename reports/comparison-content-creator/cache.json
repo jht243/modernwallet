@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRun": "2026-11-30",
+  "lastRun": "2026-12-07",
   "dropped": [
     {
       "slug": "equipment-financing-vs-sba-loan",
@@ -835,6 +835,46 @@
       "format": "comparison",
       "reason": "DROPPED: weak demand (90/mo) (2026-11-30)",
       "score": 0
+    },
+    {
+      "slug": "debt-settlement-vs-bankruptcy",
+      "optionA": "Debt settlement",
+      "optionB": "Bankruptcy",
+      "format": "comparison",
+      "reason": "DROPPED: already published (2026-12-07)",
+      "score": 0
+    },
+    {
+      "slug": "employee-vs-independent-contractor",
+      "optionA": "Employee",
+      "optionB": "Independent contractor",
+      "format": "comparison",
+      "reason": "DROPPED: covered by 1099-vs-w2 (2026-12-07)",
+      "score": 0
+    },
+    {
+      "slug": "prequalification-vs-preapproval",
+      "optionA": "Pre-qualification",
+      "optionB": "Pre-approval",
+      "format": "comparison",
+      "reason": "DROPPED: no primary source, KD 58 (retry CFPB next cycle) (2026-12-07)",
+      "score": 0
+    },
+    {
+      "slug": "growth-vs-value-stocks",
+      "optionA": "Growth",
+      "optionB": "Value",
+      "format": "comparison",
+      "reason": "DROPPED: thin sources, KD 46 (2026-12-07)",
+      "score": 0
+    },
+    {
+      "slug": "cosigner-vs-co-borrower",
+      "optionA": "Cosigner",
+      "optionB": "Co-borrower",
+      "format": "comparison",
+      "reason": "DROPPED: 320/mo, no primary source (2026-12-07)",
+      "score": 0
     }
   ],
   "published": [
@@ -1494,6 +1534,61 @@
       "slug": "jumbo-loan-vs-conforming-loan",
       "format": "comparison",
       "date": "2026-11-30"
+    },
+    {
+      "slug": "apr-vs-apy",
+      "format": "comparison",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "tax-credit-vs-tax-deduction",
+      "format": "comparison",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "marginal-vs-effective-tax-rate",
+      "format": "comparison",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "rsu-vs-stock-options",
+      "format": "comparison",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "iso-vs-nso-stock-options",
+      "format": "comparison",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "cashiers-check-vs-money-order",
+      "format": "comparison",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "credit-freeze-vs-fraud-alert",
+      "format": "comparison",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "ach-vs-wire-transfer",
+      "format": "comparison",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "sep-ira-vs-roth-ira",
+      "format": "comparison",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "home-equity-loan-vs-cash-out-refinance",
+      "format": "comparison",
+      "date": "2026-12-07"
+    },
+    {
+      "slug": "simple-vs-compound-interest",
+      "format": "comparison",
+      "date": "2026-12-07"
     }
   ]
 }
