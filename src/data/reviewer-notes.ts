@@ -430,6 +430,27 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 7, 2026",
     note: "When exchanges add overnight sessions, retail traders assume liquidity follows, but off-exchange ATS routing and thin books still create massive execution drag. Don't touch overnight orders without tight limit prices, especially when after-hours earnings headlines can push quotes straight into the twenty percent band boundaries.",
   },
+  "/roundup/personal-loan-rates-by-lender/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 8, 2026",
+    note: "Published APR ranges and flat per-draw fees are not the same cost, so convert any offer to a yearly rate before comparing lenders. If the cheapest option on this page still strains your monthly budget, borrow less or wait rather than stretch.",
+  },
+  "/roundup/best-bookkeeping-services-for-small-businesses/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 8, 2026",
+    note: "A monthly bookkeeping price only helps if you know what it leaves out, such as setup fees, catch-up work and tax filing. Ask each firm for those three numbers in writing before you compare plans.",
+  },
+  "/roundup/best-ai-investing-apps/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 8, 2026",
+    note: "The trap with AI investing apps is paying a yearly subscription for research you then never act on, because every buy and sell still sits with you. Walk away if you would not trade at least a few times a month, and use a free tier or a robo-advisor instead.",
+  },
+  "/roundup/best-independent-insurance-agencies-in-california/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 8, 2026",
+    note: "The catch with an independent agency is that it can only quote the carriers it holds appointments with, so a long list of logos may not cover your county. Skip any agency that will not name its carriers or give a California license number before it asks for your details.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

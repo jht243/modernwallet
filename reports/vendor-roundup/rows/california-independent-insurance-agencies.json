@@ -1,4 +1,17 @@
-{ "slug": "best-independent-insurance-agencies-in-california",
-  "rows": [ { "name": "Sun Pacific Insurance Brokers", "domain": "sunpacins.com", "url": "https://sunpacins.com/",
-    "values": ["Mission Viejo", "Not published", "Auto, home, business and personal/family coverage", "Families, homeowners and business owners comparing several carriers"] } ],
-  "cut": [] }
+{
+  "slug": "best-independent-insurance-agencies-in-california",
+  "rows": [
+    {
+      "name": "Blackwell Insurance Agency",
+      "domain": "blackwellins.com",
+      "url": "https://www.blackwellins.com/",
+      "values": [
+        "Lake Forest, CA",
+        "Not published",
+        "Home, auto, umbrella, life, flood, earthquake and commercial lines",
+        "Families and small businesses wanting a family-owned independent agency (since 1960)"
+      ]
+    }
+  ],
+  "cut": []
+}

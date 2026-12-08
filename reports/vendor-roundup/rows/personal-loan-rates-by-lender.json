@@ -1,14 +1,18 @@
 {
   "slug": "personal-loan-rates-by-lender",
-  "rows": [],
-  "cut": [
+  "rows": [
     {
-      "domain": "stoke.money",
-      "why": "category 4 \u2014 wrong category: redirects to sconemoney.com, a cash-flow forecasting app, not a lender"
-    },
-    {
-      "domain": "maali.app",
-      "why": "category 4 \u2014 wrong category: personal spending-tracker app ($99 one-time), not a lender; fits a budgeting-apps vertical"
+      "name": "Mobiloans",
+      "domain": "mobiloans.com",
+      "url": "https://mobiloans.com/",
+      "values": [
+        "Borrowers needing a small emergency line of credit",
+        "$500 to $3,000",
+        "APR 73.70% to 405.00% (as of Dec 2026)",
+        "Flat fee $1.20 to $3.50 per $20 drawn, by balance; fixed finance charge if unpaid",
+        "As soon as next business day after approval"
+      ]
     }
-  ]
+  ],
+  "cut": []
 }

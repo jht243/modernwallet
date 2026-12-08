@@ -1,13 +1,13 @@
 {
-  "generated": "2026-12-03T16:09:00.032Z",
+  "generated": "2026-12-08T16:07:40.996Z",
   "rows": [
     {
       "vertical": "dataannotation-alternatives",
       "label": "AI training work platforms",
       "roundupSlug": "dataannotation-alternatives",
       "route": "ACCRUE",
-      "qualified": 9,
-      "listed": 9,
+      "qualified": 8,
+      "listed": 8,
       "missing": []
     },
     {
@@ -71,8 +71,8 @@
       "label": "IRA providers",
       "roundupSlug": "best-ira-accounts",
       "route": "ACCRUE",
-      "qualified": 11,
-      "listed": 11,
+      "qualified": 10,
+      "listed": 10,
       "missing": []
     },
     {
@@ -89,13 +89,23 @@
       "label": "money market accounts",
       "roundupSlug": "best-money-market-accounts",
       "route": "ENRICH",
-      "qualified": 14,
+      "qualified": 15,
       "listed": 12,
       "missing": [
         {
           "domain": "53.com",
           "name": "53.com",
           "site_url": "https://53.com",
+          "one_liner": "",
+          "site_kind": "vendor",
+          "has_pricing": false,
+          "serp_rank": 2,
+          "primary_email": null
+        },
+        {
+          "domain": "onlinebanking.53.com",
+          "name": "onlinebanking.53.com",
+          "site_url": "https://onlinebanking.53.com",
           "one_liner": "",
           "site_kind": "vendor",
           "has_pricing": false,
@@ -211,8 +221,8 @@
       "label": "brokerage accounts",
       "roundupSlug": "best-brokerage-accounts-for-interest-on-cash",
       "route": "ENRICH",
-      "qualified": 7,
-      "listed": 6,
+      "qualified": 6,
+      "listed": 5,
       "missing": [
         {
           "domain": "folioclient.com",
@@ -230,21 +240,10 @@
       "vertical": "high-yield-savings-accounts",
       "label": "high-yield savings accounts",
       "roundupSlug": "best-high-yield-savings-accounts",
-      "route": "ENRICH",
-      "qualified": 11,
+      "route": "ACCRUE",
+      "qualified": 10,
       "listed": 10,
-      "missing": [
-        {
-          "domain": "wefthours.com",
-          "name": "Weft",
-          "site_url": "https://wefthours.com/",
-          "one_liner": "Show HN: Weft – pay-once time tracking and invoicing, offline, no account",
-          "site_kind": "vendor",
-          "has_pricing": true,
-          "serp_rank": null,
-          "primary_email": "hello@wefthours.com"
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "robo-advisors",
@@ -412,8 +411,8 @@
       "label": "merchant cash advance companies",
       "roundupSlug": "best-merchant-cash-advance-companies",
       "route": "ACCRUE",
-      "qualified": 34,
-      "listed": 34,
+      "qualified": 32,
+      "listed": 32,
       "missing": []
     },
     {
@@ -425,14 +424,14 @@
       "listed": 33,
       "missing": [
         {
-          "domain": "nexapilot.xyz",
-          "name": "Free browser-only overdue invoice reminder generator (no signup)",
-          "site_url": "https://nexapilot.xyz/tools/payment-reminder-generator",
-          "one_liner": "Show HN: Free browser-only overdue invoice reminder generator (no signup)",
-          "site_kind": "vendor",
-          "has_pricing": true,
+          "domain": "invio.one",
+          "name": "Invio",
+          "site_url": "https://www.invio.one",
+          "one_liner": "Show HN: Invio – A browser-local invoice generator with zero server uploads",
+          "site_kind": "unknown",
+          "has_pricing": false,
           "serp_rank": null,
-          "primary_email": "support@nexapilot.xyz"
+          "primary_email": "support@invio.one"
         }
       ]
     },
@@ -440,21 +439,10 @@
       "vertical": "business-line-of-credit-rates-by-lender",
       "label": "business line of credit lenders",
       "roundupSlug": "business-line-of-credit-rates-by-lender",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 11,
-      "listed": 10,
-      "missing": [
-        {
-          "domain": "amucu.org",
-          "name": "Best Business Line of Credit for Your Company",
-          "site_url": "https://amucu.org",
-          "one_liner": "How much credit can I access? In general, business credit lines range from $100,000 to $500,000. Companies that can demonstrate higher revenue can qualify for ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 15,
-          "primary_email": null
-        }
-      ]
+      "listed": 11,
+      "missing": []
     },
     {
       "vertical": "business-credit-cards",
@@ -470,29 +458,18 @@
       "label": "business lenders",
       "roundupSlug": "best-same-day-business-loans",
       "route": "ACCRUE",
-      "qualified": 9,
-      "listed": 9,
+      "qualified": 8,
+      "listed": 8,
       "missing": []
     },
     {
       "vertical": "business-bank-accounts",
       "label": "business bank accounts",
       "roundupSlug": "best-business-bank-accounts",
-      "route": "ENRICH",
-      "qualified": 20,
+      "route": "ACCRUE",
+      "qualified": 19,
       "listed": 19,
-      "missing": [
-        {
-          "domain": "radarbg.com",
-          "name": "RadarBG",
-          "site_url": "https://radarbg.com/",
-          "one_liner": "Show HN: RadarBG – EU bank statement, e-invoice (XRechnung/ZUGFeRD) & VAT tools",
-          "site_kind": "vendor",
-          "has_pricing": true,
-          "serp_rank": null,
-          "primary_email": null
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "mileage-tracker-apps",
@@ -508,8 +485,8 @@
       "label": "accounting software for freelancers",
       "roundupSlug": "best-accounting-software-for-freelancers",
       "route": "ACCRUE",
-      "qualified": 23,
-      "listed": 23,
+      "qualified": 22,
+      "listed": 22,
       "missing": []
     },
     {
@@ -563,10 +540,21 @@
       "vertical": "california-independent-insurance-agencies",
       "label": "independent insurance agencies in California",
       "roundupSlug": "best-independent-insurance-agencies-in-california",
-      "route": "ACCRUE",
-      "qualified": 17,
+      "route": "ENRICH",
+      "qualified": 18,
       "listed": 17,
-      "missing": []
+      "missing": [
+        {
+          "domain": "blackwellins.com",
+          "name": "Insurance Agency in California",
+          "site_url": "https://blackwellins.com",
+          "one_liner": "Mar 3, 2025 — There are many insurance agencies to work with, but not many are as professional, patient and helpful as Blackwell. Read more",
+          "site_kind": "vendor",
+          "has_pricing": false,
+          "serp_rank": 2,
+          "primary_email": "insure@blackwellins.com"
+        }
+      ]
     },
     {
       "vertical": "massachusetts-restaurant-hr-services",

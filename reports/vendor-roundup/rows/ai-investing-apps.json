@@ -1,5 +1,17 @@
 {
   "slug": "best-ai-investing-apps",
-  "rows": [],
+  "rows": [
+    {
+      "name": "AInvest",
+      "domain": "ainvest.com",
+      "url": "https://www.ainvest.com/",
+      "values": [
+        "Self-directed investors wanting AI stock research, screening and charts",
+        "Free Basic plan; Pro $99.99/yr billed annually ($8.33/mo)",
+        "Aime AI assistant, AI stock screener, ratings and multi-chart view",
+        "N/A (research tool; does not place trades)"
+      ]
+    }
+  ],
   "cut": []
 }

@@ -192,6 +192,18 @@
       "N/A (analysis app, no brokerage account)"
      ],
      "added": "2026-10-28"
+    },
+    {
+     "name": "AInvest",
+     "domain": "ainvest.com",
+     "url": "https://www.ainvest.com/",
+     "values": [
+      "Self-directed investors wanting AI stock research, screening and charts",
+      "Free Basic plan; Pro $99.99/yr billed annually ($8.33/mo)",
+      "Aime AI assistant, AI stock screener, ratings and multi-chart view",
+      "N/A (research tool; does not place trades)"
+     ],
+     "added": "2026-12-08"
     }
    ]
   },
@@ -3401,6 +3413,19 @@
       "About 24 hours after approval"
      ],
      "added": "2026-11-04"
+    },
+    {
+     "name": "Mobiloans",
+     "domain": "mobiloans.com",
+     "url": "https://mobiloans.com/",
+     "values": [
+      "Borrowers needing a small emergency line of credit",
+      "$500 to $3,000",
+      "APR 73.70% to 405.00% (as of Dec 2026)",
+      "Flat fee $1.20 to $3.50 per $20 drawn, by balance; fixed finance charge if unpaid",
+      "As soon as next business day after approval"
+     ],
+     "added": "2026-12-08"
     }
    ]
   },
@@ -6329,6 +6354,18 @@
       "Self-serve app for sole proprietors; not a bookkeeper service"
      ],
      "added": "2026-11-10"
+    },
+    {
+     "name": "Block Advisors",
+     "domain": "blockadvisors.com",
+     "url": "https://www.blockadvisors.com/small-business-bookkeeping-services/",
+     "values": [
+      "Full-Service from $189/mo, Premium from $309/mo; $100 setup fee",
+      "Catch-Up Bookkeeping offered; price not published",
+      "Yes, small business tax prep by Block Advisors tax pros",
+      "Small businesses wanting a dedicated accountant plus tax prep at one firm"
+     ],
+     "added": "2026-12-08"
     }
    ]
   },
@@ -6842,6 +6879,18 @@
       "Families, homeowners and business owners comparing several carriers"
      ],
      "added": "2026-11-30"
+    },
+    {
+     "name": "Blackwell Insurance Agency",
+     "domain": "blackwellins.com",
+     "url": "https://www.blackwellins.com/",
+     "values": [
+      "Lake Forest, CA",
+      "Not published",
+      "Home, auto, umbrella, life, flood, earthquake and commercial lines",
+      "Families and small businesses wanting a family-owned independent agency (since 1960)"
+     ],
+     "added": "2026-12-08"
     }
    ]
   },
