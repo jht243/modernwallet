@@ -855,7 +855,7 @@ export const ROUNDUPS: RoundupEntry[] = [
 
   // ── AI investing pass 2026-09-09 ──
   {
-    "updated": "2026-09-09",
+    "updated": "2026-12-08",
     "slug": "best-ai-investing-apps",
     "title": "Best AI Investing Apps of 2026: Ranked and Reviewed",
     "metaDescription": "Compare the best AI investing apps of 2026. Review top research assistants, automated robo-advisors, and stock signal tools by price and safety.",
@@ -901,6 +901,24 @@ export const ROUNDUPS: RoundupEntry[] = [
           "Portfolios are restricted to pre-selected exchange-traded funds"
         ],
         "pricing": "Digital tier charges $5 per month on balances below $24,000, which converts to 0.25% per year once you maintain a $24,000 balance or set up monthly recurring deposits of at least $200. Premium tier charges 0.65% per year with a $100,000 account minimum and includes unlimited access to CFP professionals. Learn more at [Betterment](https://www.betterment.com)."
+      },
+      {
+        "name": "Kyro",
+        "bestFor": "Investors who hold assets across several brokers, exchanges and wallets and want one AI-assisted view of everything",
+        "description": "Kyro is a portfolio tracker with a built-in AI assistant that answers questions from your actual holdings. You can connect brokers, exchanges and wallets on a read-only basis, or import positions from spreadsheets, CSV files, PDFs, pasted text and screenshots. The dashboard, activity history and profit-and-loss calendar then show everything you own in one place, with live market data across stocks, ETFs, crypto, forex, indices and commodities.\n\nKyro also includes screeners, watchlists, news and price alerts, and its Premium plan adds smart alerts for insider trades, quarterly reports and analyst guidance plus read-only MCP access so your own AI tools can read your Kyro data. The published feature list covers tracking, research and alerts rather than order execution, so you place trades at your own broker. Kyro is operated by Lumina Ventures Ltd, a company registered in the United Kingdom.",
+        "strengths": [
+          "Read-only connections to brokers, exchanges and wallets bring crypto and stock holdings into one dashboard",
+          "AI assistant answers questions from your own portfolio rather than from generic market data",
+          "Imports positions from CSV files, PDFs, pasted text and screenshots when a direct connection is not available",
+          "Free plan includes core tracking, one connection and Kyro AI with a monthly allowance",
+          "Premium adds unlimited portfolios, watchlists and screeners, smart alerts and 100+ AI models"
+        ],
+        "limitations": [
+          "Does not execute trades, so orders still go through your own broker",
+          "Free plan is limited to one portfolio, one watchlist, one screener and one connection",
+          "Optional usage fees apply if you go beyond the Premium AI limits"
+        ],
+        "pricing": "Free plan at $0 with no credit card required. Premium costs $18 per month, or $12 per month billed yearly ($144 per year), with a 7-day free trial. Prices are shown as approximate and billed in US dollars. See current plans at [Kyro](https://kyro.app/)."
       },
       {
         "name": "Robinhood (Cortex)",
@@ -998,6 +1016,15 @@ export const ROUNDUPS: RoundupEntry[] = [
             "Hands-off automated portfolio management",
             "$5/mo or 0.25%/yr; 0.65%/yr for Premium",
             "Rules-based portfolio rebalancing and tax-loss harvesting",
+            "$0"
+          ]
+        },
+        {
+          "name": "Kyro",
+          "values": [
+            "One AI-assisted view across brokers, exchanges and wallets",
+            "Free tier; Premium $18/mo or $12/mo billed yearly",
+            "Portfolio-aware conversational AI assistant",
             "$0"
           ]
         },
