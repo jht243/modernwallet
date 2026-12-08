@@ -9959,10 +9959,34 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-08T16:38:44+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.discover.com/online-banking/)"
+        },
+        {
+          "at": "2026-12-08T16:38:53+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-08"
+        },
+        {
+          "at": "2026-12-08T16:39:24+00:00",
+          "status": "excluded",
+          "note": "Discover Bank pages now serve Capital One 360 products (Discover is part of Capital One); product no longer distinct",
+          "fields": []
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "excluded",
+      "updatedAt": "2026-12-08T16:39:24+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-08T16:38:44+00:00",
+        "checkedUrl": "https://www.discover.com/online-banking/",
+        "chars": 4812
+      },
+      "claimedOn": "2026-12-08",
+      "attempts": 1,
+      "lastNextAt": "2026-12-08T16:38:53+00:00"
     },
     {
       "vendor": "Marcus by Goldman Sachs",
@@ -10183,15 +10207,29 @@
           "at": "2026-12-07T16:40:11+00:00",
           "status": "eligible",
           "note": "zero-cost precheck: auto-qualified readable pending row (https://www.aspiration.com/)"
+        },
+        {
+          "at": "2026-12-08T16:38:53+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-08"
+        },
+        {
+          "at": "2026-12-08T16:39:24+00:00",
+          "status": "excluded",
+          "note": "defunct brand: Aspiration accounts migrated to GreenFi (April 2025); page is a rebrand notice",
+          "fields": []
         }
       ],
-      "status": "eligible",
-      "updatedAt": "2026-12-07T16:40:11+00:00",
+      "status": "excluded",
+      "updatedAt": "2026-12-08T16:39:24+00:00",
       "precheck": {
-        "checkedAt": "2026-12-07T16:40:11+00:00",
+        "checkedAt": "2026-12-08T16:38:40+00:00",
         "checkedUrl": "https://www.aspiration.com/",
         "chars": 3266
-      }
+      },
+      "claimedOn": "2026-12-08",
+      "attempts": 1,
+      "lastNextAt": "2026-12-08T16:38:53+00:00"
     },
     {
       "vendor": "Public.com",
@@ -10288,10 +10326,121 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-08T16:39:29+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.firstrade.com/)"
+        },
+        {
+          "at": "2026-12-08T16:39:32+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-08"
+        },
+        {
+          "at": "2026-12-08T16:51:39+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-08T16:56:47+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-08T16:51:39+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-08T16:39:29+00:00",
+        "checkedUrl": "https://www.firstrade.com/",
+        "chars": 7837
+      },
+      "claimedOn": "2026-12-08",
+      "attempts": 1,
+      "lastNextAt": "2026-12-08T16:39:32+00:00",
+      "writer": "content_gen",
+      "slug": "firstrade",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Depth: 1,245 prose words excluding tables (1,313 counting tables)",
+            "problem": "Below the 1,500-word comparison floor (GATE Depth). Measured over intro, sections, stillBetterFit, verdict and FAQ answers.",
+            "fix": "Add about 300 words of real substance: a short IBKR options-cost paragraph (Lite fixed rate on first 1,000 contracts a month, then Pro tiered), Webull index-option $0.50 fee example, a worked broker-assisted trade cost ($19.95 + $0.50 x 10 contracts = $24.95), a 'How to Choose' criteria list, and 'Who This Is Not For' / 'What Would Change Our Answer' sentences.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Interactive Brokers | Quote-based; no public price",
+            "problem": "Wrong and self-contradicting. Interactive Brokers publishes pricing (IBKR Lite $0 commissions on US stocks and ETFs, margin loans from 4.38%, 3.38% on uninvested cash, options fixed rate on first 1,000 contracts a month), and the page's own section for it cites those figures.",
+            "fix": "Row: '$0 US stocks and ETFs on IBKR Lite; options fixed per-contract rate on first 1,000 contracts a month, then IBKR Pro tiered; margin from 4.38%'. If a per-contract number is wanted, read it from interactivebrokers.com options commissions page and add it to sources.json.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Fidelity offers Fidelity funds and designated no-transaction-fee non-Fidelity funds for $0. Conversely, Firstrade charges a $19.95 fee on short-term mutual fund redemptions",
+            "problem": "Overstates Fidelity: its own commissions page lists NTF non-Fidelity funds at $0 on purchase but $49.95 on redemption if held under 60 days, and transaction-fee funds at $49.95 per purchase. The comparison therefore makes Fidelity look cheaper than it publishes.",
+            "fix": "Rewrite: 'Fidelity funds are $0; NTF non-Fidelity funds are $0 to buy but $49.95 to redeem within 60 days, versus Firstrade's $19.95 for redemptions inside 90 days.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Webull falls short of Firstrade for investors seeking mutual funds and fixed income. Firstrade provides access to mutual funds with no transaction fees ...",
+            "problem": "Webull side of the comparison is not sourced from webull.com in sources.json or on the pricing page; the claim that Webull lacks mutual funds/fixed income is unverified. Also 'mutual funds with no transaction fees' omits the $19.95 short-term redemption fee Firstrade publishes.",
+            "fix": "Remove the Webull product-gap claim or source it from Webull's own site; add the $19.95 (under 90 days or under $500) redemption fee next to the no-transaction-fee statement.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "FAQ 1: Regulatory pass-through costs apply, including the Options Regulatory Fee of $0.02 per contract ..., the SEC fee of $20.60 per million ..., and a $19.95 fee plus $0.50 per contract for broker-assisted orders.",
+            "problem": "The broker-assisted charge is a Firstrade fee, not a regulatory pass-through; list is mis-grouped. Also the ORF $0.02 per contract is Apex Clearing's, effective July 1, 2026, which is correct but 'ORF through Apex Clearing' is clumsy.",
+            "fix": "Split into two sentences: pass-through regulatory fees (ORF $0.02 per contract, SEC fee $20.60 per million on sells) and Firstrade's own broker-assisted charge ($19.95 plus $0.50 per contract for options).",
+            "hard_blocker": false
+          },
+          {
+            "id": "F6",
+            "quote": "Charles Schwab: Pricing, Caps, and Tradeoffs vs. Firstrade (all five alternative H2s)",
+            "problem": "Headline tells: colon-spliced two-clause formula plus a tricolon, and 'Caps' names nothing on these pages. Headings should name the subject and the content.",
+            "fix": "Use e.g. 'Charles Schwab Pricing for Options Traders' / 'Fidelity Fees and Fund Costs' / 'Merrill Edge Fees and Bank Bundling' / 'Webull Commission-Free Trading' / 'Interactive Brokers Lite and Pro Pricing'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "The platform charges a $0.50 per-contract fee on certain index option trades.",
+            "problem": "Coy abstraction: 'the platform' where Webull is the named subject.",
+            "fix": "Replace with 'Webull charges'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "verdict: Charles Schwab, Fidelity, Merrill Edge, Webull and Interactive Brokers are Firstrade alternatives. Firstrade charges $0 per options contract ... $325 at 500.",
+            "problem": "Verdict is a verbatim repeat of the intro (restatement), gives no decision statement and does not close on a concrete next action with the keyword.",
+            "fix": "Replace with a new verdict (who saves money at which volume, break-even at 20 contracts = $13 a month) ending on a next step such as 'Use the compound interest calculator to price a yearly fee total, then compare Firstrade alternatives against your own contract volume.'",
+            "hard_blocker": false
+          },
+          {
+            "id": "F9",
+            "quote": "Sources: firstrade-sources.json lists only the pricing URLs",
+            "problem": "Hours (7am to 8pm, overnight 8pm to 4am), SIPC $500,000 + $37.5M and 'no inactivity fees' are true on firstrade.com (checked on the homepage/trading pages) and IBKR's 1,000-contract Lite rule is true on the options commissions page, but those URLs are not in sources.json.",
+            "fix": "Add those URLs to firstrade-sources.json.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F10",
+            "quote": "stillBetterFit / chooseSection",
+            "problem": "No 'Who This Is Not For' or 'What Would Change Our Answer' content beyond one walk-away sentence; Firstrade row bestFit and several 'fits' sentences are bare ('Schwab fits investors who want one firm for trading, banking and research.' with no consequence).",
+            "fix": "Add two sentences to stillBetterFit covering who should not pick Firstrade (wants banking, branches, or global markets) and what would change the answer (a per-contract fee introduced).",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-08T16:56:47+00:00"
+      }
     },
     {
       "vendor": "Moomoo",
@@ -10368,14 +10517,115 @@
           "at": "2026-12-07T16:40:11+00:00",
           "status": "eligible",
           "note": "zero-cost precheck: auto-qualified readable pending row (https://better.com/)"
+        },
+        {
+          "at": "2026-12-08T16:38:53+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-08"
+        },
+        {
+          "at": "2026-12-08T16:51:39+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-08T16:56:47+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "eligible",
-      "updatedAt": "2026-12-07T16:40:11+00:00",
+      "status": "in_progress",
+      "updatedAt": "2026-12-08T16:51:39+00:00",
       "precheck": {
-        "checkedAt": "2026-12-07T16:40:11+00:00",
+        "checkedAt": "2026-12-08T16:38:40+00:00",
         "checkedUrl": "https://better.com/",
         "chars": 1262
+      },
+      "claimedOn": "2026-12-08",
+      "attempts": 1,
+      "lastNextAt": "2026-12-08T16:38:53+00:00",
+      "writer": "content_gen",
+      "slug": "better-mortgage",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "loanDepot | Quote-based; $0 down for eligible VA borrowers | Not published; U.S. Bank | Quote-based; $0 down military options | Not published",
+            "problem": "Best-fit cells for loanDepot and U.S. Bank are 'Not published'. This is a deferral in a data cell (deferral-in-cell) and the pages give the reader no best-fit fact.",
+            "fix": "Replace with a sourced fact, e.g. loanDepot: 'eligible veterans and service members who want a VA option with $0 down plus FHA and home equity under one lender' (loanDepot page lists VA $0 down, FHA, home equity); U.S. Bank: 'eligible military members who want a $0 down option and a branch bank' (usbank.com mortgage page lists 'Option to make $0 down payments for military members').",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "loanDepot operates as a mortgage lender and Better Mortgage alternative. ... Better Mortgage publishes explicit guidelines for home equity lines of credit ... (loanDepot body is 56 words); U.S. Bank body is 45 words",
+            "problem": "loanDepot and U.S. Bank sections lack what page rule 5 requires per alternative (pricing tiers from own site, who it fits, where it falls short vs Better Mortgage, worked cost example). The loanDepot section spends its second paragraph describing Better Mortgage, and both bodies contain stray blank paragraphs.",
+            "fix": "Expand each to ~150 words from the vendors' own pages: loanDepot (VA $0 down, FHA, home equity closing in as few as five days, application/appraisal fee may apply, Fortune 2026 VA ranking), U.S. Bank (VA $0 down option, FHA 3.5% example at 6.250%, VA example 6.250% with funding fee financed, conforming example 6.625% with 25% down). Add a worked $400,000 down-payment example and one 'falls short vs Better Mortgage' sentence each. Remove empty paragraphs.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Veterans United | Quote-based; $0 down for eligible VA borrowers (also intro paragraph and Veterans United section: 'eligible borrowers can purchase properties with $0 down payment')",
+            "problem": "The $0 down claim is not on Veterans United's own site as fetched (veteransunited.com homepage and /valoans/ contain no down payment figure). Page rule 4 requires every limit to come from the product's own website.",
+            "fix": "State only what the site shows: 'VA-focused lender; pricing quote-based; down payment terms not published on its site' and move the generic VA $0 down statement into neutral wording attributed to VA loan rules, or drop the $0 from the table, FAQ, intro scenario columns and chooseSection table column 'Veterans United (VA $0)'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Better Mortgage | Quote-based; no public price ... Better Mortgage publishes no standard origination fee or purchase rate",
+            "problem": "Internal contradiction: Better's own page publishes a $100,000 30-year home equity loan example at 8.625% (8.705% APR, 0.7 points, $777/mo) and the page itself repeats it in the 'Still the Better Fit' section. The subject row and verdict say nothing is published. Also the reader-facing claim that Better has no origination fee published is not sourced from a page in sources.json.",
+            "fix": "Subject row: 'Quote-based purchase pricing; home equity loan example 8.625% (8.705% APR) on $100,000, 30-year fixed; HELOC and home equity $50,000 to $500,000'. Reword verdict to 'publishes no standard purchase rate or origination fee on the pages checked'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Where SoFi falls short versus Better Mortgage is in specialized equity lines. ... SoFi's published terms focus on purchase loans.",
+            "problem": "SoFi's own navigation lists Home Equity and Mortgage Loans (refinance too), so 'focus on purchase loans' is unsupported and the shortfall claim is not shown from SoFi's site.",
+            "fix": "Delete the claim or replace with a sourced fact, e.g. SoFi's home loan page states a $75,000 minimum loan amount and that 3% down is for first-time buyers only, 5% minimum otherwise.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "Navy Federal | Quote-based; $0 down for VA loans; 6.000% VA / 6.125% conventional sample rates",
+            "problem": "Sample rates are 'as low as' figures that require a 1% origination fee (waivable for +0.25% rate) and the conventional rate is for a 15-year fixed with 720 FICO and 20% down. Omitting these makes Navy Federal look like a published-rate/no-fee option next to SoFi's $1,495 fee, which the page uses as the contrast.",
+            "fix": "Add 'as low as; 1% origination fee (waivable for +0.25% rate); conventional sample is 15-year fixed, 720 FICO, 20% down' in the row and section, and soften 'Unlike lenders that keep administrative pricing unpublished, SoFi lists...' framing so Navy Federal's 1% fee is shown.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "Chase ... Borrowers can coordinate financing directly through Chase branches. (104 words)",
+            "problem": "Chase section is thin and its branch claim is not stated on the cited mortgage page beyond a generic 'Find ATM or branch' link. No worked example beyond restated 3% math; no pricing tiers, no 'falls short vs Better Mortgage'.",
+            "fix": "Replace the branch sentence with facts on the page ('Guaranteed on-time closing or get $5,000', FHA and VA loans, HELOC) and add the one-sentence shortfall versus Better Mortgage.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "verdict: SoFi, Chase, Navy Federal, Veterans United, loanDepot, and U.S. Bank are Better Mortgage alternatives. ...",
+            "problem": "Verdict restates the intro's first sentence (restatement) and does not close on a concrete next action; no sentence carries the primary keyword as a next step. There is also no 'Who This Is Not For' or 'What Would Change Our Answer' content beyond the walk-away lines.",
+            "fix": "Rewrite the verdict to one new decision statement and a closing next step, e.g. 'Use the down payment calculator to price your own loan, then request a quote from Better Mortgage and one lender from this list.' Add two sentences in stillBetterFit: who this page is not for, and what would change the answer (a published Better origination fee or rate).",
+            "hard_blocker": false
+          },
+          {
+            "id": "F9",
+            "quote": "Evaluating competing options requires looking at upfront down payment amounts ... Before submitting an application, reviewing these verified terms clarifies which lender fits your purchase timeline.",
+            "problem": "Third intro paragraph is filler: nominalized subjects ('Evaluating...requires', 'reviewing...clarifies'), no new fact, and the second paragraph repeats the first (restatement).",
+            "fix": "Delete paragraph 3 and merge the useful clause of paragraph 2 into paragraph 1.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F10",
+            "quote": "Publisher's Take: 'only some lenders on this list publish an origination fee'",
+            "problem": "Only SoFi's origination fee and Navy Federal's 1% fee are published on the pages checked; wording 'some' is vague but defensible. Rendered page has no official-site link (unlink_pitched removed it), which is allowed.",
+            "fix": "Optional: name SoFi and Navy Federal.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-08T16:56:47+00:00"
       }
     },
     {
@@ -10428,10 +10678,121 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-08T16:39:29+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://lili.co/)"
+        },
+        {
+          "at": "2026-12-08T16:39:32+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-08"
+        },
+        {
+          "at": "2026-12-08T16:51:39+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-08T16:56:47+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-08T16:51:39+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-08T16:39:29+00:00",
+        "checkedUrl": "https://lili.co/",
+        "chars": 13120
+      },
+      "claimedOn": "2026-12-08",
+      "attempts": 1,
+      "lastNextAt": "2026-12-08T16:39:32+00:00",
+      "writer": "content_gen",
+      "slug": "lili",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Novo | Quote-based; no public price | Not published; nbkc | Quote-based; no public price | Not published; Axos Bank | Quote-based; no public price | Not published",
+            "problem": "Three of six alternatives are wrong and defer in cells. Their own sites publish pricing: Novo 'No-fee Business Checking' with $5M FDIC coverage; nbkc 'No fee business checking' ($0 to open, $0 minimum balance, $0 overdrafts, Autobooks invoicing add-on $10/mo); Axos 'No monthly maintenance fees', no minimums, high-yield savings up to 4.11% APY, free incoming wires. 'Not published' in Best fit is a deferral-in-cell.",
+            "fix": "Rewrite rows from each site, e.g. Novo: '$0 monthly fee business checking; FDIC up to $5M via partner banks'; nbkc: '$0 monthly fee, $0 minimum balance; Autobooks invoicing $10/mo add-on'; Axos: 'No monthly maintenance fee, no minimums; savings up to 4.11% APY'. Fill each Best fit with a fact.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "nbkc: Pricing, Caps, and Tradeoffs vs. Lili -> 'Lili provides banking services through Sunrise Banks, N.A. ... Lili charges $35 per month for Lili Smart'",
+            "problem": "The nbkc section contains no information about nbkc; it only restates Lili. Novo and Axos sections likewise say 'quote-based' then repeat Lili facts (Axos section even states Lili's FDIC cap and international wire rule).",
+            "fix": "Rewrite all three sections (about 150 words each) from each vendor's own page: plan fee, minimums, FDIC coverage, interest, invoicing/bookkeeping add-ons, who it fits, where it falls short vs Lili, one worked monthly cost example.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "If you only require digital checking with $0 monthly fees, Lili Core, Mercury, Novo, and nbkc all offer no-fee basic accounts.",
+            "problem": "Contradicts the page's own table, which lists Novo and nbkc as 'Quote-based; no public price'. After fixing rows this sentence becomes true; as written the page contradicts itself.",
+            "fix": "Fix the rows per F1 so the verdict is consistent, and add Axos to the sentence.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Mercury advertises savings yields up to 4.36%, outperforming Lili's 2.25% APY tier. / Businesses prioritizing yield can earn up to 4.36% with Mercury / Mercury ... savings yields up to 4.36% (FAQ)",
+            "problem": "Mercury's 4.36% is Mercury Treasury's yield on the JPMorgan U.S. Treasury Plus Money Market Fund, available with a $250K Mercury balance, subject to investment risk and not an FDIC-insured savings APY. Comparing it to Lili's 2.25% savings APY is apples-to-oranges and risks reading as financial advice. Lili's 4.00% tier (over $500,000 to $1M) is also omitted from that comparison in the verdict.",
+            "fix": "Say 'Mercury Treasury shows a yield up to 4.36% on a money market fund investment, available with a $250,000 Mercury balance; it is an investment, not an FDIC-insured APY' in every location, and compare Lili's 4.00% tier fairly.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Depth: 1,366 prose words excluding tables (1,438 counting tables)",
+            "problem": "Below the 1,500-word comparison floor. Three alternative sections are 26 to 62 words.",
+            "fix": "Expansion comes from F2 (three real vendor sections), plus a 'How to choose' criteria list and 'Who This Is Not For' / 'What Would Change Our Answer'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "chooseSection table: 'Invoicing and bookkeeping tools, $50,000 in savings | $35.00/mo | $29.90/mo ...' and 'Invoicing ... $250,000 in savings | $35.00/mo ...'",
+            "problem": "Rows 2 and 3 have identical cost columns; the savings balance is not a column, so the table shows no scenario difference. The yield arithmetic ($112.50, $1,125, $5,625 at 2.25%) is right but sits only in prose. Table does not model three real scenarios.",
+            "fix": "Add an annual interest column (Lili 2.25%: $112.50 / $1,125 / $5,625; Bluevine Standard 1.3%: $65 / $650 / capped at $250,000 = $3,250; Relay Starter 1.19%: $59.50 / $595 / $2,975) or rename the scenarios so they differ by plan cost only.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "The platform provides a variable 2.25% APY ... / and the platform charges no overdraft or account minimum fees.",
+            "problem": "Two coy abstractions ('the platform') where Lili and Relay are named subjects.",
+            "fix": "Replace with 'Lili provides' and 'Relay charges'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "Lili Pro ... adds expense and tax management (fine) / Lili Smart at $35 per month ($21 per month for the first three months)",
+            "problem": "Verified correct against lili.co/plans (Core $0, Pro $15, Smart $35, Premium $55, 2.25% APY to $500,000 effective Jan 13, 2026, 4.00% over $500,000 to $1,000,000, FDIC up to $3M). No change needed; noted for the record. The 4.00% tier row text in the table omits the 4.00% mention but prose covers it.",
+            "fix": "None.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F9",
+            "quote": "Mercury: Pricing, Caps, and Tradeoffs vs. Lili (all six alternative H2s)",
+            "problem": "Headline tells: colon splice plus tricolon; 'Caps' names nothing. The nbkc heading promises pricing the section does not give.",
+            "fix": "Use specific headings, e.g. 'Mercury Plans and Treasury Yield', 'Bluevine Interest Tiers', 'Relay Plans and Cash Back', 'Novo No-Fee Checking', 'nbkc No-Fee Checking', 'Axos Business Checking and Savings'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F10",
+            "quote": "verdict / Publisher's Take: 'the $35 Smart plan is where monthly cost starts to climb'",
+            "problem": "Locative metaphor standing in for a fact in the Publisher's Take; verdict opens with 'Lili delivers a banking, invoicing, and tax management platform' (abstract, 'platform' synonym cycling) and does not close on a concrete next action. Missing 'Who This Is Not For' / 'What Would Change Our Answer' content.",
+            "fix": "Rewrite the Take: 'the Smart plan costs $35 a month after the three-month $21 promotion.' Close the verdict with a next step linking the calculators.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-08T16:56:47+00:00"
+      }
     },
     {
       "vendor": "Relay",

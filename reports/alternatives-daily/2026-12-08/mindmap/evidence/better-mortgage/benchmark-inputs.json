@@ -1,0 +1,135 @@
+{
+  "mode": "saas-tco",
+  "subject": "Better Mortgage",
+  "items": [
+    {
+      "name": "Better Mortgage",
+      "planName": "Home purchase and home equity",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who want to apply online and compare a personalized quote",
+      "notes": "Mortgage rates and fees are quote-based with no public price; the static pages publish no origination fee or minimum purchase down payment. Home equity: HELOC and home equity loan from $50,000 to $500,000, minimum credit score 680, borrow up to 90% of home value, primary residence, second home or investment property; a HELOC requires drawing at least $50,000 or 75% of the credit limit, whichever is greater, at funding; published home equity loan example: $100,000 30-year fixed at 8.625% (8.705% APR) with 0.7 point ($730.10) paid at closing and a $777 monthly payment; HELOC not available in TX, home equity loan not available in MN; the rates page example: $350,000 30-year fixed at 6% is $2,098 a month and at 5.5% is $1,987 a month for principal and interest.",
+      "limits": "",
+      "sourceUrl": "https://better.com/home-equity",
+      "modeled": false
+    },
+    {
+      "name": "SoFi",
+      "planName": "Conforming purchase loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "first-time buyers who want a published origination fee and a 3% down option",
+      "notes": "Minimum 3% down payment for qualifying first-time homebuyers and 5% minimum for other borrowers on conforming loans; PMI required above 80% loan-to-value; FHA minimum down payment 3.5%; standard origination fee $1,495 with a one-time $500 member discount and a further $500 discount for SoFi Plus, direct deposit or $5,000 in qualifying deposits (no origination fee on VA loans or any home loan in Texas); minimum loan amount $75,000; average purchase close of 32 days as SoFi reports; down payment at 3% is $3,000 per $100,000 of price; cash down at 3%: $6,000 on a $200,000 home, $12,000 on $400,000, $18,000 on $600,000; at SoFi's 5% minimum for other borrowers: $10,000, $20,000, $30,000; at FHA 3.5%: $7,000, $14,000, $21,000",
+      "limits": "",
+      "sourceUrl": "https://www.sofi.com/home-loans/",
+      "modeled": false
+    },
+    {
+      "name": "Chase",
+      "planName": "Home lending",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who already bank with Chase and want a branch option",
+      "notes": "Down payments as low as 3%; FHA and VA loans offered; rate, points and APR depend on state, loan amount, loan type, occupancy, loan-to-value and credit score; down payment at 3% is $3,000 per $100,000 of price; cash down at 3%: $6,000 on a $200,000 home, $12,000 on $400,000, $18,000 on $600,000",
+      "limits": "",
+      "sourceUrl": "https://www.chase.com/personal/mortgage",
+      "modeled": false
+    },
+    {
+      "name": "Navy Federal",
+      "planName": "VA and conventional mortgage",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "military members, veterans and families who are credit union members",
+      "notes": "Loan options with no down payment (VA); advertised VA rate as low as 6.000% with 6.665% APR and conventional fixed as low as 6.125% with 6.323% APR; the conventional advertised rate assumes a 15-year fixed, single-family primary residence, 720 FICO and 20% down up to the conforming limit; requires credit union membership; $0 down applies to the VA option for eligible borrowers; $0 down for eligible borrowers on $200,000, $400,000 and $600,000 homes",
+      "limits": "",
+      "sourceUrl": "https://www.navyfederal.org/loans-cards/mortgage.html",
+      "modeled": false
+    },
+    {
+      "name": "Veterans United",
+      "planName": "VA home loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "eligible veterans and service members who want a VA-focused lender",
+      "notes": "0% down VA loans for eligible veterans and service members; rates are quote-based with no public price; $0 down for eligible borrowers on $200,000, $400,000 and $600,000 homes",
+      "limits": "",
+      "sourceUrl": "https://www.veteransunited.com/",
+      "modeled": false
+    },
+    {
+      "name": "loanDepot",
+      "planName": "Purchase, refinance and home equity",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who want purchase, refinance and home equity from one lender",
+      "notes": "Zero down payment options for eligible service members and veterans; FHA, VA and jumbo loans offered; no cost to check options, and an application and/or appraisal fee may be required depending on the product; rates are quote-based with no public price; $0 down for eligible borrowers on $200,000, $400,000 and $600,000 homes",
+      "limits": "",
+      "sourceUrl": "https://www.loandepot.com/",
+      "modeled": false
+    },
+    {
+      "name": "U.S. Bank",
+      "planName": "Home loans",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who want a bank lender with a $0 down military option",
+      "notes": "Option to make $0 down payments for military members; low down payment options and down payment assistance funds offered; rates are quote-based with no public price; $0 down for eligible borrowers on $200,000, $400,000 and $600,000 homes",
+      "limits": "",
+      "sourceUrl": "https://www.usbank.com/home-loans/mortgage.html",
+      "modeled": false
+    },
+    {
+      "name": "Guaranteed Rate",
+      "planName": "Rate home loans",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who want an app-based pre-approval",
+      "notes": "Quote-based; no public price; 5-minute automated pre-approval review as Rate describes it, subject to credit and underwriting approval",
+      "limits": "",
+      "sourceUrl": "https://www.guaranteedrate.com/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$200,000 home, cash down at the lowest published minimum",
+      "seats": 2,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "$400,000 home, cash down at the lowest published minimum",
+      "seats": 4,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "$600,000 home, cash down at the lowest published minimum",
+      "seats": 6,
+      "monthlyVolume": 0
+    }
+  ]
+}

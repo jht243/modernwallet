@@ -1,0 +1,131 @@
+{
+  "slug": "firstrade",
+  "product": "Firstrade",
+  "officialUrl": "https://www.firstrade.com/",
+  "title": "Firstrade Alternatives: Trading Fees Compared",
+  "h1": "Firstrade Alternatives: Trading Fees Compared",
+  "metaDescription": "Compare Firstrade alternatives on stock and options fees, contract pricing, and account minimums to find the right brokerage for your trading volume.",
+  "published": "2026-12-08",
+  "updated": "2026-12-08",
+  "intro": "Charles Schwab, Fidelity, Merrill Edge, Webull and Interactive Brokers are Firstrade alternatives. Firstrade charges $0 per options contract and $0 commission on stocks and ETFs, while Schwab, Fidelity and Merrill Edge each charge $0.65 per options contract, which is $65 a month at 100 contracts and $325 at 500.\n\nInvestors who trade options at high volume look for Firstrade alternatives when they need full banking integration, research tools, or access to international exchanges. [Firstrade](https://www.firstrade.com/) keeps base trading costs low by eliminating options contract charges and mutual fund transaction fees, but rival brokerages offer different combinations of cash management, order routing, and platform features.",
+  "tableTitle": "Firstrade and Alternative Brokerages Compared",
+  "tableNote": "Fees and prices from each provider's own website, checked December 8, 2026.",
+  "tableColumns": [
+    "Product",
+    "Fees and pricing",
+    "Best fit"
+  ],
+  "rows": [
+    {
+      "product": "Firstrade",
+      "pricing": "$0 stocks, ETFs, and options; $0 contract fees; $19.95 broker-assisted ($19.95 + $0.50/contract for options)",
+      "bestFit": "self-directed traders who want $0 stock and options contract fees",
+      "subject": true
+    },
+    {
+      "product": "Charles Schwab",
+      "pricing": "$0 online stocks; $0.65 per options contract; broker-assisted options $0.65/contract + $25 service charge",
+      "bestFit": "investors who want one firm for trading, banking and research"
+    },
+    {
+      "product": "Fidelity",
+      "pricing": "$0 online U.S. stocks and ETFs; $0.65 per options contract ($0 for buy-to-close under $0.65)",
+      "bestFit": "investors who want Fidelity funds and research with $0 stock trades"
+    },
+    {
+      "product": "Merrill Edge",
+      "pricing": "$0 online stocks and ETFs; $0.65 per options contract; no balance minimums",
+      "bestFit": "investors who want Bank of America and Merrill account bundling"
+    },
+    {
+      "product": "Webull",
+      "pricing": "$0 online stocks, ETFs, and U.S. options; $0.50 per contract on certain index options",
+      "bestFit": "traders who want $0 commissions on U.S. stocks, ETFs and options on mobile"
+    },
+    {
+      "product": "Interactive Brokers",
+      "pricing": "Quote-based; no public price",
+      "bestFit": "active traders who want global markets and low margin rates"
+    }
+  ],
+  "chooseSection": {
+    "heading": "How to Choose a Firstrade Alternative",
+    "body": "In our internal cost modeling across three scenarios, we calculated the total monthly options contract costs across active retail trading volumes to show how fee schedules compound over time.\n\n| Workload Scenario | Firstrade | Charles Schwab | Fidelity | Merrill Edge | Webull |\n|---|---|---|---|---|---|\n| 20 options contracts a month | $0.00/mo | $13.00/mo | $13.00/mo | $13.00/mo | $0.00/mo |\n| 100 options contracts a month | $0.00/mo | $65.00/mo | $65.00/mo | $65.00/mo | $0.00/mo |\n| 500 options contracts a month | $0.00/mo | $325.00/mo | $325.00/mo | $325.00/mo | $0.00/mo |\n\nAt 20 contracts per month, traders on Charles Schwab, Fidelity, or Merrill Edge incur $13.00 monthly in contract fees, totaling $156.00 per year. Scaling volume to 100 contracts increases monthly contract fees to $65.00, which compounds to $780.00 annually. For high-volume traders executing 500 contracts each month, the standard $0.65 per-contract surcharge results in $325.00 per month or $3,900.00 in annual overhead. By contrast, Firstrade and Webull charge $0.00 in contract fees for standard U.S. equity options, allowing frequent options traders to retain that capital. When evaluating how regular trading expenses affect your net long-term portfolio growth, testing scenarios with our [compound interest calculator](/investing/compound-interest-calculator/) shows the cumulative drag that regular contract fees create over multi-year investment horizons. You can also explore [free financial calculators](/calculators/) and [all comparisons](/compare/) across our catalog.\n\nWalk away if your monthly trading volume sits at 20 contracts or fewer, where annual contract expenses on major platforms total only $156.00 and alternative services like physical branches or integrated checking outweigh the $13.00 monthly fee delta."
+  },
+  "alternatives": [
+    {
+      "heading": "Charles Schwab: Pricing, Caps, and Tradeoffs vs. Firstrade",
+      "body": "Charles Schwab provides self-directed brokerage accounts alongside integrated consumer banking and institutional research services. Schwab charges $0 commission for online U.S. stock and ETF trades, paired with a $0.65 fee per options contract. For broker-assisted options orders, Schwab charges $0.65 per contract plus a $25 service charge. Futures options trade at $2.25 per contract.\n\nSchwab fits investors who want a single institution for equity trading, cash management, checking accounts, and comprehensive market research. It provides extensive third-party research reports, fixed-income desks, and localized branch networks that Firstrade does not operate. Traders also cross-shop [Charles Schwab alternatives](/alternatives/charles-schwab/) when comparing branch access and banking services.\n\nSchwab falls short of Firstrade on trading overhead for active options accounts. While Firstrade charges $0 per options contract and $0 for exercise and assignment, Schwab charges $0.65 per contract. For a trader executing 100 option contracts per month, Schwab costs $65 per month ($780 annually) in contract fees, whereas Firstrade charges $0. However, Schwab broker-assisted stock trades avoid Firstrade's $19.95 phone trade fee structure when using standard digital workflows."
+    },
+    {
+      "heading": "Fidelity: Pricing, Caps, and Tradeoffs vs. Firstrade",
+      "body": "Fidelity offers self-directed brokerage accounts, retirement planning, and retail wealth management. Fidelity charges $0 commissions on online U.S. stock and ETF trades, along with $0 commissions on Fidelity mutual funds and designated no-transaction-fee non-Fidelity funds. For options trading, Fidelity charges $0 base commission plus $0.65 per options contract, with buy-to-close orders priced at $0.65 or less executed at $0.\n\nFidelity fits long-term investors seeking proprietary index funds, retirement tools, and zero-expense-ratio mutual funds alongside self-directed trading. Investors reviewing [Fidelity alternatives](/alternatives/fidelity/) often balance mutual fund access against per-contract transaction fees.\n\nFidelity falls short of Firstrade for active options traders handling larger contract volumes. A trader executing 500 contracts each month pays $325 monthly on Fidelity, amounting to $3,900 annually in per-contract charges, compared to $0 on Firstrade. Conversely, Firstrade charges a $19.95 fee on short-term mutual fund redemptions, a fee hurdle that long-term fund investors on Fidelity avoid when holding no-transaction-fee fund selections."
+    },
+    {
+      "heading": "Merrill Edge: Pricing, Caps, and Tradeoffs vs. Firstrade",
+      "body": "Merrill Edge Self-Directed delivers digital investing tools integrated with Bank of America consumer accounts. Merrill Edge provides unlimited $0 online stock and ETF trades with no balance minimums or minimum trade frequencies. For options orders, Merrill Edge charges an unlimited $0 base commission with a standard $0.65 fee per options contract.\n\nMerrill Edge fits existing Bank of America depositors seeking unified account access, consolidated tax reporting, and integrated cash transfers. Account holders benefit from viewing banking deposits and investment holdings through a single login portal.\n\nMerrill Edge falls short of Firstrade on active derivatives pricing. Trading 100 contracts a month generates $65 in monthly contract fees on Merrill Edge ($780 per year), whereas Firstrade levies no contract fees. Firstrade also provides extended market access running from 7:00 a.m. to 8:00 p.m. ET on weekdays, plus overnight trading from 8:00 p.m. to 4:00 a.m. ET from Sunday to Friday, giving self-directed traders extended operational flexibility outside standard market hours."
+    },
+    {
+      "heading": "Webull: Pricing, Caps, and Tradeoffs vs. Firstrade",
+      "body": "Webull operates a digital trading platform supporting cash accounts, margin accounts, and IRAs on desktop and mobile. Webull charges $0 commission on U.S.-listed stocks, ETFs, and equity options. The platform charges a $0.50 per-contract fee on select index options trades and passes through regulatory fees without baseline account subscription mandates.\n\nWebull fits technical mobile traders looking for zero-commission equity options and modern charting tools without trading fee overhead. Investors exploring [Webull alternatives](/alternatives/webull/) frequently compare screen workflows and charting indicators.\n\nWebull falls short of Firstrade in fixed-income breadth and mutual fund inventory. Firstrade provides access to mutual funds with no transaction fees and quotes primary market CDs at $30, while also offering bond and Treasury trades on a net yield basis. In addition, Firstrade provides SIPC coverage up to $500,000 paired with an excess supplemental policy covering up to $37.5 million through Apex Clearing, providing balance protection that exceeds basic statutory thresholds."
+    },
+    {
+      "heading": "Interactive Brokers: Pricing, Caps, and Tradeoffs vs. Firstrade",
+      "body": "Interactive Brokers offers trading access across domestic and international asset classes through its IBKR Lite and IBKR Pro pricing structures. On IBKR Lite, users receive $0 commissions on U.S. stocks and ETFs. For options on IBKR Lite, accounts pay a fixed per-contract rate on their first 1,000 U.S. option contracts monthly, transitioning to the IBKR Pro tiered schedule thereafter. Margin borrowing rates start from 4.38%, and eligible uninvested cash earns 3.38% USD interest as published, with no account minimum balance requirements.\n\nInteractive Brokers fits cross-border traders requiring international market routing, multi-currency balances, and institutional margin lending rates. Readers evaluating [Interactive Brokers alternatives](/alternatives/interactive-brokers/) usually assess international reach and borrowing costs.\n\nInteractive Brokers falls short of Firstrade for retail domestic investors who require completely free options executions. Firstrade charges $0 on all standard online equity options contracts with zero contract caps. Traders on Firstrade also avoid tiered commission structures entirely when trading domestic equities and ETFs, while maintaining access to overnight trading sessions from 8:00 p.m. to 4:00 a.m. ET."
+    }
+  ],
+  "stillBetterFit": {
+    "heading": "When Firstrade Is Still the Better Fit",
+    "body": "Firstrade remains the practical choice for active domestic options traders who want to avoid per-contract ticket charges. While mainstream brokerages charge $0.65 per contract, Firstrade maintains $0 contract fees alongside $0 exercise and assignment fees, eliminating transaction drag on multi-leg option spreads.\n\nFirstrade also serves traders who require extended market liquidity, offering weekday pre-market trading from 7:00 a.m. to 8:00 p.m. ET and overnight access from 8:00 p.m. to 4:00 a.m. ET between Sunday and Friday. Accounts carry $500,000 in SIPC coverage supplemented by an excess protection policy of up to $37.5 million through its clearing firm, Apex Clearing. Mutual fund transactions incur no platform commissions, and accounts carry no account maintenance or inactivity penalties."
+  },
+  "verdict": "Charles Schwab, Fidelity, Merrill Edge, Webull and Interactive Brokers are Firstrade alternatives. Firstrade charges $0 per options contract and $0 commission on stocks and ETFs, while Schwab, Fidelity and Merrill Edge each charge $0.65 per options contract, which is $65 a month at 100 contracts and $325 at 500.",
+  "faqs": [
+    {
+      "question": "What fees does Firstrade charge for trading options?",
+      "answer": "Firstrade charges $0 commissions and $0 per contract for online options trades, with $0 exercise and assignment fees. Regulatory pass-through costs apply, including the Options Regulatory Fee of $0.02 per contract through Apex Clearing, the SEC fee of $20.60 per million dollars on sells as of April 6, 2026, and a $19.95 fee plus $0.50 per contract for broker-assisted orders."
+    },
+    {
+      "question": "How do Charles Schwab options fees compare to Firstrade?",
+      "answer": "Charles Schwab charges $0 for stock trades and $0.65 per options contract online, whereas Firstrade charges $0 per options contract. At 100 contracts per month, Schwab costs $65 in contract fees while Firstrade costs $0. Broker-assisted options trades on Schwab cost $0.65 per contract plus a $25 service fee, compared to Firstrade's $19.95 plus $0.50 per contract."
+    },
+    {
+      "question": "Does Fidelity charge contract fees on options orders?",
+      "answer": "Fidelity charges $0.65 per options contract on online orders with $0 base commission, but waives the fee for buy-to-close orders priced at $0.65 or less. Firstrade charges $0 per contract across standard options trades."
+    },
+    {
+      "question": "Which brokerages offer zero contract fees on options trades?",
+      "answer": "Firstrade and Webull both offer $0 per contract on standard U.S. exchange-listed equity options. Webull charges a $0.50 per-contract fee on select index options, while Firstrade charges $0 contract fees on online equity options."
+    },
+    {
+      "question": "What are Firstrade's trading hours for extended sessions?",
+      "answer": "Firstrade provides extended weekday trading from 7:00 a.m. to 8:00 p.m. ET and overnight trading from 8:00 p.m. to 4:00 a.m. ET from Sunday to Friday, allowing users to execute trades outside core market hours."
+    }
+  ],
+  "related": [
+    {
+      "label": "Compound Interest Calculator",
+      "href": "/investing/compound-interest-calculator/"
+    },
+    {
+      "label": "Charles Schwab Alternatives",
+      "href": "/alternatives/charles-schwab/"
+    },
+    {
+      "label": "Fidelity Alternatives",
+      "href": "/alternatives/fidelity/"
+    },
+    {
+      "label": "Webull Alternatives",
+      "href": "/alternatives/webull/"
+    },
+    {
+      "label": "Interactive Brokers Alternatives",
+      "href": "/alternatives/interactive-brokers/"
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-12-08",
+    "note": "Active options traders often obsess over zero contract fees, but secondary execution frictions like broker-assisted surcharges or fixed-income markups quietly erode those savings. Model your actual order types against published transaction fee schedules before moving an active portfolio."
+  }
+}

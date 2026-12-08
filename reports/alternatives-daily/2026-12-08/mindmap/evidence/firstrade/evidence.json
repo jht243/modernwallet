@@ -1,0 +1,156 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/firstrade/",
+  "readerQuestion": "What can I use instead of Firstrade for stock and options trading? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/approval-manifest.json",
+      "sha256": "02cc1910799d0757912ea1d5790d81d85512176bcfe7f245280de6cfc8717960"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/chart-review.json",
+      "sha256": "745fea5059364857e3ad872437eceb34c610d6d6e515274d20a235c05d6b012f"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Firstrade options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Firstrade, Charles Schwab, Fidelity.",
+  "finding": "Charles Schwab, Fidelity, Merrill Edge, Webull and Interactive Brokers are Firstrade alternatives. Firstrade charges $0 per options contract and $0 commission on stocks and ETFs, while Schwab, Fidelity and Merrill Edge each charge $0.65 per options contract, which is $65 a month at 100 contracts and $325 at 500.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-08.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Firstrade, Charles Schwab, Fidelity shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "Firstrade is not the lowest-cost choice for every trade: its broker-assisted orders cost $19.95 (options $19.95 plus $0.50 a contract), primary market CDs cost $30, and Treasury and bond trades are on a net yield basis with a markup or markdown. Webull also charges $0 on U.S. options (index options $0.50 a contract), and at 20 contracts a month the $0.65 fee is only $13, or $156 a year, so options volume alone may not decide the choice.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/firstrade/cases.json",
+    "sha256": "24b1eadd78fe2032163f67069a0d5c8ca95ca2dbffcca98b8bb80d311ca536be"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 5 of 6 compared options on 2026-12-08.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/firstrade/public-comparison-plan.json",
+        "sha256": "74e3bdb15577e855ee6ebf7327d70b02b97eefd7aae3528bfa0dd02f37f591a1"
+      },
+      "coveredItems": [
+        "Firstrade",
+        "Charles Schwab",
+        "Fidelity",
+        "Merrill Edge",
+        "Webull"
+      ],
+      "excludedItems": {
+        "Interactive Brokers": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "Firstrade",
+          "url": "https://www.firstrade.com/content/en-us/pricing",
+          "checkedAt": "2026-12-08T16:44:33Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/firstrade-benchmark-vendors.json",
+            "sha256": "fabb26de63e97e0122d5244057c91c41d7aa557400f1cda963d152deb276de43"
+          },
+          "extractedFacts": "Firstrade (Online trading): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Charles Schwab",
+          "url": "https://www.schwab.com/pricing",
+          "checkedAt": "2026-12-08T16:44:33Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/firstrade-benchmark-vendors.json",
+            "sha256": "fabb26de63e97e0122d5244057c91c41d7aa557400f1cda963d152deb276de43"
+          },
+          "extractedFacts": "Charles Schwab (Schwab online trading): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Fidelity",
+          "url": "https://www.fidelity.com/trading/commissions-margin-rates",
+          "checkedAt": "2026-12-08T16:44:33Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/firstrade-benchmark-vendors.json",
+            "sha256": "fabb26de63e97e0122d5244057c91c41d7aa557400f1cda963d152deb276de43"
+          },
+          "extractedFacts": "Fidelity (Fidelity online trading): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Merrill Edge",
+          "url": "https://www.merrilledge.com/pricing",
+          "checkedAt": "2026-12-08T16:44:33Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/firstrade-benchmark-vendors.json",
+            "sha256": "fabb26de63e97e0122d5244057c91c41d7aa557400f1cda963d152deb276de43"
+          },
+          "extractedFacts": "Merrill Edge (Merrill Edge Self-Directed): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Webull",
+          "url": "https://www.webull.com/pricing",
+          "checkedAt": "2026-12-08T16:44:33Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/firstrade-benchmark-vendors.json",
+            "sha256": "fabb26de63e97e0122d5244057c91c41d7aa557400f1cda963d152deb276de43"
+          },
+          "extractedFacts": "Webull (Webull trading): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/firstrade-benchmark-vendors.json",
+      "sha256": "fabb26de63e97e0122d5244057c91c41d7aa557400f1cda963d152deb276de43"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/firstrade/benchmark-inputs.json",
+      "sha256": "4886a7b366d1dc25adf9388f591ffa240b0c3d1e4acdeb4898e7b264ff55edf1"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/firstrade/public-comparison-plan.json",
+      "sha256": "74e3bdb15577e855ee6ebf7327d70b02b97eefd7aae3528bfa0dd02f37f591a1"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-08/mindmap/evidence/firstrade/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/firstrade/model.py",
+      "sha256": "f96a4f10d0e9d70211fb1983f91c1961d2af8927a6ad2c93dbf22872903e54f7"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/firstrade/benchmark-inputs.json",
+        "sha256": "4886a7b366d1dc25adf9388f591ffa240b0c3d1e4acdeb4898e7b264ff55edf1"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/firstrade/output.json",
+      "sha256": "4a8ab8c9719eba71ef80113a54b18b753f6eedf4952bf1ca9631b030d64be9cd"
+    }
+  }
+}

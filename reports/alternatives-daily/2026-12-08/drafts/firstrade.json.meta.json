@@ -1,0 +1,278 @@
+{
+ "slug": "firstrade",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1651,
+ "floor": 1500,
+ "input_tokens": 32393,
+ "output_tokens": 3812,
+ "thinking_tokens": null,
+ "cached_tokens": 18725,
+ "est_cost_usd": 0.026,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 1651,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    19,
+    12,
+    1
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "[Firstrade](https://www.firstrade.com/) keeps base trading costs low by eliminating options contract charges and mutual fund transaction fees, but rival brokerages offer different combinations of cash management, order routing, and platform features.",
+     "replacement": "[Firstrade](https://www.firstrade.com/) keeps base trading costs low by eliminating options contract charges and mutual fund transaction fees, but rival brokerages offer different combinations of banking and research.",
+     "type": "unsupported",
+     "why": "SOURCE does not state rival brokerages offer order routing or platform features."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Walk away if your monthly trading volume sits at 20 contracts or fewer, where annual contract expenses on major platforms total only $156.00 and alternative services like physical branches or integrated checking outweigh the $13.00 monthly fee delta.",
+     "replacement": "Walk away if your monthly trading volume sits at 20 contracts or fewer, where annual contract expenses on major platforms total only $156.00 and alternative services like integrated banking or research outweigh the $13.00 monthly fee delta.",
+     "type": "unsupported",
+     "why": "SOURCE does not state platforms offer physical branches or integrated checking."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Charles Schwab provides self-directed brokerage accounts alongside integrated consumer banking and institutional research services.",
+     "replacement": "Charles Schwab provides self-directed brokerage accounts alongside integrated banking and research services.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Schwab provides institutional research services."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Schwab fits investors who want a single institution for equity trading, cash management, checking accounts, and comprehensive market research.",
+     "replacement": "Schwab fits investors who want one firm for trading, banking and research.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Schwab offers checking accounts or comprehensive research."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "It provides extensive third-party research reports, fixed-income desks, and localized branch networks that Firstrade does not operate.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Schwab has third-party research reports, fixed-income desks, or branch networks."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Traders also cross-shop [Charles Schwab alternatives](/alternatives/charles-schwab/) when comparing branch access and banking services.",
+     "replacement": "Traders also cross-shop [Charles Schwab alternatives](/alternatives/charles-schwab/) when comparing trading and banking services.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Schwab offers branch access."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "However, Schwab broker-assisted stock trades avoid Firstrade's $19.95 phone trade fee structure when using standard digital workflows.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not publish Schwab broker-assisted stock trade pricing."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Fidelity offers self-directed brokerage accounts, retirement planning, and retail wealth management.",
+     "replacement": "Fidelity offers self-directed brokerage accounts, research, and mutual funds.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Fidelity offers retirement planning or retail wealth management."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Fidelity fits long-term investors seeking proprietary index funds, retirement tools, and zero-expense-ratio mutual funds alongside self-directed trading.",
+     "replacement": "Fidelity fits investors who want Fidelity funds and research with $0 stock trades alongside self-directed trading.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Fidelity offers retirement tools or zero-expense-ratio funds."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Conversely, Firstrade charges a $19.95 fee on short-term mutual fund redemptions, a fee hurdle that long-term fund investors on Fidelity avoid when holding no-transaction-fee fund selections.",
+     "replacement": "Conversely, Firstrade charges a $19.95 fee on short-term mutual fund redemptions, while Fidelity offers Fidelity funds and designated no-transaction-fee non-Fidelity funds for $0.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Fidelity's policy on short-term mutual fund redemptions."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Merrill Edge fits existing Bank of America depositors seeking unified account access, consolidated tax reporting, and integrated cash transfers.",
+     "replacement": "Merrill Edge fits investors who want Bank of America and Merrill account bundling.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Merrill Edge provides consolidated tax reporting or integrated cash transfers."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Account holders benefit from viewing banking deposits and investment holdings through a single login portal.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state account holders view holdings through a single login portal."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Webull fits technical mobile traders looking for zero-commission equity options and modern charting tools without trading fee overhead.",
+     "replacement": "Webull fits traders who want $0 commissions on U.S. stocks, ETFs and options on mobile.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Webull offers modern charting tools or is for technical traders."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Investors exploring [Webull alternatives](/alternatives/webull/) frequently compare screen workflows and charting indicators.",
+     "replacement": "Investors exploring [Webull alternatives](/alternatives/webull/) frequently compare mobile trading tools.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Webull offers screen workflows or charting indicators."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Webull falls short of Firstrade in fixed-income breadth and mutual fund inventory.",
+     "replacement": "Webull falls short of Firstrade for investors seeking mutual funds and fixed income.",
+     "type": "unsupported",
+     "why": "SOURCE does not publish Webull's fixed-income breadth or mutual fund inventory."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "In addition, Firstrade provides SIPC coverage up to $500,000 paired with an excess supplemental policy covering up to $37.5 million through Apex Clearing, providing balance protection that exceeds basic statutory thresholds.",
+     "replacement": "In addition, Firstrade provides SIPC coverage up to $500,000 paired with an additional policy up to $37.5 million.",
+     "type": "unsupported",
+     "why": "SOURCE does not state the additional $37.5 million policy is through Apex Clearing."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Interactive Brokers fits cross-border traders requiring international market routing, multi-currency balances, and institutional margin lending rates.",
+     "replacement": "Interactive Brokers fits active traders who want global markets and low margin rates.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Interactive Brokers provides multi-currency balances."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Traders on Firstrade also avoid tiered commission structures entirely when trading domestic equities and ETFs, while maintaining access to overnight trading sessions from 8:00 p.m. to 4:00 a.m. ET.",
+     "replacement": "Traders on Firstrade also maintain access to overnight trading sessions from 8:00 p.m. to 4:00 a.m. ET.",
+     "type": "contradicted",
+     "why": "SOURCE states IBKR Lite charges $0 commissions on U.S. stocks and ETFs."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Accounts carry $500,000 in SIPC coverage supplemented by an excess protection policy of up to $37.5 million through its clearing firm, Apex Clearing.",
+     "replacement": "Accounts carry $500,000 in SIPC coverage supplemented by an additional policy of up to $37.5 million.",
+     "type": "unsupported",
+     "why": "SOURCE does not state the additional policy is through clearing firm Apex Clearing."
+    },
+    {
+     "id": "intro",
+     "quote": "Investors who trade options at high volume look for Firstrade alternatives when they need full banking integration, research tools, or access to international exchanges.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what high-volume options investors look for or need."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "When evaluating how regular trading expenses affect your net long-term portfolio growth, testing scenarios with our [compound interest calculator](/investing/compound-interest-calculator/) shows the cumulative drag that regular contract fees create over multi-year investment horizons.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention a compound interest calculator or multi-year fee drag."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Walk away if your monthly trading volume sits at 20 contracts or fewer, where annual contract expenses on major platforms total only $156.00 and alternative services like integrated banking or research outweigh the $13.00 monthly fee delta.",
+     "replacement": "Walk away if your monthly trading volume sits at 20 contracts or fewer, where annual contract expenses on major platforms total only $156.00, so options volume alone may not decide the choice.",
+     "type": "unsupported",
+     "why": "SOURCE states options volume alone may not decide choice, not that services outweigh fees."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Traders also cross-shop [Charles Schwab alternatives](/alternatives/charles-schwab/) when comparing trading and banking services.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that traders cross-shop Charles Schwab alternatives."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Investors reviewing [Fidelity alternatives](/alternatives/fidelity/) often balance mutual fund access against per-contract transaction fees.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what investors reviewing Fidelity alternatives balance."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Firstrade also provides extended market access running from 7:00 a.m. to 8:00 p.m. ET on weekdays, plus overnight trading from 8:00 p.m. to 4:00 a.m. ET from Sunday to Friday, giving self-directed traders extended operational flexibility outside standard market hours.",
+     "replacement": "Firstrade also provides extended market access running from 7:00 a.m. to 8:00 p.m. ET on weekdays, plus overnight trading from 8:00 p.m. to 4:00 a.m. ET from Sunday to Friday.",
+     "type": "unsupported",
+     "why": "SOURCE does not state this gives self-directed traders extended operational flexibility."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Webull operates a digital trading platform supporting cash accounts, margin accounts, and IRAs on desktop and mobile.",
+     "replacement": "Webull operates a digital trading platform supporting cash accounts, margin accounts, and IRAs on mobile.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Webull supports desktop."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The platform charges a $0.50 per-contract fee on select index options trades and passes through regulatory fees without baseline account subscription mandates.",
+     "replacement": "The platform charges a $0.50 per-contract fee on certain index option trades and passes through regulatory fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Webull lacks baseline account subscription mandates."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Investors exploring [Webull alternatives](/alternatives/webull/) frequently compare mobile trading tools.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that investors exploring Webull alternatives compare mobile tools."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Readers evaluating [Interactive Brokers alternatives](/alternatives/interactive-brokers/) usually assess international reach and borrowing costs.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what readers evaluating Interactive Brokers alternatives assess."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "While mainstream brokerages charge $0.65 per contract, Firstrade maintains $0 contract fees alongside $0 exercise and assignment fees, eliminating transaction drag on multi-leg option spreads.",
+     "replacement": "While brokerages like Schwab and Fidelity charge $0.65 per contract, Firstrade maintains $0 contract fees alongside $0 exercise and assignment fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention multi-leg option spreads or transaction drag."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Firstrade also serves traders who require extended market liquidity, offering weekday pre-market trading from 7:00 a.m. to 8:00 p.m. ET and overnight access from 8:00 p.m. to 4:00 a.m. ET between Sunday and Friday.",
+     "replacement": "Firstrade also offers extended hours from 7:00 a.m. to 8:00 p.m. ET on weekdays and overnight access from 8:00 p.m. to 4:00 a.m. ET between Sunday and Friday.",
+     "type": "contradicted",
+     "why": "SOURCE states extended hours 7am to 8pm ET weekdays, not pre-market."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "You can also explore [free financial calculators](/calculators/) and [all comparisons](/compare/) across our catalog.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list /calculators/ or /compare/ as approved links."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 1913
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 13405
+  }
+ },
+ "seconds": 272.9,
+ "response_id": "9jMYa76JE6yb_uMPr-TtqQI",
+ "generated_at": "2026-12-08T16:49:09+0000"
+}

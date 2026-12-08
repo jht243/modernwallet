@@ -1,0 +1,407 @@
+{
+ "track": "alternatives",
+ "jobId": "mindmap-alternatives-2026-12-08",
+ "canonicalBase": "https://www.themodernwallet.com",
+ "candidates": [
+  {
+   "target": "/alternatives/better-mortgage/",
+   "subject": "Better Mortgage",
+   "title": "Better Mortgage Alternatives: Fees and Terms Compared",
+   "officialUrl": "https://better.com/",
+   "officialHosts": [
+    "better.com"
+   ],
+   "primaryKeyword": "better mortgage alternatives",
+   "readerQuestion": "What can I use instead of Better Mortgage for a home loan? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "SoFi, Chase, Navy Federal, Veterans United, loanDepot and U.S. Bank are Better Mortgage alternatives. Better publishes no standard origination fee or purchase rate (quote-based), while SoFi lists a $1,495 origination fee and a 3% minimum down payment for eligible first-time buyers, which is $12,000 on a $400,000 home, against $20,000 at SoFi's 5% minimum for other buyers.",
+   "counterexample": "Better is not out of the running on cost: its published fee terms are quote-based, so the comparison cannot be settled from list prices. SoFi's $1,495 origination fee ($995 after one $500 discount, $495 after two) is a published number Better does not match with one, 3% minimum down payments apply only to qualifying first-time buyers ($12,000 on $400,000), and the $0-down options at Navy Federal, Veterans United, loanDepot and U.S. Bank apply only to eligible service members and veterans.",
+   "scenarios": [
+    {
+     "name": "$200,000 home, cash down at the lowest published minimum",
+     "seats": 2,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "$400,000 home, cash down at the lowest published minimum",
+     "seats": 4,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "$600,000 home, cash down at the lowest published minimum",
+     "seats": 6,
+     "monthlyVolume": 0
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Better Mortgage",
+     "planName": "Home purchase and home equity",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want to apply online and compare a personalized quote",
+     "notes": "Mortgage rates and fees are quote-based with no public price; the static pages publish no origination fee or minimum purchase down payment. Home equity: HELOC and home equity loan from $50,000 to $500,000, minimum credit score 680, borrow up to 90% of home value, primary residence, second home or investment property; a HELOC requires drawing at least $50,000 or 75% of the credit limit, whichever is greater, at funding; published home equity loan example: $100,000 30-year fixed at 8.625% (8.705% APR) with 0.7 point ($730.10) paid at closing and a $777 monthly payment; HELOC not available in TX, home equity loan not available in MN; the rates page example: $350,000 30-year fixed at 6% is $2,098 a month and at 5.5% is $1,987 a month for principal and interest.",
+     "limits": "",
+     "sourceUrl": "https://better.com/home-equity",
+     "modeled": false
+    },
+    {
+     "name": "SoFi",
+     "planName": "Conforming purchase loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "first-time buyers who want a published origination fee and a 3% down option",
+     "notes": "Minimum 3% down payment for qualifying first-time homebuyers and 5% minimum for other borrowers on conforming loans; PMI required above 80% loan-to-value; FHA minimum down payment 3.5%; standard origination fee $1,495 with a one-time $500 member discount and a further $500 discount for SoFi Plus, direct deposit or $5,000 in qualifying deposits (no origination fee on VA loans or any home loan in Texas); minimum loan amount $75,000; average purchase close of 32 days as SoFi reports; down payment at 3% is $3,000 per $100,000 of price; cash down at 3%: $6,000 on a $200,000 home, $12,000 on $400,000, $18,000 on $600,000; at SoFi's 5% minimum for other borrowers: $10,000, $20,000, $30,000; at FHA 3.5%: $7,000, $14,000, $21,000",
+     "limits": "",
+     "sourceUrl": "https://www.sofi.com/home-loans/",
+     "modeled": false
+    },
+    {
+     "name": "Chase",
+     "planName": "Home lending",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who already bank with Chase and want a branch option",
+     "notes": "Down payments as low as 3%; FHA and VA loans offered; rate, points and APR depend on state, loan amount, loan type, occupancy, loan-to-value and credit score; down payment at 3% is $3,000 per $100,000 of price; cash down at 3%: $6,000 on a $200,000 home, $12,000 on $400,000, $18,000 on $600,000",
+     "limits": "",
+     "sourceUrl": "https://www.chase.com/personal/mortgage",
+     "modeled": false
+    },
+    {
+     "name": "Navy Federal",
+     "planName": "VA and conventional mortgage",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "military members, veterans and families who are credit union members",
+     "notes": "Loan options with no down payment (VA); advertised VA rate as low as 6.000% with 6.665% APR and conventional fixed as low as 6.125% with 6.323% APR; the conventional advertised rate assumes a 15-year fixed, single-family primary residence, 720 FICO and 20% down up to the conforming limit; requires credit union membership; $0 down applies to the VA option for eligible borrowers; $0 down for eligible borrowers on $200,000, $400,000 and $600,000 homes",
+     "limits": "",
+     "sourceUrl": "https://www.navyfederal.org/loans-cards/mortgage.html",
+     "modeled": false
+    },
+    {
+     "name": "Veterans United",
+     "planName": "VA home loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "eligible veterans and service members who want a VA-focused lender",
+     "notes": "0% down VA loans for eligible veterans and service members; rates are quote-based with no public price; $0 down for eligible borrowers on $200,000, $400,000 and $600,000 homes",
+     "limits": "",
+     "sourceUrl": "https://www.veteransunited.com/",
+     "modeled": false
+    },
+    {
+     "name": "loanDepot",
+     "planName": "Purchase, refinance and home equity",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want purchase, refinance and home equity from one lender",
+     "notes": "Zero down payment options for eligible service members and veterans; FHA, VA and jumbo loans offered; no cost to check options, and an application and/or appraisal fee may be required depending on the product; rates are quote-based with no public price; $0 down for eligible borrowers on $200,000, $400,000 and $600,000 homes",
+     "limits": "",
+     "sourceUrl": "https://www.loandepot.com/",
+     "modeled": false
+    },
+    {
+     "name": "U.S. Bank",
+     "planName": "Home loans",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want a bank lender with a $0 down military option",
+     "notes": "Option to make $0 down payments for military members; low down payment options and down payment assistance funds offered; rates are quote-based with no public price; $0 down for eligible borrowers on $200,000, $400,000 and $600,000 homes",
+     "limits": "",
+     "sourceUrl": "https://www.usbank.com/home-loans/mortgage.html",
+     "modeled": false
+    },
+    {
+     "name": "Guaranteed Rate",
+     "planName": "Rate home loans",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want an app-based pre-approval",
+     "notes": "Quote-based; no public price; 5-minute automated pre-approval review as Rate describes it, subject to credit and underwriting approval",
+     "limits": "",
+     "sourceUrl": "https://www.guaranteedrate.com/",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/firstrade/",
+   "subject": "Firstrade",
+   "title": "Firstrade Alternatives: Trading Fees Compared",
+   "officialUrl": "https://www.firstrade.com/",
+   "officialHosts": [
+    "www.firstrade.com",
+    "firstrade.com"
+   ],
+   "primaryKeyword": "firstrade alternatives",
+   "readerQuestion": "What can I use instead of Firstrade for stock and options trading? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Charles Schwab, Fidelity, Merrill Edge, Webull and Interactive Brokers are Firstrade alternatives. Firstrade charges $0 per options contract and $0 commission on stocks and ETFs, while Schwab, Fidelity and Merrill Edge each charge $0.65 per options contract, which is $65 a month at 100 contracts and $325 at 500.",
+   "counterexample": "Firstrade is not the lowest-cost choice for every trade: its broker-assisted orders cost $19.95 (options $19.95 plus $0.50 a contract), primary market CDs cost $30, and Treasury and bond trades are on a net yield basis with a markup or markdown. Webull also charges $0 on U.S. options (index options $0.50 a contract), and at 20 contracts a month the $0.65 fee is only $13, or $156 a year, so options volume alone may not decide the choice.",
+   "scenarios": [
+    {
+     "name": "20 options contracts a month",
+     "seats": 1,
+     "monthlyVolume": 20
+    },
+    {
+     "name": "100 options contracts a month",
+     "seats": 1,
+     "monthlyVolume": 100
+    },
+    {
+     "name": "500 options contracts a month",
+     "seats": 1,
+     "monthlyVolume": 500
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Firstrade",
+     "planName": "Online trading",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "self-directed traders who want $0 stock and options contract fees",
+     "notes": "$0 commission on online stocks, ETFs and options with $0 contract fees and $0 exercise and assignment fees; mutual funds free; no minimums and no inactivity fees; broker-assisted orders $19.95 for stocks and ETFs, options $19.95 plus $0.50 per contract; Primary market CDs $30; Treasuries and bonds on a net yield basis; short-term mutual fund redemption fee $19.95; SEC fee $20.60 per million dollars on sells as of April 6, 2026; Options Regulatory Fee $0.02 per contract (Apex Clearing); SIPC coverage up to $500,000 plus an additional policy up to $37.5 million; extended hours 7am to 8pm ET weekdays and overnight 8pm to 4am ET Sunday to Friday",
+     "limits": "",
+     "sourceUrl": "https://www.firstrade.com/content/en-us/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Charles Schwab",
+     "planName": "Schwab online trading",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.65,
+     "bestFit": "investors who want one firm for trading, banking and research",
+     "notes": "$0 online stock trades and $0 base commission plus $0.65 per options contract; $0.65 per contract plus a $25 service charge for broker-assisted options; futures options $2.25 per contract",
+     "limits": "",
+     "sourceUrl": "https://www.schwab.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Fidelity",
+     "planName": "Fidelity online trading",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.65,
+     "bestFit": "investors who want Fidelity funds and research with $0 stock trades",
+     "notes": "$0 commissions for online U.S. stock and ETF trades; options $0 commission with a $0.65 per contract fee (buy-to-close orders of $0.65 or less are $0); Fidelity funds $0; no-transaction-fee non-Fidelity funds $0",
+     "limits": "",
+     "sourceUrl": "https://www.fidelity.com/trading/commissions-margin-rates",
+     "modeled": true
+    },
+    {
+     "name": "Merrill Edge",
+     "planName": "Merrill Edge Self-Directed",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.65,
+     "bestFit": "investors who want Bank of America and Merrill account bundling",
+     "notes": "Unlimited $0 online stock and ETF trades with no trade or balance minimums; unlimited $0 online option trades with $0.65 per contract fee",
+     "limits": "",
+     "sourceUrl": "https://www.merrilledge.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Webull",
+     "planName": "Webull trading",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "traders who want $0 commissions on U.S. stocks, ETFs and options on mobile",
+     "notes": "$0 commission on stocks, ETFs and options listed on U.S. exchanges; $0.50 per contract fee on certain index option trades; regulatory fees pass through; cash and margin brokerage accounts and IRAs",
+     "limits": "",
+     "sourceUrl": "https://www.webull.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Interactive Brokers",
+     "planName": "IBKR Lite",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "active traders who want global markets and low margin rates",
+     "notes": "IBKR Lite: $0 commissions on U.S. stocks and ETFs; options on IBKR Lite are charged a fixed per-contract rate on the first 1,000 U.S. option contracts a month, then the IBKR Pro tiered options schedule; USD 3.38% on uninvested cash and margin loans from 4.38% as published; no account minimums",
+     "limits": "",
+     "sourceUrl": "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/lili/",
+   "subject": "Lili",
+   "title": "Lili Alternatives: Business Banking Plans Compared",
+   "officialUrl": "https://lili.co/",
+   "officialHosts": [
+    "lili.co"
+   ],
+   "primaryKeyword": "lili alternatives",
+   "readerQuestion": "What can I use instead of Lili for small business banking? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Mercury, Bluevine, Relay, Novo, nbkc and Axos Bank are Lili alternatives. Lili Core has a $0 monthly fee and Lili Smart, the plan with invoicing and accounting software, costs $35 a month, against $29.90 for Mercury Plus, $30 for Bluevine Plus and $30 for Relay Grow.",
+   "counterexample": "Lili is not the most expensive path: Lili Core is $0 a month, savings earn 2.25% APY on balances up to $500,000, a published rate that beats Bluevine's 1.3% Standard and Relay's 1.19% Starter, and Lili's $35 Smart plan costs $5.10 more than Mercury Plus but includes bookkeeping automation, unlimited invoices and bill management. Skip a switch if you only need free checking, since Lili Core, Mercury, Novo and nbkc all show $0 monthly fees.",
+   "scenarios": [
+    {
+     "name": "Checking only, $5,000 in savings",
+     "seats": 1,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "Invoicing and bookkeeping tools, $50,000 in savings",
+     "seats": 1,
+     "monthlyVolume": 0,
+     "requiresAddon": true
+    },
+    {
+     "name": "Invoicing and bookkeeping tools, $250,000 in savings",
+     "seats": 1,
+     "monthlyVolume": 0,
+     "requiresAddon": true
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Lili",
+     "planName": "Lili Core",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "sole proprietors and LLCs who want $0 checking with an optional accounting plan",
+     "notes": "Core $0 per month; Pro $15 per month ($9 per month for the first 3 months) with expense and tax management; Smart $35 per month ($21 per month for the first 3 months) with accounting software, unlimited invoices, bill management and tax savings; Premium $55 per month ($33 per month for the first 3 months) with a metal card and priority service; Pro, Smart and Premium include a 30-day free trial; savings APY is variable: 2.25% APY on balances up to and including $500,000 and 4.00% APY on balances over $500,000 up to $1,000,000 (as disclosed effective January 13, 2026), so savings interest is about $112.50 a year on $5,000, $1,125 on $50,000 and $5,625 on $250,000; FDIC insurance up to $3 million through a sweep network; BusinessBuild credit add-on $18 per month for 3 months then $30; international wires for legal entities only, fees apply; banking by Sunrise Banks, N.A., Member FDIC",
+     "limits": "",
+     "sourceUrl": "https://lili.co/plans/",
+     "modeled": true,
+     "requiredAddonMonthlyUsd": 35
+    },
+    {
+     "name": "Mercury",
+     "planName": "Mercury free plan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "startups and online businesses that want $0 monthly fees and software integrations",
+     "notes": "Mercury plan $0 per month with no monthly fees, overdraft penalties or minimum balances; Plus $29.90 per month on annual pricing with recurring invoices and ACH debit invoicing at $1 per transaction; Pro $299 per month with a relationship manager; savings yield up to 4.36% as published; 1% fee on non-USD international wires; Mercury Books $35 per month and Mercury Payroll $100 per month plus $50 per person (waived until December 31, 2026)",
+     "limits": "",
+     "sourceUrl": "https://www.mercury.com/pricing",
+     "modeled": true,
+     "requiredAddonMonthlyUsd": 29.9
+    },
+    {
+     "name": "Bluevine",
+     "planName": "Standard",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners who want checking interest and free standard ACH",
+     "notes": "Standard $0 per month with 1.3% APY up to $250,000 when you spend $500 a month on the debit card or receive $2,500 a month in customer payments; Plus $30 per month with 1.75% APY up to $250,000; Premier $95 per month with up to 3.3% APY on all balances; fees waivable under stated conditions; no overdraft fees; free standard ACH; FDIC insurance up to $3,000,000 through program banks; fees charged on outgoing wires and international payments; Plus plan fee is the add-on cost here",
+     "limits": "",
+     "sourceUrl": "https://www.bluevine.com/business-checking",
+     "modeled": true,
+     "requiredAddonMonthlyUsd": 30
+    },
+    {
+     "name": "Relay",
+     "planName": "Starter",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "teams that want multiple checking accounts and spend controls",
+     "notes": "Starter $0 per month with 1.19% APY on savings, 1% cash back on credit cards and 20 checking accounts; Grow $30 per month with 1.87% APY, 1.25% cash back, recurring invoices and bookkeeping automations; Scale $120 per month shown as $90 per month in a limited-time discount with 3.21% APY, 1.5% cash back, 50 checking accounts and no fee for same-day ACH; no minimum balance or overdraft fees; deposits up to $3,000,000 FDIC coverage via Thread Bank sweep",
+     "limits": "",
+     "sourceUrl": "https://www.relayfi.com/pricing",
+     "modeled": true,
+     "requiredAddonMonthlyUsd": 30
+    },
+    {
+     "name": "Novo",
+     "planName": "Novo no-fee business checking",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "freelancers who want no-fee checking with a cash-back card",
+     "notes": "No-fee business checking; savings at 2.00% APY as shown on the site; Novo Business Credit Card with up to 2% cash back and no annual fee; invoicing and tax-set-aside tools shown on the site; paid-tier prices not published on the pages read",
+     "limits": "",
+     "sourceUrl": "https://www.novo.co/",
+     "modeled": false,
+     "requiredAddonMonthlyUsd": 0
+    },
+    {
+     "name": "nbkc",
+     "planName": "nbkc Business Account",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners who want a bank account with no monthly maintenance fee and ATM refunds",
+     "notes": "No monthly maintenance fees, no overdraft fees and no minimums; 90,000+ ATM network with up to $12 per month in ATM fee refunds; unlimited cash deposits; Mastercard Easy Savings rebates; commercial lending and SBA loans also offered",
+     "limits": "",
+     "sourceUrl": "https://www.nbkc.com/business/checking",
+     "modeled": false,
+     "requiredAddonMonthlyUsd": 0
+    },
+    {
+     "name": "Axos Bank",
+     "planName": "Axos business checking",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners who want a bank with sign-up bonuses and high-yield business savings",
+     "notes": "No monthly maintenance fees on business checking; free domestic and international incoming wires; savings with up to 4.11% APY as published; checking bonus up to $200 and bundle bonus up to $600 when you open and qualify",
+     "limits": "",
+     "sourceUrl": "https://www.axosbank.com/Business",
+     "modeled": false,
+     "requiredAddonMonthlyUsd": 0
+    }
+   ]
+  }
+ ]
+}

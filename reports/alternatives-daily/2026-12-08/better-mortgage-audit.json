@@ -1,0 +1,76 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "loanDepot | Quote-based; $0 down for eligible VA borrowers | Not published; U.S. Bank | Quote-based; $0 down military options | Not published",
+   "problem": "Best-fit cells for loanDepot and U.S. Bank are 'Not published'. This is a deferral in a data cell (deferral-in-cell) and the pages give the reader no best-fit fact.",
+   "fix": "Replace with a sourced fact, e.g. loanDepot: 'eligible veterans and service members who want a VA option with $0 down plus FHA and home equity under one lender' (loanDepot page lists VA $0 down, FHA, home equity); U.S. Bank: 'eligible military members who want a $0 down option and a branch bank' (usbank.com mortgage page lists 'Option to make $0 down payments for military members').",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "loanDepot operates as a mortgage lender and Better Mortgage alternative. ... Better Mortgage publishes explicit guidelines for home equity lines of credit ... (loanDepot body is 56 words); U.S. Bank body is 45 words",
+   "problem": "loanDepot and U.S. Bank sections lack what page rule 5 requires per alternative (pricing tiers from own site, who it fits, where it falls short vs Better Mortgage, worked cost example). The loanDepot section spends its second paragraph describing Better Mortgage, and both bodies contain stray blank paragraphs.",
+   "fix": "Expand each to ~150 words from the vendors' own pages: loanDepot (VA $0 down, FHA, home equity closing in as few as five days, application/appraisal fee may apply, Fortune 2026 VA ranking), U.S. Bank (VA $0 down option, FHA 3.5% example at 6.250%, VA example 6.250% with funding fee financed, conforming example 6.625% with 25% down). Add a worked $400,000 down-payment example and one 'falls short vs Better Mortgage' sentence each. Remove empty paragraphs.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Veterans United | Quote-based; $0 down for eligible VA borrowers (also intro paragraph and Veterans United section: 'eligible borrowers can purchase properties with $0 down payment')",
+   "problem": "The $0 down claim is not on Veterans United's own site as fetched (veteransunited.com homepage and /valoans/ contain no down payment figure). Page rule 4 requires every limit to come from the product's own website.",
+   "fix": "State only what the site shows: 'VA-focused lender; pricing quote-based; down payment terms not published on its site' and move the generic VA $0 down statement into neutral wording attributed to VA loan rules, or drop the $0 from the table, FAQ, intro scenario columns and chooseSection table column 'Veterans United (VA $0)'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Better Mortgage | Quote-based; no public price ... Better Mortgage publishes no standard origination fee or purchase rate",
+   "problem": "Internal contradiction: Better's own page publishes a $100,000 30-year home equity loan example at 8.625% (8.705% APR, 0.7 points, $777/mo) and the page itself repeats it in the 'Still the Better Fit' section. The subject row and verdict say nothing is published. Also the reader-facing claim that Better has no origination fee published is not sourced from a page in sources.json.",
+   "fix": "Subject row: 'Quote-based purchase pricing; home equity loan example 8.625% (8.705% APR) on $100,000, 30-year fixed; HELOC and home equity $50,000 to $500,000'. Reword verdict to 'publishes no standard purchase rate or origination fee on the pages checked'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "Where SoFi falls short versus Better Mortgage is in specialized equity lines. ... SoFi's published terms focus on purchase loans.",
+   "problem": "SoFi's own navigation lists Home Equity and Mortgage Loans (refinance too), so 'focus on purchase loans' is unsupported and the shortfall claim is not shown from SoFi's site.",
+   "fix": "Delete the claim or replace with a sourced fact, e.g. SoFi's home loan page states a $75,000 minimum loan amount and that 3% down is for first-time buyers only, 5% minimum otherwise.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "Navy Federal | Quote-based; $0 down for VA loans; 6.000% VA / 6.125% conventional sample rates",
+   "problem": "Sample rates are 'as low as' figures that require a 1% origination fee (waivable for +0.25% rate) and the conventional rate is for a 15-year fixed with 720 FICO and 20% down. Omitting these makes Navy Federal look like a published-rate/no-fee option next to SoFi's $1,495 fee, which the page uses as the contrast.",
+   "fix": "Add 'as low as; 1% origination fee (waivable for +0.25% rate); conventional sample is 15-year fixed, 720 FICO, 20% down' in the row and section, and soften 'Unlike lenders that keep administrative pricing unpublished, SoFi lists...' framing so Navy Federal's 1% fee is shown.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "Chase ... Borrowers can coordinate financing directly through Chase branches. (104 words)",
+   "problem": "Chase section is thin and its branch claim is not stated on the cited mortgage page beyond a generic 'Find ATM or branch' link. No worked example beyond restated 3% math; no pricing tiers, no 'falls short vs Better Mortgage'.",
+   "fix": "Replace the branch sentence with facts on the page ('Guaranteed on-time closing or get $5,000', FHA and VA loans, HELOC) and add the one-sentence shortfall versus Better Mortgage.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "verdict: SoFi, Chase, Navy Federal, Veterans United, loanDepot, and U.S. Bank are Better Mortgage alternatives. ...",
+   "problem": "Verdict restates the intro's first sentence (restatement) and does not close on a concrete next action; no sentence carries the primary keyword as a next step. There is also no 'Who This Is Not For' or 'What Would Change Our Answer' content beyond the walk-away lines.",
+   "fix": "Rewrite the verdict to one new decision statement and a closing next step, e.g. 'Use the down payment calculator to price your own loan, then request a quote from Better Mortgage and one lender from this list.' Add two sentences in stillBetterFit: who this page is not for, and what would change the answer (a published Better origination fee or rate).",
+   "hard_blocker": false
+  },
+  {
+   "id": "F9",
+   "quote": "Evaluating competing options requires looking at upfront down payment amounts ... Before submitting an application, reviewing these verified terms clarifies which lender fits your purchase timeline.",
+   "problem": "Third intro paragraph is filler: nominalized subjects ('Evaluating...requires', 'reviewing...clarifies'), no new fact, and the second paragraph repeats the first (restatement).",
+   "fix": "Delete paragraph 3 and merge the useful clause of paragraph 2 into paragraph 1.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F10",
+   "quote": "Publisher's Take: 'only some lenders on this list publish an origination fee'",
+   "problem": "Only SoFi's origination fee and Navy Federal's 1% fee are published on the pages checked; wording 'some' is vague but defensible. Rendered page has no official-site link (unlink_pitched removed it), which is allowed.",
+   "fix": "Optional: name SoFi and Navy Federal.",
+   "hard_blocker": false
+  }
+ ]
+}

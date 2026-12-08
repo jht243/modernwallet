@@ -1,0 +1,77 @@
+{
+  "status": "FAIL",
+  "checked": 3,
+  "fixedPipeTables": 0,
+  "issues": [
+    {
+      "slug": "firstrade",
+      "kind": "missing-scenario-table",
+      "detail": "Track 'alternatives' with basis='modeled' requires a structured scenario/cost table in sections[]."
+    },
+    {
+      "slug": "lili",
+      "kind": "missing-scenario-table",
+      "detail": "Track 'alternatives' with basis='modeled' requires a structured scenario/cost table in sections[]."
+    }
+  ],
+  "informationGainAdvisory": [
+    {
+      "slug": "firstrade",
+      "route": "/alternatives/firstrade/",
+      "qualityTier": "thin",
+      "qualityFlags": [
+        "missed-matching-site-calculator",
+        "generic-publishers-take-restates-pricing"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": false,
+      "round1ReworkSuggestions": [
+        "Include a prominent link/callout to this site's matching interactive calculator `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State).",
+        "Rewrite reviewerNote (Publisher's Take) to name a concrete post-month-1 operational friction point and who should walk away, rather than restating vendor pricing."
+      ]
+    },
+    {
+      "slug": "firstrade",
+      "route": "/alternatives/firstrade/",
+      "round2ZeroBlockPass": true,
+      "deferredRound1Coaching": [
+        {
+          "slug": "firstrade",
+          "kind": "missed-matching-calculator",
+          "detail": "Draft /alternatives/firstrade/ omitted this site's matching calculator/tool `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State). Add a contextual internal link to `/estate-planning/prenup-cost-calculator` near the top-half scenario comparison."
+        },
+        {
+          "slug": "firstrade",
+          "kind": "missing-reviewer-note",
+          "detail": "Missing or short (<18w) Publisher's Take / Editor's Note in site reviewer-notes store for /alternatives/firstrade/ (inline reviewerNote registration failed: Reviewer note failed Jonathan voice lint: ['Reviewer note merely summarizes specs/pricing without naming a concrete operational friction point, post-month-1 trap, or who should walk away']). Register a fresh 2-sentence plain-English note (>=18 words, numbers optional, zero em-dashes) via: python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route \"/alternatives/firstrade/\" --note \"<2 sentences naming post-month-1 friction and who should walk away>\""
+        }
+      ]
+    },
+    {
+      "slug": "lili",
+      "route": "/alternatives/lili/",
+      "qualityTier": "thin",
+      "qualityFlags": [
+        "missed-matching-site-calculator"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": false,
+      "round1ReworkSuggestions": [
+        "Include a prominent link/callout to this site's matching interactive calculator `/real-estate/cap-rate-calculator` (Cap Rate Calculator)."
+      ]
+    },
+    {
+      "slug": "lili",
+      "route": "/alternatives/lili/",
+      "round2ZeroBlockPass": true,
+      "deferredRound1Coaching": [
+        {
+          "slug": "lili",
+          "kind": "missed-matching-calculator",
+          "detail": "Draft /alternatives/lili/ omitted this site's matching calculator/tool `/real-estate/cap-rate-calculator` (Cap Rate Calculator). Add a contextual internal link to `/real-estate/cap-rate-calculator` near the top-half scenario comparison."
+        }
+      ]
+    }
+  ],
+  "zeroBlockPolicy": "informationGainAdvisory triggers at most 1 Round-1 edit pass and NEVER blocks publication."
+}

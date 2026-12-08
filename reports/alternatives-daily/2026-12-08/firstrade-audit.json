@@ -1,0 +1,76 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Depth: 1,245 prose words excluding tables (1,313 counting tables)",
+   "problem": "Below the 1,500-word comparison floor (GATE Depth). Measured over intro, sections, stillBetterFit, verdict and FAQ answers.",
+   "fix": "Add about 300 words of real substance: a short IBKR options-cost paragraph (Lite fixed rate on first 1,000 contracts a month, then Pro tiered), Webull index-option $0.50 fee example, a worked broker-assisted trade cost ($19.95 + $0.50 x 10 contracts = $24.95), a 'How to Choose' criteria list, and 'Who This Is Not For' / 'What Would Change Our Answer' sentences.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Interactive Brokers | Quote-based; no public price",
+   "problem": "Wrong and self-contradicting. Interactive Brokers publishes pricing (IBKR Lite $0 commissions on US stocks and ETFs, margin loans from 4.38%, 3.38% on uninvested cash, options fixed rate on first 1,000 contracts a month), and the page's own section for it cites those figures.",
+   "fix": "Row: '$0 US stocks and ETFs on IBKR Lite; options fixed per-contract rate on first 1,000 contracts a month, then IBKR Pro tiered; margin from 4.38%'. If a per-contract number is wanted, read it from interactivebrokers.com options commissions page and add it to sources.json.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Fidelity offers Fidelity funds and designated no-transaction-fee non-Fidelity funds for $0. Conversely, Firstrade charges a $19.95 fee on short-term mutual fund redemptions",
+   "problem": "Overstates Fidelity: its own commissions page lists NTF non-Fidelity funds at $0 on purchase but $49.95 on redemption if held under 60 days, and transaction-fee funds at $49.95 per purchase. The comparison therefore makes Fidelity look cheaper than it publishes.",
+   "fix": "Rewrite: 'Fidelity funds are $0; NTF non-Fidelity funds are $0 to buy but $49.95 to redeem within 60 days, versus Firstrade's $19.95 for redemptions inside 90 days.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Webull falls short of Firstrade for investors seeking mutual funds and fixed income. Firstrade provides access to mutual funds with no transaction fees ...",
+   "problem": "Webull side of the comparison is not sourced from webull.com in sources.json or on the pricing page; the claim that Webull lacks mutual funds/fixed income is unverified. Also 'mutual funds with no transaction fees' omits the $19.95 short-term redemption fee Firstrade publishes.",
+   "fix": "Remove the Webull product-gap claim or source it from Webull's own site; add the $19.95 (under 90 days or under $500) redemption fee next to the no-transaction-fee statement.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "FAQ 1: Regulatory pass-through costs apply, including the Options Regulatory Fee of $0.02 per contract ..., the SEC fee of $20.60 per million ..., and a $19.95 fee plus $0.50 per contract for broker-assisted orders.",
+   "problem": "The broker-assisted charge is a Firstrade fee, not a regulatory pass-through; list is mis-grouped. Also the ORF $0.02 per contract is Apex Clearing's, effective July 1, 2026, which is correct but 'ORF through Apex Clearing' is clumsy.",
+   "fix": "Split into two sentences: pass-through regulatory fees (ORF $0.02 per contract, SEC fee $20.60 per million on sells) and Firstrade's own broker-assisted charge ($19.95 plus $0.50 per contract for options).",
+   "hard_blocker": false
+  },
+  {
+   "id": "F6",
+   "quote": "Charles Schwab: Pricing, Caps, and Tradeoffs vs. Firstrade (all five alternative H2s)",
+   "problem": "Headline tells: colon-spliced two-clause formula plus a tricolon, and 'Caps' names nothing on these pages. Headings should name the subject and the content.",
+   "fix": "Use e.g. 'Charles Schwab Pricing for Options Traders' / 'Fidelity Fees and Fund Costs' / 'Merrill Edge Fees and Bank Bundling' / 'Webull Commission-Free Trading' / 'Interactive Brokers Lite and Pro Pricing'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "The platform charges a $0.50 per-contract fee on certain index option trades.",
+   "problem": "Coy abstraction: 'the platform' where Webull is the named subject.",
+   "fix": "Replace with 'Webull charges'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "verdict: Charles Schwab, Fidelity, Merrill Edge, Webull and Interactive Brokers are Firstrade alternatives. Firstrade charges $0 per options contract ... $325 at 500.",
+   "problem": "Verdict is a verbatim repeat of the intro (restatement), gives no decision statement and does not close on a concrete next action with the keyword.",
+   "fix": "Replace with a new verdict (who saves money at which volume, break-even at 20 contracts = $13 a month) ending on a next step such as 'Use the compound interest calculator to price a yearly fee total, then compare Firstrade alternatives against your own contract volume.'",
+   "hard_blocker": false
+  },
+  {
+   "id": "F9",
+   "quote": "Sources: firstrade-sources.json lists only the pricing URLs",
+   "problem": "Hours (7am to 8pm, overnight 8pm to 4am), SIPC $500,000 + $37.5M and 'no inactivity fees' are true on firstrade.com (checked on the homepage/trading pages) and IBKR's 1,000-contract Lite rule is true on the options commissions page, but those URLs are not in sources.json.",
+   "fix": "Add those URLs to firstrade-sources.json.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F10",
+   "quote": "stillBetterFit / chooseSection",
+   "problem": "No 'Who This Is Not For' or 'What Would Change Our Answer' content beyond one walk-away sentence; Firstrade row bestFit and several 'fits' sentences are bare ('Schwab fits investors who want one firm for trading, banking and research.' with no consequence).",
+   "fix": "Add two sentences to stillBetterFit covering who should not pick Firstrade (wants banking, branches, or global markets) and what would change the answer (a per-contract fee introduced).",
+   "hard_blocker": false
+  }
+ ]
+}

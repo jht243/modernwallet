@@ -1,0 +1,177 @@
+{
+  "mode": "saas-tco",
+  "subject": "Firstrade",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Firstrade"
+  ],
+  "scenarios": [
+    {
+      "scenario": "20 options contracts a month",
+      "lowestCostVendor": "Firstrade",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Firstrade": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Online trading",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Charles Schwab": {
+          "monthlyUsd": 13.0,
+          "annualUsd": 156.0,
+          "plan": "Schwab online trading",
+          "savingsVsSubjectMonthlyUsd": -13.0,
+          "savingsVsSubjectAnnualUsd": -156.0
+        },
+        "Fidelity": {
+          "monthlyUsd": 13.0,
+          "annualUsd": 156.0,
+          "plan": "Fidelity online trading",
+          "savingsVsSubjectMonthlyUsd": -13.0,
+          "savingsVsSubjectAnnualUsd": -156.0
+        },
+        "Merrill Edge": {
+          "monthlyUsd": 13.0,
+          "annualUsd": 156.0,
+          "plan": "Merrill Edge Self-Directed",
+          "savingsVsSubjectMonthlyUsd": -13.0,
+          "savingsVsSubjectAnnualUsd": -156.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull trading",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "100 options contracts a month",
+      "lowestCostVendor": "Firstrade",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Firstrade": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Online trading",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Charles Schwab": {
+          "monthlyUsd": 65.0,
+          "annualUsd": 780.0,
+          "plan": "Schwab online trading",
+          "savingsVsSubjectMonthlyUsd": -65.0,
+          "savingsVsSubjectAnnualUsd": -780.0
+        },
+        "Fidelity": {
+          "monthlyUsd": 65.0,
+          "annualUsd": 780.0,
+          "plan": "Fidelity online trading",
+          "savingsVsSubjectMonthlyUsd": -65.0,
+          "savingsVsSubjectAnnualUsd": -780.0
+        },
+        "Merrill Edge": {
+          "monthlyUsd": 65.0,
+          "annualUsd": 780.0,
+          "plan": "Merrill Edge Self-Directed",
+          "savingsVsSubjectMonthlyUsd": -65.0,
+          "savingsVsSubjectAnnualUsd": -780.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull trading",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "500 options contracts a month",
+      "lowestCostVendor": "Firstrade",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Firstrade": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Online trading",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Charles Schwab": {
+          "monthlyUsd": 325.0,
+          "annualUsd": 3900.0,
+          "plan": "Schwab online trading",
+          "savingsVsSubjectMonthlyUsd": -325.0,
+          "savingsVsSubjectAnnualUsd": -3900.0
+        },
+        "Fidelity": {
+          "monthlyUsd": 325.0,
+          "annualUsd": 3900.0,
+          "plan": "Fidelity online trading",
+          "savingsVsSubjectMonthlyUsd": -325.0,
+          "savingsVsSubjectAnnualUsd": -3900.0
+        },
+        "Merrill Edge": {
+          "monthlyUsd": 325.0,
+          "annualUsd": 3900.0,
+          "plan": "Merrill Edge Self-Directed",
+          "savingsVsSubjectMonthlyUsd": -325.0,
+          "savingsVsSubjectAnnualUsd": -3900.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull trading",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Firstrade",
+      "Charles Schwab",
+      "Fidelity",
+      "Merrill Edge",
+      "Webull",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "20 options contracts a month",
+        "$0.00/mo",
+        "$13.00/mo",
+        "$13.00/mo",
+        "$13.00/mo",
+        "$0.00/mo",
+        "Firstrade ($0.00/mo)"
+      ],
+      [
+        "100 options contracts a month",
+        "$0.00/mo",
+        "$65.00/mo",
+        "$65.00/mo",
+        "$65.00/mo",
+        "$0.00/mo",
+        "Firstrade ($0.00/mo)"
+      ],
+      [
+        "500 options contracts a month",
+        "$0.00/mo",
+        "$325.00/mo",
+        "$325.00/mo",
+        "$325.00/mo",
+        "$0.00/mo",
+        "Firstrade ($0.00/mo)"
+      ]
+    ]
+  }
+}

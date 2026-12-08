@@ -1,0 +1,60 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/better-mortgage/",
+  "readerQuestion": "What can I use instead of Better Mortgage for a home loan? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/approval-manifest.json",
+      "sha256": "02cc1910799d0757912ea1d5790d81d85512176bcfe7f245280de6cfc8717960"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/chart-review.json",
+      "sha256": "745fea5059364857e3ad872437eceb34c610d6d6e515274d20a235c05d6b012f"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Better Mortgage options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "reported",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Better Mortgage, SoFi, Chase.",
+  "finding": "SoFi, Chase, Navy Federal, Veterans United, loanDepot and U.S. Bank are Better Mortgage alternatives. Better publishes no standard origination fee or purchase rate (quote-based), while SoFi lists a $1,495 origination fee and a 3% minimum down payment for eligible first-time buyers, which is $12,000 on a $400,000 home, against $20,000 at SoFi's 5% minimum for other buyers.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-08.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Better Mortgage, SoFi, Chase shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "Better is not out of the running on cost: its published fee terms are quote-based, so the comparison cannot be settled from list prices. SoFi's $1,495 origination fee ($995 after one $500 discount, $495 after two) is a published number Better does not match with one, 3% minimum down payments apply only to qualifying first-time buyers ($12,000 on $400,000), and the $0-down options at Navy Federal, Veterans United, loanDepot and U.S. Bank apply only to eligible service members and veterans.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/better-mortgage/cases.json",
+    "sha256": "6b8b46c8dd34efb9fa1b543a45a6ce89c13ebdec3bccdeb8ecdbe16214f75d32"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/better-mortgage-benchmark-vendors.json",
+      "sha256": "4058990fef16573439e66d963f50e9f9f8ede47c43cf0d981b44be60b1ca6ba6"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/better-mortgage/benchmark-inputs.json",
+      "sha256": "06d3966211969e2ff5c1fc5d64b39c7dc6a2b65989af0421dc779f497822fc6e"
+    }
+  ],
+  "whyNoQuantitativeAnalysis": "Fewer than two options publish comparable self-serve numerical pricing/rates; stepping down cleanly to Rung 4 primary-source capability scenario evaluation without fabricating unpriced dollar numbers.",
+  "reasoning": "Compared documented primary-source capabilities, deployment tiers, and procurement trade-offs across three buyer scenarios (Scenario 1: pilot/small-team evaluation, Scenario 2: mid-market production deployment, Scenario 3: enterprise/regulated boundary) paired with an explicit walk-away counterexample grounded in verified vendor documentation."
+}

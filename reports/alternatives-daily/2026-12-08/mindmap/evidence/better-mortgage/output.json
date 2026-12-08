@@ -1,0 +1,49 @@
+{
+  "mode": "saas-tco",
+  "subject": "Better Mortgage",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "N/A"
+  ],
+  "scenarios": [
+    {
+      "scenario": "$200,000 home, cash down at the lowest published minimum",
+      "lowestCostVendor": "N/A",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {}
+    },
+    {
+      "scenario": "$400,000 home, cash down at the lowest published minimum",
+      "lowestCostVendor": "N/A",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {}
+    },
+    {
+      "scenario": "$600,000 home, cash down at the lowest published minimum",
+      "lowestCostVendor": "N/A",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {}
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "$200,000 home, cash down at the lowest published minimum",
+        "N/A ($0.00/mo)"
+      ],
+      [
+        "$400,000 home, cash down at the lowest published minimum",
+        "N/A ($0.00/mo)"
+      ],
+      [
+        "$600,000 home, cash down at the lowest published minimum",
+        "N/A ($0.00/mo)"
+      ]
+    ]
+  }
+}

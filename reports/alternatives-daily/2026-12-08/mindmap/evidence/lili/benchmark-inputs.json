@@ -1,0 +1,130 @@
+{
+  "mode": "saas-tco",
+  "subject": "Lili",
+  "items": [
+    {
+      "name": "Lili",
+      "planName": "Lili Core",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "sole proprietors and LLCs who want $0 checking with an optional accounting plan",
+      "notes": "Core $0 per month; Pro $15 per month ($9 per month for the first 3 months) with expense and tax management; Smart $35 per month ($21 per month for the first 3 months) with accounting software, unlimited invoices, bill management and tax savings; Premium $55 per month ($33 per month for the first 3 months) with a metal card and priority service; Pro, Smart and Premium include a 30-day free trial; savings APY is variable: 2.25% APY on balances up to and including $500,000 and 4.00% APY on balances over $500,000 up to $1,000,000 (as disclosed effective January 13, 2026), so savings interest is about $112.50 a year on $5,000, $1,125 on $50,000 and $5,625 on $250,000; FDIC insurance up to $3 million through a sweep network; BusinessBuild credit add-on $18 per month for 3 months then $30; international wires for legal entities only, fees apply; banking by Sunrise Banks, N.A., Member FDIC",
+      "limits": "",
+      "sourceUrl": "https://lili.co/plans/",
+      "modeled": true,
+      "requiredAddonMonthlyUsd": 35
+    },
+    {
+      "name": "Mercury",
+      "planName": "Mercury free plan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "startups and online businesses that want $0 monthly fees and software integrations",
+      "notes": "Mercury plan $0 per month with no monthly fees, overdraft penalties or minimum balances; Plus $29.90 per month on annual pricing with recurring invoices and ACH debit invoicing at $1 per transaction; Pro $299 per month with a relationship manager; savings yield up to 4.36% as published; 1% fee on non-USD international wires; Mercury Books $35 per month and Mercury Payroll $100 per month plus $50 per person (waived until December 31, 2026)",
+      "limits": "",
+      "sourceUrl": "https://www.mercury.com/pricing",
+      "modeled": true,
+      "requiredAddonMonthlyUsd": 29.9
+    },
+    {
+      "name": "Bluevine",
+      "planName": "Standard",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who want checking interest and free standard ACH",
+      "notes": "Standard $0 per month with 1.3% APY up to $250,000 when you spend $500 a month on the debit card or receive $2,500 a month in customer payments; Plus $30 per month with 1.75% APY up to $250,000; Premier $95 per month with up to 3.3% APY on all balances; fees waivable under stated conditions; no overdraft fees; free standard ACH; FDIC insurance up to $3,000,000 through program banks; fees charged on outgoing wires and international payments; Plus plan fee is the add-on cost here",
+      "limits": "",
+      "sourceUrl": "https://www.bluevine.com/business-checking",
+      "modeled": true,
+      "requiredAddonMonthlyUsd": 30
+    },
+    {
+      "name": "Relay",
+      "planName": "Starter",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "teams that want multiple checking accounts and spend controls",
+      "notes": "Starter $0 per month with 1.19% APY on savings, 1% cash back on credit cards and 20 checking accounts; Grow $30 per month with 1.87% APY, 1.25% cash back, recurring invoices and bookkeeping automations; Scale $120 per month shown as $90 per month in a limited-time discount with 3.21% APY, 1.5% cash back, 50 checking accounts and no fee for same-day ACH; no minimum balance or overdraft fees; deposits up to $3,000,000 FDIC coverage via Thread Bank sweep",
+      "limits": "",
+      "sourceUrl": "https://www.relayfi.com/pricing",
+      "modeled": true,
+      "requiredAddonMonthlyUsd": 30
+    },
+    {
+      "name": "Novo",
+      "planName": "Novo no-fee business checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "freelancers who want no-fee checking with a cash-back card",
+      "notes": "No-fee business checking; savings at 2.00% APY as shown on the site; Novo Business Credit Card with up to 2% cash back and no annual fee; invoicing and tax-set-aside tools shown on the site; paid-tier prices not published on the pages read",
+      "limits": "",
+      "sourceUrl": "https://www.novo.co/",
+      "modeled": false,
+      "requiredAddonMonthlyUsd": 0
+    },
+    {
+      "name": "nbkc",
+      "planName": "nbkc Business Account",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who want a bank account with no monthly maintenance fee and ATM refunds",
+      "notes": "No monthly maintenance fees, no overdraft fees and no minimums; 90,000+ ATM network with up to $12 per month in ATM fee refunds; unlimited cash deposits; Mastercard Easy Savings rebates; commercial lending and SBA loans also offered",
+      "limits": "",
+      "sourceUrl": "https://www.nbkc.com/business/checking",
+      "modeled": false,
+      "requiredAddonMonthlyUsd": 0
+    },
+    {
+      "name": "Axos Bank",
+      "planName": "Axos business checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who want a bank with sign-up bonuses and high-yield business savings",
+      "notes": "No monthly maintenance fees on business checking; free domestic and international incoming wires; savings with up to 4.11% APY as published; checking bonus up to $200 and bundle bonus up to $600 when you open and qualify",
+      "limits": "",
+      "sourceUrl": "https://www.axosbank.com/Business",
+      "modeled": false,
+      "requiredAddonMonthlyUsd": 0
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Checking only, $5,000 in savings",
+      "seats": 1,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "Invoicing and bookkeeping tools, $50,000 in savings",
+      "seats": 1,
+      "monthlyVolume": 0,
+      "requiresAddon": true
+    },
+    {
+      "name": "Invoicing and bookkeeping tools, $250,000 in savings",
+      "seats": 1,
+      "monthlyVolume": 0,
+      "requiresAddon": true
+    }
+  ]
+}

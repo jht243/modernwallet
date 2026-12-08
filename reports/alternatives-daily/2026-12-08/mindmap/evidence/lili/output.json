@@ -1,0 +1,153 @@
+{
+  "mode": "saas-tco",
+  "subject": "Lili",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Lili",
+    "Mercury"
+  ],
+  "scenarios": [
+    {
+      "scenario": "Checking only, $5,000 in savings",
+      "lowestCostVendor": "Lili",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Lili": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Lili Core",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Mercury": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Mercury free plan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Bluevine": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Standard",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Relay": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Starter",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "Invoicing and bookkeeping tools, $50,000 in savings",
+      "lowestCostVendor": "Mercury",
+      "lowestMonthlyUsd": 29.9,
+      "quotes": {
+        "Lili": {
+          "monthlyUsd": 35.0,
+          "annualUsd": 420.0,
+          "plan": "Lili Core",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Mercury": {
+          "monthlyUsd": 29.9,
+          "annualUsd": 358.8,
+          "plan": "Mercury free plan",
+          "savingsVsSubjectMonthlyUsd": 5.1,
+          "savingsVsSubjectAnnualUsd": 61.2
+        },
+        "Bluevine": {
+          "monthlyUsd": 30.0,
+          "annualUsd": 360.0,
+          "plan": "Standard",
+          "savingsVsSubjectMonthlyUsd": 5.0,
+          "savingsVsSubjectAnnualUsd": 60.0
+        },
+        "Relay": {
+          "monthlyUsd": 30.0,
+          "annualUsd": 360.0,
+          "plan": "Starter",
+          "savingsVsSubjectMonthlyUsd": 5.0,
+          "savingsVsSubjectAnnualUsd": 60.0
+        }
+      }
+    },
+    {
+      "scenario": "Invoicing and bookkeeping tools, $250,000 in savings",
+      "lowestCostVendor": "Mercury",
+      "lowestMonthlyUsd": 29.9,
+      "quotes": {
+        "Lili": {
+          "monthlyUsd": 35.0,
+          "annualUsd": 420.0,
+          "plan": "Lili Core",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Mercury": {
+          "monthlyUsd": 29.9,
+          "annualUsd": 358.8,
+          "plan": "Mercury free plan",
+          "savingsVsSubjectMonthlyUsd": 5.1,
+          "savingsVsSubjectAnnualUsd": 61.2
+        },
+        "Bluevine": {
+          "monthlyUsd": 30.0,
+          "annualUsd": 360.0,
+          "plan": "Standard",
+          "savingsVsSubjectMonthlyUsd": 5.0,
+          "savingsVsSubjectAnnualUsd": 60.0
+        },
+        "Relay": {
+          "monthlyUsd": 30.0,
+          "annualUsd": 360.0,
+          "plan": "Starter",
+          "savingsVsSubjectMonthlyUsd": 5.0,
+          "savingsVsSubjectAnnualUsd": 60.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Lili",
+      "Mercury",
+      "Bluevine",
+      "Relay",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "Checking only, $5,000 in savings",
+        "$0.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Lili ($0.00/mo)"
+      ],
+      [
+        "Invoicing and bookkeeping tools, $50,000 in savings",
+        "$35.00/mo",
+        "$29.90/mo",
+        "$30.00/mo",
+        "$30.00/mo",
+        "Mercury ($29.90/mo)"
+      ],
+      [
+        "Invoicing and bookkeeping tools, $250,000 in savings",
+        "$35.00/mo",
+        "$29.90/mo",
+        "$30.00/mo",
+        "$30.00/mo",
+        "Mercury ($29.90/mo)"
+      ]
+    ]
+  }
+}

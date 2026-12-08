@@ -450,6 +450,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 8, 2026",
     note: "The catch with an independent agency is that it can only quote the carriers it holds appointments with, so a long list of logos may not cover your county. Skip any agency that will not name its carriers or give a California license number before it asks for your details.",
   },
+  "/alternatives/better-mortgage/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 8, 2026",
+    note: "With a quote-based online lender, the first document that shows real fees is the Loan Estimate, so the comparison only becomes concrete after you apply. Walk away if you need a printed fee schedule first, since only some lenders on this list publish an origination fee.",
+  },
+  "/alternatives/lili/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 8, 2026",
+    note: "Lili's 4.00% APY headline applies only to balances over $500,000, so most owners earn the 2.25% tier, and the $35 Smart plan is where monthly cost starts to climb. Walk away if you only need free checking, since Mercury, Novo and nbkc also show $0 monthly fees.",
+  },
+  "/alternatives/firstrade/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 8, 2026",
+    note: "The $0 contract fee applies to online orders, so a broker-assisted trade at $19.95 plus $0.50 a contract can wipe out months of savings, and bond trades carry a markup rather than a fee. Skip Firstrade when you want banking and investing under one login.",
+  },
 
 };
 

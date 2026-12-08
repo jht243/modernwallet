@@ -1,0 +1,334 @@
+{
+ "slug": "better-mortgage",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2086,
+ "floor": 1500,
+ "input_tokens": 29429,
+ "output_tokens": 4803,
+ "thinking_tokens": null,
+ "cached_tokens": 18725,
+ "est_cost_usd": 0.0274,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2086,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    16,
+    24,
+    0
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Online mortgage platforms simplify document uploads, but each lender handles fee structures, member discounts, and equity draw limits differently.",
+     "replacement": "Each lender handles fee structures, member discounts, and equity draw limits differently.",
+     "type": "unsupported",
+     "why": "SOURCE does not state online mortgage platforms simplify document uploads."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "You can model your exact monthly commitment using our [down payment calculator](/mortgage/down-payment-calculator/) and [PITI calculator](/mortgage/piti-calculator/).",
+     "replacement": "You can model your exact monthly commitment using our [down payment calculator](/mortgage/down-payment-calculator/).",
+     "type": "unsupported",
+     "why": "SOURCE does not list a PITI calculator."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Borrowers can coordinate financing directly through Chase branches while managing their mortgage inside the same mobile application used for personal deposits and credit cards.",
+     "replacement": "Borrowers can coordinate financing directly through Chase branches.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention mobile applications or deposit accounts."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Where Chase falls short versus Better Mortgage is in online application speed and document automation.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Better has automated workflows or faster speeds."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Better Mortgage is structured around an automated digital workflow with minimal human intervention.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention minimal human intervention."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Chase maintains traditional banking verification steps that may involve manual review through local lending officers, which can feel slower than a digital-first platform.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention manual review or slower traditional steps."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Navy Federal Credit Union is a member-owned financial institution serving military members, Department of Defense personnel, veterans, and their families.",
+     "replacement": "Navy Federal Credit Union is a member-owned financial institution serving military members, veterans, and their families.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Department of Defense personnel."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The lender also assists military buyers through the VA funding fee exemption verification process.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention VA funding fee exemption verification."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Civilian buyers looking for fast conventional pre-approvals will find Better Mortgage more directly aligned with their profile.",
+     "replacement": "Civilian buyers will find Better Mortgage more directly aligned with their profile.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention fast pre-approvals."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Borrowers can upload income verification and bank statements online while working with a designated representative throughout underwriting.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention uploading income verification or bank statements."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "loanDepot focuses primarily on primary purchase and cash-out refinance options rather than transparent online second mortgages.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention cash-out refinance or second mortgage limits."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Where U.S. Bank falls short versus Better Mortgage is in purely digital processing speeds.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention processing speeds for either lender."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Better Mortgage provides an end-to-end web portal without traditional branch overhead.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Better lacks branch overhead."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Borrowers navigating U.S. Bank's underwriting process often encounter traditional banking compliance steps that require more documentation touchpoints than a purely digital originator.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention documentation touchpoints or traditional compliance steps."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Borrowers can analyze their existing equity using our [HELOC calculator](/heloc-calculator/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list a HELOC calculator."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "These zero-down options apply specifically to eligible military service members, veterans, and qualifying surviving spouses.",
+     "replacement": "These zero-down options apply specifically to eligible military service members and veterans.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention qualifying surviving spouses."
+    },
+    {
+     "id": "intro",
+     "quote": "SoFi, Chase, Navy Federal, Veterans United, loanDepot, and U.S. Bank are Better Mortgage alternatives for home purchase and refinance financing.",
+     "replacement": "SoFi, Chase, Navy Federal, Veterans United, loanDepot, and U.S. Bank are Better Mortgage alternatives for home loans.",
+     "type": "unsupported",
+     "why": "SOURCE specifies home loans and home purchase, not refinance financing."
+    },
+    {
+     "id": "intro",
+     "quote": "Borrowers evaluating alternatives to [Better Mortgage](https://better.com/) often look for transparent closing fees, zero-down government programs, or local branch support.",
+     "replacement": "Alternatives to [Better Mortgage](https://better.com/) offer options with published origination fees, zero-down government programs, or branch access.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what borrowers evaluating alternatives often look for."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "borrowers who want a direct nonbank lender with digital and branch access",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state loanDepot best fit or branch access."
+    },
+    {
+     "id": "rows[6].pricing",
+     "quote": "Quote-based; $0 down military options; 3% down conventional programs",
+     "replacement": "Quote-based; $0 down military options",
+     "type": "unsupported",
+     "why": "SOURCE does not state 3% down conventional programs for U.S. Bank."
+    },
+    {
+     "id": "rows[6].bestFit",
+     "quote": "borrowers who want traditional regional banking alongside low-down-payment loans",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state U.S. Bank best fit or regional banking."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Furthermore, skip nonbank digital platforms when you require in-person loan officer consultations, as lenders like Chase and U.S. Bank offer physical branch networks that purely digital platforms do not maintain.",
+     "replacement": "Furthermore, skip digital-only options when you require in-person consultations, as Chase offers a branch option.",
+     "type": "unsupported",
+     "why": "SOURCE does not state U.S. Bank branch networks or digital platform limits."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "While Better Mortgage provides second-lien products such as home equity lines of credit spanning $50,000 to $500,000, SoFi focuses primarily on primary purchase and refinance mortgages.",
+     "replacement": "While Better Mortgage provides second-lien products such as home equity lines of credit spanning $50,000 to $500,000, SoFi's published terms focus on purchase loans.",
+     "type": "unsupported",
+     "why": "SOURCE does not state SoFi focuses on refinance mortgages."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Chase is a national retail bank offering conventional conforming, FHA, and VA mortgage products.",
+     "replacement": "Chase offers conventional conforming, FHA, and VA mortgage products.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Chase as a national retail bank."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Chase fits borrowers who already maintain primary checking or savings accounts with the bank and prefer having access to in-person branch loan officers.",
+     "replacement": "Chase fits borrowers who already bank with Chase and want a branch option.",
+     "type": "unsupported",
+     "why": "SOURCE states borrowers who already bank with Chase and want a branch option."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Better Mortgage accepts civilian applications across most states without institutional affiliation, whereas Navy Federal requires verified military affiliation before loan origination.",
+     "replacement": "Better Mortgage offers online applications without membership requirements, whereas Navy Federal requires credit union membership.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Better accepts civilian applications across most states."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Veterans United Home Loans is a direct mortgage lender specializing primarily in VA purchase and refinance loans for eligible military veterans and active-duty service members.",
+     "replacement": "Veterans United Home Loans specializes in VA home loans for eligible veterans and service members.",
+     "type": "unsupported",
+     "why": "SOURCE does not state refinance loans or direct mortgage lender."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Veterans United fits military borrowers who want specialized loan officers experienced with VA appraisal requirements and military paperwork.",
+     "replacement": "Veterans United fits eligible veterans and service members who want a VA-focused lender.",
+     "type": "unsupported",
+     "why": "SOURCE best fit is eligible veterans and service members wanting a VA-focused lender."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "While Better Mortgage offers digital conventional loans and home equity products up to $500,000 to the general public, Veterans United dedicates its resources to military-affiliated loans.",
+     "replacement": "While Better Mortgage offers digital loans and home equity products up to $500,000, Veterans United focuses on VA loans.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Veterans United dedicates resources to military loans."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "loanDepot is a nonbank retail mortgage lender that combines a proprietary digital lending platform with physical branch locations across the United States.",
+     "replacement": "loanDepot operates as a mortgage lender and Better Mortgage alternative.",
+     "type": "unsupported",
+     "why": "SOURCE does not state loanDepot platform, branches, or retail nonbank status."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "loanDepot provides conventional conforming loans, FHA loans, and VA loans, operating on a quote-based pricing model where closing costs, points, and interest rates depend on the applicant's credit score, loan-to-value ratio, and property type.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state loanDepot loan types or pricing factors."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "loanDepot fits home buyers who want modern digital document collection paired with the option to speak directly with an assigned retail loan officer.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state loanDepot best fit or loan officers."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "For buyers seeking low-down-payment conventional loans, standard guidelines apply, requiring at least 3% down for qualifying first-time buyers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state conventional loan guidelines or 3% down for loanDepot."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Where loanDepot falls short versus Better Mortgage is in clear standalone home equity terms published online.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state loanDepot home equity terms."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "U.S. Bank is a large regional financial institution that provides conventional, FHA, and VA mortgages, along with dedicated military lending programs.",
+     "replacement": "U.S. Bank provides home loans, including military options for eligible service members.",
+     "type": "unsupported",
+     "why": "SOURCE does not state U.S. Bank loan types or regional institution status."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Pricing is quote-based, varying by market location, loan balance, and borrower credit profile.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state U.S. Bank pricing factors."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "U.S. Bank offers low-down-payment conventional financing starting at 3% down payment for eligible purchasers, alongside $0 down payment military options for qualified service members.",
+     "replacement": "U.S. Bank offers $0 down payment military options for qualified service members.",
+     "type": "unsupported",
+     "why": "SOURCE does not state 3% down conventional financing for U.S. Bank."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "U.S. Bank fits borrowers looking for comprehensive banking relationships where mortgage servicing, credit cards, and personal checking reside within one institution.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state U.S. Bank best fit or banking relationships."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "On a $400,000 home purchase, a qualifying first-time buyer using U.S. Bank's 3% conventional program needs $12,000 in cash down payment.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state U.S. Bank offers a 3% conventional program."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Better Mortgage remains a suitable choice for borrowers who prioritize an entirely online application process and want second-lien equity options without switching their existing first mortgage.",
+     "replacement": "Better Mortgage remains a suitable choice for borrowers who prioritize an online application process and want second-lien equity options.",
+     "type": "unsupported",
+     "why": "SOURCE does not state without switching their existing first mortgage."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2552
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11648
+  }
+ },
+ "seconds": 284.9,
+ "response_id": "9jMYa7biCvys-8YP9IjPiAI",
+ "generated_at": "2026-12-08T16:49:21+0000"
+}

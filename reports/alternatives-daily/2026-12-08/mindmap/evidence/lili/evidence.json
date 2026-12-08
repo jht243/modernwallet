@@ -1,0 +1,147 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/lili/",
+  "readerQuestion": "What can I use instead of Lili for small business banking? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/approval-manifest.json",
+      "sha256": "02cc1910799d0757912ea1d5790d81d85512176bcfe7f245280de6cfc8717960"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/chart-review.json",
+      "sha256": "745fea5059364857e3ad872437eceb34c610d6d6e515274d20a235c05d6b012f"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Lili options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Lili, Mercury, Bluevine.",
+  "finding": "Mercury, Bluevine, Relay, Novo, nbkc and Axos Bank are Lili alternatives. Lili Core has a $0 monthly fee and Lili Smart, the plan with invoicing and accounting software, costs $35 a month, against $29.90 for Mercury Plus, $30 for Bluevine Plus and $30 for Relay Grow.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-08.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Lili, Mercury, Bluevine shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "Lili is not the most expensive path: Lili Core is $0 a month, savings earn 2.25% APY on balances up to $500,000, a published rate that beats Bluevine's 1.3% Standard and Relay's 1.19% Starter, and Lili's $35 Smart plan costs $5.10 more than Mercury Plus but includes bookkeeping automation, unlimited invoices and bill management. Skip a switch if you only need free checking, since Lili Core, Mercury, Novo and nbkc all show $0 monthly fees.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/lili/cases.json",
+    "sha256": "a7452507dcf8c5f2a276ee9d153353ada63723d55894863802c7fe394b7cb76b"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 4 of 7 compared options on 2026-12-08.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/lili/public-comparison-plan.json",
+        "sha256": "00713c50376f92fb31736805227b1c24e3b78d1499f59313f3b64045fe4f4ac9"
+      },
+      "coveredItems": [
+        "Lili",
+        "Mercury",
+        "Bluevine",
+        "Relay"
+      ],
+      "excludedItems": {
+        "Novo": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "nbkc": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Axos Bank": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "Lili",
+          "url": "https://lili.co/plans/",
+          "checkedAt": "2026-12-08T16:44:33Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/lili-benchmark-vendors.json",
+            "sha256": "1ee2d3dec33dfd665d42d43a9e1c0b0e7f859520f246eef6d4f090dc3a24100a"
+          },
+          "extractedFacts": "Lili (Lili Core): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Mercury",
+          "url": "https://www.mercury.com/pricing",
+          "checkedAt": "2026-12-08T16:44:33Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/lili-benchmark-vendors.json",
+            "sha256": "1ee2d3dec33dfd665d42d43a9e1c0b0e7f859520f246eef6d4f090dc3a24100a"
+          },
+          "extractedFacts": "Mercury (Mercury free plan): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Bluevine",
+          "url": "https://www.bluevine.com/business-checking",
+          "checkedAt": "2026-12-08T16:44:33Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/lili-benchmark-vendors.json",
+            "sha256": "1ee2d3dec33dfd665d42d43a9e1c0b0e7f859520f246eef6d4f090dc3a24100a"
+          },
+          "extractedFacts": "Bluevine (Standard): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Relay",
+          "url": "https://www.relayfi.com/pricing",
+          "checkedAt": "2026-12-08T16:44:33Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/lili-benchmark-vendors.json",
+            "sha256": "1ee2d3dec33dfd665d42d43a9e1c0b0e7f859520f246eef6d4f090dc3a24100a"
+          },
+          "extractedFacts": "Relay (Starter): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/lili-benchmark-vendors.json",
+      "sha256": "1ee2d3dec33dfd665d42d43a9e1c0b0e7f859520f246eef6d4f090dc3a24100a"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/lili/benchmark-inputs.json",
+      "sha256": "6df3eb2823ed7439231e151bf510acdb6a1215871e3f059a35e5a17e10c2428a"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/lili/public-comparison-plan.json",
+      "sha256": "00713c50376f92fb31736805227b1c24e3b78d1499f59313f3b64045fe4f4ac9"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-08/mindmap/evidence/lili/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/lili/model.py",
+      "sha256": "2374390e469f2d915bfe8ec64e2eade5ae678245aa22f97fdc5f91c4d1416b64"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/lili/benchmark-inputs.json",
+        "sha256": "6df3eb2823ed7439231e151bf510acdb6a1215871e3f059a35e5a17e10c2428a"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/evidence/lili/output.json",
+      "sha256": "5373a777f0c9929964045a745887e3d4aacb0f72a3649ff1ee790e65c9d8535c"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-08T16:44:33Z",
+  "route": "/alternatives/firstrade/",
+  "subject": "Firstrade",
+  "officialUrl": "https://www.firstrade.com/",
+  "vendors": [
+    {
+      "name": "Firstrade",
+      "planName": "Online trading",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "self-directed traders who want $0 stock and options contract fees",
+      "notes": "$0 commission on online stocks, ETFs and options with $0 contract fees and $0 exercise and assignment fees; mutual funds free; no minimums and no inactivity fees; broker-assisted orders $19.95 for stocks and ETFs, options $19.95 plus $0.50 per contract; Primary market CDs $30; Treasuries and bonds on a net yield basis; short-term mutual fund redemption fee $19.95; SEC fee $20.60 per million dollars on sells as of April 6, 2026; Options Regulatory Fee $0.02 per contract (Apex Clearing); SIPC coverage up to $500,000 plus an additional policy up to $37.5 million; extended hours 7am to 8pm ET weekdays and overnight 8pm to 4am ET Sunday to Friday",
+      "limits": "",
+      "sourceUrl": "https://www.firstrade.com/content/en-us/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Charles Schwab",
+      "planName": "Schwab online trading",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.65,
+      "bestFit": "investors who want one firm for trading, banking and research",
+      "notes": "$0 online stock trades and $0 base commission plus $0.65 per options contract; $0.65 per contract plus a $25 service charge for broker-assisted options; futures options $2.25 per contract",
+      "limits": "",
+      "sourceUrl": "https://www.schwab.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Fidelity",
+      "planName": "Fidelity online trading",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.65,
+      "bestFit": "investors who want Fidelity funds and research with $0 stock trades",
+      "notes": "$0 commissions for online U.S. stock and ETF trades; options $0 commission with a $0.65 per contract fee (buy-to-close orders of $0.65 or less are $0); Fidelity funds $0; no-transaction-fee non-Fidelity funds $0",
+      "limits": "",
+      "sourceUrl": "https://www.fidelity.com/trading/commissions-margin-rates",
+      "modeled": true
+    },
+    {
+      "name": "Merrill Edge",
+      "planName": "Merrill Edge Self-Directed",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.65,
+      "bestFit": "investors who want Bank of America and Merrill account bundling",
+      "notes": "Unlimited $0 online stock and ETF trades with no trade or balance minimums; unlimited $0 online option trades with $0.65 per contract fee",
+      "limits": "",
+      "sourceUrl": "https://www.merrilledge.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Webull",
+      "planName": "Webull trading",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "traders who want $0 commissions on U.S. stocks, ETFs and options on mobile",
+      "notes": "$0 commission on stocks, ETFs and options listed on U.S. exchanges; $0.50 per contract fee on certain index option trades; regulatory fees pass through; cash and margin brokerage accounts and IRAs",
+      "limits": "",
+      "sourceUrl": "https://www.webull.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Interactive Brokers",
+      "planName": "IBKR Lite",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "active traders who want global markets and low margin rates",
+      "notes": "IBKR Lite: $0 commissions on U.S. stocks and ETFs; options on IBKR Lite are charged a fixed per-contract rate on the first 1,000 U.S. option contracts a month, then the IBKR Pro tiered options schedule; USD 3.38% on uninvested cash and margin loans from 4.38% as published; no account minimums",
+      "limits": "",
+      "sourceUrl": "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "20 options contracts a month",
+      "seats": 1,
+      "monthlyVolume": 20
+    },
+    {
+      "name": "100 options contracts a month",
+      "seats": 1,
+      "monthlyVolume": 100
+    },
+    {
+      "name": "500 options contracts a month",
+      "seats": 1,
+      "monthlyVolume": 500
+    }
+  ]
+}

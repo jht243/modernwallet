@@ -1,0 +1,5 @@
+# Unified Mindmap Scout Intake (alternatives) — mindmap-alternatives-2026-12-08
+
+1. Target `/alternatives/better-mortgage/` — Better Mortgage Alternatives: Fees and Terms Compared: What can I use instead of Better Mortgage for a home loan? [verb-only — no PAA, no completions]
+2. Target `/alternatives/firstrade/` — Firstrade Alternatives: Trading Fees Compared: What can I use instead of Firstrade for stock and options trading? [verb-only — no PAA, no completions]
+3. Target `/alternatives/lili/` — Lili Alternatives: Business Banking Plans Compared: What can I use instead of Lili for small business banking? [verb-only — no PAA, no completions]

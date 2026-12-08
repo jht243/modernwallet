@@ -1,0 +1,364 @@
+{
+ "slug": "lili",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": true,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1724,
+ "floor": 1500,
+ "input_tokens": 30628,
+ "output_tokens": 4158,
+ "thinking_tokens": null,
+ "cached_tokens": 18725,
+ "est_cost_usd": 0.0259,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 1724,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    33,
+    9,
+    2
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Small business owners who outgrow basic digital checking often look for lower software costs, higher interest yields, or multi-user controls.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what business owners look for when outgrowing basic checking."
+    },
+    {
+     "id": "rows[4].bestFit",
+     "quote": "Small businesses wanting simple digital checking and app connections",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit for Novo."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "Businesses seeking no-fee branch and online banking basics",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit for nbkc."
+    },
+    {
+     "id": "rows[6].bestFit",
+     "quote": "Established companies needing full-service commercial banking features",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit for Axos Bank."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "If you are balancing ongoing cash flow needs alongside operational overhead, track your recurring software commitments using our [monthly budget calculator](/budget/monthly-budget-calculator/) or explore our [free financial calculators](/calculators/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not include a monthly budget calculator or link to those calculator routes."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Mercury provides digital banking designed for venture-backed startups, technology companies, and online businesses.",
+     "replacement": "Mercury fits startups and online businesses that want $0 monthly fees and software integrations.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury is designed for venture-backed startups or technology companies."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "However, Lili Smart includes tax preparation support and automated expense categorization that startups might otherwise manage through separate software.",
+     "replacement": "However, Lili Smart includes accounting software, unlimited invoices, bill management, and tax savings.",
+     "type": "unsupported",
+     "why": "SOURCE states Lili Smart includes accounting software, unlimited invoices, bill management, and tax savings."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Bluevine focuses on small business banking with built-in interest on checking balances and access to financing options.",
+     "replacement": "Bluevine focuses on small business banking with built-in interest on checking balances and free standard ACH.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention financing options for Bluevine."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Bluevine fits business owners seeking checking interest and line-of-credit integration, whereas Lili provides more native bookkeeping tools for solo operators.",
+     "replacement": "Bluevine fits owners who want checking interest and free standard ACH, whereas Lili provides accounting software and invoicing.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention line-of-credit integration for Bluevine."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "However, Lili provides direct Schedule C expense categorization and quarterly estimated tax calculation tools natively inside its mobile app, making it simpler for single-member LLCs than Relay's multi-account team framework.",
+     "replacement": "However, Lili Smart includes accounting software, unlimited invoices, bill management, and tax savings.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Schedule C or quarterly estimated tax calculation tools for Lili."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Novo provides digital business checking tailored for independent entrepreneurs, freelancers, and small business operators seeking straightforward account management.",
+     "replacement": "Novo provides digital business checking as an alternative to Lili.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Novo's target audience or account management positioning."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The platform connects directly with external business tools, allowing users to integrate merchant payment gateways, online storefronts, and third-party accounting applications directly with their transaction feed.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Novo connects to payment gateways, storefronts, or accounting tools."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "While Lili offers an all-in-one mobile dashboard with proprietary tax savings buckets and built-in invoicing starting on its $15 Pro tier and $35 Smart tier, Novo emphasizes an open architecture approach.",
+     "replacement": "Lili offers plans including the $15 Pro tier and $35 Smart tier with invoicing and accounting software.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention open architecture or proprietary tax savings buckets."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Novo relies on external integrations for comprehensive bookkeeping, making it a viable alternative for operators who already use dedicated invoicing software and do not want to pay monthly subscription fees for proprietary accounting features.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Novo relies on external integrations for bookkeeping."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "However, Lili provides an integrated banking and accounting experience that avoids the setup overhead of third-party accounting software.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Lili avoids setup overhead of third-party software."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "nbkc bank is a traditional chartered financial institution that provides both online business accounts and physical branch locations.",
+     "replacement": "nbkc provides business banking as an alternative to Lili.",
+     "type": "unsupported",
+     "why": "SOURCE does not state nbkc's charter type or physical branch locations."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "nbkc offers business checking with quote-based or custom pricing structures for specialized enterprise services, alongside transparent core accounts that eliminate standard monthly maintenance charges, overdraft penalties, and incoming domestic wire fees.",
+     "replacement": "nbkc offers business checking with quote-based or custom enterprise pricing and a $0 monthly fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention overdraft penalties or incoming wire fees for nbkc."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Deposits are insured directly by the FDIC under nbkc bank's own charter.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state FDIC insurance details or charter status for nbkc."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Unlike Lili, which operates as a financial technology platform with banking services provided by Sunrise Banks, N.A., nbkc is the direct banking institution.",
+     "replacement": "Lili provides banking services through Sunrise Banks, N.A., Member FDIC.",
+     "type": "unsupported",
+     "why": "SOURCE does not state nbkc is a direct banking institution."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Lili charges $35 per month for Lili Smart to unlock advanced accounting and bill management, whereas nbkc provides straightforward banking basics without proprietary native bookkeeping.",
+     "replacement": "Lili charges $35 per month for Lili Smart with accounting software, unlimited invoices, and bill management.",
+     "type": "unsupported",
+     "why": "SOURCE does not state nbkc provides banking basics without proprietary bookkeeping."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Businesses requiring advanced tax withholding tools must pair nbkc with third-party software, whereas Lili handles expense allocation natively.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention pairing nbkc with third-party software."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Axos Bank is a full-service online bank that delivers commercial banking, treasury management, and commercial lending solutions to growing enterprises.",
+     "replacement": "Axos Bank provides business banking as an alternative to Lili.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Axos Bank features, commercial lending, or treasury management."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Axos Bank uses quote-based pricing for specialized commercial treasury accounts, alongside digital business checking options that cater to companies processing high monthly transaction volumes.",
+     "replacement": "Axos Bank uses quote-based or custom enterprise pricing with no public self-serve rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention commercial treasury accounts or high transaction volume options."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "As an established direct bank, Axos supports complex wire requirements, remote check deposit systems, and dedicated commercial banking managers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Axos Bank wire requirements, check deposit, or managers."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Compared to Lili, Axos Bank addresses a more mature business tier that has outgrown micro-business tools.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Axos Bank addresses a more mature business tier."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Axos Bank provides enterprise-level treasury management, but its accounts often involve balance thresholds or specialized fee schedules to avoid charges.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Axos Bank fee schedules or balance thresholds."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Lili remains more accessible for early-stage sole proprietorships and LLCs looking for rapid account opening and native mobile budgeting.",
+     "replacement": "Lili best fits sole proprietors and LLCs who want $0 checking with an optional accounting plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lili features rapid account opening or accessibility comparisons."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Lili remains the stronger option for single-member LLCs, sole proprietors, and freelancers who want an integrated banking and tax preparation system in one mobile application.",
+     "replacement": "Lili remains a fit for sole proprietors and LLCs who want $0 checking with an optional accounting plan.",
+     "type": "unsupported",
+     "why": "SOURCE states best fit is sole proprietors and LLCs wanting checking with optional accounting."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Lili Core provides a free business checking account with no monthly fee, and the $15 Pro plan adds automatic tax savings buckets and expense categorization.",
+     "replacement": "Lili Core provides a business checking account with a $0 monthly fee, and the $15 Pro plan adds expense and tax management.",
+     "type": "unsupported",
+     "why": "SOURCE states Lili Pro includes expense and tax management."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "The platform provides a variable 2.25% APY on savings balances up to and including $500,000, generating $1,125 per year on a $50,000 balance and $5,625 per year on a $250,000 balance without requiring the account holder to meet complex monthly debit card spend hurdles.",
+     "replacement": "The platform provides a variable 2.25% APY on savings balances up to and including $500,000, generating $1,125 per year on a $50,000 balance and $5,625 per year on a $250,000 balance.",
+     "type": "unsupported",
+     "why": "SOURCE does not characterize debit card spending requirements as complex hurdles."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "If your priority is handling quarterly estimated taxes, client invoicing, and business savings in a single dashboard, Lili provides an integrated workflow that standalone business checking accounts rarely match.",
+     "replacement": "If your priority is handling tax management, client invoicing, and business savings in a single dashboard, Lili provides accounting software and bill management.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention quarterly estimated taxes."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Mercury fits tech startups and venture-backed companies requiring multi-user permissions, developer API access, and savings yields up to 4.36% without monthly maintenance fees on its base plan.",
+     "replacement": "Mercury fits startups and online businesses that want $0 monthly fees and software integrations, with savings yields up to 4.36%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury features multi-user permissions or developer API access."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Relay offers business checking and money management tailored to teams that require strict spend controls and multi-account budgeting.",
+     "replacement": "Relay offers business checking and money management tailored to teams that want multiple checking accounts and spend controls.",
+     "type": "unsupported",
+     "why": "SOURCE states teams that want multiple checking accounts and spend controls, not budgeting."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Compared to Lili Smart at $35 per month, Relay Grow costs $30 per month, saving $5 each month while allowing up to 20 checking sub-accounts for envelope budgeting.",
+     "replacement": "Compared to Lili Smart at $35 per month, Relay Grow costs $30 per month, saving $5 each month.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Grow includes 20 checking sub-accounts or envelope budgeting."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Nbkc fits business owners who prefer the regulatory backing of an established bank over a financial technology partnership. ",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state nbkc's audience, bank backing, or comparison to financial technology partnerships."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Upgrading to Lili Smart at $35 per month adds native invoicing, bill payment tracking, and automated accounting tools, eliminating the need to pay for external bookkeeping software.",
+     "replacement": "Upgrading to Lili Smart at $35 per month adds accounting software, unlimited invoices, bill management, and tax savings.",
+     "type": "unsupported",
+     "why": "SOURCE does not state eliminating external software fees."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Lili is also appealing for businesses maintaining moderate cash reserves. ",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lili is appealing for businesses with moderate cash reserves."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "If your priority is handling tax management, client invoicing, and business savings in a single dashboard, Lili provides accounting software and bill management.",
+     "replacement": "If your priority is handling tax management, client invoicing, and business savings, Lili provides accounting software and bill management.",
+     "type": "unsupported",
+     "why": "SOURCE does not state single dashboard."
+    },
+    {
+     "id": "verdict",
+     "quote": "Lili delivers an effective all-in-one banking, invoicing, and tax management platform for solo business owners, but its $35 Smart plan carries a recurring monthly cost.",
+     "replacement": "Lili delivers a banking, invoicing, and tax management platform for solo business owners, but its $35 Smart plan carries a recurring monthly cost.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Lili as an effective all-in-one platform."
+    },
+    {
+     "id": "verdict",
+     "quote": "Businesses prioritizing yield can earn up to 4.36% with Mercury or up to 3.3% with Bluevine Premier, while Lili offers a competitive 2.25% APY on savings balances up to $500,000.",
+     "replacement": "Businesses prioritizing yield can earn up to 4.36% with Mercury or up to 3.3% with Bluevine Premier, while Lili offers a 2.25% APY on savings balances up to $500,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Lili's APY as competitive."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": " Each platform addresses different business models, ranging from tech startups to multi-account budgeting teams.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state budgeting teams as an audience."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Novo operates with quote-based or custom enterprise terms for specialized tiers, while its core digital business checking features no mandatory monthly maintenance fees.",
+     "replacement": "Novo operates with quote-based or custom enterprise pricing with no public self-serve rate.",
+     "type": "unsupported",
+     "why": "SOURCE lists Novo as excluded due to quote-based/custom enterprise pricing with no public self-serve rate."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "nbkc provides business banking as an alternative to Lili. nbkc offers business checking with quote-based or custom enterprise pricing and a $0 monthly fee.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE states nbkc has quote-based/custom enterprise pricing with no public self-serve rate."
+    }
+   ],
+   "deleted_final": 2,
+   "unapplied": [
+    {
+     "quote": "nbkc fits business owners who prefer the regulatory backing of an established bank over a financial technology partnership.",
+     "type": "unsupported",
+     "why": "SOURCE does not state who nbkc fits or regulatory preferences.",
+     "replacement": "",
+     "id": "alternatives[4].body",
+     "reason": "quote not found on the page"
+    }
+   ],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2208
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12042
+  }
+ },
+ "seconds": 358.3,
+ "response_id": "IDQYa4ySJdLj_uMPtqGbuQg",
+ "generated_at": "2026-12-08T16:50:34+0000"
+}

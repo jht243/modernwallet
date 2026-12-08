@@ -1,0 +1,622 @@
+{
+  "schemaVersion": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "mindmapTrack": "alternatives",
+  "preparationMode": "full",
+  "jobId": "mindmap-alternatives-2026-12-08",
+  "author": "mindmap-scout-intake",
+  "date": "2026-12-08",
+  "source": "reports/alternatives-daily/2026-12-08/mindmap/request-brief.txt",
+  "interpretedBrief": "Unified Mindmap `alternatives` batch (3 page(s)) with pre-computed scenario modeling and first-party experience matching.",
+  "chartPath": "reports/alternatives-daily/2026-12-08/mindmap/chart.md",
+  "request": {
+    "source": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/request-brief.txt",
+      "sha256": "a334fd9db07ec9c3593075457d7b006cf52184f17bc1b1fd54202e32bd88e5a6"
+    },
+    "goal": "Publish 3 `alternatives` page(s) meeting full evidence, modeling, and link standards.",
+    "requirements": [
+      {
+        "id": "REQ-1",
+        "description": "Publish /alternatives/better-mortgage/ on the alternatives track with verified primary vendor rates, scenario break-even modeling, and actionable takeaway.",
+        "acceptance": "/alternatives/better-mortgage/ passes track proof precheck, calculation replay, and link policy.",
+        "actionIds": [
+          "A1"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "description": "Publish /alternatives/firstrade/ on the alternatives track with verified primary vendor rates, scenario break-even modeling, and actionable takeaway.",
+        "acceptance": "/alternatives/firstrade/ passes track proof precheck, calculation replay, and link policy.",
+        "actionIds": [
+          "A2"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "description": "Publish /alternatives/lili/ on the alternatives track with verified primary vendor rates, scenario break-even modeling, and actionable takeaway.",
+        "acceptance": "/alternatives/lili/ passes track proof precheck, calculation replay, and link policy.",
+        "actionIds": [
+          "A3"
+        ]
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "track": "alternatives",
+      "problem": "Readers searching \"better mortgage alternatives\" lack verified 2026 plan caps and switching break-even math.",
+      "solution": "Better Mortgage Alternatives: Fees and Terms Compared",
+      "bucket": "create new content",
+      "target": "/alternatives/better-mortgage/",
+      "format": "comparison",
+      "best_medium": "structured comparison table with scenario cost model",
+      "resolved_deliverable": "structured comparison table with scenario cost model",
+      "serp_verdict": "GAP_CONFIRMED: existing SERP lists omit multi-seat/usage break-even counterexamples",
+      "serp_evidence": "Primary keyword \"better mortgage alternatives\" verified from backlog/SERP.",
+      "reader_question": "What can I use instead of Better Mortgage for a home loan? [verb-only — no PAA, no completions]",
+      "answer": "SoFi, Chase, Navy Federal, Veterans United, loanDepot and U.S. Bank are Better Mortgage alternatives. Better publishes no standard origination fee or purchase rate (quote-based), while SoFi lists a $1,495 origination fee and a 3% minimum down payment for eligible first-time buyers, which is $12,000 on a $400,000 home, against $20,000 at SoFi's 5% minimum for other buyers.",
+      "answer_placement": "Section 1 (opening sentence)",
+      "presentation": {
+        "medium": "structured comparison table with scenario cost model",
+        "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+        "reason": "Buyers comparing Better Mortgage options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+        "readerInputs": [],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static scannable tables communicate pricing thresholds immediately."
+        }
+      }
+    },
+    {
+      "id": "A2",
+      "track": "alternatives",
+      "problem": "Readers searching \"firstrade alternatives\" lack verified 2026 plan caps and switching break-even math.",
+      "solution": "Firstrade Alternatives: Trading Fees Compared",
+      "bucket": "create new content",
+      "target": "/alternatives/firstrade/",
+      "format": "comparison",
+      "best_medium": "structured comparison table with scenario cost model",
+      "resolved_deliverable": "structured comparison table with scenario cost model",
+      "serp_verdict": "GAP_CONFIRMED: existing SERP lists omit multi-seat/usage break-even counterexamples",
+      "serp_evidence": "Primary keyword \"firstrade alternatives\" verified from backlog/SERP.",
+      "reader_question": "What can I use instead of Firstrade for stock and options trading? [verb-only — no PAA, no completions]",
+      "answer": "Charles Schwab, Fidelity, Merrill Edge, Webull and Interactive Brokers are Firstrade alternatives. Firstrade charges $0 per options contract and $0 commission on stocks and ETFs, while Schwab, Fidelity and Merrill Edge each charge $0.65 per options contract, which is $65 a month at 100 contracts and $325 at 500.",
+      "answer_placement": "Section 1 (opening sentence)",
+      "presentation": {
+        "medium": "structured comparison table with scenario cost model",
+        "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+        "reason": "Buyers comparing Firstrade options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+        "readerInputs": [],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static scannable tables communicate pricing thresholds immediately."
+        }
+      }
+    },
+    {
+      "id": "A3",
+      "track": "alternatives",
+      "problem": "Readers searching \"lili alternatives\" lack verified 2026 plan caps and switching break-even math.",
+      "solution": "Lili Alternatives: Business Banking Plans Compared",
+      "bucket": "create new content",
+      "target": "/alternatives/lili/",
+      "format": "comparison",
+      "best_medium": "structured comparison table with scenario cost model",
+      "resolved_deliverable": "structured comparison table with scenario cost model",
+      "serp_verdict": "GAP_CONFIRMED: existing SERP lists omit multi-seat/usage break-even counterexamples",
+      "serp_evidence": "Primary keyword \"lili alternatives\" verified from backlog/SERP.",
+      "reader_question": "What can I use instead of Lili for small business banking? [verb-only — no PAA, no completions]",
+      "answer": "Mercury, Bluevine, Relay, Novo, nbkc and Axos Bank are Lili alternatives. Lili Core has a $0 monthly fee and Lili Smart, the plan with invoicing and accounting software, costs $35 a month, against $29.90 for Mercury Plus, $30 for Bluevine Plus and $30 for Relay Grow.",
+      "answer_placement": "Section 1 (opening sentence)",
+      "presentation": {
+        "medium": "structured comparison table with scenario cost model",
+        "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+        "reason": "Buyers comparing Lili options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+        "readerInputs": [],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static scannable tables communicate pricing thresholds immediately."
+        }
+      }
+    }
+  ],
+  "newPageBriefs": [
+    {
+      "actionId": "A1",
+      "track": "alternatives",
+      "target": "/alternatives/better-mortgage/",
+      "subjectOfficialUrl": "https://better.com/",
+      "subjectOfficialHosts": [
+        "better.com"
+      ],
+      "identity": {
+        "title": "Better Mortgage Alternatives: Fees and Terms Compared",
+        "pageType": "comparison",
+        "format": "comparison",
+        "medium": "structured comparison table with scenario cost model"
+      },
+      "readerAndAnswer": {
+        "question": "What can I use instead of Better Mortgage for a home loan? [verb-only — no PAA, no completions]",
+        "answer": "SoFi, Chase, Navy Federal, Veterans United, loanDepot and U.S. Bank are Better Mortgage alternatives. Better publishes no standard origination fee or purchase rate (quote-based), while SoFi lists a $1,495 origination fee and a 3% minimum down payment for eligible first-time buyers, which is $12,000 on a $400,000 home, against $20,000 at SoFi's 5% minimum for other buyers.",
+        "placement": "Section 1 (opening sentence)"
+      },
+      "keywordEvidence": "Validated backlog query \"better mortgage alternatives\" checked 2026-12-08.",
+      "serpAndQuestions": "Competitor lists repeat marketing bullets without multi-scenario seat/volume math or counterexamples.",
+      "whyNewPage": "No existing site route covers /alternatives/better-mortgage/; verified deduplication against published pages and sitemap.",
+      "outline": [
+        {
+          "heading": "Best Better Mortgage Alternatives by Team Workload",
+          "purpose": "Direct switching map + 3-scenario monthly/annual break-even cost model and counterexample"
+        },
+        {
+          "heading": "SoFi: Pricing, Caps, and Tradeoffs vs. Better Mortgage",
+          "purpose": "Verified SoFi tiers, hard limits, ideal fit, and where Better Mortgage still wins"
+        },
+        {
+          "heading": "Chase: Pricing, Caps, and Tradeoffs vs. Better Mortgage",
+          "purpose": "Verified Chase tiers, hard limits, ideal fit, and where Better Mortgage still wins"
+        },
+        {
+          "heading": "Navy Federal: Pricing, Caps, and Tradeoffs vs. Better Mortgage",
+          "purpose": "Verified Navy Federal tiers, hard limits, ideal fit, and where Better Mortgage still wins"
+        },
+        {
+          "heading": "Veterans United: Pricing, Caps, and Tradeoffs vs. Better Mortgage",
+          "purpose": "Verified Veterans United tiers, hard limits, ideal fit, and where Better Mortgage still wins"
+        },
+        {
+          "heading": "loanDepot: Pricing, Caps, and Tradeoffs vs. Better Mortgage",
+          "purpose": "Verified loanDepot tiers, hard limits, ideal fit, and where Better Mortgage still wins"
+        },
+        {
+          "heading": "U.S. Bank: Pricing, Caps, and Tradeoffs vs. Better Mortgage",
+          "purpose": "Verified U.S. Bank tiers, hard limits, ideal fit, and where Better Mortgage still wins"
+        },
+        {
+          "heading": "How to Choose a Better Mortgage Alternative",
+          "purpose": "Concrete buyer decision criteria and hidden overage traps"
+        },
+        {
+          "heading": "When Better Mortgage Is Still the Better Fit",
+          "purpose": "Explicit counterexample and retention scenarios"
+        },
+        {
+          "heading": "Who This Is Not For",
+          "purpose": "Clear scope boundaries"
+        },
+        {
+          "heading": "What Would Change Our Answer",
+          "purpose": "Specific vendor price or cap changes that would flip the verdict"
+        }
+      ],
+      "contributionAndEvidence": "Deterministic 3-scenario switching cost model + break-even counterexample over 8 verified vendor pricing pages (2026-12-08).",
+      "tablesToolsVisuals": "Comparison matrix (billing unit, entry price, plan limits, best fit) + 3-scenario workload cost & break-even table.",
+      "testingAndReview": "testedEligible=False (exclusion=type: guide is not a best-of/alternatives roundup or single-item review); basis=modeled; Standard review profile.",
+      "takeaway": "SoFi, Chase, Navy Federal, Veterans United, loanDepot and U.S. Bank are Better Mortgage alternatives. Better publishes no standard origination fee or purchase rate (quote-based), while SoFi lists a $1,495 origination fee and a 3% minimum down payment for eligible first-time buyers, which is $12,000 on a $400,000 home, against $20,000 at SoFi's 5% minimum for other buyers.",
+      "inboundLinks": {
+        "required": 2,
+        "placements": [
+          {
+            "source": "/alternatives",
+            "target": "/alternatives/better-mortgage/",
+            "section": "Overview",
+            "anchor": "Better Mortgage alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Better Mortgage options.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/benefits-comparisons",
+            "target": "/alternatives/better-mortgage/",
+            "section": "Overview",
+            "anchor": "Better Mortgage alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Better Mortgage options.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/alternatives/better-mortgage/",
+            "target": "/alternatives",
+            "section": "How to Choose",
+            "anchor": "alternatives",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/alternatives/better-mortgage/",
+            "target": "/benefits-comparisons",
+            "section": "How to Choose",
+            "anchor": "benefits comparisons",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Canonical https://www.themodernwallet.com/alternatives/better-mortgage/, structured schema + FAQPage, sitemap.",
+      "evidenceFiles": [
+        {
+          "path": "reports/alternatives-daily/2026-12-08/mindmap/request-brief.txt",
+          "sha256": "a334fd9db07ec9c3593075457d7b006cf52184f17bc1b1fd54202e32bd88e5a6"
+        },
+        {
+          "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/better-mortgage-vendors.json",
+          "sha256": "730fb8b98919825b3b47803b8234d58e3c9fe63da89d7e5dbe538ce05698a1a5"
+        }
+      ]
+    },
+    {
+      "actionId": "A2",
+      "track": "alternatives",
+      "target": "/alternatives/firstrade/",
+      "subjectOfficialUrl": "https://www.firstrade.com/",
+      "subjectOfficialHosts": [
+        "www.firstrade.com",
+        "firstrade.com"
+      ],
+      "identity": {
+        "title": "Firstrade Alternatives: Trading Fees Compared",
+        "pageType": "comparison",
+        "format": "comparison",
+        "medium": "structured comparison table with scenario cost model"
+      },
+      "readerAndAnswer": {
+        "question": "What can I use instead of Firstrade for stock and options trading? [verb-only — no PAA, no completions]",
+        "answer": "Charles Schwab, Fidelity, Merrill Edge, Webull and Interactive Brokers are Firstrade alternatives. Firstrade charges $0 per options contract and $0 commission on stocks and ETFs, while Schwab, Fidelity and Merrill Edge each charge $0.65 per options contract, which is $65 a month at 100 contracts and $325 at 500.",
+        "placement": "Section 1 (opening sentence)"
+      },
+      "keywordEvidence": "Validated backlog query \"firstrade alternatives\" checked 2026-12-08.",
+      "serpAndQuestions": "Competitor lists repeat marketing bullets without multi-scenario seat/volume math or counterexamples.",
+      "whyNewPage": "No existing site route covers /alternatives/firstrade/; verified deduplication against published pages and sitemap.",
+      "outline": [
+        {
+          "heading": "Best Firstrade Alternatives by Team Workload",
+          "purpose": "Direct switching map + 3-scenario monthly/annual break-even cost model and counterexample"
+        },
+        {
+          "heading": "Charles Schwab: Pricing, Caps, and Tradeoffs vs. Firstrade",
+          "purpose": "Verified Charles Schwab tiers, hard limits, ideal fit, and where Firstrade still wins"
+        },
+        {
+          "heading": "Fidelity: Pricing, Caps, and Tradeoffs vs. Firstrade",
+          "purpose": "Verified Fidelity tiers, hard limits, ideal fit, and where Firstrade still wins"
+        },
+        {
+          "heading": "Merrill Edge: Pricing, Caps, and Tradeoffs vs. Firstrade",
+          "purpose": "Verified Merrill Edge tiers, hard limits, ideal fit, and where Firstrade still wins"
+        },
+        {
+          "heading": "Webull: Pricing, Caps, and Tradeoffs vs. Firstrade",
+          "purpose": "Verified Webull tiers, hard limits, ideal fit, and where Firstrade still wins"
+        },
+        {
+          "heading": "Interactive Brokers: Pricing, Caps, and Tradeoffs vs. Firstrade",
+          "purpose": "Verified Interactive Brokers tiers, hard limits, ideal fit, and where Firstrade still wins"
+        },
+        {
+          "heading": "How to Choose a Firstrade Alternative",
+          "purpose": "Concrete buyer decision criteria and hidden overage traps"
+        },
+        {
+          "heading": "When Firstrade Is Still the Better Fit",
+          "purpose": "Explicit counterexample and retention scenarios"
+        },
+        {
+          "heading": "Who This Is Not For",
+          "purpose": "Clear scope boundaries"
+        },
+        {
+          "heading": "What Would Change Our Answer",
+          "purpose": "Specific vendor price or cap changes that would flip the verdict"
+        }
+      ],
+      "contributionAndEvidence": "Deterministic 3-scenario switching cost model + break-even counterexample over 6 verified vendor pricing pages (2026-12-08).",
+      "tablesToolsVisuals": "Comparison matrix (billing unit, entry price, plan limits, best fit) + 3-scenario workload cost & break-even table.",
+      "testingAndReview": "testedEligible=False (exclusion=type: guide is not a best-of/alternatives roundup or single-item review); basis=modeled; Standard review profile.",
+      "takeaway": "Charles Schwab, Fidelity, Merrill Edge, Webull and Interactive Brokers are Firstrade alternatives. Firstrade charges $0 per options contract and $0 commission on stocks and ETFs, while Schwab, Fidelity and Merrill Edge each charge $0.65 per options contract, which is $65 a month at 100 contracts and $325 at 500.",
+      "inboundLinks": {
+        "required": 2,
+        "placements": [
+          {
+            "source": "/alternatives",
+            "target": "/alternatives/firstrade/",
+            "section": "Overview",
+            "anchor": "Firstrade alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Firstrade options.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/benefits-comparisons",
+            "target": "/alternatives/firstrade/",
+            "section": "Overview",
+            "anchor": "Firstrade alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Firstrade options.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/alternatives/firstrade/",
+            "target": "/alternatives",
+            "section": "How to Choose",
+            "anchor": "alternatives",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/alternatives/firstrade/",
+            "target": "/benefits-comparisons",
+            "section": "How to Choose",
+            "anchor": "benefits comparisons",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Canonical https://www.themodernwallet.com/alternatives/firstrade/, structured schema + FAQPage, sitemap.",
+      "evidenceFiles": [
+        {
+          "path": "reports/alternatives-daily/2026-12-08/mindmap/request-brief.txt",
+          "sha256": "a334fd9db07ec9c3593075457d7b006cf52184f17bc1b1fd54202e32bd88e5a6"
+        },
+        {
+          "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/firstrade-vendors.json",
+          "sha256": "7109971a2b42c8bfdf3e268449f19e08a6932e27eafefd67c1612d4d1b879f7a"
+        }
+      ]
+    },
+    {
+      "actionId": "A3",
+      "track": "alternatives",
+      "target": "/alternatives/lili/",
+      "subjectOfficialUrl": "https://lili.co/",
+      "subjectOfficialHosts": [
+        "lili.co"
+      ],
+      "identity": {
+        "title": "Lili Alternatives: Business Banking Plans Compared",
+        "pageType": "comparison",
+        "format": "comparison",
+        "medium": "structured comparison table with scenario cost model"
+      },
+      "readerAndAnswer": {
+        "question": "What can I use instead of Lili for small business banking? [verb-only — no PAA, no completions]",
+        "answer": "Mercury, Bluevine, Relay, Novo, nbkc and Axos Bank are Lili alternatives. Lili Core has a $0 monthly fee and Lili Smart, the plan with invoicing and accounting software, costs $35 a month, against $29.90 for Mercury Plus, $30 for Bluevine Plus and $30 for Relay Grow.",
+        "placement": "Section 1 (opening sentence)"
+      },
+      "keywordEvidence": "Validated backlog query \"lili alternatives\" checked 2026-12-08.",
+      "serpAndQuestions": "Competitor lists repeat marketing bullets without multi-scenario seat/volume math or counterexamples.",
+      "whyNewPage": "No existing site route covers /alternatives/lili/; verified deduplication against published pages and sitemap.",
+      "outline": [
+        {
+          "heading": "Best Lili Alternatives by Team Workload",
+          "purpose": "Direct switching map + 3-scenario monthly/annual break-even cost model and counterexample"
+        },
+        {
+          "heading": "Mercury: Pricing, Caps, and Tradeoffs vs. Lili",
+          "purpose": "Verified Mercury tiers, hard limits, ideal fit, and where Lili still wins"
+        },
+        {
+          "heading": "Bluevine: Pricing, Caps, and Tradeoffs vs. Lili",
+          "purpose": "Verified Bluevine tiers, hard limits, ideal fit, and where Lili still wins"
+        },
+        {
+          "heading": "Relay: Pricing, Caps, and Tradeoffs vs. Lili",
+          "purpose": "Verified Relay tiers, hard limits, ideal fit, and where Lili still wins"
+        },
+        {
+          "heading": "Novo: Pricing, Caps, and Tradeoffs vs. Lili",
+          "purpose": "Verified Novo tiers, hard limits, ideal fit, and where Lili still wins"
+        },
+        {
+          "heading": "nbkc: Pricing, Caps, and Tradeoffs vs. Lili",
+          "purpose": "Verified nbkc tiers, hard limits, ideal fit, and where Lili still wins"
+        },
+        {
+          "heading": "Axos Bank: Pricing, Caps, and Tradeoffs vs. Lili",
+          "purpose": "Verified Axos Bank tiers, hard limits, ideal fit, and where Lili still wins"
+        },
+        {
+          "heading": "How to Choose a Lili Alternative",
+          "purpose": "Concrete buyer decision criteria and hidden overage traps"
+        },
+        {
+          "heading": "When Lili Is Still the Better Fit",
+          "purpose": "Explicit counterexample and retention scenarios"
+        },
+        {
+          "heading": "Who This Is Not For",
+          "purpose": "Clear scope boundaries"
+        },
+        {
+          "heading": "What Would Change Our Answer",
+          "purpose": "Specific vendor price or cap changes that would flip the verdict"
+        }
+      ],
+      "contributionAndEvidence": "Deterministic 3-scenario switching cost model + break-even counterexample over 7 verified vendor pricing pages (2026-12-08).",
+      "tablesToolsVisuals": "Comparison matrix (billing unit, entry price, plan limits, best fit) + 3-scenario workload cost & break-even table.",
+      "testingAndReview": "testedEligible=False (exclusion=type: guide is not a best-of/alternatives roundup or single-item review); basis=modeled; Standard review profile.",
+      "takeaway": "Mercury, Bluevine, Relay, Novo, nbkc and Axos Bank are Lili alternatives. Lili Core has a $0 monthly fee and Lili Smart, the plan with invoicing and accounting software, costs $35 a month, against $29.90 for Mercury Plus, $30 for Bluevine Plus and $30 for Relay Grow.",
+      "inboundLinks": {
+        "required": 2,
+        "placements": [
+          {
+            "source": "/alternatives",
+            "target": "/alternatives/lili/",
+            "section": "Overview",
+            "anchor": "Lili alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Lili options.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/benefits-comparisons",
+            "target": "/alternatives/lili/",
+            "section": "Overview",
+            "anchor": "Lili alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Lili options.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/alternatives/lili/",
+            "target": "/alternatives",
+            "section": "How to Choose",
+            "anchor": "alternatives",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/alternatives/lili/",
+            "target": "/benefits-comparisons",
+            "section": "How to Choose",
+            "anchor": "benefits comparisons",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "733901b5c59559ed043ef2e6d0c886699c80707b9289f882a91f18c937eaf657"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Canonical https://www.themodernwallet.com/alternatives/lili/, structured schema + FAQPage, sitemap.",
+      "evidenceFiles": [
+        {
+          "path": "reports/alternatives-daily/2026-12-08/mindmap/request-brief.txt",
+          "sha256": "a334fd9db07ec9c3593075457d7b006cf52184f17bc1b1fd54202e32bd88e5a6"
+        },
+        {
+          "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/lili-vendors.json",
+          "sha256": "e0e279660b0aae67fc17e600a4a383a520208d54df0eb387a8a200ff2785a3ea"
+        }
+      ]
+    }
+  ],
+  "emergingClusters": [
+    "alternatives high-intent software switching cluster (2026-12-08)"
+  ],
+  "exclusions": [
+    "Excluded unreadable/defunct vendors and duplicate covered slugs prior to intake."
+  ],
+  "preparation": {
+    "status": "PASS",
+    "readiness": {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/readiness.md",
+      "sha256": "65f8f421886492800b30abdeffe26fd775c341a44a840f6171da6ccee862b881"
+    }
+  },
+  "evidenceFiles": [
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/request-brief.txt",
+      "sha256": "a334fd9db07ec9c3593075457d7b006cf52184f17bc1b1fd54202e32bd88e5a6"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/better-mortgage-vendors.json",
+      "sha256": "730fb8b98919825b3b47803b8234d58e3c9fe63da89d7e5dbe538ce05698a1a5"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/firstrade-vendors.json",
+      "sha256": "7109971a2b42c8bfdf3e268449f19e08a6932e27eafefd67c1612d4d1b879f7a"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-08/mindmap/research/sources/lili-vendors.json",
+      "sha256": "e0e279660b0aae67fc17e600a4a383a520208d54df0eb387a8a200ff2785a3ea"
+    }
+  ],
+  "executionPlan": [
+    {
+      "phase": 1,
+      "action": "Advisory overlap check completed during scout intake (no destructive merges)."
+    },
+    {
+      "phase": 2,
+      "action": "N/A — no existing metadata-only updates in this scout batch."
+    },
+    {
+      "phase": 3,
+      "action": "Generate `alternatives` route(s) via track-sliced system.alternatives.md and pre-hashed evidence packets."
+    },
+    {
+      "phase": 4,
+      "action": "Run independent rendered-page + calculation-replay verification."
+    },
+    {
+      "phase": 5,
+      "action": "N/A — no existing-page body-only enrichments in this scout batch."
+    },
+    {
+      "phase": 6,
+      "action": "Apply approved inbound and outbound internal links across inspected routes."
+    },
+    {
+      "phase": 7,
+      "action": "Update sitemap and IndexNow list without pre-deploy ping."
+    },
+    {
+      "phase": 8,
+      "action": "Compile execution and cluster summary."
+    },
+    {
+      "phase": 9,
+      "action": "Land to main, verify live HTTP 200 output, and submit IndexNow."
+    }
+  ],
+  "publicationScope": {
+    "commit": true,
+    "push": true,
+    "liveVerification": true,
+    "indexNow": true
+  }
+}
