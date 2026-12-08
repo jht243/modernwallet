@@ -829,6 +829,161 @@ class CatalogGovernanceStressTests(unittest.TestCase):
             )
         )
 
+    def test_13_push_style_ts_and_trailing_type_brackets_merge_and_reversal(self) -> None:
+        from catalog import insert_ts_entry_obj, remove_object_span_from_array_ts  # noqa: F401
+        import shutil
+        import subprocess
+
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            site_cfg = _build_fixture_repo(root)
+            site_cfg["data_files"] = [
+                {"glob": "data/gear-deep-dives.ts", "route_prefix": "/gear/reviews", "category_hub": "/gear"},
+                {"glob": "data/gear-roundups.ts", "route_prefix": "/gear", "category_hub": "/gear"},
+            ]
+            site_cfg["link_scan_globs"] = ["data/*.ts"]
+            (root / "scripts" / "catalog_governance" / "site.json").write_text(json.dumps(site_cfg, indent=2), encoding="utf-8")
+
+            # 1) _entries.push({...}); pattern matching data/gear-deep-dives.ts (has GearDeepDive[] AFTER pushes)
+            gear_ts = (
+                "export interface GearDeepDive { slug: string; title: string }\n"
+                "const _entries: GearDeepDive[] = []\n\n"
+                "_entries.push({\n"
+                '  "slug": "gmktec-g10-mini-pc",\n'
+                '  "title": "GMKtec G10 Mini PC Review",\n'
+                '  "sections": [{"id": "s1", "heading": "Specs Overview", "content": ["Winner body text."]}],\n'
+                '  "publishedDate": "2026-01-10"\n'
+                "});\n\n"
+                "_entries.push({\n"
+                '  "slug": "gmktec-g10-computer-mini-pc",\n'
+                '  "title": "GMKtec G10 Mini PC Review: Specs",\n'
+                '  "sections": [\n'
+                '    {"id": "s1", "heading": "Specs Overview", "content": ["Overlap."]},\n'
+                '    {"id": "s2", "heading": "Dual M2 Expansion Slots", "table": {"headers": ["Slot"], "rows": [["2280"]]}, "content": ["Unique table."]}\n'
+                "  ],\n"
+                '  "relatedLinks": [{"title": "Winner", "href": "/gear/reviews/gmktec-g10-mini-pc"}],\n'
+                '  "publishedDate": "2026-01-12"\n'
+                "});\n\n"
+                "export const gearDeepDives: GearDeepDive[] = _entries\n\n"
+                "export function getAllGearDeepDiveSlugs(): string[] {\n"
+                "  return gearDeepDives.map((d) => d.slug)\n"
+                "}\n"
+            )
+            (root / "data" / "gear-deep-dives.ts").write_text(gear_ts, encoding="utf-8")
+
+            # 2) Array-literal TS file with trailing helper returning string[] (like data/gear-roundups.ts)
+            roundup_ts = (
+                "export interface Roundup { slug: string; title: string }\n"
+                "export const gearRoundups: Roundup[] = [\n"
+                "  {\n"
+                '    "slug": "ryzen-ai-mini-pcs",\n'
+                '    "title": "Ryzen AI Mini PCs",\n'
+                '    "sections": [{"id": "r1", "heading": "Top Picks", "content": ["Winner roundup."]}],\n'
+                '    "publishedDate": "2026-01-05"\n'
+                "  },\n"
+                "  {\n"
+                '    "slug": "ryzen-ai-mini-pcs-guide",\n'
+                '    "title": "Ryzen AI Mini PCs Guide",\n'
+                '    "sections": [{"id": "r2", "heading": "Budget Mini PC Picks", "content": ["Unique budget notes."]}],\n'
+                '    "publishedDate": "2026-01-06"\n'
+                "  },\n"
+                "]\n\n"
+                "export function getAllGearRoundupSlugs(): string[] {\n"
+                "  return gearRoundups.map((r) => r.slug)\n"
+                "}\n"
+            )
+            (root / "data" / "gear-roundups.ts").write_text(roundup_ts, encoding="utf-8")
+
+            gsc = {
+                "/gear/reviews/gmktec-g10-mini-pc": PageSignals(
+                    gsc_clicks_90d=30, gsc_impressions_90d=500, gsc_best_position=5.0,
+                    gsc_top_queries=[{"query": "gmktec g10 review", "impressions": 400, "clicks": 25, "position": 5.0}],
+                ),
+                "/gear/reviews/gmktec-g10-computer-mini-pc": PageSignals(
+                    gsc_clicks_90d=4, gsc_impressions_90d=120, gsc_best_position=9.0,
+                    gsc_top_queries=[{"query": "gmktec g10 review", "impressions": 110, "clicks": 4, "position": 9.0}],
+                ),
+                "/gear/ryzen-ai-mini-pcs": PageSignals(
+                    gsc_clicks_90d=40, gsc_impressions_90d=600, gsc_best_position=4.0,
+                    gsc_top_queries=[{"query": "ryzen ai mini pcs", "impressions": 500, "clicks": 35, "position": 4.0}],
+                ),
+                "/gear/ryzen-ai-mini-pcs-guide": PageSignals(
+                    gsc_clicks_90d=3, gsc_impressions_90d=100, gsc_best_position=9.0,
+                    gsc_top_queries=[{"query": "ryzen ai mini pcs", "impressions": 90, "clicks": 3, "position": 9.0}],
+                ),
+            }
+
+            res = run_pipeline(
+                root, mode="clean", apply_changes=True, injected_gsc=gsc, injected_sb_fetcher=_mock_sb_empty, today=self.today
+            )
+            self.assertEqual(res["clean"]["status"], "applied")
+            self.assertEqual(len(res["clean"]["merges_executed"]), 2)
+
+            gear_after_clean = (root / "data" / "gear-deep-dives.ts").read_text(encoding="utf-8")
+            self.assertNotIn("_entries.push();", gear_after_clean, "Must remove full _entries.push({...}); call without leaving empty _entries.push();")
+            self.assertNotIn("_entries.push(\n", gear_after_clean.split("gmktec-g10-mini-pc")[1].split("export const")[0])
+
+            # Watchdog reversal must restore both files cleanly without splicing into GearDeepDive[] or string[]!
+            gsc_drop = dict(gsc)
+            gsc_drop["/gear/reviews/gmktec-g10-mini-pc"] = PageSignals(gsc_clicks_90d=10, gsc_impressions_90d=140, gsc_best_position=9.0)
+            gsc_drop["/gear/ryzen-ai-mini-pcs"] = PageSignals(gsc_clicks_90d=12, gsc_impressions_90d=180, gsc_best_position=8.0)
+            w_res = run_pipeline(
+                root, mode="watchdog", apply_changes=True, injected_gsc=gsc_drop, injected_sb_fetcher=_mock_sb_empty, today=self.today + dt.timedelta(days=14)
+            )
+            self.assertEqual(len(w_res["watchdog"]["reversals"]), 2)
+
+            gear_after_undo = (root / "data" / "gear-deep-dives.ts").read_text(encoding="utf-8")
+            roundup_after_undo = (root / "data" / "gear-roundups.ts").read_text(encoding="utf-8")
+            self.assertIn("export const gearDeepDives: GearDeepDive[] = _entries", gear_after_undo)
+            self.assertIn("export function getAllGearRoundupSlugs(): string[] {", roundup_after_undo)
+            cat_restored = scan_catalog(root, site_cfg)
+            self.assertIn("/gear/reviews/gmktec-g10-computer-mini-pc", cat_restored)
+            self.assertIn("/gear/ryzen-ai-mini-pcs-guide", cat_restored)
+
+            # Verify empty-after-removal fallback for _entries.push() too
+            single_push = "const _entries: any[] = []\n\n_entries.push({\n  \"slug\": \"solo\",\n  \"title\": \"Solo\"\n});\n\nexport const items = _entries\n"
+            s_removed, _ = remove_object_span_from_array_ts(single_push, single_push.index("{"), single_push.rindex("}") + 1)
+            self.assertNotIn("_entries.push()", s_removed)
+            s_readded = insert_ts_entry_obj(s_removed, '{\n  "slug": "solo",\n  "title": "Solo"\n}')
+            self.assertIn('_entries.push({\n  "slug": "solo"', s_readded)
+            self.assertLess(s_readded.index("_entries.push("), s_readded.index("export const items = _entries"))
+
+            # Run real TypeScript syntax/duplicate-key checker if available
+            checker = HERE.parents[1] / "scripts" / "check_data_files.mjs"
+            if checker.exists() and shutil.which("node"):
+                chk = subprocess.run(
+                    ["node", str(checker), str(root / "data" / "gear-deep-dives.ts"), str(root / "data" / "gear-roundups.ts")],
+                    cwd=str(HERE.parents[1]),
+                    capture_output=True,
+                    text=True,
+                )
+                self.assertEqual(chk.returncode, 0, msg=f"check_data_files.mjs failed:\n{chk.stdout}\n{chk.stderr}")
+
+    def test_14_redirect_location_matches_ignores_edge_cachebuster_query_params(self) -> None:
+        from catalog import _redirect_location_matches
+
+        dst = "/gear/reviews/samsonite-freeform-hardside-carry-on-suitcase-b087lpp7zm/"
+        # Render preserves ?v=<ts> from the verification probe on HTTP 301 Location
+        self.assertTrue(
+            _redirect_location_matches(
+                "/gear/reviews/samsonite-freeform-hardside-carry-on-suitcase-b087lpp7zm?v=1733665276",
+                dst,
+            )
+        )
+        self.assertTrue(
+            _redirect_location_matches(
+                "https://trecklist.com/gear/reviews/samsonite-freeform-hardside-carry-on-suitcase-b087lpp7zm/?v=1733665276",
+                dst,
+            )
+        )
+        self.assertFalse(
+            _redirect_location_matches(
+                "/other/samsonite-freeform-hardside-carry-on-suitcase-b087lpp7zm?v=1733665276",
+                dst,
+            )
+        )
+        self.assertFalse(_redirect_location_matches("https://other.com/guides/a", "https://trecklist.com/guides/a"))
+
 
 if __name__ == "__main__":
     unittest.main()

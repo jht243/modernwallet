@@ -792,11 +792,136 @@ def remove_slug_from_companion_file(file_src: str, slug: str, is_json: bool = Fa
     return cur, changed
 
 
-def remove_object_span_from_array_ts(file_src: str, span_start: int, span_end: int) -> Tuple[str, str]:
-    """Remove an object literal `[span_start:span_end]` and its trailing/leading comma cleanly.
+def _outermost_ts_entry_spans(file_src: str) -> List[Tuple[int, int]]:
+    """Return sorted outermost `{...}` spans of TS/JSON catalog entries in `file_src`."""
+    slug_hits = list(SLUG_PROP_RE.finditer(file_src))
+    if not slug_hits:
+        return []
+    spans = _object_spans_for_positions(file_src, [m.start() for m in slug_hits])
+    raw_spans: List[Tuple[int, int]] = []
+    for m in slug_hits:
+        sp = spans.get(m.start())
+        if not sp:
+            continue
+        obj = file_src[sp[0] : sp[1]]
+        if not TITLE_PROP_RE.search(obj) and not H1_PROP_RE.search(obj):
+            continue
+        raw_spans.append(sp)
+    unique_spans = sorted(set(raw_spans), key=lambda se: (se[0], -se[1]))
+    outer: List[Tuple[int, int]] = []
+    for s, e in unique_spans:
+        if any(os <= s and e <= oe for os, oe in outer):
+            continue
+        outer.append((s, e))
+    return sorted(outer, key=lambda se: se[1])
 
-    Returns `(updated_file_src, exact_removed_slice_with_bounds_json)`.
+
+def _matching_close_bracket(src: str, open_idx: int) -> int:
+    """Find matching `]` for `[` at `open_idx`, ignoring strings and comments."""
+    depth, quote, i, n = 0, None, open_idx, len(src)
+    while i < n:
+        c = src[i]
+        if quote:
+            if c == "\\":
+                i += 2
+                continue
+            if c == quote:
+                quote = None
+        elif c in ("'", '"', "`"):
+            quote = c
+        elif c == "/" and i + 1 < n and src[i + 1] == "/":
+            nl = src.find("\n", i + 2)
+            i = n if nl < 0 else nl
+            continue
+        elif c == "/" and i + 1 < n and src[i + 1] == "*":
+            end_c = src.find("*/", i + 2)
+            i = n if end_c < 0 else end_c + 2
+            continue
+        elif c == "[":
+            depth += 1
+        elif c == "]":
+            depth -= 1
+            if depth == 0:
+                return i
+        i += 1
+    return -1
+
+
+def insert_ts_entry_obj(file_src: str, obj_src: str, is_json: bool = False) -> str:
+    """Re-insert an entry object literal into a TS (`_entries.push(...)` or array) or JSON catalog file."""
+    clean_obj = obj_src.strip()
+    outer = _outermost_ts_entry_spans(file_src)
+    if outer:
+        last_s, last_e = outer[-1]
+        if not is_json:
+            push_before = re.search(r"(?:^|\n)[ \t]*([A-Za-z_$][\w$]*)\.push\(\s*\Z", file_src[:last_s])
+            push_after = re.match(r"\s*(?:,\s*)?\)\s*;?", file_src[last_e:])
+            if push_before and push_after:
+                push_var = push_before.group(1)
+                insert_pos = last_e + push_after.end()
+                return file_src[:insert_pos] + f"\n\n{push_var}.push({clean_obj});" + file_src[insert_pos:]
+
+        m_comma = re.match(r"[ \t]*,", file_src[last_e:])
+        if is_json:
+            after_start = last_e + m_comma.end() if m_comma else last_e
+            return file_src[:last_e] + ",\n  " + clean_obj + file_src[after_start:]
+        if m_comma:
+            insert_pos = last_e + m_comma.end()
+            return file_src[:insert_pos] + "\n  " + clean_obj + "," + file_src[insert_pos:]
+        return file_src[:last_e] + ",\n  " + clean_obj + "," + file_src[last_e:]
+
+    if not is_json:
+        for m_exp in re.finditer(
+            r"^[ \t]*export\s+const\s+[A-Za-z_$][\w$]*(?:\s*:\s*[^=\n]+)?=\s*([A-Za-z_$][\w$]*)\b",
+            file_src,
+            re.MULTILINE,
+        ):
+            push_var = m_exp.group(1)
+            if re.search(rf"\b{re.escape(push_var)}\s*(?::[^=\n]+)?=\s*\[\s*\]", file_src[: m_exp.start()]):
+                return file_src[: m_exp.start()] + f"{push_var}.push({clean_obj});\n\n" + file_src[m_exp.start() :]
+        m_decl = re.search(
+            r"^[ \t]*(?:export\s+)?(?:const|let|var)\s+([A-Za-z_$][\w$]*)\s*(?::[^=\n]+)?=\s*\[\s*\][ \t]*;?[ \t]*\r?\n?",
+            file_src,
+            re.MULTILINE,
+        )
+        if m_decl:
+            push_var = m_decl.group(1)
+            return file_src[: m_decl.end()] + f"\n{push_var}.push({clean_obj});\n" + file_src[m_decl.end() :]
+        m_arr = re.search(
+            r"(?:export\s+)?(?:const|let|var)\s+[A-Za-z_$][\w$]*(?:\s*:[^=\n]+)?=\s*\[",
+            file_src,
+        )
+        if m_arr:
+            open_idx = file_src.find("[", m_arr.start())
+            close_idx = _matching_close_bracket(file_src, open_idx)
+            if close_idx >= 0:
+                before = file_src[:close_idx].rstrip()
+                sep = ",\n  " if not before.endswith("[") and not before.endswith(",") else "\n  "
+                return before + sep + clean_obj + ",\n" + file_src[close_idx:]
+
+    close_bracket = file_src.rfind("]")
+    if close_bracket >= 0:
+        before = file_src[:close_bracket].rstrip()
+        sep = ",\n  " if not before.endswith("[") and not before.endswith(",") else "\n  "
+        tail_comma = "" if is_json else ","
+        return before + sep + clean_obj + f"{tail_comma}\n" + file_src[close_bracket:]
+    return file_src
+
+
+def remove_object_span_from_array_ts(file_src: str, span_start: int, span_end: int) -> Tuple[str, str]:
+    """Remove an object literal `[span_start:span_end]` (or its enclosing `.push({...});` call) cleanly.
+
+    Returns `(updated_file_src, exact_removed_slice)`.
     """
+    push_before = re.search(r"(?:^|\n)([ \t]*[A-Za-z_$][\w$]*\.push\(\s*)\Z", file_src[:span_start])
+    push_after = re.match(r"\s*(?:,\s*)?\)\s*;?[ \t]*\r?\n?", file_src[span_end:])
+    if push_before and push_after:
+        stmt_start = push_before.start(1)
+        stmt_end = span_end + push_after.end()
+        if stmt_start > 0 and file_src[stmt_start - 1] == "\n" and file_src[stmt_end : stmt_end + 1] == "\n":
+            stmt_start -= 1
+        return file_src[:stmt_start] + file_src[stmt_end:], file_src[stmt_start:stmt_end]
+
     end = span_end
     m = re.match(r"[ \t]*,[ \t]*\r?\n?", file_src[end:])
     if m:
@@ -999,6 +1124,23 @@ def _resolve_render_api_key(explicit: Optional[str] = None) -> str:
     return ""
 
 
+def _redirect_location_matches(loc: str, expected_dest: str) -> bool:
+    """Return True when an HTTP Location header targets expected_dest (ignoring edge query params)."""
+    from urllib.parse import urlsplit
+
+    raw_loc = (loc or "").strip()
+    raw_dst = (expected_dest or "").strip()
+    if not raw_loc or not raw_dst:
+        return False
+    loc_parts = urlsplit(raw_loc)
+    dst_parts = urlsplit(raw_dst)
+    if dst_parts.netloc and loc_parts.netloc and loc_parts.netloc.lower() != dst_parts.netloc.lower():
+        return False
+    loc_path = (loc_parts.path or "").rstrip("/") or "/"
+    dst_path = (dst_parts.path or "").rstrip("/") or "/"
+    return loc_path == dst_path
+
+
 def verify_live_redirects(
     base_url: str,
     managed_redirects: Sequence[Dict[str, Any]],
@@ -1038,7 +1180,7 @@ def verify_live_redirects(
             except urllib.error.HTTPError as e:
                 loc = e.headers.get("Location") or ""
                 last_status = f"HTTP {e.code}->{loc}"
-                if e.code in (301, 308) and (loc.rstrip("/") == dst.rstrip("/") or loc.rstrip("/").endswith(dst.rstrip("/"))):
+                if e.code in (301, 308) and _redirect_location_matches(loc, dst):
                     ok = True
                     break
             except Exception as e:
@@ -1140,9 +1282,7 @@ def sync_render_static_redirects(
                     return False
             except urllib.error.HTTPError as exc:
                 loc = exc.headers.get("Location") or ""
-                return exc.code in (301, 308) and (
-                    loc.rstrip("/") == dst_path.rstrip("/") or loc.rstrip("/").endswith(dst_path.rstrip("/"))
-                )
+                return exc.code in (301, 308) and _redirect_location_matches(loc, dst_path)
             except Exception:
                 return False
 

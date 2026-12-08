@@ -42,6 +42,7 @@ from catalog import (  # noqa: E402
     append_sections_to_winner_ts,
     extract_rescuable_sections_md,
     extract_rescuable_sections_ts,
+    insert_ts_entry_obj,
     jaccard,
     load_managed_redirects,
     normalize_route,
@@ -859,19 +860,19 @@ def reverse_vault_action(
                 w_src = w_src[: w_cur.span_start] + action["winner_original_obj"] + w_src[w_cur.span_end :]
                 w_fp.write_text(w_src, encoding="utf-8")
 
-            # 2. Re-insert loser original object into loser_file array
+            # 2. Re-insert loser original object into loser_file (supports array & .push(...) TS/JSON files)
             l_fp = root / action["loser_file"]
             l_src = l_fp.read_text(encoding="utf-8", errors="ignore")
             if SLUG_PROP_RE.search(action["loser_original_obj"]):
                 l_slug = SLUG_PROP_RE.search(action["loser_original_obj"]).group(1)
                 if not re.search(rf"""['"]?slug['"]?\s*:\s*['"]{re.escape(l_slug)}['"]""", l_src):
-                    close_bracket = l_src.rfind("]")
-                    if close_bracket >= 0:
-                        before = l_src[:close_bracket].rstrip()
-                        sep = ",\n  " if not before.endswith("[") and not before.endswith(",") else "\n  "
-                        tail_comma = "" if action["loser_file"].endswith(".json") else ","
-                        l_src = before + sep + action["loser_original_obj"].strip() + f"{tail_comma}\n" + l_src[close_bracket:]
-                        l_fp.write_text(l_src, encoding="utf-8")
+                    updated_l = insert_ts_entry_obj(
+                        l_src,
+                        action["loser_original_obj"],
+                        is_json=action["loser_file"].endswith(".json"),
+                    )
+                    if updated_l != l_src:
+                        l_fp.write_text(updated_l, encoding="utf-8")
         else:
             # Whole-file restoration (`md_file`, `astro_page`, `file_page`)
             if action.get("winner_file") and action.get("winner_original_obj") is not None:
