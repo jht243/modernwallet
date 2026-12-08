@@ -238,6 +238,65 @@ def recorded_limit(config, selected, route, report):
     return audit_limit(config, selected, recorded_assessment(route, report))
 
 
+def source_history(root, snapshot, rr):
+    """Count real pre-native source reviews, without inventing rendered verdicts.
+
+    These records only consume budget. They cannot provide a rendered PASS,
+    change a native admission number, waive liability, or grant another slot.
+    The current independent reviewer must bind the source-to-route mapping.
+    """
+    history = rr.get('historicalSourceHistory')
+    if history is None:
+        return {'rounds': 0, 'references': []}
+    require(isinstance(history, dict) and len(str(history.get('mappingEvidence', '')).strip()) >= 80,
+            'Explain the actual source-to-render mapping independently')
+    article_id = history.get('articleId')
+    require(isinstance(article_id, str) and article_id and len(article_id) <= 128,
+            'Historical source history needs its original article ID')
+    handoff = read(artifact(root, history.get('handoff')))
+    require(handoff.get('jobId') == snapshot['manifest'].get('jobId')
+            and handoff.get('canonicalBase') == snapshot['manifest']['canonicalBase']
+            and (rr['path'].rstrip('/') or '/') in {(v.rstrip('/') or '/') for v in handoff.get('routes', [])}, 'Historical source mapping must belong to the same canonical job and route')
+    bound = handoff.get('candidates', []) + handoff.get('sources', [])
+    require(any(ref.get('sha256') == (history.get('currentSource') or {}).get('sha256') for ref in bound),
+            'Current source must be bound by the retained canonical handoff')
+    source = artifact(root, history.get('currentSource'))
+    raw = source.read_text()
+    fm = raw.split('---', 2)
+    require(len(fm) == 3 and not fm[0].strip(), 'Current source must retain its actual Markdown frontmatter')
+    match = re.search(r'^id:\s*[\"\']?([^\"\'\s]+)[\"\']?\s*$', fm[1], re.M)
+    require(match and match.group(1) == article_id, 'Source article identity changed')
+    reports = history.get('reviews')
+    require(isinstance(reports, list) and reports, 'Retain the actual prior source reports')
+    require(len(reports) == (handoff.get('reviewCounters') or {}).get('reviews', 0),
+            'Retain every source review counted by the canonical handoff')
+    seen = set()
+    for ref in reports:
+        require(any(item.get('sha256') == ref.get('sha256') for item in bound),
+                'Prior source report must be retained in the canonical handoff')
+        report_path = artifact(root, ref)
+        prior = read(report_path)
+        require(digest(prior) not in seen, 'A source report cannot consume budget twice')
+        seen.add(digest(prior))
+        require(prior.get('reviewer') and prior['reviewer'] != snapshot['manifest']['author'],
+                'Prior source review must be independent of the current author')
+        articles = prior.get('articles')
+        require(isinstance(articles, list), 'Source history requires original article review records')
+        rows = [row for row in articles if str(row.get('id')) == article_id]
+        require(len(rows) == 1, 'Prior source report must identify this article exactly once')
+        row = rows[0]
+        require(row.get('body_read') is True and row.get('evidence_read') is True
+                and re.fullmatch('[0-9a-f]{64}', str(row.get('sha256', '')))
+                and isinstance(row.get('findings'), list)
+                and (row.get('verdict') or row.get('status')),
+                'Retain the real source review, content hash, findings and actual verdict')
+    return {'rounds': len(reports), 'references': [history['handoff'], history['currentSource'], *reports]}
+
+
+def effective_round(item):
+    return item.get('number', 0) + item.get('sourceHistoryRounds', 0)
+
+
 def last_authoritative_round(cycle):
     """Keep an old unconsumed reservation in the journal without forcing an extra audit."""
     rounds = cycle['rounds']
@@ -294,7 +353,7 @@ class Journal:
         self.cycle = None
         for event in self.events:
             data = event['data'];kind = event['kind']
-            require(kind in ['begin','reserve','repair-pending','record','published','recover-continuation'],'Unknown journal event')
+            require(kind in ['begin','reserve','repair-pending','record','published','recover-continuation','reconcile-source-history'],'Unknown journal event')
             if kind == 'begin':
                 require(self.cycle is None or self.cycle['status']=='published', 'An unfinished page cannot start a new budget')
                 self.cycle = {**data,'rounds':[],'status':'open'};self.cycles.append(self.cycle)
@@ -320,6 +379,14 @@ class Journal:
                 item.update(data,status='complete');self.cycle['profile']=data['profile']
                 self.cycle['liabilityBlocked']=bool(data.get('liabilityBlock'))
                 self.cycle['status']='passed' if data['verdict']=='PASS' else 'needs-fix'
+            elif kind == 'reconcile-source-history':
+                require(self.cycle is not None, 'Source history needs the actual existing cycle')
+                item = last_authoritative_round(self.cycle)
+                count = validate_source_history_receipt(self.root, self.cycle, self.route, data['receipt'])
+                require(not self.cycle.get('sourceHistoryRounds'), 'Historical source reviews are reconciled once only')
+                item['sourceHistoryRounds'] = count
+                item['sourceHistoryReceipt'] = data['receipt']
+                self.cycle['sourceHistoryRounds'] = count
             elif kind == 'recover-continuation':
                 original, replacement = validate_continuation_recovery(
                     self.root, self.events[:self.events.index(event)], self.cycles, self.cycle, data)
@@ -541,7 +608,7 @@ def reserve_without_checkpoint(root, snapshot_path, route, job, reviewer, out, p
             require(value['fingerprint']==row['fingerprint'] and value['reviewer']==reviewer,
                     'Finish or resume the pending review before starting another one')
             return {**value,'admissionArtifact':last['admission']}
-        require(number <= ceiling, 'Review budget exhausted for this page; do NOT edit or re-audit it — publish the exact latest reviewed snapshot directly (unless blocked by a recorded direct legal/physical liabilityBlock)')
+        require(number + cycle.get('sourceHistoryRounds', 0) <= ceiling, 'Review budget exhausted for this page; do NOT edit or re-audit it — publish the exact latest reviewed snapshot directly (unless blocked by a recorded direct legal/physical liabilityBlock)')
         require(not any(x.get('reportObjectSha256') for x in cycle['rounds'] if x.get('verdict')=='PASS' and x.get('fingerprint')==row['fingerprint']),
                 'This exact page already passed; do not audit it again')
         admission = {'version':VERSION,'identity':journal.identity,'cycleId':cycle['cycleId'],'jobId':cycle['jobId'],
@@ -654,7 +721,7 @@ def capped_release(root, snapshot):
 
 def exhausted(cycle):
     final = last_authoritative_round(cycle)
-    return (final.get('number', 0) >= cycle.get('maximumRounds', LIMITS[cycle['profile']])
+    return (effective_round(final) >= cycle.get('maximumRounds', LIMITS[cycle['profile']])
             and final.get('status') == 'complete'
             and final.get('verdict') == 'FAIL'
             and not final.get('liabilityBlock'))
@@ -972,7 +1039,7 @@ def record_without_checkpoint(root, report_path):
             if item['status']=='complete':
                 require(item.get('reportObjectSha256')==digest(report), 'Review result is immutable')
                 eff_ceiling = item.get('maximumRounds', ceiling)
-                disp = _route_disposition(rr['verdict'], liability_blocked, release_enabled, number, eff_ceiling)
+                disp = _route_disposition(rr['verdict'], liability_blocked, release_enabled, effective_round(item), eff_ceiling)
                 plan.append((rr,None,None,number,None,eff_ceiling,liability_blocked,disp));continue
             require(item['admission']==admission_ref and number==len(cycle['rounds']), 'Actual reserved round required')
             # The first independent judgment may correct a provisional keyword
@@ -1404,7 +1471,86 @@ def sources(root, report_path):
                     for name in ['admission','previousAdmission','originalAdmission','originalReport','originalJournal','failureEvidence']:
                         add(data[name])
                 if event['kind']=='record':add(data['report'])
+                if event['kind']=='reconcile-source-history':
+                    receipt=read(add(data['receipt']))
+                    actual_report=read(add(receipt['review']))
+                    native_row=next(v for v in actual_report['routes'] if (v['path'].rstrip('/') or '/')==(row['path'].rstrip('/') or '/'))
+                    native_admission=read(artifact(root,native_row['reviewBudget']))
+                    old_snapshot=read(artifact(root,native_admission['snapshot']))
+                    source_row=next(v for v in receipt['routes'] if (v['path'].rstrip('/') or '/')==(row['path'].rstrip('/') or '/'))
+                    for ref in source_history(root,old_snapshot,source_row)['references']:add(ref)
     return {'paths':sorted(found),'scope':'Internal evidence only; retain all journal events, admissions, reports and exact snapshot metadata. Full rendered dependencies cover the current publication and each route\'s active review cycle, matching the durable checkpoint contract; closed-cycle HTML availability is not asserted. Retain the updated journal again after live closure.'}
+
+
+def validate_source_history_receipt(root, cycle, route, receipt_ref):
+    receipt = read(artifact(root, receipt_ref))
+    require(receipt.get('schemaVersion') == 1, 'Invalid source-history reconciliation receipt')
+    final = last_authoritative_round(cycle)
+    require(final.get('status') == 'complete' and final.get('report'), 'Reconcile only an actual completed native verdict')
+    require(not any(row.get('legacyImport') for row in cycle['rounds']), 'Do not count native legacy imports again')
+    report = read(artifact(root, receipt.get('review')))
+    require(digest(report) == final.get('reportObjectSha256')
+            and receipt.get('reviewer') == report.get('reviewer') == final.get('reviewer'),
+            'Retain the immutable actual report and its independent reviewer')
+    normalized_route = route.rstrip('/') or '/'
+    native_rows = [row for row in report.get('routes', []) if (row.get('path', '').rstrip('/') or '/') == normalized_route]
+    rows = [row for row in receipt.get('routes', []) if (row.get('path', '').rstrip('/') or '/') == normalized_route]
+    require(len(native_rows) == len(rows) == 1, 'Reconcile each actual route exactly once')
+    admission = read(artifact(root, native_rows[0]['reviewBudget']))
+    snapshot = read(artifact(root, admission['snapshot']))
+    require(receipt.get('snapshotSha256') == snapshot['snapshotSha256']
+            and receipt.get('jobId') == admission['jobId'] == cycle['jobId']
+            and final['admission'] == native_rows[0]['reviewBudget']
+            and native_rows[0]['verdict'] == final['verdict']
+            and native_rows[0]['fingerprint'] == final['fingerprint'],
+            'Preserve original job, native admission, candidate and actual verdict')
+    count = source_history(root, snapshot, rows[0])['rounds']
+    require(count > 0, 'Reconciliation must retain real prior source rounds')
+    require(final['number'] + count == cycle.get('maximumRounds', LIMITS[cycle['profile']]),
+            'Reconcile only an exact exhausted budget; never permit another round or an over-cap review')
+    return count
+
+
+def reconcile_source_history(root, receipt_path, preflight):
+    """Append actual pre-native history; never rewrite or re-review a candidate."""
+    receipt = read(receipt_path)
+    require(isinstance(receipt.get('routes'), list) and receipt['routes'], 'Retain the actual source-history routes')
+    require(len({(row.get('path', '').rstrip('/') or '/') for row in receipt['routes']}) == len(receipt['routes']), 'No duplicate route reconciliation')
+    report = read(artifact(root, receipt.get('review')))
+    reviewer = receipt.get('reviewer')
+    require(reviewer == report.get('reviewer'), 'Only the actual independent review actor reconciles its source history')
+    durable = durable_reviews(root)
+    result = []
+    for row in receipt['routes']:
+        native = next((v for v in report.get('routes', []) if (v.get('path', '').rstrip('/') or '/') == (row.get('path', '').rstrip('/') or '/')), None)
+        require(native is not None, 'Historical source route must exist in the actual recorded report')
+        admission = read(artifact(root, native['reviewBudget']))
+        audit_preflight_check(root, preflight, admission['jobId'], reviewer, row['path'])
+        identity = admission['identity']
+        journal = Journal(root, identity['canonicalBase'], row['path'])
+        context = durable.restore(root, journal)
+        try:
+            with journal:
+                cycle = journal.cycle
+                require(cycle and cycle['cycleId'] == admission['cycleId'], 'Reconcile the actual current canonical cycle')
+                receipt_ref = reference(root, receipt_path)
+                count = validate_source_history_receipt(root, cycle, row['path'], receipt_ref)
+                final = last_authoritative_round(cycle)
+                if cycle.get('sourceHistoryRounds'):
+                    require(final.get('sourceHistoryReceipt', {}).get('sha256') == receipt_ref['sha256'],
+                            'Keep the first immutable source-history reconciliation')
+                else:
+                    frozen = freeze(root, receipt_path, journal.path.parent)
+                    journal.append('reconcile-source-history', {'receipt': frozen})
+                ceiling = cycle.get('maximumRounds', LIMITS[cycle['profile']])
+                result.append({'route': row['path'], 'nativeRound': final['number'],
+                               'sourceHistoryRounds': count, 'effectiveRound': final['number'] + count,
+                               'maximumRounds': ceiling, 'verdict': final['verdict'],
+                               'disposition': _route_disposition(final['verdict'], bool(final.get('liabilityBlock')),
+                                   capped_release(root, read(artifact(root, admission['snapshot']))), final['number'] + count, ceiling)})
+        finally:
+            durable.checkpoint(root, journal, context)
+    return result
 
 
 def main():
@@ -1415,6 +1561,8 @@ def main():
     for name in ['snapshot','route','job-id','reviewer','out']:p.add_argument('--'+name,required=True)
     p.add_argument('--prior-review',action='append',default=[])
     p.add_argument('--preflight',help='This actual auditor’s completed current AUDIT preflight directory')
+    p=sub.add_parser('reconcile-source-history')
+    for name in ['receipt','preflight']:p.add_argument('--'+name,required=True)
     p=sub.add_parser('record');p.add_argument('--review',required=True)
     p=sub.add_parser('sources');p.add_argument('--review',required=True)
     p=sub.add_parser('project')
@@ -1437,6 +1585,7 @@ def main():
         print(json.dumps(reserve(root,inside(root,args.snapshot),args.route,args.job_id,args.reviewer,inside(root,args.out),[inside(root,p) for p in args.prior_review],inside(root,args.preflight) if args.preflight else None),indent=2))
     elif args.command=='repair-pending':print(json.dumps(repair_pending(root,inside(root,args.snapshot),args.route,args.job_id,args.reviewer,inside(root,args.out),inside(root,args.failure)),indent=2))
     elif args.command=='recover-continuation':print(json.dumps(recover_continuation(root,inside(root,args.snapshot),args.route,args.job_id,args.reviewer,inside(root,args.out),inside(root,args.failure),inside(root,args.preflight) if args.preflight else None),indent=2))
+    elif args.command=='reconcile-source-history':print(json.dumps(reconcile_source_history(root,inside(root,args.receipt),inside(root,args.preflight)),indent=2))
     elif args.command=='record':print(json.dumps(record(root,inside(root,args.review)),indent=2))
     elif args.command=='sources':print(json.dumps(sources(root,inside(root,args.review)),indent=2))
     elif args.command=='compose':
