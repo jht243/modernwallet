@@ -31,16 +31,24 @@ def changed_sources(root):
     """Save render-affecting edits, including styles, templates, additions and deletions."""
     base = None
     has_origin = call(root,'remote','get-url','origin',check=False).returncode == 0
-    candidates = ['refs/remotes/origin/HEAD','refs/remotes/origin/main'] if has_origin else ['HEAD']
+    candidates = ['refs/remotes/origin/main','refs/remotes/origin/master','refs/remotes/origin/HEAD'] if has_origin else ['HEAD']
+    bases = []
     for candidate in candidates:
         ref = call(root, 'rev-parse', '--verify', candidate+'^{commit}', check=False)
         if not ref.returncode:
             merge = call(root,'merge-base','HEAD',ref.stdout.decode().strip(),check=False)
             if not merge.returncode:
-                base = merge.stdout.decode().strip()
-                break
+                mb = merge.stdout.decode().strip()
+                if mb and mb not in bases:
+                    bases.append(mb)
+    if bases:
+        # Prefer the freshest ancestor merge-base so a stale origin/HEAD never widens baseCommit.
+        base = bases[0]
+        for mb in bases[1:]:
+            if call(root, 'merge-base', '--is-ancestor', base, mb, check=False).returncode == 0:
+                base = mb
     if has_origin and not base:
-        listing=call(root,'ls-remote','origin','HEAD').stdout.split()
+        listing=call(root,'ls-remote','origin','refs/heads/main','HEAD').stdout.split()
         if not listing:raise ValueError('Missing published source base for recovery')
         published=listing[0].decode()
         if call(root,'cat-file','-e',published+'^{commit}',check=False).returncode:

@@ -92,4 +92,14 @@ with tempfile.TemporaryDirectory() as parent:
   snap2_plain=rdir/'snap2-plain.json';snap2_plain.write_text(json.dumps(snap2_no_arch))
   idx3=m.save_checked_pair(fresh,snap2_plain,rev2,fresh=True,recapture_path=recap_v2)
   assert idx3 and len(idx3)==64
+  # Regression: stale refs/remotes/origin/HEAD must not override newer refs/remotes/origin/main.
+  adv=home/'advance';git(home,'clone','-q',str(remote),str(adv));git(adv,'config','user.name','fixture');git(adv,'config','user.email','fixture@invalid.test')
+  (adv/'src/other.ts').write_text('earlier main change');git(adv,'add','src/other.ts');git(adv,'commit','-qm','main moved');git(adv,'push','-q','origin','HEAD:main')
+  newer_main=git(adv,'rev-parse','HEAD').decode().strip()
+  clean=home/'clean_branch';git(home,'clone','-q',str(remote),str(clean));git(clean,'config','user.name','fixture');git(clean,'config','user.email','fixture@invalid.test')
+  git(clean,'update-ref','--no-deref','refs/remotes/origin/HEAD',base)
+  (clean/'src/page.ts').write_text('post-main edit');git(clean,'add','src/page.ts');git(clean,'commit','-qm','branch edit')
+  resolved_base,resolved_paths=m.changed_sources(clean)
+  assert resolved_base==newer_main,(resolved_base,newer_main)
+  assert 'src/page.ts' in resolved_paths and 'src/other.ts' not in resolved_paths,resolved_paths
   os.chdir(original)
