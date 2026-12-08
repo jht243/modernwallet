@@ -105,6 +105,45 @@ class FetchPageCacheTests(unittest.TestCase):
         self.assertEqual(hdr.get('grep_matches'), 1)
         self.assertIn('Enterprise Tier: Quote-based', lines[1])
 
+    def test_visible_text_preserves_inline_and_flex_split_currency_amounts(self):
+        markup = (
+            '<div><h2>Essentials</h2><span>$</span><span>100</span><span>/mo</span></div>'
+            '<div><h2>Teams</h2><div>$</div><div>480</div><div>per month</div></div>'
+        )
+        extracted = self.mod.visible_text(markup)
+        self.assertIn('$100 /mo', extracted)
+        self.assertIn('$480', extracted)
+
+    def test_pricing_hint_escalates_js_pricing_shell_to_browser_with_graceful_fallback(self):
+        plain_shell = ('Navigation menu footer links FAQ copy. ' * 40).strip()
+        browser_rendered = 'Starter Plan $29/mo\nPro Plan $79/mo\nEnterprise Custom\n'
+
+        with patch.object(self.mod, 'plain', return_value=(200, plain_shell)), patch.object(
+            self.mod, 'browser', return_value=(200, browser_rendered)
+        ) as mock_browser:
+            res = self.mod.fetch_readable(
+                'https://vendor.example/pricing',
+                use_cache=True,
+                cache_dir=str(self.cache_dir),
+                pricing_hint=True,
+            )
+            mock_browser.assert_called_once()
+            self.assertEqual(res['method'], 'browser')
+            self.assertIn('$29/mo', res['raw_text'])
+
+        with patch.object(self.mod, 'plain', return_value=(200, plain_shell)), patch.object(
+            self.mod, 'browser', side_effect=RuntimeError('playwright unavailable')
+        ):
+            res_fb = self.mod.fetch_readable(
+                'https://fallback.example/pricing',
+                use_cache=False,
+                cache_dir=str(self.cache_dir),
+                pricing_hint=True,
+            )
+            self.assertEqual(res_fb['method'], 'plain')
+            self.assertEqual(res_fb['status'], 200)
+            self.assertIn('Navigation menu', res_fb['raw_text'])
+
 
 if __name__ == '__main__':
     unittest.main()

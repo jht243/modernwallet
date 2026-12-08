@@ -47,11 +47,52 @@ BOT_GATE_PATTERNS = (
 )
 
 
+_BLOCK_TAG_RE = re.compile(
+    r'(?is)</?(?:div|p|li|ul|ol|dl|dt|dd|tr|td|th|table|thead|tbody|tfoot|h[1-6]|'
+    r'section|article|aside|nav|header|footer|main|br|hr|option|summary|details|'
+    r'blockquote|pre|figcaption|figure|form|fieldset|label)[^>]*>'
+)
+_CURRENCY_LINE_RE = re.compile(r'^([\$€£])\s*$')
+_PRICE_SIGNAL_RE = re.compile(
+    r'(?:[\$€£]\s*\d|\b\d[\d,]*(?:\.\d+)?\s*(?:usd|eur|gbp)\b|\bquote[- ]based\b|'
+    r'\bcontact sales\b|\bcustom pricing\b|\brequest a quote\b|\bget a quote\b)',
+    re.I,
+)
+
+
 def visible_text(markup):
+    """Extract clean visible text while preserving inline currency amounts on one line."""
     markup = re.sub(r'(?is)<(script|style|noscript|svg)[^>]*>.*?</\1>', ' ', markup)
-    markup = re.sub(r'(?s)<[^>]+>', '\n', markup)
-    lines = [re.sub(r'\s+', ' ', html.unescape(x)).strip() for x in markup.split('\n')]
-    return '\n'.join(x for x in lines if x)
+    markup = _BLOCK_TAG_RE.sub('\n', markup)
+    markup = re.sub(r'(?s)<[^>]+>', ' ', markup)
+    raw_lines = [re.sub(r'\s+', ' ', html.unescape(x)).strip() for x in markup.split('\n')]
+    non_empty = [x for x in raw_lines if x]
+    # Rejoin inline/flex-split currency prefixes (e.g. <div>$</div><div>100</div> -> $100)
+    merged = []
+    i = 0
+    while i < len(non_empty):
+        cur = re.sub(r'([\$€£])\s+(?=\d)', r'\1', non_empty[i])
+        if _CURRENCY_LINE_RE.match(cur) and i + 1 < len(non_empty) and re.match(r'^\d', non_empty[i + 1]):
+            merged.append(cur + non_empty[i + 1])
+            i += 2
+            continue
+        merged.append(cur)
+        i += 1
+    return '\n'.join(merged)
+
+
+def _has_pricing_signals(text):
+    return bool(text and _PRICE_SIGNAL_RE.search(text))
+
+
+def _looks_like_pricing_request(url, grep_args=()):
+    low = (url or '').lower()
+    if any(tok in low for tok in ('/pricing', '/plans', 'pricing', 'plans')):
+        return True
+    for g in grep_args or ():
+        if str(g).lower() in ('$', 'price', 'pricing', 'plan', 'month', 'year', 'tier', 'quote'):
+            return True
+    return False
 
 
 def is_bot_gate(text):
@@ -262,7 +303,7 @@ def _is_cacheable_result(res):
     return bool(raw_text) and not js_shell_unrendered and 0 < status < 400
 
 
-def fetch_readable(url, use_cache=True, cache_dir=None):
+def fetch_readable(url, use_cache=True, cache_dir=None, pricing_hint=False):
     cache_file = _cache_file_for_url(url, cache_dir=cache_dir) if use_cache else None
     if cache_file is not None and cache_file.is_file():
         try:
@@ -289,14 +330,25 @@ def fetch_readable(url, use_cache=True, cache_dir=None):
             raw_text = ''
     except Exception as e:
         errors.append('plain: %s' % e)
-    # Only render genuine JS shells in headless browser; never attempt to solve/wait out bot gates.
-    if not bot_gated and status != 404 and (len(raw_text) < MIN_TEXT or status == 0 or status >= 400):
+    needs_browser = (
+        len(raw_text) < MIN_TEXT
+        or status == 0
+        or status >= 400
+        or (pricing_hint and not _has_pricing_signals(raw_text))
+    )
+    # Render JS shells or JS-hydrated pricing widgets in headless browser; never attempt to solve/wait out bot gates.
+    if not bot_gated and status != 404 and needs_browser:
         try:
             b_status, b_text = browser(url)
             if is_bot_gate(b_text):
                 bot_gated = True
                 errors.append('browser: anti_bot_gate')
-            elif b_text and (len(b_text) > len(raw_text) or status >= 400 or status == 0):
+            elif b_text and (
+                (_has_pricing_signals(b_text) and not _has_pricing_signals(raw_text))
+                or len(b_text) > len(raw_text)
+                or status >= 400
+                or status == 0
+            ):
                 status, raw_text = b_status, b_text
                 method = 'browser'
         except Exception as e:
@@ -336,7 +388,7 @@ def main():
     ap.add_argument('--no-cache', action='store_true', help='bypass same-day URL disk cache')
     a = ap.parse_args()
 
-    res = fetch_readable(a.url, use_cache=not a.no_cache)
+    res = fetch_readable(a.url, use_cache=not a.no_cache, pricing_hint=_looks_like_pricing_request(a.url, a.grep))
     raw_text = res['raw_text']
     status = res['status']
     bot_gated = res['anti_bot_gate']
