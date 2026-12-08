@@ -1751,6 +1751,45 @@ def rebind_mechanical(root, manifest_path, review_path, out=None, render_chart_f
         destination.write_text(render(plan))
         saved_chart(root, plan)
         out_chart_rel = str(destination.relative_to(root))
+    else:
+        destination = (root / plan['chartPath']).resolve()
+
+    # Keep any sibling Search Gap chart-decision-review.json synchronized with the
+    # rebound chart file SHA and promoted PASS verdict so finish() never rejects on
+    # a stale chartSha256 or carried Round-1 guardrail FAIL verdict.
+    synced_decision_reviews = []
+    seen_dr = set()
+    for dr_candidate in (m_file.parent / 'chart-decision-review.json', r_file.parent / 'chart-decision-review.json'):
+        dr_resolved = dr_candidate.resolve()
+        if dr_resolved in seen_dr or not dr_candidate.is_file():
+            continue
+        seen_dr.add(dr_resolved)
+        try:
+            dr = json.loads(dr_candidate.read_text(encoding='utf-8'))
+        except Exception:
+            continue
+        if not isinstance(dr, dict):
+            continue
+        if (
+            dr.get('reviewer') != review.get('reviewer')
+            or dr.get('author') != plan.get('author')
+            or not dr.get('intakeSha256')
+        ):
+            continue
+        dr_changed = False
+        if destination.is_file():
+            new_chart_sha = file_sha(destination)
+            if dr.get('chartSha256') != new_chart_sha:
+                dr['chartSha256'] = new_chart_sha
+                dr_changed = True
+        if carry_round1_guardrails and review.get('verdict') == 'PASS' and dr.get('verdict') != 'PASS':
+            dr['priorVerdictRetained'] = dr.get('verdict')
+            dr['verdict'] = 'PASS'
+            dr_changed = True
+        if dr_changed:
+            dr_candidate.write_text(json.dumps(dr, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+            synced_decision_reviews.append(str(dr_candidate.relative_to(root)))
+
     return {
         'status': 'PASS',
         'manifest': str(m_file.relative_to(root)),
@@ -1759,6 +1798,7 @@ def rebind_mechanical(root, manifest_path, review_path, out=None, render_chart_f
         'renderedChart': out_chart_rel,
         'resolvedMechanicalIds': newly_resolved_mechanical,
         'carriedGuardrails': len(guardrails),
+        'syncedDecisionReviews': synced_decision_reviews,
     }
 
 

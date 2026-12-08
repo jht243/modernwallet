@@ -353,15 +353,11 @@ def require_search_archive(root, changed):
             elif captured and not head.returncode and saved.get('baseCommit'):
                 try:
                     exp_b=call(root,'show',revision+':artifacts/'+captured['sha256'],check=False)
-                    base_b=call(root,'show',saved['baseCommit']+':'+name,check=False)
-                    orig_b=call(root,'show','origin/main:'+name,check=False)
-                    if not exp_b.returncode and not base_b.returncode and not orig_b.returncode:
-                        with tempfile.TemporaryDirectory() as td:
-                            ep,bp,op=Path(td)/'e',Path(td)/'b',Path(td)/'o'
-                            ep.write_bytes(exp_b.stdout);bp.write_bytes(base_b.stdout);op.write_bytes(orig_b.stdout)
-                            m3=subprocess.run(['git','merge-file','-p',str(ep),str(bp),str(op)],capture_output=True,timeout=60)
-                            if m3.returncode==0 and m3.stdout==head.stdout:
-                                matched.add(name)
+                    frs=_load_final_reviewed_source()
+                    if not exp_b.returncode and frs is not None:
+                        integrated=frs._three_way_integrate_reviewed(root,name,exp_b.stdout,saved['baseCommit'])
+                        if integrated is not None and integrated==head.stdout:
+                            matched.add(name)
                 except Exception:
                     pass
     if changed-matched:
@@ -453,14 +449,24 @@ def _held_tokens_in_added_lines(base_lines, cur_lines, held_routes):
     return False
 
 
-def _verified_route_subset(root, name, current_bytes, reviewed_bytes, base_rev, approved_texts=(), held_routes=(), pub_route_set=()):
+def _load_final_reviewed_source():
+    path = Path(__file__).with_name('final-reviewed-source.py')
+    if not path.is_file():
+        return None
+    spec = importlib.util.spec_from_file_location('review_archive_final_reviewed_source', path)
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+def _verified_route_subset(root, name, current_bytes, reviewed_bytes, base_rev, approved_texts=(), held_routes=(), pub_route_set=(), base_bytes_override=None):
     """Verify current_bytes equals reviewed_bytes with ONLY non-published sibling hunks cleanly reverted
     back to base_rev: zero unreviewed additions, zero base deletions, zero edits/deletions inside kept approved content."""
     import difflib, re
     if b'\0' in current_bytes or b'\0' in reviewed_bytes:
         return False
-    base_bytes = b''
-    if base_rev:
+    base_bytes = base_bytes_override if base_bytes_override is not None else b''
+    if base_bytes_override is None and base_rev:
         shown = call(root, 'show', base_rev + ':' + name, check=False)
         if shown.returncode == 0:
             if b'\0' in shown.stdout:
@@ -502,6 +508,36 @@ def _verified_route_subset(root, name, current_bytes, reviewed_bytes, base_rev, 
                     return True
         except Exception:
             return False
+    if name == 'src/data/reviewer-notes.ts' or name.endswith('/reviewer-notes.ts'):
+        frs = _load_final_reviewed_source()
+        if frs is not None:
+            bp = frs._parse_ts_record_map(base_str) if base_str.strip() else ('', [], '')
+            cp = frs._parse_ts_record_map(cur_str)
+            rp = frs._parse_ts_record_map(rev_str)
+            if bp and cp and rp:
+                b_map = {k.rstrip('/') or '/': frs._norm_ts_entry(v) for k, v in bp[1]}
+                c_map = {k.rstrip('/') or '/': frs._norm_ts_entry(v) for k, v in cp[1]}
+                r_map = {k.rstrip('/') or '/': frs._norm_ts_entry(v) for k, v in rp[1]}
+                pub_slugs = {'/' + p.strip('/').rsplit('/', 1)[-1] for p in pub_route_set if p.strip('/')}
+                def _is_pub_ts(k):
+                    return k in pub_route_set or k in pub_slugs
+                if cp[0].strip() == rp[0].strip() and cp[2].strip() == rp[2].strip():
+                    ok = True
+                    for k, val in b_map.items():
+                        if not _is_pub_ts(k) and c_map.get(k) != val:
+                            ok = False
+                            break
+                    if ok:
+                        for k, val in c_map.items():
+                            if _is_pub_ts(k):
+                                if r_map.get(k) != val:
+                                    ok = False
+                                    break
+                            elif b_map.get(k) != val:
+                                ok = False
+                                break
+                    if ok:
+                        return True
     if current_bytes == reviewed_bytes:
         return not held_routes
     if not held_routes:
@@ -706,6 +742,7 @@ def archive_owner_close(root, intake, request, store=None, lease=None):
             raw = target.read_bytes()
             raw_sha = d.sha(raw)
             matched = False
+            frs = _load_final_reviewed_source()
             for cand in reviewed_blobs[name]:
                 b_rev = cand['rec_base'] or base_commit
                 if cand['sha'] == raw_sha and not cand['held_routes']:
@@ -725,6 +762,30 @@ def archive_owner_close(root, intake, request, store=None, lease=None):
                 ):
                     matched = True
                     break
+                # Allow exact 3-way integration of concurrent origin/main edits alongside
+                # the audited snapshot (or clean subset revert against origin/main).
+                if frs is not None and b_rev and call(root, 'rev-parse', '--verify', 'origin/main^{commit}', check=False).returncode == 0:
+                    if call(root, 'diff', '--name-only', b_rev, 'origin/main', '--', name).stdout.strip():
+                        integrated = frs._three_way_integrate_reviewed(root, name, cand['bytes'], b_rev)
+                        if integrated is not None:
+                            if raw == integrated and not cand['held_routes']:
+                                matched = True
+                                break
+                            orig_shown = call(root, 'show', 'origin/main:' + name, check=False)
+                            orig_bytes = orig_shown.stdout if orig_shown.returncode == 0 else b''
+                            if raw == integrated and not cand['allow_subset']:
+                                if not _held_tokens_in_added_lines(orig_bytes.decode('utf-8', 'replace').splitlines(), raw.decode('utf-8', 'replace').splitlines(), cand['held_routes']):
+                                    matched = True
+                                    break
+                            if cand['allow_subset'] and _verified_route_subset(
+                                root, name, raw, integrated, b_rev,
+                                approved_texts=cand['approved_texts'],
+                                held_routes=cand['held_routes'],
+                                pub_route_set=pub_route_set,
+                                base_bytes_override=orig_bytes,
+                            ):
+                                matched = True
+                                break
             if not matched:
                 raise ValueError('Changed source adds unreviewed content beyond the reviewed snapshot: ' + name)
             saved = d.cache(root, name, raw_sha, raw)

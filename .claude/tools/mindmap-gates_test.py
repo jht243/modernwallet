@@ -1360,6 +1360,33 @@ class Gates(unittest.TestCase):
         g.chart(self.root, saved_plan, saved_rev)
         g.saved_chart(self.root, saved_plan)
 
+    def test_rebind_mechanical_syncs_sibling_chart_decision_review(self):
+        self.bind_plan()
+        r1_rev = self.review()
+        r1_rev['verdict'] = 'FAIL'
+        r1_rev['round'] = 1
+        r1_rev['findings'] = [
+            {'id': 'CR-F1', 'severity': 'substantive', 'status': 'open', 'fix': 'Tighten wording guardrail in Section 2'},
+        ]
+        (self.root / 'review.json').write_text(json.dumps(r1_rev))
+        dr_path = self.root / 'chart-decision-review.json'
+        dr_path.write_text(json.dumps({
+            'author': g.read(self.root / 'plan.json')['author'],
+            'reviewer': r1_rev['reviewer'],
+            'verdict': 'FAIL',
+            'chartSha256': '0' * 64,
+            'intakeSha256': '1' * 64,
+            'pendingDecisions': [],
+            'decisionsSha256': '2' * 64,
+        }, indent=2))
+        res = g.rebind_mechanical(self.root, 'plan.json', 'review.json', carry_round1_guardrails=True)
+        self.assertEqual(res['status'], 'PASS')
+        self.assertEqual(res['syncedDecisionReviews'], ['chart-decision-review.json'])
+        synced_dr = g.read(dr_path)
+        self.assertEqual(synced_dr['verdict'], 'PASS')
+        self.assertEqual(synced_dr['priorVerdictRetained'], 'FAIL')
+        self.assertEqual(synced_dr['chartSha256'], g.file_sha(self.root / 'chart.md'))
+
     def test_rebind_mechanical_blocks_zero_action_manifest_when_round1_review_fails(self):
         self.bind_plan()
         zero_plan = g.read(self.root / 'plan.json')

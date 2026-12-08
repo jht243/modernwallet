@@ -104,6 +104,288 @@ def _resolve_merge_base(root, recorded_base, fallback_base):
     return fallback_base
 
 
+def _index_row_key(row):
+    if not isinstance(row, dict):
+        return None
+    for field in ('u', 'url', 'path', 'route', 'href', 'slug'):
+        val = row.get(field)
+        if isinstance(val, str) and val.strip():
+            s = val.strip()
+            return (s.rstrip('/') or '/') if s.startswith('/') else s
+    return None
+
+
+def _merge_json_index_entries(base_bytes, orig_bytes, exp_bytes):
+    """Fail-closed 3-way structural merge for JSON index arrays keyed by route/slug."""
+    try:
+        b_arr = json.loads(base_bytes.decode('utf-8')) if base_bytes.strip() else []
+        o_arr = json.loads(orig_bytes.decode('utf-8'))
+        e_arr = json.loads(exp_bytes.decode('utf-8'))
+    except Exception:
+        return None
+    if not (isinstance(b_arr, list) and isinstance(o_arr, list) and isinstance(e_arr, list)):
+        return None
+    b_map = {_index_row_key(x): x for x in b_arr}
+    o_map = {_index_row_key(x): x for x in o_arr}
+    e_map = {_index_row_key(x): x for x in e_arr}
+    if (
+        None in b_map or None in o_map or None in e_map
+        or len(b_map) != len(b_arr) or len(o_map) != len(o_arr) or len(e_map) != len(e_arr)
+    ):
+        return None
+    orig_changed = {k for k in set(o_map) | set(b_map) if o_map.get(k) != b_map.get(k)}
+    exp_changed = {k for k in set(e_map) | set(b_map) if e_map.get(k) != b_map.get(k)}
+    for k in orig_changed & exp_changed:
+        if o_map.get(k) != e_map.get(k):
+            return None
+    merged = []
+    seen = set()
+    for row in o_arr:
+        k = _index_row_key(row)
+        seen.add(k)
+        if k in exp_changed and k not in orig_changed:
+            if k in e_map:
+                merged.append(e_map[k])
+        else:
+            merged.append(row)
+    for row in e_arr:
+        k = _index_row_key(row)
+        if k not in seen and k in (exp_changed - orig_changed):
+            seen.add(k)
+            merged.append(row)
+    orig_text = orig_bytes.decode('utf-8')
+    trailing_nl = '\n' if orig_text.endswith('\n') else ''
+    if '\n' not in orig_text.strip():
+        out = json.dumps(merged, ensure_ascii=False, separators=(',', ':'))
+    else:
+        out = json.dumps(merged, ensure_ascii=False, indent=2)
+    return (out + trailing_nl).encode('utf-8')
+
+
+def _parse_ts_record_map(text):
+    """Parse `... export const NAME[: Type] = { ... }; <suffix>` into (header, entries, footer)."""
+    import re
+    m = re.search(r'\bexport\s+const\s+\w+(?:\s*:\s*[^=]+)?\s*=\s*\{', text)
+    if not m:
+        return None
+    brace_open = m.end() - 1
+    n = len(text)
+    i = brace_open + 1
+    depth = 1
+    in_str = None
+    escape = False
+    while i < n and depth > 0:
+        c = text[i]
+        if in_str:
+            if escape:
+                escape = False
+            elif c == '\\':
+                escape = True
+            elif c == in_str:
+                in_str = None
+            i += 1
+            continue
+        if c in ('"', "'", '`'):
+            if c == '`':
+                return None
+            in_str = c
+            i += 1
+            continue
+        if text.startswith('//', i):
+            nl = text.find('\n', i + 2)
+            i = n if nl < 0 else nl + 1
+            continue
+        if text.startswith('/*', i):
+            end = text.find('*/', i + 2)
+            if end < 0:
+                return None
+            i = end + 2
+            continue
+        if c == '{':
+            depth += 1
+        elif c == '}':
+            depth -= 1
+            if depth == 0:
+                break
+        i += 1
+    if depth != 0:
+        return None
+    brace_close = i
+    j = brace_close + 1
+    while j < n and text[j] in ' \t':
+        j += 1
+    if j < n and text[j] == ';':
+        j += 1
+    header = text[:brace_open + 1]
+    body = text[brace_open + 1:brace_close]
+    footer = text[brace_close:j] + text[j:]
+    # Scan top-level `"key": { ... },` or `ident: { ... },` entries inside body
+    entries = []
+    k = 0
+    bn = len(body)
+    while k < bn:
+        while k < bn and body[k] in ' \t\r\n,':
+            k += 1
+        if k < bn and body.startswith('//', k):
+            nl = body.find('\n', k + 2)
+            k = bn if nl < 0 else nl + 1
+            continue
+        if k < bn and body.startswith('/*', k):
+            end = body.find('*/', k + 2)
+            if end < 0:
+                return None
+            k = end + 2
+            continue
+        if k >= bn:
+            break
+        entry_start = k
+        if body[k] in ('"', "'"):
+            q = body[k]
+            k += 1
+            key_chars = []
+            esc = False
+            while k < bn:
+                ch = body[k]
+                if esc:
+                    key_chars.append(ch)
+                    esc = False
+                elif ch == '\\':
+                    esc = True
+                elif ch == q:
+                    k += 1
+                    break
+                else:
+                    key_chars.append(ch)
+                k += 1
+            entry_key = ''.join(key_chars)
+        else:
+            km = re.match(r'[A-Za-z0-9_$-]+', body[k:])
+            if not km:
+                return None
+            entry_key = km.group(0)
+            k += len(entry_key)
+        while k < bn and body[k] in ' \t\r\n':
+            k += 1
+        if k >= bn or body[k] != ':':
+            return None
+        k += 1
+        while k < bn and body[k] in ' \t\r\n':
+            k += 1
+        if k >= bn:
+            return None
+        val_depth = 0
+        val_in_str = None
+        val_esc = False
+        while k < bn:
+            ch = body[k]
+            if val_in_str:
+                if val_esc:
+                    val_esc = False
+                elif ch == '\\':
+                    val_esc = True
+                elif ch == val_in_str:
+                    val_in_str = None
+                k += 1
+                continue
+            if ch in ('"', "'", '`'):
+                if ch == '`':
+                    return None
+                val_in_str = ch
+                k += 1
+                continue
+            if body.startswith('//', k):
+                nl = body.find('\n', k + 2)
+                k = bn if nl < 0 else nl + 1
+                continue
+            if body.startswith('/*', k):
+                end = body.find('*/', k + 2)
+                if end < 0:
+                    return None
+                k = end + 2
+                continue
+            if ch in '{[(':
+                val_depth += 1
+            elif ch in '}])':
+                val_depth -= 1
+                if val_depth < 0:
+                    return None
+            elif ch == ',' and val_depth == 0:
+                k += 1
+                break
+            k += 1
+        if val_depth != 0 or val_in_str is not None:
+            return None
+        raw_entry = body[entry_start:k].strip().rstrip(',')
+        entries.append((entry_key, raw_entry))
+    keys = [key for key, _ in entries]
+    if len(keys) != len(set(keys)):
+        return None
+    return header, entries, footer
+
+
+def _norm_ts_entry(raw_entry):
+    import re
+    return re.sub(r'\s+', ' ', raw_entry).strip()
+
+
+def _merge_ts_record_entries(base_bytes, orig_bytes, exp_bytes):
+    """Fail-closed 3-way merge for TypeScript object-map files like src/data/reviewer-notes.ts."""
+    try:
+        b_parsed = _parse_ts_record_map(base_bytes.decode('utf-8'))
+        o_parsed = _parse_ts_record_map(orig_bytes.decode('utf-8'))
+        e_parsed = _parse_ts_record_map(exp_bytes.decode('utf-8'))
+    except UnicodeDecodeError:
+        return None
+    if not b_parsed or not o_parsed or not e_parsed:
+        return None
+    b_hdr, b_entries, b_ftr = b_parsed
+    o_hdr, o_entries, o_ftr = o_parsed
+    e_hdr, e_entries, e_ftr = e_parsed
+    if b_hdr.strip() != o_hdr.strip() and b_hdr.strip() != e_hdr.strip() and o_hdr.strip() != e_hdr.strip():
+        return None
+    if b_ftr.strip() != o_ftr.strip() and b_ftr.strip() != e_ftr.strip() and o_ftr.strip() != e_ftr.strip():
+        return None
+    merged_hdr = e_hdr if o_hdr.strip() == b_hdr.strip() else o_hdr
+    merged_ftr = e_ftr if o_ftr.strip() == b_ftr.strip() else o_ftr
+    b_map = {k: v for k, v in b_entries}
+    o_map = {k: v for k, v in o_entries}
+    e_map = {k: v for k, v in e_entries}
+    orig_changed = {
+        k for k in set(o_map) | set(b_map)
+        if _norm_ts_entry(o_map.get(k, '')) != _norm_ts_entry(b_map.get(k, ''))
+        or (k in o_map) != (k in b_map)
+    }
+    exp_changed = {
+        k for k in set(e_map) | set(b_map)
+        if _norm_ts_entry(e_map.get(k, '')) != _norm_ts_entry(b_map.get(k, ''))
+        or (k in e_map) != (k in b_map)
+    }
+    for k in orig_changed & exp_changed:
+        if (k in o_map) != (k in e_map) or _norm_ts_entry(o_map.get(k, '')) != _norm_ts_entry(e_map.get(k, '')):
+            return None
+    merged_entries = []
+    seen = set()
+    for k, v in o_entries:
+        seen.add(k)
+        if k in exp_changed and k not in orig_changed:
+            if k in e_map:
+                merged_entries.append((k, e_map[k]))
+        else:
+            merged_entries.append((k, v))
+    for k, v in e_entries:
+        if k not in seen and k in (exp_changed - orig_changed):
+            seen.add(k)
+            merged_entries.append((k, v))
+    indent = '  '
+    body_text = ',\n'.join(indent + val.lstrip() for _, val in merged_entries)
+    if merged_entries:
+        body_text = '\n' + body_text + ',\n'
+    out = merged_hdr + body_text + merged_ftr.lstrip('\r\n')
+    if _parse_ts_record_map(out) is None:
+        return None
+    return out.encode('utf-8')
+
+
 def _three_way_integrate_reviewed(root, name, expected, merge_base):
     origin_bytes = _git_blob_or_none(root, 'origin/main:' + name)
     if origin_bytes is None:
@@ -141,6 +423,14 @@ def _three_way_integrate_reviewed(root, name, expected, merge_base):
                     )
                     if mp_res.returncode == 0 and out_p.is_file():
                         return out_p.read_bytes()
+        if name == 'public/search-index.json' or name.endswith('/search-index.json'):
+            res_idx = _merge_json_index_entries(base_bytes, origin_bytes, expected)
+            if res_idx is not None:
+                return res_idx
+        if name == 'src/data/reviewer-notes.ts' or name.endswith('/reviewer-notes.ts'):
+            res_ts = _merge_ts_record_entries(base_bytes, origin_bytes, expected)
+            if res_ts is not None:
+                return res_ts
         return None
 
 
