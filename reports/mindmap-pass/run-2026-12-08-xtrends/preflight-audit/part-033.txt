@@ -1,0 +1,98 @@
+ner preparation/continuation correction 2026-11-09: Every preflight prepare needs the worker's actual context-id and context-epoch, including its first reading. Keep those identities across ordinary handoff or artifact revisions; change epoch after real context loss. On a missing-identity error, supply the correct actual flags and retain --reuse when access and understanding are still current. Prepare a new current-task bundle with --reuse OLD_READING and the NEW handoff, rather than rereading unchanged rules or using the old task as the current handoff. Same actor/context/epoch can retain unchanged source hashes across stages; new/changed applicable rules and the current task are delivered completely. Distinct authors/reviewers, native understanding/application receipts, full first readings and all existing review/release requirements remain.
+
+Before dispatching a writer, run the existing render-chart/validate-chart preparation checks. They check already-referenced current analysis packets, exact reader-question/case identities and the installed writer's canonical job scope together, without reserving paid generation. Keep the original jobId in both manifest and the actual independent review. Use the exact approved reader_question string, including internal evidence annotations, for packet.readerQuestion and deterministic case lookup; when it changes, regenerate that lookup and refresh its references in the same preparation correction. Keep these internal annotations out of public copy. Historical chart receipts retain their original structural validation scope.
+
+Join each native worker's terminal handback, including blocked/failure handbacks, before the next phase. Workers retain a current internal result on every exit through the existing handoff path. A dispatcher must not wait only for a successful content diff that will never appear after a blocked handback, or add fixed sleeps after completion. Use native completion or an artifact-aware blocking wait for the current terminal result; keep genuine deployment/readiness checks. No new human gate.
+
+<!-- credential-free-deployment-proof-20261110 -->
+Before paid content production, use the installed `deployment-evidence.py --check --timeout 0` to confirm the native public host-source proof is available. Its endpoint contains only the actual provider-bound commit/repository metadata; no keys are needed. During publication, run `python3 .claude/tools/deployment-evidence.py --expected-commit FULL_CONTENT_COMMIT --out NEW_INTERNAL_HOST_PROOF.json` as one foreground command with the existing long Bash timeout. This waits boundedly for the actual deployed source to include the intended commit and verifies repository ancestry. Use the proof’s actual `commit` in `rendered-audit.py record-deployment`, together with exact live comparison and genuine retained reviews. Do not replace it with a URL/200 assertion or fabricate host evidence; genuine required customer/professional holds and platform protections remain. Competitor publication recovery begins with `competitor-handoff.py publication-plan --out NEW_INTERNAL_DIRECTORY/plan.json`, which selects the actual last per-route journal records and projects existing decisions without adding reviews. A remaining original content round is distinct from an exhausted budget. Native clients retain their scoped release rules.
+<!-- /credential-free-deployment-proof-20261110 -->
+
+For new scheduled editorial runs, use this repository’s checked-in land-run.sh mark and land commands from the start. Continue to build and compare the exact approved content live. An explicit production denial remains pending at its original boundary; never try a different release path after a denial.
+
+[Source: reports/mindmap-pass/run-2026-12-08-xtrends/preflight-audit/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-12-08-modernwallet",
+  "producer": "main-dispatcher",
+  "routes": [
+    "/guides/how-to-buy-anthropic-stock/"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/8bca8bb44eb9593b12528902761acc4bbe65915666d2f95db5414f0b7ce765c5/approval-manifest.json",
+      "sha256": "8bca8bb44eb9593b12528902761acc4bbe65915666d2f95db5414f0b7ce765c5",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/1e540ac0cbdebc3073c67ab231aa7bbb546cc940be10865f8955a6b3d0f61753/2026-12-08-xtrends.md",
+      "sha256": "1e540ac0cbdebc3073c67ab231aa7bbb546cc940be10865f8955a6b3d0f61753",
+      "originPath": "reports/mindmap-pass/2026-12-08-xtrends.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/5f3abb562551947f4cda1964174775cc2e0e45f988e3d9ba2c9d54077656419f/preview-snapshot.json",
+      "sha256": "5f3abb562551947f4cda1964174775cc2e0e45f988e3d9ba2c9d54077656419f",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/audit/preview-snapshot.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/9583007b557fe01d8573e5aaf9316e51ea08f975ce4ffb4e1f2a1c38061a044c/readiness.md",
+      "sha256": "9583007b557fe01d8573e5aaf9316e51ea08f975ce4ffb4e1f2a1c38061a044c",
+      "checkedAt": "2026-12-08T17:03:19.986061+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/bf0cf924467e99de9c0f049510be49c9848d41820cf2805ed03fde4b348cfd7f/chart-review.json",
+      "sha256": "bf0cf924467e99de9c0f049510be49c9848d41820cf2805ed03fde4b348cfd7f",
+      "checkedAt": "2026-12-08T17:03:19.986061+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/c0e788b2f4fa4f1014ae890801bf254177fbb8bae1513631486d4312e3d44ea3/brief.txt",
+      "sha256": "c0e788b2f4fa4f1014ae890801bf254177fbb8bae1513631486d4312e3d44ea3",
+      "checkedAt": "2026-12-08T17:03:19.986061+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/6696b00b6c2d998fdfd166ff95d6c21f3f1561186b67911857473b6fadd7c383/nasdaq-pr-via-finviz.txt",
+      "sha256": "6696b00b6c2d998fdfd166ff95d6c21f3f1561186b67911857473b6fadd7c383",
+      "checkedAt": "2026-12-08T17:03:19.986061+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/research/sources/nasdaq-pr-via-finviz.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/4a1bcee334b6fdbfcf1e709baa0f26737e4a6df94039e67195724899b5b36844/cnbc-2026-12-03.txt",
+      "sha256": "4a1bcee334b6fdbfcf1e709baa0f26737e4a6df94039e67195724899b5b36844",
+      "checkedAt": "2026-12-08T17:03:19.986061+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/research/sources/cnbc-2026-12-03.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/cfa2219199d4c31a42efbbd701333deafafc8f89779239f0f3d58dd86b525ea5/thenextweb-2026-12-08.txt",
+      "sha256": "cfa2219199d4c31a42efbbd701333deafafc8f89779239f0f3d58dd86b525ea5",
+      "checkedAt": "2026-12-08T17:03:19.986061+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/research/sources/thenextweb-2026-12-08.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/585bf38203ec816991d0baecd9cda88237b38f6b07688a1e4b2ded70cd726a2d/coverage-lookup.txt",
+      "sha256": "585bf38203ec816991d0baecd9cda88237b38f6b07688a1e4b2ded70cd726a2d",
+      "checkedAt": "2026-12-08T17:03:19.986061+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports

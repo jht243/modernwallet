@@ -1,0 +1,30 @@
+{
+ "holding": 10000,
+ "scenarios": [
+  {
+   "assumedWeightPct": 0.5,
+   "dollarsInANT": 50.0,
+   "impactIfANTdown25": -12.5,
+   "impactIfANTup25": 12.5,
+   "portfolioPctDown25": -0.125
+  },
+  {
+   "assumedWeightPct": 1.0,
+   "dollarsInANT": 100.0,
+   "impactIfANTdown25": -25.0,
+   "impactIfANTup25": 25.0,
+   "portfolioPctDown25": -0.25
+  },
+  {
+   "assumedWeightPct": 2.0,
+   "dollarsInANT": 200.0,
+   "impactIfANTdown25": -50.0,
+   "impactIfANTup25": 50.0,
+   "portfolioPctDown25": -0.5
+  }
+ ],
+ "context": {
+  "vsIPO_pct": 45.8,
+  "vsOpen_pct": 8.6
+ }
+}

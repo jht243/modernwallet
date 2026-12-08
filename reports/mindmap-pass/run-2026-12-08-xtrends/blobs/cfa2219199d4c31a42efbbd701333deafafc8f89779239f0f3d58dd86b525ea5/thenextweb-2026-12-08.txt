@@ -1,0 +1,6 @@
+URL: https://thenextweb.com/news/anthropic-index-entry-delay-state-treasurers
+Retrieved: 2026-12-08T16:50:23Z (fetch-tool summary, not verbatim; Reuters-sourced report)
+- Published Dec 8 2026 11:42 GMT. Officials from five US states asked Nasdaq and FTSE Russell to delay adding Anthropic this month: treasurers of Massachusetts, New Mexico, Illinois, Washington; Maryland comptroller. NYC comptroller also signed FTSE Russell letter. Letters sent Monday, not public, seen by Reuters, which could not independently verify them.
+- Request: pause entry this month; revisit speed/trading-history rules for very large IPOs.
+- FTSE Russell plans to add at close Dec 11; Nasdaq before open Dec 21. SpaceX listed June at $135, traded $104.83-$225.64. Nasdaq, Anthropic, LSEG declined comment.
+- Secondary: WebSearch reports JPMorgan est ~$12.7B passive buying (via CNBC, unverified here); ~7% SpaceX drop on its Nasdaq-100 entry day and Dec 15 lock-up expiry per analysts (unverified; do not use).

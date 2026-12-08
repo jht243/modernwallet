@@ -1,0 +1,116 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "writer-xtrends",
+  "route": "/guides/how-to-buy-anthropic-stock/",
+  "readerQuestion": "What does Anthropic joining the Nasdaq-100 on Dec 21 mean for index fund and QQQ holders? [verb-only \u2014 no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/approval-manifest.json",
+      "sha256": "8bca8bb44eb9593b12528902761acc4bbe65915666d2f95db5414f0b7ce765c5"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/chart-review.json",
+      "sha256": "bf0cf924467e99de9c0f049510be49c9848d41820cf2805ed03fde4b348cfd7f"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "New first section of the existing guide, above 'After the IPO', after the intro",
+    "reason": "Readers hold a fixed index position; a finite 3-weight x price-move table shows the dollar exposure per $10,000 without needing inputs",
+    "readerInputs": [
+      "Share of portfolio in a Nasdaq-100 fund (assumed 0.5/1/2% ANT weight)"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The actual index weight is unpublished, so a finite assumed-weight table answers the question; a calculator would invite false precision. The compound-interest calculator is linked for growth math."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static table answers faster; nothing changes over time within the page"
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Index fund and QQQ holders and prospective ANT buyers cannot tell from the existing guide what the Dec 21 Nasdaq-100 entry means for a fund they already hold. The guide covers buying ANT directly and the post-IPO price, but has no index-inclusion content, and Nasdaq's release does not state the weight.",
+  "finding": "Nasdaq says Anthropic, PBC (ANT) joins the Nasdaq-100 before the open on Monday Dec 21, 2026 under the Fast Entry provision, so Nasdaq-100 funds will hold ANT automatically and a holder need not buy it separately. Nasdaq's release does not state the weight. Modeled at illustrative 0.5%, 1% and 2% weights, $10,000 in a Nasdaq-100 fund carries $50, $100 or $200 of ANT, and a 25% ANT move changes the fund value by $12.50, $25 or $50 (0.125%, 0.25%, 0.5% of the holding). Reuters reported via TheNextWeb on Dec 8 that officials from five US states asked Nasdaq and FTSE Russell to delay; the letters are not public and Reuters could not verify them; no delay has been announced as of Dec 8.",
+  "conditions": "Weights are illustrative assumptions, not Nasdaq data or an estimate. Fund-specific rules (tracking method, rebalance timing, fees) are not modeled. Dec 3 close of $121.04 is dated and not a current price. Nasdaq may change the schedule.",
+  "whatWouldChange": "Nasdaq publishing the actual ANT weight, a Nasdaq announcement that entry is delayed or altered, or a materially different ANT price before Dec 21 would change the dollar exposure figures.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/run-2026-12-08-xtrends/evidence/how-to-buy-anthropic-stock/cases.json",
+    "sha256": "3f43d14c49d3224d480dc3bf15c03ef9251a673e9cde230576f6be9343970ee4"
+  },
+  "caseDecisions": "None applied. The retrieved anonymized records concern small-business founder and medical-practice operations; none bears on index inclusion mechanics, so no client experience is claimed on this page.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/brief.txt",
+      "sha256": "c0e788b2f4fa4f1014ae890801bf254177fbb8bae1513631486d4312e3d44ea3"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/research/sources/nasdaq-pr-via-finviz.txt",
+      "sha256": "6696b00b6c2d998fdfd166ff95d6c21f3f1561186b67911857473b6fadd7c383"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/research/sources/cnbc-2026-12-03.txt",
+      "sha256": "4a1bcee334b6fdbfcf1e709baa0f26737e4a6df94039e67195724899b5b36844"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/research/sources/thenextweb-2026-12-08.txt",
+      "sha256": "cfa2219199d4c31a42efbbd701333deafafc8f89779239f0f3d58dd86b525ea5"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/research/coverage-lookup.txt",
+      "sha256": "585bf38203ec816991d0baecd9cda88237b38f6b07688a1e4b2ded70cd726a2d"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/research/keyword-volumes.json",
+      "sha256": "e9e54204c9297d37e9716bb5cb1cd743445f0ae14943b9bdc21bee6742c88c0b"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/evidence/how-to-buy-anthropic-stock/model.py",
+      "sha256": "2f8b41df69623ff592d7ba9b4b7a2b46a7ffd922ec4baf9dff289fea8a487b10"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/evidence/how-to-buy-anthropic-stock/model-output.json",
+      "sha256": "dab93430fff50407b93846cc3d0453c1e9d07e9e129402239f90225b180be27c"
+    }
+  ],
+  "method": "Modeled scenarios: exposure = $10,000 holding x assumed ANT weight (0.5%, 1%, 2%); impact = exposure x +/-25% ANT move; portfolio impact = weight x 25%. Price context from CNBC: IPO $83, open $111.50 on Nov 19, close $121.04 on Dec 3 (+45.8% vs IPO, +8.6% vs open).",
+  "units": "USD per $10,000 held in a Nasdaq-100 fund; percent of holding",
+  "limitations": "Illustrative weights only. Does not model fund tracking error, other index changes announced after close Dec 11, float adjustments, or fees. Not a forecast of ANT price or fund return, and not a product test.",
+  "counterexample": "Walk away from the extra analysis if you already hold ANT directly, or if you want zero single-stock exposure: a Nasdaq-100 fund will carry ANT from Dec 21 regardless, so a broad-market fund that excludes ANT or a different index would be the alternative. The recommendation also flips if Nasdaq publishes a weight far outside 0.5% to 2%.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/run-2026-12-08-xtrends/evidence/how-to-buy-anthropic-stock/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/evidence/how-to-buy-anthropic-stock/model.py",
+      "sha256": "2f8b41df69623ff592d7ba9b4b7a2b46a7ffd922ec4baf9dff289fea8a487b10"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/run-2026-12-08-xtrends/brief.txt",
+        "sha256": "c0e788b2f4fa4f1014ae890801bf254177fbb8bae1513631486d4312e3d44ea3"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/evidence/how-to-buy-anthropic-stock/model-output.json",
+      "sha256": "dab93430fff50407b93846cc3d0453c1e9d07e9e129402239f90225b180be27c"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Internal modeling at assumed index weights; no product test, no client record, no survey. Weights are assumptions, not Nasdaq data.",
+    "publicMethod": "Exposure = $10,000 x assumed weight; impact = exposure x 25% move; assumptions shown beside the table.",
+    "placement": "Section 1, directly above the scenario table"
+  },
+  "takeaway": {
+    "conclusion": "If you hold a Nasdaq-100 fund, you will own ANT from Dec 21 under Nasdaq's announced schedule without buying it; at assumed weights of 0.5% to 2% a 25% ANT move shifts a fund by 0.125% to 0.5%.",
+    "appliesTo": "Nasdaq-100 index fund and QQQ holders; direct ANT buyers should treat it as separate exposure",
+    "evidenceBasis": "Nasdaq release via GlobeNewswire, CNBC, Reuters via TheNextWeb, and our internal modeling at illustrative weights",
+    "condition": "Nasdaq publishes the actual weight or announces a delay"
+  },
+  "whatWeDid": "In our internal modeling, we ran three illustrative ANT weights against a $10,000 index holding.",
+  "usedInternalProof": true
+}

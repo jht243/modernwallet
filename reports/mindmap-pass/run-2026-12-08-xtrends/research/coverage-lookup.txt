@@ -1,0 +1,23 @@
+coverage_lookup: 1 candidate(s) vs 967 repo pages / 998 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1508 past-chart lines
+
+### /guides/how-to-buy-anthropic-stock/  — row - · create new content
+keyword: anthropic nasdaq-100 inclusion qqq index fund
+reader question (new page intent): What does Anthropic joining the Nasdaq-100 mean for index fund and QQQ holders?
+lookup terms: buy anthropic stock nasdaq v100 inclusion qqq index fund   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-to-buy-anthropic-stock  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.33 on buy anthropic stock]
+    title: How to Buy Anthropic Stock: IPO Status and Rules
+    desc:  Learn how to buy Anthropic stock, what the filed Form S-1 shows, how initial public offering allocations work, and what risks pre-IPO offerings carry.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-xtrends.md [table] | lookup: /guides/what-is-an-ipo contains 'nothing trades yet' about Anthropic (src/data/guides.ts:12857), an inherited contradiction of A1. | One-sentence targeted correction in /guides/what-is-an-ipo/ section 'How IPOs
+- 2026-11-30-musk-child-share.md [table] | Page (2026-10-19) uses the Oct 16 close ($146.03) as the latest price context and says Musk 'did not set up a claim website' with no mention that SpaceX tied the gift to Trump Accounts on Nov 25. Reader intent (buy SPC
+- 2026-11-30-musk-child-share.md [table] | Page says Musk did not confirm whether Trump Accounts would serve as the distribution vehicle (2026-10-19): accurate for Oct 19 but now incomplete, because SpaceX's Nov 25 release names them. | Keep the dated Oct 19 se
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: Warren Buffett's death was reported Dec 1, 2026 (NPR, Fortune, Washington Post) and readers search his 90/10 plan (SEMRUSH us 2026-12-03: 'buffett 90/10' 30/mo, 'buffett 90 10 portfolio' 20/
+- 2026-12-03-xtrends.md [exclusions] - Separate /guides/buffett-90-10-portfolio page: dropped, enrich-over-thin-new-page rule; the close page /guides/what-is-an-index-fund/ exists and 90/10 vs 60/40 is already /compare/60-40-vs-90-10-portfolio/ (linked, not
+- 2026-12-07-xtrends.md [table] | News-driven plus evergreen: Nasdaq and NYSE Arca opened overnight sessions at 9 p.m. ET Sunday Dec 6, 2026 (NYSE Arca extended-hours FAQ v5.0, Nasdaq 23/5 FAQ). SEMRUSH us 2026-12-07: 'overnight trading' 880/mo KD 58; 
+Commits naming the topic: none
+Same run overlap: none
+

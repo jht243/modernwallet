@@ -1,0 +1,14 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "writer-xtrends",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/guides/how-to-buy-anthropic-stock/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "xtrends-2026-12-08-modernwallet"
+}

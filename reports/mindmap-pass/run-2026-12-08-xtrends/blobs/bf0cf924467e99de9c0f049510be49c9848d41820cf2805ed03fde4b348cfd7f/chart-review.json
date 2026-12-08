@@ -1,0 +1,66 @@
+{
+  "jobId": "xtrends-2026-12-08-modernwallet",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "c8e7faff9b561868cd3b9f0b50a6247c5a60c19c76585cb0e56f8987364e574a",
+  "manifestFileSha256": "8bca8bb44eb9593b12528902761acc4bbe65915666d2f95db5414f0b7ce765c5",
+  "readinessSha256": "9583007b557fe01d8573e5aaf9316e51ea08f975ce4ffb4e1f2a1c38061a044c",
+  "verdict": "PASS",
+  "evidence": "Preflight (33 parts) delivered and check=delivery-complete-sources-current. Independently re-fetched live: CNBC Dec 3 (effective before open Mon Dec 21, Fast Entry, +8% close $121.04, >$800B tracking), TheNextWeb/Reuters Dec 8 (MA/NM/IL/WA treasurers + MD comptroller, NYC comptroller on FTSE letter; letters non-public, Reuters could not verify; FTSE Dec 11 close, Nasdaq Dec 21 open), Finviz/GlobeNewswire copy of Nasdaq release (Dec 21 effective, Fast Entry, results after close Dec 11, no weighting stated). Duplicate check: coverage_lookup shows exact slug /guides/how-to-buy-anthropic-stock (src/data/guides.ts:2751, updated 2026-11-25); no Nasdaq-100/QQQ content; enrich-not-new-page is correct, no collision with other routes. Disposition: single candidate, 1 action, exclusions (JPM $12.7B, SpaceX 7% drop, lock-up Dec 15, unfetched X post) correctly dropped. Evidence: model.py/model-output.json basis modeled, arithmetic correct ($10k x 0.5/1/2% = $50/$100/$200; +-25% = $12.50/$25/$50); labeled modeled, no TESTED (section G excludes financial services). Profile HIGH/YMYL investment: neutral framing required. 5-signal plan: P1 hook, top-half 180-240w table, walk-away, calculator /investing/compound-interest-calculator/ exists (spokes-investing.ts:14), Publisher's Take registration under both routes planned; internal link targets what-is-an-index-fund, concentrated-stock-position-risk, how-to-buy-spacex-stock exist in guides.ts. Downstream chart-obligations (answer in section 1, no Conclusion heading, 50-60 char title retained, date bump, sitemap lastmod, IndexNow after live 200, defended-pages check) covered by executionPlan; guardrails below carried to WRITE/AUDIT. No liabilityBlock, no duplicate-collision.",
+  "findings": [
+    {
+      "id": "CR1-weight-claim",
+      "severity": "advisory",
+      "summary": "Manifest answer says index funds 'will hold a small slice' while also admitting Nasdaq did not state weight; 'small' is unsupported (Nasdaq-100 is modified market-cap weighted and ANT weight depends on unpublished share count/float treatment).",
+      "fix": "WRITE must say weight is not stated in Nasdaq's release and will depend on the index methodology; present 0.5/1/2% only as illustrative assumptions, not an estimate; drop the word 'small'; note Nasdaq publishes weights near the effective date."
+    },
+    {
+      "id": "CR2-source-paraphrase",
+      "severity": "advisory",
+      "summary": "Saved source files are fetch-tool paraphrases, not verbatim text, and the nasdaq.com original was never retrieved (HTTP 503).",
+      "fix": "Reviewer re-fetched CNBC, TNW and Finviz copy live and confirmed each fact. WRITE should attribute Nasdaq facts to Nasdaq's release as reproduced by GlobeNewswire/CNBC, link CNBC for the Dec 21 date and $121.04, and not quote verbatim."
+    },
+    {
+      "id": "CR3-single-source-letter",
+      "severity": "advisory",
+      "summary": "State-officials delay request has a single reporting chain (Reuters via TheNextWeb); Reuters could not verify; no outcome known.",
+      "fix": "Attribute as 'Reuters reported, via TheNextWeb'; say letters are not public and unverified by Reuters; name the five offices; say no delay has been announced as of Dec 8; add date-stamp and 'check Nasdaq for updates'. Do not state officials' reasoning beyond the report. NYC comptroller signed only the FTSE Russell letter."
+    },
+    {
+      "id": "CR4-ymyl-neutrality",
+      "severity": "advisory",
+      "summary": "HIGH investment-claim page: modeled table must not read as advice or prediction.",
+      "fix": "Label table 'modeled, illustrative assumptions, not a forecast'; walk-away text (already hold ANT directly / want zero single-stock exposure); no buy/sell recommendation; update intro, FAQ and Our Takeaway for consistency; keep 'not a product test' attribution; avoid 'our testing'. Keep the Dec 3 $121.04 close dated; do not imply current price. Also reconcile inherited cardBlurb/intro that say shares closed below $83 on Nov 24 so they are not contradicted by the $121.04 Dec 3 close."
+    },
+    {
+      "id": "CR5-link-and-note-verification",
+      "severity": "mechanical",
+      "summary": "Publisher's Take not yet registered (no anthropic entry in reviewer-notes.ts); calculator link and internal targets must be re-verified at WRITE.",
+      "fix": "Register 2-sentence (>=18w, no em-dashes) note under /guides/how-to-buy-anthropic-stock/ and /how-to-buy-anthropic-stock/ via mindmap-tracks.py register-reviewer-note; link /investing/compound-interest-calculator/, /guides/what-is-an-index-fund/, /guides/concentrated-stock-position-risk/, /guides/how-to-buy-spacex-stock/; bump updated/dateModified; verify all with rendered audit."
+    },
+    {
+      "id": "CR6-serp-unread",
+      "severity": "advisory",
+      "summary": "SERP not read and no measured volume; question tag is verb-only.",
+      "fix": "Accepted for a fresh news enrichment (low volume does not veto). Keep honest 'estimate, not measured' labeling in any report; use the keyword-ladder fallback note."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "Action A1 places a first-section index-inclusion block with Dec 21 effective date, Fast Entry, index-holder vs direct-buyer consequences; all three facts independently confirmed against CNBC and Nasdaq release copy."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Letter narrowed to attributed Reuters-via-TNW report; five offices match source (4 treasurers + MD comptroller); non-public/unverified caveat and no-outcome requirement recorded; see CR3."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "Model arithmetic verified; modeled label, walk-away, calculator link (route exists), Publisher's Take dual registration planned; no fabricated tests; neutrality guardrail CR4."
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+[keyword_data] volume: using semrush (quality order semrush > dataforseo)
+[keyword_data] semrush returned volume for 0/4 phrases
+[keyword_data] No tool volume for 4 phrases — autocomplete band (source=estimate, NOT measured)
+[keyword_data] Autocomplete: 2/4 rows corroborated live

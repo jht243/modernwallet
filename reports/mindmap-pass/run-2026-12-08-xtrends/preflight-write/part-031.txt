@@ -1,0 +1,53 @@
+2-08.txt",
+      "sha256": "cfa2219199d4c31a42efbbd701333deafafc8f89779239f0f3d58dd86b525ea5",
+      "checkedAt": "2026-12-08T16:53:08.012726+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/research/sources/thenextweb-2026-12-08.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/585bf38203ec816991d0baecd9cda88237b38f6b07688a1e4b2ded70cd726a2d/coverage-lookup.txt",
+      "sha256": "585bf38203ec816991d0baecd9cda88237b38f6b07688a1e4b2ded70cd726a2d",
+      "checkedAt": "2026-12-08T16:53:08.012726+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/e9e54204c9297d37e9716bb5cb1cd743445f0ae14943b9bdc21bee6742c88c0b/keyword-volumes.json",
+      "sha256": "e9e54204c9297d37e9716bb5cb1cd743445f0ae14943b9bdc21bee6742c88c0b",
+      "checkedAt": "2026-12-08T16:53:08.012726+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/2f8b41df69623ff592d7ba9b4b7a2b46a7ffd922ec4baf9dff289fea8a487b10/model.py",
+      "sha256": "2f8b41df69623ff592d7ba9b4b7a2b46a7ffd922ec4baf9dff289fea8a487b10",
+      "checkedAt": "2026-12-08T16:53:08.012726+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/evidence/how-to-buy-anthropic-stock/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-08-xtrends/blobs/dab93430fff50407b93846cc3d0453c1e9d07e9e129402239f90225b180be27c/model-output.json",
+      "sha256": "dab93430fff50407b93846cc3d0453c1e9d07e9e129402239f90225b180be27c",
+      "checkedAt": "2026-12-08T16:53:08.012726+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-08-xtrends/evidence/how-to-buy-anthropic-stock/model-output.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/run-2026-12-08-xtrends/write-handoff.json",
+    "sha256": "45ccc68752bd55f881861fc4478ffd47238900f2bf9097d7687556477401e12e"
+  }
+}
+

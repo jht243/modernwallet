@@ -465,7 +465,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 8, 2026",
     note: "The $0 contract fee applies to online orders, so a broker-assisted trade at $19.95 plus $0.50 a contract can wipe out months of savings, and bond trades carry a markup rather than a fee. Skip Firstrade when you want banking and investing under one login.",
   },
-
+  "/guides/how-to-buy-anthropic-stock/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 8, 2026",
+    note: "The trap with an index entry is assuming you will own a meaningful slice of Anthropic, when Nasdaq has not published the weight and your fund's own rules decide the timing. Walk away from adding more ANT on the strength of the Dec 21 date alone if you already hold a Nasdaq-100 fund.",
+  },
+  "/how-to-buy-anthropic-stock/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 8, 2026",
+    note: "The trap with an index entry is assuming you will own a meaningful slice of Anthropic, when Nasdaq has not published the weight and your fund's own rules decide the timing. Walk away from adding more ANT on the strength of the Dec 21 date alone if you already hold a Nasdaq-100 fund.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

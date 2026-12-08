@@ -1,0 +1,6 @@
+URL: https://finviz.com/news/430081/anthropic-pbc-to-join-the-nasdaq-100-index-inclusion-to-coincide-with-annual-december-reconstitution (GlobeNewswire copy of Nasdaq release; nasdaq.com original returned HTTP 503 twice)
+Retrieved: 2026-12-08T16:50:23Z  (fetch-tool paraphrase, NOT verbatim; tool declined verbatim reproduction)
+- Release dated Dec 3, 2026. Anthropic, PBC (Nasdaq: ANT) joins Nasdaq-100 per annual December reconstitution, effective before market open Monday Dec 21, 2026.
+- Implemented under Nasdaq-100 Methodology Fast Entry provisions ("accelerated inclusion process for newly listed companies that satisfy the applicable eligibility requirements").
+- Full reconstitution results (other additions/removals) announced after close Friday Dec 11, 2026.
+- Release does not state weighting.
