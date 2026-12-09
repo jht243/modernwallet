@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-08T16:07:40.996Z",
+  "generated": "2026-12-09T16:09:13.829Z",
   "rows": [
     {
       "vertical": "dataannotation-alternatives",
@@ -14,21 +14,10 @@
       "vertical": "ai-investing-apps",
       "label": "AI investing apps",
       "roundupSlug": "best-ai-investing-apps",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 15,
-      "listed": 14,
-      "missing": [
-        {
-          "domain": "ainvest.com",
-          "name": "AI Investing App: Trade Stocks With AI Analysis",
-          "site_url": "https://ainvest.com",
-          "one_liner": "Get AI-powered stock analysis, real-time market news & predictive tools for smarter trades. Follow expert picks, track trends & achieve goals.",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 15,
-          "primary_email": null
-        }
-      ]
+      "listed": 15,
+      "missing": []
     },
     {
       "vertical": "ai-trading-bots",
@@ -89,23 +78,13 @@
       "label": "money market accounts",
       "roundupSlug": "best-money-market-accounts",
       "route": "ENRICH",
-      "qualified": 15,
+      "qualified": 14,
       "listed": 12,
       "missing": [
         {
           "domain": "53.com",
           "name": "53.com",
           "site_url": "https://53.com",
-          "one_liner": "",
-          "site_kind": "vendor",
-          "has_pricing": false,
-          "serp_rank": 2,
-          "primary_email": null
-        },
-        {
-          "domain": "onlinebanking.53.com",
-          "name": "onlinebanking.53.com",
-          "site_url": "https://onlinebanking.53.com",
           "one_liner": "",
           "site_kind": "vendor",
           "has_pricing": false,
@@ -137,21 +116,10 @@
       "vertical": "401k-providers-for-small-business",
       "label": "401(k) providers",
       "roundupSlug": "best-401k-providers-for-small-business",
-      "route": "ENRICH",
-      "qualified": 20,
+      "route": "ACCRUE",
+      "qualified": 19,
       "listed": 19,
-      "missing": [
-        {
-          "domain": "tidecreek-fg.com",
-          "name": "Retirement Plans for Small Businesses: What to Ask Before ...",
-          "site_url": "https://tidecreek-fg.com",
-          "one_liner": "Jun 2, 2026 — Let's review four important questions that are worth asking before you start shopping for retirement plans for small businesses.",
-          "site_kind": "vendor",
-          "has_pricing": false,
-          "serp_rank": 4,
-          "primary_email": "info@tidecreek-fg.com"
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "net-worth-tracker",
@@ -220,21 +188,10 @@
       "vertical": "brokerage-accounts-for-interest-on-cash",
       "label": "brokerage accounts",
       "roundupSlug": "best-brokerage-accounts-for-interest-on-cash",
-      "route": "ENRICH",
-      "qualified": 6,
+      "route": "ACCRUE",
+      "qualified": 5,
       "listed": 5,
-      "missing": [
-        {
-          "domain": "folioclient.com",
-          "name": "Cash Investment Center : Rates and Tiers",
-          "site_url": "https://folioclient.com",
-          "one_liner": "Cash Sweep Program pays interest at specific rates based on the tiers below, As of September 23, 2026 Tier Rate APY $0–$24,999 0.39% 0.39% $25,000–$74,999 0.39 ...",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 2,
-          "primary_email": "gs-custodysolutions@gs.com"
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "high-yield-savings-accounts",
@@ -268,19 +225,9 @@
       "label": "custodial Roth IRA providers",
       "roundupSlug": "best-custodial-roth-ira-providers",
       "route": "ENRICH",
-      "qualified": 5,
+      "qualified": 4,
       "listed": 3,
       "missing": [
-        {
-          "domain": "perstirling.com",
-          "name": "The Benefits of Custodial Roth IRAs: Setting Your Children ...",
-          "site_url": "https://perstirling.com",
-          "one_liner": "Jun 5, 2024 — A Custodial Roth IRA is a retirement account opened for a minor, managed by a custodian (typically a parent or guardian) until the child ...",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 6,
-          "primary_email": "info@perstirling.com"
-        },
         {
           "domain": "tiaa.org",
           "name": "How a Roth IRA can give your adult children and ...",
@@ -308,7 +255,7 @@
       "roundupSlug": "personal-loan-rates-by-lender",
       "route": "ENRICH",
       "qualified": 22,
-      "listed": 20,
+      "listed": 21,
       "missing": [
         {
           "domain": "canvas.org",
@@ -318,16 +265,6 @@
           "site_kind": "unknown",
           "has_pricing": false,
           "serp_rank": 1,
-          "primary_email": null
-        },
-        {
-          "domain": "mobiloans.com",
-          "name": "Mobiloans Credit: New Twist on Emergency Cash Loans",
-          "site_url": "https://mobiloans.com",
-          "one_liner": "Mobiloans is the new, more flexible way to borrow emergency cash. With flexible payment options and no hidden fees, use it to avoid costly bank overdraft ...",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 9,
           "primary_email": null
         }
       ]
@@ -419,21 +356,10 @@
       "vertical": "invoice-factoring-companies",
       "label": "invoice factoring companies",
       "roundupSlug": "best-invoice-factoring-companies",
-      "route": "ENRICH",
-      "qualified": 34,
-      "listed": 33,
-      "missing": [
-        {
-          "domain": "invio.one",
-          "name": "Invio",
-          "site_url": "https://www.invio.one",
-          "one_liner": "Show HN: Invio – A browser-local invoice generator with zero server uploads",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": null,
-          "primary_email": "support@invio.one"
-        }
-      ]
+      "route": "ACCRUE",
+      "qualified": 32,
+      "listed": 32,
+      "missing": []
     },
     {
       "vertical": "business-line-of-credit-rates-by-lender",
@@ -467,8 +393,8 @@
       "label": "business bank accounts",
       "roundupSlug": "best-business-bank-accounts",
       "route": "ACCRUE",
-      "qualified": 19,
-      "listed": 19,
+      "qualified": 18,
+      "listed": 18,
       "missing": []
     },
     {
@@ -485,8 +411,8 @@
       "label": "accounting software for freelancers",
       "roundupSlug": "best-accounting-software-for-freelancers",
       "route": "ACCRUE",
-      "qualified": 22,
-      "listed": 22,
+      "qualified": 21,
+      "listed": 21,
       "missing": []
     },
     {
@@ -503,18 +429,18 @@
       "label": "bookkeeping services for small businesses",
       "roundupSlug": "best-bookkeeping-services-for-small-businesses",
       "route": "ENRICH",
-      "qualified": 31,
-      "listed": 30,
+      "qualified": 32,
+      "listed": 31,
       "missing": [
         {
-          "domain": "blockadvisors.com",
-          "name": "blockadvisors.com",
-          "site_url": "https://blockadvisors.com",
-          "one_liner": "",
+          "domain": "ledgerdove.pages.dev",
+          "name": "Ledgerdove",
+          "site_url": "https://ledgerdove.pages.dev/",
+          "one_liner": "Show HN: Ledgerdove – Schedule C bookkeeping that runs in the browser",
           "site_kind": "vendor",
-          "has_pricing": false,
-          "serp_rank": 3,
-          "primary_email": null
+          "has_pricing": true,
+          "serp_rank": null,
+          "primary_email": "money-maker7826@agentmail.to"
         }
       ]
     },
@@ -540,21 +466,10 @@
       "vertical": "california-independent-insurance-agencies",
       "label": "independent insurance agencies in California",
       "roundupSlug": "best-independent-insurance-agencies-in-california",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 18,
-      "listed": 17,
-      "missing": [
-        {
-          "domain": "blackwellins.com",
-          "name": "Insurance Agency in California",
-          "site_url": "https://blackwellins.com",
-          "one_liner": "Mar 3, 2025 — There are many insurance agencies to work with, but not many are as professional, patient and helpful as Blackwell. Read more",
-          "site_kind": "vendor",
-          "has_pricing": false,
-          "serp_rank": 2,
-          "primary_email": "insure@blackwellins.com"
-        }
-      ]
+      "listed": 18,
+      "missing": []
     },
     {
       "vertical": "massachusetts-restaurant-hr-services",

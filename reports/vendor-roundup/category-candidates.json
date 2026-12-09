@@ -1,31 +1,29 @@
 {
   "site": "themodernwallet.com",
   "cut_as_other_category": {
-    "solo 401k": [
-      "sensefinancial.com"
-    ],
-    "bookkeeping-services": [
-      "bench.co"
-    ],
     "unlabelled": [
-      "farther.com",
-      "stoke.money",
+      "folioclient.com",
+      "onlinebanking.53.com",
+      "perstirling.com",
+      "radarbg.com",
+      "tidecreek-fg.com",
       "zenbusiness.com"
     ],
     "attorney/estate-planning-services": [
       "daviswillsandtrusts.com"
     ],
     "invoicing-apps-for-freelancers": [
-      "invoicingpro.org"
+      "invoicingpro.org",
+      "wefthours.com"
+    ],
+    "invoicing-apps": [
+      "invio.one"
     ],
     "life insurance": [
       "ethos.com"
     ],
     "home-equity/reverse-mortgage alternatives": [
       "truehold.com"
-    ],
-    "budgeting-apps": [
-      "maali.app"
     ],
     "credit repair": [
       "asapcreditrepairusa.com"

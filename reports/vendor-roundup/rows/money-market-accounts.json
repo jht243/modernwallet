@@ -1,10 +1,4 @@
-{
-  "slug": "best-money-market-accounts",
-  "rows": [],
-  "cut": [
-    {
-      "domain": "onlinebanking.53.com",
-      "why": "category 4 \u2014 Fifth Third online-banking login subdomain of 53.com, not a separate product"
-    }
-  ]
-}
+{"slug":"best-money-market-accounts","rows":[
+{"name":"Fifth Third Bank","domain":"53.com","url":"https://www.53.com/content/fifth-third/en/personal-banking/bank/savings/money-market.html","values":["Not published (relationship rate with Fifth Third checking)","$20, waived with checking, $5,000 average balance or military banking","Not published","Yes, states FDIC-insured","Not published"]},
+{"name":"BMO","domain":"bmo.com","url":"https://www.bmo.com/en-us/main/personal/savings-and-cds/money-markets/","values":["Not published","$10, waived with $5,000 minimum daily balance (Growth Money Market)","$5,000 daily balance waives the fee","Not published","Not published"]}
+],"cut":[]}

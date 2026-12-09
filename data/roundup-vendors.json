@@ -1036,6 +1036,32 @@
       "Not published"
      ],
      "added": "2026-11-09"
+    },
+    {
+     "name": "Fifth Third Bank",
+     "domain": "53.com",
+     "url": "https://www.53.com/content/fifth-third/en/personal-banking/bank/savings/money-market.html",
+     "values": [
+      "Not published (relationship rate with Fifth Third checking)",
+      "$20, waived with checking, $5,000 average balance or military banking",
+      "Not published",
+      "Yes, states FDIC-insured",
+      "Not published"
+     ],
+     "added": "2026-12-09"
+    },
+    {
+     "name": "BMO",
+     "domain": "bmo.com",
+     "url": "https://www.bmo.com/en-us/main/personal/savings-and-cds/money-markets/",
+     "values": [
+      "Not published",
+      "$10, waived with $5,000 minimum daily balance (Growth Money Market)",
+      "$5,000 daily balance waives the fee",
+      "Not published",
+      "Not published"
+     ],
+     "added": "2026-12-09"
     }
    ]
   },
@@ -3426,6 +3452,19 @@
       "As soon as next business day after approval"
      ],
      "added": "2026-12-08"
+    },
+    {
+     "name": "Canvas Credit Union",
+     "domain": "canvas.org",
+     "url": "https://www.canvas.org/personal/loans",
+     "values": [
+      "Colorado credit union members; membership required",
+      "$500 to $15,000",
+      "Best rate 9.99% APR as of Dec 2026",
+      "Not published",
+      "Not published"
+     ],
+     "added": "2026-12-09"
     }
    ]
   },
@@ -3604,6 +3643,19 @@
       "No credit check to apply"
      ],
      "added": "2026-11-24"
+    },
+    {
+     "name": "First Financial Bank Secured Visa Platinum",
+     "domain": "bankatfirst.com",
+     "url": "https://www.bankatfirst.com/personal/borrow/credit-cards.html",
+     "values": [
+      "$300 to $2,500, held in a Secured Savings account",
+      "Not published",
+      "Not published",
+      "$0",
+      "Not published (subject to credit review and approval)"
+     ],
+     "added": "2026-12-09"
     }
    ]
   },

@@ -570,6 +570,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 9, 2026",
     note: "Allowances are gone from the form, and the trap is guessing at withholding the old way and finding out at tax time. Walk away from hand math if you hold more than one job, and use the IRS estimator before you hand payroll a new form.",
   },
+  "/roundup/best-money-market-accounts/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "A money market account earns its place only when the balance stays above the fee waiver line, so check the minimum before the headline rate. Walk away from any account whose monthly fee would outrun a year of interest on the balance you will really hold.",
+  },
+  "/roundup/best-secured-credit-cards/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "A secured card is a deposit you cannot touch, so pick the line you can leave untouched for a full year rather than the biggest one offered. Walk away from any card whose annual fee or reporting gaps would cost more than the credit history it builds.",
+  },
 
 };
 
