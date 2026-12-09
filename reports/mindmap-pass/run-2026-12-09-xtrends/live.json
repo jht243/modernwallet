@@ -1,0 +1,17 @@
+{
+  "status": "all-live",
+  "attempts": 14,
+  "verifiedCount": 1,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/guides/401k-alternative-investments-dol-rule/",
+      "finalUrl": "https://www.themodernwallet.com/guides/401k-alternative-investments-dol-rule/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/401k-alternative-investments-dol-rule/"
+    }
+  ]
+}
