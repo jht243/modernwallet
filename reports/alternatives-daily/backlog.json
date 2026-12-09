@@ -10032,10 +10032,22 @@
           "at": "2026-12-09T17:02:17+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-09T17:07:54+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-09T16:57:37+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-09T17:07:54+00:00",
       "precheck": {
         "checkedAt": "2026-12-09T16:38:45+00:00",
         "checkedUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
@@ -10073,7 +10085,12 @@
           }
         ],
         "recordedAt": "2026-12-09T17:02:17+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/marcus-by-goldman-sachs/",
+      "commit": "b8ffab87",
+      "indexnow": "ok 200",
+      "seoUpgraded": "2026-12-09",
+      "bodyWords": 1787
     },
     {
       "vendor": "Axos Bank",
@@ -10565,10 +10582,22 @@
           "at": "2026-12-09T17:02:17+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-09T17:07:54+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-09T16:57:37+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-09T17:07:54+00:00",
       "precheck": {
         "checkedAt": "2026-12-09T16:38:45+00:00",
         "checkedUrl": "https://www.moomoo.com/us",
@@ -10613,7 +10642,12 @@
           }
         ],
         "recordedAt": "2026-12-09T17:02:17+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/moomoo/",
+      "commit": "b8ffab87",
+      "indexnow": "ok 200",
+      "seoUpgraded": "2026-12-09",
+      "bodyWords": 1579
     },
     {
       "vendor": "Taptap Send",
@@ -11045,10 +11079,22 @@
           "at": "2026-12-09T17:02:17+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-09T17:07:54+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-09T16:57:37+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-09T17:07:54+00:00",
       "precheck": {
         "checkedAt": "2026-12-09T16:38:45+00:00",
         "checkedUrl": "https://www.patriotsoftware.com/payroll/pricing/",
@@ -11086,7 +11132,12 @@
           }
         ],
         "recordedAt": "2026-12-09T17:02:17+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/patriot-software/",
+      "commit": "b8ffab87",
+      "indexnow": "ok 200",
+      "seoUpgraded": "2026-12-09",
+      "bodyWords": 1669
     }
   ]
 }
