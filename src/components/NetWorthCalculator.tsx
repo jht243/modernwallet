@@ -112,6 +112,11 @@ export default function NetWorthCalculator({ initialData, heading, subheading }:
                 <Stat label="Liquid net worth" value={fmtUSD(r.liquidNetWorth)} />
                 <Stat label="Debt-to-asset" value={fmtPct(r.debtToAssetPct, 1)} />
               </div>
+              <p style={S.statNote} data-testid="net-worth-stat-note">
+                Liquid net worth is cash plus investments minus all your debts, so retirement accounts, your home, vehicles and other assets are not counted. Debt-to-asset is your total debts divided by your total assets.
+                {(r.netWorth ?? 0) < 0 && " A negative net worth means your debts are larger than what you own today, and it changes as you pay down debt and build assets."}{" "}
+                See the <a href="/net-worth/liquid-net-worth-calculator/">liquid net worth calculator</a> for the liquid figure on its own.
+              </p>
             </>
           )}
 
@@ -216,6 +221,7 @@ const S: Record<string, React.CSSProperties> = {
   goodNote: { fontSize: "0.88rem", color: "#1f5d3f", background: "#E8F6EF", border: "1px solid #C5E6D6", borderRadius: 8, padding: "10px 12px", lineHeight: 1.5 },
   warnNote: { fontSize: "0.88rem", color: "#7a5b1e", background: "#FBF4E4", border: "1px solid #F0DEB4", borderRadius: 8, padding: "10px 12px", lineHeight: 1.5 },
   exMortgage: { display: "flex", flexDirection: "column", gap: 2, padding: "8px 10px", background: "#F1F8F5", border: "1px solid #DCECE6", borderRadius: 8 },
+  statNote: { fontSize: "0.82rem", color: "#555", lineHeight: 1.5, margin: 0 },
   exNote: { fontSize: "0.76rem", color: "#666", marginTop: 2 },
   benchSrc: { fontSize: "0.74rem", color: "#888", marginTop: 6 },
   bdTitle: { fontSize: "0.78rem", fontWeight: 700, color: "#2A6A58", textTransform: "uppercase", letterSpacing: "0.04em", marginBottom: 6 },

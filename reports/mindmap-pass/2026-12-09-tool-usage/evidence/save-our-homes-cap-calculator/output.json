@@ -1,0 +1,351 @@
+{
+  "assumptions": {
+    "sources": [
+      "Fla. Stat. 193.155 (2026), http://www.leg.state.fl.us/statutes/index.cfm?App_mode=Display_Statute&URL=0100-0199/0193/Sections/0193.155.html",
+      "Florida DOR Save Our Homes table (revised January 2026), https://floridarevenue.com/property/Documents/SaveOurHomes.pdf"
+    ],
+    "example": {
+      "assessed": 250000.0,
+      "just": 400000.0,
+      "growth": 0.06,
+      "years": 5,
+      "mills": 17.0
+    },
+    "capCeilingPct": 3.0,
+    "dor2026CapPct": 2.7,
+    "portabilityLimit": 500000,
+    "notModeled": "exemptions, improvements, calamity rules, joint-owner and spouse rules, millage changes, the 2027 cap (unknown until calendar-2026 CPI is reported)"
+  },
+  "scenarios": [
+    {
+      "name": "3.0% cap (statutory maximum)",
+      "capPct": 3.0,
+      "rows": [
+        {
+          "year": 0,
+          "just": 400000.0,
+          "assessed": 250000.0,
+          "gap": 150000.0,
+          "taxSaved": 2550.0
+        },
+        {
+          "year": 1,
+          "just": 424000.0,
+          "assessed": 257500.0,
+          "gap": 166500.0,
+          "taxSaved": 2830.5
+        },
+        {
+          "year": 2,
+          "just": 449440.0,
+          "assessed": 265225.0,
+          "gap": 184215.0,
+          "taxSaved": 3131.66
+        },
+        {
+          "year": 3,
+          "just": 476406.4,
+          "assessed": 273181.75,
+          "gap": 203224.65,
+          "taxSaved": 3454.82
+        },
+        {
+          "year": 4,
+          "just": 504990.78,
+          "assessed": 281377.2,
+          "gap": 223613.58,
+          "taxSaved": 3801.43
+        },
+        {
+          "year": 5,
+          "just": 535290.23,
+          "assessed": 289818.52,
+          "gap": 245471.71,
+          "taxSaved": 4173.02
+        }
+      ],
+      "finalAssessed": 289818.52,
+      "finalJust": 535290.23,
+      "finalGap": 245471.71,
+      "finalTaxSaved": 4173.02,
+      "cumulativeTaxSaved": 17391.42
+    },
+    {
+      "name": "2.7% cap (2026 DOR table)",
+      "capPct": 2.7,
+      "rows": [
+        {
+          "year": 0,
+          "just": 400000.0,
+          "assessed": 250000.0,
+          "gap": 150000.0,
+          "taxSaved": 2550.0
+        },
+        {
+          "year": 1,
+          "just": 424000.0,
+          "assessed": 256750.0,
+          "gap": 167250.0,
+          "taxSaved": 2843.25
+        },
+        {
+          "year": 2,
+          "just": 449440.0,
+          "assessed": 263682.25,
+          "gap": 185757.75,
+          "taxSaved": 3157.88
+        },
+        {
+          "year": 3,
+          "just": 476406.4,
+          "assessed": 270801.67,
+          "gap": 205604.73,
+          "taxSaved": 3495.28
+        },
+        {
+          "year": 4,
+          "just": 504990.78,
+          "assessed": 278113.32,
+          "gap": 226877.47,
+          "taxSaved": 3856.92
+        },
+        {
+          "year": 5,
+          "just": 535290.23,
+          "assessed": 285622.38,
+          "gap": 249667.86,
+          "taxSaved": 4244.35
+        }
+      ],
+      "finalAssessed": 285622.38,
+      "finalJust": 535290.23,
+      "finalGap": 249667.86,
+      "finalTaxSaved": 4244.35,
+      "cumulativeTaxSaved": 17597.68
+    },
+    {
+      "name": "1.5% cap (illustrative low CPI)",
+      "capPct": 1.5,
+      "rows": [
+        {
+          "year": 0,
+          "just": 400000.0,
+          "assessed": 250000.0,
+          "gap": 150000.0,
+          "taxSaved": 2550.0
+        },
+        {
+          "year": 1,
+          "just": 424000.0,
+          "assessed": 253750.0,
+          "gap": 170250.0,
+          "taxSaved": 2894.25
+        },
+        {
+          "year": 2,
+          "just": 449440.0,
+          "assessed": 257556.25,
+          "gap": 191883.75,
+          "taxSaved": 3262.02
+        },
+        {
+          "year": 3,
+          "just": 476406.4,
+          "assessed": 261419.59,
+          "gap": 214986.81,
+          "taxSaved": 3654.78
+        },
+        {
+          "year": 4,
+          "just": 504990.78,
+          "assessed": 265340.89,
+          "gap": 239649.9,
+          "taxSaved": 4074.05
+        },
+        {
+          "year": 5,
+          "just": 535290.23,
+          "assessed": 269321.0,
+          "gap": 265969.23,
+          "taxSaved": 4521.48
+        }
+      ],
+      "finalAssessed": 269321.0,
+      "finalJust": 535290.23,
+      "finalGap": 265969.23,
+      "finalTaxSaved": 4521.48,
+      "cumulativeTaxSaved": 18406.57
+    }
+  ],
+  "counterexamples": [
+    {
+      "name": "Flat market: just value stays $300,000, assessed $250,000, 3% cap",
+      "catchUpYear": 7,
+      "rows": [
+        {
+          "year": 0,
+          "just": 300000.0,
+          "assessed": 250000.0,
+          "gap": 50000.0,
+          "taxSaved": 850.0
+        },
+        {
+          "year": 1,
+          "just": 300000.0,
+          "assessed": 257500.0,
+          "gap": 42500.0,
+          "taxSaved": 722.5
+        },
+        {
+          "year": 2,
+          "just": 300000.0,
+          "assessed": 265225.0,
+          "gap": 34775.0,
+          "taxSaved": 591.17
+        },
+        {
+          "year": 3,
+          "just": 300000.0,
+          "assessed": 273181.75,
+          "gap": 26818.25,
+          "taxSaved": 455.91
+        },
+        {
+          "year": 4,
+          "just": 300000.0,
+          "assessed": 281377.2,
+          "gap": 18622.8,
+          "taxSaved": 316.59
+        },
+        {
+          "year": 5,
+          "just": 300000.0,
+          "assessed": 289818.52,
+          "gap": 10181.48,
+          "taxSaved": 173.09
+        },
+        {
+          "year": 6,
+          "just": 300000.0,
+          "assessed": 298513.07,
+          "gap": 1486.93,
+          "taxSaved": 25.28
+        },
+        {
+          "year": 7,
+          "just": 300000.0,
+          "assessed": 300000.0,
+          "gap": 0.0,
+          "taxSaved": 0.0
+        },
+        {
+          "year": 8,
+          "just": 300000.0,
+          "assessed": 300000.0,
+          "gap": 0.0,
+          "taxSaved": 0.0
+        },
+        {
+          "year": 9,
+          "just": 300000.0,
+          "assessed": 300000.0,
+          "gap": 0.0,
+          "taxSaved": 0.0
+        },
+        {
+          "year": 10,
+          "just": 300000.0,
+          "assessed": 300000.0,
+          "gap": 0.0,
+          "taxSaved": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Assessed above just value is lowered to just value (193.155(2))",
+      "rows": [
+        {
+          "year": 0,
+          "just": 200000.0,
+          "assessed": 200000.0,
+          "gap": 0.0,
+          "taxSaved": 0.0
+        },
+        {
+          "year": 1,
+          "just": 200000.0,
+          "assessed": 200000.0,
+          "gap": 0.0,
+          "taxSaved": 0.0
+        },
+        {
+          "year": 2,
+          "just": 200000.0,
+          "assessed": 200000.0,
+          "gap": 0.0,
+          "taxSaved": 0.0
+        },
+        {
+          "year": 3,
+          "just": 200000.0,
+          "assessed": 200000.0,
+          "gap": 0.0,
+          "taxSaved": 0.0
+        }
+      ]
+    },
+    {
+      "name": "Sale or other change of ownership resets assessment to just value (193.155(3)); no portability: new assessed = new just",
+      "exampleNewJust": 750000,
+      "newAssessedWithoutPortability": 750000
+    }
+  ],
+  "portability": [
+    {
+      "name": "Move up: prior just 600,000 / assessed 300,000 to a 750,000 home",
+      "priorJust": 600000,
+      "priorAssessed": 300000,
+      "newJust": 750000,
+      "newAssessed": 450000,
+      "carried": 300000,
+      "limitBinds": false
+    },
+    {
+      "name": "Move down: prior just 600,000 / assessed 300,000 to a 450,000 home",
+      "priorJust": 600000,
+      "priorAssessed": 300000,
+      "newJust": 450000,
+      "newAssessed": 225000.0,
+      "carried": 225000.0,
+      "limitBinds": false
+    },
+    {
+      "name": "Limit binds going up: prior just 2,000,000 / assessed 500,000 to a 2,500,000 home",
+      "priorJust": 2000000,
+      "priorAssessed": 500000,
+      "newJust": 2500000,
+      "newAssessed": 2000000,
+      "carried": 500000,
+      "limitBinds": true
+    },
+    {
+      "name": "Limit binds going down: prior just 4,000,000 / assessed 500,000 to a 3,900,000 home",
+      "priorJust": 4000000,
+      "priorAssessed": 500000,
+      "newJust": 3900000,
+      "newAssessed": 3400000,
+      "carried": 500000,
+      "limitBinds": true
+    },
+    {
+      "name": "After year 5 at 2.7%: move to a 750,000 home",
+      "priorJust": 535290.23,
+      "priorAssessed": 285622.38,
+      "newJust": 750000,
+      "newAssessed": 500332.15,
+      "carried": 249667.85,
+      "limitBinds": false,
+      "yearlyTaxAt17Mills": 4244.35
+    }
+  ]
+}

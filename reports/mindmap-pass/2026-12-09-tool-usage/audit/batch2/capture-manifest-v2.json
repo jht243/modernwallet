@@ -1,0 +1,38 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write-tu-b1-20261209",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/net-worth/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/florida-amendment-3-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/self-employment-tax/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/property-tax-appeal/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/home-office-deduction/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "2026-12-09-tool-usage"
+}

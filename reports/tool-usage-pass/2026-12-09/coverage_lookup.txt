@@ -1,0 +1,44 @@
+coverage_lookup: 2 candidate(s) vs 976 repo pages / 1008 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1548 past-chart lines
+
+### /save-our-homes-cap-calculator  — row A5 · create new content
+keyword: save our homes cap calculator
+reader question (new page intent): What will my assessed value do each year under the Save Our Homes cap, and what happens if I move? [verb-only - no PAA, no completions; persona job from florida-amendment-3-calculator, autocomplete corroborated on 'save our homes calculator']
+lookup terms: save home cap   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/fixed-vs-arm-mortgage  [in sitemap · src/data/comparisons.ts · topic match 0.67 on save home]
+    title: Fixed vs ARM Mortgage: Which Rate Will Save You More?
+    desc:  Fixed vs ARM mortgage compared: rate stability, initial rates, long-term cost, and which loan type saves more for your situation.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-05-xtrends.md [table] | No page on the site answers FHA loan limits. Lens 1 direct intent plus news-driven (HUD no. 26-103, Dec 4, 2026). Cluster: fha loan limits 2027 / fha loan limit by county / does fha loan limit include ufmip (autocomple
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/home-equity-loan-vs-personal-loan and /compare/heloc-vs-home-equity-loan are comparisons; /heloc-calculator/ models a variable line of credit (draw/repay), not a fixed-rat
+- 2026-12-09-autocomplete.md [table] | Lens 1 direct intent. 'hsa calculator' est. 50-500/mo (autocomplete estimate, NOT measured; no SEMRUSH/DataForSEO key in this run); 174 completions: hsa tax savings calculator (2025, 2026), hsa contribution calculator,
+- 2026-12-09-tool-usage.md [table] | Seed florida-amendment-3-calculator (31 people, 32 uses, 84 views; persona 58-year-old Florida retiree, $60,000 mobile home, 17.2 mills; walked with no friction). After 'what will Amendment 3 save me' her next job is '
+- 2026-12-09-tool-usage.md [table] | Inbound links to the Save Our Homes calculator are missing (new route A5). | Add 'What will the Save Our Homes cap do to your assessed value?' to the florida-amendment-3-calculator cross-link list (src/data/cross-links
+- 2026-12-09-tool-usage.md [exclusions] - Any statement of the 2027 Save Our Homes cap as a number: excluded; it depends on calendar-2026 CPI that BLS publishes in January 2027, so the tool takes it as a reader input.
+Commits naming the topic: none
+Same run overlap: none
+
+### /home-office-deduction-calculator  — row A6 · create new content
+keyword: home office deduction calculator
+reader question (new page intent): How much can I deduct for my home office, simplified or actual method? [verb-only - no PAA, no completions; persona job from self-employment-tax, autocomplete corroborated on 'home office deduction calculator']
+lookup terms: home office deduction   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/home-office-deduction  [in sitemap · src/data/guides-self-employed.ts · topic match 1.0 on home office deduction]
+    title: Home Office Deduction: Rules, Methods, and Myths
+    desc:  The home office deduction explained: the exclusive-use test, simplified vs actual method, why yours may be zero, and whether it really triggers an audit.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-25.md [table] | 9 | **Internal-link wiring for the new /checklists/ cluster.** Existing pages whose readers are mid-decision and need the matching checklist: /guides/first-time-home-buyer-guide (parent of row 2), /compare/renting-vs-b
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent. Cluster 'paycheck tax calculator' 18,100 (KD 65), salary take home calculator 6,600 (KD 62), after tax income calculator 9,900 (KD 70), post tax income calculator 8,100 (KD 34); measured 
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+- 2026-12-09-autocomplete.md [exclusions] - Covered by existing pages (407 completions): /paycheck-calculator/ + /salary-calculator/ (take-home, deductions, filing status, 401k, hourly/weekly conversions), /tax-bracket-calculator/ + /guides/2026-tax-brackets/ + 
+- 2026-12-09-tool-usage.md [table] | Seed self-employment-tax (68 people, 72 uses, 223 views; persona 33-year-old freelance UX designer, $95,000 profit; walked with no friction). After the set-aside number she asks what she can deduct. lookup: /guides/hom
+- 2026-12-09-tool-usage.md [table] | Inbound links to the home office deduction calculator are missing (new route A6). | Add 'Price your home office deduction' to the self-employment-tax cross-link list (covers /self-employment-tax/ and /self-employment-t
+Commits naming the topic: none
+Same run overlap: none
+

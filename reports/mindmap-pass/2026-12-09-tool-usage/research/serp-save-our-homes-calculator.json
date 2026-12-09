@@ -1,0 +1,37 @@
+{
+ "keyword": "save our homes calculator",
+ "verdict": "winnable",
+ "forum_dominated": false,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [],
+ "featured_snippet": null,
+ "top10_domains": [
+  "firsthomebanktest3a.mymortgage-online.com",
+  "rovidev.com",
+  "www.facebook.com",
+  "unlockedfi.com",
+  "propertytaxcalculator.netlify.app",
+  "1626611051.mymortgage-online.com"
+ ],
+ "major_domains": [],
+ "forum_domains": [
+  "www.facebook.com"
+ ],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "organic": 9,
+  "people_also_ask": 1
+ },
+ "paa": [
+  "How much money to save for a home?",
+  "How is house tax calculated in AP?",
+  "Who qualifies for Save Our Homes in Florida?",
+  "What is the formula to calculate the amount of tax?",
+  "What are the tax brackets for 2026?",
+  "How much tax is taken out of $300?"
+ ],
+ "related_searches": [],
+ "recommended_shape": "standard article/guide is viable",
+ "evidence": "AI Overview present",
+ "se_results_count": 92
+}

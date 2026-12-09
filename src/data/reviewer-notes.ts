@@ -600,6 +600,17 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 9, 2026",
     note: "Private equity fees can erode decades of compound growth when they sit inside an all-in-one target-date fund in your plan. Don't assume an alternatives sleeve will beat plain public index funds until you read your plan's fee disclosure and see what hurdle rate the sleeve has to clear.",
   },
+  "/save-our-homes-cap-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "A common mistake is assuming your tax savings survive a move automatically, because a sale resets assessed value to just value and portability only carries up to $500,000 of your gap. Run your own just value through the calculator before listing your property.",
+  },
+  "/home-office-deduction-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "The simplified method's $1,500 cap hides how much the actual method can pay when yearly expenses top $5 per home square foot, but the actual method needs records and the exclusive-use test first. Enter your numbers into the tool to verify your break-even before choosing.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

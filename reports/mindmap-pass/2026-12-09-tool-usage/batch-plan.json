@@ -1,0 +1,64 @@
+{
+  "status": "PASS",
+  "jobId": "2026-12-09-tool-usage",
+  "subBatchingRecommended": true,
+  "batchCount": 2,
+  "totalNewPages": 2,
+  "totalEnrichments": 4,
+  "totalSubstantiveRoutes": 6,
+  "totalRoutes": 10,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A5",
+        "A6",
+        "A1"
+      ],
+      "newPageRoutes": [
+        "/save-our-homes-cap-calculator/",
+        "/home-office-deduction-calculator/"
+      ],
+      "existingRoutes": [
+        "/interest-per-day/ (src/components/InterestPerDayCalculator.tsx)"
+      ],
+      "routes": [
+        "/save-our-homes-cap-calculator/",
+        "/home-office-deduction-calculator/",
+        "/interest-per-day/ (src/components/InterestPerDayCalculator.tsx)"
+      ],
+      "routeFlags": "--route /save-our-homes-cap-calculator/ --route /home-office-deduction-calculator/ --route /interest-per-day/ (src/components/InterestPerDayCalculator.tsx)"
+    },
+    {
+      "batchIndex": 2,
+      "label": "batch-2",
+      "actionIds": [
+        "A2",
+        "A3",
+        "A4"
+      ],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/net-worth/ (src/components/NetWorthCalculator.tsx)",
+        "/elder-care/long-term-care-cost-calculator/ (src/pages/[category]/[slug].astro)",
+        "/probate/timeline-calculator/ (src/pages/[category]/[slug].astro)",
+        "/florida-amendment-3-calculator/",
+        "/self-employment-tax/",
+        "/guides/property-tax-appeal",
+        "/guides/home-office-deduction"
+      ],
+      "routes": [
+        "/net-worth/ (src/components/NetWorthCalculator.tsx)",
+        "/elder-care/long-term-care-cost-calculator/ (src/pages/[category]/[slug].astro)",
+        "/probate/timeline-calculator/ (src/pages/[category]/[slug].astro)",
+        "/florida-amendment-3-calculator/",
+        "/self-employment-tax/",
+        "/guides/property-tax-appeal",
+        "/guides/home-office-deduction"
+      ],
+      "routeFlags": "--route /net-worth/ (src/components/NetWorthCalculator.tsx) --route /elder-care/long-term-care-cost-calculator/ (src/pages/[category]/[slug].astro) --route /probate/timeline-calculator/ (src/pages/[category]/[slug].astro) --route /florida-amendment-3-calculator/ --route /self-employment-tax/ --route /guides/property-tax-appeal --route /guides/home-office-deduction"
+    }
+  ]
+}

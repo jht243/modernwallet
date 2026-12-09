@@ -108,7 +108,7 @@ export const PROBATE_SPOKES: SpokeEntry[] = [
 
   {
     calculator: "probate",
-    updated: "2026-11-04",
+    updated: "2026-12-09",
     slug: "timeline-calculator",
     islandId: "probate",
     title: "Probate Timeline Calculator: Months to Close by State",

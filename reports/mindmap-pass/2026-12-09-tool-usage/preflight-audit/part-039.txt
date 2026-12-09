@@ -1,0 +1,137 @@
+-dor-soh-pdf.txt",
+      "sha256": "86b2fe4f1d852cbc069be9aae0b5830d4bab56829cc9b9feb8ed6b382d67e8a3",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/fl-dor-soh-pdf.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/fce46009930a1682a5d30ef5ed082725d3de7b0b820b5a855639ecf0e276d31c/irs-p587.txt",
+      "sha256": "fce46009930a1682a5d30ef5ed082725d3de7b0b820b5a855639ecf0e276d31c",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/irs-p587.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/cd1f1e5b3c448e3204d33a90ab6b2bce52684f712990b5f39fc7c2be3f96cfab/picked.json",
+      "sha256": "cd1f1e5b3c448e3204d33a90ab6b2bce52684f712990b5f39fc7c2be3f96cfab",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/picked.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/50d10c76635d6c55291143692134593b731bc9e69e0a63e1485c38655abe6c1b/elder-care.md",
+      "sha256": "50d10c76635d6c55291143692134593b731bc9e69e0a63e1485c38655abe6c1b",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/elder-care.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/a867a2ef09577751f8f0a42ebe81b2ae409b69dff48f9679b283e3369a748828/florida-amendment-3-calculator.md",
+      "sha256": "a867a2ef09577751f8f0a42ebe81b2ae409b69dff48f9679b283e3369a748828",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/florida-amendment-3-calculator.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/55850bd7baba0b96d944602eec78d6381ae79d0fc876a4865ccc3fa1e4c65d51/interest-per-day.md",
+      "sha256": "55850bd7baba0b96d944602eec78d6381ae79d0fc876a4865ccc3fa1e4c65d51",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/interest-per-day.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/be6c6b3312700a5faf3b3078ce5a695dffc324874651131eeecf0555c371ea10/net-worth.md",
+      "sha256": "be6c6b3312700a5faf3b3078ce5a695dffc324874651131eeecf0555c371ea10",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/net-worth.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/63a19c26c13c89d081fe40c9b4186c169de0f953a7ac8c991712056989ed88d2/probate.md",
+      "sha256": "63a19c26c13c89d081fe40c9b4186c169de0f953a7ac8c991712056989ed88d2",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/probate.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/f0f51891c8565f9f490f414e39df8f494f7634b59a01567c6b4d8033c8f82167/self-employment-tax.md",
+      "sha256": "f0f51891c8565f9f490f414e39df8f494f7634b59a01567c6b4d8033c8f82167",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/self-employment-tax.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/0659f84172ee287c83aac402da11b0bf34c48836763a682b429449358672bf13/stock-capital-gains-tax-calculator.md",
+      "sha256": "0659f84172ee287c83aac402da11b0bf34c48836763a682b429449358672bf13",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/stock-capital-gains-tax-calculator.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/589bd99b9d26e7ec7b854a2827b4cc75dff29cff0c539436c82e1723fd06dcdb/readiness.md",
+      "sha256": "589bd99b9d26e7ec7b854a2827b4cc75dff29cff0c539436c82e1723fd06dcdb",
+      "checkedAt": "2026-12-09T19:58:23.510914+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/7affc793e7c86d792042544a0dad09db48f56e6c6072baf8f62df26faa90d92f/chart-review.json",
+      "sha256": "7affc793e7c86d792042544a0dad09db48f56e6c6072baf8f62df26faa90d92f",
+      "checkedAt": "2026-12-09T19:58:23.510914+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/fa8b478fe5b37ef7ddff5f2521bc41c5f44ddf3b60310533c47a46d11841bf5c/brief.txt",
+      "sha256": "fa8b478fe5b37ef7ddff5f2521bc41c5f44ddf3b60310533c47a46d11841bf5c",
+      "checkedAt": "2026-12-09T19:58:23.510914+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/0f0fbf8e5aa057e6fc0653fab9ab1afa6127e00d2494f002e4a8f497e419a470/coverage-lookup.txt",
+      "sha256": "0f0fbf8e5aa057e6fc0653fab9ab1afa6127e00d2494f002e4a8f497e419a470",
+      "checkedAt": "2026-12-09T19:58:23.510914+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/0bdfa0cb7f18d15310f79aaefeb32f6540e2458402da6afef3e787bd0d92daa1/keyword-volumes.json",
+      "sha256": "0bdfa0cb7f18d15310f79aaefeb32f6540e2458402da6afef3e787bd0d92daa1",
+      "checkedAt": "2026-12-09T19:58:23.510914+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/fc068c0b4a8adb59baa69f3c2572fd3f337e72e4de3c46de2d200327791f6d20/save-our-homes-model.py",
+      "sha256": "fc068c0b4a8adb59baa69f3c2572fd3f337e72e4de3c46de2d200327791f6d20",
+      "checkedAt": "2026-12-09T19:58:23.510914+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/save-our-homes-model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/f7b4d91296196a9fa444bdefe1bcf18f6822f230560fe912ba3e5e81a3ad7172/save-our-homes-model.out.json",
+      "sha256": "f7b4d91296196a9fa444bdefe1bcf18f6822f230560fe912ba3e5e81a3ad7172",
+      "checkedAt": "2026-12-09T19:58:23.510914+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/save-our-homes-model.out.json"
+    },
+    {
+      "path": "reports/mindmap

@@ -1,0 +1,11 @@
+    sources: [IRS_SCHED_C, IRS_PUB535, IRS_HOBBY, IRS_SE_TAX],
+  },
+
+  {
+    slug: "home-office-deduction",
+    updated: "2026-09-05",
+    title: "Home Office Deduction: Rules, Methods, and Myths",
+    metaDescription:
+      "The home office deduction explained: the exclusive-use test, simplified vs actual method, why yours may be zero, and whether it really triggers an audit.",
+    h1: "The Home Office Deduction, Without the Myths",
+    cardBlurb: "Exclusive use, $5 per square foot vs actual costs, and the audit red-flag question answered.",

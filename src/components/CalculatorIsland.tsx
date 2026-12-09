@@ -36,6 +36,8 @@ import MerchantCashAdvanceCalculator from "./MerchantCashAdvanceCalculator";
 import InvoiceFactoringCalculator from "./InvoiceFactoringCalculator";
 import BusinessLineOfCreditCalculator from "./BusinessLineOfCreditCalculator";
 import InterestPerDayCalculator from "./InterestPerDayCalculator";
+import SaveOurHomesCalculator from "./SaveOurHomesCalculator";
+import HomeOfficeDeductionCalculator from "./HomeOfficeDeductionCalculator";
 import TaxableVsTaxDeferredCalculator from "./TaxableVsTaxDeferredCalculator";
 import CreditCardPayoffCalculator from "./CreditCardPayoffCalculator";
 import WithdrawalReverseCalculator from "./WithdrawalReverseCalculator";
@@ -253,6 +255,9 @@ const ISLANDS: Record<string, React.ComponentType<any>> = {
   "stock-capital-gains-tax-calculator": StockCapitalGainsCalculator,
   // X-trends pass (2026-10-19): Florida Amendment 3 homestead savings (Nov 3, 2026 ballot).
   "florida-amendment-3-calculator": FloridaAmendment3Calculator,
+  // Tool-usage pass (2026-12-09): Save Our Homes cap projection with portability; home office deduction, simplified vs actual (IRS Pub. 587).
+  "save-our-homes-cap-calculator": SaveOurHomesCalculator,
+  "home-office-deduction-calculator": HomeOfficeDeductionCalculator,
   // X-trends pass (2026-10-20): defaulted student loan collection exposure (wage garnishment, refund and Social Security offsets).
   "student-loan-wage-garnishment-calculator": StudentLoanGarnishmentCalculator,
   // Mindmap Autocomplete pass (2026-10-21): 2026 federal tax bracket, marginal and effective rate.

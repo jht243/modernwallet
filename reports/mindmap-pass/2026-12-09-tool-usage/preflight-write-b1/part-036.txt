@@ -1,0 +1,97 @@
+ity: the chart manifest and its actual independently authored preparation review must carry the same stable jobId as the canonical handoff. Retain that identity across retries; do not create a date-based replacement job or edit another reviewer’s findings/verdict to fill a missing field.
+
+Owner preparation/continuation correction 2026-11-09: Every preflight prepare needs the worker's actual context-id and context-epoch, including its first reading. Keep those identities across ordinary handoff or artifact revisions; change epoch after real context loss. On a missing-identity error, supply the correct actual flags and retain --reuse when access and understanding are still current. Prepare a new current-task bundle with --reuse OLD_READING and the NEW handoff, rather than rereading unchanged rules or using the old task as the current handoff. Same actor/context/epoch can retain unchanged source hashes across stages; new/changed applicable rules and the current task are delivered completely. Distinct authors/reviewers, native understanding/application receipts, full first readings and all existing review/release requirements remain.
+
+Before dispatching a writer, run the existing render-chart/validate-chart preparation checks. They check already-referenced current analysis packets, exact reader-question/case identities and the installed writer's canonical job scope together, without reserving paid generation. Keep the original jobId in both manifest and the actual independent review. Use the exact approved reader_question string, including internal evidence annotations, for packet.readerQuestion and deterministic case lookup; when it changes, regenerate that lookup and refresh its references in the same preparation correction. Keep these internal annotations out of public copy. Historical chart receipts retain their original structural validation scope.
+
+Join each native worker's terminal handback, including blocked/failure handbacks, before the next phase. Workers retain a current internal result on every exit through the existing handoff path. A dispatcher must not wait only for a successful content diff that will never appear after a blocked handback, or add fixed sleeps after completion. Use native completion or an artifact-aware blocking wait for the current terminal result; keep genuine deployment/readiness checks. No new human gate.
+
+<!-- credential-free-deployment-proof-20261110 -->
+Before paid content production, use the installed `deployment-evidence.py --check --timeout 0` to confirm the native public host-source proof is available. Its endpoint contains only the actual provider-bound commit/repository metadata; no keys are needed. During publication, run `python3 .claude/tools/deployment-evidence.py --expected-commit FULL_CONTENT_COMMIT --out NEW_INTERNAL_HOST_PROOF.json` as one foreground command with the existing long Bash timeout. This waits boundedly for the actual deployed source to include the intended commit and verifies repository ancestry. Use the proof’s actual `commit` in `rendered-audit.py record-deployment`, together with exact live comparison and genuine retained reviews. Do not replace it with a URL/200 assertion or fabricate host evidence; genuine required customer/professional holds and platform protections remain. Competitor publication recovery begins with `competitor-handoff.py publication-plan --out NEW_INTERNAL_DIRECTORY/plan.json`, which selects the actual last per-route journal records and projects existing decisions without adding reviews. A remaining original content round is distinct from an exhausted budget. Native clients retain their scoped release rules.
+<!-- /credential-free-deployment-proof-20261110 -->
+
+For new scheduled editorial runs, use this repository’s checked-in land-run.sh mark and land commands from the start. Continue to build and compare the exact approved content live. An explicit production denial remains pending at its original boundary; never try a different release path after a denial.
+
+[Source: reports/mindmap-pass/2026-12-09-tool-usage/preflight-write-b1/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "2026-12-09-tool-usage",
+  "producer": "main-dispatcher-tu-20261209",
+  "routes": [
+    "/interest-per-day/ (src/components/InterestPerDayCalculator.tsx)",
+    "/net-worth/ (src/components/NetWorthCalculator.tsx)",
+    "/elder-care/long-term-care-cost-calculator/ (src/pages/[category]/[slug].astro)",
+    "/probate/timeline-calculator/ (src/pages/[category]/[slug].astro)",
+    "/save-our-homes-cap-calculator/",
+    "/home-office-deduction-calculator/",
+    "/florida-amendment-3-calculator/",
+    "/self-employment-tax/",
+    "/guides/property-tax-appeal",
+    "/guides/home-office-deduction"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/5bc7cb98838acad63c12d6c84e4fef3873dc1274d8594874b875524cef958cda/approval-manifest.json",
+      "sha256": "5bc7cb98838acad63c12d6c84e4fef3873dc1274d8594874b875524cef958cda",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/85565052cd020983c76151e191553e9e3d2d8378cddb39b3eb31573352d71e01/2026-12-09-tool-usage.md",
+      "sha256": "85565052cd020983c76151e191553e9e3d2d8378cddb39b3eb31573352d71e01",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/589bd99b9d26e7ec7b854a2827b4cc75dff29cff0c539436c82e1723fd06dcdb/readiness.md",
+      "sha256": "589bd99b9d26e7ec7b854a2827b4cc75dff29cff0c539436c82e1723fd06dcdb",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/7affc793e7c86d792042544a0dad09db48f56e6c6072baf8f62df26faa90d92f/chart-review.json",
+      "sha256": "7affc793e7c86d792042544a0dad09db48f56e6c6072baf8f62df26faa90d92f",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/fa8b478fe5b37ef7ddff5f2521bc41c5f44ddf3b60310533c47a46d11841bf5c/brief.txt",
+      "sha256": "fa8b478fe5b37ef7ddff5f2521bc41c5f44ddf3b60310533c47a46d11841bf5c",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/0f0fbf8e5aa057e6fc0653fab9ab1afa6127e00d2494f002e4a8f497e419a470/coverage-lookup.txt",
+      "sha256": "0f0fbf8e5aa057e6fc0653fab9ab1afa6127e00d2494f002e4a8f497e419a470",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/0bdfa0cb7f18d15310f79aaefeb32f6540e2458402da6afef3e787bd0d92daa1/keyword-volumes.json",
+      "sha256": "0bdfa0cb7f18d15310f79aaefeb32f6540e2458402da6afef3e787bd0d92daa1",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/fc068c0b4a8adb59baa69f3c2572fd3f337e72e4de3c46de2d200327791f6d20/save-our-homes-model.py",
+      "sha256": "fc068c0b4a8adb59baa69f3c2572fd3f337e72e4de3c46de2d200327791f6d20",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/save-our-homes-model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/f7b4d91296196a9fa444bdefe1bcf18f6822f230560fe912ba3e5e81a3ad7172/save-our-homes-model.out.json",
+      "sha256": "f7b4d91296196a9fa444bdefe1bcf1

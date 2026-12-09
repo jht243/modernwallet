@@ -1,0 +1,132 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-tu-b1-20261209",
+  "route": "/save-our-homes-cap-calculator/",
+  "readerQuestion": "What will my assessed value do each year under the Save Our Homes cap, and what happens if I move? [verb-only - no PAA, no completions; persona job from florida-amendment-3-calculator, autocomplete corroborated on 'save our homes calculator']",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/approval-manifest.json",
+      "sha256": "e70749ef57a3b9f05b8225fdae664cacbf73184c44015150dd2b22dc1dd05766"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/chart-review.json",
+      "sha256": "28996837ec0c13dccfee3dfd3a7ff4640a105fdbc36b83dcd519bdb72bec553b"
+    },
+    "actionId": "A5"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Calculator directly under the H1 with a worked-example table above the fold",
+    "reason": "Assessed value depends on the reader's own assessed value, just value, cap and move scenario, so adjustable inputs change the answer; a static table alone cannot price their home.",
+    "readerInputs": [
+      "Prior-year assessed value",
+      "Current just value",
+      "Just value growth",
+      "Cap % (3.0 / 2.7 / custom)",
+      "Millage",
+      "Years",
+      "Move: new home just value"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "These inputs change the projected gap and the portability result, which a fixed example cannot show for the reader's home."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "A corrected sentence or a number table needs no motion; results update as inputs change."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers who have priced the Amendment 3 saving cannot see how far their assessed value will sit below just value, what that gap is worth in tax each year, or what a sale or a move does to it.",
+  "finding": "At an example 2.7% cap, a $250,000 assessment and a $400,000 just value growing 6% a year, assessed value is $285,622 after 5 years against a $535,290 just value. That $249,668 gap is worth $4,244 a year at 17 mills. At the 3.0% statutory ceiling the gap is $245,472 ($4,173 a year); at a 1.5% cap it is $265,969 ($4,521 a year). Moving to a $750,000 home after year 5 would carry $249,668 of the gap under 193.155(8)(a), for a first-year assessed value of $500,332 instead of $750,000, if the owner qualifies; a sale without portability resets the assessment to just value.",
+  "conditions": "Homestead exemption on the prior home as of Jan 1 of any of the 3 immediately preceding years; the cap is the reader's input (the 2027 cap is unknown until calendar-2026 CPI is reported, and 2.7% is the last DOR-published cap, used only as an example); 6% just-value growth and 17 mills are assumptions; assessed value never exceeds just value; exemptions and millage changes are not modeled; the tool follows Fla. Stat. 193.155 as it appears in the 2026 Florida Statutes (history note: amended by ch. 2026-239, first applying to the 2027 roll) and leaves out calamity, improvement, joint-owner and spouse-designation rules.",
+  "whatWouldChange": "A sale or other change of ownership resets the assessment to just value; just value falling below the capped value lowers assessed value to just value; a flat market closes the gap (year 7 at a 3% cap on a $250,000 assessment with $300,000 flat just value); a 2027 cap below or above the 2.7% example changes the yearly gap; a $500,000 portability limit can reduce the carried amount.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-09-tool-usage/evidence/save-our-homes-cap-calculator/cases.json",
+    "sha256": "65b4cc5884c1e58c8ec81f80e626f823812000d0e06f547243b008b829b30a08"
+  },
+  "caseDecisions": "cases.json returned only unrelated records (a merchant-cash-advance accounting build, a founder's marketing role, fitness equipment); none concerns property tax assessment, so no client or operator case is used and none is forced.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/brief.txt",
+      "sha256": "fa8b478fe5b37ef7ddff5f2521bc41c5f44ddf3b60310533c47a46d11841bf5c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/coverage-lookup.txt",
+      "sha256": "0f0fbf8e5aa057e6fc0653fab9ab1afa6127e00d2494f002e4a8f497e419a470"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/keyword-volumes.json",
+      "sha256": "0bdfa0cb7f18d15310f79aaefeb32f6540e2458402da6afef3e787bd0d92daa1"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/save-our-homes-model.py",
+      "sha256": "fc068c0b4a8adb59baa69f3c2572fd3f337e72e4de3c46de2d200327791f6d20"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/save-our-homes-model.out.json",
+      "sha256": "f7b4d91296196a9fa444bdefe1bcf18f6822f230560fe912ba3e5e81a3ad7172"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/fl-193-155.txt",
+      "sha256": "6d9e4e2a821d0d367a5e30ed22f084493c47d0f1b8bb94670376aec7f36c64a4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/fl-dor-soh-pdf.txt",
+      "sha256": "86b2fe4f1d852cbc069be9aae0b5830d4bab56829cc9b9feb8ed6b382d67e8a3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/readiness.md",
+      "sha256": "589bd99b9d26e7ec7b854a2827b4cc75dff29cff0c539436c82e1723fd06dcdb"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/serp-save-our-homes-calculator.json",
+      "sha256": "a837e14e7061552a9a25aa183fe46c7f33f40dcf21a7d587668c3d1e879195e5"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/SaveOurHomesCalculator.tsx",
+      "sha256": "d1db335bc4f4965164a8589b71bed02bece3564eef1bf1a4952976fefe70ab0c"
+    },
+    {
+      "path": "src/lib/save-our-homes.ts",
+      "sha256": "2bf532ea1cc4feb65062f118c19ce577d248b42750ea91326e5f30c6402be1c4"
+    }
+  ],
+  "method": "Assessed value(year t) = min(assessed(t-1) x (1 + cap), just value(t)); just value(t) = just value(0) x (1 + growth)^t; tax saved = (just - assessed) x mills / 1,000. Portability per Fla. Stat. 193.155(8)(a) and (b) with the $500,000 limit.",
+  "units": "USD of assessed or just value; USD of property tax per year; percent; mills (dollars per $1,000)",
+  "limitations": "Modeled arithmetic from the statute and the Florida DOR table, not a forecast. Exemptions, improvements, calamity rules, joint-owner and spouse rules, millage changes and the 2027 cap are not modeled. A county property appraiser sets the real assessment and decides portability.",
+  "counterexample": "The cap saves nothing after a sale (reset to just value); in a flat market with $300,000 just value and a $250,000 assessment at the 3% ceiling the gap closes in year 7; assessed value above just value is lowered to just value.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-09-tool-usage/evidence/save-our-homes-cap-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/evidence/save-our-homes-cap-calculator/model.py",
+      "sha256": "b92e1a59d1f3d813848d1e52ce82b0770c11976c5083a2b66079d7511b673497"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/fl-193-155.txt",
+        "sha256": "6d9e4e2a821d0d367a5e30ed22f084493c47d0f1b8bb94670376aec7f36c64a4"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/fl-dor-soh-pdf.txt",
+        "sha256": "86b2fe4f1d852cbc069be9aae0b5830d4bab56829cc9b9feb8ed6b382d67e8a3"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/evidence/save-our-homes-cap-calculator/output.json",
+      "sha256": "a5f5ca85f4e3b59c9c9d0350e709250ab63a53bc26bfbd96f0354aa899592052"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated by our script from Fla. Stat. 193.155 and the Florida DOR Save Our Homes table with stated assumptions; not a test, not a forecast, not individualized tax advice.",
+    "publicMethod": "Formula, example inputs and assumptions shown on the page beside the model table and in the calculator; the code is src/lib/save-our-homes.ts.",
+    "placement": "Section 1, top half of the page, directly under the calculator"
+  }
+}

@@ -1,0 +1,78 @@
+ontext.]
+
+# Phase 6 — Internal linking
+
+<!-- chart-obligation: p6-inbound-links-and-nav -->
+> **Anchor text should match the destination's `reader_question` (chart col 10) where one exists.** Plan inbound internal links to every new Phase-3 page (**target ~3 links each** from genuinely relevant existing pages; relevance wins over count — 1–2 strong placements beat a forced link, and homepage header/nav is never touched, footer/body only) plus descriptive outbound internal links to related hubs/spokes (never `"click here"`). Bump rendered updated dates on existing pages edited for links per the repo's date-bump rule, without bumping sitemap `<lastmod>` on link-only touches.
+<!-- /chart-obligation -->
+
+[Repeated passage at this position: .claude/commands/_content-standard.md, paragraph 16. Use its exact text under this source/section context.]
+
+
+> **Anchor text should match the destination's `reader_question` (chart col 10) where one exists.** A page whose question is "how do I automate client onboarding" earns anchors that read like the question or its answer ("how to build the onboarding automation"), not the bare page title. This is the same principle as the page opener: link on what the reader wants, not on what the page is called.
+
+Execute the internal-linking rows from the chart, AND add inbound internal links to every page created in Phase 3 (**target ~3 links each** from relevant existing pages).
+
+**The ~3 is a target, not a quota — relevance wins over the count.** Only add a link where it is genuinely contextually relevant and reads naturally. If a new page has fewer than 3 *logical* placements, add the ones that fit and STOP — do not manufacture a forced, marginal, or over-optimized exact-match link just to hit the number, and never repeat the same anchor across unrelated pages. A page with 1–2 strong, relevant inbound links is better than 3 where one is a stretch. When you land below the target, note in the phase report which page and why (no more relevant placements exist) — that is an accepted outcome, not a failure.
+
+Guidance:
+- Use the framework `<Link>` with descriptive anchor text — never "click here".
+- **If linking from the homepage, do NOT update the header/nav.** Add links in the footer or within the body of the homepage instead.
+- Any update must maintain the existing UX/UI — do not break the page, clutter it, or make it look ugly. Match the surrounding design, spacing, and styling.
+- Only add links that are genuinely relevant in context; don't force them.
+- `git add`. Do not commit.
+
+## Reviewer gate (Explore subagent)
+- ☐ all chart internal-link rows actioned
+- ☐ every Phase-3 page has inbound links up to the ~3 target where relevant; any page below 3 has a noted reason (no more logical placements) — a relevant 1–2 is acceptable, a forced/marginal link to hit 3 is NOT
+- ☐ homepage header/nav untouched (links only in footer/body)
+- ☐ links use framework `<Link>` + descriptive anchors
+- ☐ no layout/UX breakage or visual clutter
+- ☐ links are contextually relevant
+
+Reject with specifics; retry rule 4 (2 attempts then STOP) applies.
+
+[Repeated passage at this position: .claude/commands/mindmap-pass/phase-5-body.md, paragraph 26. Use its exact text under this source/section context.]
+
+[Repeated passage at this position: .claude/commands/mindmap-pass/phase-5-body.md, paragraph 27. Use its exact text under this source/section context.]
+
+[Repeated passage at this position: .claude/commands/mindmap-pass/phase-5-body.md, paragraph 28. Use its exact text under this source/section context.]
+
+
+## Updated-page date-bump rule (MANDATORY — workflow-wide, added 2026-07-12; link-only exemption aligned 2026-11-18)
+
+[Repeated passage at this position: .claude/commands/mindmap-pass/phase-5-body.md, paragraph 32. Use its exact text under this source/section context.]
+
+[Repeated passage at this position: .claude/commands/mindmap-pass/phase-5-body.md, paragraph 33. Use its exact text under this source/section context.]
+
+**Auditors / reviewer gates (adversarial review):** for EVERY substantively edited existing page (Phase 2 metadata / Phase 5 body or tool enrichment), verify the rendered "Last updated" date (and JSON-LD `dateModified`) now equals the run date — a stale date on a substantively updated page is a **HARD FAIL** (one-field fix; never rewrite the page). For **Phase 6 link-only routes** (inbound internal link additions with no Phase 2/5 substantive action), verify the page **preserves** its existing `updatedDate` / `dateModified` — NEVER fail `datesAndSchema` on a Phase 6 link-only route for keeping its prior `updatedDate`, and treat date churn on an unchanged or link-only page as a fail.
+
+[Source: .claude/commands/tool-usage-mindmap-auto.md]
+---
+description: AUTONOMOUS weekly tool-usage pass for ONE fleet site. Reads which of this site's tools real visitors used (our own tracking, the same data as the fleet tool-usage dashboard), becomes the person using each one, and runs /mindmap-pass on what that person needs — (1) fixes to the tool they used, (2) the next tools they'd want, built for real (max 3 per run), (3) what they'd buy for their result, placed in the tool as affiliate picks. Usage in, better + new + monetized tools out. NO human gates. One copy of this file lives in each fleet repo that runs it; the site comes from the routine prompt.
+argument-hint: "(no arguments; TOOL_SITE and BASE_URL come from the routine prompt)"
+---
+
+[Repeated passage at this position: .claude/commands/mindmap-pass/phase-3-new-content.md, paragraph 11. Use its exact text under this source/section context.]
+
+[Repeated passage at this position: .claude/commands/_content-standard.md, paragraph 6. Use its exact text under this source/section context.]
+
+<!-- turn1-telemetry-opt-v1 -->
+> **⚡ TURN-1 TOOL-USAGE FAST-EXIT, PURE-STDLIB PNG CHECK & SONNET RANGE DISPATCH (2026-11-16):**
+> 1. Run `site_tool_usage.py` + STEP 2's cooldown/ledger filter **BEFORE** reading `_decision-evidence.md`, `_testing-labels.md`, or installing Playwright. When `0` tools survive into `picked.json`, run `python3 .claude/tools/routine-fast-exit.py json-candidates --skill tool-usage-mindmap-auto --site <BASE_URL> --input reports/tool-usage-pass/<DATE>/picked.json --post-collector` and **STOP immediately in that turn** (`collectorPosted: true`).
+> 2. `.claude/tools/gsc-search-analytics/gsc_search_analytics.py` auto-installs `google-auth` + `requests` silently (`--break-system-packages`) — never run `pip install` manually. To check PNG screenshot dimensions in STEP 2, use pure stdlib `struct.unpack('>II', open(p, 'rb').read(24)[16:24])` (NEVER import `PIL`/`Pillow`, which fails on Debian C-extensions). Always pass `timeout: 600000` on foreground Playwright, build, and `content_gen.py` commands so `.claude/tools/no-background-agents.sh` never blocks.
+> 3. In STEP 3 (`/mindmap-pass`), `MAIN` acts strictly as a thin dispatcher: spawn fresh `model: "sonnet"` `mindmap-build`, `mindmap-chart-review`, `mindmap-write`, and `mindmap-audit` stage workers, deliver preflight in 6–8 parallel 3-part `--through` range calls per turn (`18–24` parts/turn), and end your turn immediately when an async `Agent` launches (zero `sleep` polling loops).
+<!-- /turn1-telemetry-opt-v1 -->
+
+
+> **‼️ PROSE RULE FOR THIS RUN — READ BEFORE ANY PHASE FILE.** Every page this run creates and
+> every enrichment longer than ONE sentence (intro, how-to, FAQ, explanation sections) is
+> generated by the API writer — `python3 scripts/lib/content_gen.py write|section` per
+> `.claude/commands/_content-generation.md` — and its `.meta.json` is committed beside the draft.
+> You do not write page prose yourself. Tool CODE (components, logic, labels, button text) is
+> yours to write; one-sentence edits (titles, descriptions, link sentences, UI labels) are too.
+
+# /tool-usage-mindmap-auto — used tools → better tools + the next tools
+
+<!-- fleet-5-signal-proof-guardrail-v1 -->
+**Mandatory 5-Signal Internal Proof & Legacy Backfill Guardrail:** Every non-exempt net-new OR touched existing page shipped by this routine MUST satisfy all 5 quality signals before publication: (1) **Paragraph-1 numeric hook (`P1`)** — concrete verified number + unit in the opening paragraph (bare `19xx`/`20xx` years and `U.S.C.`/`C.F.R.` section citations do not count; zero `$` prices on Amazon `/gear/` pages); (2) **Top-half (`<40%` offset) `180–240w` 3-scenario internal model** (`>=160w`; `>=180w` on `/companies/*`) — cost, workload, specification, or statutory/clinical advisory comparison + structured `table` grounded 100% in verified primary facts with **zero** fabricated hands-on testing (`basis: "modeled"` unless verified `data/testing-evidence.json` measurements exist on an eligible site); (3) **Explicit walk-away counterexample** (`walk away if`, `skip ... when`, `when not to use`, or `what would change our answer`); (4) **Matched calculator link** — contextual internal link to any matching site calculator/tool (`matchedCalculators`); an

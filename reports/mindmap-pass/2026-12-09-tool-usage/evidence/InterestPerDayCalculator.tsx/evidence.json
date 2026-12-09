@@ -1,0 +1,153 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-tu-b1-20261209",
+  "route": "/interest-per-day/ (src/components/InterestPerDayCalculator.tsx)",
+  "readerQuestion": "Does my mortgage compound daily, and is the $581 extra cost? [verb-only - no PAA, no completions; ac 8 completions on 'does mortgage interest compound daily']",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/approval-manifest.json",
+      "sha256": "5bc7cb98838acad63c12d6c84e4fef3873dc1274d8594874b875524cef958cda"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/chart-review.json",
+      "sha256": "7affc793e7c86d792042544a0dad09db48f56e6c6072baf8f62df26faa90d92f"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Under the 'What daily compounding adds over a year' box in the existing result panel",
+    "reason": "A code-level explanation in the existing tool fixes the persona's blocked step in place; the static answer stays readable.",
+    "readerInputs": [
+      "Balance",
+      "Annual rate",
+      "Days"
+    ],
+    "interaction": {
+      "decision": "reuse",
+      "reason": "The existing interactive tool is kept; no new interaction is needed."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "A corrected sentence or a number table needs no motion; results update as inputs change."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "TODO: state the specific reader decision gap not resolved by generic summaries",
+  "finding": "TODO: state the concrete evidence-backed finding answering readerQuestion",
+  "conditions": "TODO: state material conditions/assumptions under which finding holds",
+  "whatWouldChange": "TODO: state concrete price/policy/spec changes that would flip the finding",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-09-tool-usage/evidence/InterestPerDayCalculator.tsx/cases.json",
+    "sha256": "f93b365dd7ffd825279ff1d9e98a7673a418fb470ee33fdc959b36e3c10ae35d"
+  },
+  "caseDecisions": "TODO: explain which retrieved cases.json records were used (anonymized) or why none applied",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/brief.txt",
+      "sha256": "fa8b478fe5b37ef7ddff5f2521bc41c5f44ddf3b60310533c47a46d11841bf5c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/coverage-lookup.txt",
+      "sha256": "0f0fbf8e5aa057e6fc0653fab9ab1afa6127e00d2494f002e4a8f497e419a470"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/keyword-volumes.json",
+      "sha256": "0bdfa0cb7f18d15310f79aaefeb32f6540e2458402da6afef3e787bd0d92daa1"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/save-our-homes-model.py",
+      "sha256": "fc068c0b4a8adb59baa69f3c2572fd3f337e72e4de3c46de2d200327791f6d20"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/save-our-homes-model.out.json",
+      "sha256": "f7b4d91296196a9fa444bdefe1bcf18f6822f230560fe912ba3e5e81a3ad7172"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/cfpb-paying-down-mortgage.txt",
+      "sha256": "08730adc94a3ea86c55764513f43f22188935b4a666412ebaa8d9402929a0e2c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/cfpb-prepaid-interest.txt",
+      "sha256": "2d6437685c36ce34ff30a8afe0d60ba9faa62cf02d548c50a8acda73773d2d0c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/cfpb-simple-interest-auto.txt",
+      "sha256": "de0252ea4417311f4e9dfdfc05c3018256192ec275c07493c6e9e5162e55ba3d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/fl-193-155.txt",
+      "sha256": "6d9e4e2a821d0d367a5e30ed22f084493c47d0f1b8bb94670376aec7f36c64a4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/fl-dor-soh-pdf.txt",
+      "sha256": "86b2fe4f1d852cbc069be9aae0b5830d4bab56829cc9b9feb8ed6b382d67e8a3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/irs-p587.txt",
+      "sha256": "fce46009930a1682a5d30ef5ed082725d3de7b0b820b5a855639ecf0e276d31c"
+    },
+    {
+      "path": "reports/tool-usage-pass/2026-12-09/picked.json",
+      "sha256": "cd1f1e5b3c448e3204d33a90ab6b2bce52684f712990b5f39fc7c2be3f96cfab"
+    },
+    {
+      "path": "reports/tool-usage-pass/2026-12-09/personas/elder-care.md",
+      "sha256": "50d10c76635d6c55291143692134593b731bc9e69e0a63e1485c38655abe6c1b"
+    },
+    {
+      "path": "reports/tool-usage-pass/2026-12-09/personas/florida-amendment-3-calculator.md",
+      "sha256": "a867a2ef09577751f8f0a42ebe81b2ae409b69dff48f9679b283e3369a748828"
+    },
+    {
+      "path": "reports/tool-usage-pass/2026-12-09/personas/interest-per-day.md",
+      "sha256": "55850bd7baba0b96d944602eec78d6381ae79d0fc876a4865ccc3fa1e4c65d51"
+    },
+    {
+      "path": "reports/tool-usage-pass/2026-12-09/personas/net-worth.md",
+      "sha256": "be6c6b3312700a5faf3b3078ce5a695dffc324874651131eeecf0555c371ea10"
+    },
+    {
+      "path": "reports/tool-usage-pass/2026-12-09/personas/probate.md",
+      "sha256": "63a19c26c13c89d081fe40c9b4186c169de0f953a7ac8c991712056989ed88d2"
+    },
+    {
+      "path": "reports/tool-usage-pass/2026-12-09/personas/self-employment-tax.md",
+      "sha256": "f0f51891c8565f9f490f414e39df8f494f7634b59a01567c6b4d8033c8f82167"
+    },
+    {
+      "path": "reports/tool-usage-pass/2026-12-09/personas/stock-capital-gains-tax-calculator.md",
+      "sha256": "0659f84172ee287c83aac402da11b0bf34c48836763a682b429449358672bf13"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "TODO: interactive component path",
+      "sha256": "TODO: 64-char sha256"
+    }
+  ],
+  "method": "TODO: describe calculation/model formula and explicit visible assumptions",
+  "units": "TODO: explicit units (e.g., USD/month, ms, tokens)",
+  "limitations": "TODO: model boundaries and excluded variables",
+  "counterexample": "TODO: concrete scenario/input where the recommendation reverses",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-09-tool-usage/evidence/InterestPerDayCalculator.tsx/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/evidence/InterestPerDayCalculator.tsx/model.py",
+      "sha256": "TODO: 64-char sha256"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-09-tool-usage/brief.txt",
+        "sha256": "fa8b478fe5b37ef7ddff5f2521bc41c5f44ddf3b60310533c47a46d11841bf5c"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/evidence/InterestPerDayCalculator.tsx/output.json",
+      "sha256": "TODO: 64-char sha256"
+    }
+  }
+}

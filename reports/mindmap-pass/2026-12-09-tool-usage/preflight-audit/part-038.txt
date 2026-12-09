@@ -1,0 +1,132 @@
+er with exact live comparison and genuine retained reviews. Do not replace it with a URL/200 assertion or fabricate host evidence; genuine required customer/professional holds and platform protections remain. Competitor publication recovery begins with `competitor-handoff.py publication-plan --out NEW_INTERNAL_DIRECTORY/plan.json`, which selects the actual last per-route journal records and projects existing decisions without adding reviews. A remaining original content round is distinct from an exhausted budget. Native clients retain their scoped release rules.
+<!-- /credential-free-deployment-proof-20261110 -->
+
+For new scheduled editorial runs, use this repository’s checked-in land-run.sh mark and land commands from the start. Continue to build and compare the exact approved content live. An explicit production denial remains pending at its original boundary; never try a different release path after a denial.
+
+[Source: reports/mindmap-pass/2026-12-09-tool-usage/preflight-audit/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "2026-12-09-tool-usage",
+  "producer": "mindmap-write-tu-b1-20261209",
+  "routes": [
+    "/interest-per-day/ (src/components/InterestPerDayCalculator.tsx)",
+    "/net-worth/ (src/components/NetWorthCalculator.tsx)",
+    "/elder-care/long-term-care-cost-calculator/ (src/pages/[category]/[slug].astro)",
+    "/probate/timeline-calculator/ (src/pages/[category]/[slug].astro)",
+    "/save-our-homes-cap-calculator/",
+    "/home-office-deduction-calculator/",
+    "/florida-amendment-3-calculator/",
+    "/self-employment-tax/",
+    "/guides/property-tax-appeal",
+    "/guides/home-office-deduction"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/5bc7cb98838acad63c12d6c84e4fef3873dc1274d8594874b875524cef958cda/approval-manifest.json",
+      "sha256": "5bc7cb98838acad63c12d6c84e4fef3873dc1274d8594874b875524cef958cda",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/3b81b1604be2f39a7f6221f358537291db7dbbc02813f762bcf31f5eeb5c72ed/2026-12-09-tool-usage.md",
+      "sha256": "3b81b1604be2f39a7f6221f358537291db7dbbc02813f762bcf31f5eeb5c72ed",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/848697c4a8106e1ccdfb2b293f28ff42a348e1a4e0be219be3e501f8d97da2fa/preview-snapshot-v3.json",
+      "sha256": "848697c4a8106e1ccdfb2b293f28ff42a348e1a4e0be219be3e501f8d97da2fa",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/audit/batch1/preview-snapshot-v3.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/589bd99b9d26e7ec7b854a2827b4cc75dff29cff0c539436c82e1723fd06dcdb/readiness.md",
+      "sha256": "589bd99b9d26e7ec7b854a2827b4cc75dff29cff0c539436c82e1723fd06dcdb",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/7affc793e7c86d792042544a0dad09db48f56e6c6072baf8f62df26faa90d92f/chart-review.json",
+      "sha256": "7affc793e7c86d792042544a0dad09db48f56e6c6072baf8f62df26faa90d92f",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/fa8b478fe5b37ef7ddff5f2521bc41c5f44ddf3b60310533c47a46d11841bf5c/brief.txt",
+      "sha256": "fa8b478fe5b37ef7ddff5f2521bc41c5f44ddf3b60310533c47a46d11841bf5c",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/0f0fbf8e5aa057e6fc0653fab9ab1afa6127e00d2494f002e4a8f497e419a470/coverage-lookup.txt",
+      "sha256": "0f0fbf8e5aa057e6fc0653fab9ab1afa6127e00d2494f002e4a8f497e419a470",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/0bdfa0cb7f18d15310f79aaefeb32f6540e2458402da6afef3e787bd0d92daa1/keyword-volumes.json",
+      "sha256": "0bdfa0cb7f18d15310f79aaefeb32f6540e2458402da6afef3e787bd0d92daa1",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/fc068c0b4a8adb59baa69f3c2572fd3f337e72e4de3c46de2d200327791f6d20/save-our-homes-model.py",
+      "sha256": "fc068c0b4a8adb59baa69f3c2572fd3f337e72e4de3c46de2d200327791f6d20",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/save-our-homes-model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/f7b4d91296196a9fa444bdefe1bcf18f6822f230560fe912ba3e5e81a3ad7172/save-our-homes-model.out.json",
+      "sha256": "f7b4d91296196a9fa444bdefe1bcf18f6822f230560fe912ba3e5e81a3ad7172",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/save-our-homes-model.out.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/08730adc94a3ea86c55764513f43f22188935b4a666412ebaa8d9402929a0e2c/cfpb-paying-down-mortgage.txt",
+      "sha256": "08730adc94a3ea86c55764513f43f22188935b4a666412ebaa8d9402929a0e2c",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/cfpb-paying-down-mortgage.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/2d6437685c36ce34ff30a8afe0d60ba9faa62cf02d548c50a8acda73773d2d0c/cfpb-prepaid-interest.txt",
+      "sha256": "2d6437685c36ce34ff30a8afe0d60ba9faa62cf02d548c50a8acda73773d2d0c",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/cfpb-prepaid-interest.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/de0252ea4417311f4e9dfdfc05c3018256192ec275c07493c6e9e5162e55ba3d/cfpb-simple-interest-auto.txt",
+      "sha256": "de0252ea4417311f4e9dfdfc05c3018256192ec275c07493c6e9e5162e55ba3d",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/cfpb-simple-interest-auto.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/6d9e4e2a821d0d367a5e30ed22f084493c47d0f1b8bb94670376aec7f36c64a4/fl-193-155.txt",
+      "sha256": "6d9e4e2a821d0d367a5e30ed22f084493c47d0f1b8bb94670376aec7f36c64a4",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/fl-193-155.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/86b2fe4f1d852cbc069be9aae0b5830d4bab56829cc9b9feb8ed6b382d67e8a3/fl

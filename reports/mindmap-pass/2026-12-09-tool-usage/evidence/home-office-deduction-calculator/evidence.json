@@ -1,0 +1,120 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-tu-b1-20261209",
+  "route": "/home-office-deduction-calculator/",
+  "readerQuestion": "How much can I deduct for my home office, simplified or actual method? [verb-only - no PAA, no completions; persona job from self-employment-tax, autocomplete corroborated on 'home office deduction calculator']",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/approval-manifest.json",
+      "sha256": "e70749ef57a3b9f05b8225fdae664cacbf73184c44015150dd2b22dc1dd05766"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/chart-review.json",
+      "sha256": "28996837ec0c13dccfee3dfd3a7ff4640a105fdbc36b83dcd519bdb72bec553b"
+    },
+    "actionId": "A6"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Calculator directly under the H1 with a two-method comparison table in the result",
+    "reason": "The better method depends on the reader's office share, home expenses and business income, so adjustable inputs change which method wins; a fixed table cannot.",
+    "readerInputs": [
+      "Office sq ft",
+      "Home sq ft",
+      "Months used",
+      "Annual home expenses",
+      "Business gross income",
+      "Other business expenses",
+      "Employee or self-employed"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Inputs flip which method is larger and whether the income limit binds, which only a live calculation shows."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "A corrected sentence or a number table needs no motion; results update as inputs change."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Freelancers and small-business owners who know the home office rules cannot tell which method pays more for their own office share, home costs and business income, or what the gross income limit does to each method.",
+  "finding": "For a 150 sq ft office in a 1,500 sq ft home with $24,000 of yearly mortgage interest, real estate taxes and operating expenses, the simplified method deducts $750 and the actual-expense method deducts $2,400 (a 10% business share). A 100 sq ft office gets $500 against $1,600 and a 300 sq ft office gets $1,500 against $4,800. The actual-expense method pays more when yearly expenses per home square foot exceed $5, before the income limit, records burden and depreciation consequences: with $6,000 of expenses ($4.00 per sq ft) the 150 sq ft case flips to $750 simplified against $600 actual. If you itemize, mortgage interest and real estate taxes are already deductible on Schedule A, so the added deduction from the actual method is $800 in the 150 sq ft case, against $750 simplified. Used 7 months, the 150 sq ft simplified deduction is $437.50 (average monthly area of 87.5 sq ft). An employee gets no deduction.",
+  "conditions": "Space used regularly and exclusively for a qualifying business use as the principal place of business; self-employed (Schedule C) filer; expenses assumed even across the year for part-year use; the income limit is gross income from the business use of the home minus business expenses unrelated to the home; depreciation is entered by the reader and applied last; cited to IRS Publication 587 (2025), the edition on irs.gov on 2026-12-09, and Rev. Proc. 2013-13 only as Pub. 587 cites it.",
+  "whatWouldChange": "Expenses under $5 per home square foot (for an office of 300 sq ft or less) favor the simplified method; an employee has no deduction; a business-income limit caps both methods and only the actual method carries the unallowed amount forward; depreciation taken under the actual method has sale consequences not modeled here; a 2026 edition of Publication 587 with different rules would change the page.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-09-tool-usage/evidence/home-office-deduction-calculator/cases.json",
+    "sha256": "0279e4f57687822425c0a95f5f28415d150c26a600fd7cb1a3b284382390ff26"
+  },
+  "caseDecisions": "cases.json returned only unrelated records (a DIY repair guide and the independent medical-practice operations group); neither concerns the home office deduction, so no client or operator case is used and none is forced.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/brief.txt",
+      "sha256": "fa8b478fe5b37ef7ddff5f2521bc41c5f44ddf3b60310533c47a46d11841bf5c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/coverage-lookup.txt",
+      "sha256": "0f0fbf8e5aa057e6fc0653fab9ab1afa6127e00d2494f002e4a8f497e419a470"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/keyword-volumes.json",
+      "sha256": "0bdfa0cb7f18d15310f79aaefeb32f6540e2458402da6afef3e787bd0d92daa1"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/save-our-homes-model.out.json",
+      "sha256": "f7b4d91296196a9fa444bdefe1bcf18f6822f230560fe912ba3e5e81a3ad7172"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/irs-p587.txt",
+      "sha256": "fce46009930a1682a5d30ef5ed082725d3de7b0b820b5a855639ecf0e276d31c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/readiness.md",
+      "sha256": "589bd99b9d26e7ec7b854a2827b4cc75dff29cff0c539436c82e1723fd06dcdb"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/serp-home-office-deduction-calculator.json",
+      "sha256": "3c3683f20246af20fc5ebed73a8c09a1f5318357be45027348acc706f34f6895"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/HomeOfficeDeductionCalculator.tsx",
+      "sha256": "d5d63a31e30db7ed6d98bc78f3a97173afcd93ad6cc99fdd87c6f2cc22a34348"
+    },
+    {
+      "path": "src/lib/home-office.ts",
+      "sha256": "5d5a0962a43f4bfb849240a31ddd169bb94ea97fc290db29aa7d149ad6ce64d3"
+    }
+  ],
+  "method": "Simplified = min($5 x average monthly allowable area (each month's area capped at 300 sq ft, summed, divided by 12), gross income minus unrelated business expenses). Actual = business share (office / home) x months used / 12 x (mortgage interest + real estate taxes) with no income limit, plus business share x operating expenses, then depreciation last, the latter two together limited to gross income - unrelated business expenses - business share of mortgage interest and taxes; unallowed amounts carry over. Employee = 0.",
+  "units": "USD per year; square feet; percent; USD per home square foot",
+  "limitations": "Modeled arithmetic from Publication 587, not tax advice. The regular-and-exclusive-use test, daycare rules, qualified joint ventures, shared space, more than one home, depreciation calculation and recapture on sale, state rules and the effect on income and self-employment tax are not modeled.",
+  "counterexample": "With $6,000 of yearly expenses in a 1,500 sq ft home (a $4.00 per sq ft figure) a 150 sq ft office gets $750 simplified against $600 actual; an employee gets $0 under both methods; with $10,500 of gross income and $10,000 of unrelated expenses both methods are capped at $500 and only the actual method carries $1,900 forward.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-09-tool-usage/evidence/home-office-deduction-calculator/home-office-model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/evidence/home-office-deduction-calculator/home-office-model.py",
+      "sha256": "4d2531110f3a516f92006e2aca4c1c3aee99492c85878474a0ed642c17f5738d"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-09-tool-usage/research/sources/irs-p587.txt",
+        "sha256": "fce46009930a1682a5d30ef5ed082725d3de7b0b820b5a855639ecf0e276d31c"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/evidence/home-office-deduction-calculator/home-office-model.out.json",
+      "sha256": "e278e5183f63fdfde5786cb54c88cb84405afaed728479a9e20e78ee6fafd750"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated by our script (home-office-model.py) from IRS Publication 587 with stated assumptions; not a test, not individualized tax advice.",
+    "publicMethod": "Formula, example inputs and assumptions shown on the page beside the model table and in the calculator; the code is src/lib/home-office.ts.",
+    "placement": "Section 1, top half of the page, directly under the calculator"
+  }
+}

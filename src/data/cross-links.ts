@@ -109,6 +109,7 @@ export const CROSS_LINKS: Record<string, CrossLink[]> = {
   // Self-employed / 1099 silo (2026-09-05). The three tools are a loop: what you owe, the deduction
   // that changes what you owe, and the rate that has to cover both.
   "self-employment-tax": [
+    { href: "/home-office-deduction-calculator/", label: "Price your home office deduction" },
     { href: "/sep-ira-solo-401k-contribution-calculator/", label: "How much can you shelter in a SEP or solo 401(k)?" },
     { href: "/mileage-deduction/", label: "Price your business miles" },
     { href: "/freelance-rate/", label: "What should you charge?" },
@@ -194,6 +195,7 @@ export const CROSS_LINKS: Record<string, CrossLink[]> = {
   ],
   // X-trends pass (2026-10-19).
   "florida-amendment-3-calculator": [
+    { href: "/save-our-homes-cap-calculator/", label: "What will the Save Our Homes cap do to your assessed value?" },
     { href: "/mortgage/", label: "Mortgage payment calculator" },
     { href: "/calculators/", label: "All calculators" },
   ],

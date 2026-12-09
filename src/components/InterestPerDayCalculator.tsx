@@ -89,6 +89,13 @@ export default function InterestPerDayCalculator({ initialData, heading, subhead
             </span>
           </div>
 
+          <p style={S.loanNote} data-testid="interest-loan-note">
+            The APY and compounding lines above describe accounts that add interest to the balance, such as savings. Interest on a mortgage or installment loan is usually charged on the unpaid balance (see the CFPB on{" "}
+            <a href="https://www.consumerfinance.gov/ask-cfpb/how-does-paying-down-a-mortgage-work-en-1943/" target="_blank" rel="noopener noreferrer">how paying down a mortgage works</a> and on{" "}
+            <a href="https://www.consumerfinance.gov/ask-cfpb/whats-the-difference-between-a-simple-interest-rate-and-precomputed-interest-on-an-auto-loan-en-841/" target="_blank" rel="noopener noreferrer">simple interest on an auto loan</a>
+            ), so for a loan rely on the per-day and payoff figures and check your loan agreement for exactly how your interest is calculated.
+          </p>
+
           <div style={S.payoffBox}>
             <span style={S.aprLabel}>Paying it off on a date?</span>
             <div style={S.statRow}>
@@ -237,6 +244,7 @@ const S: Record<string, React.CSSProperties> = {
   aprValue: { fontSize: "1.6rem", fontWeight: 800, letterSpacing: "-0.02em", fontVariantNumeric: "tabular-nums" },
   aprNote: { fontSize: "0.8rem", color: "#777" },
   disclaimer: { fontSize: "0.76rem", color: "#7a8783", lineHeight: 1.5, marginTop: 2 },
+  loanNote: { fontSize: "0.82rem", color: "#555", lineHeight: 1.5, margin: 0 },
   payoffBox: { borderRadius: 10, padding: "12px 14px", display: "flex", flexDirection: "column", gap: 8, border: "1px solid #E0EBE7", background: "#fff" },
   payoffValue: { fontSize: "1.4rem", fontWeight: 800, color: PRIMARY, fontVariantNumeric: "tabular-nums" },
 };

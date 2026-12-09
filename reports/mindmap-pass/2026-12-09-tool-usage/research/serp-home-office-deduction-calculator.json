@@ -1,0 +1,42 @@
+{
+ "keyword": "home office deduction calculator",
+ "verdict": "winnable",
+ "forum_dominated": true,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [],
+ "featured_snippet": null,
+ "top10_domains": [
+  "www.youtube.com",
+  "financegourmet.com",
+  "plainsheetco.com",
+  "www.irstaxapp.com",
+  "www.youtube.com",
+  "unclekam.com",
+  "getholdings.com",
+  "www.youtube.com",
+  "staxiom.com"
+ ],
+ "major_domains": [],
+ "forum_domains": [
+  "www.youtube.com",
+  "www.youtube.com",
+  "www.youtube.com"
+ ],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "organic": 9,
+  "people_also_ask": 1
+ },
+ "paa": [
+  "How to determine deduction for home office?",
+  "Where can I find the simplified method worksheet for Schedule C?",
+  "How does the new $6000 deduction work?",
+  "What is the $2500 expense rule?",
+  "What is the maximum you can write off for home office?",
+  "What are the 10 most overlooked tax deductions?"
+ ],
+ "related_searches": [],
+ "recommended_shape": "experience-led / operator-voice or interactive tool \u2014 a vendor explainer will not outrank first-person community answers",
+ "evidence": "forum/community results own the SERP (www.youtube.com) incl. #1; AI Overview present",
+ "se_results_count": 75
+}

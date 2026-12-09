@@ -1,0 +1,129 @@
+{
+  "jobId": "2026-12-09-tool-usage",
+  "reviewer": "mindmap-chart-review-tu-20261209",
+  "round": 1,
+  "manifestSha256": "6a7e51e9b50d89fbc6e611f07d7c3f4775e2b725431ed48acc0b166de5d00793",
+  "manifestFileSha256": "5bc7cb98838acad63c12d6c84e4fef3873dc1274d8594874b875524cef958cda",
+  "readinessSha256": "589bd99b9d26e7ec7b854a2827b4cc75dff29cff0c539436c82e1723fd06dcdb",
+  "verdict": "PASS",
+  "evidence": "Independent review (own bundle preflight-chart-review, 36 parts, check=delivery-complete-sources-current; run 2eb2bffc746747459480ec0fa4a12728, context review-tu-20261209 epoch 1). Read saved disk sources first; no live refetch needed. VERIFIED OK: (1) Intake: frozen brief sha256 fa8b478f... matches reports/mindmap-pass/2026-12-09-tool-usage-brief.md, brief.txt and request.source; all 6 intake rows and all 7 picked tools are accounted for (A1, A2, A3+A4, A5, A6, L1+L2; 3 walked-no-friction tools in exclusions; monetization no-fit). All 43 path/sha256 references in the manifest re-hash clean. (2) Fla. Stat. 193.155 capture (2026 Statutes, retrieved 2026-12-09): (1)(a)/(b) lower of 3% of prior assessed or prior-calendar-year CPI; (2) assessed capped at just value; (3)(a) change of ownership resets to just value Jan 1 of the following year; (8)(a) just minus lesser of $500,000 or prior (just-assessed); (8)(b) ratio rule with $500,000 difference cap; 3-preceding-years homestead requirement; history note ch. 2026-239 first applies to the 2027 roll. DOR table (rev. Jan 2026): 2026 cap 2.7%, 2025 2.9%, 2024 3.0% (CPI 3.4), 2023 3.0 (6.5), 2022 3.0 (7.0), 2021 1.4, 2020 2.3, all matching readiness; the 2027 cap is genuinely unknown on 2026-12-09 (needs calendar-2026 CPI), so the reader-entered cap design and exclusion of a stated 2027 cap are correct. (3) Re-ran research/save-our-homes-model.py with python -I: output reproduces save-our-homes-model.out.json exactly (cap 3.0/2.7/1.5 gaps $245,472/$249,668/$265,969; $4,244 at 17 mills; portability up $450,000, down $225,000, each hand-checked against (8)(a),(8)(b)). (4) IRS Pub 587 (2025) capture: simplified $5/sq ft, allowable area smaller of actual and 300 sq ft ($1,500 max), gross income limitation, no carryover of actual-method expenses in a simplified year, part-year uses average monthly allowable area, employees get no deduction (Figure A Decision 2), all confirmed. (5) CFPB captures support 'simple interest on outstanding balance, daily or monthly, far more common' (auto), interest falling with principal (mortgage) and daily accrual of prepaid interest, but state no universal rule; the builder's softened solution wording is right, but see CR-5. (6) NetWorthCalculator.tsx liquidFocus text already defines liquid net worth as cash + taxable investments minus all debts, matching the A2 note. (7) Duplicate check: coverage_lookup shows no same-intent page for /save-our-homes-cap-calculator (only unrelated /compare/fixed-vs-arm-mortgage); /guides/home-office-deduction is a rules explainer (different reader job); repo grep finds save-our-homes only in the FL3 calculator copy and no home-office-deduction-calculator route; no commit, redirect or same-run overlap; no duplicate-collision. Tool-fix routes are exact existing routes. (8) Demand: SEMRUSH measured (save our homes calculator 720/mo KD 39; home office deduction calculator 480/mo KD 33), estimate bands honestly labelled; 2 of 3 new-tool cap respected; no tool or page removed; data-tool roots preserved. (9) Testing/YMYL: financial/tax guidance is excluded from _experience.md section G, briefs use modeled/internal-calculation attribution and never 'we tested'; HIGH profile, no professionalReviewRequired, no liabilityBlock identified; no Hype intake so check_chart.py not applicable. WHY FAIL: not a duplicate or liability case, but A6 contains an incorrect/unsupported approved takeaway and an incomplete evidence model, A1's answer cell states a universal negative the sources do not support, A5 plans an Amendment 3 FAQ with no captured primary source, SERP/PAA reads required by build-brief Step 4.5/4.6 were not run, and the 5-Signal decision for touched existing pages is unrecorded. Per unattended policy these are non-liability findings: MAIN should run rebind-mechanical --carry-round1-guardrails and carry CR-1..CR-9 into WRITE and Phase 4 AUDIT; no Round 2 chart loop.",
+  "findings": [
+    {
+      "id": "CR-1",
+      "severity": "substantive",
+      "category": "correctness",
+      "rowId": "A6",
+      "summary": "A6 takeaway flip condition 'if your office is under about 100 sq ft share of costs' is garbled and unsupported by the model or Pub 587.",
+      "evidence": "For an office of S sq ft (S<=300) in a home of H sq ft with annual home expenses E, simplified = $5*S and actual = (S/H)*E, so actual beats simplified exactly when E/H > $5 per home sq ft, independent of office size. The brief's own example is $24,000/1,500 = $16 per sq ft. Recomputed scenarios: 100 sq ft = $500 simplified vs $1,600 actual; 150 = $750 vs $2,400; 300 = $1,500 vs $4,800. Nothing in the sources names 100 sq ft as a threshold.",
+      "fix": "Replace the flip sentence in the A6 takeaway/answer with the real break-even (actual wins when annual home expenses divided by home square feet exceed $5, before the gross income limit, records burden and depreciation consequences), and carry the 3-scenario table and walk-away counterexample (income limit binds, employee, no records, or expenses under $5 per home sq ft) from the executed model, not from prose."
+    },
+    {
+      "id": "CR-2",
+      "severity": "substantive",
+      "category": "evidence-packet",
+      "rowId": "A6",
+      "summary": "The reproducible model does not cover what the A6 outline promises: only the 150 sq ft actual case and the 300 sq ft simplified cap exist; no 100/300 sq ft actual-method scenarios, no income-limit case, no part-year case.",
+      "evidence": "research/save-our-homes-model.py home_office block computes only simplified_150sqft, regular_10pct_of_24000 and simplified_cap_300sqft; A6 contributionAndEvidence cites that script as the reproducible basis and the outline promises a 100/150/300 sq ft 3-scenario table plus an income-limit counterexample.",
+      "fix": "WRITE must create a separate executable (for example home-office-model.py) with saved JSON output covering the three scenarios, an income-limit-binding case, a part-year simplified case (average monthly area) and the employee no-deduction case, wire it in evidence.json execution {command, code, inputs, output}, and Phase 4 AUDIT replays it. Do not reuse the Save Our Homes script as the A6 basis."
+    },
+    {
+      "id": "CR-3",
+      "severity": "substantive",
+      "category": "source-accuracy",
+      "rowId": "A6",
+      "summary": "A6 inputs lump mortgage interest and real estate taxes with operating expenses; Pub 587 treats them differently under the income limit and the simplified method.",
+      "evidence": "Pub 587 capture: the actual-method limit on otherwise nondeductible expenses (insurance, utilities, depreciation taken last) is gross income from business use minus the business part of mortgage interest, real estate taxes and casualty losses minus business expenses unrelated to the home (excluding the half-SE-tax deduction); excess carries over only to a later actual-method year; under the simplified method mortgage interest and taxes stay personal (Schedule A) and no depreciation or carryover is allowed. The A6 solution lists 'annual home expenses (mortgage interest or rent, property tax, insurance, utilities, repairs, depreciation as entered)' as one number and 'months used' for part-year.",
+      "fix": "Specify separate inputs for mortgage interest, real estate taxes, operating expenses (insurance, utilities, repairs, rent) and depreciation; apply the Pub 587 ordering with depreciation last; show carryover only for the actual method; say mortgage interest and taxes are not lost under the simplified method; compute part-year simplified area as the average monthly allowable area (Pub 587 Area Adjustment), not a flat months/12 factor; cite Pub 587 (2025) and re-check whether a 2026 edition exists before generation. The Rev. Proc. 2013-13 capture was discarded as binary, so cite it only as Pub 587 cites it."
+    },
+    {
+      "id": "CR-4",
+      "severity": "mechanical",
+      "category": "copy-error",
+      "rowId": "A6",
+      "summary": "A6 testingAndReview says the page 'says to confirm with a property appraiser or tax professional'; property appraiser belongs to A5, not a home office page.",
+      "evidence": "approval-manifest.json newPageBriefs A6 testingAndReview repeats the A5 sentence.",
+      "fix": "On the A6 page use 'confirm with a tax professional or the IRS instructions for your return'; do not mention a property appraiser. No change to the HIGH profile or exclusions.",
+      "status": "resolved"
+    },
+    {
+      "id": "CR-5",
+      "severity": "substantive",
+      "category": "source-support",
+      "rowId": "A1",
+      "summary": "A1 answer cell opens with 'No:' (does my mortgage compound daily), a universal negative the CFPB captures do not establish.",
+      "evidence": "cfpb-simple-interest-auto says simple interest on the outstanding balance is 'far more common' than precomputed interest, so precomputed auto loans are an existing counterexample; cfpb-paying-down-mortgage says interest falls as principal falls but never says mortgages do not compound daily; cfpb-prepaid-interest shows daily accrual. Credit cards and deferred-interest or negative-amortization loans are further counterexamples. Source silence is not proof of a universal negative.",
+      "fix": "The rendered sentence must say interest on a mortgage or installment loan is usually charged on the unpaid balance (CFPB), so the APY and compounding lines describe accounts that add interest to the balance, and must keep 'check your loan agreement'; never 'No', 'never' or 'all loans'. Cite the CFPB pages by name beside the sentence. No math change; per-day and payoff figures unchanged."
+    },
+    {
+      "id": "CR-6",
+      "severity": "substantive",
+      "category": "source-support",
+      "rowId": "A5",
+      "summary": "A5 plans an FAQ 'does Amendment 3 change it' and loose portability phrasing without a captured primary source or precise statutory wording.",
+      "evidence": "research/sources has no Amendment 3 / Art. VII text; the only support is the existing FL3 calculator copy citing a WUSF news report, which also says Amendment 3 lowers the non-homestead assessment growth cap from 10% to 5% (a different cap than Save Our Homes). The brief says 'a move within 3 years can port'; statute (8)(a) requires a homestead exemption as of Jan 1 of any of the 3 immediately preceding years and abandonment of the prior homestead, with $500,000 as the lesser-of limit.",
+      "fix": "In WRITE, either capture the Amendment 3 joint resolution / Florida Constitution text (or the DOR or Division of Elections page) into sources/ and quote it, or limit the FAQ to what the site's existing page already attributes and say Save Our Homes rules are unchanged only as reported there; never merge the 10% to 5% non-homestead cap with the homestead cap. State portability as 'homestead exemption in any of the 3 immediately preceding years'. Label 2.7% as the last published (2026) cap used as an example assumption, never as the 2027 cap; bound or validate the custom cap input (the statute sets only a 3% ceiling); say the tool follows 193.155 as amended by ch. 2026-239 and excludes calamity, improvement, joint-owner and spouse-designation rules."
+    },
+    {
+      "id": "CR-7",
+      "severity": "substantive",
+      "category": "preparation-gap",
+      "rowId": "A5,A6",
+      "summary": "Step 4.5/4.6 SERP and PAA reads were not run for the two create rows, so reader questions are verb-only and FAQs lack real PAA.",
+      "evidence": "readiness.md: 'A live serp.py read was not run in this BUILD'; serp_verdict is unread on A5 and A6 although the DataForSEO key is available and the build-brief says never skip a row's PAA to save a cent (about $0.004 per head). Autocomplete returned 10 completions for both heads.",
+      "fix": "Before writing, WRITE (or MAIN pre-write) runs python3 scripts/lib/serp.py read for 'save our homes calculator' and 'home office deduction calculator', saves the JSON under research/, uses real on-topic PAA for the FAQ specs and top answer, and records the verdict; if a read fails, record unread with the reason. Do not drop either row for this."
+    },
+    {
+      "id": "CR-8",
+      "severity": "substantive",
+      "category": "existing-page-guardrails",
+      "rowId": "A1,A2,A3,A4",
+      "summary": "No recorded decision on the 5-Signal backfill rule or the updated-date bump for the four existing-page tool-fix rows.",
+      "evidence": "Manifest has no 5-Signal/backfill note for A1-A4; A3/A4 solutions omit the dated-update bump that A1/A2 state. The routing rule says any edit to an existing non-exempt page backfills a missing P1 hook, top-half model, calculator link and Publisher's Take.",
+      "fix": "Record at WRITE a per-route decision: these four are UI or template edits to existing calculator tools with no body-prose change, so the decision is an explicit N/A with reason, or the missing signals are additively backfilled via content_gen.py section. Bump the rendered updated date/dateModified on all four routes; scope A3/A4 strictly by slug (elder-care long-term-care-cost-calculator, probate timeline-calculator) and verify no other [category]/[slug] route gains the link or the id; keep title, meta, H1 and data-tool roots byte-identical."
+    },
+    {
+      "id": "CR-9",
+      "severity": "mechanical",
+      "category": "link-coverage",
+      "rowId": "L2",
+      "summary": "L2 must confirm the self-employment-tax cross-links key also renders on /self-employment-tax/1099-tax-calculator/.",
+      "evidence": "cross-links.ts is keyed by calcId (crossLinksFor(calcId) in CrossLinks.astro); the persona walked the 1099 route and REQ-5 names both routes, but the inspection shows only the key list, not which route resolves to calcId self-employment-tax.",
+      "fix": "At WRITE confirm the 1099 spoke resolves to the same calcId; if not, add an explicit link placement on that spoke. Keep at least 2 inbound links to each new route and make no homepage nav changes.",
+      "status": "resolved"
+    }
+  ],
+  "resolvedFindingIds": [
+    "CR-4",
+    "CR-9"
+  ],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "A1 plan matches REQ-1: one sentence under the compounding box, CFPB cited, softened to check your loan agreement, no math change; per-day and payoff outputs untouched. Carry CR-5 so the answer wording is 'usually', not 'No'."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "A2 plan matches REQ-2: note in the non-liquidFocus view only; the definition agrees with the existing liquidFocus wording in NetWorthCalculator.tsx (cash + taxable investments minus all debts); debt-to-asset defined; one neutral sentence when below zero; no new numbers; persona inputs net worth -$29,200 hand-checked. Carry CR-8 for dates."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "A3 and A4 plan the existing .skip-tool pill with text 'Skip to the calculator' for only the two routes, anchored to an id on the existing tool-section (the template already sets conditional ids); persona measured tool roots at 1,669px and 1,123px at 390px. Carry CR-8 for slug scoping and dates."
+    },
+    {
+      "requirementId": "REQ-4",
+      "status": "PASS",
+      "evidence": "A5 plus L1 deliver a client-side calculator with statute and DOR constants that I re-verified against the captures, a reader-entered 2027 cap, worked examples that reproduce research/save-our-homes-model.out.json, and 2 inbound links (FL3 cross-links, property-tax-appeal guide). Carry CR-6 and CR-7 into WRITE."
+    },
+    {
+      "requirementId": "REQ-5",
+      "status": "PASS",
+      "evidence": "A6 plus L2 are the right deliverable and demand is measured, but the approved takeaway flip condition is wrong (CR-1), the reproducible model lacks the promised scenarios (CR-2), and income-limit inputs do not follow Pub 587 ordering (CR-3). The request is not narrowed; the plan needs these corrections carried into WRITE.",
+      "priorStatus": "FAIL"
+    }
+  ],
+  "atReviewLimit": true,
+  "priorVerdictRetained": "FAIL"
+}

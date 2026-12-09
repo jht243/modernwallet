@@ -1,0 +1,121 @@
+{
+ "slug": "home-office-deduction-calculator",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1957,
+ "floor": 1200,
+ "input_tokens": 25981,
+ "output_tokens": 2984,
+ "thinking_tokens": null,
+ "cached_tokens": 21143,
+ "est_cost_usd": 0.0164,
+ "guards": {
+  "repairs": [
+   "slug None -> 'home-office-deduction-calculator'"
+  ],
+  "flags": [
+   "emptied by the claim check (nothing in the fact list could carry it): ['How We Modeled the Two Methods', 'Simplified Method Rules', 'Actual Expense Method Rules', 'Who Can Not Claim It'] \u2014 source facts for it and regenerate, or drop the section; never refill it unsourced"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1957,
+  "numbers_not_in_facts": [
+   "31"
+  ],
+  "fact_budget": {
+   "fact_words": 1093,
+   "floor": 1200,
+   "ratio": 0.91,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    8,
+    0
+   ],
+   "applied": [
+    {
+     "id": "introText",
+     "quote": "The simplified method gives a deduction of $5 per square foot up to 300 square feet, which sets a $1,500 maximum, while the actual expense method deducts your business share of home costs limited by net business income.",
+     "replacement": "The simplified method gives a deduction of $5 per square foot up to 300 square feet, which sets a $1,500 maximum, while the actual expense method deducts your business share of home costs limited by what the business earns.",
+     "type": "unsupported",
+     "why": "SOURCE states limited by what the business earns, not net business income."
+    },
+    {
+     "id": "howItWorks",
+     "quote": "The actual method requires strict record-keeping, limits deductions by gross business profit, and involves depreciation rules that create sale consequences not modeled here.",
+     "replacement": "The actual method needs records, is limited by business income, and involves depreciation rules that create sale consequences not modeled here.",
+     "type": "unsupported",
+     "why": "SOURCE states needs records and limited by business income, not gross business profit."
+    },
+    {
+     "id": "sections[0].body",
+     "quote": "Skip the actual method if you do not keep itemized utility and maintenance receipts throughout the year.",
+     "replacement": "Skip the actual method if you do not keep records.",
+     "type": "unsupported",
+     "why": "SOURCE specifies skipping when you do not keep records, not itemized utility receipts."
+    },
+    {
+     "id": "sections[1].body",
+     "quote": "Publication 587 cites Revenue Procedure 2013-13 as the governing basis for this calculation standard.",
+     "replacement": "Publication 587 cites Revenue Procedure 2013-13.",
+     "type": "unsupported",
+     "why": "SOURCE specifies citing it only as Publication 587 cites Revenue Procedure 2013-13."
+    },
+    {
+     "id": "sections[3].body",
+     "quote": "Separate unattached structures like a detached garage studio qualify if used exclusively and regularly for business.",
+     "replacement": "A separate structure not attached to your home qualifies if used for business.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention a detached garage studio."
+    },
+    {
+     "id": "sections[3].body",
+     "quote": "Specific exceptions to exclusive use include regular inventory storage spaces, rental properties, and licensed daycare facilities.",
+     "replacement": "Qualifying uses also include certain storage use on a regular basis, rental use, or use as a daycare facility.",
+     "type": "unsupported",
+     "why": "SOURCE does not state inventory storage or licensed daycare facilities."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "Your actual write-off is bounded only by your home expenses, business area ratio, and net business income.",
+     "replacement": "Your actual write-off is bounded only by your home expenses, business area ratio, and the gross-income limit.",
+     "type": "unsupported",
+     "why": "SOURCE states limited by the gross-income limit, not net business income."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "No, employees cannot deduct home office expenses under current federal tax law.",
+     "replacement": "No, employees cannot deduct home office expenses.",
+     "type": "unsupported",
+     "why": "SOURCE does not cite current federal tax law."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 1978
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 6988
+  }
+ },
+ "seconds": 112.9,
+ "response_id": "Iq8Za46AHcOjo_UPi-eh4Qg",
+ "generated_at": "2026-12-09T19:44:19+0000"
+}

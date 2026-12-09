@@ -208,7 +208,7 @@ export const ELDER_CARE_SPOKES: SpokeEntry[] = [
 
   {
     calculator: "elder-care",
-    updated: "2026-11-04",
+    updated: "2026-12-09",
     slug: "long-term-care-cost-calculator",
     islandId: "long-term-care-cost",
     title: "Long-Term Care Cost Calculator: Nursing Home & Home Care",

@@ -1,0 +1,64 @@
+age-pass/ledger.jsonl` and commit it with the run:
+`{"date","tool","lane","people","people_7d","views","use_rate","persona","findings":[...],"shipped":[...],"monetize":"shipped"|"no-fit"|"blocked"|"dropped","picks":["<ASIN or search phrase>",...],"pick_types":["computer","gpu","ram",...],"status":"worked"}`
+(`monetize` lane tools: same line with `"status":"monetized"`.) STEP 2's catch-up reads the `monetize` field.
+and one `{"date","tool":"<new slug>","seed":"<tool>","status":"built"|"spec"|"dropped","reason"}` line per new-tool row.
+
+## STEP 8 — Email the owner — EVERY run (USER RULE 2026-10-11)
+Every run sends exactly one email through `.claude/scripts/send-routine-email.py`, the same script and layout as the other routines. Pick the status:
+- `--status success` — something shipped. The hook blocks this until `tool_usage_gate.py live` has passed; use its `live.md` as the `## Live verification` section.
+- `--status no-op` — the run worked but nothing changed (no tool crossed the bar, or every row was dropped). Still list the data and why nothing shipped.
+- `--status failure` — a step or gate failed and could not be fixed. Name the step, the error, and what is left on the `claude/*` branch.
+
+Write `/tmp/tool-usage-<YYYY-MM-DD>.md` first and pass it with `--details-file`. Written for a person reading their inbox. Sections, in order (skip a section only when it is empty, and say so in `## What changed`):
+
+0. **`## Duplicate check`** — the Phase 0 manifest row (or "no new-page rows").
+1. **`## What changed`** — 2–4 plain sentences: how many tools fixed, how many new tools, anything notable (a site-wide bug, a corrected figure). On a no-op/failure run, say why.
+2. **`## Data`** — `<TOOL_SITE>, <data_days> days tracked. Worked: <tool> (<people> people), …`; note when `data_days` < 30 that the numbers are early.
+3. **`## Fixes shipped`** — per tool: the persona in one line, then each fix as `- [<tool name>](<live url>) — <what changed> (why: "<persona quote>")`.
+4. **`## New tools`** — `- [<name>](<live url>) — <what it does>. Next step after [<seed tool>](<url>).`
+5. **`## Monetization`** — per tool: verdict + one line. Shipped → `- [<tool>](<live url>) — <tier → product, …>`. Blocked → what it needs (e.g. "create an Amazon tracking ID for <site>, add the site to the Associates account, set `amazon_tag` in `.claude/tool-usage.site.json`") + the picks that would ship. No-fit → why.
+6. **`## Next in line`** — tool rows specced, not built this week.
+7. **`## Dropped`** — every row mindmap or the auditor dropped, with the one-line reason.
+8. **`## Live verification`** — the gate's `live.md` (HTTP status + tracking for every new and changed URL).
+
+```bash
+REPO="$(git remote get-url origin | sed -E 's#(git@github.com:|https://[^/]*/)##; s#\.git$##')"
+.claude/scripts/send-routine-email.py --status <success|no-op|failure> --skill tool-usage-mindmap-auto \
+  --site "$TOOL_SITE" --repo "$REPO" --branch main --commit-sha "$(git rev-parse HEAD)" \
+  --summary "<N> tool fixes, <M> new tools, <K> tools monetized from real tool usage." \
+  --details-file /tmp/tool-usage-<YYYY-MM-DD>.md
+```
+A run that ends without sending this email is a failed run.
+
+## Rolling this routine out to another fleet site (no shortcuts there either)
+Copy ALL of these into the target repo, then pilot one run before scheduling more:
+1. `.claude/commands/tool-usage-mindmap-auto.md`, `scripts/tool_usage/{site_tool_usage.py,tool_usage_gate.py,verify_beacons.cjs,amazon_pick.py}`, `.claude/tools/tool-usage-gates.sh` (chmod +x), and `.claude/tool-usage.site.json` = `{"site": "<tracked domain>", "base_url": "https://…", "build_cmd": "<the site's real build>", "amazon_tag": "<this site's tracking ID, or omit>", "affiliate_placement": "in-tool"}` (the `build` gate runs `build_cmd`; no `amazon_tag` → monetization runs as `blocked` and the email says what to set up).
+   Real ASINs need `AMZ_CLIENT_ID` / `AMZ_CLIENT_SECRET` (layer3labs' Creators API client) exported in the routine prompt; without them `amazon_pick.py` falls back to tagged search links.
+2. In `.claude/settings.json`: add `$CLAUDE_PROJECT_DIR/.claude/tools/tool-usage-gates.sh` as a PreToolUse hook with matcher `Edit|Write|MultiEdit|NotebookEdit|Bash`, and `"modelSettings": {"claude-opus-5-5": {"effortLevel": "medium"}}`.
+3. The repo's mindmap-pass must have Phase 3c (MINDMAP-BUILDS-TOOLS). `scripts/mindmap/coverage_lookup.py` must exist.
+4. Routine: `model: claude-sonnet-5-5` on the trigger (RemoteTrigger update `{"model": "claude-sonnet-5-5"}`), branch `claude/tool-usage-<site>` (the hook keys on the `claude/tool-usage` prefix), prompt cloned from Chalkbox's (`trig_01VG4Bqr2GvqHCiihMCwLCq6`) with that site's keys.
+5. After the first run: `get_run_log` → confirm `init: model=claude-opus-5-5` and that all six gates passed in order.
+
+[Source: .claude/commands/_mindmap-chart-obligations.generated.md]
+# Mindmap Downstream Chart-Planning Obligations (Compiled Verbatim)
+
+These obligations are extracted verbatim from this repository's downstream writing, tool, audit, linking, sitemap, and publication contracts so BUILD and CHART-REVIEW enforce every planning constraint without loading execution-only procedures. Execution workers (WRITE, AUDIT, PUBLISH) still load their full phase and standard files.
+
+## [cs-tested-anchor-neutrality] (.claude/commands/_content-standard.md @ 944c2d85565a)
+
+**Applies to** operator-register pages whose `page type:` is a roundup ("best X", "X alternatives", any ranked list), a product or model review, or an "X vs Y" comparison. **Skip** pricing, how-to, explainer, definition, tool and news (reporter-register) pages. **Also skip** any page whose ranked or compared items fall outside what this site's `_experience.md` section G licenses as tested (for example medical treatments, clinics, drugs, legal or financial services). If the site's `_experience.md` has no section G, skip TESTED entirely. Only relevant executed runs, independently reviewed against the exact page, license first-person testing claims; calculations, modeling, client observations and external research use their own accurate labels.
+
+Plan an extra 3–5-row comparison table + "when to choose X" section (`COMPARISON` net-add) whenever a natural comparison axis exists; plan one honest proprietary `ANCHOR` from `_experience.md` / original analysis (max 2 named-client refs, or explicit `anchor-exempt:` justification — never force-fit); and never plan claims of vendor neutrality, "no paid placement", or self-undercutting disclaimers about what we have not tested or used (`NEUTRALITY`). Reuse this site's established author/publisher identity automatically without blocking on missing Person/reviewer profiles.
+
+## [cs-seo-and-elements] (.claude/commands/_content-standard.md @ 944c2d85565a)
+
+Every planned new page and substantive outline must budget for these required elements (in both `operator` and `reporter` registers unless noted):
+- **50–60 char SEO title** carrying the primary keyword; Title Case H1/H2/H3 headings; sentence-case FAQ questions; define every acronym on first use; link related hub/spoke/cluster pages; no `Conclusion` or `Summary` heading.
+- **Reader question & answer placement (INTENT):** decide `reader question: "<in the reader's words>"` with its PAA/autocomplete evidence tag (`[PAA n/m ...]` or `[verb-only ...]`), place the working answer in section 1 or 2 ahead of any scope/definition/history material, answer the top on-intent PAA in the opener, and place remaining on-topic PAA questions in the FAQ.
+- **Who this is not for** and **What would change our answer** on any page that recommends, ranks, or picks a winner; **concrete next action** as the final body sentence; **disclaimers at the bottom only** (required on YMYL sites per `_experience.md`, never in title/intro/section 1); and a subject-specific `inlineCta` where the repo's page record supports one.
+
+## [cs-medium-and-row-records] (.claude/commands/_content-standard.md @ 944c2d85565a)
+
+Choose the useful deliverable from the actual reader finding and verified capabilities, following `_decision-evidence.md` and `_mindmap-execution.md`. Prose, finite tables, SVG charts, genuine screenshots, images/illustrations, downloadable data and interactive tools are supported when this run can actually produce them. Generated illustrations never establish product testing. Videos remain outside the Mindmap evidence workflow.
+
+Record `medium: <picked> → <resolved>`, `register: operator|reporter`, and `page type: <type>` (from the DEPTH floor table: comparison 1,500 / review 1,500 / persona 1,400 / hub 1,200 / worth-it 1,200 / explainer 1,200 / cost-pricing 1,000 / editorial 600 body words; pick the higher floor when ambiguous, and merge topics too thin to clear their floor without filler). Assess inputs, logic, sources, implementation and feasibility before the approval chart. Prefer existing components and the smallest format that makes the answer useful. Keep the main answer reada

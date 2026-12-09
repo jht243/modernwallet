@@ -1,0 +1,7 @@
+  // ── x-trends-mindmap-auto 2026-11-29: property-tax-appeal ──
+  {
+    "updated": "2026-11-29",
+    "published": "2026-11-29",
+    "slug": "property-tax-appeal",
+    "title": "How to Appeal Your Property Tax Assessment by the Deadline",
+    "metaDescription": "A property tax appeal challenges the assessed value. Compare Washington, Texas and Cook County deadlines and the evidence each board accepts.",

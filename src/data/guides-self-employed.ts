@@ -311,6 +311,7 @@ export const SELF_EMPLOYED_GUIDES: Guide[] = [
       },
     ],
     tools: [
+      { href: "/home-office-deduction-calculator/", label: "Home Office Deduction Calculator" },
       { href: "/self-employment-tax/", label: "Self-Employment Tax Calculator" },
       { href: "/mileage-deduction/", label: "Mileage Deduction Calculator" },
       { href: "/templates/expense-report-template/", label: "Expense Report Template" },

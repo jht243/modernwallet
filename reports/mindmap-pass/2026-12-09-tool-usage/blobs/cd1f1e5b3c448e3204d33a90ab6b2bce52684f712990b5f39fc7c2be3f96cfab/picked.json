@@ -1,0 +1,105 @@
+[
+ {
+  "tool": "stock-capital-gains-tax-calculator",
+  "path": "/stock-capital-gains-tax-calculator/",
+  "people": 72,
+  "uses": 74,
+  "views": 161,
+  "use_rate": 0.46,
+  "people_7d": 15,
+  "lane": "persona",
+  "mindmapEligible": true,
+  "choiceBuckets": {
+   "filing_status": {
+    "topChoice": "single",
+    "share": 0.76,
+    "samples": 33
+   },
+   "holding_period": {
+    "topChoice": "long",
+    "share": 0.97,
+    "samples": 33
+   }
+  }
+ },
+ {
+  "tool": "self-employment-tax",
+  "path": "/self-employment-tax/1099-tax-calculator/",
+  "people": 68,
+  "uses": 72,
+  "views": 223,
+  "use_rate": 0.323,
+  "people_7d": 8,
+  "lane": "persona",
+  "mindmapEligible": true,
+  "choiceBuckets": {
+   "p0": {
+    "topChoice": "on",
+    "share": 1.0,
+    "samples": 26
+   }
+  }
+ },
+ {
+  "tool": "interest-per-day",
+  "path": "/interest-per-day/",
+  "people": 54,
+  "uses": 57,
+  "views": 115,
+  "use_rate": 0.496,
+  "people_7d": 9,
+  "lane": "persona",
+  "mindmapEligible": true,
+  "choiceBuckets": {
+   "days_in_the_interest_yea": {
+    "topChoice": "365",
+    "share": 1.0,
+    "samples": 23
+   }
+  }
+ },
+ {
+  "tool": "net-worth",
+  "path": "/net-worth/",
+  "people": 37,
+  "uses": 38,
+  "views": 106,
+  "use_rate": 0.358,
+  "people_7d": 13,
+  "lane": "persona",
+  "mindmapEligible": true
+ },
+ {
+  "tool": "florida-amendment-3-calculator",
+  "path": "/florida-amendment-3-calculator/",
+  "people": 31,
+  "uses": 32,
+  "views": 84,
+  "use_rate": 0.381,
+  "people_7d": 2,
+  "lane": "persona",
+  "mindmapEligible": true
+ },
+ {
+  "tool": "elder-care",
+  "path": "/elder-care/long-term-care-cost-calculator/",
+  "people": 2,
+  "uses": 2,
+  "views": 36,
+  "use_rate": 0.056,
+  "people_7d": 0,
+  "lane": "low-use",
+  "mindmapEligible": false
+ },
+ {
+  "tool": "probate",
+  "path": "/probate/timeline-calculator/",
+  "people": 2,
+  "uses": 2,
+  "views": 26,
+  "use_rate": 0.077,
+  "people_7d": 0,
+  "lane": "low-use",
+  "mindmapEligible": false
+ }
+]

@@ -1,0 +1,179 @@
+coverage_lookup: 6 candidate(s) vs 976 repo pages / 1008 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1533 past-chart lines
+
+### /save-our-homes-cap-calculator  — row - · create new content
+keyword: save our homes cap calculator florida
+reader question (new page intent): What will my assessed value do each year under Save Our Homes
+lookup terms: save home cap florida   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/fixed-vs-arm-mortgage  [in sitemap · src/data/comparisons.ts · topic match 0.5 on save home]
+    title: Fixed vs ARM Mortgage: Which Rate Will Save You More?
+    desc:  Fixed vs ARM mortgage compared: rate stability, initial rates, long-term cost, and which loan type saves more for your situation.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-01-xtrends.md [table] | Existing page /compare/social-security-at-62-vs-70/ (exact slug) uses 'full retirement age', 'delayed retirement credits', 'age 62' but never mentions the new SSA terminology; readers will meet 'minimum/standard/maximu
+- 2026-12-05-xtrends.md [table] | No page on the site answers FHA loan limits. Lens 1 direct intent plus news-driven (HUD no. 26-103, Dec 4, 2026). Cluster: fha loan limits 2027 / fha loan limit by county / does fha loan limit include ufmip (autocomple
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/home-equity-loan-vs-personal-loan and /compare/heloc-vs-home-equity-loan are comparisons; /heloc-calculator/ models a variable line of credit (draw/repay), not a fixed-rat
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /guides/property-tax-appeal (reader goal: contest assessment) and /florida-amendment-3-calculator (Florida-only)). Cluster evidence: Primary: property tax calculator 14,800 (KD 12)
+- 2026-12-09-autocomplete.md [table] | Lens 1 direct intent. 'hsa calculator' est. 50-500/mo (autocomplete estimate, NOT measured; no SEMRUSH/DataForSEO key in this run); 174 completions: hsa tax savings calculator (2025, 2026), hsa contribution calculator,
+- 2026-12-09-autocomplete.md [table] | Lens 2 adjacent. 33 'paycheck calculator' completions name Texas, Florida, Tennessee, Nevada, Washington, Dallas, Houston, Austin, Jacksonville, Seattle (est. 500-5,000/mo each, autocomplete, NOT measured). lookup: /pa
+Commits naming the topic: none
+Same run overlap: none
+
+### /home-office-deduction-calculator  — row - · create new content
+keyword: home office deduction calculator
+reader question (new page intent): How much can I deduct for my home office
+lookup terms: home office deduction   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/home-office-deduction  [in sitemap · src/data/guides-self-employed.ts · topic match 1.0 on home office deduction]
+    title: Home Office Deduction: Rules, Methods, and Myths
+    desc:  The home office deduction explained: the exclusive-use test, simplified vs actual method, why yours may be zero, and whether it really triggers an audit.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-09-09-cybercab.md [table] | 6 | **Lens 2 — the biggest head in the entire set, and the site's actual gig-economy gap.** "how much do uber drivers make" **22200/kd4/$6.88 CPC** (KD is modeled — read as "low-ish", not literal), "uber driver income"
+- 2026-10-08-ai-money.md [table] | Lens 2 (tax gap) — **AI-training gig taxes**: `dataannotation taxes` (70, KD 21), `outlier ai taxes` (20); PAA (13 questions) "Do I have to pay taxes on dataannotation?", "Do you get a 1099 from data annotation?". Fits
+- 2026-10-25.md [table] | 9 | **Internal-link wiring for the new /checklists/ cluster.** Existing pages whose readers are mid-decision and need the matching checklist: /guides/first-time-home-buyer-guide (parent of row 2), /compare/renting-vs-b
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent. Cluster 'paycheck tax calculator' 18,100 (KD 65), salary take home calculator 6,600 (KD 62), after tax income calculator 9,900 (KD 70), post tax income calculator 8,100 (KD 34); measured 
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+- 2026-12-09-autocomplete.md [exclusions] - Covered by existing pages (407 completions): /paycheck-calculator/ + /salary-calculator/ (take-home, deductions, filing status, 401k, hourly/weekly conversions), /tax-bracket-calculator/ + /guides/2026-tax-brackets/ + 
+Commits naming the topic: none
+Same run overlap: none
+
+### /interest-per-day/  — row - · create new content
+keyword: interest per day calculator
+reader question (new page intent): does mortgage interest compound daily
+lookup terms: interest per day   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /interest-per-day  [EXACT SLUG · in sitemap · (sitemap only) · title fetched live · topic match 1.0 on interest per day]
+    title: Interest Per Day Calculator: Daily Interest + APY
+    desc:  Free interest per day calculator: see the daily, weekly, and monthly interest on any balance or loan, plus the effective yield (APY) once it compounds daily.
+- /freelance-rate/day-rate-calculator  [in sitemap · src/data/spokes-freelance-rate.ts · topic match 0.67 on per day · same format: calculator]
+    title: Day Rate Calculator for Freelancers and Contractors
+    desc:  Day rate calculator for freelancers. Work backwards from the take-home you want to a defensible daily rate, after self-employment tax and overhead.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-29-xtrends.md [table] | Readers whose property tax bill jumped have no appeal guide on the site; property-tax-by-state and rental deductions pages cover rates and deductions, not contesting the assessed value. Earlier chart 2026-11-04-podcast
+- 2026-11-30-musk-child-share.md [table] | Lens 1 direct intent plus news-driven (Nov 25-30). Cluster: spacex trump account 140/mo KD38 (semrush 2026-11-30); spacex shares trump accounts 10; elon musk trump accounts 50; spacex shares for kids est 500-5000 (auto
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: a More Perfect Union exposé (Dec 2) on rent-splitting apps went viral; NCLC's 2026 comments report Flex charges a $5.99 subscription, a 0.5% processing fee on all rent and a 3% split fee on 
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/factor-rate-vs-interest-rate (reader goal: converting MCA factor rates to APR for business financing; different reader, no general loan APR tool)). Cluster evidence: Prima
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/usda-loan-vs-fha-loan is a comparison (reader goal: choose between loans), not a payment tool). Cluster evidence: Primary: calculate usda mortgage 3,600 (KD 53); usda home
+Commits naming the topic: none
+Same run overlap: none
+
+### /net-worth/  — row - · create new content
+keyword: net worth calculator
+reader question (new page intent): what is liquid net worth
+lookup terms: net   format cues: calculator review
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /net-worth  [EXACT SLUG · in sitemap · (sitemap only) · title fetched live · topic match 1.0 on net · same format: review]
+    title: Net Worth Calculator: Quick, Easy & Free
+    desc:  Free net worth calculator. Add assets, subtract debts, and compare your total to Federal Reserve median net worth by age.
+- /guides/net-worth-calculator-spreadsheet-template  [in sitemap · src/data/guides.ts · topic match 1.0 on net · same format: calculator review]
+    title: Net Worth Calculator Spreadsheet Template (Sheets)
+    desc:  Build a net worth calculator spreadsheet template in Google Sheets or Excel. Track assets minus liabilities every month with these exact formulas.
+- /net-worth/liquid-net-worth-calculator  [in sitemap · src/data/spokes-net-worth.ts · topic match 1.0 on net · same format: calculator review]
+    title: Free Liquid Net Worth Calculator: What Can You Spend?
+    desc:  Free liquid net worth calculator: subtract debts from cash and easy-to-sell investments to see what's really spendable - no 401(k) or home equity counted.
+- /net-worth/net-worth-percentile-calculator  [in sitemap · src/data/spokes-net-worth.ts · topic match 1.0 on net · same format: calculator review]
+    title: Net Worth Percentile Calculator — Rank vs $192K Median
+    desc:  Free net worth percentile calculator using Fed 2022 SCF data. Enter your numbers to instantly see your percentile rank vs the $192,700 U.S. median.
+- /net-worth/couples-net-worth-calculator  [in sitemap · src/data/spokes-net-worth.ts · topic match 1.0 on net · same format: calculator review]
+    title: Couples Net Worth Calculator: Track Together
+    desc:  Calculate combined household net worth for couples. Enter both partners' assets and debts to see your true financial picture as a household unit.
+- /net-worth/net-worth-projection-calculator  [in sitemap · src/data/spokes-net-worth.ts · topic match 1.0 on net · same format: calculator review]
+    title: Net Worth Projection Calculator: Future Net Worth Predictor
+    desc:  Project your net worth by year, 10-20 years out, with compound growth from your investments. See when you'll hit $1M and how savings rate changes the timeline.
+- /net-worth/net-worth-calculator-international  [in sitemap · src/data/spokes-net-worth.ts · topic match 1.0 on net · same format: calculator review]
+    title: International Net Worth Calculator: Canada, UK, Australia
+    desc:  Net worth is assets minus debts in any currency. See Canada's Statistics Canada benchmark, plus real UK, Australia, and New Zealand figures for comparison.
+- /roundup/best-net-worth-tracker  [in sitemap · src/data/roundups.ts · topic match 1.0 on net · same format: review]
+    title: 7 Best Net Worth Trackers for 2026: Track Your Progress
+    desc:  The best net worth trackers of 2026 — ranked by accuracy, account linking, and investment visibility. Free and paid picks for tracking your financial progress.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-11-tool-usage.md [table] | 7 | Lens 1 (tool usage, net-worth — low-use lane: 1 use / 13 views). Persona: 38-year-old homeowner who searched "liquid net worth". Walkthrough: the big headline is total "Net worth"; the page's own keyword "Liquid ne
+- 2026-10-21-tool-usage.md [table] | 5 | Lens 1 (tool usage, net-worth — 19 people, people_7d 1 → 13). Persona: 38-year-old homeowner ($60,500 liquid, $298,000 mortgage). Walkthrough: headline "LIQUID NET WORTH −$255,200" because the mortgage is subtracte
+- 2026-10-21-tool-usage.md [table] | 11 | Lens C (monetize, net-worth). Result is a liquid figure + an SCF age benchmark. Verdict fit — YMYL → books. Pick types: household wealth research, debt payoff plan, index-investing guide. | `ToolPicks` (tool "net-
+- 2026-10-21-tool-usage.md [table] | 14 | Lens 2 (next tool after net-worth and auto-loan — the homeowner tallying debts and the car buyer whose lender checks the ratio). `debt to income ratio calculator` **22,200/mo KD 57** (dataforseo; Autocomplete ques
+- 2026-10-21-tool-usage.md [exclusions] - **`savings rate calculator` (1,000/mo, KD 19):** HOLD — keyword-intent flag. The SERP is banks' interest-rate tools and the PAA is about savings-account interest rates (5/6), not "what share of income am I saving", so 
+- 2026-12-02-autocomplete.md [exclusions] - Rows already served by existing pages (861 of 1,380): the retirement hub and its spokes (couples, retirement-income, early-retirement, pension, social-security, 401k, fire), /investing/withdrawal-calculator/, net-worth
+Commits naming the topic: none
+Same run overlap: none
+
+### /elder-care/long-term-care-cost-calculator/  — row - · create new content
+keyword: long term care cost calculator
+reader question (new page intent): how much does long term care cost
+lookup terms: long term care   format cues: calculator pricing
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /long-term-care-cost-calculator  [EXACT SLUG · NOT IN SITEMAP (unreleased, or live but missing from the sitemap) · src/data/spokes-elder-care.ts · topic match 1.0 on long term care · same format: calculator pricing]
+    title: Long-Term Care Cost Calculator: Nursing Home & Home Care
+    desc:  Free long-term care cost & insurance calculator. Projected nursing home, assisted living, and home aide cost by state + inflation + Medicare + Medicaid.
+- /medicaid-spend-down-calculator  [NOT IN SITEMAP (unreleased, or live but missing from the sitemap) · src/data/spokes-elder-care.ts · topic match 1.0 on long term care · same format: calculator]
+    title: Medicaid Spend-Down Calculator: Your Exact Target by State
+    desc:  Get your exact Medicaid spend-down target for elder care planning, by state, free. See countable assets, CSRA, MMMNA, home equity limit & income cap.
+- /compare/short-term-vs-long-term-disability-insurance  [in sitemap · src/data/comparisons.ts · topic match 0.67 on long term]
+    title: Short-Term vs Long-Term Disability Insurance Compared
+    desc:  Short-term vs long-term disability insurance compared on how long each pays, when long-term starts, the coverage gap, and the policy terms to compare.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-04-tool-usage.md [table] | 9 | stock-capital-gains-tax-calculator (19 people; data_days 27). Verdict fit (books only, YMYL). The visitor's next step after the result is reading on this topic; no data-tool-picks block ships today. Evidence: repor
+- 2026-11-04-tool-usage.md [table] | 10 | elder-care (1 person, 3 uses, 16 views; low-use lane; data_days 27). Walkthrough: result prints '$$180,000'; the total shortfall uses start-year prices while the total cost inflates ($256,068 vs $270,891 on the sa
+- 2026-11-04-tool-usage.md [table] | 11 | elder-care (1 person; data_days 27). Verdict fit (books only, YMYL). The visitor's next step after the result is reading on this topic; no data-tool-picks block ships today. Evidence: reports/tool-usage-pass/2026-
+- 2026-11-23-trend-lane-c.md [table] | [coverage / top-10] Lane B: 'rule of 78 calculator' (0 clicks, 3 impr, pos 64.33) is UNCOVERED. Lens 1 direct intent; Lens 2 cluster 'Rule of 78 loan interest': rule of 78 1,000/mo; what is the rule of 78 210; rule of 
+- 2026-11-25-tool-usage.md [table] | lookup: no existing page for the intent (coverage_lookup: no possible home); closest /guides/tax-loss-harvesting (how harvesting works, not a multi-year carryforward schedule) and /stock-capital-gains-tax-calculator/ (
+- 2026-11-30-comparison.md [table] | No page answers 'short term vs long term disability' (1,300/mo KD 30, semrush, 2026-11-30); Only an unrelated military disability pay tax guide and benefits pages; coverage lookup returned no matching page. | Create a 
+Commits naming the topic: none
+Same run overlap: none
+
+### /probate/timeline-calculator/  — row - · create new content
+keyword: probate timeline calculator
+reader question (new page intent): how long does probate take
+lookup terms: timeline probate   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /timeline-calculator  [EXACT SLUG · NOT IN SITEMAP (unreleased, or live but missing from the sitemap) · src/data/spokes-probate.ts · topic match 1.0 on timeline probate · same format: calculator]
+    title: Probate Timeline Calculator: Months to Close by State
+    desc:  Free probate timeline calculator. See how many months probate takes by state — CA 12-24, TX 3-6, UPC states 4-8, plus ancillary probate impact.
+- /compare/probate-vs-trust  [in sitemap · src/data/comparisons.ts · topic match 1.0 on timeline probate]
+    title: Probate vs Trust: The Real Cost + Timeline Tradeoff
+    desc:  Probate vs trust compared: probate cost 3-8% of estate + 6-24 months vs trust setup $1,500-$5,000 during life. Real numbers by state.
+- /probate  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on probate]
+    title: Probate Calculator: What Will It Cost and How Long?
+    desc:  Free probate calculator. Enter state and estate value to see total cost, timeline, small-estate options, and how much a living trust would have saved.
+- /fee-calculator  [NOT IN SITEMAP (unreleased, or live but missing from the sitemap) · src/data/spokes-probate.ts · topic match 0.5 on probate · same format: calculator]
+    title: Probate Fee Calculator: Attorney + Executor + Court Costs
+    desc:  Free probate fee calculator. See attorney fees (statutory in 9 states) plus executor commission and court costs by state, with living-trust savings.
+- /cost-vs-trust-calculator  [NOT IN SITEMAP (unreleased, or live but missing from the sitemap) · src/data/spokes-probate.ts · topic match 0.5 on probate · same format: calculator]
+    title: Probate vs Living Trust Cost Calculator: The Real Math
+    desc:  Probate vs living trust cost calculator. See what probate would cost your estate now versus setting up a revocable living trust today.
+- /guides/probate-process-guide  [in sitemap · src/data/guides.ts · topic match 0.5 on probate]
+    title: Probate Process Guide: What Happens After Someone Dies
+    desc:  Probate process guide: what happens after death, executor duties, timeline by state, small-estate procedures, and how to avoid probate. Not legal advice.
+- /checklists/moving-checklist  [in sitemap · src/data/spokes-checklists.ts · topic match 0.5 on timeline]
+    title: Moving Checklist: Printable Timeline Built Around Your Move
+    desc:  Build a moving checklist matched to your move, from eight weeks out to your first month, and print it or save it as a Portable Document Format (PDF) file.
+- /compare/bonds-vs-bond-funds  [in sitemap · src/data/comparisons.ts · topic match 0.5 on timeline]
+    title: Bonds vs Bond Funds for Your Savings and Income Goals
+    desc:  Compare individual bonds vs bond funds using Investor.gov and FINRA guidance. Learn how maturity dates, rising interest rates, and fees affect each option.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-30-xtrends.md [table] | Fresh news trend with consequential deadline; site has Medicare pages but nothing on immigration status (coverage_lookup: no possible home). Demand inferred - fresh trend, no tool volume (autocomplete est. only). | Cre
+- 2026-12-02-autocomplete.md [table] | Lens 2 adjacent demand. 'wedding budget calculator' 1,300/mo KD25 (SEMRUSH us); completion: budget calculator wedding (1 row from the budget seed). lookup: no match; /budget/ pages are generic monthly budgets. | Create
+- 2026-12-02-autocomplete.md [exclusions] - Retirement hub already answers 'is this a Monte Carlo calculator' and 'why calculators give different results', and the emergency-fund calculator already answers amount, income basis and timeline, so no body updates we
+- 2026-12-02-tool-usage.md [table] | estate-planning (10 people, 10 uses). Persona 2026-12-02: father, California, married with minor children, $850k net worth, gets 'Will + POA + healthcare directive' with cost range but no plain-English reading before m
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+- 2026-12-07-xtrends.md [exclusions] - Scout claim 'staged restoration' not asserted: Principal's own notice says it is restoring carefully with no firm timeline and no stage schedule.
+Commits naming the topic: none
+Same run overlap: none
+

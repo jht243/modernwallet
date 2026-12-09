@@ -1,0 +1,74 @@
+es",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/picked.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/50d10c76635d6c55291143692134593b731bc9e69e0a63e1485c38655abe6c1b/elder-care.md",
+      "sha256": "50d10c76635d6c55291143692134593b731bc9e69e0a63e1485c38655abe6c1b",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/elder-care.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/a867a2ef09577751f8f0a42ebe81b2ae409b69dff48f9679b283e3369a748828/florida-amendment-3-calculator.md",
+      "sha256": "a867a2ef09577751f8f0a42ebe81b2ae409b69dff48f9679b283e3369a748828",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/florida-amendment-3-calculator.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/55850bd7baba0b96d944602eec78d6381ae79d0fc876a4865ccc3fa1e4c65d51/interest-per-day.md",
+      "sha256": "55850bd7baba0b96d944602eec78d6381ae79d0fc876a4865ccc3fa1e4c65d51",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/interest-per-day.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/be6c6b3312700a5faf3b3078ce5a695dffc324874651131eeecf0555c371ea10/net-worth.md",
+      "sha256": "be6c6b3312700a5faf3b3078ce5a695dffc324874651131eeecf0555c371ea10",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/net-worth.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/63a19c26c13c89d081fe40c9b4186c169de0f953a7ac8c991712056989ed88d2/probate.md",
+      "sha256": "63a19c26c13c89d081fe40c9b4186c169de0f953a7ac8c991712056989ed88d2",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/probate.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/f0f51891c8565f9f490f414e39df8f494f7634b59a01567c6b4d8033c8f82167/self-employment-tax.md",
+      "sha256": "f0f51891c8565f9f490f414e39df8f494f7634b59a01567c6b4d8033c8f82167",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/self-employment-tax.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-09-tool-usage/blobs/0659f84172ee287c83aac402da11b0bf34c48836763a682b429449358672bf13/stock-capital-gains-tax-calculator.md",
+      "sha256": "0659f84172ee287c83aac402da11b0bf34c48836763a682b429449358672bf13",
+      "checkedAt": "2026-12-09T19:26:20.298911+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-09/personas/stock-capital-gains-tax-calculator.md"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-09-tool-usage/handoff-write-1.json",
+    "sha256": "c3fb0a43d924c4a67539de09d6cb2d46f168405bd6d1f45b807e99dbe964dd35"
+  }
+}
+

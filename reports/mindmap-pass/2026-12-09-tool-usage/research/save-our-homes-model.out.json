@@ -1,0 +1,33 @@
+{
+ "cap_0.03": {
+  "assessed_y5": 289819,
+  "just_y5": 535290,
+  "gap": 245472,
+  "tax_at_17_mills": 4173
+ },
+ "cap_0.027": {
+  "assessed_y5": 285622,
+  "just_y5": 535290,
+  "gap": 249668,
+  "tax_at_17_mills": 4244
+ },
+ "cap_0.015": {
+  "assessed_y5": 269321,
+  "just_y5": 535290,
+  "gap": 265969,
+  "tax_at_17_mills": 4521
+ },
+ "portability_up": {
+  "new_just": 750000,
+  "new_assessed": 450000
+ },
+ "portability_down": {
+  "new_just": 450000,
+  "new_assessed": 225000.0
+ },
+ "home_office": {
+  "simplified_150sqft": 750,
+  "regular_10pct_of_24000": 2400.0,
+  "simplified_cap_300sqft": 1500
+ }
+}

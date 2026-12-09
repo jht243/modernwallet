@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 1,
+  "query": "What will my assessed value do each year under the Save Our Homes cap, and what happens if I move? [verb-only - no PAA, no completions; persona job from florida-amendment-3-calculator, autocomplete corroborated on 'save our homes calculator']",
+  "searchQuery": "What will my assessed value do each year under the Save Our Homes cap, and what happens if I move?",
+  "contextQueries": [],
+  "publisher": "www.themodernwallet.com",
+  "bankSha256": "844e3387ef4c23f3bd1907dd3f62af8592ee2341f93d4842edd1c49687c262b4",
+  "experienceSha256": "f434b01c0528011425795dd52369f64413f6794de89191130c700c632f9ca90a",
+  "localExperience": "Read .claude/commands/_experience.md as internal permission context; its named client examples are private and superseded by the local anonymity rule.",
+  "experienceCatalog": {
+    "path": ".claude/commands/_experience-catalog.json",
+    "sha256": "c30a58024d315337815abe52a4065e486d1c0b95869c03ecd91cd934ad743ac6",
+    "recordsSearched": 95
+  },
+  "candidates": [
+    {
+      "record": {
+        "id": "example-035",
+        "publicDescription": "A merchant-cash-advance investment business",
+        "relationship": "Client projects",
+        "topic": "Finance operations",
+        "workSummary": "Accounting engine for merchant-cash-advance data: uploads, validation, journal entries and QuickBooks export. Signed project agreements and sign-off folders are present.",
+        "possibleUses": "Keeping accounting calculations predictable; converting different vendors’ files into consistent QuickBooks entries, with checks and a record of each step.",
+        "evidenceStatus": "Implementation or prototype files + project records",
+        "limits": "The records describe the build. Claims about time saved, revenue, adoption or deployment need their own supporting record.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "each"
+      ],
+      "matchSources": {
+        "question": [
+          "each"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-083",
+        "publicDescription": "A blockchain company — previous marketing and growth role",
+        "relationship": "Operator history",
+        "topic": "Founder & employment experience",
+        "workSummary": "Approved employment history covers acquisition, referral, retention, channel messaging and lifetime-value analytics.",
+        "possibleUses": "Personal operating lessons where the topic and historical role match.",
+        "evidenceStatus": "Approved role description",
+        "limits": "Describe this as employment/founder experience, not as an Amazon or Uber client engagement. Use only the dated facts approved in the source.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "value"
+      ],
+      "matchSources": {
+        "question": [
+          "value"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "fleet-load",
+        "publicDescription": "Under the Load",
+        "relationship": "Fleet sites",
+        "topic": "Fitness equipment",
+        "workSummary": "Buying guides and calculators for weighted vests, rucking packs and walking pads.",
+        "possibleUses": "Specification comparisons and transparent load calculations.",
+        "evidenceStatus": "Public portfolio + local project",
+        "limits": "This supports experience building and operating the site, not a claim that we personally tested every product or performed the professional service it describes. Preserve the site’s medical, health or subject-specific restrictions.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "under"
+      ],
+      "matchSources": {
+        "question": [
+          "under"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    }
+  ],
+  "privateClientContext": [],
+  "instruction": "This catalog is one optional source, not the sole source or a source-count target. Combine as many relevant sources as needed: experience, internal modeling/calculations, actual survey records, primary documents, external research and executed tasks. Verify each claim, retain its own evidence basis and record actual sources in sourceArtifacts. No relevant case means use other supported sources, not force a case or stop. Never publish client identities or searchable testimonial text; preserve local exclusions and the terminal no-addition branch."
+}
