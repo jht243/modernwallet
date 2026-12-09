@@ -1,0 +1,82 @@
+{
+  "assumptions": {
+    "filing": "single",
+    "standardDeduction": 16100,
+    "flatRate": 0.22,
+    "over1M": 0.37,
+    "state": "excluded",
+    "priorSupplementalWages": 0
+  },
+  "scenarios": [
+    {
+      "name": "A $5,000 bonus on $60,000 pay",
+      "bonus": 5000,
+      "regularAnnual": 60000,
+      "flatFederal": 1100.0,
+      "socialSecurity": 310.0,
+      "medicare": 72.5,
+      "totalWithheld": 1482.5,
+      "net": 3517.5,
+      "netShare": 0.7035,
+      "extraTaxOnBonus": 600.0,
+      "overWithheld": 500.0,
+      "marginalRate": 0.12
+    },
+    {
+      "name": "B $5,000 bonus on $150,000 pay",
+      "bonus": 5000,
+      "regularAnnual": 150000,
+      "flatFederal": 1100.0,
+      "socialSecurity": 310.0,
+      "medicare": 72.5,
+      "totalWithheld": 1482.5,
+      "net": 3517.5,
+      "netShare": 0.7035,
+      "extraTaxOnBonus": 1200.0,
+      "overWithheld": -100.0,
+      "marginalRate": 0.24
+    },
+    {
+      "name": "C $20,000 bonus on $100,000 pay",
+      "bonus": 20000,
+      "regularAnnual": 100000,
+      "flatFederal": 4400.0,
+      "socialSecurity": 1240.0,
+      "medicare": 290.0,
+      "totalWithheld": 5930.0,
+      "net": 14070.0,
+      "netShare": 0.7035,
+      "extraTaxOnBonus": 4400.0,
+      "overWithheld": 0.0,
+      "marginalRate": 0.22
+    }
+  ],
+  "counterexample": {
+    "name": "D $10,000 bonus on $40,000 pay (lower bracket, over-withheld)",
+    "bonus": 10000,
+    "regularAnnual": 40000,
+    "flatFederal": 2200.0,
+    "socialSecurity": 620.0,
+    "medicare": 145.0,
+    "totalWithheld": 2965.0,
+    "net": 7035.0,
+    "netShare": 0.7035,
+    "extraTaxOnBonus": 1200.0,
+    "overWithheld": 1000.0,
+    "marginalRate": 0.12
+  },
+  "tenThousand": {
+    "name": "E $10,000 bonus on $60,000 pay",
+    "bonus": 10000,
+    "regularAnnual": 60000,
+    "flatFederal": 2200.0,
+    "socialSecurity": 620.0,
+    "medicare": 145.0,
+    "totalWithheld": 2965.0,
+    "net": 7035.0,
+    "netShare": 0.7035,
+    "extraTaxOnBonus": 1550.0,
+    "overWithheld": 650.0,
+    "marginalRate": 0.22
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 1,
+  "query": "What was a dollar in one year worth in another year? [verb-only - no PAA (SERP unread); ac 134/134 inflation-calculator completions, dominant: by year, past vs present, since, salary]",
+  "searchQuery": "What was a dollar in one year worth in another year?",
+  "contextQueries": [],
+  "publisher": "www.themodernwallet.com",
+  "bankSha256": "844e3387ef4c23f3bd1907dd3f62af8592ee2341f93d4842edd1c49687c262b4",
+  "experienceSha256": "f434b01c0528011425795dd52369f64413f6794de89191130c700c632f9ca90a",
+  "localExperience": "Read .claude/commands/_experience.md as internal permission context; its named client examples are private and superseded by the local anonymity rule.",
+  "experienceCatalog": {
+    "path": ".claude/commands/_experience-catalog.json",
+    "sha256": "c30a58024d315337815abe52a4065e486d1c0b95869c03ecd91cd934ad743ac6",
+    "recordsSearched": 95
+  },
+  "candidates": [
+    {
+      "record": {
+        "id": "app-whats_it_worth",
+        "publicDescription": "What’s It Worth",
+        "relationship": "Owned apps",
+        "topic": "Valuation tools",
+        "workSummary": "Item and collection valuation widget project.",
+        "possibleUses": "Reusable implementation experience in app interfaces, tool integration and the specific calculation or workflow.",
+        "evidenceStatus": "Local application project",
+        "limits": "Local files establish a project, not current app-store approval, distribution or measured user outcomes. Inspect the current implementation before using claims from old prototype READMEs.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "worth"
+      ],
+      "matchSources": {
+        "question": [
+          "worth"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-050",
+        "publicDescription": "A private-equity firm evaluating its portfolio companies’ websites",
+        "relationship": "Client projects",
+        "topic": "Private-equity portfolio research",
+        "workSummary": "SEO snapshots, meeting notes and supporting growth case-study material. The inspected notes discuss evaluation and planning; a wider implementation contract was not verified.",
+        "possibleUses": "Portfolio-company search audits, translating findings into business opportunities and evaluating a site-growth program.",
+        "evidenceStatus": "Research delivered; implementation not established",
+        "limits": "Research and sales/discovery work is documented. Do not describe a portfolio-wide implementation as completed.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "was"
+      ],
+      "matchSources": {
+        "question": [
+          "was"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "example-069",
+        "publicDescription": "A healthcare organization considering a meeting-to-action pilot",
+        "relationship": "Discovery & proposals",
+        "topic": "Meeting automation & privacy",
+        "workSummary": "A one-meeting pilot proposal describes turning meeting recordings into reviewed tasks inside the client’s Microsoft environment.",
+        "possibleUses": "Planning a privacy-sensitive meeting-to-action workflow.",
+        "evidenceStatus": "Proposal found; pilot delivery not established",
+        "limits": "A proposed architecture is not proof it was implemented, approved as compliant or produced savings.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "one"
+      ],
+      "matchSources": {
+        "question": [
+          "one"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    },
+    {
+      "record": {
+        "id": "fleet-finance",
+        "publicDescription": "ModernWallet",
+        "relationship": "Fleet sites",
+        "topic": "Personal finance",
+        "workSummary": "Loan, mortgage, retirement, investment, rental and net-worth calculators and guides.",
+        "possibleUses": "Reproducible financial calculations, assumptions and scenario comparisons.",
+        "evidenceStatus": "Public portfolio + local project",
+        "limits": "This supports experience building and operating the site, not a claim that we personally tested every product or performed the professional service it describes.",
+        "outcomeLeads": [],
+        "privateTestimonialRecords": 0,
+        "verification": "Discovery material. Inspect the supporting record or establish the finding during this run before claiming an outcome. A possible use is not a fact."
+      },
+      "topicMatches": [
+        "worth"
+      ],
+      "matchSources": {
+        "question": [
+          "worth"
+        ],
+        "context": []
+      },
+      "attribution": "Use the anonymous public description for clients. Verify the specific claim and its basis before adding it to writer facts; a discovered project is not an observed outcome or product test."
+    }
+  ],
+  "privateClientContext": [],
+  "instruction": "This catalog is one optional source, not the sole source or a source-count target. Combine as many relevant sources as needed: experience, internal modeling/calculations, actual survey records, primary documents, external research and executed tasks. Verify each claim, retain its own evidence basis and record actual sources in sourceArtifacts. No relevant case means use other supported sources, not force a case or stop. Never publish client identities or searchable testimonial text; preserve local exclusions and the terminal no-addition branch."
+}

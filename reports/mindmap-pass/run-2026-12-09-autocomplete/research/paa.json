@@ -1,0 +1,119 @@
+{
+ "pages": {
+  "/hsa-calculator/": {
+   "query": "hsa calculator",
+   "paa": [
+    "How much should I contribute to HSA per paycheck?",
+    "What does Dave Ramsey say about HSAs?",
+    "How do I open an HSA account?",
+    "What are the new HSA rules for 2026?",
+    "What is the smartest way to use an HSA?",
+    "Can my wife use my HSA if she's not on my insurance?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.bnc.bank",
+    "www.bibank.com",
+    "www.infuzecu.org",
+    "www.lbt.com",
+    "www.kodabank.com",
+    "www.foothillsbank.com",
+    "www.firstcu.com",
+    "www.dieterichbank.com",
+    "www.peoplessouth.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/inflation-calculator/historical-inflation-calculator/": {
+   "query": "historical inflation calculator",
+   "paa": [],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.chooseinvesting.com",
+    "richient.com",
+    "www.inflationinfo.com",
+    "inflationtoday.thefinancetoolsapp.com",
+    "pocketcalcs.com",
+    "www.wesleyfinancialmanagement.com",
+    "www.shcapitalmgmt.com",
+    "tools.17tr.com",
+    "www.mymathtables.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/paycheck-calculator/bonus-paycheck-calculator/": {
+   "query": "bonus paycheck calculator",
+   "paa": [
+    "How do you calculate your bonus pay?",
+    "Is bonus taxed at 40%?",
+    "How much will I get taxed on a $10,000 bonus?",
+    "How much tax will I pay if I get a bonus?",
+    "How much will I be taxed?",
+    "How do I calculate my weekly pay?"
+   ],
+   "related_searches": [
+    "bonus paycheck calculator near california",
+    "bonus paycheck calculator near texas"
+   ],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "calculator.now",
+    "onlineminitools.com",
+    "usataxes.online",
+    "www.taxguidepro.com",
+    "myfinancemyntra.com",
+    "www.youtube.com",
+    "jobhopi.com",
+    "calculatorlib.com",
+    "rovidev.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/paycheck-calculator/": {
+   "query": "paycheck calculator no state income tax",
+   "paa": [],
+   "related_searches": [
+    "Paycheck calculator no state income tax california",
+    "Paycheck calculator no state income tax texas",
+    "Paycheck Calculator with state taxes",
+    "Paycheck calculator with city tax",
+    "How much taxes will i pay calculator",
+    "Tax to pay calculator",
+    "Commission paycheck calculator",
+    "Overtime take-home pay Calculator"
+   ],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.mypaycalculator.net",
+    "www.thesagenext.com",
+    "www.mypaycalculator.net",
+    "www.mypaycalculator.net",
+    "www.keka.com",
+    "formatmatrix.com",
+    "paycalcusa.com",
+    "www.paycheckcity.com",
+    "paycheckcalculator.cc"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  }
+ },
+ "cost": "DataForSEO: 4 calls, $0.00830 of $2.00 budget"
+}

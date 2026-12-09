@@ -1,0 +1,102 @@
+{
+  "assumptions": {
+    "limits2026": {
+      "self": 4400,
+      "family": 8750
+    },
+    "catchUp55": 1000,
+    "fica": 0.0765,
+    "taxableGainsRate": 0.15,
+    "timing": "contribution at start of each year, annual compounding",
+    "withdrawals": "none (invest scenario)"
+  },
+  "scenarios": [
+    {
+      "name": "A self-only max, 22% bracket, payroll, no state tax",
+      "coverage": "self",
+      "age55": false,
+      "contribution": 4400,
+      "fedBracket": 0.22,
+      "stateRate": 0,
+      "payroll": true,
+      "returnRate": 0.07,
+      "years": 20,
+      "limit": 4400,
+      "yearSaving": 1304.6,
+      "savingRate": 0.2965,
+      "totalSaving": 26092.0,
+      "hsaBalance": 193006.78,
+      "netCostPerYear": 3095.4,
+      "taxableAfterTax": 124699.43,
+      "mixBalance": 96503.39,
+      "hsaMinusTaxable": 68307.35
+    },
+    {
+      "name": "B family max, 24% bracket, 5% state, payroll",
+      "coverage": "family",
+      "age55": false,
+      "contribution": 8750,
+      "fedBracket": 0.24,
+      "stateRate": 0.05,
+      "payroll": true,
+      "returnRate": 0.07,
+      "years": 20,
+      "limit": 8750,
+      "yearSaving": 3206.88,
+      "savingRate": 0.3665,
+      "totalSaving": 64137.5,
+      "hsaBalance": 383820.3,
+      "netCostPerYear": 5543.12,
+      "taxableAfterTax": 223307.01,
+      "mixBalance": 191910.15,
+      "hsaMinusTaxable": 160513.29
+    },
+    {
+      "name": "C self-only max, 22% bracket, direct deposit (no FICA saving)",
+      "coverage": "self",
+      "age55": false,
+      "contribution": 4400,
+      "fedBracket": 0.22,
+      "stateRate": 0,
+      "payroll": false,
+      "returnRate": 0.07,
+      "years": 20,
+      "limit": 4400,
+      "yearSaving": 968.0,
+      "savingRate": 0.22,
+      "totalSaving": 19360.0,
+      "hsaBalance": 193006.78,
+      "netCostPerYear": 3432.0,
+      "taxableAfterTax": 138259.49,
+      "mixBalance": 96503.39,
+      "hsaMinusTaxable": 54747.28
+    }
+  ],
+  "counterexamples": [
+    {
+      "name": "D 0% return, payroll 22%: saving only if medical costs are real",
+      "coverage": "self",
+      "age55": false,
+      "contribution": 4400,
+      "fedBracket": 0.22,
+      "stateRate": 0,
+      "payroll": true,
+      "returnRate": 0,
+      "years": 20,
+      "limit": 4400,
+      "yearSaving": 1304.6,
+      "savingRate": 0.2965,
+      "totalSaving": 26092.0,
+      "hsaBalance": 88000,
+      "netCostPerYear": 3095.4,
+      "taxableAfterTax": 61908.0,
+      "mixBalance": 44000.0,
+      "hsaMinusTaxable": 26092.0
+    }
+  ],
+  "spendPerContribution": {
+    "selfOnlyPer26Paychecks": 169.23,
+    "selfOnlyPer24": 183.33,
+    "familyPer26": 336.54
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "years": [
+    1913,
+    2025
+  ],
+  "yearsLoaded": 113,
+  "fredCrossCheck": {
+    "spotChecks": {
+      "1913": {
+        "minneapolisFed": 9.9,
+        "fredMeanOfMonths": 9.883,
+        "months": 12
+      },
+      "1950": {
+        "minneapolisFed": 24.1,
+        "fredMeanOfMonths": 24.067,
+        "months": 12
+      },
+      "1980": {
+        "minneapolisFed": 82.4,
+        "fredMeanOfMonths": 82.408,
+        "months": 12
+      },
+      "2000": {
+        "minneapolisFed": 172.2,
+        "fredMeanOfMonths": 172.2,
+        "months": 12
+      },
+      "2020": {
+        "minneapolisFed": 258.8,
+        "fredMeanOfMonths": 258.811,
+        "months": 12
+      },
+      "2024": {
+        "minneapolisFed": 313.7,
+        "fredMeanOfMonths": 313.689,
+        "months": 12
+      },
+      "2025": {
+        "minneapolisFed": 321.9,
+        "fredMeanOfMonths": 321.943,
+        "months": 11
+      }
+    },
+    "allYearsMaxAbsDiff": 0.05,
+    "note": "2025 is the mean of 11 months (October 2025 not published). 2026 excluded."
+  },
+  "scenarios": [
+    {
+      "amount": 100,
+      "start": 1980,
+      "end": 2025,
+      "startCpi": 82.4,
+      "endCpi": 321.9,
+      "equivalent": 390.66,
+      "cumulativePct": 290.66,
+      "annualizedPct": 3.07
+    },
+    {
+      "amount": 100,
+      "start": 2000,
+      "end": 2025,
+      "startCpi": 172.2,
+      "endCpi": 321.9,
+      "equivalent": 186.93,
+      "cumulativePct": 86.93,
+      "annualizedPct": 2.53
+    },
+    {
+      "amount": 100,
+      "start": 2020,
+      "end": 2025,
+      "startCpi": 258.8,
+      "endCpi": 321.9,
+      "equivalent": 124.38,
+      "cumulativePct": 24.38,
+      "annualizedPct": 4.46
+    }
+  ],
+  "counterexample": {
+    "annualAveragesVsMonth": "A January-to-January comparison can differ from the annual-average ratio; see FRED monthly CPIAUCNS.",
+    "example": {
+      "amount": 100,
+      "start": 2024,
+      "end": 2025,
+      "startCpi": 313.7,
+      "endCpi": 321.9,
+      "equivalent": 102.61,
+      "cumulativePct": 2.61,
+      "annualizedPct": 2.61
+    }
+  },
+  "salary": {
+    "then": 50000,
+    "start": 2000,
+    "end": 2025,
+    "needed": 93466.9
+  }
+}

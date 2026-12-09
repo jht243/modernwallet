@@ -5,14 +5,23 @@
 export interface CrossLink { href: string; label: string; }
 
 export const CROSS_LINKS: Record<string, CrossLink[]> = {
+  // Autocomplete pass (2026-12-09).
+  "hsa-calculator": [
+    { href: "/compare/hsa-vs-fsa/", label: "HSA or FSA: which saves you more?" },
+    { href: "/guides/hsa-triple-tax-advantage/", label: "The HSA triple tax advantage" },
+    { href: "/guides/average-hsa-balance-by-age/", label: "Average HSA balance by age" },
+    { href: "/tax-bracket-calculator/", label: "Find your 2026 tax bracket" },
+  ],
   // Keyword-gap pass (2026-11-15).
   "salary-calculator": [
+    { href: "/inflation-calculator/historical-inflation-calculator/", label: "Check a raise against inflation" },
     { href: "/paycheck-calculator/", label: "What do you keep after federal and payroll tax?" },
     { href: "/budget/", label: "Turn monthly income into a budget" },
     { href: "/tax-bracket-calculator/", label: "Find your 2026 tax bracket" },
     { href: "/freelance-rate/1099-vs-w2-calculator/", label: "Compare a salary with a contractor hourly rate" },
   ],
   "paycheck-calculator": [
+    { href: "/paycheck-calculator/bonus-paycheck-calculator/", label: "How much of a bonus do you keep after tax?" },
     { href: "/salary-calculator/", label: "Convert pay between hourly, monthly and annual" },
     { href: "/tax-bracket-calculator/", label: "Find your 2026 tax bracket" },
     { href: "/budget/", label: "Plan a budget around take-home pay" },
@@ -203,6 +212,7 @@ export const CROSS_LINKS: Record<string, CrossLink[]> = {
   ],
   // Autocomplete pass (2026-10-21).
   "tax-bracket-calculator": [
+    { href: "/paycheck-calculator/bonus-paycheck-calculator/", label: "See how a bonus is withheld" },
     { href: "/stock-capital-gains-tax-calculator/", label: "Selling stock? Estimate the capital gains tax" },
     { href: "/guides/2026-tax-brackets/", label: "2026 federal tax brackets by filing status" },
     { href: "/guides/how-much-tax-will-i-pay/", label: "How much tax will I pay" },
@@ -226,6 +236,7 @@ export const CROSS_LINKS: Record<string, CrossLink[]> = {
     { href: "/compare/sinking-fund-vs-emergency-fund/", label: "Sinking fund vs emergency fund" },
   ],
   "inflation-calculator": [
+    { href: "/inflation-calculator/historical-inflation-calculator/", label: "What was a dollar in one year worth in another year?" },
     { href: "/guides/build-wealth-during-high-inflation/", label: "How to protect savings when inflation is high" },
     { href: "/annuity-calculator/", label: "Value a fixed payment stream or lump sum payout" },
     { href: "/investing/compound-interest-calculator/", label: "Grow money against inflation: compound interest" },

@@ -1,0 +1,69 @@
+{
+  "metaTitle": "Historical Inflation Calculator: Dollar Value by Year",
+  "metaDescription": "Calculate how inflation changed purchasing power between 1913 and 2025 using historical CPI-U data. Compare dollar values, cumulative rates, and salaries.",
+  "introText": "A dollar in 2000 has the purchasing power of $1.87 in 2025, meaning $100 then equals $186.93 in 2025 due to an 86.9% rise in prices. To find what money from any past year is worth in another year, multiply your starting dollar amount by the ending year's Consumer Price Index (CPI) and divide by the starting year's index. The historical inflation calculator above runs that calculation across any two years from 1913 through 2025.\n\nFor instance, $100 in 1980 equals $390.66 in 2025. Over a shorter window, $100 in 2020 equals $124.38 in 2025. Entering an amount and two comparison dates displays the equivalent value alongside the annual inflation rate.",
+  "howItWorksHeading": "How the Historical Inflation Calculator Works",
+  "howItWorks": "The historical inflation calculator calculates purchasing power adjustments using annual average Consumer Price Index for All Urban Consumers (CPI-U) index values. It divides the end year index by the start year index to determine the cumulative price ratio. Multiplying your starting cash amount by that ratio produces the target dollar value.\n\nThe tool also evaluates annual compound changes and wage adjustments. It determines the annualized percentage rate across the span of years. When you enter wages, it compares your ending compensation against the target wage required to match average urban price changes.",
+  "sections": [
+    {
+      "heading": "What Your Dollars Are Worth in Another Year",
+      "body": "To convert purchasing power between years, multiply the starting amount by the target year price index and divide by the base year price index.\n\nIn our internal calculation, we converted $100 across three start years to 2025 using the Minneapolis Fed annual-average CPI-U table, which we cross-checked against FRED monthly data.\n\n| Start year | CPI-U then | CPI-U 2025 | $100 becomes | Cumulative rise | Per year |\n|---|---|---|---|---|---|\n| 1980 | 82.4 | 321.9 | $390.66 | +290.66% | 3.07% |\n| 2000 | 172.2 | 321.9 | $186.93 | +86.93% | 2.53% |\n| 2020 | 258.8 | 321.9 | $124.38 | +24.38% | 4.46% |\n\nDo not use annual averages for contract escalators, tax figures, rent, or a specific item. Do not use annual averages for month-specific questions because the 2025 value is an 11-month average, and broad yearly averages hide within-year moves. Between 2024 and 2025, for example, $100 adjusted to $102.61. For forward-looking cost projections rather than historical conversions, check our [future inflation calculator](/inflation-calculator/).\n\nOur takeaway is that multiplying by the price index ratio gives a clear baseline for past purchasing power. The output reflects an average urban basket for broad comparisons, but it changes if federal agencies revise prior years or if your spending centers on a single category."
+    },
+    {
+      "heading": "How the CPI Formula Works",
+      "body": "The calculation uses the standard Consumer Price Index ratio published by federal agencies. The baseline formula states that the equivalent price in year two equals the price in year one multiplied by the year two index, divided by the year one index.\n\nConsider converting $100 from 2000 into 2025 dollars. The annual average index was 172.2 in 2000. In 2025, the index average reached 321.9.\n\nDividing 321.9 by 172.2 yields a price multiplier of 1.8693. Multiplying $100 by 1.8693 gives $186.93 in 2025 money. That shift represents an 86.93% cumulative price increase over 25 years.\n\nTo find the annualized rate across multiple years, take the total price ratio and raise it to the power of one divided by the number of years, then subtract one. Across the 25-year period between 2000 and 2025, that formula yields an average annual inflation rate of 2.53%."
+    },
+    {
+      "heading": "Salary vs Inflation Check",
+      "body": "Wage comparisons show whether earnings kept pace with broad consumer prices. Evaluating earnings between two distinct dates requires adjusting your baseline compensation by the cumulative change in price levels.\n\nFor example, an annual salary of $50,000 in 2000 required $93,466.90 in 2025 to buy the same average consumer basket. If your salary in 2025 was under $93,466.90, your real earnings declined despite any nominal raises.\n\nIf your pay in 2025 exceeded $93,466.90, your purchasing power expanded relative to the average basket. You can convert monthly or biweekly pay into yearly totals using our [salary calculator](/salary-calculator/) before running a wage comparison."
+    },
+    {
+      "heading": "Why Calculators Start in 1913",
+      "body": "Historical index tools almost universally establish their starting point in 1913. That starting line traces directly to historical data collection by the federal government.\n\nAccording to documentation from the [Federal Reserve Bank of Minneapolis](https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-), the federal government began collecting family expenditure figures in 1917. \n\nIn 1921, the agency published a nationwide index that included estimates extending back to 1913. Data and collection methods starting in 1913 are considered generally compatible through the present day. For dates prior to 1913, the Minneapolis Fed maintains a separate reference table built on distinct historical estimates.\n\nStarting after 1978, the official series began reporting data as the Consumer Price Index for All Urban Consumers, known as the CPI-U. At The Modern Wallet, we rebuilt the annual average for every year from 1913 to 2025 as the mean of monthly series values from [FRED](https://fred.stlouisfed.org/series/CPIAUCNS). All 113 calculated annual averages matched the Minneapolis Fed table within 0.05 index points."
+    },
+    {
+      "heading": "Limits of an All-Items CPI-U Calculator",
+      "body": "The standard index measures spending patterns across a generalized urban household basket. Your personal expenses may look very different if your budget emphasizes a specific item or rent.\n\nAnnual index averages also obscure monthly price spikes and seasonal shifts. The 2025 index in this tool is an 11-month average because data for October 2025 was not published. Calendar year 2026 is completely excluded from the dataset.\n\nBecause the tool relies on generalized annual averages, it should not be used to calculate formal contract escalations or official tax liabilities. You can review our [Social Security COLA calculator](/social-security-cola-calculator/) for benefit adjustment estimates.\n\nTo examine your own dollar conversion across past decades, enter your start and end year in the historical inflation calculator above."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How is inflation calculated?",
+      "answer": "Inflation is calculated by dividing the price index of the ending year by the price index of the starting year. That ratio is then multiplied by your starting dollar amount to determine equivalent purchasing power. Subtracting one from the ratio gives the cumulative percentage change."
+    },
+    {
+      "question": "Are inflation calculators accurate?",
+      "answer": "They accurately reflect the published index numbers for the average urban consumer basket. They do not reflect the exact price changes of individual goods, specific rental contracts, or local taxes. Your personal cost of living will differ based on what you buy."
+    },
+    {
+      "question": "Why do inflation calculators start in 1913?",
+      "answer": "The Bureau of Labor Statistics established a nationwide price index in 1921 that included compatible estimates back to 1913. Data collection methods from 1913 forward remain consistent with modern index series. Price records prior to 1913 rely on separate historical estimates."
+    },
+    {
+      "question": "How do I calculate inflation since 2020?",
+      "answer": "Divide the 2025 index value of 321.9 by the 2020 index value of 258.8. That calculation shows prices rose 24.38% over that period. A purchase of $100 in 2020 requires $124.38 in 2025 to match that purchasing power."
+    },
+    {
+      "question": "Can I calculate inflation by month?",
+      "answer": "This calculator uses annual index averages rather than individual months. Monthly Consumer Price Index figures are available on [FRED](https://fred.stlouisfed.org/series/CPIAUCNS) for tracking short-term price movements. Annual averages smooth out short-term monthly fluctuations."
+    },
+    {
+      "question": "Does this calculator include 2026?",
+      "answer": "No, 2026 is excluded from this calculator. The dataset spans annual averages from 1913 through 2025. The 2025 figure represents an 11-month average because the October 2025 figure was not published."
+    },
+    {
+      "question": "How do I tell if my raise kept up with inflation?",
+      "answer": "Multiply your original pay by the end-year index and divide by the start-year index. For example, a $50,000 salary in 2000 needed to reach $93,466.90 in 2025 to preserve baseline purchasing power. If your current salary is above that adjusted threshold, your real earnings grew."
+    },
+    {
+      "question": "What is $100 from 1980 worth today?",
+      "answer": "A $100 amount from 1980 equals $390.66 in 2025, which is the latest available annual average. The price index climbed from 82.4 in 1980 to 321.9 in 2025. That difference represents a 290.66% cumulative increase in prices."
+    }
+  ],
+  "commonMistakes": [
+    "Using an annual average index to calculate legal contract escalations that require month-specific figures.",
+    "Assuming an all-items consumer price index matches personal price changes in individual expense categories like rent.",
+    "Treating the 2025 figure as a standard 12-month calendar average when it reflects an 11-month mean."
+  ],
+  "slug": "historical-inflation-calculator"
+}

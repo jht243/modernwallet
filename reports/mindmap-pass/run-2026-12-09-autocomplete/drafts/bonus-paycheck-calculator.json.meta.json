@@ -1,0 +1,98 @@
+{
+ "slug": "bonus-paycheck-calculator",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1757,
+ "floor": 1200,
+ "input_tokens": 20078,
+ "output_tokens": 3182,
+ "thinking_tokens": 16365,
+ "cached_tokens": 17112,
+ "est_cost_usd": 0.0768,
+ "guards": {
+  "repairs": [
+   "slug None -> 'bonus-paycheck-calculator'"
+  ],
+  "flags": [
+   "emptied by the claim check (nothing in the fact list could carry it): ['How Much of a Bonus You Keep', 'Flat 22% vs Aggregate Withholding', 'Why Your Final Tax Bill Can Differ', 'Payroll Taxes on a Bonus', 'What the Bonus Calculator Leaves Out'] \u2014 source facts for it and regenerate, or drop the section; never refill it unsourced"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1757,
+  "numbers_not_in_facts": [],
+  "fact_budget": {
+   "fact_words": 392,
+   "floor": 1200,
+   "ratio": 0.33,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    5,
+    0
+   ],
+   "applied": [
+    {
+     "id": "sections[0].body",
+     "quote": "A worker earning $150,000 owes $1,200 in tax on that same bonus in the 24% bracket.",
+     "replacement": "A worker earning $150,000 owes $1,200 in tax on a $5,000 bonus in the 24% bracket.",
+     "type": "contradicted",
+     "why": "Scenario B models a $5,000 bonus adding $1,200 tax, not a $10,000 bonus."
+    },
+    {
+     "id": "sections[1].body",
+     "quote": "This higher rate applies regardless of withholding allowances or Form W-4 selections.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state the 37% rate applies regardless of W-4 selections."
+    },
+    {
+     "id": "sections[3].body",
+     "quote": "In addition to federal income tax, bonuses are subject to federal payroll taxes under the Federal Insurance Contributions Act.",
+     "replacement": "In addition to federal income tax, bonuses are subject to federal payroll taxes.",
+     "type": "unsupported",
+     "why": "SOURCE does not name the Federal Insurance Contributions Act."
+    },
+    {
+     "id": "sections[4].body",
+     "quote": "- Pretax retirement contributions: Deductions for a 401(k) plan or health savings account reduce taxable wages but are not factored in here.",
+     "replacement": "- Pretax retirement contributions: Deductions for a 401(k) plan reduce taxable wages but are not factored in here.",
+     "type": "unsupported",
+     "why": "SOURCE lists 401(k) deferral, not a health savings account."
+    },
+    {
+     "id": "sections[4].body",
+     "quote": "- Prior supplemental earnings: The model assumes you have not received earlier bonuses that exceed the $1 million threshold this year.",
+     "replacement": "- Prior supplemental earnings: The model assumes you have not received earlier supplemental wages this year.",
+     "type": "unsupported",
+     "why": "SOURCE specifies the assumption is no earlier supplemental wages this year."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 1784
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 4709
+  }
+ },
+ "seconds": 183.2,
+ "response_id": "OBIZa8SFAsjDytMP1uuRuAs",
+ "generated_at": "2026-12-09T08:35:59+0000"
+}

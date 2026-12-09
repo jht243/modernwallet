@@ -2211,7 +2211,8 @@ export const GUIDES: Guide[] = [
   },
   // ── mindmap-pass 2026-11-04 (podcast recovery): hsa-triple-tax-advantage ──
   {
-    "updated": "2026-11-04",
+    "updated": "2026-12-09",
+    "published": "2026-11-04",
     "slug": "hsa-triple-tax-advantage",
     "title": "The HSA Triple Tax Advantage Allows $4,400 Self-Only in 2026",
     "metaDescription": "The health savings account (HSA) triple tax advantage covers contributions, growth and medical withdrawals. 2026 limits: $4,400 self-only, $8,750 family.",
@@ -2245,10 +2246,14 @@ export const GUIDES: Guide[] = [
       },
       {
         "heading": "Our Takeaway",
-        "body": "An HSA fits an eligible person on a qualifying HDHP who expects to use the money for qualified medical expenses. The deduction, the tax-free earnings and the tax-free medical withdrawals all apply to the same dollars. That answer rests on IRS Publication 969 and Rev. Proc. 2025-19.\n\nThe answer changes in three cases. Your plan may not be a qualifying HDHP. Your state may tax HSAs differently, and a tax professional can apply your state's rules.\n\nYou may also expect to need the money for non-medical costs before 65, when a withdrawal costs income tax plus a possible 20% additional tax. Contributions end once Medicare enrollment starts. Confirm your plan meets the 2026 high-deductible definition in [Rev. Proc. 2025-19](https://www.irs.gov/pub/irs-drop/rp-25-19.pdf) before you count on the HSA triple tax advantage, then compare the HSA with an [FSA](/compare/hsa-vs-fsa/) or a [Roth IRA](/compare/hsa-vs-roth-ira/)."
+        "body": "An HSA fits an eligible person on a qualifying HDHP who expects to use the money for qualified medical expenses. The deduction, the tax-free earnings and the tax-free medical withdrawals all apply to the same dollars. That answer rests on IRS Publication 969 and Rev. Proc. 2025-19.\n\nThe answer changes in three cases. Your plan may not be a qualifying HDHP. Your state may tax HSAs differently, and a tax professional can apply your state's rules.\n\nYou may also expect to need the money for non-medical costs before 65, when a withdrawal costs income tax plus a possible 20% additional tax. Contributions end once Medicare enrollment starts. Confirm your plan meets the 2026 high-deductible definition in [Rev. Proc. 2025-19](https://www.irs.gov/pub/irs-drop/rp-25-19.pdf) before you count on the HSA triple tax advantage, then compare the HSA with an [FSA](/compare/hsa-vs-fsa/) or a [Roth IRA](/compare/hsa-vs-roth-ira/). Skip the HSA if you have no qualifying high-deductible plan, because without one you cannot contribute, and use the [HSA calculator](/hsa-calculator/) to see your own saving first."
       }
     ],
     "tools": [
+      {
+        "href": "/hsa-calculator/",
+        "label": "Estimate your own HSA tax savings"
+      },
       {
         "href": "/retirement/",
         "label": "Retirement calculators"
@@ -3302,7 +3307,8 @@ export const GUIDES: Guide[] = [
   },
   // ── mindmap-pass 2026-10-26 (competitor): build-wealth-during-high-inflation ──
   {
-    "updated": "2026-10-26",
+    "updated": "2026-12-09",
+    "published": "2026-10-26",
     "slug": "build-wealth-during-high-inflation",
     "title": "Build Wealth During High Inflation: Protect Cash",
     "metaDescription": "Learn how to build wealth during high inflation. Compare I bonds, TIPS, savings rates, and tax-advantaged accounts to protect your purchasing power.",
@@ -3332,10 +3338,14 @@ export const GUIDES: Guide[] = [
       },
       {
         "heading": "Our Takeaway for Protecting Cash",
-        "body": "Savers who can leave reserves untouched for at least 12 months have the clearest case for inflation-linked Treasuries; savers who need the money sooner have a stronger case for keeping cash liquid and shopping rates. Our conclusion rests on our internal modeling of official figures from the Bureau of Labor Statistics, the Federal Reserve, the FDIC and TreasuryDirect, not on a test of any product. In that model, $10,000 at the 0.38 percent average loses about $320 of purchasing power over a year of 3.7 percent inflation, while an I bond held at 4.26 percent gains about $54.\n\nThis changes if you need the money inside 12 months, because I bonds are locked for that period. It also changes if you have already used the $10,000 annual electronic I bond limit, or if inflation falls and the I bond's composite rate resets lower. Tax-advantaged accounts such as a 401(k) or IRA have no inflation guarantee, and we did not model stocks, gold or real estate.\n\nThe next step is to split your savings by when you will spend it, check current savings rates, and read [I bonds vs TIPS](/compare/i-bonds-vs-tips/) before choosing between the two Treasury options."
+        "body": "Savers who can leave reserves untouched for at least 12 months have the clearest case for inflation-linked Treasuries; savers who need the money sooner have a stronger case for keeping cash liquid and shopping rates. Our conclusion rests on our internal modeling of official figures from the Bureau of Labor Statistics, the Federal Reserve, the FDIC and TreasuryDirect, not on a test of any product. In that model, $10,000 at the 0.38 percent average loses about $320 of purchasing power over a year of 3.7 percent inflation, while an I bond held at 4.26 percent gains about $54.\n\nThis changes if you need the money inside 12 months, because I bonds are locked for that period. It also changes if you have already used the $10,000 annual electronic I bond limit, or if inflation falls and the I bond's composite rate resets lower. Tax-advantaged accounts such as a 401(k) or IRA have no inflation guarantee, and we did not model stocks, gold or real estate.\n\nThe next step is to split your savings by when you will spend it, check current savings rates, and read [I bonds vs TIPS](/compare/i-bonds-vs-tips/) before choosing between the two Treasury options. Skip the Treasury options if you may need the money within 12 months, and check [what past dollars are worth today](/inflation-calculator/historical-inflation-calculator/) to see how much a year of inflation can take."
       }
     ],
     "tools": [
+      {
+        "href": "/inflation-calculator/historical-inflation-calculator/",
+        "label": "What past dollars are worth today"
+      },
       {
         "href": "/inflation-calculator/",
         "label": "Inflation calculator"
@@ -18473,6 +18483,8 @@ export const GUIDES: Guide[] = [
     ],
   },
   {
+    updated: "2026-12-09",
+    published: "2026-11-24",
     slug: "w-4-withholding-allowances",
     title: "Can You Claim Allowances on Your Taxes? (2026 W-4 Guide)",
     metaDescription:
@@ -18512,7 +18524,7 @@ export const GUIDES: Guide[] = [
       },
       {
         heading: "What Your Withholding Means for Your Take-Home Pay and Budget",
-        body: "Your Form W-4 sets the exact number that lands as take-home pay on every check. Your gross salary does not run your budget. Your take-home pay does.\n\nA paycheck with $0 in federal withholding and one with $200 withheld can both come from the same $60,000 salary. They leave very different amounts to plan against every two weeks. Once your W-4 reflects real numbers, run that actual take-home figure through a budgeting tool instead of guessing from your annual salary.\n\nOur [50/30/20 budget calculator](/budget/) splits that real number into needs, wants, and savings, so the paycheck you plan around matches the one that lands in your account.\n\nA few things would change the numbers in this guide:\n\n- Congress adjusting the standard deduction or the dependent amounts again.\n- A new job or raise that shifts your tax bracket.\n- A spouse starting or leaving work.\n\nAny one of those is a reason to refile Form W-4 right away, rather than wait for tax season to find out you guessed wrong.\n\nPull your last pay stub, fill in Step 3 with your real dependent dollar amount, and hand the updated Form W-4 to payroll before your next paycheck runs.",
+        body: "Your Form W-4 sets the exact number that lands as take-home pay on every check. Your gross salary does not run your budget. Your take-home pay does.\n\nA paycheck with $0 in federal withholding and one with $200 withheld can both come from the same $60,000 salary. They leave very different amounts to plan against every two weeks. Once your W-4 reflects real numbers, run that actual take-home figure through a budgeting tool instead of guessing from your annual salary.\n\nOur [50/30/20 budget calculator](/budget/) splits that real number into needs, wants, and savings, so the paycheck you plan around matches the one that lands in your account.\n\nA few things would change the numbers in this guide:\n\n- Congress adjusting the standard deduction or the dependent amounts again.\n- A new job or raise that shifts your tax bracket.\n- A spouse starting or leaving work.\n\nAny one of those is a reason to refile Form W-4 right away, rather than wait for tax season to find out you guessed wrong.\n\nPull your last pay stub, fill in Step 3 with your real dependent dollar amount, and hand the updated Form W-4 to payroll before your next paycheck runs. For a bonus check, the [bonus withholding calculator](/paycheck-calculator/bonus-paycheck-calculator/) shows the flat 22% federal withholding, and you should skip the hand math and use the IRS estimator instead if you hold more than one job.",
       },
     ],
     tools: [
@@ -18576,6 +18588,8 @@ export const GUIDES: Guide[] = [
     ],
   },
   {
+    updated: "2026-12-09",
+    published: "2026-11-24",
     slug: "average-hsa-balance-by-age",
     title: "Average HSA Balance by Age: 2026 Benchmarks and Data",
     metaDescription:
@@ -18592,9 +18606,10 @@ export const GUIDES: Guide[] = [
       { heading: "What Changes at Age 65", body: "Turning 65 removes the biggest restriction on an HSA. The 20% penalty for spending the money on anything other than a qualified medical expense disappears completely. Before 65, a non-medical withdrawal costs you ordinary income tax plus that 20% penalty, per Publication 969.\n\nAfter 65, the penalty goes away, though income tax still applies to any withdrawal not spent on a qualified medical expense. That makes an HSA behave like a traditional individual retirement account (IRA) once you clear 65, at least for money spent outside of medical care.\n\nWithdrawals used for qualified medical expenses stay entirely tax-free at any age, including well past 65. That is why many planners treat a large HSA balance after 65 as a second retirement account rather than only a medical fund." },
       { heading: "How to Catch Up If You Are Behind", body: "Catching up on a low HSA balance starts with the contribution limit. Investment strategy matters less than how much you actually put in each year.\n\nFor 2026, the [IRS allows up to $4,400](https://www.irs.gov/pub/irs-drop/n-26-05.pdf) in HSA contributions for self-only coverage and $8,750 for family coverage. Anyone 55 or older can add an extra $1,000 catch-up contribution on top of that.\n\nHitting your own age-bracket target usually matters more than which fund you pick inside the account. If your employer offers a match on the HSA itself, on top of any 401(k) match, take the full match first.\n\nAfter that, many advisors rank maxing the HSA above extra 401(k) contributions. It is the only account with tax-free money going in, tax-free growth, and tax-free withdrawals for medical costs.\n\nSee how a higher monthly contribution changes your ending balance with our [retirement calculator](/retirement/), and compare it against your 401(k) trajectory with our [401(k) calculator](/retirement/401k-calculator/)." },
       { heading: "Who an HSA Balance Target Does Not Fit", body: "An HSA balance target does not apply to anyone without a high-deductible health plan (HDHP), because that person cannot legally open or contribute to an HSA at all. Eligibility requires an HDHP that meets IRS minimums: a deductible of at least $1,700 for self-only coverage or $3,400 for family coverage in 2026.\n\nIf your employer only offers a traditional low-deductible plan, you likely qualify for a flexible spending account (FSA) instead, which follows very different rollover and ownership rules. Read [HSA vs FSA](/compare/hsa-vs-fsa/) to see which one actually applies to your plan.\n\nThis target also fits poorly for anyone already carrying high medical costs every year, such as someone managing a chronic condition with frequent specialist visits and prescriptions. Investing that balance and hoping not to touch it makes little sense when the money will clearly go toward bills within months. For that reader, a larger cash cushion inside the HSA is the safer starting point than an aggressive invested balance." },
-      { heading: "When the Invest-and-Wait Math Changes", body: "The invest-and-wait approach changes the moment a major medical event forces a real, near-term withdrawal. A cancer diagnosis, an unplanned surgery, or a new chronic condition can turn a theoretical decision about growth into an urgent need for cash. No amount of compounding helps if the money is not liquid when the bill arrives.\n\nWhen that happens, shift new contributions toward cash and, if needed, sell part of the invested balance to cover the expense. A tax-free withdrawal for real medical care is exactly what the account exists for.\n\nThe goal was never to avoid touching the money forever. It was only to avoid touching it before you had to.\n\nIf your HSA balance already looks close to your age bracket and nothing urgent is coming, the next step is simple. Check whether any of it is still sitting uninvested. Then move the amount above your cash cushion into the account's lowest-cost index fund option." },
+      { heading: "When the Invest-and-Wait Math Changes", body: "The invest-and-wait approach changes the moment a major medical event forces a real, near-term withdrawal. A cancer diagnosis, an unplanned surgery, or a new chronic condition can turn a theoretical decision about growth into an urgent need for cash. No amount of compounding helps if the money is not liquid when the bill arrives.\n\nWhen that happens, shift new contributions toward cash and, if needed, sell part of the invested balance to cover the expense. A tax-free withdrawal for real medical care is exactly what the account exists for.\n\nThe goal was never to avoid touching the money forever. It was only to avoid touching it before you had to.\n\nIf your HSA balance already looks close to your age bracket and nothing urgent is coming, the next step is simple. Check whether any of it is still sitting uninvested. Then move the amount above your cash cushion into the account's lowest-cost index fund option. Skip investing money you expect to spend on a known medical bill within a year, and use the [HSA calculator](/hsa-calculator/) to project the rest." },
     ],
     tools: [
+      { href: "/hsa-calculator/", label: "Project your own HSA balance" },
       { href: "/investing/compound-interest-calculator/", label: "Compound interest" },
       { href: "/retirement/", label: "Retirement" },
       { href: "/retirement/401k-calculator/", label: "401(k)" },

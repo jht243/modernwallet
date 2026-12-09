@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "autocomplete-2026-12-09",
+  "producer": "mindmap-main",
+  "routes": [
+    "/hsa-calculator/",
+    "/inflation-calculator/historical-inflation-calculator/",
+    "/paycheck-calculator/bonus-paycheck-calculator/",
+    "/paycheck-calculator/",
+    "/guides/hsa-triple-tax-advantage/",
+    "/compare/hsa-vs-fsa/",
+    "/guides/average-hsa-balance-by-age/",
+    "/inflation-calculator/",
+    "/salary-calculator/",
+    "/guides/build-wealth-during-high-inflation/",
+    "/tax-bracket-calculator/",
+    "/guides/w-4-withholding-allowances/"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/001ebd548cf72b6e9774f5532887ec1903d1c8f89d44424991c058431c83b50d/approval-manifest.json",
+      "sha256": "001ebd548cf72b6e9774f5532887ec1903d1c8f89d44424991c058431c83b50d",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/ff5fa48696537804a3cbd1c2ab77dd3876106ee7dce2fed23b673887a06b234d/2026-12-09-autocomplete.md",
+      "sha256": "ff5fa48696537804a3cbd1c2ab77dd3876106ee7dce2fed23b673887a06b234d",
+      "originPath": "reports/mindmap-pass/2026-12-09-autocomplete.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/5dbadee6e85f58304993f08e02822e4695289e8848b5037f58cf5efe72c4690f/readiness.md",
+      "sha256": "5dbadee6e85f58304993f08e02822e4695289e8848b5037f58cf5efe72c4690f",
+      "checkedAt": "2026-12-09T08:20:40.688841+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/29068a0b78cd8377d8857f29ff70c007f2c659ca758818267a550eea19b6480c/chart-review.json",
+      "sha256": "29068a0b78cd8377d8857f29ff70c007f2c659ca758818267a550eea19b6480c",
+      "checkedAt": "2026-12-09T08:20:40.688841+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/3df0251981834f6adee9384ed1e47b95fae0904fdd65c6384ad42732675db4ce/brief.txt",
+      "sha256": "3df0251981834f6adee9384ed1e47b95fae0904fdd65c6384ad42732675db4ce",
+      "checkedAt": "2026-12-09T08:20:40.688841+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/221a17ec9b1dca49670463b6b9c3443c3668631ad513affd19e3fe4a1f3e5008/coverage-lookup.txt",
+      "sha256": "221a17ec9b1dca49670463b6b9c3443c3668631ad513affd19e3fe4a1f3e5008",
+      "checkedAt": "2026-12-09T08:20:40.688841+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/22c34814fe806d980423c93b1acb1745b7e65910721c6087cfc8c5d37f554672/volumes-estimate.json",
+      "sha256": "22c34814fe806d980423c93b1acb1745b7e65910721c6087cfc8c5d37f554672",
+      "checkedAt": "2026-12-09T08:20:40.688841+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/volumes-estimate.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/7e771dc3e3617cd5a6fdbf0588eb4d4d0a9a52ab8c66ecacf29a858deeac64ee/candidate-dispositions.csv",
+      "sha256": "7e771dc3e3617cd5a6fdbf0588eb4d4d0a9a52ab8c66ecacf29a858deeac64ee",
+      "checkedAt": "2026-12-09T08:20:40.688841+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/candidate-dispositions.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/cd811a7fdc9c096702372484b9fdd401d7f055b1b7ed8f74645659df996e4dac/irs-pub969.txt",
+      "sha256": "cd811a7fdc9c096702372484b9fdd401d7f055b1b7ed8f74645659df996e4dac",
+      "checkedAt": "2026-12-09T08:20:40.688841+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-pub969.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/0f693ac4418eb4d8078f729868af6200688339b7916a2ebf438d2ccf3e047c2d/irs-pub15.txt",
+      "sha256": "0f693ac4418eb4d8078f729868af6200688339b7916a2ebf438d2ccf3e047c2d",
+      "checkedAt": "2026-12-09T08:20:40.688841+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-pub15.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/8b6306584648ad027018051d85bf186eb7872cae44325fc2946e375cfe6c312b/irs-supplemental-wages.txt",
+      "sha256": "8b6306584648ad027018051d85bf186eb7872cae44325fc2946e375cfe6c312b",
+      "checkedAt": "2026-12-09T08:20:40.688841+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-supplemental-wages.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/83da93487380bbda5ba1377a9e30e69ea2d37e2db7c9d9f57c679fea5583415b/minneapolisfed-cpi.txt",
+      "sha256": "83da93487380bbda5ba1377a9e30e69ea2d37e2db7c9d9f57c679fea5583415b",
+      "checkedAt": "2026-12-09T08:20:40.688841+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/minneapolisfed-cpi.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/blobs/4cb0c6ebdf99ba6314478e849728b50ee0c55397180c2bf619461cf7ae6f099b/taxfoundation-state-2026.txt",
+      "sha256": "4cb0c6ebdf99ba6314478e849728b50ee0c55397180c2bf619461cf7ae6f099b",
+      "checkedAt": "2026-12-09T08:20:40.688841+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/taxfoundation-state-2026.txt"
+    }
+  ],
+  "findings": [],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet"
+}

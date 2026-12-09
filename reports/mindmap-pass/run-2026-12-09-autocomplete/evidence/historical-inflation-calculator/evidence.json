@@ -1,0 +1,117 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-writer-b1",
+  "route": "/inflation-calculator/historical-inflation-calculator/",
+  "readerQuestion": "What was a dollar in one year worth in another year? [verb-only - no PAA (SERP unread); ac 134/134 inflation-calculator completions, dominant: by year, past vs present, since, salary]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/approval-manifest.json",
+      "sha256": "001ebd548cf72b6e9774f5532887ec1903d1c8f89d44424991c058431c83b50d"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/chart-review.json",
+      "sha256": "29068a0b78cd8377d8857f29ff70c007f2c659ca758818267a550eea19b6480c"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Opening section, above the explanation",
+    "reason": "Any pair of years gives a different result; readers want their own start and end year, not a fixed table.",
+    "readerInputs": [
+      "Amount",
+      "Start year",
+      "End year",
+      "Optional salary then and now"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Two year selectors change the CPI ratio, so a static table cannot give the reader their pair."
+    },
+    "animation": {
+      "decision": "use",
+      "reason": "Equivalent-value bar and cumulative percent update as years change; reduced-motion shows static values."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "The site's inflation calculator is future-only; readers cannot convert past dollars to present dollars or check a raise against CPI.",
+  "finding": "$100 in 2000 buys what $186.93 buys in 2025 (+86.93%, 2.53% a year); $100 in 1980 becomes $390.66 and $100 in 2020 becomes $124.38. All 113 annual averages match the mean of FRED monthly CPIAUCNS values within 0.05 index points.",
+  "conditions": "Annual-average CPI-U, all items, urban consumers; 2025 averages 11 months (October 2025 not published); 2026 excluded; not month-specific.",
+  "whatWouldChange": "A BLS revision of a year, a month-specific question, a contract escalator, or a specific item or category with its own price path.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/historical-inflation-calculator/cases.json",
+    "sha256": "199590b1819f4f77149fc8cac64b2b621ec0a94e3210e3a65d7f01be32d36f0b"
+  },
+  "caseDecisions": "cases.json candidates (owned apps, private-equity and healthcare proposals, fleet-finance record) do not bear on CPI conversion; none used, none forced.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/coverage-lookup.txt",
+      "sha256": "221a17ec9b1dca49670463b6b9c3443c3668631ad513affd19e3fe4a1f3e5008"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/volumes-estimate.json",
+      "sha256": "22c34814fe806d980423c93b1acb1745b7e65910721c6087cfc8c5d37f554672"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/minneapolisfed-cpi.txt",
+      "sha256": "83da93487380bbda5ba1377a9e30e69ea2d37e2db7c9d9f57c679fea5583415b"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/candidate-dispositions.csv",
+      "sha256": "7e771dc3e3617cd5a6fdbf0588eb4d4d0a9a52ab8c66ecacf29a858deeac64ee"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/historical-inflation-calculator/fred-cpiaucns.csv",
+      "sha256": "0e1fc35d62c4b76698418b4e6a8f259ca23407a52bf3f5971597afe0388cadfc"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/HistoricalInflationCalculator.tsx",
+      "sha256": "5766c99d8d10143b34c1a18272b225d5ebb1936a61676f308a95604eaec93b53"
+    },
+    {
+      "path": "src/lib/historical-inflation.ts",
+      "sha256": "cb3604711454aa66f33142f90bf9a32475fa0c0f2e03c25316502375a632de8b"
+    },
+    {
+      "path": "src/lib/cpi-history.ts",
+      "sha256": "7ad8678e63fd2612be3733b4a37cb1fa6ef0e3a2c4bb6222a65de8236ed1ff29"
+    }
+  ],
+  "method": "Equivalent = amount x (end-year CPI / start-year CPI). Annualized = ratio^(1/years) - 1. Data: Minneapolis Fed annual-average table, cross-checked against FRED CPIAUCNS monthly means for all 113 years.",
+  "units": "USD; CPI-U index points; percent",
+  "limitations": "Average urban basket; annual averages; 11-month 2025; no 2026; no non-US currencies; BLS site not directly retrievable, cited via Minneapolis Fed reproduction.",
+  "counterexample": "Annual averages hide within-year moves and cannot answer month-specific or contract-escalator questions; a personal basket (rent, tuition) can diverge from all-items CPI-U.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/historical-inflation-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/historical-inflation-calculator/model.py",
+      "sha256": "7845bdea06cf71183293b069a2e6a7531945d2f892e1dcd13aae41b7c22da88f"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/minneapolisfed-cpi.txt",
+        "sha256": "83da93487380bbda5ba1377a9e30e69ea2d37e2db7c9d9f57c679fea5583415b"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/historical-inflation-calculator/fred-cpiaucns.csv",
+        "sha256": "0e1fc35d62c4b76698418b4e6a8f259ca23407a52bf3f5971597afe0388cadfc"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/historical-inflation-calculator/output.json",
+      "sha256": "6be03a55e753e485030fbae9fbe35674125ee33331bf537ee9bfc1b427dba511"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated by our script from published CPI-U data cross-checked against FRED; not a test, not advice.",
+    "publicMethod": "Formula, inputs and assumptions shown on the page beside the model table and in the calculator.",
+    "placement": "Section 1, top half of the page, beside the answer and tool"
+  }
+}

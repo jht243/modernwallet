@@ -1,0 +1,126 @@
+{
+ "slug": "hsa-calculator",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1921,
+ "floor": 1200,
+ "input_tokens": 20340,
+ "output_tokens": 3617,
+ "thinking_tokens": 381,
+ "cached_tokens": 17112,
+ "est_cost_usd": 0.0187,
+ "guards": {
+  "repairs": [
+   "slug None -> 'hsa-calculator'"
+  ],
+  "flags": [
+   "emptied by the claim check (nothing in the fact list could carry it): ['Your HSA Tax Savings and Balance', '2026 Limits and HDHP Rules', 'What the Calculator Leaves Out'] \u2014 source facts for it and regenerate, or drop the section; never refill it unsourced"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1921,
+  "numbers_not_in_facts": [],
+  "fact_budget": {
+   "fact_words": 535,
+   "floor": 1200,
+   "ratio": 0.45,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    8,
+    1
+   ],
+   "applied": [
+    {
+     "id": "introText",
+     "quote": "A health savings account (HSA) saves you up to $1,304.60 in taxes in your first year while letting your balance compound for future healthcare expenses.",
+     "replacement": "A health savings account (HSA) saves on taxes based on your contribution and tax rate while letting your balance compound for qualified medical use.",
+     "type": "contradicted",
+     "why": "First-year savings can exceed $1,304.60, reaching $3,206.88 in scenario B."
+    },
+    {
+     "id": "sections[1].body",
+     "quote": "These out-of-pocket maximums include deductibles, copayments, and other qualified medical expenses, but exclude insurance premiums.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention copayments or excluding insurance premiums."
+    },
+    {
+     "id": "sections[1].body",
+     "quote": "You cannot make regular or catch-up contributions for any month in which you are covered under Medicare Part A or Part B.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Medicare Part A or Part B."
+    },
+    {
+     "id": "sections[2].body",
+     "quote": "Readers in other states should check their state tax agency and enter 0% in the calculator if they are unsure of local rules.",
+     "replacement": "Readers in other states should enter 0% in the calculator if they are unsure of local rules.",
+     "type": "unlinked-directive",
+     "why": "Sends reader to outside source to check facts without a markdown link."
+    },
+    {
+     "id": "sections[2].body",
+     "quote": "* Employer contributions: Any contributions made directly by your employer count toward your annual maximum limit ($4,400 for self-only or $8,750 for family coverage) and reduce the remaining amount you can contribute yourself.",
+     "replacement": "* Employer contributions: Employer contributions are not modeled in the calculator.",
+     "type": "unsupported",
+     "why": "SOURCE does not state employer contributions reduce your remaining contribution limit."
+    },
+    {
+     "id": "sections[2].body",
+     "quote": "* Investment management fees: Brokerage administrative fees, mutual fund expense ratios, and trading costs are excluded from the projected balance calculations.",
+     "replacement": "* Investment management fees: Investment fees are excluded from the projected balance calculations.",
+     "type": "unsupported",
+     "why": "SOURCE does not specify brokerage fees, expense ratios, or trading costs."
+    },
+    {
+     "id": "faqs[7].answer",
+     "quote": "An HSA permits higher annual contributions of $4,400 for individuals and $8,750 for families in 2026.",
+     "replacement": "For 2026, the HSA contribution limits are $4,400 for individuals and $8,750 for families.",
+     "type": "unsupported",
+     "why": "SOURCE does not state HSA limits are higher than FSA limits."
+    },
+    {
+     "id": "faqs[7].answer",
+     "quote": "Unlike accounts with strict spending deadlines, unused HSA balances roll over indefinitely and grow tax-free.",
+     "replacement": "HSA earnings and distributions are tax-free when used for qualified medical expenses.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention spending deadlines or rolling over indefinitely."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "If you are 55 or older, add $38.46 biweekly to capture the extra $1,000 catch-up limit.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state a $38.46 biweekly catch-up figure."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2016
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 5082
+  }
+ },
+ "seconds": 119.0,
+ "response_id": "VxEZa-2pM5qpytMP3v2kiAY",
+ "generated_at": "2026-12-09T08:31:09+0000"
+}

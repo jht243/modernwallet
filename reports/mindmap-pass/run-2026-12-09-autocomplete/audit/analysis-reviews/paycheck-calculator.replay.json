@@ -1,0 +1,58 @@
+{
+  "assumptions": {
+    "filing": "single",
+    "standardDeduction": 16100,
+    "stateIncomeTax": "none (nine states: AK FL NV NH SD TN TX WY, and WA which taxes capital gains only)",
+    "notModeled": "state/local payroll programs (e.g. Washington long-term care and family leave programs), credits, pre-tax items"
+  },
+  "scenarios": [
+    {
+      "name": "A $40,000",
+      "gross": 40000,
+      "federal": 2620.0,
+      "socialSecurity": 2480.0,
+      "medicare": 580.0,
+      "stateTax": 0.0,
+      "net": 34320.0,
+      "biweekly": 1320.0,
+      "weekly": 660.0,
+      "share": 0.858
+    },
+    {
+      "name": "B $60,000",
+      "gross": 60000,
+      "federal": 5020.0,
+      "socialSecurity": 3720.0,
+      "medicare": 870.0,
+      "stateTax": 0.0,
+      "net": 50390.0,
+      "biweekly": 1938.08,
+      "weekly": 969.04,
+      "share": 0.8398
+    },
+    {
+      "name": "C $100,000",
+      "gross": 100000,
+      "federal": 13170.0,
+      "socialSecurity": 6200.0,
+      "medicare": 1450.0,
+      "stateTax": 0.0,
+      "net": 79180.0,
+      "biweekly": 3045.38,
+      "weekly": 1522.69,
+      "share": 0.7918
+    }
+  ],
+  "counterexample": {
+    "name": "D $60,000 in a state with a 5% wage income tax (illustration only)",
+    "gross": 60000,
+    "federal": 5020.0,
+    "socialSecurity": 3720.0,
+    "medicare": 870.0,
+    "stateTax": 3000.0,
+    "net": 47390.0,
+    "biweekly": 1822.69,
+    "weekly": 911.35,
+    "share": 0.7898
+  }
+}

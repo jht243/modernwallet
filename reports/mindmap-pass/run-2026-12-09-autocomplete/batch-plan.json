@@ -1,0 +1,76 @@
+{
+  "status": "PASS",
+  "jobId": "autocomplete-2026-12-09",
+  "subBatchingRecommended": true,
+  "batchCount": 3,
+  "totalNewPages": 3,
+  "totalEnrichments": 1,
+  "totalSubstantiveRoutes": 4,
+  "totalRoutes": 12,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "newPageRoutes": [
+        "/hsa-calculator/",
+        "/inflation-calculator/historical-inflation-calculator/",
+        "/paycheck-calculator/bonus-paycheck-calculator/"
+      ],
+      "existingRoutes": [],
+      "routes": [
+        "/hsa-calculator/",
+        "/inflation-calculator/historical-inflation-calculator/",
+        "/paycheck-calculator/bonus-paycheck-calculator/"
+      ],
+      "routeFlags": "--route /hsa-calculator/ --route /inflation-calculator/historical-inflation-calculator/ --route /paycheck-calculator/bonus-paycheck-calculator/"
+    },
+    {
+      "batchIndex": 2,
+      "label": "batch-2",
+      "actionIds": [
+        "A4"
+      ],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/paycheck-calculator/",
+        "/guides/hsa-triple-tax-advantage/",
+        "/compare/hsa-vs-fsa/",
+        "/guides/average-hsa-balance-by-age/",
+        "/inflation-calculator/",
+        "/salary-calculator/",
+        "/guides/build-wealth-during-high-inflation/",
+        "/tax-bracket-calculator/"
+      ],
+      "routes": [
+        "/paycheck-calculator/",
+        "/guides/hsa-triple-tax-advantage/",
+        "/compare/hsa-vs-fsa/",
+        "/guides/average-hsa-balance-by-age/",
+        "/inflation-calculator/",
+        "/salary-calculator/",
+        "/guides/build-wealth-during-high-inflation/",
+        "/tax-bracket-calculator/"
+      ],
+      "routeFlags": "--route /paycheck-calculator/ --route /guides/hsa-triple-tax-advantage/ --route /compare/hsa-vs-fsa/ --route /guides/average-hsa-balance-by-age/ --route /inflation-calculator/ --route /salary-calculator/ --route /guides/build-wealth-during-high-inflation/ --route /tax-bracket-calculator/"
+    },
+    {
+      "batchIndex": 3,
+      "label": "batch-3",
+      "actionIds": [],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/guides/w-4-withholding-allowances/"
+      ],
+      "routes": [
+        "/guides/w-4-withholding-allowances/"
+      ],
+      "routeFlags": "--route /guides/w-4-withholding-allowances/"
+    }
+  ]
+}

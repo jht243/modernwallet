@@ -1,0 +1,114 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-writer-b1",
+  "route": "/paycheck-calculator/bonus-paycheck-calculator/",
+  "readerQuestion": "How much of my bonus will I keep after tax? [verb-only - no PAA (SERP unread); ac 3/3 bonus completions on paycheck seed]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/approval-manifest.json",
+      "sha256": "001ebd548cf72b6e9774f5532887ec1903d1c8f89d44424991c058431c83b50d"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/chart-review.json",
+      "sha256": "29068a0b78cd8377d8857f29ff70c007f2c659ca758818267a550eea19b6480c"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Opening section, above the explanation",
+    "reason": "Bonus size and the withholding method change the check; readers want their own bonus figure.",
+    "readerInputs": [
+      "Bonus amount",
+      "Regular annual pay",
+      "Pay frequency",
+      "Filing status",
+      "Withholding method (flat or aggregate)"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Bonus size and method flip the withholding, so a fixed example is not enough."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no sequence to animate"
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers see one gross figure in the paycheck calculator and cannot see what a bonus nets after flat supplemental withholding and payroll tax, or whether the final bill differs.",
+  "finding": "A $5,000 bonus withholds $1,482.50 ($1,100 federal, $310 Social Security, $72.50 Medicare) and nets $3,517.50 (70.35%). On $60,000 pay the bonus adds $600 of tax so about $500 comes back; on $150,000 pay it adds $1,200 so about $100 more may be owed.",
+  "conditions": "Flat 22% method on a separately paid bonus, no earlier supplemental wages this year, single filer, standard deduction, no state tax.",
+  "whatWouldChange": "Employer using the aggregate method, supplemental wages above $1 million (37%), a different filing status or bracket, state or local tax, or 401(k) deferral of the bonus.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/bonus-paycheck-calculator/cases.json",
+    "sha256": "1efb1ca12208f2efbdd4cdcd90614b6e1d3ca434522fa674655e2cf614e7be4f"
+  },
+  "caseDecisions": "One fleet SMB-founder group record was retrieved but does not bear on bonus withholding arithmetic; no case used, none forced.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/coverage-lookup.txt",
+      "sha256": "221a17ec9b1dca49670463b6b9c3443c3668631ad513affd19e3fe4a1f3e5008"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/volumes-estimate.json",
+      "sha256": "22c34814fe806d980423c93b1acb1745b7e65910721c6087cfc8c5d37f554672"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-pub15.txt",
+      "sha256": "0f693ac4418eb4d8078f729868af6200688339b7916a2ebf438d2ccf3e047c2d"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-supplemental-wages.txt",
+      "sha256": "8b6306584648ad027018051d85bf186eb7872cae44325fc2946e375cfe6c312b"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/candidate-dispositions.csv",
+      "sha256": "7e771dc3e3617cd5a6fdbf0588eb4d4d0a9a52ab8c66ecacf29a858deeac64ee"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/BonusPaycheckCalculator.tsx",
+      "sha256": "d168801cecfd7f6716b8a63c39dac025ef82c95887b5d280a265782aedb6d69c"
+    },
+    {
+      "path": "src/lib/bonus-paycheck.ts",
+      "sha256": "aa906770db5f4e49aeb5f2eec2f2977ea079728a583134fa4525bae525dff418"
+    }
+  ],
+  "method": "Flat withholding 22% (37% over $1 million) plus Social Security 6.2% to the $184,500 base and Medicare 1.45% (+0.9% above $200,000); extra tax = annual tax with the bonus minus without, 2026 single brackets and $16,100 standard deduction.",
+  "units": "USD; percent",
+  "limitations": "Aggregate method is an annualized-bracket estimate, not Pub. 15-T tables; state tax, credits and deferrals excluded.",
+  "counterexample": "A $10,000 bonus on $40,000 pay (12% bracket) is over-withheld by $1,000; a 24% earner is under-withheld, so the flat 22% rate is withholding, not the final tax.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/bonus-paycheck-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/bonus-paycheck-calculator/model.py",
+      "sha256": "e70ad1d91fbfe5ce896434f0879d38f53bb4ae9ece1193387e8bf1bc953c3423"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-pub15.txt",
+        "sha256": "0f693ac4418eb4d8078f729868af6200688339b7916a2ebf438d2ccf3e047c2d"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-supplemental-wages.txt",
+        "sha256": "8b6306584648ad027018051d85bf186eb7872cae44325fc2946e375cfe6c312b"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/bonus-paycheck-calculator/output.json",
+      "sha256": "8b9543987b46cd7e26b047f6019758c6f0c45b75e06875b52a6bae2dd7d5798c"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated by our script from IRS Publication 15 (2026) and Topic 751 rules; not a test, not individualized advice.",
+    "publicMethod": "Formula, inputs and assumptions shown on the page beside the model table and in the calculator.",
+    "placement": "Section 1, top half of the page, beside the answer and tool"
+  }
+}

@@ -1,0 +1,69 @@
+{
+  "metaTitle": "Bonus Paycheck Calculator: Calculate Bonus Tax",
+  "metaDescription": "Calculate your net take-home pay and tax withholding on a bonus. See flat 22% federal deductions, payroll taxes, and your estimated tax refund.",
+  "introText": "You keep 70.35% of a bonus paid separately under standard federal withholding before state taxes.\n\nOur bonus paycheck calculator applies the flat 22% federal supplemental rate to calculate deductions. Payroll taxes subtract an additional 6.2% for Social Security and 1.45% for Medicare.\n\nConsider a single worker earning $60,000 in regular wages who receives a $5,000 bonus. Federal withholding takes $1,100, while Social Security deducts $310 and Medicare takes $72.50. The bonus adds $600 of income tax in the 12% bracket, so roughly $500 comes back at filing.",
+  "howItWorksHeading": "How the Bonus Paycheck Calculator Works",
+  "howItWorks": "The bonus paycheck calculator estimates your net payment by applying federal withholding rules and statutory payroll deductions. Under Internal Revenue Service (IRS) guidelines, employers withhold a flat 22% on supplemental wages paid separately from regular salary. If supplemental wages exceed $1 million in a calendar year, a mandatory 37% rate applies to the amount above that threshold.\n\nPayroll taxes apply to every bonus payment under federal law. Social Security takes 6.2% of wages up to the $184,500 wage base for 2026. Medicare withholds 1.45% on all earnings, plus an Additional Medicare Tax of 0.9% on wages exceeding $200,000.",
+  "sections": [
+    {
+      "heading": "How Much of a Bonus You Keep",
+      "body": "Federal rules treat bonuses as supplemental wages subject to specific withholding schedules. Most employers apply a flat 22% federal rate when bonuses are issued separately from regular wages. In our internal calculation, we modeled three bonuses with the flat 22% method using the 2026 brackets and the payroll rates in [IRS Topic 751](https://www.irs.gov/taxtopics/tc751).\n\n| Case | Withheld | You keep | Extra income tax the bonus adds | Likely result at filing |\n|---|---|---|---|---|\n| Scenario A: $5,000 bonus on $60,000 pay | $1,482.50 | $3,517.50 | $600 | $500 back |\n| Scenario B: $5,000 bonus on $150,000 pay | $1,482.50 | $3,517.50 | $1,200 | $100 owed |\n| Scenario C: $20,000 bonus on $100,000 pay | $5,930 | $14,070 | $4,400 | about even |\n\nThe flat 22% rate is withholding, not your final tax liability. A worker earning $40,000 who receives a $10,000 bonus has $2,965 withheld in total federal deductions. That bonus adds $1,200 in actual income tax, meaning $1,000 was over-withheld and returns at filing.\n\nA worker earning $150,000 owes $1,200 in tax on that same bonus in the 24% bracket. That earner has $100 less withheld than the tax owed. Your outcome also changes if an employer uses the aggregate method or pays more than $1 million at 37%.\n\nMost employers withhold 22% flat on a separately paid bonus, so a $5,000 bonus nets $3,517.50 before state tax. If your marginal bracket is under 22%, you will likely get part back at filing, and if it is higher you may owe more. This finding is based on our internal calculation using [IRS Publication 15](https://www.irs.gov/publications/p15). The outcome changes with the employer's chosen method or a bonus above $1 million. You can model regular paycheck deductions with the [paycheck calculator](/paycheck-calculator/)."
+    },
+    {
+      "heading": "Flat 22% vs Aggregate Withholding",
+      "body": "Employers choose between two withholding methods outlined in [IRS Publication 15](https://www.irs.gov/publications/p15) section 7. When an employer pays a bonus separately from regular wages, the payroll software can deduct a flat 22% for federal income tax. IRS rules state that no other percentage is permitted under this flat method.\n\nA higher withholding tier takes effect for high earners. If an employee receives more than $1 million in supplemental wages during a calendar year, mandatory withholding jumps to 37% on the excess. This higher rate applies regardless of withholding allowances or Form W-4 selections.\n\nUnder the aggregate method, the employer adds the bonus to regular wages for that pay period. The payroll software calculates withholding as if the combined total were a single regular payment. This approach can shift your upfront deduction compared to the flat 22% method.\n\nFor example, consider an employee earning $60,000 annually paid biweekly who receives a $1,000 bonus. The flat method withholds $220 in federal income tax. The aggregate calculation estimates a lower federal deduction of $195.\n\nThe gap reverses on larger payouts. A $5,000 bonus for that same worker produces an estimated aggregate federal withholding of $1,127.46. That leaves a net payout of $3,490.04 before state taxes. The flat method yields $3,517.50 because it caps federal withholding at $1,100."
+    },
+    {
+      "heading": "Why Your Final Tax Bill Can Differ",
+      "body": "Withholding is an upfront estimate rather than your final tax liability. When you file your annual tax return, your bonus merges with regular salary into ordinary taxable income. Your final tax bill is determined by your annual tax bracket and deductions.\n\nUnder [IRS Revenue Procedure 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), single filers receive a standard deduction of $16,100 for 2026. The 10% rate covers taxable income up to $12,400. The 12% rate applies to income up to $50,400.\n\nThe 22% bracket spans income up to $105,700. The 24% bracket reaches up to $201,775. Income above those levels faces a 32% rate up to $256,225.\n\nThe highest brackets are 35% up to $640,600 and 37% on remaining income. The flat 22% withholding rate matches your tax rate only if your bonus sits in the 22% bracket. If your regular wages place you in the 12% bracket, the 22% withholding rate over-collects tax.\n\nWorkers in the 24% bracket face the opposite outcome, because the flat 22% deduction takes less than the marginal rate. Those workers may owe extra tax at filing unless other withholding covers the gap. You can estimate your bracket using our [tax bracket calculator](/tax-bracket-calculator/)."
+    },
+    {
+      "heading": "Payroll Taxes on a Bonus",
+      "body": "In addition to federal income tax, bonuses are subject to federal payroll taxes under the Federal Insurance Contributions Act. These mandatory taxes fund Social Security and Medicare. Payroll taxes are deducted from bonus pay regardless of which income tax method your employer selects.\n\nAccording to [IRS Topic no. 751](https://www.irs.gov/taxtopics/tc751), Social Security tax is assessed at 6.2%. This tax applies to wages up to the $184,500 wage base limit for 2026. Once your total annual earnings cross $184,500, no further Social Security tax is withheld.\n\nMedicare tax applies to all earnings with no annual cap. The standard Medicare deduction is 1.45% on every dollar of bonus pay. An Additional Medicare Tax of 0.9% is withheld on wages exceeding $200,000 in a calendar year.\n\nYour final Additional Medicare Tax liability depends on filing status as explained in [IRS Topic no. 560](https://www.irs.gov/taxtopics/tc560). The annual threshold is $250,000 for married couples filing jointly. The threshold is $125,000 for married individuals filing separately and $200,000 for single taxpayers."
+    },
+    {
+      "heading": "What the Bonus Calculator Leaves Out",
+      "body": "Our calculation provides a baseline estimate of your net bonus pay, but real paychecks include personal deductions. Your employer may apply different withholding rules or pretax allocations before issuing payment.\n\nThe bonus paycheck calculator does not include the following items:\n\n- State and local income taxes: The calculator models federal taxes only and leaves out state or local withholding.\n- Pretax retirement contributions: Deductions for a 401(k) plan or health savings account reduce taxable wages but are not factored in here.\n- Prior supplemental earnings: The model assumes you have not received earlier bonuses that exceed the $1 million threshold this year.\n- Payroll software adjustments: The aggregate estimate uses annualized bracket projections rather than internal IRS Publication 15-T wage tables.\n\nYour final paycheck depends on your company's payroll system and your current benefit elections. Enter your bonus amount and annual salary into the bonus paycheck calculator above to view your estimated take-home pay and tax breakdown."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "How do you calculate your bonus pay?",
+      "answer": "Calculate your net bonus pay by subtracting federal withholding, Social Security, and Medicare taxes from your gross bonus amount. Under the flat method, subtract 22% for federal income tax and 6.2% for Social Security up to $184,500. Medicare requires an additional 1.45% deduction. A $5,000 bonus results in $1,482.50 in total federal deductions, leaving $3,517.50 before state taxes."
+    },
+    {
+      "question": "Is bonus taxed at 40%?",
+      "answer": "No, the federal supplemental withholding rate is 22% on bonuses up to $1 million, not 40%. Supplemental wages paid above $1 million face a mandatory 37% federal withholding rate. When combined with 7.65% for payroll taxes, the standard upfront federal deduction is 29.65%."
+    },
+    {
+      "question": "How much will I get taxed on a $10,000 bonus?",
+      "answer": "A $10,000 bonus has $2,200 withheld for federal income tax under the flat method. Social Security takes $620, and Medicare takes $145. Total withholding is $2,965, leaving a net payout of $7,035 before state taxes."
+    },
+    {
+      "question": "How much tax will I pay if I get a bonus?",
+      "answer": "Your final tax depends on your total taxable income and marginal tax bracket for the year. A bonus is added to your regular earnings and taxed at standard income tax rates. Upfront withholding is set at 22% flat, but any difference between that rate and your actual bracket is settled when you file your tax return."
+    },
+    {
+      "question": "Why was my bonus taxed so much?",
+      "answer": "A bonus feels heavily taxed because federal rules require flat 22% withholding on supplemental wages plus 7.65% in payroll taxes. That produces a combined upfront federal deduction of 29.65% before state taxes. If your regular earnings sit in the 12% bracket, the extra withholding will come back as a refund when you file."
+    },
+    {
+      "question": "Can I reduce the tax withheld from a bonus?",
+      "answer": "You cannot change the statutory flat 22% rate if your employer uses the separate payment method. However, updating your withholding settings using the [W-4 withholding guide](/guides/w-4-withholding-allowances/) can adjust regular paycheck withholding throughout the year. The employer determines whether to use the flat 22% rate or the aggregate method on supplemental payments."
+    },
+    {
+      "question": "Is a bonus taxed differently from regular pay?",
+      "answer": "A bonus is withheld differently upfront but is not taxed differently on your annual return. The IRS treats bonuses as supplemental wages, which allows employers to withhold at a flat 22% rate. At tax filing, the bonus combines with your regular wages and is taxed under standard 2026 income tax brackets."
+    },
+    {
+      "question": "Does a bonus affect my tax refund?",
+      "answer": "A bonus can increase your tax refund or reduce the amount you owe. If your regular earnings place you in the 10% or 12% bracket, withholding at 22% takes more than your final tax liability. That surplus withholding is credited to your return and sent back as a refund."
+    }
+  ],
+  "commonMistakes": [
+    "Assuming that a bonus is taxed permanently at 22% rather than treated as ordinary income at annual tax filing.",
+    "Believing that supplemental wage withholding at 22% plus payroll taxes means your bonus tax rate is 40%.",
+    "Forgetting that payroll software using the aggregate method taxes a bonus alongside regular wages for that pay period."
+  ],
+  "slug": "bonus-paycheck-calculator"
+}

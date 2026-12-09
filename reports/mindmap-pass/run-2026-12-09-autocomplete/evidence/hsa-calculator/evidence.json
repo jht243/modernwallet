@@ -1,0 +1,125 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-writer-b1",
+  "route": "/hsa-calculator/",
+  "readerQuestion": "How much will an HSA save me in taxes and grow to? [verb-only - no PAA (SERP unread); ac 174/174 hsa-calculator completions, dominant: tax savings, contribution, growth, withdrawal]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/approval-manifest.json",
+      "sha256": "001ebd548cf72b6e9774f5532887ec1903d1c8f89d44424991c058431c83b50d"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/chart-review.json",
+      "sha256": "29068a0b78cd8377d8857f29ff70c007f2c659ca758818267a550eea19b6480c"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Opening section, above the explanation",
+    "reason": "The tax saving flips on bracket, payroll vs direct deposit and state; a static table cannot show a reader their own number.",
+    "readerInputs": [
+      "Coverage type (self-only/family)",
+      "Age 55 or older",
+      "Annual contribution",
+      "Marginal federal bracket",
+      "State income tax rate",
+      "Payroll deduction (FICA saved) yes/no",
+      "Expected return",
+      "Years"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Reader inputs change the answer, so a table cannot give their own number."
+    },
+    "animation": {
+      "decision": "use",
+      "reason": "Balance bars update as years and return change; reduced-motion shows static values."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers see the 2026 HSA limits but cannot see their own tax saving or what the balance grows to, and cannot tell how much of the saving depends on payroll deduction versus a direct deposit.",
+  "finding": "Max-funding a self-only HSA through payroll in the 22% bracket saves $1,304.60 a year (29.65%) and, invested at 7% for 20 years, reaches $193,006.78 against $124,699.43 for the same net cost in a taxable account. Direct deposit drops the saving to $968.00 because FICA is not avoided.",
+  "conditions": "Requires HSA-eligible HDHP coverage; payroll (section 125) deduction for the 7.65% FICA saving; Social Security 6.2% stops above $184,500; 7% return and 15% gains tax are assumptions; withdrawals only for qualified medical costs.",
+  "whatWouldChange": "A change in IRS limits, loss of HDHP eligibility, Medicare enrollment, a state that taxes HSA contributions, or non-medical withdrawals (income tax plus 20%) flips or shrinks the benefit.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/hsa-calculator/cases.json",
+    "sha256": "9f23cb343746b745247f34025f1fff0914e2f7259e4ad29de1722d8e7010a22b"
+  },
+  "caseDecisions": "cases.json returned no relevant record for HSA tax saving; no client or operator case used, none forced.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/coverage-lookup.txt",
+      "sha256": "221a17ec9b1dca49670463b6b9c3443c3668631ad513affd19e3fe4a1f3e5008"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/volumes-estimate.json",
+      "sha256": "22c34814fe806d980423c93b1acb1745b7e65910721c6087cfc8c5d37f554672"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-pub969.txt",
+      "sha256": "cd811a7fdc9c096702372484b9fdd401d7f055b1b7ed8f74645659df996e4dac"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/candidate-dispositions.csv",
+      "sha256": "7e771dc3e3617cd5a6fdbf0588eb4d4d0a9a52ab8c66ecacf29a858deeac64ee"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-pub15.txt",
+      "sha256": "0f693ac4418eb4d8078f729868af6200688339b7916a2ebf438d2ccf3e047c2d"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/ftb-schedule-ca-2025.txt",
+      "sha256": "f9b78ac6db38299e9a0f271ff62fe889d069f0e9b82ac752d24c2db0e8b26475"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/HsaCalculator.tsx",
+      "sha256": "8f89ef41c97c6f2655eb23129c29ecbe26f6863dd51d4fa68407979dd095c969"
+    },
+    {
+      "path": "src/lib/hsa.ts",
+      "sha256": "cb4def6b275185fe197db0bed64caf2ba5da8c55737baff5a29bd9a173cb534f"
+    }
+  ],
+  "method": "Saving = contribution x (federal marginal rate + state rate + 7.65% FICA if payroll). Balance = contribution at the start of each year compounding annually. Taxable comparison invests contribution minus first-year saving each year and pays 15% on the gain at the end.",
+  "units": "USD per year; USD balance after 20 years; percent",
+  "limitations": "Employer contributions, investment fees, Social Security wage base, state HSA rules (only California verified) and withdrawals are not modeled.",
+  "counterexample": "At a 0% return the 20-year balance is $88,000 (contributions only), and a reader without HDHP coverage cannot contribute; a reader who withdraws for non-medical costs pays income tax plus 20%.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/hsa-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/hsa-calculator/model.py",
+      "sha256": "bb2b361bcc532ff936d8b59555d1eeba04b23836fd1cfbb26e36d501315e182b"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-pub969.txt",
+        "sha256": "cd811a7fdc9c096702372484b9fdd401d7f055b1b7ed8f74645659df996e4dac"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-pub15.txt",
+        "sha256": "0f693ac4418eb4d8078f729868af6200688339b7916a2ebf438d2ccf3e047c2d"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/ftb-schedule-ca-2025.txt",
+        "sha256": "f9b78ac6db38299e9a0f271ff62fe889d069f0e9b82ac752d24c2db0e8b26475"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/hsa-calculator/output.json",
+      "sha256": "895048c103bbc2eb8713f81bdfcaaabba3414740cb53cbfe0686b35bbca5358c"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated by our script from published IRS limits and stated assumptions; not a test, not individualized advice.",
+    "publicMethod": "Formula, inputs and assumptions shown on the page beside the model table and in the calculator.",
+    "placement": "Section 1, top half of the page, beside the answer and tool"
+  }
+}

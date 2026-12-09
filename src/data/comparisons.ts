@@ -11,6 +11,7 @@ export interface ComparisonEntry {
   /** ISO yyyy-mm-dd this page's content was last revised. Omit until the page is actually
    *  edited; the byline and schema fall back to the site-wide LAST_UPDATED. */
   updated?: string;
+  published?: string;
   slug: string;
   title: string;            // ≤60 chars — both entities named
   metaDescription: string;  // ≤160 chars
@@ -5938,10 +5939,12 @@ export const COMPARISONS: ComparisonEntry[] = [
 
   // ─── 12. HSA vs FSA ──────────────────────────────────────────────────────
   {
+    updated: "2026-12-09",
+    published: "2026-11-24",
     slug: "hsa-vs-fsa",
     title: "HSA vs FSA: Which Account Saves You More?",
     metaDescription:
-      "HSA vs FSA compared: contribution limits, rollover rules, investment options, and which pre-tax health savings account is right for you in 2025.",
+      "HSA vs FSA compared: contribution limits, rollover rules, investment options, and which pre-tax health savings account is right for you in 2026.",
     targetKeyword: "hsa vs fsa",
     optionA: "Health Savings Account (HSA)",
     optionB: "Flexible Spending Account (FSA)",
@@ -5950,7 +5953,7 @@ export const COMPARISONS: ComparisonEntry[] = [
       "An HSA lets you save pre-tax money for medical costs, invest it for long-term growth, and roll over the balance each year. However, you need a high-deductible health plan to qualify. An FSA also offers pre-tax savings without that eligibility restriction, but its \"use it or lose it\" rule means any unspent balance is forfeited at year-end. For those who qualify, that makes an HSA the better long-term choice.",
     comparisonTable: {
       rows: [
-        { dimension: "2025 contribution limit", a: "$4,300 individual / $8,550 family", b: "$3,300 (healthcare FSA)" },
+        { dimension: "2026 contribution limit", a: "$4,400 individual / $8,750 family", b: "$3,400 (healthcare FSA)" },
         { dimension: "Account ownership", a: "You own it — portable when you leave your employer", b: "Employer-owned — typically forfeited when you leave" },
         { dimension: "Rollover / carryover", a: "Full balance rolls over every year, indefinitely", b: "\"Use it or lose it\" — up to $660 carryover OR 2.5-month grace period (employer's choice)" },
         { dimension: "Eligible health plan required", a: "Yes — must be enrolled in an HDHP", b: "No — available with most health plan types" },
@@ -5965,12 +5968,12 @@ export const COMPARISONS: ComparisonEntry[] = [
       {
         heading: "How an HSA works",
         content:
-          "A Health Savings Account (HSA) is a personal tax-advantaged account you own permanently. Contributions go in pre-tax, grow tax-free when invested, and come out tax-free when used for qualified medical expenses — the only triple tax advantage in the U.S. tax code.\n\nThe key eligibility requirement: you must be enrolled in a High-Deductible Health Plan (HDHP). In 2025, an HDHP is defined as a plan with a minimum deductible of $1,650 for self-only coverage or $3,300 for family coverage. If your employer doesn't offer an HDHP option, you can't open an HSA.\n\nThe rollover rule is the HSA's most underrated feature. Unlike an FSA, your full balance carries forward every year without limit. A 35-year-old who contributes $4,300/year for 30 years and invests at a historical 8% average return would accumulate over $525,000 — and all of it is tax-free for qualified medical expenses. Use the [investment calculator](/investing/) to model HSA growth at your contribution level.\n\nAt age 65, the HSA transforms into something resembling a Traditional IRA: you can withdraw for any purpose and pay ordinary income tax on non-medical withdrawals, with no additional penalty. Medicare premiums are always qualified HSA expenses, tax-free.",
+          "A Health Savings Account (HSA) is a personal tax-advantaged account you own permanently. Contributions go in pre-tax, grow tax-free when invested, and come out tax-free when used for qualified medical expenses — the only triple tax advantage in the U.S. tax code.\n\nThe key eligibility requirement: you must be enrolled in a High-Deductible Health Plan (HDHP). In 2026, an HDHP is defined as a plan with a minimum deductible of $1,700 for self-only coverage or $3,400 for family coverage, and out-of-pocket expenses cannot exceed $8,500 for self-only or $17,000 for family coverage. If your employer doesn't offer an HDHP option, you can't open an HSA.\n\nThe rollover rule is the HSA's most underrated feature. Unlike an FSA, your full balance carries forward every year without limit. A 35-year-old who contributes $4,400/year for 30 years and invests at a historical 8% average return would accumulate over $525,000 — and all of it is tax-free for qualified medical expenses. Use the [investment calculator](/investing/) to model HSA growth at your contribution level.\n\nAt age 65, the HSA transforms into something resembling a Traditional IRA: you can withdraw for any purpose and pay ordinary income tax on non-medical withdrawals, with no additional penalty. Medicare premiums are always qualified HSA expenses, tax-free.",
       },
       {
         heading: "How an FSA works",
         content:
-          "A Flexible Spending Account (FSA) is an employer-sponsored benefit that lets you set aside pre-tax dollars for qualified medical, dental, and vision expenses without requiring a specific type of health plan. The key practical feature: your full annual election amount is available from day one — even before you've contributed those payroll deductions.\n\nThe trade-off is the \"use it or lose it\" rule. Unspent FSA balances at year-end revert to your employer. The IRS allows employers to offer one of two relief options — a carryover of up to $660 to the following plan year, or a 2.5-month grace period — but not both, and not every employer offers either.\n\nThe FSA is entirely employer-controlled. If you leave your job mid-year, your remaining FSA balance is generally forfeited unless you elect COBRA continuation coverage. This portability gap is the sharpest practical difference between the two accounts.\n\nFor families with known large annual medical expenses — scheduled surgeries, braces, or a new baby's pediatric costs — the FSA's front-loading can actually be an advantage. You can charge $3,300 in January and repay it through payroll the rest of the year, effectively getting an interest-free loan from your employer.",
+          "A Flexible Spending Account (FSA) is an employer-sponsored benefit that lets you set aside pre-tax dollars for qualified medical, dental, and vision expenses without requiring a specific type of health plan. The key practical feature: your full annual election amount is available from day one — even before you've contributed those payroll deductions.\n\nThe trade-off is the \"use it or lose it\" rule. Unspent FSA balances at year-end revert to your employer. The IRS allows employers to offer one of two relief options — a carryover of up to $660 to the following plan year, or a 2.5-month grace period — but not both, and not every employer offers either.\n\nThe FSA is entirely employer-controlled. If you leave your job mid-year, your remaining FSA balance is generally forfeited unless you elect COBRA continuation coverage. This portability gap is the sharpest practical difference between the two accounts.\n\nFor families with known large annual medical expenses — scheduled surgeries, braces, or a new baby's pediatric costs — the FSA's front-loading can actually be an advantage. You can charge $3,400 in January and repay it through payroll the rest of the year, effectively getting an interest-free loan from your employer.",
       },
       {
         heading: "The HSA as a long-term retirement savings tool",
@@ -5980,7 +5983,7 @@ export const COMPARISONS: ComparisonEntry[] = [
       {
         heading: "When an FSA beats an HSA",
         content:
-          "The FSA wins in several scenarios that most comparison articles overlook. First: predictable large early-year expenses. If you're scheduling a $3,000 surgery in January, the FSA lets you access the full $3,300 immediately and repay through payroll deductions — the HSA would only have what you'd contributed since January 1.\n\nSecond: when your employer's health plan doesn't qualify for an HSA. Many popular employer plans — PPOs with low deductibles, HMOs — don't meet the HDHP threshold. If your only option is a $1,000-deductible plan, HSA is off the table and FSA is the only pre-tax health savings option available.\n\nThird: predictable annual spend with no desire to invest. If you reliably spend exactly your FSA election on annual healthcare costs, the FSA's simplicity (no investment decisions, no investment threshold to manage) is genuinely adequate. The [triple tax advantage](/guides/hsa-triple-tax-advantage/) only matters if you have a long-enough time horizon for tax-free growth to accumulate.\n\nFor most people under 50 with an HDHP option, the HSA still wins on math. But the FSA wins on practicality when health plan constraints or near-term cash flow are the primary concern. Use the [retirement calculator](/retirement/) to factor both accounts into your long-term savings plan.",
+          "The FSA wins in several scenarios that most comparison articles overlook. First: predictable large early-year expenses. If you're scheduling a $3,000 surgery in January, the FSA lets you access the full $3,400 immediately and repay through payroll deductions — the HSA would only have what you'd contributed since January 1.\n\nSecond: when your employer's health plan doesn't qualify for an HSA. Many popular employer plans — PPOs with low deductibles, HMOs — don't meet the HDHP threshold. If your only option is a $1,000-deductible plan, HSA is off the table and FSA is the only pre-tax health savings option available.\n\nThird: predictable annual spend with no desire to invest. If you reliably spend exactly your FSA election on annual healthcare costs, the FSA's simplicity (no investment decisions, no investment threshold to manage) is genuinely adequate. The [triple tax advantage](/guides/hsa-triple-tax-advantage/) only matters if you have a long-enough time horizon for tax-free growth to accumulate.\n\nFor most people under 50 with an HDHP option, the HSA still wins on math. But the FSA wins on practicality when health plan constraints or near-term cash flow are the primary concern. Use the [retirement calculator](/retirement/) to factor both accounts into your long-term savings plan. Skip the HSA when your plan is not a qualifying high-deductible plan, and use an FSA instead; if you do qualify, the [HSA calculator](/hsa-calculator/) shows your own tax saving.",
       },
     ],
     faqs: [
@@ -6002,7 +6005,7 @@ export const COMPARISONS: ComparisonEntry[] = [
       {
         question: "Is an HSA or FSA better for taxes?",
         answer:
-          "The HSA is better for taxes in almost every scenario where you qualify. It provides a triple tax advantage: pre-tax contributions reduce your taxable income, growth is tax-free when invested, and withdrawals for medical expenses are tax-free. An FSA gives you the first and third benefit but not tax-free growth (no investment option). For someone in the 22% tax bracket saving $4,300/year in an HSA, the immediate income tax savings alone is about $946 — plus investment growth over time.",
+          "The HSA is better for taxes in almost every scenario where you qualify. It provides a triple tax advantage: pre-tax contributions reduce your taxable income, growth is tax-free when invested, and withdrawals for medical expenses are tax-free. An FSA gives you the first and third benefit but not tax-free growth (no investment option). For someone in the 22% tax bracket saving $4,400/year in an HSA, the immediate income tax savings alone is about $968 — plus investment growth over time.",
       },
       {
         question: "What qualifies as a medical expense for HSA and FSA?",
@@ -6013,10 +6016,11 @@ export const COMPARISONS: ComparisonEntry[] = [
     sources: [
       { label: "IRS — Publication 969: Health Savings Accounts", url: "https://www.irs.gov/publications/p969" },
       { label: "IRS — Publication 502: Medical and Dental Expenses", url: "https://www.irs.gov/publications/p502" },
-      { label: "IRS — HSA contribution limits 2025", url: "https://www.irs.gov/newsroom/irs-announces-2025-hsa-limits" },
+      { label: "IRS — Revenue Procedure 2025-32 (2026 inflation adjustments, including the FSA limit)", url: "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf" },
     ],
     relatedComparisons: ["401k-vs-roth-ira", "brokerage-vs-ira", "hysa-vs-money-market", "hsa-vs-roth-ira"],
     calculatorLinks: [
+      { label: "HSA calculator", href: "/hsa-calculator/" },
       { label: "Investment growth calculator", href: "/investing/" },
       { label: "Net worth calculator", href: "/net-worth/" },
       { label: "Retirement calculator", href: "/retirement/" },

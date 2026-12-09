@@ -475,6 +475,102 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 8, 2026",
     note: "The trap with an index entry is assuming you will own a meaningful slice of Anthropic, when Nasdaq has not published the weight and your fund's own rules decide the timing. Walk away from adding more ANT on the strength of the Dec 21 date alone if you already hold a Nasdaq-100 fund.",
   },
+  "/hsa-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Payroll deduction is what captures the 7.65% FICA saving with an HSA, because the 7.65% FICA saving disappears the moment you deposit the money yourself. Run your own bracket and state rate through the calculator before you change your election, and walk away if a $1,700 deductible would strain your cash.",
+  },
+  "/inflation-calculator/historical-inflation-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "An annual-average CPI table is a fine yardstick for what your old salary or savings would buy today, but the trap is using it for anything with a contract or a tax form attached. Walk away from it for exact-month questions and pull the monthly series instead.",
+  },
+  "/historical-inflation-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "An annual-average CPI table is a fine yardstick for what your old salary or savings would buy today, but the trap is using it for anything with a contract or a tax form attached. Walk away from it for exact-month questions and pull the monthly series instead.",
+  },
+  "/paycheck-calculator/bonus-paycheck-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Most bonus checks look small because 22% federal and 7.65% payroll tax come out before you see the money, but that flat rate is only withholding. The trap comes at filing, since a 12% earner gets part back and a 24% earner may owe more, so walk away from planning around the net figure alone.",
+  },
+  "/bonus-paycheck-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Most bonus checks look small because 22% federal and 7.65% payroll tax come out before you see the money, but that flat rate is only withholding. The trap comes at filing, since a 12% earner gets part back and a 24% earner may owe more, so walk away from planning around the net figure alone.",
+  },
+  "/paycheck-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "If you live in a state with no wage income tax, the federal figure is a solid first estimate of your check, but the trap is the payroll programs that never show up in a bracket table. Walk away from the shortcut if your state or city taxes wages, and compare the number against a real pay stub.",
+  },
+  "/hsa-triple-tax-advantage/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "The three tax breaks only help if you actually have a qualifying high-deductible plan, and that is the trap many people find after they have already picked their benefits. Walk away from the HSA if the deductible would force you to skip care, and run your own numbers before open enrollment closes.",
+  },
+  "/guides/hsa-triple-tax-advantage/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "The three tax breaks only help if you actually have a qualifying high-deductible plan, and that is the trap many people find after they have already picked their benefits. Walk away from the HSA if the deductible would force you to skip care, and run your own numbers before open enrollment closes.",
+  },
+  "/average-hsa-balance-by-age/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Most HSA balances stay small because people treat the account like a checking account and never invest the rest. Comparing yourself with an age average is a fine start, but walk away from the invest-and-wait plan if a known medical bill is coming this year.",
+  },
+  "/guides/average-hsa-balance-by-age/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Most HSA balances stay small because people treat the account like a checking account and never invest the rest. Comparing yourself with an age average is a fine start, but walk away from the invest-and-wait plan if a known medical bill is coming this year.",
+  },
+  "/hsa-vs-fsa/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "The HSA wins on paper, yet the trap is picking it when your plan does not qualify or your cash flow cannot absorb the deductible. Walk away from the HSA in that case and take the FSA, then use the calculator to size whichever account you can use.",
+  },
+  "/compare/hsa-vs-fsa/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "The HSA wins on paper, yet the trap is picking it when your plan does not qualify or your cash flow cannot absorb the deductible. Walk away from the HSA in that case and take the FSA, then use the calculator to size whichever account you can use.",
+  },
+  "/inflation-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "A future-cost number is only as good as the inflation rate you type in, and the common trap is treating a guess as a forecast. Walk away from this tool when you want past prices and use the historical version, which runs on published CPI data.",
+  },
+  "/salary-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Converting a salary to an hourly rate looks simple until unpaid overtime or extra weekly hours quietly change the real number. Walk away from gross pay comparisons when taxes decide the offer and check what you keep after tax instead.",
+  },
+  "/guides/build-wealth-during-high-inflation/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Locking money away to beat inflation backfires when an emergency forces you to cash out early. Walk away from long Treasury holdings if you may need the money within 12 months, and keep that slice liquid.",
+  },
+  "/build-wealth-during-high-inflation/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Locking money away to beat inflation backfires when an emergency forces you to cash out early. Walk away from long Treasury holdings if you may need the money within 12 months, and keep that slice liquid.",
+  },
+  "/tax-bracket-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Your bracket is the rate on your last dollar, not on your whole income, and mixing the two up is the trap behind most bonus and raise worries. Walk away from bracket math when you want the size of your check and use a paycheck tool instead.",
+  },
+  "/w-4-withholding-allowances/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Allowances are gone from the form, and the trap is guessing at withholding the old way and finding out at tax time. Walk away from hand math if you hold more than one job, and use the IRS estimator before you hand payroll a new form.",
+  },
+  "/guides/w-4-withholding-allowances/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Allowances are gone from the form, and the trap is guessing at withholding the old way and finding out at tax time. Walk away from hand math if you hold more than one job, and use the IRS estimator before you hand payroll a new form.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

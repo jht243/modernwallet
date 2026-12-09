@@ -22,6 +22,7 @@ import { MILEAGE_SPOKES } from "./spokes-mileage";
 import { FREELANCE_RATE_SPOKES } from "./spokes-freelance-rate";
 import { S_CORP_SPOKES, QUARTERLY_SPOKE } from "./spokes-s-corp";
 import { CHECKLIST_SPOKES } from "./spokes-checklists";
+import { AUTOCOMPLETE_1209_SPOKES } from "./spokes-autocomplete-1209";
 
 // Aggregator for all spoke pages across calculators. Phase 2 adds one spokes-*.ts file per
 // calculator and spreads it here. Pillar 1 = tax-resolution; Pillar 2 = estate-planning;
@@ -54,6 +55,8 @@ export const SPOKES: SpokeEntry[] = [
   ...QUARTERLY_SPOKE,
   // Home buying / selling / renting / landlord checklists (mindmap-pass 2026-10-25).
   ...CHECKLIST_SPOKES,
+  // Autocomplete pass (2026-12-09).
+  ...AUTOCOMPLETE_1209_SPOKES,
 ];
 
 export const SPOKE_BY_PATH: Record<string, SpokeEntry> = Object.fromEntries(

@@ -54,7 +54,7 @@ const jsonLdArticle = articleSchema({
   headline: entry.h1,
   description: entry.metaDescription,
   url: canonicalUrl,
-  datePublished: entry.updated ?? LAST_UPDATED,
+  datePublished: (entry as any).published ?? entry.updated ?? LAST_UPDATED,
   dateModified: entry.updated ?? LAST_UPDATED,
   sources: entry.sources,
 });

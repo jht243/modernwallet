@@ -1,0 +1,3 @@
+https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+https://fred.stlouisfed.org/series/CPIAUCNS
+https://www.bls.gov/cpi/

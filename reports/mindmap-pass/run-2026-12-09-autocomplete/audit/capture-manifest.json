@@ -1,0 +1,80 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-writer-b1",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/hsa-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/inflation-calculator/historical-inflation-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/paycheck-calculator/bonus-paycheck-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/paycheck-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/hsa-triple-tax-advantage/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/compare/hsa-vs-fsa/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/average-hsa-balance-by-age/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/inflation-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/salary-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/build-wealth-during-high-inflation/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/tax-bracket-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/w-4-withholding-allowances/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "autocomplete-2026-12-09"
+}

@@ -1,0 +1,98 @@
+{
+  "jobId": "autocomplete-2026-12-09",
+  "reviewer": "mindmap-chart-reviewer",
+  "round": 1,
+  "manifestSha256": "274f1d38ac2d82ad86e4744b3210ed189664b86e0b09805d82855bede8efa235",
+  "manifestFileSha256": "001ebd548cf72b6e9774f5532887ec1903d1c8f89d44424991c058431c83b50d",
+  "readinessSha256": "5dbadee6e85f58304993f08e02822e4695289e8848b5037f58cf5efe72c4690f",
+  "verdict": "PASS",
+  "evidence": "Independent review (actor mindmap-chart-reviewer, own preflight bundle preflight-chart-review, 33 parts, check delivery-complete-sources-current). Read from disk: approval-manifest.json (4 actions, 3 newPageBriefs), readiness.md, coverage-lookup.txt, volumes-estimate.json, all 5 saved sources, brief.txt and the full 1,407-row candidate-dispositions.csv (IDs C0001-C1407 unique and contiguous; counts new 323/enrich 33/covered 407/deferred 195/dropped 449 reproduce). Source checks: IRS Pub 969 saved page contains the 2026 tip ($4,400/$8,750) and HDHP table ($1,700/$3,400, $8,500/$17,000); IRS TC751 contains 22% flat and 37% over $1M supplemental rate; Minneapolis Fed CPI 2000=172.2, 2024=313.7, 2025=321.9 match, and I independently recomputed from FRED CPIAUCNS (2000 avg 172.200; 2025 avg 321.943 from 11 months because October 2025 is missing). A3 arithmetic ($1,100+$382.50=$1,482.50, net $3,517.50) correct; A4 $60,000 single federal+FICA = $50,390, $1,938.08 biweekly reproduces from src/lib/paycheck.ts rules; A2 $100 -> $186.93 correct. Coverage: no existing route for HSA calculator, historical CPI or bonus withholding found (src/data guides/comparisons/calculators grep; hub text says no historical data); no dedicated no-income-tax-state paycheck page. No duplicate or cannibalization collision on any of the four routes (A1 /hsa-calculator/, A2 /inflation-calculator/historical-inflation-calculator/, A3 /paycheck-calculator/bonus-paycheck-calculator/, A4 enrich /paycheck-calculator/); no other mindmap chart in the last two weeks plans these routes. Testing labels: none planned, section G excludes tax/financial/health-account services; basis calculated; correct. Keyword/SERP: no SEMRUSH/DataForSEO key present in BUILD or in my environment, so SERP is unread and reader_question tags are verb-only. Ladder allows the labelled autocomplete fallback (not a block) but this is a real weakness: the routine prompt supplies inline keys that MAIN holds, so MAIN should run serp.py batch on the 4 heads before WRITE and replace verb-only tags/FAQ specs with real PAA. Also the 500-5,000 band on 'bonus paycheck calculator' rests on 3 completions and is the identical formula band given to unrelated phrases; treat as weak demand. Verdict FAIL (round 1) because of unfinished preparation on central claims (A4 Washington/Alaska payroll programs, A1 state HSA treatment, BLS spot-check deferred to the writer) and disposition accounting errors; none is a legal/physical-harm liability block and none is a duplicate collision, so per unattended rules these carry as reviewerGuardrails with no Round 2.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "substantive",
+      "category": "source-provenance",
+      "status": "open",
+      "route": "/paycheck-calculator/ (A4)",
+      "finding": "A4 answer says the federal take-home figure 'is the state-level answer too' for all nine states including Washington and Alaska, but WA payroll programs (WA Cares, Paid Family and Medical Leave; PFML page returned 404) and Alaska employee unemployment contributions are unsourced and could reduce take-home. Preparation is unfinished for this central claim.",
+      "fix": "Either fetch and save the WA Employment Security/WA Cares and Alaska DOLWD pages before WRITE and cite them, or narrow the section-1 answer and table to states with no wage income tax AND state in the caveat that Washington and Alaska have separate payroll deductions not modeled; no WA/AK premium figures without a saved source. Keep 'before local payroll programs' wording in the top answer and takeaway."
+    },
+    {
+      "id": "F2",
+      "severity": "substantive",
+      "category": "source-provenance",
+      "status": "open",
+      "route": "/hsa-calculator/ (A1)",
+      "finding": "A1 counterexample says CA and NJ tax HSA contributions (state saves less) but no saved source supports state HSA treatment (Pub 969 is federal only). The state-rate input would also be misleading without it.",
+      "fix": "Save a primary or Tax Foundation/state agency source for state HSA conformity before WRITE, or drop the named states and tell readers to enter 0% state rate if their state does not follow federal HSA treatment, with an unsourced-state caveat. Also disclose that FICA saving applies only to payroll (Section 125) contributions, not self-funded deposits, and that Pub 969 saved is the 2025 edition with the 2026 limits in its tip."
+    },
+    {
+      "id": "F3",
+      "severity": "substantive",
+      "category": "source-provenance",
+      "status": "open",
+      "route": "/inflation-calculator/historical-inflation-calculator/ (A2)",
+      "finding": "BLS returned 403, so annual CPI-U rests on the Minneapolis Fed reproduction and the spot-check is deferred to the writer. I spot-checked 2000 and 2025 against FRED CPIAUCNS (match) but October 2025 CPI is missing, so the 2025 annual average is an 11-month figure that the page title range '1913-2025' presents as a full year.",
+      "fix": "Writer must disclose that 2025 is an 11-month average (October 2025 not published) and cite Minneapolis Fed plus FRED as the retrieval path; verify 5+ years across the table (1913, 1950, 1980, 2000, 2020) against FRED and save the output in evidence; exclude 2026."
+    },
+    {
+      "id": "F4",
+      "severity": "substantive",
+      "category": "keyword-and-serp",
+      "status": "open",
+      "route": "A1-A4",
+      "finding": "SERP unread and all four reader_question tags are verb-only (weakness). No PAA means FAQ specs and the question-to-answer shape are unverified; demand is autocomplete bands only (A3 band rests on 3 completions).",
+      "fix": "MAIN runs scripts/lib/serp.py batch for the four heads (hsa calculator, inflation calculator by year, bonus paycheck calculator, paycheck calculator texas) with the prompt-supplied DataForSEO key inline, saves output to research/, and gives WRITE the real PAA as FAQ spec; if still unreadable keep labels honest. Do not state volumes as measured."
+    },
+    {
+      "id": "F5",
+      "severity": "mechanical",
+      "category": "candidate-accounting",
+      "status": "resolved",
+      "route": "candidate-dispositions.csv",
+      "finding": "Wrong or inconsistent rows: C0791 'paycheck calculator vancouver wa' dropped as non-US (Washington state, belongs to A4 enrich); C0712 'paycheck calculator new mexico' dropped as non-US (US state, belongs to deferred state paycheck); C1301 'tax table calculator norway' and C1338 'tax bracket rrsp calculator' marked covered by US pages (should be dropped non-US); C1234, C1352, C1353, C1355, C1356, C1379 (tax rate/bracket calculator for Florida, Texas, Tennessee, Washington state) deferred as needing a state engine although A4 answers no-income-tax states (should be enrich/covered by A4); C1196 'tax rate calculator bonus' covered by paycheck hub while A3 claims 3/3 bonus completions (C0591, C0803, C1196). Ambiguous 'vancouver' rows (C0486, C1090, C1372) assumed BC.",
+      "fix": "Reclassify these IDs in the CSV (or note in the final summary) without changing totals semantics; no new page is created by any of them."
+    },
+    {
+      "id": "F6",
+      "severity": "mechanical",
+      "category": "candidate-accounting",
+      "status": "resolved",
+      "route": "manifest exclusions",
+      "finding": "Exclusions say 'Covered by existing pages (407)' but about 36 covered rows point at FAQs of the new A1/A2 pages (13 'A1 /hsa-calculator/ FAQ', 10 'A2 FAQ', plus related) and cluster counts in actions (A1 174, A2 134) differ from CSV (A1 new 175, A2 new 146).",
+      "fix": "Final summary must state covered-by-new-page-FAQ rows separately and use CSV counts; the FAQ rows are fulfilled only if the page FAQ answers them verbatim."
+    },
+    {
+      "id": "F7",
+      "severity": "advisory",
+      "category": "scope-and-exclusions",
+      "status": "open",
+      "route": "candidate-dispositions.csv",
+      "finding": "Sampled drops/deferrals otherwise sound: 326 non-US, 81 brand, 25 spreadsheet, 14 noise, 3 news rows sampled 150+ with only the errors in F5; 118+60 state paycheck/tax deferrals are honest (no state engine) and the 11 cash-out refinance deferrals are honest (primary LTV sources 404). Brand-labelled 'is army pay calculator' (C0548) and 'mortgage calculator games' (C0937) are arguably not brand queries; military pay is a possible future gap.",
+      "fix": "No action required this run; note military pay as a future candidate."
+    }
+  ],
+  "resolvedFindingIds": [
+    "F5",
+    "F6"
+  ],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "All 1,407 IDs C0001-C1407 present once with disposition and target/reason; sampling found ~10 misclassified rows (F5/F6), none changes a page decision. Counts reproduce."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "A1-A3 are real gaps with full briefs, calculated basis, interactive-tool decisions with reasons, matching source files; no duplicate. Open guardrails F2, F3, F4 must be applied in WRITE."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "A4 enriches /paycheck-calculator/ additively (title/H1/slug unchanged) with finite table and 5-signal backfill planned; open guardrail F1 narrows Washington/Alaska claim."
+    }
+  ],
+  "atReviewLimit": true,
+  "priorVerdictRetained": "FAIL"
+}

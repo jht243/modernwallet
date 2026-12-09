@@ -1,0 +1,124 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-writer-b1",
+  "route": "/paycheck-calculator/",
+  "readerQuestion": "What is my take-home pay in Texas or Florida? [verb-only - no PAA (SERP unread); ac 33/310 paycheck completions name a no-income-tax state or its city]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/approval-manifest.json",
+      "sha256": "001ebd548cf72b6e9774f5532887ec1903d1c8f89d44424991c058431c83b50d"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/chart-review.json",
+      "sha256": "29068a0b78cd8377d8857f29ff70c007f2c659ca758818267a550eea19b6480c"
+    },
+    "actionId": "A4"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "New section directly after the introduction, before the federal figures",
+    "reason": "Finite cases (three salaries, nine states) are answered by a table; the existing calculator already supplies the reader input.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "A finite table of three salaries across the nine no-income-tax states answers the question; the existing paycheck calculator already on the page takes any custom input, so no second tool is needed."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static table answers the question faster than motion"
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers in states with no wage income tax cannot tell whether the federal take-home figure is their whole answer.",
+  "finding": "For a single filer in a state with no wage income tax, take-home is $34,320 at $40,000, $50,390 ($1,938.08 biweekly) at $60,000 and $79,180 ($3,045.38 biweekly) at $100,000 before local payroll programs. A 5% state wage tax would cut the $60,000 figure by $3,000 to $47,390.",
+  "conditions": "Single filer, 2026 standard deduction, no pre-tax items or credits; the state levies no wage income tax; Washington and Alaska can have separate payroll program deductions that are not modeled and carry no figures.",
+  "whatWouldChange": "A state wage income tax, a local payroll program or tax, pre-tax deductions, credits, or a different filing status.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/paycheck-calculator/cases.json",
+    "sha256": "15aec8c2cc06b543767a0c6474df32b2f361b7822ba3d729f3a5f99e41440b43"
+  },
+  "caseDecisions": "cases.json contained no record relevant to state paycheck arithmetic; none used, none forced.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/brief.txt",
+      "sha256": "3df0251981834f6adee9384ed1e47b95fae0904fdd65c6384ad42732675db4ce"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/coverage-lookup.txt",
+      "sha256": "221a17ec9b1dca49670463b6b9c3443c3668631ad513affd19e3fe4a1f3e5008"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/volumes-estimate.json",
+      "sha256": "22c34814fe806d980423c93b1acb1745b7e65910721c6087cfc8c5d37f554672"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/candidate-dispositions.csv",
+      "sha256": "7e771dc3e3617cd5a6fdbf0588eb4d4d0a9a52ab8c66ecacf29a858deeac64ee"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-pub969.txt",
+      "sha256": "cd811a7fdc9c096702372484b9fdd401d7f055b1b7ed8f74645659df996e4dac"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-pub15.txt",
+      "sha256": "0f693ac4418eb4d8078f729868af6200688339b7916a2ebf438d2ccf3e047c2d"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-supplemental-wages.txt",
+      "sha256": "8b6306584648ad027018051d85bf186eb7872cae44325fc2946e375cfe6c312b"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/minneapolisfed-cpi.txt",
+      "sha256": "83da93487380bbda5ba1377a9e30e69ea2d37e2db7c9d9f57c679fea5583415b"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/taxfoundation-state-2026.txt",
+      "sha256": "4cb0c6ebdf99ba6314478e849728b50ee0c55397180c2bf619461cf7ae6f099b"
+    }
+  ],
+  "method": "Federal income tax by band on 2026 single brackets after the $16,100 standard deduction, Social Security 6.2% to $184,500, Medicare 1.45% (+0.9% above $200,000); state tax 0.",
+  "units": "USD per year and per biweekly paycheck; percent",
+  "limitations": "Annual-liability estimate, not Pub 15-T withholding; no state or local payroll programs; no credits.",
+  "counterexample": "A $60,000 earner in a state with a 5% wage tax keeps $47,390, not $50,390; Washington and Alaska payroll program deductions can also lower the check.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/paycheck-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/paycheck-calculator/model.py",
+      "sha256": "28cbba406903dbd4666cb2ef4f388940ac247844f6079ef296b2a34e5c47710c"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/taxfoundation-state-2026.txt",
+        "sha256": "4cb0c6ebdf99ba6314478e849728b50ee0c55397180c2bf619461cf7ae6f099b"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/research/sources/irs-pub15.txt",
+        "sha256": "0f693ac4418eb4d8078f729868af6200688339b7916a2ebf438d2ccf3e047c2d"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/run-2026-12-09-autocomplete/evidence/paycheck-calculator/output.json",
+      "sha256": "61343a27f8074407d2354ca1a382e9c6674e0b7954b228ba5c17a342a29774a9"
+    }
+  },
+  "presentationArtifacts": [
+    {
+      "path": "src/components/PaycheckCalculator.tsx",
+      "sha256": "f3af1eeda8dccffa0518d538f757700596a38a221936b670e88ba9e6eabe9583"
+    },
+    {
+      "path": "src/lib/paycheck.ts",
+      "sha256": "18e7f6b1b932c77506abfd9a8944bb4875cfbb04994b57cd7606aa34609c9db4"
+    }
+  ],
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Calculated by our script from 2026 IRS tables; not a test, not individualized advice.",
+    "publicMethod": "Assumptions listed beside the table; the paycheck calculator on the page reproduces any row.",
+    "placement": "New section 1, top half, directly after the introduction"
+  }
+}

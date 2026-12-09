@@ -107,6 +107,9 @@ import StudentLoanGarnishmentCalculator from "./StudentLoanGarnishmentCalculator
 import TaxBracketCalculator from "./TaxBracketCalculator";
 import SalaryCalculator from "./SalaryCalculator";
 import PaycheckCalculator from "./PaycheckCalculator";
+import HsaCalculator from "./HsaCalculator";
+import HistoricalInflationCalculator from "./HistoricalInflationCalculator";
+import BonusPaycheckCalculator from "./BonusPaycheckCalculator";
 import ChecklistBuilder from "./ChecklistBuilder";
 import SubscriptionCancellationPlanner from "./SubscriptionCancellationPlanner";
 import ViewingChecklist from "./ViewingChecklist";
@@ -256,6 +259,10 @@ const ISLANDS: Record<string, React.ComponentType<any>> = {
   "tax-bracket-calculator": TaxBracketCalculator,
   "salary-calculator": SalaryCalculator,
   "paycheck-calculator": PaycheckCalculator,
+  // Autocomplete pass (2026-12-09): HSA tax saving and balance; past-to-present CPI-U conversion; bonus withholding.
+  "hsa-calculator": HsaCalculator,
+  "historical-inflation-calculator": HistoricalInflationCalculator,
+  "bonus-paycheck-calculator": BonusPaycheckCalculator,
   // Mindmap pass (2026-10-25): /checklists/ — one rule-driven checklist island for buying, selling,
   // renting, landlord, inspection, final walkthrough, move-in/out and first-apartment pages (preset.checklist).
   "checklists": ChecklistBuilder,
