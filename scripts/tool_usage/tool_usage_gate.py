@@ -94,6 +94,24 @@ def is_fix(r):
     return "tool fix" in f or "tool monetize" in f
 
 
+def has_live_tool_picks(slug):
+    """Return True when the tool component already renders `data-tool-picks=\"<slug>\"`."""
+    needles = (f'data-tool-picks="{slug}"', f"data-tool-picks='{slug}'")
+    exts = (".tsx", ".ts", ".jsx", ".js", ".astro", ".html", ".j2", ".py", ".svelte", ".vue")
+    for root, dirs, files in os.walk("."):
+        dirs[:] = [d for d in dirs if d not in SKIP_DIRS and not d.startswith(".")]
+        for fn in files:
+            if not fn.endswith(exts):
+                continue
+            try:
+                text = Path(root, fn).read_text(errors="ignore")
+            except Exception:
+                continue
+            if any(n in text for n in needles):
+                return True
+    return False
+
+
 def monetize_verdicts(run):
     """{tool slug: fit|no-fit|blocked} from each persona file's ## Monetization section."""
     out = {}
@@ -179,14 +197,26 @@ def cmd_chart(a):
                  if "create new content" in r.get("bucket", "").lower() and "lookup:" not in r.get("problem", "")]
     if no_lookup:
         fail(f"create-new-content rows without a coverage `lookup:` entry: {no_lookup}")
+    tools = picked(run)
     text = cp.read_text().lower()
-    absent = [t["tool"] if isinstance(t, dict) else t for t in picked(run)
+    absent = [t["tool"] if isinstance(t, dict) else t for t in tools
               if (t["tool"] if isinstance(t, dict) else t).lower() not in text]
     if absent:
         fail(f"picked tools never reach the chart (each needs its fix rows or an explicit 'no friction' line): {absent}")
+    ineligible = {
+        (t["tool"] if isinstance(t, dict) else t).lower()
+        for t in tools
+        if isinstance(t, dict) and t.get("mindmapEligible") is False
+    }
     mon_rows = " ".join((r.get("target", "") + " " + r.get("problem", "")).lower()
                         for r in rows if "tool monetize" in r.get("format", "").lower())
-    unrowed = [t for t, v in monetize_verdicts(run).items() if v == "fit" and t.lower() not in mon_rows]
+    unrowed = [
+        t for t, v in monetize_verdicts(run).items()
+        if v == "fit"
+        and t.lower() not in ineligible
+        and t.lower() not in mon_rows
+        and not has_live_tool_picks(t)
+    ]
     if unrowed:
         fail(f"Monetization verdict is `fit` but no `tool monetize` chart row names the tool: {unrowed}")
     if mon_rows and not site_cfg().get("amazon_tag"):
