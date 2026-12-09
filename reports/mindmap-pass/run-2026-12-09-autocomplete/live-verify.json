@@ -1,0 +1,116 @@
+{
+  "status": "all-live",
+  "attempts": 12,
+  "verifiedCount": 12,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/hsa-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/hsa-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/hsa-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/inflation-calculator/historical-inflation-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/inflation-calculator/historical-inflation-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/inflation-calculator/historical-inflation-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/paycheck-calculator/bonus-paycheck-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/paycheck-calculator/bonus-paycheck-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/paycheck-calculator/bonus-paycheck-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/paycheck-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/paycheck-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/paycheck-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/hsa-triple-tax-advantage/",
+      "finalUrl": "https://www.themodernwallet.com/guides/hsa-triple-tax-advantage/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/hsa-triple-tax-advantage/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/hsa-vs-fsa/",
+      "finalUrl": "https://www.themodernwallet.com/compare/hsa-vs-fsa/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/hsa-vs-fsa/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/average-hsa-balance-by-age/",
+      "finalUrl": "https://www.themodernwallet.com/guides/average-hsa-balance-by-age/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/average-hsa-balance-by-age/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/inflation-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/inflation-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/inflation-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/salary-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/salary-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/salary-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/build-wealth-during-high-inflation/",
+      "finalUrl": "https://www.themodernwallet.com/guides/build-wealth-during-high-inflation/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/build-wealth-during-high-inflation/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/tax-bracket-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/tax-bracket-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/tax-bracket-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/w-4-withholding-allowances/",
+      "finalUrl": "https://www.themodernwallet.com/guides/w-4-withholding-allowances/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/w-4-withholding-allowances/"
+    }
+  ]
+}
