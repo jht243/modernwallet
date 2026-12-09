@@ -1,0 +1,11 @@
+## Live verification
+- https://www.themodernwallet.com/elder-care/long-term-care-cost-calculator/ — 200
+- https://www.themodernwallet.com/florida-amendment-3-calculator/ — 200
+- https://www.themodernwallet.com/home-office-deduction-calculator/ — 200
+- https://www.themodernwallet.com/interest-per-day/ — 200
+- https://www.themodernwallet.com/net-worth/ — 200
+- https://www.themodernwallet.com/probate/timeline-calculator/ — 200
+- https://www.themodernwallet.com/save-our-homes-cap-calculator/ — 200
+- https://www.themodernwallet.com/self-employment-tax/ — 200
+- https://www.themodernwallet.com/self-employment-tax/1099-tax-calculator/ — 200
+- https://www.themodernwallet.com/stock-capital-gains-tax-calculator/ — 200

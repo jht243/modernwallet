@@ -1,0 +1,80 @@
+{
+  "status": "all-live",
+  "attempts": 1,
+  "verifiedCount": 8,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/interest-per-day/",
+      "finalUrl": "https://www.themodernwallet.com/interest-per-day/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/interest-per-day/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/net-worth/",
+      "finalUrl": "https://www.themodernwallet.com/net-worth/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/net-worth/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/elder-care/long-term-care-cost-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/elder-care/long-term-care-cost-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/elder-care/long-term-care-cost-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/probate/timeline-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/probate/timeline-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/probate/timeline-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/save-our-homes-cap-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/save-our-homes-cap-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/save-our-homes-cap-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/home-office-deduction-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/home-office-deduction-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/home-office-deduction-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/florida-amendment-3-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/florida-amendment-3-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/florida-amendment-3-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/self-employment-tax/",
+      "finalUrl": "https://www.themodernwallet.com/self-employment-tax/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/self-employment-tax/"
+    }
+  ]
+}
