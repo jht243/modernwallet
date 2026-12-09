@@ -1,0 +1,20 @@
+coverage_lookup: 1 candidate(s) vs 972 repo pages / 1004 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1525 past-chart lines
+
+### /guides/alternative-assets-in-401k-dol-rule  — row - · create new content
+keyword: 401k alternatives private equity DOL rule
+reader question (new page intent): What does the DOL's 401(k) alternatives rule mean for savers?
+lookup terms: asset 401k dol rule private equity   format cues: alternatives
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-10-search-gap.md [table] | Lens 1 direct intent (visitor searches on /, 2026-11-09 19:20 UTC: 'differences between simple ira and' then 'differences between simple ira and 401k', same session). Autocomplete (9/9 question completions, not measure
+- 2026-11-12-xtrends.md [table] | Lens 1 direct intent + news-driven (DOL promoted the final rule on X Nov 10 during open enrollment; Federal Register 2026-22306 published 2026-11-02). 'pbm fee disclosure' 500-5000/mo, 'dol pbm rule' 500-5000/mo, 'pbm 
+- 2026-11-12-xtrends.md [exclusions] - DOL X post and Morgan Lewis alert: not retrievable (post not fetched; law-firm page HTTP 403); not cited; the Federal Register final rule is the sole fact source.
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent plus fresh news (IRS IR-2026-136, Nov 12 2026). lookup: /guides/401k-contribution-limits-2026 and /guides/ira-contribution-limits-2026 serve a 2026-limits reader, not a 2027 one; /compare/tsp-vs-40
+- 2026-11-23-xtrends.md [exclusions] - DOL EBSA duty-of-loyalty / ESG proposal: DEFER. No primary source retrievable (dol.gov 403; Federal Register publication not before Nov 24; X and law/news links unverified). A March 31 2026 EBSA proposal (91 FR 16088) 
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+Commits naming the topic: none
+Same run overlap: none
+

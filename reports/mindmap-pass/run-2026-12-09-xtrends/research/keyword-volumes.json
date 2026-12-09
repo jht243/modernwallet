@@ -1,0 +1,86 @@
+{
+ "rows": [
+  {
+   "keyword": "401k alternative investments",
+   "volume": 50,
+   "volume_low": 50,
+   "volume_high": 50,
+   "kd": "18",
+   "cpc": "4.27",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "private equity in 401k",
+   "volume": 90,
+   "volume_low": 90,
+   "volume_high": 90,
+   "kd": "8",
+   "cpc": "0",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "401k private equity",
+   "volume": 720,
+   "volume_low": 720,
+   "volume_high": 720,
+   "kd": "43",
+   "cpc": "13.22",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "crypto in 401k",
+   "volume": 50,
+   "volume_low": 50,
+   "volume_high": 50,
+   "kd": "32",
+   "cpc": "0",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "dol 401k alternatives rule",
+   "volume": 20,
+   "volume_low": 20,
+   "volume_high": 200,
+   "kd": "",
+   "cpc": "",
+   "source": "estimate",
+   "confidence": "low",
+   "evidence": "Google Autocomplete \u2014 3 live autocomplete completions (est. 20-200/mo, NOT measured)",
+   "autocomplete": {
+    "completions": 3,
+    "corroborates": false
+   }
+  }
+ ],
+ "notes": [
+  "volume: using semrush (quality order semrush > dataforseo)",
+  "semrush returned volume for 4/5 phrases",
+  "kd: using semrush (quality order semrush > dataforseo)",
+  "No tool volume for 1 phrases \u2014 autocomplete band (source=estimate, NOT measured)",
+  "Autocomplete: 4/5 rows corroborated live"
+ ]
+}

@@ -1,0 +1,39 @@
+{
+ "inputs": {
+  "balance_usd": 100000,
+  "years": 30,
+  "gross_return": 0.07,
+  "basis": "fee drag only; lump sum, no contributions; fee increase range 0.05-0.15 pp and 5-15% allocation per CNBC 2026-12-08 (official estimate); gross return is an assumption"
+ },
+ "baseline_no_added_cost_usd": 761226,
+ "scenarios": [
+  {
+   "scenario": "A",
+   "private_allocation": 0.05,
+   "extra_fee_pp": 0.05,
+   "extra_annual_cost_year1_usd": 50,
+   "ending_balance_usd": 750626,
+   "cost_of_extra_fee_30y_usd": 10599,
+   "breakeven_sleeve_outperformance_pp": 1.0
+  },
+  {
+   "scenario": "B",
+   "private_allocation": 0.1,
+   "extra_fee_pp": 0.1,
+   "extra_annual_cost_year1_usd": 100,
+   "ending_balance_usd": 740169,
+   "cost_of_extra_fee_30y_usd": 21056,
+   "breakeven_sleeve_outperformance_pp": 1.0
+  },
+  {
+   "scenario": "C",
+   "private_allocation": 0.15,
+   "extra_fee_pp": 0.15,
+   "extra_annual_cost_year1_usd": 150,
+   "ending_balance_usd": 729854,
+   "cost_of_extra_fee_30y_usd": 31372,
+   "breakeven_sleeve_outperformance_pp": 1.0
+  }
+ ],
+ "counterexample": "Walk away if the fund's extra fee exceeds what the private sleeve can plausibly add: break-even is ~1.0 pp a year of extra net return on the sleeve versus the public assets it replaces; if the plan's disclosed fee increase is larger than the allocation x 1 pp, or you may leave within ~5 years (liquidity/lockups), the benefit disappears."
+}

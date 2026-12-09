@@ -1,0 +1,119 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "write-1",
+  "route": "/guides/401k-alternative-investments-dol-rule/",
+  "readerQuestion": "What does the DOL's new 401(k) investment rule mean for savers, and will my plan offer private equity? [verb-only \u2014 no PAA, no completions; ac 10/10 completions on 'private equity in 401k']",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/approval-manifest.json",
+      "sha256": "bc3af3525f19a7d17c5e15001e4b61c0e0009a5628fc12251d6801e825cefe5c"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/chart-review.json",
+      "sha256": "3913941741ea28bc03e7e15c84eb01026197f052a0a5f17a698fd79d66ff5c89"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Section 1 opening answer, then top-half scenario table before 40% offset",
+    "reason": "Readers want to know whether their plan changes and what it could cost; three finite allocation cases answer the cost question and the break-even is the same ~1.0 pp in each",
+    "readerInputs": [
+      "Private-markets allocation (5/10/15%)",
+      "Fund fee increase (0.05/0.10/0.15 pp)"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three finite allocation cases answer the question and plan fee data is unpublished; readers get their own numbers via a link to the existing /retirement/401k-calculator/ rather than a new tool"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable layout answers faster without decorative motion"
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Savers reading the news cannot tell whether the DOL rule changes their own plan, and what an added private-markets sleeve in a target-date fund would cost them over decades. CNBC gives the official fee-increase range but not a dollar translation.",
+  "finding": "The final rule, as reported by CNBC, is an optional safe harbor for employers that choose to add alternatives; nothing requires any plan to offer them. Officials expect alternatives mainly inside target-date funds at about 5% to 15% of the portfolio, adding about 0.05 to 0.15 percentage points of fund cost. In our internal fee-drag modeling on $100,000 over 30 years at an assumed 7% gross return, that extra cost is $50, $100 or $150 in year 1 and reduces the ending balance by $10,599, $21,056 or $31,372 against a $761,226 no-extra-fee baseline. In every case the private sleeve must beat the public assets it replaces by about 1.0 percentage point a year to cover the extra fee (fee divided by allocation, arithmetic not a performance finding).",
+  "conditions": "Lump sum of $100,000, no contributions, 30 years, 7% gross return assumed, whole added fee charged on the whole balance each year. Fee range and 5% to 15% allocation come from CNBC officials' estimates; plan-level fees are unpublished. Final rule text was not retrievable (dol.gov 403, Federal Register not yet reachable); mechanics beyond CNBC are labeled as the March 2026 proposal (91 FR 16088). Effective date is our 65-day count from an expected Dec 10 publication (about Feb 13, 2027); confirm in the Federal Register. Not a forecast, not investment advice.",
+  "whatWouldChange": "A plan's disclosed fee increase above allocation x 1 pp; an expected stay of under about 5 years (lockups, CNBC tenure point); the final Federal Register text differing from the proposal on brokerage windows or the safe-harbor process; your employer not adding alternatives at all.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/run-2026-12-09-xtrends/evidence/401k-alternative-investments-dol-rule/cases.json",
+    "sha256": "42d27d6aad26f3a199e3dcc9e5ae67988fcfe0d9ab27d6b3b52c43c9d2554d9c"
+  },
+  "caseDecisions": "cases.json candidates (example-050 private-equity firm site audits, example-086 amusement business, etc.) rejected: matches are only the words 'private' and 'equity'; none documents 401(k) plan design, target-date funds or retirement-plan fees. No client or fleet record is used; a mention would be a force-fit. The medical-practice and small-business catalog entries do not overlap this topic.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/brief.txt",
+      "sha256": "c551183a101cf7cb3b10c93f6cc5f0f0dd1b93e18f00d9f2ae4902b2e7f203e0"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/research/sources/federal-register-proposed-rule-2026-06178.txt",
+      "sha256": "cf3fdcc62a2551434ce77fe36b73c3231e329c2798691dc447023c08c7f05041"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/research/sources/cnbc-2026-12-08-401k-alts-rule.txt",
+      "sha256": "fa3b18e43c718a17466f64590bc8c41f0dd4d91fd2f2942c16a6d8aeeedf6cd4"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/research/sources/x-usdol-note.txt",
+      "sha256": "a81e07f7e1e9c39f690f7b30ea52165fe8cda3f4e07a89d5aa9a119c7b668779"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/research/coverage-lookup.txt",
+      "sha256": "c6df65820d870af23a881f9a55a697b25d07bfb3b95c9e487bf5ebf8f312ee40"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/research/keyword-volumes.json",
+      "sha256": "7e2a51c483d9a8f8079a9d824f00299977aef9732c287045a26fa44c6fddc70e"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/evidence/401k-alternative-investments-dol-rule/model-output.json",
+      "sha256": "11304e0b68a45814d2c19fdf2e701862523efaba227cc933b3ee39b792020ca4"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/evidence/401k-alternative-investments-dol-rule/model.py",
+      "sha256": "8afcbe6162ff5625a50a457f23addc1c0fb7fee55065ef6cd6608d4d35d7dec1"
+    }
+  ],
+  "method": "Deterministic Python calculation (model.py): baseline = 100000 x 1.07^30; each scenario ending balance = 100000 x (1.07 - fee)^30 with fee 0.0005, 0.0010 or 0.0015; cost = baseline minus ending balance; year-1 cost = 100000 x fee; break-even sleeve outperformance = fee / allocation (assuming the full added fee is borne by the whole balance).",
+  "units": "USD; percent; percentage points per year; years",
+  "limitations": "Illustrative assumptions, not forecasts. 7% gross return is an assumption. Does not model contributions, employer match, taxes, the actual plan's fees, private-asset returns, liquidity discounts or lockup effects. The 1.0 pp break-even is identical across scenarios by construction.",
+  "counterexample": "Walk away from the added-cost case, or treat it as irrelevant, if your plan does not add alternatives (the rule is optional), if you may leave within about 5 years (lockups), or if the plan's disclosed fee increase is larger than the private allocation times 1 percentage point; in those cases the modeled benefit disappears or the cost exceeds the break-even.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/run-2026-12-09-xtrends/evidence/401k-alternative-investments-dol-rule/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/evidence/401k-alternative-investments-dol-rule/model.py",
+      "sha256": "8afcbe6162ff5625a50a457f23addc1c0fb7fee55065ef6cd6608d4d35d7dec1"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-xtrends/brief.txt",
+        "sha256": "c551183a101cf7cb3b10c93f6cc5f0f0dd1b93e18f00d9f2ae4902b2e7f203e0"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-xtrends/research/sources/federal-register-proposed-rule-2026-06178.txt",
+        "sha256": "cf3fdcc62a2551434ce77fe36b73c3231e329c2798691dc447023c08c7f05041"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-09-xtrends/research/sources/cnbc-2026-12-08-401k-alts-rule.txt",
+        "sha256": "fa3b18e43c718a17466f64590bc8c41f0dd4d91fd2f2942c16a6d8aeeedf6cd4"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/run-2026-12-09-xtrends/evidence/401k-alternative-investments-dol-rule/model-output.json",
+      "sha256": "11304e0b68a45814d2c19fdf2e701862523efaba227cc933b3ee39b792020ca4"
+    }
+  },
+  "caseUses": [],
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Reported final-rule facts attributed to CNBC (Dec 8, 2026, summary capture) and the March 2026 proposed rule (91 FR 16088); our fee-drag scenarios use CNBC's officials' 5-15% allocation and 0.05-0.15 pp fee estimates with an assumed 7% gross return; no testing of any fund, plan or product, and no claim about private-asset performance.",
+    "publicMethod": "In our internal fee-drag modeling, we ran three scenarios on $100,000 over 30 years with the assumptions listed beside the table; readers can rerun them with their own balance in the linked 401(k) calculator.",
+    "placement": "Section 2 table (top 40% of the page) and the Our Takeaway section"
+  },
+  "takeaway": "For most savers nothing changes unless their employer opts in. Where a target-date fund adds a 5% to 15% private-markets sleeve, our modeling puts the extra fund cost at about $50 to $150 a year per $100,000, and the sleeve must beat the public assets it replaces by about 1 percentage point a year to break even. Applies to participants in plans that add alternatives; changes with the plan's disclosed fees, lockup terms and your time horizon. Not investment advice."
+}

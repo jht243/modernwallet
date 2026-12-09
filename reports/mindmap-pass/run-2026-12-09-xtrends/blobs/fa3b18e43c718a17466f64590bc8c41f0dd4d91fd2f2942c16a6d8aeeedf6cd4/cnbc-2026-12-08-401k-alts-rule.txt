@@ -1,0 +1,10 @@
+URL: https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html
+RETRIEVED: 2026-12-09T16:51:02Z
+NOTE: WebFetch returned a model summary, not verbatim text (verbatim not obtainable). Summary of facts as returned:
+- Dec 8, 2026 (Tuesday): Labor Dept issued final rule making it easier for employers to add alternative assets (private equity, private credit, venture capital, crypto, real estate) to 401(k) plans.
+- To be published in the Federal Register Thursday (Dec 10) and take effect 65 days later (article does not state the date; Dec 10 + 65 days = Feb 13, 2027).
+- Safe harbor: legal protection for employers following documented process; six factors: performance, fees and expenses, liquidity, valuation, performance benchmarks, complexity. Fiduciary following "an objective, thorough, and analytical investment selection process" gets deference.
+- Officials expect alternatives mainly inside target-date funds, ~5%-15% private markets allocation, raising fund costs ~0.05-0.15 percentage points; rule would not permit a standalone crypto allocation.
+- Critics: complexity, illiquidity, fees; lockups vs ~5-year average job tenure.
+- Background: Aug 2025 executive order; SEC proposed in September to expand accredited investor pool.
+- Final rule text on dol.gov (HTTP 403) and federalregister.gov (blocked redirect) NOT retrievable this run.

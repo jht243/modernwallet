@@ -1,0 +1,78 @@
+{
+  "jobId": "xtrends-2026-12-09-modernwallet",
+  "reviewer": "chart-review-1",
+  "round": 1,
+  "manifestSha256": "c2c8cda8c81f1f2ec8f91556e13b35ad1206ac6083f68fa833fba2cccb077d03",
+  "manifestFileSha256": "bc3af3525f19a7d17c5e15001e4b61c0e0009a5628fc12251d6801e825cefe5c",
+  "readinessSha256": "6872c17111852fd8049af2f3b7cdcbaafe04116269b88888ce88314ac45bbd6e",
+  "verdict": "PASS",
+  "evidence": "Independent review, own preflight bundle (33 parts, check=delivery-complete-sources-current). Read saved sources from disk: CNBC 2026-12-08 (summary-only capture, 1,360 B), 91 FR 16088 proposed rule (387 KB, includes six factors, brokerage-window exclusion, presumption of prudence), X note (uncited), coverage-lookup (972 pages/1004 routes; no home; closest 401k-contribution-limits-2026 and beneficiary pages serve different goals; no redirects/commits). Independent live re-fetch of CNBC returned verbatim quotes confirming: Federal Register publication Thursday, effect '65 days later' (senior Labor official), six factors, ~5-15% private-markets allocation, +0.05-0.15 pp fund cost, no stand-alone crypto allocation, employers 'that choose to add alts', law does not currently prevent adding them. WebSearch found corroborating coverage of the final rule (Seattle Times/AP, 401kspecialistmag, Unchained, political.org, newzino) agreeing on Dec 8 announcement, six factors and 65-day effect; none supplies a Federal Register date or the final text, and dol.gov/federalregister.gov final text remains unretrievable, so the primary-source limit is real and must remain visible on the page (not a fabricated certainty). Arithmetic re-run independently: $100,000 at 7% over 30y = $761,226 baseline; fee drag 0.05/0.10/0.15 pp = $10,599 / $21,056 / $31,372 (match model-output.json); year-1 cost $50/$100/$150; Dec 10 + 65 days = Saturday 2027-02-13 (Dec 10 2026 is a Thursday). Break-even 1.0 pp is fee/allocation and is identical in all three scenarios by construction. Rules: HIGH profile, max 2 audits; TESTED not eligible (section G excludes financial services) and manifest correctly uses modeled wording; 5-Signal plan present (P1 numeric hook, top-half 3-scenario table, walk-away, /retirement/401k-calculator/ link, Publisher's Take in WRITE); takeaway conditional; inbound/outbound link targets exist in src/data; single new page, no duplicate. PASS is conditional on the guardrails in findings being carried into WRITE and AUDIT (all are writer-facing, none blocks the chart); no liabilityBlock.",
+  "findings": [
+    {
+      "id": "CR-F1",
+      "severity": "substantive",
+      "summary": "Final-rule effective date is not verified: only CNBC's '65 days after Thursday publication' (official briefing); no Federal Register notice retrievable; 65-day counting convention (inclusive/exclusive) unverified.",
+      "fix": "WRITE must say 'about Feb 13, 2027 by our 65-day count from a Dec 10 publication; confirm the exact date in the Federal Register', attribute Dec 10 publication to a Labor official per CNBC, never call Feb 13 official, and avoid asserting publication already occurred."
+    },
+    {
+      "id": "CR-F2",
+      "severity": "substantive",
+      "summary": "Final-rule specifics rest on a single secondary source (CNBC, summary capture); mechanics (brokerage-window exclusion, no categorical ERISA restriction, presumption of prudence) come from the March 2026 PROPOSED rule and may differ in the final text.",
+      "fix": "Label every mechanic 'in the March 2026 proposal (91 FR 16088)' vs 'per CNBC on the final rule'; do not state the final rule keeps the brokerage-window exclusion or other proposal details as fact; state the final text was not reviewed."
+    },
+    {
+      "id": "CR-F3",
+      "severity": "substantive",
+      "summary": "Scope drift risk: the proposal's safe harbor covers selection of any designated investment alternative, not only alternatives; and 'does not require any plan to offer alternatives' must be sourced (CNBC: employers 'that choose to add'; existing law does not prevent adding them).",
+      "fix": "Frame the rule as an optional process safe harbor for employers selecting investments (alternatives included); source the 'not required' sentence to CNBC wording; no claim that private assets will be in your plan; no uncited statements about Sanders/Warren or other critics beyond CNBC-attributed critique."
+    },
+    {
+      "id": "CR-F4",
+      "severity": "substantive",
+      "summary": "Model labeling: break-even 1.0 pp equals fee/allocation by construction (identical across scenarios), assumes the whole added fee is borne by the full balance, 7% gross return, lump sum, no contributions. Not a forecast and not a finding about private-asset returns.",
+      "fix": "Put assumptions beside the table; wording 'In our internal fee-drag modeling we ran three scenarios...'; present the 1.0 pp as arithmetic, not evidence of performance; keep walk-away (no alternatives offered, horizon under ~5 years per CNBC tenure point, disclosed fee above allocation x 1 pp); no 'tested' wording, no schema/byline testing claims."
+    },
+    {
+      "id": "CR-F5",
+      "severity": "substantive",
+      "summary": "YMYL/HIGH: no investment advice, no allocation recommendation, no guaranteed-return or 'you should/should not invest' language; X post uncited; crypto statement is an official's statement via CNBC.",
+      "fix": "Takeaway stays conditional and neutral; disclaimer at bottom only; Publisher's Take 2 sentences, >=18 words, no em-dashes, no unverified personal stories; attribute crypto limit to the senior Labor official via CNBC."
+    },
+    {
+      "id": "CR-F6",
+      "severity": "nit",
+      "summary": "Working title '401(k) Alternatives Rule: What the DOL Change Means for Savers' is a colon two-clause headline of roughly 62 characters and omits the primary keyword 'private equity' (720/mo) from the title.",
+      "fix": "Pick a 50-60 char title such as one carrying 'Private Equity in 401(k)' and the DOL rule without a spliced two-clause form; keep H1 Title Case."
+    },
+    {
+      "id": "CR-F7",
+      "severity": "nit",
+      "summary": "Question evidence is verb-only (no PAA, SERP unread, fresh news); coverage lookup was run with a different candidate slug (/guides/alternative-assets-in-401k-dol-rule) than the final target.",
+      "fix": "Acceptable under fresh-trend rule; WRITE confirms the final slug /guides/401k-alternative-investments-dol-rule/ does not collide (none found in src/data) and keeps the flagged weak-evidence label in notes."
+    },
+    {
+      "id": "CR-F8",
+      "severity": "mechanical",
+      "summary": "Manifest has no explicit reviewProfile field; profile HIGH recorded only in testingAndReview prose.",
+      "fix": "Record HIGH in the run handoff/riskAssessment at AUDIT; no manifest edit required."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "Brief A1 opens section 1 with the optional-safe-harbor answer, states no plan is required (CNBC: employers 'that choose to add'; law does not prevent adding), lists six factors and target-date delivery, attributes each final-rule fact to CNBC and mechanics to 91 FR 16088. Guardrails F1-F3 constrain wording."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Plan gives Dec 8 announcement, Dec 10 FR publication (per official via CNBC, not yet verified published), 65 days = about Feb 13, 2027 as our arithmetic with confirm-in-Federal-Register note; confirmed independently (CNBC verbatim, weekday math). Must stay hedged (F1)."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "Scenario inputs match CNBC official estimates; independent recomputation matches $10,599/$21,056/$31,372; walk-away conditions present in model-output counterexample; /retirement/401k-calculator/ link planned and route exists. Must be labeled modeling with assumptions beside table (F4)."
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "status": "PASS",
+  "jobId": "xtrends-2026-12-09-modernwallet",
+  "subBatchingRecommended": false,
+  "batchCount": 1,
+  "totalNewPages": 1,
+  "totalEnrichments": 0,
+  "totalSubstantiveRoutes": 1,
+  "totalRoutes": 3,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1"
+      ],
+      "newPageRoutes": [
+        "/guides/401k-alternative-investments-dol-rule/"
+      ],
+      "existingRoutes": [
+        "/guides/401k-contribution-limits-2026/",
+        "/compare/target-date-fund-vs-sp500/"
+      ],
+      "routes": [
+        "/guides/401k-alternative-investments-dol-rule/",
+        "/guides/401k-contribution-limits-2026/",
+        "/compare/target-date-fund-vs-sp500/"
+      ],
+      "routeFlags": "--route /guides/401k-alternative-investments-dol-rule/ --route /guides/401k-contribution-limits-2026/ --route /compare/target-date-fund-vs-sp500/"
+    }
+  ]
+}
