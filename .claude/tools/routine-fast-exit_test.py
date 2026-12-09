@@ -812,6 +812,75 @@ class RoutineFastExitTests(unittest.TestCase):
         self.assertFalse(r_unmon['fastExit'])
         self.assertIn('unverified_affiliate_coverage:/qwen-4-explained', r_unmon['reason'])
 
+    def test_all_subcommands_accept_run_id_and_podcast_competitor_ga4_tool_cooldown(self):
+        import io
+        from contextlib import redirect_stdout
+        from unittest.mock import patch
+
+        # 1. paid-publisher accepts --run-id and --ingest-token on subparser
+        (self.root / '.git').mkdir(exist_ok=True)
+        pp = self.root / 'scripts/paid_placements'
+        pp.mkdir(parents=True, exist_ok=True)
+        (pp / 'ledger.json').write_text(json.dumps({'queued': []}))
+        (pp / 'fix-queue.json').write_text(json.dumps({'rows': []}))
+        (pp / 'upsell-queue.json').write_text(json.dumps({'rows': []}))
+        buf = io.StringIO()
+        with patch.object(self.mod, '_send_noop', return_value=True), redirect_stdout(buf):
+            rc = self.mod.main([
+                '--root', str(self.root),
+                'paid-publisher',
+                '--site', 'https://www.layer3labs.io',
+                '--run-id', 'run_pub_01',
+                '--ingest-token', 'tok_123',
+                '--post-collector',
+            ])
+        self.assertEqual(rc, 0)
+        self.assertTrue(json.loads(buf.getvalue())['fastExit'])
+
+        # 2. ga4-cooldown treats /tools index as utility and gives 28d cooldown to /tools/<slug> with no-survivors
+        ten_days_ago = (dt.datetime.now(dt.timezone.utc).date() - dt.timedelta(days=10)).isoformat()
+        ga4_led = self.root / 'reports/trend-pass/ga4-page-audits.md'
+        ga4_led.parent.mkdir(parents=True, exist_ok=True)
+        ga4_led.write_text(f'| {ten_days_ago} | `/tools/vram-calculator` | 150 | no-survivors | 0 |\n')
+        ga4_pages = self.root / 'reports/trend-pass/ga4_top.json'
+        ga4_pages.write_text(json.dumps({'top_pages': [
+            {'page': '/tools', 'views': 200},
+            {'page': '/tools/vram-calculator', 'views': 150},
+        ]}))
+        r_ga4 = self.mod.check_ga4_cooldown(
+            self.root,
+            skill='ga4-top-pages-pass-auto',
+            site='https://example.com',
+            pages_json=ga4_pages,
+            ledger_path=ga4_led,
+            cooldown_days=7,
+        )
+        self.assertTrue(r_ga4['fastExit'])
+
+        # 3. podcast-noop fast-exits when 0 episodes & 0 deferred_rows, refuses when deferred_rows > 0
+        pod_dir = self.root / 'reports/podcast-pain-pass/run-2026-12-09'
+        pod_dir.mkdir(parents=True, exist_ok=True)
+        (pod_dir / 'episodes.json').write_text(json.dumps({'episodes': []}))
+        pod_led = self.root / 'reports/podcast-pain-pass/ledger.json'
+        pod_led.write_text(json.dumps({'deferred_rows': []}))
+        r_pod = self.mod.check_podcast_noop(self.root, site='https://example.com', run_dir=pod_dir, ledger_path=pod_led)
+        self.assertTrue(r_pod['fastExit'])
+
+        pod_led.write_text(json.dumps({'deferred_rows': [{'term': 'party game timer'}]}))
+        r_pod_def = self.mod.check_podcast_noop(self.root, site='https://example.com', no_new_episodes=True, ledger_path=pod_led)
+        self.assertFalse(r_pod_def['fastExit'])
+
+        # 4. competitor-noop fast-exits ONLY when BOTH scraper and llms_intel have 0 items
+        c_json = self.root / 'reports/competitor-monitor/candidates.json'
+        l_json = self.root / 'reports/competitor-monitor/llms.json'
+        c_json.parent.mkdir(parents=True, exist_ok=True)
+        c_json.write_text(json.dumps({'candidates': []}))
+        l_json.write_text(json.dumps({'selected': []}))
+        self.assertTrue(self.mod.check_competitor_noop(self.root, site='https://example.com', candidates_json=c_json, llms_json=l_json)['fastExit'])
+
+        l_json.write_text(json.dumps({'selected': [{'url': 'https://rival.io/new'}]}))
+        self.assertFalse(self.mod.check_competitor_noop(self.root, site='https://example.com', candidates_json=c_json, llms_json=l_json)['fastExit'])
+
 
 if __name__ == '__main__':
     unittest.main()

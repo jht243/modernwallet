@@ -386,6 +386,144 @@ def _merge_ts_record_entries(base_bytes, orig_bytes, exp_bytes):
     return out.encode('utf-8')
 
 
+def _parse_python_top_level_units(text):
+    """Parse a Python page-registry module (e.g. scripts/generate_seo_pages.py) into an immutable
+    prelude + ordered unique top-level `(unit_key, raw_block)` definitions.
+    Bundles a `def _register_foo(): ...` function together with its immediately following
+    `_register_foo()` invocation and leading `#` comment lines so concurrent routine batch appends
+    merge cleanly while any overlapping edit to the same function/class/variable fails closed."""
+    import ast
+    try:
+        tree = ast.parse(text)
+    except SyntaxError:
+        return None
+    if not tree.body:
+        return None
+    lines = text.splitlines(keepends=True)
+    n_body = len(tree.body)
+
+    # Determine start line (0-indexed) of each AST statement including contiguous leading `#` comments
+    raw_starts = []
+    for idx, node in enumerate(tree.body):
+        start_ln = (getattr(node, 'decorator_list', None) and node.decorator_list[0].lineno or node.lineno) - 1
+        prev_end = (tree.body[idx - 1].end_lineno) if idx > 0 else 0
+        while start_ln > prev_end:
+            cand = lines[start_ln - 1].strip()
+            if cand.startswith('#'):
+                start_ln -= 1
+            else:
+                break
+        raw_starts.append(start_ln)
+
+    # Identify first keyed definition (FunctionDef / ClassDef / single-Name Assign / AnnAssign)
+    def _node_key(node):
+        if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
+            return f'fn:{node.name}', node.name
+        if isinstance(node, ast.ClassDef):
+            return f'cls:{node.name}', None
+        if isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
+            return f'var:{node.targets[0].id}', None
+        if isinstance(node, ast.AnnAssign) and isinstance(node.target, ast.Name):
+            return f'var:{node.target.id}', None
+        return None, None
+
+    first_def_idx = None
+    for idx, node in enumerate(tree.body):
+        ukey, _ = _node_key(node)
+        if ukey is not None:
+            first_def_idx = idx
+            break
+    if first_def_idx is None:
+        return None
+
+    prelude = ''.join(lines[:raw_starts[first_def_idx]])
+    units = []
+    seen_keys = set()
+    i = first_def_idx
+    while i < n_body:
+        node = tree.body[i]
+        ukey, fn_name = _node_key(node)
+        if ukey is None:
+            return None
+        if ukey in seen_keys:
+            return None
+        seen_keys.add(ukey)
+        next_i = i + 1
+        # Bundle immediately following top-level `_register_foo()` call with `def _register_foo():`
+        if (
+            fn_name
+            and next_i < n_body
+            and isinstance(tree.body[next_i], ast.Expr)
+            and isinstance(tree.body[next_i].value, ast.Call)
+            and isinstance(tree.body[next_i].value.func, ast.Name)
+            and tree.body[next_i].value.func.id == fn_name
+            and not tree.body[next_i].value.args
+            and not tree.body[next_i].value.keywords
+        ):
+            next_i += 1
+        seg_start = raw_starts[i]
+        seg_end = raw_starts[next_i] if next_i < n_body else len(lines)
+        block = ''.join(lines[seg_start:seg_end]).strip('\r\n')
+        units.append((ukey, block))
+        i = next_i
+    return prelude, units
+
+
+def _merge_python_page_registry(base_bytes, orig_bytes, exp_bytes):
+    """Fail-closed AST-verified 3-way merge for Python page-registry modules (scripts/generate_seo_pages.py)."""
+    import ast
+    try:
+        b_parsed = _parse_python_top_level_units(base_bytes.decode('utf-8'))
+        o_parsed = _parse_python_top_level_units(orig_bytes.decode('utf-8'))
+        e_parsed = _parse_python_top_level_units(exp_bytes.decode('utf-8'))
+    except UnicodeDecodeError:
+        return None
+    if not b_parsed or not o_parsed or not e_parsed:
+        return None
+    b_pre, b_units = b_parsed
+    o_pre, o_units = o_parsed
+    e_pre, e_units = e_parsed
+    if b_pre.strip() != o_pre.strip() and b_pre.strip() != e_pre.strip() and o_pre.strip() != e_pre.strip():
+        return None
+    merged_pre = e_pre if o_pre.strip() == b_pre.strip() else o_pre
+    b_map = dict(b_units)
+    o_map = dict(o_units)
+    e_map = dict(e_units)
+    orig_changed = {
+        k for k in (set(o_map) | set(b_map))
+        if (k in o_map) != (k in b_map) or o_map.get(k, '').strip() != b_map.get(k, '').strip()
+    }
+    exp_changed = {
+        k for k in (set(e_map) | set(b_map))
+        if (k in e_map) != (k in b_map) or e_map.get(k, '').strip() != b_map.get(k, '').strip()
+    }
+    for k in (orig_changed & exp_changed):
+        if (k in o_map) != (k in e_map) or o_map.get(k, '').strip() != e_map.get(k, '').strip():
+            return None
+    merged_blocks = []
+    seen = set()
+    for k, blk in o_units:
+        seen.add(k)
+        if k in exp_changed and k not in orig_changed:
+            if k in e_map:
+                merged_blocks.append((k, e_map[k]))
+        else:
+            merged_blocks.append((k, blk))
+    for k, blk in e_units:
+        if k not in seen and k in (exp_changed - orig_changed):
+            seen.add(k)
+            merged_blocks.append((k, blk))
+    out_text = merged_pre.rstrip('\r\n') + '\n\n\n' + '\n\n\n'.join(blk for _, blk in merged_blocks) + '\n'
+    try:
+        ast.parse(out_text)
+    except SyntaxError:
+        return None
+    reparsed = _parse_python_top_level_units(out_text)
+    if reparsed is None or [k for k, _ in reparsed[1]] != [k for k, _ in merged_blocks]:
+        return None
+    return out_text.encode('utf-8')
+
+
 def _three_way_integrate_reviewed(root, name, expected, merge_base):
     origin_bytes = _git_blob_or_none(root, 'origin/main:' + name)
     if origin_bytes is None:
@@ -431,6 +569,10 @@ def _three_way_integrate_reviewed(root, name, expected, merge_base):
             res_ts = _merge_ts_record_entries(base_bytes, origin_bytes, expected)
             if res_ts is not None:
                 return res_ts
+        if name == 'scripts/generate_seo_pages.py' or name.endswith('/generate_seo_pages.py'):
+            res_py = _merge_python_page_registry(base_bytes, origin_bytes, expected)
+            if res_py is not None:
+                return res_py
         return None
 
 

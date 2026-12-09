@@ -220,7 +220,8 @@ def cmd_execute(args: argparse.Namespace) -> int:
             text=True,
         )
         if chk.returncode != 0:
-            subprocess.run(["git", "checkout", "--", *site_dirty], cwd=str(ROOT), check=False)
+            subprocess.run(["git", "checkout", "--", *allowed_dirty], cwd=str(ROOT), check=False)
+            subprocess.run(["git", "clean", "-fd", "--", "reports/catalog-governance"], cwd=str(ROOT), check=False)
             err_detail = f"{chk.stdout}\n{chk.stderr}".strip()
             _record_failure(
                 args.mode,
@@ -236,7 +237,8 @@ def cmd_execute(args: argparse.Namespace) -> int:
     if apply_changes and site_dirty and val_cmd:
         v_chk = subprocess.run(list(val_cmd), cwd=str(ROOT), capture_output=True, text=True)
         if v_chk.returncode != 0:
-            subprocess.run(["git", "checkout", "--", *site_dirty], cwd=str(ROOT), check=False)
+            subprocess.run(["git", "checkout", "--", *allowed_dirty], cwd=str(ROOT), check=False)
+            subprocess.run(["git", "clean", "-fd", "--", "reports/catalog-governance"], cwd=str(ROOT), check=False)
             err_detail = f"{v_chk.stdout}\n{v_chk.stderr}".strip()
             _record_failure(
                 args.mode,
@@ -347,6 +349,18 @@ def cmd_execute(args: argparse.Namespace) -> int:
     for i, item in enumerate(target_list, 1):
         extra = f" (links={item.get('links', 0)}, rescued={item.get('rescued', 0)})" if "rescued" in item else ""
         print(f"  {label} #{i}: {item['loser']} -> {item['winner']}{extra}")
+
+    if (
+        not did_mutate
+        and run_status == "no-op"
+        and getattr(args, "submit_if_noop", False)
+        and (os.environ.get("ROUTINE_INGEST_SECRET") or "").strip()
+    ):
+        rep_rc = cmd_submit_report(
+            argparse.Namespace(run_id=run_id, mode=args.mode, failure_reason="")
+        )
+        if rep_rc == 0:
+            print("NOOP_COLLECTOR_SUBMITTED=True STOP_IMMEDIATELY=True")
     return 0
 
 
@@ -596,6 +610,7 @@ def main() -> int:
     p_exec.add_argument("--apply", action="store_true")
     p_exec.add_argument("--dry-run", action="store_true")
     p_exec.add_argument("--upload-admin", action="store_true")
+    p_exec.add_argument("--submit-if-noop", action="store_true")
     p_exec.add_argument("--run-id", default="")
 
     sub.add_parser("commit-and-push")

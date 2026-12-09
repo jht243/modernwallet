@@ -2077,6 +2077,34 @@ class Gates(unittest.TestCase):
         med_pkt['whyNoQuantitativeAnalysis'] = 'Regulated clinical trial summary excludes synthetic commercial scenario modeling.'
         g.validate_analysis(self.root, med_pkt)
 
+    def test_rebind_mechanical_is_non_mutating_noop_when_pass_review_already_bound(self):
+        self.bind_plan()
+        rev_doc = json.loads((self.root / 'review.json').read_text())
+        rev_doc['verdict'] = 'PASS'
+        rev_doc['findings'] = [
+            {'id': 'F1', 'severity': 'minor', 'status': 'open', 'issue': 'Advisory phrasing note for writer'},
+        ]
+        (self.root / 'review.json').write_text(json.dumps(rev_doc, indent=2) + '\n')
+
+        orig_plan_bytes = (self.root / 'plan.json').read_bytes()
+        orig_rev_bytes = (self.root / 'review.json').read_bytes()
+        orig_sha = rev_doc['manifestSha256']
+
+        res = g.rebind_mechanical(
+            self.root,
+            'plan.json',
+            'review.json',
+            out=self.plan['chartPath'],
+            carry_round1_guardrails=True,
+        )
+        self.assertEqual(res['status'], 'PASS')
+        self.assertTrue(res.get('noopAlreadyBound'))
+        self.assertEqual(res['manifestSha256'], orig_sha)
+        # Manifest and review bytes MUST remain 100% untouched so any stored validate-chart binding never conflicts!
+        self.assertEqual((self.root / 'plan.json').read_bytes(), orig_plan_bytes)
+        self.assertEqual((self.root / 'review.json').read_bytes(), orig_rev_bytes)
+        self.assertTrue((self.root / 'review.guardrails.json').is_file())
+
 
 if __name__ == '__main__':
     unittest.main()

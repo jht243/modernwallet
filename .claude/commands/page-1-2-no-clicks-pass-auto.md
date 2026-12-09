@@ -15,7 +15,7 @@ Startup returns a fresh `runId` after verification; pass it via `--run-id` to th
 <!-- /workflow-source-freshness-v1 -->
 
 <!-- turn1-telemetry-opt-v1 -->
-> **⚡ AUTO-DEPS & 3-PART RANGE PREFLIGHT DELIVERY (2026-11-16):** `scripts/page12/detect.py` (`scripts/rank_drop/detect.py`) auto-installs `google-auth` + `requests` silently — never run `pip install` manually. Whenever `workflow-preflight.py prepare` runs, deliver preflight parts using 6–8 parallel 3-part range calls in ONE turn (`python3 .claude/tools/workflow-delivery-serial.local.py --run-dir <dir> --part 1 --through 3`, `--part 4 --through 6`, etc. = 18–24 parts/turn) rather than 1 part per turn.
+> **⚡ TURN-1 DETECT + DIRECT COLLECTOR NO-OP, AUTO-DEPS & `[skip-content]` RULE (2026-12-09):** `scripts/page12/detect.py` (`scripts/rank_drop/detect.py`) auto-installs `google-auth` + `requests` silently — never run `pip install` manually. Immediately after standalone `bash .claude/tools/workflow-start.sh --cloud` (capturing `runId`), run `measure.py` + `detect.py` **BEFORE** reading `_decision-evidence.md` / `_testing-labels.md` or calling `deploy-run-to-main.sh mark`. When `detect.py` picks `0` pages and `measure.py` reverts `0` pages, run `ROUTINE_INGEST_SECRET='<BEARER_TOKEN>' python3 .claude/tools/routine-fast-exit.py page12-noop --detect "reports/page-1-2-no-clicks/<DATE>.json" --measure "reports/page-1-2-no-clicks/<DATE>.measure.json" --site "<BASE_URL>" --run-id "<RUN_ID>" --post-collector` and **STOP immediately in this turn** (`collectorPosted: true`, 0 commits, 0 pushes). Tag any ledger/report-only commit with `[skip-content]`. When `workflow-preflight.py prepare` runs, deliver parts via parallel 3-part `--through` range calls in 1 turn.
 <!-- /turn1-telemetry-opt-v1 -->
 
 

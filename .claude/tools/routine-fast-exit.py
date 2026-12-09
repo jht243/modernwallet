@@ -36,7 +36,7 @@ UTILITY_NON_CONTENT_ROUTES = frozenset({
     '/terms', '/terms-of-service', '/terms-and-conditions', '/disclaimer', '/ editorial-policy',
     '/editorial-policy', '/advertise', '/sponsor', '/sponsorship', '/search', '/login',
     '/signin', '/signup', '/register', '/404', '/500', '/work-with-us', '/services',
-    '/book', '/audit',
+    '/book', '/audit', '/tools', '/calculators', '/quizzes', '/assessments',
 })
 
 
@@ -744,6 +744,36 @@ def record_publisher_failure(
     }
 
 
+def _parse_ledger_no_survivor_dates(ledger_path: Path) -> dict[str, dt.date]:
+    if not ledger_path.is_file():
+        return {}
+    out: dict[str, dt.date] = {}
+    latest_date_by_path: dict[str, dt.date] = {}
+    date_re = re.compile(r'\b(20\d{2}-\d{2}-\d{2})\b')
+    path_re = re.compile(r'(/[A-Za-z0-9._/-]*)')
+    no_surv_re = re.compile(r'\b(?:no[-_\s]+survivors?|0\s+survivors?|0\s+actions?|nothing\s+to\s+ship)\b', re.I)
+    for line in ledger_path.read_text(encoding='utf-8', errors='replace').splitlines():
+        if '|' not in line:
+            continue
+        dm = date_re.search(line)
+        pm = path_re.search(line)
+        if not (dm and pm):
+            continue
+        try:
+            d = dt.date.fromisoformat(dm.group(1))
+        except ValueError:
+            continue
+        p = pm.group(1).rstrip('/') or '/'
+        prev_d = latest_date_by_path.get(p)
+        if prev_d is None or d >= prev_d:
+            latest_date_by_path[p] = d
+            if no_surv_re.search(line):
+                out[p] = d
+            else:
+                out.pop(p, None)
+    return out
+
+
 def _parse_ledger_dates(ledger_path: Path) -> dict[str, dt.date]:
     if not ledger_path.is_file():
         return {}
@@ -884,6 +914,7 @@ def check_ga4_cooldown(
         return {'fastExit': False, 'reason': 'deferred_items_present'}
 
     seen_dates = _parse_ledger_dates(ledger_path)
+    no_surv_dates = _parse_ledger_no_survivor_dates(ledger_path)
     today = dt.datetime.now(dt.timezone.utc).date()
     any_views_present = any(isinstance(r, dict) and _row_views(r) is not None for r in rows)
     total_views = sum((_row_views(r) or 0.0) for r in rows if isinstance(r, dict))
@@ -906,7 +937,9 @@ def check_ga4_cooldown(
         if q.is_quarantined(root, skill, item_id=p, route=p):
             continue
         last_d = seen_dates.get(p)
-        if last_d and (today - last_d).days < cooldown_days:
+        is_interactive_tool = p.lower().startswith(('/tools/', '/calculators/', '/quizzes/', '/assessments/'))
+        eff_cooldown = max(cooldown_days, 28) if (is_interactive_tool and p in no_surv_dates) else cooldown_days
+        if last_d and (today - last_d).days < eff_cooldown:
             continue
         eligible.append(p)
 
@@ -2887,12 +2920,178 @@ def check_question_gap_noop(
     }
 
 
+def check_podcast_noop(
+    root: Path,
+    *,
+    site: str,
+    run_dir: Path | None = None,
+    ledger_path: Path | None = None,
+    no_new_episodes: bool = False,
+    send_email: bool = False,
+) -> dict:
+    """Turn-1 deterministic fast-exit for podcast-pain-pass-auto when 0 new episodes and 0 deferred_rows exist."""
+    import shutil
+
+    led = ledger_path or (root / 'reports/podcast-pain-pass/ledger.json')
+    deferred_count = 0
+    if led.is_file():
+        try:
+            ldoc = json.loads(led.read_text(encoding='utf-8'))
+            if isinstance(ldoc, dict):
+                deferred_count = len(ldoc.get('deferred_rows') or [])
+        except Exception:
+            return {'fastExit': False, 'reason': 'unreadable_podcast_ledger'}
+    overflow_p = led.parent / 'validated_terms_overflow.json'
+    if overflow_p.is_file():
+        try:
+            odoc = json.loads(overflow_p.read_text(encoding='utf-8'))
+            oitems = odoc if isinstance(odoc, list) else (odoc.get('rows') or odoc.get('terms') or [])
+            deferred_count += len(oitems)
+        except Exception:
+            pass
+    if deferred_count > 0:
+        return {'fastExit': False, 'reason': 'deferred_rows_present', 'deferredCount': deferred_count}
+
+    ep_count = 0
+    if not no_new_episodes and run_dir is not None:
+        if run_dir.is_dir():
+            checked_manifest = False
+            for fname in ('manifest.json', 'episodes.json', 'new_episodes.json'):
+                fp = run_dir / fname
+                if fp.is_file():
+                    checked_manifest = True
+                    try:
+                        edoc = json.loads(fp.read_text(encoding='utf-8'))
+                        elist = edoc if isinstance(edoc, list) else (edoc.get('episodes') or edoc.get('items') or [])
+                        ep_count = max(ep_count, len(elist))
+                    except Exception:
+                        return {'fastExit': False, 'reason': f'unreadable_{fname}'}
+            if not checked_manifest:
+                txts = list(run_dir.glob('**/*.txt')) + list(run_dir.glob('**/*.vtt')) + list(run_dir.glob('**/*.srt'))
+                ep_count = len(txts)
+        elif run_dir.is_file():
+            try:
+                edoc = json.loads(run_dir.read_text(encoding='utf-8'))
+                elist = edoc if isinstance(edoc, list) else (edoc.get('episodes') or edoc.get('items') or [])
+                ep_count = len(elist)
+            except Exception:
+                return {'fastExit': False, 'reason': 'unreadable_run_file'}
+
+    if ep_count > 0:
+        return {'fastExit': False, 'reason': 'new_episodes_present', 'episodeCount': ep_count}
+
+    if run_dir is not None and run_dir.exists():
+        try:
+            resolved = run_dir.resolve()
+            if resolved.is_relative_to((root / 'reports/podcast-pain-pass').resolve()):
+                tracked = subprocess.run(['git', 'ls-files', '--', str(resolved)], cwd=root, capture_output=True, text=True)
+                if not (tracked.stdout or '').strip():
+                    if resolved.is_dir():
+                        shutil.rmtree(resolved, ignore_errors=True)
+                    else:
+                        resolved.unlink(missing_ok=True)
+        except Exception:
+            pass
+
+    summary = 'Verified 0 new podcast episodes across monitored RSS feeds and 0 queued deferred_rows; nothing to mine.'
+    posted = bool(_send_noop(root, 'podcast-pain-pass-auto', site, summary, status='no-op')) if send_email else False
+    return {
+        'fastExit': True,
+        'episodeCount': 0,
+        'deferredCount': 0,
+        'summary': summary,
+        'collectorPosted': posted,
+    }
+
+
+def check_competitor_noop(
+    root: Path,
+    *,
+    site: str,
+    candidates_json: Path,
+    llms_json: Path | None = None,
+    open_intake_dir: Path | None = None,
+    send_email: bool = False,
+) -> dict:
+    """Turn-1 deterministic fast-exit for competitor-monitor-auto when BOTH scraper.py AND llms_intel.py return 0 items."""
+    q = _load_quarantine(root)
+    if open_intake_dir and open_intake_dir.is_dir():
+        for f in sorted(open_intake_dir.glob('*.json')):
+            if not f.with_suffix('.done').exists() and not f.with_suffix('.done.json').exists():
+                if not q.is_quarantined(root, 'competitor-monitor-auto', item_id=f.stem):
+                    return {'fastExit': False, 'reason': f'open_intake:{f.name}', 'actionableCount': 1}
+
+    if not candidates_json.is_file():
+        return {'fastExit': False, 'reason': 'missing_candidates_json'}
+
+    try:
+        cdoc = json.loads(candidates_json.read_text(encoding='utf-8'))
+    except Exception:
+        return {'fastExit': False, 'reason': 'unreadable_candidates_json'}
+    citems = cdoc if isinstance(cdoc, list) else (cdoc.get('candidates') or cdoc.get('items') or [])
+    if not isinstance(citems, list):
+        return {'fastExit': False, 'reason': 'invalid_candidates_shape'}
+
+    actionable_c = []
+    for item in citems:
+        cid = str((item.get('id') or item.get('url') or item.get('slug') or '') if isinstance(item, dict) else item)
+        if cid and q.is_quarantined(root, 'competitor-monitor-auto', item_id=cid):
+            continue
+        actionable_c.append(item)
+
+    llms_selected = []
+    if llms_json and llms_json.is_file():
+        try:
+            ldoc = json.loads(llms_json.read_text(encoding='utf-8'))
+            raw_sel = ldoc if isinstance(ldoc, list) else (ldoc.get('selected') or ldoc.get('llms_intel_selected') or ldoc.get('candidates') or [])
+            if isinstance(raw_sel, list):
+                for item in raw_sel:
+                    cid = str((item.get('id') or item.get('url') or item.get('slug') or '') if isinstance(item, dict) else item)
+                    if cid and q.is_quarantined(root, 'competitor-monitor-auto', item_id=cid):
+                        continue
+                    llms_selected.append(item)
+            elif isinstance(ldoc, dict) and int(ldoc.get('selected_count') or 0) > 0:
+                llms_selected.append({'count': int(ldoc['selected_count'])})
+        except Exception:
+            return {'fastExit': False, 'reason': 'unreadable_llms_json'}
+
+    total_actionable = len(actionable_c) + len(llms_selected)
+    if total_actionable > 0:
+        return {
+            'fastExit': False,
+            'reason': 'competitor_candidates_present',
+            'scraperCount': len(actionable_c),
+            'llmsCount': len(llms_selected),
+            'actionableCount': total_actionable,
+        }
+
+    if send_email:
+        _cleanup_untracked_report_file(root, candidates_json)
+        if llms_json:
+            _cleanup_untracked_report_file(root, llms_json)
+            _cleanup_untracked_report_file(root, llms_json.with_suffix('.md'))
+    summary = 'Verified 0 new/updated competitor pages (scraper.py) and 0 new llms.txt shifts (llms_intel.py); nothing to send to Mindmap.'
+    posted = bool(_send_noop(root, 'competitor-monitor-auto', site, summary, status='no-changes')) if send_email else False
+    return {
+        'fastExit': True,
+        'scraperCount': 0,
+        'llmsCount': 0,
+        'actionableCount': 0,
+        'summary': summary,
+        'collectorPosted': posted,
+    }
+
+
 def main(argv: list[str] | None = None) -> int:
     ap = argparse.ArgumentParser(description='Routine-scoped deterministic zero-work fast-exit helper')
     ap.add_argument('--root', default='.')
     ap.add_argument('--run-id', default='')
     ap.add_argument('--ingest-token', default='')
     sub = ap.add_subparsers(dest='cmd', required=True)
+
+    def _add_common(p: argparse.ArgumentParser) -> None:
+        p.add_argument('--run-id', default='')
+        p.add_argument('--ingest-token', default='')
 
     p_cand = sub.add_parser('json-candidates')
     p_cand.add_argument('--skill', required=True)
@@ -2901,10 +3100,12 @@ def main(argv: list[str] | None = None) -> int:
     p_cand.add_argument('--key', default='candidates')
     p_cand.add_argument('--id-field', default='id')
     p_cand.add_argument('--open-intake-dir', type=Path, default=None)
+    _add_common(p_cand)
     p_cand.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_pub = sub.add_parser('paid-publisher')
     p_pub.add_argument('--site', default='https://www.layer3labs.io')
+    _add_common(p_pub)
     p_pub.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_pub_fail = sub.add_parser('record-publisher-failure')
@@ -2915,6 +3116,7 @@ def main(argv: list[str] | None = None) -> int:
     p_pub_fail.add_argument('--max-attempts', type=int, default=2)
     p_pub_fail.add_argument('--cooldown-days', type=int, default=7)
     p_pub_fail.add_argument('--save-branch', action='store_true')
+    _add_common(p_pub_fail)
     p_pub_fail.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
     p_pub_fail.add_argument('--site', default='https://www.layer3labs.io')
 
@@ -2925,6 +3127,7 @@ def main(argv: list[str] | None = None) -> int:
     p_ga4.add_argument('--ledger', type=Path, default=Path('reports/trend-pass/ga4-page-audits.md'))
     p_ga4.add_argument('--cooldown-days', type=int, default=7)
     p_ga4.add_argument('--min-views', type=int, default=5)
+    _add_common(p_ga4)
     p_ga4.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_pq = sub.add_parser('page-quality-check')
@@ -2934,6 +3137,7 @@ def main(argv: list[str] | None = None) -> int:
     p_pq.add_argument('--ga4-ledger', type=Path, default=Path('reports/trend-pass/ga4-page-audits.md'))
     p_pq.add_argument('--cooldown-days', type=int, default=7)
     p_pq.add_argument('--session-floor', type=int, default=50)
+    _add_common(p_pq)
     p_pq.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_tp_pre = sub.add_parser('trend-pull-precheck')
@@ -2990,6 +3194,7 @@ def main(argv: list[str] | None = None) -> int:
     p_cmp.add_argument('--cache', type=Path, default=None)
     p_cmp.add_argument('--out', type=Path, default=None)
     p_cmp.add_argument('--site', required=True)
+    _add_common(p_cmp)
     p_cmp.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_p12 = sub.add_parser('page12-noop')
@@ -2997,11 +3202,13 @@ def main(argv: list[str] | None = None) -> int:
     p_p12.add_argument('--measure', type=Path, default=None)
     p_p12.add_argument('--site', default='')
     p_p12.add_argument('--skill', default='page-1-2-no-clicks-pass-auto')
+    _add_common(p_p12)
     p_p12.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_idx = sub.add_parser('indexing-sweep')
     p_idx.add_argument('--inspection-json', required=True, type=Path)
     p_idx.add_argument('--site', required=True)
+    _add_common(p_idx)
     p_idx.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_xt = sub.add_parser('x-trends-prefilter')
@@ -3011,6 +3218,7 @@ def main(argv: list[str] | None = None) -> int:
     p_xt.add_argument('--clean-out', type=Path, default=Path('/tmp/x-trends-clean.md'))
     p_xt.add_argument('--no-new-threads', action='store_true')
     p_xt.add_argument('--threads', default='')
+    _add_common(p_xt)
     p_xt.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     p_xtt = sub.add_parser('x-trends-triage-exit')
@@ -3018,7 +3226,24 @@ def main(argv: list[str] | None = None) -> int:
     p_xtt.add_argument('--reason', required=True)
     p_xtt.add_argument('--dropped-count', type=int, default=0)
     p_xtt.add_argument('--clean-file', type=Path, default=Path('/tmp/x-trends-clean.md'))
+    _add_common(p_xtt)
     p_xtt.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
+
+    p_pod = sub.add_parser('podcast-noop')
+    p_pod.add_argument('--site', required=True)
+    p_pod.add_argument('--run-dir', type=Path, default=None)
+    p_pod.add_argument('--ledger', type=Path, default=Path('reports/podcast-pain-pass/ledger.json'))
+    p_pod.add_argument('--no-new-episodes', action='store_true')
+    _add_common(p_pod)
+    p_pod.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
+
+    p_comp = sub.add_parser('competitor-noop')
+    p_comp.add_argument('--site', required=True)
+    p_comp.add_argument('--candidates-json', required=True, type=Path)
+    p_comp.add_argument('--llms-json', type=Path, default=None)
+    p_comp.add_argument('--open-intake-dir', type=Path, default=None)
+    _add_common(p_comp)
+    p_comp.add_argument('--send-email', '--post-collector', dest='send_email', action='store_true')
 
     args = ap.parse_args(argv)
     if getattr(args, 'run_id', ''):
@@ -3217,6 +3442,28 @@ def main(argv: list[str] | None = None) -> int:
             reason=args.reason,
             dropped_count=args.dropped_count,
             clean_file=_abs(args.clean_file),
+            send_email=args.send_email,
+        )
+        return _emit(res, send_email=args.send_email, page12=True)
+
+    if args.cmd == 'podcast-noop':
+        res = check_podcast_noop(
+            root,
+            site=args.site,
+            run_dir=_abs(args.run_dir),
+            ledger_path=_abs(args.ledger),
+            no_new_episodes=args.no_new_episodes,
+            send_email=args.send_email,
+        )
+        return _emit(res, send_email=args.send_email, page12=True)
+
+    if args.cmd == 'competitor-noop':
+        res = check_competitor_noop(
+            root,
+            site=args.site,
+            candidates_json=_abs(args.candidates_json),
+            llms_json=_abs(args.llms_json),
+            open_intake_dir=_abs(args.open_intake_dir),
             send_email=args.send_email,
         )
         return _emit(res, send_email=args.send_email, page12=True)

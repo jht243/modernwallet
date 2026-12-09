@@ -1659,6 +1659,88 @@ def rebind_mechanical(root, manifest_path, review_path, out=None, render_chart_f
     review = read(r_file)
     require(isinstance(review, dict) and review.get('reviewer') and review['reviewer'] != plan.get('author'),
             'Mechanical rebind requires an existing independent chart review')
+
+    # Idempotency guard (2026-12-09): if CHART-REVIEW ALREADY returned verdict=="PASS" and its hashes
+    # already match the current manifest + readiness receipt, NEVER mutate `plan['reviewerGuardrails']`
+    # or rewrite `m_file`/`r_file` — mutating `m_file` changes `manifestSha256` and breaks any stored
+    # `validate-chart` binding (`content_gen.py` refuses conflicting chart bindings).
+    try:
+        readiness_existing = chart_structure(root, plan)
+    except (SystemExit, ValueError):
+        readiness_existing = None
+    has_unresolved_mech = any(
+        isinstance(f, dict)
+        and str(f.get('status', 'open')).lower() != 'resolved'
+        and str(f.get('severity', '')).strip().lower() in ('mechanical', 'blocking-mechanical')
+        for f in (review.get('findings') or [])
+    )
+    if (
+        readiness_existing is not None
+        and review.get('verdict') == 'PASS'
+        and not has_unresolved_mech
+        and _chart_review_accepted(review)
+        and review.get('manifestSha256') == digest(plan)
+        and (not review.get('manifestFileSha256') or review.get('manifestFileSha256') == file_sha(m_file))
+        and review.get('readinessSha256') == file_sha(readiness_existing)
+    ):
+        advisory_notes = list(plan.get('reviewerGuardrails') or [])
+        for f in (review.get('findings') or []):
+            if not isinstance(f, dict) or str(f.get('status', 'open')).lower() == 'resolved':
+                continue
+            sev = str(f.get('severity', '')).strip().lower()
+            fid = str(f.get('id', '')).strip()
+            detail = f.get('fix') or f.get('finding') or f.get('summary') or f.get('description') or f.get('evidence') or ''
+            detail = ' '.join(dict.fromkeys(str(value).strip() for value in (f.get('issue'), detail, f.get('requiredChange')) if value))
+            note = f"{fid or 'NOTE'} ({sev or 'note'}): {detail}".strip()
+            if note and note not in advisory_notes:
+                advisory_notes.append(note)
+        if advisory_notes:
+            sidecar = r_file.with_suffix('.guardrails.json')
+            sidecar.write_text(json.dumps({'manifestSha256': review['manifestSha256'], 'reviewerGuardrails': advisory_notes}, indent=2, ensure_ascii=False) + '\n')
+        chart(root, plan, review)
+        out_chart_rel = None
+        if render_chart_flag:
+            target_chart = out or plan['chartPath']
+            destination = (root / target_chart).resolve()
+            require(destination.is_relative_to(root) and destination == (root / plan['chartPath']).resolve(),
+                    'Output must match manifest chartPath inside repository')
+            destination.parent.mkdir(parents=True, exist_ok=True)
+            destination.write_text(render(plan))
+            saved_chart(root, plan)
+            out_chart_rel = str(destination.relative_to(root))
+        else:
+            destination = (root / plan['chartPath']).resolve()
+        synced_decision_reviews = []
+        seen_dr = set()
+        for dr_candidate in (m_file.parent / 'chart-decision-review.json', r_file.parent / 'chart-decision-review.json'):
+            dr_resolved = dr_candidate.resolve()
+            if dr_resolved in seen_dr or not dr_candidate.is_file():
+                continue
+            seen_dr.add(dr_resolved)
+            try:
+                dr = json.loads(dr_candidate.read_text(encoding='utf-8'))
+            except Exception:
+                continue
+            if not isinstance(dr, dict) or dr.get('reviewer') != review.get('reviewer') or dr.get('author') != plan.get('author') or not dr.get('intakeSha256'):
+                continue
+            if destination.is_file():
+                new_chart_sha = file_sha(destination)
+                if dr.get('chartSha256') != new_chart_sha:
+                    dr['chartSha256'] = new_chart_sha
+                    dr_candidate.write_text(json.dumps(dr, indent=2, ensure_ascii=False) + '\n', encoding='utf-8')
+                    synced_decision_reviews.append(str(dr_candidate.relative_to(root)))
+        return {
+            'status': 'PASS',
+            'noopAlreadyBound': True,
+            'manifest': str(m_file.relative_to(root)),
+            'review': str(r_file.relative_to(root)),
+            'manifestSha256': review['manifestSha256'],
+            'renderedChart': out_chart_rel,
+            'resolvedMechanicalIds': [],
+            'carriedGuardrails': len(advisory_notes),
+            'syncedDecisionReviews': synced_decision_reviews,
+        }
+
     if carry_round1_guardrails:
         open_findings = [
             f for f in (review.get('findings') or [])

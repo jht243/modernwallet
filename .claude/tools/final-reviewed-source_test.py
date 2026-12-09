@@ -379,6 +379,62 @@ class FinalReviewedSourceTests(unittest.TestCase):
         subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'feature'], env=self.env, check=True)
         self.assertIsNone(self.mod._three_way_integrate_reviewed(self.root, 'src/data/reviewer-notes.ts', conflict_exp_rn, mb))
 
+    def test_three_way_merge_python_page_registry_merges_disjoint_batches_and_rejects_overlap(self):
+        base_py = (
+            b'"""SEO pages."""\n'
+            b'from __future__ import annotations\n'
+            b'import importlib\n\n'
+            b'PAGES = {}\n\n'
+            b'def _register(path: str, title: str):\n'
+            b'    PAGES[path] = title\n\n\n'
+            b'# base batch\n'
+            b'def _register_base_pages():\n'
+            b'    _register("/guides/base", "Base")\n\n\n'
+            b'_register_base_pages()\n'
+        )
+        orig_py = base_py + (
+            b'\n\n# autocomplete batch\n'
+            b'def _register_ac1209_pages():\n'
+            b'    _register("/guides/ac-one", "AC One")\n\n\n'
+            b'_register_ac1209_pages()\n'
+        )
+        exp_py = base_py + (
+            b'\n\n# search-gap batch\n'
+            b'def _register_sg1209_pages():\n'
+            b'    _register("/guides/sg-two", "SG Two")\n\n\n'
+            b'_register_sg1209_pages()\n'
+        )
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'main'], env=self.env, check=True)
+        self.write_bytes('scripts/generate_seo_pages.py', base_py)
+        self.commit_all('base generate_seo_pages')
+        mb = subprocess.check_output(['git', '-C', str(self.root), 'rev-parse', 'HEAD'], text=True).strip()
+        self.write_bytes('scripts/generate_seo_pages.py', orig_py)
+        self.commit_all('main append ac1209')
+        subprocess.run(['git', '-C', str(self.root), 'push', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'fetch', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'feature'], env=self.env, check=True)
+
+        merged_py = self.mod._three_way_integrate_reviewed(self.root, 'scripts/generate_seo_pages.py', exp_py, mb)
+        self.assertIsNotNone(merged_py)
+        ns: dict = {}
+        exec(merged_py.decode('utf-8'), ns)
+        self.assertEqual(ns['PAGES'], {
+            '/guides/base': 'Base',
+            '/guides/ac-one': 'AC One',
+            '/guides/sg-two': 'SG Two',
+        })
+
+        # Overlapping edit to the SAME function fails closed (returns None)
+        conflict_exp = exp_py.replace(b'"Base"', b'"Feature Base"')
+        conflict_orig = orig_py.replace(b'"Base"', b'"Origin Base"')
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'main'], env=self.env, check=True)
+        self.write_bytes('scripts/generate_seo_pages.py', conflict_orig)
+        self.commit_all('main conflict generate_seo_pages')
+        subprocess.run(['git', '-C', str(self.root), 'push', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'fetch', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'feature'], env=self.env, check=True)
+        self.assertIsNone(self.mod._three_way_integrate_reviewed(self.root, 'scripts/generate_seo_pages.py', conflict_exp, mb))
+
 
 if __name__ == '__main__':
     unittest.main()
