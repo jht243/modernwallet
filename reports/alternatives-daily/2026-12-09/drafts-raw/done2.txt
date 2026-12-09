@@ -1,0 +1,3 @@
+moomoo exit=0
+patriot-software exit=0
+marcus-by-goldman-sachs exit=0

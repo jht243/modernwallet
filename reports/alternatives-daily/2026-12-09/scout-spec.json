@@ -1,0 +1,372 @@
+{
+ "track": "alternatives",
+ "jobId": "mindmap-alternatives-2026-12-09",
+ "canonicalBase": "https://www.themodernwallet.com",
+ "candidates": [
+  {
+   "target": "/alternatives/marcus-by-goldman-sachs/",
+   "subject": "Marcus by Goldman Sachs",
+   "title": "Marcus Alternatives: Savings Rates and Fees Compared",
+   "officialUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
+   "officialHosts": [
+    "www.marcus.com",
+    "marcus.com"
+   ],
+   "primaryKeyword": "marcus alternatives",
+   "readerQuestion": "What can I use instead of Marcus by Goldman Sachs for a high-yield savings account? [verb-only — no PAA, no completions]",
+   "workingAnswer": "Wealthfront Cash, SoFi, Ally, Barclays, Capital One 360 Performance Savings and American Express High Yield Savings are Marcus alternatives. Marcus publishes 3.50% APY with no fees and no minimum deposit as of December 9, 2026, against a 3.55% base APY at Wealthfront Cash, 3.30% at SoFi and 3.20% at Ally, which is $875, $887.50, $825 and $800 a year on $25,000.",
+   "counterexample": "Marcus is not the highest published rate: Wealthfront Cash's 3.55% base APY earns $12.50 more a year on $25,000 and $50 more on $100,000, and SoFi's boosted 4.40% APY applies to new members with eligible direct deposit or $5,000 in qualifying deposits for up to six months. Skip a switch when the gap is that small, since Marcus has no fees, no minimum deposit and same-day transfers of $100,000 or less, and all of these rates are variable and can change at any time.",
+   "scenarios": [
+    {
+     "name": "$5,000 savings balance for a year",
+     "seats": 1,
+     "monthlyVolume": 5000
+    },
+    {
+     "name": "$25,000 savings balance for a year",
+     "seats": 1,
+     "monthlyVolume": 25000
+    },
+    {
+     "name": "$100,000 savings balance for a year",
+     "seats": 1,
+     "monthlyVolume": 100000
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Marcus by Goldman Sachs",
+     "planName": "Online Savings Account",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": -0.002916666666666667,
+     "bestFit": "savers who want a no-fee account with same-day transfers",
+     "notes": "3.50% APY as of December 9, 2026, variable and subject to change; no fees and no minimum deposit; same-day transfers of $100,000 or less to and from other banks; maximum balance limits apply; refer-a-friend 1.00% APY boost for 3 months on top of the standard rate; contact center open 24 hours a day, 7 days a week; interest at 3.50% is $175 a year on $5,000, $875 on $25,000 and $3,500 on $100,000",
+     "limits": "",
+     "sourceUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
+     "modeled": true
+    },
+    {
+     "name": "Wealthfront Cash",
+     "planName": "Cash Account",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": -0.002958333333333333,
+     "bestFit": "savers who want the highest published base rate and instant withdrawals",
+     "notes": "Base 3.55% APY as of 11/13/2026 provided by program banks and subject to change; up to 4.45% APY with a new-client 0.65% APY boost for 3 months on up to $150,000; zero account fees; up to $8 million in FDIC insurance eligibility through program banks; free 24/7 instant withdrawals; not a bank; interest at the 3.55% base is $177.50 a year on $5,000, $887.50 on $25,000 and $3,550 on $100,000",
+     "limits": "",
+     "sourceUrl": "https://www.wealthfront.com/cash",
+     "modeled": true
+    },
+    {
+     "name": "SoFi",
+     "planName": "SoFi Savings",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": -0.0027500000000000003,
+     "bestFit": "savers who also use SoFi checking with direct deposit",
+     "notes": "Current savings APY 3.30% as of 10/20/2026, variable; up to 4.40% APY with a limited-time 1.10% APY boost for up to six months for new Checking and Savings members with eligible direct deposit or $5,000 in qualifying deposits every 31 days; SoFi Plus savings balances can earn 4.70% APY under SoFi Plus terms; interest at 3.30% is $165 a year on $5,000, $825 on $25,000 and $3,300 on $100,000",
+     "limits": "",
+     "sourceUrl": "https://www.sofi.com/banking/savings-account/",
+     "modeled": true
+    },
+    {
+     "name": "Ally",
+     "planName": "Ally Savings Account",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": -0.0026666666666666666,
+     "bestFit": "savers who want buckets and round-up tools in one app",
+     "notes": "3.2% APY correct as of 12/08/26, variable and may change after the account is opened; no monthly maintenance fees or minimum balance requirements; savings buckets and round-ups; deposits FDIC-insured up to the legal maximum; combined limit of 10 limited withdrawals and transfers per statement cycle; interest at 3.2% is $160 a year on $5,000, $800 on $25,000 and $3,200 on $100,000",
+     "limits": "",
+     "sourceUrl": "https://www.ally.com/bank/online-savings-account/",
+     "modeled": true
+    },
+    {
+     "name": "Barclays",
+     "planName": "Tiered Savings",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "savers with larger balances who want a deposit bonus",
+     "notes": "Up to 3.65% APY with Barclays Tiered Savings, accurate as of 12/9/2026, with the rate depending on the balance tier and subject to change; no monthly fees and no minimum balance to open; $200 bonus after depositing $25,000 under the page's bonus terms; the per-tier rates are not shown in the page text, so cost is not modeled",
+     "limits": "",
+     "sourceUrl": "https://www.banking.barclaysus.com/online-savings.html",
+     "modeled": false
+    },
+    {
+     "name": "Capital One",
+     "planName": "360 Performance Savings",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "savers who already use Capital One accounts, branches or cafes",
+     "notes": "APY is variable and the page shows it only through a script, so no rate is readable in the page text checked December 9, 2026; $0 monthly maintenance fee, no fees to open or maintain, no minimum balance; interest accrues daily and compounds monthly; FDIC-insured up to allowable limits; can be opened online, in the app or at a branch or cafe; Discover's online savings page now redirects to this account",
+     "limits": "",
+     "sourceUrl": "https://www.capitalone.com/bank/savings-accounts/online-savings-account/",
+     "modeled": false
+    },
+    {
+     "name": "American Express",
+     "planName": "High Yield Savings Account",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "savers who already hold an American Express card and want one login",
+     "notes": "No monthly fees and no minimum balance to open, avoid a fee or obtain the disclosed APY; APY is shown on the application page and not in the page text checked December 9, 2026; interest rate and APY subject to change without notice, before and after opening; CDs offered with a fixed rate once funded",
+     "limits": "",
+     "sourceUrl": "https://www.americanexpress.com/en-us/banking/online-savings/account/",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/moomoo/",
+   "subject": "Moomoo",
+   "title": "Moomoo Alternatives: Trading Fees and Rates Compared",
+   "officialUrl": "https://www.moomoo.com/us",
+   "officialHosts": [
+    "www.moomoo.com",
+    "moomoo.com"
+   ],
+   "primaryKeyword": "moomoo alternatives",
+   "readerQuestion": "What can I use instead of Moomoo for stock and options trading? [verb-only — no PAA, no completions]",
+   "workingAnswer": "Webull, Fidelity, Charles Schwab, Interactive Brokers and Firstrade are Moomoo alternatives. Moomoo lists $0 commission, a $0 equity options contract fee and a 6.8% margin rate, while Fidelity's published margin rate is 12.075% on a debit balance under $25,000 and Schwab and Fidelity each charge $0.65 per options contract, which is $56.67 against $100.62 a month in margin interest on a $10,000 loan.",
+   "counterexample": "Moomoo is not the cheapest borrowing path at every size: Interactive Brokers advertises margin loans starting at 4.38%, which would be $438 a year on $10,000 against Moomoo's $680, though IBKR does not show the rate for smaller balances. Skip a switch if you never borrow on margin, since Moomoo, Webull, Firstrade, Fidelity and Schwab all show $0 online stock commissions, and Moomoo's 8.1% promotional cash APY is a 3.6% base rate plus a 4.5% booster limited to new users and the first 2 months on up to $20,000.",
+   "scenarios": [
+    {
+     "name": "$5,000 on margin for a year",
+     "seats": 1,
+     "monthlyVolume": 5000
+    },
+    {
+     "name": "$10,000 on margin for a year",
+     "seats": 1,
+     "monthlyVolume": 10000
+    },
+    {
+     "name": "$20,000 on margin for a year",
+     "seats": 1,
+     "monthlyVolume": 20000
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Moomoo",
+     "planName": "Moomoo Financial Inc. brokerage",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.005666666666666667,
+     "bestFit": "active traders who want $0 commissions, $0 equity options contract fees and a low published margin rate",
+     "notes": "$0 commission on US stocks and ETFs; $0 equity options contract fee; index option contract fee $0.50 per contract; platform fee $0 during promotion; 6.8% margin rate, subject to change without notice; regulatory, exchange, ADR custodian ($0.01 to $0.05 per share) and Options Regulatory Fees pass through; cash sweep base rate 3.6% APY as of 09/18/2026 for new accounts and 0.03% otherwise, with a promotional 8.1% APY (a 4.5% booster for 2 months on up to $20,000) for new users; Level 2 data free with a 30-day average account value of $100 or more; margin interest at 6.8% is $28.33 a month on $5,000, $56.67 on $10,000 and $113.33 on $20,000",
+     "limits": "",
+     "sourceUrl": "https://www.moomoo.com/us",
+     "modeled": true
+    },
+    {
+     "name": "Fidelity",
+     "planName": "Fidelity brokerage",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.0100625,
+     "bestFit": "investors who want no account minimum and a full-service firm",
+     "notes": "$0 commissions for online US stock, ETF and option trades; options contract fees apply; no minimums to open an account; margin rate on a debit balance of $0 to $24,999 is base plus 1.250%, an effective 12.075% with a base rate of 10.825% effective since September 18, 2026; $25,000 to $49,999 is 11.575%, $50,000 to $99,999 is 10.625%, $100,000 to $249,999 is 10.575% and $250,000 to $499,999 is 10.325%; bonds secondary issues $1.00 per bond; margin interest at 12.075% is $50.31 a month on $5,000, $100.62 on $10,000 and $201.25 on $20,000",
+     "limits": "",
+     "sourceUrl": "https://www.fidelity.com/trading/commissions-margin-rates",
+     "modeled": true
+    },
+    {
+     "name": "Charles Schwab",
+     "planName": "Schwab online trading",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "investors who want one firm for trading, banking and research",
+     "notes": "$0 online stock and ETF commissions; $0 base commission plus $0.65 per options contract online; $0.65 per contract plus a $25 service charge for broker-assisted options; no account or trade minimums; the margin rate is not shown in the page text checked December 9, 2026, so margin cost is not modeled",
+     "limits": "",
+     "sourceUrl": "https://www.schwab.com/pricing",
+     "modeled": false
+    },
+    {
+     "name": "Webull",
+     "planName": "Webull brokerage",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "traders who want $0 commissions on stocks, ETFs and options",
+     "notes": "No commissions on stocks, ETFs and options listed on US exchanges; $0.50 per contract fee on certain index options; regulatory pass-through fees apply; the margin rate is not shown in the page text checked December 9, 2026, so margin cost is not modeled",
+     "limits": "",
+     "sourceUrl": "https://www.webull.com/pricing",
+     "modeled": false
+    },
+    {
+     "name": "Interactive Brokers",
+     "planName": "IBKR Lite and IBKR Pro",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "active and international traders who borrow often",
+     "notes": "$0 commissions on US stocks and ETFs with IBKR Lite; margin loans start at 4.38% and cash earns up to 3.38% on uninvested balances as published; Pro offers Fixed and Tiered commissions; the margin rate for smaller balances is not shown in the page text, so cost is not modeled",
+     "limits": "",
+     "sourceUrl": "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php",
+     "modeled": false
+    },
+    {
+     "name": "Firstrade",
+     "planName": "Online trading",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "self-directed traders who want $0 contract fees and overnight trading",
+     "notes": "$0 commission and $0 contract fees on online stocks, ETFs and options; no minimums and no inactivity fees; broker-assisted orders $19.95; SIPC coverage up to $500,000 plus an additional policy up to $37.5 million; the margin rate is not shown in the page text checked December 9, 2026, so margin cost is not modeled",
+     "limits": "",
+     "sourceUrl": "https://www.firstrade.com/",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/patriot-software/",
+   "subject": "Patriot Software",
+   "title": "Patriot Software Alternatives: Payroll Prices Compared",
+   "officialUrl": "https://www.patriotsoftware.com/payroll/pricing/",
+   "officialHosts": [
+    "www.patriotsoftware.com",
+    "patriotsoftware.com"
+   ],
+   "primaryKeyword": "patriot software alternatives",
+   "readerQuestion": "What can I use instead of Patriot Software for small business payroll? [verb-only — no PAA, no completions]",
+   "workingAnswer": "Gusto, OnPay, Square Payroll, Paycor and Rippling are Patriot Software alternatives. Patriot Full Service Payroll is $37 a month plus $5 per worker paid, which is $62 a month for 5 workers, against $65 at Square Payroll, $79 at Gusto Simple and $79 at OnPay.",
+   "counterexample": "Patriot is not the right answer for every payroll: its multi-state filing adds $12 a month per extra state, and Gusto Plus at $80 a month plus $12 per person adds multi-state payroll, time tracking and next-day pay in the base price, while Paycor and Rippling publish no price. Skip a switch if you have 5 workers in one state, since Patriot's $62 against Square's $65 is only $36 a year, and Patriot's current 30 days free plus 50% off for 3 months is a limited-time offer.",
+   "scenarios": [
+    {
+     "name": "5 workers paid, one state",
+     "seats": 5,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "10 workers paid, one state",
+     "seats": 10,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "25 workers paid, one state",
+     "seats": 25,
+     "monthlyVolume": 0
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Patriot Software",
+     "planName": "Full Service Payroll",
+     "baseMonthlyUsd": 37,
+     "perSeatMonthlyUsd": 5,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "small businesses that want tax filings and deposits included at a published price",
+     "notes": "Full Service Payroll $37 per month plus $5 per worker paid with federal, state and local tax filings and deposits and year-end filings at no additional fee; Basic Payroll $17 per month plus $4 per worker paid; published examples $42 a month for 1 worker, $62 for 5, $87 for 10, $162 for 25 and $287 for 50 on Full Service; each additional state filing $12 per month; Time & Attendance and HR Software $6 per month plus $2 per employee each; current offer of 30 days free plus 50% off for 3 months; Accounting Basic $20 per month and Accounting Premium $30 per month; Bookkeeping Service starting at $100 per month plus a one-time onboarding fee; no setup fees",
+     "limits": "",
+     "sourceUrl": "https://www.patriotsoftware.com/payroll/pricing/",
+     "modeled": true
+    },
+    {
+     "name": "Gusto",
+     "planName": "Simple",
+     "baseMonthlyUsd": 49,
+     "perSeatMonthlyUsd": 6,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "small teams that want a full HR and payroll platform with tiers",
+     "notes": "Simple $49 per month plus $6 per person to run payroll in one state with tax filings and payments; Plus $80 per month plus $12 per person with multi-state payroll, time tracking and unlimited next-day pay; Premium $180 per month plus $22 per person with a named advisor; add-ons such as a $5 per payment fee to US-based bank accounts for contractor options and per-state fees",
+     "limits": "",
+     "sourceUrl": "https://gusto.com/product/pricing",
+     "modeled": true
+    },
+    {
+     "name": "OnPay",
+     "planName": "Payroll Essentials",
+     "baseMonthlyUsd": 49,
+     "perSeatMonthlyUsd": 6,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "small businesses that want flat-rate payroll with free migration",
+     "notes": "Payroll Essentials $49 base plus $6 per worker per month; pricing starts at $55 per month; HR add-on $15 base plus $2 per worker and Time Tracking $15 base plus $4 per worker on the partner pricing page; one month free; free data migration advertised",
+     "limits": "",
+     "sourceUrl": "https://onpay.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Square Payroll",
+     "planName": "Full-service payroll",
+     "baseMonthlyUsd": 35,
+     "perSeatMonthlyUsd": 6,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "businesses already on Square that want the lowest published base fee",
+     "notes": "Full-service payroll $35 per month plus $6 per person paid per month; contractor-only payroll $6 per month per person paid; unlimited pay runs; no commitment or long-term contracts; annual fee of $3 per mailed W-2 or 1099",
+     "limits": "",
+     "sourceUrl": "https://squareup.com/us/en/payroll/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Paycor",
+     "planName": "Paycor payroll bundles",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "growing employers that want a quoted HR, payroll and time bundle",
+     "notes": "Quote-based; no public price on the pricing page checked December 9, 2026; the page asks for company details to recommend a custom solution",
+     "limits": "",
+     "sourceUrl": "https://www.paycor.com/pricing/",
+     "modeled": false
+    },
+    {
+     "name": "Rippling",
+     "planName": "Payroll and HR platform",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "larger teams that want payroll, benefits and IT in one system",
+     "notes": "Quote-based; no public price; the pricing page offers a custom quote, for example payroll and benefits for 150 employees as one quote",
+     "limits": "",
+     "sourceUrl": "https://www.rippling.com/pricing",
+     "modeled": false
+    }
+   ]
+  }
+ ]
+}

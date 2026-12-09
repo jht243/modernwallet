@@ -1,0 +1,21 @@
+[content_gen] writer scope: dropped ≈658 tokens from the system prompt (Step 4 — read it back before hand-off, SCOPE, INTRO HUMANIZE carve-out paragraph); ≈19,879 sent
+[content_gen] claude-opus-5-5 failed -> claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] cache created cachedContents/9dnxm88l70m04hogrliwqxb20oi4lsmrdajglnr6 (≈19,879 tok system prompt, ttl 3600s) — later pages in this run bill it at 10%
+[content_gen] ok model=gemini-3.8-flash in=30830 out=4351 think=None cached=19045 cost≈$0.0266 FALLBACK
+[content_gen] FALLBACK USED for patriot-software: gemini-3.8-flash — claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] NOTE patriot-software: 3 number(s) not traceable to the fact list -> auditor: ['125', '24', '86']
+[content_gen] claude-opus-5-5 failed -> claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] ok model=gemini-3.8-flash in=17690 out=1924 think=15415 cached=13853 cost≈$0.0689 FALLBACK
+[content_gen] complete(): FALLBACK USED -> gemini-3.8-flash (claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2')
+[content_gen] claim check pass 1: 17 unsupported claim(s), 17 fixed in place
+[content_gen] claude-opus-5-5 failed -> claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] ok model=gemini-3.8-flash in=17472 out=1057 think=15075 cached=13853 cost≈$0.0642 FALLBACK
+[content_gen] complete(): FALLBACK USED -> gemini-3.8-flash (claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2')
+[content_gen] claim check pass 2: 7 unsupported claim(s), 7 fixed in place
+[content_gen] claude-opus-5-5 failed -> claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] ok model=gemini-3.8-flash in=17380 out=1099 think=None cached=13853 cost≈$0.0078 FALLBACK
+[content_gen] complete(): FALLBACK USED -> gemini-3.8-flash (claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2')
+[content_gen] claim check pass 3: 9 unsupported claim(s), 6 deleted, 3 not applied
+[content_gen] NOTE patriot-software: 3 number(s) not traceable to the fact list -> auditor: ['125', '24', '86']
+[content_gen] wrote reports/alternatives-daily/2026-12-09/drafts/patriot-software.json (2064 words, 242.9s, model=gemini-3.8-flash FALLBACK, cost≈$0.0266)
+[content_gen] RUN TOTAL caller=alternatives-daily calls=4 in=83,372 out=8,431 think=30,490 cost≈$0.1675

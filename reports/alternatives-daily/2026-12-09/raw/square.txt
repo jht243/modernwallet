@@ -1,0 +1,270 @@
+{"url": "https://squareup.com/us/en/payroll/pricing", "method": "plain", "status": 200, "chars": 6925, "errors": []}
+Payroll Services Pricing | Square Payroll Pricing
+Pricing
+Payroll pricing to meet your needs.
+Plans
+Full-service payroll
+Contractor-only payroll
+Full-service payroll
+Get full-service payroll, automated tax filings, and resources all in one place.
+Contractor-only payroll
+Pay contractors easily and directly within the Payroll section of your online Square Dashboard.
+Cost
+Cost
+$35/mo
++$6 monthly fee per person paid
+Get started
+$6/mo
+per person paid
+Get started
+Full-service payroll
+Unlimited pay runs per month
+Included{{+}}
+Included{{+}}
+No commitment, no long-term contracts required
+Included{{+}}
+Included{{+}}
+Simple onboarding
+Included{{+}}
+Included{{+}}
+Pay by check, direct deposit, or Cash App
+Pay by check, direct deposit, or Cash App
+Choose the payment option that works best for your team. You can select to pay by check or by direct deposit, and your team members can choose to have funds go to their bank accounts or their Cash App accounts.
+Included{{+}}
+Included{{+}}
+Auto payroll
+Included{{+}}
+Not included{{-}}
+Off-cycle payments
+Included{{+}}
+Not included{{-}}
+Multistate payroll
+Included{{+}}
+Not included{{-}}
+Multiple pay rates
+Included{{+}}
+Not included{{-}}
+Two-day and four-day direct deposit
+Two-day and four-day direct deposit
+You can apply for two-day payroll, which shortens the processing time needed to submit payroll to two business days instead of four.
+Included{{+}}
+Not included{{-}}
+Next-day direct deposit
+Included{{+}}
+Not included{{-}}
+Square Team App
+Square Team App
+Manage your team and run payroll anytime, from anywhere, with the Square Team App.
+Included{{+}}
+Included{{+}}
+Employee self-onboarding
+Included{{+}}
+Included{{+}}
+Free seasonal inactivity
+Included{{+}}
+Not included{{-}}
+Time tracking and scheduling
+Timecard import
+Timecard import
+Import your team’s hours in Square Payroll from Square POS or the Square Team App.
+Included{{+}}
+Included{{+}}
+Scheduling
+Up to 10 days out
+Not included{{-}}
+Direct-tip tracking and importing
+Included{{+}}
+Not included{{-}}
+Overtime calculations
+Included{{+}}
+Not included{{-}}
+Labor-cost reporting
+Labor-cost reporting
+Gain visibility into your labor costs, including all wages and tips.
+Included{{+}}
+Not included{{-}}
+Taxes and compliance
+Automatic payroll tax calculations
+Included{{+}}
+Included{{+}}
+Automated federal tax payments and filings
+Automated federal tax payments and filings
+We calculate, withhold, and file all federal payroll taxes on your behalf.
+Included{{+}}
+Not included{{-}}
+Automated state tax payments and filings
+Automated state tax payments and filings
+We file payroll taxes to state agencies, including state income taxes and state unemployment taxes (SUTA) where applicable.
+Included{{+}}
+Not included{{-}}
+Digital delivery of W2s/1099s
+Included{{+}}
+Included{{+}}
+Mail paper copies of W2s/1099s
+Mail paper copies of W2s/1099s
+If you opt in to mailing paper copies of W2s/1099s to your team, we will charge an annual fee of $3 per employee or contractor.
+Annual fee of $3/mailed form
+Annual fee of $3/mailed form
+New-hire reporting
+Included{{+}}
+Not included{{-}}
+Multiple tax jurisdiction support
+Multiple tax jurisdiction support
+For each state or tax jurisdiction in which you process payroll, we will remit your tax payments and complete your tax filings to the applicable tax agency on your behalf.
+Included{{+}}
+Included{{+}}
+Federal and state compliance alerts
+Included{{+}}
+add-on
+Workers’ compensation
+add-on
+add-on
+Paid amendment services
+add-on
+add-on
+Employee benefits
+Instant Deposit
+Instant Deposit
+Team members get their paycheck instantly if they use Cash App.
+Included{{+}}
+Included{{+}}
+Benefit deductions and company contributions
+Included{{+}}
+Not included{{-}}
+Post-tax deductions and garnishments
+Included{{+}}
+Not included{{-}}
+Split direct deposits to multiple bank accounts
+Included{{+}}
+Included{{+}}
+Digital pay stubs
+Included{{+}}
+Included{{+}}
+Square Team App for employees
+Included{{+}}
+Included{{+}}
+Health insurance
+add-on
+Not included{{-}}
+401(k) retirement benefits
+add-on
+Not included{{-}}
+Support services
+Live support for account setup
+Included{{+}}
+Included{{+}}
+Square Payroll specialist support
+Square Payroll specialist support
+Customer support, available M–F 6 a.m.–6 p.m. PT.
+Included{{+}}
+Included{{+}}
+Online support center
+Included{{+}}
+Included{{+}}
+The Bottom Line blog
+Included{{+}}
+Included{{+}}
+Seller Community
+Included{{+}}
+Included{{+}}
+Insights and integrations
+Square Payroll reports
+Included{{+}}
+Included{{+}}
+Custom reports
+Custom reports
+View and download reports that show paycheck details, employee totals, employee pay stubs, and/or company totals.
+Included{{+}}
+Included{{+}}
+QuickBooks Online integration
+Included{{+}}
+Included{{+}}
+Cost
+Cost
+$35/mo
++$6 monthly fee per person paid
+Get started
+$6/mo
+per person paid
+Get started
+Everything works together with Square Staff.
+Customize the way you manage your team. Square Staff tools work together seamlessly so your team can, too.
+Learn more
+Square Team Communication
+Square Shifts
+Square Payroll
+Team App
+Have questions?
+How much do payroll services cost?
+For full-service payroll, the cost is $35 per month, plus $6 per person paid per month. For contractor-only payroll, the cost is $6 per person paid per month.
+How do I switch from another payroll provider to Square Payroll?
+It’s easy to switch from another provider to Square Payroll. We’ll ask you a few questions about your business to get started, and we have dedicated payroll specialists to help answer any questions along the way. Learn more about switching to Square Payroll here
+Products
+Point of sale
+Payments
+Websites
+Kiosk
+Invoices
+Marketing
+Loyalty
+Customer Directory
+Banking
+Staff
+Payroll
+Buy Now, Pay Later
+Hardware
+Business software & solutions
+Business Types
+Food & Beverage
+Quick Service
+Full Service
+Bars & Breweries
+Retail
+Beauty Salon
+Barbershop
+Hair Salon
+Nail Salon
+Day Spa
+Tattoo & Piercing
+Med spa
+Fitness
+Professional Services
+Home & Repair
+Franchises
+Resources
+Pricing
+Why Square?
+The Bottom Line
+Sales
+Support
+Square Community
+Developer Platform
+Merchant Services
+Rent Hardware
+Contact
+Customer support: 1 (855) 700-6000
+Sales: 1 (833) 959-5325
+Square
+About
+Press & Media
+Careers
+Referrals
+Partners
+Translation Notice : Some content may have been translated using AI to help serve our global community. While all of our content is reviewed by humans, occasionally pre-reviewed content may be live. If you have any questions, please do not hesitate to reach out to Square Support in your preferred language.
+United States (English)
+© 2026 Block, Inc.
+Cookie Preferences Your Privacy Choices
+Square General Terms of Service
+Square Privacy Notice
+Security
+Licenses
+Government
+Square Capital, LLC Licenses
+Consumer Health Privacy
+Square Hardware Compliance Certifications
+Block, Inc.
+Choose your region and language
+United States (English)
+Estados Unidos (Español)
+United States (English)
+Estados Unidos (Español)

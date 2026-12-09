@@ -1,0 +1,25 @@
+{
+  "kind": "public-data",
+  "readerQuestion": "What can I use instead of Marcus by Goldman Sachs for a high-yield savings account? [verb-only — no PAA, no completions]",
+  "items": [
+    "Marcus by Goldman Sachs",
+    "Wealthfront Cash",
+    "SoFi",
+    "Ally",
+    "Barclays",
+    "Capital One",
+    "American Express"
+  ],
+  "decision": "Identify the lowest total-cost and best-fit option among Marcus by Goldman Sachs, Wealthfront Cash, SoFi, Ally across realistic team/token workloads.",
+  "conditions": "Published USD self-serve monthly/annual rates, seat minimums, included usage caps, and per-1M token rates as of verification date.",
+  "dimensions": [
+    "baseMonthlyUsd",
+    "perSeatMonthlyUsd",
+    "includedVolume",
+    "overageUsdPerUnit",
+    "requiredAddonMonthlyUsd"
+  ],
+  "normalization": "Standardized monthly and annual USD totals evaluated across identical 3-tier workload scenarios.",
+  "unknowns": "Unpublished custom enterprise discounts and negotiated volume commits.",
+  "sourceRefreshTrigger": "Re-run benchmark when any compared vendor updates published tier rates, token prices, or plan caps."
+}

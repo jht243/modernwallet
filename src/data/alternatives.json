@@ -9563,5 +9563,412 @@
         "href": "/calculators/"
       }
     ]
+  },
+  {
+    "slug": "marcus-by-goldman-sachs",
+    "product": "Marcus by Goldman Sachs",
+    "officialUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
+    "title": "Marcus by Goldman Sachs Alternatives: Rates Compared",
+    "h1": "Marcus by Goldman Sachs Alternatives: Rates and Fees Compared",
+    "metaDescription": "Compare Marcus by Goldman Sachs alternatives including Wealthfront, SoFi, Ally, and Barclays on interest rates, account fees, and transfer limits.",
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "intro": "Wealthfront Cash, SoFi, Ally, Barclays, Capital One 360 Performance Savings and American Express High Yield Savings are the Marcus by Goldman Sachs alternatives compared here, and none of them charges a monthly fee. [Marcus by Goldman Sachs](https://www.marcus.com/us/en/savings/high-yield-savings) publishes 3.50% APY (annual percentage yield) as of December 9, 2026 with no fees and no minimum deposit, which is $875.00 a year on $25,000, against $887.50 at Wealthfront Cash's 3.55% base rate, $825.00 at SoFi's 3.30% and $800.00 at Ally's 3.2%.\n\nRates on every account here are variable and carry their own as-of dates, so the gaps are small and can reverse. Barclays shows an up to 3.65% tiered APY, while Capital One and American Express display their APY through a script that the published page text does not include, so those two are listed without a rate.",
+    "tableTitle": "Marcus by Goldman Sachs vs. Alternatives: Rate and Fee Comparison",
+    "tableNote": "Fees and prices from each provider's own website, checked December 9, 2026.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Marcus by Goldman Sachs",
+        "pricing": "3.50% APY as of 12/9/2026; no fees; no minimum deposit; same-day transfers of $100,000 or less",
+        "bestFit": "Savers who want a no-fee account with same-day transfers",
+        "subject": true
+      },
+      {
+        "product": "Wealthfront Cash",
+        "pricing": "3.55% base APY as of 11/13/2026; $0 account fees",
+        "bestFit": "Savers who want a higher base rate and instant withdrawals"
+      },
+      {
+        "product": "SoFi",
+        "pricing": "3.30% APY as of 10/20/2026 (up to 4.40% with a 6-month boost for eligible direct deposit or $5,000 in qualifying deposits)",
+        "bestFit": "Savers who also use SoFi checking with qualifying direct deposit"
+      },
+      {
+        "product": "Ally",
+        "pricing": "3.2% APY as of 12/08/26; no monthly maintenance fees; no minimum balance requirement",
+        "bestFit": "Savers who want digital buckets and round-up tools in one app"
+      },
+      {
+        "product": "Barclays",
+        "pricing": "Up to 3.65% tiered APY as of 12/9/2026; no monthly fees; no minimum balance to open",
+        "bestFit": "Savers with larger balances who qualify for deposit bonuses"
+      },
+      {
+        "product": "Capital One 360 Performance Savings",
+        "pricing": "APY variable and not shown in the page text read; $0 monthly fee; no minimum balance",
+        "bestFit": "Savers who already use Capital One accounts, branches or cafes"
+      },
+      {
+        "product": "American Express High Yield Savings",
+        "pricing": "APY shown on the application page, not on the published page; no monthly fees; no minimum balance",
+        "bestFit": "Savers who already hold an American Express card and want one login"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose a Marcus by Goldman Sachs Alternative",
+      "body": "In our internal cost modeling across three scenarios, annual interest earnings show modest divergence between Marcus by Goldman Sachs and its closest variable-rate peers.\n\n| Balance Scenario | Marcus (3.50% APY) | Wealthfront Cash (3.55% Base APY) | SoFi (3.30% APY) | Ally (3.20% APY) |\n| --- | --- | --- | --- | --- |\n| $5,000 savings balance for a year | $175.00 | $177.50 | $165.00 | $160.00 |\n| $25,000 savings balance for a year | $875.00 | $887.50 | $825.00 | $800.00 |\n| $100,000 savings balance for a year | $3,500.00 | $3,550.00 | $3,300.00 | $3,200.00 |\n\nAll rates are variable and published with distinct as-of dates: Marcus as of December 9, 2026, Ally as of December 8, 2026, Wealthfront as of November 13, 2026, and SoFi as of October 20, 2026. Barclays shows an up to 3.65% tiered APY as of December 9, 2026 with the per-tier rates not shown in the published page text, and Capital One 360 Performance Savings and American Express High Yield Savings show their APY only through a script, so they are not modeled. Promotional rates like the SoFi 4.40% boosted APY, Wealthfront boost up to 4.45%, and the Marcus 1.00% referral boost require qualifying activity and last only for the promotional window the provider states.\n\nYou can run your own balance through our [high-yield savings calculator](/investing/high-yield-savings-calculator/) before moving money.\n\nWalk away if the annual interest difference between Marcus by Goldman Sachs and alternative accounts is too small to justify opening a new account. On a $25,000 balance, Wealthfront Cash earns $12.50 more per year at its base rate of 3.55% APY compared to 3.50% APY at Marcus by Goldman Sachs, while on a $100,000 balance the difference is $50.00 per year. Skip a switch when that spread does not justify managing another banking login, especially since Marcus by Goldman Sachs charges no monthly fees, requires no minimum balance, and provides same-day transfers of $100,000 or less to and from external accounts."
+    },
+    "alternatives": [
+      {
+        "heading": "Wealthfront Cash",
+        "body": "Wealthfront Cash is a cash account from a company that is not a bank. It offers a 3.55% base APY as of November 13, 2026, provided through partner program banks. It lists up to $8 million in FDIC insurance eligibility through program banks. The account carries zero account fees and offers free 24/7 instant withdrawals.\n\nNew clients can get a 0.65% APY boost for three months on up to $150,000, and Wealthfront advertises up to 4.45% APY with its boosts. At the standard 3.55% base APY, a $5,000 balance earns $177.50 per year, a $25,000 balance earns $887.50 per year, and a $100,000 balance earns $3,550.00 per year. In comparison, Marcus by Goldman Sachs yields $175.00, $875.00, and $3,500.00 respectively across those balances.\n\nWealthfront Cash fits savers who prioritize the highest published non-promotional base yield and desire instant liquidity. However, Wealthfront is not a bank, relying on program banks to hold client funds. Readers can also review [Wealthfront alternatives](/alternatives/wealthfront/)."
+      },
+      {
+        "heading": "SoFi Savings",
+        "body": "SoFi provides an online checking and savings account structure. The current savings APY is 3.30% as of October 20, 2026 and is variable. SoFi offers a promotional boost of 1.10% for up to six months for new members who set up eligible direct deposit or deposit $5,000 in qualifying funds every 31 days, lifting the savings rate to 4.40% APY. Balances under SoFi Plus terms can earn up to 4.70% APY.\n\nAt the standard 3.30% APY, an account holder earns $165.00 annually on $5,000, $825.00 on $25,000, and $3,300.00 on $100,000. Under these baseline terms, Marcus by Goldman Sachs outperforms SoFi by $10.00, $50.00, and $200.00 per year across the same balance levels because Marcus provides 3.50% APY without deposit prerequisites.\n\nSoFi fits savers who also use SoFi checking with direct deposit or deposit $5,000 every 31 days. SoFi falls short for savers who want unconditional yields."
+      },
+      {
+        "heading": "Ally Savings Account",
+        "body": "Ally Bank offers an online savings account with a variable rate of 3.20% APY as of December 8, 2026. The account features zero monthly maintenance fees, zero minimum opening deposits, and standard FDIC insurance up to federal limits. Ally differentiates its platform through automated financial tools, including digital savings buckets that categorize cash within a single account and round-up transfers from connected checking activity.\n\nOn a balance of $5,000, Ally generates $160.00 in annual interest. On $25,000, it generates $800.00, and on $100,000, it yields $3,200.00. Marcus by Goldman Sachs pays 3.50% APY, generating $175.00, $875.00, and $3,500.00 on those respective amounts. Choosing Ally over Marcus means giving up $75.00 per year on a $25,000 emergency fund.\n\nAlly fits savers who want buckets and round-up tools in one app. Where Ally falls short compared to Marcus by Goldman Sachs is on pure yield and transfer policies. Ally enforces a combined limit of 10 limited withdrawals and transfers per statement cycle, whereas Marcus supports same-day transfers of $100,000 or less to and from other banks. Readers can consult [Ally alternatives](/alternatives/ally-bank/) to see other digital banking options."
+      },
+      {
+        "heading": "Barclays Tiered Savings",
+        "body": "Barclays Tiered Savings shows up to 3.65% APY as of December 9, 2026, with the rate depending on the balance tier and subject to change without notice. The account has no monthly fees and no minimum balance to open, and Barclays advertises a $200 bonus after depositing $25,000 under its bonus terms.\n\nThe per-tier rates are not shown in the published page text, so we did not model Barclays across the three balances. Barclays fits savers with larger balances who can meet the bonus terms and accept a rate that depends on the tier. It falls short for savers who want one flat published rate: Marcus lists 3.50% APY with no fees and no minimum deposit, which is $875.00 a year on $25,000."
+      },
+      {
+        "heading": "Capital One 360 Performance Savings",
+        "body": "Capital One 360 Performance Savings has a $0 monthly maintenance fee, no fees to open or maintain the account and no minimum balance. Its APY is variable, and its page shows the APY through a script that returned no number on December 9, 2026, so we list it without a rate and did not model it. Interest accrues daily and compounds monthly, and balances are FDIC-insured up to the allowable limits. Discover's online savings page now redirects to this account.\n\nCapital One fits savers who already use Capital One accounts and want to open at a location or Cafe, in the app or online. It falls short for a rate comparison because the number is not in the page text: Marcus publishes 3.50% APY on its page, which is $875.00 a year on $25,000. Check the live rate on Capital One's own page before comparing. Readers can also see [Capital One 360 alternatives](/alternatives/capital-one-360/)."
+      },
+      {
+        "heading": "American Express High Yield Savings",
+        "body": "American Express High Yield Savings advertises no monthly fees and no minimum balance to open the account, avoid a fee or obtain the disclosed APY. The APY itself is shown on the application page, and the footnote date is blank in the published page as of December 9, 2026, so we list it without a rate and did not model it. Interest rate and APY can change at any time before and after the account is opened, and American Express also offers CDs with a rate fixed once the account is funded.\n\nAmerican Express fits savers who already hold an American Express card and want one login. It falls short for a rate comparison because no number is readable in the page text. Marcus lists 3.50% APY, no fees, a contact center open 24 hours a day, 7 days a week and same-day transfers of $100,000 or less to and from other banks."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Marcus by Goldman Sachs Is Still the Better Fit",
+      "body": "Marcus by Goldman Sachs fits savers who want a simple account with a published rate. It lists 3.50% APY with no fees and no minimum deposit, with no direct deposit requirement stated on its page, though maximum balance limits apply. The rate is above SoFi's 3.30% and Ally's 3.2%.\n\nTransfer speed also favors Marcus on paper. It lists same-day transfers of $100,000 or less to and from other banks, while Ally limits withdrawals and transfers to a combined 10 per statement cycle. Marcus also lists a contact center open 24 hours a day, 7 days a week.\n\nSkip a switch when the gap is small. Wealthfront Cash's base rate adds only $12.50 a year on $25,000 and $50.00 on $100,000, and a promotional boost that ends after 3 or 6 months can leave you moving money twice."
+    },
+    "verdict": "Wealthfront Cash shows the highest single published base rate here at 3.55% APY, earning $12.50 more a year on $25,000 than Marcus. SoFi shows 4.40% APY only with eligible direct deposit or $5,000 in qualifying deposits, and 3.30% otherwise. Ally shows 3.2% APY with buckets and round-ups and a 10-transfer statement-cycle limit. Marcus fits savers who want 3.50% APY with no fees, no minimum deposit and same-day transfers up to $100,000. Compare your own balance in our [free financial calculators](/calculators/) and browse [all comparisons](/compare/) before moving funds.",
+    "faqs": [
+      {
+        "question": "What accounts pay a higher interest rate than Marcus by Goldman Sachs?",
+        "answer": "Wealthfront Cash offers a higher published baseline yield at 3.55% base APY as of November 13, 2026, compared to 3.50% APY at Marcus by Goldman Sachs. SoFi can yield up to 4.40% APY with a promotional direct deposit boost, and Barclays advertises tiered yields up to 3.65% APY for qualifying balance tiers."
+      },
+      {
+        "question": "How does Wealthfront Cash handle deposit insurance?",
+        "answer": "Wealthfront Cash is not a bank. It works with program banks and lists up to $8 million in FDIC insurance eligibility through them."
+      },
+      {
+        "question": "Does SoFi require direct deposit to earn high yield?",
+        "answer": "Yes. SoFi pays a baseline rate of 3.30% APY on savings balances as of October 20, 2026. To access the boosted 4.40% APY, members must maintain eligible direct deposit arrangements or deposit at least $5,000 every 31 days into their account."
+      },
+      {
+        "question": "What is the transfer limit on Marcus by Goldman Sachs accounts?",
+        "answer": "Marcus lists same-day transfers of $100,000 or less to and from other banks. Maximum balance limits also apply to the account."
+      },
+      {
+        "question": "Are there monthly maintenance fees on any of these savings accounts?",
+        "answer": "Marcus, Wealthfront Cash, Ally, Barclays, Capital One 360 Performance Savings and American Express High Yield Savings each state no monthly fees. SoFi's savings page does not state a monthly fee, so check SoFi's own page."
+      }
+    ],
+    "related": [
+      {
+        "label": "High Yield Savings Calculator",
+        "href": "/investing/high-yield-savings-calculator/"
+      },
+      {
+        "label": "Ally Bank Alternatives",
+        "href": "/alternatives/ally-bank/"
+      },
+      {
+        "label": "Wealthfront Alternatives",
+        "href": "/alternatives/wealthfront/"
+      },
+      {
+        "label": "Capital One 360 Alternatives",
+        "href": "/alternatives/capital-one-360/"
+      },
+      {
+        "label": "Free Financial Calculators",
+        "href": "/calculators/"
+      },
+      {
+        "label": "All Comparisons",
+        "href": "/compare/"
+      }
+    ]
+  },
+  {
+    "slug": "moomoo",
+    "product": "Moomoo",
+    "officialUrl": "https://www.moomoo.com/us",
+    "title": "Moomoo Alternatives: Trading Fees and Rates Compared",
+    "h1": "Moomoo Alternatives: Trading Fees and Rates Compared",
+    "metaDescription": "Compare Moomoo alternatives for stock and options trading, with published margin rates, options contract fees, cash sweep yields, and cost models.",
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "intro": "Webull, Fidelity, Charles Schwab, Interactive Brokers and Firstrade provide practical alternatives to [Moomoo](https://www.moomoo.com/us) for stock and options trading. Moomoo lists $0 commission on United States stocks and exchange traded funds, a $0 equity options contract fee, and a published 6.8% margin rate, whereas Fidelity publishes a 12.075% margin rate on debit balances under $25,000, creating a monthly margin interest difference of $56.67 versus $100.62 on a $10,000 balance.\n\nSelecting a brokerage depends on how you balance execution costs, borrowing expenses, options contract fees, and cash management features. While Moomoo focuses on low published borrowing rates and free Level 2 market data for qualifying accounts, the alternatives here differ on margin rates, options contract fees and how much of each rate is published.",
+    "tableTitle": "Moomoo vs. Alternatives: Pricing and Feature Comparison",
+    "tableNote": "Fees and prices from each provider's own website, checked December 9, 2026.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Moomoo",
+        "pricing": "$0 stock and ETF commission; $0 equity options contract fee ($0.50 index option fee); 6.8% margin rate; 3.6% base cash sweep APY (8.1% promotional rate for 2 months up to $20,000)",
+        "bestFit": "active traders who want $0 commissions, $0 equity options contract fees and a low published margin rate",
+        "subject": true
+      },
+      {
+        "product": "Fidelity",
+        "pricing": "$0 online stock, ETF and options commissions; $0.65 per options contract; 12.075% margin rate on a $0 to $24,999 debit balance; no account minimum",
+        "bestFit": "investors who want no account minimum and a full-service firm"
+      },
+      {
+        "product": "Charles Schwab",
+        "pricing": "$0 online stock and ETF commission; $0 base commission plus $0.65 per options contract; margin rate not published on its pricing page",
+        "bestFit": "investors who want one firm for trading, banking and research"
+      },
+      {
+        "product": "Webull",
+        "pricing": "No commissions on US stocks, ETFs and options; $0.50 per contract on certain index options; margin rate not published on its pricing page",
+        "bestFit": "traders who want $0 commissions on stocks, ETFs and options"
+      },
+      {
+        "product": "Interactive Brokers",
+        "pricing": "$0 commissions on US stocks and ETFs with IBKR Lite; margin loans start at 4.38%; up to 3.38% on uninvested cash as published",
+        "bestFit": "active and international traders who borrow often"
+      },
+      {
+        "product": "Firstrade",
+        "pricing": "$0 commission and $0 contract fees on online stocks, ETFs and options; no minimums; margin rate not published on its pricing page",
+        "bestFit": "self-directed traders who want $0 contract fees and overnight trading"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose a Moomoo Alternative",
+      "body": "In our internal cost modeling across three scenarios, we calculated the monthly margin borrowing expense across three debit balances.\n\n| Workload Scenario | Moomoo (6.8% Margin Rate) | Fidelity (12.075% Margin Rate) |\n| :--- | :--- | :--- |\n| $5,000 margin debit balance | $28.33 / mo | $50.31 / mo |\n| $10,000 margin debit balance | $56.67 / mo | $100.62 / mo |\n| $20,000 margin debit balance | $113.33 / mo | $201.25 / mo |\n\nOur internal scenario modeling demonstrates that borrowing costs diverge significantly between Moomoo and Fidelity. On a $5,000 debit balance maintained for one year, an investor incurs $340.00 in annual margin interest at Moomoo's 6.8% rate compared to $603.75 at Fidelity's 12.075% rate, reflecting a $263.75 annual variance. At a $10,000 balance, the annual cost difference widens to $527.50, with Moomoo totaling $680.00 and Fidelity totaling $1,207.50. For a $20,000 debit balance, Moomoo costs $1,360.00 annually versus $2,415.00 at Fidelity, an annual spread of $1,055.00. On 50 options contracts a month, Fidelity's $0.65 per contract adds $32.50 a month, or $390.00 a year, while Moomoo lists $0 per standard equity options contract. Investors evaluating these carrying costs against uninvested cash yields can model multi-year capital compounding using our [compound interest calculator](/investing/compound-interest-calculator/) to measure the net portfolio drag.\n\nWalk away if you never borrow on margin, because Moomoo, Webull, Firstrade, Fidelity, and Schwab all provide $0 online stock commissions. Furthermore, Moomoo's 8.1% promotional cash APY is composed of a 3.6% base rate plus a 4.5% booster limited strictly to new users for their first 2 months on balances up to $20,000, after which the rate returns to standard yields."
+    },
+    "alternatives": [
+      {
+        "heading": "Fidelity: Established Full-Service Accounts and Research",
+        "body": "Fidelity is a self-directed broker with its own published commission and margin schedule. Fidelity charges $0 commission for online United States stock, ETF, and option trades, though options carry a $0.65 per contract fee, and secondary market bond trades cost $1.00 per bond. The brokerage requires no minimum deposit to open an account, so there is no funding hurdle to open one.\n\nFidelity publishes a tiered margin interest schedule based on loan size. For debit balances between $0 and $24,999, Fidelity applies an effective margin rate of 12.075%, consisting of a 10.825% base rate plus a 1.250% tier markup effective since September 18, 2026. Higher debit balances receive lower rates: $25,000 to $49,999 carries an 11.575% rate, $50,000 to $99,999 carries 10.625%, $100,000 to $249,999 carries 10.575%, and $250,000 to $499,999 carries 10.325%.\n\nFidelity fits investors who want a full-service brokerage relationship without account minimums, who also want bonds, CDs and Treasuries priced on the same schedule. However, Fidelity falls short of Moomoo on margin borrowing costs. A trader maintaining a $10,000 debit balance pays $100.62 per month at Fidelity compared to $56.67 at Moomoo, generating an extra $43.95 per month in interest expense. Readers can compare additional broker features in our review of [Fidelity alternatives](/alternatives/fidelity/)."
+      },
+      {
+        "heading": "Charles Schwab: Trading Plus Banking Under One Roof",
+        "body": "Charles Schwab charges $0 online commission on listed stocks and ETFs. For options it charges a $0 online base commission plus $0.65 per contract, and broker-assisted options cost $0.65 per contract plus a $25 service charge. Schwab shows no account or trade minimums, with $0 minimums on its brokerage, IRA and other account types.\n\nThe margin rate is not published on its pricing page as of December 9, 2026, so we did not model Schwab's borrowing cost. Check Schwab's own margin page before comparing it with Moomoo's 6.8%.\n\nSchwab fits investors who want trading, banking and research from one firm. Against Moomoo, the difference is the options contract fee: 50 contracts a month is $32.50 a month, or $390.00 a year, at Schwab's $0.65 rate, against $0 at Moomoo outside pass-through regulatory and exchange fees. Readers can also see [Charles Schwab alternatives](/alternatives/charles-schwab/)."
+      },
+      {
+        "heading": "Webull: Mobile-First Equities and Options Execution",
+        "body": "Webull charges no commissions on stocks, ETFs and options listed on US exchanges. It charges $0.50 per contract on certain index options, the same figure Moomoo lists for index options, and regulatory pass-through fees apply.\n\nWebull's margin rate is not published on its pricing page as of December 9, 2026, so we did not model its borrowing cost. Check Webull's own rate page before comparing it with Moomoo's 6.8%.\n\nWebull fits traders who want $0 commissions on stocks, ETFs and equity options. Against Moomoo, the published commission structure is the same on equities and equity options. Moomoo adds free Level 2 data for accounts with a 30-day average account value of $100 or more and a 3.6% base cash sweep APY for new accounts as of 09/18/2026. Readers can also see [Webull alternatives](/alternatives/webull/)."
+      },
+      {
+        "heading": "Interactive Brokers: IBKR Lite and IBKR Pro",
+        "body": "Interactive Brokers offers IBKR Lite and IBKR Pro. IBKR Lite charges $0 commissions on US stocks and ETFs, and IBKR Pro offers Fixed and Tiered commissions. The site advertises margin loans starting at 4.38% and up to 3.38% on uninvested cash.\n\nThe pricing page does not show as of December 9, 2026 the margin rate for a debit balance under $25,000, so the 4.38% is a starting rate, not a rate we modeled for the three scenarios above. If a borrower qualifies for it, 4.38% is $438.00 a year on $10,000, against $680.00 at Moomoo's 6.8%, a gap of $242.04.\n\nInteractive Brokers fits active traders who borrow often and want a published starting rate below Moomoo's. Readers can also see [Interactive Brokers alternatives](/alternatives/interactive-brokers/)."
+      },
+      {
+        "heading": "Firstrade: $0 Commissions and $0 Contract Fees",
+        "body": "Firstrade charges $0 commission and $0 contract fees on online stocks, ETFs and options, with no minimums and no inactivity fees. Broker-assisted orders cost $19.95, and options broker-assisted orders cost $19.95 plus $0.50 per contract. Firstrade lists SIPC coverage up to $500,000 plus an additional policy up to $37.5 million.\n\nThe margin rate is not published on the page on December 9, 2026, so we did not model Firstrade's borrowing cost. Check Firstrade's own margin page before comparing it with Moomoo's 6.8%.\n\nFirstrade fits self-directed traders who want $0 contract fees on equity options. Against Moomoo, the published contract fees match at $0, while Moomoo also lists free Level 2 data for accounts with a 30-day average account value of $100 or more. Readers can also see [Firstrade alternatives](/alternatives/firstrade/)."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Moomoo Is Still the Better Fit",
+      "body": "Moomoo fits borrowers who want a published low margin rate on small debit balances. Fidelity's 12.075% on a balance under $25,000 is $1,207.50 a year on $10,000 against $680.00 at Moomoo's 6.8%, and Moomoo lists a $0 equity options contract fee against Schwab's $0.65 per contract, which is $390.00 a year at 50 contracts a month.\n\nMoomoo also lists a 3.6% base cash sweep APY as of 09/18/2026 for all new user accounts, with a promotional 8.1% APY that adds a 4.5% booster for 2 months on up to $20,000 for new users who have never made a deposit or transfer. Existing users must meet deposit, transfer or referral requirements to unlock the promotional rate, and otherwise the rate is 0.03%. Level 2 data is free with a 30-day average account value of $100 or more, with other conditions."
+    },
+    "verdict": "Moomoo lists a 6.8% margin rate and a $0 equity options contract fee, which is $56.67 a month on a $10,000 debit balance against $100.62 at Fidelity's 12.075%. Interactive Brokers advertises margin loans starting at 4.38%, and Schwab, Webull and Firstrade do not publish a margin rate on their pricing pages. Moomoo fits active traders who borrow small amounts or trade many options contracts. Fidelity and Schwab fit investors who want a full-service firm and accept $0.65 per options contract. Check each provider's current rate page before you open an account.",
+    "faqs": [
+      {
+        "question": "What fees does Moomoo charge for trading stocks and options?",
+        "answer": "Moomoo charges $0 commission on United States stocks and exchange traded funds, and $0 per contract on standard equity options. Index options carry a $0.50 per contract fee. Mandatory regulatory, exchange, and options regulatory fees pass through to the customer, and American Depositary Receipt custodian fees range from $0.01 to $0.05 per share."
+      },
+      {
+        "question": "How do Moomoo margin rates compare to Fidelity?",
+        "answer": "Moomoo publishes a 6.8% margin rate, which produces $56.67 in monthly interest on a $10,000 debit balance. Fidelity charges a 12.075% effective margin rate on debit balances between $0 and $24,999 (10.825% base rate plus 1.250%), resulting in $100.62 in monthly interest on a $10,000 balance."
+      },
+      {
+        "question": "Does Charles Schwab charge options contract fees?",
+        "answer": "Yes. Charles Schwab charges a $0 online base commission plus $0.65 per options contract, and broker-assisted options cost $0.65 per contract plus a $25 service charge. Moomoo lists a $0 equity options contract fee."
+      },
+      {
+        "question": "How does Moomoo uninvested cash interest work?",
+        "answer": "Moomoo lists a cash sweep base rate of 3.6% APY as of 09/18/2026 for all new user accounts, plus a promotional 8.1% APY that adds a 4.5% booster for 2 months on up to $20,000 for new users who have never made a deposit or transfer. Existing users must meet deposit, transfer or referral requirements to unlock the promotional rate, and otherwise the rate is 0.03%. Rates are subject to change."
+      },
+      {
+        "question": "Which brokerages offer $0 contract fees on options?",
+        "answer": "Moomoo, Webull and Firstrade list no per-contract fee on standard equity options, while Schwab charges $0.65 per contract online and Fidelity charges $0.65 per contract online. Moomoo and Webull each list $0.50 per contract on certain index options."
+      }
+    ],
+    "related": [
+      {
+        "label": "Fidelity Alternatives",
+        "href": "/alternatives/fidelity/"
+      },
+      {
+        "label": "Charles Schwab Alternatives",
+        "href": "/alternatives/charles-schwab/"
+      },
+      {
+        "label": "Webull Alternatives",
+        "href": "/alternatives/webull/"
+      },
+      {
+        "label": "Interactive Brokers Alternatives",
+        "href": "/alternatives/interactive-brokers/"
+      },
+      {
+        "label": "Compound Interest Calculator",
+        "href": "/investing/compound-interest-calculator/"
+      },
+      {
+        "label": "Free Financial Calculators",
+        "href": "/calculators/"
+      },
+      {
+        "label": "All Comparisons",
+        "href": "/compare/"
+      },
+      {
+        "label": "Firstrade Alternatives",
+        "href": "/alternatives/firstrade/"
+      }
+    ]
+  },
+  {
+    "slug": "patriot-software",
+    "product": "Patriot Software",
+    "officialUrl": "https://www.patriotsoftware.com/payroll/pricing/",
+    "title": "Patriot Software Alternatives: Payroll Prices Compared",
+    "h1": "Patriot Software Alternatives: Payroll Prices Compared",
+    "metaDescription": "Compare Patriot Software alternatives for payroll. See pricing, tier caps, and scenario break-even costs across Gusto, OnPay, Square Payroll, and more.",
+    "published": "2026-12-09",
+    "updated": "2026-12-09",
+    "intro": "Gusto, OnPay, Square Payroll, Paycor, and Rippling are Patriot Software alternatives for small business payroll. Patriot Full Service Payroll costs $37 a month plus $5 per worker paid, which comes to $62 a month for 5 workers, compared to $65 at Square Payroll, $79 at Gusto Simple, and $79 at OnPay.\n\n [Patriot Software](https://www.patriotsoftware.com/payroll/pricing/) includes federal, state, and local tax filings with no setup fees, but additional states add $12 per month each.",
+    "tableTitle": "Patriot Software and Alternative Payroll Pricing",
+    "tableNote": "Fees and prices from each provider's own website, checked December 9, 2026.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Patriot Software",
+        "pricing": "Full Service: $37/mo base + $5/worker/mo; Basic: $17/mo base + $4/worker/mo",
+        "bestFit": "small businesses that want tax filings and deposits included at a published price",
+        "subject": true
+      },
+      {
+        "product": "Gusto",
+        "pricing": "Simple: $49/mo base + $6/person/mo; Plus: $80/mo base + $12/person/mo; Premium: $180/mo base + $22/person/mo",
+        "bestFit": "small teams that want a full HR and payroll platform with tiers"
+      },
+      {
+        "product": "OnPay",
+        "pricing": "Payroll Essentials: $49/mo base + $6/worker/mo",
+        "bestFit": "small businesses that want flat-rate payroll with free migration"
+      },
+      {
+        "product": "Square Payroll",
+        "pricing": "Full-service: $35/mo base + $6/person/mo; Contractor-only: $6/person/mo",
+        "bestFit": "businesses already on Square that want the lowest published base fee"
+      },
+      {
+        "product": "Paycor",
+        "pricing": "Quote-based; no public price",
+        "bestFit": "growing employers that want a quoted HR, payroll and time bundle"
+      },
+      {
+        "product": "Rippling",
+        "pricing": "Quote-based; no public price",
+        "bestFit": "larger teams that want payroll, benefits and IT in one system"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose a Patriot Software Alternative",
+      "body": "In our internal cost modeling across three scenarios, we compared monthly payroll cost for 5, 10 and 25 workers paid in one state.\n\n| Workload Scenario | Patriot Software | Gusto | OnPay | Square Payroll |\n| :--- | :--- | :--- | :--- | :--- |\n| 5 workers paid, one state | $62.00/mo | $79.00/mo | $79.00/mo | $65.00/mo |\n| 10 workers paid, one state | $87.00/mo | $109.00/mo | $109.00/mo | $95.00/mo |\n| 25 workers paid, one state | $162.00/mo | $199.00/mo | $199.00/mo | $185.00/mo |\n\nThe figures use each provider's published self-serve rates before any promotion. Across all three scenarios, Patriot Full Service Payroll ($37 base fee plus $5 per worker) has the lowest monthly price of the four published plans. For a 5-worker employer, Patriot totals $62 per month, whereas Square Payroll is $65, Gusto Simple is $79, and OnPay Payroll Essentials is $79. At 10 workers, Patriot costs $87 monthly against $95 at Square and $109 at both Gusto and OnPay. At 25 workers, Patriot totals $162 monthly, creating a $23 monthly saving versus Square and a $37 monthly saving versus Gusto and OnPay. \n\nWalk away if your business files payroll taxes in several states, because Patriot charges an additional $12 per month for each extra state it files in. An employer with 5 workers in three states pays $37 base, $25 for workers and $24 for two extra states, which is $86 a month. Gusto Plus, which lists multi-state payroll, is $80 plus $12 per person, or $140 a month for 5 people, so the extra state fees do not close the gap at that size. The difference to weigh is features: Gusto Plus also lists time tracking and unlimited next-day pay in its price. To size contractors against employees first, try our [1099 vs W-2 calculator](/freelance-rate/1099-vs-w2-calculator/)."
+    },
+    "alternatives": [
+      {
+        "heading": "Gusto: Pricing, Caps, and Tradeoffs vs. Patriot Software",
+        "body": "Gusto publishes three payroll tiers. Its published self-serve lineup begins with the Simple plan at a $49 monthly base fee plus $6 per person paid per month. Simple runs basic payroll in one state with tax filings and payments. For growing organizations, the Plus plan costs $80 per month base plus $12 per person paid, adding time tracking and scheduling, unlimited next-day pay, multi-state payroll and contractor invoice management. Premium is $180 per month plus $22 per person with a named advisor.\n\nGusto fits small teams that want a tiered payroll plan with a named advisor available on Premium. For single-state employers, Gusto Simple costs more than Patriot's Full Service plan. For a team of 5 workers in one state, Gusto Simple costs $79 per month ($49 base plus $30 for 5 seats), whereas Patriot Full Service Payroll costs $62 per month ($37 base plus $25 for 5 seats). That produces an annual difference of $204 ($948 annually for Gusto versus $744 annually for Patriot). For 10 workers, Gusto Simple totals $109 per month ($1,308 annually) compared to $87 per month ($1,044 annually) on Patriot. Where Gusto differs from Patriot is the tier ladder: Plus adds multi-state payroll and time tracking, while Patriot adds $12 per month per extra state. Readers can also see [Gusto alternatives](/alternatives/gusto/)."
+      },
+      {
+        "heading": "OnPay: Pricing, Caps, and Tradeoffs vs. Patriot Software",
+        "body": "OnPay publishes one payroll plan. Its published Payroll Essentials plan costs a $49 monthly base fee plus $6 per worker paid per month, making entry pricing start at $55 per month for a single employee. OnPay advertises free data migration and one month free for new accounts.\n\nOnPay fits small businesses that want flat-rate payroll with free migration. Compared on published prices for single-state operations, OnPay matches Gusto Simple and costs more than Patriot Full Service. For an organization paying 5 workers in one state, OnPay costs $79 monthly ($49 base plus $30 worker fees), totaling $948 annually. Patriot Full Service Payroll costs $62 monthly ($744 annually) for the identical 5-worker headcount, saving $17 monthly or $204 annually. For a 25-worker company, OnPay totals $199 monthly ($49 base plus $150 seat fees), while Patriot costs $162 monthly ($37 base plus $125 seat fees). Where OnPay differs from Patriot is its advertised free data migration."
+      },
+      {
+        "heading": "Square Payroll: Pricing, Caps, and Tradeoffs vs. Patriot Software",
+        "body": "Square Payroll delivers a full-service payroll option. Its full-service payroll tier carries a published price of $35 per month base plus $6 per person paid per month. For businesses paying non-employee independent labor exclusively, Square provides a contractor-only payroll tier at $6 per person paid per month with no base monthly subscription fee. Both tiers include unlimited pay runs per month and require no long-term contracts or commitments. Square charges an annual fee of $3 per mailed Form W-2 or Form 1099 if physical tax forms are distributed by mail.\n\nSquare Payroll fits businesses already on Square that want the lowest published base fee. When comparing 5 workers in one state, Square Payroll costs $65 per month ($35 base plus $30 for 5 workers), which is only $3 per month higher than Patriot Full Service at $62 per month ($37 base plus $25 for 5 workers). Over a full calendar year, that difference amounts to $36 ($780 annually for Square versus $744 annually for Patriot). However, as team size expands, Patriot becomes progressively cheaper because its per-worker rate is $5 compared to Square's $6. At 25 workers, Square costs $185 per month ($35 base plus $150 for seats), whereas Patriot costs $162 per month ($37 base plus $125 for seats), saving $23 per month ($276 annually)."
+      },
+      {
+        "heading": "Paycor: Pricing, Caps, and Tradeoffs vs. Patriot Software",
+        "body": "Paycor provides quote-based payroll bundles for growing employers. Unlike self-serve small business platforms, Paycor operates on custom payroll bundles. Its pricing page, checked December 9, 2026, lists Paycor as quote-based with no public price displayed. The pricing page asks for company details to recommend a custom solution.\n\nPaycor fits growing employers that want a quoted HR, payroll and time bundle. While Patriot Software publishes every cost online ($37 base plus $5 per worker, or $17 base plus $4 per worker for Basic Payroll), Paycor is quote-based with no public price. A 5-worker or 10-worker business running straightforward payroll in a single jurisdiction will encounter custom quote requirements with Paycor compared to Patriot's fixed $62 or $87 monthly invoices. Readers can also see [all comparisons](/compare/)."
+      },
+      {
+        "heading": "Rippling: Pricing, Caps, and Tradeoffs vs. Patriot Software",
+        "body": "Rippling delivers a platform combining payroll, benefits, and IT in one system. Rippling shows no public price on its pricing page. The pricing page provides prospective clients with tailored quotes based on specific service selections, such as a custom bundle covering payroll and employee health benefits for 150 employees.\n\nRippling fits larger teams that want payroll, benefits, and IT in one system. While Patriot Software allows a 5-worker employer to begin running payroll immediately at $62 per month without setup fees, Rippling requires a custom quote (Quote-based; no public price). Readers can also see [Rippling alternatives](/alternatives/rippling/)."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Patriot Software Is Still the Better Fit",
+      "body": "Patriot Software fits small businesses that pay workers in one state and want published pricing with tax filings included. Patriot Full Service Payroll costs $37 per month base plus $5 per worker paid, covering federal, state and local tax filings and deposits, with year-end payroll tax filings at no additional fee. Patriot Basic Payroll offers an entry point at $17 per month base plus $4 per worker paid. Patriot publishes transparent price examples: 1 worker on Full Service costs $42 monthly, 5 workers cost $62, 10 workers cost $87, 25 workers cost $162, and 50 workers cost $287.\n\nPatriot also offers integrated financial add-ons at clear prices, including Accounting Basic for $20 per month, Accounting Premium for $30 per month, and dedicated Bookkeeping Services starting at $100 per month plus an onboarding fee. Time & Attendance and HR Software add-ons cost $6 per month base plus $2 per employee each. Patriot's current offer is 30 days free plus 50% off for 3 months, with no setup fees. In the one-state scenarios above, its published monthly price is lower than Gusto, OnPay or Square Payroll."
+    },
+    "verdict": "Patriot Full Service Payroll has the lowest published monthly price in the three one-state scenarios. It costs $37 a month plus $5 per worker, so 5 workers cost $62. Square Payroll costs $65 for the same team. Gusto Simple and OnPay each cost $79. Square Payroll suits businesses already on Square. Gusto and OnPay suit teams that want a tier ladder or advertised free data migration. Paycor and Rippling are Quote-based; no public price, so they cannot be priced from their pages. Before you compare totals, check each plan's tax-filing scope.",
+    "faqs": [
+      {
+        "question": "What is the primary difference between Patriot Basic Payroll and Patriot Full Service Payroll?",
+        "answer": "Patriot Basic Payroll costs $17 per month plus $4 per worker paid. Patriot Full Service Payroll costs $37 per month plus $5 per worker paid and includes automatic federal, state, and local tax filings and tax deposits handled by Patriot with no extra end-of-year filing fees."
+      },
+      {
+        "question": "How much does Patriot Software charge for multi-state payroll tax filing?",
+        "answer": "Patriot Software charges an additional $12 per month for each additional state where payroll taxes must be filed. Businesses with distributed employees across several states must add $12 per state to their monthly base fee."
+      },
+      {
+        "question": "What does Square Payroll charge compared to Patriot Software?",
+        "answer": "Square Payroll costs $35 per month base plus $6 per person paid for full-service payroll, or $6 per person paid for contractor-only payroll with no base fee. Patriot Full Service costs $37 per month base plus $5 per worker. For 5 workers, Patriot costs $62 per month while Square costs $65 per month."
+      },
+      {
+        "question": "Do Gusto and OnPay include free data migration from previous payroll software?",
+        "answer": "OnPay advertises free data migration as part of its $49 base plus $6 per worker Payroll Essentials plan, alongside a one-month free trial. Gusto publishes tiered self-serve pricing starting at $49 base plus $6 per person for its Simple plan, which handles automated tax filings and payments for single-state operations."
+      },
+      {
+        "question": "Which Patriot Software alternatives require custom enterprise price quotes?",
+        "answer": "Both Paycor and Rippling list their software bundles as quote-based with no public price published on their standard pricing pages as of December 9, 2026."
+      }
+    ],
+    "related": [
+      {
+        "label": "1099 vs W-2 Calculator",
+        "href": "/freelance-rate/1099-vs-w2-calculator/"
+      },
+      {
+        "label": "Self-Employment Tax Calculator",
+        "href": "/self-employment-tax-calculator/"
+      },
+      {
+        "label": "Gusto Alternatives",
+        "href": "/alternatives/gusto/"
+      },
+      {
+        "label": "Square Alternatives",
+        "href": "/alternatives/square/"
+      },
+      {
+        "label": "Free Financial Calculators",
+        "href": "/calculators/"
+      },
+      {
+        "label": "All Comparisons",
+        "href": "/compare/"
+      }
+    ]
   }
 ]

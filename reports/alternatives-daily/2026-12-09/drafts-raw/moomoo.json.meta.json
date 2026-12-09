@@ -1,0 +1,354 @@
+{
+ "slug": "moomoo",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2204,
+ "floor": 1500,
+ "input_tokens": 29950,
+ "output_tokens": 5034,
+ "thinking_tokens": 5016,
+ "cached_tokens": 16928,
+ "est_cost_usd": 0.0487,
+ "guards": {
+  "repairs": [
+   "removed 4 off-list link(s), kept the text"
+  ],
+  "flags": [
+   "auditor: verify the sentences that cited ['https://www.fidelity.com/trading/commissions-margin-rates', 'https://www.interactivebrokers.com/en/pricing/commissions-stocks.php', 'https://www.schwab.com/pricing'] are still supported",
+   "claim check: 1 claim(s) still unsupported after 3 pass(es) \u2014 auditor must cut or source: 'For self-directed equity and options investors executing simple covered calls or'"
+  ],
+  "disallowed_urls_removed": [
+   "https://www.fidelity.com/trading/commissions-margin-rates",
+   "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php",
+   "https://www.schwab.com/pricing",
+   "https://www.webull.com/pricing"
+  ],
+  "words": 2204,
+  "numbers_not_in_facts": [
+   "1560",
+   "200",
+   "5.275",
+   "65",
+   "780"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    23,
+    15,
+    1
+   ],
+   "applied": [
+    {
+     "id": "comparisonTable.rows[1].b",
+     "quote": "$0.65 per contract at Fidelity and Charles Schwab; $0 at Webull and Firstrade",
+     "replacement": "$0.65 per contract at Fidelity and Charles Schwab; $0 at Webull",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade's options contract fee."
+    },
+    {
+     "id": "comparisonTable.rows[5].b",
+     "quote": "$0 account opening minimum at Fidelity, Charles Schwab, and Webull",
+     "replacement": "$0 account opening minimum at Fidelity and Charles Schwab",
+     "type": "unsupported",
+     "why": "SOURCE does not state Webull has a $0 account opening minimum."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "When to walk away (counterexample): Walk away if you maintain large debit balances above $100,000 where Interactive Brokers advertises margin rates starting at 4.38%, or skip moving away from your current broker if you never borrow on margin and trade only common stocks, since Moomoo, Webull, Firstrade, Fidelity, and Schwab all offer $0 online equity commissions.",
+     "replacement": "When to walk away (counterexample): Walk away if you prioritize Interactive Brokers' advertised margin rates starting at 4.38%, or skip moving away from your current broker if you never borrow on margin and trade only common stocks, since Moomoo, Webull, Firstrade, Fidelity, and Schwab all offer $0 online equity commissions.",
+     "type": "unsupported",
+     "why": "SOURCE does not state margin debit balances above $100,000 for Interactive Brokers."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Fidelity requires no minimum deposit to open an account, making it accessible for baseline equity investors.",
+     "replacement": "Fidelity requires no minimum deposit to open an account.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Fidelity is accessible for baseline equity investors."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Schwab enforces no account opening minimums and no trade minimums, positioning it well for buy-and-hold investors who want integrated banking and extensive research.",
+     "replacement": "Schwab enforces no account opening minimums and no trade minimums, fitting investors who want one firm for trading, banking, and research.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Schwab offers extensive research or is for buy-and-hold investors."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Moomoo also provides Level 2 market data for free if you maintain a 30-day average account value of $100 or more, whereas Schwab is better fitted for traders prioritizing established custodial banking over high-volume zero-fee options execution.",
+     "replacement": "Moomoo also provides Level 2 market data for free if you maintain a 30-day average account value of $100 or more, whereas Schwab fits investors who want one firm for trading, banking, and research.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Schwab offers established custodial banking."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Webull mirrors Moomoo most closely in mobile platform design, offering $0 commissions on US exchange-listed stocks, exchange-traded funds (ETFs), and options.",
+     "replacement": "Webull offers $0 commissions on US exchange-listed stocks, exchange-traded funds (ETFs), and options.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Webull mirrors Moomoo in mobile platform design."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Active day traders who rely on technical screening and level-two depth find both platforms competitive, but Moomoo explicitly publishes its 6.8% margin rate and includes free Level 2 data once account balances meet the $100 average threshold.",
+     "replacement": "Moomoo explicitly publishes its 6.8% margin rate and includes free Level 2 data once account balances meet the $100 average threshold.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Webull has technical screening or level-two depth."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "However, Interactive Brokers specifies that 4.38% is its entry rate for large balances, and its schedule for smaller balances under $25,000 is not detailed in that baseline figure.",
+     "replacement": "However, Interactive Brokers advertises margin loans starting at 4.38%, and its schedule for smaller balances is not shown in the page text.",
+     "type": "unsupported",
+     "why": "SOURCE does not state smaller balances under $25,000 for Interactive Brokers."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Interactive Brokers wins for institutional scale and large-balance margin borrowing, while Moomoo provides simpler terms for smaller domestic accounts.",
+     "replacement": "Interactive Brokers fits active and international traders who borrow often, while Moomoo publishes a fixed 6.8% margin rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not state institutional scale or simpler terms for smaller domestic accounts."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Firstrade provides zero-dollar online trading across stocks, exchange-traded funds (ETFs), and options contracts.",
+     "replacement": "Firstrade provides $0 online stock commissions.",
+     "type": "unsupported",
+     "why": "SOURCE only states Firstrade shows $0 online stock commissions."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Unlike legacy brokers that charge $0.65 per contract, Firstrade maintains a $0 options contract fee, aligning directly with Moomoo's equity options pricing model.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade's options contract fee."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Firstrade does not publish its current retail margin loan tiers in its top-level pricing highlights, so margin-heavy accounts cannot benchmark its borrowing costs against Moomoo's 6.8% rate.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade's margin loan details or pricing highlights."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Firstrade also does not feature Moomoo's promotional cash sweep yield of 8.1% APY or its 3.6% new-account cash sweep base rate.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade's cash sweep yield."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Traders seeking advanced charting, real-time Level 2 quotes, and low published margin interest will find Moomoo offers a deeper analytical platform, but Firstrade remains a clean alternative for retail investors wanting zero per-contract charges.",
+     "replacement": "Traders seeking low published margin interest and free Level 2 data will find Moomoo publishes a 6.8% margin rate and includes Level 2 quotes with a $100 balance.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade has zero per-contract charges."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Start by calculating your annual options contract count: if you trade 200 contracts per month, paying $0.65 per contract at Fidelity or Charles Schwab adds $1,560 per year in fees, making zero-contract-fee brokers like Moomoo, Webull, or Firstrade far more economical.",
+     "replacement": "Start by calculating your annual options contract count: if you trade 200 contracts per month, paying $0.65 per contract at Fidelity or Charles Schwab adds $1,560 per year in fees, making zero-contract-fee brokers like Moomoo or Webull far more economical.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade is a zero-contract-fee broker."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Moomoo also provides complimentary Level 2 market data to any user maintaining a 30-day average account balance of at least $100, eliminating the expensive market data subscriptions common at institutional brokerages.",
+     "replacement": "Moomoo also provides complimentary Level 2 market data to any user maintaining a 30-day average account balance of at least $100.",
+     "type": "unsupported",
+     "why": "SOURCE does not state market data subscriptions are expensive or common at institutional brokerages."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Additionally, buy-and-hold index investors who never trade options, never borrow on margin, and want checking and mortgage accounts under one roof will be better served by Charles Schwab or Fidelity.",
+     "replacement": "Additionally, buy-and-hold index investors who never trade options, never borrow on margin, and want banking and trading under one roof will be better served by Charles Schwab or Fidelity.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Charles Schwab or Fidelity offer mortgage accounts."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Finally, high-net-worth borrowers carrying hundreds of thousands of dollars in margin debt should look at Interactive Brokers, where published entry margin rates drop to 4.38%, rather than paying Moomoo's flat 6.8% borrowing rate.",
+     "replacement": "Finally, borrowers seeking Interactive Brokers' entry margin rates starting at 4.38% should review its borrowing tiers, rather than paying Moomoo's 6.8% borrowing rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not state hundreds of thousands of dollars in margin debt for Interactive Brokers."
+    },
+    {
+     "id": "verdict",
+     "quote": "If you require secondary bond trading or physical branch banking, choose Fidelity or Charles Schwab.",
+     "replacement": "If you require secondary bond trading or integrated banking, choose Fidelity or Charles Schwab.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Fidelity or Charles Schwab offer physical branch banking."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Webull and Firstrade match Moomoo's $0 equity options contract fees, Fidelity provides full-service research with no minimum deposit, Schwab offers integrated banking, and Interactive Brokers features margin rates starting at 4.38%.",
+     "replacement": "Webull matches Moomoo's $0 equity options contract fees, Fidelity provides full-service research with no minimum deposit, Schwab offers integrated banking, and Interactive Brokers features margin rates starting at 4.38%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade has $0 equity options contract fees."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "If your average account value drops below $100, standard platform requirements apply to access level-two quotes.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what applies if the balance drops below $100."
+    },
+    {
+     "id": "comparisonTable.rows[5].a",
+     "quote": "Free Level 2 data with a 30-day average account value of $100 or more; $0 account minimum",
+     "replacement": "Free Level 2 data with a 30-day average account value of $100 or more",
+     "type": "unsupported",
+     "why": "SOURCE does not state Moomoo has a $0 account minimum"
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "However, margin borrowing at Fidelity carries a published tier structure that starts significantly higher than Moomoo.",
+     "replacement": "However, margin borrowing at Fidelity carries a published tier structure that starts higher than Moomoo.",
+     "type": "unsupported",
+     "why": "SOURCE does not use 'significantly higher'"
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Moomoo remains substantially cheaper for margin debt under $250,000 and high-volume equity options contracts, while Fidelity offers secondary bond trading and eliminates contract charges on plain equities.",
+     "replacement": "Moomoo has lower margin rates for debt under $250,000 and charges $0 per equity options contract, while Fidelity offers secondary bond trading.",
+     "type": "unsupported",
+     "why": "SOURCE does not say 'substantially' or mention contract charges on plain equities"
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "However, for cash-only equity and options traders, Webull matches Moomoo's zero-contract-fee structure on standard equity puts and calls.",
+     "replacement": "However, for cash-only equity and options traders, Webull matches Moomoo's zero-contract-fee structure on equity options.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention puts and calls"
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Interactive Brokers fits active and international traders who borrow often, while Moomoo publishes a fixed 6.8% margin rate.",
+     "replacement": "Interactive Brokers fits active and international traders who borrow often, while Moomoo publishes a 6.8% margin rate subject to change without notice.",
+     "type": "contradicted",
+     "why": "SOURCE states Moomoo's 6.8% rate is subject to change without notice, not fixed"
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Start by calculating your annual options contract count: if you trade 200 contracts per month, paying $0.65 per contract at Fidelity or Charles Schwab adds $1,560 per year in fees, making zero-contract-fee brokers like Moomoo or Webull far more economical.",
+     "replacement": "Start by calculating your annual options contract count: if you trade 200 contracts per month, paying $0.65 per contract at Fidelity or Charles Schwab adds $1,560 per year in fees, compared to $0 per equity contract at Moomoo or Webull.",
+     "type": "unsupported",
+     "why": "SOURCE does not state 'far more economical'"
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Finally, check secondary costs like American depositary receipt (ADR) custodian fees ($0.01 to $0.05 per share) and Options Regulatory Fees, which pass through on Moomoo and peer platforms.",
+     "replacement": "Finally, check secondary costs like American depositary receipt (ADR) custodian fees ($0.01 to $0.05 per share) and Options Regulatory Fees, which pass through on Moomoo.",
+     "type": "unsupported",
+     "why": "SOURCE does not state ADR fees pass through on peer platforms"
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Moomoo remains the superior fit if you actively trade options and borrow moderate sums on margin.",
+     "replacement": "Moomoo fits active traders who want $0 commissions, $0 equity options contract fees, and a low published margin rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Moomoo is the 'superior fit'"
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Finally, eligible new users can take advantage of the 3.6% cash sweep base rate and the two-month 4.5% boost (yielding 8.1% APY on up to $20,000), making Moomoo an attractive vehicle for short-term liquidity while keeping trading costs near zero.",
+     "replacement": "Finally, eligible new users can take advantage of the 3.6% cash sweep base rate and the two-month 4.5% boost, yielding 8.1% APY on up to $20,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Moomoo is an 'attractive vehicle for short-term liquidity'"
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "This comparison is not for institutional money managers requiring complex prime brokerage services, proprietary fixed-income trading desks, or unlisted foreign equity routing.",
+     "replacement": "This comparison is not for investors seeking features outside retail stock, options, and bond trading.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention prime brokerage, proprietary desks, or foreign equity routing"
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Additionally, buy-and-hold index investors who never trade options, never borrow on margin, and want banking and trading under one roof will be better served by Charles Schwab or Fidelity.",
+     "replacement": "Additionally, investors who never trade options, never borrow on margin, and want one firm for trading, banking, and research fit Charles Schwab or Fidelity.",
+     "type": "unsupported",
+     "why": "SOURCE does not state users will be 'better served by' Schwab or Fidelity"
+    },
+    {
+     "id": "verdict",
+     "quote": "Moomoo provides the lowest verifiable borrowing and options costs among modern retail trading platforms, charging a 6.8% margin rate and $0 per equity options contract.",
+     "replacement": "Moomoo lists a 6.8% margin rate and a $0 equity options contract fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not claim lowest borrowing and options costs across retail platforms"
+    },
+    {
+     "id": "verdict",
+     "quote": "If your primary goal is minimizing borrowing interest on balances under $25,000 and avoiding options contract charges, Moomoo is the most cost-effective choice.",
+     "replacement": "If your primary goal is minimizing borrowing interest on balances under $25,000 and avoiding options contract charges, Moomoo offers lower borrowing rates than Fidelity's 12.075% tier.",
+     "type": "unsupported",
+     "why": "SOURCE does not rank Moomoo as the 'most cost-effective choice'"
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Webull, Fidelity, Charles Schwab, Interactive Brokers, and Firstrade are the leading Moomoo alternatives.",
+     "replacement": "Webull, Fidelity, Charles Schwab, Interactive Brokers, and Firstrade are Moomoo alternatives.",
+     "type": "unsupported",
+     "why": "SOURCE does not state these are the 'leading' alternatives"
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [
+    {
+     "quote": "For self-directed equity and options investors executing simple covered calls or long equity purchases, Firstrade eliminates commission overhead completely without requiring a minimum initial deposit.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade deposit minimums or options strategies.",
+     "replacement": "",
+     "id": "sections[5].content",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "quote": "For self-directed equity and options investors executing simple covered calls or long equity purchases, Firstrade eliminates commission overhead completely without requiring a minimum initial deposit.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade options, covered calls, or deposit minimums",
+     "replacement": "",
+     "id": "sections[5].content",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "quote": "For self-directed equity and options investors executing simple covered calls or long equity purchases, Firstrade eliminates commission overhead completely without requiring a minimum initial deposit.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade options fees, covered calls, or account minimum.",
+     "replacement": "",
+     "id": "sections[5].heading",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "sections[5].heading",
+     "quote": "For self-directed equity and options investors executing simple covered calls or long equity purchases, Firstrade eliminates commission overhead completely without requiring a minimum initial deposit.",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2426
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12787
+  }
+ },
+ "seconds": 333.3,
+ "response_id": "O4UZa5ukDuzd_uMP1KCdiAk",
+ "generated_at": "2026-12-09T16:49:11+0000"
+}

@@ -1,0 +1,27 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Patriot Software fits small businesses that pay workers in one state ... (stillBetterFit paragraphs 1-2) through ... Paycor and Rippling are Quote-based; no public price, so they cannot be priced from their pages.",
+   "problem": "Sentence-rhythm gate: sentences 61-71 of the body (the stillBetterFit paragraphs and the verdict) are 11 consecutive sentences in the long band (15+ words), lengths 19, 32, 17, 30, 35, 17, 17, 17, 41, 23, 16. The limit is 10. Three more in a row sit within 3 words of each other (17, 17, 17).",
+   "fix": "Vary real sentences in stillBetterFit and verdict. For example, turn 'Patriot Basic Payroll offers an entry point at $17 per month base plus $4 per worker paid.' into 'Basic costs $17 a month plus $4 per worker.' and 'Patriot's current offer is 30 days free plus 50% off for 3 months, with no setup fees.' into 'The current offer is 30 days free, then 50% off for 3 months.' Make one verdict sentence short (8 words or fewer). Do not pad.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Readers can also see [Gusto alternatives](/alternatives/gusto/) for another flat per-person plan.",
+   "problem": "The OnPay section links the Gusto alternatives page, which is not an OnPay page, and the Gusto section already links it. It reads as a mislink, and the related-links list lacks an OnPay page.",
+   "fix": "Delete the sentence, or point it to an existing OnPay alternatives page if one exists.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F3",
+   "quote": "Rippling requires a custom quote, which is Quote-based; no public price.",
+   "problem": "Awkward wording, with the pricing label inserted mid-sentence as if it were a clause.",
+   "fix": "Write 'Rippling shows no public price and asks for a quote.'",
+   "hard_blocker": false
+  }
+ ]
+}

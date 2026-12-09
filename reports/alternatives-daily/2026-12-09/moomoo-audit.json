@@ -1,0 +1,34 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "$0 online stock, ETF and options commissions; options contract fees apply; 12.075% margin rate on a $0 to $24,999 debit balance; no account minimum",
+   "problem": "Fidelity's own page (commissions-margin-rates) states online options trades are '$0, Option contract fees apply' and a $0.65 per contract fee. The page omits the number in the Fidelity row. The alternatives section, FAQ ('Fidelity says options contract fees apply') and verdict ('accept $0.65 or other per-contract options fees') also leave it out or only imply it. This is the No-deferral-in-data-cell hard fail, and it hides the one Fidelity fact that matters for options traders compared with Moomoo's $0.",
+   "fix": "Row: '$0 online stock and ETF commissions; $0 online options commission plus $0.65 per options contract; 12.075% margin rate on a $0 to $24,999 debit balance; no account minimum'. In the Fidelity section, add 'Online options trades carry a $0.65 per contract fee' and the 50 contracts a month = $32.50 a month, $390.00 a year comparison (the same as Schwab). In the FAQ 'Which brokerages offer $0 contract fees', change to 'Fidelity and Schwab each charge $0.65 per contract online'. In the verdict, name Fidelity's $0.65 explicitly. In the STILL section, name Fidelity alongside Schwab for contract fees.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "$339.96 in annual margin interest at Moomoo's 6.8% rate compared to $603.72 at Fidelity's 12.075% ... $680.04 ... $1,207.44 ... $1,359.96",
+   "problem": "Annual figures are twelve times the rounded monthly cost, not rate times balance. At 6.8% a $5,000 balance costs $340.00 a year, and $10,000 costs $680.00, $20,000 costs $1,360.00. At 12.075%, $5,000 costs $603.75 and $10,000 costs $1,207.50. The page's variances ($263.76, $527.40, $1,055.04) and the $242.04 IBKR gap (should be $242.00) are off by cents for the same reason.",
+   "fix": "Recompute annual values as balance x rate: $340.00 / $603.75 (gap $263.75); $680.00 / $1,207.50 (gap $527.50); $1,360.00 / $2,415.00 (gap $1,055.00). Update the STILL paragraph ($1,207.50 vs $680.00) and the IBKR gap ($242.00). Monthly values can stay, adding 'about' where Fidelity is $100.63 (100.625).",
+   "hard_blocker": false
+  },
+  {
+   "id": "F3",
+   "quote": "Moomoo publishes a flat 6.8% margin rate",
+   "problem": "The Moomoo page shows '6.8% margin rate' only. 'Flat' (no tiers) is not stated by the source. The page's own comparison treats Fidelity's rate as tiered, so the implication matters.",
+   "fix": "Change to 'Moomoo lists a 6.8% margin rate on its page'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F4",
+   "quote": "Broker-assisted orders cost $19.95, and options broker-assisted orders cost $19.95 plus $0.50 per contract.",
+   "problem": "Firstrade's cited homepage does not show this. It comes from raw/ftm.txt, a different Firstrade fee page. The fact is correct there, but is attributed to the sources.json URL.",
+   "fix": "Add the fee page URL to moomoo-sources.json, or delete the sentence. Facts are accurate.",
+   "hard_blocker": false
+  }
+ ]
+}

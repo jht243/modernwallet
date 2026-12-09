@@ -1,0 +1,123 @@
+{
+  "retrievedAt": "2026-12-09T16:43:29Z",
+  "route": "/alternatives/marcus-by-goldman-sachs/",
+  "subject": "Marcus by Goldman Sachs",
+  "officialUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
+  "vendors": [
+    {
+      "name": "Marcus by Goldman Sachs",
+      "planName": "Online Savings Account",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": -0.002916666666666667,
+      "bestFit": "savers who want a no-fee account with same-day transfers",
+      "notes": "3.50% APY as of December 9, 2026, variable and subject to change; no fees and no minimum deposit; same-day transfers of $100,000 or less to and from other banks; maximum balance limits apply; refer-a-friend 1.00% APY boost for 3 months on top of the standard rate; contact center open 24 hours a day, 7 days a week; interest at 3.50% is $175 a year on $5,000, $875 on $25,000 and $3,500 on $100,000",
+      "limits": "",
+      "sourceUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
+      "modeled": true
+    },
+    {
+      "name": "Wealthfront Cash",
+      "planName": "Cash Account",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": -0.002958333333333333,
+      "bestFit": "savers who want the highest published base rate and instant withdrawals",
+      "notes": "Base 3.55% APY as of 11/13/2026 provided by program banks and subject to change; up to 4.45% APY with a new-client 0.65% APY boost for 3 months on up to $150,000; zero account fees; up to $8 million in FDIC insurance eligibility through program banks; free 24/7 instant withdrawals; not a bank; interest at the 3.55% base is $177.50 a year on $5,000, $887.50 on $25,000 and $3,550 on $100,000",
+      "limits": "",
+      "sourceUrl": "https://www.wealthfront.com/cash",
+      "modeled": true
+    },
+    {
+      "name": "SoFi",
+      "planName": "SoFi Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": -0.0027500000000000003,
+      "bestFit": "savers who also use SoFi checking with direct deposit",
+      "notes": "Current savings APY 3.30% as of 10/20/2026, variable; up to 4.40% APY with a limited-time 1.10% APY boost for up to six months for new Checking and Savings members with eligible direct deposit or $5,000 in qualifying deposits every 31 days; SoFi Plus savings balances can earn 4.70% APY under SoFi Plus terms; interest at 3.30% is $165 a year on $5,000, $825 on $25,000 and $3,300 on $100,000",
+      "limits": "",
+      "sourceUrl": "https://www.sofi.com/banking/savings-account/",
+      "modeled": true
+    },
+    {
+      "name": "Ally",
+      "planName": "Ally Savings Account",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": -0.0026666666666666666,
+      "bestFit": "savers who want buckets and round-up tools in one app",
+      "notes": "3.2% APY correct as of 12/08/26, variable and may change after the account is opened; no monthly maintenance fees or minimum balance requirements; savings buckets and round-ups; deposits FDIC-insured up to the legal maximum; combined limit of 10 limited withdrawals and transfers per statement cycle; interest at 3.2% is $160 a year on $5,000, $800 on $25,000 and $3,200 on $100,000",
+      "limits": "",
+      "sourceUrl": "https://www.ally.com/bank/online-savings-account/",
+      "modeled": true
+    },
+    {
+      "name": "Barclays",
+      "planName": "Tiered Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "savers with larger balances who want a deposit bonus",
+      "notes": "Up to 3.65% APY with Barclays Tiered Savings, accurate as of 12/9/2026, with the rate depending on the balance tier and subject to change; no monthly fees and no minimum balance to open; $200 bonus after depositing $25,000 under the page's bonus terms; the per-tier rates are not shown in the page text, so cost is not modeled",
+      "limits": "",
+      "sourceUrl": "https://www.banking.barclaysus.com/online-savings.html",
+      "modeled": false
+    },
+    {
+      "name": "Capital One",
+      "planName": "360 Performance Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "savers who already use Capital One accounts, branches or cafes",
+      "notes": "APY is variable and the page shows it only through a script, so no rate is readable in the page text checked December 9, 2026; $0 monthly maintenance fee, no fees to open or maintain, no minimum balance; interest accrues daily and compounds monthly; FDIC-insured up to allowable limits; can be opened online, in the app or at a branch or cafe; Discover's online savings page now redirects to this account",
+      "limits": "",
+      "sourceUrl": "https://www.capitalone.com/bank/savings-accounts/online-savings-account/",
+      "modeled": false
+    },
+    {
+      "name": "American Express",
+      "planName": "High Yield Savings Account",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "savers who already hold an American Express card and want one login",
+      "notes": "No monthly fees and no minimum balance to open, avoid a fee or obtain the disclosed APY; APY is shown on the application page and not in the page text checked December 9, 2026; interest rate and APY subject to change without notice, before and after opening; CDs offered with a fixed rate once funded",
+      "limits": "",
+      "sourceUrl": "https://www.americanexpress.com/en-us/banking/online-savings/account/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$5,000 savings balance for a year",
+      "seats": 1,
+      "monthlyVolume": 5000
+    },
+    {
+      "name": "$25,000 savings balance for a year",
+      "seats": 1,
+      "monthlyVolume": 25000
+    },
+    {
+      "name": "$100,000 savings balance for a year",
+      "seats": 1,
+      "monthlyVolume": 100000
+    }
+  ]
+}

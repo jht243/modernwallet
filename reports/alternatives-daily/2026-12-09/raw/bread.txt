@@ -1,0 +1,1 @@
+{"url": "https://www.breadfinancial.com/en/personal-savings/savings-account.html", "method": "plain", "status": 404, "chars": 3406, "errors": []}

@@ -1,0 +1,102 @@
+{
+  "mode": "saas-tco",
+  "subject": "Moomoo",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Moomoo"
+  ],
+  "scenarios": [
+    {
+      "scenario": "$5,000 on margin for a year",
+      "lowestCostVendor": "Moomoo",
+      "lowestMonthlyUsd": 28.33,
+      "quotes": {
+        "Moomoo": {
+          "monthlyUsd": 28.33,
+          "annualUsd": 339.96,
+          "plan": "Moomoo Financial Inc. brokerage",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Fidelity": {
+          "monthlyUsd": 50.31,
+          "annualUsd": 603.72,
+          "plan": "Fidelity brokerage",
+          "savingsVsSubjectMonthlyUsd": -21.98,
+          "savingsVsSubjectAnnualUsd": -263.76
+        }
+      }
+    },
+    {
+      "scenario": "$10,000 on margin for a year",
+      "lowestCostVendor": "Moomoo",
+      "lowestMonthlyUsd": 56.67,
+      "quotes": {
+        "Moomoo": {
+          "monthlyUsd": 56.67,
+          "annualUsd": 680.04,
+          "plan": "Moomoo Financial Inc. brokerage",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Fidelity": {
+          "monthlyUsd": 100.62,
+          "annualUsd": 1207.44,
+          "plan": "Fidelity brokerage",
+          "savingsVsSubjectMonthlyUsd": -43.95,
+          "savingsVsSubjectAnnualUsd": -527.4
+        }
+      }
+    },
+    {
+      "scenario": "$20,000 on margin for a year",
+      "lowestCostVendor": "Moomoo",
+      "lowestMonthlyUsd": 113.33,
+      "quotes": {
+        "Moomoo": {
+          "monthlyUsd": 113.33,
+          "annualUsd": 1359.96,
+          "plan": "Moomoo Financial Inc. brokerage",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Fidelity": {
+          "monthlyUsd": 201.25,
+          "annualUsd": 2415.0,
+          "plan": "Fidelity brokerage",
+          "savingsVsSubjectMonthlyUsd": -87.92,
+          "savingsVsSubjectAnnualUsd": -1055.04
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Moomoo",
+      "Fidelity",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "$5,000 on margin for a year",
+        "$28.33/mo",
+        "$50.31/mo",
+        "Moomoo ($28.33/mo)"
+      ],
+      [
+        "$10,000 on margin for a year",
+        "$56.67/mo",
+        "$100.62/mo",
+        "Moomoo ($56.67/mo)"
+      ],
+      [
+        "$20,000 on margin for a year",
+        "$113.33/mo",
+        "$201.25/mo",
+        "Moomoo ($113.33/mo)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "status": "PASS",
+  "checked": 3,
+  "fixedPipeTables": 0,
+  "issues": [],
+  "informationGainAdvisory": [
+    {
+      "slug": "moomoo",
+      "route": "/alternatives/moomoo/",
+      "qualityTier": "thin",
+      "qualityFlags": [
+        "missed-matching-site-calculator"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": true,
+      "round1ReworkSuggestions": [
+        "Include a prominent link/callout to this site's matching interactive calculator `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State)."
+      ]
+    },
+    {
+      "slug": "moomoo",
+      "route": "/alternatives/moomoo/",
+      "round2ZeroBlockPass": true,
+      "deferredRound1Coaching": [
+        {
+          "slug": "moomoo",
+          "kind": "missed-matching-calculator",
+          "detail": "Draft /alternatives/moomoo/ omitted this site's matching calculator/tool `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State). Add a contextual internal link to `/estate-planning/prenup-cost-calculator` near the top-half scenario comparison."
+        }
+      ]
+    },
+    {
+      "slug": "patriot-software",
+      "route": "/alternatives/patriot-software/",
+      "qualityTier": "thin",
+      "qualityFlags": [
+        "missed-matching-site-calculator"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": true,
+      "round1ReworkSuggestions": [
+        "Include a prominent link/callout to this site's matching interactive calculator `/real-estate/cap-rate-calculator` (Cap Rate Calculator)."
+      ]
+    },
+    {
+      "slug": "patriot-software",
+      "route": "/alternatives/patriot-software/",
+      "round2ZeroBlockPass": true,
+      "deferredRound1Coaching": [
+        {
+          "slug": "patriot-software",
+          "kind": "missed-matching-calculator",
+          "detail": "Draft /alternatives/patriot-software/ omitted this site's matching calculator/tool `/real-estate/cap-rate-calculator` (Cap Rate Calculator). Add a contextual internal link to `/real-estate/cap-rate-calculator` near the top-half scenario comparison."
+        }
+      ]
+    }
+  ],
+  "zeroBlockPolicy": "informationGainAdvisory triggers at most 1 Round-1 edit pass and NEVER blocks publication."
+}

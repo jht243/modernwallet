@@ -1,0 +1,5 @@
+{"day":"2026-12-09","rows":[
+{"id":"alt-marcus-com-us-en-savings-high-yield-savings","vendor":"Marcus by Goldman Sachs","product":"Marcus by Goldman Sachs","slug":"marcus-by-goldman-sachs","officialUrl":"https://www.marcus.com/us/en/savings/high-yield-savings","category":"banking (high-yield savings)"},
+{"id":"alt-moomoo-com-us","vendor":"Moomoo","product":"Moomoo","slug":"moomoo","officialUrl":"https://www.moomoo.com/us","category":"investing (brokerage app)"},
+{"id":"alt-patriotsoftware-com-payroll-pricing","vendor":"Patriot Software","product":"Patriot Software","slug":"patriot-software","officialUrl":"https://www.patriotsoftware.com/payroll/pricing/","category":"small-business payroll and accounting"}
+],"note":"Rates vary and change; state as published with check date. Where unpublished write 'Quote-based; no public price'. Subject sites readable per precheck. Model on 2026-12-08 scout-spec.json format."}

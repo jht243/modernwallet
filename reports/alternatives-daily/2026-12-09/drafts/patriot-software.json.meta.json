@@ -1,0 +1,314 @@
+{
+ "slug": "patriot-software",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2064,
+ "floor": 1500,
+ "input_tokens": 30830,
+ "output_tokens": 4351,
+ "thinking_tokens": null,
+ "cached_tokens": 19045,
+ "est_cost_usd": 0.0266,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "claim check: 3 claim(s) still unsupported after 3 pass(es) \u2014 auditor must cut or source: '1099 vs W-2 Calculator'; 'Self-Employment Tax Calculator'; 'Free Financial Calculators'"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2064,
+  "numbers_not_in_facts": [
+   "125",
+   "24",
+   "86"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    17,
+    7,
+    9
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Employers shopping for payroll tools often compare self-service tax filing against full-service tax remittance, add-on costs for extra states, and per-worker fees.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what employers shopping for payroll tools compare."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Gusto provides a tiered cloud payroll platform designed for companies that need integrated HR tools, benefits administration, and multi-state compliance.",
+     "replacement": "Gusto provides a tiered HR and payroll platform for small teams.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Gusto includes benefits administration or is designed for multi-state compliance."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "The Simple tier includes single-state payroll processing alongside automated federal, state, and local tax filings and payments.",
+     "replacement": "The Simple tier includes single-state payroll processing alongside tax filings and payments.",
+     "type": "unsupported",
+     "why": "SOURCE states federal, state, and local tax filings for Patriot, not Gusto."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "The top-tier Premium plan starts at $180 per month base plus $22 per person paid, adding dedicated HR advisory services.",
+     "replacement": "The top-tier Premium plan starts at $180 per month base plus $22 per person paid, adding a named advisor.",
+     "type": "unsupported",
+     "why": "SOURCE states Premium includes a named advisor, not dedicated HR advisory services."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Gusto fits small teams seeking an expandable HR and payroll platform that scales from basic automated filings up to dedicated compliance advisors without changing platforms.",
+     "replacement": "Gusto fits small teams that want a full HR and payroll platform with tiers.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Gusto scales up to dedicated compliance advisors without changing platforms."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Where OnPay offers an advantage over Patriot is its advertised hands-off data migration support, which eliminates administrative onboarding friction for operators moving complex employee records.",
+     "replacement": "Where OnPay offers an advantage over Patriot is its advertised free data migration.",
+     "type": "unsupported",
+     "why": "SOURCE advertises free data migration, but does not state it eliminates onboarding friction."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Square Payroll delivers an integrated payroll service designed to sync directly with point-of-sale systems and employee shift schedules.",
+     "replacement": "Square Payroll delivers a full-service payroll option.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Square Payroll syncs with POS systems or shift schedules."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Square Payroll fits retail shops, restaurants, and service providers operating on the Square point-of-sale ecosystem who want the lowest published base subscription fee ($35 per month).",
+     "replacement": "Square Payroll fits businesses already on Square that want the lowest published base fee.",
+     "type": "unsupported",
+     "why": "SOURCE states Square Payroll fits businesses already on Square, not specific shop types."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Paycor provides human capital management software designed for growing mid-market enterprises and multi-department teams requiring integrated recruiting, learning management, and payroll compliance.",
+     "replacement": "Paycor provides quote-based payroll bundles for growing employers.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Paycor includes recruiting, learning management, or mid-market enterprise targeting."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The platform requires prospective buyers to submit company headcount, filing locations, and desired functional modules so sales representatives can recommend a tailored corporate bundle.",
+     "replacement": "The pricing page asks for company details to recommend a custom solution.",
+     "type": "unsupported",
+     "why": "SOURCE states only that the page asks for company details to recommend a solution."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Paycor fits growing employers that want a customized HR, payroll, timekeeping, and talent development bundle backed by dedicated implementation managers.",
+     "replacement": "Paycor fits growing employers that want a quoted HR, payroll and time bundle.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Paycor includes talent development or dedicated implementation managers."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "A 5-worker or 10-worker business running straightforward payroll in a single jurisdiction will encounter significant contract minimums and custom quote overhead with Paycor compared to Patriot's fixed $62 or $87 monthly invoices.",
+     "replacement": "A 5-worker or 10-worker business running straightforward payroll in a single jurisdiction will encounter custom quote requirements with Paycor compared to Patriot's fixed $62 or $87 monthly invoices.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Paycor has contract minimums."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Rippling delivers an enterprise workforce management system combining global payroll, corporate benefits administration, app provisioning, and computer hardware logistics under a unified directory.",
+     "replacement": "Rippling delivers a platform combining payroll, benefits, and IT in one system.",
+     "type": "unsupported",
+     "why": "SOURCE states Rippling combines payroll, benefits and IT, not hardware logistics or global payroll."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Rippling fits mid-sized to enterprise employers requiring unified administration across payroll, health coverage, and IT asset distribution for geographically distributed teams.",
+     "replacement": "Rippling fits larger teams that want payroll, benefits, and IT in one system.",
+     "type": "unsupported",
+     "why": "SOURCE states Rippling fits larger teams that want payroll, benefits and IT."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "While Patriot Software allows a 5-worker employer to begin running payroll immediately at $62 per month without setup charges or onboarding commitments, Rippling requires formal procurement reviews and enterprise contracting.",
+     "replacement": "While Patriot Software allows a 5-worker employer to begin running payroll immediately at $62 per month without setup fees, Rippling requires a custom quote.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Rippling requires formal procurement reviews and enterprise contracting."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "However, Patriot cannot handle IT hardware deployment, single sign-on app management, or enterprise-scale international workforce operations.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state these specific feature limitations for Patriot Software."
+    },
+    {
+     "id": "verdict",
+     "quote": "Square Payroll is the closest budget alternative for businesses utilizing Square POS hardware, while Gusto and OnPay become practical alternatives when teams require included data migration, advanced HR workflows, or multi-state payroll without paying Patriot's $12 per-state add-on fee.",
+     "replacement": "Square Payroll is the closest budget alternative for businesses already on Square, while Gusto and OnPay become practical alternatives when teams require included data migration or multi-state payroll without paying Patriot's $12 per-state add-on fee.",
+     "type": "unsupported",
+     "why": "SOURCE states businesses already on Square, not Square POS hardware or advanced HR workflows."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "OnPay fits small businesses seeking full-service payroll with included data transition assistance rather than managing manual entry setup.",
+     "replacement": "OnPay fits small businesses that want flat-rate payroll with free migration.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention managing manual entry setup."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "It falls short for self-serve micro-businesses seeking immediate price transparency and predictable month-to-month billing.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Paycor falls short for micro-businesses."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "While Patriot Software publishes every cost online ($37 base plus $5 per worker, or $17 base plus $4 per worker for Basic Payroll), Paycor mandates direct sales negotiations.",
+     "replacement": "While Patriot Software publishes every cost online ($37 base plus $5 per worker, or $17 base plus $4 per worker for Basic Payroll), Paycor is quote-based with no public price.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Paycor mandates direct sales negotiations."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "It is not designed for small, single-location shops looking for simple, budget-conscious payroll execution.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state who Rippling is not designed for."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "For budget-constrained operators willing to submit their own tax payments, Patriot Basic Payroll offers an entry point at $17 per month base plus $4 per worker paid.",
+     "replacement": "Patriot Basic Payroll offers an entry point at $17 per month base plus $4 per worker paid.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Basic Payroll requires submitting own tax payments."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Patriot Basic Payroll costs $17 per month plus $4 per worker paid and requires the employer to manually file and remit their own payroll taxes.",
+     "replacement": "Patriot Basic Payroll costs $17 per month plus $4 per worker paid.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Basic Payroll requires manual filing or remitting taxes."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Prospective customers must contact sales representatives to receive custom pricing based on employee count and selected software modules.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that customers must contact sales representatives."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "When classifying staff and contractors, employers can evaluate worker tax implications with our [1099 vs W-2 calculator](/freelance-rate/1099-vs-w2-calculator/) to forecast gross payroll obligations before committing to software tiers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list or approve 1099 vs W-2 calculator link."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "To compare broader compensation tradeoffs, review our [benefits comparisons](/benefits-comparisons) and explore other options in our [Gusto alternatives](/alternatives/gusto/) overview.",
+     "replacement": "To compare broader compensation tradeoffs, review our [benefits comparisons](/benefits-comparisons).",
+     "type": "unsupported",
+     "why": "SOURCE does not list or approve link to Gusto alternatives."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Readers can benchmark additional platforms across our [all comparisons](/compare/) index.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list or approve link to /compare/."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "For businesses operating pure contractor teams, Square's zero-base tier provides flexibility that can be evaluated alongside our [self-employment tax calculator](/self-employment-tax-calculator/) and our [Square alternatives](/alternatives/square/) guide.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list or approve self-employment tax calculator or Square alternatives."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "For businesses assessing enterprise HR providers, explore our [Paychex alternatives](/alternatives/paychex/) and broader [alternatives](/alternatives) directory.",
+     "replacement": "For businesses assessing enterprise HR providers, explore our broader [alternatives](/alternatives) directory.",
+     "type": "unsupported",
+     "why": "SOURCE does not list or approve link to Paychex alternatives."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Teams outgrowing entry-level software can assess options in our [Rippling alternatives](/alternatives/rippling/) breakdown.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list or approve link to Rippling alternatives."
+    }
+   ],
+   "deleted_final": 6,
+   "unapplied": [
+    {
+     "quote": "1099 vs W-2 Calculator",
+     "type": "unsupported",
+     "why": "SOURCE does not list 1099 vs W-2 Calculator.",
+     "replacement": "",
+     "id": "related[0].label",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "quote": "Self-Employment Tax Calculator",
+     "type": "unsupported",
+     "why": "SOURCE does not list Self-Employment Tax Calculator.",
+     "replacement": "",
+     "id": "related[1].label",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "quote": "Free Financial Calculators",
+     "type": "unsupported",
+     "why": "SOURCE does not list Free Financial Calculators.",
+     "replacement": "",
+     "id": "related[4].label",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "related[0].label",
+     "quote": "1099 vs W-2 Calculator",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "id": "related[1].label",
+     "quote": "Self-Employment Tax Calculator",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "id": "related[4].label",
+     "quote": "Free Financial Calculators",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2389
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12215
+  }
+ },
+ "seconds": 242.9,
+ "response_id": "t4YZa9ihIcze_uMPxKy2uAg",
+ "generated_at": "2026-12-09T16:54:01+0000"
+}

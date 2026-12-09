@@ -1,0 +1,164 @@
+{
+  "slug": "moomoo",
+  "product": "Moomoo",
+  "officialUrl": "https://www.moomoo.com/us",
+  "title": "Moomoo Alternatives: Trading Fees and Rates Compared",
+  "h1": "Moomoo Alternatives: Trading Fees and Rates Compared",
+  "metaDescription": "Compare Moomoo alternatives for stock and options trading, with published margin rates, options contract fees, cash sweep yields, and cost models.",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "intro": "Webull, Fidelity, Charles Schwab, Interactive Brokers and Firstrade provide practical alternatives to [Moomoo](https://www.moomoo.com/us) for stock and options trading. Moomoo lists $0 commission on United States stocks and exchange traded funds, a $0 equity options contract fee, and a published 6.8% margin rate, whereas Fidelity publishes a 12.075% margin rate on debit balances under $25,000, creating a monthly margin interest difference of $56.67 versus $100.62 on a $10,000 balance.\n\nSelecting a brokerage depends on how you balance execution costs, borrowing expenses, options contract fees, and cash management features. While Moomoo focuses on low published borrowing rates and free Level 2 market data for qualifying accounts, the alternatives here differ on margin rates, options contract fees and how much of each rate is published.",
+  "tableTitle": "Moomoo vs. Alternatives: Pricing and Feature Comparison",
+  "tableNote": "Fees and prices from each provider's own website, checked December 9, 2026.",
+  "tableColumns": [
+    "Product",
+    "Fees and pricing",
+    "Best fit"
+  ],
+  "rows": [
+    {
+      "product": "Moomoo",
+      "pricing": "$0 stock and ETF commission; $0 equity options contract fee ($0.50 index option fee); 6.8% margin rate; 3.6% base cash sweep APY (8.1% promotional rate for 2 months up to $20,000)",
+      "bestFit": "active traders who want $0 commissions, $0 equity options contract fees and a low published margin rate",
+      "subject": true
+    },
+    {
+      "product": "Fidelity",
+      "pricing": "$0 online stock, ETF and options commissions; options contract fees apply; 12.075% margin rate on a $0 to $24,999 debit balance; no account minimum",
+      "bestFit": "investors who want no account minimum and a full-service firm"
+    },
+    {
+      "product": "Charles Schwab",
+      "pricing": "$0 online stock and ETF commission; $0 base commission plus $0.65 per options contract; margin rate not published on its pricing page",
+      "bestFit": "investors who want one firm for trading, banking and research"
+    },
+    {
+      "product": "Webull",
+      "pricing": "No commissions on US stocks, ETFs and options; $0.50 per contract on certain index options; margin rate not published on its pricing page",
+      "bestFit": "traders who want $0 commissions on stocks, ETFs and options"
+    },
+    {
+      "product": "Interactive Brokers",
+      "pricing": "$0 commissions on US stocks and ETFs with IBKR Lite; margin loans start at 4.38%; up to 3.38% on uninvested cash as published",
+      "bestFit": "active and international traders who borrow often"
+    },
+    {
+      "product": "Firstrade",
+      "pricing": "$0 commission and $0 contract fees on online stocks, ETFs and options; no minimums; margin rate not published on its pricing page",
+      "bestFit": "self-directed traders who want $0 contract fees and overnight trading"
+    }
+  ],
+  "chooseSection": {
+    "heading": "How to Choose a Moomoo Alternative",
+    "body": "In our internal cost modeling across three scenarios, we calculated the monthly margin borrowing expense across three debit balances.\n\n| Workload Scenario | Moomoo (6.8% Margin Rate) | Fidelity (12.075% Margin Rate) |\n| :--- | :--- | :--- |\n| $5,000 margin debit balance | $28.33 / mo | $50.31 / mo |\n| $10,000 margin debit balance | $56.67 / mo | $100.62 / mo |\n| $20,000 margin debit balance | $113.33 / mo | $201.25 / mo |\n\nOur internal scenario modeling demonstrates that borrowing costs diverge significantly between Moomoo and Fidelity. On a $5,000 debit balance maintained for one year, an investor incurs $339.96 in annual margin interest at Moomoo's 6.8% rate compared to $603.72 at Fidelity's 12.075% rate, reflecting a $263.76 annual variance. At a $10,000 balance, the annual cost difference widens to $527.40, with Moomoo totaling $680.04 and Fidelity totaling $1,207.44. For a $20,000 debit balance, Moomoo costs $1,359.96 annually versus $2,415.00 at Fidelity, an annual spread of $1,055.04. Investors evaluating these carrying costs against uninvested cash yields can model multi-year capital compounding using our [compound interest calculator](/investing/compound-interest-calculator/) to measure the net portfolio drag.\n\nWalk away if you never borrow on margin, because Moomoo, Webull, Firstrade, Fidelity, and Schwab all provide $0 online stock commissions. Furthermore, Moomoo's 8.1% promotional cash APY is composed of a 3.6% base rate plus a 4.5% booster limited strictly to new users for their first 2 months on balances up to $20,000, after which the rate returns to standard yields."
+  },
+  "alternatives": [
+    {
+      "heading": "Fidelity: Established Full-Service Accounts and Research",
+      "body": "Fidelity is a self-directed broker with its own published commission and margin schedule. Fidelity charges $0 commission for online United States stock, ETF, and option trades, though options contract fees apply, and secondary market bond trades cost $1.00 per bond. The brokerage requires no minimum deposit to open an account, so there is no funding hurdle to open one.\n\nFidelity publishes a tiered margin interest schedule based on loan size. For debit balances between $0 and $24,999, Fidelity applies an effective margin rate of 12.075%, consisting of a 10.825% base rate plus a 1.250% tier markup effective since September 18, 2026. Higher debit balances receive lower rates: $25,000 to $49,999 carries an 11.575% rate, $50,000 to $99,999 carries 10.625%, $100,000 to $249,999 carries 10.575%, and $250,000 to $499,999 carries 10.325%.\n\nFidelity fits investors who want a full-service brokerage relationship without account minimums, who also want bonds, CDs and Treasuries priced on the same schedule. However, Fidelity falls short of Moomoo on margin borrowing costs. A trader maintaining a $10,000 debit balance pays $100.62 per month at Fidelity compared to $56.67 at Moomoo, generating an extra $43.95 per month in interest expense. Readers can compare additional broker features in our review of [Fidelity alternatives](/alternatives/fidelity/)."
+    },
+    {
+      "heading": "Charles Schwab: Trading Plus Banking Under One Roof",
+      "body": "Charles Schwab charges $0 online commission on listed stocks and ETFs. For options it charges a $0 online base commission plus $0.65 per contract, and broker-assisted options cost $0.65 per contract plus a $25 service charge. Schwab shows no account or trade minimums, with $0 minimums on its brokerage, IRA and other account types.\n\nThe margin rate is not published on its pricing page as of December 9, 2026, so we did not model Schwab's borrowing cost. Check Schwab's own margin page before comparing it with Moomoo's 6.8%.\n\nSchwab fits investors who want trading, banking and research from one firm. Against Moomoo, the difference is the options contract fee: 50 contracts a month is $32.50 a month, or $390.00 a year, at Schwab's $0.65 rate, against $0 at Moomoo outside pass-through regulatory and exchange fees. Readers can also see [Charles Schwab alternatives](/alternatives/charles-schwab/)."
+    },
+    {
+      "heading": "Webull: Mobile-First Equities and Options Execution",
+      "body": "Webull charges no commissions on stocks, ETFs and options listed on US exchanges. It charges $0.50 per contract on certain index options, the same figure Moomoo lists for index options, and regulatory pass-through fees apply.\n\nWebull's margin rate is not published on its pricing page as of December 9, 2026, so we did not model its borrowing cost. Check Webull's own rate page before comparing it with Moomoo's 6.8%.\n\nWebull fits traders who want $0 commissions on stocks, ETFs and equity options. Against Moomoo, the published commission structure is the same on equities and equity options. Moomoo adds free Level 2 data for accounts with a 30-day average account value of $100 or more and a 3.6% base cash sweep APY for new accounts as of 09/18/2026. Readers can also see [Webull alternatives](/alternatives/webull/)."
+    },
+    {
+      "heading": "Interactive Brokers: IBKR Lite and IBKR Pro",
+      "body": "Interactive Brokers offers IBKR Lite and IBKR Pro. IBKR Lite charges $0 commissions on US stocks and ETFs, and IBKR Pro offers Fixed and Tiered commissions. The site advertises margin loans starting at 4.38% and up to 3.38% on uninvested cash.\n\nThe pricing page does not show as of December 9, 2026 the margin rate for a debit balance under $25,000, so the 4.38% is a starting rate, not a rate we modeled for the three scenarios above. If a borrower qualifies for it, 4.38% is $438.00 a year on $10,000, against $680.04 at Moomoo's 6.8%, a gap of $242.04.\n\nInteractive Brokers fits active traders who borrow often and want a published starting rate below Moomoo's. Readers can also see [Interactive Brokers alternatives](/alternatives/interactive-brokers/)."
+    },
+    {
+      "heading": "Firstrade: $0 Commissions and $0 Contract Fees",
+      "body": "Firstrade charges $0 commission and $0 contract fees on online stocks, ETFs and options, with no minimums and no inactivity fees. Broker-assisted orders cost $19.95, and options broker-assisted orders cost $19.95 plus $0.50 per contract. Firstrade lists SIPC coverage up to $500,000 plus an additional policy up to $37.5 million.\n\nThe margin rate is not published on the page on December 9, 2026, so we did not model Firstrade's borrowing cost. Check Firstrade's own margin page before comparing it with Moomoo's 6.8%.\n\nFirstrade fits self-directed traders who want $0 contract fees on equity options. Against Moomoo, the published contract fees match at $0, while Moomoo also lists free Level 2 data for accounts with a 30-day average account value of $100 or more. Readers can also see [Firstrade alternatives](/alternatives/firstrade/)."
+    }
+  ],
+  "stillBetterFit": {
+    "heading": "When Moomoo Is Still the Better Fit",
+    "body": "Moomoo fits borrowers who want a published low margin rate on small debit balances. Fidelity's 12.075% on a balance under $25,000 is $1,207.44 a year on $10,000 against $680.04 at Moomoo's 6.8%, and Moomoo lists a $0 equity options contract fee against Schwab's $0.65 per contract, which is $390.00 a year at 50 contracts a month.\n\nMoomoo also lists a 3.6% base cash sweep APY as of 09/18/2026 for all new user accounts, with a promotional 8.1% APY that adds a 4.5% booster for 2 months on up to $20,000 for new users who have never made a deposit or transfer. Existing users must meet deposit, transfer or referral requirements to unlock the promotional rate, and otherwise the rate is 0.03%. Level 2 data is free with a 30-day average account value of $100 or more, with other conditions."
+  },
+  "verdict": "Moomoo lists a 6.8% margin rate and a $0 equity options contract fee, which is $56.67 a month on a $10,000 debit balance against $100.62 at Fidelity's 12.075%. Interactive Brokers advertises margin loans starting at 4.38%, and Schwab, Webull and Firstrade do not publish a margin rate on their pricing pages. Moomoo fits active traders who borrow small amounts or trade many options contracts. Fidelity and Schwab fit investors who want a full-service firm and accept $0.65 or other per-contract options fees. Check each provider's current rate page before you open an account.",
+  "faqs": [
+    {
+      "question": "What fees does Moomoo charge for trading stocks and options?",
+      "answer": "Moomoo charges $0 commission on United States stocks and exchange traded funds, and $0 per contract on standard equity options. Index options carry a $0.50 per contract fee. Mandatory regulatory, exchange, and options regulatory fees pass through to the customer, and American Depositary Receipt custodian fees range from $0.01 to $0.05 per share."
+    },
+    {
+      "question": "How do Moomoo margin rates compare to Fidelity?",
+      "answer": "Moomoo publishes a flat 6.8% margin rate, which produces $56.67 in monthly interest on a $10,000 debit balance. Fidelity charges a 12.075% effective margin rate on debit balances between $0 and $24,999 (10.825% base rate plus 1.250%), resulting in $100.62 in monthly interest on a $10,000 balance."
+    },
+    {
+      "question": "Does Charles Schwab charge options contract fees?",
+      "answer": "Yes. Charles Schwab charges a $0 online base commission plus $0.65 per options contract, and broker-assisted options cost $0.65 per contract plus a $25 service charge. Moomoo lists a $0 equity options contract fee."
+    },
+    {
+      "question": "How does Moomoo uninvested cash interest work?",
+      "answer": "Moomoo lists a cash sweep base rate of 3.6% APY as of 09/18/2026 for all new user accounts, plus a promotional 8.1% APY that adds a 4.5% booster for 2 months on up to $20,000 for new users who have never made a deposit or transfer. Existing users must meet deposit, transfer or referral requirements to unlock the promotional rate, and otherwise the rate is 0.03%. Rates are subject to change."
+    },
+    {
+      "question": "Which brokerages offer $0 contract fees on options?",
+      "answer": "Moomoo, Webull and Firstrade list no per-contract fee on standard equity options, while Schwab charges $0.65 per contract online and Fidelity says options contract fees apply. Moomoo and Webull each list $0.50 per contract on certain index options."
+    }
+  ],
+  "related": [
+    {
+      "label": "Fidelity Alternatives",
+      "href": "/alternatives/fidelity/"
+    },
+    {
+      "label": "Charles Schwab Alternatives",
+      "href": "/alternatives/charles-schwab/"
+    },
+    {
+      "label": "Webull Alternatives",
+      "href": "/alternatives/webull/"
+    },
+    {
+      "label": "Interactive Brokers Alternatives",
+      "href": "/alternatives/interactive-brokers/"
+    },
+    {
+      "label": "Compound Interest Calculator",
+      "href": "/investing/compound-interest-calculator/"
+    },
+    {
+      "label": "Free Financial Calculators",
+      "href": "/calculators/"
+    },
+    {
+      "label": "All Comparisons",
+      "href": "/compare/"
+    },
+    {
+      "label": "Firstrade Alternatives",
+      "href": "/alternatives/firstrade/"
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Don't let a two-month promotional cash APY distract you from ongoing margin borrowing rates and contract fees. If you plan to carry debit balances, run the annual interest math on your typical loan size before committing your capital."
+  },
+  "scenarioTable": [
+    [
+      "Workload Scenario",
+      "Moomoo (6.8% Margin Rate)",
+      "Fidelity (12.075% Margin Rate)"
+    ],
+    [
+      "$5,000 margin debit balance",
+      "$28.33 / mo",
+      "$50.31 / mo"
+    ],
+    [
+      "$10,000 margin debit balance",
+      "$56.67 / mo",
+      "$100.62 / mo"
+    ],
+    [
+      "$20,000 margin debit balance",
+      "$113.33 / mo",
+      "$201.25 / mo"
+    ]
+  ]
+}

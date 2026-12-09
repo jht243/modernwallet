@@ -1,0 +1,157 @@
+{"url": "https://www.banking.barclaysus.com/online-savings.html", "method": "plain", "status": 200, "chars": 13539, "errors": []}
+Home Page
+Choose an account
+Tiered Savings
+Online Savings
+Certificate of Deposits (CD)
+Online CD Terms
+Term
+APY
+Confirm
+Back
+Open Account
+Login
+Menu
+<i>FDIC-Insured—Backed by the full faith and credit of the U.S. Government</i></p>\r\n"}}" id="fdicText" class="cmp-text">
+FDIC-Insured—Backed by the full faith and credit of the U.S. Government
+Home
+Tiered Savings
+Online Savings
+Online CDs
+Compare Our Products
+About Us
+Contact Us
+Terms and Conditions
+ONLINE CDS</p>\r\n"}}" id="text-687c20a74e" class="cmp-text">
+ONLINE CDS
+Earn 5.00% APY on our 24-month CD term*
+Learn more
+Earn up to 3.65% APY with Barclays Tiered Savings*
+Simple savings starts here</p>\r\n<ul>\r\n<li>No monthly fees</li>\r\n<li>Secure 24/7 online access</li>\r\n</ul>\r\n"}}" id="text-495e4c36ff" class="cmp-text">
+Simple savings starts here
+No monthly fees
+Secure 24/7 online access
+Learn more
+TIERED SAVINGS</p>\r\n"}}" id="text-d4f08b6118" class="cmp-text">
+TIERED SAVINGS
+Get a $200 Bonus after depositing $25,000**
+Offer expires 01/31/2027. Terms Apply.</p>\n"}}" id="text-66e8158ede" class="cmp-text">
+Offer expires 01/31/2027. Terms Apply.
+Learn more
+WHO WE ARE</p>\r\n"}}" id="text-87224215f0" class="cmp-text">
+WHO WE ARE
+Barclays has been a proud partner of the Premier League for 25 years
+Previous
+Next
+slide 1
+slide 2
+slide 3
+slide 4
+Unlock a world of smarter, simpler saving
+Whatever your savings, we have a competitive Annual Percentage Yield to match.<br>\r\nㅤ<br>\r\n</p>\r\n"}}">
+Grow your balance faster with Tiered Savings
+Whatever your savings, we have a competitive Annual Percentage Yield to match.
+ㅤ
+Start saving
+Start saving
+Grow your balance faster with Tiered Savings
+Start saving
+Whatever your savings, we have a competitive Annual Percentage Yield to match.
+ㅤ
+Start saving
+Pair your everyday goals with a competitive Annual Percentage Yield, no monthly fees, and secure online access to your savings.<br />\r\nㅤ</p>\r\n"}}">
+Online Savings for the life you’re building
+Pair your everyday goals with a competitive Annual Percentage Yield, no monthly fees, and secure online access to your savings.
+ㅤ
+Start saving
+Start saving
+Online Savings for the life you’re building
+Start saving
+Pair your everyday goals with a competitive Annual Percentage Yield, no monthly fees, and secure online access to your savings.
+ㅤ
+Start saving
+Lock in an Annual Percentage Yield that puts you on a steady path to saving.<br />\r\nㅤ<br />\r\nㅤ</p>\r\n"}}">
+Online CDs built for savers who like certainty
+Lock in an Annual Percentage Yield that puts you on a steady path to saving.
+ㅤ
+ㅤ
+Start saving
+Start saving
+Online CDs built for savers who like certainty
+Start saving
+Lock in an Annual Percentage Yield that puts you on a steady path to saving.
+ㅤ
+ㅤ
+Start saving
+Benefits designed for simpler saving
+No account fees
+<span style=\"outline: none;\">No monthly maintenance fees. No minimum balance to open. Just straightforward savings.</span></p>\r\n"}}" id="text-9eaee30546" class="cmp-text">
+No monthly maintenance fees. No minimum balance to open. Just straightforward savings.
+Security that works
+<span style=\"outline: none;\">Secure, 24/7 online access that keeps your savings safe at every step.</span></p>\r\n"}}" id="text-bc89ca1bb4" class="cmp-text">
+Secure, 24/7 online access that keeps your savings safe at every step.
+Savings done right
+<span style=\"outline: none;\">Direct deposits and online transfers that put you in control of your funds.</span></p>\r\n"}}" id="text-43dce4b21d" class="cmp-text">
+Direct deposits and online transfers that put you in control of your funds.
+Member FDIC
+Barclays deposits are insured up to the maximum allowed by law.</p>\r\n"}}" id="text-24ffea4aa7" class="cmp-text">
+Barclays deposits are insured up to the maximum allowed by law.
+Learn more
+Savings Calculator
+See how much your savings can grow. Enter a deposit amount and duration into the calculator.</p>\r\n"}}" id="text-2fe231f9f7" class="cmp-text">
+See how much your savings can grow. Enter a deposit amount and duration into the calculator.
+Please select a product:
+Tiered Savings
+Online Savings
+Choose your goal
+Choose your goal
+Boat
+Car
+House
+Wedding
+Other
+How much do you already have saved up?
+How much does it cost?
+How much can you contribute monthly?
+Calculate
+You’ll reach your goal in
+Anything calculated or described in connection with calculator is for illustrative purposes only. The interest and APY earned amount is based on the advertised APY, and assumes that for the entire investment period, that the principal and interest remain on deposit and there are no withdrawals. Interest is compounded daily and credited monthly.</p>\r\n"}}" id="text-2fd2cde75a" class="cmp-text">
+Anything calculated or described in connection with calculator is for illustrative purposes only. The interest and APY earned amount is based on the advertised APY, and assumes that for the entire investment period, that the principal and interest remain on deposit and there are no withdrawals. Interest is compounded daily and credited monthly.
+Barclays Bank has been recognized as a top digital bank by industry leaders and customers alike.</p>\r\n"}}">
+Trust the experts
+Barclays Bank has been recognized as a top digital bank by industry leaders and customers alike.
+Copyright 2026 FinanceBuzz. Used under license. | Copyright 2026 The Motley Fool. Used under license. | Copyright 2026 MoneyRates. Used under license.</p>\r\n"}}" id="text-0904b35abf" class="cmp-text">
+Copyright 2026 FinanceBuzz. Used under license. | Copyright 2026 The Motley Fool. Used under license. | Copyright 2026 MoneyRates. Used under license.
+Barclays, a heritage of trust
+For over 330 years, Barclays has been one of the world’s most trusted financial institutions. Barclays US Consumer Bank carries that legacy forward, delivering customer-first banking that helps millions of Americans reach their financial goals. Rooted in security, trust, and people, we design every solution to support our customers’ long-term stability.&nbsp;</p>\r\n"}}" id="text-deba688091" class="cmp-text">
+For over 330 years, Barclays has been one of the world’s most trusted financial institutions. Barclays US Consumer Bank carries that legacy forward, delivering customer-first banking that helps millions of Americans reach their financial goals. Rooted in security, trust, and people, we design every solution to support our customers’ long-term stability.
+Learn More
+WHO WE ARE</p>\r\n"}}" id="text-ee779da1b1" class="cmp-text">
+WHO WE ARE
+Barclays has been a proud partner of the Premier League for 25 years.
+*Barclays Tiered Savings Annual Percentage Yields (APYs) are accurate as of 12/9/2026. Rates may change at any time without prior notice, before or after the account is opened. The same rate may apply to multiple Tiers and Tiers may change without notice. APY earned is based on the Tier into which your end of day account balance falls. Please&nbsp;see <a title=\"Tiered Savings\" href=\"https://banking.us.barclays/tiered-savings\">Barclays Tiered Savings</a> for current Tier and APY information.<br>\r\n<br>\r\n**$200 Bonus Offer: To qualify for this bonus offer, you must be a new Barclays Tiered Savings customer (current and previous Barclays customers with a Savings or CD are not eligible), open an account through 01/31/2027, fund your new Barclays Tiered Savings account with at least $25,000 within the first 30 days of opening the account, and maintain the balance of at least $25,000 for 120 consecutive days. After you maintain the $25,000 balance for 120 consecutive days, the $200 bonus will be added to your account in approximately 60 days. The bonus will be applied and treated as interest for tax purposes and could require Barclays to send you a Form 1099-INT (Interest Income) and file it with the IRS for the year in which you earn the bonus. Offer expires 01/31/2027.&nbsp;&nbsp;</p>\r\n<p>You may make multiple deposits to your account from another financial institution(s) to meet the offer requirements, provided these deposits all occur no later than 30 days after opening the new Barclays Tiered Savings account. The funds deposited into your Barclays Tiered Savings account will then earn the current annual percentage yield listed on <a title=\"Tiered Savings\" href=\"https://banking.us.barclays/tiered-savings.html\">Barclays Tiered Savings</a> for the Barclays Tiered Savings account.&nbsp;&nbsp;</p>\r\n<p>Withdrawals could affect your eligibility to earn the bonus if the withdrawal causes the account balance to drop below $25,000. The 120 consecutive days will not start until the $25,000 is deposited within 30 days from opening the account. While there is no minimum required to open a Barclays Tiered Savings account, as described above there is a minimum balance required to earn the bonus offer.&nbsp;&nbsp;</p>\r\n<p>Offer subject to change or cancellation without notice.&nbsp;</p>\r\n<p style=\"outline: none;\">***Barclays Online CD Annual Percentage Yield (APY) for the CD term(s) mentioned above is valid as of 12/9/2026. No minimum opening balance or deposit required to open. Fees could reduce earnings on the account. Rates may change at any time without prior notice before the account is opened. In order to maintain an account, funding must occur within 14 days of account opening. For interest to post to your account you must maintain a minimum balance that would earn you at least $0.01. A penalty may be charged for early withdrawal.</p>\r\n<p style=\"outline: none;\">Deposits are insured by the FDIC up to the maximum allowed by law. Please visit <a title=\"FDIC\" href=\"https://www.fdic.gov/\" target=\"_blank\">FDIC.gov</a> for details.&nbsp;</p>\r\n<p>Different offers may be available by product.&nbsp;</p>\r\n<p>Barclays Online Banking is provided by Barclays Bank Delaware.&nbsp;</p>\r\n"}}" id="text-44b445891d" class="cmp-text">
+*Barclays Tiered Savings Annual Percentage Yields (APYs) are accurate as of 12/9/2026. Rates may change at any time without prior notice, before or after the account is opened. The same rate may apply to multiple Tiers and Tiers may change without notice. APY earned is based on the Tier into which your end of day account balance falls. Please see Barclays Tiered Savings for current Tier and APY information.
+**$200 Bonus Offer: To qualify for this bonus offer, you must be a new Barclays Tiered Savings customer (current and previous Barclays customers with a Savings or CD are not eligible), open an account through 01/31/2027, fund your new Barclays Tiered Savings account with at least $25,000 within the first 30 days of opening the account, and maintain the balance of at least $25,000 for 120 consecutive days. After you maintain the $25,000 balance for 120 consecutive days, the $200 bonus will be added to your account in approximately 60 days. The bonus will be applied and treated as interest for tax purposes and could require Barclays to send you a Form 1099-INT (Interest Income) and file it with the IRS for the year in which you earn the bonus. Offer expires 01/31/2027.
+You may make multiple deposits to your account from another financial institution(s) to meet the offer requirements, provided these deposits all occur no later than 30 days after opening the new Barclays Tiered Savings account. The funds deposited into your Barclays Tiered Savings account will then earn the current annual percentage yield listed on Barclays Tiered Savings for the Barclays Tiered Savings account.
+Withdrawals could affect your eligibility to earn the bonus if the withdrawal causes the account balance to drop below $25,000. The 120 consecutive days will not start until the $25,000 is deposited within 30 days from opening the account. While there is no minimum required to open a Barclays Tiered Savings account, as described above there is a minimum balance required to earn the bonus offer.
+Offer subject to change or cancellation without notice.
+***Barclays Online CD Annual Percentage Yield (APY) for the CD term(s) mentioned above is valid as of 12/9/2026. No minimum opening balance or deposit required to open. Fees could reduce earnings on the account. Rates may change at any time without prior notice before the account is opened. In order to maintain an account, funding must occur within 14 days of account opening. For interest to post to your account you must maintain a minimum balance that would earn you at least $0.01. A penalty may be charged for early withdrawal.
+Deposits are insured by the FDIC up to the maximum allowed by law. Please visit FDIC.gov for details.
+Different offers may be available by product.
+Barclays Online Banking is provided by Barclays Bank Delaware.
+<b style=\"outline: none;\">Forget about banker’s hours</b></p>\n"}}" id="text-28c2fdaca2" class="cmp-text">
+Forget about banker’s hours
+Access your account online 24/7, or call us 8:00 am — 8:00 pm ET seven days a week at <a href=\"tel:888-710-8756\">888-710-8756</a></p>\r\n"}}" id="text-2482260e94" class="cmp-text">
+Access your account online 24/7, or call us 8:00 am — 8:00 pm ET seven days a week at 888-710-8756
+<a title=\"Frequently asked questions\" href=\"/faq.html\" target=\"_blank\">FAQs</a></p>\r\n"}}" id="btn-faq-footer" class="cmp-text">
+FAQs
+<b>Connect with us:</b></p>\r\n"}}" id="text-1192185e70" class="cmp-text">
+Connect with us:
+Terms and Conditions
+Terms of Use
+Security Center
+Support
+Contact Us
+Privacy Policy
+© {{CY}} Barclays Bank Delaware. Member FDIC</p>\r\n"}}" id="text-fa15955f77" class="cmp-text">
+© 2026 Barclays Bank Delaware. Member FDIC

@@ -1,0 +1,20 @@
+[content_gen] writer scope: dropped ≈658 tokens from the system prompt (Step 4 — read it back before hand-off, SCOPE, INTRO HUMANIZE carve-out paragraph); ≈19,879 sent
+[content_gen] claude-opus-5-5 failed -> claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] cache created cachedContents/ztccaaswituvpgsy6g1l66dpq348xtdqhsvl8x2g (≈19,879 tok system prompt, ttl 3600s) — later pages in this run bill it at 10%
+[content_gen] ok model=gemini-3.8-flash in=33358 out=4842 think=8292 cached=19045 cost≈$0.0614 FALLBACK
+[content_gen] FALLBACK USED for marcus-by-goldman-sachs: gemini-3.8-flash — claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] NOTE marcus-by-goldman-sachs: 2 number(s) not traceable to the fact list -> auditor: ['150', '3650']
+[content_gen] claude-opus-5-5 failed -> claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] ok model=gemini-3.8-flash in=20643 out=1762 think=16667 cached=16381 cost≈$0.0735 FALLBACK
+[content_gen] complete(): FALLBACK USED -> gemini-3.8-flash (claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2')
+[content_gen] claim check pass 1: 20 unsupported claim(s), 20 fixed in place
+[content_gen] claude-opus-5-5 failed -> claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] ok model=gemini-3.8-flash in=20307 out=2479 think=17835 cached=16381 cost≈$0.0804 FALLBACK
+[content_gen] complete(): FALLBACK USED -> gemini-3.8-flash (claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2')
+[content_gen] claim check pass 2: 24 unsupported claim(s), 24 fixed in place
+[content_gen] claude-opus-5-5 failed -> claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] ok model=gemini-3.8-flash in=20152 out=1116 think=None cached=16381 cost≈$0.0082 FALLBACK
+[content_gen] complete(): FALLBACK USED -> gemini-3.8-flash (claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2')
+[content_gen] claim check pass 3: 6 unsupported claim(s), 6 deleted
+[content_gen] wrote reports/alternatives-daily/2026-12-09/drafts/marcus-by-goldman-sachs.json (2080 words, 313.4s, model=gemini-3.8-flash FALLBACK, cost≈$0.0614)
+[content_gen] RUN TOTAL caller=alternatives-daily calls=4 in=94,460 out=10,199 think=42,794 cost≈$0.2235

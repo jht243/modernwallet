@@ -1,0 +1,194 @@
+{"url": "https://www.webull.com/pricing", "method": "plain", "status": 200, "chars": 10979, "errors": []}
+Webull Pricing - Clear & Transparent, Confident Trading
+Products
+Trading
+Stocks
+ETFs
+Options
+Crypto
+Futures
+Predict
+Perpetuals New
+Index Options
+OTC
+Investing
+Cash Management -- APY
+Money Market Funds
+Mutual Funds
+Bonds
+Recurring Investing
+Accounts & Services
+Individual Brokerage
+Retirement Accounts (IRAs)
+Webull Advisors
+Premium Membership
+Margin
+Platforms
+Platforms
+Desktop
+Mobile App
+Download the Mobile App
+Intelligence
+Vega
+Agentic AI
+Developers
+Overview New
+Open API
+Third-Party Platforms
+Tools
+paperTrade
+Charts
+Calendar
+Screener
+Heatmap
+Markets
+Quotes Free
+Overview
+Stocks
+ETFs
+Options
+Market Insights
+Data Subscription
+Overview
+Nasdaq TotalView
+Orderflow Chart
+Pricing
+Promotions
+Institution
+Overview
+Explore Institutional
+Clients
+Introducing Brokers
+Hedge Funds
+Proprietary Trading
+Wealth Platforms
+Products
+Broker Portal
+Market Data API
+Trading API
+Connect API
+Broker API
+White-Label Solution
+Embedded Solution
+Developers
+REST API Docs
+FIX Protocol Guide
+WebSocket Streams
+Sample Programs
+Quick Start Guide
+Why Webull
+Company
+About Us
+Careers
+Investor Relations
+Partners
+X
+Nasdaq
+Cboe
+TradingView
+State Street
+CME Group
+More
+Help Center
+Courses
+Webinars
+Blog
+Webtrade Download
+Sign up/Log in
+Webull Fee Schedule
+Webull believes that technology empowers traders to be more profitable, thereby enhancing our clients' economic freedom. Technology also enables us to provide transparent and straightforward prices with 0 commission trades and no deposit minimums.
+We make money the same way every other broker makes money, but with one less revenue line item: commissions. In order to keep the lights on, we optimize the back-end revenue streams that every other broker (traditional or non) utilize to generate revenue. Simply put, these are stock loans, interest on free credit balances, margin interest and payment for order flow. More information on this can be found in our SEC Rule 606 disclosure .
+Open an Account
+Stocks/ETFs
+Crypto
+Options
+Premium
+Futures
+Fixed Income
+Margin
+Other
+Fees Charged By Regulatory Agencies & Exchanges
+Webull does not charge commissions for trading stocks, ETFs and options listed on U.S. exchanges. Webull does charge a $0.50 per contract fee for certain index option trades. Fees are also applied by certain regulatory agencies, some of which are passed from the broker dealer to clients as a pass through transaction. Webull does not profit from these fees.
+Types
+Fees
+Rule
+Charged By
+Regulatory Fee
+$0 * Total Trade Volume
+Sells Only
+Financial Industry Regulatory Authority (FINRA)
+SEC Fee
+$0.0000206 * Total Notional Value
+Sells Only
+Securities and Exchange Commission (SEC)
+Consolidated Audit Trail Fee
+$0.000003 * Total Trade Volume
+Buys & Sells
+Webull. Passthrough fee charged by Webull is then paid to regulator
+Finra Trading Activity Fee: The Trading Activity Fee will be assessed at a rate consistent with Section 1 of Schedule A of FINRA's By-Laws for trading activity. Current rates are: $0 per share for each sale of a covered equity security, with a maximum charge of $0 per trade. The order is exempt from TAF Fee assessment if the trade price of stock and option orders is below the TAF rate threshold. Learn more>
+CAT Regulatory Fees: The CAT Regulatory Fees is a mandatory regulatory fee assessed by the SEC to cover the historical and ongoing costs associated with the development and operation of the CAT system. The fee structure is based on transaction volume and will apply to all trading activities conducted through Webull US.
+Potential Fees for trading OTC securities
+Types
+Fees
+Low-Priced Securities (for transactions in excess of 100,000 shares priced under $1.00/ share)
+$0.0002 per share (maximum 5% charge of principal value)
+F-stocks (foreign settlement)
+Buys: $5.00 per trade
+Sells: $0.05 per trade
+Illiquidity Charge
+Additional fees and interest may be charged for trading activity that triggers an NSCC illiquidity charge, as determined by the NSCC.
+Minimum Overnight Interest Rate: 15%
+Fee: $250
+Consolidated Audit Trail Fee
+$0.00000003 * Total Trade Volume
+Stock Transfer Fees
+Transfer direction
+Fees
+Charged By
+Transfer to Webull
+$0.00
+Please contact the contra Broker for details.
+Apex (Clearing Firm)
+Contra Broker
+Transfer from Webull
+$75 per Outgoing Stock Transfer
+Please contact the contra Broker for details.
+Apex (Clearing Firm)
+Contra Broker
+Other Order Type Fees
+Types
+Fees
+Equity Algo Order Types
+$0.0050 per share
+Direct Routing
+$0.0040 per share (minimum of $0.01 per order)
+Products
+Products
+Stocks ETFs Options Predict Crypto Margin Premium
+Resources
+Resources
+FINRA’s BrokerCheck Customer Relationship Summaries (CRS) Business Continuity Plan
+Connect & Socials
+Connect & Socials
+Contact us
+support@webull.com +1 (888) 828-0618
+Business Inquiries
+partner@webull.com
+Follow us on
+Legal & Privacy
+Legal & Privacy
+Privacy and Security Disclosures Data Disclaimer Your Privacy Choices
+Securities trading is offered to self-directed customers by Webull Financial LLC, a broker dealer registered with the Securities and Exchange Commission (SEC). Webull Financial LLC is a member of the Financial Industry Regulatory Authority ( FINRA ), Securities Investor Protection Corporation ( SIPC ), The New York Stock Exchange ( NYSE ), NASDAQ and Cboe EDGX Exchange, Inc ( CBOE EDGX ).
+Futures and cleared swaps trading is offered by Webull Futures LLC, a CFTC registered Futures Commission Merchant with the Commodity Futures Trading Commission (CFTC) and a Member of the National Futures Association( NFA ). Futures and cleared swaps trading involves substantial risk and is not suitable for all investors. Please read the Risk Disclosure Statement and other relevant Futures Disclosures located at www.webull.com/fcm-disclosures prior to trading futures or cleared swaps products. Futures accounts are not protected by the Securities Investor Protection Corporation (SIPC).
+Advisory accounts and services are provided by Webull Advisors LLC (also known as "Webull Advisors"). Webull Advisors is an Investment Advisor registered with and regulated by the SEC under the Investment Advisors Act of 1940. Registration does not imply a level of skill or training. See additional information on the Disclosures webpage. Trades in your Webull Advisors account are executed by Webull Financial LLC.
+Account Protection: SIPC and Excess SIPC Coverage
+Client securities accounts at Webull Financial LLC are protected by the Securities Investor Protection Corporation ("SIPC") for a maximum coverage of $500,000 (with a cash sublimit of $250,000). In addition, Webull offers clients Excess SIPC coverage based on the clearing arrangement: For securities accounts under the omnibus clearing relationship with Apex, Webull carries an excess SIPC policy with certain underwriters at Lloyd's of London, which extends per account coverage for securities and cash up to an aggregate of $100 million, subject to a maximum limit of $1,900,000 for any one customer’s cash. Securities positions are not subject to any per account sublimit. (ii) For securities accounts that are fully-disclosed to the clearing firm, Apex has purchased an additional insurance policy. The coverage limits provide protection for securities and cash up to an aggregate of $150 million, subject to maximum limits of $37.5 million for any one customer's securities and $900,000 for any one customer's cash.
+For the purpose of determining a Webull Financial LLC covered account, accounts with like names and titles are combined, but accounts with different titles are not (e.g. Individual/John Doe and IRA/John Doe). Futures and other assets held outside the securities account are not covered. SIPC and Excess SIPC Protections do not protect against a loss in the market value of securities.
+SIPC is a non-profit, membership corporation funded by broker-dealers that are members of SIPC. For more information about SIPC and answers to frequently asked questions please refer to the following websites: (i) http://www.SIPC.org (ii) https://www.investor.gov/introduction-investing/general-resources/news-alerts/alerts-bulletins/investor-bulletins/investor-bulletin-sipc-protection-part-1-sipc-basics
+Options trading entails significant risk and is not appropriate for all investors. Option investors can rapidly lose the value of their investment in a short period of time and incur permanent loss by expiration date. Losses can potentially exceed the initial required deposit. You need to complete an options trading application and get approval on eligible accounts. Please read the Characteristics and Risks of Standardized Options before trading options.
+All investments involve risk, and not all risks are suitable for every investor. The value of securities may fluctuate and as a result, clients may lose more than their original investment. The past performance of a security, or financial product does not guarantee future results or returns. Keep in mind that while diversification may help spread risk, it does not assure a profit or protect against loss in a down market. There is always the potential of losing money when you invest in securities or other financial products. Investors should consider their investment objectives and risks carefully before investing.
+Diversification does not eliminate the risk of experiencing investment losses. Margin trading increases risk of loss and includes the possibility of a forced sale if account equity drops below required levels. Margin is not available in all account types. Margin trading privileges are subject to Webull Financial, LLC review and approval. Leverage carries a high level of risk and is not suitable for all investors. Greater leverage creates greater losses in the event of adverse market movements.
+Investors should be aware that system response, execution price, speed, liquidity, market data, and account access times are affected by many factors, including market volatility, size and type of order, market conditions, system performance, and other factors. Market volatility, volume and system availability may delay account access and trade executions.
+Free trading of stocks, ETFs, and options refers to $0 commissions for Webull Financial LLC self-directed individual cash or margin brokerage accounts and IRAs that trade U.S. listed securities via mobile devices, desktop or website products. A $0.50 per contract fee applies for certain index options and a $0.10 per contract fee applies for oversized option orders. Relevant regulatory and exchange fees may apply. Please refer to our Fee Schedule for more details.
+No content on the Webull Financial LLC website shall be considered as a recommendation or solicitation for the purchase or sale of securities, options, or other investment products. All information and data on the website is for reference only and no historical data shall be considered as the basis for judging future trends.
+© 2026 Webull Financial LLC, All rights reserved. Member FINRA / SIPC / NYSE / NASDAQ / CBOE EDGX / NFA

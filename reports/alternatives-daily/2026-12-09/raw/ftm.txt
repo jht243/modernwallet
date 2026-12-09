@@ -1,0 +1,137 @@
+{"url": "https://www.firstrade.com/content/en-us/pricing", "method": "plain", "status": 200, "chars": 7895, "errors": []}
+Pricing - Firstrade
+Trading
+Accounts
+Resources
+Support
+FirstradeGPT BETA
+Languages
+Log In Open Account
+Log In Open Account Open main menu
+Simple Pricing
+Stocks, ETFs, Mutual Funds
+$0
+Per Trade
+Options
+$0
+Per Trade
+Per Contract
+Pricing
+Pricing Margin Rates Special Services Broker Comparison
+Pricing
+Stocks
+Commission
+$0
+ETFs
+Commission
+$0
+Options
+Commission
+$0
+Contract Fee
+$0
+Exercise and Assignment Fees
+$0
+Mutual Funds
+Load Funds
+Free
+No-Load Funds
+Free
+No Transaction Fee (NTF) Funds
+Free
+Fixed Income
+Treasury Bills, Notes & Bonds
+Net Yield Basis
+Municipal Bonds
+Net Yield Basis
+Agency Bonds
+Net Yield Basis
+Zeros & Strips
+Net Yield Basis
+Primary Market CDs
+$30
+Secondary Market CDs
+Net Yield Basis
+Net Yield Basis means Firstrade acts as principal whereby the bonds will be subject to a markup or markdown.
+The Firstrade Difference
+Straightforward pricing
+Mobile Apps
+Comprehensive Research
+How we compare to others
+Need Help?
+Help Center
+Email Us
+Call 1.800.869.8800
+M-F, 8am-6pm EST
+Fees of Broker-Assisted Orders: Stocks/ETFs - $19.95; Options - $19.95+$0.50/contract; Load Funds - No Charge; No-Load Funds - $19.95.
+Please read the Characteristics and Risks of Standardized Options before you apply for option privileges.
+A Short Term Redemption Fee of $19.95 will be applied to redemptions of mutual fund shares held less than 90 days. Broker-Assisted redemptions will incur a charge of $19.95. Redemptions of less than $500 will incur a $19.95 fee, unless the entire value of that fund is less than $500. For mutual funds transferred to Firstrade, the 90 day holding period will begin when the account transfer process is complete.
+Certain regulators impose transaction fees to cover their costs of regulating the brokerage industry. The fees are passed through to customers as part of normal transaction processing. These fees will appear as a line item on your trade confirmation as “FEES” or “TRANS FEE” or “OPTION FEE” depending on your transaction.
+Short Borrow Fee
+Short Borrow Fee may be assessed on any day from the settlement date of the short-sell, up to and including the settlement date of the buy-cover; the rate varies and depends on factors including but not limited to market supply/demand.
+SEC FEE
+Under Section 31 of the Securities Exchange Act of 1934, U.S. national securities exchanges are obligated to pay transaction fees to the SEC based on the volume of securities that are sold on their markets. Exchange rules require their broker-dealer members to pay a share of these fees who, in turn, pass the responsibility of paying the fees to their customers. Only applies to sell transactions and appears on the trade confirmation as: “FEES”. More Information
+As of April 6, 2026, the SEC Fee rate is $0.00002060 or $20.60 per million dollars for eligible sell transactions.
+Options Regulatory Fee (ORF)
+The Options Regulatory Fee (ORF) is assessed by U.S. options exchanges to fund their regulatory programs. Effective July 1, 2026, exchanges assess ORF only on transactions executed on their respective venue. This applies to both buys and sells.
+Apex Clearing assesses the ORF on your options transactions. Effective July 1, 2026, the rate is $0.02 per contract, and it appears on your trade confirmation as "TRAN FEE".
+The Firstrade Difference
+Straightforward pricing
+Mobile Apps
+Comprehensive Research
+How we compare to others
+Need Help?
+Help Center
+Email Us
+Call 1.800.869.8800
+M-F, 8am-6pm EST
+Need Help?
+U.S. Toll Free
+1.800.869.8800
+Outside the US
+1.718.961.6600
+Email Us
+Open Account
+Company
+About
+Pricing
+Awards
+Blog
+Careers
+Affiliates
+Press
+Support
+Resources
+Form Center
+Fund Your Account
+Transfer to Firstrade
+International Accounts
+Tax Center
+Refer a Friend
+Legal
+Terms & Conditions
+FirstradeGPT Terms
+Privacy Policy
+Security Center
+Account Protection
+Accessibility Statement
+Disclosures Center
+Business Continuity
+Order Routing Report
+Languages
+English
+简体
+繁體
+Brokerage Products and Services offered by Firstrade Securities Inc.
+Review Firstrade's brokerage services with FINRA BrokerCheck .
+Online trading has inherent risk due to system response and access times that may vary due to market conditions, system performance, and other factors. Before investing, an investor should understand these, and carefully consider the investment objectives, risks, charges, expenses, as well as reviewing the Self-directed Trading Account Risk Disclosure . Before trading outside of regular market hours, an investor should review Extended Hours Trading Disclosure and be aware of unique risks involved including lower liquidity, heightened volatility, wider spreads and pricing uncertainty. All investments involve risk and losses may exceed the principal invested. Past performance of a security, industry, sector, market, or financial product does not guarantee future results or returns. Firstrade is a discount broker that provides self-directed investors with brokerage services, and does not make recommendations or offer investment, financial, legal or tax advice.
+Options trading involves risk and is not suitable for all investors. Options trading privileges are subject to Firstrade review and approval. Please review the Characteristics and Risks of Standardized Options brochure before you begin trading options.
+ETF trading involves risks. Before investing in an ETF, be sure to carefully consider the fund's objectives, risks, charges, and expenses. Please read the prospectus carefully before investing. Leveraged and Inverse ETFs may not be suitable for long-term investors and may increase exposure to volatility through the use of leverage, short sales of securities, derivatives and other complex investment strategies. ETF Information and Disclosure .
+Investors should consider the investment objectives, risks, and charges and expenses of a mutual fund or ETF carefully before investing. Leveraged and Inverse ETFs may not be suitable for long-term investors and may increase exposure to volatility through the use of leverage, short sales of securities, derivatives and other complex investment strategies. A mutual fund or ETF prospectus contains this and other information and can be obtained by emailing service@firstrade.com .
+Margin trading involves interest charges and risks, including the potential to lose more than deposited or the need to deposit additional collateral in a falling market. Before using margin, customers must determine whether this type of trading strategy is right for them given their specific investment objectives, experience, risk tolerance, and financial situation. For more information please see Margin Disclosure Statement , Margin Agreement , and FINRA Investor Information . These disclosures contain information on our lending policies, interest charges, and the risks associated with margin accounts.
+Online trades are $0 for stocks, ETFs, options and mutual funds. See our Pricing page for detailed pricing of all security types offered at Firstrade. All prices listed are subject to change without notice.
+Fractional share trading offers flexibility but also present unique risks and limitations including restricted transferability between brokers and execution risks and may not be suitable for all investors. As with all investing, market risk applies. Please read the Fractional Share Trading Disclosure to learn more.
+Any specific securities, or types of securities, used as examples are for demonstration purposes only. None of the information provided should be considered a recommendation or solicitation to invest in, or liquidate, a particular security or type of security.
+This is not an offer or solicitation in any jurisdiction where Firstrade is not authorized to conduct securities transaction.
+System response and access times may vary due to market conditions, system performance, and other factors.
+© 2026 Firstrade Securities Inc. All rights reserved. Member FINRA / SIPC .

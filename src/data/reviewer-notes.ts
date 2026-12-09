@@ -580,6 +580,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 9, 2026",
     note: "A secured card is a deposit you cannot touch, so pick the line you can leave untouched for a full year rather than the biggest one offered. Walk away from any card whose annual fee or reporting gaps would cost more than the credit history it builds.",
   },
+  "/alternatives/marcus-by-goldman-sachs/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Savings rates move without notice, so the 0.05-point lead any account shows today can flip after you've paid for the hassle of opening and funding it. If you're under about $25,000, skip a switch unless the new account also cuts a transfer limit or a login you actually fight with.",
+  },
+  "/alternatives/moomoo/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "Margin interest is the cost that creeps up after month one, because a loan you meant to repay in weeks sits on the books at a rate that can change without notice. If you never borrow, skip this comparison and pick on options contract fees and cash yield instead.",
+  },
+  "/alternatives/patriot-software/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "The headline per-worker price looks settled until you add a second state, a mid-year hire in another jurisdiction or an add-on you didn't plan for. If your team files taxes in several states or already lives in another HR tool, walk away from the cheapest single-state number.",
+  },
 
 };
 

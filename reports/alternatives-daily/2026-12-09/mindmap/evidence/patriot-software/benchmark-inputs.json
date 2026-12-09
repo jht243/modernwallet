@@ -1,0 +1,107 @@
+{
+  "mode": "saas-tco",
+  "subject": "Patriot Software",
+  "items": [
+    {
+      "name": "Patriot Software",
+      "planName": "Full Service Payroll",
+      "baseMonthlyUsd": 37,
+      "perSeatMonthlyUsd": 5,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small businesses that want tax filings and deposits included at a published price",
+      "notes": "Full Service Payroll $37 per month plus $5 per worker paid with federal, state and local tax filings and deposits and year-end filings at no additional fee; Basic Payroll $17 per month plus $4 per worker paid; published examples $42 a month for 1 worker, $62 for 5, $87 for 10, $162 for 25 and $287 for 50 on Full Service; each additional state filing $12 per month; Time & Attendance and HR Software $6 per month plus $2 per employee each; current offer of 30 days free plus 50% off for 3 months; Accounting Basic $20 per month and Accounting Premium $30 per month; Bookkeeping Service starting at $100 per month plus a one-time onboarding fee; no setup fees",
+      "limits": "",
+      "sourceUrl": "https://www.patriotsoftware.com/payroll/pricing/",
+      "modeled": true
+    },
+    {
+      "name": "Gusto",
+      "planName": "Simple",
+      "baseMonthlyUsd": 49,
+      "perSeatMonthlyUsd": 6,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small teams that want a full HR and payroll platform with tiers",
+      "notes": "Simple $49 per month plus $6 per person to run payroll in one state with tax filings and payments; Plus $80 per month plus $12 per person with multi-state payroll, time tracking and unlimited next-day pay; Premium $180 per month plus $22 per person with a named advisor; add-ons such as a $5 per payment fee to US-based bank accounts for contractor options and per-state fees",
+      "limits": "",
+      "sourceUrl": "https://gusto.com/product/pricing",
+      "modeled": true
+    },
+    {
+      "name": "OnPay",
+      "planName": "Payroll Essentials",
+      "baseMonthlyUsd": 49,
+      "perSeatMonthlyUsd": 6,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small businesses that want flat-rate payroll with free migration",
+      "notes": "Payroll Essentials $49 base plus $6 per worker per month; pricing starts at $55 per month; HR add-on $15 base plus $2 per worker and Time Tracking $15 base plus $4 per worker on the partner pricing page; one month free; free data migration advertised",
+      "limits": "",
+      "sourceUrl": "https://onpay.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Square Payroll",
+      "planName": "Full-service payroll",
+      "baseMonthlyUsd": 35,
+      "perSeatMonthlyUsd": 6,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "businesses already on Square that want the lowest published base fee",
+      "notes": "Full-service payroll $35 per month plus $6 per person paid per month; contractor-only payroll $6 per month per person paid; unlimited pay runs; no commitment or long-term contracts; annual fee of $3 per mailed W-2 or 1099",
+      "limits": "",
+      "sourceUrl": "https://squareup.com/us/en/payroll/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Paycor",
+      "planName": "Paycor payroll bundles",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "growing employers that want a quoted HR, payroll and time bundle",
+      "notes": "Quote-based; no public price on the pricing page checked December 9, 2026; the page asks for company details to recommend a custom solution",
+      "limits": "",
+      "sourceUrl": "https://www.paycor.com/pricing/",
+      "modeled": false
+    },
+    {
+      "name": "Rippling",
+      "planName": "Payroll and HR platform",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "larger teams that want payroll, benefits and IT in one system",
+      "notes": "Quote-based; no public price; the pricing page offers a custom quote, for example payroll and benefits for 150 employees as one quote",
+      "limits": "",
+      "sourceUrl": "https://www.rippling.com/pricing",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "5 workers paid, one state",
+      "seats": 5,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "10 workers paid, one state",
+      "seats": 10,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "25 workers paid, one state",
+      "seats": 25,
+      "monthlyVolume": 0
+    }
+  ]
+}

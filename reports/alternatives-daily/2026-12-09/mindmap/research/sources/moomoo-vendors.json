@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-09T00:00:00Z",
+  "subject": "Moomoo",
+  "officialUrl": "https://www.moomoo.com/us",
+  "vendors": [
+    {
+      "name": "Moomoo",
+      "planName": "Moomoo Financial Inc. brokerage",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.005666666666666667,
+      "bestFit": "active traders who want $0 commissions, $0 equity options contract fees and a low published margin rate",
+      "notes": "$0 commission on US stocks and ETFs; $0 equity options contract fee; index option contract fee $0.50 per contract; platform fee $0 during promotion; 6.8% margin rate, subject to change without notice; regulatory, exchange, ADR custodian ($0.01 to $0.05 per share) and Options Regulatory Fees pass through; cash sweep base rate 3.6% APY as of 09/18/2026 for new accounts and 0.03% otherwise, with a promotional 8.1% APY (a 4.5% booster for 2 months on up to $20,000) for new users; Level 2 data free with a 30-day average account value of $100 or more; margin interest at 6.8% is $28.33 a month on $5,000, $56.67 on $10,000 and $113.33 on $20,000",
+      "limits": "",
+      "sourceUrl": "https://www.moomoo.com/us",
+      "modeled": true
+    },
+    {
+      "name": "Fidelity",
+      "planName": "Fidelity brokerage",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.0100625,
+      "bestFit": "investors who want no account minimum and a full-service firm",
+      "notes": "$0 commissions for online US stock, ETF and option trades; options contract fees apply; no minimums to open an account; margin rate on a debit balance of $0 to $24,999 is base plus 1.250%, an effective 12.075% with a base rate of 10.825% effective since September 18, 2026; $25,000 to $49,999 is 11.575%, $50,000 to $99,999 is 10.625%, $100,000 to $249,999 is 10.575% and $250,000 to $499,999 is 10.325%; bonds secondary issues $1.00 per bond; margin interest at 12.075% is $50.31 a month on $5,000, $100.62 on $10,000 and $201.25 on $20,000",
+      "limits": "",
+      "sourceUrl": "https://www.fidelity.com/trading/commissions-margin-rates",
+      "modeled": true
+    },
+    {
+      "name": "Charles Schwab",
+      "planName": "Schwab online trading",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors who want one firm for trading, banking and research",
+      "notes": "$0 online stock and ETF commissions; $0 base commission plus $0.65 per options contract online; $0.65 per contract plus a $25 service charge for broker-assisted options; no account or trade minimums; the margin rate is not shown in the page text checked December 9, 2026, so margin cost is not modeled",
+      "limits": "",
+      "sourceUrl": "https://www.schwab.com/pricing",
+      "modeled": false
+    },
+    {
+      "name": "Webull",
+      "planName": "Webull brokerage",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "traders who want $0 commissions on stocks, ETFs and options",
+      "notes": "No commissions on stocks, ETFs and options listed on US exchanges; $0.50 per contract fee on certain index options; regulatory pass-through fees apply; the margin rate is not shown in the page text checked December 9, 2026, so margin cost is not modeled",
+      "limits": "",
+      "sourceUrl": "https://www.webull.com/pricing",
+      "modeled": false
+    },
+    {
+      "name": "Interactive Brokers",
+      "planName": "IBKR Lite and IBKR Pro",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "active and international traders who borrow often",
+      "notes": "$0 commissions on US stocks and ETFs with IBKR Lite; margin loans start at 4.38% and cash earns up to 3.38% on uninvested balances as published; Pro offers Fixed and Tiered commissions; the margin rate for smaller balances is not shown in the page text, so cost is not modeled",
+      "limits": "",
+      "sourceUrl": "https://www.interactivebrokers.com/en/pricing/commissions-stocks.php",
+      "modeled": false
+    },
+    {
+      "name": "Firstrade",
+      "planName": "Online trading",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "self-directed traders who want $0 contract fees and overnight trading",
+      "notes": "$0 commission and $0 contract fees on online stocks, ETFs and options; no minimums and no inactivity fees; broker-assisted orders $19.95; SIPC coverage up to $500,000 plus an additional policy up to $37.5 million; the margin rate is not shown in the page text checked December 9, 2026, so margin cost is not modeled",
+      "limits": "",
+      "sourceUrl": "https://www.firstrade.com/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$5,000 on margin for a year",
+      "seats": 1,
+      "monthlyVolume": 5000
+    },
+    {
+      "name": "$10,000 on margin for a year",
+      "seats": 1,
+      "monthlyVolume": 10000
+    },
+    {
+      "name": "$20,000 on margin for a year",
+      "seats": 1,
+      "monthlyVolume": 20000
+    }
+  ],
+  "notes": []
+}

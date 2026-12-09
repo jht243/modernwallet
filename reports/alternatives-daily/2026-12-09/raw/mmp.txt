@@ -1,0 +1,340 @@
+{"url": "https://www.moomoo.com/us/pricing", "method": "plain", "status": 200, "chars": 13255, "errors": []}
+Commission-free and Transparent Pricing - Moomoo
+Products
+Securities
+US Stocks
+Fractional Shares
+IPO
+ETFs
+Derivatives & Cryptos
+Crypto
+Options
+Prediction Markets
+Event Contracts
+Cash Management
+Cash Sweep
+Agentic Trading
+API Skills
+Features
+Paper Trade
+Charts
+Stock Analysis
+Level 2 Data
+Moomoo Desktop
+Moomoo Engine
+Overall Membership
+Options Engine
+Fundamental Engine
+Technical Engine
+Market Analysis
+Real-time Quotes
+Stock Market
+Options Market
+Futures Market
+ETF Market
+Forex Market
+Technical Tools
+Stock Screener
+Heat Map
+Earnings Calendar
+Institutional Tracker
+Trading News
+Headlines
+Latest News
+Financial Calendar
+Trending Topics
+Video Analysis
+Promotions
+Welcome Bonus
+Referral Promotion
+Transfer Bonus
+Pricing
+Pricing
+Crypto Pricing
+Margin Rate
+Resources
+Strategies and Insights
+Blogs
+Moomoo Guide
+Moomoo Tutorials
+Moomoo Lessons
+Investment Courses
+Moomoo Community
+Feed
+Discussions
+Support
+About Us
+About moomoo
+Moomoo Highlights
+Influencer Program
+Investor Relations
+You will leave moomoo.com and for FUTU holdings Ltd. website.
+More
+Support
+About Us
+About moomoo
+Moomoo Highlights
+Influencer Program
+Investor Relations
+You will leave moomoo.com and for FUTU holdings Ltd. website.
+English
+中文繁體
+中文简体
+Download
+Mobile
+Need Help?
+moomoo Desktop
+The next-gen workspace
+Download now
+Click to view more download content
+Sign up/Log in
+English
+Back
+Products
+Securities
+US Stocks
+Fractional Shares
+IPO
+ETFs
+Derivatives & Cryptos
+Crypto
+Options
+Prediction Markets
+Event Contracts
+Cash Management
+Cash Sweep
+Agentic Trading
+API Skills
+Features
+Paper Trade
+Charts
+Stock Analysis
+Level 2 Data
+Moomoo Desktop
+Moomoo Engine
+Overall Membership
+Options Engine
+Fundamental Engine
+Technical Engine
+Market Analysis
+Real-time Quotes
+Stock Market
+Options Market
+Futures Market
+ETF Market
+Forex Market
+Technical Tools
+Heat Map
+Earnings Calendar
+Institutional Tracker
+Trading News
+Headlines
+Latest News
+Financial Calendar
+Trending Topics
+Video Analysis
+Promotions
+Welcome Bonus
+Referral Promotion
+Transfer Bonus
+Pricing
+Pricing
+Crypto Pricing
+Margin Rate
+Resources
+Strategies and Insights
+Blogs
+Moomoo Guide
+Moomoo Tutorials
+Moomoo Lessons
+Investment Courses
+Moomoo Community
+Feed
+Discussions
+Support
+About Us
+About moomoo
+Moomoo Highlights
+Influencer Program
+Investor Relations
+You will leave moomoo.com and for FUTU holdings Ltd. website.
+English
+中文繁體
+中文简体
+Dark
+Light
+Download
+Open Account
+Need Help?
+Log in to access Online Inquiry
+Back to the Top
+Lower fees, more potential
+No matter if you're a short-term trader or a long-term investor, you can find a better solution on moomoo.
+Disclosures
+Regulatory fees, exchange fees, and index option contract fees may apply. Fees are subject to change.
+Competitive Rates
+*Options trading is risky and not appropriate for all investors. Read Options Disclosure Document before trading.
+1. $0 commission trading is available only to U.S. residents trading in the U.S. markets through Moomoo Financial Inc. Other fees may apply.
+2. For details about exchange proprietary fees, click here .
+3. OTC stocks carry greater than normal risks, including lack of transparency, greater probability of loss, and lower liquidity. It is not appropriate for all investors.
+4. Competitors' margin rates obtained from their websites as of 02/07/25. The brokers in the list may have different margin rates for different debit balance tiers.
+5. Margin trading entails greater risk and is not suitable for all investors. The Margin Rate is subject to change without notice.
+Disclosure
+Transparent Fees For All Trading Categories
+US Investment
+Margin Rate
+Market Data
+Other Service Fees
+Notes:
+1. ADRs (American Depository Receipts) represent ownership of non-U.S. company shares which can be traded in U.S. markets. Investors with ADR settled positions will be charged ADR Fees by DTC (Depository Trust Company), commonly at $0.01-$0.05 per share every financial year. DTC (Depository Trust Company) has started charging ADR Fees from broker-dealers and clearing firms since 2008, which in turn pass the fees to the investors.
+2. Stocks include individual stocks, OTC stocks, preferred stocks, etc.
+3.$0 Platform fee is available to U.S. residents trading U.S. investments through Moomoo Financial Inc.
+Type
+Fees
+Charged by
+Commission
+$0
+Moomoo Financial Inc.
+Platform Fees
+$0 (During Promotion)
+Moomoo Financial Inc.
+ADR Custodian Fee
+$0.01~0.05/Share
+DTC
+SEC Fee
+$0.0000206 * transaction amount, min $0.01/trade
+The U.S. Securities and Exchange
+Commission (SEC)
+Trading Activity Fee (TAF)
+$0
+FINRA
+Consolidated Audit
+Trail Fees (CAT)
+NMS Stocks：$0.000003/Share
+OTC Stocks：$0.00000003/Share
+FINRA
+Learn more
+Notes:
+1. The Options Regulatory Fee ('ORF') is a fee assessed by exchanges on their members. The ORF fees are typically passed-through by members to their customers. ORF is collected by The Options Clearing Corp ("The OCC") on behalf of the U.S. options Exchanges. The stated purpose of the fee is to recover a portion of the costs related to the supervision and regulation of the options markets. These activities include routine surveillance, investigations, as well as policy, rule making, interpretive and enforcement activities. The applicable fee rate may result in a discrepancy with the fee charged by the upstream brokers or the relevant exchanges, and any excess fee will be retained while deficiency will not be charged to clients.
+2. The OCC fees are fees charged by the OCC to its members. Like the ORF, these fees are passed through from the clearing broker to Moomoo Financial Inc.'s clients.
+3. ORF Fee varies by options exchange. Moomoo Financial Inc. will pass through to its customers the blended rate charged by its clearing broker. The clearing broker may periodically adjust the such blended rate. The rate that you are charged will be shown on your trade confirmations. $0 Platform fee is available to U.S. residents trading U.S. investments through Moomoo Financial Inc.
+Type
+Fees
+Charged by
+Commission
+$0
+Moomoo Financial Inc.
+Contract Fees
+$0
+Moomoo Financial Inc.
+OCC Fees
+$0.025 / Contract
+Options Clearing Corp (OCC)
+Trading Activity Fee (TAF)
+$0.00 per contract
+Financial Industry Regulatory Authority (FINRA)
+Options Regulatory Fee (ORF)
+$0.0122/ Contract
+U.S. clearing, settlement, and other
+institutions
+Platform Fees
+$0
+Moomoo Financial Inc.
+SEC Fee
+$0.0000206 * transaction amount, min $0.01/trade
+The U.S. Securities and Exchange
+Commission (SEC)
+Consolidated Audit Trail Fees
+(CAT)
+FINRA
+$0.0003/Contract
+Learn more
+Notes:
+1. The Options Regulatory Fee ('ORF') is a fee assessed by exchanges on their members. The ORF fees are typically passed-through by members to their customers. ORF is collected by The Options Clearing Corp ("The OCC") on behalf of the U.S. options Exchanges. The stated purpose of the fee is to recover a portion of the costs related to the supervision and regulation of the options markets. These activities include routine surveillance, investigations, as well as policy, rule making, interpretive and enforcement activities. The applicable fee rate may result in a discrepancy with the fee charged by the upstream brokers or the relevant exchanges, and any excess fee will be retained while deficiency will not be charged to clients.
+2. The OCC fees are fees charged by the OCC to its members. Like the ORF, these fees are passed through from the clearing broker to Moomoo Financial Inc's clients.
+3. For details about exchange proprietary fees, click here .
+4. Clients will be charged the Exchange Proprietary Index Option Fees associated with the Proprietary Index Options products provided by the Chicago Board Options Exchange (CBOE), which are subject to change without notice. A copy of the CBOE Options Exchange Fee Schedule can be found on www.cboe.com . From time to time, Moomoo Financial Inc. may run promotions that waive the Exchange Proprietary Index Option Fees. $0 Platform fee is available to U.S. residents trading U.S. investments through Moomoo Financial Inc.
+Type
+Fees
+Charged by
+Commission
+$0
+Moomoo Financial Inc.
+Contract Fees
+$0.5/contract
+Moomoo Financial Inc.
+OCC Fees
+$0.025 / Contract
+Options Clearing Corp (OCC)
+Trading Activity Fee (TAF)
+$0.00 per contract
+Financial Industry Regulatory Authority (FINRA)
+Options Regulatory Fee (ORF)
+$0.0122 / Contract
+U.S. clearing, settlement, and other
+institutions
+Exchange Proprietary Fees
+Varies
+Exchanges
+Platform Fees
+$0
+Moomoo Financial Inc.
+SEC Fee
+$0.0000206 * transaction amount, min $0.01/trade
+The U.S. Securities and Exchange
+Commission (SEC)
+Consolidated Audit Trail Fees
+(CAT)
+$0.0003/Contract
+FINRA
+Learn more
+Notes:
+U.S. residents trading in U.S. securities may trade commission-free using the moomoo app through Moomoo Financial Inc. The above charges are applicable to U.S. residents. If you would like to know the fees for Non-U.S. resident, click here .
+Investment products and services are offered through Moomoo Financial Inc., Member SIPC. /FINRA.
+For further information about Moomoo Financial Inc., please visit Financial Industry Regulatory Authority (FINRA)’s BrokerCheck .
+Options trading entails significant risk and is not appropriate for all customers. It is important that investors read Characteristics and Risks of Standardized Options before engaging in any options trading strategies. Options transactions are often complex and may involve the potential of losing the entire investment in a relatively short period of time. Certain complex options strategies carry additional risk, including the potential for losses that may exceed the original investment amount. Supporting documentation for any claims, if applicable, will be furnished upon request.
+$0 commission trading is available only to U.S. residents trading in the U.S. markets through Moomoo Financial Inc. Other fees may apply. For more info, visit moomoo.com/us/pricing
+Investing involves risk and the potential to lose principal. Electronic trading also involves risks. The responsiveness of the trading system may vary due to market conditions, system performance, and other factors. Account access and trade execution may be affected by factors such as market volatility.
+Investment products are not insured by the FDIC, not a deposit, and may decline in value.
+T he services and products offered on the website are subject to applicable laws and regulations, as well as relevant service terms and policies. The services and products are not available to all customers or in all geographic areas or in any jurisdiction where it is unlawful for us to offer such services and products.
+Company Address：Moomoo Financial Inc. and Moomoo Technologies Inc, 185 Hudson St Ste. 2600, Jersey City, NJ 07302
+Moomoo Technologies Inc. Privacy Policy | Terms of Use | Your Privacy Choices √/×
+Copyright © 2026 Moomoo Financial Inc. All Rights Reserved.
+Customer Service
++1 888 721 0610
+Mon-Fri, 8:30 AM - 4:30 PM ET
+Online Inquiry
+24/7
+cs@us.moomoo.com
+Form CRS
+About moomoo
+About moomoo
+Contact Us
+Influencer Program
+Investor Relations
+Newsroom
+moomoo views
+ESG
+Terms & Conditions
+Terms of Use
+Privacy Policy
+Privacy Notice
+Customer Agreement
+Terms and Agreements
+Accessibility Statement
+Licensed Entities*
+Your Privacy Choices
+Careers / Contact:
+Apply Now hr@us.moomoo.com
+Follow us on
+Copyright © 2026 Moomoo Financial Inc. All Rights Reserved.
+Investment products and services are offered through Moomoo Financial Inc., Member SIPC ./FINRA.
+For further information about Moomoo Financial Inc., please visit Financial Industry Regulatory Authority (FINRA)’s BrokerCheck .
+Options trading entails significant risk and is not appropriate for all customers. It is important that investors read Characteristics and Risks of Standardized Options before engaging in any options trading strategies. Options transactions are often complex and may involve the potential of losing the entire investment in a relatively short period of time. Certain complex options strategies carry additional risk, including the potential for losses that may exceed the original investment amount. Supporting documentation for any claims, if applicable, will be furnished upon request.
+$0 commission trading is available only to U.S. residents trading in the U.S. markets through Moomoo Financial Inc. Other fees may apply. For more info, visit moomoo.com/us/pricing
+Investing involves risk and the potential to lose principal. Electronic trading also involves risks. The responsiveness of the trading system may vary due to market conditions, system performance, and other factors. Account access and trade execution may be affected by factors such as market volatility.
+Investment products are not insured by the FDIC, not a deposit, and may decline in value.
+The services and products offered on the website are subject to applicable laws and regulations, as well as relevant service terms and policies. The services and products are not available to all customers or in all geographic areas or in any jurisdiction where it is unlawful for us to offer such services and products.
+Company Address：Moomoo Financial Inc. and Moomoo Technologies Inc, 185 Hudson St Ste. 2600, Jersey City, NJ 07302
+Moomoo Technologies Inc. Privacy Policy | Terms of Use | Your Privacy Choices
+Copyright © 2026 Moomoo Financial Inc. All Rights Reserved.

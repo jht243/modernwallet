@@ -1,0 +1,17 @@
+[content_gen] writer scope: dropped ≈658 tokens from the system prompt (Step 4 — read it back before hand-off, SCOPE, INTRO HUMANIZE carve-out paragraph); ≈19,879 sent
+[content_gen] claude-opus-5-5 failed -> claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] cache created cachedContents/4tn19m7vavsowshw9p3okvxc7cecvgqiolmdut79 (≈19,879 tok system prompt, ttl 3600s) — later pages in this run bill it at 10%
+[content_gen] ok model=gemini-3.8-flash in=32067 out=4412 think=1336 cached=19045 cost≈$0.0327 FALLBACK
+[content_gen] FALLBACK USED for moomoo: gemini-3.8-flash — claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] NOTE moomoo: 4 number(s) not traceable to the fact list -> auditor: ['242.04', '32.5', '390', '600']
+[content_gen] claude-opus-5-5 failed -> claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] ok model=gemini-3.8-flash in=18942 out=1418 think=1284 cached=15090 cost≈$0.0142 FALLBACK
+[content_gen] complete(): FALLBACK USED -> gemini-3.8-flash (claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2')
+[content_gen] claim check pass 1: 11 unsupported claim(s), 11 fixed in place
+[content_gen] claude-opus-5-5 failed -> claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'
+[content_gen] ok model=gemini-3.8-flash in=18767 out=2497 think=None cached=15090 cost≈$0.0133 FALLBACK
+[content_gen] complete(): FALLBACK USED -> gemini-3.8-flash (claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) — dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2')
+[content_gen] claim check pass 2: 26 finding(s) on 50 units — over-flagged, nothing deleted; listed for the auditor
+[content_gen] NOTE moomoo: 3 number(s) not traceable to the fact list -> auditor: ['242.04', '32.5', '390']
+[content_gen] wrote reports/alternatives-daily/2026-12-09/drafts/moomoo.json (2091 words, 69.0s, model=gemini-3.8-flash FALLBACK, cost≈$0.0327)
+[content_gen] RUN TOTAL caller=alternatives-daily calls=3 in=69,776 out=8,327 think=2,620 cost≈$0.0602

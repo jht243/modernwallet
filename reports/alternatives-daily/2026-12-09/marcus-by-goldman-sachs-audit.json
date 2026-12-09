@@ -1,0 +1,27 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Across the over 50 small business founders and operators we have worked with, the recurring savings question is cash-flow timing, not a 0.05-point rate gap.",
+   "problem": "Experience-truth gate: the claim is not traced to the verified packet. mindmap/evidence/marcus-by-goldman-sachs/evidence.json has caseUses empty and basis 'modeled'. The 'cash-flow timing' pattern is an invented qualitative finding, and it sits on a savings-rate page.",
+   "fix": "Delete the whole sentence from chooseSection.body. Keep the following sentence with the calculator link, since that link is the required Signal 5.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Barclays ... Up to 3.65% tiered APY as of 12/9/2026 (alternatives section: 'The account has no monthly fees and no minimum balance to open')",
+   "problem": "Facts match barclays page; noted only because the subject's rate table omits Barclays, so the 3.65% maximum may be read as comparable to Marcus's flat 3.50%.",
+   "fix": "Optional: in the table row, add 'rate depends on balance tier'. Not required.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F3",
+   "quote": "Capital One fits savers who already use Capital One accounts and want to open at a branch or cafe",
+   "problem": "Minor: the page text supports Capital One Cafe and locations, but 'branch' is not stated. The same sentence also reads as a fit recommendation rather than a listing.",
+   "fix": "Change 'branch or cafe' to 'Capital One location or Cafe'.",
+   "hard_blocker": false
+  }
+ ]
+}

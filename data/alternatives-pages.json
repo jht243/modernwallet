@@ -517,6 +517,30 @@
       "officialHosts": [
         "lili.co"
       ]
+    },
+    {
+      "route": "/alternatives/marcus-by-goldman-sachs/",
+      "vendorHost": "marcus.com",
+      "officialHosts": [
+        "www.marcus.com",
+        "marcus.com"
+      ]
+    },
+    {
+      "route": "/alternatives/moomoo/",
+      "vendorHost": "moomoo.com",
+      "officialHosts": [
+        "www.moomoo.com",
+        "moomoo.com"
+      ]
+    },
+    {
+      "route": "/alternatives/patriot-software/",
+      "vendorHost": "patriotsoftware.com",
+      "officialHosts": [
+        "www.patriotsoftware.com",
+        "patriotsoftware.com"
+      ]
     }
   ]
 }

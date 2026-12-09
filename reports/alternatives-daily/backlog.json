@@ -10008,10 +10008,72 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-09T16:38:45+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.marcus.com/us/en/savings/high-yield-savings)"
+        },
+        {
+          "at": "2026-12-09T16:38:58+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-09"
+        },
+        {
+          "at": "2026-12-09T16:57:37+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-09T17:02:17+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-09T16:57:37+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-09T16:38:45+00:00",
+        "checkedUrl": "https://www.marcus.com/us/en/savings/high-yield-savings",
+        "chars": 49016
+      },
+      "claimedOn": "2026-12-09",
+      "attempts": 1,
+      "lastNextAt": "2026-12-09T16:38:58+00:00",
+      "writer": "content_gen",
+      "slug": "marcus-by-goldman-sachs",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Across the over 50 small business founders and operators we have worked with, the recurring savings question is cash-flow timing, not a 0.05-point rate gap.",
+            "problem": "Experience-truth gate: the claim is not traced to the verified packet. mindmap/evidence/marcus-by-goldman-sachs/evidence.json has caseUses empty and basis 'modeled'. The 'cash-flow timing' pattern is an invented qualitative finding, and it sits on a savings-rate page.",
+            "fix": "Delete the whole sentence from chooseSection.body. Keep the following sentence with the calculator link, since that link is the required Signal 5.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Barclays ... Up to 3.65% tiered APY as of 12/9/2026 (alternatives section: 'The account has no monthly fees and no minimum balance to open')",
+            "problem": "Facts match barclays page; noted only because the subject's rate table omits Barclays, so the 3.65% maximum may be read as comparable to Marcus's flat 3.50%.",
+            "fix": "Optional: in the table row, add 'rate depends on balance tier'. Not required.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F3",
+            "quote": "Capital One fits savers who already use Capital One accounts and want to open at a branch or cafe",
+            "problem": "Minor: the page text supports Capital One Cafe and locations, but 'branch' is not stated. The same sentence also reads as a fit recommendation rather than a listing.",
+            "fix": "Change 'branch or cafe' to 'Capital One location or Cafe'.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-09T17:02:17+00:00"
+      }
     },
     {
       "vendor": "Axos Bank",
@@ -10479,10 +10541,79 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-09T16:38:45+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.moomoo.com/us)"
+        },
+        {
+          "at": "2026-12-09T16:38:58+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-09"
+        },
+        {
+          "at": "2026-12-09T16:57:37+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-09T17:02:17+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-09T16:57:37+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-09T16:38:45+00:00",
+        "checkedUrl": "https://www.moomoo.com/us",
+        "chars": 219172
+      },
+      "claimedOn": "2026-12-09",
+      "attempts": 1,
+      "lastNextAt": "2026-12-09T16:38:58+00:00",
+      "writer": "content_gen",
+      "slug": "moomoo",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "$0 online stock, ETF and options commissions; options contract fees apply; 12.075% margin rate on a $0 to $24,999 debit balance; no account minimum",
+            "problem": "Fidelity's own page (commissions-margin-rates) states online options trades are '$0, Option contract fees apply' and a $0.65 per contract fee. The page omits the number in the Fidelity row. The alternatives section, FAQ ('Fidelity says options contract fees apply') and verdict ('accept $0.65 or other per-contract options fees') also leave it out or only imply it. This is the No-deferral-in-data-cell hard fail, and it hides the one Fidelity fact that matters for options traders compared with Moomoo's $0.",
+            "fix": "Row: '$0 online stock and ETF commissions; $0 online options commission plus $0.65 per options contract; 12.075% margin rate on a $0 to $24,999 debit balance; no account minimum'. In the Fidelity section, add 'Online options trades carry a $0.65 per contract fee' and the 50 contracts a month = $32.50 a month, $390.00 a year comparison (the same as Schwab). In the FAQ 'Which brokerages offer $0 contract fees', change to 'Fidelity and Schwab each charge $0.65 per contract online'. In the verdict, name Fidelity's $0.65 explicitly. In the STILL section, name Fidelity alongside Schwab for contract fees.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "$339.96 in annual margin interest at Moomoo's 6.8% rate compared to $603.72 at Fidelity's 12.075% ... $680.04 ... $1,207.44 ... $1,359.96",
+            "problem": "Annual figures are twelve times the rounded monthly cost, not rate times balance. At 6.8% a $5,000 balance costs $340.00 a year, and $10,000 costs $680.00, $20,000 costs $1,360.00. At 12.075%, $5,000 costs $603.75 and $10,000 costs $1,207.50. The page's variances ($263.76, $527.40, $1,055.04) and the $242.04 IBKR gap (should be $242.00) are off by cents for the same reason.",
+            "fix": "Recompute annual values as balance x rate: $340.00 / $603.75 (gap $263.75); $680.00 / $1,207.50 (gap $527.50); $1,360.00 / $2,415.00 (gap $1,055.00). Update the STILL paragraph ($1,207.50 vs $680.00) and the IBKR gap ($242.00). Monthly values can stay, adding 'about' where Fidelity is $100.63 (100.625).",
+            "hard_blocker": false
+          },
+          {
+            "id": "F3",
+            "quote": "Moomoo publishes a flat 6.8% margin rate",
+            "problem": "The Moomoo page shows '6.8% margin rate' only. 'Flat' (no tiers) is not stated by the source. The page's own comparison treats Fidelity's rate as tiered, so the implication matters.",
+            "fix": "Change to 'Moomoo lists a 6.8% margin rate on its page'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F4",
+            "quote": "Broker-assisted orders cost $19.95, and options broker-assisted orders cost $19.95 plus $0.50 per contract.",
+            "problem": "Firstrade's cited homepage does not show this. It comes from raw/ftm.txt, a different Firstrade fee page. The fact is correct there, but is attributed to the sources.json URL.",
+            "fix": "Add the fee page URL to moomoo-sources.json, or delete the sentence. Facts are accurate.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-09T17:02:17+00:00"
+      }
     },
     {
       "vendor": "Taptap Send",
@@ -10890,10 +11021,72 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-09T16:38:45+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.patriotsoftware.com/payroll/pricing/)"
+        },
+        {
+          "at": "2026-12-09T16:38:58+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-09"
+        },
+        {
+          "at": "2026-12-09T16:57:37+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-09T17:02:17+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-09T16:57:37+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-09T16:38:45+00:00",
+        "checkedUrl": "https://www.patriotsoftware.com/payroll/pricing/",
+        "chars": 20934
+      },
+      "claimedOn": "2026-12-09",
+      "attempts": 1,
+      "lastNextAt": "2026-12-09T16:38:58+00:00",
+      "writer": "content_gen",
+      "slug": "patriot-software",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Patriot Software fits small businesses that pay workers in one state ... (stillBetterFit paragraphs 1-2) through ... Paycor and Rippling are Quote-based; no public price, so they cannot be priced from their pages.",
+            "problem": "Sentence-rhythm gate: sentences 61-71 of the body (the stillBetterFit paragraphs and the verdict) are 11 consecutive sentences in the long band (15+ words), lengths 19, 32, 17, 30, 35, 17, 17, 17, 41, 23, 16. The limit is 10. Three more in a row sit within 3 words of each other (17, 17, 17).",
+            "fix": "Vary real sentences in stillBetterFit and verdict. For example, turn 'Patriot Basic Payroll offers an entry point at $17 per month base plus $4 per worker paid.' into 'Basic costs $17 a month plus $4 per worker.' and 'Patriot's current offer is 30 days free plus 50% off for 3 months, with no setup fees.' into 'The current offer is 30 days free, then 50% off for 3 months.' Make one verdict sentence short (8 words or fewer). Do not pad.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Readers can also see [Gusto alternatives](/alternatives/gusto/) for another flat per-person plan.",
+            "problem": "The OnPay section links the Gusto alternatives page, which is not an OnPay page, and the Gusto section already links it. It reads as a mislink, and the related-links list lacks an OnPay page.",
+            "fix": "Delete the sentence, or point it to an existing OnPay alternatives page if one exists.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F3",
+            "quote": "Rippling requires a custom quote, which is Quote-based; no public price.",
+            "problem": "Awkward wording, with the pricing label inserted mid-sentence as if it were a clause.",
+            "fix": "Write 'Rippling shows no public price and asks for a quote.'",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-09T17:02:17+00:00"
+      }
     }
   ]
 }

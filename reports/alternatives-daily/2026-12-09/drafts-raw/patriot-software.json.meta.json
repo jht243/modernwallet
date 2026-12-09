@@ -1,0 +1,253 @@
+{
+ "slug": "patriot-software",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2606,
+ "floor": 1500,
+ "input_tokens": 28713,
+ "output_tokens": 5196,
+ "thinking_tokens": null,
+ "cached_tokens": 16928,
+ "est_cost_usd": 0.0296,
+ "guards": {
+  "repairs": [
+   "removed 4 off-list link(s), kept the text"
+  ],
+  "flags": [
+   "auditor: verify the sentences that cited ['https://gusto.com/product/pricing', 'https://onpay.com/pricing', 'https://squareup.com/us/en/payroll/pricing'] are still supported",
+   "claim check: 1 claim(s) still unsupported after 2 pass(es) \u2014 auditor must cut or source: 'Included on Square Payroll, Gusto Simple, and OnPay Payroll Essentials'"
+  ],
+  "disallowed_urls_removed": [
+   "https://gusto.com/product/pricing",
+   "https://onpay.com/pricing",
+   "https://squareup.com/us/en/payroll/pricing",
+   "https://www.paycor.com/pricing/"
+  ],
+  "words": 2606,
+  "numbers_not_in_facts": [
+   "111",
+   "135",
+   "24",
+   "41",
+   "48"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    25,
+    0
+   ],
+   "applied": [
+    {
+     "id": "introText",
+     "quote": " At ModernWallet, we review payroll cost structures so small employers can match their team size and state filing footprints to the right pricing model without overpaying for unused software features.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Site self-description does not license this specific operational review claim."
+    },
+    {
+     "id": "introText",
+     "quote": "Employers shopping for a payroll platform frequently hit unexpected line-item fees for end-of-year tax filings, additional state tax registrations, or time-tracking add-ons.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Source does not state what payroll platform shoppers frequently encounter."
+    },
+    {
+     "id": "introText",
+     "quote": " Patriot Software delivers low sticker prices for single-state employers, but growing teams with workers across multiple jurisdictions or those needing bundled human resources software often find better total value in platforms with all-inclusive pricing tiers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Source does not state what growing teams find better total value in."
+    },
+    {
+     "id": "comparisonTable.rows[3].b",
+     "quote": "Square: Included | Gusto: Included in Plus ($80/mo) | OnPay: Included",
+     "replacement": "Square: Not published | Gusto: Included in Plus ($80/mo) | OnPay: Not published",
+     "type": "unsupported",
+     "why": "Source does not state multi-state filing fees are included for Square or OnPay."
+    },
+    {
+     "id": "comparisonTable.rows[4].b",
+     "quote": "Square: Native integrations | Gusto: Included in Plus | OnPay: $15 base + $4/worker",
+     "replacement": "Square: Not published | Gusto: Included in Plus | OnPay: $15 base + $4/worker",
+     "type": "unsupported",
+     "why": "Source does not state native integrations for Square Payroll time and attendance."
+    },
+    {
+     "id": "comparisonTable.rows[5].b",
+     "quote": "Square: Limited | Gusto: Tiers / Add-ons | OnPay: $15 base + $2/worker",
+     "replacement": "Square: Not published | Gusto: Tiers / Add-ons | OnPay: $15 base + $2/worker",
+     "type": "unsupported",
+     "why": "Source does not describe Square HR software capabilities as limited."
+    },
+    {
+     "id": "comparisonTable.rows[6].b",
+     "quote": "OnPay: One month free | Square: Pay-as-you-go | Gusto: Varies by promotion",
+     "replacement": "OnPay: One month free | Square: Not published | Gusto: Not published",
+     "type": "unsupported",
+     "why": "Source does not state promotions for Square or Gusto."
+    },
+    {
+     "id": "verdict",
+     "quote": "However, once your business operates in multiple states or requires built-in time tracking, Gusto Plus or OnPay quickly offsets Patriot's price advantage by eliminating per-state filing surcharges.",
+     "replacement": "However, once your business operates in multiple states or requires built-in time tracking, Gusto Plus quickly offsets Patriot's price advantage by eliminating per-state filing surcharges.",
+     "type": "unsupported",
+     "why": "Source does not state OnPay eliminates per-state filing surcharges."
+    },
+    {
+     "id": "disclaimerText",
+     "quote": " Verify current pricing directly with each payroll provider before executing contracts.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to verify with external providers without a markdown link."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "In contrast, OnPay includes all 50 states in its $49 base fee, and Gusto Plus ($80 a month base plus $12 per person) bundles full multi-state payroll, time tracking, and next-day direct deposit.",
+     "replacement": "In contrast, Gusto Plus ($80 a month base plus $12 per person) bundles full multi-state payroll, time tracking, and next-day direct deposit.",
+     "type": "unsupported",
+     "why": "Source does not state OnPay includes all 50 states in its base fee."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "However, Gusto wins decisively for distributed teams who require built-in onboarding workflows and multi-state compliance without paying piecemeal fees.",
+     "replacement": "However, Gusto Plus includes multi-state payroll without paying additional per-state filing fees.",
+     "type": "unsupported",
+     "why": "Source does not list built-in onboarding workflows for Gusto."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": " Unlike services that tack on fees for extra state tax jurisdictions, OnPay includes all 50-state tax filings, automated tax payments, and year-end form generation inside its standard pricing structure.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Source does not state OnPay includes 50-state filings, tax payments, or year-end forms."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "However, if that 10-person team operates across three states, Patriot Software adds $24 per month ($12 per additional state), pushing Patriot's cost to $111 a month, which eliminates its cost advantage over OnPay.",
+     "replacement": "However, if that 10-person team operates across three states, Patriot Software adds $24 per month ($12 per additional state), pushing Patriot's cost to $111 a month.",
+     "type": "inference",
+     "why": "Source does not state OnPay multi-state pricing to support eliminating the cost advantage."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "The software includes unlimited payroll runs, automated federal, state, and local tax filings, and operates without long-term contracts.",
+     "replacement": "The software includes unlimited payroll runs and operates without long-term contracts.",
+     "type": "unsupported",
+     "why": "Source does not state automated federal, state, and local tax filings for Square."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Square Payroll remains the superior alternative for retail, food, and service companies already operating on Square point-of-sale systems, whereas Patriot Software yields lower monthly software costs for growing teams with higher worker counts.",
+     "replacement": "Square Payroll is designed for businesses already on Square that want the lowest published base fee, whereas Patriot Software yields lower monthly software costs for growing teams with higher worker counts.",
+     "type": "unsupported",
+     "why": "Source does not mention retail, food, service companies, or point-of-sale systems."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Paycor targets mid-market businesses and growing employers looking for a custom bundle that combines payroll processing, human resources, applicant tracking, and employee scheduling.",
+     "replacement": "Paycor targets growing employers that want a quoted HR, payroll, and time bundle.",
+     "type": "unsupported",
+     "why": "Source does not state mid-market businesses, applicant tracking, or employee scheduling for Paycor."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": " Paycor tailors its system architecture to larger corporate organizations with dedicated payroll administrators and tiered management structures.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Source does not describe Paycor system architecture or corporate organization features."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Rippling provides an enterprise workforce management system that integrates payroll, health benefits administration, corporate IT, and device management into a single software platform.",
+     "replacement": "Rippling provides a platform that integrates payroll, benefits, and IT in one system.",
+     "type": "unsupported",
+     "why": "Source does not state device management or workforce management system."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": " Rippling serves organizations managing complex multi-state or global workforces who need to provision employee laptops and configure software credentials alongside standard payroll runs.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Source does not state laptop provisioning or credential configuration for Rippling."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "An employer with 10 employees pays a predictable $87 a month on Patriot Full Service Payroll, whereas enterprise platforms like Rippling typically involve annual software contracts, implementation overhead, and multi-module commitments.",
+     "replacement": "An employer with 10 employees pays a predictable $87 a month on Patriot Full Service Payroll, whereas Rippling provides quote-based pricing.",
+     "type": "unsupported",
+     "why": "Source does not state annual contracts or implementation overhead for Rippling."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "If your team spans multiple states, OnPay or Gusto Plus will prevent compounding per-state fees.",
+     "replacement": "If your team spans multiple states, Gusto Plus will prevent compounding per-state fees.",
+     "type": "unsupported",
+     "why": "Source does not state OnPay prevents compounding per-state fees."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "3. Existing Point-of-Sale Infrastructure: If your team already runs on Square hardware, Square Payroll at $35 per month plus $6 per worker integrates timecards directly from registers into payroll runs.",
+     "replacement": "3. Existing Platform Infrastructure: If your team is already on Square, Square Payroll charges $35 per month plus $6 per worker.",
+     "type": "unsupported",
+     "why": "Source does not state Square hardware or register timecard integration."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Patriot Software is not suitable for mid-market employers with more than 100 workers who need complex enterprise human capital management software, automated applicant tracking, or integrated corporate IT management.",
+     "replacement": "Patriot Software is not designed for larger teams that want payroll, benefits, and IT in one system.",
+     "type": "unsupported",
+     "why": "Source does not state 100 workers, HCM software, or applicant tracking."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Those distributed employers should choose OnPay or Gusto Plus, which include nationwide tax filings in their core subscription fees.",
+     "replacement": "Those distributed employers may prefer Gusto Plus, which includes multi-state payroll in its base price.",
+     "type": "unsupported",
+     "why": "Source does not state OnPay includes nationwide filings in its core subscription fee."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [
+    {
+     "quote": "Included on Square Payroll, Gusto Simple, and OnPay Payroll Essentials",
+     "type": "unsupported",
+     "why": "Source does not state tax filings and deposits are included on Square or OnPay.",
+     "replacement": "Gusto Simple: Included | Square Payroll: Not published | OnPay: Not published",
+     "id": "comparisonTable.rows[2].b",
+     "reason": "replacement would change the table's columns"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "comparisonTable.rows[2].b",
+     "quote": "Included on Square Payroll, Gusto Simple, and OnPay Payroll Essentials",
+     "type": "unsupported",
+     "reason": "replacement would change the table's columns"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2863
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12215
+  }
+ },
+ "seconds": 244.1,
+ "response_id": "PIUZa7LmA7qV_uMPlqSosQo",
+ "generated_at": "2026-12-09T16:47:41+0000"
+}

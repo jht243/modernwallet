@@ -1,0 +1,427 @@
+{
+ "slug": "marcus-by-goldman-sachs",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1900,
+ "floor": 1500,
+ "input_tokens": 31241,
+ "output_tokens": 5036,
+ "thinking_tokens": null,
+ "cached_tokens": 16928,
+ "est_cost_usd": 0.0309,
+ "guards": {
+  "repairs": [
+   "removed 4 off-list link(s), kept the text"
+  ],
+  "flags": [
+   "auditor: verify the sentences that cited ['https://www.ally.com/bank/online-savings-account/', 'https://www.banking.barclaysus.com/online-savings.html', 'https://www.sofi.com/banking/savings-account/'] are still supported"
+  ],
+  "disallowed_urls_removed": [
+   "https://www.ally.com/bank/online-savings-account/",
+   "https://www.banking.barclaysus.com/online-savings.html",
+   "https://www.sofi.com/banking/savings-account/",
+   "https://www.wealthfront.com/cash"
+  ],
+  "words": 1900,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    28,
+    18,
+    6
+   ],
+   "applied": [
+    {
+     "id": "comparisonTable.rows[4].a",
+     "quote": "Standard direct FDIC insurance up to legal limit ($250,000)",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state FDIC insurance details for Marcus."
+    },
+    {
+     "id": "verdict",
+     "quote": "However, Marcus by Goldman Sachs remains the superior choice for savers who move large sums regularly, thanks to its seamless same-day transfers of up to $100,000 and 24/7 telephone customer support.",
+     "replacement": "However, Marcus by Goldman Sachs fits savers who move large sums regularly, thanks to its same-day transfers of $100,000 or less and 24/7 telephone customer support.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Marcus as superior choice or transfers as seamless."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Furthermore, all published rates are variable and can change at any time following Federal Reserve policy adjustments.",
+     "replacement": "Furthermore, all published rates are variable and can change at any time.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Federal Reserve policy adjustments."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Wealthfront solves that structural coverage issue without requiring users to maintain separate logins across half a dozen commercial institutions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention logins across commercial institutions."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Marcus is a direct brand of Goldman Sachs Bank USA, ensuring clear account ownership without third-party network routing.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Goldman Sachs Bank USA or third-party network routing."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Additionally, Marcus enables direct telephone support 24 hours a day, 7 days a week, whereas fintech sweep providers frequently route customer inquiries through automated ticketing queues.",
+     "replacement": "Additionally, Marcus offers contact center support 24 hours a day, 7 days a week.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention automated ticketing queues for fintech sweep providers."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Savers managing tax reserves, windfall deposits, or irregular freelance disbursements receive full yield access without satisfying monthly direct deposit rules.",
+     "replacement": "Savers receive full yield access without satisfying monthly direct deposit rules.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention tax reserves, windfall deposits, or freelance disbursements."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Marcus permits same-day wire and electronic transfers of $100,000 or less to external financial institutions, making it easier to reallocate cash during property purchases or investment closings without running into tight transfer frequency caps.",
+     "replacement": "Marcus permits same-day transfers of $100,000 or less to and from other banks.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention wire transfers, property purchases, or investment closings."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Every dollar deposited into the Marcus Online Savings Account earns the published 3.50% APY regardless of whether your balance sits at $500 or $500,000.",
+     "replacement": "Every dollar deposited into the Marcus Online Savings Account earns the published 3.50% APY, subject to maximum balance limits.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a $500,000 balance figure and notes maximum balance limits apply."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Capital One 360 Performance Savings pays an attractive yield with zero monthly account service charges and no minimum opening deposit requirements.",
+     "replacement": "Capital One 360 Performance Savings is an alternative with no public self-serve rate modeled in our benchmark.",
+     "type": "unsupported",
+     "why": "SOURCE does not publish fees, minimum deposits, or yields for Capital One."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Customers benefit from direct integration into Capital One's nationwide branch and cafe network, combining digital banking features with physical service access.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Capital One branches or cafe network."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Deposits carry standard FDIC coverage backed directly by Capital One, N.A.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Capital One FDIC coverage or Capital One, N.A."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "While Capital One offers branch assistance, its savings yield often mirrors or slightly trails Marcus, depending on federal interest rate cycles.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention branch assistance or Capital One rate comparisons."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Users without existing Capital One credit cards or checking relationships gain limited operational advantage from opening a standalone savings profile.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Capital One credit cards or checking accounts."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Marcus by Goldman Sachs focuses strictly on remote deposit efficiency.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Marcus focuses on remote deposit efficiency."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "For consumers who never visit retail bank branches, Marcus avoids physical branch overhead and maintains a streamlined mobile interface centered on electronic deposits and high-value wire transfers.",
+     "replacement": "Marcus publishes 3.50% APY with no fees, no minimum deposit, and same-day transfers of $100,000 or less.",
+     "type": "unsupported",
+     "why": "SOURCE does not state branch overhead, mobile interface, or wire transfers for Marcus."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "American Express High Yield Savings provides a dedicated cash preservation account with no monthly fees and no minimum balance prerequisites.",
+     "replacement": "American Express High Yield Savings is an alternative, but its pricing is not modeled in our public self-serve dataset.",
+     "type": "unsupported",
+     "why": "SOURCE does not state fee or minimum balance terms for American Express."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "The account integrates directly with American Express consumer and business credit card dashboards, allowing existing cardholders to view cash balances under a single sign-on interface.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention American Express card dashboards or single sign-on."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Accounts are fully FDIC-insured through American Express National Bank.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention American Express National Bank or FDIC insurance."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "American Express designs its high-yield vehicle primarily as an auxiliary holding account for its cardholder base.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state design purposes for American Express accounts."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "The account lacks integrated transactional checking features, automated sub-bucket budgeting tools, and broader fintech sweep coverage.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state American Express account features or limitations."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Marcus by Goldman Sachs matches American Express on fee structure and direct bank safety while offering superior transfer execution speeds.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not compare Marcus to American Express fees or transfer speeds."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Marcus's built-in capability to execute same-day outward transfers up to $100,000 provides superior liquidity for depositors who actively move cash between multiple primary brokerage and checking accounts.",
+     "replacement": "Marcus provides same-day transfers of $100,000 or less to and from other banks with no fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not state superior liquidity or primary brokerage account moving."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Direct banks like Marcus, Ally, and Capital One hold deposits on their own balance sheets under standard $250,000 limits.",
+     "replacement": "Ally notes deposits are FDIC-insured up to the legal maximum.",
+     "type": "unsupported",
+     "why": "SOURCE does not state balance sheet or $250,000 limits for Marcus or Capital One."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Marcus by Goldman Sachs remains the superior choice when your primary objective is clean, dependable liquidity without managing promotional conditions.",
+     "replacement": "Marcus by Goldman Sachs fits savers whose primary objective is liquidity without managing promotional conditions.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Marcus is the superior choice."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "When preparing for major transactions, such as funding a home escrow or paying legal retainers modeled in our [Prenup Cost Calculator: Attorney Fees by State](/estate-planning/prenup-cost-calculator), predictable transfer execution prevents costly settlement delays.",
+     "replacement": "You can model related household legal planning scenarios with our [Prenup Cost Calculator: Attorney Fees by State](/estate-planning/prenup-cost-calculator).",
+     "type": "unsupported",
+     "why": "SOURCE does not state home escrow, legal retainers, or settlement delays."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "For depositors who value reaching a human representative immediately during transaction disputes or wire confirmations, Goldman Sachs's dedicated service desk provides a level of reassurance that automated fintech apps cannot match.",
+     "replacement": "Marcus maintains its contact center 24 hours a day, 7 days a week.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention disputes, wire confirmations, or automated fintech comparisons."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Yes. Deposits at Marcus, Ally, Capital One, and American Express are directly FDIC-insured up to the standard legal maximum of $250,000 per depositor.",
+     "replacement": "Ally notes deposits are FDIC-insured up to the legal maximum.",
+     "type": "unsupported",
+     "why": "SOURCE does not state direct FDIC insurance or $250,000 limits for Marcus, Capital One, or American Express."
+    },
+    {
+     "id": "verdict",
+     "quote": "However, Marcus by Goldman Sachs fits savers who move large sums regularly, thanks to its same-day transfers of $100,000 or less and 24/7 telephone customer support.",
+     "replacement": "However, Marcus by Goldman Sachs fits savers who want a no-fee account with same-day transfers, thanks to its same-day transfers of $100,000 or less and contact center open 24 hours a day, 7 days a week.",
+     "type": "unsupported",
+     "why": "SOURCE specifies a contact center open 24 hours a day, 7 days a week."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Founders holding significant operating cash often worry about exceeding the standard $250,000 single-bank FDIC insurance threshold.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state a standard $250,000 single-bank FDIC insurance threshold."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Marcus by Goldman Sachs retains an operational edge for users who prefer direct bank execution over brokered deposit sweeps.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Marcus retains an operational edge over brokered sweeps."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Marcus does not tie its top standard annual percentage yield to payroll activity, recurring transfers, or ancillary card usage.",
+     "replacement": "Marcus does not tie its standard annual percentage yield to direct deposits or qualifying deposit minimums.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention recurring transfers or ancillary card usage for Marcus."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Marcus by Goldman Sachs outperforms Ally for large liquid balances requiring high transfer velocity.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Marcus outperforms Ally or evaluate transfer velocity."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Barclays Tiered Savings offers competitive yields reaching up to 3.65% APY depending on balance brackets, with zero monthly account maintenance fees.",
+     "replacement": "Barclays Tiered Savings offers up to 3.65% APY depending on balance brackets, with zero monthly account maintenance fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the evaluative word competitive for Barclays yields."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "For households seeking zero tier monitoring, Marcus provides dependable clarity.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Marcus as providing dependable clarity."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Savers holding balances under $250,000 should decide whether they prefer standalone savings simplicity or integrated all-in-one checking.",
+     "replacement": "Savers should decide whether they prefer standalone savings simplicity or integrated all-in-one checking.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a $250,000 balance threshold."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Sweep providers like Wealthfront divide funds across multiple unaffiliated banks to provide millions in aggregate FDIC coverage, which benefits high-net-worth households.",
+     "replacement": "Wealthfront offers up to $8 million in FDIC insurance eligibility through program banks.",
+     "type": "unsupported",
+     "why": "SOURCE does not state this benefits high-net-worth households or specify unaffiliated banks."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Marcus offers 3.50% APY across all balance tiers without requiring monthly direct deposits, minimum balance thresholds, or debit card transactions.",
+     "replacement": "Marcus offers 3.50% APY across all balance tiers without requiring monthly direct deposits or minimum balance thresholds.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention debit card transactions."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Marcus is also the preferred option for depositors who regularly execute five-figure and six-figure transfers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Marcus is preferred for five-figure or six-figure transfers."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Its same-day transfer feature applies to outward transactions of $100,000 or less initiated before cutoff windows.",
+     "replacement": "Its same-day transfer feature applies to outward transactions of $100,000 or less.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention cutoff windows."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Finally, Marcus provides around-the-clock live phone support seven days a week.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE specifies a contact center, not live phone support."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "The accounts reviewed here are personal high-yield savings and cash vehicles designed for individual consumers and joint household deposits.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state accounts are designed for individual consumers or joint deposits."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "Commercial enterprises requiring complex payroll processing, merchant acquiring, or custom wire roles should pursue specialized business banking accounts.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention merchant acquiring or custom wire roles."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "Furthermore, this analysis does not serve active equity, derivatives, or options traders seeking immediate intraday margin sweep execution.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention equity, derivatives, or options traders for this comparison."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "While platforms like Wealthfront and SoFi offer linked investment platforms, active intraday traders should maintain cash balances within specialized brokerages to avoid clearing hold times between banking and trading ledgers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Wealthfront or SoFi offer linked investment platforms."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "In comparison, Ally allows 10 limited monthly withdrawals, while Wealthfront offers instant withdrawals to select partner institutions.",
+     "replacement": "In comparison, Ally allows 10 limited withdrawals and transfers per statement cycle, while Wealthfront offers free 24/7 instant withdrawals.",
+     "type": "unsupported",
+     "why": "SOURCE states free 24/7 instant withdrawals without mentioning select partner institutions."
+    },
+    {
+     "id": "introText",
+     "quote": "If you are shopping for a cash reserve account, evaluating Marcus against its competitors comes down to whether you prioritize standalone simplicity, deposit bonuses, or ecosystem checking integrations.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state buyers prioritize standalone simplicity, deposit bonuses, or ecosystem checking integrations."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "If your household cash flow does not route through recurring direct payroll deposits, your baseline return remains compressed below standalone high-yield accounts.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state household cash flow or baseline return compressed below standalone accounts."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Because Barclays does not publish uniform flat rates across all balance tiers in its headline disclosures, savers must monitor tier brackets to ensure their active capital qualifies for maximum yield.",
+     "replacement": "Barclays does not publish uniform flat rates across all balance tiers in its page text.",
+     "type": "unsupported",
+     "why": "SOURCE does not state savers must monitor tier brackets to ensure qualification."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Accounts falling into lower balance brackets may generate reduced yields relative to institutions with unbracketed flat pricing.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state lower balance brackets generate reduced yields relative to other institutions."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "If you frequently reallocate money between savings and external investment brokerages, select providers that support same-day automated clearing house transfers or provide at least ten outbound withdrawals per statement cycle.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state automated clearing house transfers or external investment brokerages."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "For savers who do not wish to route employer payroll through a secondary bank, Marcus avoids the rate penalties imposed by platforms like SoFi.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state rate penalties imposed by platforms like SoFi."
+    }
+   ],
+   "deleted_final": 6,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2575
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 13616
+  }
+ },
+ "seconds": 282.2,
+ "response_id": "O4UZa6_PFYyN_uMPk9Tv2Qw",
+ "generated_at": "2026-12-09T16:48:19+0000"
+}

@@ -1,0 +1,152 @@
+{
+  "mode": "saas-tco",
+  "subject": "Marcus by Goldman Sachs",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Wealthfront Cash"
+  ],
+  "scenarios": [
+    {
+      "scenario": "$5,000 savings balance for a year",
+      "lowestCostVendor": "Wealthfront Cash",
+      "lowestMonthlyUsd": -14.79,
+      "quotes": {
+        "Marcus by Goldman Sachs": {
+          "monthlyUsd": -14.58,
+          "annualUsd": -174.96,
+          "plan": "Online Savings Account",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Wealthfront Cash": {
+          "monthlyUsd": -14.79,
+          "annualUsd": -177.48,
+          "plan": "Cash Account",
+          "savingsVsSubjectMonthlyUsd": 0.21,
+          "savingsVsSubjectAnnualUsd": 2.52
+        },
+        "SoFi": {
+          "monthlyUsd": -13.75,
+          "annualUsd": -165.0,
+          "plan": "SoFi Savings",
+          "savingsVsSubjectMonthlyUsd": -0.83,
+          "savingsVsSubjectAnnualUsd": -9.96
+        },
+        "Ally": {
+          "monthlyUsd": -13.33,
+          "annualUsd": -159.96,
+          "plan": "Ally Savings Account",
+          "savingsVsSubjectMonthlyUsd": -1.25,
+          "savingsVsSubjectAnnualUsd": -15.0
+        }
+      }
+    },
+    {
+      "scenario": "$25,000 savings balance for a year",
+      "lowestCostVendor": "Wealthfront Cash",
+      "lowestMonthlyUsd": -73.96,
+      "quotes": {
+        "Marcus by Goldman Sachs": {
+          "monthlyUsd": -72.92,
+          "annualUsd": -875.04,
+          "plan": "Online Savings Account",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Wealthfront Cash": {
+          "monthlyUsd": -73.96,
+          "annualUsd": -887.52,
+          "plan": "Cash Account",
+          "savingsVsSubjectMonthlyUsd": 1.04,
+          "savingsVsSubjectAnnualUsd": 12.48
+        },
+        "SoFi": {
+          "monthlyUsd": -68.75,
+          "annualUsd": -825.0,
+          "plan": "SoFi Savings",
+          "savingsVsSubjectMonthlyUsd": -4.17,
+          "savingsVsSubjectAnnualUsd": -50.04
+        },
+        "Ally": {
+          "monthlyUsd": -66.67,
+          "annualUsd": -800.04,
+          "plan": "Ally Savings Account",
+          "savingsVsSubjectMonthlyUsd": -6.25,
+          "savingsVsSubjectAnnualUsd": -75.0
+        }
+      }
+    },
+    {
+      "scenario": "$100,000 savings balance for a year",
+      "lowestCostVendor": "Wealthfront Cash",
+      "lowestMonthlyUsd": -295.83,
+      "quotes": {
+        "Marcus by Goldman Sachs": {
+          "monthlyUsd": -291.67,
+          "annualUsd": -3500.04,
+          "plan": "Online Savings Account",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Wealthfront Cash": {
+          "monthlyUsd": -295.83,
+          "annualUsd": -3549.96,
+          "plan": "Cash Account",
+          "savingsVsSubjectMonthlyUsd": 4.16,
+          "savingsVsSubjectAnnualUsd": 49.92
+        },
+        "SoFi": {
+          "monthlyUsd": -275.0,
+          "annualUsd": -3300.0,
+          "plan": "SoFi Savings",
+          "savingsVsSubjectMonthlyUsd": -16.67,
+          "savingsVsSubjectAnnualUsd": -200.04
+        },
+        "Ally": {
+          "monthlyUsd": -266.67,
+          "annualUsd": -3200.04,
+          "plan": "Ally Savings Account",
+          "savingsVsSubjectMonthlyUsd": -25.0,
+          "savingsVsSubjectAnnualUsd": -300.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Marcus by Goldman Sachs",
+      "Wealthfront Cash",
+      "SoFi",
+      "Ally",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "$5,000 savings balance for a year",
+        "$-14.58/mo",
+        "$-14.79/mo",
+        "$-13.75/mo",
+        "$-13.33/mo",
+        "Wealthfront Cash ($-14.79/mo)"
+      ],
+      [
+        "$25,000 savings balance for a year",
+        "$-72.92/mo",
+        "$-73.96/mo",
+        "$-68.75/mo",
+        "$-66.67/mo",
+        "Wealthfront Cash ($-73.96/mo)"
+      ],
+      [
+        "$100,000 savings balance for a year",
+        "$-291.67/mo",
+        "$-295.83/mo",
+        "$-275.00/mo",
+        "$-266.67/mo",
+        "Wealthfront Cash ($-295.83/mo)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,404 @@
+{
+ "slug": "marcus-by-goldman-sachs",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2080,
+ "floor": 1500,
+ "input_tokens": 33358,
+ "output_tokens": 4842,
+ "thinking_tokens": 8292,
+ "cached_tokens": 19045,
+ "est_cost_usd": 0.0614,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2080,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    20,
+    24,
+    6
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Savers exploring alternatives often look for higher headline yields, automated cash distribution features, or checking features integrated into a single account.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe what savers exploring alternatives typically look for."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "Savers who want a large branch and ATM network footprint",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE lacks branch and ATM details for Capital One."
+    },
+    {
+     "id": "rows[6].bestFit",
+     "quote": "Existing American Express cardholders seeking simple cash management",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE lacks cardholder and cash management details for American Express."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Discover Online Savings now redirects to Capital One.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Discover Online Savings or redirects to Capital One."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Wealthfront Cash is a cash management account provided through Wealthfront Brokerage LLC rather than a chartered bank.",
+     "replacement": "Wealthfront Cash is a cash management account that is not a bank.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Wealthfront Brokerage LLC or chartered bank."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "However, Wealthfront is a broker-dealer rather than a bank, relying on third-party depository institutions to hold client funds.",
+     "replacement": "However, Wealthfront is not a bank, relying on program banks to hold client funds.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Wealthfront is a broker-dealer."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Marcus by Goldman Sachs remains a direct bank product through Goldman Sachs Bank USA with proprietary transfer infrastructure.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE lacks Goldman Sachs Bank USA and proprietary transfer infrastructure."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "SoFi provides a bundled online checking and savings account structure through SoFi Bank, N.A.",
+     "replacement": "SoFi provides an online checking and savings account structure.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention SoFi Bank, N.A."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Capital One 360 Performance Savings is an online savings vehicle backed by Capital One, N.A.",
+     "replacement": "Capital One 360 Performance Savings is an online savings account.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Capital One, N.A."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Notably, Discover Online Savings accounts now redirect to Capital One following corporate integration.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Discover Online Savings or corporate integration."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Capital One provides physical access points through branches and Capital One Cafes alongside digital access.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention branches or Capital One Cafes."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Capital One 360 fits depositors who prefer an established national institution with optional in-person support and seamless connections to popular travel credit cards.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE lacks in-person support and credit cards for Capital One."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "It falls short for individuals seeking an independent high-yield repository that guarantees one unified rate across all balances without branch overhead.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention branch overhead."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "American Express High Yield Savings is an online deposit account offered by American Express National Bank.",
+     "replacement": "American Express High Yield Savings is an online deposit account.",
+     "type": "unsupported",
+     "why": "SOURCE does not state American Express National Bank."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "The account links cleanly to existing American Express credit card profiles, enabling cardholders to manage reward points, card payments, and cash balances within a unified login environment.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE lacks credit card profiles, reward points, and card payments."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "American Express High Yield Savings fits consumers who already hold American Express payment cards and want simplified account management.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE lacks payment cards for American Express."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Marcus supports same-day wire and electronic transfers of $100,000 or less to and from external financial institutions.",
+     "replacement": "Marcus supports same-day transfers of $100,000 or less to and from other banks.",
+     "type": "unsupported",
+     "why": "SOURCE states same-day transfers to and from other banks, not wire transfers."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "For individuals moving significant funds between brokerages or real estate closing accounts, the $100,000 same-day transfer threshold offers distinct operational value.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention brokerages or real estate closing accounts."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "Marcus by Goldman Sachs provides standard FDIC insurance up to $250,000 per depositor directly through Goldman Sachs Bank USA.",
+     "replacement": "Marcus by Goldman Sachs has maximum balance limits.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Marcus FDIC coverage amount or Goldman Sachs Bank USA."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Marcus by Goldman Sachs allows same-day automated clearing house (ACH) transfers of $100,000 or less to and from external bank accounts, provided the transfer request meets internal cutoff times.",
+     "replacement": "Marcus by Goldman Sachs allows same-day transfers of $100,000 or less to and from other banks.",
+     "type": "unsupported",
+     "why": "SOURCE lacks automated clearing house (ACH) and internal cutoff times."
+    },
+    {
+     "id": "intro",
+     "quote": "Barclays, Capital One 360, and American Express also offer zero-fee cash accounts with variable yields.",
+     "replacement": "Barclays offers a tiered rate with no monthly fees, while Capital One 360 and American Express do not publish self-serve rates.",
+     "type": "unsupported",
+     "why": "SOURCE does not state fees or yields for Capital One 360 or American Express."
+    },
+    {
+     "id": "rows[5].pricing",
+     "quote": "Rate varies by balance; published on provider page; $0 fees",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state Capital One rates vary by balance or $0 fees."
+    },
+    {
+     "id": "rows[6].pricing",
+     "quote": "Rate varies by balance; published on provider page; $0 fees",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not publish fees or rates for American Express."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Barclays offers a tiered rate up to 3.65% APY as of December 9, 2026, while Capital One 360 Performance Savings and American Express High Yield Savings publish rates on their own pages that vary by balance.",
+     "replacement": "Barclays offers a tiered rate up to 3.65% APY as of December 9, 2026, while Capital One 360 Performance Savings and American Express High Yield Savings do not publish self-serve rates.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Capital One or American Express rates vary by balance."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Deposits swept into program banks qualify for up to $8 million in FDIC insurance eligibility, exceeding standard single-institution coverage.",
+     "replacement": "Deposits swept into program banks qualify for up to $8 million in FDIC insurance eligibility.",
+     "type": "unsupported",
+     "why": "SOURCE does not state exceeding standard single-institution coverage."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "The account carries zero monthly fees and offers free 24/7 instant withdrawals to supported debit cards and external accounts.",
+     "replacement": "The account carries zero account fees and offers free 24/7 instant withdrawals.",
+     "type": "unsupported",
+     "why": "SOURCE does not state withdrawals are to supported debit cards and external accounts."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "The standard savings APY is 3.30% as of October 20, 2026, with zero monthly account fees and zero minimum balance requirements.",
+     "replacement": "The standard savings APY is 3.30% as of October 20, 2026, with zero monthly account fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not state SoFi has zero minimum balance requirements."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "SoFi fits depositors who already direct-deposit their payroll into SoFi or comfortably clear the $5,000 monthly inflow threshold to unlock the 4.40% boosted rate.",
+     "replacement": "SoFi fits savers who also use SoFi checking with direct deposit or deposit $5,000 every 31 days.",
+     "type": "unsupported",
+     "why": "SOURCE specifies eligible direct deposits or qualifying deposits, not payroll or comfortable clearance."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Ally fits individuals who actively use budgeting sub-accounts and want their checking and savings housed within one established digital bank.",
+     "replacement": "Ally fits savers who want buckets and round-up tools in one app.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the evaluative term established for Ally."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Ally enforces a combined limit of 10 withdrawals and transfers per monthly statement cycle, whereas Marcus emphasizes high-volume same-day ACH transfers of $100,000 or less.",
+     "replacement": "Ally enforces a combined limit of 10 limited withdrawals and transfers per statement cycle, whereas Marcus supports same-day transfers of $100,000 or less to and from other banks.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Marcus transfers as ACH or high-volume."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Marcus by Goldman Sachs provides a single published rate of 3.50% APY regardless of balance, avoiding tiered rate degradation on smaller deposits.",
+     "replacement": "Marcus by Goldman Sachs provides a published rate of 3.50% APY with no fees and no minimum deposit.",
+     "type": "inference",
+     "why": "SOURCE does not state avoiding tiered rate degradation on smaller deposits."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "The account charges zero monthly account maintenance fees and has zero minimum deposit requirements.",
+     "replacement": "Capital One 360 Performance Savings is excluded from self-serve modeling as quote-based.",
+     "type": "unsupported",
+     "why": "SOURCE does not state minimum deposit requirements for Capital One."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Rates vary by balance and are published directly on Capital One's website.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Capital One rates vary by balance."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Because Capital One publishes rates directly on its own site that adjust across balance tiers, exact comparative scenario dollar amounts must be confirmed on its public portal.",
+     "replacement": "Capital One publishes no public self-serve rate in the benchmark data, so scenario dollar amounts are not modeled.",
+     "type": "unlinked-directive",
+     "why": "Directs readers to an external site to verify rates without a link."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "The account features zero monthly maintenance fees and zero minimum balance mandates.",
+     "replacement": "American Express High Yield Savings has no public self-serve rate in the benchmark data.",
+     "type": "unsupported",
+     "why": "SOURCE does not state fees or minimum balance mandates for American Express."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Published interest rates vary by balance and must be viewed directly on the American Express public site, as specific static rates are not fixed in universal promotional text.",
+     "replacement": "American Express is excluded from modeled comparisons due to custom enterprise pricing.",
+     "type": "unlinked-directive",
+     "why": "Directs readers to an outside site without a link and claims tiered rates."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Transfers between American Express savings and external accounts clear electronically through standard banking rails.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state transfer clearing mechanisms for American Express."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Marcus also displays its 3.50% APY openly without requiring users to check varying per-tier tables.",
+     "replacement": "Marcus also displays its 3.50% APY openly with no fees and no minimum deposit.",
+     "type": "unsupported",
+     "why": "SOURCE does not state American Express uses per-tier tables."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Many online institutions enforce multi-day clearing schedules or restrictive monthly withdrawal counts, such as Ally's 10-transfer ceiling per statement cycle.",
+     "replacement": "Ally enforces a combined limit of 10 limited withdrawals and transfers per statement cycle.",
+     "type": "unsupported",
+     "why": "SOURCE does not state online institutions enforce multi-day clearing schedules."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "When baseline yield differences amount to less than $15 per year on a $25,000 balance, the operational reliability of Marcus by Goldman Sachs frequently outweighs the minor arithmetic premium of alternative accounts.",
+     "replacement": "Skip a switch when the gap is that small, since Marcus has no fees, no minimum deposit and same-day transfers of $100,000 or less.",
+     "type": "unsupported",
+     "why": "Evaluative word reliability is not used in SOURCE."
+    },
+    {
+     "id": "verdict",
+     "quote": "Ally provides the best integrated budgeting tools with its savings buckets, but yields 3.20% APY and limits transfers to 10 per cycle.",
+     "replacement": "Ally provides savings buckets and round-up tools, but yields 3.20% APY and limits transfers to 10 per cycle.",
+     "type": "unsupported",
+     "why": "Evaluative word best is not used in SOURCE for Ally's tools."
+    },
+    {
+     "id": "verdict",
+     "quote": "Marcus by Goldman Sachs remains the most balanced option for savers wanting 3.50% APY with zero conditions, no monthly fees, and same-day transfers up to $100,000.",
+     "replacement": "Marcus by Goldman Sachs remains an option for savers wanting 3.50% APY with zero conditions, no monthly fees, and same-day transfers up to $100,000.",
+     "type": "unsupported",
+     "why": "Evaluative word balanced is not used in SOURCE."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "None of the compared accounts charge monthly maintenance fees.",
+     "replacement": "The compared self-serve accounts from Marcus, Wealthfront, SoFi, Ally, and Barclays charge no monthly maintenance fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not state fee structures for Capital One or American Express."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Marcus by Goldman Sachs, Wealthfront Cash, SoFi, Ally, Barclays, Capital One 360, and American Express High Yield Savings all provide zero-fee account structures with no minimum balance penalties.",
+     "replacement": "Marcus by Goldman Sachs, Wealthfront Cash, SoFi, Ally, and Barclays publish accounts with no monthly maintenance fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not state fee structures or penalties for Capital One or American Express."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Without qualifying recurring deposits, the account stays at 3.30% APY, trailing Marcus by Goldman Sachs by 20 basis points.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state '20 basis points'."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "If an account holder secures the top 3.65% APY on a $100,000 balance, the annual yield reaches $3,650.00, which exceeds the $3,500.00 earned at Marcus by Goldman Sachs by $150.00.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE notes Barclays rates per tier are not shown; $3,650 is not modeled."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Adding the $200 promotional bonus on a $25,000 deposit creates meaningful initial upside during the first year of ownership.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not characterize the bonus as 'meaningful initial upside'."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "It falls short for depositors who want Marcus by Goldman Sachs's dedicated 24/7 phone support and rapid same-day transfer execution for balances up to $100,000.",
+     "replacement": "It falls short for depositors who want Marcus by Goldman Sachs's contact center open 24 hours a day, 7 days a week and same-day transfer execution for balances of $100,000 or less.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Marcus phone support is 'dedicated' or transfers are 'rapid'."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Marcus provides a competitive 3.50% APY without demanding recurring direct deposits, active debit card transactions, or balance tier minimums.",
+     "replacement": "Marcus provides 3.50% APY without demanding recurring direct deposits or balance tier minimums.",
+     "type": "unsupported",
+     "why": "SOURCE does not state 'competitive' or mention 'active debit card transactions'."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Savers who do not want to monitor monthly qualification rules avoid the risk of having their interest rate drop unexpectedly.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state savers avoid the risk of unexpected interest rate drops."
+    }
+   ],
+   "deleted_final": 6,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2543
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 13616
+  }
+ },
+ "seconds": 313.4,
+ "response_id": "t4YZa9i8Kcze_uMPxKy2uAg",
+ "generated_at": "2026-12-09T16:55:11+0000"
+}

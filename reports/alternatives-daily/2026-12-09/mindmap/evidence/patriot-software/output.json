@@ -1,0 +1,152 @@
+{
+  "mode": "saas-tco",
+  "subject": "Patriot Software",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Patriot Software"
+  ],
+  "scenarios": [
+    {
+      "scenario": "5 workers paid, one state",
+      "lowestCostVendor": "Patriot Software",
+      "lowestMonthlyUsd": 62.0,
+      "quotes": {
+        "Patriot Software": {
+          "monthlyUsd": 62.0,
+          "annualUsd": 744.0,
+          "plan": "Full Service Payroll",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Gusto": {
+          "monthlyUsd": 79.0,
+          "annualUsd": 948.0,
+          "plan": "Simple",
+          "savingsVsSubjectMonthlyUsd": -17.0,
+          "savingsVsSubjectAnnualUsd": -204.0
+        },
+        "OnPay": {
+          "monthlyUsd": 79.0,
+          "annualUsd": 948.0,
+          "plan": "Payroll Essentials",
+          "savingsVsSubjectMonthlyUsd": -17.0,
+          "savingsVsSubjectAnnualUsd": -204.0
+        },
+        "Square Payroll": {
+          "monthlyUsd": 65.0,
+          "annualUsd": 780.0,
+          "plan": "Full-service payroll",
+          "savingsVsSubjectMonthlyUsd": -3.0,
+          "savingsVsSubjectAnnualUsd": -36.0
+        }
+      }
+    },
+    {
+      "scenario": "10 workers paid, one state",
+      "lowestCostVendor": "Patriot Software",
+      "lowestMonthlyUsd": 87.0,
+      "quotes": {
+        "Patriot Software": {
+          "monthlyUsd": 87.0,
+          "annualUsd": 1044.0,
+          "plan": "Full Service Payroll",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Gusto": {
+          "monthlyUsd": 109.0,
+          "annualUsd": 1308.0,
+          "plan": "Simple",
+          "savingsVsSubjectMonthlyUsd": -22.0,
+          "savingsVsSubjectAnnualUsd": -264.0
+        },
+        "OnPay": {
+          "monthlyUsd": 109.0,
+          "annualUsd": 1308.0,
+          "plan": "Payroll Essentials",
+          "savingsVsSubjectMonthlyUsd": -22.0,
+          "savingsVsSubjectAnnualUsd": -264.0
+        },
+        "Square Payroll": {
+          "monthlyUsd": 95.0,
+          "annualUsd": 1140.0,
+          "plan": "Full-service payroll",
+          "savingsVsSubjectMonthlyUsd": -8.0,
+          "savingsVsSubjectAnnualUsd": -96.0
+        }
+      }
+    },
+    {
+      "scenario": "25 workers paid, one state",
+      "lowestCostVendor": "Patriot Software",
+      "lowestMonthlyUsd": 162.0,
+      "quotes": {
+        "Patriot Software": {
+          "monthlyUsd": 162.0,
+          "annualUsd": 1944.0,
+          "plan": "Full Service Payroll",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Gusto": {
+          "monthlyUsd": 199.0,
+          "annualUsd": 2388.0,
+          "plan": "Simple",
+          "savingsVsSubjectMonthlyUsd": -37.0,
+          "savingsVsSubjectAnnualUsd": -444.0
+        },
+        "OnPay": {
+          "monthlyUsd": 199.0,
+          "annualUsd": 2388.0,
+          "plan": "Payroll Essentials",
+          "savingsVsSubjectMonthlyUsd": -37.0,
+          "savingsVsSubjectAnnualUsd": -444.0
+        },
+        "Square Payroll": {
+          "monthlyUsd": 185.0,
+          "annualUsd": 2220.0,
+          "plan": "Full-service payroll",
+          "savingsVsSubjectMonthlyUsd": -23.0,
+          "savingsVsSubjectAnnualUsd": -276.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Patriot Software",
+      "Gusto",
+      "OnPay",
+      "Square Payroll",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "5 workers paid, one state",
+        "$62.00/mo",
+        "$79.00/mo",
+        "$79.00/mo",
+        "$65.00/mo",
+        "Patriot Software ($62.00/mo)"
+      ],
+      [
+        "10 workers paid, one state",
+        "$87.00/mo",
+        "$109.00/mo",
+        "$109.00/mo",
+        "$95.00/mo",
+        "Patriot Software ($87.00/mo)"
+      ],
+      [
+        "25 workers paid, one state",
+        "$162.00/mo",
+        "$199.00/mo",
+        "$199.00/mo",
+        "$185.00/mo",
+        "Patriot Software ($162.00/mo)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,293 @@
+{
+ "slug": "moomoo",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2091,
+ "floor": 1500,
+ "input_tokens": 32067,
+ "output_tokens": 4412,
+ "thinking_tokens": 1336,
+ "cached_tokens": 19045,
+ "est_cost_usd": 0.0327,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "claim check: 26 claim(s) still unsupported after 2 pass(es) \u2014 auditor must cut or source: 'While Moomoo focuses on low published borrowing rates and free Level 2 market da'; 'margin rate varies by balance and is published on provider site'; 'margin rate varies by balance and is published on provider site'; 'Our internal scenario modeling demonstrates that borrowing costs diverge signifi'"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2091,
+  "numbers_not_in_facts": [
+   "242.04",
+   "32.5",
+   "390"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    11,
+    26
+   ],
+   "applied": [
+    {
+     "id": "rows[5].pricing",
+     "quote": "$0 stock, ETF and options commissions; $0 options contract fee; margin rate varies by balance and is published on provider site",
+     "replacement": "$0 stock commission; options pricing and margin rates not published in source text",
+     "type": "unsupported",
+     "why": "SOURCE only confirms $0 online stock commissions for Firstrade; options pricing is not published."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "traders seeking commission-free options trading without contract fees",
+     "replacement": "traders seeking $0 online stock commissions",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade's options fees or best fit."
+    },
+    {
+     "id": "alternatives[4].heading",
+     "quote": "Firstrade: Zero-Commission Options with Zero Contract Fees",
+     "replacement": "Firstrade: Commission-Free Equities Trading",
+     "type": "unsupported",
+     "why": "SOURCE does not verify Firstrade options fees or zero contract fees."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Firstrade provides commission-free online brokerage services covering United States stocks, ETFs, and options contracts.",
+     "replacement": "Firstrade provides commission-free online stock brokerage services.",
+     "type": "unsupported",
+     "why": "SOURCE verifies $0 online stock commissions for Firstrade, but not ETFs or options."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Firstrade charges $0 commission on online equity trades and $0 per contract on options transactions, eliminating base fees and per-contract charges across both equity and index option trades.",
+     "replacement": "Firstrade shows $0 online stock commissions.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade options or index option pricing."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Firstrade fits cost-conscious options traders who execute high-volume multi-leg option strategies and want to avoid per-contract expenses entirely.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade target audience or options strategies."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "When compared with Moomoo, Firstrade provides identical $0 equity options pricing and extends $0 contract pricing to index options, where Moomoo charges $0.50 per index option contract.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade options contract pricing."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "A trader executing 100 index option contracts monthly saves $50.00 per month ($600.00 annually) with Firstrade.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade index options fee or calculate these savings."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Conversely, Moomoo provides Level 2 data for accounts with a $100 average 30-day balance, which Firstrade does not package in the same format.",
+     "replacement": "Conversely, Moomoo provides free Level 2 data for accounts with a 30-day average account value of $100 or more.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what market data packaging Firstrade offers."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Moomoo, Webull, and Firstrade all offer $0 contract fees on standard equity options.",
+     "replacement": "Moomoo and Webull offer $0 contract fees on standard equity options.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade offers $0 contract fees on equity options."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Firstrade also charges $0 on index options, whereas Moomoo and Webull charge a $0.50 contract fee on specific index options.",
+     "replacement": "Moomoo and Webull charge a $0.50 contract fee on specific index options.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Firstrade charges $0 on index options."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [
+    {
+     "id": "intro",
+     "quote": "While Moomoo focuses on low published borrowing rates and free Level 2 market data for qualifying accounts, alternative brokerages offer distinct combinations of full-service wealth management, custodial services, global market access, and zero-fee index options.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "rows[2].pricing",
+     "quote": "margin rate varies by balance and is published on provider site",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "rows[3].pricing",
+     "quote": "margin rate varies by balance and is published on provider site",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Our internal scenario modeling demonstrates that borrowing costs diverge significantly between discount mobile-first brokerages and established institutions.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": null,
+     "type": null,
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Fidelity operates as an established financial institution offering self-directed trading alongside broader banking, retirement, and wealth planning capabilities.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "The brokerage requires no minimum deposit to open an account, making it accessible for cash-funded retail accounts.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Fidelity fits investors who want a full-service brokerage relationship without account minimums, combining everyday retail trading with fixed-income products and custodial structures.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Charles Schwab provides full-service brokerage services, banking integration, and extensive market research for retail and institutional investors.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Schwab does not publish a static margin rate in the primary pricing documentation checked on December 9, 2026, meaning interest rates vary based on account balance and prevailing benchmark adjustments published on Schwab's official pricing portal.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Investors planning to carry margin debit balances must review the current schedule directly with Schwab.",
+     "type": "unlinked-directive",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Schwab fits self-directed investors who seek banking, wealth management, and equities execution in a consolidated environment.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Webull delivers a mobile-centric and desktop trading interface tailored for self-directed technical and active traders.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Webull's exact margin rate schedule is not detailed in the standard public snapshot checked on December 9, 2026, as interest schedules fluctuate with benchmark lending rates and account size.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Traders should verify current borrowing rates on Webull's official rate sheet before opening leveraged positions.",
+     "type": "unlinked-directive",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Webull fits mobile-first active traders looking for technical charting, zero commissions on equities, and zero contract fees on standard equity options.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "IBKR Pro offers both Fixed and Tiered commission models designed for high-volume traders seeking direct market routing.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Interactive Brokers advertises margin loan rates starting as low as 4.38% for institutional tiers, though specific rates for retail debit balances under $25,000 are not detailed in the verified pricing snapshot checked on December 9, 2026.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Uninvested cash balances can earn up to 3.38% APY under published cash terms, subject to account size and currency requirements.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Interactive Brokers fits active, international, and high-net-worth traders who execute across overseas exchanges and require multi-currency settlement.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Firstrade provides commission-free online stock brokerage services.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Margin rates at Firstrade vary depending on debit balance tiers and market benchmark changes published directly on the brokerage portal.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Schwab and Fidelity each charge $0.65 per options contract, adding $390 in contract expenses for 50 monthly trades that cost $0 in base contract fees at Moomoo.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "verdict",
+     "quote": "However, investors prioritizing full-service wealth management, integrated banking, or physical branches find a better operational fit in Fidelity or Charles Schwab, while global multi-asset traders find lower advertised institutional borrowing rates starting at 4.38% with Interactive Brokers.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "related[4].label",
+     "quote": "Compound Interest Calculator",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "related[5].label",
+     "quote": "Free Financial Calculators",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2208
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12787
+  }
+ },
+ "seconds": 69.0,
+ "response_id": "t4YZa92wJOaV_uMPnYjrwA8",
+ "generated_at": "2026-12-09T16:51:07+0000"
+}
