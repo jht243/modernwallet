@@ -858,6 +858,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     "updated": "2026-12-08",
     "slug": "best-ai-investing-apps",
     "noAds": true,
+    "updated": "2026-12-10",
     "title": "Best AI Investing Apps of 2026: Ranked and Reviewed",
     "metaDescription": "Compare the best AI investing apps of 2026. Review top research assistants, automated robo-advisors, and stock signal tools by price and safety.",
     "targetKeyword": "best ai investing app",
@@ -869,13 +870,13 @@ export const ROUNDUPS: RoundupEntry[] = [
     "options": [
       {
         "name": "Public",
-        "bestFor": "Investors who want AI research tools inside the multi-asset account where they trade",
-        "description": "[Public](https://public.com/) is a multi-asset investing platform that pairs a brokerage with AI-powered research tools. You can buy stocks, ETFs, Treasuries, bonds, options, and crypto in one account, then use Public's research assistant, market briefings, and earnings call summaries to understand what you hold and why prices moved.\n\nBecause the research tools sit inside the brokerage, you can move from reading an earnings summary to placing a trade without exporting data. Public also offers a high-yield cash account and Traditional and Roth IRAs, so the same app can hold your idle cash and your retirement money. Treat its AI output as a research aid rather than personalized advice, and confirm any figure against company filings before you act.",
+        "bestFor": "Investors who want AI Agents, Trading API, MCP, Generated Assets, and brokerage tools in one account",
+        "description": "[Public](https://public.com/) is a multi-asset investing platform that combines stocks, ETFs, Treasuries, bonds, options, and crypto with built-in AI investing tools. Alongside its research assistant, market briefings, and earnings call summaries, Public offers custom AI Agents that can monitor the market, execute trades, and manage cash within your portfolio.\n\nPublic also provides Generated Assets for turning investing ideas into custom investable indexes, a commission-free Trading API for stocks and options, and Model Context Protocol (MCP) support so you can connect external AI assistants directly to your portfolio. Treat AI outputs and strategies as tools you direct and remain responsible for reviewing before activation.",
         "strengths": [
           "Stocks, ETFs, Treasuries, bonds, options, and crypto in one account",
-          "AI research assistant, market briefings, and earnings call summaries",
-          "$0 commissions on US-listed stocks during regular trading hours",
-          "High-yield cash account and IRAs available in the same app"
+          "AI Agents to monitor markets, execute trades, and manage cash inside your portfolio",
+          "Generated Assets, programmatic Trading API, and MCP support alongside research summaries",
+          "$0 commissions on US-listed stocks during regular trading hours; cash account and IRAs in the same app"
         ],
         "limitations": [
           "AI tools support research and do not replace personalized investment advice",
@@ -1020,7 +1021,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         "Account Minimum"
       ],
       "rows": [
-        { "name": "Public", "values": ["Multi-asset investing with built-in AI research tools", "$0 commissions on US-listed stocks (regular hours); Reserve cash tier $20/mo", "AI research assistant, market briefings, earnings call summaries", "No minimum stated"] },
+        { "name": "Public", "values": ["Multi-asset investing with built-in AI Agents and research tools", "$0 commissions on US-listed stocks (regular hours); Reserve membership $20/mo", "AI Agents, Trading API, MCP, Generated Assets, research assistant", "No minimum stated"] },
         {
           "name": "Magnifi",
           "values": [
@@ -1086,7 +1087,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         }
       ]
     },
-    "verdict": "Public is listed first as a multi-asset account with built-in AI research tools, so it suits investors who want research and trading in one place. If you are an active investor who wants an artificial intelligence tool to accelerate investment research, Magnifi is our top recommendation because it connects directly to your external accounts and answers detailed questions about your holdings in plain English. However, if your goal is long-term wealth building without picking individual stocks, you should not choose Magnifi or any other stock-screening tool. Instead, pick an established robo-advisor like Betterment or Wealthfront, which automate proven index fund strategies without requiring you to evaluate daily market news.\n\nYou should also avoid Magnifi if you are operating with a small portfolio balance, because a subscription fee of roughly $14 per month represents a substantial performance hurdle on accounts under $10,000. Paying $168 annually on a $5,000 portfolio consumes more than 3.3% of your capital every year before you make a single dime in profit.\n\nOur verdict would change if a mainstream brokerage like [Charles Schwab](https://www.schwab.com) or [Fidelity](https://www.fidelity.com) rolled out a native natural-language research tool comparable to Magnifi at no additional cost to standard account holders. Our recommendation would also shift toward Robinhood Cortex if Robinhood removed the Gold subscription requirement or allowed Cortex to analyze outside accounts across other brokerages.",
+    "verdict": "Public is listed first as a multi-asset account with AI Agents, Trading API, MCP, Generated Assets, and built-in research tools, so it suits investors who want AI workflows and trading in one place. If you are an active investor who wants an artificial intelligence tool to research across multiple existing accounts, Magnifi connects directly to your external brokerages and answers detailed questions about your holdings in plain English. However, if your goal is long-term wealth building without picking individual stocks, you should not choose Magnifi or any other stock-screening tool. Instead, pick an established robo-advisor like Betterment or Wealthfront, which automate proven index fund strategies without requiring you to evaluate daily market news.\n\nYou should also avoid Magnifi if you are operating with a small portfolio balance, because a subscription fee of roughly $14 per month represents a substantial performance hurdle on accounts under $10,000. Paying $168 annually on a $5,000 portfolio consumes more than 3.3% of your capital every year before you make a single dime in profit.\n\nOur verdict would change if a mainstream brokerage like [Charles Schwab](https://www.schwab.com) or [Fidelity](https://www.fidelity.com) rolled out a native natural-language research tool comparable to Magnifi at no additional cost to standard account holders. Our recommendation would also shift toward Robinhood Cortex if Robinhood removed the Gold subscription requirement or allowed Cortex to analyze outside accounts across other brokerages.",
     "sections": [
       {
         "heading": "The Three Categories Behind Every Best AI Investing App Claim",
@@ -1584,6 +1585,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     "updated": "2026-12-10",
     "slug": "robinhood-agentic-trading-alternatives",
     "noAds": true,
+    "updated": "2026-12-10",
     "title": "Robinhood Agentic Trading Alternatives: AI Brokers Compared",
     "metaDescription": "Compare the top alternatives to Robinhood agentic trading. Discover AI assistants, automated signal bots, and broker execution tools across the market.",
     "targetKeyword": "robinhood agentic trading alternatives",
@@ -1595,17 +1597,17 @@ export const ROUNDUPS: RoundupEntry[] = [
     "options": [
       {
         "name": "Public",
-        "bestFor": "Investors who want a multi-asset brokerage with AI research tools instead of a beta agent program",
-        "description": "[Public](https://public.com/) is a multi-asset brokerage where you can buy stocks, ETFs, Treasuries, bonds, options, and crypto in one account. Its AI features center on research: a research assistant, market briefings, and earnings call summaries that explain what moved a stock and why. You review the information and place the trade yourself.\n\nPublic also lists AI agents among its tools for portfolio automation. Confirm what those agents can do, which controls apply, and whether they are available for your account type on Public's site before you rely on them. Public pairs the trading side with a high-yield cash account and IRAs, so it can serve as a home for cash and retirement savings too.",
+        "bestFor": "Investors who want customizable AI Agents, Trading API, MCP, and Generated Assets in one multi-asset brokerage",
+        "description": "[Public](https://public.com/) is a multi-asset brokerage for stocks, ETFs, Treasuries, bonds, options, and crypto that pairs research tools with AI Agents inside your portfolio. You can build your own custom AI Agent with plain-English prompts to monitor the market, execute trades, and manage cash, or choose from a marketplace of ready-made Agents across five investing categories and customize them before activating.\n\nPublic also offers Generated Assets to turn investing ideas into custom investable indexes, a Trading API for programmatic orders, and MCP capabilities for connecting external AI platforms. Review strategy instructions and account terms on public.com before activating an Agent.",
         "strengths": [
-          "One account for stocks, ETFs, Treasuries, bonds, options, and crypto",
-          "Research assistant, market briefings, and earnings call summaries",
-          "$0 commissions on US-listed stocks during regular trading hours",
-          "Cash account and IRAs available in the same app"
+          "Custom AI Agents plus a marketplace of ready-made Agents across five investing categories",
+          "Agents can monitor markets, execute trades, and manage cash, alongside Trading API, MCP, and Generated Assets",
+          "One account for stocks, ETFs, Treasuries, bonds, options, crypto, cash, and IRAs",
+          "$0 commissions on US-listed stocks during regular trading hours"
         ],
         "limitations": [
-          "Research tools inform your decisions and do not replace personalized advice",
-          "Agent features should be checked for current availability, controls, and limits",
+          "Self-directed AI Agents follow your own instructions and are not investment advice",
+          "Review strategy instructions and disclosures carefully before activating an Agent",
           "Treasury and bond trades carry a markup that is separate from the $0 stock commission",
           "Crypto holdings are not protected by FDIC or SIPC"
         ],
@@ -1705,7 +1707,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         "Pricing"
       ],
       "rows": [
-        { "name": "Public", "values": ["Multi-asset investors who want AI research and manual execution", "Research assistant, market briefings, earnings summaries; agent features listed", "Trades placed by you; confirm what Public's agents can execute", "$0 commissions on US-listed stocks (regular hours)"] },
+        { "name": "Public", "values": ["Multi-asset investors who want customizable AI Agents and brokerage APIs", "Custom & marketplace AI Agents (5 categories), Trading API, MCP, Generated Assets", "User-activated AI Agents or self-directed orders", "$0 commissions on US-listed stocks (regular hours)"] },
         {
           "name": "Trade Ideas",
           "values": [
@@ -1753,7 +1755,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         }
       ]
     },
-    "verdict": "If you want a regulated multi-asset brokerage with AI research tools rather than a beta agent program, Public is the first alternative on this list. Trade Ideas is the most capable non-Robinhood alternative for active equity traders who demand real automated execution from quantitative models. For long-term investors who want conversational AI assistance while keeping execution control, Magnifi provides the best balance of portfolio analysis and integrated trading.\n\nPassive index investors and retirement savers should avoid Trade Ideas. Its $127 to $254 monthly subscription creates a severe drag on returns that wipes out any statistical advantage on modest balances. If you only want basic portfolio rebalancing, a standard robo-advisor is far cheaper.\n\nThis verdict would change if major brokerage firms like [Charles Schwab](https://www.schwab.com) or [Interactive Brokers](https://www.interactivebrokers.com) launch direct consumer APIs for autonomous Large Language Model agents with built-in sandbox controls. Until that happens, standalone quantitative signal engines and conversational research assistants remain the only practical alternatives to Robinhood's beta.",
+    "verdict": "If you want a regulated multi-asset brokerage with customizable AI Agents, Trading API, MCP integrations, and Generated Assets alongside built-in research tools, Public is the first alternative on this list. Trade Ideas is the most capable non-Robinhood alternative for active equity traders who demand quantitative strategy signals and optional broker automation. For long-term investors who want conversational AI assistance across outside accounts while keeping execution control, Magnifi provides a strong balance of portfolio analysis and integrated trading.\n\nPassive index investors and retirement savers should avoid Trade Ideas. Its $127 to $254 monthly subscription creates a severe drag on returns that wipes out any statistical advantage on modest balances. If you only want basic portfolio rebalancing, a standard robo-advisor is far cheaper.\n\nThis verdict would change if major brokerage firms like [Charles Schwab](https://www.schwab.com) or [Interactive Brokers](https://www.interactivebrokers.com) launch direct consumer APIs for autonomous Large Language Model agents with built-in sandbox controls. Until that happens, Public's AI Agents, standalone quantitative signal engines, and conversational research assistants remain the primary alternatives to Robinhood's beta.",
     "sections": [
       {
         "heading": "The Current Reality of Autonomous Agentic Trading",
@@ -2359,21 +2361,21 @@ export const ROUNDUPS: RoundupEntry[] = [
     options: [
       {
         "name": "Public",
-        "bestFor": "Investors who want a contribution match and multi-asset choice in one IRA",
-        "description": "[Public](https://public.com/) offers Traditional and Roth IRAs with a 1% match on annual contributions. Public matches eligible contributions up to the annual limit, and the match is treated as interest income, so it does not count toward your IRS contribution limit. Matched funds must stay in the account for at least five years to avoid an early removal fee, and Public can change the match terms at any time.\n\nInside the IRA you can hold stocks, ETFs, and bonds, trade options, and open a separate Crypto IRA. Public also offers a high-yield cash account for the money you have not invested yet. Check the current match terms and fee schedule on public.com before you open or roll over an account.",
+        "bestFor": "Investors who want IRA contribution matches (up to 4% with Reserve) and a 1% transfer match",
+        "description": "[Public](https://public.com/) offers Traditional and Roth IRAs with a baseline 1% match on eligible annual contributions, and Public Reserve ($20 per month) members can earn a 4% match up to the full IRS annual contribution limit (paid monthly over 12 months with an active subscription). Public also offers an uncapped 1% transfer match (paid monthly over 60 months) when you transfer an existing portfolio — including an IRA or 401(k) rollover — on top of the match for annual contributions.\n\nAnnual contribution matches are subject to a five-year holding period to avoid an early removal fee, and terms can change. Inside the IRA you can hold stocks, ETFs, and bonds, trade options, and open a separate Crypto IRA alongside a high-yield cash account.",
         "strengths": [
-          "1% match on annual contributions for Traditional and Roth IRAs",
-          "Stocks, ETFs, bonds, and options available inside the IRA",
-          "Separate Crypto IRA for investors who want it",
+          "1% baseline annual IRA contribution match, or 4% match for Public Reserve members",
+          "Uncapped 1% transfer match on portfolio transfers, including IRA and 401(k) rollovers, on top of annual contribution matches",
+          "Stocks, ETFs, bonds, and options available inside the IRA plus separate Crypto IRA",
           "High-yield cash account in the same app"
         ],
         "limitations": [
-          "Matched funds must stay for five years to avoid an early removal fee",
-          "Match terms are subject to change at any time",
+          "Matched annual contributions must stay for five years to avoid an early removal fee; 4% rate requires active $20/mo Reserve",
+          "Transfer match pays monthly over 60 months; annual Reserve match pays monthly over 12 months",
           "The IRA page does not list Treasuries as an IRA investment",
-          "Account fees are not listed on the IRA page, so check the fee schedule"
+          "Check the fee schedule on public.com for account and trading fees"
         ],
-        "pricing": "No minimum to open stated. The 1% match applies to eligible annual contributions; matched funds must stay in the account five years to avoid an early removal fee. See the fee schedule on public.com for current account and trading fees."
+        "pricing": "No minimum to open stated. Baseline 1% match on annual IRA contributions (4% match with $20/mo Public Reserve) plus uncapped 1% transfer match on rollovers and portfolio transfers; 5-year hold on contribution matches."
       },
       {
         name: "Fidelity",
@@ -2516,7 +2518,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     comparisonTable: {
       headers: ["Annual Fee", "Min to Open", "Robo Option", "Robo Fee", "Best For"],
       rows: [
-        { "name": "Public", "values": ["Not stated on IRA page — see fee schedule", "No minimum stated", "None listed", "N/A", "1% contribution match, multi-asset"] },
+        { "name": "Public", "values": ["Not stated on IRA page — see fee schedule ($20/mo Reserve)", "No minimum stated", "None listed", "N/A", "1%–4% IRA contribution match & uncapped 1% transfer match"] },
         { name: "Fidelity", values: ["$0", "$0", "Fidelity Go", "Free <$25k", "Overall best"] },
         { name: "Charles Schwab", values: ["$0", "$0", "Intelligent Portfolios", "Free ($5k min)", "Education + branches"] },
         { name: "Vanguard", values: ["$0 (e-delivery)", "ETF: $1 share", "Digital Advisor", "0.20%/yr", "Index investors"] },
@@ -5046,21 +5048,21 @@ export const ROUNDUPS: RoundupEntry[] = [
     options: [
       {
         "name": "Public",
-        "bestFor": "Investors who want Treasuries in the same app as stocks, ETFs, bonds, and cash",
-        "description": "[Public](https://public.com/) lets you buy Treasuries alongside stocks, ETFs, corporate bonds, options, and crypto in one account. Its Treasury Account holds US Treasury bills at a fixed rate, and interest is paid up to four times per month. That makes it convenient if you want Treasuries, idle cash, and other holdings under one login.\n\nThe trade-off is cost structure. Public Investing charges a markup on each Treasury transaction, and Public Advisors charges a management fee on the Treasury Account, so the zero-fee route through TreasuryDirect remains cheaper for a pure buy-and-hold saver. Public also warns that selling before maturity may result in a loss of principal. Check the fee schedule on public.com for the current markup and fee amounts.",
+        "bestFor": "Investors who want customizable US Treasury ladders in the same app as stocks, ETFs, bonds, and cash",
+        "description": "[Public](https://public.com/) lets you invest in a ladder of US Treasuries with maturities from 3 months to 30 years inside its Treasury Account, alongside stocks, ETFs, corporate bonds, options, and crypto in one app. You can choose a pre-built ladder to match your timeline or build your own, and Public Reserve ($20/month) members receive a 0.5% annual match on up to $250,000 in combined Treasury Account and Direct Indexing deposits (paid monthly over 24 months while subscribed).\n\nThe trade-off is cost structure. Public Investing charges a markup on each Treasury transaction, and Public Advisors charges a management fee on the Treasury Account, so TreasuryDirect remains cheaper for a pure fee-free buy-and-hold saver. Selling before maturity may also result in a loss of principal.",
         "strengths": [
-          "Treasury Account of T-bills with a fixed rate, alongside stocks, ETFs, and bonds",
-          "Interest paid up to four times per month on the Treasury Account",
+          "Treasury Account supports pre-built or custom US Treasury ladders from 3 months to 30 years",
+          "Public Reserve ($20/month) members earn a 0.5% annual match on Treasury Account and Direct Indexing deposits",
           "High-yield cash account for money waiting to be laddered",
-          "One app for brokerage, cash, and IRAs"
+          "One app for brokerage, Treasuries, cash, and IRAs"
         ],
         "limitations": [
           "Markup on each Treasury transaction and a management fee on the Treasury Account",
+          "0.5% Treasury match requires active Reserve ($20/mo) and is capped across $250,000 combined with Direct Indexing",
           "Selling before maturity may result in a loss of principal",
-          "Public's IRA page does not list Treasuries, so confirm IRA eligibility first",
-          "Crypto holdings are not protected by FDIC or SIPC"
+          "Public's IRA page does not list Treasuries, so confirm IRA eligibility first"
         ],
-        "pricing": "No account minimum stated for the brokerage. Treasury trades carry a markup and the Treasury Account carries a management fee; the amounts are in the fee schedule on public.com. Public Reserve, its higher-rate cash tier, costs $20 per month."
+        "pricing": "No account minimum stated for the brokerage ($1,000 minimum to open a Treasury Account). Treasury trades carry a markup and management fee (see Public's fee schedule); Public Reserve ($20/month) includes a 0.5% Treasury Account deposit match."
       },
       {
         name: "TreasuryDirect.gov",
@@ -5349,7 +5351,7 @@ export const ROUNDUPS: RoundupEntry[] = [
           "Best paired with Public's other features rather than used as a standalone bank alternative",
           "The 3.75% APY rate requires the paid Reserve membership; the standard rate is lower",
         ],
-        pricing: "No fee for the standard cash account (3.30% APY per Public's site on 2026-11-09; rates change); Public Reserve is a $20-per-month membership that raises the cash rate to 3.75% APY.",
+        pricing: "No fee for the standard cash account (3.30% APY verified on public.com as of Dec 10, 2026; rates change); Public Reserve is a $20-per-month membership that raises the High-Yield Cash Account rate to 4.00% APY.",
       },
       {
         name: "Moomoo",
@@ -5391,7 +5393,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         { name: "Vanguard", values: ["Money market fund (VMFXX)", "SIPC (FDIC cash option available)", "None", "Investor-first low expense ratio"] },
         { name: "Robinhood", values: ["FDIC multi-bank sweep", "FDIC", "Robinhood Gold subscription", "Extended multi-bank FDIC coverage"] },
         { name: "Webull", values: ["FDIC multi-bank sweep", "FDIC", "Premium tier or balance threshold", "Balance/membership-tiered rate"] },
-        { name: "Public", values: ["FDIC multi-bank sweep", "FDIC", "None for standard rate; Reserve ($20/mo) for 3.75% APY", "Dedicated high-yield cash product"] },
+        { name: "Public", values: ["FDIC multi-bank sweep", "FDIC", "None for 3.30% APY; Reserve ($20/mo) for 4.00% APY", "Dedicated high-yield cash product"] },
         { name: "Moomoo", values: ["FDIC multi-bank sweep", "FDIC", "None (promo for new accounts)", "Aggressive new-account promo rate"] },
         { name: "M1", values: ["FDIC multi-bank sweep", "FDIC", "None for standard rate", "Bundled with automated investing"] },
       ],
@@ -5728,6 +5730,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     updated: "2026-11-24",
     slug: "best-high-yield-savings-accounts",
     noAds: true,
+    updated: "2026-12-10",
     title: "Best High-Yield Savings Accounts of 2026",
     metaDescription:
       "Compare the best high-yield savings accounts of 2026 by APY range, fees, and sign-up bonuses — no fabricated rates, just what to verify.",
@@ -5743,20 +5746,20 @@ export const ROUNDUPS: RoundupEntry[] = [
       {
         "name": "Public",
         "bestFor": "Investors who want a high-yield cash account and a brokerage under one login",
-        "description": "[Public](https://public.com/) offers a High-Yield Cash Account alongside its brokerage, so your savings and your investments can sit in the same app. It is a cash account that sweeps deposits into partner banks, where the money is eligible for FDIC insurance, rather than a traditional bank savings account.\n\nThere are two tiers. The standard account has no fee, and Public Reserve costs $20 per month for a higher rate. Neither tier has a minimum balance. The rate is variable and can change at the discretion of the partner banks or Public, and Public and its clearing firm receive administrative fees that reduce the interest paid, so check Public's current APY before you deposit.",
+        "description": "[Public](https://public.com/) offers a High-Yield Cash Account alongside its brokerage, so your savings and your investments can sit in the same app. It sweeps deposits into partner banks where funds are eligible for FDIC insurance, rather than operating as a traditional bank savings account.\n\nThere are two tiers verified on public.com as of December 10, 2026: core members earn 3.30% APY with no monthly fee or minimum balance, while Public Reserve ($20 per month) raises the High-Yield Cash Account rate to 4.00% APY. Both rates are variable and subject to change.",
         "strengths": [
-          "No fee on the standard cash account and no minimum balance",
-          "Higher-rate Public Reserve tier for $20 per month",
-          "Cash is deposited into partner banks where it is eligible for FDIC insurance",
+          "3.30% APY for core members with no monthly fee and no minimum balance",
+          "4.00% APY for Public Reserve members ($20 per month)",
+          "Cash is swept into partner banks where it is eligible for up to $5M in FDIC insurance",
           "Brokerage, Treasuries, and IRAs available in the same app"
         ],
         "limitations": [
-          "The higher rate requires the $20 per month Reserve subscription",
-          "Variable rate that can change at any time",
-          "Administrative fees paid to Public and its clearing firm reduce the interest paid",
+          "The 4.00% APY rate requires the $20 per month Public Reserve subscription",
+          "Rates are variable and subject to change",
+          "Administrative fees paid to Public and its clearing firm reduce interest earned",
           "A brokerage cash program, not a standalone bank savings account"
         ],
-        "pricing": "No monthly fee and no minimum balance on the standard cash account. Public Reserve, the higher-rate tier, costs $20 per month. Check Public's cash account page for today's exact APY, since it changes."
+        "pricing": "3.30% APY for core members ($0 monthly fee, no minimum balance) and 4.00% APY for Public Reserve members ($20 per month), verified on public.com on Dec 10, 2026; rates change."
       },
       {
         name: "Ally Bank",
@@ -5940,7 +5943,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     comparisonTable: {
       headers: ["Minimum Balance", "Monthly Fee", "Sign-Up Bonus", "Notable Feature"],
       rows: [
-        { "name": "Public", "values": ["None", "None on the standard account; $20/mo for Public Reserve", "None confirmed — check site", "Cash swept to partner banks; higher rate with Reserve"] },
+        { "name": "Public", "values": ["None", "None for core (3.30% APY); $20/mo for Reserve (4.00% APY)", "None confirmed — check site", "Cash swept to partner banks; up to $5M FDIC eligibility"] },
         { name: "Ally Bank", values: ["None", "None", "None confirmed — check site", "Savings buckets & round-ups"] },
         { name: "Marcus by Goldman Sachs", values: ["None", "None", "Referral rate boost (+1.00% for 3 months)", "3.40% APY verified 7/21/26"] },
         { name: "SoFi", values: ["None", "None", "Periodic direct-deposit cash bonus — check site", "Higher rate with qualifying direct deposit"] },
