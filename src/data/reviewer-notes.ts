@@ -630,6 +630,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 10, 2026",
     note: "After quarter one of running an S-Corp, payroll subscriptions, state entity taxes, and separate Form 1120-S CPA bills easily cost $2,000 to $3,500 every year regardless of business profit. Walk away from S-Corp status below $80,000 in net profit, and skip extra auto-loan payments if your APR sits below after-tax cash yields.",
   },
+  "/guides/how-to-open-a-trump-account/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 10, 2026",
+    note: "For an account-only election, if a parent is available, don't have a grandparent sign Form 4547, because the signer attests under penalties of perjury that nobody higher on the IRS priority list could act. Let the parent claim the auto-enrolled account first, then send the grandparent's gift inside the shared $5,000 cap.",
+  },
+  "/how-to-open-a-trump-account/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 10, 2026",
+    note: "For an account-only election, if a parent is available, don't have a grandparent sign Form 4547, because the signer attests under penalties of perjury that nobody higher on the IRS priority list could act. Let the parent claim the auto-enrolled account first, then send the grandparent's gift inside the shared $5,000 cap.",
+  },
 
 };
 
