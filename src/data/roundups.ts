@@ -857,6 +857,7 @@ export const ROUNDUPS: RoundupEntry[] = [
   {
     "updated": "2026-12-08",
     "slug": "best-ai-investing-apps",
+    "noAds": true,
     "title": "Best AI Investing Apps of 2026: Ranked and Reviewed",
     "metaDescription": "Compare the best AI investing apps of 2026. Review top research assistants, automated robo-advisors, and stock signal tools by price and safety.",
     "targetKeyword": "best ai investing app",
@@ -866,6 +867,24 @@ export const ROUNDUPS: RoundupEntry[] = [
     "introText": "The best AI investing app for self-directed investors is [Magnifi](https://magnifi.com) because it provides natural-language research across multiple linked brokerage accounts, while hands-off investors get better financial results from automated robo-advisors like [Betterment](https://www.betterment.com).\n\nAt ModernWallet, we evaluate consumer financial tools by testing actual feature workflows, checking fee disclosures against regulatory filings, and separating genuine software capabilities from promotional hype. The phrase \"AI investing app\" covers three distinct categories of tools: conversational research assistants, rules-based robo-advisors, and predictive stock signal engines.\n\nIf you want to understand how algorithmic trading works under the hood, read our guide on [AI stock trading explained](/guides/ai-stock-trading-explained). If you prefer complete portfolio automation without individual stock analysis, compare options in our [best robo advisors](/roundup/best-robo-advisors) review or explore [AI investing vs robo-advisors](/compare/ai-investing-vs-robo-advisors). For those building an investment portfolio from scratch, start with [how to start investing](/guides/how-to-start-investing) and review the [best investment apps for beginners](/roundup/best-investment-apps-for-beginners).",
     "rankingCriteria": "We scored each tool across five criteria applied consistently to every product: (1) product functionality and human execution requirements, (2) analytical transparency and data sources, (3) pricing clarity and total annual cost, (4) regulatory registration and account security, and (5) realism of marketing claims.\n\nWe penalized products that use vague artificial intelligence buzzwords to disguise basic database filters. We also heavily penalized platforms that imply automated algorithms can predict future stock returns with certainty. Tools registered with regulatory authorities or operating through registered broker-dealers scored higher than standalone analytics dashboards that lack regulatory oversight.\n\nNo artificial intelligence tool can eliminate market risk or promise positive returns. Every service reviewed below requires you to review recommendations and make your own financial decisions.",
     "options": [
+      {
+        "name": "Public",
+        "bestFor": "Investors who want AI research tools inside the multi-asset account where they trade",
+        "description": "[Public](https://public.com/) is a multi-asset investing platform that pairs a brokerage with AI-powered research tools. You can buy stocks, ETFs, Treasuries, bonds, options, and crypto in one account, then use Public's research assistant, market briefings, and earnings call summaries to understand what you hold and why prices moved.\n\nBecause the research tools sit inside the brokerage, you can move from reading an earnings summary to placing a trade without exporting data. Public also offers a high-yield cash account and Traditional and Roth IRAs, so the same app can hold your idle cash and your retirement money. Treat its AI output as a research aid rather than personalized advice, and confirm any figure against company filings before you act.",
+        "strengths": [
+          "Stocks, ETFs, Treasuries, bonds, options, and crypto in one account",
+          "AI research assistant, market briefings, and earnings call summaries",
+          "$0 commissions on US-listed stocks during regular trading hours",
+          "High-yield cash account and IRAs available in the same app"
+        ],
+        "limitations": [
+          "AI tools support research and do not replace personalized investment advice",
+          "Treasury and bond trades carry a markup that is separate from the $0 stock commission",
+          "Crypto holdings are not protected by FDIC or SIPC",
+          "Regulatory, subscription, and extended-hours trading fees can still apply"
+        ],
+        "pricing": "No account minimum stated. $0 commissions on US-listed stocks placed during regular trading hours; Public Reserve, its higher-rate cash tier, costs $20 per month. Check the fee schedule on public.com for current terms."
+      },
       {
         "name": "Magnifi",
         "bestFor": "Self-directed investors who want conversational research across multiple connected brokerages",
@@ -1001,6 +1020,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         "Account Minimum"
       ],
       "rows": [
+        { "name": "Public", "values": ["Multi-asset investing with built-in AI research tools", "$0 commissions on US-listed stocks (regular hours); Reserve cash tier $20/mo", "AI research assistant, market briefings, earnings call summaries", "No minimum stated"] },
         {
           "name": "Magnifi",
           "values": [
@@ -1066,7 +1086,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         }
       ]
     },
-    "verdict": "If you are an active investor who wants an artificial intelligence tool to accelerate investment research, Magnifi is our top recommendation because it connects directly to your external accounts and answers detailed questions about your holdings in plain English. However, if your goal is long-term wealth building without picking individual stocks, you should not choose Magnifi or any other stock-screening tool. Instead, pick an established robo-advisor like Betterment or Wealthfront, which automate proven index fund strategies without requiring you to evaluate daily market news.\n\nYou should also avoid Magnifi if you are operating with a small portfolio balance, because a subscription fee of roughly $14 per month represents a substantial performance hurdle on accounts under $10,000. Paying $168 annually on a $5,000 portfolio consumes more than 3.3% of your capital every year before you make a single dime in profit.\n\nOur verdict would change if a mainstream brokerage like [Charles Schwab](https://www.schwab.com) or [Fidelity](https://www.fidelity.com) rolled out a native natural-language research tool comparable to Magnifi at no additional cost to standard account holders. Our recommendation would also shift toward Robinhood Cortex if Robinhood removed the Gold subscription requirement or allowed Cortex to analyze outside accounts across other brokerages.",
+    "verdict": "Public is listed first as a multi-asset account with built-in AI research tools, so it suits investors who want research and trading in one place. If you are an active investor who wants an artificial intelligence tool to accelerate investment research, Magnifi is our top recommendation because it connects directly to your external accounts and answers detailed questions about your holdings in plain English. However, if your goal is long-term wealth building without picking individual stocks, you should not choose Magnifi or any other stock-screening tool. Instead, pick an established robo-advisor like Betterment or Wealthfront, which automate proven index fund strategies without requiring you to evaluate daily market news.\n\nYou should also avoid Magnifi if you are operating with a small portfolio balance, because a subscription fee of roughly $14 per month represents a substantial performance hurdle on accounts under $10,000. Paying $168 annually on a $5,000 portfolio consumes more than 3.3% of your capital every year before you make a single dime in profit.\n\nOur verdict would change if a mainstream brokerage like [Charles Schwab](https://www.schwab.com) or [Fidelity](https://www.fidelity.com) rolled out a native natural-language research tool comparable to Magnifi at no additional cost to standard account holders. Our recommendation would also shift toward Robinhood Cortex if Robinhood removed the Gold subscription requirement or allowed Cortex to analyze outside accounts across other brokerages.",
     "sections": [
       {
         "heading": "The Three Categories Behind Every Best AI Investing App Claim",
@@ -1124,7 +1144,7 @@ export const ROUNDUPS: RoundupEntry[] = [
   },
   // ── AI investing pass 2026-09-09 ──
   {
-    "updated": "2026-09-30",
+    "updated": "2026-12-10",
     "slug": "best-ai-trading-bots",
     "title": "Best AI Trading Bots of 2026: Tested Software and Scam Warnings",
     "metaDescription": "Compare the best AI trading bots, scanners, and signal software. Learn what verified platforms cost and how to spot fraudulent algorithmic trading schemes.",
@@ -1561,8 +1581,9 @@ export const ROUNDUPS: RoundupEntry[] = [
   },
   // ── AI investing pass 2026-09-09 ──
   {
-    "updated": "2026-09-09",
+    "updated": "2026-12-10",
     "slug": "robinhood-agentic-trading-alternatives",
+    "noAds": true,
     "title": "Robinhood Agentic Trading Alternatives: AI Brokers Compared",
     "metaDescription": "Compare the top alternatives to Robinhood agentic trading. Discover AI assistants, automated signal bots, and broker execution tools across the market.",
     "targetKeyword": "robinhood agentic trading alternatives",
@@ -1572,6 +1593,24 @@ export const ROUNDUPS: RoundupEntry[] = [
     "introText": "The real market alternatives to [Robinhood](https://robinhood.com/us/en/newsroom/hood-summit-2025-news/) agentic trading are divided into two distinct groups: algorithmic signal engines that connect to external brokerages, and conversational AI research assistants where you place the trades manually.\n\nAt ModernWallet, we examined retail trading software to identify which services replicate autonomous trade execution, which provide vetted market signals, and how each option handles risk controls. [Robinhood](https://techcrunch.com/2026/05/27/robinhood-now-lets-your-ai-agents-trade-stocks/) opened its agentic trading beta on May 27, 2026, allowing self-directed AI agents to place stock orders through a Model Context Protocol (MCP) server connected to a ring-fenced wallet. Outside of Robinhood, virtually no mainstream retail brokerage offers native, autonomous AI agent execution directly inside a standard brokerage account.\n\nInvestors looking for non-Robinhood alternatives must choose between advanced signal software like [Trade Ideas](https://www.trade-ideas.com) and [Tickeron](https://tickeron.com), conversational investment assistants like [Magnifi](https://magnifi.com), or predictive equity scoring platforms like [Danelfin](https://danelfin.com). For the core technical background on autonomous order routing, read our guide on [Robinhood agentic trading explained](/guides/robinhood-agentic-trading-explained). If you want automated strategies built for hands-off trading, explore our guide to the [best AI trading bots](/roundup/best-ai-trading-bots) and our review of the [best AI investing apps](/roundup/best-ai-investing-apps).",
     "rankingCriteria": "We scored each alternative on five practical criteria: (1) execution autonomy, meaning whether the software places orders directly or merely alerts you to opportunities, (2) broker integration flexibility, specifically which third-party brokerages connect to the service, (3) risk guardrails, such as mandatory stop-losses, ring-fenced capital limits, and emergency kill switches, (4) pricing transparency, covering recurring subscription overhead and data feed fees, and (5) strategy explainability, evaluating whether the AI reveals the technical or fundamental logic behind its trade suggestions.\n\nExecution autonomy carries the heaviest weight for readers seeking a direct replacement for Robinhood's agent framework. However, because full autonomous execution introduces severe operational risks, software with direct broker execution received higher marks only when paired with strict position limits and clear stop-loss parameters.",
     "options": [
+      {
+        "name": "Public",
+        "bestFor": "Investors who want a multi-asset brokerage with AI research tools instead of a beta agent program",
+        "description": "[Public](https://public.com/) is a multi-asset brokerage where you can buy stocks, ETFs, Treasuries, bonds, options, and crypto in one account. Its AI features center on research: a research assistant, market briefings, and earnings call summaries that explain what moved a stock and why. You review the information and place the trade yourself.\n\nPublic also lists AI agents among its tools for portfolio automation. Confirm what those agents can do, which controls apply, and whether they are available for your account type on Public's site before you rely on them. Public pairs the trading side with a high-yield cash account and IRAs, so it can serve as a home for cash and retirement savings too.",
+        "strengths": [
+          "One account for stocks, ETFs, Treasuries, bonds, options, and crypto",
+          "Research assistant, market briefings, and earnings call summaries",
+          "$0 commissions on US-listed stocks during regular trading hours",
+          "Cash account and IRAs available in the same app"
+        ],
+        "limitations": [
+          "Research tools inform your decisions and do not replace personalized advice",
+          "Agent features should be checked for current availability, controls, and limits",
+          "Treasury and bond trades carry a markup that is separate from the $0 stock commission",
+          "Crypto holdings are not protected by FDIC or SIPC"
+        ],
+        "pricing": "No account minimum stated. $0 commissions on US-listed stocks placed during regular trading hours. Treasury and bond trades carry a markup; Public Reserve, its higher-rate cash tier, costs $20 per month. Check the fee schedule on public.com."
+      },
       {
         "name": "Trade Ideas",
         "bestFor": "Active stock day traders who want algorithmic signals connected to direct broker execution",
@@ -1666,6 +1705,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         "Pricing"
       ],
       "rows": [
+        { "name": "Public", "values": ["Multi-asset investors who want AI research and manual execution", "Research assistant, market briefings, earnings summaries; agent features listed", "Trades placed by you; confirm what Public's agents can execute", "$0 commissions on US-listed stocks (regular hours)"] },
         {
           "name": "Trade Ideas",
           "values": [
@@ -1713,7 +1753,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         }
       ]
     },
-    "verdict": "Trade Ideas is the most capable non-Robinhood alternative for active equity traders who demand real automated execution from quantitative models. For long-term investors who want conversational AI assistance while keeping execution control, Magnifi provides the best balance of portfolio analysis and integrated trading.\n\nPassive index investors and retirement savers should avoid Trade Ideas. Its $127 to $254 monthly subscription creates a severe drag on returns that wipes out any statistical advantage on modest balances. If you only want basic portfolio rebalancing, a standard robo-advisor is far cheaper.\n\nThis verdict would change if major brokerage firms like [Charles Schwab](https://www.schwab.com) or [Interactive Brokers](https://www.interactivebrokers.com) launch direct consumer APIs for autonomous Large Language Model agents with built-in sandbox controls. Until that happens, standalone quantitative signal engines and conversational research assistants remain the only practical alternatives to Robinhood's beta.",
+    "verdict": "If you want a regulated multi-asset brokerage with AI research tools rather than a beta agent program, Public is the first alternative on this list. Trade Ideas is the most capable non-Robinhood alternative for active equity traders who demand real automated execution from quantitative models. For long-term investors who want conversational AI assistance while keeping execution control, Magnifi provides the best balance of portfolio analysis and integrated trading.\n\nPassive index investors and retirement savers should avoid Trade Ideas. Its $127 to $254 monthly subscription creates a severe drag on returns that wipes out any statistical advantage on modest balances. If you only want basic portfolio rebalancing, a standard robo-advisor is far cheaper.\n\nThis verdict would change if major brokerage firms like [Charles Schwab](https://www.schwab.com) or [Interactive Brokers](https://www.interactivebrokers.com) launch direct consumer APIs for autonomous Large Language Model agents with built-in sandbox controls. Until that happens, standalone quantitative signal engines and conversational research assistants remain the only practical alternatives to Robinhood's beta.",
     "sections": [
       {
         "heading": "The Current Reality of Autonomous Agentic Trading",
@@ -2303,6 +2343,8 @@ export const ROUNDUPS: RoundupEntry[] = [
   // ── 3. Best IRA Accounts ─────────────────────────────────────────────────
   {
     slug: "best-ira-accounts",
+    noAds: true,
+    "updated": "2026-12-10",
     title: "Best IRA Accounts of 2026: Compared by Fees and Type",
     metaDescription:
       "Compare the best IRA accounts of 2026 by fees, investment options, and ease of use. Top picks for hands-off, DIY, and robo-IRA investors.",
@@ -2311,10 +2353,28 @@ export const ROUNDUPS: RoundupEntry[] = [
     angle: "best",
     h1: "Best IRA Accounts of 2026",
     introText:
-      "The best IRA account for you depends on whether you want to choose your own investments, use a robo-advisor, or trade actively. It also depends on how much you value low fees, a broad investment selection, and high-quality educational tools.\n\nWe evaluated seven leading IRA providers based on account fees, investment options, ease of opening, trading costs, automatic investment tools, and customer support. The 2026 contribution limit is $7,000, or $8,000 if you're 50 or older. Ultimately, the best provider is the one where you'll actually contribute regularly.",
+      "The best IRA account for you depends on whether you want to choose your own investments, use a robo-advisor, or trade actively. It also depends on how much you value low fees, a broad investment selection, and high-quality educational tools.\n\nWe evaluated eight leading IRA providers based on account fees, investment options, ease of opening, trading costs, automatic investment tools, and customer support. The 2026 contribution limit is $7,000, or $8,000 if you're 50 or older. Ultimately, the best provider is the one where you'll actually contribute regularly.",
     rankingCriteria:
       "We prioritized account fees (annual fees, inactivity fees, closure fees), investment accessibility (minimum to open, minimum per fund), investment option breadth, automated investing capability, and the quality of educational resources for retirement-focused investors.\n\nRobo-advisors and DIY platforms were evaluated separately, since their value propositions are fundamentally different — we included both so you can match the right model to your investing style.",
     options: [
+      {
+        "name": "Public",
+        "bestFor": "Investors who want a contribution match and multi-asset choice in one IRA",
+        "description": "[Public](https://public.com/) offers Traditional and Roth IRAs with a 1% match on annual contributions. Public matches eligible contributions up to the annual limit, and the match is treated as interest income, so it does not count toward your IRS contribution limit. Matched funds must stay in the account for at least five years to avoid an early removal fee, and Public can change the match terms at any time.\n\nInside the IRA you can hold stocks, ETFs, and bonds, trade options, and open a separate Crypto IRA. Public also offers a high-yield cash account for the money you have not invested yet. Check the current match terms and fee schedule on public.com before you open or roll over an account.",
+        "strengths": [
+          "1% match on annual contributions for Traditional and Roth IRAs",
+          "Stocks, ETFs, bonds, and options available inside the IRA",
+          "Separate Crypto IRA for investors who want it",
+          "High-yield cash account in the same app"
+        ],
+        "limitations": [
+          "Matched funds must stay for five years to avoid an early removal fee",
+          "Match terms are subject to change at any time",
+          "The IRA page does not list Treasuries as an IRA investment",
+          "Account fees are not listed on the IRA page, so check the fee schedule"
+        ],
+        "pricing": "No minimum to open stated. The 1% match applies to eligible annual contributions; matched funds must stay in the account five years to avoid an early removal fee. See the fee schedule on public.com for current account and trading fees."
+      },
       {
         name: "Fidelity",
         bestFor: "Best overall — no fees, broad investment selection, excellent tools",
@@ -2456,6 +2516,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     comparisonTable: {
       headers: ["Annual Fee", "Min to Open", "Robo Option", "Robo Fee", "Best For"],
       rows: [
+        { "name": "Public", "values": ["Not stated on IRA page — see fee schedule", "No minimum stated", "None listed", "N/A", "1% contribution match, multi-asset"] },
         { name: "Fidelity", values: ["$0", "$0", "Fidelity Go", "Free <$25k", "Overall best"] },
         { name: "Charles Schwab", values: ["$0", "$0", "Intelligent Portfolios", "Free ($5k min)", "Education + branches"] },
         { name: "Vanguard", values: ["$0 (e-delivery)", "ETF: $1 share", "Digital Advisor", "0.20%/yr", "Index investors"] },
@@ -2466,7 +2527,7 @@ export const ROUNDUPS: RoundupEntry[] = [
       ],
     },
     verdict:
-      "For most investors, Fidelity is the default pick: no fees, no minimums, excellent tools, and the option to use ZERO expense ratio funds. If you bank at Bank of America, Merrill Edge is worth adding to your IRA because the Preferred Rewards tier boost on credit card rewards can offset the slightly clunkier interface.\n\nIf you want full automation without picking a single fund, Betterment and Wealthfront are neck-and-neck at 0.25% per year — choose Betterment if you value human advisor access (Premium tier) and Wealthfront if you want the Path retirement planning tool.\n\nVanguard is the right choice if you're already committed to Vanguard funds and want simplicity. Schwab is excellent for investors who value in-person branch access. E*TRADE suits the minority of IRA investors who want to use options strategies for income.",
+      "If a contribution match and a wide investment menu matter most, Public is the first option on this list, and its match comes with a five-year holding period you should read first. For most investors, Fidelity is the default pick: no fees, no minimums, excellent tools, and the option to use ZERO expense ratio funds. If you bank at Bank of America, Merrill Edge is worth adding to your IRA because the Preferred Rewards tier boost on credit card rewards can offset the slightly clunkier interface.\n\nIf you want full automation without picking a single fund, Betterment and Wealthfront are neck-and-neck at 0.25% per year — choose Betterment if you value human advisor access (Premium tier) and Wealthfront if you want the Path retirement planning tool.\n\nVanguard is the right choice if you're already committed to Vanguard funds and want simplicity. Schwab is excellent for investors who value in-person branch access. E*TRADE suits the minority of IRA investors who want to use options strategies for income.",
     sections: [
       {
         heading: "Roth IRA vs. Traditional IRA: which should you open?",
@@ -4969,7 +5030,8 @@ export const ROUNDUPS: RoundupEntry[] = [
   // ── Competitor-monitor pass (2026-07-22): Best Brokers for Treasury Bonds ──
   {
     slug: "best-brokers-for-treasury-bonds",
-    updated: "2026-09-30",
+    noAds: true,
+    updated: "2026-12-10",
     title: "Best Brokers for Treasury Bills, Notes & Bonds (2026)",
     metaDescription:
       "TreasuryDirect vs. Fidelity, Schwab, and other brokers for buying Treasuries — fees, liquidity, auto-roll, and which to use for your situation.",
@@ -4982,6 +5044,24 @@ export const ROUNDUPS: RoundupEntry[] = [
     rankingCriteria:
       "We ranked each option on five factors: fee and markup transparency (a visible commission versus a spread built into the price), minimum investment required to get started, secondary-market liquidity (how easily you can sell before maturity and at what cost), auto-roll and reinvestment options, and integration with existing brokerage and retirement accounts.\n\nWe did not rank any option on a specific promised yield, since Treasury yields are set at auction or by the secondary market and are identical for the same security regardless of where you buy it — the yield itself isn't a variable a broker controls. What differs is cost, convenience, and liquidity around that yield, which is what these rankings actually measure.",
     options: [
+      {
+        "name": "Public",
+        "bestFor": "Investors who want Treasuries in the same app as stocks, ETFs, bonds, and cash",
+        "description": "[Public](https://public.com/) lets you buy Treasuries alongside stocks, ETFs, corporate bonds, options, and crypto in one account. Its Treasury Account holds US Treasury bills at a fixed rate, and interest is paid up to four times per month. That makes it convenient if you want Treasuries, idle cash, and other holdings under one login.\n\nThe trade-off is cost structure. Public Investing charges a markup on each Treasury transaction, and Public Advisors charges a management fee on the Treasury Account, so the zero-fee route through TreasuryDirect remains cheaper for a pure buy-and-hold saver. Public also warns that selling before maturity may result in a loss of principal. Check the fee schedule on public.com for the current markup and fee amounts.",
+        "strengths": [
+          "Treasury Account of T-bills with a fixed rate, alongside stocks, ETFs, and bonds",
+          "Interest paid up to four times per month on the Treasury Account",
+          "High-yield cash account for money waiting to be laddered",
+          "One app for brokerage, cash, and IRAs"
+        ],
+        "limitations": [
+          "Markup on each Treasury transaction and a management fee on the Treasury Account",
+          "Selling before maturity may result in a loss of principal",
+          "Public's IRA page does not list Treasuries, so confirm IRA eligibility first",
+          "Crypto holdings are not protected by FDIC or SIPC"
+        ],
+        "pricing": "No account minimum stated for the brokerage. Treasury trades carry a markup and the Treasury Account carries a management fee; the amounts are in the fee schedule on public.com. Public Reserve, its higher-rate cash tier, costs $20 per month."
+      },
       {
         name: "TreasuryDirect.gov",
         bestFor: "Buy-and-hold savers who want zero fees and don't need to sell early",
@@ -5077,6 +5157,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     comparisonTable: {
       headers: ["Best For", "New-Issue Auction Fee", "Sell Before Maturity", "Works in an IRA", "Auto-Roll at Maturity"],
       rows: [
+        { "name": "Public", "values": ["Multi-asset investors who want Treasuries next to stocks and cash", "Not an auction route; markup per Treasury transaction (see Public's fee schedule)", "Possible, but selling early may result in a loss of principal", "Public's IRA page does not list Treasuries; confirm first", "Roll terms not stated, so confirm"] },
         {
           name: "TreasuryDirect.gov",
           values: ["Zero-fee buy-and-hold savers", "None", "Must transfer out first — no direct sell order", "No", "Yes"],
@@ -5100,7 +5181,7 @@ export const ROUNDUPS: RoundupEntry[] = [
       ],
     },
     verdict:
-      "If you're a small saver who wants to buy a Treasury bill or note, hold it to maturity, and never worry about fees of any kind, TreasuryDirect.gov is genuinely the best option — nothing is skimmed off your return, and the auto-reinvest feature keeps a simple ladder running with minimal effort. Just go in accepting that selling early is a deliberate, multi-step process, not a same-day option.\n\nFor almost everyone else — anyone who wants the flexibility to sell before maturity, wants Treasuries inside an existing IRA or taxable brokerage account, or wants to build a ladder alongside stocks and funds you already hold — a brokerage is the better fit. Fidelity and Charles Schwab are the strongest all-around picks: both offer fee-free new-issue auction access plus real secondary-market liquidity, with Schwab's dedicated laddering tools giving it a slight edge if staggered maturities are your main goal. Vanguard is a solid choice mainly if you're already consolidating retirement assets there and don't need best-in-class bond-trading tools.",
+      "If you want Treasuries in the same account as your stocks, ETFs, and cash, Public is the first option on this list, with the caveat that it charges a markup that TreasuryDirect does not. If you're a small saver who wants to buy a Treasury bill or note, hold it to maturity, and never worry about fees of any kind, TreasuryDirect.gov is genuinely the best option — nothing is skimmed off your return, and the auto-reinvest feature keeps a simple ladder running with minimal effort. Just go in accepting that selling early is a deliberate, multi-step process, not a same-day option.\n\nFor almost everyone else — anyone who wants the flexibility to sell before maturity, wants Treasuries inside an existing IRA or taxable brokerage account, or wants to build a ladder alongside stocks and funds you already hold — a brokerage is the better fit. Fidelity and Charles Schwab are the strongest all-around picks: both offer fee-free new-issue auction access plus real secondary-market liquidity, with Schwab's dedicated laddering tools giving it a slight edge if staggered maturities are your main goal. Vanguard is a solid choice mainly if you're already consolidating retirement assets there and don't need best-in-class bond-trading tools.",
     sections: [
       {
         heading: "Buying at auction vs. on the secondary market: why it matters",
@@ -5655,10 +5736,28 @@ export const ROUNDUPS: RoundupEntry[] = [
     angle: "best",
     h1: "Best High-Yield Savings Accounts of 2026",
     introText:
-      "The best high-yield savings account (HYSA) pays several times the national average, has no monthly fee, and doesn't require a large minimum balance to unlock its rate. Beyond that, the \"best\" account depends on what matters most to you: the single highest available APY, a sign-up bonus, or access to a bank with physical branches.\n\nWe compared ten of the most-searched HYSA providers based on APY range, fees, minimum balance, and any current sign-up offer. We checked every rate below against the bank's own site. HYSA rates are variable and change often, so consider each specific number a snapshot (not a promise) and always confirm the live rate before opening an account.",
+      "The best high-yield savings account (HYSA) pays several times the national average, has no monthly fee, and doesn't require a large minimum balance to unlock its rate. Beyond that, the \"best\" account depends on what matters most to you: the single highest available APY, a sign-up bonus, or access to a bank with physical branches.\n\nWe compared eleven of the most-searched HYSA providers based on APY range, fees, minimum balance, and any current sign-up offer. We checked every rate below against the bank's own site. HYSA rates are variable and change often, so consider each specific number a snapshot (not a promise) and always confirm the live rate before opening an account.",
     rankingCriteria:
       "This ranking is compiled from each bank's own publicly available rate pages, fee schedules, and account terms, not an aggregator's re-packaged list. We did not invent a specific APY for any provider; where we found a current, bank-published rate, we cite it with the date we checked it, and where a bank's rate page renders dynamically and didn't show a fixed number to us, we say to check the bank's own site for today's figure.\n\nWe weighed four factors: the bank's typical APY range relative to the FDIC national average, whether there's a monthly fee or minimum balance to earn the top rate, any current, verifiable sign-up or referral bonus, and account-opening friction (branch access, transfer speed, mobile app quality). Promotional rates that expire after a few months were noted as promotional, not treated as the account's durable rate.",
     options: [
+      {
+        "name": "Public",
+        "bestFor": "Investors who want a high-yield cash account and a brokerage under one login",
+        "description": "[Public](https://public.com/) offers a High-Yield Cash Account alongside its brokerage, so your savings and your investments can sit in the same app. It is a cash account that sweeps deposits into partner banks, where the money is eligible for FDIC insurance, rather than a traditional bank savings account.\n\nThere are two tiers. The standard account has no fee, and Public Reserve costs $20 per month for a higher rate. Neither tier has a minimum balance. The rate is variable and can change at the discretion of the partner banks or Public, and Public and its clearing firm receive administrative fees that reduce the interest paid, so check Public's current APY before you deposit.",
+        "strengths": [
+          "No fee on the standard cash account and no minimum balance",
+          "Higher-rate Public Reserve tier for $20 per month",
+          "Cash is deposited into partner banks where it is eligible for FDIC insurance",
+          "Brokerage, Treasuries, and IRAs available in the same app"
+        ],
+        "limitations": [
+          "The higher rate requires the $20 per month Reserve subscription",
+          "Variable rate that can change at any time",
+          "Administrative fees paid to Public and its clearing firm reduce the interest paid",
+          "A brokerage cash program, not a standalone bank savings account"
+        ],
+        "pricing": "No monthly fee and no minimum balance on the standard cash account. Public Reserve, the higher-rate tier, costs $20 per month. Check Public's cash account page for today's exact APY, since it changes."
+      },
       {
         name: "Ally Bank",
         bestFor: "A well-established online bank with no fees and no minimum balance",
@@ -5841,6 +5940,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     comparisonTable: {
       headers: ["Minimum Balance", "Monthly Fee", "Sign-Up Bonus", "Notable Feature"],
       rows: [
+        { "name": "Public", "values": ["None", "None on the standard account; $20/mo for Public Reserve", "None confirmed — check site", "Cash swept to partner banks; higher rate with Reserve"] },
         { name: "Ally Bank", values: ["None", "None", "None confirmed — check site", "Savings buckets & round-ups"] },
         { name: "Marcus by Goldman Sachs", values: ["None", "None", "Referral rate boost (+1.00% for 3 months)", "3.40% APY verified 7/21/26"] },
         { name: "SoFi", values: ["None", "None", "Periodic direct-deposit cash bonus — check site", "Higher rate with qualifying direct deposit"] },
@@ -5854,7 +5954,7 @@ export const ROUNDUPS: RoundupEntry[] = [
       ],
     },
     verdict:
-      "For the simplest fee-free, no-minimum option with a long track record, Ally, American Express, Synchrony, and Capital One all offer essentially the same structure — no fees, no minimum balance, and a rate that moves with the broader market. Marcus and Wealthfront are worth a closer look if you can take advantage of a referral or new-client rate boost, since those temporary boosts can meaningfully outrun the pack for a few months at a time.\n\nIf your choice is down to these two, pick [Ally Bank](https://www.ally.com/bank/online-savings-account/) if you want no minimum deposit, no monthly fee, and a standard rate that never requires promotional management. Pick [Marcus by Goldman Sachs](https://www.marcus.com/us/en/savings/high-yield-savings) if you can line up a referral to capture its temporary Referred Rate Boost. That rate increase lasts for a limited multi-month window before your balance reverts to the standard rate. Choose Marcus only if you will actively track that reversion date instead of assuming the promotional boost is permanent.\n\nSoFi is the strongest pick if you're willing to route your paycheck through it, since its qualifying-direct-deposit rate is notably higher than its base rate — run the math on whether that trade-off makes sense for your banking setup first. Discover is a special case right now: its savings product is converging with Capital One's following their 2025 merger, so shopping either one gets you close to the same underlying offer.\n\nIf you specifically qualify for Navy Federal or want a credit union open to the public like PenFed, know going in that a basic credit-union savings account often trails dedicated online HYSAs on rate — Navy Federal's own site shows its basic savings paying a fraction of what the online banks advertise, so check its separate Money Market Savings tiers if a Navy Federal relationship matters more to you than chasing the single highest APY.\n\nWhichever account you pick, run the numbers through our [high-yield savings calculator](/investing/high-yield-savings-calculator/) using the actual current rate from the bank's site — not a number from any article, including this one — since HYSA rates change with the Fed funds rate and a stale figure will throw off your projection.",
+      "If you want your savings and your investments under one login, Public's cash account is the first listing on this page, but weigh the $20 per month Reserve fee against the extra interest on your balance. For the simplest fee-free, no-minimum option with a long track record, Ally, American Express, Synchrony, and Capital One all offer essentially the same structure — no fees, no minimum balance, and a rate that moves with the broader market. Marcus and Wealthfront are worth a closer look if you can take advantage of a referral or new-client rate boost, since those temporary boosts can meaningfully outrun the pack for a few months at a time.\n\nIf your choice is down to these two, pick [Ally Bank](https://www.ally.com/bank/online-savings-account/) if you want no minimum deposit, no monthly fee, and a standard rate that never requires promotional management. Pick [Marcus by Goldman Sachs](https://www.marcus.com/us/en/savings/high-yield-savings) if you can line up a referral to capture its temporary Referred Rate Boost. That rate increase lasts for a limited multi-month window before your balance reverts to the standard rate. Choose Marcus only if you will actively track that reversion date instead of assuming the promotional boost is permanent.\n\nSoFi is the strongest pick if you're willing to route your paycheck through it, since its qualifying-direct-deposit rate is notably higher than its base rate — run the math on whether that trade-off makes sense for your banking setup first. Discover is a special case right now: its savings product is converging with Capital One's following their 2025 merger, so shopping either one gets you close to the same underlying offer.\n\nIf you specifically qualify for Navy Federal or want a credit union open to the public like PenFed, know going in that a basic credit-union savings account often trails dedicated online HYSAs on rate — Navy Federal's own site shows its basic savings paying a fraction of what the online banks advertise, so check its separate Money Market Savings tiers if a Navy Federal relationship matters more to you than chasing the single highest APY.\n\nWhichever account you pick, run the numbers through our [high-yield savings calculator](/investing/high-yield-savings-calculator/) using the actual current rate from the bank's site — not a number from any article, including this one — since HYSA rates change with the Fed funds rate and a stale figure will throw off your projection.",
     sections: [
       {
         id: "chime",
@@ -5939,7 +6039,7 @@ export const ROUNDUPS: RoundupEntry[] = [
   },
 
   {
-    updated: "2026-12-02",
+    updated: "2026-12-10",
     slug: "best-dividend-etfs",
     title: "8 Best Dividend ETFs of 2026: Compared by Expense Ratio",
     metaDescription:
