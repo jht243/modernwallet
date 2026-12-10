@@ -10354,10 +10354,21 @@
           "at": "2026-12-10T16:59:34+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-10T17:05:24+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-10T16:53:26+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-10T17:05:24+00:00",
       "precheck": {
         "checkedAt": "2026-12-10T16:38:44+00:00",
         "checkedUrl": "https://public.com/",
@@ -10423,7 +10434,11 @@
           }
         ],
         "recordedAt": "2026-12-10T16:59:34+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/public-com/",
+      "commit": "180cbc37",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-10"
     },
     {
       "vendor": "PocketGuard",
@@ -10469,10 +10484,21 @@
           "at": "2026-12-10T16:59:34+00:00",
           "status": "in_progress",
           "note": "audit PASS"
+        },
+        {
+          "at": "2026-12-10T17:05:24+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-10T16:53:26+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-10T17:05:24+00:00",
       "precheck": {
         "checkedAt": "2026-12-10T16:38:44+00:00",
         "checkedUrl": "https://pocketguard.com/",
@@ -10517,7 +10543,11 @@
           }
         ],
         "recordedAt": "2026-12-10T16:59:34+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/pocketguard/",
+      "commit": "180cbc37",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-10"
     },
     {
       "vendor": "Tastytrade",
@@ -11213,10 +11243,21 @@
           "at": "2026-12-10T16:59:34+00:00",
           "status": "in_progress",
           "note": "audit PASS"
+        },
+        {
+          "at": "2026-12-10T17:05:24+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-10T16:53:26+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-10T17:05:24+00:00",
       "precheck": {
         "checkedAt": "2026-12-10T16:38:44+00:00",
         "checkedUrl": "https://relayfi.com/pricing",
@@ -11275,7 +11316,11 @@
           }
         ],
         "recordedAt": "2026-12-10T16:59:34+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/relay/",
+      "commit": "180cbc37",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-10"
     },
     {
       "vendor": "Patriot Software",
