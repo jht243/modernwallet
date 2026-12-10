@@ -1,0 +1,3 @@
+# Enrichment task: rewrite one FAQ answer (omit any heading; output only the answer paragraph, 3 to 4 sentences)
+FAQ question (unchanged): "How do I know if the Fed will keep raising rates?"
+The current answer predates the December 9 decision. Rewrite it: lead with the direct answer (you cannot know with certainty), then the December 9 hike to 4 to 4-1/4 percent (linked), then the SEP median 4.6 percent at end-2027 versus 4.1 at end-2026 as a projection with what 50 bp costs ($100 a year on a $20,000 HELOC), then that the committee decides meeting by meeting. No dot-plot counts. Plain paragraph, markdown links allowed only to the two URLs in the facts.

@@ -347,8 +347,8 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
   },
   "/guides/fed-rate-hike-savings-investments/": {
     label: "Publisher's Take",
-    reviewedDate: "December 6, 2026",
-    note: "A quarter-point move costs about $50 a year on a $20,000 HELOC balance, so paying that balance down beats guessing what the Fed does on Wednesday. Run your own balances through the calculators before CPI lands Thursday, and don't move money off a headline.",
+    reviewedDate: "December 10, 2026",
+    note: "Walk away from guessing the next Fed move if you carry a HELOC or card balance, because a quarter-point hike costs about $50 a year on $20,000 and paying it down beats any forecast. The Fed's own median points to about half a point more by the end of 2027, but that is a projection, so run your own balances through the calculators before you move any money.",
   },
   "/compare/apr-vs-apy/": {
     label: "Publisher's Take",
@@ -655,7 +655,11 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 10, 2026",
     note: "The friction with business savings rates shows up after the first month: promotional or tier-dependent rates change, and moving payment rails and cards to a new bank takes real bookkeeping time. Skip a switch if you keep under $50,000 in savings, since the yearly interest gaps between these accounts at that size are tens of dollars.",
   },
-
+  "/alternatives/mercury/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 10, 2026",
+    note: "If you run payroll or supplier payments through Mercury, a delayed wire is a good reason to find out which bank holds your account before you do anything else. Do not resend a delayed payment by another route, because two payments on a $10,000 invoice cost you $10,000 extra if both clear.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

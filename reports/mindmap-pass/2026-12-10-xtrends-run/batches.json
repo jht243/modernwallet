@@ -1,0 +1,31 @@
+{
+  "status": "PASS",
+  "jobId": "xtrends-2026-12-10-modernwallet",
+  "subBatchingRecommended": false,
+  "batchCount": 1,
+  "totalNewPages": 0,
+  "totalEnrichments": 2,
+  "totalSubstantiveRoutes": 2,
+  "totalRoutes": 2,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2"
+      ],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/guides/fed-rate-hike-savings-investments/",
+        "/alternatives/mercury/"
+      ],
+      "routes": [
+        "/guides/fed-rate-hike-savings-investments/",
+        "/alternatives/mercury/"
+      ],
+      "routeFlags": "--route /guides/fed-rate-hike-savings-investments/ --route /alternatives/mercury/"
+    }
+  ]
+}

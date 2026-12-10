@@ -1,0 +1,39 @@
+coverage_lookup: 2 candidate(s) vs 978 repo pages / 1012 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1548 past-chart lines
+
+### /guides/fed-rate-hike-savings-investments/  — row - · create new content
+keyword: fed rate hike savings, Fed December 2026 decision card APR HELOC mortgage
+reader question (new page intent): What does the December 9 2026 Fed hike mean for card APRs, HELOCs, mortgages and savings?
+lookup terms: fed rate hike saving investment december decision card apr heloc mortgage   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/fed-rate-hike-savings-investments  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.45 on fed rate hike saving investment]
+    title: Fed Rate Hike Savings and Investments Explained for 2026
+    desc:  How a Federal Reserve (Fed) rate hike affects savings and investments, from bank deposit rates and bond prices to yields on newly issued debt.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-07-comparison.md [table] | Lens 1/3 comparison: 'apr vs apy' 4400/mo KD 28 (semrush, 2026-12-07). lookup: no dedicated /compare/ page; closest pages cover it in passing or not at all. SERP winnable, AI Overview present. | Create /compare/apr-vs-
+- 2026-12-07-comparison.md [table] | Lens 1/3 comparison: 'home equity loan vs cash out refinance' 1300/mo KD 47 (semrush, 2026-12-07). lookup: no dedicated /compare/ page; closest pages cover it in passing or not at all. SERP winnable, AI Overview presen
+- 2026-12-09-autocomplete.md [table] | Lens 1 direct intent. 'hsa calculator' est. 50-500/mo (autocomplete estimate, NOT measured; no SEMRUSH/DataForSEO key in this run); 174 completions: hsa tax savings calculator (2025, 2026), hsa contribution calculator,
+- 2026-12-09-autocomplete.md [exclusions] - Covered by existing pages (407 completions): /paycheck-calculator/ + /salary-calculator/ (take-home, deductions, filing status, 401k, hourly/weekly conversions), /tax-bracket-calculator/ + /guides/2026-tax-brackets/ + 
+- 2026-12-09-tool-usage.md [table] | interest-per-day (54 people, 57 uses, 115 views; 62 days tracked). Persona 2026-12-09, homeowner at $250,000 and 6.75%: per-day $46.23 is right, but the screen then shows 'Effective annual yield (APY) 6.982%' and 'What
+- 2026-12-09-tool-usage.md [table] | Seed self-employment-tax (68 people, 72 uses, 223 views; persona 33-year-old freelance UX designer, $95,000 profit; walked with no friction). After the set-aside number she asks what she can deduct. lookup: /guides/hom
+Commits naming the topic: none
+Same run overlap: none
+
+### /alternatives/mercury/  — row - · create new content
+keyword: mercury outage, mercury wires delayed, mercury Choice Financial
+reader question (new page intent): Are Mercury wires and checks delayed and what should I do?
+lookup terms: mercury outage wire delayed choice financial   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /alternatives/mercury  [EXACT SLUG · in sitemap · src/data/alternatives.json · topic match 0.17 on mercury]
+    title: Mercury Alternatives 2026: Business Banking Compared
+    desc:  Mercury alternatives compared: Relay, Novo, Bluevine, Lili, Chase, Wise and Brex, with published business checking fees, interest rates and wire costs.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-07-xtrends.md [table] | News-driven plus evergreen: Principal Financial took its website, app, portals and call centers offline after detecting suspicious activity on Dec 2, 2026 (Principal.com notice, KCCI Dec 6). SEMRUSH us 2026-12-07: 'pri
+Commits naming the topic: none
+Same run overlap: none
+

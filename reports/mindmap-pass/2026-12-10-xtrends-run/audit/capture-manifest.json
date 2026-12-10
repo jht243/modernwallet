@@ -1,0 +1,20 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write-b1",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/guides/fed-rate-hike-savings-investments/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/alternatives/mercury/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "xtrends-2026-12-10-modernwallet"
+}

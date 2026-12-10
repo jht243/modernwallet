@@ -1,0 +1,46 @@
+{
+  "jobId": "xtrends-2026-12-10-modernwallet",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "4b2170897d2a0591cb9419be3ba281a814b55ca9ff176c8bbdc95b9b8e920fc3",
+  "manifestFileSha256": "cc902a7b6f61469123f15b17a1413f640e5d611ea6eda9c120cbb12f8c38e7e2",
+  "readinessSha256": "4cc52c48230cd11b271a78434daab00193662bd796f232ed69a50fabb450b7a2",
+  "verdict": "PASS",
+  "evidence": "Independent review, own preflight bundle (32 parts, check=delivery-complete-sources-current). Read saved captures from disk. FED: fomc-statement.txt line 311-312 confirms 12-0 vote and raise of 1/4 pt to 4 to 4-1/4 percent, 'Inflation remains elevated'; fomc.txt SEP Table 1/projected policy path confirms median fed funds 4.1 (2026), 4.6 (2027), 4.1 (2028), 3.6 (2029), 3.4 longer run, Sept 4.1/4.1/3.9/3.6; scout dot-plot headcounts (9/8) correctly excluded as unverifiable. BLS: saved bls-cnbc-cpi.txt is a WebFetch summary (curl 403); I independently re-fetched bls.gov CPI release and confirmed CPI-U -0.1% SA in November, +3.7% over 12 months, core +0.2% m/m and +2.9% y/y. CNBC extras (energy -4.6%, gasoline -8.6%, shelter +0.4%) rest on a secondary summary only. H.15: h15.txt shows EFFR 3.89 and prime 7.00 through Dec 8 (pre-hike); builder correctly forbids stating a post-hike prime as fact. Modeling arithmetic checked: 25 bp = $0.25 per $100/yr; $50/yr on $20,000 HELOC, $15/yr on $6,000 card. MERCURY: mercury-status.txt (update Thu Dec 10 08:57 AM, incident opened Dec 8 10:33 AM, Identified / Partial outage) matches every builder claim: ACH unaffected, do not send duplicates even by ACH, internal transfers resumed Dec 9, incoming wires mostly processed, outgoing domestic wires manual FIFO with no restoration time, urgent via Support, international expected later this morning, checks/deposits/cancellations impacted, Dec 8-9 drawdowns cancelled, next update by 12pm ET. tnw.txt (Dec 9) says cause unnamed and migration link unconfirmed; builder correctly forbids cause claims and attributes TNW. Scout X complaint metrics and CEO replies excluded as unverified. DUPLICATE: coverage-lookup.txt shows both targets are exact existing slugs (guides.ts line 20578; alternatives.json mercury), no redirects, no commits naming topics, no same-run overlap; zero new-page rows, so Duplicate check = passed, 0 new-page rows checked, 0 matched. Different reader goal for Mercury (live incident vs fee comparison) is correctly handled as in-place enrichment, no new URL. DEMAND: keyword-volumes.json semrush 'fed rate hike' 9,900 KD 57, 'mercury bank outage' 30 KD 0; estimates labelled NOT measured; reader_question carries verb-only evidence tags honestly; SERP unread disclosed. DOWNSTREAM OBLIGATIONS: 5-signal guardrail planned (Fed page already has model/table/walk-away/calculator links, refresh numbers; Mercury page needs top-half 180-240w 3-scenario modeled block + table + walk-away, calculator N/A recorded since no business-banking calculator exists, Publisher's Take to register via mindmap-tracks.py register-reviewer-note, stale Fed note at reviewer-notes.ts replaced); modeled labels; no TESTED label (section G excludes financial services); as-of stamp attribution for status-page facts; stale pre-decision wording flagged for removal; presentation decisions recorded; HELOC, credit-card-interest and high-yield savings calculators exist in calculators.ts for links. Manifest and readiness reconcile; no new-page briefs required.",
+  "findings": [
+    {
+      "id": "CR-1",
+      "severity": "substantive",
+      "status": "open",
+      "summary": "Writer guardrail: BLS capture is a summary, CNBC energy/gasoline/shelter figures are secondary-only.",
+      "fix": "Use only BLS-verified CPI figures (-0.1% m/m, 3.7% y/y, core 0.2% m/m / 2.9% y/y) as BLS facts; omit or attribute to CNBC any energy, gasoline or shelter numbers."
+    },
+    {
+      "id": "CR-2",
+      "severity": "substantive",
+      "status": "open",
+      "summary": "Writer guardrail: Mercury status is live and changing; international wires were 'expected later this morning' and a 12pm ET update was due.",
+      "fix": "Stamp every status-page fact 'as of 8:57 AM ET Dec 10', say check status.mercury.com, never state international wires resumed or the incident resolved, and do not name a cause (TNW: cause unnamed, migration link unconfirmed)."
+    },
+    {
+      "id": "CR-3",
+      "severity": "substantive",
+      "status": "open",
+      "summary": "Writer guardrail: H.15 prime 7.00 / EFFR 3.89 are pre-hike; do not state a post-hike prime or card APR as fact; dot-plot headcounts must not be published.",
+      "fix": "Label H.15 values as pre-hike through Dec 8, present post-hike effects only as modeled bp arithmetic, and use only the verified SEP median 4.6% end-2027 (projection, not a guarantee)."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "REQ-1 mapped to A1: plan restates Dec 9 decision (12-0, 4-4.25%), SEP median 4.6% end-2027 with Fed links, Nov CPI per BLS (independently verified), modeled 0/+25/+50 bp table with walk-away, existing HELOC/credit-card-interest/high-yield savings calculator links, new Publisher's Take, removal of stale 'expects/will decide' wording (specific stale sections identified in readiness). Not narrowed."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "REQ-2 mapped to A2: plan adds dated section as of Dec 10 8:57 AM ET attributed to status.mercury.com and TNW, rail-by-rail status, Mercury's no-duplicate/ACH guidance, modeled 3-scenario table labelled modeled, walk-away counterexample, FAQ, registered Publisher's Take, no cause or resolution claims. Not narrowed."
+    }
+  ]
+}

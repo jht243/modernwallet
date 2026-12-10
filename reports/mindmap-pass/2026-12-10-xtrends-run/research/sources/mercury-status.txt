@@ -1,0 +1,260 @@
+URL: https://status.mercury.com/incidents/01M9BAQSHD563861WD2BAP8EFZ
+RETRIEVED_UTC: 2026-12-10T16:50Z
+
+
+Contact us
+Subscribe to updates
+Contact us
+Subscribe to updates
+Powered by
+Payment processing disrupted for customers with accounts at Choice Financial Group
+Identified
+·
+Partial outage
+We're continuing to work with our partners to restore wire and check payment processing for customers with accounts at Choice Financial Group. We know how disruptive this has been, and we're sorry.
+If a wire or check you already submitted is delayed, please don’t send a duplicate, even by ACH.
+ The original payment may still go through. If you received a separate notice confirming that your wire drawdown was canceled, follow the instructions in that notice.
+Progress update:
+🟢 ACH payments remain unaffected:
+ For new, urgent outgoing payments, please send via ACH instead of wire.
+🟢 Internal transfers between Personal and Business account:
+ These transfers were delayed and have resumed processing as of December 9. 
+🟡 Incoming wires (domestic and international):
+ We have processed almost all incoming wires from December 8 and 9, with a small backlog from December 8. We are processing some wires from December 9 as well as all new incoming wires now.
+🟡 Outgoing domestic wires:
+ Our partners are continuing to work on restoration, so we will continue processing outgoing domestic wires manually, first in, first out, with escalated wires prioritized. We don't yet have a confirmed time for restoration. 
+We are able to process urgent wires manually; please reach out to Support 
+here
+ if you need assistance.
+🟡  Outgoing international wires:
+ We’ve identified the solution and expect international wires to resume later this morning. We will post here once all delayed transfers have been completed.
+🔴 Checks sent through 
+Mercury.com
+, deposits, and check cancellation requests:
+ These remain impacted. Check payments requested since Tuesday have not yet been mailed. Check deposits and cancellation requests remain pending. Checks with a pending cancellation request will not be cleared. We’re working on a solution and will post when we have a resolution.
+🔴
+ Wire drawdowns:
+ We have cancelled wire drawdowns scheduled for December 8 and 9 and notified all impacted customers. Please do not attempt wire drawdowns today, December 10. To get the funds moving, please 
+send a domestic wire or ACH directly. 
+We’ll post our next update by 12pm ET Dec. 10th, or sooner if anything changes.
+Thu, Dec 10, 2026, 08:57 AM
+(
+2
+ hours ago)
+·
+View all updates
+Affected components
+Dec 8, 2026, 10:33 AM
+Now
+Money Movement  
+Check Deposits
+Mercury Treasury
+Mercury Personal
+Updates
+Identified
+We're continuing to work with our partners to restore wire and check payment processing for customers with accounts at Choice Financial Group. We know how disruptive this has been, and we're sorry.
+If a wire or check you already submitted is delayed, please don’t send a duplicate, even by ACH.
+ The original payment may still go through. If you received a separate notice confirming that your wire drawdown was canceled, follow the instructions in that notice.
+Progress update:
+🟢 ACH payments remain unaffected:
+ For new, urgent outgoing payments, please send via ACH instead of wire.
+🟢 Internal transfers between Personal and Business account:
+ These transfers were delayed and have resumed processing as of December 9. 
+🟡 Incoming wires (domestic and international):
+ We have processed almost all incoming wires from December 8 and 9, with a small backlog from December 8. We are processing some wires from December 9 as well as all new incoming wires now.
+🟡 Outgoing domestic wires:
+ Our partners are continuing to work on restoration, so we will continue processing outgoing domestic wires manually, first in, first out, with escalated wires prioritized. We don't yet have a confirmed time for restoration. 
+We are able to process urgent wires manually; please reach out to Support 
+here
+ if you need assistance.
+🟡  Outgoing international wires:
+ We’ve identified the solution and expect international wires to resume later this morning. We will post here once all delayed transfers have been completed.
+🔴 Checks sent through 
+Mercury.com
+, deposits, and check cancellation requests:
+ These remain impacted. Check payments requested since Tuesday have not yet been mailed. Check deposits and cancellation requests remain pending. Checks with a pending cancellation request will not be cleared. We’re working on a solution and will post when we have a resolution.
+🔴
+ Wire drawdowns:
+ We have cancelled wire drawdowns scheduled for December 8 and 9 and notified all impacted customers. Please do not attempt wire drawdowns today, December 10. To get the funds moving, please 
+send a domestic wire or ACH directly. 
+We’ll post our next update by 12pm ET Dec. 10th, or sooner if anything changes.
+Thu, Dec 10, 2026, 08:57 AM
+Identified
+We're continuing to work with our partners to restore wire and check payment processing for customers with accounts at Choice Financial Group. We know how disruptive this has been, and we're sorry.
+If a wire or check you already submitted is delayed, please don’t send a duplicate, even by ACH.
+ The original payment may still go through. If you received a separate notice confirming that your wire drawdown was canceled, follow the instructions in that notice.
+Progress update:
+🟢 ACH payments remain unaffected:
+ For new, urgent outgoing payments, please send via ACH instead of wire.
+🟢 Incoming wires (domestic and international):
+ We have processed almost all incoming wires from yesterday, December 8. We are processing wires from today including new incoming wires now.
+🟢 Internal transfers between Personal and Business account:
+ These transfers have been delayed and have resumed processing. 
+🟡 Outgoing domestic wires:
+ We are continuing to manually process outgoing domestic wires on a first in, first out basis, as well as prioritizing escalated wires. Our partners are continuing to work toward a solution to process all outgoing domestic wires, but we don't yet have a confirmed time for restoration. 
+We are able to process urgent wires manually; please reach out to Support 
+here
+ if you need assistance.
+🟡  Outgoing international wires:
+ We’ve identified the solution and expect international wires to resume tomorrow morning
+🔴 Checks sent through 
+Mercury.com
+, deposits, and check cancellation requests:
+ These remain impacted. Check payments requested during this time have not yet been mailed. Check deposits and cancellation requests remain pending. Checks with a pending cancellation request will not be cleared. We’re working on a solution and will post when we have a resolution.
+🔴
+ Wire drawdowns:
+ We have cancelled wire drawdowns scheduled for December 8 and 9 and notifying all impacted customers. To get the funds moving, please 
+send a domestic wire or ACH directly. 
+We’ll post our next update by 9am ET Dec. 10th, or sooner if anything changes.
+Wed, Dec 9, 2026, 08:00 PM
+(
+12
+ hours earlier)
+Identified
+We're continuing to work with our partners to restore wire and check payment processing for customers with accounts at Choice Financial Group. We know how disruptive this has been, and we're sorry.
+Progress update:
+🟢 ACH payments remain unaffected
+: For urgent outgoing payments, please send via ACH instead of wire. 
+🟢 Incoming wires (domestic and international):
+ We have processed almost all incoming wires from yesterday, December 8. We are processing wires from today including new incoming wires now. 
+🟡 Outgoing domestic wires:
+ We are continuing to manually process outgoing domestic wires on a first in, first out basis, as well as prioritizing escalated wires. Our partners are continuing to work toward a solution to process all outgoing domestic wires, but we don't yet have a confirmed time for restoration. 
+We are able to process urgent wires manually; please reach out to Support 
+here
+ if you need assistance.
+🟡  Outgoing international wires:
+ We’ve identified a solution to send these wires and will update here as we make progress.
+🟡
+ Internal transfers between Personal and Business account:
+ These transfers have been delayed. We are processing them now and we will post when these have resolved.
+🔴 Checks sent through 
+Mercury.com
+ and check cancellation requests:
+ These remain impacted. Check payments requested during this time have not yet been mailed. Check cancellation requests remain pending. Checks with a pending cancellation request will not be cleared. We’re working on a solution and will post when we have a resolution.
+🔴
+ Wire drawdowns:
+ We are cancelling wire drawdowns scheduled for December 8 and 9 and notifying all impacted customers. To get the funds moving, please 
+send a domestic wire or ACH directly. 
+Customers may continue to see payment delays in the meantime. Please do not retry transactions. Payments already initiated will be processed once service is restored.
+We'll post our next update by 8pm ET, or sooner if anything changes.
+Wed, Dec 9, 2026, 04:59 PM
+(
+3
+ hours earlier)
+Identified
+We're continuing to work with our partners to restore wire and check payment processing for customers with accounts at Choice Financial Group. We know how disruptive this has been, and we're sorry.
+Progress update:
+🟡  Incoming wires (domestic and international):
+ We have processed almost all incoming wires from yesterday, December 8. We are processing wires from today including new incoming wires now. 
+🟡 Outgoing domestic wires:
+ We have begun manually processing some outgoing domestic wires. We're continuing to work with our partners on a solution to process all outgoing domestic wires, but we don't yet have a confirmed time for restoration. 
+We are able to process urgent wires manually; please reach out to Support 
+here
+ if you need assistance.
+🟡 Outgoing international wires:
+ We’ve identified a solution to send these wires and will update here as we make progress.
+🟡 Internal transfers between Personal and Business account: 
+These transfers have been delayed. We are processing them now and we will post when these have resolved.*
+🔴 Checks sent through 
+Mercury.com
+ and check cancellation requests:
+ These remain impacted. Check payments requested during this time have not yet been mailed. Check cancellation requests remain pending. Checks with a pending cancellation request will not be cleared. We’re working on a solution and will post when we have a resolution.*
+🔴 Wire drawdowns: 
+We are cancelling wire drawdowns scheduled for December 8 and 9 and notifying all impacted customers
+. 
+To get the funds moving, please 
+send a domestic wire or ACH directly. 
+Customers may continue to see payment delays in the meantime. 
+Please do not retry transactions.
+ Payments already initiated will be processed once service is restored.
+We'll post our next update by 5pm ET, or sooner if anything changes. 
+*Updated at 3:55pm ET: A previous version of this post incorrectly stated that checks sent through 
+Mercury.com
+ and check cancellation requests had begun processing. To clarify checks remain impacted, but internal transfers between Mercury accounts have begun processing. We appreciate your understanding.
+Wed, Dec 9, 2026, 02:58 PM
+(
+2
+ hours earlier)
+Identified
+We're continuing to work with our partners to restore wire and check payment processing for customers with accounts at Choice Financial Group. We know how disruptive this has been, and we're sorry.
+Continued progress so far:
+Incoming wires (domestic and international):
+ We have begun processing incoming wires. We’ll share when all incoming wires have successfully processed.
+Outgoing domestic wires:
+ We're continuing to work with our partners on a solution to process these, but we don't yet have a confirmed time for restoration. 
+We are able to process some urgent wires manually; please reach out to Support 
+here
+ if you need assistance.
+Outgoing international wires:
+ These remain impacted. We're working on this and will update here as we make progress.
+Checks sent through 
+Mercury.com
+ and check cancellation requests:
+ These remain impacted. We're working on a solution and will post when we have a resolution.
+Wire drawdowns: 
+We are cancelling wire drawdowns scheduled for December 8 and 9 and notifying all impacted customers
+. 
+To get the funds moving, please send them manually. 
+Customers may continue to see payment delays in the meantime. 
+Please do not retry transactions.
+ Payments already initiated will be processed once service is restored.
+We'll post our next update by 3pm ET, or sooner if anything changes.
+Wed, Dec 9, 2026, 01:00 PM
+(
+1
+ hour earlier)
+Identified
+We're continuing to work with our partners to restore wire and check payment processing for customers with accounts at Choice Financial Group. We know how disruptive this has been, and we're sorry.
+Progress so far:
+ACH payments remain unaffected
+: For urgent outgoing payments, please send via ACH instead of wire.
+Incoming wires (domestic and international):
+ We expect to begin processing incoming wires later today and will post here once processing begins.
+Outgoing domestic wires:
+ We're working with our partners on a solution to process these, but we don't yet have a confirmed time for restoration. 
+We are able to process some urgent wires manually; please reach out to Support 
+here
+ if you need assistance.
+Outgoing international wires:
+ These remain impacted. We're working on this and will update here as we make progress.
+Checks sent through 
+Mercury.com
+ and check cancellation requests:
+ These remain impacted. We're working on a solution and will post when we have a resolution.
+Wire drawdowns: 
+We are cancelling wire drawdowns scheduled for December 8 and 9 and notifying all impacted customers
+. 
+To get the funds moving, please send them manually. 
+Customers may continue to see payment delays in the meantime. 
+Please do not retry transactions.
+ Payments already initiated will be processed once service is restored.
+We'll post our next update by 1pm ET, or sooner if anything changes.
+Wed, Dec 9, 2026, 11:35 AM
+(
+1
+ hour earlier)
+Identified
+We’ve identified the cause of the disruption affecting incoming and outgoing payments for Choice accounts. We will update this page as we make progress.
+Customers may continue to experience payment delays in the meantime. Do not retry transactions.
+Summary of impacted money movements:
+Incoming and outgoing payments
+Domestic wires
+International wires
+Treasury transfers
+Checks sent through 
+Mercury.com
+ and check cancellation requests
+Internal transfers between Mercury Choice accounts
+We’ll confirm once the fix has been fully deployed.
+Tue, Dec 8, 2026, 02:41 PM
+(
+20
+ hours earlier)
+Investigating
+We're investigating reports of delays for domestic and international wires on Choice accounts that may be impacting some customers. We are aware of this issue and our team is actively looking into it.
+We'll share an update as soon as we have more information. No action is needed from you at this time.
+Tue, Dec 8, 2026, 12:24 PM
+(
+2
+ hours earlier)
+Payment processing disrupted for customers with accounts at Choice Financial Group - Mercury  Status

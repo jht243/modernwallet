@@ -1,0 +1,148 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-12-10-modernwallet",
+  "producer": "main-dispatcher",
+  "routes": [
+    "/guides/fed-rate-hike-savings-investments/",
+    "/alternatives/mercury/"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/cc902a7b6f61469123f15b17a1413f640e5d611ea6eda9c120cbb12f8c38e7e2/approval-manifest.json",
+      "sha256": "cc902a7b6f61469123f15b17a1413f640e5d611ea6eda9c120cbb12f8c38e7e2",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/8a17dd8667b796e0cb53ff6dc1bbb55e0062061e6ae114031853cf340ff7888e/2026-12-10-xtrends.md",
+      "sha256": "8a17dd8667b796e0cb53ff6dc1bbb55e0062061e6ae114031853cf340ff7888e",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/4cc52c48230cd11b271a78434daab00193662bd796f232ed69a50fabb450b7a2/readiness.md",
+      "sha256": "4cc52c48230cd11b271a78434daab00193662bd796f232ed69a50fabb450b7a2",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/d11a4208a88d723f90b9a004befd52a58a69b08867c3724b336ee38f4faa8acd/chart-review.json",
+      "sha256": "d11a4208a88d723f90b9a004befd52a58a69b08867c3724b336ee38f4faa8acd",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/6d1a47b5c150e50ea16bfb6569be4653349be2261e520a64fc2218d8916e6784/brief.txt",
+      "sha256": "6d1a47b5c150e50ea16bfb6569be4653349be2261e520a64fc2218d8916e6784",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/5c09169d520758123e42b47da9929d97eb47fe6bf1514316c1c04b3d5c0f604f/coverage-lookup.txt",
+      "sha256": "5c09169d520758123e42b47da9929d97eb47fe6bf1514316c1c04b3d5c0f604f",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/8ebbbac9527d031b09e77b83ca288712a8af2a3c101f50f1f25700ad9ad2007e/keyword-volumes.json",
+      "sha256": "8ebbbac9527d031b09e77b83ca288712a8af2a3c101f50f1f25700ad9ad2007e",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/06bbcfaf521058f8a8a2e9fa34766661c10d9069f67d90104b5fa21de0c69709/fomc-statement.txt",
+      "sha256": "06bbcfaf521058f8a8a2e9fa34766661c10d9069f67d90104b5fa21de0c69709",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/fomc-statement.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/128bcab244f07c2a9a2052d8405e7cbbdd3eac778da421295f52dbf4e99665fa/fomc.txt",
+      "sha256": "128bcab244f07c2a9a2052d8405e7cbbdd3eac778da421295f52dbf4e99665fa",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/fomc.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/0c4ff8001032fa9fc3cc5cf559808bf3f67291d877f35028b46d3f659403a159/bls-cnbc-cpi.txt",
+      "sha256": "0c4ff8001032fa9fc3cc5cf559808bf3f67291d877f35028b46d3f659403a159",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/bls-cnbc-cpi.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/7c361665a6d1f314dee7519538a82c2813e7cbd3aab6996a4327b2a40207b89d/h15.txt",
+      "sha256": "7c361665a6d1f314dee7519538a82c2813e7cbd3aab6996a4327b2a40207b89d",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/h15.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/c06734897f67c2fa0d39e550c2fcb8bf860af55c8b3863df3f9f3b88abfecac3/mercury-status.txt",
+      "sha256": "c06734897f67c2fa0d39e550c2fcb8bf860af55c8b3863df3f9f3b88abfecac3",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/mercury-status.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/2d19923704c2308bb785048198d7cad81a3a21fc42b99969c9052dead09d0cbd/tnw.txt",
+      "sha256": "2d19923704c2308bb785048198d7cad81a3a21fc42b99969c9052dead09d0cbd",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/tnw.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/c32e0d505f2b46e938753f60a1d886e01d45efeb428533b16fcdc21051486c3c/guides.ts",
+      "sha256": "c32e0d505f2b46e938753f60a1d886e01d45efeb428533b16fcdc21051486c3c",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "src/data/guides.ts"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/21459ef8c0349ee9d1e2e8d2f8cbf9b1e71a36b67ae75c419dde8ff7944134e0/alternatives.json",
+      "sha256": "21459ef8c0349ee9d1e2e8d2f8cbf9b1e71a36b67ae75c419dde8ff7944134e0",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "src/data/alternatives.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/eb87ef30b31e4842e0d6eae448e2f93cf282fbba35eeab6d1bffa9fe1a220f6c/reviewer-notes.ts",
+      "sha256": "eb87ef30b31e4842e0d6eae448e2f93cf282fbba35eeab6d1bffa9fe1a220f6c",
+      "checkedAt": "2026-12-10T16:53:32.149946+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "src/data/reviewer-notes.ts"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-10-xtrends-run/handoff-write.json",
+    "sha256": "ec1440a3bb39a6be931ccadb4d1bed2a0c6d0bab17b3788875e4519bec718f05"
+  }
+}

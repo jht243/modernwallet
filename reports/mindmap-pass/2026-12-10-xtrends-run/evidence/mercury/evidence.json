@@ -1,0 +1,141 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/alternatives/mercury/",
+  "readerQuestion": "Are Mercury wires and checks delayed right now, and what should I do for urgent payments? [verb-only - no PAA read; scout spike evidence; semrush 'mercury bank outage' 30/mo]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/approval-manifest.json",
+      "sha256": "cc902a7b6f61469123f15b17a1413f640e5d611ea6eda9c120cbb12f8c38e7e2"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/chart-review.json",
+      "sha256": "d11a4208a88d723f90b9a004befd52a58a69b08867c3724b336ee38f4faa8acd"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "New section directly after the intro, before the fee comparison table",
+    "reason": "Reader in an incident needs status and the safest rail first; a finite three-case table (wire, ACH, check) answers it without inputs, and an interactive tool has no defensible math because restoration time is unknown",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "No sourced formula exists for outage duration; a static table of rails and Mercury's stated guidance answers the decision"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static table answers faster; no sequence or changing values to animate"
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "The Mercury alternatives page has no reliability information. A reader who hears about delayed Mercury wires cannot tell from the page which payment rails Mercury says are affected, what Mercury asks customers to do, or when to consider another bank.",
+  "finding": "Per Mercury's status page as of 12:00 PM ET Dec 10, 2026, wires and checks are delayed for customers with accounts at Choice Financial Group; ACH is unaffected; incident opened Dec 8, 10:33 AM ET (about 49 hours earlier). Mercury says: do not send a duplicate of a delayed wire or check, even by ACH; use ACH for new urgent outgoing payments; urgent wires can be processed manually via Support; no confirmed restoration time for outgoing domestic wires; checks requested since Tuesday not yet mailed; Dec 8-9 wire drawdowns cancelled. TNW (Dec 9) reports Mercury had not named a cause. In our internal exposure modeling on an illustrative $10,000 invoice, resending a delayed payment by another rail risks a $10,000 duplicate, while a new urgent ACH carries $0 duplicate exposure.",
+  "conditions": "Status is live; every status fact is stamped as of 8:57 AM ET Dec 10 and the reader is sent to status.mercury.com. Applies to accounts at Choice Financial Group only, per Mercury; the status page does not list Column N.A. accounts as affected. Payee must accept ACH.",
+  "whatWouldChange": "A later Mercury status update (restoration, new restrictions), a payee that accepts only wires, or Mercury naming a cause.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-10-xtrends-run/evidence/mercury/cases.json",
+    "sha256": "9a3ad0b8e82cbe93a294ae39346ac7c8fe337166392de6fb58d7728f9932f145"
+  },
+  "caseDecisions": "Retrieved cases.json records are Layer3Labs client/fleet records matched on generic words. None concerns business-bank outages; no client claim made. None selected.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/brief.txt",
+      "sha256": "6d1a47b5c150e50ea16bfb6569be4653349be2261e520a64fc2218d8916e6784"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "5c09169d520758123e42b47da9929d97eb47fe6bf1514316c1c04b3d5c0f604f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/keyword-volumes.json",
+      "sha256": "8ebbbac9527d031b09e77b83ca288712a8af2a3c101f50f1f25700ad9ad2007e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/fomc-statement.txt",
+      "sha256": "06bbcfaf521058f8a8a2e9fa34766661c10d9069f67d90104b5fa21de0c69709"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/fomc.txt",
+      "sha256": "128bcab244f07c2a9a2052d8405e7cbbdd3eac778da421295f52dbf4e99665fa"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/bls-cnbc-cpi.txt",
+      "sha256": "0c4ff8001032fa9fc3cc5cf559808bf3f67291d877f35028b46d3f659403a159"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/h15.txt",
+      "sha256": "7c361665a6d1f314dee7519538a82c2813e7cbd3aab6996a4327b2a40207b89d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/mercury-status.txt",
+      "sha256": "c06734897f67c2fa0d39e550c2fcb8bf860af55c8b3863df3f9f3b88abfecac3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/tnw.txt",
+      "sha256": "2d19923704c2308bb785048198d7cad81a3a21fc42b99969c9052dead09d0cbd"
+    },
+    {
+      "path": "src/data/guides.ts",
+      "sha256": "c32e0d505f2b46e938753f60a1d886e01d45efeb428533b16fcdc21051486c3c"
+    },
+    {
+      "path": "src/data/alternatives.json",
+      "sha256": "21459ef8c0349ee9d1e2e8d2f8cbf9b1e71a36b67ae75c419dde8ff7944134e0"
+    },
+    {
+      "path": "src/data/reviewer-notes.ts",
+      "sha256": "eb87ef30b31e4842e0d6eae448e2f93cf282fbba35eeab6d1bffa9fe1a220f6c"
+    }
+  ],
+  "method": "Source-to-conclusion reading of Mercury's status page and TNW, plus deterministic arithmetic: elapsed hours between incident open (Dec 8, 10:33 AM ET) and the 8:57 AM ET Dec 10 update, and duplicate-payment exposure for an illustrative $10,000 invoice across three scenarios (new urgent payment, wire already submitted, check requested since Tuesday). No restoration-time forecast is made.",
+  "units": "hours; USD (illustrative $10,000 invoice)",
+  "limitations": "Illustrative invoice; Mercury gave no restoration time so none is modeled; status may have changed since 8:57 AM ET; cause is unnamed and not asserted; international wire resumption was only 'expected' and is not stated as done.",
+  "counterexample": "Walk away from the ACH recommendation when the payee accepts only a wire. Then ask Mercury Support to process the wire manually, which Mercury says it can do for urgent wires.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-10-xtrends-run/evidence/mercury/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/evidence/mercury/model.py",
+      "sha256": "29714b77d8440fda0a0cf04f7f1f27bc8af5adffd466c4f3a11366232edea66f"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-10-xtrends-run/brief.txt",
+        "sha256": "6d1a47b5c150e50ea16bfb6569be4653349be2261e520a64fc2218d8916e6784"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/evidence/mercury/output.json",
+      "sha256": "c542baed2f480978506a990a655f1812a36843ef46c290cc2a453110d498d0f2"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://status.mercury.com/incidents/01M9BAQSHD563861WD2BAP8EFZ",
+      "checked": "2026-12-10",
+      "use": "affected rails, guidance, 8:57 AM ET update (saved mercury-status.txt)"
+    },
+    {
+      "url": "https://thenextweb.com/news/mercury-outage-delays-payments-for-choice-accounts",
+      "checked": "2026-12-10",
+      "use": "Dec 9 report; cause unnamed; migration link unconfirmed (saved tnw.txt)"
+    }
+  ],
+  "unknowns": "Cause; restoration time for wires and checks; whether international wires resumed after 8:57 AM ET.",
+  "caseUses": [],
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [
+      "reports/mindmap-pass/2026-12-10-xtrends-run/evidence/mercury/output.json"
+    ],
+    "scopeAndLimits": "Internal exposure modeling on an illustrative invoice; incident facts are reported from Mercury's status page and TNW; no test of Mercury.",
+    "publicMethod": "Section labels the table modeled, states the $10,000 assumption and as-of stamp, and links the status page.",
+    "placement": "first incident section after the choose section, first paragraph and table"
+  },
+  "takeaway": "For a new urgent payment, use ACH per Mercury's own guidance; for a payment already submitted, do not resend and ask Support to escalate. Applies to accounts at Choice Financial Group. Walk away from ACH if the payee needs a wire. Conditions: status as of 8:57 AM ET Dec 10 may have changed; Mercury remains the fit for fee-free wires once service normalizes, an alternative matters if you cannot wait.",
+  "selectedMedium": "text + comparison table in a new section",
+  "testingDecision": "TESTED format off: financial services excluded by _experience.md section G; reported and modeled evidence only."
+}

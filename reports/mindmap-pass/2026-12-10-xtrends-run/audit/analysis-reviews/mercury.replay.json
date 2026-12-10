@@ -1,0 +1,27 @@
+{
+  "units": "hours; USD (illustrative $10,000 invoice)",
+  "elapsed_hours_since_incident_opened": 46.4,
+  "asof": "2026-12-10 08:57 AM ET",
+  "illustrative_invoice_usd": 10000,
+  "scenarios": {
+    "A_new_urgent_payment": {
+      "rail": "ACH",
+      "status_per_mercury": "unaffected",
+      "duplicate_exposure_usd": 0,
+      "action": "send new urgent outgoing payment by ACH"
+    },
+    "B_wire_already_submitted": {
+      "rail": "wire (delayed)",
+      "status_per_mercury": "domestic wires processed manually first in, first out; no confirmed restoration time",
+      "duplicate_exposure_usd": 10000,
+      "action": "do not resend, even by ACH; ask Support to escalate if urgent"
+    },
+    "C_check_requested_since_tuesday": {
+      "rail": "check via Mercury.com",
+      "status_per_mercury": "impacted; requested since Tuesday not yet mailed",
+      "duplicate_exposure_usd": 10000,
+      "action": "do not issue a second payment on the same invoice; watch the status page"
+    }
+  },
+  "counterexample": "If the payee accepts only a wire, ACH does not fit; Mercury says it can process urgent wires manually through Support."
+}

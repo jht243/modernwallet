@@ -1,0 +1,125 @@
+URL: https://thenextweb.com/news/mercury-outage-delays-payments-for-choice-accounts
+RETRIEVED_UTC: 2026-12-10T16:50Z
+
+
+Mercury outage delays payments for Choice accounts
+Skip to content
+Toggle Navigation
+News
+Events
+TNW Conference
+All Events
+Newsletters
+Advertise with us
+Jobs
+Contact
+ -->
+News
+News
+News
+News
+Latest
+Deep tech
+Sustainability
+Ecosystems
+Data and security
+Fintech and ecommerce
+Future of work
+More
+Startups and technology
+Investors and funding
+Government and policy
+Corporates and innovation
+Fintech and ecommerce
+Mercury outage delays payments for Choice accounts
+Wires, checks, and transfers are delayed for customers whose accounts sit at partner bank Choice Financial Group.
+December 9, 2026 - 10:29 am GMT
+Add as a preferred source
+Read more TNW news
+Credit: Mercury
+Startup banking platform Mercury has been unable to process payments normally for part of its customer base since Tuesday. Its 
+status page
+ lists an active incident disrupting incoming and outgoing payments for accounts kept at Choice Financial Group, one of its two partner banks.
+By midday in Europe on Wednesday, the page counted the problem as roughly 18 hours old.
+The delays reach across Treasury transfers, internal transfers between Choice accounts, and wires both domestic and international, as well as checks sent through Mercury and requests to cancel them. Mercury says it has identified the cause, which it has not named, and is telling customers not to retry transactions while it deploys a fix.
+Mercury is a fintech rather than a bank, and like Britain’s 
+Tide
+ and the rest of its generation of business-banking platforms, it supplies the software while regulated institutions hold the money, in Mercury’s case the partner banks Column N.A. and Choice Financial Group.
+Eligible deposits are FDIC-insured up to $5M through the banks’ sweep networks, the company says, and customers can see which bank holds their account on their statements.
+The affected accounts sit at the bank Mercury has been winding down. The company has spent recent months moving customers from Choice to Column, with the transition window running into December, but Mercury has not said whether the disruption is connected to that migration.
+For companies that run payroll and supplier payments through the platform, a day of stalled wires is more than an inconvenience. Mercury counts more than 300,000 customers, raised $200M at a $5.2bn valuation in May, and received conditional approval for a US bank charter of its own in April.
+Its status history shows check deposits went down on 4 December, the same day its scheduled payment rules hit delays, and automated transfer rules stumbled on 1 December; all three were resolved.
+Beyond the status page, Mercury had published nothing about the current incident at the time of writing.
+Story by
+Alina Maria Stan
+                                    Alina Maria Stan builds connections that people actually feel. As co-founder and COO of Tekpon, she turns product intuition into real moment                                                                        
+(show all)
+Alina Maria Stan builds connections that people actually feel. As co-founder and COO of Tekpon, she turns product intuition into real moments of discovery, shaping how teams find and adopt SaaS every day. Since 2020, she has led Tekpon’s brand voice, media strategy, and growth plays with a clear focus on human outcomes behind every metric.
+Before Tekpon, Alina followed curiosity across industries and countries. She was CEO of King Casino Bonus and led affiliate and brand strategy at Extremoo Media and Fable Media in Denmark, where she learned how to build partnerships that last. Early on, she sharpened her CRM and pricing instincts at K.H. ApS, always asking why customers choose what they choose.
+Her approach is rooted in more than a decade of international experience and two master’s degrees, one in Sustainable Consumption from the Technical University of Munich and one in Consumer Affairs Management from Aarhus University.
+Get the TNW newsletter
+Get the most important tech news in your inbox each week.
+Email address
+Subscribe
+Website
+Thanks! Check your inbox to confirm your subscription.
+By subscribing you agree to our 
+Privacy Statement
+.
+Published 
+December 9, 2026 - 10:29 am UTC
+Back to top
+Get more TNW on Google
+Add as a preferred source
+Read more TNW news
+Follow on Google
+@thenextweb
+Story by
+Alina Maria Stan
+Popular articles
+1
+Mercury outage delays payments for Choice accounts
+2
+LeapXpert lets firms add AI agents to client chats on WhatsApp
+3
+Tide Assist lets small business owners and staff share one AI agent
+4
+AGCO, Nestlé and Standard Chartered hit as cyberattacks pile up
+5
+Two-thirds of Dutch consumers refuse AI agents payment details, Okta says
+Get the TNW newsletter
+✕
+ Close
+Get the TNW newsletter
+Get the most important tech news in your inbox each week.
+Email address
+Subscribe
+Website
+Thanks! Check your inbox to confirm your subscription.
+By subscribing you agree to our 
+Privacy Statement
+.
+Related Articles
+fintech-ecommerce
+Mercury outage delays payments for Choice accounts
+artificial-intelligence
+LeapXpert lets firms add AI agents to client chats on WhatsApp
+artificial-intelligence
+Tide Assist lets small business owners and staff share one AI agent
+security
+AGCO, Nestlé and Standard Chartered hit as cyberattacks pile up
+artificial-intelligence
+Two-thirds of Dutch consumers refuse AI agents payment details, Okta says
+The heart of tech
+More TNW
+Media
+Events
+Newsletters
+About TNW
+Advertise with us
+Terms & Conditions
+Cookie Statement
+Privacy Statement
+Consent Preferences
+A Tekpon Company
+Copyright © 2006—2026, Cogneve, INC. Made with <3 in Amsterdam.

@@ -1,0 +1,74 @@
+  "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "src/data/reviewer-notes.ts"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-10-xtrends-run/blobs/6983633d10b68ca8ff632e47dbeb9b1eda401abb134df8fc15827cbb810d36e9/preview-snapshot.json",
+    "sha256": "6983633d10b68ca8ff632e47dbeb9b1eda401abb134df8fc15827cbb810d36e9",
+    "originPath": "reports/mindmap-pass/2026-12-10-xtrends-run/audit-r2/preview-snapshot.json"
+  },
+  "findings": [
+    {
+      "id": "F-ADV-1",
+      "status": "open",
+      "evidence": "Optional: move the Dec 9 section above the October hold section."
+    },
+    {
+      "id": "F-ADV-2",
+      "status": "open",
+      "evidence": "Optional: add published: \"2026-09-11\" to the guide record."
+    },
+    {
+      "id": "F-ADV-3",
+      "status": "open",
+      "evidence": "Optional: add one clause that paying down wins when the debt APR exceeds the savings yield you would otherwise earn."
+    },
+    {
+      "id": "M-1",
+      "status": "open",
+      "evidence": "Move the Mercury Payment Delays section to sit directly after the intro, or add one opening sentence to the intro: \"As of 8:57 AM ET on December 10, 2026, Mercury lists outgoing wires and checks as delayed for accounts at Choice Financial Group; ACH is unaffected.\""
+    },
+    {
+      "id": "M-2",
+      "status": "open",
+      "evidence": "Show the host as visible text in the section and FAQ (for example \"status.mercury.com\"), or add the status subdomain to the official hosts registry for the mercury entry so the link renders. Name TNW and its source URL in text if links stay stripped."
+    },
+    {
+      "id": "M-3",
+      "status": "open",
+      "evidence": "Refresh the as-of stamp to the latest status update on rework, and add one clause that Mercury lists Treasury among affected components."
+    },
+    {
+      "id": "M-4",
+      "status": "open",
+      "evidence": "Replace semicolons with periods; trim the lead-in if reworking."
+    },
+    {
+      "id": "R1-2-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "Rendered HTML has zero external links and zero occurrences of status.mercury.com. The text tells readers to check the status page, open the status page, and Mercury status page for live updates, but the alternatives template strips non-official hosts so these are plain text with no URL. This is an unlinked-directive and defeats guardrail CR-2 (say check status.mercury.com). TNW and Choice Financial Group also unlinked on first mention."
+    },
+    {
+      "id": "R1-2-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Approved plan and evidence packet placed the incident section directly after the intro before the fee table, and reader question is whether wires are delayed right now. Rendered order is intro, fee table, How to Choose, then the incident section (third section). The opening paragraph never states the delay status. The Publisher Take only hints at it. Intent-answered-late."
+    },
+    {
+      "id": "R1-2-factualReview-currentDetails",
+      "status": "open",
+      "evidence": "Page is stamped 8:57 AM ET but Mercury posted a 12:00 PM ET update before this audit (next update promised 2pm). Wording differs: drawdowns cancelled for Dec 8 through 10. The stamp is honest and the core guidance is unchanged, but Mercury Treasury and Mercury Personal are listed as affected components while the page promotes Treasury 4.42 percent without that condition."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-10-xtrends-run/handoff-audit-r2.json",
+    "sha256": "60a0035c71455294c57334bf5a6fabb73da144bd27724682f3bb5ac6e8dfe652"
+  }
+}
+

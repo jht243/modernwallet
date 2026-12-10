@@ -1,0 +1,6 @@
+URL: https://www.bls.gov/news.release/cpi.nr0.htm (raw page 403 to curl; read via WebFetch summary) and https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html (403 to curl; WebFetch summary)
+RETRIEVED_UTC: 2026-12-10T16:55Z
+NOTE: WebFetch summaries, not full verbatim pages (curl blocked 403/anti-bot).
+BLS: "CPI-U decreased 0.1 percent on a seasonally adjusted basis in November." "the all items index rose 3.7 percent for the 12 months ending November." "the index for all items less food and energy rose 0.2 percent in November." "the all items less food and energy index rose 2.9 percent over the year."
+CNBC: CPI -0.1% m/m; 3.7% y/y; core +0.2% m/m, 2.9% y/y; energy -4.6%, gasoline -8.6%; shelter +0.4% m/m, 3.7% y/y; food +0.5%.
+Axios (https://www.axios.com/2026/12/09/fed-rates-warsh-trump) returned 403; NOT used as a fact source.

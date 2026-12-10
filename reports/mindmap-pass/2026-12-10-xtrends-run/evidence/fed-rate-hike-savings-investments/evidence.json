@@ -1,0 +1,155 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-b1",
+  "route": "/guides/fed-rate-hike-savings-investments/",
+  "readerQuestion": "What does the Dec 9 Fed hike mean for my card APR, HELOC, adjustable mortgage and savings rate? [verb-only - no PAA read; scout spike evidence; semrush 'fed rate hike' 9,900/mo]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/approval-manifest.json",
+      "sha256": "cc902a7b6f61469123f15b17a1413f640e5d611ea6eda9c120cbb12f8c38e7e2"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/chart-review.json",
+      "sha256": "d11a4208a88d723f90b9a004befd52a58a69b08867c3724b336ee38f4faa8acd"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Existing section 2 slot (replaces pre-decision 'Could Change' section), ahead of mechanism sections",
+    "reason": "Reader needs the dollar effect per balance type; a finite table of 0/+25/+50 bp scenarios already answers it and existing calculators let readers enter their own balances",
+    "readerInputs": [
+      "Variable-rate balance",
+      "Basis-point move (25 vs 50)",
+      "Bank pass-through"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The finite 0/+25/+50 bp table answers the decision; readers with their own balances use the already-linked HELOC, credit card interest and high-yield savings calculators, so no new widget is built"
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static table answers faster; no sequence or changing values to animate"
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "The live guide is pre-decision: it says the Fed 'expects' a hike, that no December 9 statement is posted, and that CPI arrives Thursday. A reader arriving after Dec 9 cannot tell what was decided or what it costs on a card, HELOC, ARM or savings balance.",
+  "finding": "The FOMC raised the target range by 1/4 point to 4 to 4-1/4 percent on Dec 9, 2026, by a 12-0 vote. The Dec SEP medians put the federal funds rate midpoint at 4.1 percent at end-2026 and 4.6 percent at end-2027, about 50 bp apart; that is a projection, not a commitment. BLS: November CPI-U fell 0.1 percent (seasonally adjusted) and rose 3.7 percent over 12 months; core rose 0.2 percent and 2.9 percent. In our internal cost modeling, a 25 bp move is $0.25 per $100 per year: $50 on a $20,000 HELOC, $15 on a $6,000 card, $25 on $10,000 of savings at full pass-through, $750 on a $300,000 ARM after a reset; the 50 bp SEP gap doubles each.",
+  "conditions": "Full pass-through assumed for the table; a bank passing through half pays $12.50 not $25 on $10,000. A card repaid straight-line in 3 months costs about $1.88 not $15. An ARM inside its fixed period costs $0 extra until reset. H.15 values (prime 7.00, effective fed funds 3.89) cover through Dec 8, before the hike; no post-hike prime or card APR is asserted.",
+  "whatWouldChange": "A different pass-through, faster payoff, an ARM reset date, a hold or a 50 bp move at a later meeting, or a revised SEP median.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-10-xtrends-run/evidence/fed-rate-hike-savings-investments/cases.json",
+    "sha256": "953c739a937567da1197c0d0b5cf8ac2fa372f810274972466068b70abdba7d6"
+  },
+  "caseDecisions": "All retrieved cases.json records are Layer3Labs client/fleet records matched on generic words; none concerns Fed policy or consumer rates. None selected; no client or survey claim on the page.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/brief.txt",
+      "sha256": "6d1a47b5c150e50ea16bfb6569be4653349be2261e520a64fc2218d8916e6784"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "5c09169d520758123e42b47da9929d97eb47fe6bf1514316c1c04b3d5c0f604f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/keyword-volumes.json",
+      "sha256": "8ebbbac9527d031b09e77b83ca288712a8af2a3c101f50f1f25700ad9ad2007e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/fomc-statement.txt",
+      "sha256": "06bbcfaf521058f8a8a2e9fa34766661c10d9069f67d90104b5fa21de0c69709"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/fomc.txt",
+      "sha256": "128bcab244f07c2a9a2052d8405e7cbbdd3eac778da421295f52dbf4e99665fa"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/bls-cnbc-cpi.txt",
+      "sha256": "0c4ff8001032fa9fc3cc5cf559808bf3f67291d877f35028b46d3f659403a159"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/h15.txt",
+      "sha256": "7c361665a6d1f314dee7519538a82c2813e7cbd3aab6996a4327b2a40207b89d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/mercury-status.txt",
+      "sha256": "c06734897f67c2fa0d39e550c2fcb8bf860af55c8b3863df3f9f3b88abfecac3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/research/sources/tnw.txt",
+      "sha256": "2d19923704c2308bb785048198d7cad81a3a21fc42b99969c9052dead09d0cbd"
+    },
+    {
+      "path": "src/data/guides.ts",
+      "sha256": "c32e0d505f2b46e938753f60a1d886e01d45efeb428533b16fcdc21051486c3c"
+    },
+    {
+      "path": "src/data/alternatives.json",
+      "sha256": "21459ef8c0349ee9d1e2e8d2f8cbf9b1e71a36b67ae75c419dde8ff7944134e0"
+    },
+    {
+      "path": "src/data/reviewer-notes.ts",
+      "sha256": "eb87ef30b31e4842e0d6eae448e2f93cf282fbba35eeab6d1bffa9fe1a220f6c"
+    }
+  ],
+  "method": "Deterministic arithmetic: extra interest or yield per year = balance x basis points / 10000 x pass-through. Balances are the page's illustrative $10,000 savings, $20,000 HELOC, $6,000 card, $300,000 ARM. Scenarios 0, +25, +50 bp. Sensitivity: 50 percent pass-through, 3-month straight-line card payoff, ARM inside fixed period. SEP gap = 4.6 minus 4.1 = 0.5 point = 50 bp.",
+  "units": "USD per year; basis points (100 bp = 1 percentage point)",
+  "limitations": "Illustrative balances, single-year simple interest, no compounding, no tax. Actual APRs, HELOC margins and deposit pass-through are set by each lender or bank. Does not predict any future Fed decision.",
+  "counterexample": "Walk away from the full-year table if a bank passes through half the move or a $6,000 card is repaid in about 3 months; extra cost then falls to $12.50 on savings or about $1.88 on the card.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-10-xtrends-run/evidence/fed-rate-hike-savings-investments/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/evidence/fed-rate-hike-savings-investments/model.py",
+      "sha256": "566fa0a05cfece4661e697083c5b9b6910ee943ee053e57b06459765454ce89d"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-10-xtrends-run/brief.txt",
+        "sha256": "6d1a47b5c150e50ea16bfb6569be4653349be2261e520a64fc2218d8916e6784"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-10-xtrends-run/evidence/fed-rate-hike-savings-investments/output.json",
+      "sha256": "0b8dfd99bc2a17e8947e8bfe96e988d6a026dbb51dacfd85f0b4f5dfdbbb8eb7"
+    }
+  },
+  "sources": [
+    {
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "checked": "2026-12-10",
+      "use": "12-0 vote, 4 to 4-1/4 percent (saved fomc-statement.txt)"
+    },
+    {
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl.htm",
+      "checked": "2026-12-10",
+      "use": "SEP Table 1 medians 4.1 end-2026, 4.6 end-2027 (saved fomc.txt)"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checked": "2026-12-10",
+      "use": "CPI-U -0.1 percent m/m, 3.7 percent y/y, core 0.2 and 2.9 (WebFetch summary, independently reconfirmed by chart reviewer)"
+    },
+    {
+      "url": "https://www.federalreserve.gov/releases/h15/",
+      "checked": "2026-12-10",
+      "use": "prime 7.00, effective FFR 3.89 through Dec 8 (pre-hike)"
+    }
+  ],
+  "unknowns": "Post-hike prime rate and card APRs; dot-plot headcounts (not verified, not published); CNBC energy/gasoline/shelter figures not published.",
+  "caseUses": [],
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [
+      "reports/mindmap-pass/2026-12-10-xtrends-run/evidence/fed-rate-hike-savings-investments/output.json"
+    ],
+    "scopeAndLimits": "Our internal cost modeling on illustrative balances; Fed and BLS figures are reported from those agencies; no product test.",
+    "publicMethod": "Section states the formula (balance x bp / 10000) and each assumption beside the table, with calculators linked.",
+    "placement": "existing section 2 slot, first paragraph and table"
+  },
+  "takeaway": "Variable-rate borrowers: a quarter-point costs about $0.25 per $100 a year, so paying down a HELOC or card beats guessing the next meeting; the Fed median points to about 50 bp more by end-2027, a projection. Savers: a hike lifts new yields only as far as your bank passes it through. Conditions: pass-through, payoff speed, ARM reset date, a later hold or larger move.",
+  "selectedMedium": "text + comparison table in existing section",
+  "testingDecision": "TESTED format off: financial topic excluded by _experience.md section G; modeled and reported evidence only, attributed as internal cost modeling and Fed/BLS reporting."
+}
