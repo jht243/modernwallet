@@ -610,6 +610,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 9, 2026",
     note: "The simplified method's $1,500 cap hides how much the actual method can pay when yearly expenses top $5 per home square foot, but the actual method needs records and the exclusive-use test first. Enter your numbers into the tool to verify your break-even before choosing.",
   },
+  "/guides/independent-budgeting-fintech-and-529-comparison-2026/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "After month one, paid budgeting apps and high-fee robo tiers quietly drain $100 to $500+ a year while idle checking accounts forfeit hundreds in missed HYSA interest. Walk away from recurring app subscriptions or fee-heavy 529 plans whenever a zero-cost tracker or low-fee direct state plan delivers the same outcome.",
+  },
+  "/independent-budgeting-fintech-and-529-comparison-2026/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 9, 2026",
+    note: "After month one, paid budgeting apps and high-fee robo tiers quietly drain $100 to $500+ a year while idle checking accounts forfeit hundreds in missed HYSA interest. Walk away from recurring app subscriptions or fee-heavy 529 plans whenever a zero-cost tracker or low-fee direct state plan delivers the same outcome.",
+  },
 
 };
 
