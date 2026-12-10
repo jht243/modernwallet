@@ -3131,7 +3131,16 @@ def _locate_existing_route_target(root, target):
     slug = _route_slug(target)
     if not clean_rt or not slug or clean_rt == '/':
         return None
-    skip_names = {'reviewer-notes.ts', 'reviewernotes.ts', 'types.ts', 'index.ts', 'pricing.ts', 'ia.json', 'park-facts.json'}
+    skip_names = {
+        'reviewer-notes.ts',
+        'reviewernotes.ts',
+        'types.ts',
+        'index.ts',
+        'pricing.ts',
+        'ia.json',
+        'park-facts.json',
+        'alternatives-pages.json',
+    }
 
     # 1. Direct standalone content/page files matching slug (`src/content/**`, `content/**`, `data/**/*.json`, `src/pages/**`, `app/**`)
     rel_segs = [s for s in clean_rt.strip('/').split('/') if s]
@@ -3190,6 +3199,16 @@ def _locate_existing_route_target(root, target):
         return (rel_str, markup_dict, markup)
 
     # 2. Shared JSON page stores (`data/**/*.json`, `src/data/**/*.json`, `content/**/*.json`)
+    # Collect candidates so registry stubs (route + host metadata without prose) never shadow rich page stores.
+    _prose_keys = {
+        'sections', 'intro', 'introtext', 'introhtml', 'body', 'content', 'contenthtml',
+        'html', 'markdown', 'reviews', 'comparison', 'verdict', 'leadsections', 'faqs', 'body_html',
+    }
+    _registry_stub_keys = {
+        'route', 'path', 'url', 'slug', 'id', 'vendorhost', 'officialhosts',
+        'host', 'aliases', 'title', 'name', 'category', 'updatedat', 'publisheddate', 'status',
+    }
+    json_candidates = []
     for j_base in ('data', 'src/data', 'content', 'src/content'):
         jb = root_p / j_base
         if not jb.is_dir():
@@ -3202,6 +3221,7 @@ def _locate_existing_route_target(root, target):
             except Exception:
                 continue
             rel_str = jp.relative_to(root_p).as_posix()
+            matched_item = None
             items = doc.get('pages') if isinstance(doc, dict) and isinstance(doc.get('pages'), list) else (doc if isinstance(doc, list) else None)
             if isinstance(items, list):
                 for item in items:
@@ -3210,12 +3230,23 @@ def _locate_existing_route_target(root, target):
                     it_rt = _norm_route_path(item.get('route') or item.get('path') or item.get('url') or '')
                     it_sl = str(item.get('slug') or item.get('id') or '').strip().lower()
                     if (it_rt and it_rt == clean_rt) or (it_sl and it_sl == slug.lower()):
-                        return (rel_str, item, json.dumps(item, ensure_ascii=False))
+                        matched_item = item
+                        break
             elif isinstance(doc, dict):
                 for k_cand in (clean_rt, clean_rt + '/', slug):
                     if isinstance(doc.get(k_cand), dict):
-                        item = doc[k_cand]
-                        return (rel_str, item, json.dumps(item, ensure_ascii=False))
+                        matched_item = doc[k_cand]
+                        break
+            if matched_item is not None:
+                raw_item = json.dumps(matched_item, ensure_ascii=False)
+                item_keys_low = {str(k).lower() for k in matched_item.keys()}
+                is_content = 1 if ((item_keys_low & _prose_keys) or (len(raw_item) > 500 and not (item_keys_low <= _registry_stub_keys))) else 0
+                json_candidates.append((-is_content, -len(raw_item), rel_str, matched_item, raw_item))
+    if json_candidates:
+        json_candidates.sort(key=lambda x: (x[0], x[1], x[2]))
+        if json_candidates[0][0] < 0:
+            _, _, rel_str, item, raw_item = json_candidates[0]
+            return (rel_str, item, raw_item)
 
     # 3. Shared TypeScript content stores (`data/*.ts`, `src/data/*.ts`, `lib/*content*.ts`, `src/lib/*content*.ts`)
     ts_candidates = []
@@ -3239,6 +3270,9 @@ def _locate_existing_route_target(root, target):
             if end_b > 0:
                 entry_s = src[m_kp.end() - 1:end_b]
                 return (tp.relative_to(root_p).as_posix(), _parse_ts_entry_dict(entry_s), entry_s)
+    if json_candidates:
+        _, _, rel_str, item, raw_item = json_candidates[0]
+        return (rel_str, item, raw_item)
     return None
 
 

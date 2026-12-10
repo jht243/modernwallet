@@ -410,5 +410,58 @@ done
         merged = json.loads(self.git(self.remote, 'show', 'main:' + alt_rel).stdout)
         self.assertEqual([p['route'] for p in merged['pages']], ['/guides/a-alt/', '/guides/b-alt/', '/guides/c-alt/'])
 
+    def _run_verify_nudge_probe(self):
+        bindir = self.root / 'bin'
+        bindir.mkdir(exist_ok=True)
+        counter = self.root / 'curl-count'
+        counter.write_text('0')
+        mock_curl = bindir / 'curl'
+        mock_curl.write_text(
+            '#!/usr/bin/env python3\n'
+            'from pathlib import Path\n'
+            f'p = Path({str(counter)!r})\n'
+            'n = int(p.read_text()) + 1\n'
+            'p.write_text(str(n))\n'
+            'print("missing\\n404" if n == 1 else "ok\\n200", end="")\n'
+        )
+        mock_curl.chmod(0o755)
+        self.env['PATH'] = f"{bindir}:{self.env['PATH']}"
+        self.env['RENDER_API_KEY'] = ''
+        self.env['VERIFY_DEADLINE'] = '5'
+        self.env['VERIFY_NUDGE_AT'] = '0'
+        self.env['VERIFY_NUDGE_EXTRA'] = '5'
+        self.env['VERIFY_POLL_INTERVAL'] = '1'
+        return self.cmd(['bash', '.claude/scripts/deploy-run-to-main.sh', 'verify',
+                         'https://example.test/guides/test-page'], self.work)
+
+    def test_verify_nudge_updates_python_render_stamp_when_server_py_present(self):
+        self.write('server.py', 'app = object()\n', self.other)
+        self.commit(self.other, 'add python server entrypoint')
+        self.git(self.other, 'push', '-q', 'origin', 'main')
+        before = self.remote_tip()
+
+        r = self._run_verify_nudge_probe()
+        self.assertEqual(r.returncode, 0, msg=r.stdout + r.stderr)
+        self.assertIn('pushed redeploy commit', r.stderr)
+        after = self.remote_tip()
+        self.assertNotEqual(after, before)
+        changed = self.git(self.remote, 'diff-tree', '--no-commit-id', '--name-only', '-r', after).stdout.splitlines()
+        self.assertEqual(changed, ['src/_render_deploy_stamp.py'])
+        stamp = self.git(self.remote, 'show', f'{after}:src/_render_deploy_stamp.py').stdout
+        self.assertIn(f'CONTENT_SOURCE_REV = "{before}"', stamp)
+        self.assertEqual(self.git(self.work, 'status', '--short').stdout.strip(), '')
+
+    def test_verify_nudge_updates_root_render_stamp_for_static_or_node_repos(self):
+        before = self.remote_tip()
+        r = self._run_verify_nudge_probe()
+        self.assertEqual(r.returncode, 0, msg=r.stdout + r.stderr)
+        after = self.remote_tip()
+        self.assertNotEqual(after, before)
+        changed = self.git(self.remote, 'diff-tree', '--no-commit-id', '--name-only', '-r', after).stdout.splitlines()
+        self.assertEqual(changed, ['.render-deploy-stamp'])
+        stamp = self.git(self.remote, 'show', f'{after}:.render-deploy-stamp').stdout
+        self.assertIn(f'CONTENT_SOURCE_REV = "{before}"', stamp)
+        self.assertEqual(self.git(self.work, 'status', '--short').stdout.strip(), '')
+
 
 if __name__=='__main__': unittest.main()

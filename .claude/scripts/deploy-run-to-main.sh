@@ -764,15 +764,27 @@ case "$cmd" in
         nudged=1
         for _ in 1 2 3; do
           git fetch -q origin main || continue
-          c="$(git commit-tree 'origin/main^{tree}' -p origin/main -m "redeploy: not live after $(( $(date +%s) - start ))s; retrigger host build [skip-content]")" || break
+          nudge_tree='origin/main^{tree}'
+          nudge_stamp='.render-deploy-stamp'
+          git cat-file -e 'origin/main:server.py' 2>/dev/null && nudge_stamp='src/_render_deploy_stamp.py'
+          nudge_idx="$(mktemp /tmp/l3-nudge-idx.XXXXXX)"
+          rm -f "$nudge_idx"
+          nudge_rev="$(git rev-parse origin/main)"
+          nudge_blob="$(printf '# Auto-updated by deploy-run-to-main.sh verify nudge so Render bypasses Ignored Paths.\nCONTENT_SOURCE_REV = "%s"\nVERIFY_NUDGE_AT = %s\n' "$nudge_rev" "$(date +%s)" | git hash-object -w --stdin)" || { rm -f "$nudge_idx"; break; }
+          if GIT_INDEX_FILE="$nudge_idx" git read-tree 'origin/main^{tree}' &&
+             GIT_INDEX_FILE="$nudge_idx" git update-index --add --cacheinfo "100644,$nudge_blob,$nudge_stamp"; then
+            nudge_tree="$(GIT_INDEX_FILE="$nudge_idx" git write-tree)" || { rm -f "$nudge_idx"; break; }
+          fi
+          rm -f "$nudge_idx"
+          c="$(git commit-tree "$nudge_tree" -p origin/main -m "redeploy: not live after $(( $(date +%s) - start ))s; retrigger host build [skip-content]")" || break
           if git push -q origin "$c:main"; then
-            echo "[verify] not live yet -> pushed empty redeploy commit $(git rev-parse --short "$c") to main" >&2
+            echo "[verify] not live yet -> pushed redeploy commit $(git rev-parse --short "$c") to main" >&2
             deadline=$(( deadline + ${VERIFY_NUDGE_EXTRA:-300} ))
             break
           fi
         done
       fi
-      sleep 10
+      sleep "${VERIFY_POLL_INTERVAL:-10}"
     done
     ;;
 

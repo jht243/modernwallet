@@ -2181,6 +2181,30 @@ class Gates(unittest.TestCase):
             self.assertEqual(chk_good['status'], 'PASS', chk_good)
             self.assertGreaterEqual(chk_good['results'][0]['qualityScorePct'], 90)
 
+    def test_locate_existing_route_target_prefers_full_alternatives_over_registry_stub(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            (repo / 'data').mkdir(parents=True, exist_ok=True)
+            (repo / 'src/data').mkdir(parents=True, exist_ok=True)
+            (repo / 'data/alternatives-pages.json').write_text(json.dumps({
+                'pages': [{'route': '/alternatives/mercury/', 'vendorHost': 'mercury.com', 'officialHosts': ['mercury.com']}]
+            }))
+            (repo / 'data/alternatives-map.json').write_text(json.dumps({
+                'pages': [{'route': '/alternatives/mercury/', 'vendorHost': 'mercury.com'}]
+            }))
+            (repo / 'src/data/alternatives.json').write_text(json.dumps({
+                'pages': [{
+                    'route': '/alternatives/mercury/',
+                    'slug': 'mercury',
+                    'intro': ['Mercury alternatives overview.'],
+                    'sections': [{'heading': 'Top options', 'body': 'Detailed comparison prose.'}],
+                    'verdict': 'Choose based on wires and treasury yield.',
+                }]
+            }))
+            rel, item, _ = g._locate_existing_route_target(repo, '/alternatives/mercury/')
+            self.assertEqual(rel, 'src/data/alternatives.json')
+            self.assertIn('sections', item)
+
 
 if __name__ == '__main__':
     unittest.main()
