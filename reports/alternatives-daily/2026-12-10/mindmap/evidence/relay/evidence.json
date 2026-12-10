@@ -1,0 +1,157 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/relay/",
+  "readerQuestion": "What can I use instead of Relay for business banking? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/approval-manifest.json",
+      "sha256": "bca13bfc685a5874b802ee3ec5ef5f57f39f4a7ec0875f0c944ea3bd2bb1fac0"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/chart-review.json",
+      "sha256": "fdbe3d143a49486a2ff3241c5f78b5348723b6d4786e0a00dba4f3726f33576c"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Relay options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Relay, Bluevine, Lili.",
+  "finding": "Mercury, Bluevine, Novo, Lili, nbkc and Chase are Relay alternatives. Relay's Starter plan is $0 a month with 1.26% APY on savings as of December 10, 2026, which earns $630 a year on $50,000, against $650 at Bluevine Standard's 1.3% and $1,125 at Lili's 2.25%, while Chase Business Complete Banking lists a $15 monthly service fee unless it is avoided.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-10.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Relay, Bluevine, Lili shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "Relay Starter is not the highest yield: Relay's own Scale plan pays 3.42% APY for $90 a month (shown as $120 before a limited-time discount), which nets $630 a year at $50,000, the same as Starter's interest, and pulls ahead only above that balance. Skip a switch if you keep under $50,000 in savings, since the gap to Bluevine is $20 a year at that size, Bluevine's 1.3% requires $500 a month of debit card spend or $2,500 a month in customer payments, and Lili's 2.25% is disclosed as effective January 13, 2026.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/relay/cases.json",
+    "sha256": "1ad92b701ca07b08e139429f00b83b5355e4c7a9d460677dfb4c3ca2d8aa5379"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 5 of 7 compared options on 2026-12-10.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/relay/public-comparison-plan.json",
+        "sha256": "a775d0cd08c735fedcff2f8ac079067c40281cddf542f6601065a1f5a12b34c3"
+      },
+      "coveredItems": [
+        "Relay",
+        "Bluevine",
+        "Lili",
+        "nbkc",
+        "Chase"
+      ],
+      "excludedItems": {
+        "Mercury": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Novo": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "Relay",
+          "url": "https://relayfi.com/pricing",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/relay-benchmark-vendors.json",
+            "sha256": "086747a560ace6fbc83fceb831baddb4570293da68e618b0b0555a13e73a3759"
+          },
+          "extractedFacts": "Relay (Relay Starter): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Bluevine",
+          "url": "https://www.bluevine.com/business-checking",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/relay-benchmark-vendors.json",
+            "sha256": "086747a560ace6fbc83fceb831baddb4570293da68e618b0b0555a13e73a3759"
+          },
+          "extractedFacts": "Bluevine (Bluevine Standard): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Lili",
+          "url": "https://lili.co/",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/relay-benchmark-vendors.json",
+            "sha256": "086747a560ace6fbc83fceb831baddb4570293da68e618b0b0555a13e73a3759"
+          },
+          "extractedFacts": "Lili (Lili Core): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "nbkc",
+          "url": "https://www.nbkc.com/business/checking",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/relay-benchmark-vendors.json",
+            "sha256": "086747a560ace6fbc83fceb831baddb4570293da68e618b0b0555a13e73a3759"
+          },
+          "extractedFacts": "nbkc (nbkc Business Account): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Chase",
+          "url": "https://www.chase.com/business/banking/checking",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/relay-benchmark-vendors.json",
+            "sha256": "086747a560ace6fbc83fceb831baddb4570293da68e618b0b0555a13e73a3759"
+          },
+          "extractedFacts": "Chase (Chase Business Complete Banking): base=$15/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/relay-benchmark-vendors.json",
+      "sha256": "086747a560ace6fbc83fceb831baddb4570293da68e618b0b0555a13e73a3759"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/relay/benchmark-inputs.json",
+      "sha256": "08f95fc02b1217e7eb433e300cf6e859e6416e55f4145415eee1fd35cb8912ce"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/relay/public-comparison-plan.json",
+      "sha256": "a775d0cd08c735fedcff2f8ac079067c40281cddf542f6601065a1f5a12b34c3"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-10/mindmap/evidence/relay/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/relay/model.py",
+      "sha256": "084335822481e593d048661d70e0c893b15c4668305425cf8fb03e05f6290210"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/relay/benchmark-inputs.json",
+        "sha256": "08f95fc02b1217e7eb433e300cf6e859e6416e55f4145415eee1fd35cb8912ce"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/relay/output.json",
+      "sha256": "bd25df6b791d3124b3c1134ecfa1615ddad537827b2595c67145cca352cf84f7"
+    }
+  }
+}

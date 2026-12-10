@@ -541,6 +541,30 @@
         "www.patriotsoftware.com",
         "patriotsoftware.com"
       ]
+    },
+    {
+      "route": "/alternatives/pocketguard/",
+      "vendorHost": "pocketguard.com",
+      "officialHosts": [
+        "pocketguard.com",
+        "www.pocketguard.com"
+      ]
+    },
+    {
+      "route": "/alternatives/public-com/",
+      "vendorHost": "public.com",
+      "officialHosts": [
+        "public.com",
+        "www.public.com"
+      ]
+    },
+    {
+      "route": "/alternatives/relay/",
+      "vendorHost": "relayfi.com",
+      "officialHosts": [
+        "relayfi.com",
+        "www.relayfi.com"
+      ]
     }
   ]
 }

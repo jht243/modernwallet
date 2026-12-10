@@ -1,0 +1,34 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "PASS",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "If the $6.99 a month billed annually is the regular rate, that is $83.88 a year before tax, which is $8.89 more than PocketGuard Plus.",
+   "problem": "Same paragraph says the page text does not make the list price clear and that no cost is modeled, then computes $83.88 and $8.89 from the same unclear figure. Quicken's page shows '$3.99 /month $6.99 Billed annually' with the footnote that offers are first-year only for orders by December 21, 2026 and renew at the then-current rate. Arithmetic is right (6.99 x 12 = 83.88; 83.88 - 74.99 = 8.89) but it rests on an unconfirmed premise.",
+   "fix": "Either state only what the page shows ('$3.99 a month on a first-year offer, shown beside $6.99 a month billed annually; renews at the then-current rate') and delete the $83.88 and $8.89 sentence, or keep it and drop 'The page text does not make the exact list price clear' so the paragraph does not contradict itself.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F2",
+   "quote": "Copilot Money has one plan at $9 a month, billed as $109 yearly instead of $119 on a limited-time offer.",
+   "problem": "Copilot's pricing page has a Yearly/Monthly toggle; only the yearly tile ($9/mo, $109 billed yearly instead of $119, 'limited time offer') appears in the text. The monthly price is not shown, so 'one plan' is fine but the table and 3-year model use the promo $109 as if it were the standing price. The section does disclose the $119, so this is a precision note.",
+   "fix": "Add '(promotional; $119 regular)' to the Copilot Money table cell and note in the model-table lead-in that Copilot's three-year figure uses the limited-time $109.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F3",
+   "quote": "Tiller is a financial data automation service that connects banking institutions directly to Google Sheets and Microsoft Excel.",
+   "problem": "Tiller's pricing page text (tiller.com/pricing) only shows '$99/year', the 30-day trial plus 30-day refund, 'never any ads', and 'Sign up with your Microsoft or Google account'. The Google Sheets/Excel claim is correct about the product but is not on the page listed in pocketguard-sources.json.",
+   "fix": "Add the Tiller homepage or features URL to pocketguard-sources.json, or soften to 'connects to a Microsoft or Google account spreadsheet'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F4",
+   "quote": "Monarch fits households that want a shared view with a wide set of reports",
+   "problem": "Monarch's pricing text mentions households and reports only inside customer quotes, not as a plan feature. Prices ($99.99/yr, $14.99/mo, Plus $199.99/yr), the WELCOME 30%-off-first-year-annual-Core offer, 'may expire or be deactivated', and 'Never any ads' all verify.",
+   "fix": "Rephrase to 'households that want a shared view' (Core/Plus page text) and drop 'wide set of reports', or cite the Monarch features page in sources.json.",
+   "hard_blocker": false
+  }
+ ]
+}

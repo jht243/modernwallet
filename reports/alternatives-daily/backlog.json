@@ -10330,10 +10330,100 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-10T16:38:44+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://public.com/)"
+        },
+        {
+          "at": "2026-12-10T16:39:04+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-10"
+        },
+        {
+          "at": "2026-12-10T16:53:26+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-10T16:59:34+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-10T16:53:26+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-10T16:38:44+00:00",
+        "checkedUrl": "https://public.com/",
+        "chars": 25770
+      },
+      "claimedOn": "2026-12-10",
+      "attempts": 1,
+      "lastNextAt": "2026-12-10T16:39:04+00:00",
+      "writer": "content_gen",
+      "slug": "public-com",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "so Public's figure is $164.99 below Moomoo's and $692.40 below Fidelity's.",
+            "problem": "Wrong number. $680.04 - $515.04 = $165.00, and the Moomoo section of the same page says $165.00. The page contradicts itself.",
+            "fix": "Change $164.99 to $165.00 in 'When Public.com Is Still the Better Fit'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Moomoo | 6.8% margin rate; $0 stock and ETF commissions; 3.6% cash sweep APY",
+            "problem": "Moomoo's own page footnote says the 3.6% cash sweep APY applies to new user accounts; existing users must meet deposit, transfer or referral requirements, 'otherwise, the rate is 0.03%'. The 3.6% (and the 8.1% promo, for users who never made a deposit or transfer) is shown unqualified in the table row, the Moomoo section and the last FAQ, then set against Public's variable High-Yield Cash rate.",
+            "fix": "Add the condition to the row, section and FAQ: '3.6% APY on cash sweep for new accounts (existing users must meet deposit, transfer or referral requirements, otherwise 0.03%), as of September 18, 2026'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Fidelity | 12.075% margin rate on balances $0-$24,999; $0 stock trades; options fees apply",
+            "problem": "'Options fees apply' is a deferral inside a data cell. Fidelity's page says 'Online options trades: $0, Option contract fees apply' and does not print the per-contract amount in the page text checked. The FAQ also says Fidelity provides '$0 commissions for online US stock, ETF and option trades' with no mention of the contract fee, which is the Schwab ($0.65) comparison the page makes elsewhere. Fidelity's 12.075% ($0-$24,999), 11.575% ($25,000-$49,999) and September 18, 2026 10.825% base rate all verify.",
+            "fix": "Replace with the fact: '$0 online options commission plus a per-contract fee (amount not shown in the page text checked)', or state the dollar amount if confirmed on a Fidelity fee page added to public-com-sources.json. In the FAQ add 'option contract fees apply' to the Fidelity clause.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Public.com charges $21.46 per month ... totaling $257.52 annually ... $515.04 per year ... Fidelity ... $1,207.44 annually ... $692.40",
+            "problem": "Annual figures are 12 times the rounded monthly cost, not balance times rate: 5.15% of $5,000 is $257.50, of $10,000 is $515.00, of $20,000 is $1,030.00; Moomoo 6.8% is $340.00 and $680.00; Fidelity 12.075% is $603.75, $1,207.50 and $2,415.00. Gaps change accordingly ($82.50, $346.25, $165.00, $692.50, $1,385.00). Same cent-level issue the 2026-12-09 audit raised.",
+            "fix": "Recompute annual values as balance x rate, update the dependent gaps, and keep monthly values with 'about' where needed ($100.63 for Fidelity at $10,000).",
+            "hard_blocker": false
+          },
+          {
+            "id": "F5",
+            "quote": "Public publishes a tiered margin schedule: 5.15% up to $50,000, 5.00% from $50,001 to $100,000, 4.75% from $100,001 to $1 million, and 4.20% above $50 million.",
+            "problem": "Verified, but on public.com/margin, not the homepage that public-com-sources.json lists (the homepage shows only the 5.15% base and 4.20% lowest rate). The schedule also skips the $1M-$10M 4.50% and $10M-$50M 4.45% tiers, so 'every balance tier' (IBKR section) is stated while three tiers are omitted.",
+            "fix": "Add https://public.com/margin to public-com-sources.json and write 'tiers step down to 4.20% at $50 million and above'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F6",
+            "quote": "High-Yield Cash Account shown at 3.30% and 4.00% APY on the same page, variable",
+            "problem": "Verified and honestly disclosed: public.com shows 3.30% in the menu and 4.00% APY* in the banner. Not a defect. Minor: the FAQ title calls it a 'cash sweep yield', which is Moomoo's product term, and the meta description writes 'public.com' in lowercase.",
+            "fix": "Retitle the FAQ 'What is the cash yield on Public.com?' and capitalize 'Public.com' in the meta description.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "Whether Gold's other features justify that fee depends on how a reader trades",
+            "problem": "Information only: Robinhood Gold $5/month, 'start with as little as $1', Schwab $0.65/contract, Webull $0.50 index-option fee, Firstrade $0 contract fees, IBKR Lite $0 and 4.38%/3.38% all verify. Margin rates for Schwab, Webull, Firstrade and Robinhood are correctly stated as not shown. No testing or recommendation language found.",
+            "fix": "No change.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-10T16:59:34+00:00"
+      }
     },
     {
       "vendor": "PocketGuard",
@@ -10355,10 +10445,79 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-10T16:38:44+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://pocketguard.com/)"
+        },
+        {
+          "at": "2026-12-10T16:39:04+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-10"
+        },
+        {
+          "at": "2026-12-10T16:53:26+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-10T16:59:34+00:00",
+          "status": "in_progress",
+          "note": "audit PASS"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-10T16:53:26+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-10T16:38:44+00:00",
+        "checkedUrl": "https://pocketguard.com/",
+        "chars": 19526
+      },
+      "claimedOn": "2026-12-10",
+      "attempts": 1,
+      "lastNextAt": "2026-12-10T16:39:04+00:00",
+      "writer": "content_gen",
+      "slug": "pocketguard",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "PASS",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "If the $6.99 a month billed annually is the regular rate, that is $83.88 a year before tax, which is $8.89 more than PocketGuard Plus.",
+            "problem": "Same paragraph says the page text does not make the list price clear and that no cost is modeled, then computes $83.88 and $8.89 from the same unclear figure. Quicken's page shows '$3.99 /month $6.99 Billed annually' with the footnote that offers are first-year only for orders by December 21, 2026 and renew at the then-current rate. Arithmetic is right (6.99 x 12 = 83.88; 83.88 - 74.99 = 8.89) but it rests on an unconfirmed premise.",
+            "fix": "Either state only what the page shows ('$3.99 a month on a first-year offer, shown beside $6.99 a month billed annually; renews at the then-current rate') and delete the $83.88 and $8.89 sentence, or keep it and drop 'The page text does not make the exact list price clear' so the paragraph does not contradict itself.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F2",
+            "quote": "Copilot Money has one plan at $9 a month, billed as $109 yearly instead of $119 on a limited-time offer.",
+            "problem": "Copilot's pricing page has a Yearly/Monthly toggle; only the yearly tile ($9/mo, $109 billed yearly instead of $119, 'limited time offer') appears in the text. The monthly price is not shown, so 'one plan' is fine but the table and 3-year model use the promo $109 as if it were the standing price. The section does disclose the $119, so this is a precision note.",
+            "fix": "Add '(promotional; $119 regular)' to the Copilot Money table cell and note in the model-table lead-in that Copilot's three-year figure uses the limited-time $109.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F3",
+            "quote": "Tiller is a financial data automation service that connects banking institutions directly to Google Sheets and Microsoft Excel.",
+            "problem": "Tiller's pricing page text (tiller.com/pricing) only shows '$99/year', the 30-day trial plus 30-day refund, 'never any ads', and 'Sign up with your Microsoft or Google account'. The Google Sheets/Excel claim is correct about the product but is not on the page listed in pocketguard-sources.json.",
+            "fix": "Add the Tiller homepage or features URL to pocketguard-sources.json, or soften to 'connects to a Microsoft or Google account spreadsheet'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F4",
+            "quote": "Monarch fits households that want a shared view with a wide set of reports",
+            "problem": "Monarch's pricing text mentions households and reports only inside customer quotes, not as a plan feature. Prices ($99.99/yr, $14.99/mo, Plus $199.99/yr), the WELCOME 30%-off-first-year-annual-Core offer, 'may expire or be deactivated', and 'Never any ads' all verify.",
+            "fix": "Rephrase to 'households that want a shared view' (Core/Plus page text) and drop 'wide set of reports', or cite the Monarch features page in sources.json.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-10T16:59:34+00:00"
+      }
     },
     {
       "vendor": "Tastytrade",
@@ -11030,10 +11189,93 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-10T16:38:44+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://relayfi.com/pricing)"
+        },
+        {
+          "at": "2026-12-10T16:39:04+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-10"
+        },
+        {
+          "at": "2026-12-10T16:53:26+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-10T16:59:34+00:00",
+          "status": "in_progress",
+          "note": "audit PASS"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-10T16:53:26+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-10T16:38:44+00:00",
+        "checkedUrl": "https://relayfi.com/pricing",
+        "chars": 12313
+      },
+      "claimedOn": "2026-12-10",
+      "attempts": 1,
+      "lastNextAt": "2026-12-10T16:39:04+00:00",
+      "writer": "content_gen",
+      "slug": "relay",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "PASS",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "the annual earnings difference between Relay Starter and Bluevine Standard is only $20.04 a year at that balance.",
+            "problem": "$650.00 - $630.00 = $20.00, and the Bluevine section says $20.00. The $20.04 figure is wrong and contradicts the page.",
+            "fix": "Change $20.04 to $20.00.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F2",
+            "quote": "Relay's own Scale plan pays 3.42% APY for $90 a month, which generates $1,710.00 in gross annual interest on $50,000; after subtracting the $1,080.00 annual subscription cost, net interest equals $630.00, matching the zero-fee Starter plan exactly.",
+            "problem": "Relay's pricing page shows Scale as '$120 $90 /month' under 'Limited-time discount'. The break-even uses the discounted $90. At the $120 regular price the annual fee is $1,440.00 and net interest on $50,000 is $270.00. The page mentions $120 elsewhere but the walk-away conclusion does not say it depends on the promotion.",
+            "fix": "Add 'at the limited-time $90; at the $120 regular price the annual fee is $1,440.00, net interest on $50,000 is $270.00, and Scale needs about $66,667 to match Starter ($1,440 / (3.42% - 1.26%))'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F3",
+            "quote": "so a $50,000 balance is modeled at $0.00 a year, against $630.00 at Relay Starter's 1.26% APY.",
+            "problem": "Contradicts the page's own approach for Mercury, Novo and Chase ('this page does not model'). nbkc's page text shows no savings rate, which is not the same as a 0% rate; modeling $0.00 invents a figure.",
+            "fix": "Say 'nbkc's page text shows no savings rate, so this page does not model its interest', and remove the $0.00 comparison.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F4",
+            "quote": "savings account shows 2.25% APY on balances up to $500,000, with a disclosed effective date of January 13, 2026",
+            "problem": "Verified in Lili's footnote 3 (variable, effective January 13, 2026, 2.25% up to and including $500,000). The same footnote lists 4.00% APY for balances over $500,000 up to $1,000,000, and the homepage headline says 'up to 4.00%'. The page omits the higher tier; the $10k-$250k scenarios are unaffected. Date is disclosed and the 'confirm on Lili's page' caveat is present.",
+            "fix": "Add one clause: 'Lili's footnote lists 4.00% APY above $500,000 and up to $1,000,000'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F5",
+            "quote": "Relay says deposits can qualify for up to $3,000,000 in FDIC insurance coverage when Thread Bank places them at program banks",
+            "problem": "Accurate, but the sentence is on relayfi.com (footnote 2), not the pricing page in relay-sources.json. Also verified: Starter $0, 1.26% APY, 20 checking accounts, 50 cards, unlimited users; Grow $30, 1.99%; Scale 3.42%, 1.5% cash back, 50 accounts, same-day ACH free; Bluevine 1.3%/$250k/$500 or $2,500, Plus 1.75%, Premier $95 at 3.3%; Chase $15 (or $0), $40, $95, 20 teller transactions, $5,000 cash deposits; nbkc, Mercury and Novo facts.",
+            "fix": "Add https://relayfi.com/ to relay-sources.json.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F6",
+            "quote": "Chase Business Complete Banking has a monthly service fee of $15, or $0 when the fee is avoided",
+            "problem": "Verified ('$15 or $0 Avoid fee'). The page never says how the fee is avoided, so 'avoided' is undefined for a reader, and the $810.00 sum is already flagged as an upper bound. Information only.",
+            "fix": "Optional: add that Chase's page text checked does not state the waiver conditions.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-10T16:59:34+00:00"
+      }
     },
     {
       "vendor": "Patriot Software",

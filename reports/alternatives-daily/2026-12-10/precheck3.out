@@ -1,0 +1,37 @@
+{
+  "status": "PASS",
+  "checked": 3,
+  "fixedPipeTables": 0,
+  "issues": [],
+  "informationGainAdvisory": [
+    {
+      "slug": "public-com",
+      "route": "/alternatives/public-com/",
+      "qualityTier": "thin",
+      "qualityFlags": [
+        "missed-matching-site-calculator"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": true,
+      "round1ReworkSuggestions": [
+        "Include a prominent link/callout to this site's matching interactive calculator `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State)."
+      ]
+    },
+    {
+      "slug": "public-com",
+      "route": "/alternatives/public-com/",
+      "round2ZeroBlockPass": true,
+      "monitorQualityTier": "strong",
+      "monitorQualityScorePct": 100,
+      "monitorQualityFlags": [],
+      "deferredRound1Coaching": [
+        {
+          "slug": "public-com",
+          "kind": "missed-matching-calculator",
+          "detail": "Draft /alternatives/public-com/ omitted this site's matching calculator/tool `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State). Add a contextual internal link to `/estate-planning/prenup-cost-calculator` near the top-half scenario comparison."
+        }
+      ]
+    }
+  ],
+  "zeroBlockPolicy": "informationGainAdvisory triggers at most 1 Round-1 edit pass and NEVER blocks publication."
+}

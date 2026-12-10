@@ -1,0 +1,198 @@
+{
+  "mode": "saas-tco",
+  "subject": "PocketGuard",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "PocketGuard"
+  ],
+  "scenarios": [
+    {
+      "scenario": "1 year on the annual plan",
+      "lowestCostVendor": "PocketGuard",
+      "lowestMonthlyUsd": 74.99,
+      "quotes": {
+        "PocketGuard": {
+          "monthlyUsd": 74.99,
+          "annualUsd": 899.88,
+          "plan": "PocketGuard Plus",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "EveryDollar": {
+          "monthlyUsd": 79.99,
+          "annualUsd": 959.88,
+          "plan": "EveryDollar premium",
+          "savingsVsSubjectMonthlyUsd": -5.0,
+          "savingsVsSubjectAnnualUsd": -60.0
+        },
+        "Tiller": {
+          "monthlyUsd": 99.0,
+          "annualUsd": 1188.0,
+          "plan": "Tiller",
+          "savingsVsSubjectMonthlyUsd": -24.01,
+          "savingsVsSubjectAnnualUsd": -288.12
+        },
+        "Monarch": {
+          "monthlyUsd": 99.99,
+          "annualUsd": 1199.88,
+          "plan": "Monarch Core",
+          "savingsVsSubjectMonthlyUsd": -25.0,
+          "savingsVsSubjectAnnualUsd": -300.0
+        },
+        "YNAB": {
+          "monthlyUsd": 109.0,
+          "annualUsd": 1308.0,
+          "plan": "YNAB annual plan",
+          "savingsVsSubjectMonthlyUsd": -34.01,
+          "savingsVsSubjectAnnualUsd": -408.12
+        },
+        "Copilot Money": {
+          "monthlyUsd": 109.0,
+          "annualUsd": 1308.0,
+          "plan": "Copilot Money yearly",
+          "savingsVsSubjectMonthlyUsd": -34.01,
+          "savingsVsSubjectAnnualUsd": -408.12
+        }
+      }
+    },
+    {
+      "scenario": "2 years on the annual plan",
+      "lowestCostVendor": "PocketGuard",
+      "lowestMonthlyUsd": 149.98,
+      "quotes": {
+        "PocketGuard": {
+          "monthlyUsd": 149.98,
+          "annualUsd": 1799.76,
+          "plan": "PocketGuard Plus",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "EveryDollar": {
+          "monthlyUsd": 159.98,
+          "annualUsd": 1919.76,
+          "plan": "EveryDollar premium",
+          "savingsVsSubjectMonthlyUsd": -10.0,
+          "savingsVsSubjectAnnualUsd": -120.0
+        },
+        "Tiller": {
+          "monthlyUsd": 198.0,
+          "annualUsd": 2376.0,
+          "plan": "Tiller",
+          "savingsVsSubjectMonthlyUsd": -48.02,
+          "savingsVsSubjectAnnualUsd": -576.24
+        },
+        "Monarch": {
+          "monthlyUsd": 199.98,
+          "annualUsd": 2399.76,
+          "plan": "Monarch Core",
+          "savingsVsSubjectMonthlyUsd": -50.0,
+          "savingsVsSubjectAnnualUsd": -600.0
+        },
+        "YNAB": {
+          "monthlyUsd": 218.0,
+          "annualUsd": 2616.0,
+          "plan": "YNAB annual plan",
+          "savingsVsSubjectMonthlyUsd": -68.02,
+          "savingsVsSubjectAnnualUsd": -816.24
+        },
+        "Copilot Money": {
+          "monthlyUsd": 218.0,
+          "annualUsd": 2616.0,
+          "plan": "Copilot Money yearly",
+          "savingsVsSubjectMonthlyUsd": -68.02,
+          "savingsVsSubjectAnnualUsd": -816.24
+        }
+      }
+    },
+    {
+      "scenario": "3 years on the annual plan",
+      "lowestCostVendor": "PocketGuard",
+      "lowestMonthlyUsd": 224.97,
+      "quotes": {
+        "PocketGuard": {
+          "monthlyUsd": 224.97,
+          "annualUsd": 2699.64,
+          "plan": "PocketGuard Plus",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "EveryDollar": {
+          "monthlyUsd": 239.97,
+          "annualUsd": 2879.64,
+          "plan": "EveryDollar premium",
+          "savingsVsSubjectMonthlyUsd": -15.0,
+          "savingsVsSubjectAnnualUsd": -180.0
+        },
+        "Tiller": {
+          "monthlyUsd": 297.0,
+          "annualUsd": 3564.0,
+          "plan": "Tiller",
+          "savingsVsSubjectMonthlyUsd": -72.03,
+          "savingsVsSubjectAnnualUsd": -864.36
+        },
+        "Monarch": {
+          "monthlyUsd": 299.97,
+          "annualUsd": 3599.64,
+          "plan": "Monarch Core",
+          "savingsVsSubjectMonthlyUsd": -75.0,
+          "savingsVsSubjectAnnualUsd": -900.0
+        },
+        "YNAB": {
+          "monthlyUsd": 327.0,
+          "annualUsd": 3924.0,
+          "plan": "YNAB annual plan",
+          "savingsVsSubjectMonthlyUsd": -102.03,
+          "savingsVsSubjectAnnualUsd": -1224.36
+        },
+        "Copilot Money": {
+          "monthlyUsd": 327.0,
+          "annualUsd": 3924.0,
+          "plan": "Copilot Money yearly",
+          "savingsVsSubjectMonthlyUsd": -102.03,
+          "savingsVsSubjectAnnualUsd": -1224.36
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "PocketGuard",
+      "EveryDollar",
+      "Tiller",
+      "Monarch",
+      "YNAB",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "1 year on the annual plan",
+        "$74.99/mo",
+        "$79.99/mo",
+        "$99.00/mo",
+        "$99.99/mo",
+        "$109.00/mo",
+        "PocketGuard ($74.99/mo)"
+      ],
+      [
+        "2 years on the annual plan",
+        "$149.98/mo",
+        "$159.98/mo",
+        "$198.00/mo",
+        "$199.98/mo",
+        "$218.00/mo",
+        "PocketGuard ($149.98/mo)"
+      ],
+      [
+        "3 years on the annual plan",
+        "$224.97/mo",
+        "$239.97/mo",
+        "$297.00/mo",
+        "$299.97/mo",
+        "$327.00/mo",
+        "PocketGuard ($224.97/mo)"
+      ]
+    ]
+  }
+}

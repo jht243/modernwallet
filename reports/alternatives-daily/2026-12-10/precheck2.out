@@ -1,0 +1,135 @@
+{
+  "status": "FAIL",
+  "checked": 3,
+  "fixedPipeTables": 0,
+  "issues": [
+    {
+      "slug": "pocketguard",
+      "kind": "missing-meta-json",
+      "detail": "Missing .meta.json receipt alongside pocketguard.findings.txt"
+    },
+    {
+      "slug": "pocketguard",
+      "kind": "thin-draft",
+      "detail": "Draft word count (383) is below 900-word sanity floor"
+    },
+    {
+      "slug": "pocketguard",
+      "kind": "missing-substantive-internal-proof",
+      "detail": "Non-exempt draft /alternatives/pocketguard/ has zero substantive internal proof in body prose/tables (generic doc-reading/company taglines do not count). Add a top-half (<=45% offset) 180-240w (>=160w minimum) 3-scenario cost/workload/spec/advisory comparison model + structured `table` + explicit walk-away counterexample."
+    },
+    {
+      "slug": "pocketguard",
+      "kind": "missing-counterexample",
+      "detail": "Non-exempt draft /alternatives/pocketguard/ is missing an explicit walk-away counterexample (`COUNTEREXAMPLE_RE`) inside the top-half scenario breakdown (<=45% offset / sections[0..2]). Add an explicit \"When to walk away (counterexample): Walk away if... / Skip <option> if|when...\" block grounded 100% in verified primary facts."
+    },
+    {
+      "slug": "pocketguard",
+      "kind": "missed-matching-calculator",
+      "detail": "Draft /alternatives/pocketguard/ omitted this site's matching calculator/tool `/budget/zero-based-budget-calculator` (Zero-Based Budget Calculator). Add a contextual internal link to `/budget/zero-based-budget-calculator` near the top-half scenario comparison."
+    },
+    {
+      "slug": "public-com",
+      "kind": "missing-meta-json",
+      "detail": "Missing .meta.json receipt alongside public-com.findings.txt"
+    },
+    {
+      "slug": "public-com",
+      "kind": "thin-draft",
+      "detail": "Draft word count (628) is below 900-word sanity floor"
+    },
+    {
+      "slug": "relay",
+      "kind": "missing-meta-json",
+      "detail": "Missing .meta.json receipt alongside relay.findings.txt"
+    },
+    {
+      "slug": "relay",
+      "kind": "thin-draft",
+      "detail": "Draft word count (566) is below 900-word sanity floor"
+    },
+    {
+      "slug": "relay",
+      "kind": "missing-substantive-internal-proof",
+      "detail": "Non-exempt draft /alternatives/relay/ has zero substantive internal proof in body prose/tables (generic doc-reading/company taglines do not count). Add a top-half (<=45% offset) 180-240w (>=160w minimum) 3-scenario cost/workload/spec/advisory comparison model + structured `table` + explicit walk-away counterexample."
+    },
+    {
+      "slug": "relay",
+      "kind": "missing-counterexample",
+      "detail": "Non-exempt draft /alternatives/relay/ is missing an explicit walk-away counterexample (`COUNTEREXAMPLE_RE`) inside the top-half scenario breakdown (<=45% offset / sections[0..2]). Add an explicit \"When to walk away (counterexample): Walk away if... / Skip <option> if|when...\" block grounded 100% in verified primary facts."
+    }
+  ],
+  "informationGainAdvisory": [
+    {
+      "slug": "pocketguard",
+      "route": "/alternatives/pocketguard/",
+      "qualityTier": "empty",
+      "qualityFlags": [
+        "missing-internal-proof",
+        "missed-matching-site-calculator"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": false,
+      "round1ReworkSuggestions": [
+        "Add at least one substantive Evidence Pool proof block (3-scenario table + walk-away counterexample, live free-tier probe, or matched operator/client workflow).",
+        "Include a prominent link/callout to this site's matching interactive calculator `/budget/zero-based-budget-calculator` (Zero-Based Budget Calculator)."
+      ]
+    },
+    {
+      "slug": "public-com",
+      "route": "/alternatives/public-com/",
+      "qualityTier": "empty",
+      "qualityFlags": [
+        "missing-internal-proof",
+        "missed-matching-site-calculator"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": false,
+      "round1ReworkSuggestions": [
+        "Add at least one substantive Evidence Pool proof block (3-scenario table + walk-away counterexample, live free-tier probe, or matched operator/client workflow).",
+        "Include a prominent link/callout to this site's matching interactive calculator `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State)."
+      ]
+    },
+    {
+      "slug": "public-com",
+      "route": "/alternatives/public-com/",
+      "round2ZeroBlockPass": true,
+      "monitorQualityTier": "empty",
+      "monitorQualityScorePct": 0,
+      "monitorQualityFlags": [
+        "no internal proof"
+      ],
+      "deferredRound1Coaching": [
+        {
+          "slug": "public-com",
+          "kind": "missing-substantive-internal-proof",
+          "detail": "Non-exempt draft /alternatives/public-com/ has zero substantive internal proof in body prose/tables (generic doc-reading/company taglines do not count). Add a top-half (<=45% offset) 180-240w (>=160w minimum) 3-scenario cost/workload/spec/advisory comparison model + structured `table` + explicit walk-away counterexample."
+        },
+        {
+          "slug": "public-com",
+          "kind": "missing-counterexample",
+          "detail": "Non-exempt draft /alternatives/public-com/ is missing an explicit walk-away counterexample (`COUNTEREXAMPLE_RE`) inside the top-half scenario breakdown (<=45% offset / sections[0..2]). Add an explicit \"When to walk away (counterexample): Walk away if... / Skip <option> if|when...\" block grounded 100% in verified primary facts."
+        },
+        {
+          "slug": "public-com",
+          "kind": "missed-matching-calculator",
+          "detail": "Draft /alternatives/public-com/ omitted this site's matching calculator/tool `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State). Add a contextual internal link to `/estate-planning/prenup-cost-calculator` near the top-half scenario comparison."
+        }
+      ]
+    },
+    {
+      "slug": "relay",
+      "route": "/alternatives/relay/",
+      "qualityTier": "empty",
+      "qualityFlags": [
+        "missing-internal-proof"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": false,
+      "round1ReworkSuggestions": [
+        "Add at least one substantive Evidence Pool proof block (3-scenario table + walk-away counterexample, live free-tier probe, or matched operator/client workflow)."
+      ]
+    }
+  ],
+  "zeroBlockPolicy": "informationGainAdvisory triggers at most 1 Round-1 edit pass and NEVER blocks publication."
+}

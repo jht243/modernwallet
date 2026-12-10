@@ -1,0 +1,186 @@
+{
+  "slug": "public-com",
+  "product": "Public.com",
+  "officialUrl": "https://public.com/",
+  "title": "Public.com Alternatives: Margin Rates and Fees Compared",
+  "h1": "Public.com Alternatives: Margin Rates and Fees Compared",
+  "metaDescription": "Compare public.com alternatives including Moomoo, Fidelity, Schwab, and Webull on published margin rates, options fees, cash sweep yields, and account costs.",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "intro": "Moomoo, Fidelity, Charles Schwab, Webull, Firstrade, Interactive Brokers, and Robinhood are the primary options to evaluate when replacing [Public.com](https://public.com/). Public publishes a base margin interest rate of 5.15% on debit balances up to $50,000 as of December 10, 2026, which equals $42.92 per month on a $10,000 debit balance, compared to $56.67 per month at Moomoo's 6.8% rate and $100.62 per month at Fidelity's 12.075% rate.\n\n Public provides an options rebate of $0.06 to $0.18 per stock or ETF contract, an uncapped 1% match on annual IRA contributions, and a High-Yield Cash Account shown at 3.30% and 4.00% APY on the same page, variable.",
+  "tableTitle": "Public.com vs. Brokerage Alternatives",
+  "tableNote": "Fees and prices from each provider's own website, checked December 10, 2026.",
+  "tableColumns": [
+    "Product",
+    "Fees and pricing",
+    "Best fit"
+  ],
+  "rows": [
+    {
+      "product": "Public.com",
+      "pricing": "5.15% margin rate up to $50,000; $0.06 to $0.18 options rebate per stock or ETF contract; uncapped 1% IRA match",
+      "bestFit": "Investors who want a low published margin rate, options rebates, and an IRA match",
+      "subject": true
+    },
+    {
+      "product": "Moomoo",
+      "pricing": "6.8% margin rate; $0 stock and ETF commissions; 3.6% cash sweep APY",
+      "bestFit": "Active traders who want a published $0 commission and a mid-range margin rate"
+    },
+    {
+      "product": "Fidelity",
+      "pricing": "12.075% margin rate on balances $0-$24,999; $0 stock trades; options fees apply",
+      "bestFit": "Investors who want no account minimum and a full-service firm"
+    },
+    {
+      "product": "Charles Schwab",
+      "pricing": "$0 online equity commissions; $0.65 per options contract; no account or trade minimums; margin rate not shown in the page text checked",
+      "bestFit": "investors who want $0 online equity commissions and no account or trade minimums"
+    },
+    {
+      "product": "Webull",
+      "pricing": "No commissions on US-listed stocks, ETFs and options; $0.50 per contract on certain index options; margin rate not shown in the page text checked",
+      "bestFit": "Self-directed traders who want no commissions on stocks, ETFs, and options"
+    },
+    {
+      "product": "Firstrade",
+      "pricing": "$0 commission and $0 options contract fees online; no minimums or inactivity fees; margin rate not shown in the page text checked",
+      "bestFit": "Investors who want $0 commissions and $0 options contract fees"
+    },
+    {
+      "product": "Interactive Brokers",
+      "pricing": "IBKR Lite $0 commissions on US stocks and ETFs; margin loans start at 4.38%, small-balance rate not shown; up to 3.38% on uninvested cash",
+      "bestFit": "investors who want low margin rates and wide market access"
+    },
+    {
+      "product": "Robinhood",
+      "pricing": "Gold subscription $5/month; commission-free stock trading; start with as little as $1; margin rate not shown in the page text checked",
+      "bestFit": "investors who want a simple app and a low monthly subscription"
+    }
+  ],
+  "chooseSection": {
+    "heading": "How to Choose a Public.com Alternative",
+    "body": "In our internal cost modeling across three scenarios, we calculated the monthly and annual borrowing expense across standardized debit balances to measure the financial impact of published margin rates.\n\n| Workload Scenario | Public.com | Moomoo | Fidelity |\n|---|---|---|---|\n| $5,000 on margin for a year | $21.46/mo | $28.33/mo | $50.31/mo |\n| $10,000 on margin for a year | $42.92/mo | $56.67/mo | $100.62/mo |\n| $20,000 on margin for a year | $85.83/mo | $113.33/mo | $201.25/mo |\n\nAcross these three workloads, borrowing costs differ based on the brokerage firm's published interest schedule. On a $5,000 debit balance, Public.com charges $21.46 per month at its base 5.15% rate, totaling $257.52 annually. Moomoo charges $28.33 per month at 6.8%, amounting to $339.96 annually, which represents an additional $82.44 per year in borrowing costs. Fidelity charges $50.31 monthly at its 12.075% effective rate for balances under $25,000, creating an annual expense of $603.72, which is $346.20 more than Public.com.\n\nWhen the debit balance increases to $20,000, the annual spread widens to $1,385.04 between Public.com ($1,029.96 annually) and Fidelity ($2,415.00 annually). Note that Schwab, Webull, Firstrade, and Robinhood show no margin rate in the page text checked on December 10, 2026, and Interactive Brokers shows only a starting rate of 4.38% with no small-balance tier.\n\nYou can test your own balance and return assumptions in the [compound interest calculator](/investing/compound-interest-calculator/).\n\nWalk away if you never borrow on margin, since Moomoo, Firstrade, Webull, Fidelity, and Schwab each show $0 online stock commissions, and Public's options rebate is $0.06 to $0.18 per contract, against Schwab's $0.65 per options contract."
+  },
+  "alternatives": [
+    {
+      "heading": "Moomoo: Pricing, Caps, and Tradeoffs vs. Public.com",
+      "body": "Moomoo provides commission-free trading on United States stocks and exchange-traded funds, positioning itself as an active trading platform. As of December 10, 2026, Moomoo publishes a margin interest rate of 6.8%, which is subject to change without notice. On a $10,000 margin loan balance, Moomoo costs $56.67 per month in interest charges, totaling $680.04 over twelve months. In comparison, Public.com charges 5.15% on balances up to $50,000, which equals $42.92 per month and $515.04 per year on that same $10,000 balance. An investor carrying $10,000 of margin debt pays $165.00 more per year at Moomoo than at Public.com.\n\nFor uninvested cash, Moomoo advertises a cash sweep yield of 3.6% APY as of September 18, 2026, along with a promotional rate of 8.1% APY for new users for two months on balances up to $20,000. In contrast, Public.com lists a High-Yield Cash Account shown at 3.30% and 4.00% APY on the same page, variable. Moomoo fits active traders who want a published $0 commission and a mid-range margin rate."
+    },
+    {
+      "heading": "Fidelity: Pricing, Caps, and Tradeoffs vs. Public.com",
+      "body": "Fidelity is a full-service brokerage firm offering $0 commissions for online United States stock and exchange-traded fund transactions. It has no minimums to open an account. However, Fidelity publishes higher margin interest rates for retail accounts holding modest debit balances. For debit balances between $0 and $24,999, Fidelity's effective margin rate is 12.075%, derived from a base rate of 10.825% effective since September 18, 2026. The rate adjusts to 11.575% for balances ranging from $25,000 to $49,999.\n\nOn a $10,000 debit balance, Fidelity costs $100.62 per month in interest, which sums to $1,207.44 annually. That is more than double Public's 5.15% rate, which incurs $42.92 monthly ($515.04 annually), creating an annual cost disparity of $692.40 on a $10,000 loan. On a $20,000 loan, Fidelity incurs $201.25 per month compared to Public's $85.83, generating an annual difference of $1,385.04. Fidelity charges option contract fees, while Public offers options rebates. Fidelity fits investors who want no account minimum and a full-service firm."
+    },
+    {
+      "heading": "Charles Schwab: Pricing, Caps, and Tradeoffs vs. Public.com",
+      "body": "Charles Schwab shows $0 online equity trade commissions, $0.65 per options contract, and no account or trade minimums. Its page text checked on December 10, 2026 does not show a margin rate, so this page does not model a Schwab borrowing cost.\n\nSchwab fits investors who want $0 online equity commissions and no account or trade minimums.\n\nWhere Schwab falls short versus Public on the numbers published is options pricing. Public lists an options rebate of $0.06 to $0.18 per stock or ETF contract, while Schwab lists $0.65 per contract. An investor trading 100 options contracts a month would pay $65.00 at Schwab and receive between $6.00 and $18.00 in rebates at Public, a monthly gap of $71.00 to $83.00. The rebate rate depends on the underlying security, whether the trade was placed through the API, and monthly trading volume, so the range is not a promise for any one trade. Public's own page states that options are risky and not suitable for all investors."
+    },
+    {
+      "heading": "Webull: Pricing, Caps, and Tradeoffs vs. Public.com",
+      "body": "Webull shows no commissions on stocks, ETFs and options listed on US exchanges, and a $0.50 per contract fee on certain index options. Regulatory agencies and exchanges also apply fees that Webull passes through. Its pricing page text checked on December 10, 2026 does not show a margin rate, so this page does not model a Webull borrowing cost.\n\nWebull fits self-directed traders who want no commissions on stocks, ETFs and options.\n\nWhere Webull falls short versus Public on the numbers published is margin transparency. Public publishes a tiered margin schedule: 5.15% up to $50,000, 5.00% from $50,001 to $100,000, 4.75% from $100,001 to $1 million, and 4.20% above $50 million. For a reader who plans to borrow, the comparison on margin cost cannot be completed from Webull's pricing page text. Public also lists an uncapped 1% match on IRA contributions and an options rebate of $0.06 to $0.18 per stock or ETF contract, and Webull's page text checked shows neither. Public's page states that margin investing involves significant risk, including losses greater than the initial investment."
+    },
+    {
+      "heading": "Firstrade: Pricing, Caps, and Tradeoffs vs. Public.com",
+      "body": "Firstrade shows $0 commission and $0 options contract fees for online stocks, ETFs, options and mutual funds, with no minimums and no inactivity fees. Its page text checked on December 10, 2026 does not show a margin rate, so this page does not model a Firstrade borrowing cost.\n\nFirstrade fits investors who want $0 commissions and $0 options contract fees without a rebate program to track.\n\nWhere Firstrade falls short versus Public on the numbers published is the margin and IRA information. Public lists a 5.15% base margin rate up to $50,000, which is $42.92 a month on a $10,000 loan, and Firstrade's page text checked shows no margin rate to compare against. Public also lists an uncapped 1% match on IRA contributions, and Firstrade's page text checked does not mention a match. On options, Firstrade's $0 contract fee and Public's $0.06 to $0.18 rebate per contract are different structures: one removes the fee, and the other pays a variable rebate. Margin trading involves interest charges and the possibility of losing more than the amount deposited, which Firstrade's own page also states."
+    },
+    {
+      "heading": "Interactive Brokers: Pricing, Caps, and Tradeoffs vs. Public.com",
+      "body": "Interactive Brokers advertises margin loans starting at 4.38% as of December 10, 2026, interest of up to 3.38% on uninvested cash, and $0 commissions on US stocks and ETFs with IBKR Lite. The page text checked does not show the margin rate for a small balance, because IBKR uses a blended rate across balance tiers, so this page does not model a cost for Interactive Brokers.\n\nInteractive Brokers fits investors who want low margin rates and wide market access.\n\nThe numbers allow one comparison. If a $10,000 loan were charged at the starting 4.38%, interest would be $438.00 a year, or $36.50 a month. Public's 5.15% base rate on the same loan is $515.04 a year, or $42.92 a month, a $77.04 difference. That comparison is a floor for IBKR, not a quote, since the starting rate may apply only at larger balances. Where Interactive Brokers falls short versus Public is on the published detail: Public shows the rate for every balance tier on one page, while IBKR requires its calculator and plan choice between IBKR Pro and IBKR Lite to see a blended rate. Public also lists an options rebate of $0.06 to $0.18 per stock or ETF contract and an uncapped 1% IRA match."
+    },
+    {
+      "heading": "Robinhood: Pricing, Caps, and Tradeoffs vs. Public.com",
+      "body": "Robinhood shows commission-free stock trading, a Gold subscription at $5 a month, and the ability to start with as little as $1. Its page text checked on December 10, 2026 does not show a margin rate, so this page does not model a Robinhood borrowing cost.\n\nRobinhood fits investors who want a simple app and a low monthly subscription, and who plan to start with a small amount.\n\nWhere Robinhood falls short versus Public on the numbers published is the margin and retirement information. Public lists a 5.15% base margin rate up to $50,000, which is $42.92 a month on a $10,000 loan, and Robinhood's page text checked shows no margin rate to set against it. Public also lists an uncapped 1% match on traditional and Roth IRA contributions and an options rebate of $0.06 to $0.18 per stock or ETF contract. Robinhood's $5 a month Gold subscription is $60 a year, a fixed cost that Public's page text does not show for its own accounts. Whether Gold's other features justify that fee depends on how a reader trades, which these published numbers do not settle."
+    }
+  ],
+  "stillBetterFit": {
+    "heading": "When Public.com Is Still the Better Fit",
+    "body": "Public fits people who plan to borrow on margin and want the rate schedule published on one page. Its base rate is 5.15% on balances up to $50,000, against 6.8% at Moomoo and an effective 12.075% at Fidelity for balances under $25,000. On a $10,000 loan that is $515.04 a year at Public, $680.04 at Moomoo and $1,207.44 at Fidelity, so Public's figure is $164.99 below Moomoo's and $692.40 below Fidelity's. Margin investing increases risk and can magnify losses, and nothing here recommends borrowing.\n\nPublic also fits people who trade stock or ETF options and want a rebate of $0.06 to $0.18 per contract instead of a per-contract fee, such as Schwab's $0.65. It fits people who want a traditional or Roth IRA with an uncapped 1% match on annual contributions. Public's page shows its High-Yield Cash Account at 3.30% APY in one place and 4.00% APY in another, variable, so confirm the current rate on Public's own site before relying on either number."
+  },
+  "verdict": "Public publishes a 5.15% base margin rate on balances up to $50,000, a $0.06 to $0.18 options rebate per stock or ETF contract and an uncapped 1% IRA match, as of December 10, 2026. Moomoo fits people who want a published $0 commission and a 6.8% margin rate. Fidelity fits people who want no account minimum and a full-service firm. Schwab, Webull, Firstrade and Robinhood show commission facts but no margin rate in the text checked, and Interactive Brokers advertises loans starting at 4.38%. Before changing brokerages, enter your own balance and return assumptions in the [compound interest calculator](/investing/compound-interest-calculator/) and compare them with the published fees above.",
+  "faqs": [
+    {
+      "question": "What is the margin rate on Public.com compared to Fidelity?",
+      "answer": "Public.com publishes a base margin rate of 5.15% on balances up to $50,000 as of December 10, 2026. Fidelity charges an effective margin rate of 12.075% on balances between $0 and $24,999, based on its 10.825% base rate. On a $10,000 loan balance, Public costs $42.92 per month ($515.04 per year) in interest, while Fidelity costs $100.62 per month ($1,207.44 per year)."
+    },
+    {
+      "question": "How do Public.com options fees compare to Charles Schwab?",
+      "answer": "Public lists an options rebate of $0.06 to $0.18 per stock or ETF contract, with the rate depending on the underlying security and monthly trading volume. Charles Schwab lists $0.65 per options contract with $0 online equity commissions. A trader executing 100 contracts a month would pay $65.00 at Schwab and receive between $6.00 and $18.00 in rebates at Public, as published on December 10, 2026."
+    },
+    {
+      "question": "Does Moomoo offer lower margin rates than Public.com?",
+      "answer": "Moomoo publishes a margin interest rate of 6.8%, which is higher than Public's published base rate of 5.15% on balances up to $50,000 as of December 10, 2026. On a $10,000 margin balance, Moomoo charges $56.67 per month ($680.04 annually), compared to $42.92 per month ($515.04 annually) at Public.com."
+    },
+    {
+      "question": "Which Public.com alternatives publish $0 commissions?",
+      "answer": "Moomoo publishes $0 commission on US stocks and ETFs. Webull provides no commissions on stocks, ETFs and options listed on US exchanges. Firstrade offers $0 commission and $0 options contract fees for online stocks, ETFs, options and mutual funds. Fidelity provides $0 commissions for online US stock, ETF and option trades, while Charles Schwab publishes $0 online equity trade commissions."
+    },
+    {
+      "question": "What is the cash sweep yield on Public.com?",
+      "answer": "Public.com displays a High-Yield Cash Account shown at 3.30% and 4.00% APY on the same page, variable, as of December 10, 2026. By comparison, Moomoo publishes a standard cash sweep yield of 3.6% APY as of September 18, 2026, alongside a temporary promotional rate of 8.1% APY for new accounts on balances up to $20,000."
+    }
+  ],
+  "related": [
+    {
+      "label": "Moomoo Alternatives",
+      "href": "/alternatives/moomoo/"
+    },
+    {
+      "label": "Fidelity Alternatives",
+      "href": "/alternatives/fidelity/"
+    },
+    {
+      "label": "Charles Schwab Alternatives",
+      "href": "/alternatives/charles-schwab/"
+    },
+    {
+      "label": "Webull Alternatives",
+      "href": "/alternatives/webull/"
+    },
+    {
+      "label": "Interactive Brokers Alternatives",
+      "href": "/alternatives/interactive-brokers/"
+    },
+    {
+      "label": "Robinhood Alternatives",
+      "href": "/alternatives/robinhood/"
+    },
+    {
+      "label": "All Brokerage Comparisons",
+      "href": "/compare/"
+    },
+    {
+      "label": "Free Financial Calculators",
+      "href": "/calculators/"
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Margin pricing looks simple in a table, but the rate you pay depends on your balance tier and can change without notice, and the promotional cash rates shown on these apps are limited-time. Skip a switch if you never borrow on margin, because the stock commission rows on this page are close to identical."
+  },
+  "scenarioTable": [
+    [
+      "Workload Scenario",
+      "Public.com",
+      "Moomoo",
+      "Fidelity"
+    ],
+    [
+      "$5,000 on margin for a year",
+      "$21.46/mo",
+      "$28.33/mo",
+      "$50.31/mo"
+    ],
+    [
+      "$10,000 on margin for a year",
+      "$42.92/mo",
+      "$56.67/mo",
+      "$100.62/mo"
+    ],
+    [
+      "$20,000 on margin for a year",
+      "$85.83/mo",
+      "$113.33/mo",
+      "$201.25/mo"
+    ]
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "status": "FAIL",
+  "checked": 3,
+  "fixedPipeTables": 0,
+  "issues": [
+    {
+      "slug": "pocketguard",
+      "kind": "missing-scenario-table",
+      "detail": "Track 'alternatives' with basis='modeled' requires a structured scenario/cost table in sections[]."
+    },
+    {
+      "slug": "public-com",
+      "kind": "missed-matching-calculator",
+      "detail": "Draft /alternatives/public-com/ omitted this site's matching calculator/tool `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State). Add a contextual internal link to `/estate-planning/prenup-cost-calculator` near the top-half scenario comparison."
+    },
+    {
+      "slug": "public-com",
+      "kind": "missing-scenario-table",
+      "detail": "Track 'alternatives' with basis='modeled' requires a structured scenario/cost table in sections[]."
+    },
+    {
+      "slug": "relay",
+      "kind": "missing-scenario-table",
+      "detail": "Track 'alternatives' with basis='modeled' requires a structured scenario/cost table in sections[]."
+    }
+  ],
+  "informationGainAdvisory": [
+    {
+      "slug": "public-com",
+      "route": "/alternatives/public-com/",
+      "qualityTier": "thin",
+      "qualityFlags": [
+        "missed-matching-site-calculator"
+      ],
+      "para1NumericHook": true,
+      "topHalfProof": false,
+      "round1ReworkSuggestions": [
+        "Include a prominent link/callout to this site's matching interactive calculator `/estate-planning/prenup-cost-calculator` (Prenup Cost Calculator: Attorney Fees by State)."
+      ]
+    }
+  ],
+  "zeroBlockPolicy": "informationGainAdvisory triggers at most 1 Round-1 edit pass and NEVER blocks publication."
+}

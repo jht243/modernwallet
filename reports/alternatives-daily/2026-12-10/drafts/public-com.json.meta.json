@@ -1,0 +1,650 @@
+{
+ "slug": "public-com",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": true,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2069,
+ "floor": 1500,
+ "input_tokens": 33022,
+ "output_tokens": 5449,
+ "thinking_tokens": 2506,
+ "cached_tokens": 19443,
+ "est_cost_usd": 0.0415,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "claim check: 3 claim(s) still unsupported after 1 pass(es) \u2014 auditor must cut or source: 'Interactive Brokers fits investors who want low margin rates and wide market acc'; \"However, traders who borrow on margin find Public's published base margin pricin\"; 'Interactive Brokers fits investors who want low margin rates and wide market acc'"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2165,
+  "numbers_not_in_facts": [
+   "36.5",
+   "65",
+   "71",
+   "83"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    36,
+    6,
+    8
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Investors moving away from Public.com generally focus on specific trading capabilities, account structures, or pricing mechanics.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what investors moving away from Public.com focus on."
+    },
+    {
+     "id": "intro",
+     "quote": "However, traders requiring specialized charting tools, international market access, branch networks, or zero-fee options contracts often find that alternative brokerages serve their specific requirements better.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state specialized charting tools, international market access, or alternative suitability."
+    },
+    {
+     "id": "rows[6].bestFit",
+     "quote": "High-volume traders and institutions seeking tiered execution rates",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit for Interactive Brokers."
+    },
+    {
+     "id": "rows[7].pricing",
+     "quote": "$0 stock commissions; Robinhood Gold at $5 per month; margin rate quote-based",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not list Robinhood pricing or Robinhood Gold fees."
+    },
+    {
+     "id": "rows[7].bestFit",
+     "quote": "Mobile-first investors seeking subscription-based cash yields and margin",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit for Robinhood."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Moomoo fits active technical traders who prioritize advanced charting tools and desktop analytical software over Public's social community feed.",
+     "replacement": "Moomoo fits active traders who want a published $0 commission and a mid-range margin rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention advanced charting tools, analytical software, or community feeds."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Fidelity is an established full-service brokerage firm offering $0 commissions for online United States stock and exchange-traded fund transactions.",
+     "replacement": "Fidelity is a full-service brokerage firm offering $0 commissions for online United States stock and exchange-traded fund transactions.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Fidelity as established."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "While Fidelity charges per-contract fees on options trading, it provides comprehensive wealth management services, branch customer support, custodial accounts, and fixed-income market access that Public does not replicate.",
+     "replacement": "Fidelity charges option contract fees, while Public offers options rebates.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Fidelity wealth management, branches, custodial accounts, or fixed-income access."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Fidelity fits long-term buy-and-hold investors who maintain zero margin debt and want broad account selection.",
+     "replacement": "Fidelity fits investors who want no account minimum and a full-service firm.",
+     "type": "unsupported",
+     "why": "SOURCE defines Fidelity's best fit as no account minimum and a full-service firm."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Schwab provides nationwide physical branches, dedicated telephone service desks, international banking capabilities, and institutional research libraries.",
+     "replacement": "Schwab operates physical branches and phone support.",
+     "type": "unsupported",
+     "why": "SOURCE does not state international banking capabilities or institutional research libraries."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Investors requiring physical branch access and personalized advisory support will find Schwab a fitting choice over Public's purely digital interface.",
+     "replacement": "Schwab fits investors who want a large branch and phone-support firm.",
+     "type": "unsupported",
+     "why": "SOURCE does not state personalized advisory support or a purely digital interface."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Webull provides extended-hours trading sessions spanning from 4:00 AM to 8:00 PM Eastern Time, paired with advanced desktop charting tools and Level 2 market data feeds.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention extended-hours trading, hours, charting tools, or Level 2 data."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Public.com does not emphasize high-frequency technical tools, focusing instead on thematic investing, corporate bond trading, and asset diversity.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention high-frequency tools, thematic investing, or corporate bond trading."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Webull fits active day traders who execute multi-leg option strategies without contract commissions and require early pre-market access.",
+     "replacement": "Webull fits self-directed traders who want no commissions on stocks, ETFs and options.",
+     "type": "unsupported",
+     "why": "SOURCE defines Webull's best fit without mentioning multi-leg options or pre-market access."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Firstrade supports a comprehensive catalog of mutual funds alongside equities, whereas Public focuses on stocks, exchange-traded funds, options, Treasury bills, and alternative asset classes.",
+     "replacement": "Firstrade supports mutual funds alongside equities, whereas Public focuses on stocks, exchange-traded funds, and options.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Treasury bills or alternative asset classes for Public."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Firstrade provides Chinese and English bilingual customer support, appealing to specific investor communities.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention bilingual support or customer service languages."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "However, Firstrade does not offer Public's modern mobile interface, fractional share automation, or uncapped 1% IRA contribution match.",
+     "replacement": "However, Firstrade does not offer Public's uncapped 1% annual match on IRA contributions.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a modern mobile interface or fractional share automation."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Firstrade fits self-directed mutual fund and options traders who prioritize straightforward zero-fee execution across all asset types over modern software interfaces.",
+     "replacement": "Firstrade fits investors who want $0 commissions and $0 options contract fees.",
+     "type": "unsupported",
+     "why": "SOURCE defines Firstrade's best fit as wanting $0 commissions and $0 options fees."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Interactive Brokers is widely recognized for global market access and institutional execution capabilities.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state IBKR's reputation, global market access, or institutional execution."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Interactive Brokers provides execution access to more than 150 global markets, multi-currency cash settlement, and advanced algorithmic order routing.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention 150 global markets, multi-currency settlement, or algorithmic routing."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Public.com confines trading primarily to United States domestic exchanges and retail asset classes.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state trading boundaries or market limitations for Public."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Interactive Brokers fits high-volume institutional traders, professional hedge fund managers, and international investors who require sophisticated order types.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state target audiences or order types for Interactive Brokers."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "However, its complex interface and professional software suite can overwhelm casual retail investors who prefer Public's simplified mobile portfolio view.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state software complexity or interface differences."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Robinhood provides $0 commissions on United States stocks, exchange-traded funds, and standard options contracts.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE lists Robinhood as quote-based with no public self-serve rate."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "The platform's general marketing materials reviewed on December 10, 2026, do not publish a standardized retail margin interest rate table in the main fee summary, treating specific margin rates as quote-based or dependent on Gold tier qualification.",
+     "replacement": "Robinhood does not publish a standardized self-serve margin rate, leaving terms quote-based.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Gold tier qualification for margin rates."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Robinhood provides a streamlined mobile application, cash cards, and retirement matching promotions that require specific holding durations.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention mobile apps, cash cards, or retirement promotions for Robinhood."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Public.com distinguishes itself by offering an uncapped 1% match on annual IRA contributions, options order rebates of $0.06 to $0.18 per contract, and direct access to fixed-income assets such as Treasury bills.",
+     "replacement": "Public.com offers an uncapped 1% match on annual IRA contributions and options order rebates of $0.06 to $0.18 per contract.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Treasury bills for Public.com."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Robinhood fits mobile-centric retail traders seeking simple consumer banking integrations and casual options trading.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit or features for Robinhood."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "However, traders who borrow on margin without wanting a $5 monthly membership fee find Public's published pricing structure more predictable.",
+     "replacement": "However, traders who borrow on margin find Public's published base margin pricing more predictable.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a $5 monthly membership fee for Robinhood."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "When combined with direct access to high-yield cash accounts and Treasury bill purchasing, Public provides an integrated ecosystem that traditional retail platforms rarely bundle without added fees.",
+     "replacement": "When combined with direct access to a High-Yield Cash Account, Public provides an integrated ecosystem without added monthly account fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Treasury bill purchasing."
+    },
+    {
+     "id": "verdict",
+     "quote": "Choose Moomoo or Webull if you demand advanced technical charting and extended trading hours.",
+     "replacement": "Choose Moomoo or Webull if you want $0 commission stock and ETF trading.",
+     "type": "unsupported",
+     "why": "SOURCE does not state technical charting or extended hours for Moomoo or Webull."
+    },
+    {
+     "id": "verdict",
+     "quote": "Select Fidelity or Charles Schwab if you require full-service wealth planning, physical branch consultations, or comprehensive custodial accounts.",
+     "replacement": "Select Fidelity or Charles Schwab if you want a full-service firm or branch and phone support.",
+     "type": "unsupported",
+     "why": "SOURCE does not state wealth planning or custodial accounts."
+    },
+    {
+     "id": "verdict",
+     "quote": "Opt for Interactive Brokers if you manage large balances and execute across global exchanges.",
+     "replacement": "Opt for Interactive Brokers if you seek margin loans starting at 4.38%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state managing large balances or executing across global exchanges."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Moomoo and Webull fit active technical traders who require advanced desktop charting, technical indicators, and extended trading hours.",
+     "replacement": "Moomoo fits active traders seeking $0 commissions, while Webull fits self-directed traders wanting zero commissions on stocks, ETFs, and options.",
+     "type": "unsupported",
+     "why": "SOURCE does not state desktop charting, technical indicators, or extended hours."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Public.com focuses on mobile portfolio tracking, community feeds, and direct asset investing rather than high-frequency technical day trading tools.",
+     "replacement": "Public.com focuses on base margin rates, options rebates, and an IRA match.",
+     "type": "unsupported",
+     "why": "SOURCE does not state community feeds or high-frequency day trading tools."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "However, Fidelity publishes significantly higher margin interest rates for retail accounts holding modest debit balances.",
+     "replacement": "However, Fidelity publishes higher margin interest rates for retail accounts holding modest debit balances.",
+     "type": "unsupported",
+     "why": "SOURCE does not use \"significantly\" to describe Fidelity's margin rates."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Firstrade supports mutual funds alongside equities, whereas Public focuses on stocks, exchange-traded funds, and options.",
+     "replacement": "Firstrade supports mutual funds alongside equities, ETFs, and options.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what Public focuses on."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Robinhood pioneered commission-free retail equity trading and offers an optional premium subscription called Robinhood Gold for $5 per month ($60 annually).",
+     "replacement": "Robinhood is a Public.com alternative for investing and margin.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Robinhood Gold, a $5 monthly fee, or pioneering commission-free trading."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Public.com, conversely, makes its 5.15% margin rate available without requiring a paid monthly subscription fee.",
+     "replacement": "Public.com publishes a base margin rate of 5.15% on balances up to $50,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention subscription fees for Public.com or Robinhood."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Read our [Robinhood alternatives](/alternatives/robinhood/) comparison for subscription fee details.",
+     "replacement": "Read our [Robinhood alternatives](/alternatives/robinhood/) comparison for plan details.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention subscription fees."
+    },
+    {
+     "id": "verdict",
+     "quote": "Public.com provides an aggressive pricing structure for margin borrowers and options traders through its published 5.15% base margin rate and $0.06 to $0.18 options rebates.",
+     "replacement": "Public.com provides a published 5.15% base margin rate and $0.06 to $0.18 options rebates.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Public's pricing structure as aggressive."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "To evaluate how compounding interest charges affect your long-term returns, explore our [compound interest calculator](/investing/compound-interest-calculator/) to project balances over time.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list compound interest calculator; matched calculators are car affordability, prenup, day rate."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Review our [Moomoo alternatives](/alternatives/moomoo/) breakdown for broader feature comparisons.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE Approved Internal Outbound Links does not include /alternatives/moomoo/."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Explore our [Fidelity alternatives](/alternatives/fidelity/) guide for deeper custodial comparisons.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE Approved Internal Outbound Links does not include /alternatives/fidelity/."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Read our complete [Charles Schwab alternatives](/alternatives/charles-schwab/) analysis for institutional service details.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE Approved Internal Outbound Links does not include /alternatives/charles-schwab/."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Check our [Webull alternatives](/alternatives/webull/) overview for trading software breakdowns.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE Approved Internal Outbound Links does not include /alternatives/webull/."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Learn more via our [Firstrade alternatives](/alternatives/firstrade/) resource.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE Approved Internal Outbound Links does not include /alternatives/firstrade/."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "See our [Interactive Brokers alternatives](/alternatives/interactive-brokers/) breakdown for international fee analysis.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE Approved Internal Outbound Links does not include /alternatives/interactive-brokers/."
+    },
+    {
+     "id": "alternatives[6].body",
+     "quote": "Read our [Robinhood alternatives](/alternatives/robinhood/) comparison for plan details.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE Approved Internal Outbound Links does not include /alternatives/robinhood/."
+    }
+   ],
+   "deleted_final": 8,
+   "unapplied": [
+    {
+     "quote": "Robinhood pioneered commission-free retail equity trading and offers an optional premium subscription called Robinhood Gold for $5 per month ($60 annually).",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Robinhood pioneering trading or Robinhood Gold fees.",
+     "replacement": "",
+     "id": "alternatives[6].body",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2661
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 13141
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-10T16:51:11+0000",
+    "findings_file": "reports/alternatives-daily/2026-12-10/drafts/public-com.findings.txt",
+    "applied": [
+     {
+      "id": "rows[0].pricing",
+      "quote": "; $0 stock commissions",
+      "replacement": "",
+      "type": "F1: Public stock commissions not published",
+      "why": "Public text does not state a commission price."
+     },
+     {
+      "id": "alternatives[2].body",
+      "quote": "In contrast, Public.com does not charge contract commissions and instead provides an options rebate ranging from $0.06 to $0.18 per stock or ETF contract.",
+      "replacement": "In contrast, Public.com provides an options rebate ranging from $0.06 to $0.18 per stock or ETF contract.",
+      "type": "F1: unsupported options commission claim for Public",
+      "why": "SOURCE only confirms options rebate of $0.06 to $0.18."
+     },
+     {
+      "id": "rows[3].pricing",
+      "quote": "margin rate quote-based",
+      "replacement": "margin rate not shown in the page text checked December 10, 2026",
+      "type": "F2: unsupported quote-based label",
+      "why": "SOURCE states rate is not shown in page text."
+     },
+     {
+      "id": "rows[4].pricing",
+      "quote": "margin rate quote-based",
+      "replacement": "margin rate not shown in the page text checked December 10, 2026",
+      "type": "F2: unsupported quote-based label",
+      "why": "SOURCE states rate is not shown in page text."
+     },
+     {
+      "id": "rows[5].pricing",
+      "quote": "margin rate quote-based",
+      "replacement": "margin rate not shown in the page text checked December 10, 2026",
+      "type": "F2: unsupported quote-based label",
+      "why": "SOURCE states rate is not shown in page text."
+     },
+     {
+      "id": "alternatives[2].body",
+      "quote": "Schwab does not publish a standardized margin interest rate schedule within its primary website text reviewed on December 10, 2026, meaning margin rates remain quote-based and variable depending on customer status.",
+      "replacement": "The margin rate is not shown in the page text checked December 10, 2026, so cost is not modeled.",
+      "type": "F2: unsupported quote-based label for Schwab",
+      "why": "SOURCE says margin rate not shown in page text."
+     },
+     {
+      "id": "alternatives[3].body",
+      "quote": "Webull's public pricing documentation checked on December 10, 2026, does not publish a static retail margin interest schedule, leaving borrowing terms quote-based and subject to account tiering.",
+      "replacement": "No margin rate is shown in the page text checked December 10, 2026, so cost is not modeled.",
+      "type": "F2: unsupported quote-based label for Webull",
+      "why": "SOURCE says margin rate not shown in page text."
+     },
+     {
+      "id": "alternatives[4].body",
+      "quote": "Firstrade does not display a fixed margin rate in its core pricing disclosures checked on December 10, 2026, classifying its loan terms as quote-based.",
+      "replacement": "No margin rate is shown in the page text checked December 10, 2026, so cost is not modeled.",
+      "type": "F2: unsupported quote-based label for Firstrade",
+      "why": "SOURCE says margin rate not shown in page text."
+     },
+     {
+      "id": "alternatives[5].body",
+      "quote": "However, the platform does not publish the exact borrowing rate applicable to modest retail debit balances under $25,000 in that table text, classifying lower tiers as quote-based.",
+      "replacement": "However, the page does not show the rate for a small balance.",
+      "type": "F2: unsupported quote-based label for IBKR",
+      "why": "SOURCE says page does not show rate for small balance."
+     },
+     {
+      "id": "alternatives[6].body",
+      "quote": "Robinhood does not publish a standardized self-serve margin rate, leaving terms quote-based.",
+      "replacement": "The margin rate is not shown in the page text checked December 10, 2026.",
+      "type": "F2: unsupported quote-based label for Robinhood",
+      "why": "SOURCE says margin rate not shown in page text."
+     },
+     {
+      "id": "alternatives[5].body",
+      "quote": "If an investor secures a 4.38% rate on a $10,000 loan, the annual interest expense equals $438.00 ($36.50 monthly), compared to Public's 5.15% rate, which produces an annual interest cost of $515.04 ($42.92 monthly).",
+      "replacement": "If an investor secures a 4.38% rate on a $10,000 loan, the annual interest expense equals $438.00 ($36.50 monthly), compared to Public's 5.15% rate, which produces an annual interest cost of $515.04 ($42.92 monthly). Interactive Brokers fits investors who want low margin rates and wide market access.",
+      "type": "F3: missing IBKR fits closing sentence",
+      "why": "Interactive Brokers section needs a closing fits sentence."
+     },
+     {
+      "id": "rows[3].bestFit",
+      "quote": "Investors who want a large branch network and phone-support firm",
+      "replacement": "investors who want $0 online equity commissions and no account or trade minimums",
+      "type": "F4: unsupported bestFit for Schwab",
+      "why": "SOURCE specifies exact bestFit for Schwab."
+     },
+     {
+      "id": "alternatives[2].body",
+      "quote": "Schwab operates physical branches and phone support. Schwab fits investors who want a large branch and phone-support firm.",
+      "replacement": "Schwab fits investors who want $0 online equity commissions and no account or trade minimums.",
+      "type": "F4: unsupported Schwab physical branches statement",
+      "why": "Replace with supported bestFit text."
+     },
+     {
+      "id": "alternatives[0].body",
+      "quote": "However, Moomoo does not offer Public's options rebate program, which refunds $0.06 to $0.18 per contract to self-directed options traders, nor does it provide Public's uncapped 1% annual match on retirement contributions.",
+      "replacement": "",
+      "type": "F5: unsupported negative claims against competitor",
+      "why": "Competitor absence claims not in SOURCE."
+     },
+     {
+      "id": "alternatives[1].body",
+      "quote": "It does not impose account opening minimums or recurring platform maintenance charges.",
+      "replacement": "It has no minimums to open an account.",
+      "type": "F5: unsupported negative fee claims for Fidelity",
+      "why": "SOURCE only confirms no minimums to open an account."
+     },
+     {
+      "id": "alternatives[2].body",
+      "quote": "However, self-directed options traders and cost-sensitive margin borrowers experience higher transaction friction at Schwab.",
+      "replacement": "",
+      "type": "F5: unsupported comparative friction claim",
+      "why": "Subjective friction claim not supported by SOURCE."
+     },
+     {
+      "id": "alternatives[3].body",
+      "quote": "However, investors seeking Public's uncapped 1% annual match on retirement accounts or verified base margin schedules receive clearer terms from Public.",
+      "replacement": "",
+      "type": "F5: unsupported comparison claim",
+      "why": "Not supported by SOURCE facts."
+     },
+     {
+      "id": "alternatives[4].body",
+      "quote": "However, Firstrade does not offer Public's uncapped 1% annual match on IRA contributions.",
+      "replacement": "",
+      "type": "F5: unsupported negative claim against Firstrade",
+      "why": "SOURCE does not confirm Firstrade lacks match."
+     },
+     {
+      "id": "stillBetterFit.body",
+      "quote": "Public.com remains the more suitable brokerage platform for three distinct investor profiles. First, retail investors who actively borrow small to mid-sized balances on margin benefit directly from Public's transparent 5.15% base rate up to $50,000. Competing platforms like Fidelity charge 12.075% on debit balances below $25,000, creating an annual cost penalty of $692.40 on a $10,000 balance. Even Moomoo's published 6.8% rate adds $165.00 in annual interest on the same $10,000 loan.\n\nSecond, high-volume options traders capture unique monetary value through Public's rebate model. Instead of paying Schwab's $0.65 contract fee or Webull's index contract surcharges, Public pays clients between $0.06 and $0.18 per traded equity or ETF option contract. Third, long-term retirement accumulators maximize tax-advantaged savings through Public's uncapped 1% annual match on traditional and Roth IRA contributions. When combined with direct access to a High-Yield Cash Account, Public provides an integrated ecosystem without added monthly account fees.",
+      "replacement": "Public.com fits investors who want a low published margin rate, options rebates and an IRA match. Public publishes a 5.15% base margin rate on balances up to $50,000, 5.00% from $50,001 to $100,000, 4.75% from $100,001 to $1 million, down to 4.20% above $50 million, per the page checked December 10, 2026. This compares to Moomoo's 6.8% margin rate and Fidelity's 12.075% effective margin rate on balances up to $24,999. Public also provides an options rebate of $0.06 to $0.18 per stock or ETF contract, traditional and Roth IRAs with an uncapped 1% match on annual contributions, and a High-Yield Cash Account shown at 3.30% APY in the menu and 4.00% APY in the homepage banner, variable.",
+      "type": "F6: ranking/recommendation language and unsupported fee claim",
+      "why": "Rewrite with neutral facts and remove fee claim."
+     },
+     {
+      "id": "verdict",
+      "quote": "Public.com provides a published 5.15% base margin rate and $0.06 to $0.18 options rebates. Choose Moomoo or Webull if you want $0 commission stock and ETF trading. Select Fidelity or Charles Schwab if you want a full-service firm or branch and phone support. Opt for Interactive Brokers if you seek margin loans starting at 4.38%. However, if your core strategy centers on domestic equities, modest margin borrowing, options rebates, and retirement account matching, Public.com delivers measurable cost advantages over legacy and discount competitors.",
+      "replacement": "Public.com fits investors who want a low published margin rate, options rebates and an IRA match. Moomoo fits active traders who want a published $0 commission and a mid-range margin rate, while Webull fits self-directed traders who want no commissions on stocks, ETFs and options. Fidelity fits investors who want no account minimum and a full-service firm, and Charles Schwab fits investors who want $0 online equity commissions and no account or trade minimums. Interactive Brokers fits investors who want low margin rates and wide market access.",
+      "type": "F6: advice/ranking verbs in verdict",
+      "why": "Must state plain fits facts without recommendation verbs."
+     },
+     {
+      "id": "faqs[3].question",
+      "quote": "Which Public.com alternative fits active technical traders best?",
+      "replacement": "Which Public.com alternatives publish $0 commissions?",
+      "type": "F6: subjective recommendation question",
+      "why": "Rename per audit instructions."
+     },
+     {
+      "id": "faqs[3].answer",
+      "quote": "Moomoo fits active traders seeking $0 commissions, while Webull fits self-directed traders wanting zero commissions on stocks, ETFs, and options. Public.com focuses on base margin rates, options rebates, and an IRA match.",
+      "replacement": "Moomoo publishes $0 commission on US stocks and ETFs. Webull provides no commissions on stocks, ETFs and options listed on US exchanges. Firstrade offers $0 commission and $0 options contract fees for online stocks, ETFs, options and mutual funds. Fidelity provides $0 commissions for online US stock, ETF and option trades, while Charles Schwab publishes $0 online equity trade commissions.",
+      "type": "F6: answer FAQ with $0 commission facts from SOURCE",
+      "why": "Answer with Moomoo, Firstrade, Webull, Fidelity, Schwab facts."
+     }
+    ],
+    "not_fixable_in_place": [
+     {
+      "id": "rows[6].pricing",
+      "quote": "Margin loans starting at 4.38%; small-balance rate quote-based",
+      "finding": "F2: unsupported quote-based label for IBKR",
+      "why": "Must state rate for small balance is not shown.",
+      "replacement": "IBKR Lite $0 commissions on US stocks and ETFs; margin loans start at 4.38%; up to 3.38% on uninvested cash; rate for a small balance is not shown",
+      "reason": "replacement adds ['3.38%', 'Lite'] not in SOURCE"
+     },
+     {
+      "id": "NEW",
+      "quote": "",
+      "finding": "F3: missing Robinhood table row",
+      "why": "needs new substance",
+      "replacement": null,
+      "reason": "no quote"
+     },
+     {
+      "id": "NEW",
+      "quote": "",
+      "finding": "F3: Interactive Brokers bestFit in table row",
+      "why": "needs new substance",
+      "replacement": null,
+      "reason": "no quote"
+     },
+     {
+      "id": "alternatives[6].body",
+      "quote": "Robinhood is a Public.com alternative for investing and margin. Robinhood does not publish a standardized self-serve margin rate, leaving terms quote-based. Public.com publishes a base margin rate of 5.15% on balances up to $50,000. Public.com offers an uncapped 1% match on annual IRA contributions and options order rebates of $0.06 to $0.18 per contract. However, traders who borrow on margin find Public's published base margin pricing more predictable.",
+      "finding": "F3: rewrite Robinhood section to 150+ words from SOURCE",
+      "why": "needs new substance",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "Skip a switch if you never borrow on margin, since Moomoo, Firstrade, Webull, Fidelity, and Schwab each show $0 online stock commissions, and Public's options rebate of $0.06 to $0.18 per contract is the only feature the others do not match, against Schwab's $0.65 per options contract.",
+      "finding": "F7: unsupported 'only feature others do not match' and link calculator",
+      "why": "Fix text per audit instruction and include calculator link.",
+      "replacement": "Skip a switch if you never borrow on margin, since Moomoo, Firstrade, Webull, Fidelity and Schwab each show $0 online stock commissions; Public's options rebate is $0.06 to $0.18 per contract, against Schwab's $0.65 per options contract. To model your growth across different contribution and return rates, test your projections with our [compound interest calculator](/investing/compound-interest-calculator/).",
+      "reason": "replacement adds ['/investing/compound-interest-calculator/'] not in SOURCE"
+     }
+    ],
+    "claim_check": {
+     "passes": 1,
+     "found": [
+      3
+     ],
+     "applied": [],
+     "unapplied": [],
+     "remaining": [
+      {
+       "id": "alternatives[5].body",
+       "quote": "Interactive Brokers fits investors who want low margin rates and wide market access.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "alternatives[6].body",
+       "quote": "However, traders who borrow on margin find Public's published base margin pricing more predictable.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "verdict",
+       "quote": "Interactive Brokers fits investors who want low margin rates and wide market access.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      }
+     ]
+    },
+    "words": 2069,
+    "flags": [
+     "claim check: 3 claim(s) still unsupported after 1 pass(es) \u2014 auditor must cut or source: 'Interactive Brokers fits investors who want low margin rates and wide market acc'; \"However, traders who borrow on margin find Public's published base margin pricin\"; 'Interactive Brokers fits investors who want low margin rates and wide market acc'"
+    ]
+   }
+  ]
+ },
+ "seconds": 357.2,
+ "response_id": "_dYaa5mPOKez39IPgZOekQg",
+ "generated_at": "2026-12-10T16:49:47+0000"
+}

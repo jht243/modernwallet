@@ -1,0 +1,127 @@
+{
+  "mode": "saas-tco",
+  "subject": "Public.com",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Public.com"
+  ],
+  "scenarios": [
+    {
+      "scenario": "$5,000 on margin for a year",
+      "lowestCostVendor": "Public.com",
+      "lowestMonthlyUsd": 21.46,
+      "quotes": {
+        "Public.com": {
+          "monthlyUsd": 21.46,
+          "annualUsd": 257.52,
+          "plan": "Public margin account",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Moomoo": {
+          "monthlyUsd": 28.33,
+          "annualUsd": 339.96,
+          "plan": "Moomoo Financial Inc. brokerage",
+          "savingsVsSubjectMonthlyUsd": -6.87,
+          "savingsVsSubjectAnnualUsd": -82.44
+        },
+        "Fidelity": {
+          "monthlyUsd": 50.31,
+          "annualUsd": 603.72,
+          "plan": "Fidelity brokerage",
+          "savingsVsSubjectMonthlyUsd": -28.85,
+          "savingsVsSubjectAnnualUsd": -346.2
+        }
+      }
+    },
+    {
+      "scenario": "$10,000 on margin for a year",
+      "lowestCostVendor": "Public.com",
+      "lowestMonthlyUsd": 42.92,
+      "quotes": {
+        "Public.com": {
+          "monthlyUsd": 42.92,
+          "annualUsd": 515.04,
+          "plan": "Public margin account",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Moomoo": {
+          "monthlyUsd": 56.67,
+          "annualUsd": 680.04,
+          "plan": "Moomoo Financial Inc. brokerage",
+          "savingsVsSubjectMonthlyUsd": -13.75,
+          "savingsVsSubjectAnnualUsd": -165.0
+        },
+        "Fidelity": {
+          "monthlyUsd": 100.62,
+          "annualUsd": 1207.44,
+          "plan": "Fidelity brokerage",
+          "savingsVsSubjectMonthlyUsd": -57.7,
+          "savingsVsSubjectAnnualUsd": -692.4
+        }
+      }
+    },
+    {
+      "scenario": "$20,000 on margin for a year",
+      "lowestCostVendor": "Public.com",
+      "lowestMonthlyUsd": 85.83,
+      "quotes": {
+        "Public.com": {
+          "monthlyUsd": 85.83,
+          "annualUsd": 1029.96,
+          "plan": "Public margin account",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Moomoo": {
+          "monthlyUsd": 113.33,
+          "annualUsd": 1359.96,
+          "plan": "Moomoo Financial Inc. brokerage",
+          "savingsVsSubjectMonthlyUsd": -27.5,
+          "savingsVsSubjectAnnualUsd": -330.0
+        },
+        "Fidelity": {
+          "monthlyUsd": 201.25,
+          "annualUsd": 2415.0,
+          "plan": "Fidelity brokerage",
+          "savingsVsSubjectMonthlyUsd": -115.42,
+          "savingsVsSubjectAnnualUsd": -1385.04
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Public.com",
+      "Moomoo",
+      "Fidelity",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "$5,000 on margin for a year",
+        "$21.46/mo",
+        "$28.33/mo",
+        "$50.31/mo",
+        "Public.com ($21.46/mo)"
+      ],
+      [
+        "$10,000 on margin for a year",
+        "$42.92/mo",
+        "$56.67/mo",
+        "$100.62/mo",
+        "Public.com ($42.92/mo)"
+      ],
+      [
+        "$20,000 on margin for a year",
+        "$85.83/mo",
+        "$113.33/mo",
+        "$201.25/mo",
+        "Public.com ($85.83/mo)"
+      ]
+    ]
+  }
+}

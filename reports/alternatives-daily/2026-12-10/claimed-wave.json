@@ -1,0 +1,5 @@
+{"day":"2026-12-10","rows":[
+{"id":"alt-pocketguard-com","vendor":"PocketGuard","product":"PocketGuard","slug":"pocketguard","officialUrl":"https://pocketguard.com/","category":"budgeting app"},
+{"id":"alt-public-com","vendor":"Public.com","product":"Public.com","slug":"public-com","officialUrl":"https://public.com/","category":"investing (brokerage app)"},
+{"id":"alt-relayfi-com-pricing","vendor":"Relay","product":"Relay","slug":"relay","officialUrl":"https://relayfi.com/pricing","category":"business banking"}
+],"note":"Rates vary and change; state as published with check date. Where unpublished write 'Quote-based; no public price'. Model on 2026-12-09 scout-spec.json, prompts and src/data/alternatives.json patriot-software entry. Site adapter in alternatives-daily-auto.md applies."}

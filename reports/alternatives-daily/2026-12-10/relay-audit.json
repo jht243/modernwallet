@@ -1,0 +1,48 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "PASS",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "the annual earnings difference between Relay Starter and Bluevine Standard is only $20.04 a year at that balance.",
+   "problem": "$650.00 - $630.00 = $20.00, and the Bluevine section says $20.00. The $20.04 figure is wrong and contradicts the page.",
+   "fix": "Change $20.04 to $20.00.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F2",
+   "quote": "Relay's own Scale plan pays 3.42% APY for $90 a month, which generates $1,710.00 in gross annual interest on $50,000; after subtracting the $1,080.00 annual subscription cost, net interest equals $630.00, matching the zero-fee Starter plan exactly.",
+   "problem": "Relay's pricing page shows Scale as '$120 $90 /month' under 'Limited-time discount'. The break-even uses the discounted $90. At the $120 regular price the annual fee is $1,440.00 and net interest on $50,000 is $270.00. The page mentions $120 elsewhere but the walk-away conclusion does not say it depends on the promotion.",
+   "fix": "Add 'at the limited-time $90; at the $120 regular price the annual fee is $1,440.00, net interest on $50,000 is $270.00, and Scale needs about $66,667 to match Starter ($1,440 / (3.42% - 1.26%))'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F3",
+   "quote": "so a $50,000 balance is modeled at $0.00 a year, against $630.00 at Relay Starter's 1.26% APY.",
+   "problem": "Contradicts the page's own approach for Mercury, Novo and Chase ('this page does not model'). nbkc's page text shows no savings rate, which is not the same as a 0% rate; modeling $0.00 invents a figure.",
+   "fix": "Say 'nbkc's page text shows no savings rate, so this page does not model its interest', and remove the $0.00 comparison.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F4",
+   "quote": "savings account shows 2.25% APY on balances up to $500,000, with a disclosed effective date of January 13, 2026",
+   "problem": "Verified in Lili's footnote 3 (variable, effective January 13, 2026, 2.25% up to and including $500,000). The same footnote lists 4.00% APY for balances over $500,000 up to $1,000,000, and the homepage headline says 'up to 4.00%'. The page omits the higher tier; the $10k-$250k scenarios are unaffected. Date is disclosed and the 'confirm on Lili's page' caveat is present.",
+   "fix": "Add one clause: 'Lili's footnote lists 4.00% APY above $500,000 and up to $1,000,000'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "Relay says deposits can qualify for up to $3,000,000 in FDIC insurance coverage when Thread Bank places them at program banks",
+   "problem": "Accurate, but the sentence is on relayfi.com (footnote 2), not the pricing page in relay-sources.json. Also verified: Starter $0, 1.26% APY, 20 checking accounts, 50 cards, unlimited users; Grow $30, 1.99%; Scale 3.42%, 1.5% cash back, 50 accounts, same-day ACH free; Bluevine 1.3%/$250k/$500 or $2,500, Plus 1.75%, Premier $95 at 3.3%; Chase $15 (or $0), $40, $95, 20 teller transactions, $5,000 cash deposits; nbkc, Mercury and Novo facts.",
+   "fix": "Add https://relayfi.com/ to relay-sources.json.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F6",
+   "quote": "Chase Business Complete Banking has a monthly service fee of $15, or $0 when the fee is avoided",
+   "problem": "Verified ('$15 or $0 Avoid fee'). The page never says how the fee is avoided, so 'avoided' is undefined for a reader, and the $810.00 sum is already flagged as an upper bound. Information only.",
+   "fix": "Optional: add that Chase's page text checked does not state the waiver conditions.",
+   "hard_blocker": false
+  }
+ ]
+}

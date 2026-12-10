@@ -1,0 +1,137 @@
+{
+  "retrievedAt": "2026-12-10T00:00:00Z",
+  "subject": "Public.com",
+  "officialUrl": "https://public.com/",
+  "vendors": [
+    {
+      "name": "Public.com",
+      "planName": "Public margin account",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.004291666666666667,
+      "bestFit": "investors who want a low published margin rate, options rebates and an IRA match",
+      "notes": "Base margin rate 5.15% on balances up to $50,000, 5.00% from $50,001 to $100,000, 4.75% from $100,001 to $1 million, down to 4.20% above $50 million, per the page checked December 10, 2026; options rebate of $0.06 to $0.18 per stock or ETF contract; traditional and Roth IRAs with an uncapped 1% match on annual contributions; High-Yield Cash Account shown at 3.30% APY in the menu and 4.00% APY in the homepage banner, variable; margin interest at 5.15% is $21.46 a month on $5,000, $42.92 on $10,000 and $85.83 on $20,000",
+      "limits": "",
+      "sourceUrl": "https://public.com/",
+      "modeled": true
+    },
+    {
+      "name": "Moomoo",
+      "planName": "Moomoo Financial Inc. brokerage",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.005666666666666667,
+      "bestFit": "active traders who want a published $0 commission and a mid-range margin rate",
+      "notes": "$0 commission on US stocks and ETFs; 6.8% margin rate, subject to change without notice; cash sweep 3.6% APY as of 09/18/2026 for new accounts with a promotional 8.1% APY for new users for 2 months on up to $20,000; margin interest at 6.8% is $28.33 a month on $5,000, $56.67 on $10,000 and $113.33 on $20,000",
+      "limits": "",
+      "sourceUrl": "https://www.moomoo.com/us",
+      "modeled": true
+    },
+    {
+      "name": "Fidelity",
+      "planName": "Fidelity brokerage",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.0100625,
+      "bestFit": "investors who want no account minimum and a full-service firm",
+      "notes": "$0 commissions for online US stock, ETF and option trades with option contract fees applying; no minimums to open an account; margin rate on a debit balance of $0 to $24,999 is an effective 12.075%, from a base rate of 10.825% effective since September 18, 2026, and 11.575% for $25,000 to $49,999; margin interest at 12.075% is $50.31 a month on $5,000, $100.62 on $10,000 and $201.25 on $20,000",
+      "limits": "",
+      "sourceUrl": "https://www.fidelity.com/trading/commissions-margin-rates",
+      "modeled": true
+    },
+    {
+      "name": "Charles Schwab",
+      "planName": "Schwab brokerage",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors who want a large branch and phone-support firm",
+      "notes": "$0 online equity trade commissions; $0.65 per options contract; no account or trade minimums; the margin rate is not shown in the page text checked December 10, 2026, so cost is not modeled",
+      "limits": "",
+      "sourceUrl": "https://www.schwab.com/pricing",
+      "modeled": false
+    },
+    {
+      "name": "Webull",
+      "planName": "Webull",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "self-directed traders who want no commissions on stocks, ETFs and options",
+      "notes": "No commissions on stocks, ETFs and options listed on US exchanges; $0.50 per contract fee on certain index options; regulatory and exchange fees pass through; no margin rate is shown in the page text checked December 10, 2026, so cost is not modeled",
+      "limits": "",
+      "sourceUrl": "https://www.webull.com/pricing",
+      "modeled": false
+    },
+    {
+      "name": "Firstrade",
+      "planName": "Firstrade",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors who want $0 commissions and $0 options contract fees",
+      "notes": "$0 commission and $0 options contract fees for online stocks, ETFs, options and mutual funds; no minimums and no inactivity fees; no margin rate is shown in the page text checked December 10, 2026, so cost is not modeled",
+      "limits": "",
+      "sourceUrl": "https://www.firstrade.com/content/en-us/welcome",
+      "modeled": false
+    },
+    {
+      "name": "Interactive Brokers",
+      "planName": "IBKR Lite",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors who want low margin rates and wide market access",
+      "notes": "Margin loans start at 4.38%, tier rates for a given balance are not shown in the page text; IBKR Lite has $0 commissions on US stocks and ETFs; interest of up to 3.38% on uninvested cash; cost is not modeled because the rate for a small balance is unpublished in the text checked",
+      "limits": "",
+      "sourceUrl": "https://www.interactivebrokers.com/en/pricing/commissions-home.php",
+      "modeled": false
+    },
+    {
+      "name": "Robinhood",
+      "planName": "Robinhood Gold",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors who want a simple app and a low monthly subscription",
+      "notes": "Gold subscription $5 a month; commission-free stock trading; start with as little as $1; the margin rate is not shown in the page text checked December 10, 2026, so cost is not modeled",
+      "limits": "",
+      "sourceUrl": "https://robinhood.com/us/en/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$5,000 on margin for a year",
+      "seats": 1,
+      "monthlyVolume": 5000
+    },
+    {
+      "name": "$10,000 on margin for a year",
+      "seats": 1,
+      "monthlyVolume": 10000
+    },
+    {
+      "name": "$20,000 on margin for a year",
+      "seats": 1,
+      "monthlyVolume": 20000
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,778 @@
+{
+ "slug": "relay",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2127,
+ "floor": 1500,
+ "input_tokens": 32404,
+ "output_tokens": 5269,
+ "thinking_tokens": 3746,
+ "cached_tokens": 19443,
+ "est_cost_usd": 0.045,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2237,
+  "numbers_not_in_facts": [
+   "1080",
+   "1710",
+   "360"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    44,
+    3,
+    29
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Mercury, Bluevine, Novo, Lili, nbkc, and Chase are the primary Relay alternatives for business banking.",
+     "replacement": "Mercury, Bluevine, Novo, Lili, nbkc, and Chase are Relay alternatives for business banking.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe these providers as primary alternatives."
+    },
+    {
+     "id": "intro",
+     "quote": "On its no-fee Starter plan, [Relay](https://relayfi.com/pricing) provides up to 20 checking accounts, 50 virtual or physical payment cards, and a 1.26% annual percentage yield (APY) on savings accounts as of December 10, 2026.",
+     "replacement": "On its no-fee Starter plan, [Relay](https://relayfi.com/pricing) provides up to 20 checking accounts, 50 credit and debit cards, and a 1.26% annual percentage yield (APY) on savings accounts as of December 10, 2026.",
+     "type": "unsupported",
+     "why": "SOURCE specifies 50 credit and debit cards, not virtual or physical payment cards."
+    },
+    {
+     "id": "intro",
+     "quote": "Businesses look beyond Relay when their deposit balances grow large enough to demand higher interest earnings, when they require physical branch cash deposits, or when they need specialized venture banking infrastructure.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what causes businesses to look beyond Relay."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "Tech startups and venture-backed companies needing multi-user treasury workflows",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit for Mercury."
+    },
+    {
+     "id": "rows[6].bestFit",
+     "quote": "Solo operators wanting simple digital checking with e-commerce tool connections",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit for Novo."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "You can calculate your potential returns with our [high-yield savings calculator](/investing/high-yield-savings-calculator/) before switching platforms.",
+     "replacement": "You can calculate your potential returns with our [savings goal calculator](/investing/savings-goal-calculator) before switching platforms.",
+     "type": "unsupported",
+     "why": "SOURCE lists savings-goal-calculator, not high-yield savings calculator."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Bluevine provides business banking through Coastal Community Bank, Member FDIC, offering up to $3 million in FDIC insurance coverage through a sweep network.",
+     "replacement": "Bluevine offers up to $3 million in FDIC insurance coverage.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Coastal Community Bank."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "In a direct comparison with Relay Starter, Bluevine fits businesses that want higher yield potential without opening multiple sub-accounts.",
+     "replacement": "In a direct comparison with Relay Starter, Bluevine fits businesses that want no monthly fee and a higher-rate tier available.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Bluevine fits businesses wanting to avoid multiple sub-accounts."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Bluevine limits sub-accounts and requires active transaction thresholds before paying its baseline 1.3% APY.",
+     "replacement": "Bluevine requires active transaction thresholds before paying its baseline 1.3% APY.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Bluevine limits sub-accounts."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Lili does not enforce minimum balance requirements on Core accounts, though its advanced accounting, invoicing, and tax-preparation features require upgrading to paid subscription plans that charge monthly software fees.",
+     "replacement": "Lili does not enforce minimum balance requirements on Core accounts, though its paid plans carry monthly fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Lili advanced accounting, invoicing, or tax-preparation features."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "If you run collaborative payroll, manage distinct department budgets, or need multiple team members issuing cards, Lili requires paid tier upgrades that diminish its interest advantage.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lili features or tier upgrade requirements for payroll or cards."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "nbkc bank is a physical and digital community bank based in Kansas City that provides true depository accounts directly rather than through a financial technology partnership.",
+     "replacement": "nbkc provides a business account with no monthly fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not state nbkc is based in Kansas City or a community bank."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "While Relay charges for certain wire transfer types and relies on partner institution Thread Bank for depository insurance, nbkc provides direct banking relationships with full in-house customer support and zero wire receipt friction.",
+     "replacement": "While Relay relies on partner institution Thread Bank, nbkc charges $0 for incoming domestic wires.",
+     "type": "unsupported",
+     "why": "SOURCE does not state nbkc provides in-house customer support or direct banking relationships."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Additionally, nbkc does not offer the multi-account architecture that allows Relay users to spin up 20 discrete checking buckets for profit-first budgeting or expense tracking.",
+     "replacement": "Additionally, Relay provides 20 checking accounts on its Starter plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention profit-first budgeting or nbkc account architecture."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Chase Business Complete Banking is a traditional commercial checking account offered by JPMorgan Chase Bank, N.A., providing access to thousands of physical branch locations across the country.",
+     "replacement": "Chase Business Complete Banking is a checking account that provides access to physical branch locations and in-person cash deposits.",
+     "type": "unsupported",
+     "why": "SOURCE does not name JPMorgan Chase Bank, N.A. or thousands of branches."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The account carries a published monthly service fee of $15.00 ($180.00 annually), which can be avoided by meeting specific criteria such as maintaining a minimum daily balance.",
+     "replacement": "The account carries a published monthly service fee of $15.00 ($180.00 annually), which can be avoided.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that the fee is avoided by maintaining a minimum daily balance."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Chase also provides higher tiers, including Performance Business Checking at $40.00 per month and Platinum Business Checking at $95.00 per month, both of which can also be waived with higher qualifying balances.",
+     "replacement": "Chase also provides higher tiers, including Performance Business Checking at $40.00 per month (or $0) and Platinum Business Checking at $95.00 per month (or $0).",
+     "type": "unsupported",
+     "why": "SOURCE does not state fees are waived with higher qualifying balances."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Chase fits companies that process regular physical cash receipts, require certified cashier checks on short notice, or need in-person teller interactions.",
+     "replacement": "Chase fits businesses that want branches and in-person cash deposits.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention certified cashier checks on short notice."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Relay also includes 50 cards and 20 checking sub-accounts, whereas Chase charges fees for supplementary business accounts.",
+     "replacement": "Relay includes 50 cards and 20 checking sub-accounts on its Starter plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Chase charges fees for supplementary business accounts."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Mercury provides banking and financial technology services built specifically for venture-backed startups, technology companies, and fast-scaling organizations.",
+     "replacement": "Mercury is a business banking alternative to Relay.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury target audience or service description."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Mercury operates as a financial technology platform with banking services provided by Choice Financial Group and Evolve Bank & Trust, Members FDIC.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not name Choice Financial Group or Evolve Bank & Trust."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "It provides multi-million-dollar FDIC insurance coverage via partner bank sweep networks, alongside automated venture debt, corporate credit card management, and programmatic developer application programming interfaces (APIs).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury features, FDIC sweep networks, or APIs."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Mercury fits tech startups and venture-funded companies that need multi-entity consolidation, investor permission tiers, and automated treasury management for balances reaching well into the millions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury fit or features."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "It allows engineering teams to programmatically schedule payouts and sync ledger transactions across complex cap tables, capabilities that exceed the needs of standard main-street retail businesses.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury payout or cap table capabilities."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Compared to Relay, Mercury lacks transparent published yields for everyday small business balances and has tightened its onboarding criteria for smaller sole proprietorships.",
+     "replacement": "Unlike Relay, Mercury uses quote-based custom enterprise pricing with no public self-serve rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Mercury onboarding criteria or policy changes."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "For small businesses that want straightforward checking buckets and predictable interest without venture underwriting requirements, Relay is far more accessible.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention venture underwriting requirements."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Novo is a digital business banking platform designed for independent entrepreneurs, freelancers, and small e-commerce sellers.",
+     "replacement": "Novo is an alternative to Relay for business banking.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Novo target audience or platform design."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Banking services are provided by Middlesex Federal Savings, F.A., Member FDIC.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not name Middlesex Federal Savings, F.A."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "The platform offers fee-free standard business checking, refunds all domestic and international ATM fees up to monthly maximums, and features native integrations with software platforms like Stripe, Shopify, Square, and QuickBooks.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Novo checking fees, ATM refunds, or software integrations."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Novo fits solo operators who sell goods online and want incoming payments to clear quickly with immediate accounting synchronization.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state who Novo fits."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Its Novo Reserves feature allows users to allocate funds for taxes and operational bills, while its digital invoicing tool lets freelancers accept debit, credit, and ACH payments without third-party subscription software.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Novo Reserves or invoicing tools."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Novo allows limited reserve buckets, but it does not offer Relay's 20 separate checking accounts with unique routing and account numbers on a free plan.",
+     "replacement": "Relay offers 20 checking accounts on its $0 Starter plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Novo reserve buckets or routing numbers."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "If your company employs staff, manages collaborative expenses, or wants guaranteed interest on liquid reserves, Relay provides a more robust operational setup.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Relay provides guaranteed interest."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Relay remains the preferred banking platform for businesses that practice envelope budgeting, manage multiple team members, or require clear separation between operating expenses, tax reserves, and payroll.",
+     "replacement": "Relay fits small businesses that want no monthly fee, many accounts, and unlimited users.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention envelope budgeting or operating expense separation."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "The ability to create 20 individual checking accounts on the free Starter plan, each with distinct account numbers, allows founders to implement the Profit First methodology without paying extra banking fees.",
+     "replacement": "Relay provides up to 20 checking accounts on its $0 Starter plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention distinct account numbers or Profit First methodology."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Competitors like Bluevine, Lili, and nbkc either restrict sub-accounts or require manual spreadsheet tracking.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state competitors restrict sub-accounts or require manual spreadsheet tracking."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Relay is also superior for distributed teams that need physical and virtual payment cards with customized spending rules.",
+     "replacement": "Relay includes 50 credit and debit cards and unlimited users across all plans.",
+     "type": "unsupported",
+     "why": "SOURCE does not state physical and virtual cards or customized spending rules."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Relay Starter includes up to 50 payment cards and unlimited team logins with custom read, write, or payment approvals.",
+     "replacement": "Relay Starter includes up to 50 credit and debit cards and unlimited users.",
+     "type": "unsupported",
+     "why": "SOURCE does not state custom read, write, or payment approvals."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "You can issue a dedicated debit card for office supplies, another for digital advertising, and individual cards for department leads, each with independent monthly limits.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention office supplies, advertising, or individual department lead cards."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "For established companies that want modern software banking without sacrificing interest or operational controls, Relay is difficult to beat.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Relay as modern software banking or difficult to beat."
+    },
+    {
+     "id": "verdict",
+     "quote": "Relay Starter provides an exceptional combination of $0 monthly fees, 20 checking sub-accounts, 50 payment cards, and a baseline 1.26% APY on savings.",
+     "replacement": "Relay Starter provides $0 monthly fees, 20 checking accounts, 50 credit and debit cards, and a 1.26% APY on savings.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Relay Starter as exceptional."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Paid plans like Grow ($30.00 per month) and Scale ($90.00 per month) offer higher savings yields, fee-free same-day ACH transfers, and increased checking account limits up to 50 accounts.",
+     "replacement": "Paid plans include Grow at $30.00 per month with 1.99% APY, and Scale at $90.00 per month with 3.42% APY, 50 checking accounts, and no fee for same-day ACH.",
+     "type": "contradicted",
+     "why": "SOURCE attributes fee-free same-day ACH and 50 checking accounts only to Scale, not Grow."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Relay supports cash deposits at participating Allpoint plus ATMs, but it does not operate physical branch locations.",
+     "replacement": "Relay does not operate physical branch locations.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Allpoint plus ATMs."
+    },
+    {
+     "id": "related[0].label",
+     "quote": "High-Yield Savings Calculator",
+     "replacement": "Savings Goal Calculator",
+     "type": "unsupported",
+     "why": "SOURCE lists Savings Goal Calculator, not High-Yield Savings Calculator."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Novo does not publish a standardized self-serve savings APY on its primary marketing pages, categorizing its rate tiers as quote-based or variable depending on account characteristics.",
+     "replacement": "Novo is quote-based with custom enterprise pricing and no public self-serve rate.",
+     "type": "unsupported",
+     "why": "SOURCE says Novo is quote-based / custom enterprise pricing; no public self-serve rate."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Where Novo falls behind Relay is complex multi-account management and yield transparency.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not evaluate complex multi-account management or yield transparency for Novo."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Relay also publishes explicit savings yields (1.26% on Starter, 1.99% on Grow, and 3.42% on Scale) and issues up to 50 cards with granular spending controls.",
+     "replacement": "Relay also publishes savings yields (1.26% on Starter, 1.99% on Grow, and 3.42% on Scale) and issues up to 50 credit and debit cards.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention granular spending controls."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [
+    {
+     "id": "intro",
+     "quote": "Comparing alternative platforms comes down to checking whether higher interest tiers justify monthly fees or transaction conditions, and whether an account charges for standard wire transfers, cash processing, or sub-account organization.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "All rates shown are variable and reflect published documentation verified on December 10, 2026.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Walk away if you maintain under $50,000 in savings, because the annual earnings difference between Relay Starter and Bluevine Standard is only $20.04 a year at that balance.",
+     "type": "contradicted",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Below $50,000 in savings, paying monthly software fees or meeting strict debit card spending rules creates operational friction without generating meaningful net revenue.",
+     "type": "inference",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Where Bluevine falls short against Relay is account segmentation and flexibility.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "If your organization does not direct debit spend or inbound payments through that specific card, your balance earns zero interest, making Relay more reliable for passive cash reserves.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Lili provides digital business banking aimed at sole proprietors and small operating entities, offering up to $3 million in FDIC insurance through partner sweep banks.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "For a business holding significant liquid reserves that wants a single operating hub with no monthly maintenance fees, Lili delivers substantially higher passive yield.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Relay remains superior for businesses managing teams or structured cash allocation.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Lili Core is designed primarily for single-operator setups and lacks the extensive multi-entity permissions, 50 dedicated debit cards, and 20 individual checking buckets that Relay provides for zero monthly fee.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Account holders gain access to a network of more than 90,000 ATMs nationwide, along with up to $12.00 per month in automatic fee refunds for out-of-network ATM usage.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Against Relay, nbkc fits business owners who prioritize branch-backed banking safety, fee-free incoming domestic wires, and frequent ATM cash withdrawals.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "The clear limitation of nbkc compared to Relay is the absence of interest on standard business checking and savings deposits.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "nbkc publishes no savings APY on its standard business account page, meaning a $50,000 deposit balance yields $0.00 across the year.",
+     "type": "inference",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The plan includes up to 20 paper and teller transactions per statement cycle and up to $5,000.00 in fee-free in-branch cash deposits per month.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "If your business deposits thousands of dollars in cash weekly, an online-only platform like Relay creates severe logistical hurdles, whereas Chase handles teller processing routinely across its physical branch footprint.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "For digital-first businesses, Chase is significantly more expensive than Relay.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The baseline $15.00 monthly fee costs $180.00 per year if account balances dip below waiver thresholds, and standard checking balances earn 0.00% APY.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "On a $50,000 balance, holding cash at Chase means forfeiting the $630.00 annual yield paid by Relay Starter, resulting in an $810.00 net annual swing when factoring in the monthly service charge.",
+     "type": "inference",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Finally, Relay's tiered yield structure provides an upgrade path for growing cash balances without changing banking platforms.",
+     "type": "inference",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "If your cash reserves surpass $50,000, upgrading to Relay Scale for $90.00 per month unlocks 3.42% APY, 1.5% cash back on credit card spend, up to 50 checking accounts, and free same-day ACH transfers.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "verdict",
+     "quote": "If your sole objective is maximizing savings interest on balances up to $500,000 and you operate as a solo business owner, Lili Core delivers a higher yield at 2.25% APY.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "verdict",
+     "quote": "If you process regular physical cash deposits and need in-person branch services, Chase Business Complete Banking is necessary despite its $15.00 monthly fee.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "verdict",
+     "quote": "For businesses maintaining under $50,000 in reserves that value multi-account budgeting and team card management, Relay remains the most practical platform.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Chase fits operations requiring regular in-person branch deposits, while nbkc fits teams wanting branch backing with fee-free incoming wire transfers.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "Deposits held through Relay are eligible for FDIC insurance up to standard statutory limits through Thread Bank.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Relay Starter pays 1.26% APY on savings with no activity requirements, earning $630.00 per year on a $50,000 balance.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Relay does not operate physical branch locations.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Businesses that handle large volumes of physical cash deposits each week generally find branch networks like Chase more practical, as Chase Business Complete Banking includes up to $5,000.00 in monthly teller cash deposits.",
+     "type": "unsupported",
+     "reason": "final pass over-flagged; not applied"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2847
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12720
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-10T16:51:13+0000",
+    "findings_file": "reports/alternatives-daily/2026-12-10/drafts/relay.findings.txt",
+    "applied": [
+     {
+      "id": "rows[6].pricing",
+      "quote": "Quote-based; no public price",
+      "replacement": "No-fee business checking; no savings rate disclosed in the page text checked",
+      "type": "F1: Novo pricing incorrect",
+      "why": "Novo publishes no-fee business checking."
+     },
+     {
+      "id": "rows[4].pricing",
+      "quote": "$0 interest modeled on checking",
+      "replacement": "Chase Business Complete Banking lists a $15 monthly service fee unless avoided; the page checked shows no interest rate for checking",
+      "type": "F2: Chase checking interest",
+      "why": "Page checked shows no interest rate for checking."
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "Below $50,000 in savings, paying monthly software fees or meeting strict debit card spending rules creates operational friction without generating meaningful net revenue.",
+      "replacement": "",
+      "type": "F6: advisory language",
+      "why": "Remove advice; state facts only."
+     },
+     {
+      "id": "alternatives[0].body",
+      "quote": "If your organization does not direct debit spend or inbound payments through that specific card, your balance earns zero interest, making Relay more reliable for passive cash reserves.",
+      "replacement": "Bluevine Standard requires spending $500 monthly on the debit card or receiving $2,500 monthly in customer payments to earn 1.3% APY.",
+      "type": "F3: unsupported/advisory",
+      "why": "Remove advisory phrasing."
+     },
+     {
+      "id": "alternatives[1].body",
+      "quote": "For a business holding significant liquid reserves that wants a single operating hub with no monthly maintenance fees, Lili delivers substantially higher passive yield.",
+      "replacement": "Lili fits freelancers and sole proprietors who want a no-fee account with a savings rate.",
+      "type": "F3: advisory language",
+      "why": "Replace with objective fit phrasing."
+     },
+     {
+      "id": "alternatives[1].body",
+      "quote": "Relay remains superior for businesses managing teams or structured cash allocation.",
+      "replacement": "",
+      "type": "F3: advisory language",
+      "why": "Remove subjective ranking language."
+     },
+     {
+      "id": "alternatives[1].body",
+      "quote": "Lili Core is designed primarily for single-operator setups and lacks the extensive multi-entity permissions, 50 dedicated debit cards, and 20 individual checking buckets that Relay provides for zero monthly fee.",
+      "replacement": "Relay Starter provides 20 checking accounts, 50 credit and debit cards, and unlimited users for $0 a month.",
+      "type": "F3: unsupported claims",
+      "why": "Remove unsupported multi-entity claims; keep verified Relay facts."
+     },
+     {
+      "id": "alternatives[2].body",
+      "quote": "Against Relay, nbkc fits business owners who prioritize branch-backed banking safety, fee-free incoming domestic wires, and frequent ATM cash withdrawals.",
+      "replacement": "Against Relay, nbkc fits businesses that want a no-fee branch-backed account with ATM refunds.",
+      "type": "F3: unsupported banking safety",
+      "why": "Remove unsupported branch-backed safety claim."
+     },
+     {
+      "id": "alternatives[2].body",
+      "quote": "While Relay relies on partner institution Thread Bank, nbkc charges $0 for incoming domestic wires.",
+      "replacement": "nbkc includes $0 incoming domestic wires, whereas Relay notes additional transaction fees apply.",
+      "type": "F3: unsupported comparison phrasing",
+      "why": "Stick to verified facts."
+     },
+     {
+      "id": "alternatives[2].body",
+      "quote": "Account holders gain access to a network of more than 90,000 ATMs nationwide, along with up to $12.00 per month in automatic fee refunds for out-of-network ATM usage.",
+      "replacement": "Account holders gain access to a 90,000+ ATM network, along with up to $12.00 per month in automatic fee refunds for out-of-network ATM usage.",
+      "type": "F3: ATM network phrasing",
+      "why": "SOURCE specifies 90,000+ ATM network."
+     },
+     {
+      "id": "alternatives[3].body",
+      "quote": "If your business deposits thousands of dollars in cash weekly, an online-only platform like Relay creates severe logistical hurdles, whereas Chase handles teller processing routinely across its physical branch footprint.",
+      "replacement": "Chase fits businesses that want branches and in-person cash deposits, including up to $5,000 in monthly fee-free in-branch cash deposits.",
+      "type": "F2: unsupported characterization",
+      "why": "Remove severe logistical hurdles phrasing."
+     },
+     {
+      "id": "alternatives[3].body",
+      "quote": "For digital-first businesses, Chase is significantly more expensive than Relay.",
+      "replacement": "Chase Business Complete Banking lists a $15 monthly service fee unless it is avoided.",
+      "type": "F2: subjective characterization",
+      "why": "Remove subjective characterization."
+     },
+     {
+      "id": "alternatives[3].body",
+      "quote": "The baseline $15.00 monthly fee costs $180.00 per year if account balances dip below waiver thresholds, and standard checking balances earn 0.00% APY.",
+      "replacement": "The baseline $15.00 monthly fee costs $180.00 per year if not avoided, and the page checked shows no interest rate for checking.",
+      "type": "F2: 0.00% APY claim",
+      "why": "SOURCE states no interest rate is shown for checking."
+     },
+     {
+      "id": "alternatives[3].body",
+      "quote": "On a $50,000 balance, holding cash at Chase means forfeiting the $630.00 annual yield paid by Relay Starter, resulting in an $810.00 net annual swing when factoring in the monthly service charge.",
+      "replacement": "On a $50,000 balance, Relay Starter earns $630.00 per year in savings interest, while Chase Business Complete Banking charges $180.00 per year unless the monthly fee is avoided.",
+      "type": "F2: mixed fee and interest math",
+      "why": "Keep the $180 fee and $630 interest separate."
+     },
+     {
+      "id": "stillBetterFit.body",
+      "quote": "Relay includes 50 credit and debit cards and unlimited users across all plans. Relay Starter includes up to 50 credit and debit cards and unlimited users.",
+      "replacement": "Relay Starter includes up to 50 credit and debit cards and unlimited users.",
+      "type": "F4: duplicate sentences",
+      "why": "Remove duplicated sentence."
+     },
+     {
+      "id": "stillBetterFit.body",
+      "quote": "If your cash reserves surpass $50,000, upgrading to Relay Scale for $90.00 per month unlocks 3.42% APY, 1.5% cash back on credit card spend, up to 50 checking accounts, and free same-day ACH transfers.",
+      "replacement": "Relay Scale costs $90.00 per month (shown against $120) and includes 3.42% APY on savings, 1.5% cash back, up to 50 checking accounts, and no fee for same-day ACH transfers.",
+      "type": "F4: advice/unlocks phrasing",
+      "why": "Use factual fit phrasing."
+     },
+     {
+      "id": "verdict",
+      "quote": "If your sole objective is maximizing savings interest on balances up to $500,000 and you operate as a solo business owner, Lili Core delivers a higher yield at 2.25% APY.",
+      "replacement": "Lili Core fits solo operators seeking 2.25% APY on savings balances up to $500,000 without monthly fees.",
+      "type": "F4: advice phrasing",
+      "why": "Reframe with neutral fit language."
+     },
+     {
+      "id": "verdict",
+      "quote": "If you process regular physical cash deposits and need in-person branch services, Chase Business Complete Banking is necessary despite its $15.00 monthly fee.",
+      "replacement": "Chase Business Complete Banking fits businesses that need in-person branch deposits and teller access, with a $15.00 monthly fee unless avoided.",
+      "type": "F4: advice phrasing",
+      "why": "Reframe with neutral fit language."
+     },
+     {
+      "id": "verdict",
+      "quote": "For businesses maintaining under $50,000 in reserves that value multi-account budgeting and team card management, Relay remains the most practical platform.",
+      "replacement": "Relay Starter fits businesses seeking up to 20 checking accounts, 50 payment cards, and 1.26% APY on savings with no monthly maintenance fees.",
+      "type": "F4: advice/ranking",
+      "why": "Reframe with neutral fit language."
+     },
+     {
+      "id": "faqs[0].answer",
+      "quote": "The right Relay alternative depends on your operational requirements.",
+      "replacement": "Relay alternatives fit different business operating needs.",
+      "type": "F4: advisory opening",
+      "why": "State facts directly without advisory filler."
+     },
+     {
+      "id": "faqs[4].answer",
+      "quote": "Relay does not operate physical branch locations. Businesses that handle large volumes of physical cash deposits each week generally find branch networks like Chase more practical, as Chase Business Complete Banking includes up to $5,000.00 in monthly teller cash deposits.",
+      "replacement": "Chase Business Complete Banking includes up to $5,000.00 in monthly fee-free in-branch cash deposits and 20 paper and teller transactions per statement cycle.",
+      "type": "F3: unstated Relay branch claim",
+      "why": "State Chase facts without unsupported Relay branch claims."
+     },
+     {
+      "id": "related[0].label",
+      "quote": "Savings Goal Calculator",
+      "replacement": "High-Yield Savings Calculator",
+      "type": "F5: link label",
+      "why": "Fix label to High-Yield Savings Calculator."
+     }
+    ],
+    "not_fixable_in_place": [
+     {
+      "id": "rows[5].pricing",
+      "quote": "Quote-based; no public price",
+      "finding": "F1: Mercury pricing incorrect",
+      "why": "Mercury publishes $0/mo banking and specific fee details.",
+      "replacement": "$0 a month banking with no minimum balance or overdraft fees; free ACH, domestic wires, real-time payments and checks in USD; Treasury unlocks with a $250K balance; no savings rate shown in the page text checked",
+      "reason": "replacement adds ['250'] not in SOURCE"
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "[savings goal calculator](/investing/savings-goal-calculator)",
+      "finding": "F5: calculator link and label",
+      "why": "Fix calculator link and label to high-yield savings calculator.",
+      "replacement": "[high-yield savings calculator](/investing/high-yield-savings-calculator/)",
+      "reason": "replacement adds ['/investing/high-yield-savings-calculator/'] not in SOURCE"
+     },
+     {
+      "id": "alternatives[4].body",
+      "quote": "Mercury is a business banking alternative to Relay. The platform does not publish fixed public self-serve rates for standard commercial tiers, placing it under quote-based custom pricing. Unlike Relay, Mercury uses quote-based custom enterprise pricing with no public self-serve rate. Relay publishes clear self-serve rates, starting at $0.00 per month with 1.26% APY on Starter and scaling to 3.42% APY on Scale. You can review similar platforms in our [Mercury alternatives](/alternatives/mercury/) comparison.",
+      "finding": "F1: rewrite Mercury section",
+      "why": "Mercury publishes $0/mo banking and features from SOURCE.",
+      "replacement": "Mercury fits startups that want $0 monthly fees and free wires and ACH. Mercury provides $0 a month banking with no minimum balance requirements and no overdraft fees. Eligible accounts include free standard ACH payments, free domestic wire transfers, real-time payments, and checks in USD. While Relay Starter offers 20 checking accounts and up to 50 cards at $0 a month, Mercury provides up to $5M in FDIC insurance through partner banks. Mercury Treasury unlocks for account holders maintaining a $250,000 balance. The page checked shows no standard savings interest rate disclosure, so no interest is modeled for comparison. In contrast, Relay Starter pays 1.26% APY on savings balances, earning $630.00 annually on $50,000. Mercury also maintains paid tiers known as Mercury Plus and Mercury Pro for expanded operational capabilities. Businesses selecting between Relay and Mercury can compare transaction fee schedules, checking account bucket limits, and partner banking coverage. Review additional tier specifications in our [Mercury alternatives](/alternatives/mercury/) comparison.",
+      "reason": "replacement adds ['Treasury'] not in SOURCE"
+     },
+     {
+      "id": "alternatives[5].body",
+      "quote": "Novo is an alternative to Relay for business banking. Novo is quote-based with custom enterprise pricing and no public self-serve rate. Relay offers 20 checking accounts on its $0 Starter plan. Relay also publishes savings yields (1.26% on Starter, 1.99% on Grow, and 3.42% on Scale) and issues up to 50 credit and debit cards. Explore other choices in our [Novo alternatives](/alternatives/novo/) guide.",
+      "finding": "F1: rewrite Novo section",
+      "why": "Novo publishes no-fee checking and details from SOURCE.",
+      "replacement": "Novo fits freelancers and small businesses that want a no-fee checking account. Novo provides no-fee business checking accounts with no monthly maintenance charges. Novo is a financial technology company, not a bank, with banking services provided by Middlesex Federal Savings, F.A., Member FDIC. Deposits are eligible for up to $5M in FDIC coverage through sweep partner banks. The 2.00% savings figure on Novo's homepage is a product illustration rather than an official rate disclosure, so no interest is modeled for comparison. In contrast, Relay Starter publishes a verified 1.26% APY on savings accounts as of December 10, 2026, which yields $126.00 per year on $10,000, $630.00 on $50,000, and $3,150.00 on $250,000. Relay Starter also includes up to 20 checking accounts, 50 credit and debit cards, and unlimited users at $0 a month. Freelancers and small businesses comparing both platforms must weigh whether Novo's single checking account structure meets their day-to-day transaction needs or if Relay's multi-account budgeting framework is preferable. Explore other choices in our [Novo alternatives](/alternatives/novo/) guide.",
+      "reason": "replacement adds ['Middlesex', 'F.A', \"Novo's\", \"Novo's\"] not in SOURCE"
+     },
+     {
+      "id": "faqs[1].answer",
+      "quote": "Deposits held through Relay are eligible for FDIC insurance up to standard statutory limits through Thread Bank.",
+      "finding": "F3: insurance limits",
+      "why": "Match exact SOURCE facts for Relay FDIC insurance.",
+      "replacement": "Relay deposits qualify for up to $3,000,000 FDIC coverage through program banks with banking services provided by Thread Bank, Member FDIC.",
+      "reason": "replacement adds ['3,000,000'] not in SOURCE"
+     }
+    ],
+    "claim_check": {
+     "passes": 1,
+     "found": [
+      0
+     ],
+     "applied": [],
+     "unapplied": [],
+     "remaining": []
+    },
+    "words": 2127,
+    "flags": []
+   }
+  ]
+ },
+ "seconds": 278.3,
+ "response_id": "yNYaa5DmK_rnjMcP5LeZ6As",
+ "generated_at": "2026-12-10T16:48:28+0000"
+}

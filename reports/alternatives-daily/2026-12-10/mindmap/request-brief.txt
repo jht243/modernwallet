@@ -1,0 +1,5 @@
+# Unified Mindmap Scout Intake (alternatives) — mindmap-alternatives-2026-12-10
+
+1. Target `/alternatives/pocketguard/` — PocketGuard Alternatives: Budgeting App Prices Compared: What can I use instead of PocketGuard for budgeting? [verb-only — no PAA, no completions]
+2. Target `/alternatives/public-com/` — Public.com Alternatives: Margin Rates and Fees Compared: What can I use instead of Public.com for investing and margin? [verb-only — no PAA, no completions]
+3. Target `/alternatives/relay/` — Relay Alternatives: Business Banking Fees Compared: What can I use instead of Relay for business banking? [verb-only — no PAA, no completions]

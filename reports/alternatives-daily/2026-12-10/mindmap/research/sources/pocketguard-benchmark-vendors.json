@@ -1,0 +1,123 @@
+{
+  "retrievedAt": "2026-12-10T16:43:06Z",
+  "route": "/alternatives/pocketguard/",
+  "subject": "PocketGuard",
+  "officialUrl": "https://pocketguard.com/pricing",
+  "vendors": [
+    {
+      "name": "PocketGuard",
+      "planName": "PocketGuard Plus",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 6.2491666666666665,
+      "bestFit": "people who want a low-priced budgeting app with bank sync, bill tracking and a 7-day trial",
+      "notes": "Plus $74.99 billed yearly ($6.25 a month, shown as saving $81 a year), $12.99 a month billed monthly ($155.88 a year), or $149.99 lifetime; 7-day free trial; unlimited bank accounts; bank connectivity in the US, Canada and the UK; subscription tracking; debt payoff plan; no ads and no sale of data; prices as of December 10, 2026; cost on the annual plan is $74.99 for 1 year, $149.98 for 2 years and $224.97 for 3 years",
+      "limits": "",
+      "sourceUrl": "https://pocketguard.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "EveryDollar",
+      "planName": "EveryDollar premium",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 6.665833333333333,
+      "bestFit": "people who follow the Ramsey budgeting method and want a free manual version available",
+      "notes": "Free version with no time limit; premium with bank connect, financial roadmap and expert coaching is $79.99 billed yearly ($6.67 a month) or $17.99 billed monthly after a 14-day free trial for new users; cost on the annual plan is $79.99 for 1 year, $159.98 for 2 years and $239.97 for 3 years",
+      "limits": "",
+      "sourceUrl": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+      "modeled": true
+    },
+    {
+      "name": "Tiller",
+      "planName": "Tiller",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 8.25,
+      "bestFit": "people who want their bank data in Google Sheets or Microsoft Excel",
+      "notes": "$99 a year after a 30-day free trial, then a further 30 days backed by a full refund; no ads; card not charged until the trial ends; cost is $99 for 1 year, $198 for 2 years and $297 for 3 years",
+      "limits": "",
+      "sourceUrl": "https://tiller.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Monarch",
+      "planName": "Monarch Core",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 8.3325,
+      "bestFit": "households that want a shared view with a wide set of reports",
+      "notes": "Core $99.99 a year or $14.99 a month; Plus $199.99 a year with forecasting, multiple income sources and deeper investment tools; 30% off the first year of annual Core with code WELCOME for new users, which the page says may expire at any time; cost on Core annual is $99.99 for 1 year, $199.98 for 2 years and $299.97 for 3 years",
+      "limits": "",
+      "sourceUrl": "https://www.monarch.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "YNAB",
+      "planName": "YNAB annual plan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 9.083333333333334,
+      "bestFit": "people who want zero-based budgeting and a shared plan for up to six people",
+      "notes": "$109 a year ($9.08 a month) or $14.99 a month, plus tax where applicable; 34-day free trial with no credit card needed when signing up directly; free 365-day trial for college students; one subscription can be shared with up to six people; cost on the annual plan is $109 for 1 year, $218 for 2 years and $327 for 3 years",
+      "limits": "",
+      "sourceUrl": "https://www.ynab.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Copilot Money",
+      "planName": "Copilot Money yearly",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 9.083333333333334,
+      "bestFit": "people who want a polished iPhone, iPad and Mac app and invite a partner at no extra cost",
+      "notes": "One plan: $9 a month, billed $109 yearly instead of $119 on a limited-time offer; no tiers or add-ons; connects to 16,000+ banks; includes a partner invite; cost is $109 for 1 year, $218 for 2 years and $327 for 3 years",
+      "limits": "",
+      "sourceUrl": "https://www.copilot.money/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Quicken Simplifi",
+      "planName": "Simplifi",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want a spending plan and 12-month cash flow forecast at a low first-year price",
+      "notes": "Page shows $3.99 a month against $6.99 a month, billed annually; offers apply to the first year for new memberships ordered directly from Quicken by December 21, 2026 at 11:59 PM PST and the membership renews at the then-current rate; the exact list price is not shown clearly in the page text, so cost is not modeled; mobile and web; over 14,000 financial institutions",
+      "limits": "",
+      "sourceUrl": "https://www.quicken.com/products/simplifi/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "1 year on the annual plan",
+      "seats": 1,
+      "monthlyVolume": 12
+    },
+    {
+      "name": "2 years on the annual plan",
+      "seats": 1,
+      "monthlyVolume": 24
+    },
+    {
+      "name": "3 years on the annual plan",
+      "seats": 1,
+      "monthlyVolume": 36
+    }
+  ]
+}

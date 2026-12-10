@@ -1,0 +1,177 @@
+{
+  "mode": "saas-tco",
+  "subject": "Relay",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Lili"
+  ],
+  "scenarios": [
+    {
+      "scenario": "$10,000 savings balance for a year",
+      "lowestCostVendor": "Lili",
+      "lowestMonthlyUsd": -18.75,
+      "quotes": {
+        "Relay": {
+          "monthlyUsd": -10.5,
+          "annualUsd": -126.0,
+          "plan": "Relay Starter",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Bluevine": {
+          "monthlyUsd": -10.83,
+          "annualUsd": -129.96,
+          "plan": "Bluevine Standard",
+          "savingsVsSubjectMonthlyUsd": 0.33,
+          "savingsVsSubjectAnnualUsd": 3.96
+        },
+        "Lili": {
+          "monthlyUsd": -18.75,
+          "annualUsd": -225.0,
+          "plan": "Lili Core",
+          "savingsVsSubjectMonthlyUsd": 8.25,
+          "savingsVsSubjectAnnualUsd": 99.0
+        },
+        "nbkc": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "nbkc Business Account",
+          "savingsVsSubjectMonthlyUsd": -10.5,
+          "savingsVsSubjectAnnualUsd": -126.0
+        },
+        "Chase": {
+          "monthlyUsd": 15.0,
+          "annualUsd": 180.0,
+          "plan": "Chase Business Complete Banking",
+          "savingsVsSubjectMonthlyUsd": -25.5,
+          "savingsVsSubjectAnnualUsd": -306.0
+        }
+      }
+    },
+    {
+      "scenario": "$50,000 savings balance for a year",
+      "lowestCostVendor": "Lili",
+      "lowestMonthlyUsd": -93.75,
+      "quotes": {
+        "Relay": {
+          "monthlyUsd": -52.5,
+          "annualUsd": -630.0,
+          "plan": "Relay Starter",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Bluevine": {
+          "monthlyUsd": -54.17,
+          "annualUsd": -650.04,
+          "plan": "Bluevine Standard",
+          "savingsVsSubjectMonthlyUsd": 1.67,
+          "savingsVsSubjectAnnualUsd": 20.04
+        },
+        "Lili": {
+          "monthlyUsd": -93.75,
+          "annualUsd": -1125.0,
+          "plan": "Lili Core",
+          "savingsVsSubjectMonthlyUsd": 41.25,
+          "savingsVsSubjectAnnualUsd": 495.0
+        },
+        "nbkc": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "nbkc Business Account",
+          "savingsVsSubjectMonthlyUsd": -52.5,
+          "savingsVsSubjectAnnualUsd": -630.0
+        },
+        "Chase": {
+          "monthlyUsd": 15.0,
+          "annualUsd": 180.0,
+          "plan": "Chase Business Complete Banking",
+          "savingsVsSubjectMonthlyUsd": -67.5,
+          "savingsVsSubjectAnnualUsd": -810.0
+        }
+      }
+    },
+    {
+      "scenario": "$250,000 savings balance for a year",
+      "lowestCostVendor": "Lili",
+      "lowestMonthlyUsd": -468.75,
+      "quotes": {
+        "Relay": {
+          "monthlyUsd": -262.5,
+          "annualUsd": -3150.0,
+          "plan": "Relay Starter",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Bluevine": {
+          "monthlyUsd": -270.83,
+          "annualUsd": -3249.96,
+          "plan": "Bluevine Standard",
+          "savingsVsSubjectMonthlyUsd": 8.33,
+          "savingsVsSubjectAnnualUsd": 99.96
+        },
+        "Lili": {
+          "monthlyUsd": -468.75,
+          "annualUsd": -5625.0,
+          "plan": "Lili Core",
+          "savingsVsSubjectMonthlyUsd": 206.25,
+          "savingsVsSubjectAnnualUsd": 2475.0
+        },
+        "nbkc": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "nbkc Business Account",
+          "savingsVsSubjectMonthlyUsd": -262.5,
+          "savingsVsSubjectAnnualUsd": -3150.0
+        },
+        "Chase": {
+          "monthlyUsd": 15.0,
+          "annualUsd": 180.0,
+          "plan": "Chase Business Complete Banking",
+          "savingsVsSubjectMonthlyUsd": -277.5,
+          "savingsVsSubjectAnnualUsd": -3330.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Relay",
+      "Bluevine",
+      "Lili",
+      "nbkc",
+      "Chase",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "$10,000 savings balance for a year",
+        "$-10.50/mo",
+        "$-10.83/mo",
+        "$-18.75/mo",
+        "$0.00/mo",
+        "$15.00/mo",
+        "Lili ($-18.75/mo)"
+      ],
+      [
+        "$50,000 savings balance for a year",
+        "$-52.50/mo",
+        "$-54.17/mo",
+        "$-93.75/mo",
+        "$0.00/mo",
+        "$15.00/mo",
+        "Lili ($-93.75/mo)"
+      ],
+      [
+        "$250,000 savings balance for a year",
+        "$-262.50/mo",
+        "$-270.83/mo",
+        "$-468.75/mo",
+        "$0.00/mo",
+        "$15.00/mo",
+        "Lili ($-468.75/mo)"
+      ]
+    ]
+  }
+}

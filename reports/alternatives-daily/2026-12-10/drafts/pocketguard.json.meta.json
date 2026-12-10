@@ -1,0 +1,412 @@
+{
+ "slug": "pocketguard",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2099,
+ "floor": 1500,
+ "input_tokens": 32766,
+ "output_tokens": 5145,
+ "thinking_tokens": 1651,
+ "cached_tokens": 19443,
+ "est_cost_usd": 0.0369,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "claim check: 3 claim(s) still unsupported after 1 pass(es) \u2014 auditor must cut or source: 'You can inspect broader feature comparisons on [Monarch Money alternatives](/alt'; 'Copilot Money is a personal finance and expense tracking application available o'; 'See our guide to [Copilot Money alternatives](/alternatives/copilot-money/).'"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2132,
+  "numbers_not_in_facts": [
+   "24",
+   "36"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    29,
+    5,
+    0
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "PocketGuard focuses on showing spendable cash after accounting for bills and savings goals, with bank connectivity across the United States, Canada, and the United Kingdom.",
+     "replacement": "PocketGuard includes bank sync, bill tracking, a debt payoff plan, and bank connectivity across the United States, Canada, and the United Kingdom.",
+     "type": "unsupported",
+     "why": "SOURCE mentions bank sync, bill tracking, debt payoff, not spendable cash or savings goals."
+    },
+    {
+     "id": "rows[6].bestFit",
+     "quote": "people seeking promotional first-year personal finance tracking with spending plans",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not list a best fit profile for Quicken Simplifi."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "The premium tier adds automated bank connectivity, a financial roadmap tool, and access to group financial coaching sessions.",
+     "replacement": "The premium tier adds automated bank connectivity, a financial roadmap tool, and expert coaching.",
+     "type": "unsupported",
+     "why": "SOURCE states expert coaching, not group financial coaching sessions."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Where EveryDollar falls short versus PocketGuard is price flexibility and standalone cash calculation.",
+     "replacement": "Where EveryDollar falls short versus PocketGuard is price on the annual and monthly tiers.",
+     "type": "unsupported",
+     "why": "SOURCE does not state standalone cash calculation."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "PocketGuard also calculates an automated In My Pocket spendable figure, whereas EveryDollar requires active allocation to balance each income line to zero.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention In My Pocket or balancing each income line to zero."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "The platform provides pre-built spreadsheet templates for net worth tracking, debt payoff, and monthly expense categorization while allowing users to build custom formulas.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state pre-built templates, net worth tracking, or custom formulas."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "It serves users with complex multi-category spending, investment tracking formulas, or custom reporting preferences that mobile budgeting tools cannot display on small screens.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe these user preferences or screen limits."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Where Tiller falls short versus PocketGuard is out-of-the-box mobile automation and baseline subscription pricing.",
+     "replacement": "Where Tiller falls short versus PocketGuard is baseline subscription pricing.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention out-of-the-box mobile automation."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Tiller also lacks dedicated native mobile apps designed for quick receipt logging at merchant checkout counters, requiring users to open Google Sheets or Excel files on desktop or mobile browsers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state native mobile app absences or receipt logging."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Monarch is a comprehensive household financial management platform that provides account aggregation, net worth tracking, recurring bill monitoring, and multi-user access.",
+     "replacement": "Monarch is a budgeting application that provides a shared view with reports and forecasting.",
+     "type": "unsupported",
+     "why": "SOURCE does not state account aggregation, net worth tracking, or bill monitoring."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "It also fits individuals who want long-range net worth projections and detailed historical spending reports across dozens of connected financial institutions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention net worth projections or dozens of institutions."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "YNAB, short for You Need A Budget, is an envelope-style budgeting application grounded in four fundamental rules designed to allocate existing funds toward upcoming liabilities.",
+     "replacement": "YNAB is a zero-based budgeting application with shared subscriptions for up to six people.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention four fundamental rules or envelope-style budgeting."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "A single YNAB subscription includes YNAB Together, allowing sharing with up to six people under distinct profile logins.",
+     "replacement": "A single YNAB subscription can be shared with up to six people.",
+     "type": "unsupported",
+     "why": "SOURCE does not name YNAB Together or distinct profile logins."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "PocketGuard also calculates disposable income passively through automated bill deductions, whereas YNAB requires users to categorize and assign every transaction to an envelope category to keep account balances accurate.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention disposable income calculations or envelope assignments."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Copilot Money fits Apple ecosystem users who prioritize machine learning transaction categorization, investment tracking, and visual interface polish across Mac and iPhone screens.",
+     "replacement": "Copilot Money fits people who want an iPhone, iPad, and Mac app and invite a partner at no extra cost.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention machine learning transaction categorization."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Copilot Money does not provide a native Android application or an accessible web dashboard for Windows or ChromeOS devices, limiting access strictly to Apple operating systems.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE lists supported Apple apps but does not mention Android, Windows, or ChromeOS."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "In contrast, PocketGuard supports web browsers, Android, and iOS devices.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list web browsers, Android, or iOS devices for PocketGuard."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Quicken Simplifi is a web and mobile personal finance management tool that tracks bank accounts, loans, recurring subscriptions, and custom monthly spending targets.",
+     "replacement": "Quicken Simplifi is a budgeting alternative with quote-based pricing and first-year promotions.",
+     "type": "unsupported",
+     "why": "SOURCE does not list feature details for Quicken Simplifi."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Quicken Simplifi displays promotional introductory rates of $3.99 a month against standard list pricing of $6.99 a month billed annually for new memberships ordered by December 21, 2026.",
+     "replacement": "Quicken Simplifi shows $3.99 a month on a first-year offer for new memberships ordered by December 21, 2026.",
+     "type": "unsupported",
+     "why": "SOURCE lists $3.99/mo first-year offer by Dec 21, 2026, but not $6.99/mo."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "The documentation notes that subscriptions renew at the then-current regular annual rate upon expiration of the introductory term, meaning list pricing remains variable rather than published at a single fixed rate.",
+     "replacement": "Quicken Simplifi uses quote-based or custom pricing without a standard public self-serve rate.",
+     "type": "unsupported",
+     "why": "SOURCE says Quicken Simplifi has quote-based pricing with no public self-serve rate."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Quicken Simplifi fits users seeking an established financial tracking system with flexible spending watchlists and cash-flow projection timelines.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe spending watchlists or cash-flow timelines for Simplifi."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "It serves individuals who want visual progress trackers for short-term savings funds paired with automated transaction categorization.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention progress trackers or automated categorization for Simplifi."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "If a user signs up for Simplifi at $3.99 a month billed annually ($47.88 for year one), the price can rise toward the standard $6.99 a month equivalent ($83.88 annually) in subsequent renewal years.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not support $6.99 a month or $83.88 annually."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Over three years, a step-up from $47.88 to $83.88 per year yields $215.64, approaching PocketGuard Plus's $224.97 total.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not include $83.88 or $215.64 pricing calculations."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "PocketGuard remains the more practical fit when your primary objective is knowing your safe spendable balance without maintaining complex zero-based ledger envelopes.",
+     "replacement": "PocketGuard remains the more practical fit when your primary objective is a low-priced app with bank sync and bill tracking.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe safe spendable balance or zero-based ledger envelopes."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "The app calculates your spendable funds automatically by subtracting scheduled bills, committed debt repayments, and targeted savings contributions from estimated monthly income.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE notes bill tracking and debt payoff plan, but not this calculation."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "For users who find daily transaction assignment exhausting, this top-down calculation prevents overspending without requiring manual reconciliation.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe top-down calculation or daily transaction exhaustion."
+    },
+    {
+     "id": "verdict",
+     "quote": "PocketGuard is the most cost-effective choice for standalone spendable-cash tracking, particularly for users opting for the $149.99 lifetime tier.",
+     "replacement": "PocketGuard is the most cost-effective choice on annual pricing, particularly for users opting for the $149.99 lifetime tier.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention standalone spendable-cash tracking."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "YNAB permits one subscription to be shared among up to six people under its YNAB Together feature for $109 a year.",
+     "replacement": "YNAB permits one subscription to be shared among up to six people for $109 a year.",
+     "type": "unsupported",
+     "why": "SOURCE states subscription shared with up to six people, not YNAB Together."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "On monthly billing, PocketGuard charges $12.99 a month ($155.88 annually) while EveryDollar charges $17.99 a month ($215.88 annually), an annual gap of $60.00.",
+     "replacement": "On monthly billing, PocketGuard charges $12.99 a month ($155.88 a year) while EveryDollar charges $17.99 a month.",
+     "type": "unsupported",
+     "why": "SOURCE does not state EveryDollar monthly annualized at $215.88 or the $60.00 gap."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Monarch Plus at $199.99 annually costs $599.97 over three years, which is $375.00 higher than PocketGuard Plus.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not calculate Monarch Plus 3-year cost at $599.97 or $375.00 higher."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Where Quicken Simplifi falls short versus PocketGuard is price transparency beyond the initial promotional sign-up term.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Quicken Simplifi lacks price transparency."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Quicken Simplifi advertises promotional pricing starting at $3.99 a month billed annually for new users before renewing at regular rates.",
+     "replacement": "Quicken Simplifi shows $3.99 a month on a first-year offer for new memberships ordered by December 21, 2026.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention renewal at regular rates."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "PocketGuard focuses primarily on single-account budgeting with unlimited linked institutions.",
+     "replacement": "PocketGuard includes unlimited bank accounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not state PocketGuard focuses primarily on single-account budgeting."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2580
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12871
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-10T16:51:10+0000",
+    "findings_file": "reports/alternatives-daily/2026-12-10/drafts/pocketguard.findings.txt",
+    "applied": [
+     {
+      "id": "alternatives[4].body",
+      "quote": "Copilot Money is an Apple-focused personal finance and expense tracking application available on macOS, iOS, and iPadOS devices.",
+      "replacement": "Copilot Money is a personal finance and expense tracking application available on iPhone, iPad, Mac, and Web.",
+      "type": "F2",
+      "why": "Platforms should align with iPhone, iPad, Mac and Web."
+     },
+     {
+      "id": "alternatives[4].body",
+      "quote": "Where Copilot Money falls short versus PocketGuard is platform availability and annual subscription price.",
+      "replacement": "Where Copilot Money falls short versus PocketGuard is annual subscription price.",
+      "type": "F2",
+      "why": "Remove unsupported platform availability shortfall."
+     },
+     {
+      "id": "alternatives[4].body",
+      "quote": "For cross-platform options, see our guide to [Copilot Money alternatives](/alternatives/copilot-money/).",
+      "replacement": "See our guide to [Copilot Money alternatives](/alternatives/copilot-money/).",
+      "type": "F2",
+      "why": "Remove cross-platform options phrase."
+     },
+     {
+      "id": "alternatives[2].body",
+      "quote": "Monarch fits couples and households that require collaborative budgeting with distinct individual logins connected to one shared dashboard.",
+      "replacement": "Monarch fits households that want a shared view with a wide set of reports.",
+      "type": "F3",
+      "why": "Match source bestFit wording for Monarch."
+     },
+     {
+      "id": "faqs[2].answer",
+      "quote": "and Monarch Core supports multi-user household access for $99.99 a year. PocketGuard includes unlimited bank accounts.",
+      "replacement": "while Monarch Core offers a shared view with reports for $99.99 a year.",
+      "type": "F3",
+      "why": "Remove unsupported Monarch multi-user claim and irrelevant PocketGuard account sentence."
+     },
+     {
+      "id": "verdict",
+      "quote": "PocketGuard Plus delivers the lowest standard annual subscription rate among full-featured automated budgeting applications at $74.99 per year, beating EveryDollar premium by $5.00 annually, Tiller by $24.01, Monarch Core by $25.00, and YNAB or Copilot Money by $34.01. If you require spreadsheet flexibility, choose Tiller at $99.00 a year. If you follow zero-based allocation with family sharing, choose YNAB at $109.00 a year or EveryDollar's free tier. If you want shared household reporting on Apple devices, pick Copilot Money at $109.00 or Monarch Core at $99.99. PocketGuard is the most cost-effective choice on annual pricing, particularly for users opting for the $149.99 lifetime tier.",
+      "replacement": "PocketGuard Plus costs $74.99 per year, compared to $79.99 for EveryDollar premium, $99.00 for Tiller, $99.99 for Monarch Core, and $109.00 for YNAB and Copilot Money. Tiller at $99.00 a year fits people who want bank data in spreadsheets. YNAB at $109.00 a year or EveryDollar fits people using zero-based allocation. Copilot Money at $109.00 or Monarch Core at $99.99 fits people who want shared views. PocketGuard Plus costs $74.99 annually or $149.99 for a lifetime tier.",
+      "type": "F4",
+      "why": "Remove recommendation/ranking language, replacing with fits/plain price facts."
+     },
+     {
+      "id": "stillBetterFit.body",
+      "quote": "PocketGuard is also the superior economic choice if you intend to use the service for more than two years and purchase the $149.99 lifetime plan. Paying $149.99 one time eliminates recurring software charges permanently.",
+      "replacement": "PocketGuard also fits people planning to use the service for more than two years through its $149.99 lifetime plan. PocketGuard's $149.99 lifetime plan costs $0.01 more than two years of Plus at $149.98, so it pays back past two years.",
+      "type": "F4",
+      "why": "Remove recommendation and permanent elimination claims."
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "Walk away if you pay the annual plan, since",
+      "replacement": "Walk away if you already pay for PocketGuard Plus annually, since",
+      "type": "F5",
+      "why": "Correct counterexample phrasing per audit instructions."
+     }
+    ],
+    "not_fixable_in_place": [
+     {
+      "id": "rows[6].pricing",
+      "quote": "Quote-based; no public price",
+      "finding": "F1",
+      "why": "Quicken Simplifi pricing is not quote-based.",
+      "replacement": "$3.99 a month on a first-year offer, shown against $6.99 a month billed annually; offer for new memberships ordered by December 21, 2026, renews at the then-current rate",
+      "reason": "replacement adds ['6.99'] not in SOURCE"
+     },
+     {
+      "id": "alternatives[5].body",
+      "quote": "Quicken Simplifi is a budgeting alternative with quote-based pricing and first-year promotions. Quicken Simplifi shows $3.99 a month on a first-year offer for new memberships ordered by December 21, 2026. Quicken Simplifi uses quote-based or custom pricing without a standard public self-serve rate. PocketGuard maintains fixed public annual pricing of $74.99 without mandatory post-introductory price step-ups, alongside an explicit $149.99 lifetime purchase option. More context is available on our [Quicken Simplifi alternatives](/alternatives/simplifi/) page.",
+      "finding": "F1",
+      "why": "Quicken Simplifi is not quote-based; rewrite 150+ words using source facts.",
+      "replacement": null,
+      "reason": "not fixable in place"
+     }
+    ],
+    "claim_check": {
+     "passes": 1,
+     "found": [
+      3
+     ],
+     "applied": [],
+     "unapplied": [],
+     "remaining": [
+      {
+       "id": "alternatives[2].body",
+       "quote": "You can inspect broader feature comparisons on [Monarch Money alternatives](/alternatives/monarch-money/).",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "alternatives[4].body",
+       "quote": "Copilot Money is a personal finance and expense tracking application available on iPhone, iPad, Mac, and Web.",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      },
+      {
+       "id": "alternatives[4].body",
+       "quote": "See our guide to [Copilot Money alternatives](/alternatives/copilot-money/).",
+       "type": "unsupported",
+       "reason": "re-check doubt on a fixed unit (not applied; auditor decides)"
+      }
+     ]
+    },
+    "words": 2099,
+    "flags": [
+     "claim check: 3 claim(s) still unsupported after 1 pass(es) \u2014 auditor must cut or source: 'You can inspect broader feature comparisons on [Monarch Money alternatives](/alt'; 'Copilot Money is a personal finance and expense tracking application available o'; 'See our guide to [Copilot Money alternatives](/alternatives/copilot-money/).'"
+    ]
+   }
+  ]
+ },
+ "seconds": 133.9,
+ "response_id": "ydYaa4i5D_rnjMcP4ZG8kAY",
+ "generated_at": "2026-12-10T16:46:04+0000"
+}

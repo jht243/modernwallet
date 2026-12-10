@@ -1,0 +1,55 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "so Public's figure is $164.99 below Moomoo's and $692.40 below Fidelity's.",
+   "problem": "Wrong number. $680.04 - $515.04 = $165.00, and the Moomoo section of the same page says $165.00. The page contradicts itself.",
+   "fix": "Change $164.99 to $165.00 in 'When Public.com Is Still the Better Fit'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Moomoo | 6.8% margin rate; $0 stock and ETF commissions; 3.6% cash sweep APY",
+   "problem": "Moomoo's own page footnote says the 3.6% cash sweep APY applies to new user accounts; existing users must meet deposit, transfer or referral requirements, 'otherwise, the rate is 0.03%'. The 3.6% (and the 8.1% promo, for users who never made a deposit or transfer) is shown unqualified in the table row, the Moomoo section and the last FAQ, then set against Public's variable High-Yield Cash rate.",
+   "fix": "Add the condition to the row, section and FAQ: '3.6% APY on cash sweep for new accounts (existing users must meet deposit, transfer or referral requirements, otherwise 0.03%), as of September 18, 2026'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Fidelity | 12.075% margin rate on balances $0-$24,999; $0 stock trades; options fees apply",
+   "problem": "'Options fees apply' is a deferral inside a data cell. Fidelity's page says 'Online options trades: $0, Option contract fees apply' and does not print the per-contract amount in the page text checked. The FAQ also says Fidelity provides '$0 commissions for online US stock, ETF and option trades' with no mention of the contract fee, which is the Schwab ($0.65) comparison the page makes elsewhere. Fidelity's 12.075% ($0-$24,999), 11.575% ($25,000-$49,999) and September 18, 2026 10.825% base rate all verify.",
+   "fix": "Replace with the fact: '$0 online options commission plus a per-contract fee (amount not shown in the page text checked)', or state the dollar amount if confirmed on a Fidelity fee page added to public-com-sources.json. In the FAQ add 'option contract fees apply' to the Fidelity clause.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Public.com charges $21.46 per month ... totaling $257.52 annually ... $515.04 per year ... Fidelity ... $1,207.44 annually ... $692.40",
+   "problem": "Annual figures are 12 times the rounded monthly cost, not balance times rate: 5.15% of $5,000 is $257.50, of $10,000 is $515.00, of $20,000 is $1,030.00; Moomoo 6.8% is $340.00 and $680.00; Fidelity 12.075% is $603.75, $1,207.50 and $2,415.00. Gaps change accordingly ($82.50, $346.25, $165.00, $692.50, $1,385.00). Same cent-level issue the 2026-12-09 audit raised.",
+   "fix": "Recompute annual values as balance x rate, update the dependent gaps, and keep monthly values with 'about' where needed ($100.63 for Fidelity at $10,000).",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "Public publishes a tiered margin schedule: 5.15% up to $50,000, 5.00% from $50,001 to $100,000, 4.75% from $100,001 to $1 million, and 4.20% above $50 million.",
+   "problem": "Verified, but on public.com/margin, not the homepage that public-com-sources.json lists (the homepage shows only the 5.15% base and 4.20% lowest rate). The schedule also skips the $1M-$10M 4.50% and $10M-$50M 4.45% tiers, so 'every balance tier' (IBKR section) is stated while three tiers are omitted.",
+   "fix": "Add https://public.com/margin to public-com-sources.json and write 'tiers step down to 4.20% at $50 million and above'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F6",
+   "quote": "High-Yield Cash Account shown at 3.30% and 4.00% APY on the same page, variable",
+   "problem": "Verified and honestly disclosed: public.com shows 3.30% in the menu and 4.00% APY* in the banner. Not a defect. Minor: the FAQ title calls it a 'cash sweep yield', which is Moomoo's product term, and the meta description writes 'public.com' in lowercase.",
+   "fix": "Retitle the FAQ 'What is the cash yield on Public.com?' and capitalize 'Public.com' in the meta description.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "Whether Gold's other features justify that fee depends on how a reader trades",
+   "problem": "Information only: Robinhood Gold $5/month, 'start with as little as $1', Schwab $0.65/contract, Webull $0.50 index-option fee, Firstrade $0 contract fees, IBKR Lite $0 and 4.38%/3.38% all verify. Margin rates for Schwab, Webull, Firstrade and Robinhood are correctly stated as not shown. No testing or recommendation language found.",
+   "fix": "No change.",
+   "hard_blocker": false
+  }
+ ]
+}

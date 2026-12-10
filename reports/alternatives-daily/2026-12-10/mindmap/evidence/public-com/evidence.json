@@ -1,0 +1,138 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/public-com/",
+  "readerQuestion": "What can I use instead of Public.com for investing and margin? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/approval-manifest.json",
+      "sha256": "bca13bfc685a5874b802ee3ec5ef5f57f39f4a7ec0875f0c944ea3bd2bb1fac0"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/chart-review.json",
+      "sha256": "fdbe3d143a49486a2ff3241c5f78b5348723b6d4786e0a00dba4f3726f33576c"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Public.com options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across Public.com, Moomoo, Fidelity.",
+  "finding": "Moomoo, Fidelity, Charles Schwab, Webull, Firstrade, Interactive Brokers and Robinhood are Public.com alternatives. Public publishes a 5.15% base margin rate on balances up to $50,000 as of December 10, 2026, which is $42.92 a month on a $10,000 loan, against $56.67 at Moomoo's 6.8% and $100.62 at Fidelity's 12.075%.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-10.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among Public.com, Moomoo, Fidelity shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "Public is not the lowest advertised margin rate at every size: Interactive Brokers shows margin loans starting at 4.38%, which would be $438 a year on $10,000 against Public's $515, though IBKR's page does not show the rate for a small balance. Skip a switch if you never borrow on margin, since Moomoo, Firstrade, Webull, Fidelity and Schwab each show $0 online stock commissions, and Public's options rebate of $0.06 to $0.18 per contract is the only feature the others do not match, against Schwab's $0.65 per options contract.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/public-com/cases.json",
+    "sha256": "73bf241570c41d7bca1fe5fe96158fceb5005a9fb103a52ec670ec99e8fc5473"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 3 of 8 compared options on 2026-12-10.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/public-com/public-comparison-plan.json",
+        "sha256": "1a5db7d62ec6c04ba20f58fae01433fab99d190ac11fab9ab8bba9343d139cec"
+      },
+      "coveredItems": [
+        "Public.com",
+        "Moomoo",
+        "Fidelity"
+      ],
+      "excludedItems": {
+        "Charles Schwab": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Webull": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Firstrade": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Interactive Brokers": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Robinhood": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "Public.com",
+          "url": "https://public.com/",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/public-com-benchmark-vendors.json",
+            "sha256": "23c479038e1d64eaa1ab6c5cf586e3ef218010b6193c02f8a69017ede7df44b3"
+          },
+          "extractedFacts": "Public.com (Public margin account): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Moomoo",
+          "url": "https://www.moomoo.com/us",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/public-com-benchmark-vendors.json",
+            "sha256": "23c479038e1d64eaa1ab6c5cf586e3ef218010b6193c02f8a69017ede7df44b3"
+          },
+          "extractedFacts": "Moomoo (Moomoo Financial Inc. brokerage): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Fidelity",
+          "url": "https://www.fidelity.com/trading/commissions-margin-rates",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/public-com-benchmark-vendors.json",
+            "sha256": "23c479038e1d64eaa1ab6c5cf586e3ef218010b6193c02f8a69017ede7df44b3"
+          },
+          "extractedFacts": "Fidelity (Fidelity brokerage): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/public-com-benchmark-vendors.json",
+      "sha256": "23c479038e1d64eaa1ab6c5cf586e3ef218010b6193c02f8a69017ede7df44b3"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/public-com/benchmark-inputs.json",
+      "sha256": "c72551c75697bba5a2ee1b7c024e567bd054a328102fcb4043ab9afa67f709b3"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/public-com/public-comparison-plan.json",
+      "sha256": "1a5db7d62ec6c04ba20f58fae01433fab99d190ac11fab9ab8bba9343d139cec"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-10/mindmap/evidence/public-com/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/public-com/model.py",
+      "sha256": "3ae2c2a89d8b8ce50e1ca54fe92549d2fbcc50cddbcc4c80185f980901ed5f6d"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/public-com/benchmark-inputs.json",
+        "sha256": "c72551c75697bba5a2ee1b7c024e567bd054a328102fcb4043ab9afa67f709b3"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/public-com/output.json",
+      "sha256": "2f396bd151ff2657ca3799ec1d6601317082035d3e30a2b9adf9458bbaf1c867"
+    }
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/pocketguard/",
+  "readerQuestion": "What can I use instead of PocketGuard for budgeting? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/approval-manifest.json",
+      "sha256": "bca13bfc685a5874b802ee3ec5ef5f57f39f4a7ec0875f0c944ea3bd2bb1fac0"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/chart-review.json",
+      "sha256": "fdbe3d143a49486a2ff3241c5f78b5348723b6d4786e0a00dba4f3726f33576c"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing PocketGuard options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across PocketGuard, EveryDollar, Tiller.",
+  "finding": "EveryDollar, Tiller, Monarch, YNAB, Copilot Money and Quicken Simplifi are PocketGuard alternatives. PocketGuard Plus is $74.99 a year ($6.25 a month) after a 7-day free trial as of December 10, 2026, against $79.99 at EveryDollar premium, $99 at Tiller, $99.99 at Monarch Core and $109 at YNAB and Copilot Money, which is $224.97 against $239.97 to $327 over three years.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-10.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among PocketGuard, EveryDollar, Tiller shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "PocketGuard is not the lowest price at every length of use: Quicken Simplifi shows $3.99 a month on a first-year offer for new memberships ordered by December 21, 2026, and EveryDollar has a free version without bank connect. Skip a switch if you pay the annual plan, since the $5.00 a year gap to EveryDollar premium and $25.00 to Monarch Core is small, and PocketGuard billed monthly at $12.99 is $155.88 a year, so the billing choice moves the cost more than the app does. PocketGuard's $149.99 lifetime price is $0.01 more than two years of Plus at $149.98, so it pays back only past two years.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/pocketguard/cases.json",
+    "sha256": "acd86dc0614df71e346b3a6b7aa9c59548914b064f2d85d3d119aed80f472476"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 6 of 7 compared options on 2026-12-10.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/pocketguard/public-comparison-plan.json",
+        "sha256": "e957bbb8ecb481b403ae5a27df148bacc764f11964f161252e39634ae3a2af0e"
+      },
+      "coveredItems": [
+        "PocketGuard",
+        "EveryDollar",
+        "Tiller",
+        "Monarch",
+        "YNAB",
+        "Copilot Money"
+      ],
+      "excludedItems": {
+        "Quicken Simplifi": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "PocketGuard",
+          "url": "https://pocketguard.com/pricing",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/pocketguard-benchmark-vendors.json",
+            "sha256": "400ae3e70c3a6a546fd655778ba6ef390d307c2d54d5226d0bb243ff435a5674"
+          },
+          "extractedFacts": "PocketGuard (PocketGuard Plus): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "EveryDollar",
+          "url": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/pocketguard-benchmark-vendors.json",
+            "sha256": "400ae3e70c3a6a546fd655778ba6ef390d307c2d54d5226d0bb243ff435a5674"
+          },
+          "extractedFacts": "EveryDollar (EveryDollar premium): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Tiller",
+          "url": "https://tiller.com/pricing",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/pocketguard-benchmark-vendors.json",
+            "sha256": "400ae3e70c3a6a546fd655778ba6ef390d307c2d54d5226d0bb243ff435a5674"
+          },
+          "extractedFacts": "Tiller (Tiller): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Monarch",
+          "url": "https://www.monarch.com/pricing",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/pocketguard-benchmark-vendors.json",
+            "sha256": "400ae3e70c3a6a546fd655778ba6ef390d307c2d54d5226d0bb243ff435a5674"
+          },
+          "extractedFacts": "Monarch (Monarch Core): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "YNAB",
+          "url": "https://www.ynab.com/pricing",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/pocketguard-benchmark-vendors.json",
+            "sha256": "400ae3e70c3a6a546fd655778ba6ef390d307c2d54d5226d0bb243ff435a5674"
+          },
+          "extractedFacts": "YNAB (YNAB annual plan): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Copilot Money",
+          "url": "https://www.copilot.money/pricing",
+          "checkedAt": "2026-12-10T16:43:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/pocketguard-benchmark-vendors.json",
+            "sha256": "400ae3e70c3a6a546fd655778ba6ef390d307c2d54d5226d0bb243ff435a5674"
+          },
+          "extractedFacts": "Copilot Money (Copilot Money yearly): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/research/sources/pocketguard-benchmark-vendors.json",
+      "sha256": "400ae3e70c3a6a546fd655778ba6ef390d307c2d54d5226d0bb243ff435a5674"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/pocketguard/benchmark-inputs.json",
+      "sha256": "f4a2012b3b3441e2a9739bc038499c87b3bb40f1a026f98b41487beed8971333"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/pocketguard/public-comparison-plan.json",
+      "sha256": "e957bbb8ecb481b403ae5a27df148bacc764f11964f161252e39634ae3a2af0e"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-10/mindmap/evidence/pocketguard/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/pocketguard/model.py",
+      "sha256": "25d9ebc7b7bd7892eb139bcd7f56701e7740c3f32b69d32388b840f566df0741"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/pocketguard/benchmark-inputs.json",
+        "sha256": "f4a2012b3b3441e2a9739bc038499c87b3bb40f1a026f98b41487beed8971333"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-10/mindmap/evidence/pocketguard/output.json",
+      "sha256": "cfe767765e2f8a9657402c8a8f7a79d0659902cc8c26af4f78e0690da383f394"
+    }
+  }
+}

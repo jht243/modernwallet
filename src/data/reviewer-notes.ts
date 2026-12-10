@@ -640,6 +640,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 10, 2026",
     note: "For an account-only election, if a parent is available, don't have a grandparent sign Form 4547, because the signer attests under penalties of perjury that nobody higher on the IRS priority list could act. Let the parent claim the auto-enrolled account first, then send the grandparent's gift inside the shared $5,000 cap.",
   },
+  "/alternatives/pocketguard/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 10, 2026",
+    note: "The hidden cost in a budgeting app is the monthly habit of reviewing and fixing categories, which no price table captures, and a bank connection that breaks after month one can undo the savings. Skip a switch if you already pay PocketGuard's annual plan and your categories work, since the gaps to the other apps here are $5.00 to $34.01 a year.",
+  },
+  "/alternatives/public-com/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 10, 2026",
+    note: "Margin pricing looks simple in a table, but the rate you pay depends on your balance tier and can change without notice, and the promotional cash rates shown on these apps are limited-time. Skip a switch if you never borrow on margin, because the stock commission rows on this page are close to identical.",
+  },
+  "/alternatives/relay/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 10, 2026",
+    note: "The friction with business savings rates shows up after the first month: promotional or tier-dependent rates change, and moving payment rails and cards to a new bank takes real bookkeeping time. Skip a switch if you keep under $50,000 in savings, since the yearly interest gaps between these accounts at that size are tens of dollars.",
+  },
 
 };
 
