@@ -2688,7 +2688,7 @@ COUNTEREXAMPLE_RE = re.compile(
     r'when\s+[^\n.]{2,50}\s+is\s+(?:still\s+)?the\s+better\s+fit|'
     r'who\s+this\s+is\s+not\s+for|when\s+not\s+to\s+use|'
     r'counterexample|break-even|breaks\s+even|crossover|reverses|flips|'
-    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+(?:if|when|from\s+[^\n.?!]{1,80}?\s+(?:if|when))|when\s+to\s+walk\s+away|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
+    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+if|when\s+to\s+walk\s+away|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
     re.I,
 )
 
@@ -2820,8 +2820,8 @@ def _validate_round1_reported_analysis(root, plan, action_row, packet, manifest_
     )
 
 _SUBSTANTIVE_PROOF_CUE_RE = re.compile(
-    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|fee[- ]drag|transfer-cost|scenario|specification|hardware|fleet-readiness|procurement|site-readiness|workload|migration|infrastructure|cryptographic|operational|advisory|safety|token|tco|break-even|testing|modeling|analysis|calculation|comparison|evaluation|breakdown|matrix)|'
-    r'we\s+(?:modeled|calculated|tested)\b|we\s+ran\s+(?:three|3)\s+scenarios?\b|worked\s+cost\s+(?:example|model)|scenariotable|howwetested|\(tested\s+20\d\d\)|'
+    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|hardware|fleet-readiness|procurement|site-readiness|workload|migration|infrastructure|cryptographic|operational|advisory|safety|token|tco|break-even|testing|modeling|analysis|calculation|comparison|evaluation|breakdown|matrix)|'
+    r'we\s+(?:modeled|calculated|tested)\b|worked\s+cost\s+(?:example|model)|scenariotable|howwetested|\(tested\s+20\d\d\)|'
     r'live\s+(?:free-tier|sandbox|cli|api|workspace)\s+(?:test|probe|check)|'
     r'working\s+with\s+(?:over\s+\d+|a\s+|an\s+|several\s+|multiple\s+)|based\s+on\s+our\s+work\s+(?:with|optimizing|across)|'
     r'(?:across|comparing)\s+(?:three|3)\s+[a-z0-9\s-]{0,35}(?:scenarios?|workloads?|profiles?|tiers?|sizes?)|'
@@ -2940,24 +2940,15 @@ def _evaluate_top_half_3scenario_model(data, raw_txt):
         if m and m.start() < first_pos:
             first_pos = m.start()
     offset_pct = round((first_pos / max(len(raw_body), 1)) * 100.0, 1) if first_pos < len(raw_body) else 100.0
-    if re.search(r'(?m)^##\s+', raw_body):
-        all_segs = re.split(r'(?m)(?=^##\s+)', raw_body)
-    elif '</section>' in raw_body:
-        all_segs = re.split(r'(?<=</section>)', raw_body)
+    top_slice = raw_body[:max(int(len(raw_body) * 0.50), 900)]
+    if re.search(r'(?m)^##\s+', top_slice):
+        segs = re.split(r'(?m)(?=^##\s+)', top_slice)
     else:
-        all_segs = [raw_body[:max(int(len(raw_body) * 0.50), 900)]]
+        segs = re.split(r'</section>|\n\s*\n', top_slice)
     top_words = 0
-    top_chunks = []
-    cum_len = 0
-    for seg in all_segs:
-        seg_start_pct = (cum_len / max(len(raw_body), 1)) * 100.0
-        cum_len += len(seg)
-        if seg_start_pct > 50.0 and top_chunks:
-            continue
+    for seg in segs:
         if _SUBSTANTIVE_PROOF_CUE_RE.search(seg) or COUNTEREXAMPLE_RE.search(seg) or '<table' in seg.lower() or re.search(r'\|\s*:?-{2,}:?\s*\|', seg):
             top_words += len(re.findall(r'\b[A-Za-z0-9][A-Za-z0-9\'-]*\b', re.sub(r'<[^>]+>', ' ', seg)))
-            top_chunks.append(seg)
-    top_slice = '\n'.join(top_chunks) if top_chunks else raw_body[:max(int(len(raw_body) * 0.50), 900)]
     has_multi = bool(
         re.search(r'<table\b[\s\S]*?<tr[\s\S]*?<tr|\|\s*:?-{2,}:?\s*\|', top_slice, re.I)
         or re.search(r'\b(?:three|3)\s+[a-z0-9\s-]{0,35}(?:scenarios?|workloads?|profiles?|tiers?|sizes?)\b|\bscenario\s*[123a-c]\b', top_slice, re.I)

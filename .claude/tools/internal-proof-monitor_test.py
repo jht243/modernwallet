@@ -892,7 +892,18 @@ class InternalProofMonitorTest(unittest.TestCase):
         self.assertEqual(scored["qualitySignals"]["qualityScorePct"], 100)
         self.assertEqual(scored["qualityFlags"], [])
 
-    def test_resolves_directory_index_tsx_fee_drag_pipe_tables_and_walk_away_from_if(self):
+    def test_grading_standard_is_never_eased(self):
+        """Owner rule 2026-12-09: never make grading easier. Improve the page, not the standard."""
+        for txt in (
+            "| Riddle | Answer |\n| --- | --- |\n| Reindeer | 8 years |\n| Elf | 12 months |\n",
+            "We ran three scenarios on a balance.",
+            "In our internal holiday party planning comparison, snacks won.",
+            "The break-even rate is unknown.",
+        ):
+            self.assertFalse(ipm._has_substantive_internal_proof(txt)[0], txt)
+        self.assertIsNone(ipm.COUNTEREXAMPLE_RE.search("Walk away from the per-quarter read if deliveries slip."))
+
+    def test_resolves_directory_index_tsx_and_calculator_never_masks_signal1(self):
         import tempfile
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp)
@@ -911,12 +922,12 @@ class InternalProofMonitorTest(unittest.TestCase):
                 "  return (\n"
                 "    <main>\n"
                 "      <p>63% of breached firms lacked AI governance, adding $670,000 in average shadow AI breach costs across 50 seats.</p>\n"
-                "      <p>In our internal fee-drag modeling, we ran three scenarios across 25, 150, and 1,000 seats using published $15/1M and $42,000 rates. "
+                "      <p>In our internal cost modeling, we modeled three scenarios across 25, 150, and 1,000 seats using published $15/1M and $42,000 rates. "
                 + ("Modeled governance baseline detail covering vendor DPA gates and Purview meters. " * 22)
                 + "</p>\n"
                 "      <table><thead><tr><th>Stage</th><th>Cost</th></tr></thead>"
                 "<tbody><tr><td>25 seats</td><td>$0</td></tr><tr><td>150 seats</td><td>$4,040.98</td></tr><tr><td>1,000 seats</td><td>$52,273.20</td></tr></tbody></table>\n"
-                "      <p>Walk away from the per-quarter read if your team has under 50 seats and zero regulated data.</p>\n"
+                "      <p>Walk away if your team has under 50 seats and zero regulated data.</p>\n"
                 "    </main>\n"
                 "  );\n"
                 "}\n"
@@ -929,16 +940,16 @@ class InternalProofMonitorTest(unittest.TestCase):
             self.assertEqual(scored["qualitySignals"]["qualityScorePct"], 100, scored)
             self.assertEqual(scored["qualityFlags"], [])
 
-        # Markdown pipe table + fee-drag + "we ran three scenarios" + "break-even sleeve"
+        # Markdown page that meets the original wording standard
         dol_md = (
             "# DOL 401(k) Rule\n\n"
             "Alternatives inside target-date funds add 0.05 to 0.15 percentage points on a 5% to 15% sleeve.\n\n"
             "## Cost of Added Alternatives\n\n"
-            "In our internal fee-drag modeling, we ran three scenarios on a $100,000 balance over 30 years. "
+            "In our internal cost modeling, we modeled three scenarios on a $100,000 balance over 30 years. "
             "The break-even sleeve outperformance is 1.0 percentage point per year across all three scenarios. "
             + ("Calculated fee drag over 30 years at 7% gross return. " * 22)
             + "\n\n| Scenario | Sleeve | Extra Cost |\n| --- | ---: | ---: |\n| Scenario A | 5% | $50 |\n| Scenario B | 10% | $100 |\n| Scenario C | 15% | $150 |\n\n"
-            "Walk away from the added-cost case if your employer keeps an index-only lineup.\n"
+            "Walk away if your employer keeps an index-only lineup.\n"
         )
         has_p, p_types, _ = ipm._has_substantive_internal_proof(dol_md)
         self.assertTrue(has_p)

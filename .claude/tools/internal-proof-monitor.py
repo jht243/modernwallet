@@ -339,13 +339,12 @@ GENERIC_TAGLINE_RE = re.compile(
 # Substantive proof signals (evaluated AFTER stripping generic boilerplate taglines)
 SUBSTANTIVE_MATH_RE = re.compile(
     r'worked\s+cost\s+(?:example|model)|'
-    r'in\s+our\s+internal\s+(?:[a-z0-9-]+\s+){0,4}(?:modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)|'
-    r'in\s+our\s+(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|fee[- ]drag|transfer-cost|scenario|specification|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|margin|vram|bandwidth|two-year|24-month|3-year|annual|orbital(?:\s+cadence)?(?:\s+and\s+power)?|cadence|power|hardware(?:\s+and\s+memory)?|memory|room-sizing|governance|provenance|storage|battery)\s+(?:modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)|'
+    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|margin|vram|bandwidth|two-year|24-month|3-year|annual|orbital(?:\s+cadence)?(?:\s+and\s+power)?|cadence|power|hardware(?:\s+and\s+memory)?|memory|room-sizing|governance|provenance|storage|battery)\s+(?:modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)|'
     r'in\s+our\s+(?:internal\s+modeling|internal\s+calculation|internal\s+price\s+calculation|calculated\s+comparison|simple\s+arithmetic\s+from\s+the\s+published\s+figures|scenario\s+modeling|specification\s+modeling)|'
-    r'(?:across|comparing)\s+(?:three|3)\s+(?:[a-z0-9-]+\s+){0,3}(?:workloads?|scenarios?|profiles?|sizes?|tiers?)|'
+    r'(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|production\s+|representative\s+|verified\s+|publishing\s+|hardware\s+|recording\s+|buyer\s+|travel\s+|carry-on\s+|procurement\s+|site-readiness\s+|deployment\s+|observing\s+|hoa\s+|community\s+|transfer\s+|launch\s+|payload\s+|supplement\s+)?(?:workloads?|scenarios?|profiles?|provenance\s+scenarios?|sizes?|tiers?)|'
     r'(?:buyer|procurement|operator|hoa|board)\s+(?:verification|readiness|decision)\s+(?:checklist|matrix)|'
-    r'we\s+(?:modeled|calculated)\b|we\s+ran\s+(?:three|3)\s+scenarios?\b|calculated\s+(?:directly\s+)?from\s+(?:amd|apple|nvidia|order\s+da|[a-z0-9_-]+\'s)\s+|'
-    r'break-even\s+(?:is\s+where|threshold|point|month|apr|rule|step|transfers|hours|balance|counterexample|member|members|unit|units|door|doors|mass|kg|sleeve|rate|return|outperformance)|breaks\s+even\s+at|'
+    r'we\s+modeled\b|we\s+calculated\b|calculated\s+(?:directly\s+)?from\s+(?:amd|apple|nvidia|order\s+da|[a-z0-9_-]+\'s)\s+|'
+    r'break-even\s+(?:is\s+where|threshold|point|month|apr|rule|step|transfers|hours|balance|counterexample|member|members|unit|units|door|doors|mass|kg)|breaks\s+even\s+at|'
     r'10-page\s+pdfs?|30-minute\s+meetings?|8-hour\s+workdays?|22\s+workdays|260\s+workdays|'
     r'scenariotable',
     re.I,
@@ -383,9 +382,9 @@ INTERNAL_SIGNAL_RE = re.compile(
 COUNTEREXAMPLE_RE = re.compile(
     r'what\s+would\s+change\s+our\s+(?:answer|guidance|recommendation|verdict)|'
     r'when\s+[^\n.]{2,50}\s+is\s+(?:still\s+)?the\s+better\s+fit|'
-    r'who\s+this\s+is\s+not\s+for|when\s+not\s+to\s+use|'
+    r'who\s+this\s+is\s+not\s+for|'
     r'counterexample|break-even|breaks\s+even|crossover|reverses|flips|'
-    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+(?:if|when|from\s+[^\n.?!]{1,80}?\s+(?:if|when))|when\s+to\s+walk\s+away|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
+    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+if|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
     re.I,
 )
 
@@ -442,9 +441,8 @@ def _has_substantive_internal_proof(text: str) -> tuple[bool, list[str], bool]:
         (
             re.search(r'["\']?(?:scenarioTable|table)["\']?\s*:\s*\{', cleaned)
             or re.search(r'<table\b[\s\S]*?<tr[\s\S]*?<tr', cleaned, re.I)
-            or re.search(r'\|\s*:?-{2,}:?\s*\|(?:[^\n\\]|\\n)*?(?:\n|\\n)\s*\|[^|\n]+\|[^\n\\]*(?:\n|\\n)\s*\|[^|\n]+\|', cleaned)
         )
-        and re.search(r'(?:\$\s*\d|\b\d+(?:\.\d+)?\s*(?:%|pp\b|basis\s+points?|credits?|months?|years?|days?|hours?|minutes?|recordings?|languages?|gb\b|tb\b|tops\b))', cleaned, re.I)
+        and re.search(r'(?:\$\s*\d|\b\d+(?:\.\d+)?\s*(?:%|credits?|months?|years?|days?|hours?|minutes?|recordings?|languages?|gb\b|tb\b|tops\b))', cleaned, re.I)
     ):
         proof_types.append('internal_cost_or_spec_modeling')
     for sm in SURVEY_N_RE.finditer(cleaned):
@@ -1340,7 +1338,7 @@ def _estimate_analysis_words_and_offset(text: str) -> tuple[int, int, float, boo
 
     # Locate first substantive proof offset percentage in `cleaned`
     first_pos = len(cleaned)
-    table_rx = re.compile(r'["\']?(?:scenarioTable|table)["\']?\s*:\s*\{|<table\b|\|\s*:?-{2,}:?\s*\|', re.I)
+    table_rx = re.compile(r'["\']?(?:scenarioTable|table)["\']?\s*:\s*\{|<table\b', re.I)
     for rx in (SUBSTANTIVE_MATH_RE, SUBSTANTIVE_LIVE_OR_TEST_RE, SUBSTANTIVE_OPERATOR_RE, table_rx):
         m = rx.search(cleaned)
         if m and m.start() < first_pos:

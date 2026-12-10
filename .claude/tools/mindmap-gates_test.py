@@ -1975,7 +1975,7 @@ class Gates(unittest.TestCase):
                 '---\ntitle: "My Father Cigars Brand Guide"\nslug: "my-father"\n---\n\n'
                 'My Father Cigars blends full-bodied Nicaraguan vitolas aged at 65% RH across 6 core factory lines.\n\n'
                 '## Humidor Aging & Wrapper Selection Across Three Storage Scenarios\n\n'
-                'In our internal storage and specification modeling across three humidor scenarios, we compared wrapper oil retention, '
+                'In our internal specification modeling across three scenarios, we compared wrapper oil retention, '
                 'resting windows, and ring-gauge airflow using published factory blend specs and our '
                 '[Cigar Humidor Calculator](/calculators/cigar-humidor-calculator). '
                 'Scenario 1 covers 25-count desktop cedar travel storage at 65% RH for Corojo wrappers; '
@@ -1983,7 +1983,7 @@ class Gates(unittest.TestCase):
                 'Scenario 3 covers multi-box long-term aging above 180 days at 63% RH. '
                 'When to walk away (counterexample): Walk away if you prefer mild Connecticut-shade morning cigars or store sticks above 72% RH '
                 'without two-way humidity packs, where dense Oscuro ligero blends tunnel and lose draw balance. '
-                + ('Verified factory vitola specification and ring-gauge detail from primary catalog. ' * 16) + '\n\n'
+                + ('Verified factory vitola specification and ring-gauge detail from primary catalog. ' * 24) + '\n\n'
                 '| Scenario | Target RH & Rest | Best My Father Line |\n'
                 '| --- | --- | --- |\n'
                 '| Scenario 1: Desktop Ready | 65% RH / 14 days | Flor de las Antillas Toro |\n'
@@ -2105,7 +2105,7 @@ class Gates(unittest.TestCase):
         self.assertEqual((self.root / 'review.json').read_bytes(), orig_rev_bytes)
         self.assertTrue((self.root / 'review.guardrails.json').is_file())
 
-    def test_company_summary_hook_walk_away_from_if_and_check_internal_proof(self):
+    def test_company_summary_hook_and_check_internal_proof(self):
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp) / 'drones_and_defense'
             (repo / '.claude/tools').mkdir(parents=True)
@@ -2131,7 +2131,7 @@ class Gates(unittest.TestCase):
                 + ('Verified SEC Form 10-Q backlog conversion math and segment disclosures. ' * 24)
                 + '</p><table><thead><tr><th>Scenario</th><th>FY27</th></tr></thead>'
                 '<tbody><tr><td>Low</td><td>$2,175 million</td></tr><tr><td>Midpoint</td><td>$2,225 million</td></tr><tr><td>High</td><td>$2,275 million</td></tr></tbody></table>'
-                '<p>Walk away from the per-quarter read if second-half deliveries are back-weighted into Q4.</p>'
+                '<p>Walk away if second-half deliveries are back-weighted into Q4.</p>'
             )
             # 1. company.summary lacking numeric hook MUST fail Round 1 even when leadSections[0] has numbers
             (repo / 'src/data/companies.ts').write_text(

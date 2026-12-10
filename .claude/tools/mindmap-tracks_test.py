@@ -630,7 +630,7 @@ class MindmapTracksTests(unittest.TestCase):
                     f'Failed suffix {suf} with plural query {topic}s',
                 )
 
-    def test_calculator_never_masks_signal1_miss_and_fee_drag_pipe_table_detected(self):
+    def test_calculator_never_masks_signal1_miss(self):
         with tempfile.TemporaryDirectory() as tmp:
             mw = Path(tmp) / 'modernwallet'
             (mw / '.claude').mkdir(parents=True)
@@ -649,7 +649,7 @@ class MindmapTracksTests(unittest.TestCase):
             self.assertEqual(rec_calc_only['qualityTier'], 'empty')
             self.assertIn('missing-internal-proof', rec_calc_only['qualityFlags'])
 
-            # 2. Fee-drag modeling + "we ran three scenarios" + Markdown pipe table + "Walk away from ... if ..."
+            # 2. Draft that meets the original wording standard
             rec_dol = tracks.log_internal_proof_outcome(
                 mw,
                 route='/guides/401k-alternative-investments-dol-rule',
@@ -660,11 +660,11 @@ class MindmapTracksTests(unittest.TestCase):
                         'id': 's1',
                         'heading': 'Three Modeled Scenarios',
                         'content': [
-                            'In our internal fee-drag modeling, we ran three scenarios on a $100,000 lump sum over 30 years. '
+                            'In our internal cost modeling, we modeled three scenarios on a $100,000 lump sum over 30 years. '
                             'The break-even sleeve outperformance is 1.0 percentage point per year. '
                             + ('Modeled 30-year compounding drag at 7% gross return. ' * 20)
                             + '\n\n| Scenario | Private Sleeve | Extra Cost |\n| --- | ---: | ---: |\n| Scenario A | 5% | $50 |\n| Scenario B | 10% | $100 |\n| Scenario C | 15% | $150 |\n\n'
-                            'Walk away from the added-cost case if your employer keeps an index-only lineup.'
+                            'Walk away if your employer keeps an index-only lineup.'
                         ],
                     }],
                 },
