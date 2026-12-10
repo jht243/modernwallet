@@ -58,4 +58,54 @@ class ChartParserTests(unittest.TestCase):
         self.assertEqual(rows[0]['target'],'/example')
         self.assertEqual(rows[0]['id'],'A1')
 
+    def test_chart_gate_skips_ineligible_and_already_monetized_tools(self):
+        import json, os, subprocess, sys
+        from unittest.mock import patch
+        with tempfile.TemporaryDirectory() as td:
+            root=Path(td)
+            run=root/'reports/tool-usage-pass/2026-12-09'
+            (run/'personas').mkdir(parents=True)
+            (run/'PERSONA.ok').write_text('ok\n')
+            (run/'picked.json').write_text(json.dumps([
+                {'tool':'tps-calc','mindmapEligible':True},
+                {'tool':'wlr-tool','mindmapEligible':False},
+                {'tool':'fresh-tool','mindmapEligible':True},
+            ]))
+            for slug,note in [
+                ('tps-calc','Already shipped'),
+                ('wlr-tool','Deferred under 25-person floor'),
+                ('fresh-tool','Needs picks'),
+            ]:
+                (run/'personas'/f'{slug}.md').write_text(
+                    f'## Monetization\nVerdict: fit\n{note}\n1. Machine\n2. GPU\n3. Book\n'
+                )
+            (root/'.claude').mkdir()
+            (root/'.claude/tool-usage.site.json').write_text(json.dumps({'amazon_tag':'test-20'}))
+            (root/'src').mkdir()
+            (root/'src/Tps.tsx').write_text('<div data-tool-picks="tps-calc"></div>\n')
+            (root/'scripts/mindmap').mkdir(parents=True)
+            (root/'scripts/mindmap/coverage_lookup.py').write_text('print("coverage_lookup: 0 candidate")\n')
+            (root/'reports/mindmap-pass').mkdir(parents=True)
+            chart=(root/'reports/mindmap-pass/2026-12-09-tool-usage.md')
+            def write_chart(has_fresh_monetize):
+                extra='| p | s | update existing body text | fresh-tool | tool monetize | interactive tool | interactive tool | w | s | q | a | s |\n' if has_fresh_monetize else ''
+                chart.write_text(
+                    '| problem | solution | bucket | target | format | best_medium | resolved_deliverable | serp_verdict | serp_evidence | reader_question | answer | answer_placement |\n'
+                    '|---|---|---|---|---|---|---|---|---|---|---|---|\n'
+                    '| tps-calc | s | update existing body text | tps-calc | tool fix | interactive tool | interactive tool | w | s | q | a | s |\n'
+                    +extra+'\nWalked, no friction: fresh-tool\nExclusions: wlr-tool deferred under 25 people.\n'
+                )
+            write_chart(False)
+            prev=os.getcwd()
+            try:
+                os.chdir(root)
+                with patch.object(gate,'MARKER',root/'marker.json'):
+                    gate.MARKER.write_text(json.dumps({'date':'2026-12-09','base_url':'https://example.com','run_dir':str(run)}))
+                    with self.assertRaises(SystemExit):
+                        gate.cmd_chart(None)
+                    write_chart(True)
+                    gate.cmd_chart(None)
+            finally:
+                os.chdir(prev)
+
 if __name__=='__main__':unittest.main()

@@ -339,12 +339,13 @@ GENERIC_TAGLINE_RE = re.compile(
 # Substantive proof signals (evaluated AFTER stripping generic boilerplate taglines)
 SUBSTANTIVE_MATH_RE = re.compile(
     r'worked\s+cost\s+(?:example|model)|'
-    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|margin|vram|bandwidth|two-year|24-month|3-year|annual|orbital(?:\s+cadence)?(?:\s+and\s+power)?|cadence|power|hardware(?:\s+and\s+memory)?|memory|room-sizing|governance|provenance|storage|battery)\s+(?:modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)|'
+    r'in\s+our\s+internal\s+(?:[a-z0-9-]+\s+){0,4}(?:modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)|'
+    r'in\s+our\s+(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|fee[- ]drag|transfer-cost|scenario|specification|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|margin|vram|bandwidth|two-year|24-month|3-year|annual|orbital(?:\s+cadence)?(?:\s+and\s+power)?|cadence|power|hardware(?:\s+and\s+memory)?|memory|room-sizing|governance|provenance|storage|battery)\s+(?:modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)|'
     r'in\s+our\s+(?:internal\s+modeling|internal\s+calculation|internal\s+price\s+calculation|calculated\s+comparison|simple\s+arithmetic\s+from\s+the\s+published\s+figures|scenario\s+modeling|specification\s+modeling)|'
-    r'(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|production\s+|representative\s+|verified\s+|publishing\s+|hardware\s+|recording\s+|buyer\s+|travel\s+|carry-on\s+|procurement\s+|site-readiness\s+|deployment\s+|observing\s+|hoa\s+|community\s+|transfer\s+|launch\s+|payload\s+|supplement\s+)?(?:workloads?|scenarios?|profiles?|provenance\s+scenarios?|sizes?|tiers?)|'
+    r'(?:across|comparing)\s+(?:three|3)\s+(?:[a-z0-9-]+\s+){0,3}(?:workloads?|scenarios?|profiles?|sizes?|tiers?)|'
     r'(?:buyer|procurement|operator|hoa|board)\s+(?:verification|readiness|decision)\s+(?:checklist|matrix)|'
-    r'we\s+modeled\b|we\s+calculated\b|calculated\s+(?:directly\s+)?from\s+(?:amd|apple|nvidia|order\s+da|[a-z0-9_-]+\'s)\s+|'
-    r'break-even\s+(?:is\s+where|threshold|point|month|apr|rule|step|transfers|hours|balance|counterexample|member|members|unit|units|door|doors|mass|kg)|breaks\s+even\s+at|'
+    r'we\s+(?:modeled|calculated)\b|we\s+ran\s+(?:three|3)\s+scenarios?\b|calculated\s+(?:directly\s+)?from\s+(?:amd|apple|nvidia|order\s+da|[a-z0-9_-]+\'s)\s+|'
+    r'break-even\s+(?:is\s+where|threshold|point|month|apr|rule|step|transfers|hours|balance|counterexample|member|members|unit|units|door|doors|mass|kg|sleeve|rate|return|outperformance)|breaks\s+even\s+at|'
     r'10-page\s+pdfs?|30-minute\s+meetings?|8-hour\s+workdays?|22\s+workdays|260\s+workdays|'
     r'scenariotable',
     re.I,
@@ -382,9 +383,9 @@ INTERNAL_SIGNAL_RE = re.compile(
 COUNTEREXAMPLE_RE = re.compile(
     r'what\s+would\s+change\s+our\s+(?:answer|guidance|recommendation|verdict)|'
     r'when\s+[^\n.]{2,50}\s+is\s+(?:still\s+)?the\s+better\s+fit|'
-    r'who\s+this\s+is\s+not\s+for|'
+    r'who\s+this\s+is\s+not\s+for|when\s+not\s+to\s+use|'
     r'counterexample|break-even|breaks\s+even|crossover|reverses|flips|'
-    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+if|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
+    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+(?:if|when|from\s+[^\n.?!]{1,80}?\s+(?:if|when))|when\s+to\s+walk\s+away|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
     re.I,
 )
 
@@ -441,8 +442,9 @@ def _has_substantive_internal_proof(text: str) -> tuple[bool, list[str], bool]:
         (
             re.search(r'["\']?(?:scenarioTable|table)["\']?\s*:\s*\{', cleaned)
             or re.search(r'<table\b[\s\S]*?<tr[\s\S]*?<tr', cleaned, re.I)
+            or re.search(r'\|\s*:?-{2,}:?\s*\|(?:[^\n\\]|\\n)*?(?:\n|\\n)\s*\|[^|\n]+\|[^\n\\]*(?:\n|\\n)\s*\|[^|\n]+\|', cleaned)
         )
-        and re.search(r'(?:\$\s*\d|\b\d+(?:\.\d+)?\s*(?:%|credits?|months?|years?|days?|hours?|minutes?|recordings?|languages?|gb\b|tb\b|tops\b))', cleaned, re.I)
+        and re.search(r'(?:\$\s*\d|\b\d+(?:\.\d+)?\s*(?:%|pp\b|basis\s+points?|credits?|months?|years?|days?|hours?|minutes?|recordings?|languages?|gb\b|tb\b|tops\b))', cleaned, re.I)
     ):
         proof_types.append('internal_cost_or_spec_modeling')
     for sm in SURVEY_N_RE.finditer(cleaned):
@@ -860,9 +862,22 @@ def _extract_reviewer_notes_map(raw: str) -> dict[str, str]:
 _parse_reviewer_notes_map = _extract_reviewer_notes_map
 
 
-def _get_repo_reviewer_notes(full_repo: str, ref: str = 'main') -> tuple[bool, dict[str, str]]:
+def _get_repo_reviewer_notes(full_repo: str, ref: str = 'main', repo_root: Path | None = None) -> tuple[bool, dict[str, str]]:
     """Return `(has_wired_template_store, route_to_note_map)`."""
     store_rel = REVIEWER_NOTE_STORES.get(full_repo)
+    if repo_root is not None:
+        root_p = Path(repo_root)
+        cands = list(dict.fromkeys(([store_rel] if store_rel else []) + ['src/data/reviewer-notes.ts', 'src/utils/reviewerNotes.ts', 'lib/reviewer-notes.ts', 'src/reviewer_notes.py']))
+        for rel in cands:
+            if rel and (root_p / rel).is_file():
+                try:
+                    raw = (root_p / rel).read_text(encoding='utf-8', errors='ignore')
+                except OSError:
+                    raw = ''
+                return True, _extract_reviewer_notes_map(raw)
+        if not store_rel:
+            return False, {}
+        return True, {}
     if not store_rel:
         return False, {}
     if full_repo not in _REPO_RN_CACHE:
@@ -1036,6 +1051,7 @@ def _resolve_page_text(
     ref: str = 'main',
     source_file: str = '',
     allow_draft_fallback: bool = True,
+    repo_root: Path | None = None,
 ) -> str:
     """Resolve the full content of a published route from local checkout or GitHub for 5-signal scoring."""
     clean_rt = '/' + (route or '').strip('/')
@@ -1045,12 +1061,18 @@ def _resolve_page_text(
         return fallback_text
 
     if source_file and source_file.endswith(('.ts', '.tsx')):
-        src_raw = _get_cached_repo_file(full_repo, source_file, ref)
+        if repo_root is not None and (Path(repo_root) / source_file).is_file():
+            try:
+                src_raw = (Path(repo_root) / source_file).read_text(encoding='utf-8', errors='ignore')
+            except OSError:
+                src_raw = ''
+        else:
+            src_raw = _get_cached_repo_file(full_repo, source_file, ref)
         src_blk = _extract_ts_slug_block(src_raw, slug)
         if src_blk:
             return src_blk
 
-    local_dir = _local_scratch_root(full_repo)
+    local_dir = Path(repo_root) if repo_root is not None else _local_scratch_root(full_repo)
     if local_dir is not None:
         # 1. Check live published content files first (so post-draft enrichments take precedence)
         for pattern in (
@@ -1100,20 +1122,35 @@ def _resolve_page_text(
                 if not p.is_file() or any(x in p.name for x in ('reviewer-notes', 'reviewerNotes', 'pricing.ts', 'site.ts', 'registry.ts')):
                     continue
                 rel = str(p.relative_to(local_dir))
-                raw = _get_cached_repo_file(full_repo, rel, ref)
+                if repo_root is not None:
+                    try:
+                        raw = p.read_text(encoding='utf-8', errors='ignore')
+                    except OSError:
+                        raw = ''
+                else:
+                    raw = _get_cached_repo_file(full_repo, rel, ref)
                 blk = _extract_ts_slug_block(raw, slug)
                 if blk:
                     return blk
 
-        # 3b. Check custom Next.js / Astro page files (including nested routes like `src/pages/tools/<slug>.tsx`)
+        # 3b. Check custom Next.js / Astro page files (including directory index routes & App Router pages)
         page_cands = list(dict.fromkeys((
             f'src/pages/{rel_rt}.tsx',
+            f'src/pages/{rel_rt}/index.tsx',
             f'src/pages/{rel_rt}.astro',
+            f'src/pages/{rel_rt}/index.astro',
             f'pages/{rel_rt}.tsx',
+            f'pages/{rel_rt}/index.tsx',
             f'pages/{rel_rt}.astro',
+            f'pages/{rel_rt}/index.astro',
+            f'app/{rel_rt}/page.tsx',
+            f'src/app/{rel_rt}/page.tsx',
             f'src/pages/{slug}.tsx',
+            f'src/pages/{slug}/index.tsx',
             f'src/pages/{slug}.astro',
+            f'src/pages/{slug}/index.astro',
             f'pages/{slug}.tsx',
+            f'pages/{slug}/index.tsx',
         )))
         for page_cand in page_cands:
             if (local_dir / page_cand).is_file():
@@ -1181,7 +1218,11 @@ def _resolve_page_text(
         f'data/alternatives/{slug}.json',
         f'data/toolPages/{slug}.json',
         f'src/pages/{rel_rt}.tsx',
+        f'src/pages/{rel_rt}/index.tsx',
+        f'src/pages/{rel_rt}.astro',
+        f'src/pages/{rel_rt}/index.astro',
         f'pages/{rel_rt}.tsx',
+        f'pages/{rel_rt}/index.tsx',
     ])
     for cp in dict.fromkeys(cand_paths):
         txt = _get_cached_repo_file(full_repo, cp, ref)
@@ -1299,7 +1340,7 @@ def _estimate_analysis_words_and_offset(text: str) -> tuple[int, int, float, boo
 
     # Locate first substantive proof offset percentage in `cleaned`
     first_pos = len(cleaned)
-    table_rx = re.compile(r'["\']?(?:scenarioTable|table)["\']?\s*:\s*\{|<table\b', re.I)
+    table_rx = re.compile(r'["\']?(?:scenarioTable|table)["\']?\s*:\s*\{|<table\b|\|\s*:?-{2,}:?\s*\|', re.I)
     for rx in (SUBSTANTIVE_MATH_RE, SUBSTANTIVE_LIVE_OR_TEST_RE, SUBSTANTIVE_OPERATOR_RE, table_rx):
         m = rx.search(cleaned)
         if m and m.start() < first_pos:
@@ -1372,7 +1413,7 @@ def _check_matching_calculator(full_repo: str, route: str, text: str) -> tuple[b
     return (called_out_any, matched_tools, False)
 
 
-def evaluate_page_quality(ev: dict, full_repo: str, page_text: str = '', ref: str = 'main') -> dict:
+def evaluate_page_quality(ev: dict, full_repo: str, page_text: str = '', ref: str = 'main', repo_root: Path | None = None) -> dict:
     """Evaluate all 5 Quality Signals on a single page event and populate `qualityTier` + `qualityFlags`."""
     route = str(ev.get('route') or '')
     clean_rt = '/' + route.strip('/')
@@ -1381,12 +1422,13 @@ def evaluate_page_quality(ev: dict, full_repo: str, page_text: str = '', ref: st
     ev['site'] = CANONICAL_SITE_INFO.get(full_repo, (ev.get('site') or full_repo.split('/')[-1], base_url))[0]
     ev['url'] = f'{base_url}{clean_rt}'
 
-    text = page_text or _resolve_page_text(full_repo, clean_rt, routine=routine, ref=ref)
+    text = page_text or _resolve_page_text(full_repo, clean_rt, routine=routine, ref=ref, repo_root=repo_root)
 
     # Check Signal 1 first (Substantive Proof vs Generic Tagline Loophole)
+    fallback_types = [t for t in (ev.get('proofTypesUsed') or []) if t != 'interactive_tool_or_calculator']
     has_substantive_proof, substantive_types, had_tagline = _has_substantive_internal_proof(text) if text else (
-        bool(ev.get('usedInternalProof')),
-        list(ev.get('proofTypesUsed') or []),
+        bool(ev.get('usedInternalProof') and (fallback_types or not ev.get('proofTypesUsed'))),
+        fallback_types,
         False,
     )
 
@@ -1455,7 +1497,7 @@ def evaluate_page_quality(ev: dict, full_repo: str, page_text: str = '', ref: st
         wired_note = None
         has_wired_store = True
     else:
-        has_wired_store, rn_map = _get_repo_reviewer_notes(full_repo, ref=ref)
+        has_wired_store, rn_map = _get_repo_reviewer_notes(full_repo, ref=ref, repo_root=repo_root)
         wired_note = rn_map.get(clean_rt)
         if wired_note is None and '/' in clean_rt.lstrip('/'):
             leaf_rt = '/' + clean_rt.strip('/').split('/')[-1]

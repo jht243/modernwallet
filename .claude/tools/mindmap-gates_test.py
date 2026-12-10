@@ -2105,6 +2105,82 @@ class Gates(unittest.TestCase):
         self.assertEqual((self.root / 'review.json').read_bytes(), orig_rev_bytes)
         self.assertTrue((self.root / 'review.guardrails.json').is_file())
 
+    def test_company_summary_hook_walk_away_from_if_and_check_internal_proof(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp) / 'drones_and_defense'
+            (repo / '.claude/tools').mkdir(parents=True)
+            (repo / 'src/data').mkdir(parents=True)
+            (repo / 'reports/run/prompts').mkdir(parents=True)
+            (repo / 'reports/run/drafts').mkdir(parents=True)
+            shutil.copy2(
+                Path(__file__).with_name('internal-proof-monitor.py'),
+                repo / '.claude/tools/internal-proof-monitor.py',
+            )
+            (repo / 'src/data/reviewer-notes.ts').write_text(
+                'export const REVIEWER_NOTES: Record<string, any> = {\n'
+                '  "/companies/aerovironment-avav/": {\n'
+                '    label: "Publisher\'s Take",\n'
+                '    note: "Single-quarter backlog conversion depends on production timing rather than headline IDIQ ceilings. Walk away from any per-quarter extrapolations if Switchblade deliveries shift into the second half."\n'
+                '  }\n'
+                '};\n'
+            )
+            lead_body = (
+                '<p>In our internal calculation across three guidance scenarios (Scenario 1 Low $2,175 million, '
+                'Scenario 2 Midpoint $2,225 million, Scenario 3 High $2,275 million), 53% of $1,969.6 million funded '
+                'backlog covers 87.4% of midpoint second-half revenue. '
+                + ('Verified SEC Form 10-Q backlog conversion math and segment disclosures. ' * 24)
+                + '</p><table><thead><tr><th>Scenario</th><th>FY27</th></tr></thead>'
+                '<tbody><tr><td>Low</td><td>$2,175 million</td></tr><tr><td>Midpoint</td><td>$2,225 million</td></tr><tr><td>High</td><td>$2,275 million</td></tr></tbody></table>'
+                '<p>Walk away from the per-quarter read if second-half deliveries are back-weighted into Q4.</p>'
+            )
+            # 1. company.summary lacking numeric hook MUST fail Round 1 even when leadSections[0] has numbers
+            (repo / 'src/data/companies.ts').write_text(
+                'export const COMPANIES = [\n'
+                '  {\n'
+                '    slug: "aerovironment-avav",\n'
+                '    metaTitle: "AeroVironment (AVAV)",\n'
+                '    summary: "AeroVironment is a pure-play tactical unmanned aircraft and loitering munition prime.",\n'
+                f'    leadSections: [{{ heading: "Guidance", body: {json.dumps(lead_body)} }}],\n'
+                '  }\n'
+                '];\n'
+            )
+            manifest = {
+                'schemaVersion': 1,
+                'jobId': 'xtrends-avav-test',
+                'source': 'x-trends-mindmap-auto',
+                'chartPath': 'reports/mindmap-pass/avav.md',
+                'actions': [{'id': 'B1', 'bucket': 'update existing body text', 'target': '/companies/aerovironment-avav', 'solution': 'Update AVAV Q2'}],
+            }
+            (repo / 'reports/run/approval-manifest.json').write_text(json.dumps(manifest))
+
+            r1_bad = g.precheck_drafts(repo, 'reports/run/approval-manifest.json', 'reports/run/drafts', prompts_dir='reports/run/prompts')
+            self.assertEqual(r1_bad['status'], 'FAIL')
+            bad_kinds = {i['kind'] for i in r1_bad['issues']}
+            self.assertIn('body-refresh-missing-para1-numeric-hook', bad_kinds)
+            self.assertNotIn('body-refresh-missing-counterexample', bad_kinds)
+
+            chk_bad = g.check_internal_proof(repo, routes=['/companies/aerovironment-avav'], strict=True)
+            self.assertEqual(chk_bad['status'], 'FAIL')
+            self.assertIn('missing Paragraph 1 numeric hook', chk_bad['results'][0]['qualityFlags'])
+
+            # 2. Add concrete numeric hook to company.summary -> both precheck_drafts and check_internal_proof PASS (>=90)!
+            (repo / 'reports/run/prompts/aerovironment-avav.precheck-round1.done').unlink()
+            (repo / 'src/data/companies.ts').write_text(
+                'export const COMPANIES = [\n'
+                '  {\n'
+                '    slug: "aerovironment-avav",\n'
+                '    metaTitle: "AeroVironment (AVAV)",\n'
+                '    summary: "AeroVironment reported $549.5 million in Q2 revenue (+16% YoY) and $1,969.6 million in funded backlog.",\n'
+                f'    leadSections: [{{ heading: "Guidance", body: {json.dumps(lead_body)} }}],\n'
+                '  }\n'
+                '];\n'
+            )
+            r1_good = g.precheck_drafts(repo, 'reports/run/approval-manifest.json', 'reports/run/drafts', prompts_dir='reports/run/prompts')
+            self.assertEqual(r1_good['status'], 'PASS', r1_good)
+            chk_good = g.check_internal_proof(repo, routes=['/companies/aerovironment-avav'], strict=True)
+            self.assertEqual(chk_good['status'], 'PASS', chk_good)
+            self.assertGreaterEqual(chk_good['results'][0]['qualityScorePct'], 90)
+
 
 if __name__ == '__main__':
     unittest.main()

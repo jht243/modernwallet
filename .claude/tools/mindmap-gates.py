@@ -1057,6 +1057,16 @@ def audit_analysis(root, packet, review, replay):
         rerun = read(replay_path)
         check_calculation_replay(original, rerun, review.get('replayMetadataNormalization'))
         require(review.get('replaySha256') == digest(rerun), 'Review is not bound to replayed results')
+    if packet['basis'] in ('calculated', 'modeled', 'measured') and not at_limit:
+        located_disk = _locate_existing_route_target(root, packet['route'])
+        if located_disk is not None:
+            _, _, disk_raw = located_disk
+            mon_res = _evaluate_with_internal_proof_monitor(root, packet['route'], disk_raw)
+            if mon_res is not None and not mon_res.get('legitimateExemption') and mon_res.get('qualityTier') == 'empty':
+                raise ValueError(
+                    f"Phase 4 file quality check failed: {packet['route']} scored {mon_res.get('qualityScorePct', 0)} "
+                    f"(empty) in evaluate_page_quality ({', '.join(mon_res.get('qualityFlags') or [])})"
+                )
     return True
 
 
@@ -2678,7 +2688,7 @@ COUNTEREXAMPLE_RE = re.compile(
     r'when\s+[^\n.]{2,50}\s+is\s+(?:still\s+)?the\s+better\s+fit|'
     r'who\s+this\s+is\s+not\s+for|when\s+not\s+to\s+use|'
     r'counterexample|break-even|breaks\s+even|crossover|reverses|flips|'
-    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+if|when\s+to\s+walk\s+away|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
+    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+(?:if|when|from\s+[^\n.?!]{1,80}?\s+(?:if|when))|when\s+to\s+walk\s+away|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
     re.I,
 )
 
@@ -2810,8 +2820,8 @@ def _validate_round1_reported_analysis(root, plan, action_row, packet, manifest_
     )
 
 _SUBSTANTIVE_PROOF_CUE_RE = re.compile(
-    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|hardware|fleet-readiness|procurement|site-readiness|workload|migration|infrastructure|cryptographic|operational|advisory|safety|token|tco|break-even|testing|modeling|analysis|calculation|comparison|evaluation|breakdown|matrix)|'
-    r'we\s+(?:modeled|calculated|tested)\b|worked\s+cost\s+(?:example|model)|scenariotable|howwetested|\(tested\s+20\d\d\)|'
+    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|fee[- ]drag|transfer-cost|scenario|specification|hardware|fleet-readiness|procurement|site-readiness|workload|migration|infrastructure|cryptographic|operational|advisory|safety|token|tco|break-even|testing|modeling|analysis|calculation|comparison|evaluation|breakdown|matrix)|'
+    r'we\s+(?:modeled|calculated|tested)\b|we\s+ran\s+(?:three|3)\s+scenarios?\b|worked\s+cost\s+(?:example|model)|scenariotable|howwetested|\(tested\s+20\d\d\)|'
     r'live\s+(?:free-tier|sandbox|cli|api|workspace)\s+(?:test|probe|check)|'
     r'working\s+with\s+(?:over\s+\d+|a\s+|an\s+|several\s+|multiple\s+)|based\s+on\s+our\s+work\s+(?:with|optimizing|across)|'
     r'(?:across|comparing)\s+(?:three|3)\s+[a-z0-9\s-]{0,35}(?:scenarios?|workloads?|profiles?|tiers?|sizes?)|'
@@ -2840,9 +2850,9 @@ def _extract_p1_hook_candidates(data, raw_txt):
             if m_p:
                 cands.append(('body_html.<p>[0]', re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', m_p.group(1))).strip()))
         if not cands:
-            secs = data.get('sections') or []
+            secs = data.get('sections') or data.get('leadSections') or []
             if isinstance(secs, list) and secs and isinstance(secs[0], dict):
-                s0 = secs[0].get('content') if secs[0].get('content') is not None else secs[0].get('paragraphs')
+                s0 = secs[0].get('content') if secs[0].get('content') is not None else (secs[0].get('paragraphs') if secs[0].get('paragraphs') is not None else secs[0].get('body'))
                 if isinstance(s0, list) and s0:
                     cands.append(('sections[0][0]', re.sub(r'<[^>]+>', ' ', str(s0[0])).strip()))
                 elif isinstance(s0, str) and s0.strip():
@@ -2862,10 +2872,10 @@ def _extract_p1_hook_candidates(data, raw_txt):
 def _extract_top_half_scenario_text(data, raw_txt, pct=0.45):
     """Extract top-half prose + scenario blocks (sections[0..2] within <=45% offset or first 45% of body_html/raw_txt)."""
     if isinstance(data, dict):
-        secs = data.get('sections') or data.get('buyingGuide')
+        secs = data.get('sections') or data.get('leadSections') or data.get('buyingGuide')
         if isinstance(secs, list) and secs:
             top_n = max(1, min(3, len(secs)))
-            chunks = [json.dumps(data.get('introText') or '', ensure_ascii=False)]
+            chunks = [json.dumps(data.get('introText') or data.get('summary') or '', ensure_ascii=False)]
             if data.get('scenarioTable'):
                 chunks.append(json.dumps(data['scenarioTable'], ensure_ascii=False))
             for s in secs[:top_n]:
@@ -2881,7 +2891,7 @@ def _extract_top_half_scenario_text(data, raw_txt, pct=0.45):
 def _evaluate_top_half_3scenario_model(data, raw_txt):
     """Return `(first_proof_offset_pct, top_analysis_words, has_multi_scenario)` for Round-1 5-Signal precheck."""
     if isinstance(data, dict):
-        secs = data.get('sections') or data.get('buyingGuide')
+        secs = data.get('sections') or data.get('leadSections') or data.get('buyingGuide')
         if isinstance(secs, list) and secs:
             sec_blobs = [json.dumps(s, ensure_ascii=False) for s in secs if isinstance(s, dict)]
             total_chars = max(sum(len(b) for b in sec_blobs), 1)
@@ -2930,15 +2940,24 @@ def _evaluate_top_half_3scenario_model(data, raw_txt):
         if m and m.start() < first_pos:
             first_pos = m.start()
     offset_pct = round((first_pos / max(len(raw_body), 1)) * 100.0, 1) if first_pos < len(raw_body) else 100.0
-    top_slice = raw_body[:max(int(len(raw_body) * 0.50), 900)]
-    if re.search(r'(?m)^##\s+', top_slice):
-        segs = re.split(r'(?m)(?=^##\s+)', top_slice)
+    if re.search(r'(?m)^##\s+', raw_body):
+        all_segs = re.split(r'(?m)(?=^##\s+)', raw_body)
+    elif '</section>' in raw_body:
+        all_segs = re.split(r'(?<=</section>)', raw_body)
     else:
-        segs = re.split(r'</section>|\n\s*\n', top_slice)
+        all_segs = [raw_body[:max(int(len(raw_body) * 0.50), 900)]]
     top_words = 0
-    for seg in segs:
+    top_chunks = []
+    cum_len = 0
+    for seg in all_segs:
+        seg_start_pct = (cum_len / max(len(raw_body), 1)) * 100.0
+        cum_len += len(seg)
+        if seg_start_pct > 50.0 and top_chunks:
+            continue
         if _SUBSTANTIVE_PROOF_CUE_RE.search(seg) or COUNTEREXAMPLE_RE.search(seg) or '<table' in seg.lower() or re.search(r'\|\s*:?-{2,}:?\s*\|', seg):
             top_words += len(re.findall(r'\b[A-Za-z0-9][A-Za-z0-9\'-]*\b', re.sub(r'<[^>]+>', ' ', seg)))
+            top_chunks.append(seg)
+    top_slice = '\n'.join(top_chunks) if top_chunks else raw_body[:max(int(len(raw_body) * 0.50), 900)]
     has_multi = bool(
         re.search(r'<table\b[\s\S]*?<tr[\s\S]*?<tr|\|\s*:?-{2,}:?\s*\|', top_slice, re.I)
         or re.search(r'\b(?:three|3)\s+[a-z0-9\s-]{0,35}(?:scenarios?|workloads?|profiles?|tiers?|sizes?)\b|\bscenario\s*[123a-c]\b', top_slice, re.I)
@@ -3061,7 +3080,7 @@ def _parse_ts_entry_dict(entry_src):
         m_nt = re.search(r'["\']?note["\']?\s*:\s*(["\'`])((?:\\.|(?!\1).)*)\1', m_rn.group(1), re.S)
         if m_nt:
             out['reviewerNote'] = {'note': m_nt.group(2).replace("\\'", "'").replace('\\"', '"').strip()}
-    for sec_key in ('sections', 'buyingGuide', 'bodySections'):
+    for sec_key in ('sections', 'leadSections', 'buyingGuide', 'bodySections'):
         m_sec = re.search(rf'["\']?{sec_key}["\']?\s*:\s*\[', entry_src)
         if not m_sec:
             continue
@@ -3107,6 +3126,8 @@ def _parse_ts_entry_dict(entry_src):
             idx = cb
         if secs:
             out['sections'] = secs
+            if sec_key == 'leadSections':
+                out['leadSections'] = secs
             break
     return out if out else None
 
@@ -3132,6 +3153,8 @@ def _locate_existing_route_target(root, target):
             if not fp.is_file() or fp.name.lower() in skip_names or '_test.' in fp.name or '.test.' in fp.name:
                 continue
             if fp.suffix not in ('.md', '.mdx', '.json', '.astro', '.tsx', '.ts'):
+                continue
+            if base_rel in ('data', 'src/data') and fp.suffix == '.ts':
                 continue
             stem_low = fp.stem.lower()
             parent_low = fp.parent.name.lower()
@@ -3246,6 +3269,95 @@ def _registered_reviewer_note_word_count(root, route):
                     return len(nm.group(2).strip().split())
                 return 20
     return 0
+
+
+def _load_internal_proof_monitor(root=None):
+    candidates = []
+    if root is not None:
+        candidates.append(Path(root).resolve() / '.claude/tools/internal-proof-monitor.py')
+    candidates.append(Path(__file__).resolve().with_name('internal-proof-monitor.py'))
+    for path in candidates:
+        if path.is_file():
+            spec = importlib.util.spec_from_file_location('mindmap_internal_proof_monitor', path)
+            mod = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(mod)
+            return mod
+    return None
+
+
+def _evaluate_with_internal_proof_monitor(root, route, page_text='', proof_rec=None, requires_take=True, signal5_already_verified=False):
+    """Run canonical `internal-proof-monitor.evaluate_page_quality` on `route` / `page_text` using local `root`."""
+    ipm = _load_internal_proof_monitor(root)
+    if ipm is None:
+        return None
+    root_p = Path(root).resolve()
+    full_repo = ipm._canonical_repo_for_name(root_p.name)
+    if not full_repo or full_repo == 'EXCLUDED':
+        full_repo = f'jht243/{root_p.name}'
+    ev = {
+        'route': '/' + str(route or '').strip('/'),
+        'routine': str((proof_rec or {}).get('routine') or 'mindmap-pass'),
+        'usedInternalProof': bool((proof_rec or {}).get('usedInternalProof')),
+        'proofTypesUsed': list((proof_rec or {}).get('proofTypesUsed') or []),
+        'legitimateExemption': bool((proof_rec or {}).get('legitimateExemption')),
+    }
+    res = ipm.evaluate_page_quality(ev, full_repo, page_text=page_text or '', repo_root=root_p)
+    sig = res.get('qualitySignals') or {}
+    flags = list(res.get('qualityFlags') or [])
+    score = int(sig.get('qualityScorePct', 100 if res.get('qualityTier') == 'exempt' else 0) or 0)
+    if not requires_take:
+        flags = [f for f in flags if "Publisher's Take" not in f]
+    if signal5_already_verified and 'missed matching calculator' in flags:
+        flags = [f for f in flags if f != 'missed matching calculator']
+        score = min(100, score + 15)
+    tier = res.get('qualityTier')
+    if tier in ('thin', 'empty') and score >= 90 and not flags:
+        tier = 'strong'
+    return {
+        'route': ev['route'],
+        'qualityTier': tier,
+        'qualityScorePct': score,
+        'qualityFlags': flags,
+        'legitimateExemption': bool(res.get('legitimateExemption')),
+        'qualitySignals': sig,
+    }
+
+
+def check_internal_proof(root, routes=None, manifest_path=None, strict=False):
+    """Evaluate target routes against `internal-proof-monitor.evaluate_page_quality` on actual files on disk."""
+    root = Path(root).resolve()
+    target_routes = list(routes or [])
+    if manifest_path:
+        plan = read(local(root, manifest_path))
+        for act in (plan.get('actions') or []):
+            if isinstance(act, dict) and act.get('bucket') in ('create new content', 'update existing body text') and act.get('target'):
+                target_routes.append(str(act['target']))
+    target_routes = list(dict.fromkeys('/' + r.strip('/') for r in target_routes if r and str(r).strip('/')))
+    results = []
+    failing = []
+    for rt in target_routes:
+        located = _locate_existing_route_target(root, rt)
+        raw_txt = located[2] if located is not None else ''
+        mon = _evaluate_with_internal_proof_monitor(root, rt, page_text=raw_txt)
+        if mon is None:
+            continue
+        if located is not None:
+            mon['targetFile'] = located[0]
+        results.append(mon)
+        if not mon['legitimateExemption'] and (
+            mon['qualityTier'] in ('empty', 'thin')
+            or int(mon['qualityScorePct'] or 0) < 90
+            or bool(mon['qualityFlags'])
+        ):
+            failing.append(mon)
+    status = 'FAIL' if (strict and failing) else 'PASS'
+    return {
+        'status': status,
+        'checked': len(results),
+        'failingCount': len(failing),
+        'results': results,
+        'failing': failing,
+    }
 
 
 def _convert_pipe_lines_to_table(lines):
@@ -3733,6 +3845,28 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                             f'python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<2 sentences naming post-month-1 friction and who should walk away>"'
                         ),
                     })
+
+            mon_eval = _evaluate_with_internal_proof_monitor(
+                root,
+                target,
+                page_text=(json.dumps(spliced_obj, ensure_ascii=False) if isinstance(spliced_obj, dict) and spliced_obj.get('body_html') else raw_txt),
+                proof_rec=proof_rec,
+                requires_take=requires_take,
+                signal5_already_verified=(not any(i.get('kind') == 'missed-matching-calculator' for i in r1_coaching_items)),
+            )
+            if mon_eval is not None:
+                proof_rec['monitorQualityTier'] = mon_eval['qualityTier']
+                proof_rec['monitorQualityScorePct'] = mon_eval['qualityScorePct']
+                proof_rec['monitorQualityFlags'] = mon_eval['qualityFlags']
+                if not mon_eval['legitimateExemption'] and mon_eval['qualityScorePct'] < 90 and mon_eval['qualityFlags'] and not r1_coaching_items:
+                    r1_coaching_items.append({
+                        'slug': slug,
+                        'kind': 'internal-proof-monitor-quality-gap',
+                        'detail': (
+                            f'Draft {target} scored {mon_eval["qualityScorePct"]}/100 ({mon_eval["qualityTier"]}) in evaluate_page_quality '
+                            f'with flags: {", ".join(mon_eval["qualityFlags"])}. Address all missing 5-Signal quality criteria.'
+                        ),
+                    })
         if r1_coaching_items:
             if not already_coached_r1:
                 issues.extend(r1_coaching_items)
@@ -3741,7 +3875,15 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                 except Exception:
                     pass
             else:
-                advisories.append({'slug': slug, 'route': target, 'round2ZeroBlockPass': True, 'deferredRound1Coaching': r1_coaching_items})
+                advisories.append({
+                    'slug': slug,
+                    'route': target,
+                    'round2ZeroBlockPass': True,
+                    'monitorQualityTier': (proof_rec or {}).get('monitorQualityTier'),
+                    'monitorQualityScorePct': (proof_rec or {}).get('monitorQualityScorePct'),
+                    'monitorQualityFlags': (proof_rec or {}).get('monitorQualityFlags'),
+                    'deferredRound1Coaching': r1_coaching_items,
+                })
         if enforce_track_proof and tracks_mod is not None and draft_file.suffix == '.json' and isinstance(data, dict):
             br = brief_by_id.get(row.get('id', ''), {})
             row_tr = track if track in tracks_mod.TRACKS else tracks_mod.classify_action(row, br, plan)
@@ -3964,6 +4106,29 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                         ),
                     })
 
+            mon_eval_b = _evaluate_with_internal_proof_monitor(
+                root,
+                target,
+                page_text=page_raw,
+                proof_rec=proof_rec,
+                requires_take=requires_take,
+                signal5_already_verified=(not any(i.get('kind') == 'body-refresh-missed-matching-calculator' for i in r1_body_items)),
+            )
+            if mon_eval_b is not None:
+                proof_rec['monitorQualityTier'] = mon_eval_b['qualityTier']
+                proof_rec['monitorQualityScorePct'] = mon_eval_b['qualityScorePct']
+                proof_rec['monitorQualityFlags'] = mon_eval_b['qualityFlags']
+                if not mon_eval_b['legitimateExemption'] and mon_eval_b['qualityScorePct'] < 90 and mon_eval_b['qualityFlags'] and not r1_body_items:
+                    r1_body_items.append({
+                        'slug': slug,
+                        'kind': 'body-refresh-monitor-quality-gap',
+                        'detail': (
+                            f'Existing non-exempt page {target} ({target_rel}) scored {mon_eval_b["qualityScorePct"]}/100 ({mon_eval_b["qualityTier"]}) '
+                            f'in evaluate_page_quality with flags: {", ".join(mon_eval_b["qualityFlags"])}. '
+                            'Additively backfill all missing 5-Signal items while preserving existing <title>, <h1>, slug, and prose.'
+                        ),
+                    })
+
         if r1_body_items:
             if not already_coached_r1:
                 issues.extend(r1_body_items)
@@ -3972,7 +4137,16 @@ def precheck_drafts(root, manifest_path, drafts_dir, prompts_dir=None, fix_pipe_
                 except Exception:
                     pass
             else:
-                advisories.append({'slug': slug, 'route': target, 'targetFile': target_rel, 'round2ZeroBlockPass': True, 'deferredRound1Coaching': r1_body_items})
+                advisories.append({
+                    'slug': slug,
+                    'route': target,
+                    'targetFile': target_rel,
+                    'round2ZeroBlockPass': True,
+                    'monitorQualityTier': (proof_rec or {}).get('monitorQualityTier'),
+                    'monitorQualityScorePct': (proof_rec or {}).get('monitorQualityScorePct'),
+                    'monitorQualityFlags': (proof_rec or {}).get('monitorQualityFlags'),
+                    'deferredRound1Coaching': r1_body_items,
+                })
 
     return {
         'status': 'PASS' if not issues else 'FAIL',
@@ -5005,6 +5179,10 @@ def main():
     q.add_argument('--route', dest='routes', action='append', help='Optional route filter (repeat as needed)')
     q.add_argument('--track', choices=['alternatives', 'comparison', 'roundup', 'guide', 'launch'])
     q.add_argument('--enforce-track-proof', action='store_true', default=None)
+    q = s.add_parser('check-internal-proof')
+    q.add_argument('--manifest', help='Optional approval-manifest.json whose create/body routes should be evaluated')
+    q.add_argument('--route', dest='routes', action='append', help='Route path to evaluate (repeat as needed)')
+    q.add_argument('--strict', action='store_true', help='Exit non-zero if any non-exempt route scores <90 (empty/thin)')
     q = s.add_parser('check-write-scope')
     q.add_argument('--manifest', required=True)
     q.add_argument('--prior-review')
@@ -5044,6 +5222,12 @@ def main():
             fix_pipe_tables=a.fix_pipe_tables, routes=a.routes,
             track=a.track, enforce_track_proof=a.enforce_track_proof, evidence_dir=a.evidence_dir,
         )
+        print(json.dumps(res, indent=2))
+        if res['status'] != 'PASS':
+            sys.exit(1)
+        return
+    if a.command == 'check-internal-proof':
+        res = check_internal_proof(root, routes=a.routes, manifest_path=a.manifest, strict=a.strict)
         print(json.dumps(res, indent=2))
         if res['status'] != 'PASS':
             sys.exit(1)

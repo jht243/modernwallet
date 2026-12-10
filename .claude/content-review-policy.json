@@ -42,7 +42,7 @@
     {
       "sha256": "433bc827af6dd4d6b7219394aa8dcacce623ade86af052b9a739e049abdc65dc",
       "commit": "95a778093a35ea66a15fdaefc43b9864ad9f988d",
-      "reason": "Preserve independent reviews recorded before the owner changed this site’s default and minimum editorial review levels."
+      "reason": "Preserve independent reviews recorded before the owner changed this site\u2019s default and minimum editorial review levels."
     },
     {
       "sha256": "c9a60ad70ed51c9e2998e2ca855d489a288bef5f8b6832b0c89f7ff559882c8f",
@@ -103,6 +103,11 @@
       "sha256": "de554987f25e8df4b4343f369f30adb20004be02f10d08346a56761f7efc7879",
       "commit": "f219333362d04a7a260805ff2bbbea27fe449242",
       "reason": "Retain actual independent review records written while policy sync f21933336 preceded restoration of reconcile-source-history support."
+    },
+    {
+      "sha256": "e3e531da53baaeba2355ca49fb3143f3461594d1c242df7f120b60895f457fd1",
+      "commit": "c4fe9df0cdcb39a117e48a098de9049533b72302",
+      "reason": "Preserve completed and pending independent review history across the November 13 fleet audit-exhaustion auto-publish and narrow direct legal-liability block update."
     }
   ],
   "releaseAtAuditLimit": true,

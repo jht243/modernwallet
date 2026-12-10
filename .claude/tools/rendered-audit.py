@@ -1574,6 +1574,26 @@ def main(argv=None):
     elif a.command=='record-pairs':
         print(json.dumps(record_pairs(a.handoff,a.base_url,a.out_dir,a.commit,a.deployment_evidence,a.ledger,template_drift_paths=a.template_drift),indent=2))
     else: print('Deployment records:',record(read(a.snapshot),read(a.approved),read(a.review),a.commit,read(a.deployment_evidence),a.ledger,read(a.template_drift) if a.template_drift else None))
+
+def _load_local_extension():
+    """Load optional repo-local adapter (rendered-audit.local.py) without circular re-entry."""
+    if __name__=='shared_rendered_audit':
+        return
+    local=Path(__file__).with_name('rendered-audit.local.py')
+    if not local.is_file():
+        return
+    import importlib.util
+    ns=globals()
+    class _ModuleProxy:
+        def __getattr__(self,k): return ns[k]
+        def __setattr__(self,k,v): ns[k]=v
+    spec=importlib.util.spec_from_file_location('rendered_audit_local',local)
+    mod=importlib.util.module_from_spec(spec);spec.loader.exec_module(mod)
+    if hasattr(mod,'configure'):
+        mod.configure(sys.modules.get(__name__) or _ModuleProxy())
+
+_load_local_extension()
+
 if __name__=='__main__':
     try: main()
     except (ValueError,KeyError,OSError) as e: print('BLOCKED:',e,file=sys.stderr); sys.exit(1)

@@ -804,5 +804,43 @@ class RelatedCardsLiveCompareTests(_UnconfiguredRootTestCase):
    with self.assertRaisesRegex(ValueError, 'Rendered content differs'):
     a.compare(approved, live_text, review)
 
+ def test_local_extension_hook_allows_site_specific_page_container(self):
+  import importlib.util, shutil, tempfile
+  from pathlib import Path
+  with tempfile.TemporaryDirectory() as td:
+   root = Path(td)
+   tools = root / '.claude/tools'
+   tools.mkdir(parents=True)
+   shutil.copy2(Path(__file__).with_name('rendered-audit.py'), tools / 'rendered-audit.py')
+   (tools / 'rendered-audit.local.py').write_text(
+    'def configure(mod):\n'
+    ' Base = mod.Page\n'
+    ' class LocalPage(Base):\n'
+    '  def __init__(self, *args, **kwargs):\n'
+    '   super().__init__(*args, **kwargs)\n'
+    '   self.local_depth = None\n'
+    '  def handle_starttag(self, tag, attrs):\n'
+    '   super().handle_starttag(tag, attrs)\n'
+    '   if tag == "div" and dict(attrs).get("data-elementor-type") == "single-post":\n'
+    '    self.local_depth = len(self.stack)\n'
+    '    self.article += 1\n'
+    '  def handle_data(self, data):\n'
+    '   super().handle_data(data)\n'
+    '   if self.local_depth is not None and len(self.stack) >= self.local_depth and not any(t in self.stack for t in ["head","script","style","noscript","main","article"]):\n'
+    '    self.article_text.append(data)\n'
+    '  def handle_endtag(self, tag):\n'
+    '   super().handle_endtag(tag)\n'
+    '   if self.local_depth is not None and len(self.stack) < self.local_depth:\n'
+    '    self.local_depth = None\n'
+    ' mod.Page = LocalPage\n'
+   )
+   spec = importlib.util.spec_from_file_location('rendered_audit_with_local', tools / 'rendered-audit.py')
+   mod = importlib.util.module_from_spec(spec); spec.loader.exec_module(mod)
+   elementor_html = HTML.replace('<main>', '<div data-elementor-type="single-post">').replace('</main>', '</div>')
+   res = mod.parse(elementor_html, {'path': '/guide'}, 'https://example.com', 'https://example.com')
+   self.assertEqual(res['failures'], [])
+   bad = mod.parse(elementor_html.replace('<h1>Model guide</h1>', ''), {'path': '/guide'}, 'https://example.com', 'https://example.com')
+   self.assertIn('Missing complete article/main content or H1; app shells cannot pass', bad['failures'])
+
 
 if __name__=='__main__': unittest.main()

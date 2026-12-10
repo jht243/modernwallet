@@ -41,6 +41,13 @@ def host_value(root,env=None):
     require(git(root,'rev-parse','HEAD')==commit,'Host checkout differs from its real build source')
     return dict(schemaVersion=1,provider='render',serviceType=env['RENDER_SERVICE_TYPE'],repository=c['repository'],branch=c['branch'],commit=commit,runtimeVerifiedAt=dt.datetime.now(dt.timezone.utc).isoformat())
 
+def cloudflare_host_value(root,env=None):
+    env=os.environ if env is None else env;c=config(root)
+    require(env.get('CF_PAGES')=='1' and env.get('CF_PAGES_BRANCH')==c['branch'],'Wrong production Cloudflare Pages identity')
+    commit=env.get('CF_PAGES_COMMIT_SHA','');require(re.fullmatch('[0-9a-f]{40}',commit),'Missing actual Cloudflare Pages commit')
+    require(git(root,'rev-parse','HEAD')==commit,'Host checkout differs from its real build source')
+    return dict(schemaVersion=1,provider='cloudflare-pages',serviceType='pages',repository=c['repository'],branch=c['branch'],commit=commit,runtimeVerifiedAt=dt.datetime.now(dt.timezone.utc).isoformat())
+
 def install_endpoint(app,root):
     """Native Flask sites expose only actual provider metadata; local previews 404."""
     from flask import jsonify,abort
@@ -86,7 +93,7 @@ def verify(root,value,url,expected=None):
     c=config(root)
     endpoint=urllib.parse.urlsplit(url)
     require(endpoint.scheme=='https' and endpoint.hostname in c['canonicalHosts'] and endpoint.path==ENDPOINT and endpoint.port in (None,443),'Use this exact canonical provenance endpoint')
-    require(isinstance(value,dict) and value.get('schemaVersion')==1 and value.get('provider')=='render' and value.get('serviceType') in ('static','web') and value.get('repository')==c['repository'] and value.get('branch')==c['branch'],'Wrong host provenance identity')
+    require(isinstance(value,dict) and value.get('schemaVersion')==1 and ((value.get('provider')=='render' and value.get('serviceType') in ('static','web')) or (value.get('provider')=='cloudflare-pages' and value.get('serviceType') in ('static','pages'))) and value.get('repository')==c['repository'] and value.get('branch')==c['branch'],'Wrong host provenance identity')
     actual=value.get('commit','');require(isinstance(actual,str) and re.fullmatch('[0-9a-f]{40}',actual),'Invalid real host commit')
     require(expected is None or re.fullmatch('[0-9a-f]{40}',expected),'Resolve the complete intended publication commit')
     built=dt.datetime.fromisoformat((value.get('builtAt') or value.get('runtimeVerifiedAt','')).replace('Z','+00:00'))
@@ -106,7 +113,7 @@ def verify(root,value,url,expected=None):
             changed=[line.strip() for line in git(root,'diff','--name-only',actual,expected).splitlines() if line.strip()]
             require(_is_non_runtime_diff(changed,root),'Host commit precedes expected commit across runtime files')
             effective_commit=expected
-    return dict(status='live' if expected else 'host-verified',commit=effective_commit,hostRuntimeCommit=actual,expectedPublicationCommit=expected,includesPublicationCommit=expected is not None,verifiedAt=dt.datetime.now(dt.timezone.utc).isoformat(),evidenceUrl=url,provider='render',repository=c['repository'],builtAt=value.get('builtAt'),runtimeVerifiedAt=value.get('runtimeVerifiedAt'),source='Canonical HTTPS host reports its actual provider-bound source commit; repository ancestry verified. No owner credential used.')
+    return dict(status='live' if expected else 'host-verified',commit=effective_commit,hostRuntimeCommit=actual,expectedPublicationCommit=expected,includesPublicationCommit=expected is not None,verifiedAt=dt.datetime.now(dt.timezone.utc).isoformat(),evidenceUrl=url,provider=value.get('provider'),repository=c['repository'],builtAt=value.get('builtAt'),runtimeVerifiedAt=value.get('runtimeVerifiedAt'),source='Canonical HTTPS host reports its actual provider-bound source commit; repository ancestry verified. No owner credential used.')
 
 def main():
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--root',type=Path,default=Path(__file__).resolve().parents[2]);p.add_argument('--expected-commit');p.add_argument('--check',action='store_true');p.add_argument('--out',type=Path);p.add_argument('--timeout',type=float,default=600);p.add_argument('--interval',type=float,default=15);a=p.parse_args()

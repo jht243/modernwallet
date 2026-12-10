@@ -48,10 +48,11 @@ Claude $\rightarrow$ OpenAI $\rightarrow$ Gemini writer keys in cloud), falling 
    blocked or empty. If `fetch_page.py` exits non-zero and its JSON header does NOT contain
    `"anti_bot_gate": true`, try Claude Code's built-in `WebFetch` tool on `<url>` (and `<origin>/pricing`
    or `<origin>/` if `<url>` was a stale deep path) before declaring a vendor unreadable (never solve,
-   click through, or bypass CAPTCHAs or `"anti_bot_gate": true`). For comparison-table alternatives
-   (the 5–8 competitors compared against the subject vendor), if one competitor's site is unreadable,
-   swap in another real readable competitor in the same category or state `"Quote-based; no public price"`
-   — never fail a subject page because one competitor 403s.
+   click through, or bypass CAPTCHAs or `"anti_bot_gate": true`).
+   - **Quote-Based Subject Rule (HARD — NEVER abort a quote-based vendor):** If a subject vendor's official pricing page returns HTTP 200 and explicitly states custom/contact-sales/quote-based pricing (with or without a free tier, like Workato, Braze, Kissflow, Iterable, or Pipefy), it **STILL QUALIFIES**: state `"Quote-based; no public price"` for that vendor in `comparisonTable` and mark its `vendors` entry `modeled: false, baseMonthlyUsd: 0, perSeatMonthlyUsd: 0` in `scout-spec.json`, while anchoring the 3-scenario switching cost table and break-even counterexample in the 5–8 readable alternatives with published public pricing. Never abort a run because the subject vendor uses quote-based pricing.
+   - For comparison-table alternatives (the 5–8 competitors compared against the subject vendor), if one competitor's site is unreadable,
+     swap in another real readable competitor in the same category or state `"Quote-based; no public price"`
+     — never fail a subject page because one competitor 403s.
 5. **Full Mindmap SEO standard (owner rule 2026-11-14).** Every page follows this site's
    `.claude/commands/_content-standard.md` IN FULL (SEO, INTENT, DEPTH, QUALITY, STYLE, VOICE,
    COMPARISON, LINKS, ANCHOR, NEUTRALITY, AUDITOR, INTRO HUMANIZE) and `_anti-ai-language.md`,
@@ -91,15 +92,15 @@ of this file. Day = America/Bogota date (`TZ=America/Bogota date +%F`).
 **1. Backlog + $0 vendor reachability precheck (run FIRST before loading `_content-standard.md` or `_anti-ai-language.md`).** `python3 scripts/alternatives_daily/backlog.py status` then `python3 scripts/alternatives_daily/backlog.py next --precheck`. (`--precheck` screens candidate `officialUrl`s in parallel plain Python at $0 AI cost before waking any writer, automatically sidelining 403/JS-shell/defunct/anti-bot-gated vendor sites to `held` or `excluded` and advancing down the queue to verified-readable `200 OK` vendors. Only load `_content-standard.md`, `_anti-ai-language.md`, and `_content-generation.md` in Step 2 or Step 7b when `>= 1` readable page is actually claimed or queued for upgrade; if `zeroWorkFastExit: true` or `slotsLeftToday == 0` with `0` thin pages left, exit 0 cleanly with zero writing contracts loaded.)
 - `resume` rows were claimed on an earlier run: finish them first (check the row history for the
   last step; if the page is already live, go straight to step 6 for it).
-- `new` rows are today's eligible picks. Fewer than `slotsLeftToday`? Qualify `pendingCandidates` (`pending` rows in
-  priority order from `backlog.py next`) until enough READABLE vendors are eligible (only as many as you need today):
+- `new` rows are today's eligible picks. Fewer than `slotsLeftToday`? Scan and qualify **ALL** `pendingCandidates` (`pending` rows in
+  priority order from `backlog.py next` — never stop after checking only the first 5 rows while untested rows remain) until enough READABLE vendors are eligible (only as many as you need today):
   - find the exact product's official HTTPS URL (pricing page preferred) and the vendor name, and verify right now
     with `fetch_page.py` (or built-in `WebFetch` if `fetch_page.py` fails without `anti_bot_gate`) that the page is
-    readable. If a candidate's official site is unreadable (403/404/JS-shell/anti-bot gate) or defunct, IMMEDIATELY
+    readable (accepting either concrete public pricing OR an explicit HTTP 200 custom/quote-based pricing page per Rule 4). If a candidate's official site is unreadable (403/404/JS-shell/anti-bot gate), defunct, or publishes neither concrete tier pricing nor a clear quote-based pricing/plan state after `fetch_page.py` + `WebFetch`, IMMEDIATELY
     persist `backlog.py set --id <id> --status held --note "official site unreadable (<reason>)"` (or `--status excluded`
-    if defunct/anti-bot-gated) — which frees its slot — and keep scanning `new` and `pendingCandidates` until
+    if defunct/anti-bot-gated) — which frees its slot AND lets `backlog.py next` advance toward `discoveryAllowed: true` — and keep scanning **ALL** remaining `new` and `pendingCandidates` until
     `slotsLeftToday` readable vendors are claimed. NEVER stop with 0, 1, or 2 pages while untested `eligible` or
-    `pending` rows remain in `backlog.json`!
+    `pending` rows remain in `backlog.json`, or while holding unreadable rows can unlock `discoveryAllowed`!
   - check this site does not already have an alternatives page or a page answering
     "<product> alternatives" (search the site's page data and sitemap). Already covered →
     `set --status duplicate`; name ambiguous between unrelated products → `set --status excluded`

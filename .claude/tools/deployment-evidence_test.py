@@ -59,4 +59,20 @@ class Tests(unittest.TestCase):
         with patch.object(p,'git',side_effect=git_runtime),self.assertRaisesRegex(ValueError,'runtime files'):
             p.verify(self.root,self.value,'https://fixture.invalid'+p.ENDPOINT,'2'*40)
 
+    def test_cloudflare_pages_provenance_and_lineage_verified(self):
+        cf_env={'CF_PAGES':'1','CF_PAGES_BRANCH':'main','CF_PAGES_COMMIT_SHA':'1'*40}
+        with patch.object(p,'git',return_value='1'*40):
+            cf_val=p.cloudflare_host_value(self.root,cf_env)
+            self.assertEqual(cf_val['provider'],'cloudflare-pages')
+            self.assertEqual(cf_val['commit'],'1'*40)
+        def git(root,*args):
+            if args[0]=='ls-remote':return '3'*40+'\trefs/heads/main'
+            return ''
+        with patch.object(p,'git',side_effect=git):
+            proof=p.verify(self.root,cf_val,'https://fixture.invalid'+p.ENDPOINT,'2'*40)
+        self.assertEqual(proof['provider'],'cloudflare-pages')
+        self.assertEqual(proof['commit'],'2'*40)
+        with patch.object(p,'git',side_effect=git),self.assertRaises(ValueError):
+            p.verify(self.root,{**cf_val,'serviceType':'worker'},'https://fixture.invalid'+p.ENDPOINT,'2'*40)
+
 if __name__=='__main__':unittest.main()

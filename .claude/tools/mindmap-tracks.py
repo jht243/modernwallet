@@ -560,7 +560,7 @@ COUNTEREXAMPLE_RE = re.compile(
     r'when\s+[^\n.]{2,50}\s+is\s+(?:still\s+)?the\s+better\s+fit|'
     r'who\s+this\s+is\s+not\s+for|when\s+not\s+to\s+use|'
     r'counterexample|break-even|breaks\s+even|crossover|reverses|flips|'
-    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+if|when\s+to\s+walk\s+away|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
+    r'cheaper\s+when|wins\s+when|better\s+fit\s+when|walk\s+away\s+(?:if|when|from\s+[^\n.?!]{1,80}?\s+(?:if|when))|when\s+to\s+walk\s+away|stay\s+on\s+|skip\s+[a-z0-9\s-]{2,35}\s+(?:if|when|unless)',
     re.I,
 )
 FORBIDDEN_PROOF_OPTOUT_RE = re.compile(
@@ -883,12 +883,16 @@ def log_internal_proof_outcome(
     has_substantive_modeling = bool(
         draft_obj.get('scenarioTable')
         or re.search(
-            r'\bin our (?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|hardware|fleet-readiness|procurement|site-readiness|workload|migration(?:\s+workload)?|smb\s+migration(?:\s+workload)?|infrastructure|cryptographic|operational|advisory|safety|token|tco|break-even|3-year|two-year|24-month|annual|margin|travel|sizer|orbital|storage|governance)\s+(?:modeling|analysis|calculation|comparison|evaluation|breakdown|matrix)\b'
+            r'\bin our (?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|fee[- ]drag|transfer-cost|scenario|specification|hardware|fleet-readiness|procurement|site-readiness|workload|migration(?:\s+workload)?|smb\s+migration(?:\s+workload)?|infrastructure|cryptographic|operational|advisory|safety|token|tco|break-even|3-year|two-year|24-month|annual|margin|travel|sizer|orbital|storage|governance)\s+(?:modeling|analysis|calculation|comparison|evaluation|breakdown|matrix)\b'
             r'|\bin our (?:internal\s+modeling|internal\s+calculation|internal\s+price\s+calculation|calculated\s+comparison|scenario\s+modeling|specification\s+modeling)\b'
-            r'|\bwe modeled\b|\bwe calculated\b|\bbreak-even\s+(?:is\s+where|threshold|point|month|apr|rule|step|transfers|hours|balance|counterexample|member|members|unit|units|door|doors|mass|kg)\b|\bbreaks\s+even\s+at\b|\bworked\s+cost\s+(?:example|model)\b'
+            r'|\bwe modeled\b|\bwe calculated\b|\bwe ran (?:three|3) scenarios?\b|\bbreak-even\s+(?:is\s+where|threshold|point|month|apr|rule|step|transfers|hours|balance|counterexample|member|members|unit|units|door|doors|mass|kg|sleeve|rate|return|outperformance)\b|\bbreaks\s+even\s+at\b|\bworked\s+cost\s+(?:example|model)\b'
             r'|\b(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|small-business\s+|infrastructure\s+|migration\s+|operational\s+|travel\s+|advisory\s+|workload\s+|procurement\s+|deployment\s+|site-readiness\s+|buyer\s+|observing\s+|hoa\s+|community\s+|transfer\s+|launch\s+|payload\s+|supplement\s+)?(?:scenarios?|workloads?|profiles?|infrastructure\s+profiles?|sizes?|tiers?)\b'
             r'|\b(?:buyer|procurement|operator|hoa|board)\s+(?:verification|readiness|decision)\s+(?:checklist|matrix)\b',
             cleaned_low,
+        )
+        or (
+            re.search(r'\|\s*:?-{2,}:?\s*\|(?:[^\n\\]|\\n)*?(?:\n|\\n)\s*\|[^|\n]+\|[^\n\\]*(?:\n|\\n)\s*\|[^|\n]+\|', cleaned_low)
+            and re.search(r'(?:\$\s*\d|\b\d+(?:\.\d+)?\s*(?:%|pp\b|basis\s+points?|credits?|months?|years?|days?|hours?|minutes?|recordings?|languages?|gb\b|tb\b|tops\b))', cleaned_low)
         )
     )
     if has_substantive_modeling:
@@ -902,7 +906,9 @@ def log_internal_proof_outcome(
     ):
         used_types.append('interactive_tool_or_calculator')
 
-    used_internal = len(used_types) > 0
+    # Signal 1 requires substantive proof (modeling, testing/probe, operator experience, workload translation, or survey N>=25);
+    # an interactive calculator link/widget (Signal 5) never masks a Signal-1 miss as `usedInternalProof=True` / `strong`.
+    used_internal = any(t != 'interactive_tool_or_calculator' for t in used_types)
     page_cat = str(pool_info.get('pageCategory') or 'unknown')
     legit_exempt = bool(pool_info.get('legitimateZeroInternalDomain')) or page_cat in (
         'regulated-medical-or-psychedelic',
@@ -1042,7 +1048,8 @@ def assess_draft_proof_quality(
         if len(re.findall(r'(?:on|in)\s+the\s+(?:pages?|sources?|docs?)\s+we\s+(?:could\s+read|read|reviewed|checked|saved)|in\s+our\s+review\s+of\s+(?:the\s+)?(?:primary|published|official|vendor)', dump_for_filler, re.I)) >= 2:
             flags.append('boilerplate-doc-review-filler')
             suggestions.append('Remove repetitive "in our review of primary documentation" / "on the pages we read" filler and state the verified price/cap or "Not published" directly alongside a concrete 3-scenario comparison + walk-away counterexample.')
-    if not used_types:
+    signal1_types = [t for t in used_types if t != 'interactive_tool_or_calculator']
+    if not signal1_types:
         flags.append('missing-internal-proof')
         suggestions.append('Add at least one substantive Evidence Pool proof block (3-scenario table + walk-away counterexample, live free-tier probe, or matched operator/client workflow).')
 
@@ -1069,6 +1076,10 @@ def assess_draft_proof_quality(
             p1 = raw_text[:600]
     p1_clean = P1_STRIP_STATUTE_OR_YEAR_RE.sub(' ', p1)
     para1_num = bool(P1_CONCRETE_NUMBER_RE.search(p1_clean))
+    if para1_num and isinstance(draft_obj.get('summary'), str) and draft_obj['summary'].strip():
+        sum_clean = P1_STRIP_STATUTE_OR_YEAR_RE.sub(' ', re.sub(r'<[^>]+>', ' ', draft_obj['summary']))
+        if not P1_CONCRETE_NUMBER_RE.search(sum_clean):
+            para1_num = False
     if para1_num and draft_obj.get('summary') and draft_obj.get('body_html'):
         m_bp = re.search(r'<p\b[^>]*>([\s\S]{30,1600}?)</p>', str(draft_obj.get('body_html') or ''), re.I)
         if m_bp:
@@ -1080,10 +1091,10 @@ def assess_draft_proof_quality(
         suggestions.append('Surface a concrete verified number WITH unit (matching P1_CONCRETE_NUMBER_RE, e.g. $40,000, 30 days, 2-year, 10%, 8B parameter; bare years 19xx/20xx and U.S.C./C.F.R. citations do not count) right in Paragraph 1.')
 
     # Check top-half placement (Section 1-3, <= 45% offset), proof depth, and explicit walk-away counterexample
-    secs = draft_obj.get('sections') or draft_obj.get('buyingGuide') or []
+    secs = draft_obj.get('sections') or draft_obj.get('leadSections') or draft_obj.get('buyingGuide') or []
     top_half_count = max(1, min(3, len(secs))) if isinstance(secs, list) and secs else 0
     top_half_proof = bool(draft_obj.get('scenarioTable') or draft_obj.get('howWeTested'))
-    has_any_table = bool(draft_obj.get('scenarioTable') or '<table' in dump_for_filler)
+    has_any_table = bool(draft_obj.get('scenarioTable') or '<table' in dump_for_filler or re.search(r'\|\s*:?-{2,}:?\s*\|', dump_for_filler))
     proof_sec_words = 0
     if isinstance(secs, list):
         for idx, s in enumerate(secs):
@@ -1091,10 +1102,10 @@ def assess_draft_proof_quality(
                 continue
             body_raw = s.get('content') if s.get('content') is not None else (s.get('paragraphs') if s.get('paragraphs') is not None else s.get('body'))
             body_txt = '\n'.join(str(x) for x in body_raw) if isinstance(body_raw, list) else str(body_raw or '')
-            has_tbl = bool(s.get('table') or ('|' in body_txt and re.search(r'\|\s*:?-{2,}:?\s*\|', body_txt)))
+            has_tbl = bool(s.get('table') or '<table' in body_txt.lower() or ('|' in body_txt and re.search(r'\|\s*:?-{2,}:?\s*\|', body_txt)))
             if has_tbl:
                 has_any_table = True
-            has_sig = bool(re.search(r'in our internal|we modeled|we tested|live free-tier|break-even|counterexample|working with|based on our work|10-page pdf|3-year|usable vram|order-margin', body_txt, re.I))
+            has_sig = bool(re.search(r'in our internal|we modeled|we calculated|we ran (?:three|3) scenarios|we tested|live free-tier|break-even|counterexample|working with|based on our work|10-page pdf|3-year|usable vram|order-margin|fee[- ]drag', body_txt, re.I))
             if has_tbl or has_sig:
                 w_cnt = len(_words(body_txt))
                 if s.get('table') and isinstance(s['table'], dict):
@@ -1155,7 +1166,7 @@ def assess_draft_proof_quality(
         flags.append('generic-publishers-take-restates-pricing')
         suggestions.append("Rewrite reviewerNote (Publisher's Take) to name a concrete post-month-1 operational friction point and who should walk away, rather than restating vendor pricing.")
 
-    if not used_types:
+    if not signal1_types:
         tier = 'empty'
     elif flags:
         tier = 'thin'

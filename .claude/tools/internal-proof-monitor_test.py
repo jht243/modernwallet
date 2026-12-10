@@ -45,6 +45,7 @@ class InternalProofMonitorTest(unittest.TestCase):
             "data/va-conditions-seed.json",
             "src/data/preview-seed.json",
             "data/seed.json",
+            "data/destinations.json",
         ):
             self.assertIsNone(ipm.CONTENT_PATH_RE.match(non_article), f"should exclude {non_article}")
 
@@ -284,6 +285,678 @@ class InternalProofMonitorTest(unittest.TestCase):
             scored = ipm.evaluate_page_quality(ev, "jht243/metabolic_journal")
         self.assertTrue(scored["usedInternalProof"])
         self.assertIn("internal_cost_or_spec_modeling", scored["proofTypesUsed"])
+
+    def test_skips_feat_geo_commits_and_resolves_full_ts_slug_on_modified_file(self):
+        commits = [
+            {
+                "sha": "aaaa111111111111111111111111111111111111",
+                "commit": {
+                    "message": "feat(geo): add structured A/B comparison table on existing guide",
+                    "committer": {"date": "2026-12-01T12:00:00Z"},
+                },
+            },
+            {
+                "sha": "bbbb222222222222222222222222222222222222",
+                "commit": {
+                    "message": "x-trends: polish existing comparison slug",
+                    "committer": {"date": "2026-12-01T11:00:00Z"},
+                },
+            },
+        ]
+        full_ts = (
+            'export const items = [\n'
+            '  {\n'
+            '    "slug": "agency-link-services",\n'
+            '    "metaTitle": "Agency Link Services Compared",\n'
+            '    "introText": ["Published wholesale link rates start at $41 per DR30+ placement across 6 options."],\n'
+            '    "sections": [{\n'
+            '      "id": "cost-model",\n'
+            '      "heading": "Worked Cost Model",\n'
+            '      "content": ["'
+            + (
+                "In our internal cost modeling across three scenarios (5, 20, and 50 links/mo), "
+                "monthly spend scales from $205 to $2,050 on $41 placements vs $1,995 to $19,950 on $399 DR70+ placements. "
+                "Break-even counterexample: walk away from per-link fulfillment above $7,980/mo when in-house digital PR wins. "
+                * 3
+            )
+            + '"],\n'
+            '      "table": {"headers": ["Tier", "5/mo", "20/mo", "50/mo"], "rows": [["Stan ($41)", "$205", "$820", "$2,050"], ["Outreach ($399)", "$1,995", "$7,980", "$19,950"]]}\n'
+            '    }]\n'
+            '  }\n'
+            '];\n'
+        )
+        details = {
+            "bbbb222222222222222222222222222222222222": {
+                "files": [{
+                    "filename": "data/comparisons-new.ts",
+                    "status": "modified",
+                    "patch": (
+                        '+  "slug": "agency-link-services",\n'
+                        '+  "subtitle": "' + ("Updated subtitle wording only without repeating the body scenario table. " * 5) + '",\n'
+                    ),
+                }],
+            },
+        }
+        rn_raw = (
+            'export const REVIEWER_NOTES = {\n'
+            '  "/comparisons/agency-link-services": {\n'
+            '    label: "Publisher\'s Take",\n'
+            '    note: "Wholesale link margins vanish after month one when rush fees and conditional replacement rules force manual client report rewrites. Walk away from per-link vendors once steady volume justifies an in-house outreach lead."\n'
+            '  }\n'
+            '}\n'
+        )
+
+        def fake_run(cmd, capture_output=True, text=True):
+            target = cmd[2]
+            if "mindmap-gates.py" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout="abc123\n", stderr="")
+            if "internal-proof-log.jsonl" in target:
+                return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="404")
+            if "/commits?" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=json.dumps(commits), stderr="")
+            for sha, payload in details.items():
+                if target.endswith(f"/commits/{sha}"):
+                    return subprocess.CompletedProcess(cmd, 0, stdout=json.dumps(payload), stderr="")
+            if "contents/data/comparisons-new.ts" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=base64.b64encode(full_ts.encode()).decode(), stderr="")
+            if "contents/src/utils/reviewerNotes.ts" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=base64.b64encode(rn_raw.encode()).decode(), stderr="")
+            return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="not found")
+
+        with mock.patch.object(ipm, "_local_scratch_root", return_value=None), mock.patch.object(
+            ipm.subprocess, "run", side_effect=fake_run
+        ):
+            events = ipm._scan_repo_window(("jht243/layer3labs", "main"), "2026-12-01T00:00:00Z")
+
+        self.assertEqual(len(events), 1)
+        self.assertEqual(events[0]["route"], "/comparisons/agency-link-services")
+        self.assertTrue(events[0]["usedInternalProof"])
+        self.assertEqual(events[0]["qualityTier"], "strong")
+        self.assertGreaterEqual(events[0]["qualitySignals"]["qualityScorePct"], 90)
+
+    def test_canonical_repo_normalizes_underscores_hyphens_and_domains(self):
+        self.assertEqual(ipm._canonical_repo_for_name("colombia_concierge"), "jht243/colombia-concierge")
+        self.assertEqual(ipm._canonical_repo_for_name("jht243/colombia_concierge"), "jht243/colombia-concierge")
+        self.assertEqual(ipm._canonical_repo_for_name("the-bot-scout"), "jht243/the_bot_scout")
+        self.assertEqual(ipm._canonical_repo_for_name("jht243/metabolic-journal"), "jht243/metabolic_journal")
+        self.assertEqual(ipm._canonical_repo_for_name("drones_and_defense_fix_20261130"), "jht243/drones_and_defense")
+        self.assertEqual(ipm._canonical_repo_for_name("colombia_concierge-backfill-20261201"), "jht243/colombia-concierge")
+        self.assertEqual(ipm._canonical_repo_for_name("colombia-concierge-mindmap-schools"), "jht243/colombia-concierge")
+        self.assertEqual(ipm._canonical_repo_for_name("thehoaguide-wt"), "jht243/thehoaguide")
+        self.assertEqual(ipm._canonical_repo_for_name("modernwallet-wt"), "jht243/modernwallet")
+        self.assertEqual(ipm._canonical_repo_for_name("orbitalintel-wt"), "jht243/orbitalintel")
+        self.assertEqual(ipm._canonical_repo_for_name("banthebots-wt"), "jht243/banthebots")
+        self.assertEqual(ipm._canonical_repo_for_name("layer3-starlink-business"), "jht243/layer3labs")
+        self.assertEqual(ipm._canonical_repo_for_name("metabolic_health"), "jht243/metabolic_journal")
+        self.assertEqual(ipm._canonical_repo_for_name("colombiadesk.com"), "jht243/colombia-concierge")
+        self.assertEqual(ipm._canonical_repo_for_name("https://www.themodernwallet.com"), "jht243/modernwallet")
+        self.assertEqual(ipm._canonical_repo_for_name("jht243/Spin"), "EXCLUDED")
+        self.assertEqual(ipm._canonical_repo_for_name("opt-health-wt"), "EXCLUDED")
+
+    def test_who_is_guide_and_explainer_routes_are_biography_exempt(self):
+        for route in ("/guides/who-is-david-ha", "/explainers/who-is-david-ha/", "/authors/jane-doe", "/founders/alex-roe"):
+            self.assertIsNotNone(ipm.BIOGRAPHY_PATH_RE.search(route))
+            ev = {
+                "route": route,
+                "routine": "mindmap-pass",
+                "usedInternalProof": False,
+                "legitimateExemption": False,
+            }
+            scored = ipm.evaluate_page_quality(
+                ev,
+                "jht243/layer3labs",
+                page_text="# Who Is David Ha?\n\nDavid Ha is the co-founder and CEO of Sakana AI, founded in July 2023 in Tokyo.",
+            )
+            self.assertTrue(scored["legitimateExemption"])
+            self.assertEqual(scored["qualityTier"], "exempt")
+            self.assertEqual(scored["qualityFlags"], [])
+
+    def test_companies_who_is_teddy_ort_is_exempt_while_company_profiles_stay_non_exempt(self):
+        self.assertIsNotNone(ipm.BIOGRAPHY_PATH_RE.search("/companies/who-is-teddy-ort"))
+        self.assertIsNotNone(ipm.BIOGRAPHY_PATH_RE.search("/companies/who-is-teddy-ort/"))
+        self.assertIsNone(ipm.BIOGRAPHY_PATH_RE.search("/companies/minimal"))
+        self.assertIsNone(ipm.BIOGRAPHY_PATH_RE.search("/companies/base-operations"))
+
+        rn_map = {
+            "/companies/who-is-teddy-ort": (
+                "Executive appointments signal technical priorities long before product roadmaps change. "
+                "Wait for Symbotic's next quarterly filing before assuming leadership shifts alter warehouse deployment timelines."
+            ),
+            "/companies/minimal": (
+                "Autonomous delivery pilots stall on municipal sidewalk permits long before hardware battery limits matter. "
+                "Skip unpriced pilot waitlists unless your fleet operates inside a private campus."
+            ),
+        }
+        ev_bio = {
+            "route": "/companies/who-is-teddy-ort",
+            "routine": "reports/mindmap-pass/2026-12-04-news-1403-brief.md",
+            "pageCategory": "how-to-or-workflow-guide",
+            "usedInternalProof": False,
+            "legitimateExemption": False,
+            "whyNotUsed": "Short biography of reported facts; no numeric question.",
+        }
+        with mock.patch.object(ipm, "_get_repo_reviewer_notes", return_value=(True, rn_map)):
+            scored_bio = ipm.evaluate_page_quality(
+                ev_bio,
+                "jht243/the_bot_scout",
+                page_text="# Who Is Teddy Ort?\n\nSymbotic named Teddy Ort Chief Technology Officer in December 2026.",
+            )
+        self.assertTrue(scored_bio["legitimateExemption"])
+        self.assertEqual(scored_bio["qualityTier"], "exempt")
+        self.assertEqual(scored_bio["qualityFlags"], [])
+
+        for comp_route, comp_why in (
+            ("/companies/minimal", "Finite published facts with no adjustable input; no defensible model exists for undisclosed price or performance."),
+            ("/companies/base-operations", None),
+        ):
+            ev_comp = {
+                "route": comp_route,
+                "routine": "reports/mindmap-pass/2026-12-04-news-1403-brief.md",
+                "pageCategory": "how-to-or-workflow-guide",
+                "usedInternalProof": False,
+                "legitimateExemption": False,
+                "whyNotUsed": comp_why,
+            }
+            with mock.patch.object(ipm, "_get_repo_reviewer_notes", return_value=(True, rn_map)):
+                scored_comp = ipm.evaluate_page_quality(
+                    ev_comp,
+                    "jht243/the_bot_scout",
+                    page_text="# Company Profile\n\nMinimal announced an autonomous delivery vehicle for urban routes.",
+                )
+            self.assertFalse(scored_comp["legitimateExemption"], f"{comp_route} must stay non-exempt")
+            self.assertEqual(scored_comp["qualityTier"], "empty")
+            self.assertIn("no internal proof", scored_comp["qualityFlags"])
+
+    def test_pure_statutory_and_agency_address_explainers_are_exempt(self):
+        cases = (
+            ("jht243/vet_tools", "/explainers/tricare-for-life-claims-address"),
+            ("jht243/vet_tools", "/explainers/tricare-for-life-dental-vision-hearing-aids"),
+            ("jht243/thehoaguide", "/hoa-rules-rights/hoa-super-priority-lien-states"),
+            ("jht243/thehoaguide", "/hoa-rules-rights/do-hoa-liens-expire"),
+            ("jht243/orbitalintel", "/technology/orbital-debris-mitigation-standard-practices-explained"),
+        )
+        for repo, route in cases:
+            self.assertIsNotNone(ipm.LEGAL_POLICY_EXPLAINER_RE.search(route), f"should match {route}")
+            ev = {
+                "route": route,
+                "routine": "mindmap-pass",
+                "usedInternalProof": False,
+                "legitimateExemption": False,
+            }
+            scored = ipm.evaluate_page_quality(
+                ev,
+                repo,
+                page_text="# Statutory Overview\n\nOfficial statutory rules and filing addresses.",
+            )
+            self.assertTrue(scored["legitimateExemption"], f"should exempt {route}")
+            self.assertEqual(scored["qualityTier"], "exempt")
+            self.assertEqual(scored["qualityFlags"], [])
+
+    def test_skips_presentation_only_commits_and_unmerged_draft_checked_logs(self):
+        self.assertTrue(any(p in "make crowded tables readable across 29 guides (presentation only)" for p in ipm.SKIP_MSG_PATTERNS))
+
+    def test_toolpage_section_fragment_maps_to_real_parent_route_not_fake_url(self):
+        frag_json = json.dumps({
+            "slug": "local-ai-hardware-calculator-named-models",
+            "findings": {
+                "heading": "Memory for Popular Models at 8,192 Tokens",
+                "content": ["At 8,192 tokens, Llama 3.3 70B at 4-bit needs 35.4 GB."],
+            },
+        }, indent=2)
+        parent_tsx = (
+            'import named from "../../../data/toolPages/local-ai-hardware-calculator-named-models.json"\n'
+            'export default function Page() {\n'
+            '  return (\n'
+            '    <div>\n'
+            '      <section><p>At an 8,192-token context with a 16-bit cache, Gemma 4 26B-A4B at 4-bit requires 12.4 GB while Llama 3.3 70B at 4-bit requires 35.4 GB.</p></section>\n'
+            '      <section>{named.findings.heading}</section>\n'
+            '    </div>\n'
+            '  )\n'
+            '}\n'
+        )
+        commits = [{
+            "sha": "543ba114fc4b23ffa8f9f16ffcfa3a6d92b7dfb5",
+            "commit": {
+                "message": "Mindmap: memory/RAM needed to run local LLMs",
+                "committer": {"date": "2026-12-02T19:55:26Z"},
+            },
+        }]
+        details = {
+            "543ba114fc4b23ffa8f9f16ffcfa3a6d92b7dfb5": {
+                "files": [
+                    {
+                        "filename": "data/toolPages/local-ai-hardware-calculator-named-models.json",
+                        "status": "added",
+                        "patch": "\n".join("+" + ln for ln in (frag_json + "\n" + ("// padding\n" * 20)).splitlines()),
+                    },
+                    {
+                        "filename": "src/pages/tools/local-ai-hardware-calculator.tsx",
+                        "status": "modified",
+                        "patch": '+import named from "../../../data/toolPages/local-ai-hardware-calculator-named-models.json"\n',
+                    },
+                ],
+            },
+        }
+
+        def fake_run(cmd, capture_output=True, text=True):
+            target = cmd[2]
+            if "mindmap-gates.py" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout="abc123\n", stderr="")
+            if "internal-proof-log.jsonl" in target:
+                return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="404")
+            if "/commits?" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=json.dumps(commits), stderr="")
+            if target.endswith("/commits/543ba114fc4b23ffa8f9f16ffcfa3a6d92b7dfb5"):
+                return subprocess.CompletedProcess(cmd, 0, stdout=json.dumps(details["543ba114fc4b23ffa8f9f16ffcfa3a6d92b7dfb5"]), stderr="")
+            if "contents/data/toolPages/local-ai-hardware-calculator-named-models.json" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=base64.b64encode(frag_json.encode()).decode(), stderr="")
+            if "contents/src/pages/tools/local-ai-hardware-calculator.tsx" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=base64.b64encode(parent_tsx.encode()).decode(), stderr="")
+            if "contents/src/utils/reviewerNotes.ts" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=base64.b64encode(b"export const REVIEWER_NOTES = {}").decode(), stderr="")
+            return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="not found")
+
+        with mock.patch.object(ipm, "_local_scratch_root", return_value=None), mock.patch.object(
+            ipm.subprocess, "run", side_effect=fake_run
+        ):
+            events = ipm._scan_repo_window(("jht243/layer3labs", "main"), "2026-12-02T00:00:00Z")
+            # Orphan section fragment with no parent page anywhere is dropped cleanly instead of emitting a fake URL
+            orphan = ipm._resolve_toolpage_route(
+                "jht243/layer3labs",
+                "data/toolPages/nonexistent-widget-sections.json",
+                "nonexistent-widget-sections",
+                '{"slug": "nonexistent-widget-sections", "sections": []}',
+                commit_files=[],
+            )
+
+        routes = [e["route"] for e in events]
+        self.assertNotIn("/tools/local-ai-hardware-calculator-named-models", routes)
+        self.assertIn("/tools/local-ai-hardware-calculator", routes)
+        self.assertIsNone(orphan)
+
+    def test_skips_unpublished_draft_checked_or_held_logs_while_keeping_existing_routes(self):
+        held_draft_rec = {
+            "timestamp": "2026-12-03T15:42:06Z",
+            "site": "themetabolicjournal.com",
+            "repo": "metabolic_journal",
+            "routine": "alternatives-daily",
+            "route": "/compare/healthify-alternatives",
+            "pageCategory": "alternatives-evaluation",
+            "usedInternalProof": True,
+            "proofTypesUsed": ["internal_cost_or_spec_modeling"],
+            "legitimateExemption": False,
+            "publishedStatus": "draft-checked",
+        }
+        explicit_held_rec = {
+            "timestamp": "2026-12-03T15:43:00Z",
+            "site": "themetabolicjournal.com",
+            "repo": "metabolic_journal",
+            "routine": "alternatives-daily",
+            "route": "/compare/held-vendor-alternatives",
+            "pageCategory": "alternatives-evaluation",
+            "usedInternalProof": True,
+            "proofTypesUsed": ["internal_cost_or_spec_modeling"],
+            "legitimateExemption": False,
+            "publishedStatus": "held",
+        }
+        live_draft_checked_rec = {
+            "timestamp": "2026-12-03T15:44:48Z",
+            "site": "themetabolicjournal.com",
+            "repo": "metabolic_journal",
+            "routine": "alternatives-daily",
+            "route": "/compare/defy-medical-alternatives",
+            "pageCategory": "regulated-medical-or-psychedelic",
+            "usedInternalProof": True,
+            "proofTypesUsed": ["internal_cost_or_spec_modeling"],
+            "legitimateExemption": True,
+            "publishedStatus": "draft-checked",
+        }
+        raw_log_lines = "\n".join(
+            json.dumps(r) for r in (held_draft_rec, explicit_held_rec, live_draft_checked_rec)
+        ) + "\n"
+        live_page_json = json.dumps({
+            "slug": "defy-medical-alternatives",
+            "metaTitle": "Defy Medical Alternatives",
+            "intro": "Defy Medical consultations start at $250 while monthly TRT memberships start at $99/month.",
+            "sections": [{
+                "heading": "Worked Cost Model",
+                "content": "In our internal cost modeling across 3 clinical scenarios, 12-month spend ranges from $1,548 to $2,688.",
+            }],
+        })
+        commits = [{
+            "sha": "ddfd8ab2962113d601e1461f24bed51e2865d62a",
+            "commit": {
+                "message": "Add Defy Medical alternatives page (Healthify held)",
+                "committer": {"date": "2026-12-03T15:52:19Z"},
+            },
+        }]
+        commit_detail = {
+            "files": [
+                {
+                    "filename": "reports/internal-proof-log.jsonl",
+                    "status": "modified",
+                    "patch": "\n".join("+" + ln for ln in raw_log_lines.strip().splitlines()),
+                },
+                {
+                    "filename": "data/alternatives/defy-medical-alternatives.json",
+                    "status": "added",
+                    "patch": "+" + live_page_json,
+                },
+            ],
+        }
+
+        def fake_run(cmd, capture_output=True, text=True):
+            target = cmd[2]
+            if "mindmap-gates.py" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout="abc123\n", stderr="")
+            if "contents/reports/internal-proof-log.jsonl" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=base64.b64encode(raw_log_lines.encode()).decode(), stderr="")
+            if "/commits?" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=json.dumps(commits), stderr="")
+            if target.endswith("/commits/ddfd8ab2962113d601e1461f24bed51e2865d62a"):
+                return subprocess.CompletedProcess(cmd, 0, stdout=json.dumps(commit_detail), stderr="")
+            if "contents/data/alternatives/defy-medical-alternatives.json" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=base64.b64encode(live_page_json.encode()).decode(), stderr="")
+            return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="404")
+
+        with mock.patch.object(ipm, "_local_scratch_root", return_value=None), mock.patch.object(
+            ipm.subprocess, "run", side_effect=fake_run
+        ):
+            self.assertEqual(
+                ipm._fetch_route_text_for_quality("jht243/metabolic_journal", "/compare/healthify-alternatives", ref="main"),
+                "",
+            )
+            self.assertNotEqual(
+                ipm._fetch_route_text_for_quality("jht243/metabolic_journal", "/compare/defy-medical-alternatives", ref="main"),
+                "",
+            )
+            events = ipm._scan_repo_window(("jht243/metabolic_journal", "main"), "2026-12-03T02:00:00Z")
+
+        routes = [e["route"] for e in events]
+        self.assertNotIn("/compare/healthify-alternatives", routes)
+        self.assertNotIn("/compare/held-vendor-alternatives", routes)
+        self.assertEqual(routes, ["/compare/defy-medical-alternatives"])
+
+    def test_skips_batch_summary_root_and_reviewed_ready_not_live_proof_log_records(self):
+        batch_summary_rec = {
+            "ts": "2026-12-04T18:02:10.362455+00:00",
+            "routine": "mindmap-pass",
+            "jobId": "baaja-1065a93179e74a5aa1958df3a2af0b8e-pipeflare-site",
+            "scope": "PipeFlare5BAAJAexplainers+4navigationroutes",
+            "basis": "reported primary sources; no product-testing claim",
+            "publicationStatus": "reviewed-ready-not-live",
+        }
+        bare_root_rec = {
+            "timestamp": "2026-12-04T18:03:00Z",
+            "site": "pipeflare.io",
+            "repo": "pipeflare-site",
+            "routine": "mindmap-pass",
+            "route": "/",
+            "publishedStatus": "published",
+        }
+        not_live_camel_rec = {
+            "timestamp": "2026-12-04T18:04:00Z",
+            "site": "pipeflare.io",
+            "repo": "pipeflare-site",
+            "routine": "mindmap-pass",
+            "route": "/learn/unmerged-baaja-draft",
+            "publicationStatus": "reviewed-ready-not-live",
+        }
+        live_alt_rec = {
+            "timestamp": "2026-12-04T16:09:14Z",
+            "site": "pipeflare.io",
+            "repo": "pipeflare-site",
+            "routine": "alternatives-daily",
+            "route": "/compare/stealthex-alternatives",
+            "pageCategory": "alternatives-evaluation",
+            "usedInternalProof": True,
+            "proofTypesUsed": ["internal_cost_or_spec_modeling"],
+            "legitimateExemption": False,
+            "publishedStatus": "published",
+        }
+        raw_log_lines = "\n".join(
+            json.dumps(r) for r in (live_alt_rec, batch_summary_rec, bare_root_rec, not_live_camel_rec)
+        ) + "\n"
+        live_alt_json = json.dumps({
+            "slug": "stealthex-alternatives",
+            "metaTitle": "StealthEX Alternatives",
+            "intro": "StealthEX instant swaps carry floating spreads from 0.4% to 1.8% on a $1,000 BTC trade.",
+            "sections": [{
+                "heading": "Worked Cost Model",
+                "content": "In our internal cost modeling across 3 swap scenarios ($250, $1,000, $10,000), break-even flips above $2,500.",
+            }],
+        })
+        commits = [{
+            "sha": "9704d6268d000000000000000000000000000000",
+            "commit": {
+                "message": "Mindmap pass: 5 BAAJA mining explainers and 4 link passes",
+                "committer": {"date": "2026-12-04T18:02:15Z"},
+            },
+        }]
+        commit_detail = {
+            "files": [{
+                "filename": "reports/internal-proof-log.jsonl",
+                "status": "modified",
+                "patch": "\n".join("+" + json.dumps(r) for r in (batch_summary_rec, bare_root_rec, not_live_camel_rec)),
+            }],
+        }
+
+        def fake_run(cmd, capture_output=True, text=True):
+            target = cmd[2]
+            if "mindmap-gates.py" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout="abc123\n", stderr="")
+            if "contents/reports/internal-proof-log.jsonl" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=base64.b64encode(raw_log_lines.encode()).decode(), stderr="")
+            if "/commits?" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=json.dumps(commits), stderr="")
+            if target.endswith("/commits/9704d6268d000000000000000000000000000000"):
+                return subprocess.CompletedProcess(cmd, 0, stdout=json.dumps(commit_detail), stderr="")
+            if "contents/data/alternatives/stealthex-alternatives.json" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=base64.b64encode(live_alt_json.encode()).decode(), stderr="")
+            if "contents/lib/reviewer-notes.ts" in target:
+                return subprocess.CompletedProcess(cmd, 0, stdout=base64.b64encode(b"export const REVIEWER_NOTES = {}").decode(), stderr="")
+            return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="404")
+
+        with mock.patch.object(ipm, "_local_scratch_root", return_value=None), mock.patch.object(
+            ipm.subprocess, "run", side_effect=fake_run
+        ):
+            events = ipm._scan_repo_window(("jht243/pipeflare-site", "main"), "2026-12-04T08:00:00Z")
+
+        urls = [e["url"] for e in events]
+        routes = [e["route"] for e in events]
+        self.assertNotIn("https://pipeflare.io/", urls)
+        self.assertNotIn("/", routes)
+        self.assertNotIn("", routes)
+        self.assertNotIn("/learn/unmerged-baaja-draft", routes)
+        self.assertEqual(routes, ["/compare/stealthex-alternatives"])
+
+    def test_transient_git_lock_retries_once_and_sync_errors_do_not_crash_run_monitor(self):
+        attempts = {"fetch": 0}
+
+        def fake_git_lock_then_ok(cmd, **kwargs):
+            if "fetch" in cmd:
+                attempts["fetch"] += 1
+                if attempts["fetch"] == 1:
+                    return subprocess.CompletedProcess(
+                        cmd,
+                        128,
+                        stdout="",
+                        stderr="fatal: Unable to create '/tmp/repo/.git/index.lock': File exists.",
+                    )
+                return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+            return subprocess.CompletedProcess(cmd, 0, stdout="", stderr="")
+
+        with mock.patch.object(ipm.subprocess, "run", side_effect=fake_git_lock_then_ok), mock.patch.object(
+            ipm.time, "sleep"
+        ) as sleep_mock:
+            res = ipm._run_git_cmd(["git", "-C", "/tmp/repo", "fetch", "origin", "main", "--quiet"], timeout=45, retry_delay=1.0)
+        self.assertEqual(res.returncode, 0)
+        self.assertEqual(attempts["fetch"], 2)
+        sleep_mock.assert_called_once_with(1.0)
+
+        # Persistent ref-lock and TimeoutExpired in local sync must record warnings gracefully without crashing run_monitor
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmpdir:
+            pf_dir = Path(tmpdir) / "pipeflare-site"
+            l3_dir = Path(tmpdir) / "layer3labs"
+            (pf_dir / ".git").mkdir(parents=True)
+            (l3_dir / ".git").mkdir(parents=True)
+
+            def fake_failing_git(cmd, **kwargs):
+                if "config" in cmd:
+                    return subprocess.CompletedProcess(cmd, 0, stdout="false\n", stderr="")
+                if str(pf_dir) in cmd:
+                    raise subprocess.TimeoutExpired(cmd=cmd, timeout=45)
+                return subprocess.CompletedProcess(cmd, 1, stdout="", stderr="error: cannot lock ref 'refs/remotes/origin/main'")
+
+            with mock.patch.object(
+                ipm, "_discover_fleet_repos", return_value=[("jht243/pipeflare-site", "main"), ("jht243/layer3labs", "main")]
+            ), mock.patch.object(
+                ipm, "_local_scratch_root", side_effect=lambda r: pf_dir if "pipeflare" in r else l3_dir
+            ), mock.patch.object(
+                ipm.subprocess, "run", side_effect=fake_failing_git
+            ), mock.patch.object(
+                ipm.time, "sleep"
+            ) as sleep_mock_ref, mock.patch.object(
+                ipm, "_scan_repo_window", return_value=[]
+            ), mock.patch.object(
+                Path, "is_file", return_value=False
+            ):
+                report = ipm.run_monitor(hours=1.0, sync_local=True)
+
+        sleep_mock_ref.assert_called_once_with(1.0)
+        self.assertEqual(report["localCheckoutsSynced"], 0)
+        self.assertEqual(len(report["localSyncWarnings"]), 2)
+        self.assertTrue(any("cannot lock ref" in w for w in report["localSyncWarnings"]))
+        self.assertTrue(any("git fetch failed (rc=124)" in w for w in report["localSyncWarnings"]))
+
+    def test_extract_reviewer_notes_map_indexes_leaf_slug_without_overwriting_explicit_leaf(self):
+        raw_ts = (
+            "export const REVIEWER_NOTES = {\n"
+            "  '/gift-exchange/dirty-santa-rules/': {\n"
+            "    label: \"Publisher's Take\",\n"
+            "    reviewedDate: 'December 5, 2026',\n"
+            "    note: \"A 3-steal limit runs smoothly for 12 to 18 guests, but by turn 20 in an office party people forget which gift is frozen unless one host tracks steals live. Walk away from a single White Elephant circle above 25 people and split into two rooms.\",\n"
+            "  },\n"
+            "  '/buying/certificado-de-tradicion-y-libertad/': {\n"
+            "    label: \"Editor's Note\",\n"
+            "    reviewedDate: 'December 5, 2026',\n"
+            "    note: \"Buyers lose Earnest Money deposits when they read an outdated CTL screenshot instead of pulling a fresh SNR PIN on signing morning. Walk away from any closing where an uncancelled embargo or hipoteca still appears on the live folio.\",\n"
+            "  },\n"
+            "  '/guides/shared-leaf/': {\n"
+            "    label: \"Publisher's Take\",\n"
+            "    note: \"Hub-route note that must never overwrite an explicit bare leaf entry declared later in the same map.\",\n"
+            "  },\n"
+            "  '/shared-leaf/': {\n"
+            "    label: \"Publisher's Take\",\n"
+            "    note: \"Explicit bare leaf note wins over multi-segment fallback via setdefault regardless of declaration order.\",\n"
+            "  },\n"
+            "};\n"
+        )
+        rn_map = ipm._extract_reviewer_notes_map(raw_ts)
+        self.assertIn("/gift-exchange/dirty-santa-rules", rn_map)
+        self.assertEqual(rn_map["/dirty-santa-rules"], rn_map["/gift-exchange/dirty-santa-rules"])
+        self.assertIn("/buying/certificado-de-tradicion-y-libertad", rn_map)
+        self.assertEqual(rn_map["/certificado-de-tradicion-y-libertad"], rn_map["/buying/certificado-de-tradicion-y-libertad"])
+        self.assertIn("Explicit bare leaf note wins", rn_map["/shared-leaf"])
+
+        dirty_santa_md = (
+            "---\n"
+            "title: Dirty Santa Rules\n"
+            "---\n\n"
+            "A 15-person Dirty Santa gift exchange takes 35 to 45 minutes under a 3-steal freeze rule with a $25 gift cap.\n\n"
+            "## Worked Pacing & Steal Scenario Model\n\n"
+            "In our internal scenario modeling across three standardized party sizes (10, 18, and 30 players), we calculated "
+            "turn duration, steal cascades, and total game clock under 3-steal freeze vs uncapped progressive steal rules so hosts "
+            "can pick the format that finishes before guests lose focus. Across 18 players at 90 seconds per unwrapped turn plus "
+            "35 seconds per steal chain, a 3-steal cap bounds worst-case runtime to 48 minutes, whereas uncapped steals push a "
+            "30-person circle past 105 minutes with repeated deadlocks on the top two gifts.\n\n"
+            "| Scenario | Group Size | Steal Cap | Expected Runtime | Host Rule |\n"
+            "| --- | --- | --- | --- | --- |\n"
+            "| Scenario 1: Small Circle | 10 players | 3 steals | 24 min | Standard circle |\n"
+            "| Scenario 2: Office Party | 18 players | 3 steals | 45 min | Enforce 60s timer |\n"
+            "| Scenario 3: Large Crowd | 30 players | 2 steals | 72 min | Split into 2 rooms |\n\n"
+            "## When to Walk Away (Counterexample)\n\n"
+            "Walk away from a single Dirty Santa circle if your group exceeds 25 players or includes young kids who get upset "
+            "when gifts are stolen; switch to two parallel 12-person circles or a wish-list Secret Santa draw instead.\n"
+        )
+        ev = {
+            "route": "/dirty-santa-rules",
+            "routine": "geo-autopilot",
+            "usedInternalProof": True,
+            "legitimateExemption": False,
+        }
+        with mock.patch.object(ipm, "_get_cached_repo_file", return_value=raw_ts):
+            scored = ipm.evaluate_page_quality(ev, "jht243/partygamekit", page_text=dirty_santa_md)
+        self.assertEqual(scored["qualityTier"], "strong")
+        self.assertEqual(scored["qualitySignals"]["qualityScorePct"], 100)
+        self.assertEqual(scored["qualityFlags"], [])
+
+    def test_resolves_directory_index_tsx_fee_drag_pipe_tables_and_walk_away_from_if(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            (repo / "src/pages/governance").mkdir(parents=True)
+            (repo / "src/utils").mkdir(parents=True)
+            (repo / "src/utils/reviewerNotes.ts").write_text(
+                'export const REVIEWER_NOTES = {\n'
+                '  "/governance": {\n'
+                '    label: "Publisher\'s Take",\n'
+                '    note: "Teams under 50 seats waste budget buying $42,000 enterprise suites before mapping shadow AI on corporate cards. Walk away from enterprise suites unless regulated client RFPs demand third-party attestation."\n'
+                '  }\n'
+                '};\n'
+            )
+            (repo / "src/pages/governance/index.tsx").write_text(
+                "export default function GovernanceHub() {\n"
+                "  return (\n"
+                "    <main>\n"
+                "      <p>63% of breached firms lacked AI governance, adding $670,000 in average shadow AI breach costs across 50 seats.</p>\n"
+                "      <p>In our internal fee-drag modeling, we ran three scenarios across 25, 150, and 1,000 seats using published $15/1M and $42,000 rates. "
+                + ("Modeled governance baseline detail covering vendor DPA gates and Purview meters. " * 22)
+                + "</p>\n"
+                "      <table><thead><tr><th>Stage</th><th>Cost</th></tr></thead>"
+                "<tbody><tr><td>25 seats</td><td>$0</td></tr><tr><td>150 seats</td><td>$4,040.98</td></tr><tr><td>1,000 seats</td><td>$52,273.20</td></tr></tbody></table>\n"
+                "      <p>Walk away from the per-quarter read if your team has under 50 seats and zero regulated data.</p>\n"
+                "    </main>\n"
+                "  );\n"
+                "}\n"
+            )
+            resolved = ipm._resolve_page_text("jht243/layer3labs", "/governance", repo_root=repo)
+            self.assertIn("63% of breached firms", resolved)
+            ev = {"route": "/governance", "routine": "mindmap-pass", "usedInternalProof": False, "legitimateExemption": False}
+            scored = ipm.evaluate_page_quality(ev, "jht243/layer3labs", repo_root=repo)
+            self.assertEqual(scored["qualityTier"], "strong", scored)
+            self.assertEqual(scored["qualitySignals"]["qualityScorePct"], 100, scored)
+            self.assertEqual(scored["qualityFlags"], [])
+
+        # Markdown pipe table + fee-drag + "we ran three scenarios" + "break-even sleeve"
+        dol_md = (
+            "# DOL 401(k) Rule\n\n"
+            "Alternatives inside target-date funds add 0.05 to 0.15 percentage points on a 5% to 15% sleeve.\n\n"
+            "## Cost of Added Alternatives\n\n"
+            "In our internal fee-drag modeling, we ran three scenarios on a $100,000 balance over 30 years. "
+            "The break-even sleeve outperformance is 1.0 percentage point per year across all three scenarios. "
+            + ("Calculated fee drag over 30 years at 7% gross return. " * 22)
+            + "\n\n| Scenario | Sleeve | Extra Cost |\n| --- | ---: | ---: |\n| Scenario A | 5% | $50 |\n| Scenario B | 10% | $100 |\n| Scenario C | 15% | $150 |\n\n"
+            "Walk away from the added-cost case if your employer keeps an index-only lineup.\n"
+        )
+        has_p, p_types, _ = ipm._has_substantive_internal_proof(dol_md)
+        self.assertTrue(has_p)
+        self.assertIn("internal_cost_or_spec_modeling", p_types)
+        self.assertTrue(ipm.COUNTEREXAMPLE_RE.search(dol_md))
+
+        # Empty text with only interactive_tool_or_calculator logged must NOT pass Signal 1 fallback
+        masked_ev = {
+            "route": "/guides/missing-file",
+            "routine": "mindmap-pass",
+            "usedInternalProof": True,
+            "proofTypesUsed": ["interactive_tool_or_calculator"],
+            "legitimateExemption": False,
+        }
+        with mock.patch.object(ipm, "_resolve_page_text", return_value=""), mock.patch.object(ipm, "_get_repo_reviewer_notes", return_value=(True, {})):
+            res_masked = ipm.evaluate_page_quality(masked_ev, "jht243/modernwallet")
+        self.assertFalse(res_masked["usedInternalProof"])
+        self.assertEqual(res_masked["qualityTier"], "empty")
 
 
 if __name__ == "__main__":

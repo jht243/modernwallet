@@ -630,6 +630,65 @@ class MindmapTracksTests(unittest.TestCase):
                     f'Failed suffix {suf} with plural query {topic}s',
                 )
 
+    def test_calculator_never_masks_signal1_miss_and_fee_drag_pipe_table_detected(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            mw = Path(tmp) / 'modernwallet'
+            (mw / '.claude').mkdir(parents=True)
+            # 1. Interactive calculator link WITHOUT Signal-1 proof must NOT produce usedInternalProof=True or strong
+            rec_calc_only = tracks.log_internal_proof_outcome(
+                mw,
+                route='/guides/calc-only-test',
+                draft_obj={
+                    'h1': 'Calculator Only Test',
+                    'introText': ['Fund fees reduce balances by $10,000 over 30 years.'],
+                    'sections': [{'id': 's1', 'heading': 'Calculator', 'content': ['Use our [401(k) calculator](/retirement/401k-calculator/) to compare options.']}],
+                },
+                job_id='test-calc-only',
+            )
+            self.assertFalse(rec_calc_only['usedInternalProof'])
+            self.assertEqual(rec_calc_only['qualityTier'], 'empty')
+            self.assertIn('missing-internal-proof', rec_calc_only['qualityFlags'])
+
+            # 2. Fee-drag modeling + "we ran three scenarios" + Markdown pipe table + "Walk away from ... if ..."
+            rec_dol = tracks.log_internal_proof_outcome(
+                mw,
+                route='/guides/401k-alternative-investments-dol-rule',
+                draft_obj={
+                    'h1': 'DOL 401(k) Rule',
+                    'introText': ['Target-date funds could add 5% to 15% private sleeves costing $50 to $150 per $100,000.'],
+                    'sections': [{
+                        'id': 's1',
+                        'heading': 'Three Modeled Scenarios',
+                        'content': [
+                            'In our internal fee-drag modeling, we ran three scenarios on a $100,000 lump sum over 30 years. '
+                            'The break-even sleeve outperformance is 1.0 percentage point per year. '
+                            + ('Modeled 30-year compounding drag at 7% gross return. ' * 20)
+                            + '\n\n| Scenario | Private Sleeve | Extra Cost |\n| --- | ---: | ---: |\n| Scenario A | 5% | $50 |\n| Scenario B | 10% | $100 |\n| Scenario C | 15% | $150 |\n\n'
+                            'Walk away from the added-cost case if your employer keeps an index-only lineup.'
+                        ],
+                    }],
+                },
+                job_id='test-dol-fee-drag',
+            )
+            self.assertTrue(rec_dol['usedInternalProof'])
+            self.assertIn('internal_cost_or_spec_modeling', rec_dol['proofTypesUsed'])
+            self.assertEqual(rec_dol['qualityTier'], 'strong', rec_dol)
+
+            # 3. summary lacking numeric hook cannot be masked by leadSections[0]
+            q_sum = tracks.assess_draft_proof_quality(
+                draft_obj={
+                    'summary': 'AeroVironment builds tactical drones and loitering munitions for defense buyers.',
+                    'leadSections': [{
+                        'heading': 'Guidance',
+                        'body': '<p>Q2 revenue reached $549.5 million (+16% YoY). In our internal calculation across 3 scenarios, H2 needs $1.195 billion. Walk away from the per-quarter read if bookings slip.</p>',
+                    }],
+                },
+                used_types=['internal_cost_or_spec_modeling'],
+                page_category='company-profile',
+            )
+            self.assertFalse(q_sum['para1NumericHook'])
+            self.assertIn('missing-para1-numeric-hook', q_sum['qualityFlags'])
+
 
 if __name__ == '__main__':
     unittest.main()
