@@ -876,15 +876,15 @@ export const ROUNDUPS: RoundupEntry[] = [
           "Stocks, ETFs, Treasuries, bonds, options, and crypto in one account",
           "AI Agents to monitor markets, execute trades, and manage cash inside your portfolio",
           "Generated Assets, programmatic Trading API, and MCP support alongside research summaries",
-          "$0 commissions on US-listed stocks during regular trading hours; cash account and IRAs in the same app"
+          "$0 commissions on US-listed stocks; cash account and IRAs in the same app"
         ],
         "limitations": [
           "AI tools support research and do not replace personalized investment advice",
           "Treasury and bond trades carry a markup that is separate from the $0 stock commission",
           "Crypto holdings are not protected by FDIC or SIPC",
-          "Regulatory, subscription, and extended-hours trading fees can still apply"
+          "Regulatory and subscription fees can still apply"
         ],
-        "pricing": "No account minimum stated. $0 commissions on US-listed stocks placed during regular trading hours; Public Reserve, its higher-rate cash tier, costs $20 per month. Check the fee schedule on public.com for current terms."
+        "pricing": "No account minimum stated. $0 commissions on US-listed stocks; Public Reserve, its higher-rate cash tier, costs $20 per month. Check the fee schedule on public.com for current terms."
       },
       {
         "name": "Magnifi",
@@ -1603,7 +1603,7 @@ export const ROUNDUPS: RoundupEntry[] = [
           "Custom AI Agents plus a marketplace of ready-made Agents across five investing categories",
           "Agents can monitor markets, execute trades, and manage cash, alongside Trading API, MCP, and Generated Assets",
           "One account for stocks, ETFs, Treasuries, bonds, options, crypto, cash, and IRAs",
-          "$0 commissions on US-listed stocks during regular trading hours"
+          "$0 commissions on US-listed stocks"
         ],
         "limitations": [
           "Self-directed AI Agents follow your own instructions and are not investment advice",
@@ -1611,7 +1611,7 @@ export const ROUNDUPS: RoundupEntry[] = [
           "Treasury and bond trades carry a markup that is separate from the $0 stock commission",
           "Crypto holdings are not protected by FDIC or SIPC"
         ],
-        "pricing": "No account minimum stated. $0 commissions on US-listed stocks placed during regular trading hours. Treasury and bond trades carry a markup; Public Reserve, its higher-rate cash tier, costs $20 per month. Check the fee schedule on public.com."
+        "pricing": "No account minimum stated. $0 commissions on US-listed stocks. Treasury and bond trades carry a markup; Public Reserve, its higher-rate cash tier, costs $20 per month. Check the fee schedule on public.com."
       },
       {
         "name": "Trade Ideas",
