@@ -855,7 +855,6 @@ export const ROUNDUPS: RoundupEntry[] = [
 
   // ── AI investing pass 2026-09-09 ──
   {
-    "updated": "2026-12-08",
     "slug": "best-ai-investing-apps",
     "noAds": true,
     "updated": "2026-12-10",
@@ -865,7 +864,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     "category": "AI investing apps",
     "angle": "best",
     "h1": "Best AI Investing Apps of 2026",
-    "introText": "The best AI investing app for self-directed investors is [Magnifi](https://magnifi.com) because it provides natural-language research across multiple linked brokerage accounts, while hands-off investors get better financial results from automated robo-advisors like [Betterment](https://www.betterment.com).\n\nAt ModernWallet, we evaluate consumer financial tools by testing actual feature workflows, checking fee disclosures against regulatory filings, and separating genuine software capabilities from promotional hype. The phrase \"AI investing app\" covers three distinct categories of tools: conversational research assistants, rules-based robo-advisors, and predictive stock signal engines.\n\nIf you want to understand how algorithmic trading works under the hood, read our guide on [AI stock trading explained](/guides/ai-stock-trading-explained). If you prefer complete portfolio automation without individual stock analysis, compare options in our [best robo advisors](/roundup/best-robo-advisors) review or explore [AI investing vs robo-advisors](/compare/ai-investing-vs-robo-advisors). For those building an investment portfolio from scratch, start with [how to start investing](/guides/how-to-start-investing) and review the [best investment apps for beginners](/roundup/best-investment-apps-for-beginners).",
+    "introText": "For investors who want customizable AI Agents, programmatic APIs, and multi-asset trading in one brokerage account, Public leads this list, while [Magnifi](https://magnifi.com) stands out for natural-language research across multiple external brokerages and [Betterment](https://www.betterment.com) fits hands-off investors who prefer automated index portfolios.\n\nAt ModernWallet, we evaluate consumer financial tools by testing actual feature workflows, checking fee disclosures against regulatory filings, and separating genuine software capabilities from promotional hype. The phrase \"AI investing app\" spans user-directed brokerage AI Agents, conversational research assistants, rules-based robo-advisors, and predictive stock signal engines.\n\nIf you want to understand how algorithmic trading works under the hood, read our guide on [AI stock trading explained](/guides/ai-stock-trading-explained). If you prefer complete portfolio automation without individual stock analysis, compare options in our [best robo advisors](/roundup/best-robo-advisors) review or explore [AI investing vs robo-advisors](/compare/ai-investing-vs-robo-advisors). For those building an investment portfolio from scratch, start with [how to start investing](/guides/how-to-start-investing) and review the [best investment apps for beginners](/roundup/best-investment-apps-for-beginners).",
     "rankingCriteria": "We scored each tool across five criteria applied consistently to every product: (1) product functionality and human execution requirements, (2) analytical transparency and data sources, (3) pricing clarity and total annual cost, (4) regulatory registration and account security, and (5) realism of marketing claims.\n\nWe penalized products that use vague artificial intelligence buzzwords to disguise basic database filters. We also heavily penalized platforms that imply automated algorithms can predict future stock returns with certainty. Tools registered with regulatory authorities or operating through registered broker-dealers scored higher than standalone analytics dashboards that lack regulatory oversight.\n\nNo artificial intelligence tool can eliminate market risk or promise positive returns. Every service reviewed below requires you to review recommendations and make your own financial decisions.",
     "options": [
       {
@@ -1021,7 +1020,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         "Account Minimum"
       ],
       "rows": [
-        { "name": "Public", "values": ["Multi-asset investing with built-in AI Agents and research tools", "$0 commissions on US-listed stocks (regular hours); Reserve membership $20/mo", "AI Agents, Trading API, MCP, Generated Assets, research assistant", "No minimum stated"] },
+        { "name": "Public", "values": ["Multi-asset investing with built-in AI Agents and research tools", "$0 commissions on US-listed stocks; Reserve membership $20/mo", "AI Agents, Trading API, MCP, Generated Assets, research assistant", "No minimum stated"] },
         {
           "name": "Magnifi",
           "values": [
@@ -1592,7 +1591,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     "category": "AI investing",
     "angle": "best",
     "h1": "Robinhood Agentic Trading Alternatives: AI Assistants and Signal Bots",
-    "introText": "The real market alternatives to [Robinhood](https://robinhood.com/us/en/newsroom/hood-summit-2025-news/) agentic trading are divided into two distinct groups: algorithmic signal engines that connect to external brokerages, and conversational AI research assistants where you place the trades manually.\n\nAt ModernWallet, we examined retail trading software to identify which services replicate autonomous trade execution, which provide vetted market signals, and how each option handles risk controls. [Robinhood](https://techcrunch.com/2026/05/27/robinhood-now-lets-your-ai-agents-trade-stocks/) opened its agentic trading beta on May 27, 2026, allowing self-directed AI agents to place stock orders through a Model Context Protocol (MCP) server connected to a ring-fenced wallet. Outside of Robinhood, virtually no mainstream retail brokerage offers native, autonomous AI agent execution directly inside a standard brokerage account.\n\nInvestors looking for non-Robinhood alternatives must choose between advanced signal software like [Trade Ideas](https://www.trade-ideas.com) and [Tickeron](https://tickeron.com), conversational investment assistants like [Magnifi](https://magnifi.com), or predictive equity scoring platforms like [Danelfin](https://danelfin.com). For the core technical background on autonomous order routing, read our guide on [Robinhood agentic trading explained](/guides/robinhood-agentic-trading-explained). If you want automated strategies built for hands-off trading, explore our guide to the [best AI trading bots](/roundup/best-ai-trading-bots) and our review of the [best AI investing apps](/roundup/best-ai-investing-apps).",
+    "introText": "The real market alternatives to [Robinhood](https://robinhood.com/us/en/newsroom/hood-summit-2025-news/) agentic trading fall into three distinct groups: multi-asset brokerages with user-configured AI Agents and developer APIs, algorithmic signal engines that connect to external brokerages, and conversational AI research assistants where you place trades manually.\n\nAt ModernWallet, we examined retail trading software to identify which services support user-directed agent execution, which provide vetted market signals, and how each option handles risk controls. [Robinhood](https://techcrunch.com/2026/05/27/robinhood-now-lets-your-ai-agents-trade-stocks/) opened its agentic trading beta on May 27, 2026, allowing self-directed AI agents to place stock orders through a Model Context Protocol (MCP) server connected to a ring-fenced wallet. Among retail brokerages, Public offers customizable AI Agents (plus a ready-made Agent marketplace across five investing categories), a Trading API, and MCP support directly inside a multi-asset brokerage account.\n\nAlongside Public, investors looking for non-Robinhood alternatives can compare quantitative signal software like [Trade Ideas](https://www.trade-ideas.com) and [Tickeron](https://tickeron.com), conversational investment assistants like [Magnifi](https://magnifi.com), or predictive equity scoring platforms like [Danelfin](https://danelfin.com). For the core technical background on autonomous order routing, read our guide on [Robinhood agentic trading explained](/guides/robinhood-agentic-trading-explained). If you want automated strategies built for hands-off trading, explore our guide to the [best AI trading bots](/roundup/best-ai-trading-bots) and our review of the [best AI investing apps](/roundup/best-ai-investing-apps).",
     "rankingCriteria": "We scored each alternative on five practical criteria: (1) execution autonomy, meaning whether the software places orders directly or merely alerts you to opportunities, (2) broker integration flexibility, specifically which third-party brokerages connect to the service, (3) risk guardrails, such as mandatory stop-losses, ring-fenced capital limits, and emergency kill switches, (4) pricing transparency, covering recurring subscription overhead and data feed fees, and (5) strategy explainability, evaluating whether the AI reveals the technical or fundamental logic behind its trade suggestions.\n\nExecution autonomy carries the heaviest weight for readers seeking a direct replacement for Robinhood's agent framework. However, because full autonomous execution introduces severe operational risks, software with direct broker execution received higher marks only when paired with strict position limits and clear stop-loss parameters.",
     "options": [
       {
@@ -1707,7 +1706,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         "Pricing"
       ],
       "rows": [
-        { "name": "Public", "values": ["Multi-asset investors who want customizable AI Agents and brokerage APIs", "Custom & marketplace AI Agents (5 categories), Trading API, MCP, Generated Assets", "User-activated AI Agents or self-directed orders", "$0 commissions on US-listed stocks (regular hours)"] },
+        { "name": "Public", "values": ["Multi-asset investors who want customizable AI Agents and brokerage APIs", "Custom & marketplace AI Agents (5 categories), Trading API, MCP, Generated Assets", "User-activated AI Agents or self-directed orders", "$0 commissions on US-listed stocks"] },
         {
           "name": "Trade Ideas",
           "values": [
@@ -1759,7 +1758,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     "sections": [
       {
         "heading": "The Current Reality of Autonomous Agentic Trading",
-        "content": "Mainstream retail brokerages have largely avoided autonomous AI trading because regulatory compliance and trade execution liability create substantial legal risk. When an algorithm places an unauthorized trade, loses money due to a software bug, or triggers a market flash crash, the broker-dealer faces severe regulatory penalties under financial supervision rules.\n\nRobinhood addressed this challenge in its May 27, 2026 beta by implementing three specific architecture controls: a Model Context Protocol (MCP) server, an isolated ring-fenced wallet, and mandatory approval previews. By requiring users to fund an isolated sub-account and configure their own external AI models, Robinhood separates core customer savings from automated trading actions.\n\nEstablished institutional retail brokers like [Charles Schwab](https://www.schwab.com), [Fidelity Investments](https://www.fidelity.com), and [Vanguard](https://investor.vanguard.com/advice/digital-advisor) have not deployed autonomous execution agents. These institutions offer algorithmic smart order routing and automated portfolio rebalancing, but they require a human being to initiate every single self-directed equity purchase. Investors searching for autonomous trading outside Robinhood must look toward specialized quantitative platforms rather than traditional brokerages."
+        "content": "Most legacy retail brokerages have avoided autonomous AI trading because regulatory compliance and trade execution liability create substantial legal risk. When an algorithm places an unauthorized trade, loses money due to a software bug, or triggers a market flash crash, the broker-dealer faces severe regulatory penalties under financial supervision rules.\n\nRobinhood addressed this challenge in its May 27, 2026 beta by implementing three specific architecture controls: a Model Context Protocol (MCP) server, an isolated ring-fenced wallet, and mandatory approval previews. By requiring users to fund an isolated sub-account and configure their own external AI models, Robinhood separates core customer savings from automated trading actions. Public takes a user-directed brokerage approach, letting account holders build custom AI Agents or customize ready-made Agents across five investing categories before activating them to monitor markets, execute trades, and manage cash, alongside a Trading API and MCP capabilities.\n\nEstablished institutional retail brokers like [Charles Schwab](https://www.schwab.com), [Fidelity Investments](https://www.fidelity.com), and [Vanguard](https://investor.vanguard.com/advice/digital-advisor) have not deployed consumer execution agents. These institutions offer algorithmic smart order routing and automated portfolio rebalancing, but they require a human being to initiate every single self-directed equity purchase. Investors searching for agent-driven workflows outside Robinhood can compare multi-asset brokerages like Public alongside specialized quantitative signal platforms."
       },
       {
         "heading": "Autonomous Execution vs AI Trade Signals",
@@ -1777,11 +1776,11 @@ export const ROUNDUPS: RoundupEntry[] = [
     "faqs": [
       {
         "question": "What are the alternatives to Robinhood agentic trading?",
-        "answer": "The primary alternatives fall into two categories: algorithmic signal platforms with broker connectivity like Trade Ideas and Tickeron, and conversational AI assistants like Magnifi and Robinhood Cortex. Trade Ideas offers the closest functional equivalent to optional automated execution through a connected broker, while Magnifi and Danelfin focus on AI-driven research and scoring without automated order placement."
+        "answer": "The primary alternatives fall into three categories: multi-asset brokerages with user-configured AI Agents and developer integrations like Public (which offers custom and marketplace AI Agents across five investing categories, a Trading API, and MCP support), algorithmic signal platforms with broker connectivity like Trade Ideas and Tickeron, and conversational AI assistants like Magnifi and Robinhood Cortex."
       },
       {
         "question": "Does any other broker offer AI agent trading?",
-        "answer": "No mainstream retail broker currently offers native, consumer-facing autonomous AI agent trading comparable to Robinhood's May 2026 beta. Traditional brokerages like Fidelity, Charles Schwab, and Vanguard restrict AI usage to customer service chat tools and internal portfolio rebalancing algorithms. Active traders who want automated execution on other brokerages must connect external software like Trade Ideas to specialized brokers via application programming interfaces."
+        "answer": "Yes — Public offers customizable AI Agents directly inside a multi-asset brokerage account (including custom plain-English Agents and a marketplace of ready-made Agents across five investing categories that you can customize and activate to monitor markets, execute trades, and manage cash), plus a Trading API and MCP capabilities. By contrast, traditional legacy brokerages like Fidelity, Charles Schwab, and Vanguard have not deployed consumer AI execution agents and restrict automation to portfolio rebalancing."
       },
       {
         "question": "Is Robinhood agentic trading worth switching for?",
@@ -2739,19 +2738,20 @@ export const ROUNDUPS: RoundupEntry[] = [
       },
       {
         name: "Public",
-        bestFor: "Beginners who want a broad multi-asset investing app",
+        bestFor: "Beginners who want a broad multi-asset investing app with built-in AI tools",
         description:
-          "Public is an investing platform with a broad selection that includes stocks, ETFs, crypto, treasuries, and a high-yield cash account. Its fractional shares start at $1.\n\nPublic's educational content is built into the app. It charges no commission on stock and ETF trades.",
+          "Public is an investing platform with a broad selection that includes stocks, ETFs, crypto, treasuries, and a high-yield cash account. Its fractional shares start at $1.\n\nPublic builds research and educational tools into the app alongside self-directed AI Agents that you can configure to monitor the market and automate specific tasks and strategies within your portfolio. It charges no commission on US-listed stock and ETF trades.",
         strengths: [
           "Fractional shares from $1",
-          "Multi-asset access: stocks, ETFs, crypto, treasuries in one app",
-          "No commissions on stock/ETF trades",
+          "Multi-asset access: stocks, ETFs, crypto, treasuries, and cash in one app",
+          "Built-in AI Agents to monitor markets and automate user-directed portfolio tasks",
+          "No commissions on US-listed stock and ETF trades",
         ],
         limitations: [
-          "Cash earns the higher 3.75% APY only with the paid Reserve membership ($20/month)",
-          "No robo-advisor or automated portfolio management",
+          "Cash earns 3.30% APY on core accounts and 4.00% APY only with the paid Public Reserve membership ($20/month)",
+          "No traditional hands-off robo-advisor (AI Agents follow user-configured instructions)",
         ],
-        pricing: "Free (stocks/ETFs). Optional Public Reserve membership: $20/month. No minimum to open.",
+        pricing: "Free ($0 commissions on US-listed stocks/ETFs; 3.30% APY core cash account). Optional Public Reserve membership: $20/month (4.00% APY cash rate). No minimum to open.",
       },
       {
         name: "SoFi Invest",
@@ -5159,7 +5159,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     comparisonTable: {
       headers: ["Best For", "New-Issue Auction Fee", "Sell Before Maturity", "Works in an IRA", "Auto-Roll at Maturity"],
       rows: [
-        { "name": "Public", "values": ["Multi-asset investors who want Treasuries next to stocks and cash", "Not an auction route; markup per Treasury transaction (see Public's fee schedule)", "Possible, but selling early may result in a loss of principal", "Public's IRA page does not list Treasuries; confirm first", "Roll terms not stated, so confirm"] },
+        { "name": "Public", "values": ["Pre-built or custom 3m–30y US Treasury ladders next to stocks & cash (0.5% Reserve match)", "Not an auction route; markup per Treasury transaction (see Public's fee schedule)", "Possible, but selling early may result in a loss of principal", "Public's IRA page does not list Treasuries; confirm first", "Roll terms not stated, so confirm"] },
         {
           name: "TreasuryDirect.gov",
           values: ["Zero-fee buy-and-hold savers", "None", "Must transfer out first — no direct sell order", "No", "Yes"],
@@ -5349,7 +5349,7 @@ export const ROUNDUPS: RoundupEntry[] = [
         limitations: [
           "Rate is a distinct product from the brokerage account, so confirm you're opted into the right one",
           "Best paired with Public's other features rather than used as a standalone bank alternative",
-          "The 3.75% APY rate requires the paid Reserve membership; the standard rate is lower",
+          "The 4.00% APY rate requires the paid Public Reserve membership ($20/month); core members earn 3.30% APY",
         ],
         pricing: "No fee for the standard cash account (3.30% APY verified on public.com as of Dec 10, 2026; rates change); Public Reserve is a $20-per-month membership that raises the High-Yield Cash Account rate to 4.00% APY.",
       },
@@ -5431,7 +5431,7 @@ export const ROUNDUPS: RoundupEntry[] = [
       {
         question: "Do I need a paid subscription to get the best cash interest rate?",
         answer:
-          "At some brokerages, yes — Robinhood's top rate requires a Robinhood Gold subscription, and Webull's top tier can require its premium membership or a minimum balance. Fidelity, Vanguard, Public's standard rate (its boosted 3.75% APY requires the $20/month Reserve membership), Moomoo's promo, and M1's standard rate are all accessible without a required paid subscription.",
+          "At some brokerages, yes — Robinhood's top rate requires a Robinhood Gold subscription, and Webull's top tier can require its premium membership or a minimum balance. Fidelity, Vanguard, Public's standard 3.30% APY rate (its 4.00% APY rate requires the $20/month Public Reserve membership), Moomoo's promo, and M1's standard rate are all accessible without a required paid subscription.",
       },
       {
         question: "Should I keep my emergency fund in a brokerage cash sweep?",
@@ -5727,7 +5727,6 @@ export const ROUNDUPS: RoundupEntry[] = [
 
   // ── 18. Best High-Yield Savings Accounts ─────────────────────────────────
   {
-    updated: "2026-11-24",
     slug: "best-high-yield-savings-accounts",
     noAds: true,
     updated: "2026-12-10",
