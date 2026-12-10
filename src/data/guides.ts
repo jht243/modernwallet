@@ -27029,6 +27029,47 @@ export const GUIDES: Guide[] = [
     ],
     "disclaimerText": "This guide provides general financial education and illustrative scenario modeling; it is not individualized investment, tax, or legal advice."
   },
+  {
+    "updated": "2026-12-10",
+    "published": "2026-12-10",
+    "slug": "self-employment-tax-s-corp-annuity-and-auto-payoff-2026",
+    "title": "2026 Self-Employment Tax, S-Corp, Annuity & Auto Payoff Calculator Guide",
+    "metaDescription": "Compare 2026 Schedule SE self-employment tax (15.3% on 92.35% net earnings, $184,500 SS cap), S-Corp vs. LLC break-even math, annuity payouts, and free no-popup auto loan early payoff math.",
+    "h1": "2026 Self-Employment Tax, S-Corp vs. LLC, Annuity Payout & Auto Payoff Calculators",
+    "cardBlurb": "Side-by-side IRS Schedule SE (15.3%), S-Corp salary split, annuity withdrawal, and zero-popup auto loan early payoff scenarios.",
+    "introText": "Verified 2026 Schedule SE tax applies 15.3% (12.4% Social Security up to the $184,500 wage cap plus 2.9% Medicare) to 92.35% of sole-proprietor or single-member LLC net profit, while accelerating a $30,000, 60-month auto loan at 7.0% APR by $150/month cuts roughly $1,300+ in interest with zero lender lead-gen forms.\n\nAt [The Modern Wallet](/), our free [Self-Employment Tax Calculator](/self-employment-tax/), [S-Corp Tax Calculator](/s-corp-tax/), [Annuity Calculator](/annuity-calculator/), and [Auto Loan Early Payoff Calculator](/auto-loan/early-payoff-calculator/) run instantly in your browser without email gates.",
+    "sections": [
+      {
+        "heading": "Internal 3-Scenario Tax, Retirement Payout & Loan Payoff Modeling (2026)",
+        "body": "In our internal cost modeling across three representative personal-finance decisions, we compared IRS Schedule SE 2026 tax rules against S-Corp reasonable-salary elections, immediate vs. deferred annuity payouts, and extra monthly principal payments on standard 60-month auto loans.\n\n| Scenario Profile (2026) | Baseline Cost / Rate | Free Calculator Strategy | Key Overhead or Break-Even Rule |\n|---|---|---|---|\n| **Scenario 1: $110,000 Net Profit (Sole Prop / LLC vs. S-Corp)** | ~14.13% effective SE rate ($15,540+ SE tax) on 92.35% net earnings | Test $60k–$70k reasonable salary + §199A QBI on [S-Corp Calculator](/s-corp-tax/) | Extra payroll & 1120-S CPA filings ($2,000–$3,500/yr) erode savings below ~$80k profit |\n| **Scenario 2: $250,000 Lump Sum Annuity vs. CD / Withdrawal** | Surrender charges + M&E fees vs. guaranteed monthly payout | Model monthly cash flow vs. PV on [Annuity Calculator](/annuity-calculator/) | Compare payout IRR against Treasury/CD ladders in [Annuity vs. CD](/compare/annuity-vs-cd/) |\n| **Scenario 3: $30,000 Auto Loan (7.0% APR, 60 Months)** | ~$5,642 total baseline interest ($594/mo payment) | Add $150/mo extra principal via [Auto Payoff Calculator](/auto-loan/early-payoff-calculator/) | Cuts ~13 months and ~$1,300+ interest; verify lender applies extra directly to principal |\n\n**What would change our recommendation (Walk-Away / Break-Even Rules):** Walk away from an S-Corp election if net annual business profit stays under ~$75,000–$85,000 after owner labor, because $2,000–$3,500 in payroll software, state franchise taxes, and corporate tax prep erases the payroll-tax spread. Similarly, skip paying off a sub-4.0% promo auto loan early when risk-free savings yield more after tax, and skip deferred variable annuities carrying surrender schedules when straightforward income or CD ladders cover essential expenses."
+      },
+      {
+        "heading": "Free Zero-Popup Calculators for 2026 Planning",
+        "body": "Run exact numbers across four no-signup browser calculators:\n\n- **Schedule SE & Business Entity Split:** Compare single-member LLC taxes on our [Self-Employment Tax Calculator](/self-employment-tax/) against [LLC vs. S-Corp](/compare/llc-vs-s-corp/) and our [S-Corp Tax Calculator](/s-corp-tax/).\n- **Annuity & Retirement Cash Flow:** Stress-test immediate vs. deferred monthly payouts using our [Annuity Payout Calculator](/annuity-calculator/) and [Pension vs. Annuity](/compare/pension-vs-annuity/).\n- **Auto Loan Early Payoff:** Calculate exact payoff dates and total interest saved with our no-lead-gen [Auto Loan Early Payoff Calculator](/auto-loan/early-payoff-calculator/)."
+      }
+    ],
+    "tools": [
+      { "href": "/self-employment-tax/", "label": "Self-Employment Tax Calculator (2026)" },
+      { "href": "/s-corp-tax/", "label": "S-Corp vs. LLC Tax Calculator" },
+      { "href": "/annuity-calculator/", "label": "Annuity Payout Calculator" },
+      { "href": "/auto-loan/early-payoff-calculator/", "label": "Auto Loan Early Payoff Calculator" }
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate 2026 self-employment tax and when does an S-Corp beat an LLC?",
+        "answer": "IRS Schedule SE taxes 92.35% of net self-employment earnings at 15.3% (12.4% Social Security up to the $184,500 2026 wage base cap plus 2.9% Medicare). An S-Corp election generally breaks even only above roughly $80,000+ in consistent net profit once annual payroll and Form 1120-S accounting fees ($2,000–$3,500) are subtracted."
+      },
+      {
+        "question": "Where can I run an annuity payout or auto loan early payoff calculation without lead-gen popups?",
+        "answer": "The Modern Wallet runs 100% client-side calculators for annuity payouts (/annuity-calculator/) and early auto-loan payoff schedules (/auto-loan/early-payoff-calculator/) with zero insurer quote forms or dealer spam."
+      }
+    ],
+    "sources": [
+      { "label": "IRS Topic No. 554: Self-Employment Tax & Schedule SE", "url": "https://www.irs.gov/taxtopics/tc554" },
+      { "label": "CFPB Auto Loan Payoff & Prepayment Guidance", "url": "https://www.consumerfinance.gov/consumer-tools/auto-loans/" }
+    ],
+    "disclaimerText": "This guide provides general financial education and illustrative math; consult a qualified CPA or fiduciary adviser before making entity elections or annuity contracts."
+  },
 ];
 
 export const GUIDE_BY_SLUG: Record<string, Guide> = Object.fromEntries(GUIDES.map((g) => [g.slug, g]));

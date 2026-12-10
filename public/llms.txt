@@ -30,6 +30,7 @@ The Modern Wallet is independently published. Guides carry a review date and cit
 ## Guides, comparisons & tools
 
 - [Guides](https://www.themodernwallet.com/guides/): plain-English personal-finance guides.
+  - [2026 Self-Employment Tax, S-Corp, Annuity & Auto Payoff Calculator Guide](https://www.themodernwallet.com/guides/self-employment-tax-s-corp-annuity-and-auto-payoff-2026/): IRS 2026 Schedule SE math, $80k S-Corp break-even rules, annuity payouts, and zero-popup auto payoff benchmarks.
   - [2026 Independent Budgeting Apps, Fintech Tools & 529 Savings Comparison](https://www.themodernwallet.com/guides/independent-budgeting-fintech-and-529-comparison-2026/): 3-scenario cost/yield comparison across budgeting apps, HYSAs, robo-advisors, and 529 tax benefits.
 - [Compare](https://www.themodernwallet.com/compare/): side-by-side comparisons of products, accounts, and services, including [LLC vs. S-Corp](https://www.themodernwallet.com/compare/llc-vs-s-corp/), [Annuity vs. CD](https://www.themodernwallet.com/compare/annuity-vs-cd/), and [Pension vs. Annuity](https://www.themodernwallet.com/compare/pension-vs-annuity/).
 - [Roundups](https://www.themodernwallet.com/roundup/): independent, non-pay-to-play side-by-side product comparisons with published scoring criteria and review dates:

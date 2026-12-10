@@ -620,6 +620,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 9, 2026",
     note: "After month one, paid budgeting apps and high-fee robo tiers quietly drain $100 to $500+ a year while idle checking accounts forfeit hundreds in missed HYSA interest. Walk away from recurring app subscriptions or fee-heavy 529 plans whenever a zero-cost tracker or low-fee direct state plan delivers the same outcome.",
   },
+  "/guides/self-employment-tax-s-corp-annuity-and-auto-payoff-2026/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 10, 2026",
+    note: "After quarter one of running an S-Corp, payroll subscriptions, state entity taxes, and separate Form 1120-S CPA bills easily cost $2,000 to $3,500 every year regardless of business profit. Walk away from S-Corp status below $80,000 in net profit, and skip extra auto-loan payments if your APR sits below after-tax cash yields.",
+  },
+  "/self-employment-tax-s-corp-annuity-and-auto-payoff-2026/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 10, 2026",
+    note: "After quarter one of running an S-Corp, payroll subscriptions, state entity taxes, and separate Form 1120-S CPA bills easily cost $2,000 to $3,500 every year regardless of business profit. Walk away from S-Corp status below $80,000 in net profit, and skip extra auto-loan payments if your APR sits below after-tax cash yields.",
+  },
 
 };
 
