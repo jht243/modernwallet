@@ -3,11 +3,13 @@
   "cut_as_other_category": {
     "unlabelled": [
       "folioclient.com",
-      "onlinebanking.53.com",
       "perstirling.com",
       "radarbg.com",
       "tidecreek-fg.com",
       "zenbusiness.com"
+    ],
+    "accounting-software-for-freelancers": [
+      "ledgerdove.pages.dev"
     ],
     "attorney/estate-planning-services": [
       "daviswillsandtrusts.com"

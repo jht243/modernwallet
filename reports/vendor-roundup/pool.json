@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T16:09:13.829Z",
+  "generated": "2026-12-10T16:08:31.069Z",
   "rows": [
     {
       "vertical": "dataannotation-alternatives",
@@ -77,31 +77,10 @@
       "vertical": "money-market-accounts",
       "label": "money market accounts",
       "roundupSlug": "best-money-market-accounts",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 14,
-      "listed": 12,
-      "missing": [
-        {
-          "domain": "53.com",
-          "name": "53.com",
-          "site_url": "https://53.com",
-          "one_liner": "",
-          "site_kind": "vendor",
-          "has_pricing": false,
-          "serp_rank": 2,
-          "primary_email": null
-        },
-        {
-          "domain": "bmo.com",
-          "name": "Savings Accounts, Money Markets & CDs",
-          "site_url": "https://bmo.com",
-          "one_liner": "Growth Money Market · $10 monthly maintenance fee, waived with a $5,000 minimum daily balance · Earn a higher interest rate on your Growth Money Market account ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 9,
-          "primary_email": null
-        }
-      ]
+      "listed": 14,
+      "missing": []
     },
     {
       "vertical": "budgeting-apps-for-couples",
@@ -253,21 +232,10 @@
       "vertical": "personal-loan-rates-by-lender",
       "label": "personal loan lenders",
       "roundupSlug": "personal-loan-rates-by-lender",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 22,
-      "listed": 21,
-      "missing": [
-        {
-          "domain": "canvas.org",
-          "name": "Personal Loans in Colorado",
-          "site_url": "https://canvas.org",
-          "one_liner": "Canvas is one of the best credit unions for personal loans in Colorado and surrounding areas. Best Rate: 9.99% APR‡ Borrow between $500 to $15,000 based on ...",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 1,
-          "primary_email": null
-        }
-      ]
+      "listed": 22,
+      "missing": []
     },
     {
       "vertical": "student-loans-bad-credit",
@@ -291,21 +259,10 @@
       "vertical": "secured-credit-cards",
       "label": "secured credit cards",
       "roundupSlug": "best-secured-credit-cards",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 8,
-      "listed": 7,
-      "missing": [
-        {
-          "domain": "bankatfirst.com",
-          "name": "Secured credit cards: A low-risk approach to building credit",
-          "site_url": "https://bankatfirst.com",
-          "one_liner": "With a Visa® Secured Credit Card from First Financial Bank, you also can enroll in e-statements and set account and security alerts. Upgrade opportunity: If ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 10,
-          "primary_email": "client.service@bankatfirst.com"
-        }
-      ]
+      "listed": 8,
+      "missing": []
     },
     {
       "vertical": "travel-credit-cards",
@@ -428,21 +385,10 @@
       "vertical": "bookkeeping-services",
       "label": "bookkeeping services for small businesses",
       "roundupSlug": "best-bookkeeping-services-for-small-businesses",
-      "route": "ENRICH",
-      "qualified": 32,
+      "route": "ACCRUE",
+      "qualified": 31,
       "listed": 31,
-      "missing": [
-        {
-          "domain": "ledgerdove.pages.dev",
-          "name": "Ledgerdove",
-          "site_url": "https://ledgerdove.pages.dev/",
-          "one_liner": "Show HN: Ledgerdove – Schedule C bookkeeping that runs in the browser",
-          "site_kind": "vendor",
-          "has_pricing": true,
-          "serp_rank": null,
-          "primary_email": "money-maker7826@agentmail.to"
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "freelancer-tax-preparers",
