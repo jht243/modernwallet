@@ -701,7 +701,16 @@ def resolve_page_type_and_evidence_pool(
         '.claude/reviewer-voice-profile.json',
         '.claude/commands/_experience.md',
     ))
-    has_surveys = any((root / r).exists() for r in ('scripts/reader-surveys/research.mts', 'data/reader-surveys.ts', 'data/research/reader-surveys.json'))
+    has_surveys = (
+        any((root / r).exists() for r in (
+            'scripts/reader-surveys/auto_manage.py',
+            'scripts/reader-surveys/research.mts',
+            'data/reader-surveys.ts',
+            'data/reader-surveys-auto.json',
+            'data/research/reader-surveys.json',
+        ))
+        or (root / '.git').exists()
+    )
     has_price_ledger = any((root / r).is_file() for r in ('data/pricing.ts', 'data/gear-prices.json'))
 
     pool = []
@@ -742,8 +751,8 @@ def resolve_page_type_and_evidence_pool(
     if has_surveys and page_category != 'public-figure-biography':
         pool.append({
             'id': 'proprietary_reader_survey',
-            'label': 'Completed Internal Reader Survey / Poll Data',
-            'whenUseful': 'Use when an approved completed reader survey campaign provides real respondent aggregates relevant to this route.',
+            'label': 'Completed First-Party & Sister-Site Reader Survey / Poll Data',
+            'whenUseful': 'Use when an approved completed reader survey from this site or an overlapping sister portfolio site provides real respondent aggregates (N >= 25) relevant to this route.',
         })
 
     if page_category not in ('regulated-medical-or-psychedelic', 'public-figure-biography'):
@@ -885,7 +894,7 @@ def log_internal_proof_outcome(
         cleaned_low,
     ):
         used_types.append('client_and_operator_experience')
-    if re.search(r'\breader survey\b|\breader poll\b|\bour survey of\b|\bacross \d+ real runs of our\b|\bverified tool telemetry\b', cleaned_low):
+    if re.search(r'\breader survey\b|\breader poll\b|\bour survey of\b|\bsister[- ](?:site|publication) (?:reader )?(?:survey|poll)\b|\bacross \d+ real runs of our\b|\bverified tool telemetry\b', cleaned_low):
         small_n = re.search(r'\b(?:n\s*=\s*|survey of\s+|poll of\s+|across\s+)(\d+)\b', cleaned_low)
         if not small_n or int(small_n.group(1)) >= 25:
             used_types.append('proprietary_reader_survey')
@@ -2084,21 +2093,31 @@ def _is_valid_closed_survey_result(res: dict) -> bool:
     return all(v >= 0 for v in vals) and sum(vals) == usable and bool(res.get('closedAt'))
 
 
-def _fetch_live_closed_survey_states(root: Path, known_ids: set[str]) -> list[dict]:
+def _detect_repo_survey_domain(root: Path) -> str:
+    rname, hosts = _repo_host_tokens(root)
+    if hosts:
+        return sorted(hosts)[0]
+    if rname == _FLAGSHIP_SLUG:
+        return _FLAGSHIP_HOST
+    rev = {v: k for k, v in _HOST_TO_SIGNAL5_KEY.items()}
+    return rev.get(rname, '')
+
+
+def _fetch_live_closed_survey_states(root: Path) -> list[dict]:
     if os.environ.get('MINDMAP_DISABLE_LIVE_SURVEY_FETCH') == '1':
         return []
     has_git = (root / '.git').exists()
     if not has_git and os.environ.get('MINDMAP_FORCE_LIVE_SURVEY_FETCH') != '1':
         return []
-    cache_key = str(root)
+    supa_url, supa_key = _load_reader_survey_supabase_creds(root)
+    if not supa_url or not supa_key:
+        return []
+
+    cache_key = supa_url.rstrip('/')
     now = time.time()
     cached = _LIVE_SURVEY_CACHE.get(cache_key)
     if cached and (now - cached[0]) < 60.0:
         return cached[1]
-
-    supa_url, supa_key = _load_reader_survey_supabase_creds(root)
-    if not supa_url or not supa_key:
-        return []
 
     out_records: list[dict] = []
     try:
@@ -2112,7 +2131,7 @@ def _fetch_live_closed_survey_states(root: Path, known_ids: set[str]) -> list[di
             },
         )
         ctx = ssl.create_default_context(cafile='/etc/ssl/cert.pem') if Path('/etc/ssl/cert.pem').is_file() else ssl.create_default_context()
-        with urllib.request.urlopen(req, timeout=3.5, context=ctx) as resp:
+        with urllib.request.urlopen(req, timeout=4.0, context=ctx) as resp:
             rows = json.loads(resp.read().decode('utf-8', errors='ignore'))
         if isinstance(rows, list):
             for row in rows:
@@ -2122,15 +2141,26 @@ def _fetch_live_closed_survey_states(root: Path, known_ids: set[str]) -> list[di
                 cid = str(st.get('campaignId') or '')
                 if not cid or cid.lower().startswith('reader-survey-qa-'):
                     continue
-                if known_ids and cid not in known_ids:
-                    continue
+                site_dom = str(st.get('siteDomain') or _FLAGSHIP_HOST).strip().lower().removeprefix('www.')
+                site_name = str(st.get('siteName') or site_dom).strip()
+                cdef = st.get('campaignDefinition') if isinstance(st.get('campaignDefinition'), dict) else {}
+                st_tags = [str(t) for t in (cdef.get('topicTags') or []) if t]
                 for res in (st.get('log') or []):
                     if isinstance(res, dict) and res.get('campaignId') == cid and _is_valid_closed_survey_result(res):
+                        r_dom = str(res.get('siteDomain') or site_dom).strip().lower().removeprefix('www.')
+                        r_name = str(res.get('siteName') or site_name or r_dom).strip()
+                        r_tags = [str(t) for t in (res.get('topicTags') or st_tags) if t]
                         routes = list(dict.fromkeys([
                             r for r in [res.get('sourceRoute'), *(res.get('candidateRoutes') or [])]
                             if isinstance(r, str) and r.startswith('/')
                         ]))
-                        out_records.append({'result': res, 'approvedRoutes': routes})
+                        out_records.append({
+                            'result': res,
+                            'approvedRoutes': routes,
+                            'siteDomain': r_dom,
+                            'siteName': r_name,
+                            'topicTags': r_tags,
+                        })
         _LIVE_SURVEY_CACHE[cache_key] = (now, out_records)
     except Exception:
         return []
@@ -2138,24 +2168,34 @@ def _fetch_live_closed_survey_states(root: Path, known_ids: set[str]) -> list[di
 
 
 def match_reader_survey_facts(root: Path, query_text: str, target_route: str = '', limit: int = 3) -> list[dict]:
-    """Return verified completed first-party reader survey snapshots immediately upon poll closure ($0 tokens)."""
+    """Return verified completed reader survey snapshots (this site + overlapping sister fleet sites) at 0s lag."""
     root = root.resolve()
-    if not any(_safe_is_file(root / r) for r in (
+    has_local_survey_files = any(_safe_is_file(root / r) for r in (
         'data/research/reader-surveys.json',
+        'data/research/fleet-reader-surveys.json',
+        'data/reader-surveys-auto.json',
         'data/reader-surveys.ts',
         'scripts/reader-surveys/research.mts',
-    )):
+        'scripts/reader-surveys/auto_manage.py',
+    ))
+    if not has_local_survey_files and not (root / '.git').exists():
         return []
 
     clean_target = '/' + (target_route or '').strip().strip('/')
     if clean_target != '/':
         clean_target = clean_target.rstrip('/')
 
-    known_ids, tags_by_id = _repo_survey_definitions_meta(root)
+    this_domain = _detect_repo_survey_domain(root)
+    _known_ids, tags_by_id = _repo_survey_definitions_meta(root)
     by_result_id: dict[str, dict] = {}
 
-    reg_fp = root / 'data/research/reader-surveys.json'
-    if _safe_is_file(reg_fp):
+    for rel_reg, default_dom in (
+        ('data/research/reader-surveys.json', this_domain),
+        ('data/research/fleet-reader-surveys.json', ''),
+    ):
+        reg_fp = root / rel_reg
+        if not _safe_is_file(reg_fp):
+            continue
         try:
             reg_doc = json.loads(reg_fp.read_text(errors='ignore'))
             for entry in (reg_doc.get('results') or []):
@@ -2170,19 +2210,38 @@ def match_reader_survey_facts(root: Path, query_text: str, target_route: str = '
                     for r in [*(appr.get('approvedRoutes') or []), res.get('sourceRoute'), *(res.get('candidateRoutes') or [])]
                     if isinstance(r, str) and r.startswith('/')
                 ]))
-                by_result_id[str(res['id'])] = {'result': res, 'approvedRoutes': routes}
+                r_dom = str(res.get('siteDomain') or entry.get('siteDomain') or default_dom).strip().lower().removeprefix('www.')
+                r_name = str(res.get('siteName') or entry.get('siteName') or r_dom).strip()
+                r_tags = [str(t) for t in (res.get('topicTags') or tags_by_id.get(str(res.get('campaignId') or '')) or []) if t]
+                by_result_id[str(res['id'])] = {
+                    'result': res,
+                    'approvedRoutes': routes,
+                    'siteDomain': r_dom,
+                    'siteName': r_name,
+                    'topicTags': r_tags,
+                }
         except Exception:
             pass
 
-    for live_entry in _fetch_live_closed_survey_states(root, known_ids):
+    for live_entry in _fetch_live_closed_survey_states(root):
         res = live_entry['result']
         rid = str(res['id'])
         live_routes = [r.rstrip('/') if r != '/' else '/' for r in live_entry['approvedRoutes']]
         if rid not in by_result_id:
-            by_result_id[rid] = {'result': res, 'approvedRoutes': live_routes}
+            by_result_id[rid] = {
+                'result': res,
+                'approvedRoutes': live_routes,
+                'siteDomain': live_entry['siteDomain'],
+                'siteName': live_entry['siteName'],
+                'topicTags': live_entry['topicTags'],
+            }
         else:
             merged_rts = list(dict.fromkeys([*by_result_id[rid]['approvedRoutes'], *live_routes]))
             by_result_id[rid]['approvedRoutes'] = merged_rts
+            if not by_result_id[rid].get('siteDomain') and live_entry.get('siteDomain'):
+                by_result_id[rid]['siteDomain'] = live_entry['siteDomain']
+            if not by_result_id[rid].get('siteName') and live_entry.get('siteName'):
+                by_result_id[rid]['siteName'] = live_entry['siteName']
 
     if not by_result_id:
         return []
@@ -2199,38 +2258,68 @@ def match_reader_survey_facts(root: Path, query_text: str, target_route: str = '
 
     q_tokens = _survey_tokens(f'{clean_target} {query_text}')
     scored: list[tuple[float, str, dict]] = []
-    for rid, item in by_result_id.items():
+    for _rid, item in by_result_id.items():
         res = item['result']
         routes = item['approvedRoutes']
+        s_dom = item.get('siteDomain') or ''
         cid = str(res.get('campaignId') or '')
-        if clean_target in routes:
+        is_same_site = (not this_domain) or (not s_dom) or (s_dom == this_domain)
+
+        if is_same_site and clean_target in routes:
             src_rt = (str(res.get('sourceRoute') or '').rstrip('/') or '/')
             exact_bonus = 120.0 if clean_target == src_rt else 100.0
-            scored.append((exact_bonus, 'exact_or_sibling_route', res))
+            scored.append((exact_bonus, 'exact_or_sibling_route', item))
             continue
+
         if len(q_tokens) >= 2:
             hay = ' '.join([
                 cid,
                 str(res.get('question') or ''),
                 str(res.get('sourceRoute') or ''),
                 ' '.join(str(r) for r in (res.get('candidateRoutes') or [])),
-                ' '.join(tags_by_id.get(cid) or []),
+                ' '.join(item.get('topicTags') or tags_by_id.get(cid) or []),
             ])
             overlap = len(q_tokens & _survey_tokens(hay))
             if overlap >= 2:
-                scored.append((overlap * 3.0, 'same_topic_cohort', res))
+                if is_same_site:
+                    scored.append((15.0 + overlap * 3.0, 'same_topic_cohort', item))
+                else:
+                    scored.append((overlap * 3.0, 'cross_fleet_sister_site', item))
 
     if not scored:
         return []
-    scored.sort(key=lambda x: (-x[0], str(x[2].get('id') or '')))
+    scored.sort(key=lambda x: (-x[0], str(x[2]['result'].get('id') or '')))
     out: list[dict] = []
-    for _sc, scope, res in scored[:limit]:
-        out.append({
+    for _sc, scope, item in scored[:limit]:
+        res = item['result']
+        s_dom = item.get('siteDomain') or this_domain
+        s_name = item.get('siteName') or s_dom
+        src_rt = str(res.get('sourceRoute') or '/')
+        open_d = str(res.get('openedAt') or '')[:10]
+        close_d = str(res.get('closedAt') or '')[:10]
+        if scope == 'cross_fleet_sister_site' and s_dom:
+            cite_note = (
+                f"Verified completed reader poll from sister publication {s_name} ({s_dom}, "
+                f"n={res.get('usableResponses')}, {open_d} to {close_d}). "
+                "When directly relevant to a reader decision on this page, cite exact counts/percentages, exact n, "
+                f"field dates, voluntary self-report scope, and attribute transparently to sister site {s_name} "
+                f"(never claim this poll was recruited directly on {this_domain})."
+            )
+        else:
+            cite_note = (
+                f"Verified completed first-party reader poll (n={res.get('usableResponses')}, "
+                f"{open_d} to {close_d}). "
+                "When directly relevant to the reader decision on this page, cite exact counts/percentages, exact n, field dates, and voluntary self-report scope."
+            )
+        entry_out = {
             'recordId': res.get('id'),
             'campaignId': res.get('campaignId'),
             'matchScope': scope,
             'basis': res.get('basis') or 'reader-self-report',
-            'sourceRoute': res.get('sourceRoute'),
+            'sourceSite': s_name or None,
+            'sourceDomain': s_dom or None,
+            'sourceRoute': src_rt,
+            'sourceUrl': f'https://{s_dom}{src_rt}' if s_dom else src_rt,
             'question': res.get('question'),
             'sampleSize': res.get('usableResponses'),
             'fieldDates': [res.get('openedAt'), res.get('closedAt')],
@@ -2238,12 +2327,9 @@ def match_reader_survey_facts(root: Path, query_text: str, target_route: str = '
             'options': res.get('options'),
             'methodology': res.get('methodology'),
             'limitations': 'Opt-in voluntary reader self-reports. Browser deduplication does not verify unique individuals. Descriptive aggregate reuse only; no causal or population-wide claims.',
-            'citationInstruction': (
-                f"Verified completed first-party reader poll (n={res.get('usableResponses')}, "
-                f"{str(res.get('openedAt') or '')[:10]} to {str(res.get('closedAt') or '')[:10]}). "
-                "When directly relevant to the reader decision on this page, cite exact counts/percentages, exact n, field dates, and voluntary self-report scope."
-            ),
-        })
+            'citationInstruction': cite_note,
+        }
+        out.append(entry_out)
     return out
 
 

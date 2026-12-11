@@ -836,6 +836,51 @@ class MindmapTracksTests(unittest.TestCase):
             )
             self.assertEqual(unrelated, [])
 
+            # Cross-fleet sister-site sharing: SafeToTravel (`safe-to-go`) reading TreckList (`trecklist.com`) closed poll
+            stg = Path(tmp) / 'safe-to-go'
+            (stg / 'data/research').mkdir(parents=True)
+            (stg / 'data/research/fleet-reader-surveys.json').write_text(json.dumps({
+                'schemaVersion': 1,
+                'results': [
+                    {
+                        'result': {
+                            'id': 'trecklist-carry-on-packing-2026-12-v1:final',
+                            'campaignId': 'trecklist-carry-on-packing-2026-12-v1',
+                            'dataset': 'research',
+                            'basis': 'reader-self-report',
+                            'siteDomain': 'trecklist.com',
+                            'siteName': 'TreckList',
+                            'topicTags': ['carry-on', 'packing', 'international-travel', 'luggage'],
+                            'sourceRoute': '/gear/reviews/amazon-basics-21-hardside-carry-suitcase',
+                            'candidateRoutes': ['/gear/reviews/amazon-basics-21-hardside-carry-suitcase'],
+                            'question': 'What causes the biggest issue when packing carry-on luggage for international flights?',
+                            'usableResponses': 25,
+                            'counts': {'weight': 10, 'liquids': 7, 'electronics': 5, 'space': 3},
+                            'options': [
+                                {'id': 'weight', 'label': 'Strict airline carry-on weight limits'},
+                                {'id': 'liquids', 'label': 'Liquids and security rules'},
+                                {'id': 'electronics', 'label': 'Laptops and battery banks'},
+                                {'id': 'space', 'label': 'Fitting clothing for multi-climate trips'},
+                            ],
+                            'openedAt': '2026-12-01T00:00:00Z',
+                            'closedAt': '2026-12-11T00:00:00Z',
+                            'methodology': 'Voluntary reader poll on TreckList.',
+                        },
+                        'approval': {'approvedRoutes': ['/gear/reviews/amazon-basics-21-hardside-carry-suitcase']},
+                    }
+                ],
+            }))
+            sister_hits = tracks.match_reader_survey_facts(
+                stg,
+                'carry-on luggage packing rules for international travel safety',
+                target_route='/guides/international-carry-on-packing-safety',
+            )
+            self.assertEqual(len(sister_hits), 1)
+            self.assertEqual(sister_hits[0]['matchScope'], 'cross_fleet_sister_site')
+            self.assertEqual(sister_hits[0]['sourceDomain'], 'trecklist.com')
+            self.assertEqual(sister_hits[0]['sourceSite'], 'TreckList')
+            self.assertIn('sister publication TreckList', sister_hits[0]['citationInstruction'])
+
 
 if __name__ == '__main__':
     unittest.main()
