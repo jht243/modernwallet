@@ -358,6 +358,37 @@ class Gates(unittest.TestCase):
             review['manifestSha256'] = g.digest(plan)
             g.chart(self.root, plan, review)
 
+    def test_malformed_parenthetical_and_fused_route_targets_fail_at_chart_structure(self):
+        for bad_target in [
+            '/best-cigar-gifts/ (content/best-cigar-gifts.md)',
+            '/a/ and /b/',
+            '/a/, /b/',
+        ]:
+            plan = copy.deepcopy(self.plan)
+            plan['actions'][0]['target'] = bad_target
+            plan['newPageBriefs'][0]['target'] = bad_target
+            with self.assertRaisesRegex(ValueError, 'exact local route targets'):
+                g.chart_structure(self.root, plan)
+
+        link_bad = {k: 'n/a' for k in g.COLUMNS}
+        link_bad.update(
+            id='A2',
+            problem='Add inbound links',
+            solution='Link from both sources',
+            bucket='add internal links',
+            target='/best-place-to-buy-cigars-online/ (content/best-place-to-buy-cigars-online.md) and /cigar-gifts-for-dad/ (content/cigar-gifts-for-dad.md)',
+        )
+        plan_link = copy.deepcopy(self.plan)
+        plan_link['actions'].append(link_bad)
+        with self.assertRaisesRegex(ValueError, 'single exact local route'):
+            g.chart_structure(self.root, plan_link)
+
+        plan_valid_hash = copy.deepcopy(self.plan)
+        link_good = copy.deepcopy(link_bad)
+        link_good['target'] = '/best-place-to-buy-cigars-online/#buying-single-cigars'
+        plan_valid_hash['actions'].append(link_good)
+        g.chart_structure(self.root, plan_valid_hash)
+
     def test_body_rows_require_presentation_and_keep_actual_intent(self):
         body = copy.deepcopy(self.row)
         body.update(id='B1', bucket='update existing body text', target='/existing', format='n/a', best_medium='n/a', resolved_deliverable='n/a')

@@ -155,6 +155,17 @@ def _norm_route_set(routes):
     return {(str(r).rstrip('/') or '/') for r in (routes or []) if str(r or '').strip()}
 
 
+def _is_exact_local_route(value):
+    """Return True iff value is a single exact local route path without fused notes or extra routes."""
+    if not isinstance(value, str):
+        return False
+    s = value.strip()
+    if not s.startswith('/') or s.startswith('//') or ' /' in s:
+        return False
+    path = s.split('#', 1)[0].split('?', 1)[0]
+    return bool(path) and not re.search(r'[\s,;()\[\]{}<>"\']', path)
+
+
 def handoff_check(root, path, actor=None, phase=None, visited=None):
     visited = set() if visited is None else set(visited)
     key = str(path.resolve())
@@ -170,6 +181,8 @@ def handoff_check(root, path, actor=None, phase=None, visited=None):
     for name in ['jobId', 'producer', 'nextAction']:
         require(isinstance(h.get(name), str) and h[name].strip(), 'Missing handoff ' + name)
     require(h.get('routes') and len(h['routes']) == len(set(h['routes'])), 'Missing or duplicate handoff routes')
+    require(all(_is_exact_local_route(r) for r in h['routes'] if isinstance(r, str) and r.strip().startswith('/')),
+            'Handoff routes must be exact single local routes')
     require(h.get('candidates'), 'Handoff must identify the current candidate or preparation artifacts')
     for ref in h['candidates']:
         candidate_path = evidence_ref(root, ref)
@@ -450,6 +463,7 @@ def _extract_routes(manifest_obj, snapshot_obj=None, explicit_routes=(), root=No
                 continue
             target = str(act.get('target') or '').strip()
             if target.startswith('/'):
+                require(_is_exact_local_route(target), 'Manifest action target must be a single exact local route: ' + target)
                 clean_route = target.split('#', 1)[0].split('?', 1)[0]
                 if clean_route:
                     routes.append(clean_route)
@@ -457,6 +471,7 @@ def _extract_routes(manifest_obj, snapshot_obj=None, explicit_routes=(), root=No
             if isinstance(brief, dict):
                 target = str(brief.get('target') or '').strip()
                 if target.startswith('/'):
+                    require(_is_exact_local_route(target), 'Manifest brief target must be a single exact local route: ' + target)
                     routes.append(target.split('#', 1)[0].split('?', 1)[0])
                 links = brief.get('links')
                 if isinstance(links, dict):
@@ -464,6 +479,7 @@ def _extract_routes(manifest_obj, snapshot_obj=None, explicit_routes=(), root=No
                         if isinstance(l_item, dict):
                             src = str(l_item.get('source') or '').strip()
                             if src.startswith('/'):
+                                require(_is_exact_local_route(src), 'Inbound link source must be a single exact local route: ' + src)
                                 clean_src = src.split('#', 1)[0].split('?', 1)[0]
                                 if clean_src:
                                     routes.append(clean_src)
@@ -473,10 +489,11 @@ def _extract_routes(manifest_obj, snapshot_obj=None, explicit_routes=(), root=No
                         if isinstance(l_item, dict):
                             src = str(l_item.get('source') or '').strip()
                             if src.startswith('/'):
+                                require(_is_exact_local_route(src), 'Inbound link source must be a single exact local route: ' + src)
                                 clean_src = src.split('#', 1)[0].split('?', 1)[0]
                                 if clean_src:
                                     routes.append(clean_src)
-        if snapshot_obj and isinstance(snapshot_obj.get('routes'), list):
+        if not routes and snapshot_obj and isinstance(snapshot_obj.get('routes'), list):
             for r in snapshot_obj['routes']:
                 if isinstance(r, dict) and str(r.get('path') or '').startswith('/'):
                     routes.append(r['path'])
@@ -640,6 +657,26 @@ def _project_routes_with_admission_snapshots(root, crp_mod, snapshot_path, revie
     return results
 
 
+def _index_snapshots_by_sha(snapshot_path, sources_by_path, manifest_path):
+    """Map snapshotSha256 -> Path across passed snapshot, traced sources, and sibling audit* snapshots."""
+    snap_by_sha = {}
+    snap_cands = [Path(snapshot_path).resolve()]
+    for p in (sources_by_path or {}).keys():
+        if 'snapshot' in Path(p).name.lower():
+            snap_cands.append(Path(p).resolve())
+    for pat in ('audit*/*snapshot*.json', '*snapshot*.json'):
+        snap_cands.extend(sorted(manifest_path.parent.glob(pat)))
+    for sc in snap_cands:
+        if sc.is_file():
+            try:
+                s_loaded = read(sc)
+                if isinstance(s_loaded, dict) and s_loaded.get('snapshotSha256'):
+                    snap_by_sha.setdefault(s_loaded['snapshotSha256'], sc.resolve())
+            except Exception:
+                pass
+    return snap_by_sha
+
+
 def _auto_resolve_publish_pairs(root, manifest_path, out_path, resolved_job, routes, snapshot_path, review_path, parsed_pairs, sources_by_path):
     """Automatically project partial/multi-round/repair-pending snapshots & reviews for `--phase publish`."""
     crp_path = root / '.claude/tools/content-review-policy.py'
@@ -675,9 +712,10 @@ def _auto_resolve_publish_pairs(root, manifest_path, out_path, resolved_job, rou
     rev_norms = {(r.rstrip('/') or '/') for r in rev_routes}
     handoff_norms = {(r.rstrip('/') or '/') for r in routes}
     missing_norms = handoff_norms - rev_norms
+    extra_rev_norms = rev_norms - handoff_norms
 
-    # Check if single snapshot+review has a repair-pending admission snapshot path mismatch or partial route set
-    needs_pair_projection = bool(missing_norms or rev_norms != snap_norms)
+    # Check if single snapshot+review has a pruned-subset mismatch, SHA mismatch vs review, or repair-pending admission mismatch
+    needs_pair_projection = bool(missing_norms or extra_rev_norms or rev_norms != snap_norms or s_doc.get('snapshotSha256') != r_doc.get('snapshotSha256'))
     if not needs_pair_projection:
         snap_rel = str(Path(snapshot_path).resolve().relative_to(root.resolve()))
         for rr in (r_doc.get('routes') or []):
@@ -693,15 +731,20 @@ def _auto_resolve_publish_pairs(root, manifest_path, out_path, resolved_job, rou
     if not needs_pair_projection:
         return snapshot_path, review_path, parsed_pairs
 
+    snap_by_sha = _index_snapshots_by_sha(snapshot_path, sources_by_path, manifest_path)
+    latest_snap_src = snap_by_sha.get(r_doc.get('snapshotSha256'), Path(snapshot_path).resolve())
+    keep_latest_routes = [r for r in rev_routes if (r.rstrip('/') or '/') in handoff_norms]
+
     built_pairs = []
-    for p_snap, p_rev, _ in _project_routes_with_admission_snapshots(root, crp_mod, snapshot_path, review_path, rev_routes, proj_dir, 'latest'):
-        built_pairs.append((p_snap, p_rev))
+    if keep_latest_routes:
+        for p_snap, p_rev, _ in _project_routes_with_admission_snapshots(root, crp_mod, latest_snap_src, review_path, keep_latest_routes, proj_dir, 'latest'):
+            built_pairs.append((p_snap, p_rev))
 
     if missing_norms:
         cand_reviews = []
         seen_revs = {str(Path(review_path).resolve())}
         search_files = [Path(p) for p in sources_by_path.keys()]
-        for pat in ('audit/review*.json', 'review*.json'):
+        for pat in ('audit*/review*.json', 'review*.json'):
             search_files.extend(sorted(manifest_path.parent.glob(pat)))
         for cand_r in search_files:
             rp_abs = cand_r.resolve()
@@ -718,20 +761,6 @@ def _auto_resolve_publish_pairs(root, manifest_path, out_path, resolved_job, rou
             if resolved_job and c_job and not (c_job == resolved_job or c_job.startswith(resolved_job + '-cont-')):
                 continue
             cand_reviews.append((rp_abs, cdoc))
-
-        # Locate companion snapshots by sha256
-        snap_by_sha = {}
-        snap_cands = [Path(snapshot_path).resolve()]
-        for pat in ('audit/*snapshot*.json', '*snapshot*.json'):
-            snap_cands.extend(sorted(manifest_path.parent.glob(pat)))
-        for sc in snap_cands:
-            if sc.is_file():
-                try:
-                    s_loaded = read(sc)
-                    if isinstance(s_loaded, dict) and s_loaded.get('snapshotSha256'):
-                        snap_by_sha.setdefault(s_loaded['snapshotSha256'], sc.resolve())
-                except Exception:
-                    pass
 
         for p_idx, (rp_abs, cdoc) in enumerate(cand_reviews, 1):
             if not missing_norms:

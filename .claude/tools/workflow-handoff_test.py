@@ -715,6 +715,62 @@ class Tests(unittest.TestCase):
         self.assertEqual(len(checked['reviewPairs']), 3)
         self.assertEqual(set(checked['routes']), {'/guides/main-guide', '/guides/debt-link', '/guides/hsa-link'})
 
+        # Malformed fused route targets must fail immediately before sealing write
+        bad_manifest = run_dir / 'bad-manifest.json'
+        bad_manifest.write_text(json.dumps({
+            'jobId': 'xtrends-bad-1',
+            'actions': [{'id': 'A1', 'bucket': 'update existing body text', 'target': '/best-cigar-gifts/ (content/best-cigar-gifts.md)'}],
+        }))
+        with self.assertRaisesRegex(ValueError, 'single exact local route'):
+            h.auto_seal(
+                self.root, phase='write', manifest_path=bad_manifest, producer='main',
+                out_path=run_dir / 'handoff-write-bad.json', readiness_path=run_dir / 'readiness.md',
+            )
+
+        # Subset/pruned publish (e.g., 2 surviving PASS routes when review covers all 3 routes on snap1 incl. quarantined main-guide):
+        # works both with original superset snapshot (snap1) AND with a fresh 2-route recapture snapshot!
+        pruned_manifest = run_dir / 'pruned-manifest.json'
+        pruned_manifest.write_text(json.dumps({
+            'jobId': 'xtrends-rp-1',
+            'actions': [
+                {'id': 'A2', 'bucket': 'update existing body text', 'target': '/guides/debt-link'},
+                {'id': 'A3', 'bucket': 'add internal links', 'target': '/guides/hsa-link'},
+            ],
+        }))
+
+        hp_sub1 = run_dir / 'handoff-publish-sub1.json'
+        res_sub1 = h.auto_seal(
+            self.root, phase='publish', manifest_path=pruned_manifest, producer='main',
+            out_path=hp_sub1, snapshot_path=snap1_path, review_path=rev1_path,
+            readiness_path=run_dir / 'readiness.md',
+        )
+        self.assertEqual(res_sub1['status'], 'sealed')
+        chk_sub1 = h.handoff_check(self.root, hp_sub1, phase='publish')
+        self.assertEqual(set(chk_sub1['routes']), {'/guides/debt-link', '/guides/hsa-link'})
+
+        # Even if caller passes a freshly recaptured 2-route snapshot whose SHA != rev1's snapshotSha256,
+        # _auto_resolve_publish_pairs resolves back to snap1_path (matching rev1.snapshotSha256) and projects cleanly!
+        snap_recap = {
+            'manifest': {'author': 'writer-1', 'canonicalBase': 'https://fixture.example', 'workflowKind': 'mindmap-pass', 'jobId': 'xtrends-rp-1', 'routes': routes_spec[1:]},
+            'routes': pages_r1[1:],
+            'baseUrl': 'https://fixture.example',
+            'capturedAt': '2026-11-28T17:20:00+00:00',
+            'contentReviewPolicy': {'version': crp.VERSION, 'sha256': crp.policy_hash(self.root)},
+        }
+        snap_recap['snapshotSha256'] = ren.digest({k: v for k, v in snap_recap.items() if k != 'snapshotSha256'})
+        snap_recap_path = run_dir / 'audit/preview-snapshot-final.json'
+        snap_recap_path.write_text(json.dumps(snap_recap))
+
+        hp_sub2 = run_dir / 'handoff-publish-sub2.json'
+        res_sub2 = h.auto_seal(
+            self.root, phase='publish', manifest_path=pruned_manifest, producer='main',
+            out_path=hp_sub2, snapshot_path=snap_recap_path, review_path=rev1_path,
+            readiness_path=run_dir / 'readiness.md',
+        )
+        self.assertEqual(res_sub2['status'], 'sealed')
+        chk_sub2 = h.handoff_check(self.root, hp_sub2, phase='publish')
+        self.assertEqual(set(chk_sub2['routes']), {'/guides/debt-link', '/guides/hsa-link'})
+
 
 if __name__ == '__main__':
     unittest.main()

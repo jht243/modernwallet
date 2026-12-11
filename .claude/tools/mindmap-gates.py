@@ -288,6 +288,17 @@ def preparation_artifact(root, ref):
     return path
 
 
+def _is_exact_local_route(value):
+    """Return True iff value is a single exact local route path without fused notes or extra routes."""
+    if not isinstance(value, str):
+        return False
+    s = value.strip()
+    if not s.startswith('/') or s.startswith('//') or ' /' in s:
+        return False
+    path = s.split('#', 1)[0].split('?', 1)[0]
+    return bool(path) and not re.search(r'[\s,;()\[\]{}<>"\']', path)
+
+
 def placements(root, brief, key):
     value = brief[key]
     require(isinstance(value, dict) and isinstance(value.get('placements'), list), key + ' requires actual inspected placements')
@@ -305,7 +316,8 @@ def placements(root, brief, key):
     for item in items:
         for field in ['source', 'target', 'section', 'anchor', 'purpose']:
             content(item.get(field), key + '.' + field)
-        require(item['source'].startswith('/') and item['target'].startswith('/'), 'Internal placements need exact local routes')
+        require(_is_exact_local_route(item['source']) and _is_exact_local_route(item['target']),
+                'Internal placements need exact local routes')
         lhs = (item['target'] if key == 'inboundLinks' else item['source']).rstrip('/') or '/'
         rhs = brief['target'].rstrip('/') or '/'
         require(lhs == rhs, 'Link placement is attached to a different page')
@@ -456,9 +468,15 @@ def chart_structure(root, plan):
         require(row['bucket'] in ['consolidation advisory', 'update existing metadata', 'create new content',
                                   'update existing body text', 'add internal links'], 'Unknown action bucket')
         if row['bucket'] in ['create new content', 'update existing body text']:
-            require(row['target'].startswith('/') and not row['target'].startswith('//'), 'Content actions need exact local route targets')
+            require(_is_exact_local_route(row['target']), 'Content actions need exact local route targets')
             presentation(row.get('presentation'))
             require(_medium_compatible(row['presentation']['medium'], row['resolved_deliverable']), 'Action/presentation medium differs')
+        elif row['bucket'] in ['update existing metadata', 'add internal links']:
+            tgt_raw = str(row.get('target') or '').strip()
+            if tgt_raw.startswith('/'):
+                require(_is_exact_local_route(tgt_raw), 'Action target starting with "/" must be a single exact local route')
+            else:
+                require(' /' not in tgt_raw, 'Action target cannot fuse local routes or file notes')
         if row['bucket'] == 'create new content':
             target = row['target'].rstrip('/') or '/'
             require(target not in targets, 'Duplicate new-page target')
