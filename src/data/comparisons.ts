@@ -5939,7 +5939,7 @@ export const COMPARISONS: ComparisonEntry[] = [
 
   // ─── 12. HSA vs FSA ──────────────────────────────────────────────────────
   {
-    updated: "2026-12-09",
+    updated: "2026-12-11",
     published: "2026-11-24",
     slug: "hsa-vs-fsa",
     title: "HSA vs FSA: Which Account Saves You More?",
@@ -5950,7 +5950,7 @@ export const COMPARISONS: ComparisonEntry[] = [
     optionB: "Flexible Spending Account (FSA)",
     h1: "HSA vs FSA: Which Pre-Tax Health Account Is Right for You?",
     introText:
-      "An HSA lets you save pre-tax money for medical costs, invest it for long-term growth, and roll over the balance each year. However, you need a high-deductible health plan to qualify. An FSA also offers pre-tax savings without that eligibility restriction, but its \"use it or lose it\" rule means any unspent balance is forfeited at year-end. For those who qualify, that makes an HSA the better long-term choice.",
+      "An HSA lets you contribute up to $4,400 for individual coverage ($8,750 for families) in 2026 pre-tax, invest unspent dollars for long-term growth, and roll over 100% of your balance every year—provided you enroll in a qualifying high-deductible health plan. A healthcare FSA caps 2026 contributions at $3,400 without requiring an HDHP, but its \"use it or lose it\" rule limits employer carryover to $660 at most (or a 2.5-month grace period). For households that qualify, that makes an HSA the stronger long-term wealth tool.",
     comparisonTable: {
       rows: [
         { dimension: "2026 contribution limit", a: "$4,400 individual / $8,750 family", b: "$3,400 (healthcare FSA)" },
@@ -5965,6 +5965,11 @@ export const COMPARISONS: ComparisonEntry[] = [
     verdict:
       "Choose an HSA if your employer offers a high-deductible health plan — the triple tax advantage, unlimited rollover, and long-term investment potential make it one of the most powerful savings vehicles in the tax code. Choose an FSA if your health plan doesn't qualify for an HSA, you need the full year's funds available immediately in January, or you have predictable annual medical expenses you know you'll spend. If your employer offers a Limited-Purpose FSA (dental and vision only), you can pair it with an HSA to get benefits from both — but a standard healthcare FSA and an HSA cannot be held simultaneously.",
     sections: [
+      {
+        heading: "Three-Scenario HSA vs FSA Tax and Cost Modeling",
+        content:
+          "In our internal cost modeling across three representative 2026 household scenarios, we calculated exact federal income tax plus 7.65% payroll FICA savings (under a Section 125 cafeteria plan, excluding state taxes) and year-end forfeiture exposure using the 2026 IRS caps of $4,400 individual / $8,750 family for HSAs and $3,400 (with up to $660 carryover) for healthcare FSAs.\n\n| Scenario | HSA outcome (2026 IRS rules) | FSA outcome (2026 IRS rules) | Net winner & key threshold |\n|---|---|---|---|\n| Scenario 1: Single, 22% federal + 7.65% FICA (29.65%), $800/yr medical spend, max funded | $4,400 funded; $1,304.60 Year-1 tax savings ($968 federal + $336.60 FICA); $3,600 rolls over ($0 forfeited) | $3,400 funded; $1,008.10 tax savings, but $1,940 forfeited even with $660 carryover → -$931.90 net loss | HSA wins by $2,236.50 in Year 1 alone |\n| Scenario 2: Single, 12% federal + 7.65% FICA (19.65%), predictable $3,000 January surgery | $3,000 funded ($250/mo) saves $589.50, but only $250 is available in January ($2,750 cash bridge needed) | $3,000 elected saves $589.50, $0 forfeited, and full $3,000 is available on Day 1 | FSA wins on Day-1 liquidity and cash flow |\n| Scenario 3: Family, 24% federal bracket, max annual HSA invested 10 years at 7% vs. max FSA | $8,750/yr saves $2,100/yr federal tax ($2,769.38/yr with FICA); 10-year 7% balance reaches $120,894 ($33,394 tax-free gain) | $3,400/yr saves $816/yr federal tax ($1,076.10/yr with FICA); $0 investment compounding; unspent cash above $660 forfeited | HSA wins on both annual tax shield and compounding |\n\nOur break-even calculation highlights the sharpest trap in an FSA: at a 29.65% combined federal-plus-FICA payroll rate, forfeiting more than 29.65% of your election ($1,008 on a $3,400 election, or leaving more than $1,668 unspent when a $660 carryover applies) wipes out the entire tax break. Never over-fund an FSA beyond medical costs you are confident you will incur during the plan year.\n\nWhat would change our recommendation: walk away from an HSA and pick a healthcare FSA when your employer only offers a non-HDHP plan, when a lower-deductible PPO or HMO cuts your expected annual out-of-pocket medical bills by more than the HSA's $968 to $2,100+ federal income-tax break, or when you have a scheduled $2,500 to $3,400 January expense without cash reserves to bridge gradual HSA payroll deposits. Also note state tax rules: California and New Jersey do not allow state income-tax deductions on HSA contributions, slightly narrowing the HSA's edge in those states. Plug your own tax bracket and contribution amount into our [HSA calculator](/hsa-calculator/) or test 10-to-30-year tax-free growth in our [compound interest calculator](/investing/compound-interest-calculator/).",
+      },
       {
         heading: "How an HSA works",
         content:
