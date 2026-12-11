@@ -1,0 +1,44 @@
+{
+  "status": "all-live",
+  "attempts": 1,
+  "verifiedCount": 4,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/guides/aca-id-verification-december-15-deadline/",
+      "finalUrl": "https://www.themodernwallet.com/guides/aca-id-verification-december-15-deadline/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/aca-id-verification-december-15-deadline/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/alternatives/rocket-money/",
+      "finalUrl": "https://www.themodernwallet.com/alternatives/rocket-money/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/alternatives/rocket-money/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/aca-vs-medicaid/",
+      "finalUrl": "https://www.themodernwallet.com/compare/aca-vs-medicaid/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/aca-vs-medicaid/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/budget/aca-subsidy-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/budget/aca-subsidy-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/budget/aca-subsidy-calculator/"
+    }
+  ]
+}
