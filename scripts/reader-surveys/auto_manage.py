@@ -76,7 +76,7 @@ FLEET_SITES: dict[str, dict] = {
 
 EXCLUDED_ROUTE_RE = re.compile(
     r'^/(?:$|404|about|contact|privacy|terms|advertise|sponsor|disclosure|methodology|editorial|authors?|corrections|sources|'
-    r'search|login|signup|sitemap|tools|calculators|roi|board-toolkit|people/|.*who-is-|alternatives/|.*-alternatives(?:/|$)|'
+    r'search|login|signup|sitemap|apply(?:/|$)|convert/|free-crypto/|tools|calculators|roi|board-toolkit|people/|.*who-is-|alternatives/|.*-alternatives(?:/|$)|'
     r'(?:blog|guides|explainers|reviews|news|comparisons|categories|category|tags?)/?$)',
     re.I,
 )
@@ -440,7 +440,7 @@ def discover_site_articles(repo_root: Path, site_base: str, allow_network: bool 
                         0 if any(seg in p for seg in ('/guides/', '/explainers/', '/blog/', '/planning/', '/assessment/', '/countries/', '/gear/', '/launch/', '/reviews/', '/prayers/', '/air/', '/diagnose/')) else 1,
                     ),
                 )
-                for p in preferred[:12]:
+                for p in preferred[:40]:
                     if p in articles and len(articles) >= 8:
                         break
                     try:
@@ -535,7 +535,94 @@ def vertical_templates(vertical: str, subject: str, h1: str) -> list[dict]:
                 ],
             },
         ]
-    if vertical in ('packing-gear', 'fitness-rucking', 'grooming', 'parenting', 'indoor-air', 'cigars'):
+    if vertical == 'cigars':
+        return [
+            {
+                'suffix': 'cigar-priority',
+                'question': f'What matters most to you when choosing {subject}?',
+                'resultsDescription': f'What cigar readers report prioritizing when selecting {subject}.',
+                'voteInstruction': 'Vote if you smoke, collect, or are shopping for these cigars. Pick your top priority. Otherwise, choose “Just show results”.',
+                'limitNote': 'Reader preferences are voluntary adult self-reports on this review.',
+                'options': [
+                    {'id': 'draw-burn', 'label': 'Consistent construction, draw, and even burn', 'icon': 'key'},
+                    {'id': 'wrapper-flavor', 'label': 'Wrapper leaf and flavor profile balance', 'icon': 'chat'},
+                    {'id': 'stick-value', 'label': 'Per-stick value vs. special-occasion releases', 'icon': 'clock'},
+                    {'id': 'humidor-aging', 'label': 'How well they rest and age in a home humidor', 'icon': 'refresh'},
+                ],
+            },
+            {
+                'suffix': 'humidor-frequency',
+                'question': f'How do you usually buy {subject}?',
+                'resultsDescription': f'How participating cigar readers typically purchase {subject}.',
+                'voteInstruction': 'Pick the buying habit closest to yours. Otherwise, choose “Just show results”.',
+                'limitNote': 'Voluntary reader self-reports on this guide.',
+                'options': [
+                    {'id': 'singles-fivepack', 'label': 'Singles or 5-packs to sample different vitolas', 'icon': 'switch'},
+                    {'id': 'full-box', 'label': 'Full boxes to stock and age in my humidor', 'icon': 'key'},
+                    {'id': 'brick-mortar', 'label': 'Local cigar lounge or brick-and-mortar shop', 'icon': 'chat'},
+                    {'id': 'comparing-first', 'label': 'Researching before trying my first stick', 'icon': 'clock'},
+                ],
+            },
+        ]
+    if vertical == 'aviation':
+        return [
+            {
+                'suffix': 'charter-priority',
+                'question': f'What matters most to you when comparing {subject}?',
+                'resultsDescription': f'The top factor private-aviation readers report weighing for {subject}.',
+                'voteInstruction': 'Pick the factor most important to your flight or charter research. Otherwise, choose “Just show results”.',
+                'limitNote': 'Voluntary reader research priorities; always verify Part 135 operator certificates directly.',
+                'options': [
+                    {'id': 'pricing-transparency', 'label': 'Transparent all-in hourly quotes and fee structure', 'icon': 'key'},
+                    {'id': 'safety-vetting', 'label': 'ARGUS / Wyvern safety vetting and operator track record', 'icon': 'chat'},
+                    {'id': 'availability', 'label': 'Peak-day aircraft availability and mechanical recovery', 'icon': 'clock'},
+                    {'id': 'program-flexibility', 'label': 'On-demand charter vs. jet card commitment terms', 'icon': 'switch'},
+                ],
+            },
+            {
+                'suffix': 'flight-mission',
+                'question': f'What type of trip brings you to research {subject}?',
+                'resultsDescription': f'The trip profile readers report planning when researching {subject}.',
+                'voteInstruction': 'Choose the mission profile closest to what you are comparing. Otherwise, choose “Just show results”.',
+                'limitNote': 'Voluntary anonymous reader context only.',
+                'options': [
+                    {'id': 'occasional-charter', 'label': '1–3 ad-hoc trips per year (on-demand charter)', 'icon': 'chat'},
+                    {'id': 'frequent-flyer', 'label': '10–25+ hours per year (comparing jet cards or brokers)', 'icon': 'switch'},
+                    {'id': 'corporate-travel', 'label': 'Executive, corporate, or family travel logistics', 'icon': 'key'},
+                    {'id': 'benchmarking', 'label': 'Benchmarking market rates and aircraft categories', 'icon': 'clock'},
+                ],
+            },
+        ]
+    if vertical == 'robotics-ai':
+        return [
+            {
+                'suffix': 'robot-priority',
+                'question': f'Which aspect of {subject} matters most for your home or shortlist?',
+                'resultsDescription': f'What readers comparing {subject} report caring about most.',
+                'voteInstruction': 'Pick the factor that carries the most weight in your comparison. Otherwise, choose “Just show results”.',
+                'limitNote': 'Voluntary reader priorities on this guide, not controlled lab testing.',
+                'options': [
+                    {'id': 'cleaning-nav', 'label': 'Real-world cleaning, mopping, and obstacle avoidance', 'icon': 'key'},
+                    {'id': 'price-upkeep', 'label': 'Street price, dock value, and consumable upkeep', 'icon': 'clock'},
+                    {'id': 'home-fit', 'label': 'Thresholds, low-furniture clearance, and pet hair', 'icon': 'switch'},
+                    {'id': 'brand-comparison', 'label': 'How it stacks up against rival flagship models', 'icon': 'chat'},
+                ],
+            },
+            {
+                'suffix': 'robot-stage',
+                'question': f'Where are you in your decision on {subject}?',
+                'resultsDescription': f'Where readers stand when researching {subject}.',
+                'voteInstruction': 'Choose the option closest to your buying stage. Otherwise, choose “Just show results”.',
+                'limitNote': 'Responses reflect opt-in reader self-selection.',
+                'options': [
+                    {'id': 'upgrading-bot', 'label': 'Upgrading from an older robot vacuum or mop', 'icon': 'refresh'},
+                    {'id': 'first-bot', 'label': 'Shopping for my first automated cleaner', 'icon': 'chat'},
+                    {'id': 'comparing-two', 'label': 'Narrowing down between two specific models', 'icon': 'switch'},
+                    {'id': 'tracking-release', 'label': 'Tracking regional pricing and release availability', 'icon': 'clock'},
+                ],
+            },
+        ]
+    if vertical in ('packing-gear', 'fitness-rucking', 'grooming', 'parenting', 'indoor-air'):
         return [
             {
                 'suffix': 'buying-factor',
@@ -622,7 +709,36 @@ def vertical_templates(vertical: str, subject: str, h1: str) -> list[dict]:
                 ],
             },
         ]
-    if vertical in ('medical-research', 'policy-legal'):
+    if vertical == 'medical-research':
+        return [
+            {
+                'suffix': 'clinical-focus',
+                'question': f'What information is most useful to you when reading about {subject}?',
+                'resultsDescription': f'What readers say they look for first in evidence coverage of {subject}.',
+                'voteInstruction': 'Pick the detail most useful to your health research today. Otherwise, choose “Just show results”.',
+                'limitNote': 'Editorial reader-interest poll only. Does not collect personal health information and is not medical advice.',
+                'options': [
+                    {'id': 'clinical-trials', 'label': 'Published clinical study outcomes and biomarker data', 'icon': 'key'},
+                    {'id': 'fda-guidelines', 'label': 'FDA approval status, diagnostic criteria, and costs', 'icon': 'switch'},
+                    {'id': 'doctor-questions', 'label': 'Specific lab or treatment questions to ask a physician', 'icon': 'chat'},
+                    {'id': 'plain-summary', 'label': 'Clear plain-English summary of what the evidence shows', 'icon': 'clock'},
+                ],
+            },
+            {
+                'suffix': 'reader-role',
+                'question': f'In what context are you reading our evidence review on {subject}?',
+                'resultsDescription': f'How readers describe their research context on {subject}.',
+                'voteInstruction': 'Choose the option that best matches your reading context. Otherwise, choose “Just show results”.',
+                'limitNote': 'Voluntary anonymous reader context only.',
+                'options': [
+                    {'id': 'personal-learning', 'label': 'Personal or family background reading', 'icon': 'chat'},
+                    {'id': 'preparing-visit', 'label': 'Preparing questions ahead of a doctor appointment', 'icon': 'clock'},
+                    {'id': 'fact-checking', 'label': 'Fact-checking claims seen online or in the news', 'icon': 'refresh'},
+                    {'id': 'clinical-pro', 'label': 'Healthcare, research, or industry tracking', 'icon': 'key'},
+                ],
+            },
+        ]
+    if vertical == 'policy-legal':
         return [
             {
                 'suffix': 'research-focus',

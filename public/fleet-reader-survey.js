@@ -119,7 +119,7 @@
       '.l3-rs-eyebrow{font-size:11px;font-weight:700;letter-spacing:1.5px;text-transform:uppercase;color:var(--rs-accent,#684093);display:inline-flex;align-items:center;gap:8px;}',
       '.l3-rs-eyebrow i{width:7px;height:7px;border-radius:50%;background:var(--rs-accent,#684093);display:inline-block;}',
       '.l3-rs-badge{font-size:11px;font-weight:600;color:var(--rs-text);background:var(--rs-badge-bg);padding:5px 11px;border-radius:999px;letter-spacing:0.3px;white-space:nowrap;}',
-      '.l3-rs-title{font-size:23px;font-weight:700;line-height:1.28;margin:0;color:var(--rs-text);letter-spacing:-0.01em;}',
+      '.l3-rs-title{font-size:23px;font-weight:700;font-style:normal;line-height:1.28;margin:0;color:var(--rs-text);letter-spacing:-0.01em;}',
       '.l3-rs-sub{font-size:14.5px;line-height:1.6;color:var(--rs-muted);margin:12px 0 20px;max-width:620px;}',
       '.l3-rs-opts{display:grid;gap:9px;}',
       '.l3-rs-opt{width:100%;display:flex;align-items:center;gap:14px;text-align:left;min-height:54px;padding:12px 16px;background:var(--rs-opt-bg);border:1px solid var(--rs-border);border-radius:10px;color:var(--rs-text);font:inherit;font-size:14.5px;line-height:1.4;cursor:pointer;transition:border-color .16s ease,background .16s ease,transform .12s ease;}',
@@ -167,37 +167,64 @@
 
     var h1 = document.querySelector('article h1, main h1, h1');
     var allH2 = Array.prototype.slice.call(document.querySelectorAll('article h2, main h2, h2'));
-    var skipRe = /^(?:table\s+of\s+contents|contents|on\s+this\s+page|in\s+this\s+(?:article|guide)|related\s+|more\s+from|sources|references)$/i;
+    var skipRe = /^(?:guides|table\s+of\s+contents|contents|on\s+this\s+page|in\s+this\s+(?:article|guide)|related\s+|more\s+from|sources|references|frequently\s+asked\s+questions|faq\b)/i;
+    var skipClosest = 'nav, header, footer, aside, [aria-label*="table of contents" i], [class*="toc" i], [id*="toc" i], [class*="sidebar" i], [class*="cta" i], [class*="promo" i], [class*="banner" i], [class*="related" i], [class*="faq" i], [class*="card" i], [class*="grid" i]';
+
+    function safeInsertBefore(refEl) {
+      var target = refEl;
+      while (target.parentElement && target.parentElement !== document.body && target.parentElement.tagName !== 'MAIN' && target.parentElement.tagName !== 'ARTICLE') {
+        var p = target.parentElement;
+        if (p.tagName === 'SECTION' && p.firstElementChild === target && p.parentElement) {
+          target = p;
+          continue;
+        }
+        var disp = window.getComputedStyle(p).display || '';
+        if (disp.indexOf('flex') !== -1 || disp.indexOf('grid') !== -1) {
+          target = p;
+          continue;
+        }
+        break;
+      }
+      if (!target.parentElement) return null;
+      var w = document.createElement('div');
+      w.id = 'reader-survey';
+      target.parentElement.insertBefore(w, target);
+      return w;
+    }
 
     for (var i = 0; i < allH2.length; i++) {
       var h2 = allH2[i];
-      if (h2.closest('nav, header, footer, aside, [aria-label*="table of contents" i], [class*="toc" i], [id*="toc" i], [class*="sidebar" i]')) {
+      if (h2.closest(skipClosest)) {
         continue;
       }
       var txt = (h2.textContent || '').trim();
       if (!txt || skipRe.test(txt)) continue;
       if (h1 && !(h1.compareDocumentPosition(h2) & Node.DOCUMENT_POSITION_FOLLOWING)) continue;
 
-      var wrap = document.createElement('div');
-      wrap.id = 'reader-survey';
-      var parent = h2.parentElement;
-      if (parent && parent.tagName === 'SECTION' && parent.firstElementChild === h2 && parent.parentElement) {
-        parent.parentElement.insertBefore(wrap, parent);
-      } else if (parent) {
-        parent.insertBefore(wrap, h2);
-      }
-      return wrap;
+      var mounted = safeInsertBefore(h2);
+      if (mounted) return mounted;
     }
 
-    var bodyContainer = document.querySelector('article, .prose, .article-body, .post-content, .entry-content, main');
+    var bodyContainer = document.querySelector('.prose, .article-body, .post-content, .entry-content, article, main');
     if (bodyContainer) {
-      var paras = bodyContainer.querySelectorAll('p');
-      if (paras.length >= 2) {
+      var allParas = Array.prototype.slice.call(bodyContainer.querySelectorAll('p')).filter(function (p) {
+        return !p.closest(skipClosest) && ((p.textContent || '').trim().length >= 40);
+      });
+      if (allParas.length >= 1) {
         var w2 = document.createElement('div');
         w2.id = 'reader-survey';
-        var anchorP = paras[Math.min(1, paras.length - 1)];
-        if (anchorP.parentElement) {
-          anchorP.parentElement.insertBefore(w2, anchorP.nextSibling);
+        var anchorP = allParas[Math.min(1, allParas.length - 1)];
+        var pTarget = anchorP;
+        while (pTarget.parentElement && pTarget.parentElement !== bodyContainer && pTarget.parentElement !== document.body) {
+          var pd = window.getComputedStyle(pTarget.parentElement).display || '';
+          if (pd.indexOf('flex') !== -1 || pd.indexOf('grid') !== -1) {
+            pTarget = pTarget.parentElement;
+          } else {
+            break;
+          }
+        }
+        if (pTarget.parentElement) {
+          pTarget.parentElement.insertBefore(w2, pTarget.nextSibling);
           return w2;
         }
       }
