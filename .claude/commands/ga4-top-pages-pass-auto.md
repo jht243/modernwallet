@@ -172,3 +172,6 @@ When falling back:
 4. If retry still fails, note the HTTP status in the digest but do NOT block the rest of the run.
 
 Prefer the env var if set; otherwise use the hard-coded default above.
+
+## Reader survey autopilot hook (repos with `scripts/reader-surveys/auto_manage.py`)
+Whenever `scripts/reader-surveys/auto_manage.py` exists in the active repo and `$SUPABASE_URL` + `$SUPABASE_SERVICE_ROLE_KEY` are configured, run `python3 scripts/reader-surveys/auto_manage.py --max-new 2` right before staging your final content commit. If `data/research/reader-surveys.json` or `data/reader-surveys-auto.json` changed, stage those two JSON files alongside your content changes.
