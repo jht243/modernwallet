@@ -724,14 +724,18 @@ class MindmapTracksTests(unittest.TestCase):
             )
             self.assertEqual([c['route'] for c in hits], ['/tools/brand-deal-cpm-calculator'])
 
-        # 3. Military PCS `(TSP)` = Transportation Service Provider does NOT false-trigger `/tsp-rmd-calculator`
-        passed_pcs, matched_pcs, _ = ipm_mod._check_matching_calculator(
-            'jht243/vet_tools',
-            '/explainers/pcs-2027-changes-milmove-ppa-claims',
-            'Your Transportation Service Provider (TSP) handles household goods claims under MilMove.',
-        )
-        self.assertTrue(passed_pcs)
-        self.assertNotIn('/tsp-rmd-calculator', matched_pcs)
+        # 3. Owner rule (2026-12-09, restored 2026-12-10): grading is never eased. `tsp` and `ira` keep
+        #    requiring the TSP/RMD calculator link; fix a false alarm in the page wording, never here.
+        for route, text in (
+            ('/explainers/tsp-contribution-limits', 'TSP contribution limits for 2027.'),
+            ('/explainers/ira-rollover-after-separation', 'Roll an IRA over after separation.'),
+        ):
+            passed, matched, _ = ipm_mod._check_matching_calculator('jht243/vet_tools', route, text)
+            self.assertFalse(passed, route)
+            self.assertIn('/tsp-rmd-calculator', matched, route)
+        for entries in (ipm_mod.FLEET_CALCULATORS['jht243/vet_tools'], tracks._SIGNAL5_CALCULATOR_TRIGGERS['vet_tools']):
+            keywords = {route: kws for route, kws, _ in entries}['/tsp-rmd-calculator']
+            self.assertLessEqual({'vanguard', 'charles-schwab', 'tsp', 'brokerage', 'robo-advisor', 'ira'}, set(keywords))
 
         passed_rmd, matched_rmd, _ = ipm_mod._check_matching_calculator(
             'jht243/vet_tools',

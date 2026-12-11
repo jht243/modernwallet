@@ -531,7 +531,7 @@ FLEET_CALCULATORS: dict[str, list[tuple[str, tuple[str, ...], int]]] = {
         ('/travel/emergency-card', ('emergency-card',), 1),
     ],
     'jht243/vet_tools': [
-        ('/tsp-rmd-calculator', ('vanguard', 'charles-schwab', 'thrift-savings-plan', 'tsp-rmd', 'tsp-withdrawal', 'brokerage', 'robo-advisor'), 1),
+        ('/tsp-rmd-calculator', ('vanguard', 'charles-schwab', 'tsp', 'brokerage', 'robo-advisor', 'ira', 'thrift-savings-plan', 'tsp-rmd', 'tsp-withdrawal'), 1),
         ('/va-funding-fee-calculator', ('funding-fee', 'va-loan', 'upstart', 'personal-loan'), 1),
         ('/gi-bill-calculator', ('gi-bill', 'post-9-11', 'education-benefits', 'yellow-ribbon'), 1),
         ('/tools/va-disability-rating-calculator', ('va-disability-rating-calculator', 'va-disability-rating'), 1),
