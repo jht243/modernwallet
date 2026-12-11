@@ -1,0 +1,7 @@
+Settlement update, December 10, 2026. Rocket Money agreed to a $27.5 million settlement on December 10, 2026. Attorneys general from Florida, Maryland, North Carolina, Pennsylvania, and Utah joined the FTC in the action. Both NC DOJ and an FTC post on X cite that $27.5 million total. NC DOJ reports consumers will receive $25 million in refunds.
+
+NC DOJ describes the settlement as resolving allegations. NC DOJ links a copy of the consent judgment. HousingWire reports the case was filed Thursday in federal court in Maryland. The sources we read do not say whether the court has acted on it.
+
+NC DOJ alleges Rocket Money claimed average savings of about $700 per year when most users saved nothing. NC DOJ alleges Rocket Money enrolled consumers into auto-renewing paid subscriptions without adequate disclosure. NC DOJ alleges Rocket Money prompted account linking before revealing costs. NC DOJ alleges Rocket Money made cancellation difficult. NC DOJ alleges consumers navigated as many as 15 screens to cancel Rocket Money Premium. Settlement terms require specific changes. Under the agreement, Rocket Money must get consent before enrollment, provide simple cancellation, and stop misrepresenting savings.
+
+NC DOJ says eligible consumers will be contacted by a claims administrator. The NC DOJ release, the HousingWire article and the FTC post we read do not give a claim website, deadline or per-person amount.

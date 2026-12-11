@@ -1,0 +1,9 @@
+In our internal cost analysis, we modeled three scenarios using the prices listed in the price table, as checked November 16, 2026, and the yearly arithmetic can be checked against those same prices.
+
+| Scenario | Yearly cost | What it covers | Walk away if |
+|---|---|---|---|
+| Rocket Money Free tier | $0 | Subscription tracking, bill tracking, spend tracking, and up to two custom category budgets | You need hands-off bill negotiation or cancellation on your behalf |
+| Rocket Money Premium+ | $15 per month ($180 per year) | Bill negotiation, subscription cancellation on your behalf, and the Rowan AI assistant | Expected bill reductions do not exceed the $180 annual fee |
+| Budgeting-only alternatives | $74.99 to $109 per year | Dedicated budgeting in PocketGuard ($74.99), Monarch ($99.99), YNAB ($109), or Copilot Money ($109) | You require an outside service to cancel contracts or negotiate rates |
+
+Rocket Money Premium+ requires $180 in annual recurring savings just to break even on subscription fees. Dedicated budgeting apps cost between $71.00 and $105.01 less per year than Rocket Money Premium+, though they omit assisted cancellations and contract negotiations. Walk away from Premium+ if your identified annual bill reductions will not exceed $180, or if you prefer to cancel unwanted memberships yourself. Skip a budgeting-only app if cancellation on your behalf is the primary reason you pay for financial software. What would change our answer is a published price for standalone Rocket Money Premium, an adjusted price for Premium+, or revised terms in the final consent judgment.

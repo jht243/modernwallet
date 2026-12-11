@@ -1,0 +1,226 @@
+URL: https://faq.healthsherpa.com/en/articles/12524172-identity-verification
+RETRIEVED: 2026-12-11T16:50:00.790747Z
+HTTP: 200
+
+
+Identity verification | HealthSherpa Help Center
+Skip to main content
+English
+Español
+English
+English
+Español
+English
+Search for articles...
+All Collections
+Additional resources
+Compliance & security
+Identity verification
+Identity verification
+Consumers and agents may be asked to verify their identity before accessing HealthSherpa.
+Updated this week
+Table of contents
+Siga las instrucciones 
+aquí
+ para traducir esta página a otro idioma usando Chrome.
+Identity verification helps HealthSherpa remain compliant and protect the security of consumer and agent information.
+In this article we’ll cover:
+Identity verification at a glance
+Verification partners
+Consumer identity verification
+Agent identity verification
+Troubleshooting identity verification issues
+Frequently asked questions
+Identity verification at a glance
+Per Centers for Medicare & Medicaid Services (CMS) regulations, consumers and agents may need to verify their identity before accessing certain features within HealthSherpa.
+Identity verification confirms the identity of the user before granting access to the account or application.
+Consumers and agents may be able to choose from several CMS-approved verification partners depending on the action they’re completing in HealthSherpa.
+Verification partners
+Consumers and agents may be able to choose between several CMS-approved partners when verifying their identity. 
+Verification partners include: 
+Experian
+Experian
+ uses risk-based authentication to help verify a user’s identity. Risk-based authentication reviews information such as personal details, device signals, and transaction risk signals to determine whether the user’s identity can be confirmed.
+Depending on the workflow, Experian may verify identity in the background. Alternatively, users may be prompted to enter their personal information. 
+Users may also be prompted to enter their email address.
+The user's identity is verified by Experian and they are returned to HealthSherpa.
+Persona
+Persona
+ verifies the user's government-issued photo ID, such as a driver’s license, state ID, or passport. Persona confirms the document is authentic and checks it against the issuing agency’s records. Users will then take a short selfie, which Persona compares to the photo on your ID to confirm you’re the person it belongs to. Some consumers may be asked to confirm additional details against trusted records.
+Users can expect the following steps when verifying their identity using Persona.
+Step 1: Begin verifying
+When users choose Persona, they’ll select Begin verifying to start the process. 
+Step 2: Upload a government-issued ID
+Users will follow the on-screen instructions to upload a government-issued ID. 
+Step 3: Take a selfie
+Next, users will take a selfie using their own device, such as a phone, tablet, or computer. 
+Consumers using Persona from a device without a camera may be prompted to use a QR code or enter their email address to continue on another device. 
+Step 4: Identity is verified
+The user's identity is verified and they are returned to HealthSherpa.
+ID.me
+ID.me
+ uses multi-factor verification, including government-issued ID document upload and biometric checks such as selfies, to confirm a user’s identity. Once verified, users may be able to use the same ID.me account across multiple sites without verifying their identity again.   
+Step 1: Create an account or sign in 
+Users can create an ID.me account or sign in to an existing ID.me account. 
+As of September 2026, here are the steps users can expect to follow when creating an ID.me account:
+Step-by-step instructions
+Video walkthrough of steps
+Step 2: Identity is verified
+After completing identity verification on ID.me, users allow ID.me to share their verified information with HealthSherpa. Then, users are returned to HealthSherpa.
+The available verification partners depend on the user and the action they’re completing in HealthSherpa.
+Consumer identity verification
+Consumers may be asked to verify their identity before accessing certain features or completing certain actions in HealthSherpa. The available verification partners depend on the action the consumer is completing.
+Consumers who have verified their identity using HealthSherpa will not need to repeat verification on HealthSherpa annually. 
+Actions that require a consumer to verify their identity include:
+Completing an agent authorization request
+Applications flagged as high risk by CMS will require consumers go through identity verification when authorizing an agent. The HealthSherpa solution allows consumers to complete agent authorization and consumer ID verification using one workflow.
+Identity verification for consumers will take place in the background using Experian.
+If a consumer’s application is flagged as high risk, and the consumer’s identity cannot be verified by Experian, consumers can verify their identity using Persona, or 
+ID.me
+. 
+After the consumer successfully verifies their identity, the consumer will proceed with the 
+steps outlined here
+.
+Completing a Change contact info link
+Agent authorization requests are sent to the consumer by text or email using the contact information listed on the consumer’s Marketplace application. If the consumer has lost access to both the phone number and the email address listed on the Marketplace application, the consumer will not be able to receive the request. In this situation, agents will text the consumer a Change contact info link.
+When using a Change contact info link, consumers will be prompted to verify their identity using Persona or ID.me.
+After the consumer successfully verifies their identity, the consumer will proceed with the 
+steps outlined here
+. 
+Application moves from low risk to high risk during enrollment
+Identity verification will be required if an application moves from low risk to high risk during the enrollment journey. Applications flagged as high risk by CMS will require consumers go through identity verification.
+The consumer opens the verification request from their own device, then select the Verify button or link.
+Identity verification for consumers will take place in the background using Experian.
+If a consumer’s application is flagged as high risk, and the consumer’s identity cannot be verified by Experian, consumers can verify their identity using Persona, or 
+ID.me
+.
+As of September 2026, 
+here
+ are the steps users can expect to follow when creating an ID.me account.
+After the consumer successfully verifies their identity, the agent will select Finish to proceed with the enrollment submission.
+Using an agent's Invalid Action error Resume Link
+When a consumer selects an agent’s Invalid Action error Resume Link, the consumer will be prompted to verify their identity and create an account before accessing the application.
+Identity verification for consumers will take place in the background using Experian. If the consumer’s identity cannot be verified by Experian, consumers can verify their identity using Persona, or 
+ID.me
+.
+After the consumer successfully verifies their identity, the consumer will proceed with the 
+steps outlined here
+.
+Uploading documents to resolve a DMI or SVI
+When a consumer uploads documents to resolve a Data Matching Issue (DMI) or Special Enrollment Period (SEP) Verification Issue (SVI), they’ll be prompted to create a HealthSherpa account or sign in to an existing account.
+Identity verification for consumers will take place in the background using Experian. If the consumer’s identity cannot be verified by Experian, consumers can verify their identity using Persona, or 
+ID.me
+.
+After the consumer successfully verifies their identity, the consumer will proceed with the 
+steps outlined here
+.
+Completing an enrollment using a marketing link
+When a consumer completes an enrollment using an agent’s marketing link, they may be asked to verify their identity before continuing.
+Consumers may be able to verify their identity using Experian or Persona.
+After the consumer successfully verifies their identity, the consumer will proceed with the 
+steps outlined here
+.
+Accessing the consumer dashboard
+When a consumer goes to the consumer dashboard, they’ll be prompted to create a HealthSherpa account or sign in to an existing account.
+Consumers may be able to verify their identity using Experian or Persona.
+After the consumer successfully verifies their identity, the consumer will proceed with the 
+steps outlined here
+.
+Agent identity verification
+Agents may be asked to verify their identity when 
+creating a HealthSherpa for Agents account
+ or when enabling 
+Enhanced Direct Enrollment (EDE)
+.
+Agents may be able to verify their identity using Experian or Persona.
+After the agent verifies their identity, they’ll continue to 
+the HealthSherpa dashboard
+.
+Troubleshooting identity verification issues
+If identity verification is not successful, users should follow the troubleshooting steps below.
+Troubleshooting steps
+Users should follow the instructions included in the error message they receive. Depending on the issue, error messages may advise:
+Waiting at least 30 minutes before trying again.
+Leaving the page open and contacting Experian at 833-203-6550. Users should note the reference number shown in the error message.
+Leaving the page open and contacting the support team.
+Choose another verification partner. 
+If identity verification is not successful, select an alternative verification partner such as Persona or ID.me.
+Reach out to the appropriate verification partner for support if needed.
+If identity verification is still not successful, the remaining troubleshooting step varies depending on the user:
+If a 
+consumer
+ is unable to successfully verify their identity during the enrollment journey, the consumer will need to contact the Marketplace in order to proceed. 
+If an 
+agent
+ is unable to successfully verify their identity, the agent will need to contact Agent Support.
+Frequently asked questions
+What do users experience when creating an account with ID.me?
+As of September 2026, here are the steps users can expect to follow when creating an ID.me account:
+Step-by-step instructions
+Video walkthrough of steps
+ID.me also offers 
+identity verification in Spanish
+. Additional ID.me resources: 
+Change or update your phone number on ID.me
+, 
+verify your identity in person
+, 
+verify your identity with ID.me Self-Service
+, 
+verifying with a short video call
+, 
+Multi-factor authentication (MFA) options for ID.me
+, 
+MFA recovery steps
+, 
+Camera or microphone not working during ID.me verification
+, other 
+troubleshooting tips
+.
+Can users still use ID.me if they do not have a smartphone?
+Yes. Users can indicate they do not have a smartphone when creating an ID.me account which will allow the user to upload documents instead. Persona can also be completed on a computer with a webcam.
+Can users verify their identity using a shared device, or a device that is not their own?
+Yes; however, Experian may not be able to verify the user's identity. Users will likely need to select an alternative identity verification pathway if they are not using their own personal device (phone, tablet, or computer). 
+What if the verification link will not open or the camera will not turn on?
+Users should copy the link into Chrome or Safari rather than opening it inside an email or another app. Chrome is recommended on Android devices. The browser should be up to date, and camera permissions should be turned on before starting.
+What if a user cannot pass the selfie step?
+Users can:
+Use a well-lit area, clean the camera lens, and hold the device at eye level.
+Remove glasses.
+Follow the prompts slowly during the face scan.
+Choose another verification partner, such as Persona or ID.me.
+What if a consumer completed identity verification but HealthSherpa shows it failed?
+The consumer should open the most recent verification link and try again. The verification partner will often recognize the completed verification and send the result. If the status still shows failed, agents can contact Agent Support with the consumer's Federally Facilitated Marketplace (FFM) application ID and a screenshot of the error.
+If a user resets their password, will they have to verify their identity again?
+A password reset alone does not require a user to repeat identity verification steps.
+Do consumers have to repeat identity verification each year?
+No. Consumers who have verified their identity using HealthSherpa and created an account will not need to repeat verification on HealthSherpa unless their listed name or date of birth changes.
+Does identity verification transfer to other EDE platforms?
+No. Identity verification completed through HealthSherpa is valid only through HealthSherpa and does not transfer to other EDE platforms.
+If a consumer is moved to a different EDE platform, the consumer will need to complete that platform's identity verification process as required.
+What email address should consumers use during identity verification?
+Consumers who are prompted to enter an email address during identity verification should enter an email address they currently use or have used in the past.
+Consumers with more than one email address should use a personal email they’ll continue to have access to, rather than a work email. Consumers should also avoid using disposable email addresses or email addresses with aliasing symbols.
+Can consumers create a new email address during identity verification?
+Consumers without an existing email address can create a new email address at the time of identity verification, but may be prompted to complete additional verification steps.
+Which consumer should verify their identity when more than one person is listed on an application?
+Only the primary applicant should verify their identity. The primary applicant should use their own government-issued ID when verifying. Other household members listed on the application, such as a spouse, do not need to verify their identity.
+This applies even when the primary applicant is not applying for coverage.
+How can agents prepare consumers for identity verification?
+Experian verification runs first. If Experian is not able to verify the consumer, the consumer will need to choose an alternative verification partner, such as Persona or ID.me. To prepare consumers for identity verification, agents can:
+Confirm the consumer's name, date of birth, and address on the application exactly match the consumer's photo ID. Mismatched information is a common reason identity verification may require troubleshooting.
+Ask the consumer to have their photo ID, a well-lit space, and their own phone or a computer with a camera ready before starting.
+Stay on the phone with the consumer while they complete the steps, and support them with troubleshooting as needed.
+Additional resources
+For help using HealthSherpa or for other assistance, contact Agent Support. Agent Support is available by phone at (888) 684-1373, by email at 
+Support@HealthSherpa.com
+, or by chat directly from your account.
+Keyword: identity, ID, proof, proofing, prov, verif, fail, resolve, resolv, fix, can't, cant, cannot, consumer, refresh, redo, agent
+Did this answer your question?
+Disappointed Reaction
+😞
+Neutral Reaction
+😐
+Smiley Reaction
+😃
+Table of contents

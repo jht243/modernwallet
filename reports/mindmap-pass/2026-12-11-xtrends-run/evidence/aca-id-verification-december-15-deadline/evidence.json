@@ -1,0 +1,158 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-1",
+  "route": "/guides/aca-id-verification-december-15-deadline/",
+  "readerQuestion": "How do I get covered Jan 1 by the Dec 15 ACA deadline when the new ID verification stalls my application? [PAA 0/6 on-topic: SERP PAA wandered (income/SSN questions); ac 5 completions healthcare.gov identity verification, 'how long does identity verification take on healthcare gov' sv 20]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/approval-manifest.json",
+      "sha256": "5c43a9bbd108708a3e63eb86aee0b6ddbd680cb37a323ee9f468e9a495d6a8c3"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/chart-review.json",
+      "sha256": "732c43e7ef9622c0fb34a6d273909782e18c7c132da41e52bd15f3e4bcad92ad"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured guide with comparison table",
+    "placement": "Section 1 opening answer, then top-half 3-scenario table (Experian passes / Experian fails then selfie path / self-apply on HealthCare.gov) with walk-away counterexample",
+    "reason": "The reader needs dated steps and a branching path, which a finite 3-scenario table answers; input-driven math is limited to premium-credit sizing already covered by the existing calculator, which is linked.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The stall-or-not branching is finite (3 paths), so a static table answers faster than a tool; the existing ACA subsidy calculator is linked for credit sizing."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Dated steps read faster as static text; no changing values to animate."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers with a stalled ID check cannot tell which path still fits before Dec 15, who the new checks apply to, or what a missed deadline means in practice.",
+  "finding": "Coverage starts Jan 1 only if the plan is chosen by Dec 15, 2026 (4 days from Dec 11) and the first premium is paid; HealthCare.gov does not state the payment date, so the reader should ask the insurer when the first payment is due. Enrolling Dec 16 to Jan 15 starts coverage Feb 1, which leaves 31 days of January without Marketplace coverage. Three paths remain open when ID proofing stalls: Experian passes in the background; Experian fails and the reader uses a Persona or ID.me ID upload plus selfie (HealthSherpa's platform); or the reader creates a HealthCare.gov account and applies directly with an ID upload (KFF Health News).",
+  "conditions": "Applies to people using an agent or broker on the federal HealthCare.gov marketplace (29 states); state-based exchanges have their own rules and dates. Persona/ID.me detail is from HealthSherpa's FAQ; other broker platforms may use different partners. CMS extension requested, no answer reported as of KFF Health News Dec 9. The $281.15 example is the site calculator's illustrative case, not a ZIP quote.",
+  "whatWouldChange": "A CMS extension of the Dec 15 deadline, different dates on a state exchange, a platform that offers other verification partners, or the reader being unable to finish enrolling by Dec 15 (Feb 1 start regardless of verification).",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-11-xtrends-run/evidence/aca-id-verification-december-15-deadline/cases.json",
+    "sha256": "8b93b84b7ecc09626109517288ed477bb68e5a6a1bac3a4a6f972a33f0e7d740"
+  },
+  "caseDecisions": "Rejected all retrieved records: they matched only on the word 'application' or on unrelated app/business projects; none concerns Marketplace identity proofing or enrollment. No client mention is forced.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/brief.txt",
+      "sha256": "647f64ad2dc75e270a20912919a5b12946f54a4a31190db4bc9252885443398c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "c6c35349c3abb1b54694ca368392d42abdcf4c103e2f3ad66dd5b0ce5a948927"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/keyword-volumes.json",
+      "sha256": "580ce46c29ebea305d408e63209b18ccc0d6a5560db0dedfeffb7dc1272c1ce0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/keyword-expand-idv.json",
+      "sha256": "db94f3f9e1481a241c5312b0609a76e7547813f42edfe0afaeab882961a8533b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/autocomplete-idv.csv",
+      "sha256": "b26de5328afd850a42d11dd658d80d291f4c40b2a563cf2a231674975c4fcbd4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/serp.json",
+      "sha256": "cfae9d02305ba42b9403482388dab310eb33a91ba65d47b643509e9822b670ad"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/cms-antifraud.txt",
+      "sha256": "fa05a9b9eb5abdb2dfe70a4adc6db52a1c0ce867e348789e4f546a4d0ee7aef2"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/ftc-x.txt",
+      "sha256": "2424338ae57f5324cb0c87aed5ee87116508e42f6a38f5260ad9820a678057ec"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/healthcaregov-dates.txt",
+      "sha256": "eb8361eaf25b055da5ab80a20d9368ae71028ecffc571ca1b99495b88fa85e05"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/healthsherpa-idv.txt",
+      "sha256": "dcbfe150b2f4e6010f3e447bca60e685d4e2fbec834bd69b4a929aa1b791279d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/housingwire-rocketmoney.txt",
+      "sha256": "1e9b8a0c722c72f703334e20ec1a32cb2dc4fcd5752ee1bace38a52bb40cda35"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/kffhn-id.txt",
+      "sha256": "1f551d53ce53adb791fa300b6ba03628170cd106bed3ac233306259b49b2a19e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/kffhn-shopping-tips.txt",
+      "sha256": "6e9be99abb54c75965f193d52ce2d803ed44abd89b5e39e69fc85101ada3d236"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/ncdoj-rocketmoney.txt",
+      "sha256": "4c0bd82633a0c3a13ffe251215640919d584694aceee4187f9f1ac573b6e4a7b"
+    }
+  ],
+  "method": "Date arithmetic from the HealthCare.gov dates page plus a three-scenario path table with sourced steps; one-month gap quantified with the site calculator's illustrative case (plan $550, credit $268.85, pay $281.15). Executed by model.py with fixed inputs.",
+  "units": "days; USD per month",
+  "limitations": "No timing measurement of any verification path; no claim about pass rates. The model does not predict whether a given applicant is flagged high risk. State-exchange deadlines are not verified. January medical costs are not modeled.",
+  "counterexample": "If enrollment cannot be finished by Dec 15, finishing verification still gives a Feb 1 start, so the recommendation to switch paths to beat Dec 15 flips to planning for a January without Marketplace coverage.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-11-xtrends-run/evidence/aca-id-verification-december-15-deadline/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/evidence/aca-id-verification-december-15-deadline/model.py",
+      "sha256": "eed7cafcfbb0f5f2fc1a8e31cef76a691873022d0b287095e193e00d5f791c59"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/healthcaregov-dates.txt",
+        "sha256": "eb8361eaf25b055da5ab80a20d9368ae71028ecffc571ca1b99495b88fa85e05"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/kffhn-id.txt",
+        "sha256": "1f551d53ce53adb791fa300b6ba03628170cd106bed3ac233306259b49b2a19e"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/kffhn-shopping-tips.txt",
+        "sha256": "6e9be99abb54c75965f193d52ce2d803ed44abd89b5e39e69fc85101ada3d236"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/healthsherpa-idv.txt",
+        "sha256": "dcbfe150b2f4e6010f3e447bca60e685d4e2fbec834bd69b4a929aa1b791279d"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/cms-antifraud.txt",
+        "sha256": "fa05a9b9eb5abdb2dfe70a4adc6db52a1c0ce867e348789e4f546a4d0ee7aef2"
+      },
+      {
+        "path": "src/data/benefits-spokes.ts",
+        "sha256": "b58b4ef6c5907bbe29753e1ee899781070d01aabae208d10695c9cf6360aa3bc"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/evidence/aca-id-verification-december-15-deadline/output.json",
+      "sha256": "66ce2d9da4d5353d948e9ca4def9bc9b703d815c2c3e7ed84f9fea52ed1ef68b"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Date and scenario model from public HealthCare.gov, CMS, KFF Health News and HealthSherpa pages read 2026-12-11; no product test, no applicant data.",
+    "publicMethod": "In our internal scenario analysis, we modeled three verification paths against the Dec 15 and Jan 15 dates and the calculator's illustrative premium, with the inputs listed beside the table.",
+    "placement": "Section 2 table and takeaway"
+  },
+  "takeaway": {
+    "conclusion": "If your application is stalled on ID, try the sourced steps in order and finish enrolling by Dec 15, then confirm the first-payment due date with your insurer; if you cannot finish by Dec 15, expect a Feb 1 start.",
+    "appliesTo": "Broker-assisted applicants on the federal HealthCare.gov marketplace; state-exchange users check their own deadline.",
+    "evidenceBasis": "modeled",
+    "changesIf": "CMS extends Dec 15, or a state exchange sets other dates."
+  },
+  "caseUses": [],
+  "caseSearchContext": []
+}

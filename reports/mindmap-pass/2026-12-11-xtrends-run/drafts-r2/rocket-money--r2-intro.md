@@ -1,0 +1,1 @@
+[Rocket Money](https://www.rocketmoney.com/) Premium+ costs $15 per month ($180 per year), while the apps in the table run from $0 (Honeydue) to $109 per year. Rocket Money agreed on December 10, 2026 to a $27.5 million settlement with the FTC and five states over allegations, detailed after the price table.

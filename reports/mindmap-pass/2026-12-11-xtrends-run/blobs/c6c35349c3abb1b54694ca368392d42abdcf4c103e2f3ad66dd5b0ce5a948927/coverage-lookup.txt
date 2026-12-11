@@ -1,0 +1,39 @@
+coverage_lookup: 2 candidate(s) vs 981 repo pages / 1015 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1557 past-chart lines
+
+### /aca-open-enrollment-deadline-id-verification  — row - · create new content
+keyword: ACA open enrollment deadline December 15; ACA identity verification; healthcare.gov id proofing
+reader question (new page intent): How do I finish ACA enrollment by Dec 15 when identity verification stalls?
+lookup terms: aca open enrollment deadline id verification december v15 identity healthcare gov proofing   format cues: -
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-29-xtrends.md [table] | The page (updated 2026-10-19) explains who qualifies but not why many parents see no $250: it says no application is needed yet gives no checklist for a missing deposit. It also rounds the income cutoff to 'about $118,
+- 2026-11-29-xtrends.md [table] | Readers whose property tax bill jumped have no appeal guide on the site; property-tax-by-state and rental deductions pages cover rates and deductions, not contesting the assessed value. Earlier chart 2026-11-04-podcast
+- 2026-11-30-musk-child-share.md [table] | Lens 1 direct intent plus news-driven (Nov 25-30). Cluster: spacex trump account 140/mo KD38 (semrush 2026-11-30); spacex shares trump accounts 10; elon musk trump accounts 50; spacex shares for kids est 500-5000 (auto
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /guides/2027-tax-brackets-projected matches only on tax 2027 (reader goal: projected brackets)). Cluster evidence: Primary: tax filing deadline 110,000 (KD 57); when is tax day 27,
+- 2026-12-06-xtrends.md [table] | lookup: /guides/fed-rate-hike-savings-investments — reader goal: how a Fed hike affects savings, bonds and deposits; its Oct hold section stops at the Dec 8-9 meeting and has no credit card/HELOC/ARM pricing or pre-CPI
+- 2026-12-10-xtrends.md [table] | lookup: /guides/fed-rate-hike-savings-investments/ - reader wants the effect of the Fed hike on borrowing and saving costs (same reader goal; exact existing home). Guide updated Dec 6 is pre-decision: still says Fed 'e
+Commits naming the topic: none
+Same run overlap: none
+
+### /alternatives/rocket-money/  — row - · create new content
+keyword: rocket money alternatives; rocket money ftc settlement
+reader question (new page intent): Is Rocket Money still safe after the FTC settlement?
+lookup terms: rocket money ftc settlement   format cues: alternatives
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /alternatives/rocket-money  [EXACT SLUG · in sitemap · src/data/alternatives.json · topic match 0.5 on rocket money · same format: alternatives]
+    title: Rocket Money Alternatives: Prices and Plans Compared
+    desc:  Rocket Money alternatives compared: Monarch, YNAB, Copilot Money, Simplifi, PocketGuard and Honeydue, with published plan prices and limits.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-08-ai-money.md [table] | Lens 1 (direct intent) — **pillar**: `how to make money with ai` (6,600/mo, KD 72, CPC $6.32), `ai side hustles` (720, KD 36), `ai side hustle ideas` (170, KD 28), `best ai tools to make money` (170), `how to make mone
+- 2026-10-08-ai-money.md [table] | Lens 2 — **AI in the side-hustle hub** + skeptic gap (YouTube scam-exposé videos get tiny views; FTC Ascend Ecom / Click Profit / Air AI cases): `ai side hustle legit` (ac), `ai side hustle scams` (est. 0–50, NOT measu
+- 2026-10-08-ai-money.md [table] | Lens 2 — **AI passive income**: `ai passive income` (210, KD 43), `ai tools for passive income` (480 semrush), `chatgpt passive income` (140 semrush). passive-income-ideas' "Digital products and content" idea never men
+- 2026-10-10.md [table] | Lens 3 (versus). `debt settlement vs bankruptcy` (480, KD 5, CPC $23.14); 5 live Autocomplete completions on the head (question-mode sweep 0); PAA adjacent "What's the difference between debt consolidation and debt set
+Commits naming the topic: none
+Same run overlap: none
+

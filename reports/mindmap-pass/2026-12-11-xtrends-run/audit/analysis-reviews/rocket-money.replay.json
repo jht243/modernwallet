@@ -1,0 +1,41 @@
+{
+  "breakEven": {
+    "annualFeeToCover": 180.0,
+    "rule": "Premium+ pays for itself only if bills it negotiates or subscriptions it cancels save more than $180 per year."
+  },
+  "counterexample": "If the reader mainly wants a budget and can cancel subscriptions without help, a $74.99 to $109 yearly budgeting app costs $71.00 to $105.01 less per year than Premium+; if cancellation or negotiation is the reason to pay, the budgeting apps do not replace it.",
+  "premiumPlusMinusAlternativePerYear": {
+    "Copilot Money yearly": 71.0,
+    "Monarch yearly": 80.01,
+    "PocketGuard yearly": 105.01,
+    "YNAB yearly": 71.0
+  },
+  "scenarios": {
+    "budgeting_only_alternatives": {
+      "highest": 109.0,
+      "lowest": 74.99,
+      "perYear": {
+        "Copilot Money yearly": 109.0,
+        "Monarch yearly": 99.99,
+        "PocketGuard yearly": 74.99,
+        "YNAB yearly": 109.0
+      }
+    },
+    "free_tier": {
+      "includes": "subscription, bill and spend tracking; up to two custom category budgets",
+      "perYear": 0.0
+    },
+    "premium_plus": {
+      "note": "Premium (cancellation tier) has no public price on the pages checked",
+      "perMonth": 15.0,
+      "perYear": 180.0
+    }
+  },
+  "settlement": {
+    "note": "Source (NC DOJ) does not say what the other $2.5M covers; the page must not state it.",
+    "refundsUsd": 25000000,
+    "totalUsd": 27500000,
+    "unexplainedRemainderUsd": 2500000
+  },
+  "source": "src/data/alternatives.json rows, checked November 16, 2026 (not rechecked in this run)"
+}

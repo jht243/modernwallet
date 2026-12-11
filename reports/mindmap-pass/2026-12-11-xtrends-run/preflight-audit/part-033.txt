@@ -1,0 +1,54 @@
+`check-depth` / bundle checks where present).
+- Every non-exempt new or substantively enriched page carries an explicit walk-away counterexample (`walk away if`, `skip ... if`, `when not to use`, `What would change our answer`) inside its top-half multi-scenario cost model AND links any matching site calculator (`/calculators/`, `/tools/`, or `/<hub>/*-calculator/` spoke routes) before publishing, with its `"published"` receipt recorded in `reports/internal-proof-log.jsonl`.
+- Each new or edited page actually rendered in the build output and is in the sitemap (and `search-index.json` where the site has one).
+- Live: verify every changed URL immediately with `python3 .claude/tools/verify-live-urls.py --manifest <APPROVAL_MANIFEST> --out <LIVE_JSON>` (or `--urls <u1> <u2>`; NEVER run `sleep 180`/`190` or `read -t` loops); anything that can't reach 200 after 2 fixes → revert it. Never leave a 404 live.
+
+## STEP 5 — Ledger + email
+Append one line per processed thread to `reports/x-trends/ledger.jsonl`, commit it with the run (it ships in the same `push`):
+`{"thread_id":"<id>","date":"<YYYY-MM-DD>","bullets":<n>,"published":[...urls],"enriched":[...urls],"status":"done|empty|nothing-shipped"}`
+
+If anything shipped, write `/tmp/x-trends-<YYYY-MM-DD>.md`. The owner reads this to see **which page came from which Grok Bot finding**, so every page line names its source bullet. Sections, in order:
+
+0. `## Duplicate check` — one line copied from the Phase 0 manifest's Duplicate check row (`passed — N new-page rows checked, M matched an existing page`, or `FAILED — <rows>`).
+1. `## New pages` — one block per new page, exactly this shape:
+   ```
+   - **New page:** [<page title>](<live URL>)
+     **Based on Grok Bot <type>:** <the bullet's topic, in a few words> — <the reader question/angle from the bullet>
+     **Why now (per Grok):** <the bullet's "Why now" line>
+     **Grok sources:** <1–3 of the bullet's source links>
+   ```
+   `<type>` is one of: **trend**, **person**, **tool/product**, **company**, **question**, **comparison**, **law/regulation**, **event**. Pick the one that best describes what the bullet identified (e.g. "Based on Grok Bot person: Zain Javaid / Ghost Core", "Based on Grok Bot trend: HOA right-to-charge disputes").
+2. `## Enriched pages` — same block shape, starting `- **Enriched page:** [<title>](<URL>) — added "<section name>"`, then the same three **Based on / Why now / Grok sources** lines.
+3. `## Grok bullets not used` — every bullet from this site's section that did not become a page or enrichment: the bullet topic in a few words + one-line reason (already covered at <URL>, no demand, failed audit twice, out of scope, unverifiable claim, etc.). Every bullet received appears in exactly one of the three sections above.
+4. `## Live verification` — HTTP status for every changed URL.
+5. `## Writer` — which model wrote the prose (from the `.meta.json` files); say so plainly if it fell back from Claude.
+
+The `--summary` line names the count and the first page, e.g. `2 new pages from today's Grok Bot scout: "Can an HOA block an EV charger?" + 1 more.`
+
+```bash
+REPO="$(git remote get-url origin | sed -E 's#(git@github.com:|https://[^/]*/)##; s#\.git$##')"
+.claude/scripts/send-routine-email.py --status success --skill x-trends-mindmap-auto \
+  --site "$X_TRENDS_SITE" --repo "$REPO" --branch main --commit-sha "$(git rev-parse HEAD)" \
+  --summary "<the summary line described above>" \
+  --details-file /tmp/x-trends-<YYYY-MM-DD>.md
+```
+Nothing shipped → no email (the ledger line still records the run).
+
+[Source: .claude/commands/_workflow-efficiency.md]
+<!-- fleet-resume-release-20261109 -->
+> **‼️ THIN DISPATCHER & TURN-1 FAST-EXIT INVARIANT (2026-12-09 — READ FIRST):** `MAIN` is strictly an operational dispatcher and mechanical `PUBLISH` runner.
+> 1. **Turn-1 Zero-Change Fast-Exit FIRST:** On every unattended `*-auto` routine, immediately after standalone `workflow-start.sh --cloud` (or `--auto-worktree`), `MAIN`'s very next tool call **MUST** execute the active command file's `<!-- turn1-telemetry-opt-v1 -->` pull + `ROUTINE_INGEST_SECRET='<BEARER>' python3 .claude/tools/routine-fast-exit.py ... --run-id <RUN_ID> --post-collector` check **BEFORE** reading downstream `phase-*.md` / `_decision-evidence.md` / `_workflow-efficiency.md` files, running `deploy-run-to-main.sh mark` / `land-run.sh mark`, or loading any bundle. Whenever `routine-fast-exit.py` prints `"fastExit": true` (`"collectorPosted": true`), the digest/collector report is already sent and scratch files are cleaned — **STOP IMMEDIATELY in this turn** with 0 commits and 0 further tool calls (never cap surviving candidates when `"fastExit": false`). Any commit touching ONLY `reports/` ledgers or caches (0 site/content files) **MUST** include `[skip-content]` in the commit message.
+> 2. **Zero Double-Loading & 1-Pass `CHART-REVIEW` Rule:** **`MAIN` MUST NEVER run `workflow-preflight.py prepare --phase build|chart-review|write|audit|publish` or `workflow-delivery-serial.local.py` inside `MAIN`'s own context** — only spawned stage workers (`mindmap-build`, `mindmap-chart-review`, `mindmap-write`, `mindmap-audit`, `model: "sonnet"`, `run_in_background: false`) run `workflow-preflight.py prepare` inside their isolated context (`plan-batches` spawns a fresh `WRITE`/`AUDIT` worker per disjoint sub-batch `Batch 1`, `Batch 2`..., reusing the same sub-batch's warm worker via `SendMessage` + `--reuse` ONLY on Round-2 rework of that same sub-batch). When Round-1 `CHART-REVIEW` returns `verdict: "PASS"`, run `validate-chart` directly and **NEVER** call `rebind-mechanical`; run `rebind-mechanical --carry-round1-guardrails` **ONLY** when Round-1 `CHART-REVIEW` returns `verdict: "FAIL"` without `liabilityBlock` or `duplicate-collision`. `MAIN` executes mechanical `PUBLISH` inline directly.
+
+Owner-authorized fleet update, 2026-11-09. Apply the installed shared tools through this site's native workflow. Resume the same canonical job, source intake, chart approval, candidate and actual review history after retries. Pass the current task and open findings, retain retrievable history, and reuse unchanged rules only with actual continued access and understanding. Join each real worker's terminal result once. Use eligible correction scope for changed sections; an unchanged reviewed render needs publication checks, without another writing or editorial pass.
+
+Use this site's existing factual risk floor and 1/2/3 independent review ceiling. After its final allowed audit, automatically publish the exact latest reviewed candidate (`disposition: "publish-at-audit-limit"`), retaining FAIL findings honestly — NEVER edit or rebuild an exhausted route after its final audit (which invalidates the final audited snapshot while `reserve` refuses another round), and NEVER block, hold, drop, or ask the user how held pages should go out. The ONLY content block at audit exhaustion is a narrow direct legal/physical-harm `liabilityBlock` (`medical-dosing-or-treatment-harm` such as wrong medication dosing/contraindications, `acute-physical-safety-hazard`, or `unlawful-or-defamatory-liability` including fabricated clinical/lab testing or clinician sign-off), plus explicit `professionalReviewRequired: true` or explicit client holds; general medical pricing, clinic locations, addresses/hours, scheduling, educational condition overviews, attribution phrasing, `scopeAndExclusions`, and SEO/style findings never block at audit exhaustion. Preserve full SEO and mechanical build/render/live/link checks. Publication or reporting recovery retains the original reviews and counters.
+
+For competitor monitors, run the native detect/resume entry first. The installed competitor-handoff helper restores saved work before fresh discovery. For completed recovered reviews, use verify-preview against the current local preview; identical previews are removed, changed output retains evidence for targeted review. Use the native ledger adapter's batch --dispositions path to record every selected URL/version; preserve newer observations separately. Applicable sitemap-based monitors reuse the matching same-day harvest for their baseline. Ledger-only baselines already reuse collected data. Use the existing automatic publication/reporting paths and preserve schedules. No additional content, approval gate or paid test is introduced.
+<!-- /fleet-resume-release-20261109 -->
+
+# Mindmap efficiency, owner rollout 2026-11-10
+
+Apply these optimizations inside the existing workflow and native publication path. Keep each site's instructions, authorizations, exclusions, professional-review requirements and release exceptions.
+
+Read complete role-scoped applicable rules on the first visit. Do not pre-read `_workflow-efficiency.md`, `_workflow-checkpoints.md`, or role/phase files before `workflow-preflight.py prepare`, and never run standalone `workflow-start.sh` or `--help` inside a stage worker beforehand — `MAIN` passes each worker its ready-to-r

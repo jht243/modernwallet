@@ -1,0 +1,1 @@
+Make sure to add up what you would have Rocket Money cancel before paying $180 a year for Premium+. You should walk away if you can cancel your own subscriptions and only want a budget.

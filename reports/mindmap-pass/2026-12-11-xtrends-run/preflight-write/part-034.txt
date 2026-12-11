@@ -1,0 +1,80 @@
+reports/mindmap-pass/2026-12-11-xtrends-run/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/fa05a9b9eb5abdb2dfe70a4adc6db52a1c0ce867e348789e4f546a4d0ee7aef2/cms-antifraud.txt",
+      "sha256": "fa05a9b9eb5abdb2dfe70a4adc6db52a1c0ce867e348789e4f546a4d0ee7aef2",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/cms-antifraud.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/2424338ae57f5324cb0c87aed5ee87116508e42f6a38f5260ad9820a678057ec/ftc-x.txt",
+      "sha256": "2424338ae57f5324cb0c87aed5ee87116508e42f6a38f5260ad9820a678057ec",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/ftc-x.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/eb8361eaf25b055da5ab80a20d9368ae71028ecffc571ca1b99495b88fa85e05/healthcaregov-dates.txt",
+      "sha256": "eb8361eaf25b055da5ab80a20d9368ae71028ecffc571ca1b99495b88fa85e05",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/healthcaregov-dates.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/dcbfe150b2f4e6010f3e447bca60e685d4e2fbec834bd69b4a929aa1b791279d/healthsherpa-idv.txt",
+      "sha256": "dcbfe150b2f4e6010f3e447bca60e685d4e2fbec834bd69b4a929aa1b791279d",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/healthsherpa-idv.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/1e9b8a0c722c72f703334e20ec1a32cb2dc4fcd5752ee1bace38a52bb40cda35/housingwire-rocketmoney.txt",
+      "sha256": "1e9b8a0c722c72f703334e20ec1a32cb2dc4fcd5752ee1bace38a52bb40cda35",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/housingwire-rocketmoney.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/1f551d53ce53adb791fa300b6ba03628170cd106bed3ac233306259b49b2a19e/kffhn-id.txt",
+      "sha256": "1f551d53ce53adb791fa300b6ba03628170cd106bed3ac233306259b49b2a19e",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/kffhn-id.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/6e9be99abb54c75965f193d52ce2d803ed44abd89b5e39e69fc85101ada3d236/kffhn-shopping-tips.txt",
+      "sha256": "6e9be99abb54c75965f193d52ce2d803ed44abd89b5e39e69fc85101ada3d236",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/kffhn-shopping-tips.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/4c0bd82633a0c3a13ffe251215640919d584694aceee4187f9f1ac573b6e4a7b/ncdoj-rocketmoney.txt",
+      "sha256": "4c0bd82633a0c3a13ffe251215640919d584694aceee4187f9f1ac573b6e4a7b",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/ncdoj-rocketmoney.txt"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-11-xtrends-run/handoff-write.json",
+    "sha256": "d9da97ecbffe6f0215f4959e7eb41c9c0ab26deda86fd585107226969bb6fd06"
+  }
+}
+

@@ -1,0 +1,1 @@
+Try the steps in order, and go direct to HealthCare.gov only if Experian has failed and your agent can't offer another verification partner. You'll need to finish enrolling by Dec 15 for Jan 1 coverage, and your insurer sets the first-payment date.

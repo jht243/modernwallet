@@ -1,0 +1,5 @@
+If you are applying in a state that uses HealthCare.gov and your broker application is stalled on identity proofing, switch immediately to the verification pathway you can complete and pay for before December 15. If credit-based identity questions fail and your broker platform cannot complete document proofing, open a direct federal account to upload your identification documents manually.
+
+If you cannot submit your payment by December 15, you can still finish enrolling through January 15 to secure coverage starting February 1, accepting that your household will absorb the risk of 31 uncovered days in January. Review your portal status today to finish your pending ID verification.
+
+Applies to broker-assisted applicants on the federal marketplace across 29 states; state exchange users must verify local deadlines.

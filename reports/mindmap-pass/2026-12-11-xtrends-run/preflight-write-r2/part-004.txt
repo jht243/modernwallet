@@ -1,0 +1,40 @@
+is stripped), so NC DOJ, FTC, HousingWire, Experian, FICO and FDIC cannot be hyperlinked by the writer. In-text dated attribution is the right mitigation. Writer doubt 2 judged acceptable: the opening sentence carries the settlement and the dated box follows the price table. Writer doubt 3 judged acceptable: three removed FAQs are covered by the table, scenario block and new FAQs, but the query Which alternative is free now rests on the table and verdict only."
+    },
+    {
+      "id": "AUD-R5",
+      "status": "open",
+      "evidence": "Template field stillBetterFit renders a presupposed-change heading with still; pre-existing, now sitting beside a settlement update. The FAQ phrase 'faces an announced December 10, 2026 settlement' is a wrong collocation (the company agreed to it)."
+    },
+    {
+      "id": "R1-2-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Amounts, five states plus FTC, $25M refunds, claims administrator, $700 savings and 15-screen allegations, consent requirement and Dec 10 date match ncdoj-rocketmoney.txt, housingwire-rocketmoney.txt and ftc-x.txt. Fails on rather than a court finding stated as fact in the verdict and FAQ, and on a no-claim-site negative attributed to the FTC announcement when only the FTC X post was read."
+    },
+    {
+      "id": "R1-2-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "The opening answer, Publisher's Take, verdict and Is there a better option FAQ give a $71.00 to $105.01 saving for the budgeting apps in the table, but Simplifi ($47.88 first year, $83.88 standard) and Honeydue ($0) are also listed and the FAQ names Simplifi as cheapest. The settlement section heading promises yearly cost scenarios that sit in the earlier section."
+    },
+    {
+      "id": "R1-2-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Strongest counterexample: a filed consent judgment may be entered by the court and the sources are silent on whether findings exist. The page states allegations rather than court findings as fact twice and says the FTC announcement published no claim site, though only an FTC X post was read. Attribute to the saved sources instead."
+    },
+    {
+      "id": "R1-2-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "The Rocket Money fits readers who pay primarily for cancellation help verdict is conditional and has walk-away lines, but the cheaper-alternative range omits Simplifi and Honeydue in four places and the Take says After month 1 the $15 per month keeps billing with no source for that billing behavior."
+    },
+    {
+      "id": "R1-2-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Opening sentence is 40 words; prose sentences of 32 to 48 words recur (verdict 41, HousingWire sentence 38, NC DOJ allegations 38, lifetime-plan 38); 10-sentence runs all in the long band and a 5-sentence run within 3 words near the end of the vendor sections. Body 3,721 words clears the 1,500 floor; model block sits at 22% offset with table and walk-away lines; P1 number hook, calculator link and Take present."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-11-xtrends-run/handoff-write-r2.json",
+    "sha256": "763994598353a4a4b34d1c16b70d803e598efdb57076ce2307af181e31b0bb34"
+  }
+}
+

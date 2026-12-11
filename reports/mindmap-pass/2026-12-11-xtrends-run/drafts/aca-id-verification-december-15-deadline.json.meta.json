@@ -1,0 +1,89 @@
+{
+ "slug": "aca-id-verification-december-15-deadline",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2259,
+ "floor": 1500,
+ "input_tokens": 43407,
+ "output_tokens": 4197,
+ "thinking_tokens": null,
+ "cached_tokens": 17053,
+ "est_cost_usd": 0.0368,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "thin fact list: \u2248146 fact words for a 1500-word floor (ratio 0.1); expand it with sourced facts before any regeneration"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2259,
+  "numbers_not_in_facts": [],
+  "fact_budget": {
+   "fact_words": 146,
+   "floor": 1500,
+   "ratio": 0.1,
+   "thin": true
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    4,
+    0
+   ],
+   "applied": [
+    {
+     "id": "sections[1].table.rows[0][4]",
+     "quote": "Lowest risk; verification resolves immediately if signals align.",
+     "replacement": "Lowest risk; verification resolves in the background if signals align.",
+     "type": "unsupported",
+     "why": "SOURCE does not state background verification resolves immediately."
+    },
+    {
+     "id": "sections[1].table.rows[1][4]",
+     "quote": "Moderate risk; technical delays with cameras or document scans can consume several hours.",
+     "replacement": "Moderate risk; technical checks can take several tries or an hour or more.",
+     "type": "unsupported",
+     "why": "SOURCE does not state technical delays consume several hours."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "If repeated attempts fail, you must contact the federal marketplace help line at 1-800-318-2596 to complete your identity proofing manually.",
+     "replacement": "If repeated attempts fail, you must contact the federal marketplace help line at 1-800-318-2596 to proceed.",
+     "type": "unsupported",
+     "why": "SOURCE states contacting Marketplace to proceed, not completing proofing manually by phone."
+    },
+    {
+     "id": "sections[5].content[1]",
+     "quote": "These anti-fraud controls protect consumers from hijacked accounts, but they require applicants to supply accurate income estimates upfront.",
+     "replacement": "The administration stated these requirements are needed to thwart bad actors and combat improper or unauthorized enrollments.",
+     "type": "unsupported",
+     "why": "SOURCE does not state anti-fraud controls require accurate income estimates upfront."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2262
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 25190
+  }
+ },
+ "seconds": 150.0,
+ "response_id": "jywca9KlJfa3xdIPvP-g4Qs",
+ "generated_at": "2026-12-11T17:04:36+0000"
+}

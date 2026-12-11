@@ -1,0 +1,1 @@
+When you're working backward from the December 15 deadline in those 29 states, treat identity verification as a hard operational bottleneck. The ID check can take several tries, and if your first premium isn't paid by December 15, you face 31 days of January without Marketplace coverage.

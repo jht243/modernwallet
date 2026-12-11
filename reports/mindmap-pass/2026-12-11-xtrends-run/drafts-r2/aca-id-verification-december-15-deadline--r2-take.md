@@ -1,0 +1,5 @@
+If your broker application is stalled on the federal marketplace, try the identification (ID) steps in order. Wait 30 minutes to retry, or call [Experian](https://www.experian.com/). Next, ask your broker for [Persona](https://withpersona.com/) or [ID.me](https://www.id.me/). Apply directly on [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/) if your agent cannot offer another partner. Keep December 15 in view.
+
+Finish enrolling by December 15, and ask your insurer when your first premium payment is due. Pay by that date. If you cannot finish enrolling by December 15, you can still enroll through January 15 for a February 1 start. That timeline leaves 31 days in January without Marketplace coverage.
+
+These guidelines apply to broker-assisted applicants on the federal marketplace across 29 states. State-based exchange users should check their own deadlines. Confirm your first-payment due date with your insurer after you finish ID verification.

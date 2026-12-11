@@ -1,0 +1,44 @@
+{
+  "counterexample": {
+    "notAPremiumLoss": "The January premium is not owed under a Feb 1 start; the exposure is 31 days without Marketplace coverage.",
+    "rule": "If enrollment cannot be finished by Dec 15, a finished verification does not buy January coverage; the start becomes Feb 1.",
+    "uncoveredDays": 31
+  },
+  "daysFromDeadlineToOpenEnrollmentEnd": 31,
+  "daysFromTodayToDeadline": 4,
+  "deadlineWeekday": "Tuesday",
+  "exampleFirstPremiumDueAfterCredit": 281.15,
+  "exampleJanuaryPremiumNotPaidIfFebStart": 281.15,
+  "febFirstStartIfFinishedDec16ToJan15": "2027-02-01",
+  "inputs": {
+    "deadline": "2026-12-15",
+    "exampleMonthlyCredit": 268.85,
+    "examplePlanPremium": 550.0,
+    "openEnrollmentEnds": "2027-01-15",
+    "today": "2026-12-11"
+  },
+  "janFirstStartIfFinishedByDec15": "2027-01-01",
+  "scenarios": [
+    {
+      "extraStepsBeyondNormal": 0,
+      "id": "S1",
+      "janFirstCoverage": true,
+      "mustFinishEnrollingBy": "2026-12-15",
+      "name": "Experian passes in the background"
+    },
+    {
+      "id": "S2",
+      "janFirstCoverage": true,
+      "minimumWaitBeforeRetryMinutes": 30,
+      "mustFinishEnrollingBy": "2026-12-15",
+      "name": "Experian fails, then Persona or ID.me ID upload plus selfie (HealthSherpa path)"
+    },
+    {
+      "id": "S3",
+      "janFirstCoverage": true,
+      "mustFinishEnrollingBy": "2026-12-15",
+      "name": "Create a HealthCare.gov account and apply yourself with an ID upload"
+    }
+  ],
+  "uncoveredMarketplaceDaysInJanuaryIfFebStart": 31
+}

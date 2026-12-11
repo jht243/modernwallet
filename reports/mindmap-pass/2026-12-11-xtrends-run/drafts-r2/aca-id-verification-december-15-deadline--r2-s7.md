@@ -1,0 +1,3 @@
+These rules apply only to the 29 states using the federal exchange. Skip these steps if you live in a state that runs its own marketplace. Those state platforms set their own verification timelines. You can also ignore the December 15 deadline if you qualify for Medicaid or the Children's Health Insurance Program. State agencies accept Medicaid applications at any time.
+
+This guide covers administrative identity checks. Talk with a licensed agent, a navigator, or the Marketplace directly if you need plan recommendations. You can reach the Marketplace at 1-800-318-2596 through [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/).

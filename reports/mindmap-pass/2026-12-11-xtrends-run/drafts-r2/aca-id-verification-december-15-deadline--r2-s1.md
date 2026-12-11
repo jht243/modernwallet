@@ -1,0 +1,3 @@
+You need to enroll by December 15 for coverage starting January 1 under [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/) rules. Coverage begins only after you pay your first premium. The federal marketplace does not set that payment deadline. Your insurer sets the date. Ask your insurer when the first payment is due, and pay it by that date.
+
+Enrolling from December 16 through January 15 moves your coverage start to February 1. These seasonal cutoffs do not apply to everyone. Medicaid and the Children's Health Insurance Program (CHIP) accept applications year-round.

@@ -1,0 +1,1 @@
+After month 1 the $15 per month keeps billing, so it's smart to add up what Rocket Money would cancel for you before paying $180 a year. Walk away if you can cancel your own subscriptions and only want a budget, since budgeting apps listed cost $71.00 to $105.01 less per year.

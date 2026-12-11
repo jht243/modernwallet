@@ -675,7 +675,26 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 11, 2026",
     note: "Filing software costs multiply when a return needs extra schedules or separate state filings for side income. Skip a paid TaxAct tier if a $0 federal option such as FreeTaxUSA or Cash App Taxes covers the same forms, since TaxAct Deluxe runs $59.99 before state fees.",
   },
-
+  "/guides/aca-id-verification-december-15-deadline/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 11, 2026",
+    note: "Try the steps in order, and go direct to HealthCare.gov only if Experian has failed and your agent can't offer another verification partner. You'll need to finish enrolling by Dec 15 for Jan 1 coverage, and your insurer sets the first-payment date.",
+  },
+  "/aca-id-verification-december-15-deadline/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 11, 2026",
+    note: "Try the steps in order, and go direct to HealthCare.gov only if Experian has failed and your agent can't offer another verification partner. You'll need to finish enrolling by Dec 15 for Jan 1 coverage, and your insurer sets the first-payment date.",
+  },
+  "/alternatives/rocket-money/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 11, 2026",
+    note: "Make sure to add up what you would have Rocket Money cancel before paying $180 a year for Premium+. You should walk away if you can cancel your own subscriptions and only want a budget.",
+  },
+  "/rocket-money/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 11, 2026",
+    note: "Make sure to add up what you would have Rocket Money cancel before paying $180 a year for Premium+. You should walk away if you can cancel your own subscriptions and only want a budget.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

@@ -1,0 +1,19 @@
+## Rocket Money Settlement: Dated Facts and a 3-Scenario Cost Check
+
+**Settlement update, December 10, 2026.** On December 10, 2026, the Federal Trade Commission (FTC) alongside attorneys general from Florida, Maryland, North Carolina, Pennsylvania, and Utah announced a $27.5 million settlement with Rocket Money to resolve government allegations of misleading practices. North Carolina Department of Justice (NC DOJ) announced that consumers will receive $25 million in refunds under the agreement. HousingWire reported on December 10, 2026, that the consent judgment was filed in federal court in Maryland, though the sources we checked do not state whether the court has entered it.
+
+In the complaint, NC DOJ alleges that Rocket Money claimed an average savings of about $700 per year when most users saved no money at all. NC DOJ also alleges that Rocket Money enrolled users into auto-renewing paid subscriptions without adequate upfront disclosure, prompted account linking before revealing costs, and made members click through as many as 15 screens to cancel Rocket Money Premium. Under the settlement terms described by NC DOJ, Rocket Money must obtain express consent before enrollment, provide a simple cancellation mechanism, and stop making inaccurate savings claims.
+
+Eligible consumers will be contacted directly by an appointed claims administrator, according to the December 10, 2026, release from NC DOJ. The public announcements from NC DOJ, the FTC, and HousingWire did not publish an official claim website, a filing deadline, or specific per-person refund amounts. If you are seeking reimbursement, wait for formal administrator contact rather than submitting personal financial data to unverified web portals.
+
+In our internal cost analysis, we modeled three scenarios using the prices listed on the table as checked November 16, 2026, and you can check the arithmetic against our [monthly budget calculator](/budget/monthly-budget-calculator/).
+
+| Scenario | Yearly cost | What it covers | Walk away if |
+|---|---|---|---|
+| Rocket Money Free tier | $0 | Subscription tracking, bill tracking, spend tracking, and up to two custom category budgets | You need hands-off bill negotiation or cancellation on your behalf |
+| Rocket Money Premium+ | $15 per month ($180 per year) | Bill negotiation, subscription cancellation on your behalf, and the Rowan AI assistant | Expected bill reductions do not exceed the $180 annual fee |
+| Budgeting-only alternatives | $74.99 to $109 per year | Dedicated budgeting in PocketGuard ($74.99), Monarch ($99.99), YNAB ($109), or Copilot Money ($109) | You require an outside service to cancel contracts or negotiate rates |
+
+Rocket Money Premium+ requires $180 in annual recurring savings just to break even on subscription fees. Dedicated budgeting apps cost between $71.00 and $105.01 less per year than Rocket Money Premium+, though they omit assisted cancellations and contract negotiations. Walk away from Premium+ if your identified annual bill reductions will not exceed $180, or if you prefer to cancel unwanted memberships yourself. Skip a budgeting-only app if cancellation on your behalf is the primary reason you pay for financial software. What would change our answer is a published price for standalone Rocket Money Premium, an adjusted price for Premium+, or revised terms in the final consent judgment.
+
+Rocket Money remains practical for consumers who want assisted subscription cancellations or automated bill negotiation and agree to the current billing terms. Readers focused strictly on household budgeting pay $71.00 to $105.01 less per year by choosing an alternative platform. This comparative evaluation relies entirely on published pricing records and official regulatory filings rather than hands-on software testing.

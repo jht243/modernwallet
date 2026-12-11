@@ -1,0 +1,150 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-1",
+  "route": "/alternatives/rocket-money/",
+  "readerQuestion": "Is Rocket Money still worth using after the FTC settlement, and what do the alternatives cost? [verb-only - no PAA read on this phrase; ac: is rocket money legit 9 completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/approval-manifest.json",
+      "sha256": "5c43a9bbd108708a3e63eb86aee0b6ddbd680cb37a323ee9f468e9a495d6a8c3"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/chart-review.json",
+      "sha256": "732c43e7ef9622c0fb34a6d273909782e18c7c132da41e52bd15f3e4bcad92ad"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Section 1, directly after the intro, ahead of the comparison table",
+    "reason": "Readers evaluating Rocket Money need the settlement facts and the refund path before the price table; a dated box answers that in one scan.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Annual-cost scenarios are finite (3 reader jobs) so a static table answers faster than a new tool; the existing monthly budget calculator is linked contextually."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static dated box; no sequence to animate."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers weighing Rocket Money after the Dec 10 settlement cannot tell what the settlement establishes, how to reach refunds, or what the paid tier costs against budgeting-only apps.",
+  "finding": "Premium+ at $15 per month costs $180 per year against $0 for the Free tier and $74.99 to $109 per year for PocketGuard, Monarch, YNAB and Copilot Money (a gap of $71.00 to $105.01); Simplifi ($47.88 first-year promotion) and Honeydue ($0) cost less still. Premium+ pays for itself only if the bills it negotiates or subscriptions it cancels save more than $180 per year. The settlement (announced Dec 10, 2026) is a settlement of allegations; NC DOJ says eligible consumers will be contacted by a claims administrator.",
+  "conditions": "Prices are from the existing page, checked November 16, 2026, and not rechecked. Premium (the cancellation tier) has no public price. The alternatives do not advertise hands-off cancellation on the pages checked. We have not tested the Rocket Money app.",
+  "whatWouldChange": "A published Premium price, a change to Rocket Money's Premium+ price, a court action that changes the terms, or a reader who needs cancellation or bill negotiation done for them.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-11-xtrends-run/evidence/rocket-money/cases.json",
+    "sha256": "f5ae14b84095ccb38f1e84bca865bcae16a1c2db119f8f2ea1dbbef773698c98"
+  },
+  "caseDecisions": "Rejected all retrieved records: they matched on generic words and none concerns subscription-management apps or consumer settlements. No client mention is forced.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/brief.txt",
+      "sha256": "647f64ad2dc75e270a20912919a5b12946f54a4a31190db4bc9252885443398c"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "c6c35349c3abb1b54694ca368392d42abdcf4c103e2f3ad66dd5b0ce5a948927"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/keyword-volumes.json",
+      "sha256": "580ce46c29ebea305d408e63209b18ccc0d6a5560db0dedfeffb7dc1272c1ce0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/keyword-expand-idv.json",
+      "sha256": "db94f3f9e1481a241c5312b0609a76e7547813f42edfe0afaeab882961a8533b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/autocomplete-idv.csv",
+      "sha256": "b26de5328afd850a42d11dd658d80d291f4c40b2a563cf2a231674975c4fcbd4"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/serp.json",
+      "sha256": "cfae9d02305ba42b9403482388dab310eb33a91ba65d47b643509e9822b670ad"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/cms-antifraud.txt",
+      "sha256": "fa05a9b9eb5abdb2dfe70a4adc6db52a1c0ce867e348789e4f546a4d0ee7aef2"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/ftc-x.txt",
+      "sha256": "2424338ae57f5324cb0c87aed5ee87116508e42f6a38f5260ad9820a678057ec"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/healthcaregov-dates.txt",
+      "sha256": "eb8361eaf25b055da5ab80a20d9368ae71028ecffc571ca1b99495b88fa85e05"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/healthsherpa-idv.txt",
+      "sha256": "dcbfe150b2f4e6010f3e447bca60e685d4e2fbec834bd69b4a929aa1b791279d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/housingwire-rocketmoney.txt",
+      "sha256": "1e9b8a0c722c72f703334e20ec1a32cb2dc4fcd5752ee1bace38a52bb40cda35"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/kffhn-id.txt",
+      "sha256": "1f551d53ce53adb791fa300b6ba03628170cd106bed3ac233306259b49b2a19e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/kffhn-shopping-tips.txt",
+      "sha256": "6e9be99abb54c75965f193d52ce2d803ed44abd89b5e39e69fc85101ada3d236"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/ncdoj-rocketmoney.txt",
+      "sha256": "4c0bd82633a0c3a13ffe251215640919d584694aceee4187f9f1ac573b6e4a7b"
+    }
+  ],
+  "method": "Annual-cost arithmetic on three scenarios (Free, Premium+, budgeting-only alternatives) using only prices already on the page, plus the Premium+ break-even. Executed by model.py.",
+  "units": "USD per year",
+  "limitations": "No price recheck; Premium price unknown; Premium+ includes services the alternatives do not list, so the fee gap is not a like-for-like saving. No product testing. Settlement terms are from NC DOJ, the FTC post and HousingWire; court status unconfirmed.",
+  "counterexample": "If cancellation or bill negotiation is the reason to pay, a budgeting app does not replace it, so the cheaper option does not win.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-11-xtrends-run/evidence/rocket-money/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/evidence/rocket-money/model.py",
+      "sha256": "1e2b9bd26d3f192eac0161d144350917e24577bf3ad859e40e59b976d3f604ba"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/ncdoj-rocketmoney.txt",
+        "sha256": "4c0bd82633a0c3a13ffe251215640919d584694aceee4187f9f1ac573b6e4a7b"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/ftc-x.txt",
+        "sha256": "2424338ae57f5324cb0c87aed5ee87116508e42f6a38f5260ad9820a678057ec"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/housingwire-rocketmoney.txt",
+        "sha256": "1e9b8a0c722c72f703334e20ec1a32cb2dc4fcd5752ee1bace38a52bb40cda35"
+      },
+      {
+        "path": "src/data/alternatives.json",
+        "sha256": "17f28fe5a4332249122b0db4dbd18f5c283a5ac232947384edc5f7b7e49b5082"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/evidence/rocket-money/output.json",
+      "sha256": "7dcb031769d07f4cd62ab096b357e6b021fb9b5d8bde28e1ce23a684c7af4d47"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Annual-cost model from prices already on the page; settlement facts reported from NC DOJ, FTC and HousingWire; no app test.",
+    "publicMethod": "In our internal cost analysis, we modeled three scenarios using the prices listed in the table below, with the yearly arithmetic shown beside them.",
+    "placement": "Section 1 box and table after the intro"
+  },
+  "takeaway": {
+    "conclusion": "Rocket Money still fits readers who pay mainly for cancellation help or bill negotiation and who accept the terms; a budgeting-only reader pays at least $71.00 less per year with the four paid alternatives priced on the page.",
+    "appliesTo": "Readers choosing between the Rocket Money tiers and budgeting apps",
+    "evidenceBasis": "modeled",
+    "changesIf": "Premium price published, Premium+ price changes, or the consent judgment's terms change."
+  },
+  "caseUses": [],
+  "caseSearchContext": []
+}

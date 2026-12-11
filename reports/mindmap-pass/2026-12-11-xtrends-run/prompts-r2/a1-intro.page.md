@@ -1,0 +1,5 @@
+Coverage starts January 1 only if you choose a plan and pay your first premium by December 15, leaving just 4 days from December 11 to finish enrolling.
+
+If you submit an application between December 16 and January 15, your coverage starts February 1 instead. The new identity verification requirements affect consumers using an insurance agent or broker to enroll through the federal Affordable Care Act (ACA) marketplace in 29 states. State-based exchanges follow their own distinct rules and calendars, so applicants outside the federal system must check their state exchange deadlines directly.
+
+When identity proofing stalls your submission, you have concrete options to clear the block before the cutoff arrives. You can resolve automated credit checks, complete an identity document upload paired with a camera face check on a private broker platform, or open an account directly on the federal exchange to upload documents yourself.

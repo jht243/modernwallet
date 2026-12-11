@@ -1,0 +1,3 @@
+Applicants facing identity proofing delays can choose between three distinct routes depending on whether their verification fails at the automated credit stage or requires document submission.
+
+In our internal scenario analysis, we modeled three paths against the Dec 15 and Jan 15 dates and the calculator's illustrative premium, with the inputs listed beside the table. Readers can check the dates on the [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/) schedule and confirm specific broker platform workflows on the [HealthSherpa Help Center](https://faq.healthsherpa.com/en/articles/12524172-identity-verification) page. We did not test any software workflow, time individual applicant submissions, or measure agency pass rates.

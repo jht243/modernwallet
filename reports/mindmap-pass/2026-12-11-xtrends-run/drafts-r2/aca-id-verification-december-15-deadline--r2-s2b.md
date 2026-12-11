@@ -1,0 +1,3 @@
+When to walk away (counterexample): Walk away from the broker path and apply yourself only if Experian has failed and your agent cannot offer another verification partner. If you cannot finish enrolling by Dec 15, expect a Feb 1 start and a January without Marketplace coverage. What would change our answer is if the Centers for Medicare & Medicaid Services ([CMS](https://www.cms.gov/)) grants an administrative deadline extension. State exchanges with other dates also change this.
+
+Finish enrolling by Dec 15, then ask your insurer when the first payment is due and pay it by that date. Test your expected costs on our [ACA subsidy calculator](/budget/aca-subsidy-calculator/) for the Affordable Care Act (ACA) before paying.

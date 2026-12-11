@@ -1,0 +1,116 @@
+ },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/6e9be99abb54c75965f193d52ce2d803ed44abd89b5e39e69fc85101ada3d236/kffhn-shopping-tips.txt",
+      "sha256": "6e9be99abb54c75965f193d52ce2d803ed44abd89b5e39e69fc85101ada3d236",
+      "checkedAt": "2026-12-11T17:23:51.179426+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/kffhn-shopping-tips.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/4c0bd82633a0c3a13ffe251215640919d584694aceee4187f9f1ac573b6e4a7b/ncdoj-rocketmoney.txt",
+      "sha256": "4c0bd82633a0c3a13ffe251215640919d584694aceee4187f9f1ac573b6e4a7b",
+      "checkedAt": "2026-12-11T17:23:51.179426+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/ncdoj-rocketmoney.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/cea0f17016fae9c7bbced6930e450f595ea7530609f3339361020066775e20a1/review.json",
+      "sha256": "cea0f17016fae9c7bbced6930e450f595ea7530609f3339361020066775e20a1",
+      "checkedAt": "2026-12-11T17:23:51.179426+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/audit/review.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/afc88e9395734ca2006fd53ec8f6c395ba094da4617ce89b498da57a4268c449/preview-snapshot-v2.json",
+    "sha256": "afc88e9395734ca2006fd53ec8f6c395ba094da4617ce89b498da57a4268c449",
+    "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/audit/preview-snapshot-v2.json"
+  },
+  "findings": [
+    {
+      "id": "AUD-G1",
+      "status": "open",
+      "evidence": "healthcaregov-dates.txt: 'December 15: Last day to enroll in or change plans for coverage to start January 1' and 'January 1: Coverage starts for those who enroll in or change plans by December 15 and pay their first premium.' No saved source sets December 15 as the payment date; insurers set it. The same reading appears in the opening, section 1, the counterexample, section 4 and the takeaway."
+    },
+    {
+      "id": "AUD-G2",
+      "status": "open",
+      "evidence": "unlinked-company: Persona and ID.me are named in the Path 2 table cell and in troubleshooting with no link; the Centers for Medicare & Medicaid Services first appears in the counterexample row unlinked; Chrome and Safari are unlinked."
+    },
+    {
+      "id": "AUD-G3",
+      "status": "open",
+      "evidence": "Stray comma-period left by a hand splice in the troubleshooting section; the sentence is also a chained imperative list."
+    },
+    {
+      "id": "AUD-G4",
+      "status": "open",
+      "evidence": "monotone-rhythm: 64 of 81 sentences are 15+ words, 2 are 1 to 8; runs of 10 consecutive sentences all long (for example lengths [18,23,16,17,15,15,26,26,35,22]). overloaded: 41-word calculator-example sentence, 39-word high-risk sentence, 39-word CMS fact-sheet sentence, 37-word Furthermore Medicaid sentence, 37-word takeaway sentence, 36-word Our Takeaway opener, 35-word options sentence, 35-word what-would-change sentence, 32-word one-time-code sentence."
+    },
+    {
+      "id": "AUD-G5",
+      "status": "open",
+      "evidence": "Publisher's Take advice conflicts with the page walk-away rule (go direct only if Experian has failed and the agent cannot offer another partner) and with F-3 (no individualized insurance advice in the Take). Registry also holds two different notes for the canonical and bare-slug keys, and the visible Take date prints as 2026-12-11 where sibling pages print December 11, 2026."
+    },
+    {
+      "id": "AUD-G6",
+      "status": "open",
+      "evidence": "kffhn-id.txt: 'Agents say sign-ups that used to take half an hour are now an hour or more.' That is the whole sign-up, not identity verification alone. Advisory: ACA and ID are also undefined in the title, meta description and H1."
+    },
+    {
+      "id": "R1-1-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "First mentions of Persona and ID.me (table and troubleshooting) are plain text with no link; Centers for Medicare & Medicaid Services first appears unlinked in the counterexample row and is linked only later; Chrome and Safari unlinked. Internal links to the calculator, ACA vs Medicaid and the Medicaid guide resolve; no robots or canonical defect."
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Dates, Experian/Persona/ID.me roles, high-risk definition, 29 states, CMS Aug 31 cancellations (315,000 / 760,000 / $2.2B), 2021 extension history and Nov 25 SEP match saved sources. Fails on one inference: first premium due by Dec 15 is not in healthcaregov-dates.txt, yet it drives the walk-away rule and takeaway."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Publisher's Take tells readers to open a HealthCare.gov account on any broker credit-check glitch, while the page walk-away rule says go direct only if Experian has failed and the agent cannot offer another partner, and the chart guardrail F-3 asked for no individualized advice in the Take. Visible Take date format (2026-12-11) differs from sibling pages; the alias registry note differs from the canonical note."
+    },
+    {
+      "id": "R1-1-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Strongest counterexample to the Dec 15 payment claim: HealthCare.gov's dates page ties Jan 1 coverage to enrolling by Dec 15 and paying the first premium without stating that the payment itself is due Dec 15, and insurers set payment dates. Source silence is not proof; the page states the payment-by-Dec-15 rule as fact in five places."
+    },
+    {
+      "id": "R1-1-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "Takeaway switch immediately to the pathway you can complete and pay for before December 15 is vague, and the Take recommends going direct on any glitch where KFF and HealthSherpa order the steps as Experian retry or help desk, another verification partner, then direct account. Recommendations need the same conditions as the table."
+    },
+    {
+      "id": "R1-1-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Rhythm gate: 64 of 81 prose sentences are 15+ words and only 2 are 1 to 8 words; 10-sentence runs all in the long band exist; twelve prose sentences run 32 to 41 words. Typo splice: wipe the camera lens,. ACA and ID are undefined in the title, meta description and H1. Body 2,178 words clears the 1,200 explainer floor; title, headings and FAQ casing pass."
+    },
+    {
+      "id": "AUD-R1",
+      "status": "open",
+      "evidence": "No saved source (ncdoj-rocketmoney.txt, housingwire-rocketmoney.txt, ftc-x.txt) says whether the court has entered the consent judgment or that no finding exists; chart guardrail F-1 allowed 'the sources describe allegations, not a court finding' only. HousingWire says the case was filed Thursday in federal court in Maryland, not specifically the consent judgment. Only the FTC X post was read, so a negative about 'the FTC announcement' is unsupported."
+    },
+    {
+      "id": "AUD-R2",
+      "status": "open",
+      "evidence": "The opening answer ('the budgeting apps in the table list yearly plans of $74.99 to $109'), the Take, the verdict ('Dedicated budgeting alternatives cost $71.00 to $105.01 less') and the Is there a better option FAQ omit Simplifi ($47.88 first year, $83.88 standard) and Honeydue ($0), both listed, while the Which alternative is cheapest FAQ names Simplifi. The Take's 'After month 1 the $15 per month keeps billing' has no source. Section heading 'Settlement Facts and Yearly Cost Scenarios' holds no cost scenarios."
+    },
+    {
+      "id": "AUD-R3",
+      "status": "open",
+      "evidence": "overloaded: the page's first sentence is 40 words; also 41-word verdict opener, 38-word NC DOJ allegations sentence, 38-word lifetime-plan sentence, 36-word tiers sentence, 35-word FTC announcement sentence, 33 and 32-word sentences. monotone-rhythm: 10-sentence all-long runs (for example lengths [19,23,18,27,16,35,29,26,41,22])."
+    },
+    {
+      "id": "AUD-R4",
+      "status": "open",
+      "evidence": "Writer doubt 1 judged: the owner rule in src/lib/alternatives.ts strips every external link not in the page registry officialHosts, and the built page has zero external links (even the Rocket Money official-site link in the intro 

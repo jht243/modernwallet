@@ -1,0 +1,88 @@
+{
+ "slug": "rocket-money--faq",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 272,
+ "floor": 0,
+ "input_tokens": 19268,
+ "output_tokens": 355,
+ "thinking_tokens": 1963,
+ "cached_tokens": 17053,
+ "est_cost_usd": 0.0116,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 272,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    5,
+    0
+   ],
+   "applied": [
+    {
+     "id": "L3",
+     "quote": "No single reason applies to every subscriber, but pricing opacity and recent state regulatory actions lead some readers to look elsewhere.",
+     "replacement": "No single reason applies to everyone, but reasons readers cite on this page include unlisted Premium pricing and a recent settlement.",
+     "type": "unsupported",
+     "why": "SOURCE does not use pricing opacity; readers cite unlisted Premium pricing and settlement allegations."
+    },
+    {
+     "id": "L3",
+     "quote": "Those claims remain allegations rather than formal court findings, and Rocket Money still provides automated bill negotiation and cancellation on your behalf that competing budgeting tools do not list.",
+     "replacement": "Those claims remain allegations rather than formal court findings, and Rocket Money still provides bill negotiation and cancellation on your behalf that competing budgeting tools do not list.",
+     "type": "unsupported",
+     "why": "SOURCE lists bill negotiation, not automated bill negotiation."
+    },
+    {
+     "id": "L7",
+     "quote": "A better option depends on whether you need hands-off subscription intervention or dedicated cash-flow tracking.",
+     "replacement": "A better option depends on whether cancellation/negotiation or budgeting is the job.",
+     "type": "unsupported",
+     "why": "SOURCE specifies cancellation/negotiation or budgeting, not hands-off subscription intervention or cash-flow tracking."
+    },
+    {
+     "id": "L7",
+     "quote": "None of those lower-cost alternatives advertises cancellation on your behalf, so Rocket Money remains the practical choice if delegating unwanted subscription cancellations is worth the higher annual fee.",
+     "replacement": "None of those lower-cost alternatives advertises cancellation on your behalf, so Premium+ pays for itself only if the bills it negotiates or subscriptions it cancels save more than $180 per year.",
+     "type": "unsupported",
+     "why": "SOURCE does not call Rocket Money the practical choice; model provides a break-even calculation."
+    },
+    {
+     "id": "L11",
+     "quote": "Copilot Money charges a single $109 yearly plan focused on Apple devices and web with a built-in assistant, but it lists no concierge cancellation service on the pages checked.",
+     "replacement": "Copilot Money charges a single $109 yearly plan focused on Apple devices and web with a built-in assistant, but it lists no cancellation on your behalf on the pages checked.",
+     "type": "unsupported",
+     "why": "SOURCE states no cancellation on your behalf, not concierge cancellation service."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 272
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 4588
+  }
+ },
+ "seconds": 63.3,
+ "response_id": "cS0ca6CRBI-jo_UPgNa70Ac",
+ "generated_at": "2026-12-11T17:06:56+0000"
+}

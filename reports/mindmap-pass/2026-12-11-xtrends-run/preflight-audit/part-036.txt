@@ -1,0 +1,134 @@
+imary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/732c43e7ef9622c0fb34a6d273909782e18c7c132da41e52bd15f3e4bcad92ad/chart-review.json",
+      "sha256": "732c43e7ef9622c0fb34a6d273909782e18c7c132da41e52bd15f3e4bcad92ad",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/647f64ad2dc75e270a20912919a5b12946f54a4a31190db4bc9252885443398c/brief.txt",
+      "sha256": "647f64ad2dc75e270a20912919a5b12946f54a4a31190db4bc9252885443398c",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/c6c35349c3abb1b54694ca368392d42abdcf4c103e2f3ad66dd5b0ce5a948927/coverage-lookup.txt",
+      "sha256": "c6c35349c3abb1b54694ca368392d42abdcf4c103e2f3ad66dd5b0ce5a948927",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/580ce46c29ebea305d408e63209b18ccc0d6a5560db0dedfeffb7dc1272c1ce0/keyword-volumes.json",
+      "sha256": "580ce46c29ebea305d408e63209b18ccc0d6a5560db0dedfeffb7dc1272c1ce0",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/db94f3f9e1481a241c5312b0609a76e7547813f42edfe0afaeab882961a8533b/keyword-expand-idv.json",
+      "sha256": "db94f3f9e1481a241c5312b0609a76e7547813f42edfe0afaeab882961a8533b",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/keyword-expand-idv.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/b26de5328afd850a42d11dd658d80d291f4c40b2a563cf2a231674975c4fcbd4/autocomplete-idv.csv",
+      "sha256": "b26de5328afd850a42d11dd658d80d291f4c40b2a563cf2a231674975c4fcbd4",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/autocomplete-idv.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/cfae9d02305ba42b9403482388dab310eb33a91ba65d47b643509e9822b670ad/serp.json",
+      "sha256": "cfae9d02305ba42b9403482388dab310eb33a91ba65d47b643509e9822b670ad",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/fa05a9b9eb5abdb2dfe70a4adc6db52a1c0ce867e348789e4f546a4d0ee7aef2/cms-antifraud.txt",
+      "sha256": "fa05a9b9eb5abdb2dfe70a4adc6db52a1c0ce867e348789e4f546a4d0ee7aef2",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/cms-antifraud.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/2424338ae57f5324cb0c87aed5ee87116508e42f6a38f5260ad9820a678057ec/ftc-x.txt",
+      "sha256": "2424338ae57f5324cb0c87aed5ee87116508e42f6a38f5260ad9820a678057ec",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/ftc-x.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/eb8361eaf25b055da5ab80a20d9368ae71028ecffc571ca1b99495b88fa85e05/healthcaregov-dates.txt",
+      "sha256": "eb8361eaf25b055da5ab80a20d9368ae71028ecffc571ca1b99495b88fa85e05",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/healthcaregov-dates.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/dcbfe150b2f4e6010f3e447bca60e685d4e2fbec834bd69b4a929aa1b791279d/healthsherpa-idv.txt",
+      "sha256": "dcbfe150b2f4e6010f3e447bca60e685d4e2fbec834bd69b4a929aa1b791279d",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/healthsherpa-idv.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/1e9b8a0c722c72f703334e20ec1a32cb2dc4fcd5752ee1bace38a52bb40cda35/housingwire-rocketmoney.txt",
+      "sha256": "1e9b8a0c722c72f703334e20ec1a32cb2dc4fcd5752ee1bace38a52bb40cda35",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/housingwire-rocketmoney.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/1f551d53ce53adb791fa300b6ba03628170cd106bed3ac233306259b49b2a19e/kffhn-id.txt",
+      "sha256": "1f551d53ce53adb791fa300b6ba03628170cd106bed3ac233306259b49b2a19e",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/kffhn-id.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/6e9be99abb54c75965f193d52ce2d803ed44abd89b5e39e69fc85101ada3d236/kffhn-shopping-tips.txt",
+      "sha256": "6e9be99abb54c75965f193d52ce2d803ed44abd89b5e39e69fc85101ada3d236",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/kffhn-shopping-tips.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/4c0bd82633a0c3a13ffe251215640919d584694aceee4187f9f1ac573b6e4a7b/ncdoj-rocketmoney.txt",
+      "sha256": "4c0bd82633a0c3a13ffe251215640919d584694aceee4187f9f1ac573b6e4a7b",
+      "checkedAt": "2026-12-11T16:56:52.073334+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/research/sources/ncdoj-rocketmoney.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/5af542d181518b42ac4201cb1d7a996bb88fbb73d7965e2aa57ea871dce945d4/readiness.md",
+      "sha256": "5af542d181518b42ac4201cb1d7a996bb88fbb73d7965e2aa57ea871dce945d4",
+      "checkedAt": "2026-12-11T17:15:45.965044+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-11-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-11-xtrends-run/blobs/732c43e7ef9622c0fb34a6d273909782e18c7c132da
