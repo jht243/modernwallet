@@ -168,11 +168,37 @@
     var h1 = document.querySelector('article h1, main h1, h1');
     var allH2 = Array.prototype.slice.call(document.querySelectorAll('article h2, main h2, h2'));
     var skipRe = /^(?:guides|table\s+of\s+contents|contents|on\s+this\s+page|in\s+this\s+(?:article|guide)|related\s+|more\s+from|sources|references|frequently\s+asked\s+questions|faq\b)/i;
-    var skipClosest = 'nav, header, footer, aside, [aria-label*="table of contents" i], [class*="toc" i], [id*="toc" i], [class*="sidebar" i], [class*="cta" i], [class*="promo" i], [class*="banner" i], [class*="related" i], [class*="faq" i], [class*="card" i], [class*="grid" i]';
+    var subBoxSel = 'nav, header, footer, aside, [aria-label*="table of contents" i], .toc, #toc, [class^="toc-" i], [class*="sidebar" i], [class*="cta" i], [class*="promo" i], [class*="banner" i], [class*="related" i], [class*="faq" i]';
 
-    function safeInsertBefore(refEl) {
+    function getBoundary(el) {
+      return el.closest('.prose, .article__body, .article-body, .post-content, .entry-content') ||
+             el.closest('article') ||
+             el.closest('main') ||
+             document.body;
+    }
+
+    function inExcludedSubBox(el, boundary) {
+      if (el.closest('nav, header, footer, aside')) return true;
+      var cur = el;
+      while (cur && cur !== boundary && cur !== document.body) {
+        if (cur.matches && cur.matches(subBoxSel)) return true;
+        cur = cur.parentElement;
+      }
+      return false;
+    }
+
+    function hasPageLink(h) {
+      var links = h.querySelectorAll('a[href]');
+      for (var k = 0; k < links.length; k++) {
+        var hr = (links[k].getAttribute('href') || '').trim();
+        if (hr && hr.charAt(0) !== '#') return true;
+      }
+      return false;
+    }
+
+    function safeInsertBefore(refEl, boundary) {
       var target = refEl;
-      while (target.parentElement && target.parentElement !== document.body && target.parentElement.tagName !== 'MAIN' && target.parentElement.tagName !== 'ARTICLE') {
+      while (target.parentElement && target.parentElement !== boundary && target.parentElement !== document.body && target.parentElement.tagName !== 'MAIN' && target.parentElement.tagName !== 'ARTICLE') {
         var p = target.parentElement;
         if (p.tagName === 'SECTION' && p.firstElementChild === target && p.parentElement) {
           target = p;
@@ -194,28 +220,35 @@
 
     for (var i = 0; i < allH2.length; i++) {
       var h2 = allH2[i];
-      if (h2.closest(skipClosest)) {
+      var boundary = getBoundary(h2);
+      if (inExcludedSubBox(h2, boundary) || hasPageLink(h2)) {
         continue;
       }
       var txt = (h2.textContent || '').trim();
       if (!txt || skipRe.test(txt)) continue;
       if (h1 && !(h1.compareDocumentPosition(h2) & Node.DOCUMENT_POSITION_FOLLOWING)) continue;
 
-      var mounted = safeInsertBefore(h2);
+      var mounted = safeInsertBefore(h2, boundary);
       if (mounted) return mounted;
     }
 
-    var bodyContainer = document.querySelector('.prose, .article-body, .post-content, .entry-content, article, main');
+    var bodyContainer = document.querySelector('.prose, .article__body, .article-body, .post-content, .entry-content, article, main');
     if (bodyContainer) {
       var allParas = Array.prototype.slice.call(bodyContainer.querySelectorAll('p')).filter(function (p) {
-        return !p.closest(skipClosest) && ((p.textContent || '').trim().length >= 40);
+        return !inExcludedSubBox(p, bodyContainer) && ((p.textContent || '').trim().length >= 40);
       });
+      if (!allParas.length) {
+        allParas = Array.prototype.slice.call(document.querySelectorAll('article p, main p')).filter(function (p) {
+          return !p.closest('nav, header, footer, aside') && ((p.textContent || '').trim().length >= 30);
+        });
+      }
       if (allParas.length >= 1) {
         var w2 = document.createElement('div');
         w2.id = 'reader-survey';
         var anchorP = allParas[Math.min(1, allParas.length - 1)];
+        var pBound = getBoundary(anchorP);
         var pTarget = anchorP;
-        while (pTarget.parentElement && pTarget.parentElement !== bodyContainer && pTarget.parentElement !== document.body) {
+        while (pTarget.parentElement && pTarget.parentElement !== pBound && pTarget.parentElement !== document.body) {
           var pd = window.getComputedStyle(pTarget.parentElement).display || '';
           if (pd.indexOf('flex') !== -1 || pd.indexOf('grid') !== -1) {
             pTarget = pTarget.parentElement;
