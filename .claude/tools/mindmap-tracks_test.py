@@ -689,6 +689,58 @@ class MindmapTracksTests(unittest.TestCase):
             self.assertFalse(q_sum['para1NumericHook'])
             self.assertIn('missing-para1-numeric-hook', q_sum['qualityFlags'])
 
+    def test_full_33_site_fleet_calculator_wiring_and_content_tools_discovery(self):
+        import importlib.util as _ilu
+        ipm_spec = _ilu.spec_from_file_location('ipm_parity', REPO / '.claude/tools/internal-proof-monitor.py')
+        ipm_mod = _ilu.module_from_spec(ipm_spec)
+        ipm_spec.loader.exec_module(ipm_mod)
+
+        # 1. All 33 active sites wired with 1:1 route parity between FLEET_CALCULATORS and _SIGNAL5_CALCULATOR_TRIGGERS
+        self.assertGreaterEqual(len(tracks._SIGNAL5_CALCULATOR_TRIGGERS), 33)
+        self.assertEqual(len(tracks._HOST_TO_SIGNAL5_KEY), len(tracks._SIGNAL5_CALCULATOR_TRIGGERS))
+        total_wired = 0
+        for slug_key, trig_entries in tracks._SIGNAL5_CALCULATOR_TRIGGERS.items():
+            self.assertTrue(trig_entries, f'Expected >=1 wired calculator for {slug_key}')
+            ipm_entries = ipm_mod.FLEET_CALCULATORS.get(f'jht243/{slug_key}', [])
+            self.assertEqual(
+                [r for r, _, _ in trig_entries],
+                [r for r, _, _ in ipm_entries],
+                f'Route parity mismatch on {slug_key}',
+            )
+            total_wired += len(trig_entries)
+        self.assertGreaterEqual(total_wired, 300)
+
+        # 2. Astro content-collection tools (`src/content/tools/*.md`) auto-discovered cleanly
+        with tempfile.TemporaryDirectory() as tmp:
+            ebc = Path(tmp) / 'earnbycreating'
+            (ebc / 'src/content/tools').mkdir(parents=True)
+            (ebc / 'src/content/tools/brand-deal-cpm-calculator.md').write_text(
+                '---\ntitle: "Brand Deal CPM Calculator"\ndescription: "Estimate sponsorship rates and YouTube CPM."\n---\n'
+            )
+            hits = tracks.match_site_calculators_and_usage(
+                ebc,
+                'youtube brand deal sponsorship cpm rates',
+                target_route='/guides/youtube-sponsorship-rates',
+            )
+            self.assertEqual([c['route'] for c in hits], ['/tools/brand-deal-cpm-calculator'])
+
+        # 3. Military PCS `(TSP)` = Transportation Service Provider does NOT false-trigger `/tsp-rmd-calculator`
+        passed_pcs, matched_pcs, _ = ipm_mod._check_matching_calculator(
+            'jht243/vet_tools',
+            '/explainers/pcs-2027-changes-milmove-ppa-claims',
+            'Your Transportation Service Provider (TSP) handles household goods claims under MilMove.',
+        )
+        self.assertTrue(passed_pcs)
+        self.assertNotIn('/tsp-rmd-calculator', matched_pcs)
+
+        passed_rmd, matched_rmd, _ = ipm_mod._check_matching_calculator(
+            'jht243/vet_tools',
+            '/explainers/thrift-savings-plan-rmd-rules',
+            'Thrift Savings Plan required minimum distributions start at age 73.',
+        )
+        self.assertFalse(passed_rmd)
+        self.assertIn('/tsp-rmd-calculator', matched_rmd)
+
 
 if __name__ == '__main__':
     unittest.main()
