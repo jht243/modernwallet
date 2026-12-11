@@ -1,0 +1,62 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "TaxAct Alternatives: Tax Software Prices Compared",
+   "problem": "Title and H1 are 49 characters, under the 50-60 character SEO range.",
+   "fix": "Set title and h1 to 'TaxAct Alternatives 2026: Tax Software Prices Compared' (54 characters).",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "skip it if you want the $100,000 refund and accuracy guarantee TaxAct lists that other listed providers cap at penalties and interest. / TaxSlayer caps its accuracy guarantee reimbursement at penalties and interest charges / Most competing budget software platforms limit their reimbursement strictly to penalty and interest assessments / Most alternative platforms, including TaxSlayer and FreeTaxUSA, restrict their guarantee reimbursements strictly to penalties and interest",
+   "problem": "Unsourced and false comparative claims. TaxAct's own chart says only TurboTax and H&R Block cover penalties and interest, not additional tax owed. TaxSlayer, FreeTaxUSA and Cash App Taxes pages describe maximum refund and accuracy guarantees with no stated limits, so none of those sites supports 'cap at penalties and interest'. Also TaxAct covers 'IRS penalties, interest, and difference owed up to $100,000', not 'legal tax owed' / 'actual tax owed'.",
+   "fix": "(a) chooseSection last paragraph: 'Walk away from switching if your return fits TaxAct\\'s $0 Free tier, which TaxAct says about 40% of its filers qualified for last year, because the software savings are then $0. Skip the cheaper options when TaxAct\\'s $100,000 Accuracy Guarantee matters most, since TaxAct\\'s own comparison chart lists TurboTax as covering penalties and interest but not additional tax owed.' (b) TaxSlayer section: replace 'However, TaxSlayer caps its accuracy guarantee reimbursement at penalties and interest charges, whereas TaxAct lists an accuracy guarantee that covers IRS penalties, interest, and legal tax owed up to $100,000.' with 'However, TaxSlayer\\'s homepage describes a maximum refund and 100% accuracy guarantee without a dollar figure, whereas TaxAct lists an accuracy guarantee that covers IRS penalties, interest, and the difference owed up to $100,000.' (c) stillBetterFit paragraph 2: replace 'covers IRS penalties, interest, and actual tax owed up to $100,000. Most competing budget software platforms limit their reimbursement strictly to penalty and interest assessments resulting from software calculation errors, excluding the underlying tax liability itself.' with 'covers IRS penalties, interest, and the difference owed up to $100,000. TaxAct\\'s comparison chart lists TurboTax as covering penalties and interest only, not additional tax owed.' (d) FAQ 4 answer: 'TaxAct lists an accuracy and maximum refund guarantee that covers IRS penalties, interest, and the difference owed up to $100,000. TurboTax\\'s page lists a guarantee that pays IRS penalties plus interest, while the TaxSlayer and FreeTaxUSA homepages describe accuracy and maximum refund guarantees without a dollar limit.' (e) TurboTax section: replace 'and it maintains a published accuracy guarantee covering up to $100,000 in penalties, interest, and tax owed.' with 'and it publishes a $100,000 accuracy guarantee covering penalties, interest, and the difference owed.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "/self-employment-tax-calculator/",
+   "problem": "Broken internal link: this route is not in dist (404). The adapter mapping lists it, but the built site has no such page.",
+   "fix": "In related, change href to '/self-employment-tax/1099-tax-calculator/' (exists in dist, label 'Self-Employment Tax Calculator' can stay or become '1099 Tax Calculator'). Optionally also link it once in the chooseSection first paragraph.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "The platform includes federal e-filing, customer support, printable tax returns, and federal filing extensions at no charge. / so filers who want a tax professional involved should read each provider's own terms before switching.",
+   "problem": "Coy abstraction ('The platform') where FreeTaxUSA is the named subject of the section; unlinked directive ('should read each provider's own terms') with 'before switching' presupposing the reader's situation, and it is advice.",
+   "fix": "Replace 'The platform includes' with 'FreeTaxUSA includes'. Replace the 1040.com closing clause with 'so TaxAct\\'s $45 Xpert Assist add-on and $99 expert filing have no 1040.com counterpart on its pricing page.' (the sentence then reads 'The 1040.com page text checked does not list a comparable expert-help price or guarantee amount, so TaxAct\\'s $45 Xpert Assist add-on and $99 expert filing have no 1040.com counterpart on its pricing page.')",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "TaxAct offers a lower entry point for expert filing starting at $99",
+   "problem": "TurboTax's page text states Expert Full Service has two flat prices but publishes no figure, so the 'lower entry point' comparison is unsupported.",
+   "fix": "Replace with: 'TaxAct lists expert filing from $99, while the TurboTax page text checked lists Expert Assist at $39 to $159 for self-filed returns and shows no Expert Full Service price.' Also FAQ 5: replace 'which provides a lower base price than top-tier assisted packages.' with 'while the TurboTax page text checked shows no Expert Full Service price.'",
+   "hard_blocker": false
+  },
+  {
+   "id": "F6",
+   "quote": "TaxAct and TaxSlayer Classic charge additional fees for state returns, whereas FreeTaxUSA lists state returns at $15.99 each",
+   "problem": "'whereas' implies FreeTaxUSA does not charge for state returns, but it charges $15.99.",
+   "fix": "Replace 'whereas FreeTaxUSA lists state returns at $15.99 each and Cash App Taxes includes state returns at $0.00' with 'FreeTaxUSA lists state returns at $15.99 each, and Cash App Taxes includes state returns at $0.00'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "who want the peace of mind provided by its $100,000 accuracy and refund guarantee / transparent rates / premium competitors",
+   "problem": "Vague emotional/filler wording with no fact (verdict, stillBetterFit); 'premium competitors' unsourced.",
+   "fix": "Verdict: 'TaxAct remains suitable for filers who qualify for its free tier or who want its $100,000 accuracy and refund guarantee.' stillBetterFit paragraph 3: 'Filers who want optional professional support at published rates may also prefer TaxAct. TaxAct offers live expert advice as an add-on for $45 and full-service expert preparation starting from $99, so a filer can add a tax specialist without moving to a higher tier.'",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "Filing software costs multiply quickly when you need multiple schedules ... Check whether your return requires paid tier add-ons ... before paying upfront.",
+   "problem": "Publisher's Take is imperative advice.",
+   "fix": "Replace with: 'Filing software costs multiply when a return needs extra schedules or separate state filings for side income. Skip a paid TaxAct tier if a $0 federal option such as FreeTaxUSA or Cash App Taxes covers the same forms, since TaxAct Deluxe runs $59.99 before state fees.'",
+   "hard_blocker": false
+  }
+ ]
+}

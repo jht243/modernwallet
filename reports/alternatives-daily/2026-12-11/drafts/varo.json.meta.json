@@ -1,0 +1,249 @@
+{
+ "slug": "varo",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2147,
+ "floor": 1500,
+ "input_tokens": 32476,
+ "output_tokens": 4747,
+ "thinking_tokens": null,
+ "cached_tokens": 19192,
+ "est_cost_usd": 0.0292,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'introText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'comparisonTable' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'sections' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "claim check: 3 claim(s) still unsupported after 2 pass(es) \u2014 auditor must cut or source: 'Capital One 360 Alternatives'; 'Ally Bank Alternatives'; 'Free Financial Calculators'"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2147,
+  "numbers_not_in_facts": [
+   "287.5",
+   "47000",
+   "495"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    11,
+    11
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Meanwhile, Ally and Capital One 360 appeal to account holders who prioritize expansive fee-free ATM networks and automated fee reimbursements over strict direct-deposit hurdle rates.",
+     "replacement": "Meanwhile, Ally and Capital One 360 appeal to account holders who prioritize expansive fee-free ATM networks over strict direct-deposit hurdle rates.",
+     "type": "unsupported",
+     "why": "Capital One 360 does not offer automated fee reimbursements."
+    },
+    {
+     "id": "rows[6].bestFit",
+     "quote": "people looking for an alternative mobile banking experience",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state a best fit for Current."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Additionally, Chime includes fee-free overdraft coverage up to $200 through its SpotMe feature.",
+     "replacement": "Additionally, Chime includes fee-free overdraft coverage up to $200.",
+     "type": "unsupported",
+     "why": "SOURCE does not name SpotMe."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Capital One 360 differs from Varo primarily in terms of banking scale and physical presence.",
+     "replacement": "Capital One 360 differs from Varo primarily in being backed by a large bank.",
+     "type": "contradicted",
+     "why": "SOURCE describes Capital One 360 as branchless-style, not having physical presence."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Savers comparing branch-supported digital accounts can inspect our [Ally Bank alternatives](/alternatives/ally-bank/) analysis.",
+     "replacement": "Savers comparing digital accounts can inspect our [Ally Bank alternatives](/alternatives/ally-bank/) analysis.",
+     "type": "contradicted",
+     "why": "SOURCE describes Capital One 360 as branchless-style, not branch-supported."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "On checking balances, Ally pays $15.00 per year on a $15,000 balance at 0.25% APY, whereas Varo checking does not emphasize checking interest.",
+     "replacement": "On checking balances, Ally pays $37.50 per year on a $15,000 balance at 0.25% APY, whereas Varo checking does not emphasize checking interest.",
+     "type": "unsupported",
+     "why": "0.25% APY on $15,000 earns $37.50 per year, not $15.00."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Current offers mobile financial tools focused on digital account management and modern card features, but it lists quote-based pricing with no public self-serve rates published in the verified evidence packet.",
+     "replacement": "Current lists quote-based pricing with no public self-serve rates published in the verified evidence packet.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Current features beyond quote-based pricing."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Varo also holds a full national bank charter, meaning deposits receive direct FDIC insurance up to $250,000 without relying on intermediary sweep programs.",
+     "replacement": "Varo deposits are FDIC insured up to $250,000.",
+     "type": "unsupported",
+     "why": "SOURCE states FDIC insurance up to $250,000, not bank charter or sweep programs."
+    },
+    {
+     "id": "verdict",
+     "quote": "Varo provides a balanced combination of a 3.75% savings APY on balances up to $5,000 and cash advances up to $1,000.",
+     "replacement": "Varo provides a combination of a 3.75% savings APY on balances up to $5,000 and cash advances up to $1,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe the combination as balanced."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "In contrast, Chime operates as a financial technology company partnering with FDIC-insured banks to provide banking services rather than holding an independent bank charter.",
+     "replacement": "In contrast, Chime operates as a financial technology company, not a bank.",
+     "type": "unsupported",
+     "why": "SOURCE states Chime is a fintech, not a bank, without naming partner banks."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "It charges flat fees ranging from $1.60 to $120 based on the advance amount, with no late fees or interest charges.",
+     "replacement": "It charges flat fees ranging from $1.60 to $120 based on the advance amount.",
+     "type": "unsupported",
+     "why": "SOURCE attributes no interest or late fees to Dave, not Varo."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "You can model your personal deposit pace and compound returns using our [high-yield savings calculator](/investing/high-yield-savings-calculator/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not include /investing/high-yield-savings-calculator/ in approved site calculators or outbound links."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "For users considering non-bank alternatives, you can review our [Current alternatives](/alternatives/current/) guide to evaluate similar fintech architectures.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list /alternatives/current/ among approved outbound links or pages."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Readers weighing comprehensive deposit features can explore our [Capital One 360 alternatives](/alternatives/capital-one-360/) breakdown.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list /alternatives/capital-one-360/ among approved outbound links."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Savers comparing digital accounts can inspect our [Ally Bank alternatives](/alternatives/ally-bank/) analysis.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list /alternatives/ally-bank/ among approved outbound links."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "To explore other short-term advance platforms, visit our [Dave alternatives](/alternatives/dave/) guide.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list /alternatives/dave/ among approved outbound links."
+    },
+    {
+     "id": "alternatives[5].body",
+     "quote": "Varo is a chartered bank insured by the FDIC up to $250,000, providing concrete interest projections ($187.50 annually on $5,000) and explicit out-of-network ATM fees ($3.50).",
+     "replacement": "Varo is insured by the FDIC up to $250,000, providing concrete interest projections ($187.50 annually on $5,000) and explicit out-of-network ATM fees ($3.50).",
+     "type": "unsupported",
+     "why": "SOURCE says FDIC insured up to $250,000, but never states 'chartered bank'."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Varo is an FDIC-insured national bank with deposits protected up to $250,000.",
+     "replacement": "Varo is an FDIC-insured bank with deposits protected up to $250,000.",
+     "type": "unsupported",
+     "why": "SOURCE states FDIC insured up to $250,000, not 'national bank'."
+    },
+    {
+     "id": "related[0].label",
+     "quote": "High-Yield Savings Calculator",
+     "replacement": "Savings Goal Calculator",
+     "type": "unsupported",
+     "why": "SOURCE lists Savings Goal Calculator, not High-Yield Savings Calculator."
+    }
+   ],
+   "deleted_final": 8,
+   "unapplied": [
+    {
+     "quote": "Capital One 360 Alternatives",
+     "type": "unsupported",
+     "why": "SOURCE does not include Capital One 360 Alternatives in site links or inventory.",
+     "replacement": "",
+     "id": "related[3].label",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "quote": "Ally Bank Alternatives",
+     "type": "unsupported",
+     "why": "SOURCE does not include Ally Bank Alternatives in site links or inventory.",
+     "replacement": "",
+     "id": "related[4].label",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "quote": "Free Financial Calculators",
+     "type": "unsupported",
+     "why": "SOURCE does not list Free Financial Calculators in matched routes or links.",
+     "replacement": "",
+     "id": "related[6].label",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "related[3].label",
+     "quote": "Capital One 360 Alternatives",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "id": "related[4].label",
+     "quote": "Ally Bank Alternatives",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "id": "related[6].label",
+     "quote": "Free Financial Calculators",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2284
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12846
+  }
+ },
+ "seconds": 284.5,
+ "response_id": "3CYca5PTAcj7-sAPy7LH8Qc",
+ "generated_at": "2026-12-11T16:42:31+0000"
+}

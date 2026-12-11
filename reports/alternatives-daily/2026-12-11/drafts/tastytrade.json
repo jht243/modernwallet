@@ -1,0 +1,138 @@
+{
+  "slug": "tastytrade",
+  "product": "Tastytrade",
+  "officialUrl": "https://tastytrade.com/pricing/",
+  "title": "Tastytrade Alternatives: Options Fees Compared",
+  "h1": "Tastytrade Alternatives: Options Fees Compared",
+  "metaDescription": "Compare tastytrade alternatives for options trading fees, contracts, margin rates, and order caps across Robinhood, Webull, Schwab, and Fidelity.",
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Active options traders often look at opening commissions while forgetting that margin tiers and per-leg cap rules dictate your actual monthly carry cost. Run your typical contract order sizes against each broker schedule before moving capital so you avoid unexpected fees on multi-leg positions."
+  },
+  "intro": "Robinhood, Webull, Charles Schwab, Fidelity, and Interactive Brokers are alternatives to [Tastytrade](https://tastytrade.com/pricing/) for options and stock trading. Tastytrade lists a $1.00 commission per contract to open a stock or exchange-traded fund (ETF) option, capped at $10.00 per leg, and $0.00 to close, which amounts to $20.00 in commission for opening and closing 20 contracts in ten-contract orders.\n\nBy comparison, Charles Schwab lists $0.65 per contract on both open and close orders, totaling $26.00 for 20 round-trip contracts, while Robinhood and Webull list $0.00 commissions on standard stock and ETF option contracts. Choosing an alternative depends on order sizes, margin balances, and whether an investor trades futures or wants a single account for stocks, options, and banking.",
+  "tableTitle": "Tastytrade Fee and Feature Comparison",
+  "tableNote": "Fees and prices from each provider's own website, checked December 11, 2026.",
+  "tableColumns": [
+    "Product",
+    "Fees and pricing",
+    "Best fit"
+  ],
+  "rows": [
+    {
+      "product": "Tastytrade",
+      "pricing": "$1 per contract to open stock and ETF options ($10 cap per leg), $0 to close; $0 stock and ETF commissions; futures $0.75 to $1.25 per contract each way; margin 6.75% flat for qualifying accounts",
+      "bestFit": "active options and futures traders who place larger multi-contract trades",
+      "subject": true
+    },
+    {
+      "product": "Charles Schwab",
+      "pricing": "$0 equity commissions; $0.65 per option contract each way ($1.30 round trip); exchange and regulatory fees apply",
+      "bestFit": "investors who want one broker for stocks, options and banking with a $0.65 contract fee"
+    },
+    {
+      "product": "Robinhood",
+      "pricing": "$0 commission and $0 contract fees on stock and ETF options; index options carry separate contract fee; regulatory fees apply",
+      "bestFit": "people who want no per-contract fee on stock and ETF options"
+    },
+    {
+      "product": "Webull",
+      "pricing": "$0 commissions for stocks, ETFs, and options; $0.50 per contract fee for certain index options; regulatory fees apply",
+      "bestFit": "people who want $0 commission stocks, ETFs and options"
+    },
+    {
+      "product": "Interactive Brokers",
+      "pricing": "Options from $0.25 to $0.65 per contract tiered on IBKR Pro; margin loans from 4.64%; $0 stock commissions on IBKR Lite",
+      "bestFit": "investors who want global market access and lower margin rates"
+    },
+    {
+      "product": "Fidelity",
+      "pricing": "$0 stock and ETF commissions; $0.65 per option contract; buy-to-close orders of $0.65 or less carry $0 contract fee",
+      "bestFit": "investors who want a large full-service broker with $0 stock and ETF commissions"
+    }
+  ],
+  "chooseSection": {
+    "heading": "How to Choose a Tastytrade Alternative",
+    "body": "In our internal cost modeling across three scenarios, we calculated total options commission fees across different monthly trade volumes for single-leg stock and exchange-traded fund (ETF) options opened and closed in ten-contract orders.\n\n| Workload Scenario | Tastytrade | Schwab | Robinhood | Webull |\n| --- | --- | --- | --- | --- |\n| 20 options contracts opened and closed in a month | $20.00 | $26.00 | $0.00 | $0.00 |\n| 100 options contracts opened and closed in a month | $100.00 | $130.00 | $0.00 | $0.00 |\n| 500 options contracts opened and closed in a month | $500.00 | $650.00 | $0.00 | $0.00 |\n\nTastytrade charges $1.00 per contract to open and $0.00 to close. This pricing creates a $20.00 commission charge on 20 contracts opened and closed, $100.00 on 100 contracts, and $500.00 on 500 contracts. Schwab charges $0.65 per contract on the opening order and $0.65 on the closing order. That rate produces $1.30 per contract round trip, leading to $26.00 for 20 contracts, $130.00 for 100 contracts, and $650.00 for 500 contracts. In contrast, Robinhood and Webull assess $0.00 in base options commissions on standard equity contracts, though exchange and regulatory fees apply across all platforms.\n\n\n\nWalk away if you place larger order sizes on single legs. Tastytrade caps opening commissions at $10.00 per leg, so opening a 50-contract position costs $10.00 at Tastytrade compared to $32.50 to open at Schwab. Skip moving to Tastytrade if your priority is the lowest margin borrowing rate, because Tastytrade requires a qualifying account to receive its 6.75% flat margin rate, while Interactive Brokers lists margin rates starting from 4.64%."
+  },
+  "alternatives": [
+    {
+      "heading": "Charles Schwab",
+      "body": "Charles Schwab is a brokerage providing trading in stocks, options, and banking. Schwab lists $0.00 online equity trade commissions and a base options commission of $0.00 plus $0.65 per contract. Because Schwab assesses $0.65 on both the opening trade and the closing trade, a round-trip options trade costs $1.30 per contract. For a trader opening and closing 20 contracts in a month, Schwab charges $26.00 in commissions compared to $20.00 at Tastytrade. On 100 contracts, Schwab charges $130.00 against $100.00 at Tastytrade, and on 500 contracts, Schwab charges $650.00 against $500.00 at Tastytrade.\n\nSchwab fits investors who want one broker for stocks, options, and banking with a $0.65 contract fee. Schwab falls short for high-volume contract traders because it lacks an opening per-leg fee cap. A single opening order of 50 contracts costs $32.50 at Schwab, whereas Tastytrade limits opening commissions to $10.00 per leg. For additional brokerage choices, explore our guide to [Charles Schwab alternatives](/alternatives/charles-schwab/) and our broader directory of [all comparisons](/compare/)."
+    },
+    {
+      "heading": "Robinhood",
+      "body": "Robinhood is a brokerage that offers trading for equities, exchange-traded funds, and options. Robinhood lists $0.00 commission and no per-contract fees on standard stock and ETF options, although index options carry a separate fee and regulatory fees apply. On a monthly volume of 100 options contracts opened and closed, Robinhood charges $0.00 in base options commissions, saving $100.00 compared to Tastytrade and $130.00 compared to Schwab. On 500 contracts, Robinhood charges $0.00 in commissions compared to $500.00 at Tastytrade.\n\nRobinhood fits people who want no per-contract fee on stock and ETF options. It falls short for traders who want to trade futures contracts. Tastytrade supports futures contracts starting at $0.75 to $1.25 per contract each way. For other mobile-first brokerage comparisons, view our guide to [Robinhood alternatives](/alternatives/robinhood/)."
+    },
+    {
+      "heading": "Webull",
+      "body": "Webull is a brokerage platform offering options, stocks, and ETFs listed on U.S. exchanges. Webull lists $0.00 commissions on stocks, ETFs, and options listed on U.S. exchanges, though it charges a $0.50 per-contract fee on certain index options alongside exchange pass-through fees. In a monthly scenario involving 100 equity options contracts opened and closed, Webull charges $0.00 in base options commissions, compared to $100.00 at Tastytrade and $130.00 at Charles Schwab.\n\nWebull fits people who want $0 commission stocks, ETFs, and options. To see how other platforms match up against Webull, check our [Webull alternatives](/alternatives/webull/) review."
+    },
+    {
+      "heading": "Interactive Brokers",
+      "body": "Interactive Brokers provides global market access for trading stocks and options. For options, Interactive Brokers offers tiered pricing on its IBKR Pro plan ranging from $0.25 to $0.65 per contract based on premium and monthly volume up to 10,000 contracts, alongside an IBKR Lite plan with $0.00 stock and ETF commissions. Interactive Brokers also lists margin loan interest rates starting from 4.64% and pays 3.64% interest on uninvested cash balances.\n\nInteractive Brokers fits investors who want global market access and lower margin rates. Interactive Brokers lists margin loans starting from 4.64%, compared to Tastytrade's 6.75% flat margin rate. You can review more options in our [Interactive Brokers alternatives](/alternatives/interactive-brokers/) overview."
+    },
+    {
+      "heading": "Fidelity",
+      "body": "Fidelity is a large full-service broker providing online U.S. stock, ETF, and options trades. Fidelity lists $0.00 online commissions for U.S. stock, ETF, and options trades, with a $0.65 contract fee applied to options transactions. Fidelity waives the contract fee on buy-to-close orders priced at $0.65 or less, and it charges $0.00 for U.S. Treasuries traded online at auction or on the secondary market.\n\nFidelity fits investors who want a large full-service broker with $0 stock and ETF commissions. It falls short for high-frequency options traders because opening and closing 500 contracts costs $650.00 at Fidelity when closing prices exceed $0.65, whereas Tastytrade charges $500.00 on the same order volume and caps opening legs at $10.00. For an in-depth breakdown of full-service brokers, read our [Fidelity alternatives](/alternatives/fidelity/) analysis and explore our [free financial calculators](/calculators/)."
+    }
+  ],
+  "stillBetterFit": {
+    "heading": "When Tastytrade Is Still the Better Fit",
+    "body": "Tastytrade remains the better fit for active derivatives traders who place large-block options orders across multi-leg strategies. Because Tastytrade caps opening options commissions at $10.00 per leg and charges $0.00 to close, placing an opening order of 100 contracts on a single leg costs $10.00 in commission. At Charles Schwab, that 100-contract order incurs $65.00 to open and $65.00 to close, while Fidelity charges $65.00 to open and waives closing fees only if contracts close at $0.65 or less.\n\nTastytrade is also preferable for investors who trade futures contracts alongside equity options. Tastytrade publishes transparent rates of $0.75 to $1.25 per futures contract each way, and it offers a flat 6.75% margin rate for qualifying accounts holding $25,000 or more in new assets. Traders who benefit from contract capping and futures trading find Tastytrade fits their workflow."
+  },
+  "verdict": "Tastytrade fits high-volume options traders who place ten or more contracts per leg and benefit from its $10.00 per-leg cap and $0.00 closing fee. Robinhood and Webull fit investors seeking $0.00 contract commissions on small equity options orders. Charles Schwab fits investors wanting banking with options, while Fidelity fits those seeking a large full-service broker. Interactive Brokers fits global traders requiring margin borrowing rates from 4.64%.",
+  "faqs": [
+    {
+      "question": "What is the primary difference in options pricing between Tastytrade and Charles Schwab?",
+      "answer": "Tastytrade charges $1.00 per contract to open a stock or ETF option and $0.00 to close, with opening commissions capped at $10.00 per leg. Charles Schwab charges $0.65 per contract to open and $0.65 per contract to close, resulting in a round-trip cost of $1.30 per contract without a per-leg cap."
+    },
+    {
+      "question": "Which broker fits traders seeking zero commission options?",
+      "answer": "Robinhood and Webull list $0.00 commissions and $0.00 per-contract fees on standard U.S. stock and ETF options. Both platforms pass through standard exchange and regulatory fees, while certain index options on Webull carry a $0.50 per-contract fee."
+    },
+    {
+      "question": "How do margin rates compare between Tastytrade and Interactive Brokers?",
+      "answer": "Tastytrade lists a flat margin rate of 6.75% for qualifying accounts with $25,000 or more in new assets or a first margin account. Interactive Brokers lists margin loan interest rates starting from 4.64%."
+    },
+    {
+      "question": "Does Fidelity charge a contract fee to close options positions?",
+      "answer": "Fidelity charges $0.65 per options contract on opening orders and standard closing orders. However, Fidelity waives the contract fee on buy-to-close orders when the contract price is $0.65 or less."
+    }
+  ],
+  "related": [
+    {
+      "label": "Robinhood Alternatives",
+      "href": "/alternatives/robinhood/"
+    },
+    {
+      "label": "Webull Alternatives",
+      "href": "/alternatives/webull/"
+    },
+    {
+      "label": "Charles Schwab Alternatives",
+      "href": "/alternatives/charles-schwab/"
+    },
+    {
+      "label": "Interactive Brokers Alternatives",
+      "href": "/alternatives/interactive-brokers/"
+    },
+    {
+      "label": "Fidelity Alternatives",
+      "href": "/alternatives/fidelity/"
+    }
+  ],
+  "metaTitle": "",
+  "subtitle": "",
+  "optionAName": "",
+  "optionBName": "",
+  "introText": [],
+  "comparisonTable": [],
+  "sections": [],
+  "ctaTitle": "",
+  "ctaText": "",
+  "ctaButton": "",
+  "faqItems": [],
+  "relatedLinks": []
+}

@@ -1,0 +1,123 @@
+{
+  "retrievedAt": "2026-12-11T00:00:00Z",
+  "subject": "Varo",
+  "officialUrl": "https://www.varomoney.com/",
+  "vendors": [
+    {
+      "name": "Varo",
+      "planName": "Varo Bank Account and Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": -0.0375,
+      "bestFit": "people who want a no-overdraft-fee bank with early payday and small cash advances",
+      "notes": "3.75% APY on savings up to $5,000 and 1.00% APY above that, accurate as of October 5, 2026, after $800 or more in direct deposits and a positive balance in all Varo accounts; no overdraft fees, no minimum balance fees; no fee at Allpoint ATMs and $3.50 at out-of-network ATMs; Cash Advance $20 to $250 at first and up to $1,000 over time with flat fees of $1.60 to $120; interest is $37.50 on $1,000, $112.50 on $3,000 and $187.50 on $5,000; FDIC insured up to $250,000",
+      "limits": "",
+      "sourceUrl": "https://www.varomoney.com/",
+      "modeled": true
+    },
+    {
+      "name": "Chime",
+      "planName": "Chime Savings with Prime",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": -0.04,
+      "bestFit": "people who want a high-rate savings account tied to direct deposit and a large fee-free ATM network",
+      "notes": "Up to 4.00% APY on savings with qualifying direct deposits (Chime Prime); 47K fee-free ATMs; overdraft up to $200 fee-free; Chime is a fintech, not a bank; interest is $40.00 on $1,000, $120.00 on $3,000 and $200.00 on $5,000",
+      "limits": "",
+      "sourceUrl": "https://www.chime.com/",
+      "modeled": true
+    },
+    {
+      "name": "SoFi",
+      "planName": "SoFi Checking and Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": -0.033,
+      "bestFit": "people who want one bank account with a direct-deposit savings rate and no account fees",
+      "notes": "3.30% APY on savings with eligible direct deposit, current as of October 20, 2026, up to 4.40% APY with a limited-time 1.10% boost; no minimum balance; no account, service or maintenance fees; fees on outgoing wires, Instant Transfers and global remittance transfers; interest at 3.30% is $33.00 on $1,000, $99.00 on $3,000 and $165.00 on $5,000",
+      "limits": "",
+      "sourceUrl": "https://www.sofi.com/banking/",
+      "modeled": true
+    },
+    {
+      "name": "Capital One 360",
+      "planName": "360 Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want a branchless-style account backed by a large bank and a big fee-free ATM network",
+      "notes": "No monthly fees, no minimum balance and no overdraft fees on 360 Checking; 70,000+ fee-free Capital One, MoneyPass and Allpoint ATMs; early direct deposit up to two days; savings rate not stated in the page text checked",
+      "limits": "",
+      "sourceUrl": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+      "modeled": false
+    },
+    {
+      "name": "Ally",
+      "planName": "Ally Spending Account",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want no monthly fees and a large fee-free ATM network with ATM fee reimbursement",
+      "notes": "No monthly maintenance fees, overdraft fees or minimum balance; 75,000+ no-fee ATMs; up to $10 per statement cycle reimbursed for other ATM fees; checking interest 0.10% APY under $15,000 and 0.25% APY at $15,000 or more; early direct deposit up to 2 days",
+      "limits": "",
+      "sourceUrl": "https://www.ally.com/bank/online-checking-account/",
+      "modeled": false
+    },
+    {
+      "name": "Dave",
+      "planName": "Dave ExtraCash",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who mainly want small cash advances",
+      "notes": "ExtraCash advances of $25 to $500 with an overdraft fee equal to the greater of $5 or 5%; no credit check, interest or late fees per the page; few members qualify for $500",
+      "limits": "",
+      "sourceUrl": "https://dave.com/",
+      "modeled": false
+    },
+    {
+      "name": "Current",
+      "planName": "Current",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want a mobile bank account with paycheck advance features",
+      "notes": "Out-of-network ATM fees of $2.50 per transaction, cash deposit fees of $3.50 per deposit, card reorder fees of $5 regular and $30 expedited; paycheck advance up to $1,000 for eligible customers",
+      "limits": "",
+      "sourceUrl": "https://current.com/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$1,000 savings balance for a year",
+      "seats": 1,
+      "monthlyVolume": 1000
+    },
+    {
+      "name": "$3,000 savings balance for a year",
+      "seats": 1,
+      "monthlyVolume": 3000
+    },
+    {
+      "name": "$5,000 savings balance for a year",
+      "seats": 1,
+      "monthlyVolume": 5000
+    }
+  ],
+  "notes": []
+}

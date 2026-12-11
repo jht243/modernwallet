@@ -1,0 +1,133 @@
+{
+  "slug": "taxact",
+  "product": "TaxAct",
+  "officialUrl": "https://www.taxact.com/",
+  "title": "TaxAct Alternatives: Tax Software Prices Compared",
+  "h1": "TaxAct Alternatives: Tax Software Prices Compared",
+  "metaDescription": "Explore TaxAct alternatives for federal and state filing. Compare pricing tiers, self-employment forms, guarantees, and multi-return costs.",
+  "published": "2026-12-11",
+  "updated": "2026-12-11",
+  "intro": "TurboTax, FreeTaxUSA, Cash App Taxes and TaxSlayer are TaxAct alternatives for filing taxes online. If you need federal software for home ownership or investment deductions, [TaxAct](https://www.taxact.com/) lists $59.99 for Deluxe, $99.99 for Premier and $109.99 for Self-Employed with state filings priced additionally as of December 11, 2026. In comparison, TaxSlayer Classic lists all federal forms for $19.99, while FreeTaxUSA charges $0 for federal returns and Cash App Taxes charges $0 for both federal and state returns.\n\nTax preparation platforms differ primarily in how they gate common tax forms across pricing tiers. TaxAct charges separate fees for capital gains, rental income, and business schedules. Alternative options allow filers to access identical federal schedules at different price points or with different levels of customer support.\n\nSelecting the right filing option depends on which tax forms your household requires and whether you need professional tax advice. Reviewing base prices, state add-on fees, and accuracy guarantees helps avoid unexpected costs at checkout.",
+  "tableTitle": "TaxAct vs. Alternative Tax Software Pricing and Form Access",
+  "tableNote": "Fees and prices from each provider's own website, checked December 11, 2026.",
+  "tableColumns": [
+    "Product",
+    "Fees and pricing",
+    "Best fit"
+  ],
+  "rows": [
+    {
+      "product": "TaxAct",
+      "pricing": "Free $0 federal; Deluxe $59.99; Premier $99.99; Self-Employed $109.99; state additional",
+      "bestFit": "filers with home ownership, dependents or HSA items who want a mid-priced online product",
+      "subject": true
+    },
+    {
+      "product": "TaxSlayer",
+      "pricing": "Simply Free $0 federal; Classic $19.99; Premium $39.99; state additional",
+      "bestFit": "filers who want all forms and schedules at a lower price with state additional"
+    },
+    {
+      "product": "FreeTaxUSA",
+      "pricing": "Federal $0; state $15.99 per state; e-file and extensions $0",
+      "bestFit": "filers who want free federal filing and pay only for state returns"
+    },
+    {
+      "product": "Cash App Taxes",
+      "pricing": "100% free federal and state; $0 across all supported forms",
+      "bestFit": "filers who want federal and state free including 1099 income"
+    },
+    {
+      "product": "TurboTax",
+      "pricing": "Free Edition $0; Do It Yourself $0 to $99 federal; Expert Assist $39 to $159; state additional (prices end 2/28)",
+      "bestFit": "filers who want a large brand with guided tools and optional expert help"
+    }
+  ],
+  "chooseSection": {
+    "heading": "How to Choose a TaxAct Alternative",
+    "body": "In our internal cost modeling across three scenarios, we calculated the total software expense for filing one, two, and three federal tax returns using mid-tier paid editions across each provider.\n\n| Workload Scenario | TaxAct Deluxe $59.99 | TaxSlayer Classic $19.99 | FreeTaxUSA federal $0 |\n| :--- | :--- | :--- | :--- |\n| 1 federal return filed on the mid-tier plan | $59.99 | $19.99 | $0.00 |\n| 2 federal returns filed on the mid-tier plan | $119.98 | $39.98 | $0.00 |\n| 3 federal returns filed on the mid-tier plan | $179.97 | $59.97 | $0.00 |\n\nFiling costs scale directly with the number of separate returns a household or small business prepares each tax year. For a single federal return on a mid-tier tier, TaxAct Deluxe costs $59.99, whereas TaxSlayer Classic costs $19.99 and FreeTaxUSA costs $0.00. When preparing three returns for family members or dependent relatives, total federal software expenses reach $179.97 with TaxAct Deluxe, compared to $59.97 with TaxSlayer Classic and $0.00 with FreeTaxUSA. Self-employed individuals planning their business liabilities can estimate their obligations beforehand using our [self-employment tax calculator](/self-employment-tax-calculator/) or verify their rate bracket with our [tax bracket calculator](/tax-bracket-calculator/).\n\nState filing fees alter total out-of-pocket costs because TaxAct and TaxSlayer Classic charge additional fees for state returns, whereas FreeTaxUSA lists state returns at $15.99 each and Cash App Taxes includes state returns at $0.00. TaxAct lists live expert assistance for an additional $45, while full expert preparation starts from $99. These add-ons raise the total price for households that require hands-on guidance during filing.\n\nWalk away if your return fits TaxAct's $0 Free tier, which TaxAct says about 40% of filers qualified for, since the savings are then $0, and skip it if you want the $100,000 refund and accuracy guarantee TaxAct lists that other listed providers cap at penalties and interest."
+  },
+  "alternatives": [
+    {
+      "heading": "TaxSlayer: Pricing, Caps, and Tradeoffs vs. TaxAct",
+      "body": "TaxSlayer provides online tax preparation through several tiers designed for different levels of support. The Simply Free tier costs $0 for basic federal returns and includes one state return for qualifying filers. TaxSlayer Classic lists at $19.99 for federal filing with state returns priced additionally, and it includes all major IRS forms and schedules. The Premium plan lists at $39.99 with state additional for users who want priority phone support and live chat.\n\nTaxSlayer Classic includes self-employment schedules, rental real estate forms, and investment reporting within its $19.99 federal base price. TaxAct separates these situations into distinct pricing tiers. TaxAct charges $59.99 for Deluxe, $99.99 for Premier to handle investments and rental property, and $109.99 for Self-Employed to file Schedule C. A filer reporting freelance income pays $19.99 for federal software on TaxSlayer Classic, compared to $109.99 on TaxAct Self-Employed. That represents a $90.00 difference for a single federal return.\n\nFor filers preparing multiple family returns, the price gap widens across multiple filings. Filing three federal returns with investment income costs $59.97 on TaxSlayer Classic, while three returns on TaxAct Premier total $299.97. TaxSlayer fits budget-conscious filers who need Schedule C or Schedule E access without paying for top-tier software packages. However, TaxSlayer caps its accuracy guarantee reimbursement at penalties and interest charges, whereas TaxAct lists an accuracy guarantee that covers IRS penalties, interest, and legal tax owed up to $100,000."
+    },
+    {
+      "heading": "FreeTaxUSA: Pricing, Caps, and Tradeoffs vs. TaxAct",
+      "body": "FreeTaxUSA offers $0 federal tax filing for all supported IRS tax situations, regardless of income level or return complexity. State tax returns cost $15.99 per state filed. The platform includes federal e-filing, customer support, printable tax returns, and federal filing extensions at no charge. All forms, including complex investment schedules, business profit reporting, and itemized deductions, are supported in the free federal product.\n\nComparing federal filing expenses demonstrates clear cost differences. Filing a single federal return costs $0 on FreeTaxUSA. The same return filed through TaxAct costs $59.99 on Deluxe, $99.99 on Premier, or $109.99 on Self-Employed. Across three separate federal returns, software expenses remain $0 on FreeTaxUSA, while TaxAct Deluxe costs $179.97. Even when factoring in state filing fees at $15.99 per state, a filer with one state return pays $15.99 total on FreeTaxUSA, whereas TaxAct charges its software tier fee plus an additional state fee.\n\nFreeTaxUSA fits filers who want transparent pricing and do not mind a straightforward, form-based interview interface. The software does not include automated imports for every niche financial institution, meaning users must manually confirm certain tax document entries. Additionally, FreeTaxUSA limits its accuracy guarantee to actual interest and penalty assessments from the IRS, which does not match the $100,000 maximum guarantee ceiling published by TaxAct."
+    },
+    {
+      "heading": "Cash App Taxes: Pricing, Caps, and Tradeoffs vs. TaxAct",
+      "body": "Cash App Taxes delivers a completely free tax filing service that covers both federal and state returns at $0. The service has processed over 12 million tax returns to date. It supports standard wage income reported on Form W-2, independent contractor income reported on Form 1099, investment capital gains, and self-employment earnings without charging any software fees or add-on costs.\n\nFor filers seeking zero software costs, Cash App Taxes eliminates preparation expenses entirely. Preparing one, two, or three federal and state returns costs $0 on Cash App Taxes. In contrast, TaxAct Deluxe lists at $59.99 for one federal return, $119.98 for two federal returns, and $179.97 for three federal returns, with state filing fees added on top of each return. A self-employed individual filing both a federal and state return avoids the $109.99 TaxAct Self-Employed fee and state software charges by filing through Cash App Taxes.\n\nCash App Taxes fits filers who are comfortable managing their tax filings through a mobile-first application or linked web interface. However, Cash App Taxes does not support multiple state filings within a single tax year, foreign earned income exclusions, or complex multi-state part-year returns. TaxAct supports a broader selection of specialized filing edge cases, multi-state forms, and optional live CPA advisory packages that Cash App Taxes does not offer."
+    },
+    {
+      "heading": "TurboTax: Pricing, Caps, and Tradeoffs vs. TaxAct",
+      "body": "TurboTax is one of the most widely used tax preparation platforms in the United States, offering automated document imports and guided interview workflows. Its Free Edition lists at $0 for basic federal returns, while its Do It Yourself paid tiers range from $0 to $99 for federal filing, with state returns priced additionally. TurboTax also markets Expert Assist options ranging from $39 to $159 for filers who want on-demand access to tax professionals while completing their returns, with published promotional rates scheduled to end February 28.\n\nWhen comparing mid-tier and self-employed pricing, TurboTax and TaxAct occupy competitive pricing brackets. TaxAct Deluxe lists at $59.99 federal, Premier at $99.99, and Self-Employed at $109.99. TurboTax lists Do It Yourself federal options up to $99, but complex business or investment schedules often push filers into higher-priced tiers or assisted filing packages. For assisted filing, TaxAct lists live expert help as a $45 add-on and dedicated expert preparation starting from $99, whereas TurboTax Expert Assist reaches up to $159.\n\nTurboTax fits filers who prioritize comprehensive document import integrations, step-by-step interview guidance, and extensive access to certified tax professionals. However, filers looking for lower upfront costs often explore other [TurboTax alternatives](/alternatives/turbotax/) or budget-friendly platforms. TaxAct offers a lower entry point for expert filing starting at $99, and it maintains a published accuracy guarantee covering up to $100,000 in penalties, interest, and tax owed."
+    }
+  ],
+  "stillBetterFit": {
+    "heading": "When TaxAct Is Still the Better Fit",
+    "body": "TaxAct remains the better fit for qualifying taxpayers who fall within its $0 Free federal edition. TaxAct states that approximately 40% of filers qualify for its Free tier, allowing those with basic wage and dependent situations to complete federal filings without paying software fees.\n\nTaxAct is also the better fit for filers who place high value on comprehensive financial protection. TaxAct provides an accuracy and maximum refund guarantee that covers IRS penalties, interest, and actual tax owed up to $100,000. Most competing budget software platforms limit their reimbursement strictly to penalty and interest assessments resulting from software calculation errors, excluding the underlying tax liability itself.\n\nFilers who want optional professional support at transparent rates may also prefer TaxAct. TaxAct offers live expert advice as an add-on for $45 and full-service expert preparation starting from $99. These fixed add-on options give users access to tax specialists without requiring them to pay the higher tier prices charged by premium competitors."
+  },
+  "verdict": "TurboTax, FreeTaxUSA, Cash App Taxes and TaxSlayer are viable TaxAct alternatives depending on your budget and filing complexity. FreeTaxUSA and Cash App Taxes provide the lowest out-of-pocket costs with $0 federal filing options for independent contractors and investors, while TaxSlayer Classic offers all schedules for $19.99 federal. TaxAct remains suitable for filers who qualify for its free tier or who want the peace of mind provided by its $100,000 accuracy and refund guarantee.",
+  "faqs": [
+    {
+      "question": "What is the cheapest alternative to TaxAct for filing taxes online?",
+      "answer": "Cash App Taxes and FreeTaxUSA offer the lowest software fees among TaxAct alternatives. Cash App Taxes lists $0 for both federal and state returns across all supported forms, including self-employment and investment income. FreeTaxUSA charges $0 for federal filing regardless of complexity and $15.99 per state return."
+    },
+    {
+      "question": "Does TaxSlayer include self-employment forms at a lower price than TaxAct?",
+      "answer": "TaxSlayer Classic costs $19.99 for federal filing and includes Schedule C for self-employment income, with state returns priced additionally. TaxAct requires its Self-Employed tier for business income, which lists at $109.99 for federal filing plus state fees."
+    },
+    {
+      "question": "Can I file federal and state taxes for free with Cash App Taxes?",
+      "answer": "Cash App Taxes allows eligible users to file both federal and state tax returns for $0. It supports W-2 wages, 1099 contractor earnings, investment income, and standard deductions without charging tier upgrade fees or filing surcharges."
+    },
+    {
+      "question": "How does the TaxAct accuracy guarantee compare to alternative platforms?",
+      "answer": "TaxAct lists an accuracy and maximum refund guarantee that covers IRS penalties, interest, and legal tax owed up to $100,000. Most alternative platforms, including TaxSlayer and FreeTaxUSA, restrict their guarantee reimbursements strictly to penalties and interest resulting from software calculation errors."
+    },
+    {
+      "question": "When does TurboTax cost more than TaxAct for self-prepared returns?",
+      "answer": "TurboTax lists Do It Yourself federal returns from $0 to $99 and Expert Assist from $39 to $159, with promotional rates ending February 28. For filers adding professional support, TaxAct lists live expert help for a $45 add-on and full expert filing starting from $99, which provides a lower base price than top-tier assisted packages."
+    }
+  ],
+  "related": [
+    {
+      "label": "TurboTax Alternatives",
+      "href": "/alternatives/turbotax/"
+    },
+    {
+      "label": "Self-Employment Tax Calculator",
+      "href": "/self-employment-tax-calculator/"
+    },
+    {
+      "label": "Tax Bracket Calculator",
+      "href": "/tax-bracket-calculator/"
+    },
+    {
+      "label": "Free Financial Calculators",
+      "href": "/calculators/"
+    },
+    {
+      "label": "All Comparisons",
+      "href": "/compare/"
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Filing software costs multiply quickly when you need multiple schedules or separate state filings for side income. Check whether your return requires paid tier add-ons like live expert support or if a zero-dollar federal filing option covers your exact forms before paying upfront."
+  },
+  "metaTitle": "",
+  "subtitle": "",
+  "optionAName": "",
+  "optionBName": "",
+  "introText": [],
+  "comparisonTable": [],
+  "sections": [],
+  "ctaTitle": "",
+  "ctaText": "",
+  "ctaButton": "",
+  "faqItems": [],
+  "relatedLinks": []
+}

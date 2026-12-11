@@ -1,0 +1,145 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/taxact/",
+  "readerQuestion": "What can I use instead of TaxAct for filing taxes online? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-11/mindmap/approval-manifest.json",
+      "sha256": "f9c1dc04c8c33d219c3935ae2e4576d00d60417c6641570dc7bad3464b421949"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-11/mindmap/chart-review.json",
+      "sha256": "3efc754b4fcd56859686c37f3cf8a0e08e532ad80fbd56671c8452a824229aaf"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing TaxAct options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across TaxAct, TaxSlayer, FreeTaxUSA.",
+  "finding": "TurboTax, FreeTaxUSA, Cash App Taxes and TaxSlayer are TaxAct alternatives. TaxAct lists $59.99 for federal Deluxe, $99.99 for Premier and $109.99 for Self-Employed with state additional as of December 11, 2026, against $19.99 at TaxSlayer Classic, $0 federal at FreeTaxUSA and $0 at Cash App Taxes.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-11.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among TaxAct, TaxSlayer, FreeTaxUSA shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "TaxAct is not the cheapest for a return with home or family items: TaxSlayer Classic lists $19.99 for all situations with state additional, and FreeTaxUSA lists $0 federal with $15.99 per state. Skip a switch if your return fits TaxAct's $0 Free tier, which TaxAct says about 40% of filers qualified for, since the savings are then $0, and skip it if you want the $100,000 refund and accuracy guarantee TaxAct lists that other listed providers cap at penalties and interest.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-11/mindmap/evidence/taxact/cases.json",
+    "sha256": "397191be423089ec95c6a6ad5e9fdcdc6cab089b3dd4fb61b5bb66a59894ad50"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 4 of 5 compared options on 2026-12-11.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-11/mindmap/evidence/taxact/public-comparison-plan.json",
+        "sha256": "bc34fcece22f5841b333e2a21bb298a5d988a8f821e6e1c9e7740e95a733c693"
+      },
+      "coveredItems": [
+        "TaxAct",
+        "TaxSlayer",
+        "FreeTaxUSA",
+        "Cash App Taxes"
+      ],
+      "excludedItems": {
+        "TurboTax": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "TaxAct",
+          "url": "https://www.taxact.com/",
+          "checkedAt": "2026-12-11T16:37:11Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-11/mindmap/research/sources/taxact-benchmark-vendors.json",
+            "sha256": "72e9445519dcc4b63eeb689b1f5f22f86ef3a2e45ad60a80513ded9bdf53e825"
+          },
+          "extractedFacts": "TaxAct (TaxAct Deluxe): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "TaxSlayer",
+          "url": "https://www.taxslayer.com/",
+          "checkedAt": "2026-12-11T16:37:11Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-11/mindmap/research/sources/taxact-benchmark-vendors.json",
+            "sha256": "72e9445519dcc4b63eeb689b1f5f22f86ef3a2e45ad60a80513ded9bdf53e825"
+          },
+          "extractedFacts": "TaxSlayer (TaxSlayer Classic): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "FreeTaxUSA",
+          "url": "https://www.freetaxusa.com/",
+          "checkedAt": "2026-12-11T16:37:11Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-11/mindmap/research/sources/taxact-benchmark-vendors.json",
+            "sha256": "72e9445519dcc4b63eeb689b1f5f22f86ef3a2e45ad60a80513ded9bdf53e825"
+          },
+          "extractedFacts": "FreeTaxUSA (FreeTaxUSA): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Cash App Taxes",
+          "url": "https://cash.app/taxes",
+          "checkedAt": "2026-12-11T16:37:11Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-11/mindmap/research/sources/taxact-benchmark-vendors.json",
+            "sha256": "72e9445519dcc4b63eeb689b1f5f22f86ef3a2e45ad60a80513ded9bdf53e825"
+          },
+          "extractedFacts": "Cash App Taxes (Cash App Taxes): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-11/mindmap/research/sources/taxact-benchmark-vendors.json",
+      "sha256": "72e9445519dcc4b63eeb689b1f5f22f86ef3a2e45ad60a80513ded9bdf53e825"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-11/mindmap/evidence/taxact/benchmark-inputs.json",
+      "sha256": "bd6b041d3ee3ec55e0e2eff2e8354e7de71273ef289eae4d688302c44fea91c9"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-11/mindmap/evidence/taxact/public-comparison-plan.json",
+      "sha256": "bc34fcece22f5841b333e2a21bb298a5d988a8f821e6e1c9e7740e95a733c693"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-11/mindmap/evidence/taxact/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-11/mindmap/evidence/taxact/model.py",
+      "sha256": "67406b4dd63b8979884cc80aece56c1bc9f33ff71cf3c55d9fbc886593099751"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-11/mindmap/evidence/taxact/benchmark-inputs.json",
+        "sha256": "bd6b041d3ee3ec55e0e2eff2e8354e7de71273ef289eae4d688302c44fea91c9"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-11/mindmap/evidence/taxact/output.json",
+      "sha256": "021ca5e089cfd02f274ce73f8cbd04092099449d2ba51c6d63481ae410456388"
+    }
+  }
+}

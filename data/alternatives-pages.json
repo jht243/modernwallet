@@ -565,6 +565,30 @@
         "relayfi.com",
         "www.relayfi.com"
       ]
+    },
+    {
+      "route": "/alternatives/varo/",
+      "vendorHost": "varomoney.com",
+      "officialHosts": [
+        "varomoney.com",
+        "www.varomoney.com"
+      ]
+    },
+    {
+      "route": "/alternatives/tastytrade/",
+      "vendorHost": "tastytrade.com",
+      "officialHosts": [
+        "tastytrade.com",
+        "www.tastytrade.com"
+      ]
+    },
+    {
+      "route": "/alternatives/taxact/",
+      "vendorHost": "taxact.com",
+      "officialHosts": [
+        "taxact.com",
+        "www.taxact.com"
+      ]
     }
   ]
 }

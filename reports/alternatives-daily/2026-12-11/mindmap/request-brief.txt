@@ -1,0 +1,5 @@
+# Unified Mindmap Scout Intake (alternatives) — mindmap-alternatives-2026-12-11
+
+1. Target `/alternatives/varo/` — Varo Alternatives: Bank Account Fees and APY Compared: What can I use instead of Varo for a fee-free bank account and savings? [verb-only — no PAA, no completions]
+2. Target `/alternatives/tastytrade/` — Tastytrade Alternatives: Options Fees Compared: What can I use instead of tastytrade for options trading? [verb-only — no PAA, no completions]
+3. Target `/alternatives/taxact/` — TaxAct Alternatives: Tax Software Prices Compared: What can I use instead of TaxAct for filing taxes online? [verb-only — no PAA, no completions]

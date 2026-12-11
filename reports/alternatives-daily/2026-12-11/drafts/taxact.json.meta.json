@@ -1,0 +1,217 @@
+{
+ "slug": "taxact",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1891,
+ "floor": 1500,
+ "input_tokens": 31127,
+ "output_tokens": 3940,
+ "thinking_tokens": 2232,
+ "cached_tokens": 19192,
+ "est_cost_usd": 0.0335,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'introText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'comparisonTable' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'sections' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1891,
+  "numbers_not_in_facts": [
+   "299.97",
+   "90"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    21,
+    0
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "If you need federal software for home ownership or investment deductions, [TaxAct](https://www.taxact.com/) lists $59.99 for Deluxe, $99.99 for Premier and $109.99 for Self-Employed with state filings priced additionally as of December 11, 2026.",
+     "replacement": "[TaxAct](https://www.taxact.com/) lists $59.99 for Deluxe, $99.99 for Premier and $109.99 for Self-Employed with state filings priced additionally as of December 11, 2026.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention investment deductions for TaxAct Deluxe."
+    },
+    {
+     "id": "intro",
+     "quote": "Tax preparation platforms differ primarily in how they gate common tax forms across pricing tiers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this general claim about platform gating."
+    },
+    {
+     "id": "intro",
+     "quote": "TaxAct charges separate fees for capital gains, rental income, and business schedules.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state TaxAct charges separate fees for these specific schedules."
+    },
+    {
+     "id": "intro",
+     "quote": "Alternative options allow filers to access identical federal schedules at different price points or with different levels of customer support.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state filers access identical federal schedules across options."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Self-employed individuals planning their business liabilities can estimate their obligations beforehand using our [self-employment tax calculator](/self-employment-tax-calculator/) or verify their rate bracket with our [tax bracket calculator](/tax-bracket-calculator/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list or support these calculators."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "The Premium plan lists at $39.99 with state additional for users who want priority phone support and live chat.",
+     "replacement": "The Premium plan lists at $39.99 with state additional.",
+     "type": "unsupported",
+     "why": "SOURCE does not state priority phone support or live chat for Premium."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "TaxAct charges $59.99 for Deluxe, $99.99 for Premier to handle investments and rental property, and $109.99 for Self-Employed to file Schedule C.",
+     "replacement": "TaxAct charges $59.99 for Deluxe, $99.99 for Premier, and $109.99 for Self-Employed.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Premier is for investments/rental or Self-Employed files Schedule C."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "TaxSlayer fits budget-conscious filers who need Schedule C or Schedule E access without paying for top-tier software packages.",
+     "replacement": "TaxSlayer fits filers who want all forms and schedules at a lower price with state additional.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Schedule C or Schedule E."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "All forms, including complex investment schedules, business profit reporting, and itemized deductions, are supported in the free federal product.",
+     "replacement": "Federal filing is $0 for everyone including freelancers.",
+     "type": "unsupported",
+     "why": "SOURCE does not state complex investment schedules or itemized deductions for FreeTaxUSA."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "FreeTaxUSA fits filers who want transparent pricing and do not mind a straightforward, form-based interview interface.",
+     "replacement": "FreeTaxUSA fits filers who want free federal filing and pay only for state returns.",
+     "type": "unsupported",
+     "why": "SOURCE does not state FreeTaxUSA has a form-based interview interface."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "The software does not include automated imports for every niche financial institution, meaning users must manually confirm certain tax document entries.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state automated imports or manual entry confirmation."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Cash App Taxes fits filers who are comfortable managing their tax filings through a mobile-first application or linked web interface.",
+     "replacement": "Cash App Taxes fits filers who want federal and state free including 1099 income.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a mobile-first application or linked web interface."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "However, Cash App Taxes does not support multiple state filings within a single tax year, foreign earned income exclusions, or complex multi-state part-year returns.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state multiple state or foreign earned income exclusions."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "TaxAct supports a broader selection of specialized filing edge cases, multi-state forms, and optional live CPA advisory packages that Cash App Taxes does not offer.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state specialized filing edge cases or CPA packages."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "TurboTax is one of the most widely used tax preparation platforms in the United States, offering automated document imports and guided interview workflows.",
+     "replacement": "TurboTax is a large brand offering guided tools and optional expert help.",
+     "type": "unsupported",
+     "why": "SOURCE does not state automated document imports or most widely used."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "TurboTax lists Do It Yourself federal options up to $99, but complex business or investment schedules often push filers into higher-priced tiers or assisted filing packages.",
+     "replacement": "TurboTax lists Do It Yourself federal options ranging from $0 to $99.",
+     "type": "unsupported",
+     "why": "SOURCE does not state complex schedules push filers into higher tiers."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "TurboTax fits filers who prioritize comprehensive document import integrations, step-by-step interview guidance, and extensive access to certified tax professionals.",
+     "replacement": "TurboTax fits filers who want a large brand with guided tools and optional expert help.",
+     "type": "unsupported",
+     "why": "SOURCE does not state document import integrations or certified tax professionals."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "However, filers looking for lower upfront costs often explore other [TurboTax alternatives](/alternatives/turbotax/) or budget-friendly platforms.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what filers explore or list this link."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "TaxAct states that approximately 40% of filers qualify for its Free tier, allowing those with basic wage and dependent situations to complete federal filings without paying software fees.",
+     "replacement": "TaxAct states that approximately 40% of filers qualify for its Free tier.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Free tier is for basic wage and dependent situations."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "TaxSlayer Classic costs $19.99 for federal filing and includes Schedule C for self-employment income, with state returns priced additionally.",
+     "replacement": "TaxSlayer Classic costs $19.99 for federal filing and covers self-employment income, with state returns priced additionally.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Schedule C."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "It supports W-2 wages, 1099 contractor earnings, investment income, and standard deductions without charging tier upgrade fees or filing surcharges.",
+     "replacement": "It supports W-2 wages, 1099 contractor earnings, investment income, and self-employment income for $0.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention standard deductions or tier upgrade fees."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2155
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11975
+  }
+ },
+ "seconds": 214.6,
+ "response_id": "3CYca6OZBLXh_uMPgr636Qc",
+ "generated_at": "2026-12-11T16:41:21+0000"
+}

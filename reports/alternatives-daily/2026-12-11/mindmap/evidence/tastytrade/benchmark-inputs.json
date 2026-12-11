@@ -1,0 +1,107 @@
+{
+  "mode": "saas-tco",
+  "subject": "Tastytrade",
+  "items": [
+    {
+      "name": "Tastytrade",
+      "planName": "tastytrade stock and ETF options",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 1.0,
+      "bestFit": "active options and futures traders who place larger multi-contract trades",
+      "notes": "$1 per contract to open stock and ETF options with a $10 maximum per leg and $0 to close; $0 stock and ETF commissions; futures $0.75 to $1.25 per contract each way; crypto 1% or 0.75% for BTC and ETH; margin 6.75% flat (Base Rate minus 3.25%) for qualifying accounts; exchange, clearing and regulatory fees still apply; cost for 10-contract single-leg opens is $20 for 20 contracts, $100 for 100 and $500 for 500",
+      "limits": "",
+      "sourceUrl": "https://tastytrade.com/pricing/",
+      "modeled": true
+    },
+    {
+      "name": "Schwab",
+      "planName": "Schwab online options",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 1.3,
+      "bestFit": "investors who want one broker for stocks, options and banking with a $0.65 contract fee",
+      "notes": "$0 online equity commissions and $0 base options commission plus $0.65 per contract; $0.65 on both opening and closing is $1.30 per contract round trip, so $26 for 20 contracts, $130 for 100 and $650 for 500",
+      "limits": "",
+      "sourceUrl": "https://www.schwab.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Robinhood",
+      "planName": "Robinhood options",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want no per-contract fee on stock and ETF options",
+      "notes": "No contract fees or commissions for all stock and ETF options per its options page; index options carry a separate low contract fee; regulatory fees still apply",
+      "limits": "",
+      "sourceUrl": "https://robinhood.com/us/en/about/options/",
+      "modeled": true
+    },
+    {
+      "name": "Webull",
+      "planName": "Webull options",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want $0 commission stocks, ETFs and options",
+      "notes": "No commissions for stocks, ETFs and options listed on U.S. exchanges; $0.50 per contract fee for certain index option trades; regulatory and exchange pass-through fees apply",
+      "limits": "",
+      "sourceUrl": "https://www.webull.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Interactive Brokers",
+      "planName": "IBKR Pro and IBKR Lite",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors who want global market access and lower margin rates",
+      "notes": "Options commission from USD 0.25 to USD 0.65 per contract by premium on the IBKR Pro schedule for up to 10,000 contracts a month; margin loans start at USD 4.64% and USD 3.64% interest on uninvested cash; $0 commissions on US stocks and ETFs with IBKR Lite",
+      "limits": "",
+      "sourceUrl": "https://www.interactivebrokers.com/en/pricing/commissions-options.php",
+      "modeled": false
+    },
+    {
+      "name": "Fidelity",
+      "planName": "Fidelity online options",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors who want a large full-service broker with $0 stock and ETF commissions",
+      "notes": "$0 commissions for online US stock, ETF and option trades with option contract fees applying; buy-to-close orders of $0.65 or less carry $0 contract fee; $0 for US Treasuries at auction and secondary online",
+      "limits": "",
+      "sourceUrl": "https://www.fidelity.com/trading/commissions-margin-rates",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "20 options contracts opened and closed in a month",
+      "seats": 1,
+      "monthlyVolume": 20
+    },
+    {
+      "name": "100 options contracts opened and closed in a month",
+      "seats": 1,
+      "monthlyVolume": 100
+    },
+    {
+      "name": "500 options contracts opened and closed in a month",
+      "seats": 1,
+      "monthlyVolume": 500
+    }
+  ]
+}

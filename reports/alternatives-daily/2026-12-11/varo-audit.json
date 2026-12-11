@@ -1,0 +1,76 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Quote-based; no public price; ExtraCash advances of $25 to $500 with overdraft fee equal to the greater of $5 or 5%; no credit check, interest, or late fees",
+   "problem": "Dave's own site (dave.com, ExtraCash footnote 1) publishes 'Up to $5 monthly membership fee for ExtraCash' and an optional 1.5% external debit card transfer fee, so 'Quote-based; no public price' is false and violates the facts rule.",
+   "fix": "Replace the Dave rows pricing cell with: 'Up to $5 monthly membership fee for ExtraCash; ExtraCash advances of $25 to $500 with an overdraft fee equal to the greater of $5 or 5%; no credit check, interest, or late fees'. In the Dave section replace 'though it levies an overdraft charge equal to the greater of $5 or 5% of the transaction amount.' with 'though it levies an overdraft charge equal to the greater of $5 or 5% of the transaction amount and an up-to-$5 monthly membership fee for ExtraCash.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Current lists quote-based pricing with no public self-serve rates published in the verified evidence packet. Unlike Varo, which publishes a clear base rate of 1.00% APY and a direct-deposit rate of 3.75% APY up to $5,000, Current does not provide comparable savings yields in the benchmark data.",
+   "problem": "Current's site publishes fees (out-of-network ATM $2.50 per transaction, cash deposit $3.50 per deposit, foreign transaction 3% with $0.50 minimum, 40,000+ fee-free ATMs, Paycheck Advance up to $1,000), so 'quote-based' is false in both the table row and the section. The section also leaks internal process wording ('verified evidence packet', 'benchmark data') and contains advice ('should choose an institution'). The bestFit cell 'Not published' and 'Current fits users seeking an alternative fintech mobile interface' have no source.",
+   "fix": "Table row Current pricing: 'Out-of-network ATM fee $2.50 per transaction; cash deposit fee $3.50 per deposit; foreign transaction fee 3% (minimum $0.50); Paycheck Advance up to $1,000 once a paycheck is added; no savings APY published'. bestFit: 'people who want 40,000+ fee-free ATMs and a paycheck advance'. Replace the whole Current section body with: 'Current publishes a fee list rather than a monthly price. Its site lists a $2.50 fee per out-of-network ATM transaction, a $3.50 fee per cash deposit, and a 3% foreign transaction fee (minimum $0.50), and it advertises 40,000+ fee-free ATMs and a Paycheck Advance of up to $1,000 once a paycheck is added.\\n\\nCurrent publishes no savings APY on its homepage, so it has no rate to set beside Varo\\'s 3.75% APY on balances up to $5,000, which earns $187.50 a year on $5,000. Varo lists a $3.50 out-of-network ATM fee against Current\\'s $2.50, and Varo\\'s cash advance flat fees run from $1.60 to $120. Current fits people who want a 40,000+ fee-free ATM network and a paycheck advance, while Varo fits people who want a published savings APY and FDIC-insured deposits up to $250,000.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Meanwhile Dave is an advance-focused application without standard banking yields listed in the packet. / with no balance ceiling stated in the tier facts.",
+   "problem": "Internal process vocabulary ('in the packet', 'tier facts') appears in reader-facing prose (also 'verified evidence packet' and 'benchmark data' in the Current section, fixed in F2).",
+   "fix": "In the Dave section replace 'while Dave is an advance-focused application without standard banking yields listed in the packet.' with 'while Dave is an advance-focused application that lists no savings yield on its site.' In chooseSection replace 'generating $200.00 annually on $5,000 with no balance ceiling stated in the tier facts.' with 'generating $200.00 annually on $5,000, and Chime\\'s page states no balance ceiling.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Likewise, skip switching away from Varo if you hold under $1,000 in your account, as the annual earnings difference ... / Walk away if your monthly direct deposits fall short of $800. At Varo, failing to hit that $800 monthly threshold drops your savings rate",
+   "problem": "Reader-assumption: presupposes the reader already holds a Varo account ('your account', 'switching away from Varo', 'your monthly direct deposits'). The page serves current users, rival-product users and first-time buyers.",
+   "fix": "Replace both counterexample paragraphs with: 'Walk away from Varo\\'s 3.75% rate when monthly direct deposits fall short of $800. Missing that threshold drops the savings rate to 1.00% APY, which yields just $50.00 on a $5,000 balance instead of $187.50. Skip a move to Chime on a savings balance under $1,000, because the annual earnings gap between Varo at $37.50 and Chime at $40.00 is only $2.50.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "SoFi fits customers seeking 3.30% APY with direct deposit across combined checking and savings balances, with promotional boosts reaching 4.40% APY.",
+   "problem": "SoFi's page states the 3.30% APY applies to savings balances with Eligible Direct Deposit, not to combined checking and savings. The 1.10% boost is limited-time, for new members, up to six months. Verdict repeats the 'entire balance' wording.",
+   "fix": "Intro: 'SoFi fits customers seeking 3.30% APY on savings balances with eligible direct deposit, with a limited-time boost for new members that reaches 4.40% APY.' Verdict: replace 'who want 3.30% APY across their entire balance' with 'who want 3.30% APY on savings balances with eligible direct deposit'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "Chime does not apply that $5,000 ceiling. / SoFi does not cap its APY at $5,000 like Varo does.",
+   "problem": "Neither chime.com nor sofi.com states the absence of a cap; the page converts silence into a fact and builds the $15,000 comparison ($495.00) on it. Soft finding because the sources state no cap.",
+   "fix": "Chime: 'Chime\\'s page lists no $5,000 ceiling on its 4.00% APY.' SoFi: 'SoFi\\'s page lists no $5,000 ceiling on its 3.30% APY.' In the SoFi $15,000 sentence start with 'If SoFi\\'s 3.30% applies across a $15,000 savings balance, it generates $495.00 ...'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "Chime, SoFi, Capital One 360, Ally, Dave and Current serve as direct options when evaluating a fee-free bank account or savings setup.",
+   "problem": "Primary keyword 'Varo alternatives' is missing from paragraph 1 and from the closing sentence; the verdict ends with no concrete next action; the body has no contextual internal link (calculator link only in related).",
+   "fix": "Intro sentence 1: 'Chime, SoFi, Capital One 360, Ally, Dave and Current are the Varo alternatives compared here for a fee-free bank account or savings setup.' Append to chooseSection first sentence: 'Readers can rerun the same arithmetic with the [High-Yield Savings Calculator](/investing/high-yield-savings-calculator/).' Append to verdict: 'To compare Varo alternatives on a specific balance, run each published APY through the [CD Calculator](/cd-calculator/) or the [High-Yield Savings Calculator](/investing/high-yield-savings-calculator/).'",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "Don't let headline rates distract you from the monthly deposit rules. ... making an unrestricted digital account far more reliable for steady interest.",
+   "problem": "Publisher's Take uses imperative advice and a recommendation, against the no-advice rule.",
+   "fix": "Replace note with: 'Varo\\'s 3.75% rate depends on $800 or more in monthly direct deposits, so an uneven paycheck can drop the savings yield from 3.75% to 1.00%. Skip Varo\\'s savings rate if direct deposits regularly fall below $800, because the 1.00% base rate then applies.'",
+   "hard_blocker": false
+  },
+  {
+   "id": "F9",
+   "quote": "significantly outperforms / heavily outperforming / expansive fee-free ATM networks / extensive physical infrastructure / transparent flat fees",
+   "problem": "Inflated adjectives from the banned list used as filler.",
+   "fix": "'which significantly outperforms' -> 'which beats'; 'heavily outperforming' -> 'beating'; 'expansive fee-free ATM networks' -> 'large fee-free ATM networks' (twice, also 'expansive free ATM coverage' -> 'large free ATM coverage'); 'an extensive physical infrastructure that includes' -> 'a network that includes'; 'Varo charges transparent flat fees' -> 'Varo charges flat fees'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F10",
+   "quote": "Cash Advance $1.60 to $120 flat fee",
+   "problem": "Varo's homepage summary says fees range $1.60-$100; its footnote 3 says $1.60-$120. Page uses footnote value without noting the conflict.",
+   "fix": "Row text: 'Cash Advance $1.60 to $120 flat fee per Varo\\'s disclosures (homepage summary lists $1.60 to $100)'.",
+   "hard_blocker": false
+  }
+ ]
+}

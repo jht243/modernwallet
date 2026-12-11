@@ -1,0 +1,152 @@
+{
+  "mode": "saas-tco",
+  "subject": "Tastytrade",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Robinhood"
+  ],
+  "scenarios": [
+    {
+      "scenario": "20 options contracts opened and closed in a month",
+      "lowestCostVendor": "Robinhood",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Tastytrade": {
+          "monthlyUsd": 20.0,
+          "annualUsd": 240.0,
+          "plan": "tastytrade stock and ETF options",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Schwab": {
+          "monthlyUsd": 26.0,
+          "annualUsd": 312.0,
+          "plan": "Schwab online options",
+          "savingsVsSubjectMonthlyUsd": -6.0,
+          "savingsVsSubjectAnnualUsd": -72.0
+        },
+        "Robinhood": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Robinhood options",
+          "savingsVsSubjectMonthlyUsd": 20.0,
+          "savingsVsSubjectAnnualUsd": 240.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull options",
+          "savingsVsSubjectMonthlyUsd": 20.0,
+          "savingsVsSubjectAnnualUsd": 240.0
+        }
+      }
+    },
+    {
+      "scenario": "100 options contracts opened and closed in a month",
+      "lowestCostVendor": "Robinhood",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Tastytrade": {
+          "monthlyUsd": 100.0,
+          "annualUsd": 1200.0,
+          "plan": "tastytrade stock and ETF options",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Schwab": {
+          "monthlyUsd": 130.0,
+          "annualUsd": 1560.0,
+          "plan": "Schwab online options",
+          "savingsVsSubjectMonthlyUsd": -30.0,
+          "savingsVsSubjectAnnualUsd": -360.0
+        },
+        "Robinhood": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Robinhood options",
+          "savingsVsSubjectMonthlyUsd": 100.0,
+          "savingsVsSubjectAnnualUsd": 1200.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull options",
+          "savingsVsSubjectMonthlyUsd": 100.0,
+          "savingsVsSubjectAnnualUsd": 1200.0
+        }
+      }
+    },
+    {
+      "scenario": "500 options contracts opened and closed in a month",
+      "lowestCostVendor": "Robinhood",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Tastytrade": {
+          "monthlyUsd": 500.0,
+          "annualUsd": 6000.0,
+          "plan": "tastytrade stock and ETF options",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Schwab": {
+          "monthlyUsd": 650.0,
+          "annualUsd": 7800.0,
+          "plan": "Schwab online options",
+          "savingsVsSubjectMonthlyUsd": -150.0,
+          "savingsVsSubjectAnnualUsd": -1800.0
+        },
+        "Robinhood": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Robinhood options",
+          "savingsVsSubjectMonthlyUsd": 500.0,
+          "savingsVsSubjectAnnualUsd": 6000.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull options",
+          "savingsVsSubjectMonthlyUsd": 500.0,
+          "savingsVsSubjectAnnualUsd": 6000.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Tastytrade",
+      "Schwab",
+      "Robinhood",
+      "Webull",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "20 options contracts opened and closed in a month",
+        "$20.00/mo",
+        "$26.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Robinhood ($0.00/mo)"
+      ],
+      [
+        "100 options contracts opened and closed in a month",
+        "$100.00/mo",
+        "$130.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Robinhood ($0.00/mo)"
+      ],
+      [
+        "500 options contracts opened and closed in a month",
+        "$500.00/mo",
+        "$650.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Robinhood ($0.00/mo)"
+      ]
+    ]
+  }
+}

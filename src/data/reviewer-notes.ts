@@ -660,6 +660,22 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 10, 2026",
     note: "If you run payroll or supplier payments through Mercury, a delayed wire is a good reason to find out which bank holds your account before you do anything else. Do not resend a delayed payment by another route, because two payments on a $10,000 invoice cost you $10,000 extra if both clear.",
   },
+  "/alternatives/varo/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 11, 2026",
+    note: "Varo's 3.75% rate depends on $800 or more in monthly direct deposits, so an uneven paycheck can drop the savings yield from 3.75% to 1.00%. Skip Varo's savings rate if direct deposits regularly fall below $800, because the 1.00% base rate then applies.",
+  },
+  "/alternatives/tastytrade/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 11, 2026",
+    note: "Per-leg caps and margin rates shape the monthly cost for active options traders more than the headline opening commission does. Skip Tastytrade's cap math if most orders run under 10 contracts, because Robinhood and Webull list $0.00 commissions on stock and ETF options.",
+  },
+  "/alternatives/taxact/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 11, 2026",
+    note: "Filing software costs multiply when a return needs extra schedules or separate state filings for side income. Skip a paid TaxAct tier if a $0 federal option such as FreeTaxUSA or Cash App Taxes covers the same forms, since TaxAct Deluxe runs $59.99 before state fees.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

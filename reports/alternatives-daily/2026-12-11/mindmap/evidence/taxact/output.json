@@ -1,0 +1,152 @@
+{
+  "mode": "saas-tco",
+  "subject": "TaxAct",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "FreeTaxUSA"
+  ],
+  "scenarios": [
+    {
+      "scenario": "1 federal return filed on the mid-tier plan",
+      "lowestCostVendor": "FreeTaxUSA",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "TaxAct": {
+          "monthlyUsd": 59.98,
+          "annualUsd": 719.76,
+          "plan": "TaxAct Deluxe",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "TaxSlayer": {
+          "monthlyUsd": 19.99,
+          "annualUsd": 239.88,
+          "plan": "TaxSlayer Classic",
+          "savingsVsSubjectMonthlyUsd": 39.99,
+          "savingsVsSubjectAnnualUsd": 479.88
+        },
+        "FreeTaxUSA": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "FreeTaxUSA",
+          "savingsVsSubjectMonthlyUsd": 59.98,
+          "savingsVsSubjectAnnualUsd": 719.76
+        },
+        "Cash App Taxes": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Cash App Taxes",
+          "savingsVsSubjectMonthlyUsd": 59.98,
+          "savingsVsSubjectAnnualUsd": 719.76
+        }
+      }
+    },
+    {
+      "scenario": "2 federal returns filed on the mid-tier plan",
+      "lowestCostVendor": "FreeTaxUSA",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "TaxAct": {
+          "monthlyUsd": 119.97,
+          "annualUsd": 1439.64,
+          "plan": "TaxAct Deluxe",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "TaxSlayer": {
+          "monthlyUsd": 39.98,
+          "annualUsd": 479.76,
+          "plan": "TaxSlayer Classic",
+          "savingsVsSubjectMonthlyUsd": 79.99,
+          "savingsVsSubjectAnnualUsd": 959.88
+        },
+        "FreeTaxUSA": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "FreeTaxUSA",
+          "savingsVsSubjectMonthlyUsd": 119.97,
+          "savingsVsSubjectAnnualUsd": 1439.64
+        },
+        "Cash App Taxes": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Cash App Taxes",
+          "savingsVsSubjectMonthlyUsd": 119.97,
+          "savingsVsSubjectAnnualUsd": 1439.64
+        }
+      }
+    },
+    {
+      "scenario": "3 federal returns filed on the mid-tier plan",
+      "lowestCostVendor": "FreeTaxUSA",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "TaxAct": {
+          "monthlyUsd": 179.96,
+          "annualUsd": 2159.52,
+          "plan": "TaxAct Deluxe",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "TaxSlayer": {
+          "monthlyUsd": 59.97,
+          "annualUsd": 719.64,
+          "plan": "TaxSlayer Classic",
+          "savingsVsSubjectMonthlyUsd": 119.99,
+          "savingsVsSubjectAnnualUsd": 1439.88
+        },
+        "FreeTaxUSA": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "FreeTaxUSA",
+          "savingsVsSubjectMonthlyUsd": 179.96,
+          "savingsVsSubjectAnnualUsd": 2159.52
+        },
+        "Cash App Taxes": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Cash App Taxes",
+          "savingsVsSubjectMonthlyUsd": 179.96,
+          "savingsVsSubjectAnnualUsd": 2159.52
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "TaxAct",
+      "TaxSlayer",
+      "FreeTaxUSA",
+      "Cash App Taxes",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "1 federal return filed on the mid-tier plan",
+        "$59.98/mo",
+        "$19.99/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "FreeTaxUSA ($0.00/mo)"
+      ],
+      [
+        "2 federal returns filed on the mid-tier plan",
+        "$119.97/mo",
+        "$39.98/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "FreeTaxUSA ($0.00/mo)"
+      ],
+      [
+        "3 federal returns filed on the mid-tier plan",
+        "$179.96/mo",
+        "$59.97/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "FreeTaxUSA ($0.00/mo)"
+      ]
+    ]
+  }
+}

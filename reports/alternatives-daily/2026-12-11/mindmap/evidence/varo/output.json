@@ -1,0 +1,127 @@
+{
+  "mode": "saas-tco",
+  "subject": "Varo",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Chime"
+  ],
+  "scenarios": [
+    {
+      "scenario": "$1,000 savings balance for a year",
+      "lowestCostVendor": "Chime",
+      "lowestMonthlyUsd": -40.0,
+      "quotes": {
+        "Varo": {
+          "monthlyUsd": -37.5,
+          "annualUsd": -450.0,
+          "plan": "Varo Bank Account and Savings",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Chime": {
+          "monthlyUsd": -40.0,
+          "annualUsd": -480.0,
+          "plan": "Chime Savings with Prime",
+          "savingsVsSubjectMonthlyUsd": 2.5,
+          "savingsVsSubjectAnnualUsd": 30.0
+        },
+        "SoFi": {
+          "monthlyUsd": -33.0,
+          "annualUsd": -396.0,
+          "plan": "SoFi Checking and Savings",
+          "savingsVsSubjectMonthlyUsd": -4.5,
+          "savingsVsSubjectAnnualUsd": -54.0
+        }
+      }
+    },
+    {
+      "scenario": "$3,000 savings balance for a year",
+      "lowestCostVendor": "Chime",
+      "lowestMonthlyUsd": -120.0,
+      "quotes": {
+        "Varo": {
+          "monthlyUsd": -112.5,
+          "annualUsd": -1350.0,
+          "plan": "Varo Bank Account and Savings",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Chime": {
+          "monthlyUsd": -120.0,
+          "annualUsd": -1440.0,
+          "plan": "Chime Savings with Prime",
+          "savingsVsSubjectMonthlyUsd": 7.5,
+          "savingsVsSubjectAnnualUsd": 90.0
+        },
+        "SoFi": {
+          "monthlyUsd": -99.0,
+          "annualUsd": -1188.0,
+          "plan": "SoFi Checking and Savings",
+          "savingsVsSubjectMonthlyUsd": -13.5,
+          "savingsVsSubjectAnnualUsd": -162.0
+        }
+      }
+    },
+    {
+      "scenario": "$5,000 savings balance for a year",
+      "lowestCostVendor": "Chime",
+      "lowestMonthlyUsd": -200.0,
+      "quotes": {
+        "Varo": {
+          "monthlyUsd": -187.5,
+          "annualUsd": -2250.0,
+          "plan": "Varo Bank Account and Savings",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Chime": {
+          "monthlyUsd": -200.0,
+          "annualUsd": -2400.0,
+          "plan": "Chime Savings with Prime",
+          "savingsVsSubjectMonthlyUsd": 12.5,
+          "savingsVsSubjectAnnualUsd": 150.0
+        },
+        "SoFi": {
+          "monthlyUsd": -165.0,
+          "annualUsd": -1980.0,
+          "plan": "SoFi Checking and Savings",
+          "savingsVsSubjectMonthlyUsd": -22.5,
+          "savingsVsSubjectAnnualUsd": -270.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Varo",
+      "Chime",
+      "SoFi",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "$1,000 savings balance for a year",
+        "$-37.50/mo",
+        "$-40.00/mo",
+        "$-33.00/mo",
+        "Chime ($-40.00/mo)"
+      ],
+      [
+        "$3,000 savings balance for a year",
+        "$-112.50/mo",
+        "$-120.00/mo",
+        "$-99.00/mo",
+        "Chime ($-120.00/mo)"
+      ],
+      [
+        "$5,000 savings balance for a year",
+        "$-187.50/mo",
+        "$-200.00/mo",
+        "$-165.00/mo",
+        "Chime ($-200.00/mo)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,231 @@
+{
+ "slug": "tastytrade",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1764,
+ "floor": 1500,
+ "input_tokens": 31474,
+ "output_tokens": 3850,
+ "thinking_tokens": 2672,
+ "cached_tokens": 19192,
+ "est_cost_usd": 0.0351,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'introText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'comparisonTable' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'sections' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1764,
+  "numbers_not_in_facts": [
+   "65"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    18,
+    4,
+    1
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "Choosing an alternative depends on order sizes, margin balances, and whether an investor requires specialized derivatives tooling or a single account for everyday banking.",
+     "replacement": "Choosing an alternative depends on order sizes, margin balances, and whether an investor trades futures or wants a single account for stocks, options, and banking.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention specialized derivatives tooling."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Long-term compounding can amplify how much transaction costs reduce total account balances over years of trading, which you can test using our [compound interest calculator](/investing/compound-interest-calculator/).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention compounding or a compound interest calculator."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Charles Schwab is a full-service brokerage providing trading in equities, options, fixed income, mutual funds, and cash management.",
+     "replacement": "Charles Schwab is a brokerage providing trading in stocks, options, and banking.",
+     "type": "unsupported",
+     "why": "SOURCE does not list fixed income, mutual funds, or cash management for Schwab."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Schwab fits investors who want to consolidate options trading alongside checking accounts, mortgage services, and financial planning in one place.",
+     "replacement": "Schwab fits investors who want one broker for stocks, options, and banking with a $0.65 contract fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not list checking accounts, mortgage services, or financial planning for Schwab."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Robinhood is a self-directed retail brokerage that offers mobile and web trading for equities, exchange-traded funds, options, and cryptocurrencies.",
+     "replacement": "Robinhood is a brokerage that offers trading for equities, exchange-traded funds, and options.",
+     "type": "unsupported",
+     "why": "SOURCE does not list mobile and web trading or cryptocurrencies for Robinhood."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Robinhood fits individual traders who trade smaller contract lots, such as one to five contracts, and want to eliminate per-contract fees.",
+     "replacement": "Robinhood fits people who want no per-contract fee on stock and ETF options.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention smaller contract lots or one to five contracts."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "It falls short for derivatives traders who rely on advanced multi-leg risk curves, custom options metrics, and futures trading.",
+     "replacement": "It falls short for traders who want to trade futures contracts.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention multi-leg risk curves or custom options metrics."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Tastytrade supports futures contracts starting at $0.75 to $1.25 per contract each way, which Robinhood does not support on its standard interface.",
+     "replacement": "Tastytrade supports futures contracts starting at $0.75 to $1.25 per contract each way.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Robinhood's interface capabilities."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Webull is a retail brokerage platform designed for active individual investors, featuring technical charting, extended-hours trading, and options capabilities.",
+     "replacement": "Webull is a brokerage platform offering options, stocks, and ETFs listed on U.S. exchanges.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention technical charting or extended-hours trading for Webull."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Webull fits technical traders who want comprehensive charting tools and zero per-contract fees on single and multi-leg equity options.",
+     "replacement": "Webull fits people who want $0 commission stocks, ETFs, and options.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention technical traders or charting tools for Webull."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "However, Webull falls short for institutional-style derivatives traders who execute complex volatility strategies or trade domestic futures products with dedicated desk support.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention volatility strategies, domestic futures, or desk support."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Tastytrade provides tailored order routing and specialized margin tools that professional derivatives traders prioritize over retail charting features.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention order routing, specialized margin tools, or charting features."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Interactive Brokers provides trading across stocks, options, futures, currencies, and bonds in international markets.",
+     "replacement": "Interactive Brokers provides global market access for trading stocks and options.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention currencies or bonds for Interactive Brokers."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "However, Interactive Brokers falls short for retail traders who find its account administration and tier structures complex compared to Tastytrade's straightforward $1.00 opening and $0.00 closing fee structure.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe IBKR's account administration as complex."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Fidelity is an established financial institution providing retail brokerage accounts, retirement plans, wealth management, and mutual funds.",
+     "replacement": "Fidelity is a large full-service broker providing online U.S. stock, ETF, and options trades.",
+     "type": "unsupported",
+     "why": "SOURCE does not list retirement plans, wealth management, or mutual funds for Fidelity."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Fidelity fits long-term investors holding workplace 401(k) accounts, individual retirement accounts (IRAs), and cash reserves who write occasional covered calls or buy protective puts.",
+     "replacement": "Fidelity fits investors who want a large full-service broker with $0 stock and ETF commissions.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention 401(k)s, IRAs, covered calls, or protective puts."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Traders focused specifically on options analytics, curve positioning, and contract capping find Tastytrade purpose-built for their workflow.",
+     "replacement": "Traders who benefit from contract capping and futures trading find Tastytrade fits their workflow.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention options analytics or curve positioning."
+    },
+    {
+     "id": "verdict",
+     "quote": "Charles Schwab and Fidelity fit clients seeking integrated full-service banking and long-term portfolio management.",
+     "replacement": "Charles Schwab fits investors wanting banking with options, while Fidelity fits those seeking a large full-service broker.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Fidelity offers banking or either offers portfolio management."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Interactive Brokers fits global investors and active margin borrowers who maintain large debit balances.",
+     "replacement": "Interactive Brokers fits investors who want global market access and lower margin rates.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that Interactive Brokers fits borrowers with large debit balances."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "On a $20,000 margin balance held for a full year, an interest rate of 4.64% at Interactive Brokers incurs $928.00 in annual financing costs, compared to $1,350.00 under Tastytrade's 6.75% flat margin rate.",
+     "replacement": "Interactive Brokers lists margin loans starting from 4.64%, compared to Tastytrade's 6.75% flat margin rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a $20,000 margin balance or calculate annual financing costs."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "At Charles Schwab or Fidelity, that same 100-contract opening order incurs $65.00 in contract fees, plus an additional $65.00 upon closing if the contract closes above $0.65.",
+     "replacement": "At Charles Schwab, that 100-contract order incurs $65.00 to open and $65.00 to close, while Fidelity charges $65.00 to open and waives closing fees only if contracts close at $0.65 or less.",
+     "type": "contradicted",
+     "why": "SOURCE does not give Charles Schwab Fidelity's $0.65 buy-to-close fee waiver."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Interactive Brokers lists margin loan interest rates starting from 4.64% on its tiered schedule, making it lower for large debit balances.",
+     "replacement": "Interactive Brokers lists margin loan interest rates starting from 4.64%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a tiered margin schedule or mention debit balances."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Tastytrade is also preferable for investors who trade futures contracts alongside equity options in a unified interface.",
+     "replacement": "Tastytrade is also preferable for investors who trade futures contracts alongside equity options.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention a unified interface."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 1953
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12579
+  }
+ },
+ "seconds": 219.7,
+ "response_id": "3CYca57VCvHn_uMP5LbT6Qg",
+ "generated_at": "2026-12-11T16:41:26+0000"
+}

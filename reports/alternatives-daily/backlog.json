@@ -9504,10 +9504,15 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-11T16:34:25+00:00",
+          "status": "excluded",
+          "note": "zero-cost precheck: official site unreadable (anti_bot_gate)"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "excluded",
+      "updatedAt": "2026-12-11T16:34:25+00:00"
     },
     {
       "vendor": "H&R Block",
@@ -9604,10 +9609,15 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-11T16:34:25+00:00",
+          "status": "excluded",
+          "note": "zero-cost precheck: official site unreadable (anti_bot_gate)"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "excluded",
+      "updatedAt": "2026-12-11T16:34:25+00:00"
     },
     {
       "vendor": "OnDeck",
@@ -9829,10 +9839,91 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-11T16:35:21+00:00",
+          "status": "eligible",
+          "note": "auto-promoted qualified pending row on claim"
+        },
+        {
+          "at": "2026-12-11T16:35:21+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-11"
+        },
+        {
+          "at": "2026-12-11T16:50:20+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T16:35:21+00:00",
+      "claimedOn": "2026-12-11",
+      "attempts": 1,
+      "lastNextAt": "2026-12-11T16:35:21+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "TaxAct Alternatives: Tax Software Prices Compared",
+            "problem": "Title and H1 are 49 characters, under the 50-60 character SEO range.",
+            "fix": "Set title and h1 to 'TaxAct Alternatives 2026: Tax Software Prices Compared' (54 characters).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "skip it if you want the $100,000 refund and accuracy guarantee TaxAct lists that other listed providers cap at penalties and interest. / TaxSlayer caps its accuracy guarantee reimbursement at penalties and interest charges / Most competing budget software platforms limit their reimbursement strictly to penalty and interest assessments / Most alternative platforms, including TaxSlayer and FreeTaxUSA, restrict their guarantee reimbursements strictly to penalties and interest",
+            "problem": "Unsourced and false comparative claims. TaxAct's own chart says only TurboTax and H&R Block cover penalties and interest, not additional tax owed. TaxSlayer, FreeTaxUSA and Cash App Taxes pages describe maximum refund and accuracy guarantees with no stated limits, so none of those sites supports 'cap at penalties and interest'. Also TaxAct covers 'IRS penalties, interest, and difference owed up to $100,000', not 'legal tax owed' / 'actual tax owed'.",
+            "fix": "(a) chooseSection last paragraph: 'Walk away from switching if your return fits TaxAct\\'s $0 Free tier, which TaxAct says about 40% of its filers qualified for last year, because the software savings are then $0. Skip the cheaper options when TaxAct\\'s $100,000 Accuracy Guarantee matters most, since TaxAct\\'s own comparison chart lists TurboTax as covering penalties and interest but not additional tax owed.' (b) TaxSlayer section: replace 'However, TaxSlayer caps its accuracy guarantee reimbursement at penalties and interest charges, whereas TaxAct lists an accuracy guarantee that covers IRS penalties, interest, and legal tax owed up to $100,000.' with 'However, TaxSlayer\\'s homepage describes a maximum refund and 100% accuracy guarantee without a dollar figure, whereas TaxAct lists an accuracy guarantee that covers IRS penalties, interest, and the difference owed up to $100,000.' (c) stillBetterFit paragraph 2: replace 'covers IRS penalties, interest, and actual tax owed up to $100,000. Most competing budget software platforms limit their reimbursement strictly to penalty and interest assessments resulting from software calculation errors, excluding the underlying tax liability itself.' with 'covers IRS penalties, interest, and the difference owed up to $100,000. TaxAct\\'s comparison chart lists TurboTax as covering penalties and interest only, not additional tax owed.' (d) FAQ 4 answer: 'TaxAct lists an accuracy and maximum refund guarantee that covers IRS penalties, interest, and the difference owed up to $100,000. TurboTax\\'s page lists a guarantee that pays IRS penalties plus interest, while the TaxSlayer and FreeTaxUSA homepages describe accuracy and maximum refund guarantees without a dollar limit.' (e) TurboTax section: replace 'and it maintains a published accuracy guarantee covering up to $100,000 in penalties, interest, and tax owed.' with 'and it publishes a $100,000 accuracy guarantee covering penalties, interest, and the difference owed.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "/self-employment-tax-calculator/",
+            "problem": "Broken internal link: this route is not in dist (404). The adapter mapping lists it, but the built site has no such page.",
+            "fix": "In related, change href to '/self-employment-tax/1099-tax-calculator/' (exists in dist, label 'Self-Employment Tax Calculator' can stay or become '1099 Tax Calculator'). Optionally also link it once in the chooseSection first paragraph.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "The platform includes federal e-filing, customer support, printable tax returns, and federal filing extensions at no charge. / so filers who want a tax professional involved should read each provider's own terms before switching.",
+            "problem": "Coy abstraction ('The platform') where FreeTaxUSA is the named subject of the section; unlinked directive ('should read each provider's own terms') with 'before switching' presupposing the reader's situation, and it is advice.",
+            "fix": "Replace 'The platform includes' with 'FreeTaxUSA includes'. Replace the 1040.com closing clause with 'so TaxAct\\'s $45 Xpert Assist add-on and $99 expert filing have no 1040.com counterpart on its pricing page.' (the sentence then reads 'The 1040.com page text checked does not list a comparable expert-help price or guarantee amount, so TaxAct\\'s $45 Xpert Assist add-on and $99 expert filing have no 1040.com counterpart on its pricing page.')",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "TaxAct offers a lower entry point for expert filing starting at $99",
+            "problem": "TurboTax's page text states Expert Full Service has two flat prices but publishes no figure, so the 'lower entry point' comparison is unsupported.",
+            "fix": "Replace with: 'TaxAct lists expert filing from $99, while the TurboTax page text checked lists Expert Assist at $39 to $159 for self-filed returns and shows no Expert Full Service price.' Also FAQ 5: replace 'which provides a lower base price than top-tier assisted packages.' with 'while the TurboTax page text checked shows no Expert Full Service price.'",
+            "hard_blocker": false
+          },
+          {
+            "id": "F6",
+            "quote": "TaxAct and TaxSlayer Classic charge additional fees for state returns, whereas FreeTaxUSA lists state returns at $15.99 each",
+            "problem": "'whereas' implies FreeTaxUSA does not charge for state returns, but it charges $15.99.",
+            "fix": "Replace 'whereas FreeTaxUSA lists state returns at $15.99 each and Cash App Taxes includes state returns at $0.00' with 'FreeTaxUSA lists state returns at $15.99 each, and Cash App Taxes includes state returns at $0.00'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "who want the peace of mind provided by its $100,000 accuracy and refund guarantee / transparent rates / premium competitors",
+            "problem": "Vague emotional/filler wording with no fact (verdict, stillBetterFit); 'premium competitors' unsourced.",
+            "fix": "Verdict: 'TaxAct remains suitable for filers who qualify for its free tier or who want its $100,000 accuracy and refund guarantee.' stillBetterFit paragraph 3: 'Filers who want optional professional support at published rates may also prefer TaxAct. TaxAct offers live expert advice as an add-on for $45 and full-service expert preparation starting from $99, so a filer can add a tax specialist without moving to a higher tier.'",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "Filing software costs multiply quickly when you need multiple schedules ... Check whether your return requires paid tier add-ons ... before paying upfront.",
+            "problem": "Publisher's Take is imperative advice.",
+            "fix": "Replace with: 'Filing software costs multiply when a return needs extra schedules or separate state filings for side income. Skip a paid TaxAct tier if a $0 federal option such as FreeTaxUSA or Cash App Taxes covers the same forms, since TaxAct Deluxe runs $59.99 before state fees.'",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-11T16:50:20+00:00"
+      }
     },
     {
       "vendor": "Optima Tax Relief",
@@ -10256,10 +10347,110 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-11T16:34:25+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.varomoney.com/)"
+        },
+        {
+          "at": "2026-12-11T16:34:32+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-11"
+        },
+        {
+          "at": "2026-12-11T16:50:20+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T16:34:32+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-11T16:34:25+00:00",
+        "checkedUrl": "https://www.varomoney.com/",
+        "chars": 4138
+      },
+      "claimedOn": "2026-12-11",
+      "attempts": 1,
+      "lastNextAt": "2026-12-11T16:34:32+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Quote-based; no public price; ExtraCash advances of $25 to $500 with overdraft fee equal to the greater of $5 or 5%; no credit check, interest, or late fees",
+            "problem": "Dave's own site (dave.com, ExtraCash footnote 1) publishes 'Up to $5 monthly membership fee for ExtraCash' and an optional 1.5% external debit card transfer fee, so 'Quote-based; no public price' is false and violates the facts rule.",
+            "fix": "Replace the Dave rows pricing cell with: 'Up to $5 monthly membership fee for ExtraCash; ExtraCash advances of $25 to $500 with an overdraft fee equal to the greater of $5 or 5%; no credit check, interest, or late fees'. In the Dave section replace 'though it levies an overdraft charge equal to the greater of $5 or 5% of the transaction amount.' with 'though it levies an overdraft charge equal to the greater of $5 or 5% of the transaction amount and an up-to-$5 monthly membership fee for ExtraCash.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Current lists quote-based pricing with no public self-serve rates published in the verified evidence packet. Unlike Varo, which publishes a clear base rate of 1.00% APY and a direct-deposit rate of 3.75% APY up to $5,000, Current does not provide comparable savings yields in the benchmark data.",
+            "problem": "Current's site publishes fees (out-of-network ATM $2.50 per transaction, cash deposit $3.50 per deposit, foreign transaction 3% with $0.50 minimum, 40,000+ fee-free ATMs, Paycheck Advance up to $1,000), so 'quote-based' is false in both the table row and the section. The section also leaks internal process wording ('verified evidence packet', 'benchmark data') and contains advice ('should choose an institution'). The bestFit cell 'Not published' and 'Current fits users seeking an alternative fintech mobile interface' have no source.",
+            "fix": "Table row Current pricing: 'Out-of-network ATM fee $2.50 per transaction; cash deposit fee $3.50 per deposit; foreign transaction fee 3% (minimum $0.50); Paycheck Advance up to $1,000 once a paycheck is added; no savings APY published'. bestFit: 'people who want 40,000+ fee-free ATMs and a paycheck advance'. Replace the whole Current section body with: 'Current publishes a fee list rather than a monthly price. Its site lists a $2.50 fee per out-of-network ATM transaction, a $3.50 fee per cash deposit, and a 3% foreign transaction fee (minimum $0.50), and it advertises 40,000+ fee-free ATMs and a Paycheck Advance of up to $1,000 once a paycheck is added.\\n\\nCurrent publishes no savings APY on its homepage, so it has no rate to set beside Varo\\'s 3.75% APY on balances up to $5,000, which earns $187.50 a year on $5,000. Varo lists a $3.50 out-of-network ATM fee against Current\\'s $2.50, and Varo\\'s cash advance flat fees run from $1.60 to $120. Current fits people who want a 40,000+ fee-free ATM network and a paycheck advance, while Varo fits people who want a published savings APY and FDIC-insured deposits up to $250,000.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Meanwhile Dave is an advance-focused application without standard banking yields listed in the packet. / with no balance ceiling stated in the tier facts.",
+            "problem": "Internal process vocabulary ('in the packet', 'tier facts') appears in reader-facing prose (also 'verified evidence packet' and 'benchmark data' in the Current section, fixed in F2).",
+            "fix": "In the Dave section replace 'while Dave is an advance-focused application without standard banking yields listed in the packet.' with 'while Dave is an advance-focused application that lists no savings yield on its site.' In chooseSection replace 'generating $200.00 annually on $5,000 with no balance ceiling stated in the tier facts.' with 'generating $200.00 annually on $5,000, and Chime\\'s page states no balance ceiling.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Likewise, skip switching away from Varo if you hold under $1,000 in your account, as the annual earnings difference ... / Walk away if your monthly direct deposits fall short of $800. At Varo, failing to hit that $800 monthly threshold drops your savings rate",
+            "problem": "Reader-assumption: presupposes the reader already holds a Varo account ('your account', 'switching away from Varo', 'your monthly direct deposits'). The page serves current users, rival-product users and first-time buyers.",
+            "fix": "Replace both counterexample paragraphs with: 'Walk away from Varo\\'s 3.75% rate when monthly direct deposits fall short of $800. Missing that threshold drops the savings rate to 1.00% APY, which yields just $50.00 on a $5,000 balance instead of $187.50. Skip a move to Chime on a savings balance under $1,000, because the annual earnings gap between Varo at $37.50 and Chime at $40.00 is only $2.50.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "SoFi fits customers seeking 3.30% APY with direct deposit across combined checking and savings balances, with promotional boosts reaching 4.40% APY.",
+            "problem": "SoFi's page states the 3.30% APY applies to savings balances with Eligible Direct Deposit, not to combined checking and savings. The 1.10% boost is limited-time, for new members, up to six months. Verdict repeats the 'entire balance' wording.",
+            "fix": "Intro: 'SoFi fits customers seeking 3.30% APY on savings balances with eligible direct deposit, with a limited-time boost for new members that reaches 4.40% APY.' Verdict: replace 'who want 3.30% APY across their entire balance' with 'who want 3.30% APY on savings balances with eligible direct deposit'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "Chime does not apply that $5,000 ceiling. / SoFi does not cap its APY at $5,000 like Varo does.",
+            "problem": "Neither chime.com nor sofi.com states the absence of a cap; the page converts silence into a fact and builds the $15,000 comparison ($495.00) on it. Soft finding because the sources state no cap.",
+            "fix": "Chime: 'Chime\\'s page lists no $5,000 ceiling on its 4.00% APY.' SoFi: 'SoFi\\'s page lists no $5,000 ceiling on its 3.30% APY.' In the SoFi $15,000 sentence start with 'If SoFi\\'s 3.30% applies across a $15,000 savings balance, it generates $495.00 ...'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "Chime, SoFi, Capital One 360, Ally, Dave and Current serve as direct options when evaluating a fee-free bank account or savings setup.",
+            "problem": "Primary keyword 'Varo alternatives' is missing from paragraph 1 and from the closing sentence; the verdict ends with no concrete next action; the body has no contextual internal link (calculator link only in related).",
+            "fix": "Intro sentence 1: 'Chime, SoFi, Capital One 360, Ally, Dave and Current are the Varo alternatives compared here for a fee-free bank account or savings setup.' Append to chooseSection first sentence: 'Readers can rerun the same arithmetic with the [High-Yield Savings Calculator](/investing/high-yield-savings-calculator/).' Append to verdict: 'To compare Varo alternatives on a specific balance, run each published APY through the [CD Calculator](/cd-calculator/) or the [High-Yield Savings Calculator](/investing/high-yield-savings-calculator/).'",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "Don't let headline rates distract you from the monthly deposit rules. ... making an unrestricted digital account far more reliable for steady interest.",
+            "problem": "Publisher's Take uses imperative advice and a recommendation, against the no-advice rule.",
+            "fix": "Replace note with: 'Varo\\'s 3.75% rate depends on $800 or more in monthly direct deposits, so an uneven paycheck can drop the savings yield from 3.75% to 1.00%. Skip Varo\\'s savings rate if direct deposits regularly fall below $800, because the 1.00% base rate then applies.'",
+            "hard_blocker": false
+          },
+          {
+            "id": "F9",
+            "quote": "significantly outperforms / heavily outperforming / expansive fee-free ATM networks / extensive physical infrastructure / transparent flat fees",
+            "problem": "Inflated adjectives from the banned list used as filler.",
+            "fix": "'which significantly outperforms' -> 'which beats'; 'heavily outperforming' -> 'beating'; 'expansive fee-free ATM networks' -> 'large fee-free ATM networks' (twice, also 'expansive free ATM coverage' -> 'large free ATM coverage'); 'an extensive physical infrastructure that includes' -> 'a network that includes'; 'Varo charges transparent flat fees' -> 'Varo charges flat fees'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F10",
+            "quote": "Cash Advance $1.60 to $120 flat fee",
+            "problem": "Varo's homepage summary says fees range $1.60-$100; its footnote 3 says $1.60-$120. Page uses footnote value without noting the conflict.",
+            "fix": "Row text: 'Cash Advance $1.60 to $120 flat fee per Varo\\'s disclosures (homepage summary lists $1.60 to $100)'.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-11T16:50:20+00:00"
+      }
     },
     {
       "vendor": "Aspiration",
@@ -10569,10 +10760,89 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-11T16:34:25+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://tastytrade.com/pricing/)"
+        },
+        {
+          "at": "2026-12-11T16:34:32+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-11"
+        },
+        {
+          "at": "2026-12-11T16:50:20+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-11T16:34:32+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-11T16:34:25+00:00",
+        "checkedUrl": "https://tastytrade.com/pricing/",
+        "chars": 1097
+      },
+      "claimedOn": "2026-12-11",
+      "attempts": 1,
+      "lastNextAt": "2026-12-11T16:34:32+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Depth: whole page prose",
+            "problem": "Depth gate: 1,297 words of reader prose excluding the table (1,377 including it), below the 1,500 comparison floor.",
+            "fix": "Add about 270 words. (a) Insert in chooseSection after the 'In contrast, Robinhood and Webull ...' paragraph and before the walk-away paragraph: 'Order size changes the comparison. For an order of 10 contracts or fewer, Tastytrade costs $1.00 per contract to open and $0.00 to close, so a round trip costs $1.00 per contract against $1.30 at Schwab or Fidelity. On the opening leg alone, Schwab\\'s $0.65 per contract stays cheaper through 15 contracts ($9.75). From 16 contracts up, Schwab\\'s opening fee of $10.40 passes Tastytrade\\'s $10.00 per-leg cap, and the gap grows by $0.65 for every added contract. Fidelity charges the same $0.65 per contract on opening and standard closing orders, so its numbers match Schwab\\'s except on buy-to-close orders priced at $0.65 or less.' (b) Append to the Webull section: 'Zero commission does not mean zero cost. Robinhood and Webull both list regulatory fees that pass through to the trader, and Webull lists a $0.50 per contract fee on certain index options, so index option trades at Webull carry a per-contract charge that the stock and ETF scenarios above do not show. Tastytrade lists broad-based index options at $1.00 per contract to open and $0.00 to close.' (c) Add a fifth FAQ, question 'How much does Tastytrade charge to open 50 option contracts?', answer 'Tastytrade charges $1.00 per contract to open stock and ETF options with a $10.00 maximum per leg, so a 50-contract opening order costs $10.00 and closing costs $0.00. Schwab charges $0.65 per contract each way, so the same 50 contracts cost $32.50 to open and $32.50 to close, or $65.00 for the round trip.' (d) Append to verdict: 'To compare a specific order size, multiply the contract count by each broker\\'s per-contract fee and apply Tastytrade\\'s $10.00 cap per leg; the [Compound Interest Calculator](/investing/compound-interest-calculator/) then shows what the fee difference grows to over time.' Re-measure at >= 1,500 excluding the table.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Tastytrade Alternatives: Options Fees Compared",
+            "problem": "Title and H1 are 46 characters, under the 50-60 character SEO range.",
+            "fix": "Set title and h1 to 'Tastytrade Alternatives: Options Fees and Margin Compared' (57 characters).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "It falls short for traders who want to trade futures contracts. Tastytrade supports futures contracts starting at $0.75 to $1.25 per contract each way.",
+            "problem": "False: Robinhood's own page footer states futures and cleared swaps trading is offered through Robinhood Derivatives, LLC (Webull also has a futures arm), so Robinhood does not fall short on futures access.",
+            "fix": "Replace with: 'It falls short for index options traders, because Robinhood lists index options and pro trader contract fees separately from its $0 stock and ETF option pricing. Tastytrade lists broad-based index options at $1.00 per contract to open and $0.00 to close.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Walk away if you place larger order sizes on single legs. Tastytrade caps opening commissions at $10.00 per leg, so opening a 50-contract position costs $10.00 at Tastytrade compared to $32.50 to open at Schwab.",
+            "problem": "Self-contradictory counterexample: it says walk away for larger orders, then gives evidence that larger orders favor Tastytrade. It also never states the real walk-away case (small stock and ETF option orders where Robinhood and Webull list $0.00).",
+            "fix": "Replace the first two sentences with: 'Walk away from Tastytrade if you trade small stock and ETF option orders and want no commission. Robinhood and Webull list $0.00 on those contracts, while Tastytrade charges $1.00 per contract to open until its $10.00 per-leg cap applies at 10 contracts. Larger orders reverse the picture: opening a 50-contract position costs $10.00 at Tastytrade and $32.50 at Schwab.' Keep the existing 'Skip moving to Tastytrade if your priority is the lowest margin borrowing rate...' sentence. Also delete the two empty paragraphs (three consecutive blank lines) in this chooseSection body.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Active options traders often look at opening commissions while forgetting that margin tiers and per-leg cap rules dictate your actual monthly carry cost. Run your typical contract order sizes against each broker schedule before moving capital",
+            "problem": "Publisher's Take is imperative advice with a reader-assumption ('before moving capital').",
+            "fix": "Replace with: 'Per-leg caps and margin rates shape the monthly cost for active options traders more than the headline opening commission does. Skip Tastytrade\\'s cap math if most orders run under 10 contracts, because Robinhood and Webull list $0.00 commissions on stock and ETF options.'",
+            "hard_blocker": false
+          },
+          {
+            "id": "F6",
+            "quote": "In our internal cost modeling across three scenarios ... (chooseSection and intro)",
+            "problem": "Primary matched calculator link absent from intro and chooseSection (related list has none either); verdict has no concrete next action. Covered by the verdict addition in F1(d).",
+            "fix": "Add to related: {\"label\": \"Compound Interest Calculator\", \"href\": \"/investing/compound-interest-calculator/\"}; the verdict addition in F1(d) supplies the in-body link and closing next action.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "Tastytrade publishes transparent rates of $0.75 to $1.25 per futures contract each way",
+            "problem": "Filler adjective; also the vendor table lists E-mini futures at $1.00 and options on E-mini futures at $1.25.",
+            "fix": "Replace with 'Tastytrade lists futures at $0.75 to $1.25 per contract each way'.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-11T16:50:20+00:00"
+      }
     },
     {
       "vendor": "Firstrade",
@@ -10858,10 +11128,34 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-11T16:34:25+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.taptapsend.com/)"
+        },
+        {
+          "at": "2026-12-11T16:34:32+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-11"
+        },
+        {
+          "at": "2026-12-11T16:35:21+00:00",
+          "status": "held",
+          "note": "no public fee/price on official site (fees shown only per-corridor in live quote); cannot build verified 3-scenario table",
+          "fields": []
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "held",
+      "updatedAt": "2026-12-11T16:35:21+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-11T16:34:25+00:00",
+        "checkedUrl": "https://www.taptapsend.com/",
+        "chars": 3590
+      },
+      "claimedOn": "2026-12-11",
+      "attempts": 1,
+      "lastNextAt": "2026-12-11T16:34:32+00:00"
     },
     {
       "vendor": "Better Mortgage",

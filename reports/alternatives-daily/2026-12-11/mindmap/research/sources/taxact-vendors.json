@@ -1,0 +1,95 @@
+{
+  "retrievedAt": "2026-12-11T00:00:00Z",
+  "subject": "TaxAct",
+  "officialUrl": "https://www.taxact.com/",
+  "vendors": [
+    {
+      "name": "TaxAct",
+      "planName": "TaxAct Deluxe",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 59.99,
+      "bestFit": "filers with home ownership, dependents or HSA items who want a mid-priced online product",
+      "notes": "Free $0 federal; Deluxe $59.99; Premier $99.99; Self-Employed $109.99; state additional on each; live expert help $45 additional; expert filing from $99; guarantee covers IRS penalties, interest and tax owed up to $100,000; Deluxe cost is $59.99 for 1 return, $119.98 for 2 and $179.97 for 3, federal only",
+      "limits": "",
+      "sourceUrl": "https://www.taxact.com/",
+      "modeled": true
+    },
+    {
+      "name": "TaxSlayer",
+      "planName": "TaxSlayer Classic",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 19.99,
+      "bestFit": "filers who want all forms and schedules at a lower price with state additional",
+      "notes": "Simply Free $0 with one state included for simple returns; Classic $19.99 with state additional covers all situations including self-employment and rental income; Premium $39.99 with state additional; Classic cost is $19.99 for 1 return, $39.98 for 2 and $59.97 for 3, federal only",
+      "limits": "",
+      "sourceUrl": "https://www.taxslayer.com/",
+      "modeled": true
+    },
+    {
+      "name": "FreeTaxUSA",
+      "planName": "FreeTaxUSA",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "filers who want free federal filing and pay only for state returns",
+      "notes": "Federal $0 for everyone including freelancers; state $15.99 per state; e-file, support, printable return and extension $0; cost for 1, 2 or 3 federal returns is $0",
+      "limits": "",
+      "sourceUrl": "https://www.freetaxusa.com/",
+      "modeled": true
+    },
+    {
+      "name": "Cash App Taxes",
+      "planName": "Cash App Taxes",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "filers who want federal and state free including 1099 income",
+      "notes": "100% free federal and state, including W-2, 1099, investment and self-employment income per its page; over 12 million returns filed; cost for 1, 2 or 3 returns is $0",
+      "limits": "",
+      "sourceUrl": "https://cash.app/taxes",
+      "modeled": true
+    },
+    {
+      "name": "TurboTax",
+      "planName": "TurboTax Do It Yourself",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "filers who want a large brand with guided tools and optional expert help",
+      "notes": "Free Edition $0; Do It Yourself range $0 to $99 federal; Expert Assist $39 to $159 for filing yourself with on-demand expert help; state additional; prices end 2/28 per its page",
+      "limits": "",
+      "sourceUrl": "https://turbotax.intuit.com/personal-taxes/online/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "1 federal return filed on the mid-tier plan",
+      "seats": 1,
+      "monthlyVolume": 1
+    },
+    {
+      "name": "2 federal returns filed on the mid-tier plan",
+      "seats": 1,
+      "monthlyVolume": 2
+    },
+    {
+      "name": "3 federal returns filed on the mid-tier plan",
+      "seats": 1,
+      "monthlyVolume": 3
+    }
+  ],
+  "notes": []
+}

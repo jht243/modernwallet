@@ -1,0 +1,55 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Depth: whole page prose",
+   "problem": "Depth gate: 1,297 words of reader prose excluding the table (1,377 including it), below the 1,500 comparison floor.",
+   "fix": "Add about 270 words. (a) Insert in chooseSection after the 'In contrast, Robinhood and Webull ...' paragraph and before the walk-away paragraph: 'Order size changes the comparison. For an order of 10 contracts or fewer, Tastytrade costs $1.00 per contract to open and $0.00 to close, so a round trip costs $1.00 per contract against $1.30 at Schwab or Fidelity. On the opening leg alone, Schwab\\'s $0.65 per contract stays cheaper through 15 contracts ($9.75). From 16 contracts up, Schwab\\'s opening fee of $10.40 passes Tastytrade\\'s $10.00 per-leg cap, and the gap grows by $0.65 for every added contract. Fidelity charges the same $0.65 per contract on opening and standard closing orders, so its numbers match Schwab\\'s except on buy-to-close orders priced at $0.65 or less.' (b) Append to the Webull section: 'Zero commission does not mean zero cost. Robinhood and Webull both list regulatory fees that pass through to the trader, and Webull lists a $0.50 per contract fee on certain index options, so index option trades at Webull carry a per-contract charge that the stock and ETF scenarios above do not show. Tastytrade lists broad-based index options at $1.00 per contract to open and $0.00 to close.' (c) Add a fifth FAQ, question 'How much does Tastytrade charge to open 50 option contracts?', answer 'Tastytrade charges $1.00 per contract to open stock and ETF options with a $10.00 maximum per leg, so a 50-contract opening order costs $10.00 and closing costs $0.00. Schwab charges $0.65 per contract each way, so the same 50 contracts cost $32.50 to open and $32.50 to close, or $65.00 for the round trip.' (d) Append to verdict: 'To compare a specific order size, multiply the contract count by each broker\\'s per-contract fee and apply Tastytrade\\'s $10.00 cap per leg; the [Compound Interest Calculator](/investing/compound-interest-calculator/) then shows what the fee difference grows to over time.' Re-measure at >= 1,500 excluding the table.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Tastytrade Alternatives: Options Fees Compared",
+   "problem": "Title and H1 are 46 characters, under the 50-60 character SEO range.",
+   "fix": "Set title and h1 to 'Tastytrade Alternatives: Options Fees and Margin Compared' (57 characters).",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "It falls short for traders who want to trade futures contracts. Tastytrade supports futures contracts starting at $0.75 to $1.25 per contract each way.",
+   "problem": "False: Robinhood's own page footer states futures and cleared swaps trading is offered through Robinhood Derivatives, LLC (Webull also has a futures arm), so Robinhood does not fall short on futures access.",
+   "fix": "Replace with: 'It falls short for index options traders, because Robinhood lists index options and pro trader contract fees separately from its $0 stock and ETF option pricing. Tastytrade lists broad-based index options at $1.00 per contract to open and $0.00 to close.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Walk away if you place larger order sizes on single legs. Tastytrade caps opening commissions at $10.00 per leg, so opening a 50-contract position costs $10.00 at Tastytrade compared to $32.50 to open at Schwab.",
+   "problem": "Self-contradictory counterexample: it says walk away for larger orders, then gives evidence that larger orders favor Tastytrade. It also never states the real walk-away case (small stock and ETF option orders where Robinhood and Webull list $0.00).",
+   "fix": "Replace the first two sentences with: 'Walk away from Tastytrade if you trade small stock and ETF option orders and want no commission. Robinhood and Webull list $0.00 on those contracts, while Tastytrade charges $1.00 per contract to open until its $10.00 per-leg cap applies at 10 contracts. Larger orders reverse the picture: opening a 50-contract position costs $10.00 at Tastytrade and $32.50 at Schwab.' Keep the existing 'Skip moving to Tastytrade if your priority is the lowest margin borrowing rate...' sentence. Also delete the two empty paragraphs (three consecutive blank lines) in this chooseSection body.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "Active options traders often look at opening commissions while forgetting that margin tiers and per-leg cap rules dictate your actual monthly carry cost. Run your typical contract order sizes against each broker schedule before moving capital",
+   "problem": "Publisher's Take is imperative advice with a reader-assumption ('before moving capital').",
+   "fix": "Replace with: 'Per-leg caps and margin rates shape the monthly cost for active options traders more than the headline opening commission does. Skip Tastytrade\\'s cap math if most orders run under 10 contracts, because Robinhood and Webull list $0.00 commissions on stock and ETF options.'",
+   "hard_blocker": false
+  },
+  {
+   "id": "F6",
+   "quote": "In our internal cost modeling across three scenarios ... (chooseSection and intro)",
+   "problem": "Primary matched calculator link absent from intro and chooseSection (related list has none either); verdict has no concrete next action. Covered by the verdict addition in F1(d).",
+   "fix": "Add to related: {\"label\": \"Compound Interest Calculator\", \"href\": \"/investing/compound-interest-calculator/\"}; the verdict addition in F1(d) supplies the in-body link and closing next action.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F7",
+   "quote": "Tastytrade publishes transparent rates of $0.75 to $1.25 per futures contract each way",
+   "problem": "Filler adjective; also the vendor table lists E-mini futures at $1.00 and options on E-mini futures at $1.25.",
+   "fix": "Replace with 'Tastytrade lists futures at $0.75 to $1.25 per contract each way'.",
+   "hard_blocker": false
+  }
+ ]
+}
