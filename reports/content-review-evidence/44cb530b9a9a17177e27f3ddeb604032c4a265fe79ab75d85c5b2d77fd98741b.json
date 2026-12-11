@@ -1,0 +1,58 @@
+[
+  {
+    "id": "modernwallet-401k-alternative-investments-dol-decision-goal-2026-12-v1",
+    "version": 1,
+    "sourceRoute": "/guides/401k-alternative-investments-dol-rule",
+    "topicTags": [
+      "personal-finance",
+      "guides",
+      "401k",
+      "alternative",
+      "investments"
+    ],
+    "candidateRoutes": [
+      "/guides/401k-alternative-investments-dol-rule"
+    ],
+    "title": "What brought you to check the numbers or rules on DOL's 401(k) Private Equity Rule Is today?",
+    "question": "What brought you to check the numbers or rules on DOL's 401(k) Private Equity Rule Is today?",
+    "resultsDescription": "Why readers report reviewing DOL's 401(k) Private Equity Rule Is right now.",
+    "voteInstruction": "Pick the situation that best describes why you are checking this guide. Otherwise, choose “Just show results”.",
+    "methodParagraphs": [
+      "Readers opt into this poll at /guides/401k-alternative-investments-dol-rule. Pick the situation that best describes why you are checking this guide. Otherwise, choose “Just show results”. Viewing results without voting never submits a response.",
+      "Voting closes automatically after 25 eligible responses. This voluntary sample does not represent all readers or users. Responses capture voluntary reader research context and are not financial, tax, or legal advice.",
+      "No name or email is requested. Each browser can submit one response, though this cannot verify unique people. We store coded browser and connection identifiers to help limit repeat votes."
+    ],
+    "eligibilityQuestion": "",
+    "qualifiers": [
+      {
+        "id": "participant",
+        "label": "This poll applies to me",
+        "eligible": true
+      }
+    ],
+    "options": [
+      {
+        "id": "active-decision",
+        "label": "Making a near-term budget, filing, or allocation choice",
+        "icon": "key"
+      },
+      {
+        "id": "verifying-rules",
+        "label": "Double-checking current rules, caps, or eligibility",
+        "icon": "chat"
+      },
+      {
+        "id": "comparing-options",
+        "label": "Comparing two options side by side",
+        "icon": "switch"
+      },
+      {
+        "id": "planning-ahead",
+        "label": "Planning ahead for the next 6–12 months",
+        "icon": "clock"
+      }
+    ],
+    "target": 25,
+    "methodology": "Readers opt into this poll at /guides/401k-alternative-investments-dol-rule. Pick the situation that best describes why you are checking this guide. Otherwise, choose “Just show results”. Viewing results without voting never submits a response. Voting closes automatically after 25 eligible responses. This voluntary sample does not represent all readers or users. Responses capture voluntary reader research context and are not financial, tax, or legal advice. No name or email is requested. Each browser can submit one response, though this cannot verify unique people. We store coded browser and connection identifiers to help limit repeat votes."
+  }
+]
