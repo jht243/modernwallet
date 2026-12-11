@@ -894,7 +894,7 @@ def log_internal_proof_outcome(
         cleaned_low,
     ):
         used_types.append('client_and_operator_experience')
-    if re.search(r'\breader survey\b|\breader poll\b|\bour survey of\b|\bsister[- ](?:site|publication) (?:reader )?(?:survey|poll)\b|\bacross \d+ real runs of our\b|\bverified tool telemetry\b', cleaned_low):
+    if re.search(r'\breader survey\b|\breader poll\b|\bour survey of\b|\bacross \d+ real runs of our\b|\bverified tool telemetry\b', cleaned_low):
         small_n = re.search(r'\b(?:n\s*=\s*|survey of\s+|poll of\s+|across\s+)(\d+)\b', cleaned_low)
         if not small_n or int(small_n.group(1)) >= 25:
             used_types.append('proprietary_reader_survey')
