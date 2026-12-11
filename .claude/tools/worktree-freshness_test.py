@@ -507,5 +507,40 @@ class PinnedRunAndCleanWorktreeTests(unittest.TestCase):
         )
         self.assertEqual(sub_proc.returncode, 0, msg=sub_proc.stdout + sub_proc.stderr)
 
+    def test_cloud_github_get_retries_transient_503_and_falls_back_across_tokens(self):
+        import io
+        import urllib.error
+        from unittest.mock import patch
+
+        calls = []
+
+        class _FakeResp(io.BytesIO):
+            def __enter__(self):
+                return self
+
+            def __exit__(self, *args):
+                return False
+
+        def fake_urlopen(req, timeout=45):
+            auth = req.headers.get('Authorization', '')
+            calls.append(auth)
+            if auth == 'Bearer bad-tok':
+                raise urllib.error.HTTPError(req.full_url, 404, 'Not Found', {}, None)
+            if len([c for c in calls if c == 'Bearer good-tok']) == 1:
+                raise urllib.error.HTTPError(req.full_url, 503, 'Service Unavailable', {}, None)
+            return _FakeResp(b'{"default_branch":"main","sha":"abc123"}')
+
+        with patch.dict(os.environ, {
+            'RENDER_GIT_COMMIT': 'abc123',
+            'RENDER_GIT_REPO_SLUG': 'jht243/metabolic_journal',
+            'WORKFLOW_GITHUB_TOKEN': 'bad-tok',
+            'GITHUB_TOKEN': 'good-tok',
+        }), patch.object(freshness.urllib.request, 'urlopen', side_effect=fake_urlopen), patch.object(freshness.time, 'sleep'):
+            res = freshness.cloud_check(self.source)
+        self.assertEqual(res['status'], 'current')
+        self.assertEqual(res['revision'], 'abc123')
+        self.assertEqual(calls[0], 'Bearer bad-tok')
+        self.assertEqual(calls.count('Bearer good-tok'), 3)
+
 if __name__ == '__main__':
     unittest.main()

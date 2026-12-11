@@ -842,5 +842,23 @@ class RelatedCardsLiveCompareTests(_UnconfiguredRootTestCase):
    bad = mod.parse(elementor_html.replace('<h1>Model guide</h1>', ''), {'path': '/guide'}, 'https://example.com', 'https://example.com')
    self.assertIn('Missing complete article/main content or H1; app shells cannot pass', bad['failures'])
 
+ def test_compare_reports_differing_semantic_fields(self):
+  import tempfile
+  with tempfile.TemporaryDirectory() as td:
+   approved = self._build_snap(td, 'cmp_a', HTML)
+   live = self._build_snap(td, 'cmp_b', HTML.replace('"dateModified":"2026-10-27"', '"dateModified":"2026-10-28"'))
+   rev = {
+    'reviewer': 'independent-reviewer',
+    'snapshotSha256': approved['snapshotSha256'],
+    'routes': [{
+     'path': '/guide',
+     'fingerprint': approved['routes'][0]['fingerprint'],
+     'verdict': 'PASS',
+     'checks': {k: {'status': 'PASS', 'evidence': 'Verified full-page audit evidence.'} for k in a.CHECKS},
+    }],
+   }
+   with self.assertRaisesRegex(ValueError, r"Rendered content differs: \['/guide'\] \[/guide: schema\]"):
+    a.compare(approved, live, rev)
+
 
 if __name__=='__main__': unittest.main()

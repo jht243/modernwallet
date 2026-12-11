@@ -13,6 +13,8 @@ import os
 from pathlib import Path
 import subprocess
 import sys
+import time
+import urllib.error
 import urllib.parse
 import urllib.request
 
@@ -163,6 +165,46 @@ def _fast_diverged_missing(root, base, revision, paths):
     return missing
 
 
+def _github_tokens():
+    seen = []
+    for name in ('WORKFLOW_GITHUB_TOKEN', 'GIT_PUSH_TOKEN', 'GITHUB_TOKEN'):
+        val = (os.environ.get(name) or '').strip()
+        if val and val not in seen:
+            seen.append(val)
+    return seen or [None]
+
+
+def _github_get_json(url, tokens=None, allow_404=False):
+    """Fetch JSON from GitHub API with transient retry and fallback across configured tokens."""
+    candidates = tokens if tokens is not None else _github_tokens()
+    last_exc = None
+    for tok in candidates:
+        headers = {'Accept': 'application/vnd.github+json', 'User-Agent': 'workflow-freshness'}
+        if tok:
+            headers['Authorization'] = 'Bearer ' + tok
+        for attempt in range(3):
+            try:
+                with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=45) as resp:
+                    return json.load(resp), tok
+            except urllib.error.HTTPError as exc:
+                last_exc = exc
+                if allow_404 and exc.code == 404:
+                    raise
+                if exc.code in (429, 500, 502, 503, 504) and attempt < 2:
+                    time.sleep(0.5 * (attempt + 1))
+                    continue
+                if exc.code in (401, 403, 404):
+                    break
+                raise
+            except urllib.error.URLError as exc:
+                last_exc = exc
+                if attempt < 2:
+                    time.sleep(0.5 * (attempt + 1))
+                    continue
+                raise
+    raise last_exc
+
+
 def cloud_check(root, scopes=None, pinned_to_run=False):
     """Verify a cloud clone against the live default branch, without resetting it.
 
@@ -173,24 +215,19 @@ def cloud_check(root, scopes=None, pinned_to_run=False):
     # still lets us verify that the deployed inputs are the published inputs.
     if os.environ.get('RENDER_GIT_COMMIT') and os.environ.get('RENDER_GIT_REPO_SLUG'):
         slug = os.environ['RENDER_GIT_REPO_SLUG']
-        headers = {'Accept': 'application/vnd.github+json', 'User-Agent': 'workflow-freshness'}
-        token = (os.environ.get('WORKFLOW_GITHUB_TOKEN') or
-                 os.environ.get('GIT_PUSH_TOKEN') or os.environ.get('GITHUB_TOKEN'))
-        if token:
-            headers['Authorization'] = 'Bearer ' + token
         base_url = 'https://api.github.com/repos/' + urllib.parse.quote(slug, safe='/')
-        with urllib.request.urlopen(urllib.request.Request(base_url, headers=headers), timeout=45) as response:
-            default_branch = json.load(response)['default_branch']
-        with urllib.request.urlopen(urllib.request.Request(base_url + '/commits/' + urllib.parse.quote(default_branch, safe=''), headers=headers), timeout=45) as response:
-            revision = json.load(response)['sha']
+        repo_data, active_tok = _github_get_json(base_url)
+        default_branch = repo_data['default_branch']
+        pin_tokens = [active_tok] if active_tok is not None else [None]
+        commit_data, _ = _github_get_json(base_url + '/commits/' + urllib.parse.quote(default_branch, safe=''), tokens=pin_tokens)
+        revision = commit_data['sha']
         deployed = os.environ['RENDER_GIT_COMMIT']
         current = deployed == revision
         if not current and scopes:
             prefixes = tuple(scopes) + ('.claude/tools/worktree-freshness.py', '.claude/tools/workflow-start.sh')
             cmp_url = (base_url + '/compare/' + urllib.parse.quote(deployed, safe='')
                        + '...' + urllib.parse.quote(revision, safe=''))
-            with urllib.request.urlopen(urllib.request.Request(cmp_url, headers=headers), timeout=45) as response:
-                cmp_data = json.load(response)
+            cmp_data, _ = _github_get_json(cmp_url, tokens=pin_tokens)
             files = cmp_data.get('files') or []
             if cmp_data.get('status') == 'ahead':
                 if len(files) < 300:
@@ -212,8 +249,7 @@ def cloud_check(root, scopes=None, pinned_to_run=False):
                         sub = ('/' + urllib.parse.quote(parent_dir, safe='/')) if parent_dir else ''
                         url = base_url + '/contents' + sub + '?ref=' + urllib.parse.quote(ref, safe='')
                         try:
-                            with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=45) as resp:
-                                entries = json.load(resp)
+                            entries, _ = _github_get_json(url, tokens=pin_tokens, allow_404=True)
                         except urllib.error.HTTPError as exc:
                             if exc.code == 404:
                                 return {}
@@ -657,7 +693,8 @@ def main():
                 worktree_parent=args.worktree_parent,
             )
     except (OSError, RuntimeError, subprocess.SubprocessError) as exc:
-        print(f'FATAL: workflow freshness could not be verified ({type(exc).__name__}); resolve access/source availability before continuing.', file=sys.stderr)
+        detail = f'HTTPError {exc.code}' if isinstance(exc, urllib.error.HTTPError) else type(exc).__name__
+        print(f'FATAL: workflow freshness could not be verified ({detail}); resolve access/source availability before continuing.', file=sys.stderr)
         return 2
     if generated_run and not result['missing']:
         result['runId'] = generated_run

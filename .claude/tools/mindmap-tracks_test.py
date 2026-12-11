@@ -745,6 +745,97 @@ class MindmapTracksTests(unittest.TestCase):
         self.assertFalse(passed_rmd)
         self.assertIn('/tsp-rmd-calculator', matched_rmd)
 
+        # 4. A tool matched only by its own name never excuses the calculator the topic requires.
+        for route, text, required in (
+            ('/alternatives/ynab-alternatives', 'YNAB alternatives compared for your budget.', '/budget/zero-based-budget-calculator/'),
+            ('/guides/dividend-stocks', 'Dividend stocks for a retirement portfolio.', '/investing/dividend-reinvestment-calculator/'),
+        ):
+            passed, matched, _ = ipm_mod._check_matching_calculator('jht243/modernwallet', route, text)
+            self.assertFalse(passed, route)
+            self.assertIn(required, matched, route)
+            self.assertTrue(ipm_mod._check_matching_calculator('jht243/modernwallet', route, f'{text} {required}')[0], route)
+
+    def test_match_reader_survey_facts_instant_closed_access(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            fx = Path(tmp) / 'survey-site'
+            (fx / 'data/research').mkdir(parents=True)
+            (fx / 'data/reader-surveys-auto.json').write_text(json.dumps([
+                {'id': 'local-coding-poll-v1', 'topicTags': ['local-llm', 'coding', 'ollama']},
+            ]))
+            (fx / 'data/research/reader-surveys.json').write_text(json.dumps({
+                'schemaVersion': 1,
+                'results': [
+                    {
+                        'result': {
+                            'id': 'local-coding-poll-v1:final',
+                            'campaignId': 'local-coding-poll-v1',
+                            'dataset': 'research',
+                            'basis': 'reader-self-report',
+                            'sourceRoute': '/guides/best-local-llm-for-coding',
+                            'candidateRoutes': ['/guides/best-local-llm-for-coding', '/guides/how-to-run-qwen-locally'],
+                            'question': 'How often do you use a local LLM for coding tasks?',
+                            'usableResponses': 150,
+                            'counts': {'daily': 68, 'weekly': 42, 'rarely': 25, 'never': 15},
+                            'options': [
+                                {'id': 'daily', 'label': 'Most workdays'},
+                                {'id': 'weekly', 'label': 'Weekly'},
+                                {'id': 'rarely', 'label': 'Rarely'},
+                                {'id': 'never', 'label': 'Tried and stopped'},
+                            ],
+                            'openedAt': '2026-10-29T00:00:00Z',
+                            'closedAt': '2026-11-14T00:00:00Z',
+                            'methodology': 'Voluntary reader self-report.',
+                        },
+                        'approval': {
+                            'approvedRoutes': ['/guides/best-local-llm-for-coding'],
+                        },
+                    },
+                    {
+                        'result': {
+                            'id': 'reader-survey-qa-synthetic-v1:final',
+                            'campaignId': 'reader-survey-qa-synthetic-v1',
+                            'dataset': 'research',
+                            'sourceRoute': '/guides/best-local-llm-for-coding',
+                            'usableResponses': 150,
+                            'counts': {'a': 150},
+                            'closedAt': '2026-10-27T00:00:00Z',
+                        },
+                        'approval': {'approvedRoutes': ['/guides/best-local-llm-for-coding']},
+                    },
+                ],
+            }))
+            exact = tracks.match_reader_survey_facts(
+                fx,
+                'local coding models',
+                target_route='/guides/best-local-llm-for-coding',
+            )
+            self.assertEqual(len(exact), 1)
+            self.assertEqual(exact[0]['campaignId'], 'local-coding-poll-v1')
+            self.assertEqual(exact[0]['matchScope'], 'exact_or_sibling_route')
+
+            sibling = tracks.match_reader_survey_facts(
+                fx,
+                'run qwen locally',
+                target_route='/guides/how-to-run-qwen-locally',
+            )
+            self.assertEqual(len(sibling), 1)
+            self.assertEqual(sibling[0]['matchScope'], 'exact_or_sibling_route')
+
+            topic_hit = tracks.match_reader_survey_facts(
+                fx,
+                'ollama local llm coding workflow setup',
+                target_route='/guides/ollama-coding-setup',
+            )
+            self.assertEqual(len(topic_hit), 1)
+            self.assertEqual(topic_hit[0]['matchScope'], 'same_topic_cohort')
+
+            unrelated = tracks.match_reader_survey_facts(
+                fx,
+                'enterprise crm invoice reconciliation',
+                target_route='/guides/crm-billing-audit',
+            )
+            self.assertEqual(unrelated, [])
+
 
 if __name__ == '__main__':
     unittest.main()

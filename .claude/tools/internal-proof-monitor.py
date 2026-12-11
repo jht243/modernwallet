@@ -1710,17 +1710,24 @@ def _check_matching_calculator(full_repo: str, route: str, text: str) -> tuple[b
 
     matched_tools: list[str] = []
     called_out_any = False
+    topic_matched = False
+    topic_called_out = False
     for tool_route, keywords, min_hits in tools:
-        hits = sum(1 for kw in keywords if re.search(rf'\b{re.escape(kw)}\b', hay_head))
-        if hits >= min_hits:
+        hit_words = [kw for kw in keywords if re.search(rf'\b{re.escape(kw)}\b', hay_head)]
+        if len(hit_words) >= min_hits:
             matched_tools.append(tool_route)
-            tool_slug = tool_route.strip('/').split('/')[-1]
-            if tool_route.lower().rstrip('/') in full_low or (tool_slug and tool_slug.lower() in full_low):
-                called_out_any = True
+            tool_slug = tool_route.strip('/').split('/')[-1].lower()
+            called_out = tool_route.lower().rstrip('/') in full_low or bool(tool_slug and tool_slug in full_low)
+            called_out_any = called_out_any or called_out
+            if any(kw.lower() != tool_slug for kw in hit_words):
+                topic_matched = True
+                topic_called_out = topic_called_out or called_out
 
     if not matched_tools:
         return (True, [], False)
-    return (called_out_any, matched_tools, False)
+    # A tool matched only by its own name (`/budget` on the word "budget") calls itself out, so it
+    # can never excuse a page from calling out the calculator its topic requires.
+    return (topic_called_out if topic_matched else called_out_any, matched_tools, False)
 
 
 def evaluate_page_quality(ev: dict, full_repo: str, page_text: str = '', ref: str = 'main', repo_root: Path | None = None) -> dict:

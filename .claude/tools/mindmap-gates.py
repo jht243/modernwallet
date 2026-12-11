@@ -2535,6 +2535,19 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
                         json.dumps(matched_calcs, indent=2, ensure_ascii=False),
                         '```',
                     ])
+            if hasattr(tracks_mod, 'match_reader_survey_facts'):
+                matched_surveys = tracks_mod.match_reader_survey_facts(root, row_query_blob, target_route=target, limit=3)
+                if matched_surveys:
+                    pool_info['matchedReaderSurveys'] = matched_surveys
+                    pool_receipt_file.write_text(json.dumps(pool_info, indent=2, ensure_ascii=False) + '\n')
+                    prompt_lines.extend([
+                        '',
+                        '## Matched Completed First-Party Reader Surveys (Verified Live Snapshot — Cite Exact N, Field Dates & Self-Report Scope)',
+                        'When a completed first-party reader poll directly bears on a claim or decision on this page, weave its descriptive self-report findings naturally into your analysis (always include exact `sampleSize`, `fieldDates`, exact question scope, and voluntary opt-in self-report basis; never claim causal or population-wide inference):',
+                        '```json',
+                        json.dumps(matched_surveys, indent=2, ensure_ascii=False),
+                        '```',
+                    ])
             matched_exp = tracks_mod.match_experience_records(
                 root,
                 row_query_blob,

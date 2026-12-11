@@ -946,13 +946,24 @@ def verify_template_drift(approved, live, review, acceptance, paths, deployed_co
     return accepted
 
 
+def _format_semantic_mismatch(mismatched, a_sem, b_sem):
+    details = []
+    for path in mismatched:
+        sa, sb = a_sem.get(path, {}), b_sem.get(path, {})
+        diff_keys = [k for k in sorted(set(sa) | set(sb)) if digest(sa.get(k)) != digest(sb.get(k))]
+        details.append(f"{path}: {','.join(diff_keys) or 'missing'}")
+    return 'Rendered content differs: ' + str(mismatched) + (' [' + '; '.join(details) + ']' if details else '')
+
+
 def compare(approved, live, review, require_live=True, template_drift=None, deployed_commit=None, root=None):
     """Raise unless live matches approval. Returns paths accepted as reviewed template drift."""
     review_check(approved,review); valid_snapshot(live)
     if require_live:
         require(urlsplit(live['baseUrl']).scheme=='https' and live['baseUrl'].rstrip('/')==live['manifest']['canonicalBase'].rstrip('/'),'Live verification requires canonical production origin')
     require(approved['manifest']==live['manifest'],'Live manifest differs from approved scope')
-    a={r['path']:digest(publication_semantic(r['semantic'])) for r in approved['routes']}; b={r['path']:digest(publication_semantic(r['semantic'])) for r in live['routes']}
+    a_sem={r['path']:publication_semantic(r['semantic']) for r in approved['routes']}
+    b_sem={r['path']:publication_semantic(r['semantic']) for r in live['routes']}
+    a={p:digest(sem) for p,sem in a_sem.items()}; b={p:digest(sem) for p,sem in b_sem.items()}
     mismatched=[p for p in sorted(set(a)|set(b)) if a.get(p)!=b.get(p)]
     if mismatched:
         mismatched=[p for p in mismatched if not _matches_ignoring_related_cards(approved,live,p)]
@@ -960,7 +971,7 @@ def compare(approved, live, review, require_live=True, template_drift=None, depl
     if mismatched and template_drift:
         accepted=verify_template_drift(approved,live,review,template_drift,mismatched,deployed_commit,root)
         mismatched=[p for p in mismatched if p not in accepted]
-    require(not mismatched,'Rendered content differs: '+str(mismatched))
+    require(not mismatched,_format_semantic_mismatch(mismatched,a_sem,b_sem))
     return accepted
 
 def record(s, approved, review, commit, host, ledger, template_drift=None):
