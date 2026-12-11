@@ -1,0 +1,73 @@
+{
+  "jobId": "xtrends-2026-12-11-modernwallet",
+  "reviewer": "mindmap-chart-review-1",
+  "round": 1,
+  "manifestSha256": "797125d2ce9336dcc1413b85bd2dea204a535cada2496b903dc958c8909aa2cf",
+  "manifestFileSha256": "5c43a9bbd108708a3e63eb86aee0b6ddbd680cb37a323ee9f468e9a495d6a8c3",
+  "readinessSha256": "5af542d181518b42ac4201cb1d7a996bb88fbb73d7965e2aa57ea871dce945d4",
+  "verdict": "PASS",
+  "evidence": "Independent Round-1 chart review by mindmap-chart-review-1 (distinct from builder mindmap-build-1); own preflight bundle xt-1211-chartreview epoch 1, 34 parts delivered, workflow-preflight check -> delivery-complete-sources-current. Read from disk first: research/sources/healthcaregov-dates.txt, ncdoj-rocketmoney.txt, ftc-x.txt, housingwire-rocketmoney.txt, kffhn-id.txt (Dec 9), kffhn-shopping-tips.txt (Oct 23), healthsherpa-idv.txt, cms-antifraud.txt, plus keyword-volumes.json, keyword-expand-idv.json, autocomplete-idv.csv, serp.json, coverage-lookup.txt; no live refetch needed (no source missing or truncated). BUILDER FLAGS VERIFIED: (1) Dec 15, 2026 computed as a Tuesday (python datetime); scout 'Monday' is wrong; manifest correctly states date only and lists the correction in exclusions. (2) 'selfie' not 'video': HealthSherpa FAQ says Persona and ID.me = government ID upload plus selfie; KFF says 'camera on a phone or computer to show their faces'; 'video' appears in no primary source (HealthSherpa mentions only a video walkthrough of ID.me account steps). (3) Rocket Money: NC DOJ Dec 10, 2026 release says settlement 'to resolve allegations', $27.5M, 'Consumers will receive $25 million in refunds', claims administrator will contact eligible consumers, FTC plus FL/MD/PA/UT plus NC = five states; no 'admission' or court-entry language in NC DOJ or HousingWire; HousingWire says filed Thursday in federal court in Maryland. Court-approval status is not in any saved primary source (grep confirmed), so 'pending court approval' must be reported-and-unconfirmed wording, see F-1. (4) lawfareclaims link: no source supports it, brief excluded it with a sitemap check; correct. (5) HealthCare.gov-states scope: KFF Oct 23 says rules affect only agent/broker enrollment on the federal marketplace (29 states) and not state-based exchanges; manifest A1 outline section 3 scopes this and the takeaway tells state-exchange users to check their own deadline. DATES: HealthCare.gov dates page confirms Nov 1 start, Dec 15 last day for Jan 1 start, first-premium-paid rule, Jan 15 end, Dec 16-Jan 15 gives Feb 1. KFF Dec 9 confirms extension to Dec 31 requested, CMS did not respond, Nov 25 special enrollment period through end of January for some lawfully present immigrants who could not finish by Dec 15. DEMAND/SERP: semrush figures in manifest match keyword-volumes.json (healthcare.gov deadline 480 KD81; aca open enrollment deadline 50; is rocket money legit 4400; rocket money alternatives 320; rocket money settlement 70); the 150-1500 and 75-750 bands are labelled autocomplete estimates and match keyword-expand-idv.json. Fresh-trend rule correctly applied. Gaps recorded in F-2 and F-3. DUPLICATE/CANNIBALIZATION: coverage-lookup found no home for A1; my own grep of src/data and the page list found only /compare/aca-vs-medicaid/ (benefits-comparisons.ts, one Dec 15 bullet) and /budget/aca-subsidy-calculator/ (benefits-spokes.ts, section 'What to Do if Your ACA Premium Jumped', one Dec 15 clause) with different reader goals; no guide slug about ACA enrollment/identity exists; so A1 is a legitimate new page, not a collision. A2 is the exact slug /alternatives/rocket-money (src/data/alternatives.json, updated 2026-11-16) and is correctly an enrichment, not a new page. A3/A4 inbound links: inspection files exist and their sha256 match current files (benefits-comparisons.ts 733901b5..., benefits-spokes.ts 4cdf3e5b..., guides.ts db164302...); target /guides/medicaid-work-requirements-2027-hold-harmless/ and /budget/monthly-budget-calculator/ exist. TESTING/ATTRIBUTION: _experience.md section G excludes insurance, legal and financial services; the manifest selects ordinary presentation, no tested label, no howWeTested; src templates only render howWeTested on /roundup/, so guides and alternatives pages carry no inherited tested badge; modeled/reported attribution wording is planned. No liabilityBlock found: no dosing, treatment or safety instruction; the defamation exposure on a named company is controlled by allegation framing sourced to NC DOJ and HousingWire. Review profile HIGH is appropriate (consequential enrollment-deadline claims plus a legal settlement about a named company). BRIEFS/ACTIONS: A1 has one complete 13-section brief matching action id, exact target, format, medium, question/answer/placement copied from the action; A2 body update, A3 and A4 link rows have the required fields; the executionPlan has phases 1-9 and publicationScope matches the unattended authorization. Request source sha256 matches brief.txt. No lens-3 vs/alternatives rows forced for ACA; A2 target already covers Rocket Money alternatives. No source supports a claim that would reverse a central recommendation; guardrails F-1 to F-6 narrow wording at WRITE and AUDIT and none blocks preparation. No duplicate collision and no direct legal or physical-harm exposure.",
+  "findings": [
+    {
+      "id": "F-1",
+      "severity": "substantive",
+      "category": "source-support",
+      "status": "open",
+      "finding": "REQ-2 and the A2 answer assert 'court approval pending' and 'no court finding of violation' as facts, but no saved primary source says either. NC DOJ says 'settlement ... to resolve allegations' and links a consent judgment; HousingWire says it was filed Thursday in federal court in Maryland and quotes a Rocket statement that it 'resolved this matter'.",
+      "fix": "Write: 'announced Dec 10, 2026 as a settlement of allegations; the consent judgment was filed in federal court in Maryland (HousingWire); the sources we checked do not say whether the court has entered it' and 'the sources describe allegations, not a court finding'. Do not print 'pending court approval' or 'no admission' as sourced fact. Attribute amounts to NC DOJ (and the FTC post for $27.5M). Name no state beyond the five in NC DOJ (FL, MD, NC, PA, UT). Do not state what the other $2.5M covers."
+    },
+    {
+      "id": "F-2",
+      "severity": "substantive",
+      "category": "scope-and-conditions",
+      "status": "open",
+      "finding": "A1's Persona/ID.me selfie path and 'Experian in the background' come from HealthSherpa's FAQ (an enhanced direct-enrollment platform) and KFF; the HealthCare.gov-side fallbacks per KFF are: call Experian's help desk or self-apply with an ID upload. The 'new ID checks' also only hit all-broker consumers via a one-time authorization code and only 'high-risk' consumers (first-time applicants, change of state, new or different agent, premium of $30 or less per month) via third-party proofing.",
+      "fix": "Attribute Persona/ID.me to HealthSherpa's FAQ and say other broker platforms may use different partners; list the Experian help desk and 'wait 30 minutes then retry' (HealthSherpa troubleshooting) as steps before switching path; state the high-risk definition and that it is KFF's summary of CMS FAQ; scope to the federal marketplace broker pathway in the first answer, FAQ and takeaway; tell state-exchange users to check their own deadline. Use 'selfie or camera face check', never 'video'. Say CMS extension was requested and unanswered 'as of KFF Health News on Dec 9' and tell readers to check HealthCare.gov for changes; describe the Nov 25 SEP only as 'some lawfully present immigrants who could not finish by Dec 15 and whom CMS contacts'."
+    },
+    {
+      "id": "F-3",
+      "severity": "substantive",
+      "category": "consequential-claims",
+      "status": "open",
+      "finding": "The planned 'missed Dec 15' scenario uses the site's calculator example ($600 benchmark, $550 plan, $268.85 credit, $281.15 pay) to quantify 'gap-month cost'. A missed deadline is a month with no coverage, not a loss of $268.85 or a cost of $281.15; the example is illustrative and from no ZIP quote.",
+      "fix": "Label it as the calculator's illustrative case from benefits-spokes.ts; say a Feb 1 start means no Marketplace coverage in January, so that month's premium is not paid but any care that month is uncovered; do not call the credit 'lost'. Walk-away rule must be conditional on the reader's own ability to pay the first premium by Dec 15 and on Experian having failed, not a blanket 'skip the broker'. Keep the Publisher's Take free of medical or insurance advice for an individual."
+    },
+    {
+      "id": "F-4",
+      "severity": "substantive",
+      "category": "consequential-claims",
+      "status": "open",
+      "finding": "A2's planned verdict compares Premium+ at $15/mo ($180/yr) with alternatives at '$75-$109/yr'. The existing page says Rocket Money Premium (the tier with cancellation) has no public price, Premium+ also adds bill negotiation and an AI assistant, and Simplifi's $3.99 promo is a first-year offer that ended Dec 13. The comparison is not like for like, and a 'still fits' verdict about a named company right after a settlement needs sourced conditions.",
+      "fix": "Build the 3 scenarios only from prices already on the page (Free $0; Premium+ $15/mo = $180/yr; PocketGuard $74.99; Monarch $99.99; YNAB $109; Copilot $109) and state that Premium has no public price and that none of the alternatives advertises hands-off cancellation per the existing page. Verdict must be conditional ('if cancellation on your behalf is the reason you pay; the NC DOJ release says the settlement requires consent before enrollment and a simple cancellation path; we have not tested the app'), with a walk-away line. Keep the table note 'checked November 16, 2026' and date the settlement box separately; bump updated date for the box only, without implying prices were rechecked. Link /budget/monthly-budget-calculator/ contextually. No 'we tested Rocket Money' claim."
+    },
+    {
+      "id": "F-5",
+      "severity": "substantive",
+      "category": "refund-path",
+      "status": "open",
+      "finding": "REQ-2 says to point readers to 'the refund claim path', but the only sourced path is NC DOJ's statement that eligible consumers will be contacted by a claims administrator; no claim website or deadline was found in any saved source, and the lawfareclaims link is correctly excluded.",
+      "fix": "Say eligible consumers will be contacted by a claims administrator (NC DOJ, Dec 10, 2026), link NC DOJ's release and the FTC post as the sources, and say that no claim site or deadline was published in the sources we checked. Do not invent a URL, deadline or per-person amount; the $700 savings claim and 15-screen cancellation are allegations and should be attributed as such."
+    },
+    {
+      "id": "F-6",
+      "severity": "mechanical",
+      "category": "evidence-tags",
+      "status": "open",
+      "finding": "A2's reader_question tag says '[verb-only - no PAA read on this phrase ...]' but research/serp.json holds a read of 'rocket money alternatives' with 6 PAA, three of them on-topic ('Why not use Rocket Money?', 'Is there a better option than Rocket Money?', \"What's better, copilot or rocket money?\"). Separately A1's second head 'healthcare.gov deadline december 15' failed with a DataForSEO server error (unread, never retried) while A1's 'winnable' verdict rests on the identity-verification head only.",
+      "fix": "At WRITE use the three on-topic PAA questions as FAQ spec for the A2 section; note in the run report that the A1 deadline-head SERP was unread (task 40101) and that its 'winnable' verdict covers the identity-verification head. No change to targets, buckets or scope. Also run mindmap-gates.py cases-batch before closed-fact assembly (not run in BUILD) and use approved ACA/small-practice cases only within their guardrails."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "REQ-1: A1 plus A3 and A4 fully map the request. Dates (Dec 15, Jan 1, Dec 16-Jan 15, Feb 1, Jan 15) verified verbatim on HealthCare.gov dates page. Experian, Persona/ID.me selfie, and HealthCare.gov self-apply upload fallbacks are each sourced (KFF Oct 23 and Dec 9, HealthSherpa FAQ, CMS Sep 22 fact sheet). Scope is correctly limited to the federal marketplace broker pathway (29 states). The page links /budget/aca-subsidy-calculator/ and /compare/aca-vs-medicaid/ (both exist; inspection hashes current) and is not a duplicate of either (different reader goal, verified by own grep). Presentation decision (finite 3-scenario table, no tool, no animation) matches the reader job. F-2 and F-3 wording guardrails apply at WRITE."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "REQ-2: A2 enriches the exact existing route /alternatives/rocket-money/ in place with a dated box in section 1 (after the intro) and preserves existing prose. Date Dec 10, 2026, $27.5M, $25M refunds, five states plus FTC are verified on the NC DOJ release and FTC X post; allegation framing is supported by NC DOJ ('to resolve allegations') and HousingWire. 'Pending court approval' is unconfirmed by any primary source and must be worded as reported/unconfirmed (F-1); the refund path is only 'a claims administrator will contact eligible consumers' (F-5); the lawfareclaims link is excluded correctly. Presentation decision (static dated box plus 3-scenario annual-cost table, no tool) is appropriate. F-4 narrows the cost comparison."
+    }
+  ]
+}

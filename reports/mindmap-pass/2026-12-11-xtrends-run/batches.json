@@ -1,0 +1,36 @@
+{
+  "status": "PASS",
+  "jobId": "xtrends-2026-12-11-modernwallet",
+  "subBatchingRecommended": false,
+  "batchCount": 1,
+  "totalNewPages": 1,
+  "totalEnrichments": 1,
+  "totalSubstantiveRoutes": 2,
+  "totalRoutes": 4,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2"
+      ],
+      "newPageRoutes": [
+        "/guides/aca-id-verification-december-15-deadline/"
+      ],
+      "existingRoutes": [
+        "/alternatives/rocket-money/",
+        "/compare/aca-vs-medicaid/",
+        "/budget/aca-subsidy-calculator/"
+      ],
+      "routes": [
+        "/guides/aca-id-verification-december-15-deadline/",
+        "/alternatives/rocket-money/",
+        "/compare/aca-vs-medicaid/",
+        "/budget/aca-subsidy-calculator/"
+      ],
+      "routeFlags": "--route /guides/aca-id-verification-december-15-deadline/ --route /alternatives/rocket-money/ --route /compare/aca-vs-medicaid/ --route /budget/aca-subsidy-calculator/"
+    }
+  ]
+}
