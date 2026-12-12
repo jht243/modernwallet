@@ -1,323 +1,182 @@
 [
- {
-  "page": "https://www.themodernwallet.com/compare/trump-account-vs-brokerage-account/",
-  "clicks": 5,
-  "impressions": 233,
-  "ctr": 0.02145922746781116,
-  "position": 11.802575107296137,
-  "route": "/compare/trump-account-vs-brokerage-account/",
-  "slug": "trump-account-vs-brokerage-account",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": "brokerage account vs trump account",
-  "serp_query": "brokerage account vs trump account",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/compare/trump-account-vs-savings-account/",
-  "clicks": 3,
-  "impressions": 77,
-  "ctr": 0.03896103896103896,
-  "position": 11.324675324675324,
-  "route": "/compare/trump-account-vs-savings-account/",
-  "slug": "trump-account-vs-savings-account",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": "index fund vs high yield savings",
-  "serp_query": "trump account vs savings account",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/estate-planning/living-trust-cost-calculator/",
-  "clicks": 2,
-  "impressions": 55,
-  "ctr": 0.03636363636363636,
-  "position": 40.6,
-  "route": "/estate-planning/living-trust-cost-calculator/",
-  "slug": "living-trust-cost-calculator",
-  "files": [
-   "src/data/spokes-estate-planning.ts"
-  ],
-  "top_query": "can you put life insurance in a trust",
-  "serp_query": "can you put life insurance in a trust",
-  "file": "src/data/spokes-estate-planning.ts",
-  "kind": "ESTATE_PLANNING_SPOKES"
- },
- {
-  "page": "https://www.themodernwallet.com/investing/high-yield-savings-calculator/",
-  "clicks": 1,
-  "impressions": 260,
-  "ctr": 0.0038461538461538464,
-  "position": 9.838461538461539,
-  "route": "/investing/high-yield-savings-calculator/",
-  "slug": "high-yield-savings-calculator",
-  "files": [
-   "src/data/spokes-investing.ts"
-  ],
-  "top_query": null,
-  "serp_query": "high yield savings calculator",
-  "file": "src/data/spokes-investing.ts",
-  "kind": "INVESTING_SPOKES"
- },
- {
-  "page": "https://www.themodernwallet.com/compare/custodial-roth-ira-vs-utma/",
-  "clicks": 1,
-  "impressions": 94,
-  "ctr": 0.010638297872340425,
-  "position": 20.75531914893617,
-  "route": "/compare/custodial-roth-ira-vs-utma/",
-  "slug": "custodial-roth-ira-vs-utma",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": "convert utma to roth ira",
-  "serp_query": "convert utma to roth ira",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/compare/custodial-roth-ira-vs-brokerage-account/",
-  "clicks": 1,
-  "impressions": 61,
-  "ctr": 0.01639344262295082,
-  "position": 29.18032786885246,
-  "route": "/compare/custodial-roth-ira-vs-brokerage-account/",
-  "slug": "custodial-roth-ira-vs-brokerage-account",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": "best custodial roth ira",
-  "serp_query": "best custodial roth ira",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/roundup/best-estate-planning-software/",
-  "clicks": 1,
-  "impressions": 60,
-  "ctr": 0.016666666666666666,
-  "position": 58.38333333333333,
-  "route": "/roundup/best-estate-planning-software/",
-  "slug": "best-estate-planning-software",
-  "files": [
-   "src/data/roundups.ts"
-  ],
-  "top_query": "affordable digital probate software options",
-  "serp_query": "best estate planning software",
-  "file": "src/data/roundups.ts",
-  "kind": "ROUNDUPS"
- },
- {
-  "page": "https://www.themodernwallet.com/portfolio/60-40-portfolio-calculator/",
-  "clicks": 1,
-  "impressions": 41,
-  "ctr": 0.024390243902439025,
-  "position": 8.24390243902439,
-  "route": "/portfolio/60-40-portfolio-calculator/",
-  "slug": "60-40-portfolio-calculator",
-  "files": [
-   "src/data/spokes-portfolio.ts"
-  ],
-  "top_query": null,
-  "serp_query": "60/40 portfolio calculator",
-  "file": "src/data/spokes-portfolio.ts",
-  "kind": "PORTFOLIO_SPOKES"
- },
- {
-  "page": "https://www.themodernwallet.com/compare/529-vs-utma/",
-  "clicks": 1,
-  "impressions": 33,
-  "ctr": 0.030303030303030304,
-  "position": 55.54545454545455,
-  "route": "/compare/529-vs-utma/",
-  "slug": "529-vs-utma",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": "529 or utma",
-  "serp_query": "529 or utma",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/compare/trump-account-vs-baby-bonds/",
-  "clicks": 1,
-  "impressions": 33,
-  "ctr": 0.030303030303030304,
-  "position": 6.212121212121212,
-  "route": "/compare/trump-account-vs-baby-bonds/",
-  "slug": "trump-account-vs-baby-bonds",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": null,
-  "serp_query": "trump account vs baby bonds",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/elder-care/special-needs-trust-calculator/",
-  "clicks": 1,
-  "impressions": 5,
-  "ctr": 0.2,
-  "position": 5.8,
-  "route": "/elder-care/special-needs-trust-calculator/",
-  "slug": "special-needs-trust-calculator",
-  "files": [
-   "src/data/spokes-elder-care.ts"
-  ],
-  "top_query": null,
-  "serp_query": "special needs trust cost calculator",
-  "file": "src/data/spokes-elder-care.ts",
-  "kind": "ELDER_CARE_SPOKES"
- },
- {
-  "page": "https://www.themodernwallet.com/retirement/military-retirement-calculator/",
-  "clicks": 1,
-  "impressions": 4,
-  "ctr": 0.25,
-  "position": 33,
-  "route": "/retirement/military-retirement-calculator/",
-  "slug": "military-retirement-calculator",
-  "files": [
-   "src/data/spokes-retirement.ts"
-  ],
-  "top_query": null,
-  "serp_query": "military retirement calculator",
-  "file": "src/data/spokes-retirement.ts",
-  "kind": "RETIREMENT_SPOKES"
- },
- {
-  "page": "https://www.themodernwallet.com/compare/etf-vs-mutual-fund/",
-  "clicks": 0,
-  "impressions": 282,
-  "ctr": 0,
-  "position": 64.06737588652481,
-  "route": "/compare/etf-vs-mutual-fund/",
-  "slug": "etf-vs-mutual-fund",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": "active etf expense ratio vs mutual fund",
-  "serp_query": "active etf expense ratio vs mutual fund",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/auto-loan/payoff-calculator/",
-  "clicks": 0,
-  "impressions": 261,
-  "ctr": 0,
-  "position": 79.73563218390805,
-  "route": "/auto-loan/payoff-calculator/",
-  "slug": "payoff-calculator",
-  "files": [
-   "src/data/spokes-mortgage.ts",
-   "src/data/spokes-auto.ts"
-  ],
-  "top_query": "additional payment calculator auto",
-  "serp_query": "additional payment calculator auto",
-  "file": "src/data/spokes-auto.ts",
-  "kind": "AUTO_SPOKES"
- },
- {
-  "page": "https://www.themodernwallet.com/compare/va-loan-vs-conventional-loan/",
-  "clicks": 0,
-  "impressions": 253,
-  "ctr": 0,
-  "position": 74.86561264822134,
-  "route": "/compare/va-loan-vs-conventional-loan/",
-  "slug": "va-loan-vs-conventional-loan",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": "are va rates lower than conventional",
-  "serp_query": "are va rates lower than conventional",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/compare/custodial-roth-ira-vs-529/",
-  "clicks": 0,
-  "impressions": 110,
-  "ctr": 0,
-  "position": 54.20909090909091,
-  "route": "/compare/custodial-roth-ira-vs-529/",
-  "slug": "custodial-roth-ira-vs-529",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": "529 or ira",
-  "serp_query": "529 or ira",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/compare/529-vs-coverdell-esa/",
-  "clicks": 0,
-  "impressions": 97,
-  "ctr": 0,
-  "position": 61.96907216494845,
-  "route": "/compare/529-vs-coverdell-esa/",
-  "slug": "529-vs-coverdell-esa",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": "529 plan vs coverdell",
-  "serp_query": "529 plan vs coverdell",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/compare/roth-401k-vs-traditional-401k/",
-  "clicks": 0,
-  "impressions": 85,
-  "ctr": 0,
-  "position": 73.87058823529412,
-  "route": "/compare/roth-401k-vs-traditional-401k/",
-  "slug": "roth-401k-vs-traditional-401k",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": "401 k or roth",
-  "serp_query": "401 k or roth",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/compare/utma-vs-ugma/",
-  "clicks": 0,
-  "impressions": 69,
-  "ctr": 0,
-  "position": 57,
-  "route": "/compare/utma-vs-ugma/",
-  "slug": "utma-vs-ugma",
-  "files": [
-   "src/data/comparisons.ts"
-  ],
-  "top_query": "custodial account vs utma",
-  "serp_query": "custodial account vs utma",
-  "file": "src/data/comparisons.ts",
-  "kind": "COMPARISONS"
- },
- {
-  "page": "https://www.themodernwallet.com/estate-planning/will-cost-calculator/",
-  "clicks": 0,
-  "impressions": 54,
-  "ctr": 0,
-  "position": 31.25925925925926,
-  "route": "/estate-planning/will-cost-calculator/",
-  "slug": "will-cost-calculator",
-  "files": [
-   "src/data/spokes-estate-planning.ts"
-  ],
-  "top_query": "cost of a simple will in north carolina",
-  "serp_query": "cost of a simple will",
-  "file": "src/data/spokes-estate-planning.ts",
-  "kind": "ESTATE_PLANNING_SPOKES"
- }
+  {
+    "route": "/guides/trump-account-worth-it",
+    "url": "https://www.themodernwallet.com/guides/trump-account-worth-it/",
+    "slug": "trump-account-worth-it",
+    "clicks": 6,
+    "impressions": 74,
+    "position": 27.36,
+    "source_file": "src/data/guides.ts"
+  },
+  {
+    "route": "/compare/trump-account-vs-brokerage-account",
+    "url": "https://www.themodernwallet.com/compare/trump-account-vs-brokerage-account/",
+    "slug": "trump-account-vs-brokerage-account",
+    "clicks": 1,
+    "impressions": 16,
+    "position": 30,
+    "source_file": "src/data/comparisons.ts"
+  },
+  {
+    "route": "/roundup/best-index-funds",
+    "url": "https://www.themodernwallet.com/roundup/best-index-funds/",
+    "slug": "best-index-funds",
+    "clicks": 1,
+    "impressions": 14,
+    "position": 36.29,
+    "source_file": "src/data/roundups.ts"
+  },
+  {
+    "route": "/roundup/best-estate-planning-software",
+    "url": "https://www.themodernwallet.com/roundup/best-estate-planning-software/",
+    "slug": "best-estate-planning-software",
+    "clicks": 1,
+    "impressions": 12,
+    "position": 23.75,
+    "source_file": "src/data/roundups.ts"
+  },
+  {
+    "route": "/roundup/best-retirement-accounts-for-self-employed",
+    "url": "https://www.themodernwallet.com/roundup/best-retirement-accounts-for-self-employed/",
+    "slug": "best-retirement-accounts-for-self-employed",
+    "clicks": 1,
+    "impressions": 11,
+    "position": 25.91,
+    "source_file": "src/data/roundups.ts"
+  },
+  {
+    "route": "/guides/529-leftover-money-options",
+    "url": "https://www.themodernwallet.com/guides/529-leftover-money-options/",
+    "slug": "529-leftover-money-options",
+    "clicks": 1,
+    "impressions": 8,
+    "position": 30.62,
+    "source_file": "src/data/guides.ts"
+  },
+  {
+    "route": "/guides/what-are-trump-accounts-invested-in",
+    "url": "https://www.themodernwallet.com/guides/what-are-trump-accounts-invested-in/",
+    "slug": "what-are-trump-accounts-invested-in",
+    "clicks": 1,
+    "impressions": 8,
+    "position": 21.12,
+    "source_file": "src/data/guides.ts"
+  },
+  {
+    "route": "/roundup/best-online-will-makers",
+    "url": "https://www.themodernwallet.com/roundup/best-online-will-makers/",
+    "slug": "best-online-will-makers",
+    "clicks": 0,
+    "impressions": 148,
+    "position": 83.1,
+    "source_file": "src/data/roundups.ts"
+  },
+  {
+    "route": "/roundup/best-mortgage-lenders",
+    "url": "https://www.themodernwallet.com/roundup/best-mortgage-lenders/",
+    "slug": "best-mortgage-lenders",
+    "clicks": 0,
+    "impressions": 147,
+    "position": 72.84,
+    "source_file": "src/data/roundups.ts"
+  },
+  {
+    "route": "/guides",
+    "url": "https://www.themodernwallet.com/guides/",
+    "slug": "guides",
+    "clicks": 0,
+    "impressions": 98,
+    "position": 8.62,
+    "source_file": "src/pages/guides/index.astro"
+  },
+  {
+    "route": "/methodology",
+    "url": "https://www.themodernwallet.com/methodology/",
+    "slug": "methodology",
+    "clicks": 0,
+    "impressions": 76,
+    "position": 5.09,
+    "source_file": "src/pages/methodology.astro"
+  },
+  {
+    "route": "/compare/roth-401k-vs-traditional-401k",
+    "url": "https://www.themodernwallet.com/compare/roth-401k-vs-traditional-401k/",
+    "slug": "roth-401k-vs-traditional-401k",
+    "clicks": 0,
+    "impressions": 73,
+    "position": 79.22,
+    "source_file": "src/data/comparisons.ts"
+  },
+  {
+    "route": "/compare/529-vs-roth-ira",
+    "url": "https://www.themodernwallet.com/compare/529-vs-roth-ira/",
+    "slug": "529-vs-roth-ira",
+    "clicks": 0,
+    "impressions": 42,
+    "position": 73.98,
+    "source_file": "src/data/comparisons.ts"
+  },
+  {
+    "route": "/roundup/best-net-worth-tracker",
+    "url": "https://www.themodernwallet.com/roundup/best-net-worth-tracker/",
+    "slug": "best-net-worth-tracker",
+    "clicks": 0,
+    "impressions": 36,
+    "position": 13.14,
+    "source_file": "src/data/roundups.ts"
+  },
+  {
+    "route": "/roundup/best-living-trust-services",
+    "url": "https://www.themodernwallet.com/roundup/best-living-trust-services/",
+    "slug": "best-living-trust-services",
+    "clicks": 0,
+    "impressions": 35,
+    "position": 61.06,
+    "source_file": "src/data/roundups.ts"
+  },
+  {
+    "route": "/investing/withdrawal-calculator",
+    "url": "https://www.themodernwallet.com/investing/withdrawal-calculator/",
+    "slug": "withdrawal-calculator",
+    "clicks": 0,
+    "impressions": 27,
+    "position": 17.22,
+    "source_file": "src/data/spokes-investing.ts"
+  },
+  {
+    "route": "/compare/custodial-account-vs-savings-account",
+    "url": "https://www.themodernwallet.com/compare/custodial-account-vs-savings-account/",
+    "slug": "custodial-account-vs-savings-account",
+    "clicks": 0,
+    "impressions": 25,
+    "position": 31.4,
+    "source_file": "src/data/comparisons.ts"
+  },
+  {
+    "route": "/roundup/best-money-market-accounts",
+    "url": "https://www.themodernwallet.com/roundup/best-money-market-accounts/",
+    "slug": "best-money-market-accounts",
+    "clicks": 0,
+    "impressions": 25,
+    "position": 22.36,
+    "source_file": "src/data/roundups.ts"
+  },
+  {
+    "route": "/compare/trump-account-vs-529",
+    "url": "https://www.themodernwallet.com/compare/trump-account-vs-529/",
+    "slug": "trump-account-vs-529",
+    "clicks": 0,
+    "impressions": 23,
+    "position": 19.17,
+    "source_file": "src/data/comparisons.ts"
+  },
+  {
+    "route": "/compare/invoice-factoring-vs-merchant-cash-advance",
+    "url": "https://www.themodernwallet.com/compare/invoice-factoring-vs-merchant-cash-advance/",
+    "slug": "invoice-factoring-vs-merchant-cash-advance",
+    "clicks": 0,
+    "impressions": 21,
+    "position": 15.33,
+    "source_file": "src/data/comparisons-business.ts"
+  }
 ]

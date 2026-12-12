@@ -1,498 +1,317 @@
 {
  "pages": {
+  "/guides/trump-account-worth-it/": {
+   "query": "trump account worth it",
+   "paa": [
+    "Does the Trump account grow in value?",
+    "Is a Trump account better than a 529?",
+    "Does the Trump account cost money?",
+    "Is a Trump account better than a Roth IRA?",
+    "Should I open a Trump Account?",
+    "How much would $5000 in an IRA be worth in 20 years?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "finance.yahoo.com",
+    "www.usbank.com",
+    "www.nerdwallet.com",
+    "www.thebulwark.com",
+    "www.momentprivatewealth.com",
+    "www.fidelity.com",
+    "www.schwab.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
   "/compare/trump-account-vs-brokerage-account/": {
-   "query": "brokerage account vs trump account",
+   "query": "trump account vs brokerage account",
    "paa": [
-    "Is it worth investing in a Trump Account?",
-    "Are the Trump accounts brokerage accounts?",
-    "What is the downside to a brokerage account?",
-    "What brokerage does the Trump Account use?",
-    "Is a brokerage account better than a Trump account?",
-    "Can I open a Trump account at Fidelity?"
-   ],
-   "related_searches": [
-    "Trump accounts",
-    "Trump account vs 529",
-    "Trump account vs IRA",
-    "Trump accounts for kids",
-    "Trump account $250",
-    "Trump account tax advantages",
-    "Trump account app",
-    "Custodial brokerage account"
-   ],
-   "verdict": "winnable",
-   "forum_dominated": true,
-   "ai_overview_present": true,
-   "ai_overview_cited_domains": [
-    "www.monotelo.com",
-    "www.psca.org",
-    "www.acorns.com",
-    "www.nerdwallet.com",
-    "www.cato.org",
-    "www.fidelity.com",
-    "crr.bc.edu",
-    "www.cnn.com",
-    "www.youtube.com",
-    "adamnmichel.substack.com"
-   ],
-   "featured_snippet": null,
-   "top10_domains": [
-    "www.monotelo.com",
-    "www.reddit.com",
-    "www.psca.org",
-    "www.linkedin.com",
-    "www.cato.org",
-    "www.fidelity.com",
-    "us.etrade.com",
-    "www.wealthenhancement.com",
-    "www.congress.gov",
-    "www.youtube.com"
-   ],
-   "recommended_shape": "experience-led / operator-voice or interactive tool \u2014 a vendor explainer will not outrank first-person community answers"
-  },
-  "/compare/trump-account-vs-savings-account/": {
-   "query": "trump account vs savings account",
-   "paa": [
-    "What is the downside of the new Trump Account?",
-    "How do Trump savings accounts work?",
+    "Is investing in a Trump Account worth it?",
+    "Is there a drawback to the Trump Account?",
     "How is a Trump Account different than an investment account?",
-    "Who benefits from Trump accounts?",
-    "Who owns the money in a Trump account?",
-    "How do I open a Trump account?"
+    "What is the advantage of a Trump Account?",
+    "Who is eligible for a Trump account?",
+    "Can you convert a Trump account to a Roth IRA?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.monotelo.com",
+    "www.empower.com",
+    "www.nerdwallet.com",
+    "www.psca.org",
+    "www.cato.org",
+    "am.jpmorgan.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/roundup/best-index-funds/": {
+   "query": "best index funds",
+   "paa": [
+    "What are the top 5 best index funds?",
+    "What if I invested $1000 in S&P 500 10 years ago?",
+    "What is Warren Buffett's favorite index fund?",
+    "Which is the best index fund to invest in?",
+    "What are the top 3 index funds?",
+    "Which is the safest index fund?"
    ],
    "related_searches": [
-    "Trump account vs 529",
-    "Trump account $250",
-    "Trump account tax advantages",
-    "Trump account for older kids $250",
-    "Trump account withdrawal rules",
-    "Trump account interest rate",
-    "Trump Account calculator",
-    "Trump account vs IRA"
+    "Best index funds reddit",
+    "Best index funds for growth",
+    "Best index funds to invest in",
+    "Best index funds for dividends",
+    "Best performing index funds last 10 years",
+    "Best index funds to invest in right now",
+    "Best index funds to buy and hold",
+    "Best index funds for beginners"
    ],
    "verdict": "winnable",
    "forum_dominated": false,
    "ai_overview_present": true,
-   "ai_overview_cited_domains": [
-    "www.cnn.com",
-    "www.fidelity.com",
-    "www.wbaltv.com",
-    "www.usbank.com",
-    "www.fdic.gov",
-    "abc7ny.com",
-    "www.jacksonhewitt.com",
-    "www.youtube.com",
-    "www.forbes.com"
-   ],
+   "ai_overview_cited_domains": [],
    "featured_snippet": null,
    "top10_domains": [
-    "www.cnn.com",
-    "www.wbaltv.com",
-    "www.fdic.gov",
-    "www.usbank.com",
-    "richmondbrothers.com",
-    "www.jacksonhewitt.com",
-    "www.congress.gov",
-    "www.fidelity.com",
+    "www.morningstar.com",
     "www.forbes.com",
-    "www.franklintempleton.com"
-   ],
-   "recommended_shape": "standard article/guide is viable"
-  },
-  "/estate-planning/living-trust-cost-calculator/": {
-   "query": "can you put life insurance in a trust",
-   "paa": [
-    "Is it smart to put a life insurance policy in a trust?",
-    "What are the disadvantages of putting life insurance in trust?",
-    "What should you not put in a trust?",
-    "What is the 3 year rule for life insurance trust?",
-    "What are five assets that should never be included in a living trust?",
-    "How much does it cost to put life insurance in a trust?"
-   ],
-   "related_searches": [
-    "Can you put life insurance in a trust and borrow against it",
-    "Disadvantages of putting life insurance in trust",
-    "Can you put life insurance in a trust after death",
-    "Pros and cons of putting life insurance in a trust",
-    "Can you put life insurance in a trust in california",
-    "Benefits of putting life insurance in trust",
-    "Can you put life insurance in a trust in texas",
-    "Cost of putting life insurance in trust"
-   ],
-   "verdict": "winnable",
-   "forum_dominated": false,
-   "ai_overview_present": true,
-   "ai_overview_cited_domains": [
-    "www.nationwide.com",
-    "www.chase.com",
-    "www.youtube.com",
-    "www.aflac.com",
-    "www.progressive.com",
-    "www.ethos.com",
-    "www.wsj.com",
-    "www.texastrustlaw.com",
-    "www.martellalaw.com",
-    "www.investopedia.com"
-   ],
-   "featured_snippet": null,
-   "top10_domains": [
-    "www.nationwide.com",
-    "www.reddit.com",
-    "www.legalandgeneral.com",
-    "www.chase.com",
-    "www.wsj.com",
-    "speedwelllaw.com",
-    "www.aflac.com",
-    "www.goralkalawfirm.com",
-    "www.lanchesterlaw.com",
-    "www.heritagelawwi.com"
-   ],
-   "recommended_shape": "text page with a how-to / step structure \u2014 video results present"
-  },
-  "/investing/high-yield-savings-calculator/": {
-   "query": "high yield savings calculator",
-   "paa": [
-    "How much money will $10,000 make in a high-yield savings account?",
-    "How much will $100,000 grow in a high-yield savings account?",
-    "Which bank gives 7% interest on savings?",
-    "How much will $100,000 make in a high-yield savings?",
-    "Can you live off interest of $100,000?",
-    "How much money do I need to make $3,000 a month in interest?"
-   ],
-   "related_searches": [
-    "Saving account interest calculator monthly",
-    "High-yield savings account monthly calculator",
-    "Best high yield savings",
-    "High-yield savings calculator Amex",
-    "High-yield calculator",
-    "High-yield savings account calculator compounded monthly",
-    "High-yield savings calculator Capital One",
-    "Discover high-yield savings calculator"
-   ],
-   "verdict": "winnable",
-   "forum_dominated": false,
-   "ai_overview_present": true,
-   "ai_overview_cited_domains": [
-    "www.sofi.com",
-    "www.bankrate.com",
-    "www.cit.com",
-    "bell.bank",
-    "www.raisin.com"
-   ],
-   "featured_snippet": null,
-   "top10_domains": [
-    "www.bankrate.com",
-    "www.sofi.com",
     "www.nerdwallet.com",
-    "bell.bank",
-    "www.marcus.com",
-    "www.firstcitycu.org",
-    "www.cit.com",
-    "finred.usalearning.gov",
-    "www.ally.com",
-    "www.capitalone.com"
-   ],
-   "recommended_shape": "standard article/guide is viable"
-  },
-  "/compare/custodial-roth-ira-vs-utma/": {
-   "query": "convert utma to roth ira",
-   "paa": [
-    "What is the loophole for traditional IRA to Roth conversion?",
-    "What happens to the custodial account when a child turns 18?",
-    "Does Wells Fargo have Roth IRA?",
-    "How much tax will I pay on a $50,000 Roth IRA conversion?",
-    "What does Dave Ramsey say about Roth conversions?",
-    "How much will $10,000 in a Roth IRA be worth in 20 years?"
-   ],
-   "related_searches": [
-    "Convert utma to roth ira reddit",
-    "Convert utma to roth ira fidelity",
-    "Convert utma to roth ira online",
-    "Convert utma to roth ira wells fargo",
-    "UTMA account Merrill Lynch",
-    "Bank of America UTMA account",
-    "UGMA vs UTMA",
-    "What banks offer UTMA accounts"
-   ],
-   "verdict": "winnable",
-   "forum_dominated": true,
-   "ai_overview_present": true,
-   "ai_overview_cited_domains": [
-    "www.fidelity.com",
-    "meetfabric.com",
-    "www.youtube.com",
-    "mlaem.fs.ml.com",
-    "www.merceradvisors.com",
-    "investor.vanguard.com"
-   ],
-   "featured_snippet": null,
-   "top10_domains": [
-    "www.bogleheads.org",
-    "petersenhastings.com",
-    "www.facebook.com",
-    "www.reddit.com",
-    "www.capitalgroup.com",
-    "www.wellsfargo.com",
-    "www.facebook.com",
-    "www.fidelity.com",
-    "20somethingfinance.com",
-    "investor.vanguard.com"
-   ],
-   "recommended_shape": "experience-led / operator-voice or interactive tool \u2014 a vendor explainer will not outrank first-person community answers"
-  },
-  "/compare/custodial-roth-ira-vs-brokerage-account/": {
-   "query": "best custodial roth ira",
-   "paa": [
-    "Is a custodial Roth IRA a good idea?",
-    "How much will $10,000 in a Roth IRA be worth in 20 years?",
-    "Where is the best place to open a Roth IRA for my child?",
-    "Can I open a Roth IRA for my 5 year old child?",
-    "What is the disadvantage of a Roth IRA for kids?",
-    "What is the best way to invest $1000 for a child?"
-   ],
-   "related_searches": [
-    "Best custodial roth ira reddit",
-    "Fidelity custodial Roth IRA",
-    "Fidelity custodial account",
-    "Roth IRA for child with no income",
-    "Vanguard custodial Roth IRA",
-    "Best custodial roth ira fidelity",
-    "Schwab Custodial Roth IRA",
-    "Fidelity custodial Roth IRA for Kids"
-   ],
-   "verdict": "winnable",
-   "forum_dominated": false,
-   "ai_overview_present": true,
-   "ai_overview_cited_domains": [
-    "www.nerdwallet.com",
-    "www.fidelity.com",
     "www.schwab.com",
-    "www.investopedia.com",
-    "www.kidvestors.co",
-    "www.youtube.com"
-   ],
-   "featured_snippet": null,
-   "top10_domains": [
-    "www.fidelity.com",
-    "www.nerdwallet.com",
-    "www.reddit.com",
-    "www.investopedia.com",
-    "www.fidelity.com",
-    "www.schwab.com",
-    "www.kidvestors.co",
-    "www.businessinsider.com",
-    "meetfabric.com",
-    "verdence.com"
+    "www.fool.com",
+    "www.morningstar.com",
+    "money.usnews.com"
    ],
    "recommended_shape": "standard article/guide is viable"
   },
   "/roundup/best-estate-planning-software/": {
    "query": "best estate planning software",
    "paa": [
-    "What is the best software for creating a will?",
-    "What is the 5 by 5 rule in estate planning?",
-    "Can you do a will and trust yourself?",
-    "How much does trust and will software cost?",
-    "Is it better to have a will or a trust or both?",
-    "Is Quicken WillMaker and trust good?"
+    "What are some effective tools for estate planning?",
+    "Can ChatGPT write me a legal will?",
+    "Can you write your own will without a lawyer?",
+    "What are the 5 essential documents for estate planning?",
+    "What are 8 common mistakes people make when estate planning?",
+    "What should you not put in a will?"
    ],
-   "related_searches": [
-    "Best estate planning software reddit",
-    "Best estate planning software for individuals",
-    "Quicken WillMaker & Trust",
-    "Estate planning software for attorneys",
-    "Best will and trust software",
-    "Best estate planning websites",
-    "Quicken WillMaker & Trust 2026",
-    "Ethos estate planning review"
-   ],
+   "related_searches": [],
    "verdict": "winnable",
-   "forum_dominated": true,
+   "forum_dominated": false,
    "ai_overview_present": true,
-   "ai_overview_cited_domains": [
-    "www.cnbc.com",
-    "www.aaepa.com",
-    "www.ncoa.org",
-    "www.clio.com",
-    "www.amazon.com",
-    "www.wealthcounsel.com"
-   ],
+   "ai_overview_cited_domains": [],
    "featured_snippet": null,
    "top10_domains": [
-    "www.reddit.com",
-    "www.leaplegalsoftware.com",
-    "www.holistiplan.com",
-    "www.milemarker.co",
-    "smartasset.com",
-    "mallon-jurisprudence.com",
-    "jasonwootten.com",
+    "gitnux.org",
     "thelegalpractice.com",
-    "www.kiplinger.com",
-    "trustandwill.com"
+    "trybeem.com",
+    "www.relaw.ai",
+    "www.saashub.com",
+    "my-legacy.ai",
+    "gitnux.org",
+    "www.holistiplan.com",
+    "wildgrowthcontrol.com"
    ],
-   "recommended_shape": "experience-led / operator-voice or interactive tool \u2014 a vendor explainer will not outrank first-person community answers"
+   "recommended_shape": "standard article/guide is viable"
   },
-  "/portfolio/60-40-portfolio-calculator/": {
-   "query": "60/40 portfolio calculator",
-   "paa": [],
-   "related_searches": [
-    "60 40 portfolio calculator vanguard",
-    "60 40 portfolio calculator fidelity",
-    "60 40 portfolio calculator mutual fund",
-    "Financial calculator online",
-    "PMT calculator",
-    "BA II Plus calculator online",
-    "Cash flow calculator",
-    "Financial Calculator app"
+  "/roundup/best-retirement-accounts-for-self-employed/": {
+   "query": "best retirement accounts for self employed",
+   "paa": [
+    "Is a 401k or Roth IRA better for self-employed?",
+    "How much will $20,000 in 401k be worth in 20 years?",
+    "What is the $1000 a month rule for retirement?",
+    "Is $200 a month enough for Roth IRA?",
+    "How much will $7500 grow in a Roth IRA?",
+    "What does Dave Ramsey say about Roth?"
    ],
+   "related_searches": [],
    "verdict": "winnable",
    "forum_dominated": false,
    "ai_overview_present": true,
    "ai_overview_cited_domains": [],
    "featured_snippet": null,
    "top10_domains": [
-    "www.fncalculator.com",
-    "www.fncalculator.com",
-    "investingoal.com",
-    "www.youtube.com",
-    "www.calculator.net",
-    "justcalculators.app",
-    "moneyvibe.ai",
-    "gateway05-dispatcher4.corehub.net",
-    "moneydeck.io",
-    "www.dollarscout.net"
+    "www.gobankingrates.com",
+    "www.startribune.com",
+    "womenwhomoney.com",
+    "finance.yahoo.com",
+    "www.tampabay.com",
+    "www.investgrape.com",
+    "www.sechristfinancial.com"
    ],
    "recommended_shape": "standard article/guide is viable"
   },
-  "/compare/529-vs-utma/": {
-   "query": "529 or utma",
-   "paa": [
-    "Why is UTMA over 529?",
-    "What is the purpose of a 529 college savings plan?",
-    "What is better, UTMA or Trump Account?",
-    "Can I use UTMA funds for college?",
-    "What are the downsides of an UTMA account?",
-    "What happens to 529 if kids don't go to college?"
-   ],
-   "related_searches": [
-    "529 or utma reddit",
-    "Best 529 or utma",
-    "Fidelity 529 or utma"
-   ],
-   "verdict": "winnable",
-   "forum_dominated": true,
-   "ai_overview_present": true,
-   "ai_overview_cited_domains": [
-    "www.westernsouthern.com",
-    "www.savingforcollege.com",
-    "www.farther.com",
-    "mlaem.fs.ml.com",
-    "walknercondon.com",
-    "greenleaftrust.com"
-   ],
-   "featured_snippet": null,
-   "top10_domains": [
-    "www.reddit.com",
-    "www.sdocpa.com",
-    "www.youtube.com",
-    "blog.massmutual.com",
-    "investor.vcm.com",
-    "www.thecornerstonefinancialgroup.org",
-    "www.brissonwealthplanning.com",
-    "www.youtube.com",
-    "www.westernsouthern.com",
-    "meetfabric.com"
-   ],
-   "recommended_shape": "experience-led / operator-voice or interactive tool \u2014 a vendor explainer will not outrank first-person community answers"
-  },
-  "/compare/trump-account-vs-baby-bonds/": {
-   "query": "trump account vs baby bonds",
-   "paa": [
-    "What is better than Trump's account?",
-    "What are the pros and cons of a Trump Account compared to a 529 plan?",
-    "Are there cons to the Trump Account?",
-    "Can I lose money in a Trump account?",
-    "What is the catch for the Trump account?"
-   ],
-   "related_searches": [
-    "Trump accounts baby bonds",
-    "Trump baby account vs 529",
-    "How to open Trump account",
-    "How to open a Trump account for baby",
-    "What states have baby bonds",
-    "Trump account vs IRA",
-    "How to invest in baby bonds",
-    "Trump bonds"
-   ],
-   "verdict": "winnable",
-   "forum_dominated": false,
-   "ai_overview_present": true,
-   "ai_overview_cited_domains": [],
-   "featured_snippet": null,
-   "top10_domains": [
-    "www.brookings.edu",
-    "www.forbes.com",
-    "am.jpmorgan.com",
-    "trumpaccounts.guide",
-    "nwlc.org",
-    "racepowerpolicy.org",
-    "www.youtube.com",
-    "www.irs.gov",
-    "crr.bc.edu",
-    "www.nytimes.com"
-   ],
-   "recommended_shape": "standard article/guide is viable"
-  },
-  "/elder-care/special-needs-trust-calculator/": {
-   "query": "special needs trust cost calculator",
+  "/guides/529-leftover-money-options/": {
+   "query": "529 leftover money options",
    "paa": [],
    "related_searches": [],
    "verdict": "unread",
    "error": "SERP read failed: task 40101 Internal SE Server Error."
   },
-  "/retirement/military-retirement-calculator/": {
-   "query": "military retirement calculator",
-   "paa": [],
+  "/guides/what-are-trump-accounts-invested-in/": {
+   "query": "what are trump accounts invested in",
+   "paa": [
+    "How are Trump account funds invested?",
+    "Are Trump accounts invested in the stock market?",
+    "Who has invested in the Trump account?",
+    "What stocks is President Trump investing in?",
+    "Who does Trump owe 83 million dollars to?",
+    "What did Donald Trump just invest in?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "home.treasury.gov",
+    "trumpaccounts.gov",
+    "www.investor.gov",
+    "www.statestreet.com",
+    "www.wellsfargo.com",
+    "www.ameriprise.com",
+    "www.fidelity.com",
+    "investamerica.org"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/roundup/best-online-will-makers/": {
+   "query": "best online will makers",
+   "paa": [
+    "What is the best online company to create a will?",
+    "How legitimate are online wills?",
+    "Do you have to pay for Quicken WillMaker every year?",
+    "Who does Dave Ramsey recommend for a will?",
+    "What is the biggest mistake with wills?",
+    "Is it better to leave a house in a will or trust?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "joingerald.com",
+    "clark4021.rssing.com",
+    "thelegalpractice.com",
+    "wealthdefenderhq.com",
+    "www.yahoo.com",
+    "pantrypetal.com",
+    "my-legacy.ai",
+    "www.retiredby40blog.com",
+    "www.yahoo.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/roundup/best-mortgage-lenders/": {
+   "query": "best mortgage lenders",
+   "paa": [
+    "Who is America's number one mortgage lender?",
+    "What not to tell a mortgage lender?",
+    "What mortgage is best for a first time buyer?",
+    "What is the best lender for refinancing a mortgage?",
+    "Who is the highest rated mortgage lender?",
+    "How much does it cost to refinance a $300,000 loan?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.yelp.com",
+    "wallethub.com",
+    "www.yelp.com",
+    "wallethub.com",
+    "quoteraters.com",
+    "www.yelp.com",
+    "www.realpha.com",
+    "www.expertise.com",
+    "www.yelp.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/guides/": {
+   "query": "personal finance guides",
+   "paa": [
+    "What is the best personal finance guide?",
+    "What are the 5 C's in personal finance?",
+    "What is the $27.40 rule?",
+    "What are the 5 basics of personal finance?",
+    "What are Dave Ramsey's five rules?",
+    "What is the golden rule of personal finance?"
+   ],
    "related_searches": [
-    "Military retirement calculator army",
-    "Military retirement calculator monthly",
-    "FERS retirement calculator",
-    "REDUX Military retirement calculator",
-    "Blended Retirement calculator",
-    "Present value of military retirement calculator",
-    "Continuation pay calculator Air Force",
-    "TSP retirement calculator",
-    "Military retirement pay Chart",
-    "Navy Reserve retirement calculator",
-    "OPM Retirement Calculator for retirees",
-    "Military retirement REDUX pay Chart"
+    "Personal finance Guide PDF",
+    "Personal finance guides free",
+    "Personal finance guides for beginners",
+    "Best personal finance guides",
+    "The Personal Financial Guide legit",
+    "Basics of personal finance PDF",
+    "What are the 5 areas of personal finance",
+    "Types of personal finance"
    ],
    "verdict": "winnable",
    "forum_dominated": false,
    "ai_overview_present": true,
-   "ai_overview_cited_domains": [
-    "militarypay.defense.gov",
-    "veteran.com",
-    "www.militaryonesource.mil",
-    "myarmybenefits.us.army.mil",
-    "myairforcebenefits.us.af.mil",
-    "www.youtube.com"
-   ],
+   "ai_overview_cited_domains": [],
    "featured_snippet": null,
    "top10_domains": [
-    "myarmybenefits.us.army.mil",
-    "www.moaa.org",
-    "www.schwabmoneywise.com",
-    "myarmybenefits.us.army.mil",
-    "www.military.com",
-    "myairforcebenefits.us.af.mil",
-    "www.milretirepro.com",
-    "apps.apple.com",
-    "www.militaryretirementcalculator.com",
-    "www.militaryretirementcalculator.com"
+    "www.investopedia.com",
+    "www.reddit.com",
+    "guides.loc.gov",
+    "www.iese.edu",
+    "bettermoneyhabits.bankofamerica.com",
+    "www.usbank.com",
+    "libguides.sullivan.edu",
+    "www.morganstanley.com",
+    "www.intuit.com"
+   ],
+   "recommended_shape": "standard article/guide is viable"
+  },
+  "/methodology/": {
+   "query": "how we rate financial products methodology",
+   "paa": [],
+   "related_searches": [],
+   "verdict": "unread",
+   "error": "SERP read failed: task 40101 Internal SE Server Error."
+  },
+  "/compare/roth-401k-vs-traditional-401k/": {
+   "query": "roth 401k vs traditional 401k",
+   "paa": [
+    "Is it better to do traditional or Roth?",
+    "How much will $10,000 in a 401k be worth in 20 years?",
+    "Is $200 a month enough for Roth IRA?",
+    "Can I retire at 62 with $400,000 in 401k?",
+    "What percentage of people have $1,000,000 in their 401k?",
+    "How long will $750,000 last in retirement at 62?"
+   ],
+   "related_searches": [],
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.financestrategists.com",
+    "www.wealthbasicshub.com",
+    "www.billshark.com",
+    "www.rjhillsfinancial.com",
+    "understandyoureconomy.com",
+    "cashcontrolly.com",
+    "financialfreedomcountdown.com",
+    "meldfinancial.com",
+    "www.shcfinancial.com"
    ],
    "recommended_shape": "standard article/guide is viable"
   }
  },
- "cost": "DataForSEO: 12 calls, $0.04735 of $2.00 budget"
+ "cost": "DataForSEO: 12 calls, $0.02150 of $2.00 budget"
 }
