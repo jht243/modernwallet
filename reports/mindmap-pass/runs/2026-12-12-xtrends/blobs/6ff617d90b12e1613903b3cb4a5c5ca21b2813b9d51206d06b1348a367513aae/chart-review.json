@@ -1,0 +1,64 @@
+{
+  "jobId": "xtrends-2026-12-12-medicaid-states",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "afe97feb8ab155b7b03b385436523c0b8acd6c6942b730ba800317fba10e71bd",
+  "manifestFileSha256": "55b65e6a88994e4271a8e1f2f17109078781ade9274052e1ac49f0a96e648535",
+  "readinessSha256": "7a88194f22b5683cefb0eb75f7af5bf27e1a84b8355cb437ffad7d2b4f659287",
+  "verdict": "PASS",
+  "evidence": "Reviewed independently from disk: preflight check delivery-complete (32 parts); manifest A1/REQ-1..3; brief-intake.txt (SpiceJet drop is off-niche non-US, retained in intake, accepted); readiness.md; coverage-lookup.txt (sole match is the target page by exact slug, no redirects/commits, so body enrichment on the existing route is the correct lever and a new page would cannibalize); sources/*.txt; autocomplete + keyword-volumes.json (estimate-only, correctly labeled 'est., NOT measured', no provider key; SERP/PAA honestly 'unread'); existing guide in src/data/guides.ts (introText, takeaway, section 1 and Oregon-only framing confirmed to predate Dec 11; ACA subsidy calculator already linked) and src/data/reviewer-notes.ts (only the /guides/ alias registered). I re-fetched the KFF primary live: headline and body say 31 states including D.C. elected hold harmless and twelve will not; the map caption says 30 including DC, 12 not adopting, 2 undecided, 7 not required; Georgia, New York and Oklahoma are not named by KFF. Caveats adjudicated: (1) '31 states plus D.C.' in intake is wrong against KFF wording; manifest correctly uses '31 including D.C.' with 'as of December 11' attribution; the 30-vs-31 caption discrepancy and 2 undecided/7 not-required must be handled by attribution, not silently. (2) Oklahoma 126,000: OHCA figure known only via search snippets; acceptable only as 'about 126,000 members subject to the rule per OHCA', WRITE must re-fetch oklahoma.gov/ohca/workrequirements or attribute/omit; never 'will lose coverage'; OHCA says the rule is contingent on CMS approval. (3) Georgia/New York and caregiver-exemption claims are unverified at primary level; manifest exclusions and REQ-2 acceptance already require verify/attribute/omit, so the plan is honest; no unverified state may be listed as elected. (4) No measured demand: fresh-trend/news-driven rule applies (scout X growth 50/day to 130/day, KFF/CMS deadline Dec 11); plan does not claim measured volume; accepted. (5) HIGH risk and no TESTED label correct: benefits eligibility is excluded under _experience.md section G, basis modeled/reported; Publisher's Take uses the approved small-medical-practice operational framing, not clinical or individualized advice. Limitations noted: saved CMS/KFF sources are WebFetch summaries, not verbatim; WRITE/AUDIT must re-fetch exact wording for any quoted figure. Plan satisfies 5-signal rule (P1 number+unit hook, top-half 180-240w 3-scenario table with walk-away, calculator link, Publisher's Take) and answer sits in section 1.",
+  "findings": [
+    {
+      "id": "F1-count-wording",
+      "severity": "substantive",
+      "status": "open",
+      "summary": "Use KFF wording '31 states including D.C. as of December 11' and 12 not electing; never '31 states plus D.C.'. Disclose that KFF map caption says 30 including D.C., 2 undecided (Alaska requested a good-faith waiver) and 7 not required, so 31+12 does not cover all states.",
+      "fix": "Attribute counts to KFF with date; add a one-line note on undecided/not-required states."
+    },
+    {
+      "id": "F2-oklahoma",
+      "severity": "substantive",
+      "status": "open",
+      "summary": "Oklahoma 126,000 appears only in search snippets of OHCA pages.",
+      "fix": "Re-fetch oklahoma.gov/ohca/workrequirements; state 'about 126,000 members ages 19-64 subject per OHCA', note the rule is contingent on CMS approval and documentation begins 2028 per OHCA if confirmed; otherwise omit the number. Do not say members will lose coverage."
+    },
+    {
+      "id": "F3-ga-ny-caregiver",
+      "severity": "substantive",
+      "status": "open",
+      "summary": "Georgia/New York protection and the family-caregiver exemption claim are unverified at primary level; Georgia sources conflict (Dec 3 tracker none vs Stateline Dec 11).",
+      "fix": "Verify at state or named-outlet source and attribute ('reported by Stateline'), else omit; caregiver exemption must follow the CMS/OHCA exemption text (parent or caretaker of child age 13 or younger, and disabled-individual caregivers per CMS fact sheet) rather than the X post. Do not cite the X post."
+    },
+    {
+      "id": "F4-modeled-label",
+      "severity": "substantive",
+      "status": "open",
+      "summary": "3-scenario table must be labeled modeling/reporting with sources beside it, not testing; keep walk-away counterexample (state status flips outcome); no individualized advice; takeaway, intro, FAQ and Oregon-only framing must agree with the new section.",
+      "fix": "Use 'In our internal scenario analysis, we modeled three member situations using CMS, KFF and OHCA figures'. Register Publisher's Take (>=18w, no em-dashes, operational framing) under both /guides/medicaid-work-requirements-2027-hold-harmless/ and /medicaid-work-requirements-2027-hold-harmless/ via mindmap-tracks.py register-reviewer-note; bump updated date and dateModified."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "Plan places KFF counts (31 incl. D.C. / 12 not, as of Dec 11) in section 1 and replaces Oregon-only intro/takeaway/FAQ; KFF primary re-fetched and confirms wording; see F1."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Acceptance already conditions Oklahoma on OHCA attribution and Georgia/New York/caregiver on re-verification or omission; guardrails F2/F3 enforce it for WRITE/AUDIT."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "A1 presentation and solution cover P1 hook, top-half 3-scenario table with walk-away, ACA subsidy calculator link (already in tools), modeled label, dual-alias Publisher's Take (alias gap confirmed in reviewer-notes.ts); F4."
+    }
+  ],
+  "reviewerGuardrails": [
+    "F1-count-wording: Attribute counts to KFF with date; add a one-line note on undecided/not-required states.",
+    "F2-oklahoma: Re-fetch oklahoma.gov/ohca/workrequirements; state 'about 126,000 members ages 19-64 subject per OHCA', note the rule is contingent on CMS approval and documentation begins 2028 per OHCA if confirmed; otherwise omit the number. Do not say members will lose coverage.",
+    "F3-ga-ny-caregiver: Verify at state or named-outlet source and attribute ('reported by Stateline'), else omit; caregiver exemption must follow the CMS/OHCA exemption text (parent or caretaker of child age 13 or younger, and disabled-individual caregivers per CMS fact sheet) rather than the X post. Do not cite the X post.",
+    "F4-modeled-label: Use 'In our internal scenario analysis, we modeled three member situations using CMS, KFF and OHCA figures'. Register Publisher's Take (>=18w, no em-dashes, operational framing) under both /guides/medicaid-work-requirements-2027-hold-harmless/ and /medicaid-work-requirements-2027-hold-harmless/ via mindmap-tracks.py register-reviewer-note; bump updated date and dateModified."
+  ]
+}

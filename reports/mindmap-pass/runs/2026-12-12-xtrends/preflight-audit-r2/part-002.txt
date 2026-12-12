@@ -1,0 +1,133 @@
+",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/brief-intake.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/a5d70e3c1f163f9683fee05cc7d1e3f999b7756972e31eb05f77ce181cc136c9/coverage-lookup.txt",
+      "sha256": "a5d70e3c1f163f9683fee05cc7d1e3f999b7756972e31eb05f77ce181cc136c9",
+      "checkedAt": "2026-12-12T17:04:46.692251+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/8926b115682738d294460887e3401f6a5d581fb1f19006b02db0daec6f055db6/keyword-volumes.json",
+      "sha256": "8926b115682738d294460887e3401f6a5d581fb1f19006b02db0daec6f055db6",
+      "checkedAt": "2026-12-12T17:04:46.692251+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/b2f62471881004ade66b48e2aa816d408a057c38f4c2c1829f7de0635abcae0e/autocomplete-medicaid.csv",
+      "sha256": "b2f62471881004ade66b48e2aa816d408a057c38f4c2c1829f7de0635abcae0e",
+      "checkedAt": "2026-12-12T17:04:46.692251+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/autocomplete-medicaid.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977/serp-read.txt",
+      "sha256": "cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977",
+      "checkedAt": "2026-12-12T17:04:46.692251+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/serp-read.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/61b720e7f6ffc70788e80931d2c4379a8508ff7f0a85b04485c85e1eb4e971b2/cms-hold-harmless-press-release.txt",
+      "sha256": "61b720e7f6ffc70788e80931d2c4379a8508ff7f0a85b04485c85e1eb4e971b2",
+      "checkedAt": "2026-12-12T17:04:46.692251+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/cms-hold-harmless-press-release.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/1abd5d42040fedf68f90a7f0b7a6ac422c4e15a76ee231b3714ccdb63dadbd37/kff-31-states-quick-insight.txt",
+      "sha256": "1abd5d42040fedf68f90a7f0b7a6ac422c4e15a76ee231b3714ccdb63dadbd37",
+      "checkedAt": "2026-12-12T17:04:46.692251+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/kff-31-states-quick-insight.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/299b99907804e26e39275f46ddca8949535bf4207d118b5a2887bb6172b7fdb2/secondary-stateline-oklahoma-georgia-ny.txt",
+      "sha256": "299b99907804e26e39275f46ddca8949535bf4207d118b5a2887bb6172b7fdb2",
+      "checkedAt": "2026-12-12T17:04:46.692251+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/secondary-stateline-oklahoma-georgia-ny.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/f87265d8489fafdd57d8d76a5d828adcd112a800cf67b42098a24571ed8b366c/review.json",
+      "sha256": "f87265d8489fafdd57d8d76a5d828adcd112a800cf67b42098a24571ed8b366c",
+      "checkedAt": "2026-12-12T17:04:46.692251+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/audit/review.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/382b14e36d91028be0da428e2432aea725468d6157e39998bd0f434db8dfe8f9/preview-snapshot.json",
+    "sha256": "382b14e36d91028be0da428e2432aea725468d6157e39998bd0f434db8dfe8f9",
+    "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/audit-r2/preview-snapshot.json"
+  },
+  "findings": [
+    {
+      "id": "A1-oregon-kff",
+      "status": "open",
+      "evidence": "Oregon announced Nov 23, 2026 that it will opt in (KFF does not name states)."
+    },
+    {
+      "id": "A2-600k",
+      "status": "open",
+      "evidence": "Change to 'about 600,000 members' and drop 'more than'."
+    },
+    {
+      "id": "A3-takeaway-absolutes",
+      "status": "open",
+      "evidence": "Write 'up to 6 months' and '0 months of hold harmless protection, only the 30-day notice window'; same in table and P1 modeling sentence."
+    },
+    {
+      "id": "A4-ruling-scope",
+      "status": "open",
+      "evidence": "Say 'partly vacated portions of the interim rule, per SMD footnote 3' and drop the medical-exemption characterization unless sourced."
+    },
+    {
+      "id": "A5-oregon-renewal",
+      "status": "open",
+      "evidence": "Route /guides/medicaid-work-requirements-2027-hold-harmless/ audit finding: Remove that clause. (requires targeted fix)"
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Verified CMS press release, SMD 26-006 PDF, CMS fact sheet, KFF, OHCA, OHA. Unsupported: 'KFF's December 11 count of electing states includes it' (Oregon); KFF names no states. Also 'more than 600,000' vs OHA '600,000', and the ruling characterized as about 'medical condition exemptions' which SMD fn 3 does not say."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Intro, table, FAQ and Oregon framing agree on KFF 31 incl. D.C. with 30-caption disclosure, but the takeaway says electing states 'provide 6 months of runway' and non-electing 'offer 0 months' without 'up to' or the 30-day notice, contradicting the shorter-period and 30-day text."
+    },
+    {
+      "id": "R1-1-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Counterexample test: SMD says states may use a shorter period and need CMS approval; page mostly says so, but Oregon-in-KFF claim and takeaway absolutes are not supported."
+    },
+    {
+      "id": "R1-1-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "Takeaway overstates 6 months/0 months as fixed; SMD allows shorter state periods and a 30-day notice applies, so should read 'up to 6 months'."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/handoff-audit-r2.json",
+    "sha256": "9a713f28f075934baae090a46ef1fb6bc0890ef928c723b913002360846071e3"
+  }
+}
+

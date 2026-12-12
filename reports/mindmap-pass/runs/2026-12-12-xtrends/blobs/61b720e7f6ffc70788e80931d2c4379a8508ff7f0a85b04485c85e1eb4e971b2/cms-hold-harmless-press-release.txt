@@ -1,0 +1,7 @@
+URL: https://www.cms.gov/newsroom/press-releases/cms-announces-hold-harmless-period-strengthen-medicaid-work-requirement-systems-improve-beneficiary
+Retrieved: 2026-12-12T16:51:06Z (WebFetch; tool returns a summary, not verbatim text - full verbatim capture unavailable, WRITE must re-fetch exact wording)
+- Release dated November 13, 2026. Optional hold harmless period "through and including June 30, 2027".
+- States using it still assess whether people meet/are excluded, but cannot deny applications or disenroll otherwise eligible people solely for failing the requirement.
+- From January 1, 2027, applicants/beneficiaries ages 19-64 must meet the statutory work requirement unless excluded.
+- Activities (June 2026 interim final rule): 80 hrs/month work, community service or work program; at least half-time education; combination totaling 80 hrs; or monthly income threshold.
+- Guidance: SMD 26-006 (medicaid.gov/Federal-Policy-Guidance/Downloads/smd26006.pdf). Release gives NO state counts.

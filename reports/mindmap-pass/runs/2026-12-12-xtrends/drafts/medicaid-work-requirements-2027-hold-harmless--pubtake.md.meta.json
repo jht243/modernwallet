@@ -1,0 +1,51 @@
+{
+ "slug": "medicaid-work-requirements-2027-hold-harmless--pubtake",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 82,
+ "floor": 0,
+ "input_tokens": 23002,
+ "output_tokens": 95,
+ "thinking_tokens": 3406,
+ "cached_tokens": 20943,
+ "est_cost_usd": 0.0162,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 82,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 1,
+   "found": [
+    0
+   ],
+   "applied": [],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 82
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 4093
+  }
+ },
+ "seconds": 34.2,
+ "response_id": "LX0da7v3A_aho_UPuoHa0QQ",
+ "generated_at": "2026-12-12T16:58:54+0000"
+}

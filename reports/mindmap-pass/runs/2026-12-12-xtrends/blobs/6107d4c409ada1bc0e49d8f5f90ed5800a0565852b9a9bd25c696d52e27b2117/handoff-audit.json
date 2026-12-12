@@ -1,0 +1,205 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-12-12-medicaid-states",
+  "producer": "mindmap-main",
+  "routes": [
+    "/guides/medicaid-work-requirements-2027-hold-harmless/"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/55b65e6a88994e4271a8e1f2f17109078781ade9274052e1ac49f0a96e648535/approval-manifest.json",
+      "sha256": "55b65e6a88994e4271a8e1f2f17109078781ade9274052e1ac49f0a96e648535",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/4cf5a70b0fcbc1a0427e16eefef12758068c44220748cfe68b915e0265b0d9eb/2026-12-12-xtrends.md",
+      "sha256": "4cf5a70b0fcbc1a0427e16eefef12758068c44220748cfe68b915e0265b0d9eb",
+      "originPath": "reports/mindmap-pass/2026-12-12-xtrends.md"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/f75ea80e854aa168780bb071f245edf426170320f72552cca6913ce374a17e62/preview-snapshot.json",
+      "sha256": "f75ea80e854aa168780bb071f245edf426170320f72552cca6913ce374a17e62",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/audit/preview-snapshot.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/7a88194f22b5683cefb0eb75f7af5bf27e1a84b8355cb437ffad7d2b4f659287/readiness.md",
+      "sha256": "7a88194f22b5683cefb0eb75f7af5bf27e1a84b8355cb437ffad7d2b4f659287",
+      "checkedAt": "2026-12-12T16:53:28.999644+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/6ff617d90b12e1613903b3cb4a5c5ca21b2813b9d51206d06b1348a367513aae/chart-review.json",
+      "sha256": "6ff617d90b12e1613903b3cb4a5c5ca21b2813b9d51206d06b1348a367513aae",
+      "checkedAt": "2026-12-12T16:53:28.999644+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/1062d3825c56e53afe02b192e08ce0c1498e4106e43201a4917a7011ba146395/brief-intake.txt",
+      "sha256": "1062d3825c56e53afe02b192e08ce0c1498e4106e43201a4917a7011ba146395",
+      "checkedAt": "2026-12-12T16:53:28.999644+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/brief-intake.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/a5d70e3c1f163f9683fee05cc7d1e3f999b7756972e31eb05f77ce181cc136c9/coverage-lookup.txt",
+      "sha256": "a5d70e3c1f163f9683fee05cc7d1e3f999b7756972e31eb05f77ce181cc136c9",
+      "checkedAt": "2026-12-12T16:53:28.999644+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/8926b115682738d294460887e3401f6a5d581fb1f19006b02db0daec6f055db6/keyword-volumes.json",
+      "sha256": "8926b115682738d294460887e3401f6a5d581fb1f19006b02db0daec6f055db6",
+      "checkedAt": "2026-12-12T16:53:28.999644+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/b2f62471881004ade66b48e2aa816d408a057c38f4c2c1829f7de0635abcae0e/autocomplete-medicaid.csv",
+      "sha256": "b2f62471881004ade66b48e2aa816d408a057c38f4c2c1829f7de0635abcae0e",
+      "checkedAt": "2026-12-12T16:53:28.999644+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/autocomplete-medicaid.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977/serp-read.txt",
+      "sha256": "cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977",
+      "checkedAt": "2026-12-12T16:53:28.999644+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/serp-read.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/61b720e7f6ffc70788e80931d2c4379a8508ff7f0a85b04485c85e1eb4e971b2/cms-hold-harmless-press-release.txt",
+      "sha256": "61b720e7f6ffc70788e80931d2c4379a8508ff7f0a85b04485c85e1eb4e971b2",
+      "checkedAt": "2026-12-12T16:53:28.999644+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/cms-hold-harmless-press-release.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/1abd5d42040fedf68f90a7f0b7a6ac422c4e15a76ee231b3714ccdb63dadbd37/kff-31-states-quick-insight.txt",
+      "sha256": "1abd5d42040fedf68f90a7f0b7a6ac422c4e15a76ee231b3714ccdb63dadbd37",
+      "checkedAt": "2026-12-12T16:53:28.999644+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/kff-31-states-quick-insight.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/299b99907804e26e39275f46ddca8949535bf4207d118b5a2887bb6172b7fdb2/secondary-stateline-oklahoma-georgia-ny.txt",
+      "sha256": "299b99907804e26e39275f46ddca8949535bf4207d118b5a2887bb6172b7fdb2",
+      "checkedAt": "2026-12-12T16:53:28.999644+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/secondary-stateline-oklahoma-georgia-ny.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/7a88194f22b5683cefb0eb75f7af5bf27e1a84b8355cb437ffad7d2b4f659287/readiness.md",
+      "sha256": "7a88194f22b5683cefb0eb75f7af5bf27e1a84b8355cb437ffad7d2b4f659287",
+      "checkedAt": "2026-12-12T17:00:51.890956+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/6ff617d90b12e1613903b3cb4a5c5ca21b2813b9d51206d06b1348a367513aae/chart-review.json",
+      "sha256": "6ff617d90b12e1613903b3cb4a5c5ca21b2813b9d51206d06b1348a367513aae",
+      "checkedAt": "2026-12-12T17:00:51.890956+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/1062d3825c56e53afe02b192e08ce0c1498e4106e43201a4917a7011ba146395/brief-intake.txt",
+      "sha256": "1062d3825c56e53afe02b192e08ce0c1498e4106e43201a4917a7011ba146395",
+      "checkedAt": "2026-12-12T17:00:51.890956+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/brief-intake.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/a5d70e3c1f163f9683fee05cc7d1e3f999b7756972e31eb05f77ce181cc136c9/coverage-lookup.txt",
+      "sha256": "a5d70e3c1f163f9683fee05cc7d1e3f999b7756972e31eb05f77ce181cc136c9",
+      "checkedAt": "2026-12-12T17:00:51.890956+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/8926b115682738d294460887e3401f6a5d581fb1f19006b02db0daec6f055db6/keyword-volumes.json",
+      "sha256": "8926b115682738d294460887e3401f6a5d581fb1f19006b02db0daec6f055db6",
+      "checkedAt": "2026-12-12T17:00:51.890956+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/b2f62471881004ade66b48e2aa816d408a057c38f4c2c1829f7de0635abcae0e/autocomplete-medicaid.csv",
+      "sha256": "b2f62471881004ade66b48e2aa816d408a057c38f4c2c1829f7de0635abcae0e",
+      "checkedAt": "2026-12-12T17:00:51.890956+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/autocomplete-medicaid.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977/serp-read.txt",
+      "sha256": "cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977",
+      "checkedAt": "2026-12-12T17:00:51.890956+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/serp-read.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/61b720e7f6ffc70788e80931d2c4379a8508ff7f0a85b04485c85e1eb4e971b2/cms-hold-harmless-press-release.txt",
+      "sha256": "61b720e7f6ffc70788e80931d2c4379a8508ff7f0a85b04485c85e1eb4e971b2",
+      "checkedAt": "2026-12-12T17:00:51.890956+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/cms-hold-harmless-press-release.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/1abd5d42040fedf68f90a7f0b7a6ac422c4e15a76ee231b3714ccdb63dadbd37/kff-31-states-quick-insight.txt",
+      "sha256": "1abd5d42040fedf68f90a7f0b7a6ac422c4e15a76ee231b3714ccdb63dadbd37",
+      "checkedAt": "2026-12-12T17:00:51.890956+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/kff-31-states-quick-insight.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/299b99907804e26e39275f46ddca8949535bf4207d118b5a2887bb6172b7fdb2/secondary-stateline-oklahoma-georgia-ny.txt",
+      "sha256": "299b99907804e26e39275f46ddca8949535bf4207d118b5a2887bb6172b7fdb2",
+      "checkedAt": "2026-12-12T17:00:51.890956+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/secondary-stateline-oklahoma-georgia-ny.txt"
+    }
+  ],
+  "findings": [],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "previous": {
+    "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/1af55df3c2e2243926b88ed703b5511f251f5a0e2e7671b4a3ca9380d1570a68/handoff-write.json",
+    "sha256": "1af55df3c2e2243926b88ed703b5511f251f5a0e2e7671b4a3ca9380d1570a68",
+    "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/handoff-write.json"
+  },
+  "snapshot": {
+    "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/blobs/f75ea80e854aa168780bb071f245edf426170320f72552cca6913ce374a17e62/preview-snapshot.json",
+    "sha256": "f75ea80e854aa168780bb071f245edf426170320f72552cca6913ce374a17e62",
+    "originPath": "reports/mindmap-pass/runs/2026-12-12-xtrends/audit/preview-snapshot.json"
+  }
+}

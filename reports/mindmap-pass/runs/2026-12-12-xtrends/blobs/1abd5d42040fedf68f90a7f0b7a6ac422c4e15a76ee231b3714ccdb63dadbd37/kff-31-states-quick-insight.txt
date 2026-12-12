@@ -1,0 +1,8 @@
+URL: https://www.kff.org/quick-insights/31-states-have-elected-to-delay-enforcing-medicaid-work-requirements-until-june-30-2027/
+Retrieved: 2026-12-12T16:51:06Z (WebFetch summary, not verbatim)
+- As of December 11, 2026, 31 states including D.C. had elected hold harmless; 12 states did not (already implemented or will begin enforcement January 1, 2027).
+- Alaska: no public decision, has requested a good faith waiver to delay.
+- Map caption gives 30 states incl. D.C. (conflicts with headline 31); caption lists 2 states no public decision, 7 states not required to implement.
+- Tennessee: small number of waiver enrollees subject, auto-qualify via income on file.
+- Page does NOT list states by name (see KFF Medicaid Work Requirements Tracker).
+- CONFLICT FLAG: intake says "31 states plus D.C."; KFF headline says 31 including D.C. Use KFF wording.

@@ -52,8 +52,8 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
   },
   "/guides/medicaid-work-requirements-2027-hold-harmless/": {
     label: "Publisher's Take",
-    reviewedDate: "November 25, 2026",
-    note: "Based on our work optimizing operations across over 7 small medical practices, Medicaid eligibility changes almost always show up as front-desk surprises and billing delays long before patients expect a coverage gap. Treat the first half of 2027 as a preparation window by confirming state hold-harmless rules early, gathering exemption or 80-hour records ahead of renewal, and running coverage checks days before any clinic visit.",
+    reviewedDate: "2026-12-12",
+    note: "Based on our work optimizing operations across over 7 small medical practices, whether your state elected the hold harmless option decides if the first six months serve as a buffer, because KFF counted 12 states enforcing work requirements starting January 1. A member in a state that did not elect hold harmless with no exemption must walk away from relying on a grace period and gather records of 80 monthly hours before front-desk eligibility checks fail on the morning of a visit.",
   },
   "/compare/dividend-stocks-vs-sp500/": {
     label: "Publisher's Take",
@@ -695,6 +695,12 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 11, 2026",
     note: "Make sure to add up what you would have Rocket Money cancel before paying $180 a year for Premium+. You should walk away if you can cancel your own subscriptions and only want a budget.",
   },
+  "/medicaid-work-requirements-2027-hold-harmless/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 12, 2026",
+    note: "Based on our work optimizing operations across over 7 small medical practices, whether your state elected the hold harmless option decides if the first six months serve as a buffer, because KFF counted 12 states enforcing work requirements starting January 1. A member in a state that did not elect hold harmless with no exemption must walk away from relying on a grace period and gather records of 80 monthly hours before front-desk eligibility checks fail on the morning of a visit.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

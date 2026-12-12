@@ -1,0 +1,32 @@
+{
+ "inputs": {
+  "ruleHoursPerMonth": 80,
+  "federalMinimumWageUsd": 7.25,
+  "incomeThresholdUsdPerMonth": 580.0,
+  "illustrativeMemberHoursPerMonth": 60
+ },
+ "scenarios": {
+  "S1_state_elected_hold_harmless": {
+   "shortfallHoursPerMonth": 20,
+   "shortfallPctOfRule": 25.0,
+   "protectedMonths": 6,
+   "protectedDays": 181,
+   "denialOrDisenrollmentSolelyForShortfall": false,
+   "note": "Jan 1 through Jun 30, 2027"
+  },
+  "S2_state_did_not_elect": {
+   "shortfallHoursPerMonth": 20,
+   "shortfallPctOfRule": 25.0,
+   "shortfallUsdAtMinWage": 145.0,
+   "protectedMonths": 0,
+   "noticeResponseDays": 30,
+   "note": "Noncompliance notice then 30 calendar days to show proof (as the CMS interim rule describes it; states implement)"
+  },
+  "S3_exempt_member": {
+   "hoursRequired": 0,
+   "example": "parent or caretaker of a child age 13 or younger",
+   "note": "must report the exemption to the state agency"
+  }
+ },
+ "counterexample": "If your state did not elect hold harmless and you have no exemption, the six months of protection is zero, so the 20-hour gap must be closed before your next renewal or application check."
+}

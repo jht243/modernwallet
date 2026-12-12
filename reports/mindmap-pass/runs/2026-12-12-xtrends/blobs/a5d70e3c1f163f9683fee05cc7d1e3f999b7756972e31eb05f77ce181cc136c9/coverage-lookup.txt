@@ -1,0 +1,44 @@
+coverage_lookup: 2 candidate(s) vs 985 repo pages / 1019 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1568 past-chart lines
+
+### /guides/medicaid-work-requirements-2027-hold-harmless/  — row - · create new content
+keyword: medicaid work requirements hold harmless states
+reader question (new page intent): Do I lose Medicaid on January 1? which states took the grace period
+lookup terms: medicaid work requirement 2027 hold harmless state   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/medicaid-work-requirements-2027-hold-harmless  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.86 on medicaid work requirement 2027 hold harmless]
+    title: Medicaid Work Requirements 2027: Will You Lose Coverage?
+    desc:  Federal Medicaid work requirements start in 2027, but states using CMS's hold-harmless period cannot cut coverage before July 1, 2027. Learn what to report.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-02-tool-usage.md [table] | s-corp-tax (14 people, 14 uses). Persona 2026-12-02: freelance consultant, laptop, $150k profit, gets net saving $5,131 and then has nowhere to learn how the election, payroll and Form 1120-S work. Verdict fit, books o
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/sales-tax-vs-use-tax (reader goal: understand use tax) and /guides/sales-tax-holidays-guide (reader goal: save during holidays)). Cluster evidence: Primary: sales tax calc
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: no match for payment schedule; /guides/social-security-changes-2027 and /guides/2027-ssdi-cola cover COLA amounts not payment dates (grep for payment schedule titles: none)). Clust
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/usda-loan-vs-fha-loan is a comparison (reader goal: choose between loans), not a payment tool). Cluster evidence: Primary: calculate usda mortgage 3,600 (KD 53); usda home
+- 2026-12-08-xtrends.md [table] | lookup: /guides/how-to-buy-anthropic-stock — reader intent: how to buy ANT and what the IPO/S-1 shows; page has no Nasdaq-100/index-fund content (grep none). News-driven: Nasdaq release Dec 3, state-official letters re
+- 2026-12-09-tool-usage.md [table] | Seed florida-amendment-3-calculator (31 people, 32 uses, 84 views; persona 58-year-old Florida retiree, $60,000 mobile home, 17.2 mills; walked with no friction). After 'what will Amendment 3 save me' her next job is '
+Commits naming the topic: none
+Same run overlap: row - /guides/medicaid-work-requirements-2027-hold-harmless/ (0.86)
+
+### /guides/medicaid-work-requirements-2027-hold-harmless/  — row - · create new content
+keyword: oklahoma medicaid work requirements
+reader question (new page intent): Which states did not elect the Medicaid hold harmless period
+lookup terms: medicaid work requirement 2027 hold harmless oklahoma   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/medicaid-work-requirements-2027-hold-harmless  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.86 on medicaid work requirement 2027 hold harmless]
+    title: Medicaid Work Requirements 2027: Will You Lose Coverage?
+    desc:  Federal Medicaid work requirements start in 2027, but states using CMS's hold-harmless period cannot cut coverage before July 1, 2027. Learn what to report.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-xtrends.md [exclusions] - Maryland and New Hampshire Medicaid hold-harmless opt-ins not verified from a primary source: excluded from page; only Oregon (OHA 2026-11-23) named.
+- 2026-11-30-comparison.md [table] | No page answers 'executor vs trustee' (590/mo KD 7, semrush, 2026-11-30); /guides/probate-process-guide and /guides/is-a-living-trust-worth-it cover executor and trust in passing; no page on the role difference. | Crea
+- 2026-11-30-musk-child-share.md [table] | Lens 1 direct intent plus news-driven (Nov 25-30). Cluster: spacex trump account 140/mo KD38 (semrush 2026-11-30); spacex shares trump accounts 10; elon musk trump accounts 50; spacex shares for kids est 500-5000 (auto
+- 2026-12-02-tool-usage.md [table] | s-corp-tax (14 people, 14 uses). Persona 2026-12-02: freelance consultant, laptop, $150k profit, gets net saving $5,131 and then has nowhere to learn how the election, payroll and Form 1120-S work. Verdict fit, books o
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: no match for payment schedule; /guides/social-security-changes-2027 and /guides/2027-ssdi-cola cover COLA amounts not payment dates (grep for payment schedule titles: none)). Clust
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/usda-loan-vs-fha-loan is a comparison (reader goal: choose between loans), not a payment tool). Cluster evidence: Primary: calculate usda mortgage 3,600 (KD 53); usda home
+Commits naming the topic: none
+Same run overlap: row - /guides/medicaid-work-requirements-2027-hold-harmless/ (0.86)
+

@@ -1,0 +1,103 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-xtrends",
+  "route": "/guides/medicaid-work-requirements-2027-hold-harmless/",
+  "readerQuestion": "Do I lose Medicaid on January 1? Which states took the grace period and which didn't? [verb-only/which-list pattern; ac 4/35 which/what-states completions; PAA unavailable - DataForSEO down]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/approval-manifest.json",
+      "sha256": "55b65e6a88994e4271a8e1f2f17109078781ade9274052e1ac49f0a96e648535"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/chart-review.json",
+      "sha256": "6ff617d90b12e1613903b3cb4a5c5ca21b2813b9d51206d06b1348a367513aae"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Existing guide, new section 1 immediately after the opening answer (top half, under 40% offset)",
+    "reason": "Finite set of three member situations (state elected hold-harmless, state did not and member meets 80 hours or $580, exemption such as caregiver); a table answers it without inputs. It matches the site's modeled 3-scenario proof requirement.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The answer turns on one fact the reader looks up (state status) and three finite situations; a table covers it. The existing ACA subsidy calculator is linked for the follow-on coverage cost question."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable table answers faster; no changing values to show"
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "After the Dec 11 CMS deadline, the existing guide only verified Oregon, so a reader cannot tell whether their state delayed enforcement or what the Jan 1 rule means for them.",
+  "finding": "KFF counted 31 states including D.C. electing hold harmless as of Dec 11, 2026 and 12 not; in our modeled scenario a member at 60 of 80 required hours has 6 months (181 days) of runway in an electing state and 0 months in a non-electing state, where a 30-day notice response applies; exempt members need 0 hours but must report the exemption.",
+  "conditions": "Counts are KFF's as of December 11, 2026 (map caption differs: 30 incl. D.C., 12 not, 2 undecided, 7 not required). Model assumes 60 hours/month vs 80-hour rule, $7.25 federal minimum wage ($580). Illustrative, not individualized advice. Oklahoma only per OHCA start date Jan 1, 2027; Georgia/New York and Oklahoma member counts omitted as unverified at primary level.",
+  "whatWouldChange": "A state changing its hold-harmless election, Alaska's pending waiver decision, CMS or court changes to the interim rule (Massachusetts v. Oz), or a member's exemption status.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/evidence/medicaid-work-requirements-2027-hold-harmless/cases.json",
+    "sha256": "5da526c20ce2c98ddb8b445c6d1ee059558b929a4238614b356a1b6dd76a3219"
+  },
+  "caseDecisions": "Used the approved anonymized small-medical-practice operational framing (over 7 practices) only in the Publisher's Take; no client names or outcomes; other retrieved records not relevant to Medicaid eligibility.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/brief-intake.txt",
+      "sha256": "1062d3825c56e53afe02b192e08ce0c1498e4106e43201a4917a7011ba146395"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/coverage-lookup.txt",
+      "sha256": "a5d70e3c1f163f9683fee05cc7d1e3f999b7756972e31eb05f77ce181cc136c9"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/keyword-volumes.json",
+      "sha256": "8926b115682738d294460887e3401f6a5d581fb1f19006b02db0daec6f055db6"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/autocomplete-medicaid.csv",
+      "sha256": "b2f62471881004ade66b48e2aa816d408a057c38f4c2c1829f7de0635abcae0e"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/serp-read.txt",
+      "sha256": "cb4feb17eb22572a3867f8a3ffc71e90e701ee83f7c8b769a24920c22ebb9977"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/cms-hold-harmless-press-release.txt",
+      "sha256": "61b720e7f6ffc70788e80931d2c4379a8508ff7f0a85b04485c85e1eb4e971b2"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/kff-31-states-quick-insight.txt",
+      "sha256": "1abd5d42040fedf68f90a7f0b7a6ac422c4e15a76ee231b3714ccdb63dadbd37"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/research/sources/secondary-stateline-oklahoma-georgia-ny.txt",
+      "sha256": "299b99907804e26e39275f46ddca8949535bf4207d118b5a2887bb6172b7fdb2"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/prompts/facts.md",
+      "sha256": "6da139028c81b190efa58c8fbe62345b5cc70fcd3e9b45fbe22ab5a69608aba0"
+    }
+  ],
+  "method": "Deterministic scenario model: shortfall = 80 required hours minus 60 illustrative hours; earnings equivalent = shortfall x $7.25; hold-harmless runway = Jan 1 to Jun 30, 2027 (181 days, 6 months) in electing states, 0 otherwise.",
+  "units": "hours per month, USD per month, months/days",
+  "limitations": "Illustrative single member profile; excludes state-specific verification rules, lookback months, SNAP/TANF compliance, and any state-specific mitigation; no legal or individualized advice; not a test.",
+  "counterexample": "If your state did not elect hold harmless and you have no exemption, there is no grace period: the 20-hour gap must be closed or an exemption documented before the next application check or renewal.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/runs/2026-12-12-xtrends/evidence/medicaid-work-requirements-2027-hold-harmless/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/evidence/medicaid-work-requirements-2027-hold-harmless/model.py",
+      "sha256": "f8b5101847d7b52cc029846fa8d7d7a950e9407af3baf18ff662e4219da425c2"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/brief-intake.txt",
+        "sha256": "1062d3825c56e53afe02b192e08ce0c1498e4106e43201a4917a7011ba146395"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/runs/2026-12-12-xtrends/evidence/medicaid-work-requirements-2027-hold-harmless/output.json",
+      "sha256": "4c8fc87f3466b41ffe1496dabc458dc3345177711277b97a685f850d3328df34"
+    }
+  }
+}

@@ -1,0 +1,65 @@
+{
+      "updated": "2026-11-25",
+      "published": "2026-11-25",
+      "slug": "conforming-loan-limit-2027",
+      "title": "2027 Conforming Loan Limit: $855,400 and the Jumbo Line",
+      "metaDescription": "See the 2027 conforming loan limit of $855,400, high-cost caps up to $1,283,100, maximum home prices by down payment, and when jumbo loan rules apply.",
+      "h1": "2027 Conforming Loan Limit: $855,400 and the Jumbo Line",
+      "cardBlurb": "The baseline 2027 conforming loan limit is $855,400 for a one-unit home. Review maximum purchase prices across down payment levels before crossing into jumbo territory.",
+      "introText": "You can borrow up to $855,400 for a one-unit property in most counties in 2027 before your mortgage crosses into a jumbo loan. The [Federal Housing Finance Agency (FHFA)](https://www.fhfa.gov/news/news-release/fhfa-announces-conforming-loan-limit-for-2027) raised the baseline conforming loan limit (CLL) by $22,650 from the 2026 level of $832,750, tracking a 2.72 percent rise in third-quarter average national home prices. In designated high-cost housing markets, the ceiling reaches $1,283,100, while special statutory provisions set higher baseline and ceiling levels in Alaska, Hawaii, Guam, and the U.S. Virgin Islands. Because the conforming limit caps the total amount borrowed rather than the property purchase price, your down payment determines exactly how expensive a home you can buy before leaving the conforming mortgage market.",
+      "reviewerNote": {
+          "label": "Publisher's Take",
+          "reviewedDate": "2026-11-25",
+          "note": "Borrowers near the borrowing boundary should calculate their loan balance rather than relying on listing prices, because each additional dollar of cash equity lowers the debt dollar for dollar. The $22,650 baseline expansion provides meaningful flexibility for purchases in early 2027, provided your lender confirms that your mortgage qualifies under the new annual acquisition schedule."
+      },
+      "sections": [
+          {
+              "heading": "The 2027 Conforming Loan Limit",
+              "body": "The 2027 baseline conforming loan limit for one-unit properties is $855,400 across the majority of United States counties. This represents an increase of $22,650 over the 2026 baseline limit of $832,750. Under federal statutory formulas, the baseline limit adjusts annually based on changes in the national average home price between the third quarter of the previous year and the third quarter of the current year. Between the third quarter of 2025 and the third quarter of 2026, average home prices increased by 2.72 percent, and FHFA applied that identical 2.72 percent rate of increase to the baseline loan threshold.\n\nIn high-cost areas where local median home values exceed the national baseline, federal law establishes a local ceiling calculated at 150 percent of the baseline conforming limit. For one-unit properties in these high-cost counties, the 2027 ceiling is $1,283,100. Specific statutory exceptions apply to Alaska, Hawaii, Guam, and the U.S. Virgin Islands. In those four designated regions, the local baseline limit is set at $1,283,100 and the maximum high-cost ceiling reaches $1,924,650 for a single-family one-unit residence.\n\nConforming loan limits define the maximum dollar size of a mortgage that government-sponsored enterprises Fannie Mae and Freddie Mac can acquire. These limits apply specifically to the total principal balance of the mortgage note, not to the contract purchase price of the real estate. When a buyer submits a down payment, the loan amount represents only the remaining unpaid balance. A homebuyer purchasing a property priced above $855,400 can still obtain a conforming loan as long as their cash down payment reduces the total borrowed principal to $855,400 or less."
+          },
+          {
+              "heading": "Purchase Price Before a Loan Becomes Jumbo",
+              "body": "In our internal calculation, we modeled the relationship between down payment percentages and maximum purchase prices to show how much home you can buy before crossing into jumbo financing. Using the mathematical formula of purchase price equal to loan limit divided by one minus the down payment share, we calculated the maximum transaction value supported by conforming loans at baseline and high-cost limits. The table below outlines these thresholds for one-unit properties across standard down payment levels of 3 percent, 5 percent, 10 percent, 15 percent, and 20 percent.\n\nBaseline counties, loan at the $855,400 limit:\n\n| Down payment | Down payment in dollars | Highest purchase price a conforming loan can finance |\n| --- | ---: | ---: |\n| 3% | $26,456 | $881,856 |\n| 5% | $45,021 | $900,421 |\n| 10% | $95,044 | $950,444 |\n| 15% | $150,953 | $1,006,353 |\n| 20% | $213,850 | $1,069,250 |\n\nHigh-cost counties, loan at the $1,283,100 ceiling:\n\n| Down payment | Down payment in dollars | Highest purchase price a conforming loan can finance |\n| --- | ---: | ---: |\n| 3% | $39,684 | $1,322,784 |\n| 5% | $67,532 | $1,350,632 |\n| 10% | $142,567 | $1,425,667 |\n| 15% | $226,429 | $1,509,529 |\n| 20% | $320,775 | $1,603,875 |\n\nThe formula is purchase price = loan limit / (1 - down payment share). To test specific down payment figures and equity amounts for your budget, use our [down payment calculator](/mortgage/down-payment-calculator/).",
+              "table": {
+                  "caption": "Maximum Home Purchase Prices under 2027 Conforming Limits",
+                  "headers": [
+                      "Loan Limit Tier",
+                      "One-Unit Loan Limit",
+                      "Down Payment %",
+                      "Down Payment Cash Required",
+                      "Maximum Supported Purchase Price"
+                  ],
+                  "rows": [
+                      [
+                          "Baseline County",
+                          "$855,400",
+                          "3%",
+                          "$26,456",
+                          "$881,856"
+                      ],
+                      [
+                          "Baseline County",
+                          "$855,400",
+                          "5%",
+                          "$45,021",
+                          "$900,421"
+                      ],
+                      [
+                          "Baseline County",
+                          "$855,400",
+                          "10%",
+                          "$95,044",
+                          "$950,444"
+                      ],
+                      [
+                          "Baseline County",
+                          "$855,400",
+                          "15%",
+                          "$150,953",
+                          "$1,006,353"
+                      ],
+                      [
+                          "Baseline County",
+                          "$855,400",
+                          "20%",
+                          "$213,850
