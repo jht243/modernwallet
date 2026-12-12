@@ -1,0 +1,594 @@
+{
+  "_comment": "Registry for /alternatives/<slug>/ pages (daily alternatives routine, owner rules 2026-11-13). A page renders ONLY when its route is listed here. Listing a route turns on: the two vendor CTAs, the outbound-link guard (the only external links allowed are officialHosts), no Mediavine ads, no entity/referral auto-links, and no external links in the site footer. One row per page: {\"route\": \"/alternatives/<slug>/\", \"vendorHost\": \"<apex host of the subject product>\", \"officialHosts\": [\"<every exact host the page links>\"]}. Content lives in src/data/alternatives.json.",
+  "pages": [
+    {
+      "route": "/alternatives/quickbooks/",
+      "vendorHost": "quickbooks.intuit.com",
+      "officialHosts": [
+        "quickbooks.intuit.com",
+        "www.quickbooks.intuit.com"
+      ]
+    },
+    {
+      "route": "/alternatives/quicken/",
+      "vendorHost": "quicken.com",
+      "officialHosts": [
+        "www.quicken.com",
+        "quicken.com"
+      ]
+    },
+    {
+      "route": "/alternatives/wise/",
+      "vendorHost": "wise.com",
+      "officialHosts": [
+        "wise.com",
+        "www.wise.com"
+      ]
+    },
+    {
+      "route": "/alternatives/turbotax/",
+      "vendorHost": "turbotax.intuit.com",
+      "officialHosts": [
+        "turbotax.intuit.com",
+        "www.turbotax.intuit.com"
+      ]
+    },
+    {
+      "route": "/alternatives/robinhood/",
+      "vendorHost": "robinhood.com",
+      "officialHosts": [
+        "robinhood.com",
+        "www.robinhood.com"
+      ]
+    },
+    {
+      "route": "/alternatives/venmo/",
+      "vendorHost": "venmo.com",
+      "officialHosts": [
+        "venmo.com",
+        "www.venmo.com"
+      ]
+    },
+    {
+      "route": "/alternatives/rocket-money/",
+      "vendorHost": "rocketmoney.com",
+      "officialHosts": [
+        "rocketmoney.com",
+        "www.rocketmoney.com"
+      ]
+    },
+    {
+      "route": "/alternatives/legalzoom/",
+      "vendorHost": "legalzoom.com",
+      "officialHosts": [
+        "legalzoom.com",
+        "www.legalzoom.com"
+      ]
+    },
+    {
+      "route": "/alternatives/freshbooks/",
+      "vendorHost": "freshbooks.com",
+      "officialHosts": [
+        "freshbooks.com",
+        "www.freshbooks.com"
+      ]
+    },
+    {
+      "route": "/alternatives/wealthfront/",
+      "vendorHost": "wealthfront.com",
+      "officialHosts": [
+        "www.wealthfront.com"
+      ]
+    },
+    {
+      "route": "/alternatives/monarch-money/",
+      "vendorHost": "monarchmoney.com",
+      "officialHosts": [
+        "www.monarchmoney.com"
+      ]
+    },
+    {
+      "route": "/alternatives/ynab/",
+      "vendorHost": "ynab.com",
+      "officialHosts": [
+        "www.ynab.com"
+      ]
+    },
+    {
+      "route": "/alternatives/mercury/",
+      "vendorHost": "mercury.com",
+      "officialHosts": [
+        "mercury.com"
+      ]
+    },
+    {
+      "route": "/alternatives/bluevine/",
+      "vendorHost": "bluevine.com",
+      "officialHosts": [
+        "www.bluevine.com"
+      ]
+    },
+    {
+      "route": "/alternatives/empower/",
+      "vendorHost": "empower.com",
+      "officialHosts": [
+        "www.empower.com",
+        "empower.com"
+      ]
+    },
+    {
+      "route": "/alternatives/dave/",
+      "vendorHost": "dave.com",
+      "officialHosts": [
+        "dave.com"
+      ]
+    },
+    {
+      "route": "/alternatives/acorns/",
+      "vendorHost": "acorns.com",
+      "officialHosts": [
+        "www.acorns.com"
+      ]
+    },
+    {
+      "route": "/alternatives/wave/",
+      "vendorHost": "waveapps.com",
+      "officialHosts": [
+        "www.waveapps.com",
+        "waveapps.com"
+      ]
+    },
+    {
+      "route": "/alternatives/stash/",
+      "vendorHost": "stash.com",
+      "officialHosts": [
+        "www.stash.com",
+        "stash.com"
+      ]
+    },
+    {
+      "route": "/alternatives/betterment/",
+      "vendorHost": "betterment.com",
+      "officialHosts": [
+        "www.betterment.com"
+      ]
+    },
+    {
+      "route": "/alternatives/ally-bank/",
+      "vendorHost": "ally.com",
+      "officialHosts": [
+        "www.ally.com",
+        "ally.com"
+      ]
+    },
+    {
+      "route": "/alternatives/novo/",
+      "vendorHost": "novo.co",
+      "officialHosts": [
+        "www.novo.co"
+      ]
+    },
+    {
+      "route": "/alternatives/mileiq/",
+      "vendorHost": "mileiq.com",
+      "officialHosts": [
+        "www.mileiq.com",
+        "mileiq.com"
+      ]
+    },
+    {
+      "route": "/alternatives/albert/",
+      "vendorHost": "albert.com",
+      "officialHosts": [
+        "www.albert.com",
+        "albert.com"
+      ]
+    },
+    {
+      "route": "/alternatives/paypal/",
+      "vendorHost": "paypal.com",
+      "officialHosts": [
+        "www.paypal.com",
+        "paypal.com"
+      ]
+    },
+    {
+      "route": "/alternatives/fidelity/",
+      "vendorHost": "fidelity.com",
+      "officialHosts": [
+        "www.fidelity.com"
+      ]
+    },
+    {
+      "route": "/alternatives/gusto/",
+      "vendorHost": "gusto.com",
+      "officialHosts": [
+        "www.gusto.com",
+        "gusto.com"
+      ]
+    },
+    {
+      "route": "/alternatives/simplifi/",
+      "vendorHost": "simplifimoney.com",
+      "officialHosts": [
+        "www.simplifimoney.com",
+        "simplifimoney.com"
+      ]
+    },
+    {
+      "route": "/alternatives/payoneer/",
+      "vendorHost": "payoneer.com",
+      "officialHosts": [
+        "www.payoneer.com",
+        "payoneer.com"
+      ]
+    },
+    {
+      "route": "/alternatives/m1/",
+      "vendorHost": "m1.com",
+      "officialHosts": [
+        "www.m1.com",
+        "m1.com"
+      ]
+    },
+    {
+      "route": "/alternatives/tiller/",
+      "vendorHost": "tiller.com",
+      "officialHosts": [
+        "www.tiller.com",
+        "tiller.com"
+      ]
+    },
+    {
+      "route": "/alternatives/copilot-money/",
+      "vendorHost": "copilot.money",
+      "officialHosts": [
+        "www.copilot.money",
+        "copilot.money"
+      ]
+    },
+    {
+      "route": "/alternatives/xero/",
+      "vendorHost": "xero.com",
+      "officialHosts": [
+        "www.xero.com",
+        "xero.com"
+      ]
+    },
+    {
+      "route": "/alternatives/brex/",
+      "vendorHost": "brex.com",
+      "officialHosts": [
+        "www.brex.com",
+        "brex.com"
+      ]
+    },
+    {
+      "route": "/alternatives/webull/",
+      "vendorHost": "webull.com",
+      "officialHosts": [
+        "www.webull.com",
+        "webull.com"
+      ]
+    },
+    {
+      "route": "/alternatives/charles-schwab/",
+      "vendorHost": "schwab.com",
+      "officialHosts": [
+        "www.schwab.com",
+        "schwab.com"
+      ]
+    },
+    {
+      "route": "/alternatives/vanguard/",
+      "vendorHost": "vanguard.com",
+      "officialHosts": [
+        "investor.vanguard.com"
+      ]
+    },
+    {
+      "route": "/alternatives/ramp/",
+      "vendorHost": "ramp.com",
+      "officialHosts": [
+        "www.ramp.com"
+      ]
+    },
+    {
+      "route": "/alternatives/honeybook/",
+      "vendorHost": "honeybook.com",
+      "officialHosts": [
+        "www.honeybook.com"
+      ]
+    },
+    {
+      "route": "/alternatives/upstart/",
+      "vendorHost": "upstart.com",
+      "officialHosts": [
+        "www.upstart.com"
+      ]
+    },
+    {
+      "route": "/alternatives/stripe/",
+      "vendorHost": "stripe.com",
+      "officialHosts": [
+        "stripe.com"
+      ]
+    },
+    {
+      "route": "/alternatives/square/",
+      "vendorHost": "squareup.com",
+      "officialHosts": [
+        "squareup.com"
+      ]
+    },
+    {
+      "route": "/alternatives/expensify/",
+      "vendorHost": "expensify.com",
+      "officialHosts": [
+        "www.expensify.com"
+      ]
+    },
+    {
+      "route": "/alternatives/zoho-books/",
+      "vendorHost": "zoho.com",
+      "officialHosts": [
+        "www.zoho.com"
+      ]
+    },
+    {
+      "route": "/alternatives/bonsai/",
+      "vendorHost": "hellobonsai.com",
+      "officialHosts": [
+        "www.hellobonsai.com"
+      ]
+    },
+    {
+      "route": "/alternatives/bill/",
+      "vendorHost": "bill.com",
+      "officialHosts": [
+        "www.bill.com"
+      ]
+    },
+    {
+      "route": "/alternatives/fundbox/",
+      "vendorHost": "fundbox.com",
+      "officialHosts": [
+        "fundbox.com"
+      ]
+    },
+    {
+      "route": "/alternatives/current/",
+      "vendorHost": "current.com",
+      "officialHosts": [
+        "current.com"
+      ]
+    },
+    {
+      "route": "/alternatives/zelle/",
+      "vendorHost": "zellepay.com",
+      "officialHosts": [
+        "www.zellepay.com"
+      ]
+    },
+    {
+      "route": "/alternatives/earnin/",
+      "vendorHost": "earnin.com",
+      "officialHosts": [
+        "www.earnin.com"
+      ]
+    },
+    {
+      "route": "/alternatives/interactive-brokers/",
+      "vendorHost": "interactivebrokers.com",
+      "officialHosts": [
+        "www.interactivebrokers.com"
+      ]
+    },
+    {
+      "route": "/alternatives/etoro/",
+      "vendorHost": "etoro.com",
+      "officialHosts": [
+        "www.etoro.com"
+      ]
+    },
+    {
+      "route": "/alternatives/paychex/",
+      "vendorHost": "paychex.com",
+      "officialHosts": [
+        "www.paychex.com"
+      ]
+    },
+    {
+      "route": "/alternatives/zenefits/",
+      "vendorHost": "zenefits.com",
+      "officialHosts": [
+        "www.zenefits.com"
+      ]
+    },
+    {
+      "route": "/alternatives/moneylion/",
+      "vendorHost": "moneylion.com",
+      "officialHosts": [
+        "www.moneylion.com"
+      ]
+    },
+    {
+      "route": "/alternatives/airwallex/",
+      "vendorHost": "airwallex.com",
+      "officialHosts": [
+        "www.airwallex.com"
+      ]
+    },
+    {
+      "route": "/alternatives/avant/",
+      "vendorHost": "avant.com",
+      "officialHosts": [
+        "www.avant.com"
+      ]
+    },
+    {
+      "route": "/alternatives/zeni/",
+      "vendorHost": "zeni.ai",
+      "officialHosts": [
+        "www.zeni.ai"
+      ]
+    },
+    {
+      "route": "/alternatives/capital-one-360/",
+      "vendorHost": "capitalone.com",
+      "officialHosts": [
+        "www.capitalone.com"
+      ]
+    },
+    {
+      "route": "/alternatives/ellevest/",
+      "vendorHost": "ellevest.com",
+      "officialHosts": [
+        "www.ellevest.com"
+      ]
+    },
+    {
+      "route": "/alternatives/keeper-tax/",
+      "vendorHost": "keepertax.com",
+      "officialHosts": [
+        "www.keepertax.com"
+      ]
+    },
+    {
+      "route": "/alternatives/prosper/",
+      "vendorHost": "prosper.com",
+      "officialHosts": [
+        "www.prosper.com"
+      ]
+    },
+    {
+      "route": "/alternatives/upgrade/",
+      "vendorHost": "upgrade.com",
+      "officialHosts": [
+        "www.upgrade.com"
+      ]
+    },
+    {
+      "route": "/alternatives/lendio/",
+      "vendorHost": "lendio.com",
+      "officialHosts": [
+        "www.lendio.com"
+      ]
+    },
+    {
+      "route": "/alternatives/melio/",
+      "vendorHost": "melio.com",
+      "officialHosts": [
+        "melio.com"
+      ]
+    },
+    {
+      "route": "/alternatives/axos-bank/",
+      "vendorHost": "axosbank.com",
+      "officialHosts": [
+        "www.axosbank.com"
+      ]
+    },
+    {
+      "route": "/alternatives/rippling/",
+      "vendorHost": "rippling.com",
+      "officialHosts": [
+        "www.rippling.com"
+      ]
+    },
+    {
+      "route": "/alternatives/better-mortgage/",
+      "vendorHost": "better.com",
+      "officialHosts": [
+        "better.com"
+      ]
+    },
+    {
+      "route": "/alternatives/firstrade/",
+      "vendorHost": "firstrade.com",
+      "officialHosts": [
+        "www.firstrade.com",
+        "firstrade.com"
+      ]
+    },
+    {
+      "route": "/alternatives/lili/",
+      "vendorHost": "lili.co",
+      "officialHosts": [
+        "lili.co"
+      ]
+    },
+    {
+      "route": "/alternatives/marcus-by-goldman-sachs/",
+      "vendorHost": "marcus.com",
+      "officialHosts": [
+        "www.marcus.com",
+        "marcus.com"
+      ]
+    },
+    {
+      "route": "/alternatives/moomoo/",
+      "vendorHost": "moomoo.com",
+      "officialHosts": [
+        "www.moomoo.com",
+        "moomoo.com"
+      ]
+    },
+    {
+      "route": "/alternatives/patriot-software/",
+      "vendorHost": "patriotsoftware.com",
+      "officialHosts": [
+        "www.patriotsoftware.com",
+        "patriotsoftware.com"
+      ]
+    },
+    {
+      "route": "/alternatives/pocketguard/",
+      "vendorHost": "pocketguard.com",
+      "officialHosts": [
+        "pocketguard.com",
+        "www.pocketguard.com"
+      ]
+    },
+    {
+      "route": "/alternatives/public-com/",
+      "vendorHost": "public.com",
+      "officialHosts": [
+        "public.com",
+        "www.public.com"
+      ]
+    },
+    {
+      "route": "/alternatives/relay/",
+      "vendorHost": "relayfi.com",
+      "officialHosts": [
+        "relayfi.com",
+        "www.relayfi.com"
+      ]
+    },
+    {
+      "route": "/alternatives/varo/",
+      "vendorHost": "varomoney.com",
+      "officialHosts": [
+        "varomoney.com",
+        "www.varomoney.com"
+      ]
+    },
+    {
+      "route": "/alternatives/tastytrade/",
+      "vendorHost": "tastytrade.com",
+      "officialHosts": [
+        "tastytrade.com",
+        "www.tastytrade.com"
+      ]
+    },
+    {
+      "route": "/alternatives/taxact/",
+      "vendorHost": "taxact.com",
+      "officialHosts": [
+        "taxact.com",
+        "www.taxact.com"
+      ]
+    }
+  ]
+}
