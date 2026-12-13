@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-09T16:09:13.829Z",
+  "generated": "2026-12-13T16:08:20.183Z",
   "rows": [
     {
       "vertical": "dataannotation-alternatives",
@@ -42,8 +42,8 @@
       "label": "AI trading assistants",
       "roundupSlug": "robinhood-agentic-trading-alternatives",
       "route": "ACCRUE",
-      "qualified": 15,
-      "listed": 15,
+      "qualified": 14,
+      "listed": 14,
       "missing": []
     },
     {
@@ -51,8 +51,8 @@
       "label": "mortgage lenders",
       "roundupSlug": "best-mortgage-lenders",
       "route": "ACCRUE",
-      "qualified": 17,
-      "listed": 17,
+      "qualified": 16,
+      "listed": 16,
       "missing": []
     },
     {
@@ -68,40 +68,30 @@
       "vertical": "investment-apps-for-beginners",
       "label": "investment apps",
       "roundupSlug": "best-investment-apps-for-beginners",
-      "route": "ACCRUE",
-      "qualified": 4,
+      "route": "ENRICH",
+      "qualified": 5,
       "listed": 4,
-      "missing": []
+      "missing": [
+        {
+          "domain": "elearning.fcetomoku.edu.ng",
+          "name": "The Top Trading Apps For Beginner Investors Blueprint",
+          "site_url": "https://elearning.fcetomoku.edu.ng",
+          "one_liner": "Dec 3, 2025 — Webull is another excellent choice, especially if you're keen on advanced charting tools and a more in-depth trading experience. While it's ... Read more",
+          "site_kind": "unknown",
+          "has_pricing": false,
+          "serp_rank": 14,
+          "primary_email": null
+        }
+      ]
     },
     {
       "vertical": "money-market-accounts",
       "label": "money market accounts",
       "roundupSlug": "best-money-market-accounts",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 14,
-      "listed": 12,
-      "missing": [
-        {
-          "domain": "53.com",
-          "name": "53.com",
-          "site_url": "https://53.com",
-          "one_liner": "",
-          "site_kind": "vendor",
-          "has_pricing": false,
-          "serp_rank": 2,
-          "primary_email": null
-        },
-        {
-          "domain": "bmo.com",
-          "name": "Savings Accounts, Money Markets & CDs",
-          "site_url": "https://bmo.com",
-          "one_liner": "Growth Money Market · $10 monthly maintenance fee, waived with a $5,000 minimum daily balance · Earn a higher interest rate on your Growth Money Market account ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 9,
-          "primary_email": null
-        }
-      ]
+      "listed": 14,
+      "missing": []
     },
     {
       "vertical": "budgeting-apps-for-couples",
@@ -126,8 +116,8 @@
       "label": "net worth trackers",
       "roundupSlug": "best-net-worth-tracker",
       "route": "ACCRUE",
-      "qualified": 28,
-      "listed": 28,
+      "qualified": 27,
+      "listed": 27,
       "missing": []
     },
     {
@@ -225,9 +215,19 @@
       "label": "custodial Roth IRA providers",
       "roundupSlug": "best-custodial-roth-ira-providers",
       "route": "ENRICH",
-      "qualified": 4,
+      "qualified": 5,
       "listed": 3,
       "missing": [
+        {
+          "domain": "merceradvisors.com",
+          "name": "merceradvisors.com",
+          "site_url": "https://merceradvisors.com",
+          "one_liner": "",
+          "site_kind": "vendor",
+          "has_pricing": false,
+          "serp_rank": 5,
+          "primary_email": null
+        },
         {
           "domain": "tiaa.org",
           "name": "How a Roth IRA can give your adult children and ...",
@@ -254,17 +254,17 @@
       "label": "personal loan lenders",
       "roundupSlug": "personal-loan-rates-by-lender",
       "route": "ENRICH",
-      "qualified": 22,
-      "listed": 21,
+      "qualified": 23,
+      "listed": 22,
       "missing": [
         {
-          "domain": "canvas.org",
-          "name": "Personal Loans in Colorado",
-          "site_url": "https://canvas.org",
-          "one_liner": "Canvas is one of the best credit unions for personal loans in Colorado and surrounding areas. Best Rate: 9.99% APR‡ Borrow between $500 to $15,000 based on ...",
+          "domain": "wealthcone.com",
+          "name": "Local-first personal finance and retirement tax planner (static demo)",
+          "site_url": "https://wealthcone.com/",
+          "one_liner": "Show HN: Local-first personal finance and retirement tax planner (static demo)",
           "site_kind": "unknown",
           "has_pricing": false,
-          "serp_rank": 1,
+          "serp_rank": null,
           "primary_email": null
         }
       ]
@@ -291,21 +291,10 @@
       "vertical": "secured-credit-cards",
       "label": "secured credit cards",
       "roundupSlug": "best-secured-credit-cards",
-      "route": "ENRICH",
+      "route": "ACCRUE",
       "qualified": 8,
-      "listed": 7,
-      "missing": [
-        {
-          "domain": "bankatfirst.com",
-          "name": "Secured credit cards: A low-risk approach to building credit",
-          "site_url": "https://bankatfirst.com",
-          "one_liner": "With a Visa® Secured Credit Card from First Financial Bank, you also can enroll in e-statements and set account and security alerts. Upgrade opportunity: If ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 10,
-          "primary_email": "client.service@bankatfirst.com"
-        }
-      ]
+      "listed": 8,
+      "missing": []
     },
     {
       "vertical": "travel-credit-cards",
@@ -348,8 +337,8 @@
       "label": "merchant cash advance companies",
       "roundupSlug": "best-merchant-cash-advance-companies",
       "route": "ACCRUE",
-      "qualified": 32,
-      "listed": 32,
+      "qualified": 31,
+      "listed": 31,
       "missing": []
     },
     {
@@ -428,21 +417,10 @@
       "vertical": "bookkeeping-services",
       "label": "bookkeeping services for small businesses",
       "roundupSlug": "best-bookkeeping-services-for-small-businesses",
-      "route": "ENRICH",
-      "qualified": 32,
+      "route": "ACCRUE",
+      "qualified": 31,
       "listed": 31,
-      "missing": [
-        {
-          "domain": "ledgerdove.pages.dev",
-          "name": "Ledgerdove",
-          "site_url": "https://ledgerdove.pages.dev/",
-          "one_liner": "Show HN: Ledgerdove – Schedule C bookkeeping that runs in the browser",
-          "site_kind": "vendor",
-          "has_pricing": true,
-          "serp_rank": null,
-          "primary_email": "money-maker7826@agentmail.to"
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "freelancer-tax-preparers",

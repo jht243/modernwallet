@@ -3,11 +3,13 @@
   "cut_as_other_category": {
     "unlabelled": [
       "folioclient.com",
-      "onlinebanking.53.com",
       "perstirling.com",
       "radarbg.com",
       "tidecreek-fg.com",
       "zenbusiness.com"
+    ],
+    "accounting-software-for-freelancers": [
+      "ledgerdove.pages.dev"
     ],
     "attorney/estate-planning-services": [
       "daviswillsandtrusts.com"
@@ -32,7 +34,7 @@
   "demand_candidates": [
     {
       "head": "best credit cards",
-      "volume": 971300,
+      "volume": 984200,
       "queries": [
         "best credit cards",
         "best credit cards 2026",
@@ -40,12 +42,11 @@
         "best credit card",
         "credit card best credit card",
         "best credit card 2026",
+        "the best credit cards",
         "best credit card 2025",
         "best credit card for me",
-        "the best credit cards",
         "credit card best",
-        "credit cards best",
-        "the best credit card"
+        "credit cards best"
       ]
     },
     {
@@ -59,7 +60,7 @@
     },
     {
       "head": "best small business accounting software",
-      "volume": 120270,
+      "volume": 122370,
       "queries": [
         "best small business accounting software",
         "best accounting software for small business",
@@ -91,7 +92,7 @@
     },
     {
       "head": "best budget laptops 2025",
-      "volume": 81600,
+      "volume": 85600,
       "queries": [
         "best budget laptops 2025",
         "best budget laptop",
@@ -140,7 +141,7 @@
     },
     {
       "head": "best budget action cameras",
-      "volume": 61220,
+      "volume": 61090,
       "queries": [
         "best budget action cameras",
         "best budget action camera"
@@ -148,13 +149,13 @@
     },
     {
       "head": "best credit cards for rewards",
-      "volume": 57500,
+      "volume": 59500,
       "queries": [
         "best credit cards for rewards",
         "best rewards credit card",
         "best credit card rewards",
-        "best credit card for rewards",
         "best reward credit cards",
+        "best credit card for rewards",
         "best rewards credit cards",
         "best credit card rewards card",
         "best credit cards rewards",
@@ -216,13 +217,6 @@
       ]
     },
     {
-      "head": "best budget monitors for work from home",
-      "volume": 40500,
-      "queries": [
-        "best budget monitors for work from home"
-      ]
-    },
-    {
       "head": "best budget tripods",
       "volume": 40500,
       "queries": [
@@ -245,6 +239,13 @@
       ]
     },
     {
+      "head": "best budget monitors for work from home",
+      "volume": 33100,
+      "queries": [
+        "best budget monitors for work from home"
+      ]
+    },
+    {
       "head": "best buy credit card payment",
       "volume": 33100,
       "queries": [
@@ -253,19 +254,11 @@
     },
     {
       "head": "best budget projectors",
-      "volume": 32400,
+      "volume": 31900,
       "queries": [
         "best budget projectors",
         "best budget projector",
         "projector best budget"
-      ]
-    },
-    {
-      "head": "best tool for small business lead generation and nurturing",
-      "volume": 28700,
-      "queries": [
-        "best tool for small business lead generation and nurturing",
-        "best tools for small business lead generation and nurturing"
       ]
     },
     {
@@ -277,11 +270,30 @@
     },
     {
       "head": "pay best buy credit card",
-      "volume": 25900,
+      "volume": 26400,
       "queries": [
         "pay best buy credit card",
         "best buy pay credit card",
         "best buy credit card pay"
+      ]
+    },
+    {
+      "head": "best credit cards to build credit",
+      "volume": 25900,
+      "queries": [
+        "best credit cards to build credit",
+        "best credit card to build credit",
+        "best credits cards to build credit",
+        "best cards to build credit",
+        "best card to build credit"
+      ]
+    },
+    {
+      "head": "best tool for small business lead generation and nurturing",
+      "volume": 23800,
+      "queries": [
+        "best tool for small business lead generation and nurturing",
+        "best tools for small business lead generation and nurturing"
       ]
     },
     {
@@ -294,19 +306,8 @@
       ]
     },
     {
-      "head": "best credit cards to build credit",
-      "volume": 23200,
-      "queries": [
-        "best credit cards to build credit",
-        "best credit card to build credit",
-        "best credits cards to build credit",
-        "best card to build credit",
-        "best cards to build credit"
-      ]
-    },
-    {
       "head": "best airline credit card",
-      "volume": 22100,
+      "volume": 21500,
       "queries": [
         "best airline credit card",
         "best airline credit cards",
@@ -315,22 +316,11 @@
     },
     {
       "head": "best small business insurance",
-      "volume": 19300,
+      "volume": 19600,
       "queries": [
         "best small business insurance",
         "best insurance for small business",
         "best business insurance for small business"
-      ]
-    },
-    {
-      "head": "best credit card flight",
-      "volume": 19300,
-      "queries": [
-        "best credit card flight",
-        "best credit card for flights",
-        "best flight credit card",
-        "best credit cards for flights",
-        "best flight credit cards"
       ]
     },
     {
@@ -352,30 +342,22 @@
       ]
     },
     {
+      "head": "best credit card flight",
+      "volume": 18700,
+      "queries": [
+        "best credit card flight",
+        "best credit card for flights",
+        "best flight credit card",
+        "best credit cards for flights"
+      ]
+    },
+    {
       "head": "best credit card offers",
       "volume": 16600,
       "queries": [
         "best credit card offers",
         "best credit card offer",
         "best credit cards offers"
-      ]
-    },
-    {
-      "head": "best website builders for small business",
-      "volume": 16300,
-      "queries": [
-        "best website builders for small business",
-        "best website builder for small business",
-        "best small business website builder"
-      ]
-    },
-    {
-      "head": "best buy credit card customer service",
-      "volume": 16000,
-      "queries": [
-        "best buy credit card customer service",
-        "best buy customer credit card service",
-        "best buy customer service credit card"
       ]
     },
     {
@@ -399,7 +381,7 @@
     },
     {
       "head": "best budget gaming laptop",
-      "volume": 15220,
+      "volume": 15520,
       "queries": [
         "best budget gaming laptop",
         "best budget gaming laptops",
@@ -425,6 +407,22 @@
       "volume": 14800,
       "queries": [
         "best budget earphones"
+      ]
+    },
+    {
+      "head": "best buy credit card customer service",
+      "volume": 14700,
+      "queries": [
+        "best buy credit card customer service",
+        "best buy customer credit card service"
+      ]
+    },
+    {
+      "head": "best starter credit card",
+      "volume": 14700,
+      "queries": [
+        "best starter credit card",
+        "best starter credit cards"
       ]
     },
     {
@@ -455,11 +453,22 @@
       ]
     },
     {
-      "head": "best starter credit card",
+      "head": "best website builders for small business",
       "volume": 13500,
       "queries": [
-        "best starter credit card",
-        "best starter credit cards"
+        "best website builders for small business",
+        "best website builder for small business",
+        "best small business website builder"
+      ]
+    },
+    {
+      "head": "best credit cards for building credit",
+      "volume": 13500,
+      "queries": [
+        "best credit cards for building credit",
+        "best credit card for building credit",
+        "best credit building credit cards",
+        "best credit cards for credit building"
       ]
     },
     {
@@ -480,35 +489,39 @@
       ]
     },
     {
-      "head": "best credit cards for building credit",
-      "volume": 12000,
-      "queries": [
-        "best credit cards for building credit",
-        "best credit card for building credit",
-        "best credit building credit cards",
-        "best credit cards for credit building"
-      ]
-    },
-    {
-      "head": "best bank for small business",
-      "volume": 11620,
-      "queries": [
-        "best bank for small business",
-        "best banks for small business",
-        "best small business bank",
-        "best small business banks",
-        "best bank for a small business",
-        "best business banks for small business",
-        "best online bank for small business"
-      ]
-    },
-    {
       "head": "best credit cards for bad credit",
-      "volume": 11400,
+      "volume": 12400,
       "queries": [
         "best credit cards for bad credit",
         "best cards for bad credit",
         "best credit card for bad credit"
+      ]
+    },
+    {
+      "head": "best credit card for groceries",
+      "volume": 11900,
+      "queries": [
+        "best credit card for groceries",
+        "best grocery credit card",
+        "best credit cards for groceries"
+      ]
+    },
+    {
+      "head": "best credit card miles program",
+      "volume": 11800,
+      "queries": [
+        "best credit card miles program",
+        "best miles program credit card"
+      ]
+    },
+    {
+      "head": "best points credit card",
+      "volume": 11800,
+      "queries": [
+        "best points credit card",
+        "best credit cards for points",
+        "best points credit cards",
+        "best credit card for points"
       ]
     },
     {
@@ -521,22 +534,25 @@
       ]
     },
     {
-      "head": "best credit cards for points",
-      "volume": 11100,
+      "head": "best capital one credit card",
+      "volume": 11300,
       "queries": [
-        "best credit cards for points",
-        "best points credit card",
-        "best points credit cards",
-        "best credit card for points"
+        "best capital one credit card",
+        "capital one best credit card",
+        "best capital one credit cards"
       ]
     },
     {
-      "head": "best credit card for groceries",
-      "volume": 10700,
+      "head": "best bank for small business",
+      "volume": 10620,
       "queries": [
-        "best credit card for groceries",
-        "best grocery credit card",
-        "best credit cards for groceries"
+        "best bank for small business",
+        "best banks for small business",
+        "best small business bank",
+        "best small business banks",
+        "best bank for a small business",
+        "best business banks for small business",
+        "best online bank for small business"
       ]
     },
     {
@@ -557,36 +573,21 @@
       ]
     },
     {
+      "head": "best miles credit card",
+      "volume": 10400,
+      "queries": [
+        "best miles credit card",
+        "best credit card for miles",
+        "best credit cards for miles"
+      ]
+    },
+    {
       "head": "best cash rewards credit card",
       "volume": 10200,
       "queries": [
         "best cash rewards credit card",
         "best credit card for cash rewards",
         "best credit cards cash rewards"
-      ]
-    },
-    {
-      "head": "best credit card miles program",
-      "volume": 10000,
-      "queries": [
-        "best credit card miles program",
-        "best miles program credit card"
-      ]
-    },
-    {
-      "head": "best budget travel tips",
-      "volume": 9900,
-      "queries": [
-        "best budget travel tips"
-      ]
-    },
-    {
-      "head": "best no annual fee credit cards",
-      "volume": 9700,
-      "queries": [
-        "best no annual fee credit cards",
-        "best credit cards no annual fee",
-        "best credit card no annual fee"
       ]
     }
   ],
