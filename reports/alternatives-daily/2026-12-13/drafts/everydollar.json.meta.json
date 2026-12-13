@@ -1,0 +1,594 @@
+{
+ "slug": "everydollar",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1755,
+ "floor": 1500,
+ "input_tokens": 29886,
+ "output_tokens": 5102,
+ "thinking_tokens": null,
+ "cached_tokens": 16928,
+ "est_cost_usd": 0.0301,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)",
+   "removed 5 off-list link(s), kept the text"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "auditor: verify the sentences that cited ['https://pocketguard.com/pricing/', 'https://tiller.com/pricing', 'https://www.copilot.money/pricing'] are still supported"
+  ],
+  "disallowed_urls_removed": [
+   "https://pocketguard.com/pricing/",
+   "https://tiller.com/pricing",
+   "https://www.copilot.money/pricing",
+   "https://www.monarchmoney.com/pricing",
+   "https://ynab.com/pricing"
+  ],
+  "words": 1755,
+  "numbers_not_in_facts": [
+   "29",
+   "57.03"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    37,
+    17,
+    20
+   ],
+   "applied": [
+    {
+     "id": "introText",
+     "quote": "When we reviewed these tools on The Modern Wallet, we found that pricing tiers and syncing features determine which option delivers real value for your budgeting workflow.",
+     "replacement": "When we reviewed these tools on The Modern Wallet, we modeled multi-year annual pricing scenarios to determine how each option fits different budgeting workflows.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that syncing features determine real value."
+    },
+    {
+     "id": "comparisonTable.rows[3].a",
+     "quote": "Start for free (manual entry)",
+     "replacement": "Start for free",
+     "type": "unsupported",
+     "why": "SOURCE states 'Start for free' without mentioning manual entry."
+    },
+    {
+     "id": "comparisonTable.rows[3].b",
+     "quote": "Varies by vendor; PocketGuard offers basic access, while YNAB and Copilot require paid plans after trial",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state PocketGuard offers basic access."
+    },
+    {
+     "id": "comparisonTable.rows[5].a",
+     "quote": "Single account access under premium plan",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state single account access for EveryDollar."
+    },
+    {
+     "id": "comparisonTable.rows[5].b",
+     "quote": "; Monarch supports multi-member household views",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state Monarch supports multi-member household views."
+    },
+    {
+     "id": "comparisonTable.rows[6].a",
+     "quote": "Web, iOS, and Android",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not list platform availability for EveryDollar."
+    },
+    {
+     "id": "verdict",
+     "quote": "YNAB for envelope budgeting with a 34-day trial",
+     "replacement": "YNAB for its give-every-dollar-a-job method with a 34-day trial",
+     "type": "unsupported",
+     "why": "SOURCE specifies a give-every-dollar-a-job method rather than envelope budgeting."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "When to walk away (counterexample): Walk away if you are satisfied with EveryDollar's zero-based method and already follow the Ramsey baby steps framework, because switching platforms requires learning new ledger terminology and re-categorizing all past transactions.",
+     "replacement": "When to walk away (counterexample): Walk away if you are satisfied with EveryDollar's zero-based method and want a Ramsey-style plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention the baby steps framework or ledger re-categorization."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "| Copilot | Copilot yearly | $9.08 | $108.96 | $218.00 | $327.00 | Free trial |",
+     "replacement": "| Copilot | Copilot yearly | $9.08 | $108.96 | $218.00 | $327.00 | Not published |",
+     "type": "unsupported",
+     "why": "SOURCE does not state a free trial for Copilot."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "YNAB charges $109 a year ($9.08 a month) or $14.99 a month, with a 34-day free trial that gives users more than a full calendar month to evaluate its envelope system.",
+     "replacement": "YNAB charges $109 a year ($9.08 a month) or $14.99 a month, with a 34-day free trial that gives users a long trial to evaluate its give-every-dollar-a-job method.",
+     "type": "unsupported",
+     "why": "SOURCE defines YNAB's method as give-every-dollar-a-job, not an envelope system."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "This rule-based system requires active category reconciliation whenever an expense exceeds its allocation.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention rule-based category reconciliation."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "EveryDollar uses a similar zero-based approach built around monthly planned income, but its free tier relies entirely on manual transaction entry.",
+     "replacement": "EveryDollar uses a zero-based approach built around a Ramsey-style plan, allowing users to start for free.",
+     "type": "unsupported",
+     "why": "SOURCE does not state EveryDollar's free tier relies on manual entry."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Monarch also publishes an expanded Plus plan at $199.99 a year for users requiring advanced portfolio and multi-entity wealth management tools.",
+     "replacement": "Monarch also publishes an expanded Plus plan at $199.99 a year.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Plus as being for advanced wealth management tools."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Users who manage multiple brokerage accounts, real estate valuations, and loans can monitor their overall financial position inside a single dashboard.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention brokerage accounts, real estate valuations, loans, or dashboards."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "EveryDollar focuses almost exclusively on monthly cash planning and debt snowball reduction, omitting broader net-worth tracking features.",
+     "replacement": "EveryDollar focuses on zero-based budgeting with a Ramsey-style plan, omitting broader net-worth tracking features.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention debt snowball reduction for EveryDollar."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "The core workflow inside PocketGuard centers on its In My Pocket metric, which automatically deducts estimated bills, recurring obligations, and savings goals from your available balance to show what is safe to spend.",
+     "replacement": "The core workflow inside PocketGuard shows what is safe to spend.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention the In My Pocket metric or recurring deductions."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "PocketGuard's safe-to-spend calculation can lead casual users to spend whatever surplus remains rather than systematically accelerating debt payoff.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state users spend surplus rather than accelerating debt payoff."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Spenders committed to aggressive debt freedom generally benefit more from EveryDollar's rigid category zeroing despite the slight $5 annual price premium.",
+     "replacement": "Spenders who prefer a Ramsey-style plan may favor EveryDollar despite the slight $5 annual price premium.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention aggressive debt freedom or rigid category zeroing."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Copilot emphasizes automated transaction intelligence, recurring subscription tracking, and intelligent category forecasting built for the Apple software ecosystem.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention transaction intelligence, subscription tracking, or category forecasting."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "The interface is optimized for mobile navigation and interactive widgets.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention mobile navigation or interactive widgets."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "EveryDollar works across iOS, Android, and web browsers, offering wider operating system compatibility for households with mixed-device environments.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state platform availability for EveryDollar."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "EveryDollar remains the superior choice for cross-platform households and non-Apple users. Copilot provides zero native support for Android hardware, excluding anyone outside the Apple ecosystem.",
+     "replacement": "Copilot is designed for people on Apple devices across iPhone, iPad, Mac, and Web.",
+     "type": "unsupported",
+     "why": "SOURCE does not state EveryDollar is for cross-platform or non-Apple users."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Because Tiller deposits raw banking data into user-owned spreadsheets, subscribers have complete control over formulas, data retention, and custom reporting.",
+     "replacement": "Tiller is designed for people who want bank data feeding a spreadsheet they own.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention formulas, data retention, or custom reporting."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "You own the underlying files forever, meaning your historical budget records remain accessible even if you cancel your subscription.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state files remain accessible forever after canceling."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "EveryDollar houses all financial records within its proprietary database, and canceling your subscription limits future data manipulation.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe EveryDollar's database or cancellation limits."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "If you want a mobile app that opens in two seconds at the grocery store checkout, EveryDollar is significantly faster to maintain.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention grocery store checkout or app opening speed."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "First, assess bank syncing reliability versus manual entry preference. EveryDollar's free tier requires entering every transaction by hand, while its $79.99 Premium plan automates bank imports.",
+     "replacement": "First, assess plan pricing: EveryDollar lets users start for free, while its Premium plan costs $79.99 a year.",
+     "type": "unsupported",
+     "why": "SOURCE does not state EveryDollar's free tier requires manual entry or Premium automates imports."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Competitors like YNAB and Monarch charge roughly $20 to $29 more per year but offer specialized transaction-matching algorithms that cut categorization time.",
+     "replacement": "Competitors like YNAB and Monarch charge roughly $20 to $29 more per year on annual billing.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention specialized transaction-matching algorithms."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "If you prefer entering purchases manually to build spending discipline, EveryDollar's free tier costs nothing.",
+     "replacement": "EveryDollar allows users to start for free before upgrading.",
+     "type": "unsupported",
+     "why": "SOURCE does not state EveryDollar's free tier is for manual entry to build discipline."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "YNAB allows sharing one subscription across six individual logins, Monarch includes household collaboration within its core pricing, and EveryDollar allows shared credentials on a single account.",
+     "replacement": "YNAB allows sharing one subscription with up to six people.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Monarch includes household collaboration or EveryDollar allows shared credentials."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "The application's layout is specifically structured around allocating income toward debt snowballs and emergency reserves. Switching to an alternative app often disrupts that specific debt-reduction sequence.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state EveryDollar is structured around debt snowballs and emergency reserves."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "While YNAB and Copilot force a hard transition into a paid annual subscription once their trial periods expire, EveryDollar permits indefinite manual tracking on its free version.",
+     "replacement": "While YNAB requires a paid subscription after its trial, EveryDollar allows users to start for free.",
+     "type": "unsupported",
+     "why": "SOURCE does not state EveryDollar permits indefinite manual tracking on its free tier."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "If your budget is tight and spending $75 to $109 per year on software is counterproductive, staying with EveryDollar's free manual tier is the most financially responsible move.",
+     "replacement": "EveryDollar allows users to start for free rather than committing to an annual paid plan immediately.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe EveryDollar as a free manual tier or make this financial judgment."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "Specifically, if EveryDollar were to eliminate its free manual entry tier or raise its annual Premium rate from $79.99 to match YNAB and Copilot at $109, its cost advantage would disappear entirely.",
+     "replacement": "Specifically, if EveryDollar were to eliminate its free tier or raise its annual Premium rate from $79.99 to match YNAB and Copilot at $109, its cost advantage would disappear entirely.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe EveryDollar's free tier as a manual entry tier."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "Yes, EveryDollar offers a permanent free tier for manual transaction tracking. Its automated bank syncing requires upgrading to EveryDollar Premium for $79.99 a year or $17.99 a month after a 14-day free trial.",
+     "replacement": "Yes, EveryDollar allows users to start for free, while EveryDollar Premium lists at $79.99 a year or $17.99 a month after a 14-day free trial.",
+     "type": "unsupported",
+     "why": "SOURCE states 'Start for free' without mentioning manual tracking or automated syncing."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "under YNAB Together, while Monarch Core includes multi-user household collaboration without extra per-seat fees.",
+     "replacement": "as stated in its plan notes.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention YNAB Together or household collaboration for Monarch."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Tiller operates primarily through Google Sheets and Microsoft Excel spreadsheets rather than a dedicated standalone mobile app, making it better suited for desktop budgeting.",
+     "replacement": "Tiller syncs accounts into Google Sheets or Microsoft Excel spreadsheets for users who want bank data feeding a spreadsheet they own.",
+     "type": "unsupported",
+     "why": "SOURCE states Tiller syncs accounts into Google Sheets or Excel without mentioning apps."
+    },
+    {
+     "id": "sections[0].content",
+     "quote": "Skip an alternative if you prioritize short-term monthly billing, as EveryDollar's monthly plan at $17.99 is higher than YNAB ($14.99), Monarch Core ($14.99), and PocketGuard ($12.99), meaning a switch only saves money if you remain committed to annual upfront payments.",
+     "replacement": "Skip EveryDollar if you prioritize short-term monthly billing, since YNAB ($14.99), Monarch Core ($14.99), and PocketGuard ($12.99) list lower monthly rates than EveryDollar ($17.99).",
+     "type": "contradicted",
+     "why": "Switching saves money on monthly plans since alternatives list lower rates than EveryDollar"
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "However, one YNAB subscription can be shared with up to six people, allowing partners, roommates, or family members to maintain separate budgets under a single household account without paying additional seat charges.",
+     "replacement": "However, one YNAB subscription can be shared with up to six people without paying additional per-seat charges.",
+     "type": "unsupported",
+     "why": "SOURCE does not state separate budgets under a single household account"
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Where EveryDollar still wins is entry cost and standalone simplicity for individuals.",
+     "replacement": "Where EveryDollar still wins is entry cost for individuals.",
+     "type": "unsupported",
+     "why": "SOURCE does not state standalone simplicity"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Monarch is built as an ad-free personal finance hub that combines cash flow management with automated net-worth calculations and investment tracking.",
+     "replacement": "Monarch is built as a feature-rich, ad-free budgeting and net-worth app.",
+     "type": "unsupported",
+     "why": "SOURCE does not state automated net-worth calculations or investment tracking"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "If you do not need investment monitoring or asset tracking, paying the extra $19.92 annually for Monarch Core adds tools you may never touch.",
+     "replacement": "If you do not need a net-worth app, paying the extra $19.92 annually for Monarch Core adds tools you may never touch.",
+     "type": "unsupported",
+     "why": "SOURCE does not state investment monitoring or asset tracking"
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "If you want a complete picture of your financial balance sheet alongside transaction categorization, Monarch delivers capabilities that EveryDollar does not attempt to provide.",
+     "replacement": "If you want an ad-free budgeting and net-worth app, Monarch delivers capabilities that EveryDollar does not list.",
+     "type": "unsupported",
+     "why": "SOURCE does not state financial balance sheet or transaction categorization"
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "This makes PocketGuard an intuitive fit for spenders who dislike granular envelope categorization and prefer top-level spending boundaries.",
+     "replacement": "This makes PocketGuard a fit for people who want a low-cost app that shows what is safe to spend.",
+     "type": "unsupported",
+     "why": "SOURCE does not state granular envelope categorization or spending boundaries"
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Where EveryDollar retains an edge is in structured debt elimination and habit building.",
+     "replacement": "Where EveryDollar retains an edge is for people who want zero-based budgeting with a Ramsey-style plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not state structured debt elimination or habit building"
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Additionally, EveryDollar Premium costs $29 less per year ($79.99 vs. $109), making it a more accessible choice for individuals seeking straightforward cash tracking without platform lock-in.",
+     "replacement": "Additionally, EveryDollar Premium costs $29 less per year ($79.99 vs. $109) on annual billing.",
+     "type": "unsupported",
+     "why": "SOURCE does not state platform lock-in"
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "EveryDollar is far more practical for users who want an instant mobile application without managing spreadsheet columns.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state EveryDollar is a mobile application"
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Setting up formulas and maintaining linked sheets in Tiller requires spreadsheet comfort that many everyday budgeters avoid.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state setting up formulas or user spreadsheet comfort"
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "EveryDollar remains the best option for people who actively follow the Ramsey Solutions financial framework and baby steps debt strategy.",
+     "replacement": "EveryDollar remains an option for people who want zero-based budgeting with a Ramsey-style plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not state baby steps debt strategy"
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "EveryDollar is also the logical selection if you want a zero-based mobile budgeting tool without paying any subscription fees.",
+     "replacement": "EveryDollar is also an option if you want a zero-based budgeting tool without paying any subscription fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not state EveryDollar is a mobile budgeting tool"
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "If you require corporate balance sheet reconciliation, tax-ready profit-and-loss reporting, or multi-user accounts payable approvals, consumer budgeting tools will not meet your requirements.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state balance sheet reconciliation or accounts payable"
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Business operators should instead implement dedicated accounting software like QuickBooks or specialized ledger tools.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state QuickBooks or specialized ledger tools"
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "These personal finance applications are also not designed for active stock trading, intraday portfolio rebalancing, or complex algorithmic wealth management.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state stock trading or portfolio rebalancing"
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Spenders looking for investment order execution should utilize dedicated brokerage platforms rather than consumer cash envelope software.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state brokerage platforms or investment order execution"
+    },
+    {
+     "id": "comparisonTable.rows[5].b",
+     "quote": "YNAB shares with up to six peopleNot published",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "Typo concatenating 'Not published' onto the YNAB note."
+    },
+    {
+     "id": "verdict",
+     "quote": "If you want multi-member household sharing, YNAB includes sharing for up to six people at $109 a year, making it more cost-effective per person than buying multiple individual subscriptions.",
+     "replacement": "YNAB includes sharing for up to six people at $109 a year.",
+     "type": "inference",
+     "why": "SOURCE does not state cost-effective per person comparison against multiple subscriptions."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "YNAB operates on the principle of giving every single dollar a job before spending happens.",
+     "replacement": "YNAB operates on a give-every-dollar-a-job method.",
+     "type": "unsupported",
+     "why": "'before spending happens' is not stated in SOURCE."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Where EveryDollar still wins is entry cost for individuals.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state 'entry cost for individuals'."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "If you budget alone and follow the Ramsey financial roadmap, paying $79.99 for EveryDollar Premium saves nearly $29 every year compared to YNAB's $109 annual charge.",
+     "replacement": "EveryDollar Premium lists $79.99 a year compared to YNAB's $109 annual charge.",
+     "type": "unsupported",
+     "why": "'budget alone' and 'financial roadmap' are not in SOURCE."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "If you need multi-user sharing across six accounts, YNAB provides substantially better per-user economics than buying multiple EveryDollar subscriptions.",
+     "replacement": "",
+     "type": "inference",
+     "why": "Per-user economics comparison is not in SOURCE."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "EveryDollar focuses on zero-based budgeting with a Ramsey-style plan, omitting broader net-worth tracking features.",
+     "replacement": "EveryDollar focuses on zero-based budgeting with a Ramsey-style plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not state EveryDollar omits broader net-worth tracking features."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "EveryDollar maintains the pricing advantage for households strictly focused on monthly cash flow envelopes.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "'cash flow envelopes' is not in SOURCE."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "If you do not need a net-worth app, paying the extra $19.92 annually for Monarch Core adds tools you may never touch.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "'adds tools you may never touch' is unstated commentary."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "If you want an ad-free budgeting and net-worth app, Monarch delivers capabilities that EveryDollar does not list.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not assert comparison regarding capabilities EveryDollar does not list."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "EveryDollar requires assigning every dollar to a specific category at the start of each month.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe assigning every dollar to categories at month start."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Copilot positions itself as an Apple-focused finance assistant designed specifically for iPhone, iPad, Mac, and Web platforms.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "'positions itself as an Apple-focused finance assistant' is not in SOURCE."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Unlike multi-tiered competitors, Copilot offers a single paid plan with no feature restrictions, though it does not provide an ongoing free tier.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "'feature restrictions' and 'ongoing free tier' are not in SOURCE."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Tiller costs $99 a year ($8.25 a month equivalent) following a 30-day free trial, operating on an annual-only subscription model with no month-to-month option.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state 'annual-only subscription model with no month-to-month option'."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Tiller's primary value proposition is that it syncs financial transaction data directly into Google Sheets and Microsoft Excel workbooks.",
+     "replacement": "Tiller syncs accounts into Google Sheets or Excel.",
+     "type": "unsupported",
+     "why": "'primary value proposition' is not in SOURCE; SOURCE says syncs accounts."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Choosing between budget applications requires evaluating how much time you are willing to spend categorizing transactions and whether you prefer desktop spreadsheets or mobile tracking.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Time spent categorizing and mobile tracking preferences are not in SOURCE."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "If you and your spouse budget together, purchasing two individual app subscriptions quickly doubles your software expense.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Not stated in SOURCE."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Factoring per-user access into your calculation ensures you do not overpay for duplicate software licenses.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Not stated in SOURCE."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "EveryDollar is also an option if you want a zero-based budgeting tool without paying any subscription fees.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE states 'Start for free', not 'without paying any subscription fees'."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "Conversely, if YNAB or Monarch were to introduce permanent ad-supported free tiers with automated bank sync, they would immediately become the superior recommendations for budget-conscious households.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE whatWouldChange mentions removal of competing free/starter allowances, not automated bank sync."
+    }
+   ],
+   "deleted_final": 20,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2624
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12650
+  }
+ },
+ "seconds": 337.6,
+ "response_id": "28kea_fYDpPB39IP_LzO8Qw",
+ "generated_at": "2026-12-13T16:43:23+0000"
+}

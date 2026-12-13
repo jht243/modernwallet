@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-13T00:00:00Z",
+  "subject": "Wells Fargo",
+  "officialUrl": "https://www.wellsfargo.com/checking/",
+  "vendors": [
+    {
+      "name": "Wells Fargo",
+      "planName": "Everyday Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 15,
+      "bestFit": "people who want a branch-based bank and can meet a fee waiver",
+      "notes": "Everyday Checking $15 or $0 monthly service fee; waived with $1,500 minimum daily balance, $500 or more in qualifying electronic deposits, age 17 to 24, or $5,000 in combined balances; Clear Access Banking $5 or $0, Prime Checking $25 or $0, Premier Checking $35 or $0; $180 a year if the $15 fee is never waived",
+      "limits": "",
+      "sourceUrl": "https://www.wellsfargo.com/checking/everyday/",
+      "modeled": true
+    },
+    {
+      "name": "Capital One 360",
+      "planName": "360 Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want no fees, no minimums and a large fee-free ATM network",
+      "notes": "No monthly fees, no minimum balance, no overdraft fees; 70,000+ fee-free Capital One, MoneyPass and Allpoint ATMs",
+      "limits": "",
+      "sourceUrl": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+      "modeled": true
+    },
+    {
+      "name": "Discover",
+      "planName": "Discover Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want no fees, no minimums and no overdraft fees",
+      "notes": "No fees, no minimums and no overdraft fees stated on its online banking page",
+      "limits": "",
+      "sourceUrl": "https://www.discover.com/online-banking/",
+      "modeled": true
+    },
+    {
+      "name": "SoFi",
+      "planName": "SoFi Checking and Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want no account fees and a direct-deposit savings rate",
+      "notes": "No account, service or maintenance fees on SoFi Checking and Savings; fees on outgoing wires, Instant Transfers and global remittance transfers; 55,000+ Allpoint ATMs; 3.30% APY on savings with eligible direct deposit as of 10/20/26",
+      "limits": "",
+      "sourceUrl": "https://www.sofi.com/banking/",
+      "modeled": true
+    },
+    {
+      "name": "Ally",
+      "planName": "Ally Spending Account",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want no monthly maintenance fees and ATM fee reimbursements",
+      "notes": "No monthly maintenance fees or minimum opening deposit; free at Allpoint and MoneyPass ATMs plus reimbursements up to $10 per statement cycle at other ATMs",
+      "limits": "",
+      "sourceUrl": "https://www.ally.com/bank/",
+      "modeled": true
+    },
+    {
+      "name": "Chase",
+      "planName": "Chase Total Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 15,
+      "bestFit": "people who want a large branch network and ATM footprint",
+      "notes": "Total Checking $15 or $0 monthly service fee, Secure Banking $4.95 or $0, Premier Plus Checking $25 or $0 with waiver options; $0 for customers aged 17 to 24 on Secure Banking",
+      "limits": "",
+      "sourceUrl": "https://www.chase.com/personal/checking",
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "1 month with the $15 fee not waived",
+      "seats": 1,
+      "monthlyVolume": 1
+    },
+    {
+      "name": "6 months with the $15 fee not waived",
+      "seats": 1,
+      "monthlyVolume": 6
+    },
+    {
+      "name": "12 months with the $15 fee not waived",
+      "seats": 1,
+      "monthlyVolume": 12
+    }
+  ],
+  "notes": []
+}

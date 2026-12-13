@@ -1,0 +1,156 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/everydollar/",
+  "readerQuestion": "What can I use instead of EveryDollar for budgeting? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-13/mindmap/approval-manifest.json",
+      "sha256": "d2d0f2ce10a4350a0ef731d750151ab4df8699c6e1fb1c0dd50c07e0e84d78d0"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-13/mindmap/chart-review.json",
+      "sha256": "744abf577deb26c396aee12bc3d6c0b80e127f205fcd4ab8f52650288647718e"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing EveryDollar options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Published pricing pages list per-plan sticker rates in isolation without modeling seat scaling, volume overages, or add-on break-even thresholds across EveryDollar and its top alternatives.",
+  "finding": "YNAB, Monarch, PocketGuard, Copilot and Tiller are EveryDollar alternatives. EveryDollar Premium lists $79.99 a year ($6.67 a month) after a 14-day trial, against $74.99 a year at PocketGuard, $99 at Tiller, $99.99 at Monarch Core, $109 at YNAB and $109 at Copilot.",
+  "conditions": "Applies to published self-serve USD/EUR rates converted at parity as of the verification date on annual billing unless noted.",
+  "whatWouldChange": "A reduction in EveryDollar add-on or overage pricing, or removal of free/starter tier allowances on competing platforms, would shift the break-even threshold.",
+  "method": "Deterministic total-cost-of-ownership calculation across 3 standardized team/usage scenarios using published base fees, per-seat charges, included volume caps, overage blocks, and mandatory channel add-ons.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes negotiated enterprise discounts, implementation labor, and third-party telephony/LLM API pass-through usage outside published plan allowances.",
+  "counterexample": "EveryDollar Premium is not the cheapest annual plan: PocketGuard lists $74.99 a year, though EveryDollar's $79.99 is only $5 more. Skip a switch if you are happy with EveryDollar's zero-based method, and skip it if you want its monthly billing at $17.99 to stay short, since YNAB lists $14.99 and Monarch Core $14.99 on a monthly plan.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-13/mindmap/evidence/everydollar/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-13/mindmap/evidence/everydollar/model.py",
+      "sha256": "440d9f46bbf5da933725afb4358633316c8befa57e35eadf6974cac393e2eaa5"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/everydollar-vendors.json",
+        "sha256": "b673ae679b075999ef0a6449013be317e7578ca24fab91523ab4483e17e1b450"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-13/mindmap/evidence/everydollar/output.json",
+      "sha256": "08bd04ba8ef75321a8b4335ff4a45fd7a31c7f08ba7a6efe6546cbb4de169e01"
+    }
+  },
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-13/mindmap/evidence/everydollar/cases.json",
+    "sha256": "783afeeffa9dc04de0b0f8baa5ecae56c39fcb6b7f53ed3855fec8c86dfd215d"
+  },
+  "caseDecisions": "Evaluated retrieved _approved-cases.json candidates; relied on deterministic vendor-rate scenario modeling and publisher catalog context without claiming unverified client outcomes.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Multi-vendor published pricing tiers and usage caps directly govern switching TCO.",
+      "scope": "Published self-serve tiers across 6 compared vendors as of 2026-12-13.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-13/mindmap/evidence/everydollar/comparison-plan.json",
+        "sha256": "8356783d9eeb4cc3265778259eb2961b771d48e6b2b078fcab00bcf311cd2a90"
+      },
+      "coveredItems": [
+        "EveryDollar",
+        "YNAB",
+        "Monarch",
+        "PocketGuard",
+        "Copilot",
+        "Tiller"
+      ],
+      "excludedItems": {},
+      "sources": [
+        {
+          "item": "EveryDollar",
+          "url": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/everydollar-vendors.json",
+            "sha256": "b673ae679b075999ef0a6449013be317e7578ca24fab91523ab4483e17e1b450"
+          },
+          "extractedFacts": "EveryDollar (EveryDollar Premium): base=$6.6658/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people who want zero-based budgeting with a Ramsey-style plan. Features/Notes: Start for free; Premium $79.99 a year ($6.67 a month) or $17.99 a month after a 14-day free trial; $79.99 for 12 months, $159.98 for 24 and $239.97 for 36."
+        },
+        {
+          "item": "YNAB",
+          "url": "https://ynab.com/pricing",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/everydollar-vendors.json",
+            "sha256": "b673ae679b075999ef0a6449013be317e7578ca24fab91523ab4483e17e1b450"
+          },
+          "extractedFacts": "YNAB (YNAB annual): base=$9.0833/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people who want a give-every-dollar-a-job method with a long trial. Features/Notes: $109 a year ($9.08 a month) or $14.99 a month; 34-day free trial; one subscription shares with up to six people; $109 for 12 months, $218 for 24 and $327 for 36."
+        },
+        {
+          "item": "Monarch",
+          "url": "https://www.monarchmoney.com/pricing",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/everydollar-vendors.json",
+            "sha256": "b673ae679b075999ef0a6449013be317e7578ca24fab91523ab4483e17e1b450"
+          },
+          "extractedFacts": "Monarch (Monarch Core): base=$8.3325/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people who want a feature-rich, ad-free budgeting and net-worth app. Features/Notes: Core $99.99 a year or $14.99 a month; Plus $199.99 a year; first week free with a money-back guarantee; $99.99 for 12 months, $199.98 for 24 and $299.97 for 36."
+        },
+        {
+          "item": "PocketGuard",
+          "url": "https://pocketguard.com/pricing/",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/everydollar-vendors.json",
+            "sha256": "b673ae679b075999ef0a6449013be317e7578ca24fab91523ab4483e17e1b450"
+          },
+          "extractedFacts": "PocketGuard (PocketGuard Plus annual): base=$6.2492/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people who want a low-cost app that shows what is safe to spend. Features/Notes: $74.99 a year ($6.25 a month), $12.99 a month or $149.99 lifetime; 7-day free trial; $74.99 for 12 months, $149.98 for 24 and $224.97 for 36."
+        },
+        {
+          "item": "Copilot",
+          "url": "https://www.copilot.money/pricing",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/everydollar-vendors.json",
+            "sha256": "b673ae679b075999ef0a6449013be317e7578ca24fab91523ab4483e17e1b450"
+          },
+          "extractedFacts": "Copilot (Copilot yearly): base=$9.0833/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people on Apple devices who want one plan with no tiers. Features/Notes: $109 billed yearly, listed instead of $119, or $9 a month equivalent; iPhone, iPad, Mac and Web; $109 for 12 months, $218 for 24 and $327 for 36."
+        },
+        {
+          "item": "Tiller",
+          "url": "https://tiller.com/pricing",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/everydollar-vendors.json",
+            "sha256": "b673ae679b075999ef0a6449013be317e7578ca24fab91523ab4483e17e1b450"
+          },
+          "extractedFacts": "Tiller (Tiller): base=$8.25/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people who want bank data feeding a spreadsheet they own. Features/Notes: $99 a year after a 30-day free trial; syncs accounts into Google Sheets or Excel; $99 for 12 months, $198 for 24 and $297 for 36."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/everydollar-vendors.json",
+      "sha256": "b673ae679b075999ef0a6449013be317e7578ca24fab91523ab4483e17e1b450"
+    }
+  ]
+}

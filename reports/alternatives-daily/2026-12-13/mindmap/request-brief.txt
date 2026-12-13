@@ -1,0 +1,5 @@
+# Unified Mindmap Scout Intake (alternatives) — mindmap-alternatives-2026-12-13
+
+1. Target `/alternatives/best-egg/` — Best Egg Alternatives: Loan Fees and APRs Compared: What can I use instead of Best Egg for a personal loan? [verb-only — no PAA, no completions]
+2. Target `/alternatives/everydollar/` — EveryDollar Alternatives: Budget App Prices Compared: What can I use instead of EveryDollar for budgeting? [verb-only — no PAA, no completions]
+3. Target `/alternatives/wells-fargo/` — Wells Fargo Alternatives: Checking Fees Compared: What can I use instead of Wells Fargo for a checking account? [verb-only — no PAA, no completions]

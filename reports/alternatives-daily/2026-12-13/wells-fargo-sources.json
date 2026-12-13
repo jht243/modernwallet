@@ -1,0 +1,32 @@
+[
+ {
+  "vendor": "Wells Fargo",
+  "url": "https://www.wellsfargo.com/checking/everyday/",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Capital One 360",
+  "url": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Discover",
+  "url": "https://www.discover.com/online-banking/",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "SoFi",
+  "url": "https://www.sofi.com/banking/",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Ally",
+  "url": "https://www.ally.com/bank/",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Chase",
+  "url": "https://www.chase.com/personal/checking",
+  "checked": "2026-12-13"
+ }
+]

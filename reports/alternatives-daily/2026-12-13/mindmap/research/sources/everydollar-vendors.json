@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-13T00:00:00Z",
+  "subject": "EveryDollar",
+  "officialUrl": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+  "vendors": [
+    {
+      "name": "EveryDollar",
+      "planName": "EveryDollar Premium",
+      "baseMonthlyUsd": 6.6658,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want zero-based budgeting with a Ramsey-style plan",
+      "notes": "Start for free; Premium $79.99 a year ($6.67 a month) or $17.99 a month after a 14-day free trial; $79.99 for 12 months, $159.98 for 24 and $239.97 for 36",
+      "limits": "",
+      "sourceUrl": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+      "modeled": true
+    },
+    {
+      "name": "YNAB",
+      "planName": "YNAB annual",
+      "baseMonthlyUsd": 9.0833,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want a give-every-dollar-a-job method with a long trial",
+      "notes": "$109 a year ($9.08 a month) or $14.99 a month; 34-day free trial; one subscription shares with up to six people; $109 for 12 months, $218 for 24 and $327 for 36",
+      "limits": "",
+      "sourceUrl": "https://ynab.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Monarch",
+      "planName": "Monarch Core",
+      "baseMonthlyUsd": 8.3325,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want a feature-rich, ad-free budgeting and net-worth app",
+      "notes": "Core $99.99 a year or $14.99 a month; Plus $199.99 a year; first week free with a money-back guarantee; $99.99 for 12 months, $199.98 for 24 and $299.97 for 36",
+      "limits": "",
+      "sourceUrl": "https://www.monarchmoney.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "PocketGuard",
+      "planName": "PocketGuard Plus annual",
+      "baseMonthlyUsd": 6.2492,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want a low-cost app that shows what is safe to spend",
+      "notes": "$74.99 a year ($6.25 a month), $12.99 a month or $149.99 lifetime; 7-day free trial; $74.99 for 12 months, $149.98 for 24 and $224.97 for 36",
+      "limits": "",
+      "sourceUrl": "https://pocketguard.com/pricing/",
+      "modeled": true
+    },
+    {
+      "name": "Copilot",
+      "planName": "Copilot yearly",
+      "baseMonthlyUsd": 9.0833,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people on Apple devices who want one plan with no tiers",
+      "notes": "$109 billed yearly, listed instead of $119, or $9 a month equivalent; iPhone, iPad, Mac and Web; $109 for 12 months, $218 for 24 and $327 for 36",
+      "limits": "",
+      "sourceUrl": "https://www.copilot.money/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Tiller",
+      "planName": "Tiller",
+      "baseMonthlyUsd": 8.25,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want bank data feeding a spreadsheet they own",
+      "notes": "$99 a year after a 30-day free trial; syncs accounts into Google Sheets or Excel; $99 for 12 months, $198 for 24 and $297 for 36",
+      "limits": "",
+      "sourceUrl": "https://tiller.com/pricing",
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "12 months on the annual plan",
+      "seats": 1,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "24 months on the annual plan",
+      "seats": 1,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "36 months on the annual plan",
+      "seats": 1,
+      "monthlyVolume": 0
+    }
+  ],
+  "notes": []
+}

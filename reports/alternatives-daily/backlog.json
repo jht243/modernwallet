@@ -9534,10 +9534,15 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-13T16:33:50+00:00",
+          "status": "held",
+          "note": "zero-cost precheck: official site unreadable (http_403)"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "held",
+      "updatedAt": "2026-12-13T16:33:50+00:00"
     },
     {
       "vendor": "FreeTaxUSA",
@@ -9689,10 +9694,23 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-13T16:35:28+00:00",
+          "status": "eligible",
+          "note": "auto-promoted qualified pending row on claim"
+        },
+        {
+          "at": "2026-12-13T16:35:28+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-13"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-13T16:35:28+00:00",
+      "claimedOn": "2026-12-13",
+      "attempts": 1,
+      "lastNextAt": "2026-12-13T16:35:28+00:00"
     },
     {
       "vendor": "EveryDollar",
@@ -9714,10 +9732,23 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-13T16:35:28+00:00",
+          "status": "eligible",
+          "note": "auto-promoted qualified pending row on claim"
+        },
+        {
+          "at": "2026-12-13T16:35:28+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-13"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-13T16:35:28+00:00",
+      "claimedOn": "2026-12-13",
+      "attempts": 1,
+      "lastNextAt": "2026-12-13T16:35:28+00:00"
     },
     {
       "vendor": "Xoom",
@@ -9789,10 +9820,34 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-13T16:33:50+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.experian.com/)"
+        },
+        {
+          "at": "2026-12-13T16:34:02+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-13"
+        },
+        {
+          "at": "2026-12-13T16:35:28+00:00",
+          "status": "held",
+          "note": "official page 404 at listed URL; fewer than 5 competitors with readable public pricing",
+          "fields": []
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "held",
+      "updatedAt": "2026-12-13T16:35:28+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-13T16:33:50+00:00",
+        "checkedUrl": "https://www.experian.com/",
+        "chars": 10845
+      },
+      "claimedOn": "2026-12-13",
+      "attempts": 1,
+      "lastNextAt": "2026-12-13T16:34:02+00:00"
     },
     {
       "vendor": "Best Egg",
@@ -9814,10 +9869,28 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-13T16:33:50+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.bestegg.com/)"
+        },
+        {
+          "at": "2026-12-13T16:34:02+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-13"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-13T16:34:02+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-13T16:33:50+00:00",
+        "checkedUrl": "https://www.bestegg.com/",
+        "chars": 10460
+      },
+      "claimedOn": "2026-12-13",
+      "attempts": 1,
+      "lastNextAt": "2026-12-13T16:34:02+00:00"
     },
     {
       "vendor": "TaxAct",
@@ -10012,10 +10085,34 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-13T16:33:50+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.kabbage.com/)"
+        },
+        {
+          "at": "2026-12-13T16:34:02+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-13"
+        },
+        {
+          "at": "2026-12-13T16:34:12+00:00",
+          "status": "excluded",
+          "note": "defunct: kabbage.com redirects to American Express business line of credit",
+          "fields": []
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "excluded",
+      "updatedAt": "2026-12-13T16:34:12+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-13T16:33:50+00:00",
+        "checkedUrl": "https://www.kabbage.com/",
+        "chars": 232579
+      },
+      "claimedOn": "2026-12-13",
+      "attempts": 1,
+      "lastNextAt": "2026-12-13T16:34:02+00:00"
     },
     {
       "vendor": "Clover",

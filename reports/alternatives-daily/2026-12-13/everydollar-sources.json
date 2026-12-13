@@ -1,0 +1,32 @@
+[
+ {
+  "vendor": "EveryDollar",
+  "url": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "YNAB",
+  "url": "https://ynab.com/pricing",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Monarch",
+  "url": "https://www.monarchmoney.com/pricing",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "PocketGuard",
+  "url": "https://pocketguard.com/pricing/",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Copilot",
+  "url": "https://www.copilot.money/pricing",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Tiller",
+  "url": "https://tiller.com/pricing",
+  "checked": "2026-12-13"
+ }
+]

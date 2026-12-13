@@ -815,6 +815,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 13, 2026",
     note: "Wisconsin ranks 10th highest in property taxes, but using the 1.32% state average understates monthly tax when Milwaukee County sits at 1.82%. Check your county tax bill directly to avoid budgeting surprises.",
   },
+  "/alternatives/everydollar/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-13",
+    note: "Budgeting apps cost the least in the first month and the most when you forget to cancel a trial, so note the trial end date the day you sign up. Skip a switch if your current plan already works, since the price gap to the cheapest option is only $5.00 a year.",
+  },
+  "/alternatives/wells-fargo/": {
+    label: "Publisher's Take",
+    reviewedDate: "2026-12-13",
+    note: "The $15 fee only bites in months when your balance dips under $1,500 and your qualifying deposits fall below $500, so check your last three statements before switching. Skip a move to an online bank if you deposit cash or want branch access, since those accounts rely on ATM networks.",
+  },
+  "/alternatives/best-egg/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "The origination fee comes out of your loan proceeds, so a $10,000 loan at the 9.99% maximum puts only $9,001 in your account, and you must borrow more to cover the gap. Skip a switch if the offer you receive from Best Egg shows a lower APR and fee than every other lender you are shown.",
+  },
 
 };
 

@@ -1,0 +1,358 @@
+{
+ "track": "alternatives",
+ "jobId": "mindmap-alternatives-2026-12-13",
+ "canonicalBase": "https://www.themodernwallet.com",
+ "candidates": [
+  {
+   "target": "/alternatives/best-egg/",
+   "subject": "Best Egg",
+   "title": "Best Egg Alternatives: Loan Fees and APRs Compared",
+   "officialUrl": "https://www.bestegg.com/",
+   "officialHosts": [
+    "bestegg.com",
+    "www.bestegg.com"
+   ],
+   "primaryKeyword": "best egg alternatives",
+   "readerQuestion": "What can I use instead of Best Egg for a personal loan? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Discover, Happen Bank (formerly LendingClub), Upgrade, Prosper and Upstart are Best Egg alternatives. Best Egg lists APRs of 6.99% to 35.99% with an origination fee of 0.99% to 9.99% deducted from proceeds, which is up to $999 on a $10,000 loan, against $0 in fees at Discover and up to $800 at Happen Bank on the same $10,000 at the 8% most loans stay under.",
+   "counterexample": "Best Egg is not the highest-cost lender for every borrower: its fee floor of 0.99% is lower than the 1.85% Upgrade lists. Skip a switch if the offer you actually receive shows a Best Egg APR below the lowest rate you are shown elsewhere, since advertised ranges are not offers, and skip Discover if you need more than $40,000 or less than a 24-month choice.",
+   "scenarios": [
+    {
+     "name": "$5,000 loan at the maximum listed origination fee",
+     "seats": 1,
+     "monthlyVolume": 5000
+    },
+    {
+     "name": "$10,000 loan at the maximum listed origination fee",
+     "seats": 1,
+     "monthlyVolume": 10000
+    },
+    {
+     "name": "$20,000 loan at the maximum listed origination fee",
+     "seats": 1,
+     "monthlyVolume": 20000
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Best Egg",
+     "planName": "Best Egg Personal Loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.0999,
+     "bestFit": "borrowers who want a fixed-rate unsecured loan with 36 to 60 month terms",
+     "notes": "APR 6.99% to 35.99% on its personal loans page (its footnote lists 7.99% to 35.99%); origination fee 0.99% to 9.99% deducted from proceeds, at least 4.99% on terms of 4 years or longer; terms 36 to 60 months; no prepayment penalty; example: 5-year $10,000 at 9.99% APR is 60 payments of $201.81; origination fee at the 9.99% maximum is $499.50 on $5,000, $999 on $10,000 and $1,998 on $20,000",
+     "limits": "",
+     "sourceUrl": "https://www.bestegg.com/personal-loans/",
+     "modeled": true
+    },
+    {
+     "name": "Discover",
+     "planName": "Discover Personal Loans",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.0,
+     "bestFit": "borrowers who want no origination fee and no fees of any kind",
+     "notes": "No fees of any kind; APR 6.99% to 24.99% on its comparison table; loans $2,500 to $40,000; fee cost is $0 on any amount",
+     "limits": "",
+     "sourceUrl": "https://www.discover.com/personal-loans/",
+     "modeled": true
+    },
+    {
+     "name": "Happen Bank (formerly LendingClub)",
+     "planName": "Happen Personal Loans",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.08,
+     "bestFit": "borrowers who want loans up to $75,000 and terms up to 84 months",
+     "notes": "APR 5.96% to 35.99% including origination fee; most origination fees 0% to 8% and may be higher through partners; loan amounts $1,000 to $75,000; terms 24 to 84 months; origination fee at 8% is $400 on $5,000, $800 on $10,000 and $1,600 on $20,000",
+     "limits": "",
+     "sourceUrl": "https://www.lendingclub.com/personal-loans",
+     "modeled": true
+    },
+    {
+     "name": "Upgrade",
+     "planName": "Upgrade Personal Loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.0999,
+     "bestFit": "borrowers who want amounts up to $50,000 and terms up to 84 months",
+     "notes": "APR 7.74% to 35.99%; origination fee 1.85% to 9.99% deducted from proceeds; terms 24 to 84 months; loans up to $50,000; no prepayment fees; fee at 9.99% is $499.50 on $5,000, $999 on $10,000 and $1,998 on $20,000",
+     "limits": "",
+     "sourceUrl": "https://www.upgrade.com/personal-loans/",
+     "modeled": true
+    },
+    {
+     "name": "Prosper",
+     "planName": "Prosper Personal Loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.0999,
+     "bestFit": "borrowers who want loans from $2,000 to $50,000 with 2 to 6 year terms",
+     "notes": "APR 8.99% to 35.99%; origination fee 1% to 9.99%; terms two to six years; loans $2,000 to $50,000; fee at 9.99% is $499.50 on $5,000, $999 on $10,000 and $1,998 on $20,000",
+     "limits": "",
+     "sourceUrl": "https://www.prosper.com/personal-loans",
+     "modeled": true
+    },
+    {
+     "name": "Upstart",
+     "planName": "Upstart Personal Loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want loans from $1,000 to $75,000 with a model that weighs more than credit score",
+     "notes": "APR 6.1% to 35.99% with 3 or 5 year terms; loans $1,000 to $75,000; no prepayment fees; origination fee range not stated on the page checked (example shows an 8.31% fee on a 60-month $10,000 loan, APR 23.48%)",
+     "limits": "",
+     "sourceUrl": "https://www.upstart.com/personal-loans",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/everydollar/",
+   "subject": "EveryDollar",
+   "title": "EveryDollar Alternatives: Budget App Prices Compared",
+   "officialUrl": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+   "officialHosts": [
+    "ramseysolutions.com",
+    "www.ramseysolutions.com"
+   ],
+   "primaryKeyword": "everydollar alternatives",
+   "readerQuestion": "What can I use instead of EveryDollar for budgeting? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "YNAB, Monarch, PocketGuard, Copilot and Tiller are EveryDollar alternatives. EveryDollar Premium lists $79.99 a year ($6.67 a month) after a 14-day trial, against $74.99 a year at PocketGuard, $99 at Tiller, $99.99 at Monarch Core, $109 at YNAB and $109 at Copilot.",
+   "counterexample": "EveryDollar Premium is not the cheapest annual plan: PocketGuard lists $74.99 a year, though EveryDollar's $79.99 is only $5 more. Skip a switch if you are happy with EveryDollar's zero-based method, and skip it if you want its monthly billing at $17.99 to stay short, since YNAB lists $14.99 and Monarch Core $14.99 on a monthly plan.",
+   "scenarios": [
+    {
+     "name": "12 months on the annual plan",
+     "seats": 1,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "24 months on the annual plan",
+     "seats": 1,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "36 months on the annual plan",
+     "seats": 1,
+     "monthlyVolume": 0
+    }
+   ],
+   "vendors": [
+    {
+     "name": "EveryDollar",
+     "planName": "EveryDollar Premium",
+     "baseMonthlyUsd": 6.6658,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want zero-based budgeting with a Ramsey-style plan",
+     "notes": "Start for free; Premium $79.99 a year ($6.67 a month) or $17.99 a month after a 14-day free trial; $79.99 for 12 months, $159.98 for 24 and $239.97 for 36",
+     "limits": "",
+     "sourceUrl": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+     "modeled": true
+    },
+    {
+     "name": "YNAB",
+     "planName": "YNAB annual",
+     "baseMonthlyUsd": 9.0833,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want a give-every-dollar-a-job method with a long trial",
+     "notes": "$109 a year ($9.08 a month) or $14.99 a month; 34-day free trial; one subscription shares with up to six people; $109 for 12 months, $218 for 24 and $327 for 36",
+     "limits": "",
+     "sourceUrl": "https://ynab.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Monarch",
+     "planName": "Monarch Core",
+     "baseMonthlyUsd": 8.3325,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want a feature-rich, ad-free budgeting and net-worth app",
+     "notes": "Core $99.99 a year or $14.99 a month; Plus $199.99 a year; first week free with a money-back guarantee; $99.99 for 12 months, $199.98 for 24 and $299.97 for 36",
+     "limits": "",
+     "sourceUrl": "https://www.monarchmoney.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "PocketGuard",
+     "planName": "PocketGuard Plus annual",
+     "baseMonthlyUsd": 6.2492,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want a low-cost app that shows what is safe to spend",
+     "notes": "$74.99 a year ($6.25 a month), $12.99 a month or $149.99 lifetime; 7-day free trial; $74.99 for 12 months, $149.98 for 24 and $224.97 for 36",
+     "limits": "",
+     "sourceUrl": "https://pocketguard.com/pricing/",
+     "modeled": true
+    },
+    {
+     "name": "Copilot",
+     "planName": "Copilot yearly",
+     "baseMonthlyUsd": 9.0833,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people on Apple devices who want one plan with no tiers",
+     "notes": "$109 billed yearly, listed instead of $119, or $9 a month equivalent; iPhone, iPad, Mac and Web; $109 for 12 months, $218 for 24 and $327 for 36",
+     "limits": "",
+     "sourceUrl": "https://www.copilot.money/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Tiller",
+     "planName": "Tiller",
+     "baseMonthlyUsd": 8.25,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want bank data feeding a spreadsheet they own",
+     "notes": "$99 a year after a 30-day free trial; syncs accounts into Google Sheets or Excel; $99 for 12 months, $198 for 24 and $297 for 36",
+     "limits": "",
+     "sourceUrl": "https://tiller.com/pricing",
+     "modeled": true
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/wells-fargo/",
+   "subject": "Wells Fargo",
+   "title": "Wells Fargo Alternatives: Checking Fees Compared",
+   "officialUrl": "https://www.wellsfargo.com/checking/",
+   "officialHosts": [
+    "wellsfargo.com",
+    "www.wellsfargo.com"
+   ],
+   "primaryKeyword": "wells fargo alternatives",
+   "readerQuestion": "What can I use instead of Wells Fargo for a checking account? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Capital One 360, Discover, SoFi, Ally and Chase are Wells Fargo checking alternatives. Wells Fargo Everyday Checking lists a $15 monthly service fee, which is $180 a year, unless you keep a $1,500 minimum daily balance or receive $500 or more in qualifying electronic deposits, against $0 in monthly fees at Capital One 360, Discover, SoFi and Ally.",
+   "counterexample": "Wells Fargo is not costlier for everyone: a customer who meets the $1,500 daily balance or $500 electronic deposit test pays $0 a month, the same as the no-fee accounts. Skip a switch if you already meet a waiver every month and need branch access, since the fee savings are then $0.",
+   "scenarios": [
+    {
+     "name": "1 month with the $15 fee not waived",
+     "seats": 1,
+     "monthlyVolume": 1
+    },
+    {
+     "name": "6 months with the $15 fee not waived",
+     "seats": 1,
+     "monthlyVolume": 6
+    },
+    {
+     "name": "12 months with the $15 fee not waived",
+     "seats": 1,
+     "monthlyVolume": 12
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Wells Fargo",
+     "planName": "Everyday Checking",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 15,
+     "bestFit": "people who want a branch-based bank and can meet a fee waiver",
+     "notes": "Everyday Checking $15 or $0 monthly service fee; waived with $1,500 minimum daily balance, $500 or more in qualifying electronic deposits, age 17 to 24, or $5,000 in combined balances; Clear Access Banking $5 or $0, Prime Checking $25 or $0, Premier Checking $35 or $0; $180 a year if the $15 fee is never waived",
+     "limits": "",
+     "sourceUrl": "https://www.wellsfargo.com/checking/everyday/",
+     "modeled": true
+    },
+    {
+     "name": "Capital One 360",
+     "planName": "360 Checking",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want no fees, no minimums and a large fee-free ATM network",
+     "notes": "No monthly fees, no minimum balance, no overdraft fees; 70,000+ fee-free Capital One, MoneyPass and Allpoint ATMs",
+     "limits": "",
+     "sourceUrl": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+     "modeled": true
+    },
+    {
+     "name": "Discover",
+     "planName": "Discover Checking",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want no fees, no minimums and no overdraft fees",
+     "notes": "No fees, no minimums and no overdraft fees stated on its online banking page",
+     "limits": "",
+     "sourceUrl": "https://www.discover.com/online-banking/",
+     "modeled": true
+    },
+    {
+     "name": "SoFi",
+     "planName": "SoFi Checking and Savings",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want no account fees and a direct-deposit savings rate",
+     "notes": "No account, service or maintenance fees on SoFi Checking and Savings; fees on outgoing wires, Instant Transfers and global remittance transfers; 55,000+ Allpoint ATMs; 3.30% APY on savings with eligible direct deposit as of 10/20/26",
+     "limits": "",
+     "sourceUrl": "https://www.sofi.com/banking/",
+     "modeled": true
+    },
+    {
+     "name": "Ally",
+     "planName": "Ally Spending Account",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want no monthly maintenance fees and ATM fee reimbursements",
+     "notes": "No monthly maintenance fees or minimum opening deposit; free at Allpoint and MoneyPass ATMs plus reimbursements up to $10 per statement cycle at other ATMs",
+     "limits": "",
+     "sourceUrl": "https://www.ally.com/bank/",
+     "modeled": true
+    },
+    {
+     "name": "Chase",
+     "planName": "Chase Total Checking",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 15,
+     "bestFit": "people who want a large branch network and ATM footprint",
+     "notes": "Total Checking $15 or $0 monthly service fee, Secure Banking $4.95 or $0, Premier Plus Checking $25 or $0 with waiver options; $0 for customers aged 17 to 24 on Secure Banking",
+     "limits": "",
+     "sourceUrl": "https://www.chase.com/personal/checking",
+     "modeled": true
+    }
+   ]
+  }
+ ]
+}

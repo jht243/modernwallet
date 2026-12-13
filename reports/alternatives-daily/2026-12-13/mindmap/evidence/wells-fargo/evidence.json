@@ -1,0 +1,156 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/wells-fargo/",
+  "readerQuestion": "What can I use instead of Wells Fargo for a checking account? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-13/mindmap/approval-manifest.json",
+      "sha256": "d2d0f2ce10a4350a0ef731d750151ab4df8699c6e1fb1c0dd50c07e0e84d78d0"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-13/mindmap/chart-review.json",
+      "sha256": "744abf577deb26c396aee12bc3d6c0b80e127f205fcd4ab8f52650288647718e"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Wells Fargo options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Published pricing pages list per-plan sticker rates in isolation without modeling seat scaling, volume overages, or add-on break-even thresholds across Wells Fargo and its top alternatives.",
+  "finding": "Capital One 360, Discover, SoFi, Ally and Chase are Wells Fargo checking alternatives. Wells Fargo Everyday Checking lists a $15 monthly service fee, which is $180 a year, unless you keep a $1,500 minimum daily balance or receive $500 or more in qualifying electronic deposits, against $0 in monthly fees at Capital One 360, Discover, SoFi and Ally.",
+  "conditions": "Applies to published self-serve USD/EUR rates converted at parity as of the verification date on annual billing unless noted.",
+  "whatWouldChange": "A reduction in Wells Fargo add-on or overage pricing, or removal of free/starter tier allowances on competing platforms, would shift the break-even threshold.",
+  "method": "Deterministic total-cost-of-ownership calculation across 3 standardized team/usage scenarios using published base fees, per-seat charges, included volume caps, overage blocks, and mandatory channel add-ons.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes negotiated enterprise discounts, implementation labor, and third-party telephony/LLM API pass-through usage outside published plan allowances.",
+  "counterexample": "Wells Fargo is not costlier for everyone: a customer who meets the $1,500 daily balance or $500 electronic deposit test pays $0 a month, the same as the no-fee accounts. Skip a switch if you already meet a waiver every month and need branch access, since the fee savings are then $0.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-13/mindmap/evidence/wells-fargo/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-13/mindmap/evidence/wells-fargo/model.py",
+      "sha256": "22fcf01a6fc9d8fc4f42c1062b36cd611ff3290e32941a59f0e13ce982930436"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/wells-fargo-vendors.json",
+        "sha256": "5808b56b8a961faf924095924b6b42bb89e9d800b7ba0774ed4a9327707a63ac"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-13/mindmap/evidence/wells-fargo/output.json",
+      "sha256": "459183f8b8727f0d94f20286f94a2488dc026fa23e3fa971bb98d4994586a824"
+    }
+  },
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-13/mindmap/evidence/wells-fargo/cases.json",
+    "sha256": "fe1fe429f200bbfa5649b361802f5eec00fd6752e135c4f58656e7b2b200de67"
+  },
+  "caseDecisions": "Evaluated retrieved _approved-cases.json candidates; relied on deterministic vendor-rate scenario modeling and publisher catalog context without claiming unverified client outcomes.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Multi-vendor published pricing tiers and usage caps directly govern switching TCO.",
+      "scope": "Published self-serve tiers across 6 compared vendors as of 2026-12-13.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-13/mindmap/evidence/wells-fargo/comparison-plan.json",
+        "sha256": "c0e59d45355e9f9e04c85bab026ec89ef9ef55e915b5513336f2a4d2634d19e1"
+      },
+      "coveredItems": [
+        "Wells Fargo",
+        "Capital One 360",
+        "Discover",
+        "SoFi",
+        "Ally",
+        "Chase"
+      ],
+      "excludedItems": {},
+      "sources": [
+        {
+          "item": "Wells Fargo",
+          "url": "https://www.wellsfargo.com/checking/everyday/",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/wells-fargo-vendors.json",
+            "sha256": "5808b56b8a961faf924095924b6b42bb89e9d800b7ba0774ed4a9327707a63ac"
+          },
+          "extractedFacts": "Wells Fargo (Everyday Checking): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people who want a branch-based bank and can meet a fee waiver. Features/Notes: Everyday Checking $15 or $0 monthly service fee; waived with $1,500 minimum daily balance, $500 or more in qualifying electronic deposits, age 17 to 24, or $5,000 in combined balances; Clear Access Banking $5 or $0, Prime Checking $25 or $0, Premier Checking $35 or $0; $180 a year if the $15 fee is never waived."
+        },
+        {
+          "item": "Capital One 360",
+          "url": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/wells-fargo-vendors.json",
+            "sha256": "5808b56b8a961faf924095924b6b42bb89e9d800b7ba0774ed4a9327707a63ac"
+          },
+          "extractedFacts": "Capital One 360 (360 Checking): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people who want no fees, no minimums and a large fee-free ATM network. Features/Notes: No monthly fees, no minimum balance, no overdraft fees; 70,000+ fee-free Capital One, MoneyPass and Allpoint ATMs."
+        },
+        {
+          "item": "Discover",
+          "url": "https://www.discover.com/online-banking/",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/wells-fargo-vendors.json",
+            "sha256": "5808b56b8a961faf924095924b6b42bb89e9d800b7ba0774ed4a9327707a63ac"
+          },
+          "extractedFacts": "Discover (Discover Checking): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people who want no fees, no minimums and no overdraft fees. Features/Notes: No fees, no minimums and no overdraft fees stated on its online banking page."
+        },
+        {
+          "item": "SoFi",
+          "url": "https://www.sofi.com/banking/",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/wells-fargo-vendors.json",
+            "sha256": "5808b56b8a961faf924095924b6b42bb89e9d800b7ba0774ed4a9327707a63ac"
+          },
+          "extractedFacts": "SoFi (SoFi Checking and Savings): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people who want no account fees and a direct-deposit savings rate. Features/Notes: No account, service or maintenance fees on SoFi Checking and Savings; fees on outgoing wires, Instant Transfers and global remittance transfers; 55,000+ Allpoint ATMs; 3.30% APY on savings with eligible direct deposit as of 10/20/26."
+        },
+        {
+          "item": "Ally",
+          "url": "https://www.ally.com/bank/",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/wells-fargo-vendors.json",
+            "sha256": "5808b56b8a961faf924095924b6b42bb89e9d800b7ba0774ed4a9327707a63ac"
+          },
+          "extractedFacts": "Ally (Ally Spending Account): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people who want no monthly maintenance fees and ATM fee reimbursements. Features/Notes: No monthly maintenance fees or minimum opening deposit; free at Allpoint and MoneyPass ATMs plus reimbursements up to $10 per statement cycle at other ATMs."
+        },
+        {
+          "item": "Chase",
+          "url": "https://www.chase.com/personal/checking",
+          "checkedAt": "2026-12-13T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/wells-fargo-vendors.json",
+            "sha256": "5808b56b8a961faf924095924b6b42bb89e9d800b7ba0774ed4a9327707a63ac"
+          },
+          "extractedFacts": "Chase (Chase Total Checking): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people who want a large branch network and ATM footprint. Features/Notes: Total Checking $15 or $0 monthly service fee, Secure Banking $4.95 or $0, Premier Plus Checking $25 or $0 with waiver options; $0 for customers aged 17 to 24 on Secure Banking."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-13/mindmap/research/sources/wells-fargo-vendors.json",
+      "sha256": "5808b56b8a961faf924095924b6b42bb89e9d800b7ba0774ed4a9327707a63ac"
+    }
+  ]
+}

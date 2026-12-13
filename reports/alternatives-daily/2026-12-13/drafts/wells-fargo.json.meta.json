@@ -1,0 +1,219 @@
+{
+ "slug": "wells-fargo",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2160,
+ "floor": 1500,
+ "input_tokens": 28593,
+ "output_tokens": 4145,
+ "thinking_tokens": null,
+ "cached_tokens": 16928,
+ "est_cost_usd": 0.0256,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2160,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    20,
+    2,
+    0
+   ],
+   "applied": [
+    {
+     "id": "introText",
+     "quote": "Avoiding recurring bank charges protects everyday liquidity, especially when account balances fluctuate across billing periods.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that avoiding recurring charges protects liquidity when balances fluctuate."
+    },
+    {
+     "id": "comparisonTable.rows[3].a",
+     "quote": "Standard overdraft terms apply by plan",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state Wells Fargo overdraft fee terms."
+    },
+    {
+     "id": "comparisonTable.rows[4].a",
+     "quote": "Wells Fargo branch and ATM locations",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state Wells Fargo ATM network details."
+    },
+    {
+     "id": "verdict",
+     "quote": "However, staying with Wells Fargo remains practical if you consistently meet a fee waiver every single month and depend on physical branch teller access.",
+     "replacement": "However, staying with Wells Fargo remains practical if you consistently meet a fee waiver every single month and depend on branch access.",
+     "type": "unsupported",
+     "why": "SOURCE states branch access, not physical branch teller access."
+    },
+    {
+     "id": "disclaimerText",
+     "quote": "Bank account terms, fee schedules, and interest rates change over time; verify current fee schedules directly with each financial institution before opening an account.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to verify fee schedules externally without a markdown link."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Skip an online checking switch when physical branch counter services or in-person cash handling are mandatory for your weekly banking routine.",
+     "replacement": "Skip an online checking switch if you already meet a fee waiver every month and need branch access.",
+     "type": "unsupported",
+     "why": "SOURCE states branch access, not branch counter services, cash handling, or weekly routines."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Wells Fargo still retains an advantage for consumers requiring comprehensive physical branch networks for safe deposit boxes, specialized teller transactions, or counter checks, but Capital One 360 eliminates recurring account maintenance drag.",
+     "replacement": "Wells Fargo still retains an advantage for consumers who want a branch-based bank and can meet a fee waiver, but Capital One 360 eliminates recurring account maintenance fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention safe deposit boxes, specialized teller transactions, or counter checks."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Discover Checking offers an established digital banking structure centered on zero account maintenance fees and no minimum daily requirements.",
+     "replacement": "Discover Checking offers a digital banking structure centered on zero account maintenance fees and no minimum daily requirements.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Discover as established."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "However, Wells Fargo remains superior for individuals who deposit physical cash frequently, as Discover operates primarily as a direct digital institution without physical teller desks.",
+     "replacement": "However, Wells Fargo remains a better fit for people who want a branch-based bank and can meet a fee waiver.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention depositing physical cash or physical teller desks."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Wells Fargo provides broader international wire capabilities and immediate in-branch support, but SoFi provides stronger deposit yield integration.",
+     "replacement": "Wells Fargo fits people who want a branch-based bank, while SoFi offers a 3.30% APY on savings with eligible direct deposit.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Wells Fargo wire capabilities or immediate in-branch support."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Wells Fargo offers in-person teller interactions and instant physical debit card printing that digital banks cannot deliver, but Ally removes maintenance penalties and reimburses third-party machine surcharges.",
+     "replacement": "Wells Fargo fits people who want a branch-based bank, but Ally removes monthly maintenance fees and reimburses up to $10 per statement cycle at other ATMs.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention in-person teller interactions or instant debit card printing."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "Chase publishes a standard $15 monthly service fee on Total Checking that can be reduced to $0 through qualifying monthly direct deposits or balance waivers, directly matching the $15 cost profile modeled at Wells Fargo.",
+     "replacement": "Chase publishes a standard $15 or $0 monthly service fee on Total Checking, directly matching the $15 cost profile modeled at Wells Fargo.",
+     "type": "unsupported",
+     "why": "SOURCE does not specify direct deposits or balance waivers for Chase Total Checking."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Consider whether you regularly handle physical cash, require bank medallions, or rely purely on mobile deposits.",
+     "replacement": "Consider whether you need branch access or prefer banking online without maintenance fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention bank medallions, physical cash handling, or mobile deposits."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "If you regularly require cashier checks issued at a teller counter, commercial coin deposits, or private safe deposit box access, retaining an account with Wells Fargo delivers utility that branchless online alternatives cannot match.",
+     "replacement": "If you regularly require in-person branch access, retaining an account with Wells Fargo delivers utility that branchless online alternatives do not offer.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention cashier checks, teller counters, coin deposits, or safe deposit boxes."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "This comparison is not intended for commercial enterprise organizations requiring complex treasury management services, multi-entity payroll routing, or high-volume physical merchant deposits.",
+     "replacement": "This comparison is not intended for commercial organizations that rely on negotiated enterprise discounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention treasury management services, multi-entity payroll routing, or merchant deposits."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "Those commercial workflows require specialized business checking accounts with customized analysis billing rather than consumer retail products.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention customized analysis billing or specialized business checking workflows."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "In addition, this analysis does not serve individuals seeking specialized wealth management brokerage accounts, private banking credit lines, or institutional foreign currency exchange desks.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention wealth management brokerage accounts, private credit lines, or foreign currency desks."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "Retail checking accounts focus on transactional liquidity and routine bill settlement rather than complex investment management or debt underwriting.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state retail checking account purposes, investment management, or debt underwriting."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Chase Total Checking matches Wells Fargo Everyday Checking with a published $15 monthly service fee that can be reduced to $0 through qualifying balance or direct deposit waivers.",
+     "replacement": "Chase Total Checking matches Wells Fargo Everyday Checking with a published $15 or $0 monthly service fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not specify direct deposits or balance waivers for Chase Total Checking."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Both banks focus on extensive branch footprints and physical teller locations.",
+     "replacement": "Both banks offer branch-based banking.",
+     "type": "unsupported",
+     "why": "SOURCE does not state physical teller locations for either bank."
+    },
+    {
+     "id": "comparisonTable.rows[1].b",
+     "quote": "None ($0 minimum balance at Capital One 360, Discover, Ally, SoFi)",
+     "replacement": "None",
+     "type": "unsupported",
+     "why": "SOURCE does not state a minimum balance policy for Ally or SoFi."
+    },
+    {
+     "id": "verdict",
+     "quote": "Switching makes direct financial sense if your average daily balance drops below $1,500 or your direct deposits fall short of $500.",
+     "replacement": "Switching makes direct financial sense if your daily balance drops below $1,500 or your qualifying electronic deposits fall short of $500.",
+     "type": "contradicted",
+     "why": "SOURCE specifies minimum daily balance, not average daily balance, and qualifying electronic deposits."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2342
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 11943
+  }
+ },
+ "seconds": 238.7,
+ "response_id": "28kea6z7FumE-8YP04C76Ak",
+ "generated_at": "2026-12-13T16:41:44+0000"
+}

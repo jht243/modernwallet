@@ -1,0 +1,177 @@
+{
+  "mode": "saas-tco",
+  "subject": "Best Egg",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Discover"
+  ],
+  "scenarios": [
+    {
+      "scenario": "$5,000 loan at the maximum listed origination fee",
+      "lowestCostVendor": "Discover",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Best Egg": {
+          "monthlyUsd": 499.5,
+          "annualUsd": 5994.0,
+          "plan": "Best Egg Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Discover": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Discover Personal Loans",
+          "savingsVsSubjectMonthlyUsd": 499.5,
+          "savingsVsSubjectAnnualUsd": 5994.0
+        },
+        "Happen Bank (formerly LendingClub)": {
+          "monthlyUsd": 400.0,
+          "annualUsd": 4800.0,
+          "plan": "Happen Personal Loans",
+          "savingsVsSubjectMonthlyUsd": 99.5,
+          "savingsVsSubjectAnnualUsd": 1194.0
+        },
+        "Upgrade": {
+          "monthlyUsd": 499.5,
+          "annualUsd": 5994.0,
+          "plan": "Upgrade Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Prosper": {
+          "monthlyUsd": 499.5,
+          "annualUsd": 5994.0,
+          "plan": "Prosper Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "$10,000 loan at the maximum listed origination fee",
+      "lowestCostVendor": "Discover",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Best Egg": {
+          "monthlyUsd": 999.0,
+          "annualUsd": 11988.0,
+          "plan": "Best Egg Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Discover": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Discover Personal Loans",
+          "savingsVsSubjectMonthlyUsd": 999.0,
+          "savingsVsSubjectAnnualUsd": 11988.0
+        },
+        "Happen Bank (formerly LendingClub)": {
+          "monthlyUsd": 800.0,
+          "annualUsd": 9600.0,
+          "plan": "Happen Personal Loans",
+          "savingsVsSubjectMonthlyUsd": 199.0,
+          "savingsVsSubjectAnnualUsd": 2388.0
+        },
+        "Upgrade": {
+          "monthlyUsd": 999.0,
+          "annualUsd": 11988.0,
+          "plan": "Upgrade Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Prosper": {
+          "monthlyUsd": 999.0,
+          "annualUsd": 11988.0,
+          "plan": "Prosper Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "$20,000 loan at the maximum listed origination fee",
+      "lowestCostVendor": "Discover",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Best Egg": {
+          "monthlyUsd": 1998.0,
+          "annualUsd": 23976.0,
+          "plan": "Best Egg Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Discover": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Discover Personal Loans",
+          "savingsVsSubjectMonthlyUsd": 1998.0,
+          "savingsVsSubjectAnnualUsd": 23976.0
+        },
+        "Happen Bank (formerly LendingClub)": {
+          "monthlyUsd": 1600.0,
+          "annualUsd": 19200.0,
+          "plan": "Happen Personal Loans",
+          "savingsVsSubjectMonthlyUsd": 398.0,
+          "savingsVsSubjectAnnualUsd": 4776.0
+        },
+        "Upgrade": {
+          "monthlyUsd": 1998.0,
+          "annualUsd": 23976.0,
+          "plan": "Upgrade Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Prosper": {
+          "monthlyUsd": 1998.0,
+          "annualUsd": 23976.0,
+          "plan": "Prosper Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Best Egg",
+      "Discover",
+      "Happen Bank (formerly LendingClub)",
+      "Upgrade",
+      "Prosper",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "$5,000 loan at the maximum listed origination fee",
+        "$499.50/mo",
+        "$0.00/mo",
+        "$400.00/mo",
+        "$499.50/mo",
+        "$499.50/mo",
+        "Discover ($0.00/mo)"
+      ],
+      [
+        "$10,000 loan at the maximum listed origination fee",
+        "$999.00/mo",
+        "$0.00/mo",
+        "$800.00/mo",
+        "$999.00/mo",
+        "$999.00/mo",
+        "Discover ($0.00/mo)"
+      ],
+      [
+        "$20,000 loan at the maximum listed origination fee",
+        "$1,998.00/mo",
+        "$0.00/mo",
+        "$1,600.00/mo",
+        "$1,998.00/mo",
+        "$1,998.00/mo",
+        "Discover ($0.00/mo)"
+      ]
+    ]
+  }
+}

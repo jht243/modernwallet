@@ -589,6 +589,30 @@
         "taxact.com",
         "www.taxact.com"
       ]
+    },
+    {
+      "route": "/alternatives/best-egg/",
+      "vendorHost": "bestegg.com",
+      "officialHosts": [
+        "bestegg.com",
+        "www.bestegg.com"
+      ]
+    },
+    {
+      "route": "/alternatives/everydollar/",
+      "vendorHost": "ramseysolutions.com",
+      "officialHosts": [
+        "ramseysolutions.com",
+        "www.ramseysolutions.com"
+      ]
+    },
+    {
+      "route": "/alternatives/wells-fargo/",
+      "vendorHost": "wellsfargo.com",
+      "officialHosts": [
+        "wellsfargo.com",
+        "www.wellsfargo.com"
+      ]
     }
   ]
 }

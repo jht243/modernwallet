@@ -1,0 +1,318 @@
+{
+ "slug": "best-egg",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2063,
+ "floor": 1500,
+ "input_tokens": 31582,
+ "output_tokens": 4802,
+ "thinking_tokens": 2163,
+ "cached_tokens": 16928,
+ "est_cost_usd": 0.0384,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 2063,
+  "numbers_not_in_facts": [
+   "18002",
+   "18400",
+   "4500.5",
+   "4600",
+   "48",
+   "9001",
+   "9200"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    27,
+    8,
+    0
+   ],
+   "applied": [
+    {
+     "id": "introText",
+     "quote": "Borrowers looking for unsecured personal loans often turn to alternative lenders to avoid heavy upfront fee deductions or to find loan amounts above $50,000.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what borrowers often turn to or Best Egg's loan ceiling."
+    },
+    {
+     "id": "introText",
+     "quote": "While Best Egg offers loans from $2,000 to $50,000 with repayment terms between 36 and 60 months, its minimum origination fee increases to 4.99% on loans of four years or longer.",
+     "replacement": "While Best Egg offers repayment terms between 36 and 60 months, its minimum origination fee increases to 4.99% on loans of four years or longer.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Best Egg's loan amount range."
+    },
+    {
+     "id": "comparisonTable.rows[3].a",
+     "quote": "$2,000 to $50,000",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state Best Egg's loan amount range."
+    },
+    {
+     "id": "comparisonTable.rows[5].b",
+     "quote": "None across all compared lenders",
+     "replacement": "None for Discover, Upgrade, and Upstart (not stated for Happen or Prosper)",
+     "type": "unsupported",
+     "why": "SOURCE does not state prepayment terms for Happen Bank or Prosper."
+    },
+    {
+     "id": "verdict",
+     "quote": "Discover is the best alternative to Best Egg for borrowers with strong credit who want zero origination fees and an APR capped at 24.99%.",
+     "replacement": "Discover is the best alternative to Best Egg for borrowers who want zero origination fees and an APR capped at 24.99%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a credit requirement for Discover."
+    },
+    {
+     "id": "verdict",
+     "quote": "Happen Bank and Upstart serve as the strongest options when you require up to $75,000 or broader repayment flexibility between 24 and 84 months.",
+     "replacement": "Happen Bank and Upstart serve as alternatives when you require up to $75,000, with Happen Bank offering repayment terms from 24 to 84 months.",
+     "type": "contradicted",
+     "why": "Upstart terms are 3 or 5 years, not 24 to 84 months."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Loan amounts span from $2,500 to $40,000, making it an effective choice for debt consolidation or structured home improvement projects.",
+     "replacement": "Loan amounts span from $2,500 to $40,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not state use cases like debt consolidation or home improvement."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Discover restricts total personal loan balances to $40,000, whereas Best Egg permits borrowing up to $50,000.",
+     "replacement": "Discover restricts total personal loan balances to $40,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Best Egg's borrowing cap."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "In addition, Discover requires qualifying credit profiles to access its lowest rates, making approval difficult for consumers with fair credit scores.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Discover's credit score or underwriting requirements."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Best Egg remains a viable option if you need between $40,000 and $50,000 or if your credit profile falls outside Discover's underwriting box.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Best Egg's loan limits or underwriting criteria."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Its $75,000 maximum balance exceeds Best Egg's $50,000 limit by $25,000, and its 84-month term allows lower monthly payments than Best Egg's 60-month cap.",
+     "replacement": "Its $75,000 maximum balance offers high borrowing limits, and its 84-month term exceeds Best Egg's 60-month cap.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Best Egg has a $50,000 limit."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Upgrade provides personal loans from $1,000 to $50,000 with terms between 24 and 84 months and published APRs from 7.74% to 35.99%.",
+     "replacement": "Upgrade provides personal loans up to $50,000 with terms between 24 and 84 months and published APRs from 7.74% to 35.99%.",
+     "type": "unsupported",
+     "why": "SOURCE states Upgrade loans up to $50,000, not from $1,000."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "Best Egg is therefore more economical for prime borrowers who qualify for low origination tiers on three-year notes.",
+     "replacement": "Best Egg is therefore more economical for borrowers who qualify for low origination tiers on three-year notes.",
+     "type": "unsupported",
+     "why": "SOURCE does not state prime borrowers."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Prosper assesses an origination fee between 1% and 9.99% based on the borrower's credit score and debt-to-income profile, with no penalties for early payoff.",
+     "replacement": "Prosper assesses an origination fee between 1% and 9.99%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state fee criteria or prepayment terms for Prosper."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Prosper mirrors Best Egg's upper loan boundary of $50,000 and matching 9.99% maximum origination fee.",
+     "replacement": "Prosper offers loans up to $50,000 with a matching 9.99% maximum origination fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Best Egg's upper loan boundary."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Borrowers choose Prosper when their profile aligns with marketplace investor criteria, but Best Egg offers lower floor pricing across both interest rates and initial fee brackets.",
+     "replacement": "Best Egg offers lower floor pricing across both interest rates and initial fee brackets.",
+     "type": "unsupported",
+     "why": "SOURCE does not state marketplace investor criteria or borrower preferences."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Published APRs range from 6.1% to 35.99%, using an underwriting model that incorporates employment history and education alongside credit bureau data.",
+     "replacement": "Published APRs range from 6.1% to 35.99%, using a model that weighs more than credit score.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Upstart incorporates employment history or education."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Upstart provides access to $75,000 in capital, matching Happen Bank and exceeding Best Egg by $25,000.",
+     "replacement": "Upstart provides access to $75,000 in capital, matching Happen Bank.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Best Egg's loan ceiling."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Best Egg remains preferable when you want published fee ranges upfront and do not need non-traditional credit underwriting.",
+     "replacement": "Best Egg remains preferable when you want published fee ranges upfront.",
+     "type": "unsupported",
+     "why": "SOURCE does not state non-traditional credit underwriting."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Many competing platforms carry higher baseline fees, such as Upgrade's 1.85% minimum, meaning top-tier credit profiles can secure cheaper execution through Best Egg.",
+     "replacement": "Many competing platforms carry higher baseline fees, such as Upgrade's 1.85% minimum, meaning borrowers with low fee offers can secure cheaper terms through Best Egg.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit profiles."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Its loan portal also processes applications smoothly for sums between $2,000 and $50,000.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state portal performance or Best Egg loan limits."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "Best Egg also fits borrowers who want predictable 36 to 60-month loan terms without hidden membership charges.",
+     "replacement": "Best Egg also fits borrowers who want a fixed-rate unsecured loan with 36 to 60 month terms.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention membership charges."
+    },
+    {
+     "id": "sections[7].content",
+     "quote": "If competing lenders offer you higher rates or larger upfront fee tiers, keeping Best Egg provides reliable financing.",
+     "replacement": "If competing lenders offer you higher rates or larger upfront fee tiers, keeping Best Egg is the more economical choice.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Best Egg as reliable."
+    },
+    {
+     "id": "sections[8].content",
+     "quote": "Unsecured personal loans carry higher average APRs than collateralized credit lines and should not replace dedicated vehicle loans or home equity options.",
+     "replacement": "Personal loans should not replace dedicated vehicle loans or home equity options.",
+     "type": "unsupported",
+     "why": "SOURCE does not state average APR comparisons for collateralized credit lines."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Discover is the best alternative for borrowers with good to excellent credit because it charges zero origination fees and caps APRs at 24.99%.",
+     "replacement": "Discover is the best alternative because it charges zero origination fees and caps APRs at 24.99%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state credit score requirements for Discover."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Best Egg provides personal loans from $2,000 to $50,000.",
+     "replacement": "Best Egg does not state its loan amount range on the page checked.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Best Egg's loan amount range."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "No, neither Best Egg nor any of the alternatives compared here (Discover, Happen Bank, Upgrade, Prosper, Upstart) charge prepayment penalties for paying off your loan early.",
+     "replacement": "No, Best Egg, Discover, Upgrade, and Upstart publish that they charge no prepayment penalties (Happen Bank and Prosper do not state prepayment terms on the pages checked).",
+     "type": "unsupported",
+     "why": "SOURCE does not state prepayment penalty terms for Happen Bank or Prosper."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "Discover Personal Loans provides unsecured installment financing with zero fees of any kind.",
+     "replacement": "Discover Personal Loans provides personal loans with zero fees of any kind.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Discover provides unsecured installment financing."
+    },
+    {
+     "id": "sections[1].content",
+     "quote": "The principal tradeoff with Discover is its borrowing cap and term structure.",
+     "replacement": "The principal tradeoff with Discover is its borrowing cap.",
+     "type": "unsupported",
+     "why": "SOURCE does not list Discover's term structure."
+    },
+    {
+     "id": "sections[2].content",
+     "quote": "Happen Bank delivers superior borrowing breadth for larger funding needs.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Happen Bank as offering superior borrowing breadth."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Prosper operates an online marketplace lending platform that offers fixed-rate personal loans from $2,000 to $50,000.",
+     "replacement": "Prosper offers personal loans from $2,000 to $50,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Prosper is an online marketplace or offers fixed-rate loans."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "For instance, if you apply for $10,000 to clear credit card debt and pay an 8% origination fee, you receive only $9,200 in cash.",
+     "replacement": "For instance, if you apply for $10,000 and pay an 8% origination fee, you receive only $9,200 in cash.",
+     "type": "unsupported",
+     "why": "SOURCE does not state credit card debt use cases."
+    },
+    {
+     "id": "sections[6].content",
+     "quote": "That shortfall forces you to leave $800 in high-interest card debt untouched or take out a larger total loan.",
+     "replacement": "That shortfall leaves you $800 short of your requested loan proceeds or requires borrowing a larger amount.",
+     "type": "unsupported",
+     "why": "SOURCE does not state high-interest card debt consequences."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "Changes in macroeconomic base rates also shift borrower math.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state macroeconomic base rate impacts."
+    },
+    {
+     "id": "sections[9].content",
+     "quote": "If market conditions cause marketplace platforms like Happen Bank, Upgrade, or Prosper to tighten underwriting or elevate their starting APR floors above 10%, balance transfers to Best Egg would become more attractive.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state market conditions, marketplace platforms, underwriting, or balance transfers."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2302
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 13748
+  }
+ },
+ "seconds": 297.4,
+ "response_id": "28kea5ScLayU_uMPucm_8Aw",
+ "generated_at": "2026-12-13T16:42:43+0000"
+}

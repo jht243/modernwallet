@@ -1,0 +1,32 @@
+[
+ {
+  "vendor": "Best Egg",
+  "url": "https://www.bestegg.com/personal-loans/",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Discover",
+  "url": "https://www.discover.com/personal-loans/",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Happen Bank (formerly LendingClub)",
+  "url": "https://www.lendingclub.com/personal-loans",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Upgrade",
+  "url": "https://www.upgrade.com/personal-loans/",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Prosper",
+  "url": "https://www.prosper.com/personal-loans",
+  "checked": "2026-12-13"
+ },
+ {
+  "vendor": "Upstart",
+  "url": "https://www.upstart.com/personal-loans",
+  "checked": "2026-12-13"
+ }
+]
