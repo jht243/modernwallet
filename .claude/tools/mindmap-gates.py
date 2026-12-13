@@ -11,6 +11,7 @@ from pathlib import Path
 import re
 import subprocess
 import sys
+from urllib.parse import urlsplit
 
 VERSION = 1
 BRIEFS = {
@@ -4264,20 +4265,50 @@ _SAFE_SHARED_WRITE_PATTERNS = (
 )
 
 
+def _gate_journal_base_candidates(root, plan, rev, r_item, crp_mod):
+    """Return ordered deduplicated HTTPS bases when checking a route's recorded review budget."""
+    bases = []
+    rb = r_item.get('reviewBudget') if isinstance(r_item, dict) else None
+    if isinstance(rb, dict) and isinstance(rb.get('path'), str) and rb['path'].strip():
+        try:
+            adm_path = local(root, rb['path'].strip())
+            if adm_path.is_file():
+                adm = read(adm_path)
+                adm_base = str(((adm.get('identity') or {}).get('canonicalBase')) or '').strip().rstrip('/')
+                if adm_base.startswith('https://'):
+                    bases.append(adm_base)
+        except Exception:
+            pass
+    for raw in ((plan or {}).get('canonicalBase'), (rev or {}).get('canonicalBase')):
+        b = str(raw or '').strip().rstrip('/')
+        if b.startswith('https://'):
+            bases.append(b)
+    if crp_mod is not None and (root / '.claude/content-review-policy.json').is_file():
+        try:
+            for h in (crp_mod.policy(root).get('canonicalHosts') or []):
+                if isinstance(h, str) and h.strip():
+                    bases.append('https://' + h.strip().lower().rstrip('/'))
+        except Exception:
+            pass
+    for b in list(bases):
+        host = (urlsplit(b).hostname or '').lower()
+        if host.startswith('www.'):
+            bases.append('https://' + host.removeprefix('www.'))
+        elif host:
+            bases.append('https://www.' + host)
+    return list(dict.fromkeys(bases))
+
+
 def _load_locked_and_rework_routes(root, plan, prior_review_path):
     rev = read(local(root, prior_review_path))
     locked = set()
     rework_ok = set()
     crp_path = root / '.claude/tools/content-review-policy.py'
     crp_mod = None
-    canonical_base = None
     if (root / '.claude/content-review-policy.json').is_file() and crp_path.is_file():
         spec_crp = importlib.util.spec_from_file_location('gates_crp_scope', crp_path)
         crp_mod = importlib.util.module_from_spec(spec_crp)
         spec_crp.loader.exec_module(crp_mod)
-        hosts = crp_mod.policy(root).get('canonicalHosts') or []
-        if hosts:
-            canonical_base = 'https://' + hosts[0]
     for r_item in (rev.get('routes') or []):
         if not isinstance(r_item, dict):
             continue
@@ -4288,18 +4319,20 @@ def _load_locked_and_rework_routes(root, plan, prior_review_path):
             locked.add(r_norm)
             continue
         exhausted = False
-        if crp_mod is not None and canonical_base:
-            try:
-                with crp_mod.Journal(root, canonical_base, r_norm) as journal:
-                    cyc = journal.cycle
-                if cyc is not None:
-                    last_r = crp_mod.last_authoritative_round(cyc)
-                    max_r = cyc.get('maximumRounds', crp_mod.audit_limit(crp_mod.policy(root), cyc['profile'], cyc.get('lastRiskAssessment')))
-                    used_r = last_r.get('number', len(cyc.get('rounds', [])))
-                    if last_r.get('status') == 'complete' and used_r >= max_r:
-                        exhausted = True
-            except Exception:
-                exhausted = False
+        if crp_mod is not None:
+            for cand_base in _gate_journal_base_candidates(root, plan, rev, r_item, crp_mod):
+                try:
+                    with crp_mod.Journal(root, cand_base, r_norm) as journal:
+                        cyc = journal.cycle
+                    if cyc is not None:
+                        last_r = crp_mod.last_authoritative_round(cyc)
+                        max_r = cyc.get('maximumRounds', crp_mod.audit_limit(crp_mod.policy(root), cyc['profile'], cyc.get('lastRiskAssessment')))
+                        used_r = last_r.get('number', len(cyc.get('rounds', [])))
+                        if last_r.get('status') == 'complete' and used_r >= max_r:
+                            exhausted = True
+                            break
+                except Exception:
+                    continue
         if exhausted:
             locked.add(r_norm)
         else:

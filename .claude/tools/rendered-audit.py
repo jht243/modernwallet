@@ -1229,6 +1229,42 @@ def detect_rendered_canonical_base(root):
     return None
 
 
+def _journal_base_candidates(root, canonical_base, rev, r_item, policy):
+    """Return ordered deduplicated HTTPS canonical bases to inspect a route's review journal."""
+    bases = []
+    rb = r_item.get('reviewBudget') if isinstance(r_item, dict) else None
+    if isinstance(rb, dict) and isinstance(rb.get('path'), str) and rb['path'].strip():
+        try:
+            adm_path = Path(rb['path'].strip())
+            if not adm_path.is_absolute():
+                adm_path = (root / adm_path).resolve()
+            if adm_path.is_file():
+                adm = read(adm_path)
+                adm_base = str(((adm.get('identity') or {}).get('canonicalBase')) or '').strip().rstrip('/')
+                if adm_base.startswith('https://'):
+                    bases.append(adm_base)
+        except Exception:
+            pass
+    for raw in (canonical_base, (rev or {}).get('canonicalBase')):
+        b = str(raw or '').strip().rstrip('/')
+        if b.startswith('https://'):
+            bases.append(b)
+    if policy is not None and (root / '.claude/content-review-policy.json').is_file():
+        try:
+            for h in (policy.policy(root).get('canonicalHosts') or []):
+                if isinstance(h, str) and h.strip():
+                    bases.append('https://' + h.strip().lower().rstrip('/'))
+        except Exception:
+            pass
+    for b in list(bases):
+        host = (urlsplit(b).hostname or '').lower()
+        if host.startswith('www.'):
+            bases.append('https://' + host.removeprefix('www.'))
+        elif host:
+            bases.append('https://www.' + host)
+    return list(dict.fromkeys(bases))
+
+
 def _filter_rework_routes(root, routes_list, only_rework_from, canonical_base):
     if not only_rework_from:
         return routes_list
@@ -1247,17 +1283,19 @@ def _filter_rework_routes(root, routes_list, only_rework_from, canonical_base):
         r_norm = r_raw.rstrip('/') or '/'
         exhausted = False
         if policy is not None:
-            try:
-                with policy.Journal(root, canonical_base, r_norm) as journal:
-                    cyc = journal.cycle
-                if cyc is not None:
-                    last_r = policy.last_authoritative_round(cyc)
-                    max_r = cyc.get('maximumRounds', policy.audit_limit(policy.policy(root), cyc['profile'], cyc.get('lastRiskAssessment')))
-                    used_r = last_r.get('number', len(cyc.get('rounds', [])))
-                    if last_r.get('status') == 'complete' and used_r >= max_r:
-                        exhausted = True
-            except Exception:
-                exhausted = False
+            for cand_base in _journal_base_candidates(root, canonical_base, rev, r_item, policy):
+                try:
+                    with policy.Journal(root, cand_base, r_norm) as journal:
+                        cyc = journal.cycle
+                    if cyc is not None:
+                        last_r = policy.last_authoritative_round(cyc)
+                        max_r = cyc.get('maximumRounds', policy.audit_limit(policy.policy(root), cyc['profile'], cyc.get('lastRiskAssessment')))
+                        used_r = last_r.get('number', len(cyc.get('rounds', [])))
+                        if last_r.get('status') == 'complete' and used_r >= max_r:
+                            exhausted = True
+                            break
+                except Exception:
+                    continue
         if not exhausted:
             rework_norms.add(r_norm)
     filtered = [r for r in routes_list if (r.rstrip('/') or '/') in rework_norms]

@@ -2237,5 +2237,48 @@ class Gates(unittest.TestCase):
             self.assertIn('sections', item)
 
 
+    def test_load_locked_and_rework_routes_resolves_alias_and_admission_journal(self):
+        import shutil
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp).resolve()
+            subprocess.run(['git', 'init', '-q'], cwd=repo, check=True)
+            tools = repo / '.claude/tools'
+            tools.mkdir(parents=True)
+            shutil.copy2(Path(__file__).with_name('content-review-policy.py'), tools / 'content-review-policy.py')
+            pol_cfg = {
+                'version': 'risk-review-budget-2026-11-08.1',
+                'siteId': 'jht243/chalkbox',
+                'defaultProfile': 'light',
+                'minimumProfile': 'light',
+                'roundLimits': {'light': 1, 'standard': 2, 'high': 3},
+                'releaseAtAuditLimit': True,
+                'canonicalHosts': ['www.chalkbox.org', 'chalkbox.org'],
+            }
+            (repo / '.claude/content-review-policy.json').write_text(json.dumps(pol_cfg))
+            spec_p = importlib.util.spec_from_file_location('gates_crp_alias', tools / 'content-review-policy.py')
+            pol = importlib.util.module_from_spec(spec_p)
+            spec_p.loader.exec_module(pol)
+            adm_dir = repo / 'reports/run/audit/admissions'
+            adm_dir.mkdir(parents=True)
+            adm_path = adm_dir / 'admission-1.json'
+            adm_path.write_text(json.dumps({'identity': {'canonicalBase': 'https://chalkbox.org', 'route': '/guides/what-is-curipod'}}))
+            rev_path = repo / 'reports/run/audit/review.json'
+            rev_obj = {
+                'jobId': 'keyword-gap-2026-12-13',
+                'routes': [{'path': '/guides/what-is-curipod/', 'verdict': 'FAIL', 'reviewBudget': {'path': 'reports/run/audit/admissions/admission-1.json'}}],
+            }
+            rev_path.write_text(json.dumps(rev_obj))
+            with pol.Journal(repo, 'https://chalkbox.org', '/guides/what-is-curipod') as j:
+                adm_ref = pol.freeze(repo, adm_path, j.path.parent)
+                rep_ref = pol.freeze(repo, rev_path, j.path.parent)
+                j.append('begin', {'cycleId': 'cyc-1', 'jobId': 'keyword-gap-2026-12-13', 'profile': 'high', 'maximumRounds': 2})
+                j.append('reserve', {'number': 1, 'admission': adm_ref, 'fingerprint': 'fp1', 'reviewer': 'audit-keyword-gap'})
+                j.append('record', {'number': 1, 'admission': adm_ref, 'report': rep_ref, 'reportObjectSha256': pol.digest(rev_obj), 'profile': 'light', 'maximumRounds': 1, 'verdict': 'FAIL', 'fingerprint': 'fp1'})
+            locked, rework_ok = g._load_locked_and_rework_routes(repo, {'canonicalBase': 'https://www.chalkbox.org'}, 'reports/run/audit/review.json')
+            self.assertIn('/guides/what-is-curipod', locked)
+            self.assertEqual(rework_ok, set())
+
+
 if __name__ == '__main__':
     unittest.main()
+
