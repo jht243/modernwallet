@@ -1,0 +1,233 @@
+{
+  "status": "all-live",
+  "attempts": 1,
+  "verifiedCount": 25,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/budget/fuel-cost-calculator",
+      "finalUrl": "https://www.themodernwallet.com/budget/fuel-cost-calculator",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/budget/fuel-cost-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/budget",
+      "finalUrl": "https://www.themodernwallet.com/budget",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/budget/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/how-to-make-a-budget",
+      "finalUrl": "https://www.themodernwallet.com/guides/how-to-make-a-budget",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/how-to-make-a-budget/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/piti-calculator",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/piti-calculator",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/piti-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/property-tax-by-state-mortgage-payment",
+      "finalUrl": "https://www.themodernwallet.com/guides/property-tax-by-state-mortgage-payment",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/property-tax-by-state-mortgage-payment/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/arizona/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/arizona/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/arizona/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/arkansas/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/arkansas/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/arkansas/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/california/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/california/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/california/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/colorado/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/colorado/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/colorado/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/connecticut/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/connecticut/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/connecticut/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/florida/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/florida/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/florida/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/illinois/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/illinois/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/illinois/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/indiana/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/indiana/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/indiana/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/kentucky/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/kentucky/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/kentucky/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/massachusetts/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/massachusetts/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/massachusetts/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/minnesota/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/minnesota/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/minnesota/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/new-jersey/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/new-jersey/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/new-jersey/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/new-york/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/new-york/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/new-york/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/north-carolina/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/north-carolina/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/north-carolina/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/ohio/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/ohio/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/ohio/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/oregon/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/oregon/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/oregon/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/pennsylvania/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/pennsylvania/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/pennsylvania/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/texas/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/texas/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/texas/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/wisconsin/",
+      "finalUrl": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/wisconsin/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/mortgage/mortgage-calculator-by-state/wisconsin/"
+    }
+  ]
+}
