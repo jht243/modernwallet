@@ -27187,6 +27187,52 @@ export const GUIDES: Guide[] = [
     ],
     "disclaimerText": "This guide provides general financial education and illustrative math; consult a qualified CPA or fiduciary adviser before making entity elections or annuity contracts."
   },
+  {
+    "updated": "2026-12-13",
+    "published": "2026-12-13",
+    "slug": "capital-loss-carryover-and-self-employment-tax-2026",
+    "title": "Capital Loss Carryover (Worksheet 4-1), 2026 Self-Employment Tax & No-Popup Auto Payoff Guide",
+    "metaDescription": "How to calculate IRS Worksheet 4-1 capital loss carryovers ($3,000 annual limit, $1,500 MFS), 2026 Schedule SE tax (15.3% / $184,500 cap), S-Corp vs. LLC break-even math, and zero-popup auto payoff schedules.",
+    "h1": "Capital Loss Carryover Worksheet 4-1, 2026 Self-Employment Tax & Zero-Popup Auto Payoff Calculators",
+    "cardBlurb": "IRS Schedule D / Worksheet 4-1 $3,000 deduction math, 2026 Schedule SE vs. S-Corp salary split, and popup-free auto payoff scheduling.",
+    "introText": "Under IRS Schedule D and Worksheet 4-1, net capital losses first offset capital gains dollar-for-dollar and then deduct up to $3,000 ($1,500 married filing separately) against ordinary income each year—carrying remaining short-term and long-term losses forward indefinitely until exhausted, while 2026 Schedule SE taxes 92.35% of sole-proprietor net profit at 15.3% up to the $184,500 Social Security cap.\n\nUse our free no-signup [Capital Loss Carryover Calculator](/capital-loss-carryover-calculator/), [2026 Self-Employment Tax Calculator](/self-employment-tax/), [S-Corp vs. LLC Calculator](/s-corp-tax/), and [Auto Loan Early Payoff Calculator](/auto-loan/early-payoff-calculator/) right in your browser without email gates or lender popups.",
+    "sections": [
+      {
+        "heading": "Internal 3-Scenario Tax Carryover, S-Corp Break-Even & Auto Payoff Model (2026)",
+        "body": "In our internal cost modeling across three representative household and self-employed scenarios grounded in IRS Topic 409, Publication 550 (Worksheet 4-1), 2026 Schedule SE rules, and standard fixed-rate auto amortization, running exact statutory limits beats rough rules of thumb every time.\n\n| Scenario Profile (2026) | Verified Statutory / Baseline Math | Free Calculator Workflow | Break-Even or Walk-Away Rule |\n|---|---|---|---|\n| **Scenario 1: $18,000 Long-Term Capital Loss Carryover** | $3,000/yr ordinary-income cap ($1,500 MFS) after offsetting realized gains; carries forward **6 years** if no new gains arise | Run year-by-year short/long split on [Capital Loss Carryover Calculator](/capital-loss-carryover-calculator/) | Taxable-income floor can reduce the consumed carryover if taxable income is already negative per Worksheet 4-1 |\n| **Scenario 2: $110,000 Net Profit (LLC vs. S-Corp)** | 15.3% SE tax (12.4% SS up to $184,500 + 2.9% Medicare) on 92.35% profit (~$15,540+ SE tax) | Compare Schedule C vs. $60k–$70k S-Corp wage split on [Self-Employment Tax](/self-employment-tax/) & [S-Corp Calculator](/s-corp-tax/) | Skip S-Corp below ~$80,000 consistent net profit; payroll & Form 1120-S prep ($2,000–$3,500/yr) erase savings |\n| **Scenario 3: $30,000 Auto Loan (7.0% APR, 60 Months)** | $594/mo payment and ~$5,642 total baseline interest with no extra principal | Model $150/mo extra principal on popup-free [Auto Loan Early Payoff Calculator](/auto-loan/early-payoff-calculator/) | Saves ~13 months & ~$1,300+ interest; walk away from extra payoff if APR is below risk-free after-tax HYSA yield |\n\n**What would change our recommendation (Walk-Away / Break-Even Rules):** Walk away from assuming your full $3,000 capital loss carryover shrinks when modified taxable income on Form 1040 falls below zero—Publication 550 Worksheet 4-1 often preserves more carryover into next year than simple subtraction suggests, so compute Line 16 and Taxable Income together before harvesting extra gains. Likewise, walk away from electing S-Corp status below $75,000–$85,000 in durable net profit once $2,000–$3,500 in payroll software and corporate tax preparation are counted, and walk away from aggressive auto-loan principal prepayments if dealer/captive promotional APR sits below ~4.0% where an FDIC-insured HYSA earns more after tax."
+      },
+      {
+        "heading": "How to Calculate Capital Loss Carryover Step by Step (IRS Worksheet 4-1)",
+        "body": "Follow the four-step Schedule D and IRS Publication 550 sequence to confirm next year's short-term and long-term carryover balances:\n\n1. **Net short-term and long-term positions separately:** Combine short-term gains and losses (held 1 year or less) on Schedule D Part I, and long-term positions (held over 1 year) on Part II.\n2. **Apply the $3,000 ordinary-income limit:** If total net loss on Schedule D Line 16 exceeds zero, deduct up to **$3,000** ($1,500 if married filing separately) against wages, interest, or business profit on Form 1040.\n3. **Use short-term loss first inside the $3,000 deduction:** When you hold both unused short-term and long-term losses, Worksheet 4-1 absorbs short-term loss toward the $3,000 cap first—preserving remaining long-term loss carryover unless short-term runs out.\n4. **Watch personal-use and wash-sale exclusions:** Losses from selling a personal car or home are non-deductible under IRS Topic 409, and substantially identical securities repurchased within 30 days defer the loss onto replacement basis rather than entering carryover.\n\nPair your schedule with our [Capital Loss Carryover Calculator](/capital-loss-carryover-calculator/), compare LLC vs. corporate entity math in [LLC vs. S-Corp](/compare/llc-vs-s-corp/), and check real vehicle payoff savings with our [Auto Loan Early Payoff Calculator](/auto-loan/early-payoff-calculator/)."
+      }
+    ],
+    "tools": [
+      { "href": "/capital-loss-carryover-calculator/", "label": "Capital Loss Carryover Calculator (IRS Worksheet 4-1)" },
+      { "href": "/self-employment-tax/", "label": "Self-Employment Tax Calculator (2026)" },
+      { "href": "/s-corp-tax/", "label": "S-Corp vs. LLC Tax Calculator" },
+      { "href": "/auto-loan/early-payoff-calculator/", "label": "Auto Loan Early Payoff Calculator" }
+    ],
+    "faqs": [
+      {
+        "question": "How do you calculate capital loss carryover on US taxes?",
+        "answer": "Offset capital gains first, then deduct up to $3,000 ($1,500 married filing separately) of remaining net capital loss against ordinary income on Schedule D. Any excess loss above $3,000—adjusted for negative taxable income via IRS Publication 550 Worksheet 4-1—carries forward indefinitely retaining its short-term or long-term classification, which you can calculate free in our /capital-loss-carryover-calculator/."
+      },
+      {
+        "question": "How does 2026 self-employment tax compare between an LLC and an S-Corp?",
+        "answer": "A single-member LLC taxed as a sole proprietorship pays 15.3% self-employment tax (12.4% Social Security up to $184,500 plus 2.9% Medicare) on 92.35% of net earnings. An S-Corp avoids self-employment tax on reasonable profit distributions above W-2 salary, typically breaking even past ~$80,000 in net profit once $2,000–$3,500 in payroll and Form 1120-S CPA costs are paid."
+      },
+      {
+        "question": "Where can I run an auto loan early payoff calculator without lead-gen popups?",
+        "answer": "The Modern Wallet provides a completely free, no-signup Auto Loan Early Payoff Calculator (/auto-loan/early-payoff-calculator/) that runs amortization math locally in your browser without email walls or refinance sales calls."
+      }
+    ],
+    "sources": [
+      { "label": "IRS Topic No. 409: Capital Gains and Losses", "url": "https://www.irs.gov/taxtopics/tc409" },
+      { "label": "IRS Publication 550: Capital Loss Carryover Worksheet", "url": "https://www.irs.gov/publications/p550" },
+      { "label": "IRS Topic No. 554: Self-Employment Tax", "url": "https://www.irs.gov/taxtopics/tc554" }
+    ],
+    "disclaimerText": "This guide provides general tax and financial math for educational use; verify Schedule D carryovers and entity elections with a qualified CPA."
+  },
 ];
 
 export const GUIDE_BY_SLUG: Record<string, Guide> = Object.fromEntries(GUIDES.map((g) => [g.slug, g]));

@@ -630,6 +630,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 10, 2026",
     note: "After quarter one of running an S-Corp, payroll subscriptions, state entity taxes, and separate Form 1120-S CPA bills easily cost $2,000 to $3,500 every year regardless of business profit. Walk away from S-Corp status below $80,000 in net profit, and skip extra auto-loan payments if your APR sits below after-tax cash yields.",
   },
+  "/guides/capital-loss-carryover-and-self-employment-tax-2026/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "After filing year one with an unused Schedule D capital loss, copying the $3,000 annual subtraction blindly causes taxpayers with low or negative taxable income to lose or miscalculate carried-forward losses under Worksheet 4-1. Walk away from manual estimates when losses cross tax years or business net profit sits below $80,000 for an S-Corp election—run exact Schedule D and Schedule SE math before locking in tax or payoff moves.",
+  },
+  "/capital-loss-carryover-and-self-employment-tax-2026/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "After filing year one with an unused Schedule D capital loss, copying the $3,000 annual subtraction blindly causes taxpayers with low or negative taxable income to lose or miscalculate carried-forward losses under Worksheet 4-1. Walk away from manual estimates when losses cross tax years or business net profit sits below $80,000 for an S-Corp election—run exact Schedule D and Schedule SE math before locking in tax or payoff moves.",
+  },
   "/guides/how-to-open-a-trump-account/": {
     label: "Publisher's Take",
     reviewedDate: "December 10, 2026",
