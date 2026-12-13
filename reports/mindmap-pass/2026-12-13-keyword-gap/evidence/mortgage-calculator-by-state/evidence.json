@@ -1,0 +1,144 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/mortgage/mortgage-calculator-by-state",
+  "readerQuestion": "What would my monthly mortgage payment be in Texas, including property tax? [verb-only - PAA empty for head; ac not run; SERP read shows state-specific calculator intent]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/approval-manifest.json",
+      "sha256": "a1b94ade46011b022089c473ffa89aa7d9b4e84af38cd104bdb5ca1970c3bd92"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/chart-review.json",
+      "sha256": "8ee92e0860606b1f49b5db9efbcc765f32f6914acf3bb30617b3665c8784da25"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Tool at top, state tax default and sources directly beneath",
+    "reason": "Home price, down payment, rate and term change the answer; the state sets the tax default",
+    "readerInputs": [
+      "Home price",
+      "down payment",
+      "interest rate",
+      "loan term",
+      "annual insurance",
+      "state"
+    ],
+    "interaction": {
+      "decision": "reuse",
+      "reason": "Reuses the existing PITI mortgage engine and island with a state tax preset."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no changing sequence to explain."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "A reader searching 'mortgage calculator <state>' sees a generic principal-and-interest payment. They cannot tell how much their state's property tax adds each month without finding a rate and doing the division. The existing PITI page asks for a hand-entered tax figure and the property tax guide has rates but no payment tool.",
+  "finding": "At the same price, rate and term, the state tax line moves the monthly payment by hundreds of dollars. On a $400,000 home with 20% down at 6.75% for 30 years, principal and interest is $2,075.51 everywhere. Property tax at the Tax Foundation 2024 state average runs from $160.00 a month in Arizona (0.48%) to $626.67 in New Jersey and Illinois (1.88%), a $466.67 gap; Texas (1.40%) adds $466.67 and totals $2,667.18 with a $1,500 insurance placeholder.",
+  "conditions": "State rates are averages of tax paid over home value for owner-occupied homes (2024 ACS), not a tax bill. Rate, term, down payment and insurance are reader-entered examples. PMI and HOA are zero unless entered.",
+  "whatWouldChange": "If the county rate differs from the state average, use it. A what-if of 2.00% instead of 1.40% on a Texas $400,000 home adds $200.00 a month. Under 20% down adds PMI, which the reader enters from a lender estimate.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-13-keyword-gap/evidence/mortgage-calculator-by-state/cases.json",
+    "sha256": "8adad2bbc99feccf65c9b0e7ecbc24795c0bd27ee04bc7a75d333f651c93c434"
+  },
+  "caseDecisions": "cases.json returned five matches on generic words only (app-auto-loan-calculator on 'payment', app-rental-property-calculator-1 and example-064 on 'property', fleet-finance on 'mortgage', group-smb-founders on 'tax'). None documents mortgage payment or state property tax work, so none is used and no client observation appears on the page.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/brief.md",
+      "sha256": "bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "836dbdbae4001a58e86ee7fe215de1e8f2bb4d892e6661393812f1f8a0bc7a54"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/cluster-dispositions.json",
+      "sha256": "0acccd3abee18588e639ab13968b598f44a5f2c9016f54a3a8143ad181718791"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-petrol-expense-calculator.json",
+      "sha256": "255531c050ef7ab510d170e311b6047442b33923a77c1514a034a53fd2caa74f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-mortgage-calculator-texas.json",
+      "sha256": "2584209ef49a74040849a58d382fb8ede2800441ade9c3e864ab48096eebf406"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/link-inspections.md",
+      "sha256": "525af6342819bef5148f9e34ed7570f0d022d8a012d881842c72518352141bc6"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/tax-foundation-property-taxes-by-state.txt",
+      "sha256": "fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/cfpb-escrow.txt",
+      "sha256": "604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/eia-gasoline-prices.txt",
+      "sha256": "eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/lib/mortgage-by-state.ts",
+      "sha256": "f2dc8c03bca0732e5db682c479112304b0f0d929f198ebb9743659c3e0b35144"
+    },
+    {
+      "path": "src/components/MortgageByStateCalculator.tsx",
+      "sha256": "c6c84b7d5f8813ceae1b2b6d7bfa4ef5ab15406cf58588d0d63707c1d075bb37"
+    }
+  ],
+  "method": "Payment = principal and interest (standard amortization) + home price x state effective tax rate / 12 + insurance / 12 + reader-entered PMI and HOA. Rates are the 19 verified Tax Foundation 2024 ACS state rates. The formula is implemented in src/lib/mortgage-by-state.ts and replayed in model.py for 19 states at $300,000, $400,000 and $500,000.",
+  "units": "USD per month, percent of home value per year",
+  "limitations": "State average rates hide county and school-district variation and assessment rules. Insurance is a $1,500 placeholder the reader replaces. PMI, HOA, closing costs, income-tax effects and rate changes are excluded or reader-entered. Only the 19 listed states are carried; no other state rate is stored or implied.",
+  "counterexample": "When your county tax rate differs from the state average, use the county rate: 2.00% instead of 1.40% on a $400,000 Texas home adds $200.00 a month. Also skip the state default entirely when buying new construction or a home about to be reassessed.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-13-keyword-gap/evidence/mortgage-calculator-by-state/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/evidence/mortgage-calculator-by-state/model.py",
+      "sha256": "24b4eddd5578f6ae417df756e8d0a9257eee41554dbe92ece33688059d51eb77"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-13-keyword-gap/brief.md",
+        "sha256": "bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/tax-foundation-property-taxes-by-state.txt",
+        "sha256": "fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/cfpb-escrow.txt",
+        "sha256": "604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/evidence/mortgage-calculator-by-state/output.json",
+      "sha256": "8aa61d1f87ebe372a6fad8f5f5a5830bb695849a30518f9cf9e9bb5e46dd5fca"
+    }
+  },
+  "caseUses": [],
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Arithmetic on Tax Foundation reported state rates and reader-entered inputs; not a tax bill, not a loan quote, no product testing.",
+    "publicMethod": "In our internal payment analysis, we modeled a $400,000 home with 20% down at 6.75% for 30 years in 19 states, using each state's Tax Foundation 2024 effective property tax rate and a $1,500 a year insurance placeholder. Assuming those inputs, the tax line runs $160.00 to $626.67 a month. The calculator on this page reruns the same formula with your own numbers.",
+    "placement": "Top half: section 1 worked payment, then the three-price table"
+  },
+  "takeaway": {
+    "conclusion": "A state's average effective tax rate is a starting default; replace it with your county rate and a real insurance quote before relying on the total.",
+    "appliesTo": "Home buyers estimating a monthly payment in the 19 listed states",
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "conditionThatChangesIt": "A county rate that differs from the state average, a down payment under 20% (PMI), or HOA dues"
+  },
+  "presentationNote": "Correction (round 2, HUB-6): the approved plan says interaction 'reuse' of the PITI island. In fact a new island (MortgageByStateCalculator) and engine (src/lib/mortgage-by-state.ts) were built. The sealed manifest row cannot be edited by WRITE, so the packet keeps the approved presentation and records the build here; the plan needs a revalidated 'build' decision upstream."
+}

@@ -1,0 +1,134 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/budget/fuel-cost-calculator",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/ohio",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/texas",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/florida",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/colorado",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/california",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/arizona",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/wisconsin",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/oregon",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/new-jersey",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/pennsylvania",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/new-york",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/illinois",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/north-carolina",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/minnesota",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/arkansas",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/indiana",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/kentucky",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/massachusetts",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state/connecticut",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "keyword-gap-2026-12-13"
+}

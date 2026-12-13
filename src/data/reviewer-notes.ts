@@ -700,6 +700,111 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 12, 2026",
     note: "Based on our work optimizing operations across over 7 small medical practices, whether your state elected the hold harmless option decides if the first six months serve as a buffer, because KFF counted 12 states enforcing work requirements starting January 1. A member in a state that did not elect hold harmless with no exemption must walk away from relying on a grace period and gather records of 80 monthly hours before front-desk eligibility checks fail on the morning of a visit.",
   },
+  "/budget/fuel-cost-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Don't rely on the window sticker when budgeting your commute, because stop-and-go traffic and winter weather drag real efficiency down fast. Track your actual gallons across three receipts before locking in your monthly gas numbers.",
+  },
+  "/mortgage/mortgage-calculator-by-state/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Relying on a statewide property tax average can leave you short on cash when local county millage rates run higher than the state baseline. Always verify the parcel's actual tax assessment and plug in your real lender rate before committing to an offer.",
+  },
+  "/mortgage/mortgage-calculator-by-state/arizona/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Arizona ranks 47th nationally with a 0.48% average rate, but county medians span from 0.21% in Apache County to 0.70% in Pima County. Relying on the statewide average understates your monthly escrow payment by $73.33 when you purchase in Pima County.",
+  },
+  "/mortgage/mortgage-calculator-by-state/arkansas/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Arkansas ranks 37th in effective property taxes, but 15 of its 75 counties sit above the 0.56% state average. When you budget with the state average in Phillips County, your monthly tax line runs $66.66 short on a $400,000 home.",
+  },
+  "/mortgage/mortgage-calculator-by-state/california/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "California ranks 32nd at 0.70%, but 25 of 58 listed counties exceed that statewide average. If you budget using the state average instead of your county tax bill, your monthly escrow payment can jump by sixty-three dollars.",
+  },
+  "/mortgage/mortgage-calculator-by-state/colorado/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Colorado ranks 44th with a 0.50% average rate, but 15 of its 64 counties sit higher. When you budget with the state average in Adams County at 0.66%, you pay $220.00 monthly for taxes instead of $166.67.",
+  },
+  "/mortgage/mortgage-calculator-by-state/connecticut/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Connecticut ranks 3rd highest in property taxes, with Capitol Planning Region reaching 1.91% compared to the 1.54% state average. Relying on the statewide average underfunds your monthly escrow by $123.34 on a $400,000 purchase when your region taxes at the top rate.",
+  },
+  "/mortgage/mortgage-calculator-by-state/florida/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Florida ranks 27th nationally at 0.78%, but using this statewide average creates friction if you buy in Alachua County where rates reach 0.99%. Skipping a verified county rate or real insurance quote means your monthly escrow payment will change when taxes or insurance change.",
+  },
+  "/mortgage/mortgage-calculator-by-state/illinois/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Kendall County property taxes reach $760.00 monthly on a $400,000 home while Hardin County sits at $276.67. Using Illinois's 1.88% average can fail you when your county sits at either end, so check your county assessment and get a real insurance quote.",
+  },
+  "/mortgage/mortgage-calculator-by-state/indiana/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Seventeen Indiana counties exceed the 0.76% state average, so statewide numbers can leave your monthly escrow short in places like Lake County. Check your county tax rate when you get an exact insurance quote, and avoid committing to a payment before you have both.",
+  },
+  "/mortgage/mortgage-calculator-by-state/kentucky/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Kentucky's 0.74% state average conceals a county spread that ranges from 0.17% in Green County to 1.06% in Campbell County. Plugging the statewide average into your budget will undercount your monthly escrow payment by more than $100 when you purchase in Campbell County.",
+  },
+  "/mortgage/mortgage-calculator-by-state/massachusetts/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Because 10 of 14 Massachusetts counties sit above the 1.00% state average, planning around the statewide baseline can leave your monthly escrow payment short. Check your local county rate when you set your budget.",
+  },
+  "/mortgage/mortgage-calculator-by-state/minnesota/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Minnesota ranks 17th nationally with county rates spanning 0.56% to 1.19%, meaning the state average can distort your escrow estimates. Don't rely on 1.00% when a higher county tax rate increases your monthly payment.",
+  },
+  "/mortgage/mortgage-calculator-by-state/new-jersey/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "New Jersey ranks highest in our set at 1.88%, but county medians climb to 2.47% in Camden County. When you budget from the state average, a $400,000 home in Camden County can run $823.33 a month in tax.",
+  },
+  "/mortgage/mortgage-calculator-by-state/new-york/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "With 53 of 62 New York counties posting rates above the 1.30% state benchmark, a statewide average can leave you short hundreds of dollars a month on escrow. When you sign, plug in your actual county estimate and a binding insurer quote.",
+  },
+  "/mortgage/mortgage-calculator-by-state/north-carolina/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "North Carolina ranks 33rd nationally, but 37 of its 100 counties exceed the 0.66% state average. When you budget with that baseline in Orange County, your monthly tax line falls $100.00 short on a $400,000 home.",
+  },
+  "/mortgage/mortgage-calculator-by-state/ohio/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Cuyahoga County pushes monthly property tax to $630.00 on a $400,000 home, well above Ohio's 8th-ranked 1.36% state average. If you budget with the state rate in a high-tax county, your escrow payment resets higher when the actual bill lands.",
+  },
+  "/mortgage/mortgage-calculator-by-state/oregon/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Only 5 of Oregon's 36 counties exceed the 0.81% state average, yet buying in Multnomah County pushes your tax bill to 1.02% and adds $70.00 monthly over baseline. Relying on statewide figures instead of pulling the parcel's actual county assessment will distort your escrow budget before closing.",
+  },
+  "/mortgage/mortgage-calculator-by-state/pennsylvania/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Pennsylvania's county medians span from 0.79% in Bedford County to 1.62% in Delaware County, so budgeting with the 1.26% state average leaves you $120.00 short each month on a $400,000 home there. Use your county rate when you set your budget.",
+  },
+  "/mortgage/mortgage-calculator-by-state/texas/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Texas property taxes rank 7th highest nationally, but county rates vary widely from 0.22% to 1.80%. If you use the 1.40% statewide average when your county rate is higher, your escrow payment changes when taxes change.",
+  },
+  "/mortgage/mortgage-calculator-by-state/wisconsin/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 13, 2026",
+    note: "Wisconsin ranks 10th highest in property taxes, but using the 1.32% state average understates monthly tax when Milwaukee County sits at 1.82%. Check your county tax bill directly to avoid budgeting surprises.",
+  },
 
 };
 

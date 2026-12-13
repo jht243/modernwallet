@@ -1,0 +1,246 @@
+{
+ "slug": "fuel-cost-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1883,
+ "floor": 1200,
+ "input_tokens": 36911,
+ "output_tokens": 3712,
+ "thinking_tokens": null,
+ "cached_tokens": 17026,
+ "est_cost_usd": 0.0301,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "tested": {
+   "mode": "no"
+  },
+  "disallowed_urls_removed": [],
+  "words": 1908,
+  "numbers_not_in_facts": [],
+  "fact_budget": {
+   "fact_words": 964,
+   "floor": 1200,
+   "ratio": 0.8,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    6,
+    0
+   ],
+   "applied": [
+    {
+     "id": "sections[1].content[2]",
+     "quote": "Furthermore, our commute recommendations flip if your real-world fuel economy drops significantly below the EPA rating or if local pump prices spike, since a low MPG vehicle on an 80-mile commute will incur costs that overwhelm initial budget targets.",
+     "replacement": "Furthermore, the calculation flips if your real mpg or local fuel price differs from the numbers entered, as a lower mpg or higher price raises the monthly expense.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention EPA ratings; the answer flips when mpg or price differs."
+    },
+    {
+     "id": "sections[2].content[0]",
+     "quote": "Your actual monthly fuel spending frequently diverges from manufacturer window stickers due to vehicle efficiency variance and geographic fuel prices.",
+     "replacement": "Your actual monthly fuel spending varies based on your vehicle's real fuel efficiency and local fuel prices.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention manufacturer window stickers."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "Because regional taxes and logistics create wide spreads, use the actual price from your local gas station receipt rather than national benchmarks.",
+     "replacement": "These figures are reference points only, so use the actual price from your local gas station receipt rather than national benchmarks.",
+     "type": "unsupported",
+     "why": "SOURCE does not state taxes and logistics cause regional price spreads."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "Unlike fixed vehicle payments or car insurance premiums, fuel consumption responds directly to routing decisions, driving habits, and seasonal travel.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention vehicle payments, insurance premiums, routing decisions, or driving habits."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "Using an annual average smooths out months with extra holiday driving or short-term fuel price spikes.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention holiday driving."
+    },
+    {
+     "id": "faqItems[5].answer",
+     "quote": "Electric driving uses kilowatt-hours of electricity rather than liquid fuel, so calculating cost via miles divided by MPG will overstate gasoline expenses; explore [how to make a budget](/guides/how-to-make-a-budget/) to account for residential electric utility costs instead.",
+     "replacement": "For an electric vehicle or the electric miles of a plug-in hybrid, miles run on electricity rather than gasoline, so miles divided by MPG overstates fuel cost; skip this tool for those miles and explore [how to make a budget](/guides/how-to-make-a-budget/) to organize your overall household spending.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention kilowatt-hours or residential electric utility costs."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 1949
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 17751
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-13T09:06:38+0000",
+    "findings_file": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/fuel-findings-r2.txt",
+    "applied": [
+     {
+      "id": "sections[0].heading",
+      "quote": "Monthly Fuel Cost Formula and Worked Example",
+      "replacement": "Fuel Cost Calculator Formula and Worked Example",
+      "type": "FINDING FUEL-7 (seo)",
+      "why": "Requires primary keyword in H2 per finding instruction."
+     },
+     {
+      "id": "introText[0]",
+      "quote": "To calculate your monthly fuel expense, divide your monthly miles by your vehicle's miles per gallon (MPG) and multiply by the price per gallon: at 660 miles a month with 28 MPG and gas at $3.50 a gallon, your monthly fuel expense comes to exactly $82.50.",
+      "replacement": "Divide your monthly miles by your car's miles per gallon (MPG), then multiply by the price per gallon. At 660 miles a month, 28 MPG and $3.50 a gallon, that comes to $82.50 a month.",
+      "type": "FINDING FUEL-4 (opening sentence)",
+      "why": "Split first sentence into two direct sentences per instructions."
+     },
+     {
+      "id": "introText[1]",
+      "quote": "Understanding this figure helps you plan variable transportation spending before prices shift at the pump. ",
+      "replacement": "",
+      "type": "FINDING FUEL-5 (tells)",
+      "why": "Delete specified tell sentence."
+     },
+     {
+      "id": "sections[0].content[2]",
+      "quote": "resulting in an operating cost of 12 cents per mile",
+      "replacement": "resulting in an operating cost of 12.5 cents per mile",
+      "type": "FINDING FUEL-1 (factual)",
+      "why": "Correct exact cost per mile arithmetic to 12.5 cents."
+     },
+     {
+      "id": "sections[1].content[1]",
+      "quote": "remains fixed at 12 cents",
+      "replacement": "remains fixed at 12.5 cents",
+      "type": "FINDING FUEL-1 (factual)",
+      "why": "Correct exact cost per mile to 12.5 cents."
+     },
+     {
+      "id": "sections[1].content[2]",
+      "quote": "Skip this tool for those battery miles.",
+      "replacement": "Skip the fuel cost calculator for those battery miles.",
+      "type": "FINDING FUEL-5 (tells)",
+      "why": "Replace with specific phrase without generic tool phrasing."
+     },
+     {
+      "id": "sections[1].content[2]",
+      "quote": "Furthermore, the calculation",
+      "replacement": "The calculation",
+      "type": "FINDING FUEL-5 (tells)",
+      "why": "Remove filler transition 'Furthermore, '."
+     },
+     {
+      "id": "sections[2].content[0]",
+      "quote": "17 cents per mile",
+      "replacement": "17.5 cents per mile",
+      "type": "FINDING FUEL-1 (factual)",
+      "why": "Update to exact sensitivity calculation (3.50/20 = 0.175)."
+     },
+     {
+      "id": "sections[2].content[0]",
+      "quote": "9 cents per mile",
+      "replacement": "8.75 cents per mile",
+      "type": "FINDING FUEL-1 (factual)",
+      "why": "Update to exact sensitivity calculation (3.50/40 = 0.0875)."
+     },
+     {
+      "id": "sections[2].content[2]",
+      "quote": "Geographic location plays an equally prominent role in retail fuel expense.",
+      "replacement": "Pump prices differ by region.",
+      "type": "FINDING FUEL-5 (tells)",
+      "why": "Replace formal phrasing with direct wording."
+     },
+     {
+      "id": "sections[2].content[3]",
+      "quote": "follow a basic fill-up routine:",
+      "replacement": "The steps for measuring your real MPG are in How to Work Out Your Own MPG below.",
+      "type": "FINDING FUEL-2 (layout)",
+      "why": "Fix dangling colon since list heading reference is required."
+     },
+     {
+      "id": "sections[3].content[1]",
+      "quote": "Real-world fuel economy moves with vehicle speed, total passenger and cargo load, ambient weather conditions, and tire pressure.",
+      "replacement": "Speed, load, weather, and tire pressure move real MPG.",
+      "type": "FINDING FUEL-6 (rhythm)",
+      "why": "Shorten long sentence for better reading cadence."
+     },
+     {
+      "id": "takeaway.paragraphs[0]",
+      "quote": "is strictly determined by dividing",
+      "replacement": "equals",
+      "type": "FINDING FUEL-3 (recommendation support)",
+      "why": "Replace verbose phrasing with direct operator verb."
+     },
+     {
+      "id": "takeaway.paragraphs[0]",
+      "quote": "On longer commutes, total mileage and vehicle efficiency exert a substantially larger financial impact on your annual cash flow than short-term retail price fluctuations.",
+      "replacement": "On the 80-mile commute, dropping from 28 to 20 MPG adds $88.00 a month, while a $1.00 rise in the price of gas adds $62.86 a month.",
+      "type": "FINDING FUEL-3 (recommendation support)",
+      "why": "Replace abstract statement with concrete verified commute facts."
+     },
+     {
+      "id": "faqItems[5].answer",
+      "quote": "No, this calculator does not apply to electric vehicles or the electric miles of plug-in hybrids.",
+      "replacement": "No. The fuel cost calculator does not apply to electric vehicles or the electric miles of plug-in hybrids.",
+      "type": "FINDING FUEL-5 (tells)",
+      "why": "Use clear direct phrasing naming the fuel cost calculator."
+     },
+     {
+      "id": "faqItems[5].answer",
+      "quote": "skip this tool for those miles",
+      "replacement": "skip the fuel cost calculator for those miles",
+      "type": "FINDING FUEL-5 (tells)",
+      "why": "Avoid generic tool wording."
+     }
+    ],
+    "not_fixable_in_place": [
+     {
+      "id": "sections[2].content[2]",
+      "quote": "regional averages showed substantial spreads on that date: the Gulf Coast averaged $3.003 per gallon, the Midwest averaged $3.166, the Rocky Mountain region averaged $3.260, the Central Atlantic averaged $3.704, and the West Coast averaged $4.614",
+      "finding": "FINDING FUEL-5 (tells)",
+      "why": "Update regional price comparison to concise factual statement.",
+      "replacement": "Regional prices differ by more than $1.60 a gallon: from $3.003 on the Gulf Coast to $4.614 on the West Coast on that date, with the Midwest at $3.166, the Rocky Mountains at $3.260 and the Central Atlantic at $3.704",
+      "reason": "replacement adds ['1.60', 'Mountains'] not in SOURCE"
+     }
+    ],
+    "claim_check": {
+     "passes": 1,
+     "found": [
+      0
+     ],
+     "applied": [],
+     "unapplied": [],
+     "remaining": []
+    },
+    "words": 1883,
+    "flags": []
+   }
+  ]
+ },
+ "seconds": 105.3,
+ "response_id": "_VUea_z8H-6lo_UPvZKa4Ac",
+ "generated_at": "2026-12-13T08:25:09+0000"
+}

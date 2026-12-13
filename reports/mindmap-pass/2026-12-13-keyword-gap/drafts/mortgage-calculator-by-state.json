@@ -1,0 +1,300 @@
+{
+  "slug": "mortgage-calculator-by-state",
+  "metaTitle": "Mortgage Calculator by State: Payment With Property Tax",
+  "metaDescription": "Calculate your monthly mortgage payment by state with property tax and insurance. Compare payments across 19 states using verified 2024 effective tax rates.",
+  "h1": "Mortgage Calculator by State: Payment With Property Tax",
+  "subtitle": "Estimate principal, interest, taxes, and insurance across 19 states using verified effective property tax rates.",
+  "introText": [
+    "On a $400,000 home with 20% down at a 6.75% interest rate for 30 years, Texas's 1.40% average property tax adds $466.67 a month to a $2,075.51 principal and interest payment. That calculation brings your baseline payment to $2,667.18 each month once you include a $1,500 annual homeowners insurance placeholder. Our mortgage calculator by state lets you see how state tax rates change your housing costs before you buy.",
+    "A standard mortgage calculator with taxes and insurance often leaves property taxes blank or relies on nationwide guesses. Because tax burdens depend on where you purchase, using a mortgage payment calculator by state gives you a practical look at how local levies shift your monthly housing outlay across 19 states."
+  ],
+  "inlineCta": {
+    "text": "Explore our complete suite of mortgage tools to test different loan structures and down payment targets.",
+    "buttonLabel": "View Mortgage Calculators",
+    "buttonHref": "/mortgage/"
+  },
+  "sections": [
+    {
+      "id": "monthly-mortgage-payment-by-state",
+      "heading": "Monthly Mortgage Payment by State: Principal, Interest and Property Tax",
+      "content": [
+        "A complete monthly mortgage payment includes principal, interest, real estate taxes, and homeowners insurance. Principal and interest pay down the loan balance and lender finance charges over time according to a fixed amortization schedule. Property taxes and hazard insurance are calculated annually and divided by 12 to establish a regular monthly escrow obligation.",
+        "To find your baseline payment, begin with standard mortgage amortization. On a $400,000 purchase with 20% down ($80,000), the starting loan balance is $320,000. At an entered interest rate of 6.75% across a 30-year term, your monthly principal and interest payment comes out to exactly $2,075.51.",
+        "Next, calculate the monthly property tax adjustment using the state effective rate. For a home in Texas with an average effective tax rate of 1.40%, multiply the $400,000 purchase price by 0.0140 to get an annual tax liability of $5,600. Dividing $5,600 by 12 produces a monthly tax payment of $466.67.",
+        "Finally, add monthly hazard insurance and any applicable association fees or mortgage insurance. Adding an annual hazard insurance placeholder of $1,500 ($125.00 monthly) to the $2,075.51 principal and interest payment and $466.67 tax obligation results in a total monthly payment of $2,667.18. If your down payment is less than 20%, most lenders add PMI, which you enter from your lender's estimate."
+      ]
+    },
+    {
+      "id": "three-price-points-modeled",
+      "heading": "Three Price Points Modeled",
+      "content": [
+        "In our internal payment analysis, we modeled three purchase price tiers in Texas alongside all 19 tracked states. Assuming 20% down, 6.75%, 30 years and $1,500 a year insurance, the monthly property tax bill changes the total by up to $466.67. On a $400,000 home, the monthly property tax spans from $160.00 in Arizona up to $626.67 in New Jersey and Illinois. That represents an absolute monthly spread of $466.67, or $5,600 per year, for the exact same loan size and interest rate.",
+        "You can evaluate these multi-scenario baseline numbers directly in our structured tables below, or test custom loan amounts in our matched [PITI mortgage calculator](/mortgage/piti-calculator/) and [property tax calculator](/property-tax-calculator/).",
+        "When to walk away (counterexample): Walk away if you are relying on the state average rate instead of your specific county tax assessment. In Texas, for example, if your local taxing jurisdiction levies an effective rate of 2.00% rather than the 1.40% state average, your monthly tax jumps from $466.67 to $666.67 on a $400,000 purchase. That single variance adds $200.00 per month, pushing your total monthly obligation from $2,667.18 to $2,867.18. Skip the statewide default whenever you have access to your county rate, when evaluating newly constructed homes, or when a property will be reassessed immediately after purchase."
+      ],
+      "table": {
+        "caption": "Monthly Mortgage Payment at Three Price Points in Texas (1.40% Tax Rate)",
+        "headers": [
+          "Home Price",
+          "Principal and Interest",
+          "Property Tax at 1.40%",
+          "Insurance",
+          "Total per Month"
+        ],
+        "rows": [
+          [
+            "$300,000",
+            "$1,556.64",
+            "$350.00",
+            "$125.00",
+            "$2,031.64"
+          ],
+          [
+            "$400,000",
+            "$2,075.51",
+            "$466.67",
+            "$125.00",
+            "$2,667.18"
+          ],
+          [
+            "$500,000",
+            "$2,594.39",
+            "$583.33",
+            "$125.00",
+            "$3,302.73"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "property-tax-comparison-table",
+      "heading": "Property Tax Per Month on a $400,000 Home by State",
+      "content": [
+        "The table below ranks all 19 states by their effective property tax rate, showing the monthly tax obligation and total mortgage payment on a $400,000 home with 20% down ($320,000 loan) at 6.75% interest over 30 years with $1,500 annual hazard insurance."
+      ],
+      "table": {
+        "caption": "Comparison of All 19 States Ranked by Tax Rate on a $400,000 Purchase",
+        "headers": [
+          "State",
+          "Effective Rate",
+          "Property Tax per Month",
+          "Total per Month at Baseline"
+        ],
+        "rows": [
+          [
+            "New Jersey",
+            "1.88%",
+            "$626.67",
+            "$2,827.18"
+          ],
+          [
+            "Illinois",
+            "1.88%",
+            "$626.67",
+            "$2,827.18"
+          ],
+          [
+            "Connecticut",
+            "1.54%",
+            "$513.33",
+            "$2,713.85"
+          ],
+          [
+            "Texas",
+            "1.40%",
+            "$466.67",
+            "$2,667.18"
+          ],
+          [
+            "Ohio",
+            "1.36%",
+            "$453.33",
+            "$2,653.85"
+          ],
+          [
+            "Wisconsin",
+            "1.32%",
+            "$440.00",
+            "$2,640.51"
+          ],
+          [
+            "New York",
+            "1.30%",
+            "$433.33",
+            "$2,633.85"
+          ],
+          [
+            "Pennsylvania",
+            "1.26%",
+            "$420.00",
+            "$2,620.51"
+          ],
+          [
+            "Massachusetts",
+            "1.00%",
+            "$333.33",
+            "$2,533.85"
+          ],
+          [
+            "Minnesota",
+            "1.00%",
+            "$333.33",
+            "$2,533.85"
+          ],
+          [
+            "Oregon",
+            "0.81%",
+            "$270.00",
+            "$2,470.51"
+          ],
+          [
+            "Florida",
+            "0.78%",
+            "$260.00",
+            "$2,460.51"
+          ],
+          [
+            "Indiana",
+            "0.76%",
+            "$253.33",
+            "$2,453.85"
+          ],
+          [
+            "Kentucky",
+            "0.74%",
+            "$246.67",
+            "$2,447.18"
+          ],
+          [
+            "California",
+            "0.70%",
+            "$233.33",
+            "$2,433.85"
+          ],
+          [
+            "North Carolina",
+            "0.66%",
+            "$220.00",
+            "$2,420.51"
+          ],
+          [
+            "Arkansas",
+            "0.56%",
+            "$186.67",
+            "$2,387.18"
+          ],
+          [
+            "Colorado",
+            "0.50%",
+            "$166.67",
+            "$2,367.18"
+          ],
+          [
+            "Arizona",
+            "0.48%",
+            "$160.00",
+            "$2,360.51"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "what-the-state-average-leaves-out",
+      "heading": "What the State Average Leaves Out",
+      "content": [
+        "Statewide average property tax rates are a starting point. When shopping for real estate, you must account for local variations and costs the state rate leaves out.",
+        "According to the [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/), an escrow account is set up by your mortgage lender to pay property-related expenses like taxes and insurance. The money comes from a portion of your monthly mortgage payment. Many lenders require that you pay your taxes and insurance using escrow to make sure the bills get paid on time. Because property taxes and insurance premiums can change from year to year, your escrow payment and total monthly mortgage payment will change accordingly.",
+        "If your mortgage does not include an escrow account, you must budget to pay these large bills directly. Failing to pay property taxes can lead to fines, penalties, a tax lien on your property, or foreclosure. Borrowers may also request an escrow account voluntarily to simplify annual budgeting.",
+        "To understand how your all-in payment impacts your overall borrowing capacity, consult our [mortgage affordability calculator](/mortgage/affordability-calculator/) or reference our detailed [property tax by state guide](/guides/property-tax-by-state-mortgage-payment/)."
+      ],
+      "bullets": [
+        "County and municipal millage rates: Property tax rates differ by county, city and school district within the same state.",
+        "Homeowners insurance policy pricing: The insurance figure is a $1,500 placeholder that you replace with your own quote.",
+        "Private mortgage insurance: Most lenders add PMI when a homebuyer puts less than 20% down, which increases the monthly payment.",
+        "Homeowners association (HOA) dues: HOA dues are reader-entered fees that are not part of property taxes.",
+        "Property tax reassessments: Skip the state default entirely when buying new construction or a home about to be reassessed."
+      ]
+    },
+    {
+      "id": "where-the-state-rates-come-from",
+      "heading": "Where the State Rates Come From",
+      "content": [
+        "The property tax percentages used in the mortgage calculator by state come directly from the [Tax Foundation](https://taxfoundation.org/data/all/state/property-taxes-by-state-county/) study 'Property Taxes by State and County, 2026', which compiles Table 2 effective rates using [2024 American Community Survey (ACS)](https://www.census.gov/programs-surveys/acs) owner-occupied housing data. An effective property tax rate represents the total real property taxes paid divided by the total owner-occupied home value across the state.",
+        "This dataset provides a uniform metric for comparison, ranking state burdens from highest to lowest. Ranks run from 1st (New Jersey and Illinois, 1.88%) to 47th (Arizona, 0.48%) among the 50 states, and the 19-state table above lists each rate.",
+        "These same 19 verified state effective rates power our reference guide at [property tax by state guide](/guides/property-tax-by-state-mortgage-payment/). Only these 19 states are pre-programmed into the mortgage calculator by state; no other state has a preset rate."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "A state's average effective tax rate serves as a useful starting default, but you should replace both the tax rate and insurance estimate with your actual quotes before finalizing your housing budget. Based on our internal payment modeling across 19 states, a home purchase of $400,000 can swing your monthly payment by $466.67 simply based on where you live.",
+      "Your final monthly housing obligation will flip if your county assessment differs from the state benchmark, if you put down less than 20% and trigger PMI, or if your property is subject to monthly HOA fees. Use our mortgage calculator by state to test your loan terms, and then enter your county's actual rate to lock in your true monthly expense."
+    ],
+    "conditions": "Applies to home buyers estimating monthly mortgage costs across the 19 supported states using 2024 ACS effective tax benchmarks.",
+    "whatWouldChange": "The recommendation shifts if a local county millage rate deviates from the state average, if a down payment below 20% adds private mortgage insurance, or if HOA fees apply."
+  },
+  "faqItems": [
+    {
+      "question": "How do I calculate my monthly mortgage payment with property tax?",
+      "answer": "Add your monthly principal and interest payment to one-twelfth of your annual property tax bill. For example, on a $400,000 Texas home with 20% down at 6.75% for 30 years, principal and interest is $2,075.51. Multiplying $400,000 by Texas's 1.40% tax rate yields $5,600 per year, or $466.67 per month, resulting in a combined $2,542.18 monthly payment before adding insurance."
+    },
+    {
+      "question": "What is a mortgage calculator with taxes and insurance?",
+      "answer": "A mortgage calculator with taxes and insurance computes your full PITI payment by adding principal, interest, real estate taxes, and homeowners hazard insurance into one monthly figure. It helps prospective buyers see their true out-of-pocket housing cost instead of looking solely at basic loan amortization."
+    },
+    {
+      "question": "Is the state property tax rate in the calculator my tax bill?",
+      "answer": "No, the state property tax rate is a statewide statistical average of total taxes paid divided by owner-occupied home values from the 2024 [American Community Survey](https://www.census.gov/programs-surveys/acs). Your local county, municipality, and school district set your actual millage rate, meaning your final property tax bill could be higher or lower than the state default."
+    },
+    {
+      "question": "Does the payment include escrow?",
+      "answer": "The tax and insurance lines are the parts a lender usually escrows. Your lender sets the actual escrow amount."
+    },
+    {
+      "question": "What do I enter for homeowners insurance?",
+      "answer": "Enter the specific annual premium quoted by your insurance provider divided by 12, or use our placeholder of $1,500 per year ($125 per month). Replace this placeholder with your own quote before relying on the total."
+    },
+    {
+      "question": "Can I use a mortgage rate calculator to find today's rate?",
+      "answer": "No, the mortgage calculator by state does not track, publish, or promise current mortgage rates in the market. It requires you to input an interest rate of your choice, so you should enter the rate quoted directly by your mortgage lender."
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Relying on a statewide property tax average can leave you short on cash when local county millage rates run higher than the state baseline. Always verify the parcel's actual tax assessment and plug in your real lender rate before committing to an offer."
+  },
+  "ctaTitle": "Run Your State-Specific Mortgage Math",
+  "ctaText": "Select your state, adjust your down payment, and customize your tax rate to calculate your exact monthly housing expense.",
+  "ctaButton": "Calculate My Payment",
+  "relatedLinks": [
+    {
+      "title": "PITI Mortgage Calculator",
+      "description": "Calculate your total monthly mortgage payment including principal, interest, property taxes, and homeowners insurance.",
+      "href": "/mortgage/piti-calculator/",
+      "category": "Mortgage Tools"
+    },
+    {
+      "title": "Mortgage Affordability Calculator",
+      "description": "Determine how much house you can afford based on your household income, monthly debt payments, and down payment.",
+      "href": "/mortgage/affordability-calculator/",
+      "category": "Affordability"
+    },
+    {
+      "title": "Property Tax by State Guide",
+      "description": "Examine state-by-state effective property tax rates and understand how state assessments impact homeownership costs.",
+      "href": "/guides/property-tax-by-state-mortgage-payment/",
+      "category": "Property Taxes"
+    },
+    {
+      "title": "Property Tax Calculator",
+      "description": "Estimate your property tax burden using custom home valuations and local millage percentages.",
+      "href": "/property-tax-calculator/",
+      "category": "Tax Tools"
+    }
+  ],
+  "sourceNote": "Tax rates sourced from Tax Foundation, 'Property Taxes by State and County, 2026', using 2024 American Community Survey owner-occupied housing data. Escrow regulations referenced from the Consumer Financial Protection Bureau (CFPB).",
+  "pricingNote": "Calculated figures represent mathematical models based on user inputs and static state tax averages; they do not represent binding lender offers or official tax bills.",
+  "publishedDate": "2026-12-13",
+  "updatedDate": "2026-12-13"
+}

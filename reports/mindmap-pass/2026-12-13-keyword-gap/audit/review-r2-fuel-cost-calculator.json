@@ -1,0 +1,80 @@
+{
+  "reviewer": "mindmap-auditor",
+  "snapshotSha256": "67eb42966ba0f48243336e8371927eefb869f0537aa4c4805b16bbbc46fe0c68",
+  "routes": [
+    {
+      "path": "/budget/fuel-cost-calculator",
+      "fingerprint": "91dd225f7c644a8afd228e25e1eeb22073f41402eb853e6b34eb5257821953e3",
+      "reviewProfile": "standard",
+      "reviewBudget": {
+        "path": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/admissions-r2b/admission-1.json",
+        "sha256": "7fb42bb674a325e88f851b22d9110112ba7ce524347bdcb01d7f32a042938471"
+      },
+      "verdict": "UNREVIEWED",
+      "riskAssessment": {
+        "textSha256": "79cf93d455173227cc3652c88520bbbcbad7fed410c8a80fed4bbac148d3f632",
+        "rationale": "",
+        "consequentialClaims": [],
+        "incidentalMentions": []
+      },
+      "checks": {
+        "datesAndSchema": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "linksAndIndexability": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "renderedLayout": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "scopeAndExclusions": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "sourceSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "testingAndAttribution": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "wholePageCoherence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "factualReview": {
+        "centralFacts": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "truthfulEvidence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "currentDetails": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "recommendationSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "riskClassification": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "seoQuality": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "findings": []
+    }
+  ],
+  "jobId": "keyword-gap-2026-12-13-cont-mindmap-audi"
+}

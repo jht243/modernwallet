@@ -1,0 +1,37 @@
+0b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921/tax-foundation-property-taxes-by-state.txt",
+      "sha256": "fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921",
+      "checkedAt": "2026-12-13T08:17:15.444983+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/tax-foundation-property-taxes-by-state.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3/cfpb-escrow.txt",
+      "sha256": "604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3",
+      "checkedAt": "2026-12-13T08:17:15.444983+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/cfpb-escrow.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6/eia-gasoline-prices.txt",
+      "sha256": "eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6",
+      "checkedAt": "2026-12-13T08:17:15.444983+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/eia-gasoline-prices.txt"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-13-keyword-gap/handoff-write.json",
+    "sha256": "57b376804bfcf2bad83bcee06d0627bd4e47308bb05be81f155387cbcfd3b984"
+  }
+}
+

@@ -1,0 +1,268 @@
+{
+ "ohio": {
+  "n": 88,
+  "lo": [
+   "Noble County",
+   163600,
+   0.64
+  ],
+  "hi": [
+   "Cuyahoga County",
+   195400,
+   1.89
+  ],
+  "above": 11
+ },
+ "texas": {
+  "n": 249,
+  "lo": [
+   "Borden County",
+   108900,
+   0.22
+  ],
+  "hi": [
+   "El Paso County",
+   180400,
+   1.8
+  ],
+  "above": 38
+ },
+ "florida": {
+  "n": 67,
+  "lo": [
+   "Holmes County",
+   110200,
+   0.44
+  ],
+  "hi": [
+   "Alachua County",
+   288800,
+   0.99
+  ],
+  "above": 11
+ },
+ "colorado": {
+  "n": 64,
+  "lo": [
+   "Jackson County",
+   239600,
+   0.22
+  ],
+  "hi": [
+   "Adams County",
+   484200,
+   0.66
+  ],
+  "above": 15
+ },
+ "california": {
+  "n": 58,
+  "lo": [
+   "Trinity County",
+   325800,
+   0.26
+  ],
+  "hi": [
+   "Kern County",
+   338300,
+   0.89
+  ],
+  "above": 25
+ },
+ "arizona": {
+  "n": 15,
+  "lo": [
+   "Apache County",
+   63700,
+   0.21
+  ],
+  "hi": [
+   "Pima County",
+   319700,
+   0.7
+  ],
+  "above": 6
+ },
+ "wisconsin": {
+  "n": 72,
+  "lo": [
+   "Vilas County",
+   300000,
+   0.69
+  ],
+  "hi": [
+   "Milwaukee County",
+   230700,
+   1.82
+  ],
+  "above": 13
+ },
+ "oregon": {
+  "n": 36,
+  "lo": [
+   "Grant County",
+   229700,
+   0.41
+  ],
+  "hi": [
+   "Multnomah County",
+   552700,
+   1.02
+  ],
+  "above": 5
+ },
+ "new-jersey": {
+  "n": 21,
+  "lo": [
+   "Cape May County",
+   434600,
+   0.93
+  ],
+  "hi": [
+   "Camden County",
+   287100,
+   2.47
+  ],
+  "above": 14
+ },
+ "pennsylvania": {
+  "n": 67,
+  "lo": [
+   "Bedford County",
+   179000,
+   0.79
+  ],
+  "hi": [
+   "Delaware County",
+   332200,
+   1.62
+  ],
+  "above": 18
+ },
+ "new-york": {
+  "n": 62,
+  "lo": [
+   "Kings County",
+   905000,
+   0.56
+  ],
+  "hi": [
+   "Monroe County",
+   213700,
+   2.41
+  ],
+  "above": 53
+ },
+ "illinois": {
+  "n": 102,
+  "lo": [
+   "Hardin County",
+   103800,
+   0.83
+  ],
+  "hi": [
+   "Kendall County",
+   322400,
+   2.28
+  ],
+  "above": 20
+ },
+ "north-carolina": {
+  "n": 100,
+  "lo": [
+   "Swain County",
+   207000,
+   0.22
+  ],
+  "hi": [
+   "Orange County",
+   459500,
+   0.96
+  ],
+  "above": 37
+ },
+ "minnesota": {
+  "n": 87,
+  "lo": [
+   "Cass County",
+   288300,
+   0.56
+  ],
+  "hi": [
+   "Ramsey County",
+   326600,
+   1.19
+  ],
+  "above": 24
+ },
+ "arkansas": {
+  "n": 75,
+  "lo": [
+   "Monroe County",
+   88700,
+   0.14
+  ],
+  "hi": [
+   "Phillips County",
+   78200,
+   0.76
+  ],
+  "above": 15
+ },
+ "indiana": {
+  "n": 92,
+  "lo": [
+   "Brown County",
+   269100,
+   0.45
+  ],
+  "hi": [
+   "Lake County",
+   230600,
+   0.93
+  ],
+  "above": 17
+ },
+ "kentucky": {
+  "n": 120,
+  "lo": [
+   "Green County",
+   125000,
+   0.17
+  ],
+  "hi": [
+   "Campbell County",
+   252000,
+   1.06
+  ],
+  "above": 17
+ },
+ "massachusetts": {
+  "n": 14,
+  "lo": [
+   "Nantucket County",
+   1593800,
+   0.27
+  ],
+  "hi": [
+   "Hampden County",
+   298800,
+   1.41
+  ],
+  "above": 10
+ },
+ "connecticut": {
+  "n": 9,
+  "lo": [
+   "Western Connecticut Planning Region",
+   652900,
+   1.17
+  ],
+  "hi": [
+   "Capitol Planning Region",
+   323700,
+   1.91
+  ],
+  "above": 5
+ }
+}

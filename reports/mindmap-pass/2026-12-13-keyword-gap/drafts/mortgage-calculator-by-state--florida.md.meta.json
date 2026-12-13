@@ -1,0 +1,76 @@
+{
+ "slug": "mortgage-calculator-by-state--florida",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: RuntimeError: every anthropic key in the pool failed: CONTENT_ANTHROPIC_KEY: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. ",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 455,
+ "floor": 0,
+ "input_tokens": 19632,
+ "output_tokens": 991,
+ "thinking_tokens": 9786,
+ "cached_tokens": 17026,
+ "est_cost_usd": 0.0436,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 455,
+  "numbers_not_in_facts": [
+   "80000"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    3,
+    0
+   ],
+   "applied": [
+    {
+     "id": "L13",
+     "quote": "The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/) notes that lenders often require escrow accounts for taxes and insurance, which change as local tax assessments update.",
+     "replacement": "The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/) notes that many lenders require taxes and insurance be paid through escrow, and the escrow payment changes when taxes or insurance change.",
+     "type": "unsupported",
+     "why": "SOURCE states escrow payment changes when taxes or insurance change, not when assessments update."
+    },
+    {
+     "id": "L19",
+     "quote": "County millage rates will adjust this amount.",
+     "replacement": "County rates change this amount.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention millage rates; it states county rates change it."
+    },
+    {
+     "id": "L24",
+     "quote": "Skipping a verified county rate or real insurance quote leaves your monthly lender escrow payment underfunded.",
+     "replacement": "Skipping a verified county rate or real insurance quote means your monthly escrow payment will change when taxes or insurance change.",
+     "type": "unsupported",
+     "why": "SOURCE states escrow payments change when taxes or insurance change, not that they become underfunded."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 448
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 4509
+  }
+ },
+ "seconds": 97.5,
+ "response_id": "Al4ea8i8BrLAxdIPsu6w4AQ",
+ "generated_at": "2026-12-13T08:59:14+0000"
+}

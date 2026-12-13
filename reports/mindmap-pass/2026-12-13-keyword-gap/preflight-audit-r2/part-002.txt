@@ -1,0 +1,141 @@
+": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426/brief.md",
+      "sha256": "bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/brief.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/836dbdbae4001a58e86ee7fe215de1e8f2bb4d892e6661393812f1f8a0bc7a54/coverage-lookup.txt",
+      "sha256": "836dbdbae4001a58e86ee7fe215de1e8f2bb4d892e6661393812f1f8a0bc7a54",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/0acccd3abee18588e639ab13968b598f44a5f2c9016f54a3a8143ad181718791/cluster-dispositions.json",
+      "sha256": "0acccd3abee18588e639ab13968b598f44a5f2c9016f54a3a8143ad181718791",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/cluster-dispositions.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/255531c050ef7ab510d170e311b6047442b33923a77c1514a034a53fd2caa74f/serp-petrol-expense-calculator.json",
+      "sha256": "255531c050ef7ab510d170e311b6047442b33923a77c1514a034a53fd2caa74f",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-petrol-expense-calculator.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/2584209ef49a74040849a58d382fb8ede2800441ade9c3e864ab48096eebf406/serp-mortgage-calculator-texas.json",
+      "sha256": "2584209ef49a74040849a58d382fb8ede2800441ade9c3e864ab48096eebf406",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-mortgage-calculator-texas.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/525af6342819bef5148f9e34ed7570f0d022d8a012d881842c72518352141bc6/link-inspections.md",
+      "sha256": "525af6342819bef5148f9e34ed7570f0d022d8a012d881842c72518352141bc6",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/link-inspections.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921/tax-foundation-property-taxes-by-state.txt",
+      "sha256": "fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/tax-foundation-property-taxes-by-state.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3/cfpb-escrow.txt",
+      "sha256": "604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/cfpb-escrow.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6/eia-gasoline-prices.txt",
+      "sha256": "eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/eia-gasoline-prices.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/8d5ee48ee0c9f364424fed482d468ceab22ee9c736553547b8932c0e118eb9bd/review.json",
+      "sha256": "8d5ee48ee0c9f364424fed482d468ceab22ee9c736553547b8932c0e118eb9bd",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/review.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/29325eb16b5bbb42ae56cfacc6cad3fc35a3d8603cb5d784c7eb8538b023d870/preview-snapshot-v3b.json",
+    "sha256": "29325eb16b5bbb42ae56cfacc6cad3fc35a3d8603cb5d784c7eb8538b023d870",
+    "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/preview-snapshot-v3b.json"
+  },
+  "findings": [
+    {
+      "id": "FUEL-1",
+      "status": "open",
+      "evidence": "FIX /budget/fuel-cost-calculator sections[0]: 'resulting in an operating cost of 12 cents per mile' -> 'resulting in an operating cost of 12.5 cents per mile'. FIX sections[1]: 'remains fixed at 12 cents' -> 'remains fixed at 12.5 cents'. FIX sections[2]: '17 cents per mile' -> '17.5 cents per mile' and '9 cents per mile' -> '8.75 cents per mile' (or 'about 9 cents'); '11 cents' and '16 cents' may stay as rounded."
+    },
+    {
+      "id": "FUEL-2",
+      "status": "open",
+      "evidence": "FIX: end the sentence with a period or 'The steps are in How to Work Out Your Own MPG below.' and move the 'How to Work Out Your Own MPG' section above Our Takeaway (or drop the lead-in sentence)."
+    },
+    {
+      "id": "FUEL-3",
+      "status": "open",
+      "evidence": "FIX: 'On the 80-mile commute, dropping from 28 to 20 MPG adds $88.00 a month, while a $1.00 rise in the price of gas adds $62.86 a month.' and replace 'is strictly determined by' with 'equals'."
+    },
+    {
+      "id": "FUEL-4",
+      "status": "open",
+      "evidence": "FIX: split into 'Divide your monthly miles by your car's miles per gallon (MPG), then multiply by the price per gallon.' and 'At 660 miles a month, 28 MPG and $3.50 a gallon, that comes to $82.50 a month.'"
+    },
+    {
+      "id": "FUEL-5",
+      "status": "open",
+      "evidence": "FIX: 'Skip the fuel cost calculator for those battery miles.' ; delete 'Furthermore,' ; delete the 'Understanding this figure...' sentence; 'Regional prices differ by more than $1.60 a gallon: ...' using the actual EIA range 3.003 to 4.614; FAQ 'No. The fuel cost calculator does not apply...'."
+    },
+    {
+      "id": "FUEL-6",
+      "status": "open",
+      "evidence": "Vary two or three real sentences when applying FUEL-5 fixes; do not pad."
+    },
+    {
+      "id": "FUEL-7",
+      "status": "open",
+      "evidence": "Optional: 'Fuel Cost Calculator Formula and Worked Example'; make reviewedDate long-form for consistency."
+    },
+    {
+      "id": "R1-1-checks-renderedLayout",
+      "status": "open",
+      "evidence": "Static HTML: tool is a client:only island so the answer is readable without it. Dangling 'follow a basic fill-up routine:' ends a section and the numbered steps render later under 'How to Work Out Your Own MPG' after Our Takeaway. Mobile width not browser-tested in this read-only run."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Read the whole decision path. The cost-per-mile figure is stated as 12 cents twice but the page's own formula (3.50 / 28) and the live tool give 12.5 cents. The MPG paragraph ends in a colon with no l

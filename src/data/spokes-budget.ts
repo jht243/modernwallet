@@ -226,4 +226,93 @@ export const BUDGET_SPOKES: SpokeEntry[] = [
     },
     relatedSlugs: ["monthly-budget-calculator", "zero-based-budget-calculator", "50-30-20-budget-calculator"],
   },
+
+  {
+    "calculator": "budget",
+    "slug": "fuel-cost-calculator",
+    "islandId": "fuel-cost-calculator",
+    "published": "2026-12-13",
+    "updated": "2026-12-13",
+    "title": "Fuel Cost Calculator: Monthly and Yearly Gas Expense",
+    "metaDescription": "Fuel cost calculator (also called a petrol expense calculator): enter miles, mpg and price per gallon to see cost per trip, month and year.",
+    "targetKeyword": "fuel cost calculator",
+    "estimatedVolume": 22200,
+    "estimatedKD": 58,
+    "h1": "Fuel Cost Calculator: Monthly and Yearly Gas Expense",
+    "introText": "Divide your monthly miles by your car's miles per gallon (MPG), then multiply by the price per gallon. At 660 miles a month, 28 MPG and $3.50 a gallon, that comes to $82.50 a month. Whether you search for a fuel cost calculator or an international petrol expense calculator, the underlying arithmetic remains identical across gallons, liters, and local currencies.\n\nWe modeled three realistic commute distances and sensitivity tables so you can see how changes in distance, fuel efficiency, and regional prices shift your annual transportation budget.",
+    "howItWorks": "Your monthly fuel expense depends on three factors: total distance driven, fuel efficiency, and the retail fuel price. The foundational formula calculates total gallons consumed and multiplies that quantity by your cost per gallon.\n\nGallons consumed equals total miles divided by miles per gallon. Total cost equals gallons consumed multiplied by the price per gallon. For monthly budgeting, monthly cost equals (monthly miles / MPG) multiplied by price per gallon. Annual cost is simply the monthly cost multiplied by 12, while your cost per mile equals the price per gallon divided by your MPG.\n\nConsider a worked commute example with labeled baseline inputs: 30 miles per round trip, 22 commuting trips per month, an average fuel efficiency of 28 MPG, and regular gasoline priced at $3.50 per gallon. Multiplying 30 miles by 22 trips yields 660 miles per month. Dividing 660 miles by 28 MPG results in 23.57 gallons of fuel consumed each month. Multiplying 23.57 gallons by $3.50 gives a monthly cost of $82.50, which equals an annual fuel expense of $990.00. Broken down further, each individual trip costs $3.75 for 1.07 gallons, resulting in an operating cost of 12.5 cents per mile. If your vehicle has a 13-gallon fuel tank, this volume requires approximately 1.81 fill-ups per month.",
+    "sections": [
+      {
+        "heading": "Fuel Cost Calculator Formula and Worked Example",
+        "body": "Your monthly fuel expense depends on three factors: total distance driven, fuel efficiency, and the retail fuel price. The foundational formula calculates total gallons consumed and multiplies that quantity by your cost per gallon.\n\nGallons consumed equals total miles divided by miles per gallon. Total cost equals gallons consumed multiplied by the price per gallon. For monthly budgeting, monthly cost equals (monthly miles / MPG) multiplied by price per gallon. Annual cost is simply the monthly cost multiplied by 12, while your cost per mile equals the price per gallon divided by your MPG.\n\nConsider a worked commute example with labeled baseline inputs: 30 miles per round trip, 22 commuting trips per month, an average fuel efficiency of 28 MPG, and regular gasoline priced at $3.50 per gallon. Multiplying 30 miles by 22 trips yields 660 miles per month. Dividing 660 miles by 28 MPG results in 23.57 gallons of fuel consumed each month. Multiplying 23.57 gallons by $3.50 gives a monthly cost of $82.50, which equals an annual fuel expense of $990.00. Broken down further, each individual trip costs $3.75 for 1.07 gallons, resulting in an operating cost of 12.5 cents per mile. If your vehicle has a 13-gallon fuel tank, this volume requires approximately 1.81 fill-ups per month."
+      },
+      {
+        "heading": "Three Commutes Compared",
+        "body": "In our internal cost analysis, we modeled three commutes (10, 30, and 80 miles round trip, 22 trips a month, 28 MPG, and $3.50 a gallon) with the same formula the calculator uses. Assuming those inputs, the month costs $27.50, $82.50, and $220.00. The formula and the example numbers are on the page, so you can rerun them with your own. You can test your personal spending alongside our broader [Budget calculators](/budget/) or track overall household cash flow inside our [Monthly Budget Calculator](/budget/monthly-budget-calculator/).\n\n| Commute | Miles per month | Gallons | Cost per month | Cost per year |\n| --- | --- | --- | --- | --- |\n| Short commute (10 miles round trip) | 220 | 7.86 | $27.50 | $330.00 |\n| Average commute (30 miles round trip) | 660 | 23.57 | $82.50 | $990.00 |\n| Long commute (80 miles round trip) | 1,760 | 62.86 | $220.00 | $2,640.00 |\n\nA short 10-mile daily commute totals 220 miles per month, requiring 7.86 gallons of gas for a monthly expense of $27.50 and an annual total of $330.00, or $1.25 per trip. The average 30-mile commute covers 660 miles, burning 23.57 gallons for $82.50 monthly and $990.00 annually at $3.75 per trip. A long 80-mile round trip totals 1,760 miles each month and burns 62.86 gallons, pushing monthly expense to $220.00 and annual spending to $2,640.00 at $10.00 per trip. Because cost per mile remains fixed at 12.5 cents under identical vehicle efficiency and gas prices, distance scales your total cash outlay directly.\n\nWhen to walk away (counterexample): Walk away if you drive an electric vehicle or want to price the electric portion of a plug-in hybrid commute. For an electric car or plug-in hybrid operating on battery power, miles run on electricity rather than gasoline, meaning miles divided by MPG will overstate your fuel cost because those miles use no gasoline. Skip the fuel cost calculator for those battery miles. The calculation flips if your real mpg or local fuel price differs from the numbers entered, as a lower mpg or higher price raises the monthly expense."
+      },
+      {
+        "heading": "What Raises Your Real Fuel Bill",
+        "body": "Your actual monthly fuel spending varies based on your vehicle's real fuel efficiency and local fuel prices. In our modeled sensitivity analysis on the 80-mile commute (1,760 monthly miles), lowering vehicle efficiency from 28 MPG to 20 MPG increases monthly fuel use to 88.0 gallons, driving costs to $308.00 per month ($3,696.00 annually) at 17.5 cents per mile, which adds $88.00 each month. Conversely, improving efficiency to 40 MPG cuts consumption to 44.0 gallons, lowering spending to $154.00 per month ($1,848.00 annually) at 8.75 cents per mile.\n\nPrice sensitivity also shifts total expenses across long distances. Keeping efficiency at 28 MPG on an 80-mile commute, a drop in gas price to $3.00 per gallon lowers monthly cost to $188.57 ($2,262.86 annually) at 11 cents per mile. If the price rises to $4.50 per gallon, monthly cost jumps to $282.86 ($3,394.29 annually) at 16 cents per mile. A $1.00 swing in fuel price near $3.50 moves your monthly fuel expense by approximately $62.86 on an 80-mile daily routine. If you drive for work or business travel, you can evaluate your fuel costs against standard reimbursement rates using our [mileage reimbursement calculator](/mileage-reimbursement-calculator/).\n\nPump prices differ by region. According to the [U.S. Energy Information Administration weekly Gasoline and Diesel Fuel Update](https://www.eia.gov/petroleum/gasdiesel/) (release date December 8, 2026, with the next release scheduled for December 15, 2026), the national regular gasoline price averaged $3.464 per gallon on December 7, 2026. Regional prices ran from $3.003 on the Gulf Coast to $4.614 on the West Coast that day. The Midwest averaged $3.166, the Rocky Mountain region $3.260 and the Central Atlantic $3.704. These figures are reference points only, so use the actual price from your local gas station receipt rather than national benchmarks.\n\nThe steps for measuring your real MPG are in How to Work Out Your Own MPG below."
+      },
+      {
+        "heading": "How to Work Out Your Own MPG",
+        "body": "1. Fill your fuel tank completely and record the starting odometer reading.\n2. Drive your typical commute and routine trips until the tank requires another fill.\n3. Fill the tank completely a second time and record the exact gallons pumped from the pump receipt.\n4. Subtract your first odometer reading from the second reading to find total miles driven.\n5. Divide the miles driven by the gallons added to obtain your real-world MPG, and repeat across two or three fill-ups to calculate a reliable average."
+      },
+      {
+        "heading": "How Fuel Cost Fits in a Budget",
+        "body": "Fuel represents a flexible, variable expense within a household spending plan because pump prices and discretionary driving change from week to week. You can structure these variable transportation expenses alongside your essential bills by learning [how to make a budget](/guides/how-to-make-a-budget/).\n\nTo establish a realistic monthly allocation, take your annual fuel estimate from our calculation and divide it by 12. Speed, load, weather, and tire pressure move real MPG. Checking your trip computer or conducting manual fill-up arithmetic provides the exact consumption figures needed to prevent budget deficits."
+      },
+      {
+        "heading": "Our Takeaway",
+        "body": "Based on our internal cost modeling, your monthly fuel expense equals your monthly miles divided by your vehicle's actual miles per gallon, times your local fuel price. On the 80-mile commute, dropping from 28 to 20 MPG adds $88.00 a month, while a $1.00 rise in the price of gas adds $62.86 a month.\n\nThis recommendation and formula apply specifically to gasoline vehicles. Our model flips if you commute in an electric vehicle or cover daily miles via the battery pack of a plug-in hybrid, as those miles consume electricity rather than gasoline. To keep your transportation budget predictable, determine your exact vehicle MPG across your last three fill-ups and enter your verified numbers into the fuel cost calculator.\n\nWhat would change this answer: Swapping to an electric vehicle, driving electric miles in a plug-in hybrid, or encountering large changes in vehicle fuel efficiency or local pump prices."
+      }
+    ],
+    "commonMistakes": [],
+    "faqs": [
+      {
+        "question": "How do I calculate my monthly fuel expense?",
+        "answer": "Divide your estimated monthly mileage by your car's miles per gallon (MPG) and multiply the result by your local price per gallon. For example, driving 660 miles per month at 28 MPG with gas at $3.50 per gallon results in 23.57 gallons consumed, which equals an $82.50 monthly fuel expense."
+      },
+      {
+        "question": "How do I calculate trip fuel cost?",
+        "answer": "Divide the one-way or round-trip mileage by your vehicle's MPG to determine the gallons needed, then multiply those gallons by the price per gallon. A 30-mile trip in a car getting 28 MPG uses 1.07 gallons, costing $3.75 at $3.50 per gallon."
+      },
+      {
+        "question": "How do I work out my mpg?",
+        "answer": "Fill your fuel tank full, write down your odometer mileage, drive normally, and fill the tank full again. Divide the miles driven since the last fill by the number of gallons required to refill the tank, and repeat over two to three tanks for an accurate average."
+      },
+      {
+        "question": "How many times will I fill my tank each month?",
+        "answer": "Divide your monthly gallons consumed by your vehicle's fuel tank capacity. If you consume 23.57 gallons per month and have a 13-gallon fuel tank, you will make approximately 1.81 fill-ups each month."
+      },
+      {
+        "question": "What is a petrol expense calculator?",
+        "answer": "A petrol expense calculator is simply an alternative international term for a fuel cost calculator. It uses the exact same mathematical formula to calculate fuel spending, whether measured in gallons and dollars or liters and local currency."
+      },
+      {
+        "question": "Does this fuel cost calculator work for an electric car?",
+        "answer": "No. The fuel cost calculator does not apply to electric vehicles or the electric miles of plug-in hybrids. For an electric vehicle or the electric miles of a plug-in hybrid, miles run on electricity rather than gasoline, so miles divided by MPG overstates fuel cost; skip the fuel cost calculator for those miles and explore [how to make a budget](/guides/how-to-make-a-budget/) to organize your overall household spending."
+      }
+    ],
+    "sources": [
+      {
+        "label": "U.S. Energy Information Administration: Gasoline and Diesel Fuel Update",
+        "url": "https://www.eia.gov/petroleum/gasdiesel/"
+      }
+    ],
+    "toolHeading": "Calculate your monthly fuel cost",
+    "toolSubheading": "Enter your miles per trip, trips per month, miles per gallon and price per gallon. The starting numbers are examples.",
+    "preset": {
+      "milesPerTrip": 30,
+      "tripsPerMonth": 22,
+      "mpg": 28,
+      "pricePerGallon": 3.5,
+      "tankGallons": 13
+    },
+    "relatedSlugs": [
+      "monthly-budget-calculator",
+      "zero-based-budget-calculator",
+      "household-budget-calculator"
+    ]
+  },
 ];

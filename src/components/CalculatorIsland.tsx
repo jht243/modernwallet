@@ -10,6 +10,8 @@ import PortfolioCalculator from "./PortfolioCalculator";
 import NetWorthCalculator from "./NetWorthCalculator";
 import AffordabilityCalculator from "./AffordabilityCalculator";
 import MortgageExtrasCalculator from "./MortgageExtrasCalculator";
+import FuelCostCalculator from "./FuelCostCalculator";
+import MortgageByStateCalculator from "./MortgageByStateCalculator";
 import BudgetCalculator from "./BudgetCalculator";
 import TaxResolutionHubCalculator from "./TaxResolutionHubCalculator";
 import OfferInCompromiseCalculator from "./OfferInCompromiseCalculator";
@@ -301,6 +303,9 @@ const ISLANDS: Record<string, React.ComponentType<any>> = {
   // Per-spoke override islands (buyer-journey tools)
   "affordability": AffordabilityCalculator,
   "mortgage-extras": MortgageExtrasCalculator,
+  // mindmap-pass (2026-12-13): fuel cost per trip, month and year; mortgage payment with a state property tax default.
+  "fuel-cost-calculator": FuelCostCalculator,
+  "mortgage-by-state": MortgageByStateCalculator,
   // GA4 top-pages pass (2026-08-17): reverse withdrawal solver — the inverse of the forward
   // /investing/withdrawal-calculator/ tool (balance + years → max sustainable monthly withdrawal).
   "withdrawal-reverse": WithdrawalReverseCalculator,

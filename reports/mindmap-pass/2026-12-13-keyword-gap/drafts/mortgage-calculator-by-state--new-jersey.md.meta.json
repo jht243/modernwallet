@@ -1,0 +1,76 @@
+{
+ "slug": "mortgage-calculator-by-state--new-jersey",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 437,
+ "floor": 0,
+ "input_tokens": 19651,
+ "output_tokens": 967,
+ "thinking_tokens": 10527,
+ "cached_tokens": 17026,
+ "est_cost_usd": 0.0463,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 437,
+  "numbers_not_in_facts": [
+   "80000"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    3,
+    0
+   ],
+   "applied": [
+    {
+     "id": "L13",
+     "quote": "Lenders often collect taxes and insurance through [escrow](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/), which adjusts when assessments shift.",
+     "replacement": "Lenders often collect taxes and insurance through [escrow](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/), which changes when taxes or insurance change.",
+     "type": "unsupported",
+     "why": "SOURCE states the escrow payment changes when taxes or insurance change, not when assessments shift."
+    },
+    {
+     "id": "L22",
+     "quote": "Parcel medians differ.",
+     "replacement": "Individual parcels differ.",
+     "type": "unsupported",
+     "why": "SOURCE states these are county medians and individual parcels differ, not parcel medians."
+    },
+    {
+     "id": "L24",
+     "quote": "Relying on the state average can leave your monthly escrow budget short by $196 before your tax bill arrives.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "$823.33 minus $626.67 is $196.66, making $196 incorrect arithmetic."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 454
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 4526
+  }
+ },
+ "seconds": 112.5,
+ "response_id": "gV8ea-HWKqqyxdIP94CH2Ag",
+ "generated_at": "2026-12-13T09:05:53+0000"
+}

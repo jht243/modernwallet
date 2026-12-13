@@ -1,0 +1,70 @@
+{
+  "jobId": "keyword-gap-2026-12-13",
+  "reviewer": "mindmap-chart-reviewer",
+  "round": 1,
+  "manifestSha256": "b058d8228d37cf0b4ee11cb647173cc502f81497e949ec30d1c3859540830190",
+  "manifestFileSha256": "a1b94ade46011b022089c473ffa89aa7d9b4e84af38cd104bdb5ca1970c3bd92",
+  "readinessSha256": "3cca88c78cbc90b5ecbc99cfe694ca1bd235ab24da6209b5f60fe47c79f37404",
+  "verdict": "PASS",
+  "evidence": "Independent review (mindmap-chart-reviewer, own preflight bundle 32/32, check delivery-complete-sources-current). Read from disk: approval-manifest.json, readiness.md, brief.md, cluster-dispositions.json (400 rows; counts A1 1, A2 22, covered 156, brand-nav 93, exclude 50, no-addition 30, deferred 28, volatile 20 = 400), coverage-lookup.txt (404 candidates), serp-*.json, link-inspections.md, sources/*.txt. A1 /budget/fuel-cost-calculator: coverage lookup 'none found'; repo grep finds no fuel-cost spoke (only /mileage-reimbursement-calculator and a gas-station guide with different intent); SERP winnable, PAA 6/6 on-topic; reader-entered mpg/price, no market price asserted; basis calculated. A2 /mortgage/mortgage-calculator-by-state (+19 state routes): all 19 state effective rates verified present in saved Tax Foundation Table 2 (2024 ACS): OH 1.36, TX 1.40, FL 0.78, CO 0.50, CA 0.70, AZ 0.48, WI 1.32, OR 0.81, NJ 1.88, PA 1.26, NY 1.30, IL 1.88, NC 0.66, MN 1.00, AR 0.56, IN 0.76, KY 0.74, MA 1.00, CT 1.54; existing guide /guides/property-tax-by-state-mortgage-payment uses the same source (NJ $627/mo on $400k = 1.88%). Insurance/PMI/HOA are reader-entered; no invented rates; state income-tax set deferred. Gap-3 A2 duplicates no existing route (PITI takes manual tax, guide has no tool); stateVariants is supported by [category]/[slug]/[state].astro. Disposition spot-check of covered/no-addition/deferred/exclude rows against the lookup and repo routes: no cluster found that should become a new action. Existing homes verified for roth-ira, 401k, tsp, compound-interest, savings/HYSA (/investing/high-yield-savings-calculator), refinance (/mortgage/refinance-calculator), apr-calculator, credit-card-payoff/interest, sales-tax-calculator, salary/paycheck calculators, inflation, DTI, net-worth-by-age. Web check: 'fidelity aarp 401k warning' is a news query on early 401(k) withdrawals (maps to existing /retirement/401k-early-withdrawal-calculator); 'trump stay at home parent credit' is an unenacted draft child-care subsidy proposal with no captured primary source, so no-addition is defensible. Several disposition labels or home fields are wrong or generic (see findings) but none changes the action set. Testing: section G licenses product tests only; both actions labelled calculated, no TESTED label. Takeaways, walk-away counterexamples and Publisher's Take registration are planned in both briefs. PASS with non-blocking accounting findings carried as guardrails.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "medium",
+      "category": "disposition-accuracy",
+      "status": "open",
+      "finding": "Clusters 271, 305, 307, 358 ('mortgage calculator with taxes and insurance' and variants, about 12,800/mo combined) are dispositioned 'exclude' as insurance-quote head terms. They are calculator intent with reader-entered insurance, served by /mortgage/piti-calculator and the new A2 page.",
+      "fix": "Reclassify to 'covered' (home /mortgage/piti-calculator) and list as supporting keywords on A2 (or the PITI spoke copy). Cluster 122 'mortgage rate calculator' (27,100) is likewise a payment-calculator query mislabelled exclude-volatile-rates; reclassify to covered by /mortgage/piti-calculator and /mortgage/compare-mortgage-offers-calculator."
+    },
+    {
+      "id": "F2",
+      "severity": "medium",
+      "category": "disposition-accuracy",
+      "status": "open",
+      "finding": "Cluster 227 'calculate reverse mortgage' (4,400) is marked covered by PITI; the lookup found no home and a reverse-mortgage (HECM) calculator is a different tool. Cluster 113 'average salary in us' (74,000) is labelled deferred-state-data though it is not a state-tax query; lookup found no home. Neither has a saved primary source (HUD HECM limits; BLS/Census wage data).",
+      "fix": "Re-label both as deferred, reason 'no verified primary source captured this run' (HUD/BLS), not covered or state-data. They are candidates for a future run that captures the source; no invented figures."
+    },
+    {
+      "id": "F3",
+      "severity": "low",
+      "category": "disposition-labels",
+      "status": "open",
+      "finding": "Generic or wrong home/reason fields: cluster 10 'fidelity aarp 401k warning' (1,220,000) is tagged brand-navigational but is a news query on early 401(k) withdrawal cost; clusters 128/136 'cash out refinance'/'refinance' homed to /auto-loan; 127 'mortgage refinance calculator' omits the existing /mortgage/refinance-calculator; 117 'apr' and 60/55/99/156 HYSA rate clusters homed to the mortgage-rates guide; 24-type 'mn sales tax calculator' (221) is deferred though /sales-tax-calculator exists; 155 baby boomer wealth and 9/25/29 etc. use 'closest existing route per coverage-lookup' without a route.",
+      "fix": "Correct the home field to the real route (/retirement/401k-early-withdrawal-calculator; /mortgage/refinance-calculator; /apr-calculator; /sales-tax-calculator; /net-worth/net-worth-by-age-calculator) in cluster-dispositions.json. Outcome (no new page) is unchanged. Optional future body update of the early-withdrawal calculator for the Fidelity/AARP news angle needs captured Fidelity/AARP primary sources first."
+    },
+    {
+      "id": "F4",
+      "severity": "mechanical",
+      "category": "manifest-text",
+      "status": "open",
+      "finding": "A2 action 'format' rationale was copied from A1 ('searchers want a personal estimate from their own miles, mpg and price'); A2 brief tablesToolsVisuals state list is split into tokens ('New, Jersey', 'New, York', 'North, Carolina'); cluster-dispositions reasons say 'A2 enriches the PITI spoke' though A2 is a new route.",
+      "fix": "Replace A2 format rationale with 'calculator - searchers want a payment estimate with their state property-tax default'; write the 19 state names as full names; reword the disposition reason to 'A2 adds a state-aware sibling'. No scope change."
+    },
+    {
+      "id": "F5",
+      "severity": "low",
+      "category": "writing-guardrail",
+      "status": "open",
+      "finding": "A2 rates come only from the saved Tax Foundation Table 2 (2024 ACS owner-occupied effective rates); county variation and insurance are excluded from the preset.",
+      "fix": "Writer and auditor: use only the 19 verified rates above, cite Tax Foundation 'Property Taxes by State and County' with the 2024 ACS basis visibly, never imply the preset is a bill, keep insurance/PMI/HOA reader-entered, and run /guides/property-tax-by-state-mortgage-payment consistency (NJ and IL 1.88%). A1: label defaults as examples, state EV/hybrid walk-away."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "400 rows, one disposition each (counts sum to 400); supporting variants carried per row; A1 and A2 rows carry member keywords (22 A2 state clusters listed with volumes in the A2 brief). Spot-check found label errors (F1-F3) but no cluster that should be an extra action; nothing capped or dropped."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "A1 (22,200/mo, no home) and A2 (22 state clusters, about 85,000/mo, PITI lacks a state default) are the only calculator-led gaps with no home; both planned as working client-side tools reusing existing engines; other calculator clusters verified to have live homes."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "A2 rates verified against saved Tax Foundation table for all 19 states; insurance reader-entered; A1 reader-entered price/mpg; state income-tax set deferred, nothing guessed; no individualized advice, no TESTED label."
+    }
+  ]
+}

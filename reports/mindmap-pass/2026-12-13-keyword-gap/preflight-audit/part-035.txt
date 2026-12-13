@@ -1,0 +1,17 @@
+,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/944b10370430c4c27c5ee566dacdde8b8967f9225c0f83e59b8dd8006d3a0ab5/preview-snapshot-v2.json",
+    "sha256": "944b10370430c4c27c5ee566dacdde8b8967f9225c0f83e59b8dd8006d3a0ab5",
+    "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/preview-snapshot-v2.json"
+  },
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-13-keyword-gap/handoff-audit.json",
+    "sha256": "ff1cc59a41d1fdd7ac31da9e8dacf4013ef0b392731c422118b368ac2cf89402"
+  }
+}
+

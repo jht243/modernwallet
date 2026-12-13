@@ -1,0 +1,38 @@
+{
+ "keyword": "petrol expense calculator",
+ "verdict": "winnable",
+ "forum_dominated": false,
+ "ai_overview_present": true,
+ "ai_overview_cited_domains": [],
+ "featured_snippet": null,
+ "top10_domains": [
+  "engineswork.com",
+  "tools.funnylewis.com",
+  "www.mrcalculator.net",
+  "fuelcostcalc.com",
+  "tools.bayloas.com",
+  "calculatormatrix.com",
+  "deeptools.io",
+  "exacto.aces-hq.com",
+  "carcalculator.org"
+ ],
+ "major_domains": [],
+ "forum_domains": [],
+ "serp_feature_mix": {
+  "ai_overview": 1,
+  "organic": 9,
+  "people_also_ask": 1
+ },
+ "paa": [
+  "How to calculate petrol expense?",
+  "How do you calculate fuel expenses?",
+  "How can I calculate my monthly petrol cost?",
+  "How to calculate petrol costs for a trip?",
+  "How much gas for a 200 mile trip?",
+  "How to calculate petrol for a trip?"
+ ],
+ "related_searches": [],
+ "recommended_shape": "standard article/guide is viable",
+ "evidence": "AI Overview present",
+ "se_results_count": 61
+}

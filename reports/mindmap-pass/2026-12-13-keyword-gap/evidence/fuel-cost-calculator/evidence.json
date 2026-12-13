@@ -1,0 +1,137 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/budget/fuel-cost-calculator",
+  "readerQuestion": "How do I calculate my monthly fuel expense? [PAA 6/6 on-topic: how to calculate trip/monthly fuel cost, MPG; ac not run]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/approval-manifest.json",
+      "sha256": "a1b94ade46011b022089c473ffa89aa7d9b4e84af38cd104bdb5ca1970c3bd92"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/chart-review.json",
+      "sha256": "8ee92e0860606b1f49b5db9efbcc765f32f6914acf3bb30617b3665c8784da25"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Tool at top, formula and worked example directly beneath",
+    "reason": "Result changes with each reader's miles, mpg and price",
+    "readerInputs": [
+      "Miles per week or month",
+      "miles per gallon",
+      "price per gallon",
+      "trips per month"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Three reader inputs change the answer and no static table covers every car and commute."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static result cards answer faster; no changing sequence to explain."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "A reader typing 'petrol expense calculator' cannot tell from generic summaries what one month and one year of fuel costs for their own miles, mpg and price. Existing site tools price IRS mileage reimbursement or business deductions, not the driver's own fuel spend.",
+  "finding": "Fuel cost = (miles per trip x trips per month / miles per gallon) x price per gallon. At the labeled example inputs (30 miles a trip, 22 trips, 28 mpg, $3.50 a gallon) that is 660 miles, 23.57 gallons, $82.50 a month and $990 a year, 12.5 cents a mile. Across 10, 30 and 80 mile round trips at the same mpg and price the month runs $27.50, $82.50 and $220.00, so distance drives the bill far more than a 50 cent change in price.",
+  "conditions": "Holds for gasoline vehicles whose real mpg matches the number entered. Inputs are reader-entered; example defaults are not market claims. Real mpg varies with speed, load, weather and tire pressure.",
+  "whatWouldChange": "A lower real mpg or a higher local price raises the figure (80 mile commute: $308.00 a month at 20 mpg versus $154.00 at 40 mpg). For a plug-in hybrid or electric vehicle the miles run on electricity, so this tool no longer applies to those miles.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-13-keyword-gap/evidence/fuel-cost-calculator/cases.json",
+    "sha256": "ab8152ace0d219752fb0c67b030b55d58e1bd70c1ccd077604b040b08f0f64a0"
+  },
+  "caseDecisions": "cases.json returned no candidate for this reader question. No client or fleet record bears on how to compute fuel cost, so none is used and no client claim appears on the page.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/brief.md",
+      "sha256": "bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/coverage-lookup.txt",
+      "sha256": "836dbdbae4001a58e86ee7fe215de1e8f2bb4d892e6661393812f1f8a0bc7a54"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/cluster-dispositions.json",
+      "sha256": "0acccd3abee18588e639ab13968b598f44a5f2c9016f54a3a8143ad181718791"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-petrol-expense-calculator.json",
+      "sha256": "255531c050ef7ab510d170e311b6047442b33923a77c1514a034a53fd2caa74f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-mortgage-calculator-texas.json",
+      "sha256": "2584209ef49a74040849a58d382fb8ede2800441ade9c3e864ab48096eebf406"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/link-inspections.md",
+      "sha256": "525af6342819bef5148f9e34ed7570f0d022d8a012d881842c72518352141bc6"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/tax-foundation-property-taxes-by-state.txt",
+      "sha256": "fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/cfpb-escrow.txt",
+      "sha256": "604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/eia-gasoline-prices.txt",
+      "sha256": "eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/lib/fuel-cost.ts",
+      "sha256": "66958f4fdb9603dc2d600435932a33fcd994176bda41ba4fc338ff218ba84419"
+    },
+    {
+      "path": "src/components/FuelCostCalculator.tsx",
+      "sha256": "25d67634b4e3a239a0778cb2d9e8f66dd12b2ff3a855d5df8e0b2ddeac4c28e7"
+    }
+  ],
+  "method": "Miles per month divided by miles per gallon gives gallons; gallons times the price per gallon gives monthly cost; times 12 gives the year. The same formula is implemented in src/lib/fuel-cost.ts (the live tool) and replayed in model.py with three commute scenarios and a sensitivity grid.",
+  "units": "USD per trip, USD per month, USD per year, gallons, miles",
+  "limitations": "Does not model electric or plug-in hybrid miles, idling, cold-start losses, tolls, parking, maintenance or depreciation. Price per gallon and mpg are reader inputs; the EIA weekly price page was saved as context only and no price is asserted as current.",
+  "counterexample": "Walk away from this tool for an electric vehicle or the electric miles of a plug-in hybrid: miles divided by mpg overstates fuel cost because those miles use no gasoline. For a hybrid, enter its real combined mpg, not the engine-only rating.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-13-keyword-gap/evidence/fuel-cost-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/evidence/fuel-cost-calculator/model.py",
+      "sha256": "ca60b8e37c49af01e7efee6d00c15e82869ff46839517e4b7087c081975520f4"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-13-keyword-gap/brief.md",
+        "sha256": "bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/eia-gasoline-prices.txt",
+        "sha256": "eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/evidence/fuel-cost-calculator/output.json",
+      "sha256": "fd37f600f51b335eb90765d89ca0c13ae1f423115e561d38760bafd9b8870055"
+    }
+  },
+  "caseUses": [],
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Arithmetic on reader inputs with labeled example defaults; not a measurement of any vehicle, not a market price claim, no product testing.",
+    "publicMethod": "In our internal cost analysis, we modeled three commutes (10, 30 and 80 miles round trip, 22 trips a month, 28 mpg, $3.50 a gallon) with the same formula the calculator uses. Assuming those inputs, the month costs $27.50, $82.50 and $220.00. The formula and the example numbers are on the page, so you can rerun them with your own.",
+    "placement": "Top half: section 1 worked example, then the three-commute table"
+  },
+  "takeaway": {
+    "conclusion": "Monthly fuel cost is miles divided by mpg times your local price; the answer is most sensitive to round-trip distance and real mpg.",
+    "appliesTo": "Gasoline drivers budgeting a commute or regular trips",
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "conditionThatChangesIt": "Electric or plug-in hybrid miles, or an mpg far from the figure entered"
+  }
+}

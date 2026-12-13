@@ -55,6 +55,12 @@ export interface StateOverride {
   extraFaqs?: FAQ[];
   /** Any state-specific additional sources. Merged with the parent spoke's sources. */
   extraSources?: Source[];
+  /** Calculator inputs for this state, merged over the parent spoke's `preset` (e.g. a state tax default). */
+  preset?: Record<string, unknown>;
+  /** Extra answer sections rendered right after the tool (blank-line-separated paragraphs, pipe tables, lists). */
+  sections?: Array<{ heading: string; body: string }>;
+  /** Indexes of the parent spoke's FAQs to keep on this state page (default: all). */
+  parentFaqIndexes?: number[];
 }
 
 export interface CalculatorDef {
@@ -149,6 +155,8 @@ export interface SpokeEntry {
   /** State slugs this spoke has variants for. When set, the `[category]/[slug]/[state]` route
    *  generates one page per state, pre-filled with state-specific defaults + law context. */
   stateVariants?: string[];
+  /** Optional heading for the state-links block on the spoke page (default: "Browse {targetKeyword} by state"). */
+  stateBrowseHeading?: string;
   /** Optional page-level reviewer override (attorney byline on legal pages). Falls back to the
    *  category-level default if unset. */
   reviewer?: Reviewer;

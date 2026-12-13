@@ -18559,3 +18559,28 @@ All 22 actionable rows are queued for execution (Phases 1–9 of `/autocomplete-
 | /mortgage/50-year-mortgage-calculator/ | 50 year mortgage calculator |  |
 | /templates/budget-spreadsheet-template/ | create a budget spreadsheet |  |
 | /property-tax-calculator/ | property tax calculator |  |
+
+## Keyword-gap 2026-12-13 shipped (mindmap-pass keyword-gap-2026-12-13: written locally, pending audit and publication)
+| Target URL | Primary Keyword | Supporting Keywords |
+|---|---|---|
+| /budget/fuel-cost-calculator/ | petrol expense calculator | fuel cost calculator; gas expense calculator; monthly fuel expense; how to calculate monthly fuel cost |
+| /mortgage/mortgage-calculator-by-state/ | mortgage calculator by state | mortgage calculator with taxes and insurance; mortgage and tax and insurance calculator; home mortgage calculator including taxes and insurance; figure mortgage payments with taxes and insurance; mortgage rate calculator; mortgage payment calculator by state |
+| /mortgage/mortgage-calculator-by-state/ohio/ | mortgage calculator ohio |  |
+| /mortgage/mortgage-calculator-by-state/texas/ | mortgage calculator texas | mortgage payment calculator texas |
+| /mortgage/mortgage-calculator-by-state/florida/ | mortgage calculator florida |  |
+| /mortgage/mortgage-calculator-by-state/colorado/ | mortgage calculator colorado |  |
+| /mortgage/mortgage-calculator-by-state/california/ | mortgage calculator california |  |
+| /mortgage/mortgage-calculator-by-state/arizona/ | mortgage calculator az | mortgage calculator arizona |
+| /mortgage/mortgage-calculator-by-state/wisconsin/ | mortgage calculator wi | mortgage calculator wisconsin |
+| /mortgage/mortgage-calculator-by-state/oregon/ | mortgage calculator oregon |  |
+| /mortgage/mortgage-calculator-by-state/new-jersey/ | mortgage calculator nj | mortgage calculator new jersey |
+| /mortgage/mortgage-calculator-by-state/pennsylvania/ | mortgage calculator pa | mortgage calculator pennsylvania |
+| /mortgage/mortgage-calculator-by-state/new-york/ | mortgage calculator ny | mortgage calculator new york |
+| /mortgage/mortgage-calculator-by-state/illinois/ | mortgage calculator illinois |  |
+| /mortgage/mortgage-calculator-by-state/north-carolina/ | mortgage calculator nc | mortgage calculator north carolina |
+| /mortgage/mortgage-calculator-by-state/minnesota/ | mortgage calculator mn | mortgage payment calculator mn; mortgage calculator minnesota |
+| /mortgage/mortgage-calculator-by-state/arkansas/ | mortgage calculator arkansas |  |
+| /mortgage/mortgage-calculator-by-state/indiana/ | mortgage calculator indiana |  |
+| /mortgage/mortgage-calculator-by-state/kentucky/ | mortgage calculator ky | mortgage calculator kentucky |
+| /mortgage/mortgage-calculator-by-state/massachusetts/ | mortgage calculator ma | mortgage calculator massachusetts |
+| /mortgage/mortgage-calculator-by-state/connecticut/ | mortgage calculator ct | mortgage calculator connecticut |

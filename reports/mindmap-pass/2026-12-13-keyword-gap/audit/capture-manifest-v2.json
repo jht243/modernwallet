@@ -1,0 +1,44 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/budget/fuel-cost-calculator",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/mortgage-calculator-by-state",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/budget",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/how-to-make-a-budget",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/piti-calculator",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/property-tax-by-state-mortgage-payment",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "keyword-gap-2026-12-13"
+}

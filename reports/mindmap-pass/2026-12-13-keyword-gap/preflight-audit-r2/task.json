@@ -1,0 +1,363 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "keyword-gap-2026-12-13",
+  "producer": "main",
+  "routes": [
+    "/budget/fuel-cost-calculator",
+    "/mortgage/mortgage-calculator-by-state",
+    "/budget",
+    "/guides/how-to-make-a-budget",
+    "/mortgage/piti-calculator",
+    "/guides/property-tax-by-state-mortgage-payment"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/a1b94ade46011b022089c473ffa89aa7d9b4e84af38cd104bdb5ca1970c3bd92/approval-manifest.json",
+      "sha256": "a1b94ade46011b022089c473ffa89aa7d9b4e84af38cd104bdb5ca1970c3bd92",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/eed5827ec41aa91e999c937f10a62d6d3ee4073cc79f6bcb3326fd846cac5c18/2026-12-13-keyword-gap.md",
+      "sha256": "eed5827ec41aa91e999c937f10a62d6d3ee4073cc79f6bcb3326fd846cac5c18",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/29325eb16b5bbb42ae56cfacc6cad3fc35a3d8603cb5d784c7eb8538b023d870/preview-snapshot-v3b.json",
+      "sha256": "29325eb16b5bbb42ae56cfacc6cad3fc35a3d8603cb5d784c7eb8538b023d870",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/preview-snapshot-v3b.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/3cca88c78cbc90b5ecbc99cfe694ca1bd235ab24da6209b5f60fe47c79f37404/readiness.md",
+      "sha256": "3cca88c78cbc90b5ecbc99cfe694ca1bd235ab24da6209b5f60fe47c79f37404",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/8ee92e0860606b1f49b5db9efbcc765f32f6914acf3bb30617b3665c8784da25/chart-review.json",
+      "sha256": "8ee92e0860606b1f49b5db9efbcc765f32f6914acf3bb30617b3665c8784da25",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426/brief.md",
+      "sha256": "bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/brief.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/836dbdbae4001a58e86ee7fe215de1e8f2bb4d892e6661393812f1f8a0bc7a54/coverage-lookup.txt",
+      "sha256": "836dbdbae4001a58e86ee7fe215de1e8f2bb4d892e6661393812f1f8a0bc7a54",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/0acccd3abee18588e639ab13968b598f44a5f2c9016f54a3a8143ad181718791/cluster-dispositions.json",
+      "sha256": "0acccd3abee18588e639ab13968b598f44a5f2c9016f54a3a8143ad181718791",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/cluster-dispositions.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/255531c050ef7ab510d170e311b6047442b33923a77c1514a034a53fd2caa74f/serp-petrol-expense-calculator.json",
+      "sha256": "255531c050ef7ab510d170e311b6047442b33923a77c1514a034a53fd2caa74f",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-petrol-expense-calculator.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/2584209ef49a74040849a58d382fb8ede2800441ade9c3e864ab48096eebf406/serp-mortgage-calculator-texas.json",
+      "sha256": "2584209ef49a74040849a58d382fb8ede2800441ade9c3e864ab48096eebf406",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-mortgage-calculator-texas.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/525af6342819bef5148f9e34ed7570f0d022d8a012d881842c72518352141bc6/link-inspections.md",
+      "sha256": "525af6342819bef5148f9e34ed7570f0d022d8a012d881842c72518352141bc6",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/link-inspections.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921/tax-foundation-property-taxes-by-state.txt",
+      "sha256": "fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/tax-foundation-property-taxes-by-state.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3/cfpb-escrow.txt",
+      "sha256": "604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/cfpb-escrow.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6/eia-gasoline-prices.txt",
+      "sha256": "eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/eia-gasoline-prices.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/8d5ee48ee0c9f364424fed482d468ceab22ee9c736553547b8932c0e118eb9bd/review.json",
+      "sha256": "8d5ee48ee0c9f364424fed482d468ceab22ee9c736553547b8932c0e118eb9bd",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/3cca88c78cbc90b5ecbc99cfe694ca1bd235ab24da6209b5f60fe47c79f37404/readiness.md",
+      "sha256": "3cca88c78cbc90b5ecbc99cfe694ca1bd235ab24da6209b5f60fe47c79f37404",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/8ee92e0860606b1f49b5db9efbcc765f32f6914acf3bb30617b3665c8784da25/chart-review.json",
+      "sha256": "8ee92e0860606b1f49b5db9efbcc765f32f6914acf3bb30617b3665c8784da25",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426/brief.md",
+      "sha256": "bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/brief.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/836dbdbae4001a58e86ee7fe215de1e8f2bb4d892e6661393812f1f8a0bc7a54/coverage-lookup.txt",
+      "sha256": "836dbdbae4001a58e86ee7fe215de1e8f2bb4d892e6661393812f1f8a0bc7a54",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/0acccd3abee18588e639ab13968b598f44a5f2c9016f54a3a8143ad181718791/cluster-dispositions.json",
+      "sha256": "0acccd3abee18588e639ab13968b598f44a5f2c9016f54a3a8143ad181718791",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/cluster-dispositions.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/255531c050ef7ab510d170e311b6047442b33923a77c1514a034a53fd2caa74f/serp-petrol-expense-calculator.json",
+      "sha256": "255531c050ef7ab510d170e311b6047442b33923a77c1514a034a53fd2caa74f",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-petrol-expense-calculator.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/2584209ef49a74040849a58d382fb8ede2800441ade9c3e864ab48096eebf406/serp-mortgage-calculator-texas.json",
+      "sha256": "2584209ef49a74040849a58d382fb8ede2800441ade9c3e864ab48096eebf406",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-mortgage-calculator-texas.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/525af6342819bef5148f9e34ed7570f0d022d8a012d881842c72518352141bc6/link-inspections.md",
+      "sha256": "525af6342819bef5148f9e34ed7570f0d022d8a012d881842c72518352141bc6",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/link-inspections.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921/tax-foundation-property-taxes-by-state.txt",
+      "sha256": "fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/tax-foundation-property-taxes-by-state.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3/cfpb-escrow.txt",
+      "sha256": "604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/cfpb-escrow.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6/eia-gasoline-prices.txt",
+      "sha256": "eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/eia-gasoline-prices.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/8d5ee48ee0c9f364424fed482d468ceab22ee9c736553547b8932c0e118eb9bd/review.json",
+      "sha256": "8d5ee48ee0c9f364424fed482d468ceab22ee9c736553547b8932c0e118eb9bd",
+      "checkedAt": "2026-12-13T09:12:01.235590+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/review.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/29325eb16b5bbb42ae56cfacc6cad3fc35a3d8603cb5d784c7eb8538b023d870/preview-snapshot-v3b.json",
+    "sha256": "29325eb16b5bbb42ae56cfacc6cad3fc35a3d8603cb5d784c7eb8538b023d870",
+    "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/preview-snapshot-v3b.json"
+  },
+  "findings": [
+    {
+      "id": "FUEL-1",
+      "status": "open",
+      "evidence": "FIX /budget/fuel-cost-calculator sections[0]: 'resulting in an operating cost of 12 cents per mile' -> 'resulting in an operating cost of 12.5 cents per mile'. FIX sections[1]: 'remains fixed at 12 cents' -> 'remains fixed at 12.5 cents'. FIX sections[2]: '17 cents per mile' -> '17.5 cents per mile' and '9 cents per mile' -> '8.75 cents per mile' (or 'about 9 cents'); '11 cents' and '16 cents' may stay as rounded."
+    },
+    {
+      "id": "FUEL-2",
+      "status": "open",
+      "evidence": "FIX: end the sentence with a period or 'The steps are in How to Work Out Your Own MPG below.' and move the 'How to Work Out Your Own MPG' section above Our Takeaway (or drop the lead-in sentence)."
+    },
+    {
+      "id": "FUEL-3",
+      "status": "open",
+      "evidence": "FIX: 'On the 80-mile commute, dropping from 28 to 20 MPG adds $88.00 a month, while a $1.00 rise in the price of gas adds $62.86 a month.' and replace 'is strictly determined by' with 'equals'."
+    },
+    {
+      "id": "FUEL-4",
+      "status": "open",
+      "evidence": "FIX: split into 'Divide your monthly miles by your car's miles per gallon (MPG), then multiply by the price per gallon.' and 'At 660 miles a month, 28 MPG and $3.50 a gallon, that comes to $82.50 a month.'"
+    },
+    {
+      "id": "FUEL-5",
+      "status": "open",
+      "evidence": "FIX: 'Skip the fuel cost calculator for those battery miles.' ; delete 'Furthermore,' ; delete the 'Understanding this figure...' sentence; 'Regional prices differ by more than $1.60 a gallon: ...' using the actual EIA range 3.003 to 4.614; FAQ 'No. The fuel cost calculator does not apply...'."
+    },
+    {
+      "id": "FUEL-6",
+      "status": "open",
+      "evidence": "Vary two or three real sentences when applying FUEL-5 fixes; do not pad."
+    },
+    {
+      "id": "FUEL-7",
+      "status": "open",
+      "evidence": "Optional: 'Fuel Cost Calculator Formula and Worked Example'; make reviewedDate long-form for consistency."
+    },
+    {
+      "id": "R1-1-checks-renderedLayout",
+      "status": "open",
+      "evidence": "Static HTML: tool is a client:only island so the answer is readable without it. Dangling 'follow a basic fill-up routine:' ends a section and the numbered steps render later under 'How to Work Out Your Own MPG' after Our Takeaway. Mobile width not browser-tested in this read-only run."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Read the whole decision path. The cost-per-mile figure is stated as 12 cents twice but the page's own formula (3.50 / 28) and the live tool give 12.5 cents. The MPG paragraph ends in a colon with no list and the steps sit in a separate H2 after the Takeaway."
+    },
+    {
+      "id": "R1-1-factualReview-centralFacts",
+      "status": "open",
+      "evidence": "Formula, 660 miles, 23.57 gallons, $82.50 a month, $990 a year, $3.75 a trip, 1.81 fill-ups, all scenario and sensitivity dollars replay exactly (python replay of model.py output). Error: cost per mile is written as 12 cents; 3.50 / 28 = 0.125 so 12.5 cents. 20 mpg is 17.5 cents written as 17, 40 mpg is 8.75 cents written as 9."
+    },
+    {
+      "id": "R1-1-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "Our Takeaway says the bill is 'strictly determined' by miles / mpg x price and that mileage and efficiency have a 'substantially larger' impact than price changes. The model never compares them like for like: on the 80-mile commute a $1.00 price move is $62.86 a month versus $88.00 for 28 to 20 mpg. Claim is broader than the packet."
+    },
+    {
+      "id": "R1-1-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title 52 chars and meta description 139 chars are fine, H1 and first paragraph carry fuel cost calculator, FAQ covers the PAA set. Opening sentence is 46 words with a colon stack; no H2 carries the primary keyword; sentences 39 to 48 are all 15+ words."
+    },
+    {
+      "id": "HUB-1",
+      "status": "open",
+      "evidence": "FIX: set a custom heading for this entry (for example 'Browse the Calculator for Each State') or change the template line only when the keyword ends in 'by state'; shared template change must keep the 250 existing noindexed state pages' output unchanged."
+    },
+    {
+      "id": "HUB-2",
+      "status": "open",
+      "evidence": "FIX: 'using [2024 American Community Survey (ACS)](https://www.census.gov/programs-surveys/acs) owner-occupied housing data' on first mention; same link on the 19 state pages' FAQ."
+    },
+    {
+      "id": "HUB-3",
+      "status": "open",
+      "evidence": "FIX: delete the two rank-recital sentences and add a Rank column to the existing 19-state table, or cut to one sentence: 'Ranks run from 1st (New Jersey and Illinois, 1.88%) to 47th (Arizona, 0.48%) among the 50 states.'"
+    },
+    {
+      "id": "HUB-4",
+      "status": "open",
+      "evidence": "FIX: 'the monthly property tax bill changes the total by up to $466.67' ; 'run higher than the state average'; 'differ by county, city and school district'; 'Statewide averages are a starting point'; name the 'mortgage calculator by state' instead of 'this calculator' / 'our tool'."
+    },
+    {
+      "id": "HUB-5",
+      "status": "open",
+      "evidence": "Rewrite: 'The tax and insurance lines are the parts a lender usually escrows. Your lender sets the actual escrow amount.'"
+    },
+    {
+      "id": "HUB-6",
+      "status": "open",
+      "evidence": "Add the 19 routes to a new capture manifest after corrections and review them as new routes; correct the packet presentation decision to 'build'."
+    },
+    {
+      "id": "R1-2-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "Canonical correct and listed in sitemap, Tax Foundation and CFPB linked on first body mention. The American Community Survey (ACS) is named in body, FAQ and sources without a link to its publisher. The browse section heading renders 'Browse mortgage calculator by state by state'."
+    },
+    {
+      "id": "R1-2-checks-renderedLayout",
+      "status": "open",
+      "evidence": "Tables are GFM-rendered and the tool is a client-only island so the static answer is readable. Template heading 'Browse mortgage calculator by state by state' repeats 'by state' and is lower-case. The 19 state pages (not in this snapshot) render an empty 'Common mistakes to avoid' H2."
+    },
+    {
+      "id": "R1-2-checks-scopeAndExclusions",
+      "status": "open",
+      "evidence": "Action A2 ships 19 indexable state routes that are not manifest routes, so they are outside this fingerprint-bound review. Shared template edits and new listing cards also change /, /calculators/ and /mortgage/, which are not captured. Mechanical baseline-versus-candidate diff of the full build shows those changes are card and count only and that all 250 existing state pages differ only by one extra stylesheet link; robots unchanged (all noindex pillars)."
+    },
+    {
+      "id": "R1-2-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title 55 chars and meta 143 chars good; keyword in title, H1, P1 and closing sentence. Failures: 'by state by state' heading, unlinked ACS, two 49 to 51-word rank-recital sentences, a run of five sentences of 19, 22, 21, 21 and 21 words."
+    },
+    {
+      "id": "BUD-1",
+      "status": "open",
+      "evidence": "Optional: fold it into step two: 'Second, list every expense, ... gas, dining), and price the gas line with the fuel cost calculator.'"
+    },
+    {
+      "id": "PITI-1",
+      "status": "open",
+      "evidence": "FIX (future substantive edit): '$2,075.68' -> '$2,075.51' and 'Total PITI: $2,567.35' -> 'Total PITI: $2,567.18'; the $9,169 income figure stays correct. Needs updatedDate bump, so do not fold it into this link-only change."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-13-keyword-gap/handoff-audit-r2.json",
+    "sha256": "e5b0d090e0022aed410dc86750a1379d9b063186192ac453523f7b526b3cd9cd"
+  }
+}

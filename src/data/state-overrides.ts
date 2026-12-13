@@ -1,4 +1,5 @@
 import type { StateOverride } from "./types";
+import { MORTGAGE_BY_STATE_OVERRIDES } from "./state-overrides-mortgage";
 
 // Per-state content overrides for state-subpage routes (`/[category]/[slug]/[state]/`).
 // Keyed by `spoke.slug -> state.slug -> StateOverride`.
@@ -783,6 +784,7 @@ const WILL_COST_STATE_OVERRIDES: Record<string, StateOverride> = {
 export const STATE_OVERRIDES: Record<string, Record<string, StateOverride>> = {
   "offer-in-compromise-calculator": OIC_STATE_OVERRIDES,
   "will-cost-calculator": WILL_COST_STATE_OVERRIDES,
+  "mortgage-calculator-by-state": MORTGAGE_BY_STATE_OVERRIDES,
 };
 
 /** Fetch the override for a specific spoke × state, if any. */

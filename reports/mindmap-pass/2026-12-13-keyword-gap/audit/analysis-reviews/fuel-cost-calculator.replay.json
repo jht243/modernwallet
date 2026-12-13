@@ -1,0 +1,127 @@
+{
+  "units": "USD per trip, per month, per year; gallons; miles",
+  "assumptions": {
+    "mpg": 28,
+    "pricePerGallon": 3.5,
+    "tripsPerMonth": 22,
+    "tankGallons": 13,
+    "note": "Reader-adjustable examples. The EIA weekly price page was saved as context only; no price here is asserted as a current market price."
+  },
+  "default": {
+    "milesPerTrip": 30,
+    "tripsPerMonth": 22,
+    "mpg": 28,
+    "pricePerGallon": 3.5,
+    "gallonsPerTrip": 1.07,
+    "costPerTrip": 3.75,
+    "milesPerMonth": 660,
+    "gallonsPerMonth": 23.57,
+    "monthly": 82.5,
+    "annual": 990.0,
+    "costPerMile": 0.125,
+    "fillUpsPerMonth": 1.81
+  },
+  "scenarios": {
+    "short commute (10 miles round trip)": {
+      "milesPerTrip": 10,
+      "tripsPerMonth": 22,
+      "mpg": 28,
+      "pricePerGallon": 3.5,
+      "gallonsPerTrip": 0.36,
+      "costPerTrip": 1.25,
+      "milesPerMonth": 220,
+      "gallonsPerMonth": 7.86,
+      "monthly": 27.5,
+      "annual": 330.0,
+      "costPerMile": 0.125,
+      "fillUpsPerMonth": null
+    },
+    "average commute (30 miles round trip)": {
+      "milesPerTrip": 30,
+      "tripsPerMonth": 22,
+      "mpg": 28,
+      "pricePerGallon": 3.5,
+      "gallonsPerTrip": 1.07,
+      "costPerTrip": 3.75,
+      "milesPerMonth": 660,
+      "gallonsPerMonth": 23.57,
+      "monthly": 82.5,
+      "annual": 990.0,
+      "costPerMile": 0.125,
+      "fillUpsPerMonth": null
+    },
+    "long commute (80 miles round trip)": {
+      "milesPerTrip": 80,
+      "tripsPerMonth": 22,
+      "mpg": 28,
+      "pricePerGallon": 3.5,
+      "gallonsPerTrip": 2.86,
+      "costPerTrip": 10.0,
+      "milesPerMonth": 1760,
+      "gallonsPerMonth": 62.86,
+      "monthly": 220.0,
+      "annual": 2640.0,
+      "costPerMile": 0.125,
+      "fillUpsPerMonth": null
+    }
+  },
+  "sensitivity": {
+    "long commute at 20 mpg": {
+      "milesPerTrip": 80,
+      "tripsPerMonth": 22,
+      "mpg": 20,
+      "pricePerGallon": 3.5,
+      "gallonsPerTrip": 4.0,
+      "costPerTrip": 14.0,
+      "milesPerMonth": 1760,
+      "gallonsPerMonth": 88.0,
+      "monthly": 308.0,
+      "annual": 3696.0,
+      "costPerMile": 0.175,
+      "fillUpsPerMonth": null
+    },
+    "long commute at 40 mpg": {
+      "milesPerTrip": 80,
+      "tripsPerMonth": 22,
+      "mpg": 40,
+      "pricePerGallon": 3.5,
+      "gallonsPerTrip": 2.0,
+      "costPerTrip": 7.0,
+      "milesPerMonth": 1760,
+      "gallonsPerMonth": 44.0,
+      "monthly": 154.0,
+      "annual": 1848.0,
+      "costPerMile": 0.0875,
+      "fillUpsPerMonth": null
+    },
+    "long commute at $3.00": {
+      "milesPerTrip": 80,
+      "tripsPerMonth": 22,
+      "mpg": 28,
+      "pricePerGallon": 3.0,
+      "gallonsPerTrip": 2.86,
+      "costPerTrip": 8.57,
+      "milesPerMonth": 1760,
+      "gallonsPerMonth": 62.86,
+      "monthly": 188.57,
+      "annual": 2262.86,
+      "costPerMile": 0.1071,
+      "fillUpsPerMonth": null
+    },
+    "long commute at $4.50": {
+      "milesPerTrip": 80,
+      "tripsPerMonth": 22,
+      "mpg": 28,
+      "pricePerGallon": 4.5,
+      "gallonsPerTrip": 2.86,
+      "costPerTrip": 12.86,
+      "milesPerMonth": 1760,
+      "gallonsPerMonth": 62.86,
+      "monthly": 282.86,
+      "annual": 3394.29,
+      "costPerMile": 0.1607,
+      "fillUpsPerMonth": null
+    }
+  },
+  "counterexample": "For a plug-in hybrid or an electric vehicle the miles run on electricity, so miles divided by mpg overstates fuel cost; skip this tool for those miles."
+}

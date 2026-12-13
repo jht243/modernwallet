@@ -15,24 +15,24 @@
   ],
   "live_competitors": [],
   "our_keyword_count": 26,
-  "tracked_keyword_count": 346,
+  "tracked_keyword_count": 358,
   "competitor_rows_pulled": 1800,
-  "new_gap_count": 473,
-  "cluster_count": 411,
-  "core_count": 297,
-  "adjacent_count": 176,
+  "new_gap_count": 461,
+  "cluster_count": 400,
+  "core_count": 288,
+  "adjacent_count": 173,
   "cost": "DataForSEO: 0 calls, $0.00000 of $2.00 budget",
   "notes": [
-    "themodernwallet.com: cache (21d old, 27 rows)",
-    "calculator.net: cache (21d old, 200 rows)",
-    "bankrate.com: cache (21d old, 200 rows)",
-    "nerdwallet.com: cache (21d old, 200 rows)",
-    "smartasset.com: cache (21d old, 200 rows)",
-    "investopedia.com: cache (21d old, 200 rows)",
-    "mortgagecalculator.org: cache (21d old, 200 rows)",
-    "ramseysolutions.com: cache (21d old, 200 rows)",
-    "fidelity.com: cache (21d old, 200 rows)",
-    "themodestwallet.com: cache (21d old, 200 rows)"
+    "themodernwallet.com: cache (28d old, 27 rows)",
+    "calculator.net: cache (28d old, 200 rows)",
+    "bankrate.com: cache (28d old, 200 rows)",
+    "nerdwallet.com: cache (28d old, 200 rows)",
+    "smartasset.com: cache (28d old, 200 rows)",
+    "investopedia.com: cache (28d old, 200 rows)",
+    "mortgagecalculator.org: cache (28d old, 200 rows)",
+    "ramseysolutions.com: cache (28d old, 200 rows)",
+    "fidelity.com: cache (28d old, 200 rows)",
+    "themodestwallet.com: cache (28d old, 200 rows)"
   ],
   "clusters": [
     {
@@ -1907,34 +1907,6 @@
       "existing_coverage": []
     },
     {
-      "cluster_id": "tax-filing-deadline--general",
-      "primary_keyword": "tax filing deadline",
-      "primary_volume": 110000,
-      "total_volume": 110000,
-      "min_kd": 57.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 1896.6,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "property-tax-appeal",
-          "file": "src/data/guides.ts",
-          "title": "How to Appeal Your Property Tax Assessment by the Deadline"
-        },
-        {
-          "slug": "2026-tax-brackets",
-          "file": "src/data/guides.ts",
-          "title": "2026 Tax Brackets by Filing Status and Standard Deduction"
-        }
-      ]
-    },
-    {
       "cluster_id": "what-is-a-529-plan--pricing",
       "primary_keyword": "what is a 529 plan",
       "primary_volume": 135000,
@@ -2242,34 +2214,6 @@
       "existing_coverage": []
     },
     {
-      "cluster_id": "sales-tax-calculator--calculator",
-      "primary_keyword": "sales tax calculator",
-      "primary_volume": 90500,
-      "total_volume": 90500,
-      "min_kd": 55.0,
-      "tier": "adjacent",
-      "intent_format": "calculator",
-      "competitors": [
-        "calculator.net"
-      ],
-      "num_competitors": 1,
-      "score": 1616.1,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "sales-tax-vs-use-tax",
-          "file": "src/data/comparisons.ts",
-          "title": "Sales Tax vs. Use Tax: What's the Difference?"
-        },
-        {
-          "slug": "sales-tax-holidays-guide",
-          "file": "src/data/guides.ts",
-          "title": "Sales Tax Holidays: Do They Actually Save You Money?"
-        }
-      ]
-    },
-    {
       "cluster_id": "real-estate-agent--general",
       "primary_keyword": "real estate agent",
       "primary_volume": 135000,
@@ -2494,34 +2438,6 @@
       ]
     },
     {
-      "cluster_id": "property-tax-calculator--calculator",
-      "primary_keyword": "property tax calculator",
-      "primary_volume": 14800,
-      "total_volume": 14800,
-      "min_kd": 12.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 1138.5,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "property-tax-appeal",
-          "file": "src/data/guides.ts",
-          "title": "How to Appeal Your Property Tax Assessment by the Deadline"
-        },
-        {
-          "slug": "minnesota-truth-in-taxation-notice",
-          "file": "src/data/guides.ts",
-          "title": "Minnesota Truth-in-Taxation Notice for 2027 Property Tax"
-        }
-      ]
-    },
-    {
       "cluster_id": "zillow-mortgage-calculator--calculator",
       "primary_keyword": "zillow mortgage calculator",
       "primary_volume": 74000,
@@ -2668,28 +2584,11 @@
           "title": "IUL vs Roth IRA Turns on Income and Contribution Caps"
         },
         {
-          "slug": "retirement-contribution-limits-2027",
-          "file": "src/data/guides.ts",
-          "title": "2027 Retirement Contribution Limits: 401(k), IRA, TSP"
+          "slug": "sep-ira-vs-roth-ira",
+          "file": "src/data/comparisons.ts",
+          "title": "SEP IRA vs Roth IRA: Rules, Limits and Scenarios for 2026"
         }
       ]
-    },
-    {
-      "cluster_id": "create-a-budget-spreadsheet--general",
-      "primary_keyword": "create a budget spreadsheet",
-      "primary_volume": 74000,
-      "total_volume": 74000,
-      "min_kd": 70.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "nerdwallet.com"
-      ],
-      "num_competitors": 1,
-      "score": 1042.3,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
     },
     {
       "cluster_id": "firestone-credit-card--general",
@@ -3018,35 +2917,6 @@
       ]
     },
     {
-      "cluster_id": "apr-calculator--calculator",
-      "primary_keyword": "apr calculator",
-      "primary_volume": 27100,
-      "total_volume": 27100,
-      "min_kd": 57.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net"
-      ],
-      "num_competitors": 2,
-      "score": 934.5,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "payday-loan-calculator-explained",
-          "file": "src/data/guides.ts",
-          "title": "Payday Loan Calculator Math for the True APR and Fees"
-        },
-        {
-          "slug": "credit-score-for-0-apr-credit-card",
-          "file": "src/data/guides.ts",
-          "title": "What Credit Score Do You Need for a 0% APR Card?"
-        }
-      ]
-    },
-    {
       "cluster_id": "budget-planner--general",
       "primary_keyword": "budget planner",
       "primary_volume": 40500,
@@ -3190,70 +3060,6 @@
       ]
     },
     {
-      "cluster_id": "december-2025-social-security--general",
-      "primary_keyword": "december 2025 social security",
-      "primary_volume": 33100,
-      "total_volume": 33100,
-      "min_kd": 39.0,
-      "tier": "adjacent",
-      "intent_format": "general",
-      "competitors": [
-        "investopedia.com"
-      ],
-      "num_competitors": 1,
-      "score": 827.5,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "2027-ssdi-cola",
-          "file": "src/data/guides.ts",
-          "title": "Social Security COLA 2027 for Disability: SSDI Up 3.6%"
-        },
-        {
-          "slug": "social-security-changes-2027",
-          "file": "src/data/guides.ts",
-          "title": "Social Security Changes 2027 Listed Next to 2026 Figures"
-        }
-      ]
-    },
-    {
-      "cluster_id": "dave-ramsey-investment-calculator--calculator",
-      "primary_keyword": "dave ramsey investment calculator",
-      "primary_volume": 22200,
-      "total_volume": 24820,
-      "min_kd": 29.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "ramseysolutions.com"
-      ],
-      "num_competitors": 1,
-      "score": 827.3,
-      "member_count": 3,
-      "supporting_keywords": [
-        {
-          "keyword": "investment calculator dave ramsey",
-          "volume": 1900,
-          "kd": 29,
-          "tier": "core"
-        },
-        {
-          "keyword": "dave ramsey calculator investment",
-          "volume": 720,
-          "kd": 32,
-          "tier": "core"
-        }
-      ],
-      "existing_coverage": [
-        {
-          "slug": "dave-ramsey-12-percent-investment-return-explained",
-          "file": "src/data/guides.ts",
-          "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
-        }
-      ]
-    },
-    {
       "cluster_id": "apr--general",
       "primary_keyword": "apr",
       "primary_volume": 74000,
@@ -3365,6 +3171,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -3386,14 +3197,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "compare-mortgage-offers-calculator",
+          "file": "src/data/spokes-mortgage.ts",
+          "title": "Compare Mortgage Offers: Rate, Points and Fees Side by Side"
+        },
+        {
           "slug": "fixed-vs-arm-mortgage",
           "file": "src/data/comparisons.ts",
           "title": "Fixed vs ARM Mortgage: Which Rate Will Save You More?"
-        },
-        {
-          "slug": "current-mortgage-rates-guide",
-          "file": "src/data/guides.ts",
-          "title": "Current Mortgage Rates: How They're Set and How to Shop"
         }
       ]
     },
@@ -3533,6 +3344,11 @@
           "slug": "cash-out-refinance-vs-heloc",
           "file": "src/data/comparisons.ts",
           "title": "Cash-Out Refinance vs HELOC: 2026 Comparison"
+        },
+        {
+          "slug": "home-equity-loan-vs-cash-out-refinance",
+          "file": "src/data/comparisons.ts",
+          "title": "Home Equity Loan vs Cash-Out Refinance: Which Costs Less?"
         }
       ]
     },
@@ -3667,34 +3483,6 @@
           "slug": "custodial-roth-ira-vs-brokerage-account",
           "file": "src/data/comparisons.ts",
           "title": "Custodial Roth IRA vs Brokerage Account for Kids (2026)"
-        }
-      ]
-    },
-    {
-      "cluster_id": "home-equity-loan-calculator--calculator",
-      "primary_keyword": "home equity loan calculator",
-      "primary_volume": 40500,
-      "total_volume": 40500,
-      "min_kd": 68.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "calculator.net"
-      ],
-      "num_competitors": 1,
-      "score": 587.0,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "home-equity-loan-vs-personal-loan",
-          "file": "src/data/comparisons.ts",
-          "title": "Home Equity Loan vs Personal Loan: How to Choose in 2026"
-        },
-        {
-          "slug": "heloc-vs-home-equity-loan",
-          "file": "src/data/comparisons.ts",
-          "title": "HELOC vs. Home Equity Loan: Which Is Better?"
         }
       ]
     },
@@ -4360,14 +4148,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
-          "slug": "estate-tax-calculator",
-          "file": "src/data/spokes-estate-planning.ts",
-          "title": "Federal + State Estate Tax Calculator: All 50 States, 2026"
+          "slug": "self-employment-tax-s-corp-annuity-and-auto-payoff-2026",
+          "file": "src/data/guides.ts",
+          "title": "2026 Self-Employment Tax, S-Corp, Annuity & Auto Payoff Calculator Guide"
         },
         {
-          "slug": "roth-ira-calculator",
-          "file": "src/data/spokes-investing.ts",
-          "title": "Roth IRA Calculator: Project Tax-Free Growth"
+          "slug": "bonus-paycheck-calculator",
+          "file": "src/data/spokes-autocomplete-1209.ts",
+          "title": "Bonus Paycheck Calculator: 2026 Take-Home After Tax"
         }
       ]
     },
@@ -4658,14 +4446,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "tax-filing-deadline-2027",
+          "file": "src/data/guides.ts",
+          "title": "Tax Filing Deadline 2027: Dates for 2026 Tax Returns"
+        },
+        {
           "slug": "adoption-credit-carryforward-refund",
           "file": "src/data/guides.ts",
           "title": "Adoption Tax Credit Refund for 2020 to 2024 Carryforwards"
-        },
-        {
-          "slug": "form-709-gift-tax-return",
-          "file": "src/data/guides.ts",
-          "title": "Form 709 Instructions: Who Must File in 2026"
         }
       ]
     },
@@ -4734,6 +4522,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -4868,34 +4661,6 @@
           "slug": "medicare-irmaa-calculator",
           "file": "src/data/spokes-fleet-tools.ts",
           "title": "2026 Medicare IRMAA Calculator With Income Scenarios"
-        }
-      ]
-    },
-    {
-      "cluster_id": "full-retirement-age--general",
-      "primary_keyword": "full retirement age",
-      "primary_volume": 12100,
-      "total_volume": 12100,
-      "min_kd": 42.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "num_competitors": 1,
-      "score": 281.4,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "average-retirement-savings-by-age",
-          "file": "src/data/guides.ts",
-          "title": "Average Retirement Savings by Age for Families in 2025"
-        },
-        {
-          "slug": "ideal-retirement-age-for-your-health",
-          "file": "src/data/guides.ts",
-          "title": "Ideal Retirement Age for Your Health: What Research Shows"
         }
       ]
     },
@@ -5320,9 +5085,9 @@
           "title": "Compound Interest Calculator: Grow Your Money"
         },
         {
-          "slug": "compound-interest-formula-excel-google-sheets",
-          "file": "src/data/guides.ts",
-          "title": "Compound Interest Formula in Excel and Google Sheets"
+          "slug": "simple-vs-compound-interest",
+          "file": "src/data/comparisons.ts",
+          "title": "Simple vs Compound Interest: Formulas and Examples"
         }
       ]
     },
@@ -5652,6 +5417,11 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "tax-filing-deadline-2027",
+          "file": "src/data/guides.ts",
+          "title": "Tax Filing Deadline 2027: Dates for 2026 Tax Returns"
+        },
+        {
           "slug": "adoption-credit-carryforward-refund",
           "file": "src/data/guides.ts",
           "title": "Adoption Tax Credit Refund for 2020 to 2024 Carryforwards"
@@ -5953,9 +5723,9 @@
           "title": "Rental Income Tax Calculator: Net Profit After Tax"
         },
         {
-          "slug": "ordinary-income-vs-capital-gains-tax",
-          "file": "src/data/comparisons.ts",
-          "title": "Ordinary Income vs Capital Gains Tax Rates for 2026"
+          "slug": "bonus-paycheck-calculator",
+          "file": "src/data/spokes-autocomplete-1209.ts",
+          "title": "Bonus Paycheck Calculator: 2026 Take-Home After Tax"
         }
       ]
     },
@@ -6310,7 +6080,13 @@
       "score": 114.1,
       "member_count": 1,
       "supporting_keywords": [],
-      "existing_coverage": []
+      "existing_coverage": [
+        {
+          "slug": "401k-alternative-investments-dol-rule",
+          "file": "src/data/guides.ts",
+          "title": "DOL's 401(k) Private Equity Rule Is Optional for Employers"
+        }
+      ]
     },
     {
       "cluster_id": "ca-income-tax-calculator--calculator",
@@ -6459,7 +6235,13 @@
       "score": 104.8,
       "member_count": 1,
       "supporting_keywords": [],
-      "existing_coverage": []
+      "existing_coverage": [
+        {
+          "slug": "bonus-paycheck-calculator",
+          "file": "src/data/spokes-autocomplete-1209.ts",
+          "title": "Bonus Paycheck Calculator: 2026 Take-Home After Tax"
+        }
+      ]
     },
     {
       "cluster_id": "michigan-tax-calculator--calculator",
@@ -6477,34 +6259,6 @@
       "member_count": 1,
       "supporting_keywords": [],
       "existing_coverage": []
-    },
-    {
-      "cluster_id": "compare-home-loan-offers--general",
-      "primary_keyword": "compare home loan offers",
-      "primary_volume": 8100,
-      "total_volume": 8100,
-      "min_kd": 80.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 1,
-      "score": 100.0,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "best-student-loan-refinance",
-          "file": "src/data/roundups.ts",
-          "title": "Best Student Loan Refinance Companies of 2026: Compare Rates"
-        },
-        {
-          "slug": "home-equity-loan-vs-personal-loan",
-          "file": "src/data/comparisons.ts",
-          "title": "Home Equity Loan vs Personal Loan: How to Choose in 2026"
-        }
-      ]
     },
     {
       "cluster_id": "fidelity-retirement--general",
@@ -6591,14 +6345,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "compare-mortgage-offers-calculator",
+          "file": "src/data/spokes-mortgage.ts",
+          "title": "Compare Mortgage Offers: Rate, Points and Fees Side by Side"
+        },
+        {
           "slug": "current-mortgage-rates-guide",
           "file": "src/data/guides.ts",
           "title": "Current Mortgage Rates: How They're Set and How to Shop"
-        },
-        {
-          "slug": "pay-off-mortgage-early-or-invest",
-          "file": "src/data/guides.ts",
-          "title": "Pay Off Mortgage Early or Invest at a 3% or 7.5% Rate"
         }
       ]
     },
@@ -6776,6 +6530,41 @@
           "slug": "business-line-of-credit-vs-sba-loan",
           "file": "src/data/comparisons-business.ts",
           "title": "Business Line of Credit vs SBA Loan: Which Fits?"
+        }
+      ]
+    },
+    {
+      "cluster_id": "investment-calculator-dave-ramsey--calculator",
+      "primary_keyword": "investment calculator dave ramsey",
+      "primary_volume": 1900,
+      "total_volume": 2620,
+      "min_kd": 29.0,
+      "tier": "core",
+      "intent_format": "calculator",
+      "competitors": [
+        "ramseysolutions.com"
+      ],
+      "num_competitors": 1,
+      "score": 87.3,
+      "member_count": 2,
+      "supporting_keywords": [
+        {
+          "keyword": "dave ramsey calculator investment",
+          "volume": 720,
+          "kd": 32,
+          "tier": "core"
+        }
+      ],
+      "existing_coverage": [
+        {
+          "slug": "dave-ramsey-12-percent-investment-return-explained",
+          "file": "src/data/guides.ts",
+          "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -7044,23 +6833,6 @@
           "title": "Ordinary Income vs Capital Gains Tax Rates for 2026"
         }
       ]
-    },
-    {
-      "cluster_id": "calculate-usda-mortgage--general",
-      "primary_keyword": "calculate usda mortgage",
-      "primary_volume": 3600,
-      "total_volume": 3600,
-      "min_kd": 53.0,
-      "tier": "core",
-      "intent_format": "general",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 1,
-      "score": 66.7,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": []
     },
     {
       "cluster_id": "house-mortgage-calculator--calculator",
@@ -7377,6 +7149,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -7586,6 +7363,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -7828,34 +7610,6 @@
       ]
     },
     {
-      "cluster_id": "50-year-mortgage-calculator--calculator",
-      "primary_keyword": "50 year mortgage calculator",
-      "primary_volume": 2900,
-      "total_volume": 2900,
-      "min_kd": 75.0,
-      "tier": "core",
-      "intent_format": "calculator",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "num_competitors": 1,
-      "score": 38.2,
-      "member_count": 1,
-      "supporting_keywords": [],
-      "existing_coverage": [
-        {
-          "slug": "15-year-vs-30-year-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "15-Year vs 30-Year Mortgage: Which Loan Saves More?"
-        },
-        {
-          "slug": "15-year-vs-20-year-vs-30-year-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "15-Year vs 20-Year vs 30-Year Mortgage: Which Wins?"
-        }
-      ]
-    },
-    {
       "cluster_id": "10-year-mortgage-calculator--calculator",
       "primary_keyword": "10 year mortgage calculator",
       "primary_volume": 2900,
@@ -7872,14 +7626,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "50-year-mortgage-calculator",
+          "file": "src/data/spokes-mortgage.ts",
+          "title": "50-Year Mortgage Calculator: Payment and Total Interest"
+        },
+        {
           "slug": "15-year-vs-30-year-mortgage",
           "file": "src/data/comparisons.ts",
           "title": "15-Year vs 30-Year Mortgage: Which Loan Saves More?"
-        },
-        {
-          "slug": "15-year-vs-20-year-vs-30-year-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "15-Year vs 20-Year vs 30-Year Mortgage: Which Wins?"
         }
       ]
     },
@@ -8159,9 +7913,9 @@
           "title": "Fixed vs ARM Mortgage: Which Rate Will Save You More?"
         },
         {
-          "slug": "current-mortgage-rates-guide",
-          "file": "src/data/guides.ts",
-          "title": "Current Mortgage Rates: How They're Set and How to Shop"
+          "slug": "compare-mortgage-offers-calculator",
+          "file": "src/data/spokes-mortgage.ts",
+          "title": "Compare Mortgage Offers: Rate, Points and Fees Side by Side"
         }
       ]
     },
@@ -8206,14 +7960,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "usda-loan-calculator",
+          "file": "src/data/spokes-mortgage.ts",
+          "title": "USDA Loan Calculator: Monthly Payment With Guarantee Fees"
+        },
+        {
           "slug": "home-equity-loan-vs-personal-loan",
           "file": "src/data/comparisons.ts",
           "title": "Home Equity Loan vs Personal Loan: How to Choose in 2026"
-        },
-        {
-          "slug": "heloc-vs-home-equity-loan",
-          "file": "src/data/comparisons.ts",
-          "title": "HELOC vs. Home Equity Loan: Which Is Better?"
         }
       ]
     },
@@ -8465,14 +8219,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "50-year-mortgage-calculator",
+          "file": "src/data/spokes-mortgage.ts",
+          "title": "50-Year Mortgage Calculator: Payment and Total Interest"
+        },
+        {
           "slug": "home-equity-loan-vs-personal-loan",
           "file": "src/data/comparisons.ts",
           "title": "Home Equity Loan vs Personal Loan: How to Choose in 2026"
-        },
-        {
-          "slug": "15-year-vs-30-year-mortgage",
-          "file": "src/data/comparisons.ts",
-          "title": "15-Year vs 30-Year Mortgage: Which Loan Saves More?"
         }
       ]
     },
@@ -8541,6 +8295,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -8834,6 +8593,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -8892,6 +8656,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -9135,6 +8904,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -9254,6 +9028,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -9291,14 +9070,14 @@
       "supporting_keywords": [],
       "existing_coverage": [
         {
+          "slug": "compare-mortgage-offers-calculator",
+          "file": "src/data/spokes-mortgage.ts",
+          "title": "Compare Mortgage Offers: Rate, Points and Fees Side by Side"
+        },
+        {
           "slug": "current-mortgage-rates-guide",
           "file": "src/data/guides.ts",
           "title": "Current Mortgage Rates: How They're Set and How to Shop"
-        },
-        {
-          "slug": "pay-off-mortgage-early-or-invest",
-          "file": "src/data/guides.ts",
-          "title": "Pay Off Mortgage Early or Invest at a 3% or 7.5% Rate"
         }
       ]
     },
@@ -9423,6 +9202,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -9465,9 +9249,9 @@
           "title": "Compound Interest Calculator: Grow Your Money"
         },
         {
-          "slug": "compound-interest-formula-excel-google-sheets",
-          "file": "src/data/guides.ts",
-          "title": "Compound Interest Formula in Excel and Google Sheets"
+          "slug": "simple-vs-compound-interest",
+          "file": "src/data/comparisons.ts",
+          "title": "Simple vs Compound Interest: Formulas and Examples"
         }
       ]
     },
@@ -9554,6 +9338,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -9724,6 +9513,11 @@
           "slug": "dave-ramsey-12-percent-investment-return-explained",
           "file": "src/data/guides.ts",
           "title": "Investment Calculator Dave Ramsey: The 12% Return Explained"
+        },
+        {
+          "slug": "dave-ramsey-investment-calculator",
+          "file": "src/data/spokes-investing.ts",
+          "title": "Dave Ramsey Investment Calculator: 12% vs Realistic Returns"
         }
       ]
     },
@@ -11055,19 +10849,6 @@
       "score": 1901.4
     },
     {
-      "keyword": "tax filing deadline",
-      "volume": 110000,
-      "kd": 57,
-      "cpc": 1.37,
-      "tier": "adjacent",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 10,
-      "num_competitors": 1,
-      "score": 1896.6
-    },
-    {
       "keyword": "tax brackets",
       "volume": 110000,
       "kd": 57,
@@ -11235,19 +11016,6 @@
       "best_pos": 1,
       "num_competitors": 1,
       "score": 1620.0
-    },
-    {
-      "keyword": "sales tax calculator",
-      "volume": 90500,
-      "kd": 55,
-      "cpc": 2.38,
-      "tier": "adjacent",
-      "competitors": [
-        "calculator.net"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 1616.1
     },
     {
       "keyword": "real estate agent",
@@ -11433,19 +11201,6 @@
       "score": 1145.6
     },
     {
-      "keyword": "property tax calculator",
-      "volume": 14800,
-      "kd": 12,
-      "cpc": 1.92,
-      "tier": "core",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 1138.5
-    },
-    {
       "keyword": "zillow mortgage calculator",
       "volume": 74000,
       "kd": 64,
@@ -11522,19 +11277,6 @@
       "best_pos": 1,
       "num_competitors": 1,
       "score": 1043.1
-    },
-    {
-      "keyword": "create a budget spreadsheet",
-      "volume": 74000,
-      "kd": 70,
-      "cpc": 3.21,
-      "tier": "core",
-      "competitors": [
-        "nerdwallet.com"
-      ],
-      "best_pos": 4,
-      "num_competitors": 1,
-      "score": 1042.3
     },
     {
       "keyword": "firestone credit card",
@@ -11711,20 +11453,6 @@
       "score": 934.5
     },
     {
-      "keyword": "apr calculator",
-      "volume": 27100,
-      "kd": 57,
-      "cpc": 2.34,
-      "tier": "core",
-      "competitors": [
-        "bankrate.com",
-        "calculator.net"
-      ],
-      "best_pos": 1,
-      "num_competitors": 2,
-      "score": 934.5
-    },
-    {
       "keyword": "budget planner",
       "volume": 40500,
       "kd": 43,
@@ -11854,19 +11582,6 @@
       "best_pos": 2,
       "num_competitors": 1,
       "score": 840.3
-    },
-    {
-      "keyword": "december 2025 social security",
-      "volume": 33100,
-      "kd": 39,
-      "cpc": 0,
-      "tier": "adjacent",
-      "competitors": [
-        "investopedia.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 827.5
     },
     {
       "keyword": "savings account",
@@ -12118,19 +11833,6 @@
       "score": 602.2
     },
     {
-      "keyword": "dave ramsey investment calculator",
-      "volume": 22200,
-      "kd": 36,
-      "cpc": 2.5,
-      "tier": "core",
-      "competitors": [
-        "ramseysolutions.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 600.0
-    },
-    {
       "keyword": "high yield savings",
       "volume": 40500,
       "kd": 67,
@@ -12142,19 +11844,6 @@
       "best_pos": 1,
       "num_competitors": 1,
       "score": 595.6
-    },
-    {
-      "keyword": "home equity loan calculator",
-      "volume": 40500,
-      "kd": 68,
-      "cpc": 4.33,
-      "tier": "core",
-      "competitors": [
-        "calculator.net"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 587.0
     },
     {
       "keyword": "social security and ssi august payment schedules are now available",
@@ -12821,19 +12510,6 @@
       "best_pos": 3,
       "num_competitors": 1,
       "score": 282.8
-    },
-    {
-      "keyword": "full retirement age",
-      "volume": 12100,
-      "kd": 42,
-      "cpc": 0.25,
-      "tier": "core",
-      "competitors": [
-        "smartasset.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 281.4
     },
     {
       "keyword": "trump stay at home parent credit",
@@ -13803,19 +13479,6 @@
       "score": 103.6
     },
     {
-      "keyword": "compare home loan offers",
-      "volume": 8100,
-      "kd": 80,
-      "cpc": 12.88,
-      "tier": "core",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "best_pos": 3,
-      "num_competitors": 1,
-      "score": 100.0
-    },
-    {
       "keyword": "fidelity retirement",
       "volume": 8100,
       "kd": 81,
@@ -14161,19 +13824,6 @@
       "tier": "adjacent",
       "competitors": [
         "smartasset.com"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 66.7
-    },
-    {
-      "keyword": "calculate usda mortgage",
-      "volume": 3600,
-      "kd": 53,
-      "cpc": 1.57,
-      "tier": "core",
-      "competitors": [
-        "mortgagecalculator.org"
       ],
       "best_pos": 1,
       "num_competitors": 1,
@@ -14750,19 +14400,6 @@
       "best_pos": 1,
       "num_competitors": 1,
       "score": 39.3
-    },
-    {
-      "keyword": "50 year mortgage calculator",
-      "volume": 2900,
-      "kd": 75,
-      "cpc": 1.23,
-      "tier": "core",
-      "competitors": [
-        "mortgagecalculator.org"
-      ],
-      "best_pos": 1,
-      "num_competitors": 1,
-      "score": 38.2
     },
     {
       "keyword": "10 year mortgage calculator",

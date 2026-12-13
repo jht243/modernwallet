@@ -1,0 +1,76 @@
+{
+ "slug": "mortgage-calculator-by-state--arizona",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: RuntimeError: every anthropic key in the pool failed: CONTENT_ANTHROPIC_KEY: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. ",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 505,
+ "floor": 0,
+ "input_tokens": 19628,
+ "output_tokens": 1077,
+ "thinking_tokens": 12416,
+ "cached_tokens": 17026,
+ "est_cost_usd": 0.0538,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 505,
+  "numbers_not_in_facts": [
+   "73.33"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    3,
+    0
+   ],
+   "applied": [
+    {
+     "id": "L3",
+     "quote": "Its 0.48% rate dropped from 0.51% in the 2023 column, keeping Arizona among the lowest property tax states in the country.",
+     "replacement": "Its 0.48% rate is down from 0.51% in the 2023 column.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that the rate change kept Arizona among the lowest."
+    },
+    {
+     "id": "L13",
+     "quote": "Many lenders require taxes and insurance in escrow accounts under [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/) rules, altering payments when taxes change.",
+     "replacement": "According to the [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/), many lenders require taxes and insurance be paid through escrow, and payments change when taxes change.",
+     "type": "unsupported",
+     "why": "SOURCE does not state lenders require escrow under CFPB rules."
+    },
+    {
+     "id": "L19",
+     "quote": "Actual county rates and individual parcel assessments change this amount.",
+     "replacement": "Actual county rates change this amount, and individual parcels differ.",
+     "type": "unsupported",
+     "why": "SOURCE does not state parcel assessments change this amount."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 512
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 4507
+  }
+ },
+ "seconds": 130.3,
+ "response_id": "Al4ea8aBBrPjytMP8s_D4QQ",
+ "generated_at": "2026-12-13T08:59:47+0000"
+}

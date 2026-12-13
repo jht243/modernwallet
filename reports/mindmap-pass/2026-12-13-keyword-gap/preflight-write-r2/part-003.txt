@@ -1,0 +1,71 @@
+n",
+      "evidence": "Title 52 chars and meta description 139 chars are fine, H1 and first paragraph carry fuel cost calculator, FAQ covers the PAA set. Opening sentence is 46 words with a colon stack; no H2 carries the primary keyword; sentences 39 to 48 are all 15+ words."
+    },
+    {
+      "id": "HUB-1",
+      "status": "open",
+      "evidence": "FIX: set a custom heading for this entry (for example 'Browse the Calculator for Each State') or change the template line only when the keyword ends in 'by state'; shared template change must keep the 250 existing noindexed state pages' output unchanged."
+    },
+    {
+      "id": "HUB-2",
+      "status": "open",
+      "evidence": "FIX: 'using [2024 American Community Survey (ACS)](https://www.census.gov/programs-surveys/acs) owner-occupied housing data' on first mention; same link on the 19 state pages' FAQ."
+    },
+    {
+      "id": "HUB-3",
+      "status": "open",
+      "evidence": "FIX: delete the two rank-recital sentences and add a Rank column to the existing 19-state table, or cut to one sentence: 'Ranks run from 1st (New Jersey and Illinois, 1.88%) to 47th (Arizona, 0.48%) among the 50 states.'"
+    },
+    {
+      "id": "HUB-4",
+      "status": "open",
+      "evidence": "FIX: 'the monthly property tax bill changes the total by up to $466.67' ; 'run higher than the state average'; 'differ by county, city and school district'; 'Statewide averages are a starting point'; name the 'mortgage calculator by state' instead of 'this calculator' / 'our tool'."
+    },
+    {
+      "id": "HUB-5",
+      "status": "open",
+      "evidence": "Rewrite: 'The tax and insurance lines are the parts a lender usually escrows. Your lender sets the actual escrow amount.'"
+    },
+    {
+      "id": "HUB-6",
+      "status": "open",
+      "evidence": "Add the 19 routes to a new capture manifest after corrections and review them as new routes; correct the packet presentation decision to 'build'."
+    },
+    {
+      "id": "R1-2-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "Canonical correct and listed in sitemap, Tax Foundation and CFPB linked on first body mention. The American Community Survey (ACS) is named in body, FAQ and sources without a link to its publisher. The browse section heading renders 'Browse mortgage calculator by state by state'."
+    },
+    {
+      "id": "R1-2-checks-renderedLayout",
+      "status": "open",
+      "evidence": "Tables are GFM-rendered and the tool is a client-only island so the static answer is readable. Template heading 'Browse mortgage calculator by state by state' repeats 'by state' and is lower-case. The 19 state pages (not in this snapshot) render an empty 'Common mistakes to avoid' H2."
+    },
+    {
+      "id": "R1-2-checks-scopeAndExclusions",
+      "status": "open",
+      "evidence": "Action A2 ships 19 indexable state routes that are not manifest routes, so they are outside this fingerprint-bound review. Shared template edits and new listing cards also change /, /calculators/ and /mortgage/, which are not captured. Mechanical baseline-versus-candidate diff of the full build shows those changes are card and count only and that all 250 existing state pages differ only by one extra stylesheet link; robots unchanged (all noindex pillars)."
+    },
+    {
+      "id": "R1-2-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title 55 chars and meta 143 chars good; keyword in title, H1, P1 and closing sentence. Failures: 'by state by state' heading, unlinked ACS, two 49 to 51-word rank-recital sentences, a run of five sentences of 19, 22, 21, 21 and 21 words."
+    },
+    {
+      "id": "BUD-1",
+      "status": "open",
+      "evidence": "Optional: fold it into step two: 'Second, list every expense, ... gas, dining), and price the gas line with the fuel cost calculator.'"
+    },
+    {
+      "id": "PITI-1",
+      "status": "open",
+      "evidence": "FIX (future substantive edit): '$2,075.68' -> '$2,075.51' and 'Total PITI: $2,567.35' -> 'Total PITI: $2,567.18'; the $9,169 income figure stays correct. Needs updatedDate bump, so do not fold it into this link-only change."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-13-keyword-gap/handoff-write-r2.json",
+    "sha256": "03aa2fef94c51de2d9b2bcc05c8d09cc9163b5bbd9d73a4b78d662679b3089ef"
+  }
+}
+

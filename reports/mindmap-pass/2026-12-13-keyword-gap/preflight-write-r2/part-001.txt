@@ -1,0 +1,138 @@
+[Source: reports/mindmap-pass/2026-12-13-keyword-gap/preflight-write-r2/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "keyword-gap-2026-12-13",
+  "producer": "main",
+  "routes": [
+    "/budget/fuel-cost-calculator",
+    "/mortgage/mortgage-calculator-by-state",
+    "/budget",
+    "/guides/how-to-make-a-budget",
+    "/mortgage/piti-calculator",
+    "/guides/property-tax-by-state-mortgage-payment"
+  ],
+  "nextAction": "DO NOT EDIT PASSED OR EXHAUSTED ROUTES (/budget, /guides/how-to-make-a-budget, /mortgage/piti-calculator, /guides/property-tax-by-state-mortgage-payment); rework ONLY /budget/fuel-cost-calculator, /mortgage/mortgage-calculator-by-state. Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/a1b94ade46011b022089c473ffa89aa7d9b4e84af38cd104bdb5ca1970c3bd92/approval-manifest.json",
+      "sha256": "a1b94ade46011b022089c473ffa89aa7d9b4e84af38cd104bdb5ca1970c3bd92",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/eed5827ec41aa91e999c937f10a62d6d3ee4073cc79f6bcb3326fd846cac5c18/2026-12-13-keyword-gap.md",
+      "sha256": "eed5827ec41aa91e999c937f10a62d6d3ee4073cc79f6bcb3326fd846cac5c18",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/3cca88c78cbc90b5ecbc99cfe694ca1bd235ab24da6209b5f60fe47c79f37404/readiness.md",
+      "sha256": "3cca88c78cbc90b5ecbc99cfe694ca1bd235ab24da6209b5f60fe47c79f37404",
+      "checkedAt": "2026-12-13T08:42:00.832514+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/8ee92e0860606b1f49b5db9efbcc765f32f6914acf3bb30617b3665c8784da25/chart-review.json",
+      "sha256": "8ee92e0860606b1f49b5db9efbcc765f32f6914acf3bb30617b3665c8784da25",
+      "checkedAt": "2026-12-13T08:42:00.832514+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426/brief.md",
+      "sha256": "bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426",
+      "checkedAt": "2026-12-13T08:42:00.832514+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/brief.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/836dbdbae4001a58e86ee7fe215de1e8f2bb4d892e6661393812f1f8a0bc7a54/coverage-lookup.txt",
+      "sha256": "836dbdbae4001a58e86ee7fe215de1e8f2bb4d892e6661393812f1f8a0bc7a54",
+      "checkedAt": "2026-12-13T08:42:00.832514+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/0acccd3abee18588e639ab13968b598f44a5f2c9016f54a3a8143ad181718791/cluster-dispositions.json",
+      "sha256": "0acccd3abee18588e639ab13968b598f44a5f2c9016f54a3a8143ad181718791",
+      "checkedAt": "2026-12-13T08:42:00.832514+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/cluster-dispositions.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/255531c050ef7ab510d170e311b6047442b33923a77c1514a034a53fd2caa74f/serp-petrol-expense-calculator.json",
+      "sha256": "255531c050ef7ab510d170e311b6047442b33923a77c1514a034a53fd2caa74f",
+      "checkedAt": "2026-12-13T08:42:00.832514+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-petrol-expense-calculator.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/2584209ef49a74040849a58d382fb8ede2800441ade9c3e864ab48096eebf406/serp-mortgage-calculator-texas.json",
+      "sha256": "2584209ef49a74040849a58d382fb8ede2800441ade9c3e864ab48096eebf406",
+      "checkedAt": "2026-12-13T08:42:00.832514+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/serp-mortgage-calculator-texas.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/525af6342819bef5148f9e34ed7570f0d022d8a012d881842c72518352141bc6/link-inspections.md",
+      "sha256": "525af6342819bef5148f9e34ed7570f0d022d8a012d881842c72518352141bc6",
+      "checkedAt": "2026-12-13T08:42:00.832514+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/link-inspections.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921/tax-foundation-property-taxes-by-state.txt",
+      "sha256": "fd72a670b249d5ec3fd371f6be57433d537eec028b0abf406c7eb96755083921",
+      "checkedAt": "2026-12-13T08:42:00.832514+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/tax-foundation-property-taxes-by-state.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3/cfpb-escrow.txt",
+      "sha256": "604af3bf4195fe7ddeb55802bba37b65535a7d86d92e9a1bd751d19c1e3825b3",
+      "checkedAt": "2026-12-13T08:42:00.832514+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/cfpb-escrow.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6/eia-gasoline-prices.txt",
+      "sha256": "eafc3c45656718376d74d5d537a36e7242f6736cedd74b11ff6879fbfa30e6a6",
+      "checkedAt": "2026-12-13T08:42:00.832514+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/research/sources/eia-gasoline-prices.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/3cca88c78cbc90b5ecbc99cfe694ca1bd235ab24da6209b5f60fe47c79f37404/readiness.md",
+      "sha256": "3cca88c78cbc90b5ecbc99cfe694ca1bd235ab24da6209b5f60fe47c79f37404",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/8ee92e0860606b1f49b5db9efbcc765f32f6914acf3bb30617b3665c8784da25/chart-review.json",
+      "sha256": "8ee92e0860606b1f49b5db9efbcc765f32f6914acf3bb30617b3665c8784da25",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-13-keyword-gap/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-13-keyword-gap/blobs/bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426/brief.md",
+      "sha256": "bac852b883a3c7ee58792edcae0db7cd8c362d01711d018c21707eae82616426",
+      "checkedAt": "2026-12-13T08:55:37.028574+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Ori

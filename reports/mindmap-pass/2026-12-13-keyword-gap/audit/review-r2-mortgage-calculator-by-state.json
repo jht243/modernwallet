@@ -1,0 +1,109 @@
+{
+  "reviewer": "mindmap-auditor",
+  "snapshotSha256": "67eb42966ba0f48243336e8371927eefb869f0537aa4c4805b16bbbc46fe0c68",
+  "routes": [
+    {
+      "path": "/mortgage/mortgage-calculator-by-state",
+      "fingerprint": "e5c8006afc6d2c5b47d30761fb0931a451752a833f491a5535e796752863b955",
+      "reviewProfile": "high",
+      "reviewBudget": {
+        "path": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/admissions-r2b/admission-1-repaired2.json",
+        "sha256": "3dd9c6d101c5ee7de3f82b9aa7ae329e097fe1dfddc1e597977b7854efa9f93e"
+      },
+      "verdict": "UNREVIEWED",
+      "riskAssessment": {
+        "textSha256": "d3342a5da77df8c517c29272c066c2b159886fd5b20664e7e2d9e0c48207b78c",
+        "rationale": "",
+        "consequentialClaims": [],
+        "incidentalMentions": [
+          {
+            "quote": "0 ($125.00 monthly) to the $2,075.51 principal and interest payment and $466.67 tax obligation results in a total monthly payment of $2,667.18. If your down payment is less t",
+            "reason": ""
+          },
+          {
+            "quote": "our specific county tax assessment. In Texas, for example, if your local taxing jurisdiction levies an effective rate of 2.00% rather than the 1.40% state average, your mon",
+            "reason": ""
+          },
+          {
+            "quote": "w ranks all 19 states by their effective property tax rate, showing the monthly tax obligation and total mortgage payment on a $400,000 home with 20% down ($320,000 loan) at ",
+            "reason": ""
+          }
+        ]
+      },
+      "checks": {
+        "datesAndSchema": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "linksAndIndexability": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "renderedLayout": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "scopeAndExclusions": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "sourceSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "testingAndAttribution": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "wholePageCoherence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "factualReview": {
+        "centralFacts": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "truthfulEvidence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "currentDetails": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "recommendationSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "primarySources": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "consequentialClaims": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "limitationsAndJurisdiction": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "professionalReview": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "riskClassification": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "seoQuality": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "findings": []
+    }
+  ],
+  "jobId": "keyword-gap-2026-12-13-cont-mindmap-audi"
+}

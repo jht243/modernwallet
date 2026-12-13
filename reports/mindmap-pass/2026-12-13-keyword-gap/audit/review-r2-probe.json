@@ -1,0 +1,80 @@
+{
+  "reviewer": "mindmap-auditor",
+  "snapshotSha256": "78bf3d872ddeee5285e903dca7ce57fa7ba1447529520eb27c93489bdadd2e73",
+  "routes": [
+    {
+      "path": "/budget/fuel-cost-calculator",
+      "fingerprint": "1ff368a32e64cb42c4b60f3a5f613ade42fba72f95e5d5999ade9794730eb39c",
+      "reviewProfile": "standard",
+      "reviewBudget": {
+        "path": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/admissions-r2/admission-1.json",
+        "sha256": "05e0c2fb19ed77399a56253295456f24a44cc63432ae298013ae961fdf0f22fa"
+      },
+      "verdict": "UNREVIEWED",
+      "riskAssessment": {
+        "textSha256": "c66e42954333b00e29b33fc6f0cbb1338ec66550ea9a4aaea9bb6a56ad19d0d0",
+        "rationale": "",
+        "consequentialClaims": [],
+        "incidentalMentions": []
+      },
+      "checks": {
+        "datesAndSchema": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "linksAndIndexability": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "renderedLayout": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "scopeAndExclusions": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "sourceSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "testingAndAttribution": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "wholePageCoherence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "factualReview": {
+        "centralFacts": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "truthfulEvidence": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "currentDetails": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "recommendationSupport": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "riskClassification": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        },
+        "seoQuality": {
+          "status": "UNREVIEWED",
+          "evidence": ""
+        }
+      },
+      "findings": []
+    }
+  ],
+  "jobId": "keyword-gap-2026-12-13"
+}

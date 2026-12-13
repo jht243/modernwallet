@@ -1,0 +1,63 @@
+{
+ "slug": "mortgage-calculator-by-state--oregon",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 602,
+ "floor": 0,
+ "input_tokens": 19631,
+ "output_tokens": 1216,
+ "thinking_tokens": null,
+ "cached_tokens": 17026,
+ "est_cost_usd": 0.0078,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 602,
+  "numbers_not_in_facts": [
+   "70",
+   "80000"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    1,
+    0
+   ],
+   "applied": [
+    {
+     "id": "L3",
+     "quote": "Oregon ranks 24th highest among all 50 states for effective property taxes, according to the [Tax Foundation](https://taxfoundation.org/data/all/state/property-taxes-by-state-county/), down from 0.83% in their 2023 report.",
+     "replacement": "Oregon ranks 24th highest among all 50 states for effective property taxes, according to the [Tax Foundation](https://taxfoundation.org/data/all/state/property-taxes-by-state-county/), down from 0.83% in the table's 2023 column.",
+     "type": "unsupported",
+     "why": "SOURCE cites the table's 2023 column, not a 2023 report."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 601
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 4503
+  }
+ },
+ "seconds": 67.5,
+ "response_id": "Y14ea8W8DqLdytMPyeOy2Ao",
+ "generated_at": "2026-12-13T09:00:22+0000"
+}

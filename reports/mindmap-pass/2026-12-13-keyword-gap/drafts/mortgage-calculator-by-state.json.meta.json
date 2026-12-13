@@ -1,0 +1,247 @@
+{
+ "slug": "mortgage-calculator-by-state",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1950,
+ "floor": 1200,
+ "input_tokens": 44068,
+ "output_tokens": 4867,
+ "thinking_tokens": null,
+ "cached_tokens": 17026,
+ "est_cost_usd": 0.0398,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "tested": {
+   "mode": "no"
+  },
+  "disallowed_urls_removed": [],
+  "words": 2054,
+  "numbers_not_in_facts": [
+   "0.014",
+   "2542.18"
+  ],
+  "fact_budget": {
+   "fact_words": 1118,
+   "floor": 1200,
+   "ratio": 0.93,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    11,
+    0
+   ],
+   "applied": [
+    {
+     "id": "introText[0]",
+     "quote": "That calculation brings your baseline payment to $2,667.18 each month once you include a standard $1,500 annual homeowners insurance placeholder.",
+     "replacement": "That calculation brings your baseline payment to $2,667.18 each month once you include a $1,500 annual homeowners insurance placeholder.",
+     "type": "unsupported",
+     "why": "SOURCE defines $1,500 as an example placeholder, not a standard insurance figure."
+    },
+    {
+     "id": "introText[1]",
+     "quote": "Because tax burdens depend on where you purchase, using a mortgage payment calculator by state gives you a practical look at how local levies shift your monthly housing outlay across 19 major states.",
+     "replacement": "Because tax burdens depend on where you purchase, using a mortgage payment calculator by state gives you a practical look at how local levies shift your monthly housing outlay across 19 states.",
+     "type": "unsupported",
+     "why": "SOURCE specifies 19 states without characterizing them as major."
+    },
+    {
+     "id": "sections[0].content[3]",
+     "quote": "If your down payment is less than 20%, you must also add private mortgage insurance (PMI) to your total.",
+     "replacement": "If your down payment is less than 20%, most lenders add PMI, which you enter from your lender's estimate.",
+     "type": "contradicted",
+     "why": "SOURCE forbids stating 20% PMI rule beyond 'most lenders add PMI under 20% down'."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "Skip the statewide default whenever you have access to a parcel-level tax statement, when evaluating newly constructed homes, or when a property will be reassessed immediately after purchase.",
+     "replacement": "Skip the statewide default whenever you have access to your county rate, when evaluating newly constructed homes, or when a property will be reassessed immediately after purchase.",
+     "type": "unsupported",
+     "why": "SOURCE mentions a county rate or bill, not parcel-level tax statements."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "Statewide average property tax rates provide a helpful benchmark, but they do not reflect every factor on your final settlement statement.",
+     "replacement": "Statewide average property tax rates provide a helpful benchmark, but they do not reflect every local factor.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention a final settlement statement."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "When shopping for real estate, you must account for local variations and mandatory fees that sit outside the state rate.",
+     "replacement": "When shopping for real estate, you must account for local variations and costs that sit outside the state rate.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe outside costs as mandatory fees."
+    },
+    {
+     "id": "sections[3].bullets[1]",
+     "quote": "Insurance costs depend on local weather risk, home age, structure type, and deductible choices.",
+     "replacement": "The insurance figure is a $1,500 placeholder that you replace with your own quote.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention weather risk, home age, structure type, or deductible choices."
+    },
+    {
+     "id": "sections[3].bullets[3]",
+     "quote": "Neighborhood amenities, condo fees, and master associations levy independent assessments that are not part of property taxes.",
+     "replacement": "HOA dues are reader-entered fees that are not part of property taxes.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention neighborhood amenities, condo fees, or master associations."
+    },
+    {
+     "id": "sections[3].bullets[4]",
+     "quote": "A home may be reassessed at the newly agreed purchase price, causing post-sale tax increases.",
+     "replacement": "Skip the state default entirely when buying new construction or a home about to be reassessed.",
+     "type": "unsupported",
+     "why": "SOURCE does not state reassessments occur at purchase price or increase post-sale taxes."
+    },
+    {
+     "id": "faqItems[4].answer",
+     "quote": "Enter the specific annual premium quoted by your insurance provider divided by 12, or use our standard placeholder of $1,500 per year ($125 per month).",
+     "replacement": "Enter the specific annual premium quoted by your insurance provider divided by 12, or use our placeholder of $1,500 per year ($125 per month).",
+     "type": "unsupported",
+     "why": "SOURCE defines $1,500 as an example placeholder, not a standard insurance figure."
+    },
+    {
+     "id": "faqItems[4].answer",
+     "quote": "Homeowners insurance premiums vary based on location, coverage levels, property age, and risk factors, so you should update the field with your written binder quote.",
+     "replacement": "Replace this placeholder with your own quote before relying on the total.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention coverage levels, property age, risk factors, or written binder quotes."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2080
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 22139
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-13T09:06:51+0000",
+    "findings_file": "reports/mindmap-pass/2026-12-13-keyword-gap/audit/hub-findings-r2.txt",
+    "applied": [
+     {
+      "id": "sections[4].content[0]",
+      "quote": "using 2024 American Community Survey (ACS) owner-occupied housing data",
+      "replacement": "using [2024 American Community Survey (ACS)](https://www.census.gov/programs-surveys/acs) owner-occupied housing data",
+      "type": "FINDING HUB-2 (links)",
+      "why": "Add ACS dataset link on first mention."
+     },
+     {
+      "id": "faqItems[2].answer",
+      "quote": "American Community Survey",
+      "replacement": "[American Community Survey](https://www.census.gov/programs-surveys/acs)",
+      "type": "FINDING HUB-2 (links)",
+      "why": "Link American Community Survey in FAQ answer."
+     },
+     {
+      "id": "sections[4].content[1]",
+      "quote": "In this benchmark, New Jersey ranks 1st with a 1.88% effective rate, Illinois ranks 2nd at 1.88%, Connecticut ranks 3rd at 1.54%, Texas ranks 7th at 1.40%, Ohio ranks 8th at 1.36%, Wisconsin ranks 10th at 1.32%, New York ranks 11th at 1.30%, and Pennsylvania ranks 12th at 1.26%.",
+      "replacement": "Ranks run from 1st (New Jersey and Illinois, 1.88%) to 47th (Arizona, 0.48%) among the 50 states, and the 19-state table above lists each rate.",
+      "type": "FINDING HUB-3 (overloaded sentences)",
+      "why": "Replace rank-reciting sentences with concise summary sentence."
+     },
+     {
+      "id": "sections[4].content[2]",
+      "quote": "Mid-range and lower-tax states follow: Massachusetts ranks 16th (1.00%), Minnesota ranks 17th (1.00%), Oregon ranks 24th (0.81%), Florida ranks 27th (0.78%), Indiana ranks 29th (0.76%), Kentucky ranks 31th (0.74%), California ranks 32nd (0.70%), North Carolina ranks 33rd (0.66%), Arkansas ranks 37th (0.56%), Colorado ranks 44th (0.50%), and Arizona ranks 47th (0.48%).",
+      "replacement": "",
+      "type": "FINDING HUB-3 (overloaded sentences)",
+      "why": "Delete second overloaded rank-reciting sentence."
+     },
+     {
+      "id": "sections[1].content[0]",
+      "quote": "the monthly property tax bill shifts the bottom line substantially",
+      "replacement": "the monthly property tax bill changes the total by up to $466.67",
+      "type": "FINDING HUB-4 (tells)",
+      "why": "Replace banned tell phrase per audit instruction."
+     },
+     {
+      "id": "sections[3].content[0]",
+      "quote": "provide a helpful benchmark, but they do not reflect every local factor",
+      "replacement": "are a starting point",
+      "type": "FINDING HUB-4 (tells)",
+      "why": "Replace banned phrase per audit instruction."
+     },
+     {
+      "id": "sections[3].content[0]",
+      "quote": "costs that sit outside the state rate",
+      "replacement": "costs the state rate leaves out",
+      "type": "FINDING HUB-4 (tells)",
+      "why": "Replace phrase per audit instruction."
+     },
+     {
+      "id": "sections[3].bullets[0]",
+      "quote": "vary significantly by county, city, and school district",
+      "replacement": "differ by county, city and school district",
+      "type": "FINDING HUB-4 (tells)",
+      "why": "Replace variation phrase per audit instruction."
+     },
+     {
+      "id": "sections[4].content[0]",
+      "quote": "this calculator",
+      "replacement": "the mortgage calculator by state",
+      "type": "FINDING HUB-4 (tells)",
+      "why": "Replace self-referential phrase per audit instruction."
+     },
+     {
+      "id": "sections[4].content[3]",
+      "quote": "our tool",
+      "replacement": "the mortgage calculator by state",
+      "type": "FINDING HUB-4 (tells)",
+      "why": "Replace self-referential phrase per audit instruction."
+     },
+     {
+      "id": "faqItems[5].answer",
+      "quote": "this calculator",
+      "replacement": "the mortgage calculator by state",
+      "type": "FINDING HUB-4 (tells)",
+      "why": "Replace self-referential phrase per audit instruction."
+     },
+     {
+      "id": "faqItems[3].answer",
+      "quote": "Yes, when property taxes and hazard insurance are divided into monthly increments alongside principal and interest, that total mirrors your monthly escrow requirement. Your loan servicer collects this money each month and holds it in an escrow account to pay your county taxes and insurance premiums on your behalf.",
+      "replacement": "The tax and insurance lines are the parts a lender usually escrows. Your lender sets the actual escrow amount.",
+      "type": "FINDING HUB-5 (accuracy)",
+      "why": "Replace inaccurate escrow explanation with approved wording."
+     }
+    ],
+    "not_fixable_in_place": [],
+    "claim_check": {
+     "passes": 1,
+     "found": [
+      0
+     ],
+     "applied": [],
+     "unapplied": [],
+     "remaining": []
+    },
+    "words": 1950,
+    "flags": []
+   }
+  ]
+ },
+ "seconds": 129.9,
+ "response_id": "ZlYea6SZBMupxdIPwfHGsAs",
+ "generated_at": "2026-12-13T08:27:19+0000"
+}

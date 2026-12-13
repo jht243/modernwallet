@@ -1,0 +1,83 @@
+{
+ "slug": "mortgage-calculator-by-state--texas",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: RuntimeError: every anthropic key in the pool failed: CONTENT_ANTHROPIC_KEY: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. ",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 480,
+ "floor": 0,
+ "input_tokens": 19630,
+ "output_tokens": 1069,
+ "thinking_tokens": 8180,
+ "cached_tokens": 17026,
+ "est_cost_usd": 0.0379,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 480,
+  "numbers_not_in_facts": [
+   "80000"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    4,
+    0
+   ],
+   "applied": [
+    {
+     "id": "L3",
+     "quote": "That 1.40% statewide rate reflects a drop from 1.47% in the previous year's table.",
+     "replacement": "That 1.40% statewide rate reflects a drop from 1.47% in the table's 2023 column.",
+     "type": "contradicted",
+     "why": "SOURCE states the 1.47% rate is from the table's 2023 column, not a previous table."
+    },
+    {
+     "id": "L11",
+     "quote": "To avoid underestimating your escrow obligation, check your parcel bill and enter the local rate into our [property tax calculator](/property-tax-calculator/).",
+     "replacement": "Use your county tax bill and enter the local rate into the [property tax calculator](/property-tax-calculator/).",
+     "type": "unsupported",
+     "why": "SOURCE does not state average underestimates escrow; specifies telling readers to use county tax bill."
+    },
+    {
+     "id": "L13",
+     "quote": "Many mortgage lenders require borrowers to pay taxes and insurance through an [escrow account](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/), where monthly payments adjust whenever local tax assessments shift.",
+     "replacement": "Many mortgage lenders require borrowers to pay taxes and insurance through an [escrow account](https://www.consumerfinance.gov/ask-cfpb/what-is-an-escrow-or-impound-account-en-140/), where monthly payments change when taxes or insurance change.",
+     "type": "unsupported",
+     "why": "SOURCE states escrow changes when taxes or insurance change, not when assessments shift."
+    },
+    {
+     "id": "L24",
+     "quote": "If you use the 1.40% statewide average instead of your actual county bill, your required monthly escrow payment can face an immediate shortfall.",
+     "replacement": "If you use the 1.40% statewide average when your county rate is higher, your escrow payment changes when taxes change.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that escrow payments face an immediate shortfall."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 488
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 4497
+  }
+ },
+ "seconds": 118.8,
+ "response_id": "Al4ea4KbBJa5xdIPpqPWmQ4",
+ "generated_at": "2026-12-13T08:59:36+0000"
+}

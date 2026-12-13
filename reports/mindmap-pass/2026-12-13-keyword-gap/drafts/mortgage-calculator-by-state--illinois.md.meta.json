@@ -1,0 +1,53 @@
+{
+ "slug": "mortgage-calculator-by-state--illinois",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 456,
+ "floor": 0,
+ "input_tokens": 19629,
+ "output_tokens": 1042,
+ "thinking_tokens": 13998,
+ "cached_tokens": 17026,
+ "est_cost_usd": 0.0596,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 456,
+  "numbers_not_in_facts": [
+   "80000"
+  ],
+  "claim_check": {
+   "passes": 1,
+   "found": [
+    0
+   ],
+   "applied": [],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 456
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 4514
+  }
+ },
+ "seconds": 95.2,
+ "response_id": "hF4ea4DdBe3ExdIPhPqMqA4",
+ "generated_at": "2026-12-13T09:01:23+0000"
+}
