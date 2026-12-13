@@ -9709,10 +9709,21 @@
           "at": "2026-12-13T16:52:12+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-13T16:57:57+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-13T16:35:28+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-13T16:57:57+00:00",
       "claimedOn": "2026-12-13",
       "attempts": 1,
       "lastNextAt": "2026-12-13T16:35:28+00:00",
@@ -9757,7 +9768,11 @@
           }
         ],
         "recordedAt": "2026-12-13T16:52:12+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/wells-fargo/",
+      "commit": "bdee0ca8",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-13"
     },
     {
       "vendor": "EveryDollar",
@@ -9794,10 +9809,21 @@
           "at": "2026-12-13T16:52:12+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-13T16:57:57+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-13T16:35:28+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-13T16:57:57+00:00",
       "claimedOn": "2026-12-13",
       "attempts": 1,
       "lastNextAt": "2026-12-13T16:35:28+00:00",
@@ -9842,7 +9868,11 @@
           }
         ],
         "recordedAt": "2026-12-13T16:52:12+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/everydollar/",
+      "commit": "bdee0ca8",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-13"
     },
     {
       "vendor": "Xoom",
@@ -9978,10 +10008,21 @@
           "at": "2026-12-13T16:52:12+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-13T16:57:57+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-13T16:34:02+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-13T16:57:57+00:00",
       "precheck": {
         "checkedAt": "2026-12-13T16:33:50+00:00",
         "checkedUrl": "https://www.bestegg.com/",
@@ -10052,7 +10093,11 @@
           }
         ],
         "recordedAt": "2026-12-13T16:52:12+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/best-egg/",
+      "commit": "bdee0ca8",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-13"
     },
     {
       "vendor": "TaxAct",
