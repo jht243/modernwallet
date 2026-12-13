@@ -1,0 +1,41 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Run: 'Wells Fargo Everyday Checking charges $15 per month... (45, 27, 20, 21, 24, 32, 29, 23, 32, 17 words)'",
+   "problem": "GATE Sentence rhythm: runs of 10+ consecutive sentences all in the long (15+) band, measured by script (long band 61 of ~84 sentences). Hard fail.",
+   "fix": "Vary real sentences in the flagged sections (chooseSection prose, alternatives bodies, stillBetterFit): split or merge to mix 1-8 and 9-14 word sentences without padding.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Wells Fargo Clear Access Banking ($5 or $0), Prime Checking ($25 or $0), and Premier Checking ($35 or $0)",
+   "problem": "Fees verified on wellsfargo.com/checking/ but that page is not in wells-fargo-sources.json (only the Everyday page is), so the audit trail lacks it.",
+   "fix": "Add https://www.wellsfargo.com/checking/ to the sources file.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F3",
+   "quote": "Capital One 360 charges no overdraft fees on standard retail transactions",
+   "problem": "'On standard retail transactions' is not on the source, which says 'no overdraft fees'.",
+   "fix": "Drop the qualifier.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F4",
+   "quote": "Walk away if you already keep more than $1,500 daily",
+   "problem": "Source says '$1,500 minimum daily balance', so 'at least $1,500', not 'more than'.",
+   "fix": "Change to 'at least $1,500'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "In our internal cost modeling across three scenarios... In our internal cost and specification modeling, we evaluated three calendar scenarios",
+   "problem": "Same idea stated twice in consecutive paragraphs; filler.",
+   "fix": "Delete the second restatement.",
+   "hard_blocker": false
+  }
+ ]
+}

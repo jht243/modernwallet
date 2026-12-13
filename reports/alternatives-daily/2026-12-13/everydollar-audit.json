@@ -1,0 +1,41 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "so the lifetime plan costs less than two years of either annual plan",
+   "problem": "False for PocketGuard: two years is $149.98 and the lifetime plan is $149.99, so lifetime costs $0.01 more. True only vs EveryDollar ($159.98).",
+   "fix": "Say it costs $9.99 less than two years of EveryDollar Premium and about the same as two years of PocketGuard.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Run: 'Across a 12-month timeline... Over 24 months... Over 36 months' sections and the PocketGuard/Monarch bodies (sentence lengths 33, 26, 32, 49, 20, 22, 25, 28, 18, 20)",
+   "problem": "GATE Sentence rhythm: runs of 10+ consecutive sentences all in the long (15+) band, measured by script (long band 61 of ~84 sentences). Hard fail.",
+   "fix": "Vary real sentences in the flagged sections (chooseSection prose, alternatives bodies, stillBetterFit): split or merge to mix 1-8 and 9-14 word sentences without padding.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "people who want an ad-free app with net-worth tracking / shows what is safe to spend / syncs accounts into Google Sheets or Excel",
+   "problem": "Monarch net-worth, PocketGuard safe-to-spend and Tiller Google Sheets/Excel descriptors are not on the cited pricing pages (they come from generated research notes, not the vendor fetches). Prices, trials, sharing, tiers all verified.",
+   "fix": "Source these from each vendor's feature page or cut the descriptors to what the pricing pages show.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F4",
+   "quote": "In our internal cost and workload analysis, we modeled three multi-year scenarios",
+   "problem": "Scenarios are 12/24/36-month totals only; wording 'workload' is filler. Basis modeled, so no tested claim; acceptable.",
+   "fix": "Optional: say 'cost over 12, 24 and 36 months'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "EveryDollar uses a zero-based approach built around a Ramsey-style plan",
+   "problem": "'Ramsey-style plan' is vague and not defined on the cited page.",
+   "fix": "Name the Baby Steps if the page supports it.",
+   "hard_blocker": false
+  }
+ ]
+}

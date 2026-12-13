@@ -9704,13 +9704,60 @@
           "at": "2026-12-13T16:35:28+00:00",
           "status": "in_progress",
           "note": "claimed for 2026-12-13"
+        },
+        {
+          "at": "2026-12-13T16:52:12+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
       "status": "in_progress",
       "updatedAt": "2026-12-13T16:35:28+00:00",
       "claimedOn": "2026-12-13",
       "attempts": 1,
-      "lastNextAt": "2026-12-13T16:35:28+00:00"
+      "lastNextAt": "2026-12-13T16:35:28+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Run: 'Wells Fargo Everyday Checking charges $15 per month... (45, 27, 20, 21, 24, 32, 29, 23, 32, 17 words)'",
+            "problem": "GATE Sentence rhythm: runs of 10+ consecutive sentences all in the long (15+) band, measured by script (long band 61 of ~84 sentences). Hard fail.",
+            "fix": "Vary real sentences in the flagged sections (chooseSection prose, alternatives bodies, stillBetterFit): split or merge to mix 1-8 and 9-14 word sentences without padding.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Wells Fargo Clear Access Banking ($5 or $0), Prime Checking ($25 or $0), and Premier Checking ($35 or $0)",
+            "problem": "Fees verified on wellsfargo.com/checking/ but that page is not in wells-fargo-sources.json (only the Everyday page is), so the audit trail lacks it.",
+            "fix": "Add https://www.wellsfargo.com/checking/ to the sources file.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F3",
+            "quote": "Capital One 360 charges no overdraft fees on standard retail transactions",
+            "problem": "'On standard retail transactions' is not on the source, which says 'no overdraft fees'.",
+            "fix": "Drop the qualifier.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F4",
+            "quote": "Walk away if you already keep more than $1,500 daily",
+            "problem": "Source says '$1,500 minimum daily balance', so 'at least $1,500', not 'more than'.",
+            "fix": "Change to 'at least $1,500'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F5",
+            "quote": "In our internal cost modeling across three scenarios... In our internal cost and specification modeling, we evaluated three calendar scenarios",
+            "problem": "Same idea stated twice in consecutive paragraphs; filler.",
+            "fix": "Delete the second restatement.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-13T16:52:12+00:00"
+      }
     },
     {
       "vendor": "EveryDollar",
@@ -9742,13 +9789,60 @@
           "at": "2026-12-13T16:35:28+00:00",
           "status": "in_progress",
           "note": "claimed for 2026-12-13"
+        },
+        {
+          "at": "2026-12-13T16:52:12+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
       "status": "in_progress",
       "updatedAt": "2026-12-13T16:35:28+00:00",
       "claimedOn": "2026-12-13",
       "attempts": 1,
-      "lastNextAt": "2026-12-13T16:35:28+00:00"
+      "lastNextAt": "2026-12-13T16:35:28+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "so the lifetime plan costs less than two years of either annual plan",
+            "problem": "False for PocketGuard: two years is $149.98 and the lifetime plan is $149.99, so lifetime costs $0.01 more. True only vs EveryDollar ($159.98).",
+            "fix": "Say it costs $9.99 less than two years of EveryDollar Premium and about the same as two years of PocketGuard.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Run: 'Across a 12-month timeline... Over 24 months... Over 36 months' sections and the PocketGuard/Monarch bodies (sentence lengths 33, 26, 32, 49, 20, 22, 25, 28, 18, 20)",
+            "problem": "GATE Sentence rhythm: runs of 10+ consecutive sentences all in the long (15+) band, measured by script (long band 61 of ~84 sentences). Hard fail.",
+            "fix": "Vary real sentences in the flagged sections (chooseSection prose, alternatives bodies, stillBetterFit): split or merge to mix 1-8 and 9-14 word sentences without padding.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "people who want an ad-free app with net-worth tracking / shows what is safe to spend / syncs accounts into Google Sheets or Excel",
+            "problem": "Monarch net-worth, PocketGuard safe-to-spend and Tiller Google Sheets/Excel descriptors are not on the cited pricing pages (they come from generated research notes, not the vendor fetches). Prices, trials, sharing, tiers all verified.",
+            "fix": "Source these from each vendor's feature page or cut the descriptors to what the pricing pages show.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F4",
+            "quote": "In our internal cost and workload analysis, we modeled three multi-year scenarios",
+            "problem": "Scenarios are 12/24/36-month totals only; wording 'workload' is filler. Basis modeled, so no tested claim; acceptable.",
+            "fix": "Optional: say 'cost over 12, 24 and 36 months'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F5",
+            "quote": "EveryDollar uses a zero-based approach built around a Ramsey-style plan",
+            "problem": "'Ramsey-style plan' is vague and not defined on the cited page.",
+            "fix": "Name the Baby Steps if the page supports it.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-13T16:52:12+00:00"
+      }
     },
     {
       "vendor": "Xoom",
@@ -9879,6 +9973,11 @@
           "at": "2026-12-13T16:34:02+00:00",
           "status": "in_progress",
           "note": "claimed for 2026-12-13"
+        },
+        {
+          "at": "2026-12-13T16:52:12+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
       "status": "in_progress",
@@ -9890,7 +9989,70 @@
       },
       "claimedOn": "2026-12-13",
       "attempts": 1,
-      "lastNextAt": "2026-12-13T16:34:02+00:00"
+      "lastNextAt": "2026-12-13T16:34:02+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Best Egg does not state its loan amount range on the page checked.",
+            "problem": "False: Best Egg's own personal-loans page shows a $2,000 to $50,000 amount range (calculator and 'Amount must be' text). The FAQ answer misstates the subject's limit; the table row also omits it.",
+            "fix": "Replace with 'Best Egg's calculator spans $2,000 to $50,000' and add the range to the subject row.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Discover, Happen Bank and Prosper do not state prepayment terms on the pages checked.",
+            "problem": "False for Discover ('No prepayment penalties' on its page) and Prosper ('Never a prepayment penalty').",
+            "fix": "Say Best Egg, Discover, Upgrade, Prosper and Upstart publish no prepayment penalty; Happen Bank not stated. Add to table rows if desired.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Best Egg maintains an advantage if you qualify for its 0.99% origination floor on a shorter loan term, which undercuts Happen Bank's typical fee schedule.",
+            "problem": "Happen Bank's own page lists most origination fees 0% to 8%, so a 0.99% floor does not undercut it. Contradicts the cited source and the 'Happen caps at 8%' framing.",
+            "fix": "Rewrite: Happen Bank's fees start at 0%, so Best Egg's 0.99% floor is higher; Best Egg's edge is only vs Upgrade (1.85%) and Prosper (1%). Also fix stillBetterFit/verdict claims that imply a fee-floor edge over all.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "[personal loan calculator](/personal-loan-calculator/)",
+            "problem": "Internal link target does not exist in dist (no dist/personal-loan-calculator/index.html; only dist/personal-loan/ exists). Dead link, appears in chooseSection, verdict path and related. The same dead link is on published prosper/upgrade pages.",
+            "fix": "Point to an existing calculator route (e.g. /personal-loan/ if that is the calculator, or /calculators/) in intro/chooseSection/related.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Run: 'While Best Egg offers repayment terms... (19, 28, 34, 25, 24, 25, 34, 20, 25, 24 words)'",
+            "problem": "GATE Sentence rhythm: runs of 10+ consecutive sentences all in the long (15+) band, measured by script (long band 61 of ~84 sentences). Hard fail.",
+            "fix": "Vary real sentences in the flagged sections (chooseSection prose, alternatives bodies, stillBetterFit): split or merge to mix 1-8 and 9-14 word sentences without padding.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "Happen Bank caps its standard origination fee at 8%",
+            "problem": "Overstated: source says 'most origination fees range from 0% to 8%... may be higher for partners'. 'Caps' is inaccurate (the alternatives section is accurate).",
+            "fix": "Write 'most origination fees run 0% to 8%'. Also the scenario-table column labelled 'Happen Bank at 8% fee' should say 'most fees up to 8%'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F7",
+            "quote": "Happen Bank ... loans $1,000 to $75,000; terms 24 to 84 months",
+            "problem": "Not on the cached lendingclub.com text; confirmed via happen.com/personal-loans (301 redirect). Sources file URL redirects.",
+            "fix": "Update sources file URL to happen.com/personal-loans.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "Walk away if you receive a firm offer from Best Egg that delivers an effective total APR below competing options",
+            "problem": "Counterexample is tautological and personalised ('you receive'); weak but present.",
+            "fix": "Tighten to a concrete threshold, e.g. skip switching when an offer shows fees under 1.85%.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-13T16:52:12+00:00"
+      }
     },
     {
       "vendor": "TaxAct",
