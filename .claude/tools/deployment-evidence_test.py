@@ -3,6 +3,7 @@ import datetime as dt
 import importlib.util
 import json
 from pathlib import Path
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -74,5 +75,35 @@ class Tests(unittest.TestCase):
         self.assertEqual(proof['commit'],'2'*40)
         with patch.object(p,'git',side_effect=git),self.assertRaises(ValueError):
             p.verify(self.root,{**cf_val,'serviceType':'worker'},'https://fixture.invalid'+p.ENDPOINT,'2'*40)
+
+    def test_shallow_clone_deepens_only_genuine_ancestors_and_rejects_fork(self):
+        bare=self.root/'bare.git';work=self.root/'work';shallow=self.root/'shallow'
+        subprocess.run(['git','init','--bare','-b','main',str(bare)],check=True,capture_output=True)
+        subprocess.run(['git','clone',str(bare),str(work)],check=True,capture_output=True)
+        subprocess.run(['git','-C',str(work),'config','user.email','test@example.invalid'],check=True)
+        subprocess.run(['git','-C',str(work),'config','user.name','Test'],check=True)
+        (work/'.claude').mkdir();(work/'.claude/deployment-evidence.json').write_text(json.dumps({'repository':'synthetic/site','branch':'main','canonicalHosts':['fixture.invalid']}))
+        shas=[]
+        for name in ('page.html','report1.md','report2.md'):
+            if name.startswith('report'):
+                (work/'reports').mkdir(exist_ok=True);(work/'reports'/name).write_text('ok\n')
+            else:
+                (work/name).write_text('ok\n')
+            subprocess.run(['git','-C',str(work),'add','.'],check=True)
+            subprocess.run(['git','-C',str(work),'commit','-m',name],check=True,capture_output=True)
+            shas.append(subprocess.check_output(['git','-C',str(work),'rev-parse','HEAD']).decode().strip())
+        subprocess.run(['git','-C',str(work),'push','origin','main'],check=True,capture_output=True)
+        subprocess.run(['git','-C',str(work),'checkout','-b','side',shas[0]],check=True,capture_output=True)
+        (work/'fork.html').write_text('fork\n')
+        subprocess.run(['git','-C',str(work),'add','.'],check=True)
+        subprocess.run(['git','-C',str(work),'commit','-m','fork'],check=True,capture_output=True)
+        fork_sha=subprocess.check_output(['git','-C',str(work),'rev-parse','HEAD']).decode().strip()
+        subprocess.run(['git','-C',str(work),'push','origin','side'],check=True,capture_output=True)
+        subprocess.run(['git','clone','--depth','1','file://'+str(bare),str(shallow)],check=True,capture_output=True)
+        proof=p.verify(shallow,{**self.value,'commit':shas[0]},'https://fixture.invalid'+p.ENDPOINT,shas[0])
+        self.assertEqual(proof['commit'],shas[0])
+        self.assertEqual(proof['hostRuntimeCommit'],shas[0])
+        with self.assertRaises(ValueError):
+            p.verify(shallow,{**self.value,'commit':fork_sha},'https://fixture.invalid'+p.ENDPOINT)
 
 if __name__=='__main__':unittest.main()
