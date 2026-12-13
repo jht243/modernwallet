@@ -1,10 +1,14 @@
 {
-  "slug": "best-custodial-roth-ira-providers",
-  "rows": [],
-  "cut": [
-    {
-      "domain": "perstirling.com",
-      "why": "category 4 \u2014 wealth advisory firm; no custodial Roth IRA account product on its site"
-    }
-  ]
+ "slug": "best-custodial-roth-ira-providers",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "merceradvisors.com",
+   "why": "category 4 \u2014 wealth-management RIA; no custodial Roth IRA product published on its homepage"
+  },
+  {
+   "domain": "tiaa.org",
+   "why": "category 4 \u2014 SERP hit is an article on Roth IRAs for adult children, not a custodial Roth product; own pages blocked automated reading"
+  }
+ ]
 }

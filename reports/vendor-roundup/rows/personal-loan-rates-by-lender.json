@@ -1,3 +1,10 @@
-{"slug":"personal-loan-rates-by-lender","rows":[
-{"name":"Canvas Credit Union","domain":"canvas.org","url":"https://www.canvas.org/personal/loans","values":["Colorado credit union members; membership required","$500 to $15,000","Best rate 9.99% APR as of Dec 2026","Not published","Not published"]}
-],"cut":[]}
+{
+ "slug": "personal-loan-rates-by-lender",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "wealthcone.com",
+   "why": "category 4 \u2014 local desktop planning software, not a personal loan lender (fits net-worth-tracker category, not this page)"
+  }
+ ]
+}
