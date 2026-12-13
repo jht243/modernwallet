@@ -523,6 +523,26 @@ class RoutineFastExitTests(unittest.TestCase):
             self.assertEqual(res['worseRevertCount'], 1)
             self.assertTrue(det.exists())
 
+    def test_page12_noop_continues_when_handoff_exists(self):
+        import subprocess
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            subprocess.run(['git', 'init', '-q'], cwd=repo, check=True)
+            rep_dir = repo / 'reports/page-1-2-no-clicks'
+            rep_dir.mkdir(parents=True, exist_ok=True)
+            det = rep_dir / '2026-12-13.json'
+            meas = rep_dir / '2026-12-13.measure.json'
+            det.write_text(json.dumps({
+                'status': 'OK',
+                'pages': [],
+                'handoff': [{'path': '/dr-teplitsky/hypothyroidism-21-lectures/supplements-that-help-thyroid', 'lane': 'SNIPPET'}],
+            }))
+            meas.write_text(json.dumps({'status': 'OK', 'results': []}))
+            res = load_fast_exit().check_page12_noop(repo, detect_json=det, measure_json=meas, send_email=False)
+            self.assertFalse(res['fastExit'])
+            self.assertEqual(res['handoffCount'], 1)
+            self.assertTrue(det.exists())
+
     def test_x_trends_prefilter_and_triage_exit(self):
         with tempfile.TemporaryDirectory() as tmp:
             tmp_dir = Path(tmp)

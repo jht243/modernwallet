@@ -1675,6 +1675,7 @@ def check_page12_noop(
         return {'fastExit': False, 'reason': f"detect_status:{doc.get('status')}"}
 
     pages = doc.get('pages') or []
+    handoff = doc.get('handoff') or []
     worse_reverts = []
     if measure_json and measure_json.is_file():
         try:
@@ -1685,10 +1686,11 @@ def check_page12_noop(
         except Exception as exc:
             return {'fastExit': False, 'reason': f'measure_json_invalid:{exc}'}
 
-    if pages or worse_reverts:
+    if pages or worse_reverts or handoff:
         return {
             'fastExit': False,
             'pickedCount': len(pages),
+            'handoffCount': len(handoff),
             'worseRevertCount': len(worse_reverts),
         }
 

@@ -124,7 +124,7 @@ Read `$OUT.md` and `$D.measure.md`. Use `$OUT` (not `$D`) for every detect-repor
 
 **Measurement follow-through (before any new fix):** for every `WORSE` row in `$D.measure.json` with `final: true`, run `RD_ENGINE=page-1-2-no-clicks-pass python3 scripts/rank_drop/revert_page.py --path <path> --sha <first_sha> --date $D` and mark that ledger row `status: reverted` in `reports/page-1-2-no-clicks/ledger.jsonl`.
 
-**No pages picked** (`pages` empty) → commit the reports, send the email (Email section), then run Phase 7 if `handoff` is non-empty; otherwise exit. Success, not failure.
+**No pages picked** (`pages` empty) → if `handoff` is non-empty, arm `.claude/tools/require-routine-completion.sh` first so the Stop hook holds until `/mindmap-pass` finishes, commit the reports, send the email (Email section), then run Phase 7; otherwise commit, email, and exit. Success, not failure.
 
 ## Phase 1 — Packets, SERP read, diagnosis (code, ~2 min)
 
@@ -178,7 +178,8 @@ If `$P/applied.json` has any `REWORK:` error, fix it NOW: `rework.py` → `gener
 0. Postgres sites: PG PUBLISH (Site config § Postgres), then commit the snapshots + `applied.jsonl`.
 1. `.claude/scripts/deploy-run-to-main.sh push`
 2. `RD_ENGINE=page-1-2-no-clicks-pass python3 scripts/rank_drop/finish_run.py --packets $P --date $D`
-3. `.claude/scripts/deploy-run-to-main.sh push` again, then email.
+3. If `$OUT.json` → `handoff` is non-empty, arm `.claude/tools/require-routine-completion.sh` **before** sending the Phase 6 email so the session cannot stop before Phase 7 finishes (never mark `"handed to mindmap NOT run"` unless Phase 7 hits a genuine hard blocker).
+4. `.claude/scripts/deploy-run-to-main.sh push` again, then email.
 
 ## Phase 7 — Engine-unsupported pages → /mindmap-pass (after the email)
 
