@@ -118,6 +118,26 @@ def _cycle_is_committed_or_durable(root: Path, journal, cycle: dict) -> bool:
     return False
 
 
+def _safe_cycle_jobs(root, crp, cycle: dict) -> set[str]:
+    """Collect job and continuation aliases without crashing if an old round's admission file is absent."""
+    try:
+        return crp.cycle_jobs(root, cycle)
+    except (ValueError, KeyError, OSError):
+        jobs = {cycle['jobId']} if cycle.get('jobId') else set()
+        for item in cycle.get('rounds', []):
+            ref = item.get('admission') or {}
+            if not (isinstance(ref, dict) and ref.get('path')):
+                continue
+            try:
+                value = crp.read(crp.artifact(root, ref))
+                alias = value.get('continuationJobId')
+                if isinstance(alias, str) and alias:
+                    jobs.add(alias)
+            except (ValueError, KeyError, OSError):
+                continue
+        return jobs
+
+
 def _reserve_or_repair_route(root, crp, snapshot, snapshot_path, page, job, reviewer, adm_path,
                              prior_reports, preflight, accepts_preflight, repair_pending_failure,
                              renderer=None, shared_cont_state=None):
@@ -217,8 +237,8 @@ def _reserve_or_repair_route(root, crp, snapshot, snapshot_path, page, job, revi
     if (
         cycle is not None
         and cycle.get('status') != 'published'
-        and job not in crp.cycle_jobs(root, cycle)
         and (cycle.get('status') == 'passed' or (hasattr(crp, 'exhausted') and crp.exhausted(cycle)))
+        and job not in _safe_cycle_jobs(root, crp, cycle)
         and _cycle_is_committed_or_durable(root, journal, cycle)
     ):
         with crp.Journal(root, snapshot['manifest']['canonicalBase'], page['path']) as j_close:

@@ -435,6 +435,77 @@ class FinalReviewedSourceTests(unittest.TestCase):
         subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'feature'], env=self.env, check=True)
         self.assertIsNone(self.mod._three_way_integrate_reviewed(self.root, 'scripts/generate_seo_pages.py', conflict_exp, mb))
 
+    def test_three_way_integrate_reviewer_notes_utils_camel_case(self):
+        base_ts = (
+            b"export const REVIEWER_NOTES: Record<string, { label: string; note: string }> = {\n"
+            b"  '/a/one/': {\n"
+            b"    label: 'Take',\n"
+            b"    note: 'One',\n"
+            b"  },\n"
+            b"\n};\n"
+        )
+        orig_ts = (
+            b"export const REVIEWER_NOTES: Record<string, { label: string; note: string }> = {\n"
+            b"  '/a/one/': {\n"
+            b"    label: 'Take',\n"
+            b"    note: 'One',\n"
+            b"  },\n"
+            b"  '/a/main/': {\n"
+            b"    label: 'Take',\n"
+            b"    note: 'Main',\n"
+            b"  },\n"
+            b"\n};\n"
+        )
+        exp_ts = (
+            b"export const REVIEWER_NOTES: Record<string, { label: string; note: string }> = {\n"
+            b"  '/a/one/': {\n"
+            b"    label: 'Take',\n"
+            b"    note: 'One',\n"
+            b"  },\n"
+            b"  '/a/feat/': {\n"
+            b"    label: 'Take',\n"
+            b"    note: 'Feat',\n"
+            b"  },\n"
+            b"\n};\n"
+        )
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'main'], env=self.env, check=True)
+        self.write_bytes('src/utils/reviewerNotes.ts', base_ts)
+        self.commit_all('base reviewerNotes.ts')
+        mb = subprocess.check_output(['git', '-C', str(self.root), 'rev-parse', 'HEAD'], text=True).strip()
+        subprocess.run(['git', '-C', str(self.root), 'push', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-B', 'feature'], env=self.env, check=True)
+        self.write_bytes('src/utils/reviewerNotes.ts', exp_ts)
+        self.commit_all('feat reviewerNotes.ts')
+
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'main'], env=self.env, check=True)
+        self.write_bytes('src/utils/reviewerNotes.ts', orig_ts)
+        self.commit_all('main reviewerNotes.ts')
+        subprocess.run(['git', '-C', str(self.root), 'push', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'fetch', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'feature'], env=self.env, check=True)
+
+        merged = self.mod._three_way_integrate_reviewed(self.root, 'src/utils/reviewerNotes.ts', exp_ts, mb)
+        self.assertIsNotNone(merged)
+        merged_str = merged.decode('utf-8')
+        self.assertIn("'/a/one/'", merged_str)
+        self.assertIn("'/a/main/'", merged_str)
+        self.assertIn("'/a/feat/'", merged_str)
+
+        # MERGE_REVNOTES_PY preserves '\n\n}' before closing brace; semantic map equality accepts it.
+        deploy_style = merged_str.replace("\n};\n", "\n\n};\n").encode('utf-8')
+        self.assertTrue(self.mod._is_ts_record_map_path('src/utils/reviewerNotes.ts'))
+        self.assertTrue(self.mod._ts_record_maps_equal(merged, deploy_style))
+
+        # Conflicting edit to the same key still fails closed.
+        conflict_exp = exp_ts.replace(b"note: 'One'", b"note: 'Feat One'")
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'main'], env=self.env, check=True)
+        self.write_bytes('src/utils/reviewerNotes.ts', orig_ts.replace(b"note: 'One'", b"note: 'Main One'"))
+        self.commit_all('main conflict reviewerNotes.ts')
+        subprocess.run(['git', '-C', str(self.root), 'push', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'fetch', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'feature'], env=self.env, check=True)
+        self.assertIsNone(self.mod._three_way_integrate_reviewed(self.root, 'src/utils/reviewerNotes.ts', conflict_exp, mb))
+
 
 if __name__ == '__main__':
     unittest.main()

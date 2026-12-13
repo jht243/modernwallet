@@ -337,6 +337,84 @@ class AuditBatchPendingResumeTests(unittest.TestCase):
             self.assertIsNotNone(layer)
             self.assertEqual(layer.policy_hash(root), 'pilot-policy-sha')
 
+    def test_autoclose_settled_prior_search_gap_cycle_when_old_admission_file_absent(self):
+        import subprocess
+        mod = load_audit_batch()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp).resolve()
+            subprocess.run(['git', 'init', '-q'], cwd=root, check=True)
+            subprocess.run(['git', 'config', 'user.email', 't@e.com'], cwd=root, check=True)
+            subprocess.run(['git', 'config', 'user.name', 'T'], cwd=root, check=True)
+
+            base = 'https://layer3labs.io'
+            route = '/comparisons/deepseek-v4-flash-vs-pro'
+            key = hashlib.sha256(f'jht243/layer3labs\0{base}\0{route}'.encode()).hexdigest()
+            jpath = root / f'reports/content-review-journals/{key}.jsonl'
+            jpath.parent.mkdir(parents=True, exist_ok=True)
+            jpath.write_text('{"kind":"begin","data":{"cycleId":"cyc-old"}}\n')
+            subprocess.run(['git', 'add', '.'], cwd=root, check=True)
+            subprocess.run(['git', 'commit', '-q', '-m', 'init'], cwd=root, check=True)
+
+            appended = []
+
+            class JournalCtx:
+                def __init__(self, r, b, rt):
+                    self.path = jpath
+                    self.key = key
+                    self.cycle = {
+                        'cycleId': 'cyc-old',
+                        'jobId': 'search-gap-4cf5f1a7',
+                        'status': 'needs-fix',
+                        'profile': 'standard',
+                        'maximumRounds': 2,
+                        'rounds': [
+                            {'number': 1, 'status': 'complete', 'verdict': 'FAIL', 'admission': {'path': 'reports/search-gap/run/audit/admissions/admission-2.json', 'sha256': 'a' * 64}},
+                            {'number': 2, 'status': 'complete', 'verdict': 'FAIL', 'admission': {'path': 'reports/search-gap/run/audit/admissions-r2/admission-2.json', 'sha256': 'b' * 64}},
+                        ],
+                    }
+
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *args):
+                    return False
+
+                def append(self, kind, data):
+                    appended.append((kind, data))
+                    if kind == 'published':
+                        self.cycle['status'] = 'published'
+
+            def cycle_jobs_missing(r, c):
+                raise ValueError('Review artifact changed or missing: reports/search-gap/run/audit/admissions/admission-2.json')
+
+            def artifact_missing(r, ref):
+                raise ValueError('Review artifact changed or missing: ' + ref['path'])
+
+            crp = types.SimpleNamespace(
+                durable_reviews=lambda r: types.SimpleNamespace(restore=lambda r2, j: None, cache=lambda *a: None),
+                Journal=JournalCtx,
+                cycle_jobs=cycle_jobs_missing,
+                artifact=artifact_missing,
+                read=lambda p: json.loads(Path(p).read_text()),
+                exhausted=lambda c: True,
+                reserve=lambda *a: {'number': 1, 'admissionArtifact': {'path': 'reports/run/adm.json', 'sha256': 'c' * 64}},
+            )
+            snapshot_doc = {
+                'manifest': {'canonicalBase': base},
+                'routes': [{'path': route, 'fingerprint': 'fp-new'}],
+            }
+            res = mod._reserve_or_repair_route(
+                root, crp, snapshot_doc, root / 'reports/run/snap.json',
+                snapshot_doc['routes'][0], 'search-gap-bf8583767d4f46a1bb2d3dfd240fd332',
+                'independent-auditor', root / 'reports/run/adm.json',
+                prior_reports=(), preflight=None, accepts_preflight=True, repair_pending_failure=None,
+            )
+            self.assertEqual(res['number'], 1)
+            self.assertEqual(len(appended), 1)
+            self.assertEqual(appended[0][0], 'published')
+            self.assertEqual(appended[0][1]['release'], 'auto-closed-prior-run')
+            self.assertEqual(appended[0][1]['supersededByJobId'], 'search-gap-bf8583767d4f46a1bb2d3dfd240fd332')
+
 
 if __name__ == '__main__':
     unittest.main()

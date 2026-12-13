@@ -11,7 +11,6 @@ from pathlib import Path
 import re
 import subprocess
 import sys
-from urllib.parse import urlsplit
 
 VERSION = 1
 BRIEFS = {
@@ -1968,6 +1967,26 @@ def _collect_verified_urls_from_text(raw_text):
     return urls
 
 
+def _safe_cycle_jobs(root, pol, cycle):
+    """Collect job and continuation aliases without failing on absent historical admissions."""
+    try:
+        return pol.cycle_jobs(root, cycle)
+    except (ValueError, KeyError, OSError):
+        jobs = {cycle['jobId']} if cycle.get('jobId') else set()
+        for item in cycle.get('rounds', []):
+            ref = item.get('admission') or {}
+            if not (isinstance(ref, dict) and ref.get('path')):
+                continue
+            try:
+                value = pol.read(pol.artifact(root, ref))
+                alias = value.get('continuationJobId')
+                if isinstance(alias, str) and alias:
+                    jobs.add(alias)
+            except (ValueError, KeyError, OSError):
+                continue
+        return jobs
+
+
 def _prior_cycle_committed_or_durable(root, journal, cycle):
     import subprocess
     cid = str((cycle or {}).get('cycleId') or '').strip()
@@ -2063,11 +2082,13 @@ def _prewrite_check_review_slots_and_archive(root, manifest_file, plan, target_r
                     and job_id
                     and cycle.get('jobId')
                     and cycle.get('jobId') != job_id
-                    and job_id not in pol.cycle_jobs(root, cycle)
                 ):
-                    if pol._can_auto_close_stale_prior_cycle(root, loaded, cycle, job_id, manifest_file):
-                        continue
-                    if (cycle.get('status') == 'passed' or pol.exhausted(cycle)) and _prior_cycle_committed_or_durable(root, loaded, cycle):
+                    is_settled = cycle.get('status') == 'passed' or pol.exhausted(cycle)
+                    if (
+                        is_settled
+                        and job_id not in _safe_cycle_jobs(root, pol, cycle)
+                        and _prior_cycle_committed_or_durable(root, loaded, cycle)
+                    ):
                         loaded.append('published', {
                             'cycleId': cycle['cycleId'],
                             'release': 'auto-closed-prior-run',
@@ -2075,9 +2096,12 @@ def _prewrite_check_review_slots_and_archive(root, manifest_file, plan, target_r
                         })
                         cycle['status'] = 'published'
                         continue
-                    blocked.append(
-                        f"{route} (canonical review slot locked by unclosed job {cycle.get('jobId')} / cycle {cycle.get('cycleId')})"
-                    )
+                    if job_id not in pol.cycle_jobs(root, cycle):
+                        if pol._can_auto_close_stale_prior_cycle(root, loaded, cycle, job_id, manifest_file):
+                            continue
+                        blocked.append(
+                            f"{route} (canonical review slot locked by unclosed job {cycle.get('jobId')} / cycle {cycle.get('cycleId')})"
+                        )
         except Exception as exc:
             blocked.append(f"{route} (review journal corrupt/unreadable: {exc})")
 
@@ -4265,50 +4289,20 @@ _SAFE_SHARED_WRITE_PATTERNS = (
 )
 
 
-def _gate_journal_base_candidates(root, plan, rev, r_item, crp_mod):
-    """Return ordered deduplicated HTTPS bases when checking a route's recorded review budget."""
-    bases = []
-    rb = r_item.get('reviewBudget') if isinstance(r_item, dict) else None
-    if isinstance(rb, dict) and isinstance(rb.get('path'), str) and rb['path'].strip():
-        try:
-            adm_path = local(root, rb['path'].strip())
-            if adm_path.is_file():
-                adm = read(adm_path)
-                adm_base = str(((adm.get('identity') or {}).get('canonicalBase')) or '').strip().rstrip('/')
-                if adm_base.startswith('https://'):
-                    bases.append(adm_base)
-        except Exception:
-            pass
-    for raw in ((plan or {}).get('canonicalBase'), (rev or {}).get('canonicalBase')):
-        b = str(raw or '').strip().rstrip('/')
-        if b.startswith('https://'):
-            bases.append(b)
-    if crp_mod is not None and (root / '.claude/content-review-policy.json').is_file():
-        try:
-            for h in (crp_mod.policy(root).get('canonicalHosts') or []):
-                if isinstance(h, str) and h.strip():
-                    bases.append('https://' + h.strip().lower().rstrip('/'))
-        except Exception:
-            pass
-    for b in list(bases):
-        host = (urlsplit(b).hostname or '').lower()
-        if host.startswith('www.'):
-            bases.append('https://' + host.removeprefix('www.'))
-        elif host:
-            bases.append('https://www.' + host)
-    return list(dict.fromkeys(bases))
-
-
 def _load_locked_and_rework_routes(root, plan, prior_review_path):
     rev = read(local(root, prior_review_path))
     locked = set()
     rework_ok = set()
     crp_path = root / '.claude/tools/content-review-policy.py'
     crp_mod = None
+    canonical_base = None
     if (root / '.claude/content-review-policy.json').is_file() and crp_path.is_file():
         spec_crp = importlib.util.spec_from_file_location('gates_crp_scope', crp_path)
         crp_mod = importlib.util.module_from_spec(spec_crp)
         spec_crp.loader.exec_module(crp_mod)
+        hosts = crp_mod.policy(root).get('canonicalHosts') or []
+        if hosts:
+            canonical_base = 'https://' + hosts[0]
     for r_item in (rev.get('routes') or []):
         if not isinstance(r_item, dict):
             continue
@@ -4319,20 +4313,18 @@ def _load_locked_and_rework_routes(root, plan, prior_review_path):
             locked.add(r_norm)
             continue
         exhausted = False
-        if crp_mod is not None:
-            for cand_base in _gate_journal_base_candidates(root, plan, rev, r_item, crp_mod):
-                try:
-                    with crp_mod.Journal(root, cand_base, r_norm) as journal:
-                        cyc = journal.cycle
-                    if cyc is not None:
-                        last_r = crp_mod.last_authoritative_round(cyc)
-                        max_r = cyc.get('maximumRounds', crp_mod.audit_limit(crp_mod.policy(root), cyc['profile'], cyc.get('lastRiskAssessment')))
-                        used_r = last_r.get('number', len(cyc.get('rounds', [])))
-                        if last_r.get('status') == 'complete' and used_r >= max_r:
-                            exhausted = True
-                            break
-                except Exception:
-                    continue
+        if crp_mod is not None and canonical_base:
+            try:
+                with crp_mod.Journal(root, canonical_base, r_norm) as journal:
+                    cyc = journal.cycle
+                if cyc is not None:
+                    last_r = crp_mod.last_authoritative_round(cyc)
+                    max_r = cyc.get('maximumRounds', crp_mod.audit_limit(crp_mod.policy(root), cyc['profile'], cyc.get('lastRiskAssessment')))
+                    used_r = last_r.get('number', len(cyc.get('rounds', [])))
+                    if last_r.get('status') == 'complete' and used_r >= max_r:
+                        exhausted = True
+            except Exception:
+                exhausted = False
         if exhausted:
             locked.add(r_norm)
         else:

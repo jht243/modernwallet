@@ -523,26 +523,6 @@ class RoutineFastExitTests(unittest.TestCase):
             self.assertEqual(res['worseRevertCount'], 1)
             self.assertTrue(det.exists())
 
-    def test_page12_noop_continues_when_handoff_exists(self):
-        import subprocess
-        with tempfile.TemporaryDirectory() as tmp:
-            repo = Path(tmp)
-            subprocess.run(['git', 'init', '-q'], cwd=repo, check=True)
-            rep_dir = repo / 'reports/page-1-2-no-clicks'
-            rep_dir.mkdir(parents=True, exist_ok=True)
-            det = rep_dir / '2026-12-13.json'
-            meas = rep_dir / '2026-12-13.measure.json'
-            det.write_text(json.dumps({
-                'status': 'OK',
-                'pages': [],
-                'handoff': [{'path': '/dr-teplitsky/hypothyroidism-21-lectures/supplements-that-help-thyroid', 'lane': 'SNIPPET'}],
-            }))
-            meas.write_text(json.dumps({'status': 'OK', 'results': []}))
-            res = load_fast_exit().check_page12_noop(repo, detect_json=det, measure_json=meas, send_email=False)
-            self.assertFalse(res['fastExit'])
-            self.assertEqual(res['handoffCount'], 1)
-            self.assertTrue(det.exists())
-
     def test_x_trends_prefilter_and_triage_exit(self):
         with tempfile.TemporaryDirectory() as tmp:
             tmp_dir = Path(tmp)
@@ -900,6 +880,42 @@ class RoutineFastExitTests(unittest.TestCase):
 
         l_json.write_text(json.dumps({'selected': [{'url': 'https://rival.io/new'}]}))
         self.assertFalse(self.mod.check_competitor_noop(self.root, site='https://example.com', candidates_json=c_json, llms_json=l_json)['fastExit'])
+
+    def test_ai_citation_and_question_gap_pass_routines_config_gsc_property(self):
+        from types import SimpleNamespace
+        from unittest.mock import patch
+
+        (self.root / '.claude').mkdir(exist_ok=True)
+        (self.root / '.claude/routines.config').write_text(
+            'PRODUCTION_URL="https://darklightcollection.com"\n'
+            'GSC_PROPERTY="https://darklightcollection.com/"\n'
+        )
+        gsc_dir = self.root / '.claude/tools/gsc-search-analytics'
+        gsc_dir.mkdir(parents=True, exist_ok=True)
+        (gsc_dir / 'gsc_search_analytics.py').write_text('# stub\n')
+
+        recorded_cmds = []
+        def fake_run(cmd, cwd=None, input=None, capture_output=True, text=True):
+            recorded_cmds.append(cmd)
+            if '--check-creds' in cmd:
+                return SimpleNamespace(returncode=0, stdout='{"ok":true}', stderr='')
+            if '--json' in cmd:
+                out_p = Path(cmd[cmd.index('--json') + 1])
+                out_p.parent.mkdir(parents=True, exist_ok=True)
+                out_p.write_text(json.dumps({'top_pages': [], 'pages': []}))
+            return SimpleNamespace(returncode=0, stdout='', stderr='')
+
+        with patch.object(self.mod.subprocess, 'run', side_effect=fake_run):
+            r_aic = self.mod.check_ai_citation(self.root, site='https://darklightcollection.com')
+            r_qg = self.mod.check_question_gap(self.root, site='https://darklightcollection.com')
+
+        self.assertTrue(r_aic['fastExit'])
+        self.assertTrue(r_qg['fastExit'])
+        top_cmds = [c for c in recorded_cmds if '--top-pages' in c]
+        self.assertEqual(len(top_cmds), 2)
+        for cmd in top_cmds:
+            idx = cmd.index('--site-url')
+            self.assertEqual(cmd[idx + 1], 'https://darklightcollection.com/')
 
 
 if __name__ == '__main__':

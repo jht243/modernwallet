@@ -323,9 +323,33 @@ def _parse_ts_record_map(text):
     return header, entries, footer
 
 
+def _is_ts_record_map_path(name):
+    return (
+        name in ('src/utils/reviewerNotes.ts', 'src/data/reviewer-notes.ts', 'lib/reviewer-notes.ts')
+        or name.endswith(('/reviewer-notes.ts', '/reviewerNotes.ts'))
+    )
+
+
 def _norm_ts_entry(raw_entry):
     import re
     return re.sub(r'\s+', ' ', raw_entry).strip()
+
+
+def _ts_record_maps_equal(a_bytes, b_bytes):
+    try:
+        a_parsed = _parse_ts_record_map(a_bytes.decode('utf-8'))
+        b_parsed = _parse_ts_record_map(b_bytes.decode('utf-8'))
+    except UnicodeDecodeError:
+        return False
+    if a_parsed is None or b_parsed is None:
+        return False
+    a_hdr, a_entries, a_ftr = a_parsed
+    b_hdr, b_entries, b_ftr = b_parsed
+    return (
+        a_hdr.strip() == b_hdr.strip()
+        and a_ftr.strip() == b_ftr.strip()
+        and [(k, _norm_ts_entry(v)) for k, v in a_entries] == [(k, _norm_ts_entry(v)) for k, v in b_entries]
+    )
 
 
 def _merge_ts_record_entries(base_bytes, orig_bytes, exp_bytes):
@@ -565,7 +589,7 @@ def _three_way_integrate_reviewed(root, name, expected, merge_base):
             res_idx = _merge_json_index_entries(base_bytes, origin_bytes, expected)
             if res_idx is not None:
                 return res_idx
-        if name == 'src/data/reviewer-notes.ts' or name.endswith('/reviewer-notes.ts'):
+        if _is_ts_record_map_path(name):
             res_ts = _merge_ts_record_entries(base_bytes, origin_bytes, expected)
             if res_ts is not None:
                 return res_ts

@@ -356,7 +356,8 @@ def require_search_archive(root, changed):
                     frs=_load_final_reviewed_source()
                     if not exp_b.returncode and frs is not None:
                         integrated=frs._three_way_integrate_reviewed(root,name,exp_b.stdout,saved['baseCommit'])
-                        if integrated is not None and integrated==head.stdout:
+                        ts_eq=(hasattr(frs,'_is_ts_record_map_path') and hasattr(frs,'_ts_record_maps_equal') and frs._is_ts_record_map_path(name) and frs._ts_record_maps_equal(integrated,head.stdout)) if integrated is not None else False
+                        if integrated is not None and (integrated==head.stdout or ts_eq):
                             matched.add(name)
                 except Exception:
                     pass

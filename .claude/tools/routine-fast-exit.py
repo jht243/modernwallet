@@ -57,6 +57,22 @@ def _repo_slug(root: Path) -> str:
     return m.group(1) if m else ''
 
 
+def _read_routines_config_var(root: Path, key: str) -> str:
+    """Read a KEY=VALUE string from .claude/routines.config without raising."""
+    cfg = root / '.claude/routines.config'
+    if not _safe_is_file(cfg):
+        return ''
+    for raw in cfg.read_text(errors='ignore').splitlines():
+        ln = raw.strip()
+        if ln and not ln.startswith('#') and '=' in ln:
+            if ln.startswith('export '):
+                ln = ln[7:].strip()
+            k, _, v = ln.partition('=')
+            if k.strip() == key:
+                return v.strip().strip('"').strip("'")
+    return ''
+
+
 def _branch_name(root: Path) -> str:
     res = subprocess.run(['git', 'rev-parse', '--abbrev-ref', 'HEAD'], cwd=root, capture_output=True, text=True)
     return res.stdout.strip() or 'main'
@@ -1675,7 +1691,6 @@ def check_page12_noop(
         return {'fastExit': False, 'reason': f"detect_status:{doc.get('status')}"}
 
     pages = doc.get('pages') or []
-    handoff = doc.get('handoff') or []
     worse_reverts = []
     if measure_json and measure_json.is_file():
         try:
@@ -1686,11 +1701,10 @@ def check_page12_noop(
         except Exception as exc:
             return {'fastExit': False, 'reason': f'measure_json_invalid:{exc}'}
 
-    if pages or worse_reverts or handoff:
+    if pages or worse_reverts:
         return {
             'fastExit': False,
             'pickedCount': len(pages),
-            'handoffCount': len(handoff),
             'worseRevertCount': len(worse_reverts),
         }
 
@@ -2048,8 +2062,9 @@ def check_trend_pull_precheck(
             return {'fastExit': True, 'reason': f'gsc_creds_exit_{rc_creds.returncode}', 'summary': reason, 'collectorPosted': posted}
         pull_json.parent.mkdir(parents=True, exist_ok=True)
         cmd = [sys.executable, str(puller), '--base-url', site, '--json', str(pull_json)]
-        if site_url:
-            cmd.extend(['--site-url', site_url])
+        eff_site_url = (site_url or _read_routines_config_var(root, 'GSC_PROPERTY')).strip()
+        if eff_site_url:
+            cmd.extend(['--site-url', eff_site_url])
         r_pull = subprocess.run(cmd, cwd=root, capture_output=True, text=True)
         if r_pull.returncode != 0 or not pull_json.is_file():
             return {'fastExit': False, 'reason': f'gsc_pull_failed_exit_{r_pull.returncode}', 'stderr': (r_pull.stderr or '')[-300:]}
@@ -2346,6 +2361,7 @@ def check_ai_citation(
     pagequeries_json: Path | None = None,
     serp_json: Path | None = None,
     cooldown_days: int = 7,
+    site_url: str = '',
     send_email: bool = False,
 ) -> dict:
     """Turn-1 Phase 0 + Phase 1 runner & fast-exit gate for ai-answer-citation-pass-auto."""
@@ -2386,10 +2402,11 @@ def check_ai_citation(
                 posted = bool(_send_noop(root, 'ai-answer-citation-pass-auto', site, reason, status='failure', details_file=digest)) if send_email else False
                 return {'fastExit': True, 'reason': f'gsc_creds_exit_{rc_creds.returncode}', 'summary': reason, 'collectorPosted': posted}
 
-            r_top = subprocess.run(
-                [sys.executable, str(gsc_tool), '--base-url', site, '--top-pages', str(top_pages), '--json', str(p_json)],
-                cwd=root, capture_output=True, text=True,
-            )
+            eff_site_url = (site_url or _read_routines_config_var(root, 'GSC_PROPERTY')).strip()
+            top_cmd = [sys.executable, str(gsc_tool), '--base-url', site, '--top-pages', str(top_pages), '--json', str(p_json)]
+            if eff_site_url:
+                top_cmd.extend(['--site-url', eff_site_url])
+            r_top = subprocess.run(top_cmd, cwd=root, capture_output=True, text=True)
             if r_top.returncode != 0 or not p_json.is_file():
                 reason = f'GSC top-pages pull failed (exit {r_top.returncode}).'
                 digest = _write_ai_citation_digest(
@@ -2432,8 +2449,12 @@ def check_ai_citation(
             return {'fastExit': True, 'reason': 'gsc_window_empty', 'summary': summary, 'collectorPosted': posted}
 
         if pagequeries_json is None or not pagequeries_json.is_file():
+            eff_site_url = (site_url or _read_routines_config_var(root, 'GSC_PROPERTY')).strip()
+            pq_cmd = [sys.executable, str(gsc_tool), '--base-url', site, '--stdin', '--json', str(pq_json)]
+            if eff_site_url:
+                pq_cmd.extend(['--site-url', eff_site_url])
             r_pq = subprocess.run(
-                [sys.executable, str(gsc_tool), '--base-url', site, '--stdin', '--json', str(pq_json)],
+                pq_cmd,
                 input='\n'.join(content_urls) + '\n',
                 cwd=root, capture_output=True, text=True,
             )
@@ -2779,6 +2800,7 @@ def check_question_gap(
     out_path: Path | None = None,
     pages_json: Path | None = None,
     cache_days: int = 30,
+    site_url: str = '',
     send_email: bool = False,
 ) -> dict:
     """Turn-1 GSC check + page selector + URL->source-file mapper for question-gap-pass-auto."""
@@ -2801,10 +2823,11 @@ def check_question_gap(
             return {'fastExit': True, 'reason': f'gsc_creds_exit_{rc_creds.returncode}', 'summary': reason, 'collectorPosted': posted}
 
         fetch_n = max(top_pages * 2, 40)
-        r_pull = subprocess.run(
-            [sys.executable, str(gsc_tool), '--base-url', site, '--top-pages', str(fetch_n), '--days', '90', '--json', str(raw_pull)],
-            cwd=root, capture_output=True, text=True,
-        )
+        eff_site_url = (site_url or _read_routines_config_var(root, 'GSC_PROPERTY')).strip()
+        q_cmd = [sys.executable, str(gsc_tool), '--base-url', site, '--top-pages', str(fetch_n), '--days', '90', '--json', str(raw_pull)]
+        if eff_site_url:
+            q_cmd.extend(['--site-url', eff_site_url])
+        r_pull = subprocess.run(q_cmd, cwd=root, capture_output=True, text=True)
         if r_pull.returncode != 0 or not raw_pull.is_file():
             reason = f'GSC 90-day top-pages pull failed (exit {r_pull.returncode}).'
             digest = _write_question_gap_noop_digest(today_iso, [], blocker=reason)
@@ -3163,6 +3186,7 @@ def main(argv: list[str] | None = None) -> int:
 
     p_aic = sub.add_parser('ai-citation-check')
     p_aic.add_argument('--site', required=True)
+    p_aic.add_argument('--site-url', default='')
     p_aic.add_argument('--top-pages', type=int, default=25)
     p_aic.add_argument('--out', type=Path, default=None)
     p_aic.add_argument('--pages-json', type=Path, default=None)
@@ -3175,6 +3199,7 @@ def main(argv: list[str] | None = None) -> int:
 
     p_qgc = sub.add_parser('question-gap-check')
     p_qgc.add_argument('--site', required=True)
+    p_qgc.add_argument('--site-url', default='')
     p_qgc.add_argument('--top-pages', type=int, default=20)
     p_qgc.add_argument('--out', type=Path, default=None)
     p_qgc.add_argument('--pages-json', type=Path, default=None)
@@ -3378,6 +3403,7 @@ def main(argv: list[str] | None = None) -> int:
             pagequeries_json=_abs(args.pagequeries_json),
             serp_json=_abs(args.serp_json),
             cooldown_days=args.cooldown_days,
+            site_url=args.site_url,
             send_email=args.send_email,
         )
         return _emit(res, send_email=args.send_email)
@@ -3390,6 +3416,7 @@ def main(argv: list[str] | None = None) -> int:
             out_path=_abs(args.out),
             pages_json=_abs(args.pages_json),
             cache_days=args.cache_days,
+            site_url=args.site_url,
             send_email=args.send_email,
         )
         return _emit(res, send_email=args.send_email)

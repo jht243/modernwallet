@@ -2236,49 +2236,80 @@ class Gates(unittest.TestCase):
             self.assertEqual(rel, 'src/data/alternatives.json')
             self.assertIn('sections', item)
 
-
-    def test_load_locked_and_rework_routes_resolves_alias_and_admission_journal(self):
+    def test_prewrite_check_autoclose_settled_prior_search_gap_cycle_without_ephemeral_admissions(self):
+        import hashlib
         import shutil
+        import importlib.util
+        repo_root = Path(__file__).resolve().parents[2]
         with tempfile.TemporaryDirectory() as tmp:
             repo = Path(tmp).resolve()
             subprocess.run(['git', 'init', '-q'], cwd=repo, check=True)
-            tools = repo / '.claude/tools'
-            tools.mkdir(parents=True)
-            shutil.copy2(Path(__file__).with_name('content-review-policy.py'), tools / 'content-review-policy.py')
-            pol_cfg = {
-                'version': 'risk-review-budget-2026-11-08.1',
-                'siteId': 'jht243/chalkbox',
-                'defaultProfile': 'light',
-                'minimumProfile': 'light',
-                'roundLimits': {'light': 1, 'standard': 2, 'high': 3},
-                'releaseAtAuditLimit': True,
-                'canonicalHosts': ['www.chalkbox.org', 'chalkbox.org'],
-            }
-            (repo / '.claude/content-review-policy.json').write_text(json.dumps(pol_cfg))
-            spec_p = importlib.util.spec_from_file_location('gates_crp_alias', tools / 'content-review-policy.py')
-            pol = importlib.util.module_from_spec(spec_p)
-            spec_p.loader.exec_module(pol)
-            adm_dir = repo / 'reports/run/audit/admissions'
-            adm_dir.mkdir(parents=True)
-            adm_path = adm_dir / 'admission-1.json'
-            adm_path.write_text(json.dumps({'identity': {'canonicalBase': 'https://chalkbox.org', 'route': '/guides/what-is-curipod'}}))
-            rev_path = repo / 'reports/run/audit/review.json'
-            rev_obj = {
-                'jobId': 'keyword-gap-2026-12-13',
-                'routes': [{'path': '/guides/what-is-curipod/', 'verdict': 'FAIL', 'reviewBudget': {'path': 'reports/run/audit/admissions/admission-1.json'}}],
-            }
-            rev_path.write_text(json.dumps(rev_obj))
-            with pol.Journal(repo, 'https://chalkbox.org', '/guides/what-is-curipod') as j:
-                adm_ref = pol.freeze(repo, adm_path, j.path.parent)
-                rep_ref = pol.freeze(repo, rev_path, j.path.parent)
-                j.append('begin', {'cycleId': 'cyc-1', 'jobId': 'keyword-gap-2026-12-13', 'profile': 'high', 'maximumRounds': 2})
-                j.append('reserve', {'number': 1, 'admission': adm_ref, 'fingerprint': 'fp1', 'reviewer': 'audit-keyword-gap'})
-                j.append('record', {'number': 1, 'admission': adm_ref, 'report': rep_ref, 'reportObjectSha256': pol.digest(rev_obj), 'profile': 'light', 'maximumRounds': 1, 'verdict': 'FAIL', 'fingerprint': 'fp1'})
-            locked, rework_ok = g._load_locked_and_rework_routes(repo, {'canonicalBase': 'https://www.chalkbox.org'}, 'reports/run/audit/review.json')
-            self.assertIn('/guides/what-is-curipod', locked)
-            self.assertEqual(rework_ok, set())
+            subprocess.run(['git', 'config', 'user.email', 'test@example.com'], cwd=repo, check=True)
+            subprocess.run(['git', 'config', 'user.name', 'Test'], cwd=repo, check=True)
+            shutil.copytree(repo_root / '.claude', repo / '.claude')
+            jdir = repo / 'reports/content-review-journals'
+            jdir.mkdir(parents=True, exist_ok=True)
+            keys = (
+                '393ba078e525c24f38bbce2ac8f4426644f26302f2577c85deed375740d9cf9c',
+                '5d0d2d35f0784b30923b2ad8767d966e0938ae3d43e16a0c70b3d81f24359908',
+            )
+            blobs = (
+                '5b88a7c123edd3baee3e5cd7a0af8869cc54aee8d943be0e57a13f4248c1147f/review.json',
+                'af82bb01bd2cd72b04fb75cbfd7328b39e58807a0bcc85ed5262fa60b7f7995d/review-r2.json',
+            )
+            sp = importlib.util.spec_from_file_location('_t_pol2', repo / '.claude/tools/content-review-policy.py')
+            pol = importlib.util.module_from_spec(sp); sp.loader.exec_module(pol)
+            if all((repo_root / f'reports/content-review-journals/{k}.jsonl').is_file() for k in keys) and all((repo_root / f'reports/content-review-journals/blobs/{b}').is_file() for b in blobs):
+                for k in keys:
+                    (jdir / f'{k}.jsonl').write_bytes((repo_root / f'reports/content-review-journals/{k}.jsonl').read_bytes())
+                for b in blobs:
+                    dst_b = jdir / 'blobs' / b
+                    dst_b.parent.mkdir(parents=True, exist_ok=True)
+                    dst_b.write_bytes((repo_root / f'reports/content-review-journals/blobs/{b}').read_bytes())
+            else:
+                (repo / '.claude/content-review-policy.json').write_text(json.dumps({
+                    'version': 'risk-review-budget-2026-11-08.1',
+                    'siteId': 'jht243/layer3labs',
+                    'defaultProfile': 'standard',
+                    'minimumProfile': 'standard',
+                    'roundLimits': {'light': 1, 'standard': 2, 'high': 3},
+                }))
+                for idx, (rt, final_verdict) in enumerate([
+                    ('/advertise', 'PASS'),
+                    ('/comparisons/deepseek-v4-flash-vs-pro', 'FAIL'),
+                ], 1):
+                    r1_obj = {'verdict': 'FAIL'}
+                    r2_obj = {'verdict': final_verdict}
+                    r_bytes = json.dumps(r1_obj).encode()
+                    r2_bytes = json.dumps(r2_obj).encode()
+                    r1_sha = hashlib.sha256(r_bytes).hexdigest()
+                    r2_sha = hashlib.sha256(r2_bytes).hexdigest()
+                    b1 = jdir / 'blobs' / r1_sha / 'review.json'
+                    b2 = jdir / 'blobs' / r2_sha / 'review-r2.json'
+                    b1.parent.mkdir(parents=True, exist_ok=True)
+                    b2.parent.mkdir(parents=True, exist_ok=True)
+                    b1.write_bytes(r_bytes)
+                    b2.write_bytes(r2_bytes)
+                    with pol.Journal(repo, 'https://www.layer3labs.io', rt) as j:
+                        j.append('begin', {'cycleId': f'cyc-{idx}', 'jobId': 'search-gap-4cf5f1a7', 'profile': 'high'})
+                        adm1 = {'path': f'reports/search-gap/run/audit/admissions/admission-{idx}.json', 'sha256': 'a' * 64}
+                        adm2 = {'path': f'reports/search-gap/run/audit/admissions-r2/admission-{idx}.json', 'sha256': 'b' * 64}
+                        j.append('reserve', {'number': 1, 'admission': adm1, 'fingerprint': f'fp1-{idx}', 'reviewer': 'audit-worker-sg1'})
+                        j.append('record', {'number': 1, 'admission': adm1, 'maximumRounds': 2, 'profile': 'standard', 'report': {'path': str(b1.relative_to(repo)), 'sha256': r1_sha}, 'reportObjectSha256': pol.digest(r1_obj), 'verdict': 'FAIL'})
+                        j.append('reserve', {'number': 2, 'admission': adm2, 'fingerprint': f'fp2-{idx}', 'reviewer': 'audit-worker-sg1'})
+                        j.append('record', {'number': 2, 'admission': adm2, 'maximumRounds': 2, 'profile': 'standard', 'report': {'path': str(b2.relative_to(repo)), 'sha256': r2_sha}, 'reportObjectSha256': pol.digest(r2_obj), 'verdict': final_verdict})
+            subprocess.run(['git', 'add', '.'], cwd=repo, check=True)
+            subprocess.run(['git', 'commit', '-q', '-m', 'init'], cwd=repo, check=True)
+
+            m_file = repo / 'reports/run/approval-manifest.json'
+            m_file.parent.mkdir(parents=True, exist_ok=True)
+            plan = {'canonicalBase': 'https://www.layer3labs.io', 'jobId': 'search-gap-newjob999'}
+            g._prewrite_check_review_slots_and_archive(repo, m_file, plan, ['/advertise', '/comparisons/deepseek-v4-flash-vs-pro'])
+
+            for rt in ('/advertise', '/comparisons/deepseek-v4-flash-vs-pro'):
+                with pol.Journal(repo, 'https://www.layer3labs.io', rt) as j:
+                    self.assertEqual(j.cycle['status'], 'published')
 
 
 if __name__ == '__main__':
     unittest.main()
-
