@@ -1,0 +1,107 @@
+{
+  "mode": "saas-tco",
+  "subject": "Optima Tax Relief",
+  "items": [
+    {
+      "name": "Optima Tax Relief",
+      "planName": "Optima Tax Relief",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people wanting a firm to handle a case",
+      "notes": "Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://optimataxrelief.com/",
+      "modeled": false
+    },
+    {
+      "name": "Tax Defense Network",
+      "planName": "Tax Defense Network",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "free consultation",
+      "notes": "Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://www.taxdefensenetwork.com/",
+      "modeled": false
+    },
+    {
+      "name": "Community Tax",
+      "planName": "Community Tax",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "flat-fee investigation",
+      "notes": "Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://www.communitytax.com/",
+      "modeled": false
+    },
+    {
+      "name": "Anthem Tax Services",
+      "planName": "Anthem Tax Services",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "cost explained first",
+      "notes": "Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://anthemtaxservices.com/",
+      "modeled": false
+    },
+    {
+      "name": "TaxRise",
+      "planName": "TaxRise",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "online questionnaire",
+      "notes": "Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://www.taxrise.com/",
+      "modeled": false
+    },
+    {
+      "name": "IRS payment plan",
+      "planName": "IRS payment plan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "balances payable over time",
+      "notes": "Setup $0 short-term; $29/$107 direct debit; $69/$178 other",
+      "limits": "",
+      "sourceUrl": "https://www.irs.gov/payments/payment-plans-installment-agreements",
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Pay in 180 days or less",
+      "seats": 1,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "Long-term plan with direct debit",
+      "seats": 1,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "Long-term plan without direct debit",
+      "seats": 1,
+      "monthlyVolume": 0
+    }
+  ]
+}

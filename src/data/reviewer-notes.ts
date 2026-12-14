@@ -845,6 +845,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 14, 2026",
     note: "Don't treat a prepaid card like a consequence-free substitute for a checking account before checking the verification status. If you skip identity registration, you may lose the federal $50 liability ceiling when fraud strikes.",
   },
+  "/alternatives/rho/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "The $0 headline holds until you send money abroad, where the 1% conversion fee turns $20,000 a month into $2,400 a year, so price your real foreign volume before opening. Skip Rho if you mostly want savings interest or a corporate card with approval chains, since Relay, Bluevine and Brex lead on those.",
+  },
+  "/alternatives/optima-tax-relief/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Every firm here prices after a call, so the first number you see is a quote, not a rate card, and the IRS setup fee of $0 to $178 is the only published benchmark. Skip a paid firm if your balance fits an IRS plan you can set up online, and ask for the written estimate before any deposit.",
+  },
+  "/alternatives/freetaxusa/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "The savings are real only if you file one state return, since a second one doubles the $15.99 and can erase a cheaper rival's lead. Skip it if you want a phone number to call during a notice, because its Pro Support add-on is listed at $44.99.",
+  },
 
 };
 

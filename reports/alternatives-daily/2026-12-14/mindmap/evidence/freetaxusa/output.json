@@ -1,0 +1,177 @@
+{
+  "mode": "saas-tco",
+  "subject": "FreeTaxUSA",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "FreeTaxUSA"
+  ],
+  "scenarios": [
+    {
+      "scenario": "Simple W-2 return, 1 state",
+      "lowestCostVendor": "FreeTaxUSA",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "FreeTaxUSA": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "FreeTaxUSA",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "TaxAct": {
+          "monthlyUsd": 52.99,
+          "annualUsd": 635.88,
+          "plan": "TaxAct Premier",
+          "savingsVsSubjectMonthlyUsd": -52.99,
+          "savingsVsSubjectAnnualUsd": -635.88
+        },
+        "TaxSlayer": {
+          "monthlyUsd": 39.99,
+          "annualUsd": 479.88,
+          "plan": "TaxSlayer Premium",
+          "savingsVsSubjectMonthlyUsd": -39.99,
+          "savingsVsSubjectAnnualUsd": -479.88
+        },
+        "OLT": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "OLT Free Edition",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "IRS Free File": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "IRS Free File",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "Home ownership, 1 state",
+      "lowestCostVendor": "FreeTaxUSA",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "FreeTaxUSA": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "FreeTaxUSA",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "TaxAct": {
+          "monthlyUsd": 52.99,
+          "annualUsd": 635.88,
+          "plan": "TaxAct Premier",
+          "savingsVsSubjectMonthlyUsd": -52.99,
+          "savingsVsSubjectAnnualUsd": -635.88
+        },
+        "TaxSlayer": {
+          "monthlyUsd": 39.99,
+          "annualUsd": 479.88,
+          "plan": "TaxSlayer Premium",
+          "savingsVsSubjectMonthlyUsd": -39.99,
+          "savingsVsSubjectAnnualUsd": -479.88
+        },
+        "OLT": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "OLT Free Edition",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "IRS Free File": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "IRS Free File",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "Investments and rental, 1 state",
+      "lowestCostVendor": "FreeTaxUSA",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "FreeTaxUSA": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "FreeTaxUSA",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "TaxAct": {
+          "monthlyUsd": 52.99,
+          "annualUsd": 635.88,
+          "plan": "TaxAct Premier",
+          "savingsVsSubjectMonthlyUsd": -52.99,
+          "savingsVsSubjectAnnualUsd": -635.88
+        },
+        "TaxSlayer": {
+          "monthlyUsd": 39.99,
+          "annualUsd": 479.88,
+          "plan": "TaxSlayer Premium",
+          "savingsVsSubjectMonthlyUsd": -39.99,
+          "savingsVsSubjectAnnualUsd": -479.88
+        },
+        "OLT": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "OLT Free Edition",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "IRS Free File": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "IRS Free File",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "FreeTaxUSA",
+      "TaxAct",
+      "TaxSlayer",
+      "OLT",
+      "IRS Free File",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "Simple W-2 return, 1 state",
+        "$0.00/mo",
+        "$52.99/mo",
+        "$39.99/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "FreeTaxUSA ($0.00/mo)"
+      ],
+      [
+        "Home ownership, 1 state",
+        "$0.00/mo",
+        "$52.99/mo",
+        "$39.99/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "FreeTaxUSA ($0.00/mo)"
+      ],
+      [
+        "Investments and rental, 1 state",
+        "$0.00/mo",
+        "$52.99/mo",
+        "$39.99/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "FreeTaxUSA ($0.00/mo)"
+      ]
+    ]
+  }
+}

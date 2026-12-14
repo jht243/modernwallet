@@ -1,0 +1,48 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "body word count",
+   "problem": "Reader-facing prose (intro, sections, verdict, FAQ answers) is 1,403 words with the pricing table and 1,320 without it, under the 1,500 Depth floor. This is a hard fail with no reviewer override.",
+   "fix": "Add roughly 150 to 250 words of real substance, for example a worked two-state-return total (FreeTaxUSA $31.98 vs OLT $19.90), a TurboTax Expert Assist price range ($39 to $159 on the page), what FreeTaxUSA's Audit Defense covers, and the IRS Free File closed-until-January note in the scenario section.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "a $64 difference on the federal side alone",
+   "problem": "Wrong label. FreeTaxUSA's $15.99 in that comparison is the state fee (federal is $0), so the federal-only gap is $79.99. $64 is the total-bill gap only if TaxAct's state fee is $0, and the page says TaxAct state is additional.",
+   "fix": "Write 'TaxAct charges $79.99 federal plus state, against $0 federal plus $15.99 state at FreeTaxUSA, so the gap is at least $64 before TaxAct's state fee'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "sentences 7-17 of body prose (chooseSection and TurboTax section), lengths [21,21,15,33,15,23,38,21,23,22,28]",
+   "problem": "Sentence-rhythm gate: 11 consecutive sentences in the long (15+) band. 47 of 69 sentences are 15+ words and 13 exceed 30 words.",
+   "fix": "Vary real sentences in the scenario intro and TurboTax section; add a clear short sentence where natural.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "TurboTax lists a Free Edition at $0 and Do It Yourself products from $0 to $99",
+   "problem": "Page does show $0 to $99 for DIY, but also lists Expert Assist at $59 and $39 to $159 which the table cell calls only 'priced higher'. Cell 'priced higher' is vague.",
+   "fix": "Name the figures: 'Expert Assist $39 to $159, full service from $99' per the TurboTax and TaxAct pages (confirm the TurboTax full-service number first).",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "Scenario 2 and 3 'home ownership' and 'investments and rental' columns",
+   "problem": "TaxSlayer's own page says Classic supports self-employment and rental income, and Classic is listed at $19.99, so the Scenario 3 TaxSlayer figure of $39.99 (Premium) overstates the cheapest TaxSlayer price for that return. The alt text also says Classic is 'the cheapest published price once forms go beyond the simple list', which conflicts with the Scenario 3 cell.",
+   "fix": "Show Scenario 3 TaxSlayer as '$19.99 + state (Classic)' and keep Premium as an optional support tier, then update the verdict ('$19.99 and $39.99').",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "All other checks",
+   "problem": "FreeTaxUSA $0 federal, $15.99 state, $16.98 amended, extensions free, Audit Defense $19.99, Pro Support $44.99 (note: customer support is also listed at $0.00, so 'support is a $44.99 add-on' in the Publisher's Take is partly loose, tolerable); TaxAct $0/$20.99/$52.99/$79.99, 40%, $100,000 guarantee; TaxSlayer $0 incl. state/$19.99/$39.99; OLT $0, $9.95 state, Premium $7.95 with phone/chat and audit support; IRS Free File $95,000, closed until January 2027, all match. Title 58 chars, meta 136 chars, first paragraph numeric hook present, walk-away and calculator link present, both CTAs present, only external link is freetaxusa.com, evidence basis modeled with no hands-on claim.",
+   "fix": "none",
+   "hard_blocker": false
+  }
+ ]
+}

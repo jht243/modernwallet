@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-14T16:40:04Z",
+  "route": "/alternatives/freetaxusa/",
+  "subject": "FreeTaxUSA",
+  "officialUrl": "https://www.freetaxusa.com/",
+  "vendors": [
+    {
+      "name": "FreeTaxUSA",
+      "planName": "FreeTaxUSA",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 15.99,
+      "bestFit": "free federal at any complexity",
+      "notes": "$0 federal; $15.99 per state",
+      "limits": "",
+      "sourceUrl": "https://www.freetaxusa.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "TurboTax",
+      "planName": "TurboTax DIY",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "expert help available",
+      "notes": "Free Edition $0; DIY $0 to $99",
+      "limits": "",
+      "sourceUrl": "https://turbotax.intuit.com/personal-taxes/online/",
+      "modeled": false
+    },
+    {
+      "name": "TaxAct",
+      "planName": "TaxAct Premier",
+      "baseMonthlyUsd": 52.99,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "tiered software",
+      "notes": "Free $0; Deluxe $20.99; Premier $52.99; Self-Employed $79.99",
+      "limits": "",
+      "sourceUrl": "https://www.taxact.com/",
+      "modeled": true
+    },
+    {
+      "name": "TaxSlayer",
+      "planName": "TaxSlayer Premium",
+      "baseMonthlyUsd": 39.99,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "simple returns free",
+      "notes": "Simply Free $0 incl state; Classic $19.99; Premium $39.99",
+      "limits": "",
+      "sourceUrl": "https://www.taxslayer.com/",
+      "modeled": true
+    },
+    {
+      "name": "OLT",
+      "planName": "OLT Free Edition",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 9.95,
+      "bestFit": "low state fee",
+      "notes": "$0 federal; $9.95 state",
+      "limits": "",
+      "sourceUrl": "https://www.olt.com/",
+      "modeled": true
+    },
+    {
+      "name": "IRS Free File",
+      "planName": "IRS Free File",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "AGI $95,000 or less",
+      "notes": "$0 federal; closed until January 2027",
+      "limits": "",
+      "sourceUrl": "https://www.irs.gov/filing/free-file-do-your-federal-taxes-for-free",
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "Simple W-2 return, 1 state",
+      "seats": 1,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "Home ownership, 1 state",
+      "seats": 1,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "Investments and rental, 1 state",
+      "seats": 1,
+      "monthlyVolume": 0
+    }
+  ]
+}

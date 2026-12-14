@@ -1,0 +1,183 @@
+{
+  "subject": "Rho",
+  "scenarioCount": 3,
+  "scenarios": [
+    {
+      "scenario": "5 users on base plans, domestic only",
+      "seats": 5,
+      "monthlyVolume": 0,
+      "requiresAddon": false,
+      "lowestCostVendor": "Rho",
+      "lowestMonthlyUsd": 0.0,
+      "lowestAnnualUsd": 0.0,
+      "quotes": {
+        "Rho": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.01,
+          "plan": "Rho Business Banking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Mercury": {
+          "monthlyUsd": 29.9,
+          "annualUsd": 358.8,
+          "unitOverageUsd": 0.0,
+          "plan": "Mercury Plus",
+          "savingsVsSubjectMonthlyUsd": -29.9,
+          "savingsVsSubjectAnnualUsd": -358.8
+        },
+        "Relay": {
+          "monthlyUsd": 30.0,
+          "annualUsd": 360.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Relay Grow",
+          "savingsVsSubjectMonthlyUsd": -30.0,
+          "savingsVsSubjectAnnualUsd": -360.0
+        },
+        "Brex": {
+          "monthlyUsd": 60.0,
+          "annualUsd": 720.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Brex Premium",
+          "savingsVsSubjectMonthlyUsd": -60.0,
+          "savingsVsSubjectAnnualUsd": -720.0
+        },
+        "Bluevine": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Bluevine Business Checking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Novo": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Novo Business Checking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "10 users on first paid tier",
+      "seats": 10,
+      "monthlyVolume": 0,
+      "requiresAddon": false,
+      "lowestCostVendor": "Rho",
+      "lowestMonthlyUsd": 0.0,
+      "lowestAnnualUsd": 0.0,
+      "quotes": {
+        "Rho": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.01,
+          "plan": "Rho Business Banking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Mercury": {
+          "monthlyUsd": 29.9,
+          "annualUsd": 358.8,
+          "unitOverageUsd": 0.0,
+          "plan": "Mercury Plus",
+          "savingsVsSubjectMonthlyUsd": -29.9,
+          "savingsVsSubjectAnnualUsd": -358.8
+        },
+        "Relay": {
+          "monthlyUsd": 30.0,
+          "annualUsd": 360.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Relay Grow",
+          "savingsVsSubjectMonthlyUsd": -30.0,
+          "savingsVsSubjectAnnualUsd": -360.0
+        },
+        "Brex": {
+          "monthlyUsd": 120.0,
+          "annualUsd": 1440.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Brex Premium",
+          "savingsVsSubjectMonthlyUsd": -120.0,
+          "savingsVsSubjectAnnualUsd": -1440.0
+        },
+        "Bluevine": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Bluevine Business Checking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Novo": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Novo Business Checking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "$20,000 a month in foreign currency",
+      "seats": 10,
+      "monthlyVolume": 20000,
+      "requiresAddon": false,
+      "lowestCostVendor": "Bluevine",
+      "lowestMonthlyUsd": 0.0,
+      "lowestAnnualUsd": 0.0,
+      "quotes": {
+        "Rho": {
+          "monthlyUsd": 200.0,
+          "annualUsd": 2400.0,
+          "unitOverageUsd": 0.01,
+          "plan": "Rho Business Banking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Mercury": {
+          "monthlyUsd": 29.9,
+          "annualUsd": 358.8,
+          "unitOverageUsd": 0.0,
+          "plan": "Mercury Plus",
+          "savingsVsSubjectMonthlyUsd": 170.1,
+          "savingsVsSubjectAnnualUsd": 2041.2
+        },
+        "Relay": {
+          "monthlyUsd": 30.0,
+          "annualUsd": 360.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Relay Grow",
+          "savingsVsSubjectMonthlyUsd": 170.0,
+          "savingsVsSubjectAnnualUsd": 2040.0
+        },
+        "Brex": {
+          "monthlyUsd": 120.0,
+          "annualUsd": 1440.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Brex Premium",
+          "savingsVsSubjectMonthlyUsd": 80.0,
+          "savingsVsSubjectAnnualUsd": 960.0
+        },
+        "Bluevine": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Bluevine Business Checking",
+          "savingsVsSubjectMonthlyUsd": 200.0,
+          "savingsVsSubjectAnnualUsd": 2400.0
+        },
+        "Novo": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Novo Business Checking",
+          "savingsVsSubjectMonthlyUsd": 200.0,
+          "savingsVsSubjectAnnualUsd": 2400.0
+        }
+      }
+    }
+  ]
+}

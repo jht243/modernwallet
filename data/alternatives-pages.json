@@ -613,6 +613,30 @@
         "wellsfargo.com",
         "www.wellsfargo.com"
       ]
+    },
+    {
+      "route": "/alternatives/rho/",
+      "vendorHost": "rho.co",
+      "officialHosts": [
+        "rho.co",
+        "www.rho.co"
+      ]
+    },
+    {
+      "route": "/alternatives/optima-tax-relief/",
+      "vendorHost": "optimataxrelief.com",
+      "officialHosts": [
+        "optimataxrelief.com",
+        "www.optimataxrelief.com"
+      ]
+    },
+    {
+      "route": "/alternatives/freetaxusa/",
+      "vendorHost": "freetaxusa.com",
+      "officialHosts": [
+        "freetaxusa.com",
+        "www.freetaxusa.com"
+      ]
     }
   ]
 }

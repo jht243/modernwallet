@@ -9329,10 +9329,29 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-14T16:35:19+00:00",
+          "status": "eligible",
+          "note": "auto-promoted qualified pending row on claim"
+        },
+        {
+          "at": "2026-12-14T16:35:19+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-14"
+        },
+        {
+          "at": "2026-12-14T16:35:56+00:00",
+          "status": "held",
+          "note": "official pricing page 404; no readable price",
+          "fields": []
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "held",
+      "updatedAt": "2026-12-14T16:35:56+00:00",
+      "claimedOn": "2026-12-14",
+      "attempts": 1,
+      "lastNextAt": "2026-12-14T16:35:19+00:00"
     },
     {
       "vendor": "TradeStation",
@@ -9564,10 +9583,77 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-14T16:35:56+00:00",
+          "status": "eligible",
+          "note": "auto-promoted qualified pending row on claim"
+        },
+        {
+          "at": "2026-12-14T16:35:56+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-14"
+        },
+        {
+          "at": "2026-12-14T16:45:00+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-14T16:35:56+00:00",
+      "claimedOn": "2026-12-14",
+      "attempts": 1,
+      "lastNextAt": "2026-12-14T16:35:56+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "body word count",
+            "problem": "Reader-facing prose (intro, sections, verdict, FAQ answers) is 1,403 words with the pricing table and 1,320 without it, under the 1,500 Depth floor. This is a hard fail with no reviewer override.",
+            "fix": "Add roughly 150 to 250 words of real substance, for example a worked two-state-return total (FreeTaxUSA $31.98 vs OLT $19.90), a TurboTax Expert Assist price range ($39 to $159 on the page), what FreeTaxUSA's Audit Defense covers, and the IRS Free File closed-until-January note in the scenario section.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "a $64 difference on the federal side alone",
+            "problem": "Wrong label. FreeTaxUSA's $15.99 in that comparison is the state fee (federal is $0), so the federal-only gap is $79.99. $64 is the total-bill gap only if TaxAct's state fee is $0, and the page says TaxAct state is additional.",
+            "fix": "Write 'TaxAct charges $79.99 federal plus state, against $0 federal plus $15.99 state at FreeTaxUSA, so the gap is at least $64 before TaxAct's state fee'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "sentences 7-17 of body prose (chooseSection and TurboTax section), lengths [21,21,15,33,15,23,38,21,23,22,28]",
+            "problem": "Sentence-rhythm gate: 11 consecutive sentences in the long (15+) band. 47 of 69 sentences are 15+ words and 13 exceed 30 words.",
+            "fix": "Vary real sentences in the scenario intro and TurboTax section; add a clear short sentence where natural.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "TurboTax lists a Free Edition at $0 and Do It Yourself products from $0 to $99",
+            "problem": "Page does show $0 to $99 for DIY, but also lists Expert Assist at $59 and $39 to $159 which the table cell calls only 'priced higher'. Cell 'priced higher' is vague.",
+            "fix": "Name the figures: 'Expert Assist $39 to $159, full service from $99' per the TurboTax and TaxAct pages (confirm the TurboTax full-service number first).",
+            "hard_blocker": false
+          },
+          {
+            "id": "F5",
+            "quote": "Scenario 2 and 3 'home ownership' and 'investments and rental' columns",
+            "problem": "TaxSlayer's own page says Classic supports self-employment and rental income, and Classic is listed at $19.99, so the Scenario 3 TaxSlayer figure of $39.99 (Premium) overstates the cheapest TaxSlayer price for that return. The alt text also says Classic is 'the cheapest published price once forms go beyond the simple list', which conflicts with the Scenario 3 cell.",
+            "fix": "Show Scenario 3 TaxSlayer as '$19.99 + state (Classic)' and keep Premium as an optional support tier, then update the verdict ('$19.99 and $39.99').",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "All other checks",
+            "problem": "FreeTaxUSA $0 federal, $15.99 state, $16.98 amended, extensions free, Audit Defense $19.99, Pro Support $44.99 (note: customer support is also listed at $0.00, so 'support is a $44.99 add-on' in the Publisher's Take is partly loose, tolerable); TaxAct $0/$20.99/$52.99/$79.99, 40%, $100,000 guarantee; TaxSlayer $0 incl. state/$19.99/$39.99; OLT $0, $9.95 state, Premium $7.95 with phone/chat and audit support; IRS Free File $95,000, closed until January 2027, all match. Title 58 chars, meta 136 chars, first paragraph numeric hook present, walk-away and calculator link present, both CTAs present, only external link is freetaxusa.com, evidence basis modeled with no hands-on claim.",
+            "fix": "none",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-14T16:45:00+00:00"
+      }
     },
     {
       "vendor": "Trust & Will",
@@ -9894,10 +9980,29 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-14T16:34:10+00:00",
+          "status": "eligible",
+          "note": "auto-promoted qualified pending row on claim"
+        },
+        {
+          "at": "2026-12-14T16:34:10+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-14"
+        },
+        {
+          "at": "2026-12-14T16:35:19+00:00",
+          "status": "held",
+          "note": "no published fee schedule; fees shown only in-app at send, no modelable prices",
+          "fields": []
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "held",
+      "updatedAt": "2026-12-14T16:35:19+00:00",
+      "claimedOn": "2026-12-14",
+      "attempts": 1,
+      "lastNextAt": "2026-12-14T16:34:10+00:00"
     },
     {
       "vendor": "MoneyGram",
@@ -9919,10 +10024,34 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-14T16:33:53+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.moneygram.com/mgo/us/en/)"
+        },
+        {
+          "at": "2026-12-14T16:33:59+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-14"
+        },
+        {
+          "at": "2026-12-14T16:34:10+00:00",
+          "status": "excluded",
+          "note": "official site anti-bot gated (403)",
+          "fields": []
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "excluded",
+      "updatedAt": "2026-12-14T16:34:10+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-14T16:33:53+00:00",
+        "checkedUrl": "https://www.moneygram.com/mgo/us/en/",
+        "chars": 39888
+      },
+      "claimedOn": "2026-12-14",
+      "attempts": 1,
+      "lastNextAt": "2026-12-14T16:33:59+00:00"
     },
     {
       "vendor": "Experian Boost",
@@ -10242,10 +10371,75 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-14T16:33:53+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://optimataxrelief.com/)"
+        },
+        {
+          "at": "2026-12-14T16:33:59+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-14"
+        },
+        {
+          "at": "2026-12-14T16:45:00+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-14T16:33:59+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-14T16:33:53+00:00",
+        "checkedUrl": "https://optimataxrelief.com/",
+        "chars": 14945
+      },
+      "claimedOn": "2026-12-14",
+      "attempts": 1,
+      "lastNextAt": "2026-12-14T16:33:59+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "as a marketing claim from the company, not an independent figure",
+            "problem": "'the company' is a coy abstraction where Community Tax is named.",
+            "fix": "Replace with 'from Community Tax'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "The notable pricing detail is the flat fee for the investigation step.",
+            "problem": "'notable' is on the inflated-adjective list (single-instance ban).",
+            "fix": "Replace with 'The pricing detail Community Tax publishes is a flat fee for the investigation step.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Anthem's guarantee depends on a result standard, while Optima's depends on a deadline.",
+            "problem": "Mild aphoristic contrast with parallel framing; advisory only.",
+            "fix": "Optional: state the two terms in separate plain sentences.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F4",
+            "quote": "body word count",
+            "problem": "Source prose is 1,563 words with the Markdown table and 1,482 without it. Passes 1,500 only if the table counts. The rendered check_built passes either way (built page is 2,106 words including chrome).",
+            "fix": "Optional: add a sentence or two of real substance (for example IRS user-fee reimbursement rules) so it clears 1,500 without the table.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F5",
+            "quote": "All other checks",
+            "problem": "IRS fees ($0, $29/$107, $69/$178, $6/$89 revise, low income waived/reduced), 180-day/100,000/50,000 limits, Optima 15-day Investigation Phase refund, Anthem guarantee exclusions, Community Tax flat fee and $2.2B, TaxRise $1B and Tax Defense Network consult all match the fetched pages. Scenario table math and walk-away counterexample are correct and match evidence.json (basis reported, no hands-on claim). Rhythm gate passes (max run 5). Only external link is the subject, which rendered output unlinks via the pitched-list step; both CTAs present.",
+            "fix": "none",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-14T16:45:00+00:00"
+      }
     },
     {
       "vendor": "Rho",
@@ -10267,10 +10461,103 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-14T16:33:53+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.rho.co/pricing)"
+        },
+        {
+          "at": "2026-12-14T16:33:59+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-14"
+        },
+        {
+          "at": "2026-12-14T16:45:00+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-14T16:33:59+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-14T16:33:53+00:00",
+        "checkedUrl": "https://www.rho.co/pricing",
+        "chars": 20571
+      },
+      "claimedOn": "2026-12-14",
+      "attempts": 1,
+      "lastNextAt": "2026-12-14T16:33:59+00:00",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "| Scenario 3: $20,000 a month in foreign currency, 12 months | $2,400 (1% = $200 a month) | Not stated on the pricing page | Not stated on the pricing page | Not stated on the pricing page |",
+            "problem": "Mercury's pricing page (fetch_page.py https://mercury.com/pricing) lists '1% currency exchange fee' for non-USD international wires on every plan, so 'Not stated' is false for Mercury. Scenario 3 then wrongly implies Rho is the only one with a foreign-currency cost, and the walk-away and Publisher's Take build on that.",
+            "fix": "Mercury cell: '$2,400 (1% currency exchange fee on non-USD international wires = $200 a month)'. Add the 1% to the Mercury row and Mercury section. Keep Relay and Brex as 'No foreign currency fee listed on the pricing page' only if the page truly lists none, and reword the walk-away so it does not treat Rho's 1% as unique.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "while the Plus and Premier plans earn up to 3.3% APY and carry discounts on most standard payment fees",
+            "problem": "Bluevine's page shows Plus at $30 a month with 1.75% APY and only Premier at $95 a month with 3.3% APY. Saying Plus earns up to 3.3% is wrong.",
+            "fix": "Rewrite: 'Plus ($30 a month) lists 1.75% APY and Premier ($95 a month) lists up to 3.3% APY'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Rates change, so confirm the current figure on each provider's site.",
+            "problem": "Unlinked directive to verify, plus a generic 'each provider' stand-in, in the FAQ answer.",
+            "fix": "Delete the sentence or link each provider's pricing page.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "The rest of this page lays out what each alternative publishes, so you can see where a paid plan or a per-user fee changes the yearly cost.",
+            "problem": "Page self-reference (meta-narration) in the lede, a single-instance ban in _anti-ai-language.md.",
+            "fix": "Delete the sentence, or replace it with a fact such as Brex Premium at $12 per user costing $1,440 a year for ten users.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Rho lists AP, expense and accounting automation at $0 inside the platform",
+            "problem": "'the platform' is a coy abstraction where the name Rho belongs. Also 'so the platform cost only separates providers' in chooseSection.",
+            "fix": "Use 'inside Rho' and 'the subscription cost'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "sentences 53-65 of body prose (Bluevine/Novo sections, stillBetterFit, verdict, FAQ answers), lengths [37,27,15,31,27,18,...] ",
+            "problem": "Sentence-rhythm gate: a run of 13 consecutive sentences all in the long (15+) band. Overall 57 of 69 sentences are 15+ words and 17 sentences exceed 30 words (up to 78 by my split), so overloaded-sentence bans also apply to several (e.g. the Mercury Books/Payroll sentence and Rho stillBetterFit first paragraph).",
+            "fix": "Vary real sentences in the Novo, stillBetterFit, verdict and FAQ block; split the 30+ word sentences where a clear 8-14 word sentence is natural. Do not pad.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F7",
+            "quote": "Scale at $90 per month ... $1,080 yearly Scale fee of $90 times 12",
+            "problem": "Relay shows $120 struck through with $90 labelled 'Limited-time discount'. The math and the $0 net result depend on the promo price, and at $120 the Scale plan is $360 a year behind on that example. The page does not say the $90 is time-limited beyond 'struck-through $120'.",
+            "fix": "Add 'promotional $90; list $120' to the example and state the $1,440 / $0 net / negative outcome at list price.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F8",
+            "quote": "Mercury Plus listed at $29.90 per month ... $358.80",
+            "problem": "Fetched Mercury page also shows an 'Annual Pricing (15% off)' toggle with a garbled price ($2 3...), so the $29.90 may be the monthly-billing price while the table claims annual billing. Not confirmable from cached text.",
+            "fix": "Re-check the Plus price under the annual toggle and label the billing basis in Scenario 2.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F9",
+            "quote": "Link rule",
+            "problem": "Rendered dist/alternatives/rho/index.html has no external link at all: the intro's [Rho](https://www.rho.co/pricing) was removed by the post-build unlink step (Rho is on the pitched list). Allowed by owner rule, but the 'one external link to the subject' requirement is not visible in render. Both CTAs present and apart; canonical and title correct.",
+            "fix": "No fix needed if the pitched-list unlink is intended; just do not count it as a defect.",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-14T16:45:00+00:00"
+      }
     },
     {
       "vendor": "Kabbage",

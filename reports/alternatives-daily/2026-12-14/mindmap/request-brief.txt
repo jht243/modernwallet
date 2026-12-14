@@ -1,0 +1,5 @@
+# Unified Mindmap Scout Intake (alternatives) — mindmap-alternatives-2026-12-14
+
+1. Target `/alternatives/rho/` — Rho Alternatives 2026: Business Banking Fees Compared: What can I use instead of Rho for business banking? [verb-only — no PAA, no completions]
+2. Target `/alternatives/optima-tax-relief/` — Optima Tax Relief Alternatives: Fees and Options Compared: What can I use instead of Optima Tax Relief? [verb-only — no PAA, no completions]
+3. Target `/alternatives/freetaxusa/` — FreeTaxUSA Alternatives 2026: Tax Software Prices Compared: What can I use instead of FreeTaxUSA? [verb-only — no PAA, no completions]

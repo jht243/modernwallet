@@ -1,0 +1,156 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/rho/",
+  "readerQuestion": "What can I use instead of Rho for business banking? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-14/mindmap/approval-manifest.json",
+      "sha256": "33a3b834022b6088014c01c80e41880e94ad4d4871528de9e4ec8e1de96f6a53"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-14/mindmap/chart-review.json",
+      "sha256": "12b27995c940b23e270c4328ccd31d562ea46e12af62568594ca845c4dddf3c7"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Rho options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Published pricing pages list per-plan sticker rates in isolation without modeling seat scaling, volume overages, or add-on break-even thresholds across Rho and its top alternatives.",
+  "finding": "Mercury, Relay, Brex, Bluevine and Novo are Rho alternatives. Rho lists $0 subscription and $0 per user with a 1% foreign currency fee, against $29.90 a month for Mercury Plus, $30 for Relay Grow and $12 per user for Brex Premium.",
+  "conditions": "Applies to published self-serve USD/EUR rates converted at parity as of the verification date on annual billing unless noted.",
+  "whatWouldChange": "A reduction in Rho add-on or overage pricing, or removal of free/starter tier allowances on competing platforms, would shift the break-even threshold.",
+  "method": "Deterministic total-cost-of-ownership calculation across 3 standardized team/usage scenarios using published base fees, per-seat charges, included volume caps, overage blocks, and mandatory channel add-ons.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes negotiated enterprise discounts, implementation labor, and third-party telephony/LLM API pass-through usage outside published plan allowances.",
+  "counterexample": "Walk away from Rho if you send large foreign payments every month, since 1% of $20,000 is $2,400 a year; skip Brex Premium when you only need the free tier.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-14/mindmap/evidence/rho/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-14/mindmap/evidence/rho/model.py",
+      "sha256": "e2a9f41da88780f613b09505298fb9dcc5acc7baa9fe1320d09b7f07ef00453f"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-14/mindmap/research/sources/rho-vendors.json",
+        "sha256": "2acfad78c2918ff52c5f601e92c211d895bd2d36ed35f975b1a290e041fe483e"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-14/mindmap/evidence/rho/output.json",
+      "sha256": "7b48b341730a5763992c0a65f4f74a0a15429fce090f274961bb98792035c880"
+    }
+  },
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-14/mindmap/evidence/rho/cases.json",
+    "sha256": "1acf7e0eee907ccba3f012ccb5b1884985658e3be8cae4126071c6fb13e7fd09"
+  },
+  "caseDecisions": "Evaluated retrieved _approved-cases.json candidates; relied on deterministic vendor-rate scenario modeling and publisher catalog context without claiming unverified client outcomes.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Multi-vendor published pricing tiers and usage caps directly govern switching TCO.",
+      "scope": "Published self-serve tiers across 6 compared vendors as of 2026-12-14.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-14/mindmap/evidence/rho/comparison-plan.json",
+        "sha256": "9dbe007ea7883da7ce61274486171e1d7a29032bb8e939c47d78fd6f90e5e5aa"
+      },
+      "coveredItems": [
+        "Rho",
+        "Mercury",
+        "Relay",
+        "Brex",
+        "Bluevine",
+        "Novo"
+      ],
+      "excludedItems": {},
+      "sources": [
+        {
+          "item": "Rho",
+          "url": "https://www.rho.co/pricing",
+          "checkedAt": "2026-12-14T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-14/mindmap/research/sources/rho-vendors.json",
+            "sha256": "2acfad78c2918ff52c5f601e92c211d895bd2d36ed35f975b1a290e041fe483e"
+          },
+          "extractedFacts": "Rho (Rho Business Banking): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: teams wanting no platform or per-user fees. Features/Notes: $0 subscription, $0 per user; 1% foreign currency fee; $15 optional SWIFT."
+        },
+        {
+          "item": "Mercury",
+          "url": "https://mercury.com/pricing",
+          "checkedAt": "2026-12-14T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-14/mindmap/research/sources/rho-vendors.json",
+            "sha256": "2acfad78c2918ff52c5f601e92c211d895bd2d36ed35f975b1a290e041fe483e"
+          },
+          "extractedFacts": "Mercury (Mercury Plus): base=$29.9/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: startups wanting a free base account. Features/Notes: $0 base; Plus $29.90/mo; Pro $299/mo."
+        },
+        {
+          "item": "Relay",
+          "url": "https://relayfi.com/pricing",
+          "checkedAt": "2026-12-14T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-14/mindmap/research/sources/rho-vendors.json",
+            "sha256": "2acfad78c2918ff52c5f601e92c211d895bd2d36ed35f975b1a290e041fe483e"
+          },
+          "extractedFacts": "Relay (Relay Grow): base=$30/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: small businesses choosing by savings rate. Features/Notes: Starter $0, Grow $30, Scale $90."
+        },
+        {
+          "item": "Brex",
+          "url": "https://www.brex.com/pricing",
+          "checkedAt": "2026-12-14T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-14/mindmap/research/sources/rho-vendors.json",
+            "sha256": "2acfad78c2918ff52c5f601e92c211d895bd2d36ed35f975b1a290e041fe483e"
+          },
+          "extractedFacts": "Brex (Brex Premium): base=$0/mo, perSeat=$12/mo, includedVolume=0.0001. Best fit: companies centered on corporate cards. Features/Notes: Essentials $0/user; Premium $12/user."
+        },
+        {
+          "item": "Bluevine",
+          "url": "https://www.bluevine.com/business-checking",
+          "checkedAt": "2026-12-14T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-14/mindmap/research/sources/rho-vendors.json",
+            "sha256": "2acfad78c2918ff52c5f601e92c211d895bd2d36ed35f975b1a290e041fe483e"
+          },
+          "extractedFacts": "Bluevine (Bluevine Business Checking): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: small businesses wanting interest on checking. Features/Notes: No monthly fees; up to 3.3% APY on upgraded plans."
+        },
+        {
+          "item": "Novo",
+          "url": "https://www.novo.co/",
+          "checkedAt": "2026-12-14T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-14/mindmap/research/sources/rho-vendors.json",
+            "sha256": "2acfad78c2918ff52c5f601e92c211d895bd2d36ed35f975b1a290e041fe483e"
+          },
+          "extractedFacts": "Novo (Novo Business Checking): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: freelancers wanting no-fee checking. Features/Notes: No monthly fees, no minimums."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-14/mindmap/research/sources/rho-vendors.json",
+      "sha256": "2acfad78c2918ff52c5f601e92c211d895bd2d36ed35f975b1a290e041fe483e"
+    }
+  ]
+}

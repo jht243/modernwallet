@@ -1,0 +1,69 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "| Scenario 3: $20,000 a month in foreign currency, 12 months | $2,400 (1% = $200 a month) | Not stated on the pricing page | Not stated on the pricing page | Not stated on the pricing page |",
+   "problem": "Mercury's pricing page (fetch_page.py https://mercury.com/pricing) lists '1% currency exchange fee' for non-USD international wires on every plan, so 'Not stated' is false for Mercury. Scenario 3 then wrongly implies Rho is the only one with a foreign-currency cost, and the walk-away and Publisher's Take build on that.",
+   "fix": "Mercury cell: '$2,400 (1% currency exchange fee on non-USD international wires = $200 a month)'. Add the 1% to the Mercury row and Mercury section. Keep Relay and Brex as 'No foreign currency fee listed on the pricing page' only if the page truly lists none, and reword the walk-away so it does not treat Rho's 1% as unique.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "while the Plus and Premier plans earn up to 3.3% APY and carry discounts on most standard payment fees",
+   "problem": "Bluevine's page shows Plus at $30 a month with 1.75% APY and only Premier at $95 a month with 3.3% APY. Saying Plus earns up to 3.3% is wrong.",
+   "fix": "Rewrite: 'Plus ($30 a month) lists 1.75% APY and Premier ($95 a month) lists up to 3.3% APY'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Rates change, so confirm the current figure on each provider's site.",
+   "problem": "Unlinked directive to verify, plus a generic 'each provider' stand-in, in the FAQ answer.",
+   "fix": "Delete the sentence or link each provider's pricing page.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "The rest of this page lays out what each alternative publishes, so you can see where a paid plan or a per-user fee changes the yearly cost.",
+   "problem": "Page self-reference (meta-narration) in the lede, a single-instance ban in _anti-ai-language.md.",
+   "fix": "Delete the sentence, or replace it with a fact such as Brex Premium at $12 per user costing $1,440 a year for ten users.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "Rho lists AP, expense and accounting automation at $0 inside the platform",
+   "problem": "'the platform' is a coy abstraction where the name Rho belongs. Also 'so the platform cost only separates providers' in chooseSection.",
+   "fix": "Use 'inside Rho' and 'the subscription cost'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "sentences 53-65 of body prose (Bluevine/Novo sections, stillBetterFit, verdict, FAQ answers), lengths [37,27,15,31,27,18,...] ",
+   "problem": "Sentence-rhythm gate: a run of 13 consecutive sentences all in the long (15+) band. Overall 57 of 69 sentences are 15+ words and 17 sentences exceed 30 words (up to 78 by my split), so overloaded-sentence bans also apply to several (e.g. the Mercury Books/Payroll sentence and Rho stillBetterFit first paragraph).",
+   "fix": "Vary real sentences in the Novo, stillBetterFit, verdict and FAQ block; split the 30+ word sentences where a clear 8-14 word sentence is natural. Do not pad.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F7",
+   "quote": "Scale at $90 per month ... $1,080 yearly Scale fee of $90 times 12",
+   "problem": "Relay shows $120 struck through with $90 labelled 'Limited-time discount'. The math and the $0 net result depend on the promo price, and at $120 the Scale plan is $360 a year behind on that example. The page does not say the $90 is time-limited beyond 'struck-through $120'.",
+   "fix": "Add 'promotional $90; list $120' to the example and state the $1,440 / $0 net / negative outcome at list price.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F8",
+   "quote": "Mercury Plus listed at $29.90 per month ... $358.80",
+   "problem": "Fetched Mercury page also shows an 'Annual Pricing (15% off)' toggle with a garbled price ($2 3...), so the $29.90 may be the monthly-billing price while the table claims annual billing. Not confirmable from cached text.",
+   "fix": "Re-check the Plus price under the annual toggle and label the billing basis in Scenario 2.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F9",
+   "quote": "Link rule",
+   "problem": "Rendered dist/alternatives/rho/index.html has no external link at all: the intro's [Rho](https://www.rho.co/pricing) was removed by the post-build unlink step (Rho is on the pitched list). Allowed by owner rule, but the 'one external link to the subject' requirement is not visible in render. Both CTAs present and apart; canonical and title correct.",
+   "fix": "No fix needed if the pitched-list unlink is intended; just do not count it as a defect.",
+   "hard_blocker": false
+  }
+ ]
+}

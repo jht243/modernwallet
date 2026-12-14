@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-14T00:00:00Z",
+  "subject": "Rho",
+  "officialUrl": "https://www.rho.co/pricing",
+  "vendors": [
+    {
+      "name": "Rho",
+      "planName": "Rho Business Banking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.01,
+      "bestFit": "teams wanting no platform or per-user fees",
+      "notes": "$0 subscription, $0 per user; 1% foreign currency fee; $15 optional SWIFT",
+      "limits": "",
+      "sourceUrl": "https://www.rho.co/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Mercury",
+      "planName": "Mercury Plus",
+      "baseMonthlyUsd": 29.9,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "startups wanting a free base account",
+      "notes": "$0 base; Plus $29.90/mo; Pro $299/mo",
+      "limits": "",
+      "sourceUrl": "https://mercury.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Relay",
+      "planName": "Relay Grow",
+      "baseMonthlyUsd": 30,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small businesses choosing by savings rate",
+      "notes": "Starter $0, Grow $30, Scale $90",
+      "limits": "",
+      "sourceUrl": "https://relayfi.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Brex",
+      "planName": "Brex Premium",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 12,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "companies centered on corporate cards",
+      "notes": "Essentials $0/user; Premium $12/user",
+      "limits": "",
+      "sourceUrl": "https://www.brex.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Bluevine",
+      "planName": "Bluevine Business Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "small businesses wanting interest on checking",
+      "notes": "No monthly fees; up to 3.3% APY on upgraded plans",
+      "limits": "",
+      "sourceUrl": "https://www.bluevine.com/business-checking",
+      "modeled": true
+    },
+    {
+      "name": "Novo",
+      "planName": "Novo Business Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "freelancers wanting no-fee checking",
+      "notes": "No monthly fees, no minimums",
+      "limits": "",
+      "sourceUrl": "https://www.novo.co/",
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "5 users on base plans, domestic only",
+      "seats": 5,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "10 users on first paid tier",
+      "seats": 10,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "$20,000 a month in foreign currency",
+      "seats": 10,
+      "monthlyVolume": 20000
+    }
+  ],
+  "notes": []
+}

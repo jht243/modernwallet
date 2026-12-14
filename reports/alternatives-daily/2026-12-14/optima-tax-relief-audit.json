@@ -1,0 +1,41 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "as a marketing claim from the company, not an independent figure",
+   "problem": "'the company' is a coy abstraction where Community Tax is named.",
+   "fix": "Replace with 'from Community Tax'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "The notable pricing detail is the flat fee for the investigation step.",
+   "problem": "'notable' is on the inflated-adjective list (single-instance ban).",
+   "fix": "Replace with 'The pricing detail Community Tax publishes is a flat fee for the investigation step.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Anthem's guarantee depends on a result standard, while Optima's depends on a deadline.",
+   "problem": "Mild aphoristic contrast with parallel framing; advisory only.",
+   "fix": "Optional: state the two terms in separate plain sentences.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F4",
+   "quote": "body word count",
+   "problem": "Source prose is 1,563 words with the Markdown table and 1,482 without it. Passes 1,500 only if the table counts. The rendered check_built passes either way (built page is 2,106 words including chrome).",
+   "fix": "Optional: add a sentence or two of real substance (for example IRS user-fee reimbursement rules) so it clears 1,500 without the table.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F5",
+   "quote": "All other checks",
+   "problem": "IRS fees ($0, $29/$107, $69/$178, $6/$89 revise, low income waived/reduced), 180-day/100,000/50,000 limits, Optima 15-day Investigation Phase refund, Anthem guarantee exclusions, Community Tax flat fee and $2.2B, TaxRise $1B and Tax Defense Network consult all match the fetched pages. Scenario table math and walk-away counterexample are correct and match evidence.json (basis reported, no hands-on claim). Rhythm gate passes (max run 5). Only external link is the subject, which rendered output unlinks via the pitched-list step; both CTAs present.",
+   "fix": "none",
+   "hard_blocker": false
+  }
+ ]
+}

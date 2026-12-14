@@ -1,0 +1,71 @@
+{
+  "mode": "saas-tco",
+  "subject": "Optima Tax Relief",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "IRS payment plan"
+  ],
+  "scenarios": [
+    {
+      "scenario": "Pay in 180 days or less",
+      "lowestCostVendor": "IRS payment plan",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "IRS payment plan": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "IRS payment plan"
+        }
+      }
+    },
+    {
+      "scenario": "Long-term plan with direct debit",
+      "lowestCostVendor": "IRS payment plan",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "IRS payment plan": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "IRS payment plan"
+        }
+      }
+    },
+    {
+      "scenario": "Long-term plan without direct debit",
+      "lowestCostVendor": "IRS payment plan",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "IRS payment plan": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "IRS payment plan"
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "IRS payment plan",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "Pay in 180 days or less",
+        "$0.00/mo",
+        "IRS payment plan ($0.00/mo)"
+      ],
+      [
+        "Long-term plan with direct debit",
+        "$0.00/mo",
+        "IRS payment plan ($0.00/mo)"
+      ],
+      [
+        "Long-term plan without direct debit",
+        "$0.00/mo",
+        "IRS payment plan ($0.00/mo)"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,130 @@
+{
+ "slug": "rho",
+ "product": "Rho",
+ "officialUrl": "https://www.rho.co/pricing",
+ "title": "Rho Alternatives 2026: Business Banking Fees Compared",
+ "h1": "Rho Alternatives 2026: Business Banking Fees Compared",
+ "metaDescription": "Compare Rho alternatives including Mercury, Relay, Brex, Bluevine and Novo on monthly fees, per-user charges, wire costs and savings rates.",
+ "published": "2026-12-14",
+ "updated": "2026-12-14",
+ "intro": "Mercury, Relay, Brex, Bluevine and Novo are the Rho alternatives most small businesses and startups compare. [Rho](https://www.rho.co/pricing) lists $0 in subscription fees, $0 per user and $0 for same-day ACH, wires and checks, then charges 1% on foreign currency conversion and $15 for an optional SWIFT wire. Mercury, Relay and Brex add paid plans or per-user fees that change the yearly cost.",
+ "tableTitle": "Rho vs. Business Banking Alternatives: Published Fees",
+ "tableNote": "Fees from each provider's own website, checked December 14, 2026.",
+ "rows": [
+  {
+   "product": "Rho",
+   "pricing": "$0 subscription, $0 per user, $0 checking minimum, $0 same-day ACH, wires and checks; 1% foreign currency transfer and conversion fee; $30 international wire recall; $15 optional SWIFT fee",
+   "bestFit": "fits finance teams that want banking, cards and bill pay with no platform or per-user fees",
+   "subject": true
+  },
+  {
+   "product": "Mercury",
+   "pricing": "$0 per month base plan; Mercury Plus listed at $29.90 per month and Pro at $299 per month; free ACH, wires, real-time payments and checks in USD; no monthly fees, overdraft penalties or minimum balances on the base account; 1% currency exchange fee on non-USD international wires",
+   "bestFit": "fits startups that want a free base account and can add paid tiers later"
+  },
+  {
+   "product": "Relay",
+   "pricing": "Starter $0 per month, Grow $30 per month, Scale $90 per month (listed with a struck-through $120); savings APY 1.26%, 1.99% and 3.42%; card cash back 1%, 1.25% and 1.5%; no minimum balance or overdraft fees",
+   "bestFit": "fits small businesses that want to pick a plan by savings rate and cash back"
+  },
+  {
+   "product": "Brex",
+   "pricing": "Essentials $0 per user per month; Premium $12 per user per month; Enterprise and Smart Card custom pricing",
+   "bestFit": "fits companies that mainly want corporate cards and spend controls"
+  },
+  {
+   "product": "Bluevine",
+   "pricing": "No monthly or overdraft fees, no minimum balance, free standard ACH; Standard 1.3% APY when a monthly activity goal is met, Plus $30 per month at 1.75% APY, Premier $95 per month at up to 3.3% APY; FDIC protection up to $3 million",
+   "bestFit": "fits small businesses that want interest on checking balances"
+  },
+  {
+   "product": "Novo",
+   "pricing": "No monthly fees and no minimums on business checking; Novo Business Credit Card with up to 2% cash back and no annual fee",
+   "bestFit": "fits freelancers and small businesses that want a no-fee checking account"
+  }
+ ],
+ "chooseSection": {
+  "heading": "How to Choose a Rho Alternative",
+  "body": "In our internal cost modeling across three scenarios, we calculated the yearly subscription cost of each published plan, using only the fees on each provider's own pricing page.\n\nRho and the base plans at Mercury, Relay, Novo and Bluevine all list $0 per month. So the subscription cost only separates providers once a team adds paid tiers, many seats or foreign payments. Scenario 1 is a five-person business on base plans doing domestic payments only. Scenario 2 is a ten-person team on each provider's first paid tier. Scenario 3 is $20,000 a month in foreign currency transfers, where Rho's published 1% conversion fee applies.\n\n| Scenario | Rho | Mercury | Relay | Brex |\n| :--- | :--- | :--- | :--- | :--- |\n| Scenario 1: 5 users, base plan, 12 months | $0 | $0 | $0 | $0 |\n| Scenario 2: 10 users, first paid tier, 12 months | $0 | $358.80 (Plus, $29.90 x 12) | $360 (Grow, $30 x 12) | $1,440 (Premium, $12 x 10 x 12) |\n| Scenario 3: $20,000 a month in foreign currency, 12 months | $2,400 (1% = $200 a month) | $2,400 (1% on non-USD wires) | Not stated on the pricing page | Not stated on the pricing page |\n\nThe gap in Scenario 2 comes from how each provider charges: Mercury and Relay charge one flat plan fee. Brex Premium charges per user, so its cost rises with every seat. Rho lists $0 per user, so its cost stays flat at any team size. In Scenario 3, Mercury lists the same 1% on non-USD international wires. So the foreign payment fee does not separate those two.\n\nWalk away from Rho if your business sends large foreign payments every month and a provider publishes a foreign exchange cost below 1%, because 1% on $20,000 is $2,400 a year. Skip Brex Premium when you have more than a few users and only need the free tier's features.\n\nTo see what a no-fee account could earn on idle cash, try our [high-yield savings calculator](/investing/high-yield-savings-calculator/) and browse more options on the [compare hub](/compare/)."
+ },
+ "alternatives": [
+  {
+   "heading": "Mercury: Pricing, Tiers, and Tradeoffs vs. Rho",
+   "body": "Mercury's pricing page lists a $0 per month base plan and says banking services and essential tools are always $0 per month. It lists free ACH, wires, real-time payments and checks in USD, and no monthly fees, overdraft penalties or minimum balances on the base account. Its paid plans are Mercury Plus at $29.90 per month and Mercury Pro at $299 per month, and the page offers 15% off annual pricing. That is the base account. Mercury Books is listed at $35 per month, and Mercury Payroll at $100 per month plus $50 per person paid.\n\nAgainst Rho, the base account is similar on fees: both list $0 for the account and $0 for domestic payment rails. The add-ons are optional. The difference is in what is bundled. Rho lists AP, expense and accounting automation at $0 inside the Rho account, while Mercury prices Books and Payroll separately. A team that wants bookkeeping inside the bank account should add $35 a month, or $420 a year, to its Mercury comparison. A team that already uses outside accounting software may never pay for those add-ons.\n\nMercury falls short of Rho when you want a single platform fee schedule that covers expense management, since the paid Plus plan at $29.90 a month is $358.80 a year before any add-ons."
+  },
+  {
+   "heading": "Relay: Pricing, Tiers, and Tradeoffs vs. Rho",
+   "body": "Relay lists three plans: Starter at $0 per month, Grow at $30 per month and Scale at $90 per month, shown beside a struck-through $120 that suggests a limited-time discount. Relay says there is no minimum balance and no hidden or overdraft fees. The savings APY climbs by plan, from 1.26% on Starter to 1.99% on Grow and 3.42% on Scale, and credit card cash back rises from 1% to 1.25% to 1.5%. The details matter here. The Scale plan lists no fee for same-day ACH, and the page notes that additional transaction fees apply.\n\nA worked example: a business holding $50,000 in savings earns about $630 a year at 1.26% on Starter and about $1,710 a year at 3.42% on Scale, before the $1,080 yearly Scale fee of $90 times 12. At the listed $90 that leaves the paid plan exactly $0 ahead on those numbers, and at the struck-through $120 it would be $360 behind. So Relay's higher tiers pay off mainly for businesses with larger balances or heavy card spend. Rho lists no plan tiers, so there is nothing to calculate on the subscription side.\n\nRelay is a weaker fit than Rho for teams that want to avoid choosing a plan, because wire and ACH fees outside the top plan depend on the plan you pick."
+  },
+  {
+   "heading": "Brex: Pricing, Tiers, and Tradeoffs vs. Rho",
+   "body": "Brex lists Essentials at $0 per user per month and Premium at $12 per user per month, with custom pricing for Enterprise and for its Smart Card. Essentials includes global card acceptance, one local card program, accounting integrations, local currency wires, bill pay and reimbursements. Premium adds multiple expense policies, advanced approval chains and multi-entity support. The details matter here.\n\nBecause Premium is charged per user, its cost scales with headcount: ten users cost $120 a month, or $1,440 a year, and twenty users cost $2,880 a year. Rho lists $0 per user and $0 for its in-platform expense and accounting automation. So a growing team does not see its software line grow with each hire. Brex also posts treasury returns on its pricing page. But those are variable and apply only to invested funds, so they are not a fee comparison.\n\nBrex fits better than Rho for companies that treat the corporate card as the main product and need approval chains that the Essentials tier does not include. It is a weaker fit for teams who only want a bank account with free domestic payments."
+  },
+  {
+   "heading": "Bluevine: Pricing, Tiers, and Tradeoffs vs. Rho",
+   "body": "Bluevine lists business checking with no monthly or overdraft fees, no minimum balance and free standard ACH transfers. Its Standard plan earns 1.3% APY when a monthly activity goal is met. Plus costs $30 a month and lists 1.75% APY, and Premier costs $95 a month and lists up to 3.3% APY. It also lists FDIC protection up to $3 million per depositor.\n\nOn a $100,000 balance, 1.3% APY is about $1,300 a year and 3.3% is about $3,300 a year. So the plan matters more than the account fee. Premier costs $1,140 a year at $95 a month, so its net gain over Standard on $100,000 is about $860. Rho's pricing page is a fee table without a checking APY. So Bluevine is the stronger reference for readers who care mostly about interest on idle operating cash. Bluevine also sells a line of credit up to $250,000 and term loans up to $500,000, which Rho's fee summary does not list.\n\nRho fits better when a team wants expense management, bill pay and cards in one place, because Bluevine's page is built around checking, lending and interest."
+  },
+  {
+   "heading": "Novo: Pricing, Tiers, and Tradeoffs vs. Rho",
+   "body": "Novo advertises no-fee business checking with no minimums and no monthly fees. Its Novo Business Credit Card lists up to 2% cash back on eligible purchases with no annual fee and no cap on rewards. The Novo site describes its pricing as free of hidden fees. But it does not publish a plan ladder the way Mercury and Relay do.\n\nFor a freelancer or a small business that needs a simple checking account and one card, Novo's published structure is a $0 account and a $0 annual fee card. That is as low as Rho's $0 subscription. But Novo's page does not list the expense management, bill pay and accounting automation that Rho lists at $0. Teams that need those features should treat Novo as an account-only comparison.\n\nNovo is a weaker fit than Rho for companies with many employees who each need a card and approvals, because its pricing page is built around the owner-operator."
+  }
+ ],
+ "stillBetterFit": {
+  "heading": "When Rho Is Still the Better Fit",
+  "body": "Rho remains a practical choice for teams that want one fee schedule for banking, cards, bill pay and expense management. Its pricing page lists $0 for subscriptions, $0 per user, $0 checking minimums and $0 for same-day ACH, wires and checks, and domestic wire recalls are also $0. That list is short. A ten-person team on Brex Premium would pay $1,440 a year in seat fees alone, which Rho does not list.\n\nWho this is not for: teams that send most of their money abroad should not treat Rho's $0 headline as the whole story. Those are the trade-offs. The 1% foreign currency fee is $2,400 a year on $20,000 a month, and Mercury lists the same 1% on non-USD wires. Teams that want savings interest from the same provider may prefer Relay Scale at 3.42% APY or Bluevine at up to 3.3% APY.\n\nWhat would change our answer: if Rho's pricing page adds a subscription or per-user fee, or if a provider publishes a lower foreign exchange cost, the comparison above would tilt toward that provider."
+ },
+ "verdict": "Rho, Mercury, Relay Starter, Bluevine and Novo all list $0 in monthly fees on their base accounts, so the real differences are per-user pricing at Brex ($12 per user a month), flat paid plans at Mercury ($29.90) and Relay ($30), and a 1% foreign currency fee at both Rho and Mercury. Check how many users you have and how much you send abroad, then run those numbers through the scenarios above before choosing a provider.",
+ "faqs": [
+  {
+   "question": "What is the best free alternative to Rho?",
+   "answer": "Mercury, Relay Starter, Bluevine and Novo each list $0 in monthly fees on a base business account. Mercury lists free ACH, wires, real-time payments and checks in USD, while Bluevine lists free standard ACH and Novo lists no minimums."
+  },
+  {
+   "question": "How much does Rho charge for wires and foreign payments?",
+   "answer": "Rho lists $0 for same-day ACH, wires and checks and $0 for domestic wire recalls. It charges 1% on foreign currency transfer and conversion, $30 to recall an international wire from a checking account and $15 for an optional SWIFT wire."
+  },
+  {
+   "question": "Does Brex charge per user?",
+   "answer": "Yes. Brex lists Essentials at $0 per user per month and Premium at $12 per user per month, so a ten-person team on Premium would pay $120 a month, or $1,440 a year, before any custom Enterprise pricing."
+  },
+  {
+   "question": "Which Rho alternative pays interest on balances?",
+   "answer": "Relay lists savings APY of 1.26%, 1.99% and 3.42% across its Starter, Grow and Scale plans. Bluevine lists 1.3% on Standard, 1.75% on Plus and up to 3.3% on Premier. These are the figures published on December 14, 2026."
+  }
+ ],
+ "related": [
+  {
+   "label": "High-Yield Savings Calculator",
+   "href": "/investing/high-yield-savings-calculator/"
+  },
+  {
+   "label": "Mercury Alternatives",
+   "href": "/alternatives/mercury/"
+  },
+  {
+   "label": "Relay Alternatives",
+   "href": "/alternatives/relay/"
+  },
+  {
+   "label": "Brex Alternatives",
+   "href": "/alternatives/brex/"
+  },
+  {
+   "label": "Bluevine Alternatives",
+   "href": "/alternatives/bluevine/"
+  },
+  {
+   "label": "Free Financial Calculators",
+   "href": "/calculators/"
+  },
+  {
+   "label": "All Comparisons",
+   "href": "/compare/"
+  }
+ ],
+ "tableColumns": [
+  "Product",
+  "Fees and pricing",
+  "Best fit"
+ ]
+}
