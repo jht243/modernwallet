@@ -379,3 +379,13 @@
 | /guides/trump-account-worth-it/ | 2026-12-07 | 6 | 0/0/0/0/0 | 0 |
 | /roundup/best-business-bank-accounts | 2026-12-07 | 5 | 0/0/0/0/0 | 0 |
 | /guides/elon-musk-spacex-share-for-kids/ | 2026-12-07 | 4 | 0/0/0/0/0 | 0 |
+| / | 2026-12-14 | 11 | 0/0/0/0/0 | 0 |
+| /guides/avoid-capital-gains-tax-on-land-sale/ | 2026-12-14 | 5 | 0/0/0/0/0 | 0 |
+| /guides/trump-account-worth-it/ | 2026-12-14 | 4 | 0/0/0/0/0 | 0 |
+| /roundup/best-business-bank-accounts | 2026-12-14 | 4 | 0/0/0/0/0 | 0 |
+| /compare/robinhood-vs-fidelity | 2026-12-14 | 2 | 0/0/0/0/0 | 0 |
+| /guides/inherited-ira-taxes-explained/ | 2026-12-14 | 2 | 0/0/0/0/0 | 0 |
+| /guides/space-etfs-with-spacex-exposure | 2026-12-14 | 2 | 0/0/0/0/0 | 0 |
+| /guides/trump-account-scams/ | 2026-12-14 | 2 | 0/0/0/0/0 | 0 |
+| /roundup/best-ai-stock-pickers | 2026-12-14 | 2 | 0/0/0/0/0 | 0 |
+| /advertise/ | 2026-12-14 | 1 | 0/0/0/0/0 | 0 |
