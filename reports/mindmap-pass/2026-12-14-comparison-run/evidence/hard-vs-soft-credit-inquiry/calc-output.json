@@ -1,0 +1,66 @@
+{
+ "units": "count of inquiries FICO scores; points are arithmetic ceilings on sourced per-inquiry figures",
+ "scenarios": [
+  {
+   "scenario": "One mortgage rate shop: five lenders in 10 days, newer FICO (45-day window)",
+   "applicationsOrChecks": 5,
+   "hardApplications": 5,
+   "inquiriesFicoCounts": 1,
+   "simpleSumCeilingPointsAtUnder5": "under 5",
+   "simpleSumCeilingPointsAt5to10": "5 to 10"
+  },
+  {
+   "scenario": "Same shop scored with an older FICO (14-day span)",
+   "applicationsOrChecks": 5,
+   "hardApplications": 5,
+   "inquiriesFicoCounts": 1,
+   "simpleSumCeilingPointsAtUnder5": "under 5",
+   "simpleSumCeilingPointsAt5to10": "5 to 10"
+  },
+  {
+   "scenario": "Five credit card applications in 45 days",
+   "applicationsOrChecks": 5,
+   "hardApplications": 5,
+   "inquiriesFicoCounts": 5,
+   "simpleSumCeilingPointsAtUnder5": "under 25",
+   "simpleSumCeilingPointsAt5to10": "25 to 50"
+  },
+  {
+   "scenario": "Checking your own report weekly for four weeks",
+   "applicationsOrChecks": 4,
+   "hardApplications": 0,
+   "inquiriesFicoCounts": 0,
+   "simpleSumCeilingPointsAtUnder5": "0",
+   "simpleSumCeilingPointsAt5to10": "0"
+  }
+ ],
+ "rollOffThreeCardApplicationsAtDays0_30_60": [
+  {
+   "scoreDay": 90,
+   "inquiriesFicoCounts": 3
+  },
+  {
+   "scoreDay": 340,
+   "inquiriesFicoCounts": 3
+  },
+  {
+   "scoreDay": 366,
+   "inquiriesFicoCounts": 2
+  },
+  {
+   "scoreDay": 395,
+   "inquiriesFicoCounts": 2
+  },
+  {
+   "scoreDay": 425,
+   "inquiriesFicoCounts": 1
+  }
+ ],
+ "assumptions": [
+  "365-day scoring window",
+  "rate-shopping groups by same loan type, grouping start at earliest inquiry",
+  "credit card applications treated as separate inquiries (not listed among grouped loan types on the myFICO manage-inquiries page)",
+  "soft inquiries never counted"
+ ],
+ "counterexample": "myFICO names only student, auto and mortgage loans for rate-shopping grouping, so plan on five credit card applications in 45 days counting as five inquiries."
+}

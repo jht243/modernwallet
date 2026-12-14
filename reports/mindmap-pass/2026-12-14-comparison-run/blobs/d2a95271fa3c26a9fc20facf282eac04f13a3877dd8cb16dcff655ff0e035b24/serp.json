@@ -1,0 +1,237 @@
+{
+ "rows": [
+  {
+   "keyword": "hard inquiry vs soft inquiry",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "thecreditpros.com",
+    "ibusinesslender.com",
+    "www.answers.com",
+    "www.moneylend.net",
+    "symplelending.medium.com",
+    "www.primecreditadvisors.com",
+    "www.advantageccs.org",
+    "www.badcredit.org"
+   ],
+   "major_domains": [],
+   "forum_domains": [
+    "symplelending.medium.com"
+   ],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 8,
+    "people_also_ask": 1,
+    "video": 1
+   },
+   "paa": [
+    "What do hard inquiries mean on a credit report?",
+    "What credit score do you need to get a $30,000 loan?",
+    "How rare is an 830 credit score?",
+    "Is 3 hard inquiries in 2 months bad?",
+    "How bad is a 650 credit score?",
+    "Does your credit score go up when hard inquiries fall off?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "text page with a how-to / step structure \u2014 video results present",
+   "evidence": "AI Overview present",
+   "se_results_count": 86
+  },
+  {
+   "keyword": "short term vs long term capital gains",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.gdblaw.com",
+    "www.justanswer.com",
+    "www.thestreet.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "Do you pay more tax on short-term or long-term gains?",
+    "What are examples of capital assets?",
+    "What is the 6 year rule for capital gains tax?",
+    "How much capital gains tax will I pay on $100,000?",
+    "How much capital gains do you have to pay on $300,000?",
+    "How do I avoid capital gains taxes?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present",
+   "se_results_count": 58
+  },
+  {
+   "keyword": "prepaid card vs debit card",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "joingerald.com",
+    "www.facebook.com",
+    "weststeincard.com",
+    "www.yeahhub.com",
+    "askthemoneycoach.com",
+    "www.facebook.com",
+    "www.getdebit.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [
+    "www.facebook.com",
+    "www.facebook.com"
+   ],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "discussions_and_forums": 1,
+    "images": 1,
+    "organic": 7,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "Is a debit card also called a prepaid card?",
+    "What's the most I can put on a prepaid debit card?",
+    "What are the pros and cons of a prepaid card?",
+    "Which prepaid cards offer overdraft protection?",
+    "What is the safest prepaid card?",
+    "What banks let you overdraft immediately?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present",
+   "se_results_count": 72
+  },
+  {
+   "keyword": "fiduciary vs broker",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "elgin.bairdwealth.com",
+    "www.halberthargrove.com",
+    "trajanwealth.com",
+    "timothyrobertsllc.com",
+    "beesefulmer.com",
+    "www.instagram.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 7,
+    "people_also_ask": 1,
+    "short_videos": 1,
+    "video": 1
+   },
+   "paa": [
+    "What is the difference between a financial advisor and a broker?",
+    "Is $200,000 enough for a financial advisor?",
+    "Are real estate brokers fiduciaries?",
+    "Is JP Morgan a fiduciary company?",
+    "What is the average fee for a fiduciary?",
+    "Which is better, Charles Schwab or J.P. Morgan?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "text page with a how-to / step structure \u2014 video results present",
+   "evidence": "AI Overview present",
+   "se_results_count": 52
+  },
+  {
+   "keyword": "cash back vs travel rewards",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "financialfreedom.guru",
+    "joingerald.com",
+    "www.facebook.com",
+    "thoughtcard.com",
+    "www.moneylion.com",
+    "www.facebook.com",
+    "mycardrates.com",
+    "greensprout.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [
+    "www.facebook.com",
+    "www.facebook.com"
+   ],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "discussions_and_forums": 1,
+    "organic": 8,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "What's better, miles or cash back?",
+    "Is cashback one word or two?",
+    "Can you cash out your cash rewards?",
+    "What is the downside of cashback?",
+    "Is it better to get cash back or rewards?",
+    "Is there a catch with cashback?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present",
+   "se_results_count": 73
+  },
+  {
+   "keyword": "wire transfer vs check",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "simplefastloans.com",
+    "www.orderexpress.com",
+    "www.facebook.com",
+    "joingerald.com",
+    "joingerald.com",
+    "www.kyshi.co",
+    "www.supermoney.com",
+    "www.reddit.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [
+    "www.facebook.com",
+    "www.reddit.com"
+   ],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "discussions_and_forums": 1,
+    "organic": 8,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "Is it better to write a check or wire transfer?",
+    "Are wire transfers over $10,000 reported to the IRS?",
+    "What are the disadvantages of wire transfer?",
+    "What happens if you wire transfer more than $10,000?",
+    "How long does a wire transfer take for $100,000?",
+    "What is the $3,000 bank rule?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present",
+   "se_results_count": 93
+  }
+ ],
+ "cost": "DataForSEO: 6 calls, $0.01290 of $2.00 budget"
+}

@@ -1,0 +1,74 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write-1",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/compare/hard-vs-soft-credit-inquiry",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/compare/short-term-vs-long-term-capital-gains",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/compare/prepaid-card-vs-debit-card",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/what-is-a-good-credit-score",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/how-to-build-credit-fast",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/does-closing-a-credit-card-hurt-your-credit-score",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/compare/ordinary-income-vs-capital-gains-tax",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/tax-loss-harvesting",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/stock-capital-gains-tax-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/compare/credit-card-vs-debit-card",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/money-market-account-debit-card",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "comparison-2026-12-14-modernwallet"
+}

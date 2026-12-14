@@ -1,0 +1,243 @@
+coverage_lookup: 10 candidate(s) vs 991 repo pages / 1044 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1583 past-chart lines
+
+### /comparisons/fixed-rate-vs-adjustable-rate-mortgage  — row - · create new content
+keyword: fixed rate vs arm
+reader question (new page intent): Should I choose a fixed-rate or adjustable-rate mortgage?
+lookup terms: fixed rate adjustable mortgage arm   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/fixed-vs-arm-mortgage  [PARENT PAGE · in sitemap · src/data/comparisons.ts · topic match 0.8 on fixed rate mortgage arm · same format: vs]
+    title: Fixed vs ARM Mortgage: Which Rate Will Save You More?
+    desc:  Fixed vs ARM mortgage compared: rate stability, initial rates, long-term cost, and which loan type saves more for your situation.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-07-comparison.md [table] | Lens 1/3 comparison: 'home equity loan vs cash out refinance' 1300/mo KD 47 (semrush, 2026-12-07). lookup: no dedicated /compare/ page; closest pages cover it in passing or not at all. SERP winnable, AI Overview presen
+- 2026-12-09-autocomplete.md [exclusions] - Covered by existing pages (407 completions): /paycheck-calculator/ + /salary-calculator/ (take-home, deductions, filing status, 401k, hourly/weekly conversions), /tax-bracket-calculator/ + /guides/2026-tax-brackets/ + 
+- 2026-12-09-tool-usage.md [table] | interest-per-day (54 people, 57 uses, 115 views; 62 days tracked). Persona 2026-12-09, homeowner at $250,000 and 6.75%: per-day $46.23 is right, but the screen then shows 'Effective annual yield (APY) 6.982%' and 'What
+- 2026-12-10-xtrends.md [table] | lookup: /guides/fed-rate-hike-savings-investments/ - reader wants the effect of the Fed hike on borrowing and saving costs (same reader goal; exact existing home). Guide updated Dec 6 is pre-decision: still says Fed 'e
+- 2026-12-13-keyword-gap.md [table] | Direct-intent calculator clusters 'mortgage calculator <state>' across 19 states (22 clusters, about 85,000 combined monthly searches in the brief, KD 17-79; Texas 9,900, Florida 12,100, California 6,600, Ohio 6,600). 
+- 2026-12-13-keyword-gap.md [exclusions] - Deferred, not dropped: state income tax calculators (CA, NY, NJ, FL, TX, IL, MI, WA, NYC) until official 2026 state sources are captured; live rates (mortgage, HELOC, HYSA) need a licensed feed; insurance and credit-ca
+Commits naming the topic: none
+Same run overlap: none
+
+### /comparisons/lease-vs-buy-a-car  — row - · create new content
+keyword: lease vs buy car
+reader question (new page intent): Is it cheaper to lease or buy a car?
+lookup terms: lease buy car   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-to-buy-a-car  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.67 on buy car]
+    title: How to Buy a Car: A Step-by-Step Car Buying Guide
+    desc:  Learn how to buy a car the smart way. This car buying guide walks you through budget, financing, interest, payoff, and the traps to avoid.
+- /compare/new-car-vs-used-car  [in sitemap · src/data/comparisons.ts · topic match 0.67 on buy car · same format: vs]
+    title: New Car vs Used Car: How to Decide Which to Buy in 2026
+    desc:  New car vs used car compared on depreciation, financing rates, warranties, and total costs so you can decide which vehicle purchase makes financial sense.
+- /compare/auto-loan-vs-lease  [in sitemap · src/data/comparisons.ts · topic match 0.67 on lease car · same format: vs]
+    title: Auto Loan vs Lease: How to Choose for Your Car
+    desc:  Compare an auto loan vs lease on monthly payments, equity, mileage caps, and exit fees to see whether financing or leasing matches your vehicle budget.
+- /compare/certified-pre-owned-vs-used-car  [in sitemap · src/data/comparisons.ts · topic match 0.67 on buy car · same format: vs]
+    title: Certified Pre-Owned vs Used Car: Is the CPO Premium Worth It
+    desc:  Certified pre-owned vs used car compared on warranties, multi-point inspections, pricing, and perks so you know whether the CPO premium is worth paying.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-10.md [table] | Lens 2 (adjacent — buying a car after bankruptcy). `buying a car after chapter 7` (390, KD 25), `car loan after bankruptcy` (est.); PAA "Does CarMax work with chapter 13?"; AIO cites reddit.com, creditacceptance.com, c
+- 2026-10-21-tool-usage.md [exclusions] - **`lease vs buy car calculator` (1,000/mo):** HOLD for a later run — `/compare/auto-loan-vs-lease` partly serves the reader; a calculator needs residual/money-factor assumptions not on our fact list this week.
+- 2026-10-25.md [table] | 4 | **Lens 1 (direct intent — brief item 3, renting as a tenant; house vs apartment switch is the user's example).** `questions to ask when renting an apartment` **700/KD 0**, `what to look for when renting an apartmen
+- 2026-10-26-moving.md [table] | 1 | **Lens 1 (direct intent — the brief).** `moving checklist` **12,100/mo, KD 32** (dataforseo; close variants merged — "checklist for moving", "moving to do checklist", "moving list checklist" KD 16). Folded secondar
+- 2026-11-23-trend-lane-c.md [exclusions] - best financial way to buy a car and best way to buy a car financially: covered by compare/buying-vs-leasing-a-car and compare/new-car-vs-used-car.
+Commits naming the topic: none
+Same run overlap: none
+
+### /comparisons/fico-vs-vantagescore  — row - · create new content
+keyword: fico vs vantagescore
+reader question (new page intent): What is the difference between FICO and VantageScore?
+lookup terms: fico vantagescore   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/fico-score-vs-vantagescore  [in sitemap · src/data/comparisons.ts · topic match 1.0 on fico vantagescore · same format: vs]
+    title: FICO Score vs VantageScore for Loans and Free Apps
+    desc:  FICO Score vs VantageScore use the same 300 to 850 range but different formulas. See why your two scores differ and how to find the one your lender pulls.
+- /guides/what-is-a-good-credit-score  [in sitemap · src/data/guides.ts · topic match 0.5 on fico]
+    title: What Is a Good Credit Score? FICO Ranges Explained
+    desc:  A good credit score is 670 to 739 on the FICO scale. See all 5 score ranges, the 5 factors behind your score, and what you need for a mortgage or top card.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-10.md [table] | Lens 2 (adjacent — post-discharge recovery). `how to rebuild credit after bankruptcy` (480, KD 18), `rebuild credit after bankruptcy` (320, KD 24), `how to rebuild credit after chapter 7` (210, KD 25), `how long does i
+Commits naming the topic: none
+Same run overlap: none
+
+### /comparisons/hard-vs-soft-credit-inquiry  — row - · create new content
+keyword: hard vs soft inquiry
+reader question (new page intent): What is the difference between a hard and soft credit inquiry?
+lookup terms: hard soft credit inquiry   format cues: vs
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms: none
+Commits naming the topic: none
+Same run overlap: none
+
+### /comparisons/rent-vs-buy-a-home  — row - · create new content
+keyword: rent vs buy
+reader question (new page intent): Is it better to rent or buy a home?
+lookup terms: rent buy home   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /rent-vs-buy-calculator  [in sitemap · (sitemap only) · title fetched live · topic match 0.67 on rent buy · same format: vs]
+    title: Rent vs Buy Calculator with Break-Even Year and Net Worth
+    desc:  Rent vs buy calculator. Compare buying a home with renting and investing the same cash to see your net worth, break-even year, and monthly costs.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-28-autocomplete.md [exclusions] - Commits checked: `git log` and coverage_lookup for each target: no prior commit created `/rent-vs-buy-calculator/` or `/stock-capital-gains-tax-calculator/`.
+- 2026-10-29-xtrends.md [table] | Lens 1 direct intent + news-driven (Zillow and Thumbtack 2026 study, Fox Business 2026-10-22). 'hidden cost of owning a home' 210/mo KD 4, 'cost of owning a home calculator' 170/mo KD 25, 'home maintenance cost calcula
+- 2026-10-29-xtrends.md [table] | Link coverage for A1: /rent-vs-buy-calculator/ (same buyer, adjacent decision) has no path to the new calculator. | Add one pill to the /rent-vs-buy-calculator/ group in src/data/cross-links.ts pointing at the new calc
+- 2026-10-29-xtrends.md [exclusions] - Duplicate check: passed -- 1 new-page row checked, 0 matched an existing page with the same reader goal (coverage_lookup surfaced /compare/renting-vs-buy, reader goal rent or buy; independent reviewer decision in chart
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: a More Perfect Union exposé (Dec 2) on rent-splitting apps went viral; NCLC's 2026 comments report Flex charges a $5.99 subscription, a 0.5% processing fee on all rent and a 3% split fee on 
+- 2026-12-09-tool-usage.md [table] | Seed self-employment-tax (68 people, 72 uses, 223 views; persona 33-year-old freelance UX designer, $95,000 profit; walked with no friction). After the set-aside number she asks what she can deduct. lookup: /guides/hom
+Commits naming the topic: none
+Same run overlap: none
+
+### /comparisons/short-term-vs-long-term-capital-gains  — row - · create new content
+keyword: short term vs long term capital gains
+reader question (new page intent): What is the difference between short-term and long-term capital gains tax?
+lookup terms: short term long capital gain   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/short-term-vs-long-term-disability-insurance  [in sitemap · src/data/comparisons.ts · topic match 0.6 on short term long · same format: vs]
+    title: Short-Term vs Long-Term Disability Insurance Compared
+    desc:  Short-term vs long-term disability insurance compared on how long each pays, when long-term starts, the coverage gap, and the policy terms to compare.
+- /real-estate/capital-gains-calculator  [PARENT PAGE · in sitemap · src/data/spokes-real-estate.ts · topic match 0.4 on capital gain]
+    title: Rental Property Capital Gains Calculator: Net Proceeds
+    desc:  See exactly what you'll net after selling a rental property — capital gains tax plus the 25% depreciation recapture the IRS always collects.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: a More Perfect Union exposé (Dec 2) on rent-splitting apps went viral; NCLC's 2026 comments report Flex charges a $5.99 subscription, a 0.5% processing fee on all rent and a 3% split fee on 
+- 2026-12-07-comparison.md [table] | Lens 1/3 comparison: 'iso vs nso' 1300/mo KD 10 (semrush, 2026-12-07). lookup: no dedicated /compare/ page; closest pages cover it in passing or not at all. SERP winnable, AI Overview present. | Create /compare/iso-vs-
+- 2026-12-09-autocomplete.md [table] | Lens 2 adjacent. 33 'paycheck calculator' completions name Texas, Florida, Tennessee, Nevada, Washington, Dallas, Houston, Austin, Jacksonville, Seattle (est. 500-5,000/mo each, autocomplete, NOT measured). lookup: /pa
+- 2026-12-09-tool-usage.md [table] | elder-care (2 people, 36 views (low-use); 62 days tracked). Persona: 52-year-old with a 77-year-old mother, phone in a hospital waiting room; at 390px the tool root starts 1,669px down so the first screen has no input.
+- 2026-12-09-tool-usage.md [exclusions] - Walked, no friction: stock-capital-gains-tax-calculator, self-employment-tax, florida-amendment-3-calculator (persona walkthroughs 2026-12-09, math hand-checked); no rows.
+- 2026-12-11-xtrends.md [table] | Lens 1 news-driven (settlement announced Dec 10). lookup: exact existing page /alternatives/rocket-money (updated 2026-11-16) has no mention of the FTC/state settlement; keyword is_rocket_money_legit 4400/mo KD39, rock
+Commits naming the topic: none
+Same run overlap: none
+
+### /comparisons/fiduciary-vs-broker  — row - · create new content
+keyword: fiduciary vs broker
+reader question (new page intent): What is the difference between a fiduciary and a broker?
+lookup terms: fiduciary broker   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/what-is-a-fiduciary  [in sitemap · src/data/guides.ts · topic match 0.5 on fiduciary]
+    title: What Is a Fiduciary and Which Advisors Must Act for You
+    desc:  A fiduciary must act in your best interest. See which standard binds advisers, brokers and Certified Financial Planner professionals, and how to check.
+- /alternatives/interactive-brokers  [in sitemap · src/data/alternatives.json · topic match 0.5 on broker]
+    title: Interactive Brokers Alternatives 2026: Fees Compared
+    desc:  Compare Interactive Brokers alternatives including Charles Schwab, Fidelity, Webull, Firstrade, and tastytrade on published trading commissions.
+- /guides/what-is-a-cfp  [in sitemap · src/data/guides.ts · topic match 0.5 on fiduciary]
+    title: Certified Financial Planner Requirements and Fiduciary Duty
+    desc:  A Certified Financial Planner (CFP) has met education, exam, experience and ethics rules and must act as a fiduciary when giving financial advice.
+- /guides/what-is-a-ctfa  [in sitemap · src/data/guides.ts · topic match 0.5 on fiduciary]
+    title: What Is a Certified Trust and Fiduciary Advisor (CTFA)?
+    desc:  What is a CTFA (Certified Trust and Fiduciary Advisor)? See who awards it and how it differs from a CFP, CFA, or ChFC.
+- /compare/mortgage-broker-vs-lender  [in sitemap · src/data/comparisons.ts · topic match 0.5 on broker · same format: vs]
+    title: Mortgage Broker vs Lender: How Each Works and Gets Paid
+    desc:  Mortgage broker vs lender compared: who makes the loan, how each gets paid, who pays the fee, and what to ask before you sign with either one.
+- /compare/etrade-vs-fidelity  [in sitemap · src/data/comparisons.ts · topic match 0.5 on broker · same format: vs]
+    title: E*TRADE vs Fidelity: Which Brokerage Actually Fits You?
+    desc:  E*TRADE vs Fidelity compared: options and futures fees, robo-advisor cost, research tools, and who owns each platform, so you can pick the right broker.
+- /alternatives/charles-schwab  [in sitemap · src/data/alternatives.json · topic match 0.5 on broker]
+    title: Charles Schwab Alternatives 2026: Broker Fees Compared
+    desc:  Charles Schwab alternatives compared: Fidelity, Interactive Brokers, Webull, Firstrade and tastytrade with published stock, options and trading fees.
+- /guides/what-do-brokers-charge-to-trade  [in sitemap · src/data/guides.ts · topic match 0.5 on broker]
+    title: Trading Fees Brokers Charge: The True Cost to Trade
+    desc:  Understand the trading fees brokers charge, from spreads to transfer fees. See what zero commission really covers and how to read a broker fee schedule.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-10-competitor-18b9b55e45cc.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet robo-advisors vs financial advisors) plus Lens 3 comparison format. Head 'robo advisor vs financial advisor': autocomplete estimate 75-750/mo, NOT measured. lookup: 
+- 2026-11-23-comparison.md [table] | Lens 1 direct intent (brief candidate). 'bonds vs bond funds': 480/mo KD 6 (DataForSEO 2026-11-23, us). lookup: no same-intent page; Closest existing: /compare/stocks-vs-bonds (asset-class question), /compare/i-bonds-v
+- 2026-12-07-xtrends.md [table] | News-driven plus evergreen: Nasdaq and NYSE Arca opened overnight sessions at 9 p.m. ET Sunday Dec 6, 2026 (NYSE Arca extended-hours FAQ v5.0, Nasdaq 23/5 FAQ). SEMRUSH us 2026-12-07: 'overnight trading' 880/mo KD 58; 
+- 2026-12-07-xtrends.md [exclusions] - Lens 3 (vs/alternatives/pricing): no comparable-entity page for A1 (single recordkeeper incident); A2 broker comparison is covered inside the page's broker table, no separate '{broker} vs {broker}' pages created.
+- 2026-12-07-xtrends.md [exclusions] - Scout wording '9pm-4am ET Sun-Fri, limit orders only' corrected: session starts Sunday 9 p.m. through Thursday evenings, 8-9 p.m. pause Mon-Thu, close 8 p.m. Friday; market and pegged orders are rejected overnight, oth
+- 2026-12-07-xtrends.md [exclusions] - Fidelity and E*Trade overnight-route claims excluded: no readable primary page (Fidelity pages return 403 to automated fetch); the page says 'not confirmed, check with your broker'.
+Commits naming the topic: none
+Same run overlap: none
+
+### /comparisons/cash-back-vs-travel-rewards-credit-cards  — row - · create new content
+keyword: cash back vs travel rewards
+reader question (new page intent): Are cash back or travel rewards cards better?
+lookup terms: cash back travel reward credit card   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /roundup/best-cash-back-credit-cards  [PARENT PAGE · in sitemap · src/data/roundups.ts · topic match 0.67 on cash back credit card]
+    title: Best Cash Back Credit Cards of 2026
+    desc:  We checked issuer terms on six top cash back cards, from flat 2% picks to rotating 5% categories, to find the one that fits how you spend.
+- /roundup/best-travel-credit-cards  [PARENT PAGE · in sitemap · src/data/roundups.ts · topic match 0.5 on travel credit card]
+    title: Best Travel Credit Cards in 2026
+    desc:  Compare 6 real travel credit cards, from no-fee starters to premium picks like Chase Sapphire Reserve, on earn rate, fees, and benefits that matter.
+- /guides/credit-card-cash-advance-guide  [in sitemap · src/data/guides.ts · topic match 0.5 on cash credit card]
+    title: Credit Card Cash Advances: Why They Cost So Much
+    desc:  A credit card cash advance skips the grace period and charges a higher APR plus an upfront fee. See what it really costs and cheaper ways to get cash fast.
+- /guides/credit-card-gamification  [in sitemap · src/data/guides.ts · topic match 0.5 on reward credit card]
+    title: Credit Card Gamification: Why Rewards Push You to Spend
+    desc:  Credit card rewards apps use game design to push spending. Learn the psychology behind bonus thresholds and streaks, plus a test to spot the trap.
+- /compare/amex-gold-vs-robinhood-gold-card  [in sitemap · src/data/comparisons-amex-wave1.ts · topic match 0.5 on cash back card · same format: vs]
+    title: Amex Gold vs Robinhood Gold Card (2026)
+    desc:  Compare the $325 Amex Gold (4X dining & groceries) vs the Robinhood Gold Card (3% flat cash back for $50/yr). See exact break-even spend.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-01-xtrends.md [exclusions] - Apple Cash fee schedule, limits beyond Apple Support 117946, and card-issuer dispute procedures: not sourced; excluded.
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: a More Perfect Union exposé (Dec 2) on rent-splitting apps went viral; NCLC's 2026 comments report Flex charges a $5.99 subscription, a 0.5% processing fee on all rent and a 3% split fee on 
+- 2026-12-06-keyword-gap.md [exclusions] - Dropped: celebrity net worth (off-mission, living-person biography), insurance product heads (off-mission per brief; none has a decision-tool fit), retailer/issuer credit-card brand queries, credit karma/rocket mortgag
+- 2026-12-06-keyword-gap.md [exclusions] - Already served: fidelity aarp 401k warning (early 401k withdrawal cost; /retirement/401k-early-withdrawal-calculator/ and guides), us inflation calculator (/inflation-calculator/), salary/paycheck/tax-bracket tools liv
+- 2026-12-06-xtrends.md [table] | lookup: /guides/fed-rate-hike-savings-investments — reader goal: how a Fed hike affects savings, bonds and deposits; its Oct hold section stops at the Dec 8-9 meeting and has no credit card/HELOC/ARM pricing or pre-CPI
+- 2026-12-13-keyword-gap.md [exclusions] - Deferred, not dropped: state income tax calculators (CA, NY, NJ, FL, TX, IL, MI, WA, NYC) until official 2026 state sources are captured; live rates (mortgage, HELOC, HYSA) need a licensed feed; insurance and credit-ca
+Commits naming the topic: none
+Same run overlap: none
+
+### /comparisons/prepaid-card-vs-debit-card  — row - · create new content
+keyword: prepaid card vs debit card
+reader question (new page intent): What is the difference between a prepaid card and a debit card?
+lookup terms: prepaid card debit   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/credit-card-vs-debit-card  [in sitemap · src/data/comparisons.ts · topic match 0.67 on card debit · same format: vs]
+    title: Credit Card vs Debit Card: Which to Use Every Day
+    desc:  Credit card vs debit card compared on whose money you spend, stolen-card liability, credit history, interest, and overspending, with a clear pick.
+- /guides/money-market-account-debit-card  [in sitemap · src/data/guides.ts · topic match 0.67 on card debit]
+    title: Money Market Accounts With Debit Cards: How They Work
+    desc:  Do money market accounts come with debit cards? How MMA debit access works, which banks offer it, transaction limits, and when checking fits better.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-07-10.md [table] | [direct-intent] Money-market debit-card access cluster — grounding queries "banks money market accounts with debit..." (12 citations, 23.53%) + "money market accounts with debit car..." (11, 21.15%). SEMRUSH: "money ma
+- 2026-07-10.md [table] | MMA debit-card access | money market account with debit card (90, KD50); do money market accounts come with debit cards (40); do money market accounts have debit cards (20); best money market account with debit card [A
+- 2026-10-14-trend-lane-c.md [exclusions] - money market account vs checking account (170/mo), vs brokerage account (90/mo KD 21), vs roth ira (70/mo) — DROP: weak demand; MMA debit access answered by /guides/money-market-account-debit-card.
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+Commits naming the topic: none
+Same run overlap: none
+
+### /comparisons/wire-transfer-vs-check  — row - · create new content
+keyword: wire transfer vs check
+reader question (new page intent): Should I pay by wire transfer or check?
+lookup terms: wire transfer check   format cues: vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/ach-vs-wire-transfer  [in sitemap · src/data/comparisons.ts · topic match 0.67 on wire transfer · same format: vs]
+    title: ACH vs Wire Transfer: Speed, Limits and Reversibility
+    desc:  ACH vs wire transfer compared on speed, cutoff times, reversibility, and settlement rules, with modeled scenarios for rent, payroll, and real estate.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-10-competitor-18b9b55e45cc.md [table] | Lens 1 direct intent (competitor monitor: NerdWallet when and how to switch advisors). Head 'switch financial advisors': autocomplete estimate 75-750/mo, NOT measured. lookup: /guides/financial-advisor-conflicts-of-int
+- 2026-12-07-comparison.md [table] | Lens 1/3 comparison: 'ach vs wire transfer' 4400/mo KD 27 (semrush, 2026-12-07). lookup: no dedicated /compare/ page; closest pages cover it in passing or not at all. SERP winnable, AI Overview present. | Create /compa
+- 2026-12-10-xtrends.md [table] | lookup: /alternatives/mercury/ - reader wants alternatives/fee comparison (different goal from a live outage question); page updated Nov 18 has no reliability section (verified by reading alternatives.json). Mercury st
+Commits naming the topic: none
+Same run overlap: none
+

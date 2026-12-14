@@ -1,0 +1,124 @@
+{
+ "slug": "prepaid-card-vs-debit-card",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2431,
+ "floor": 1500,
+ "input_tokens": 35972,
+ "output_tokens": 4080,
+ "thinking_tokens": 394,
+ "cached_tokens": 16740,
+ "est_cost_usd": 0.0325,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "tested": {
+   "mode": "no"
+  },
+  "disallowed_urls_removed": [],
+  "words": 2431,
+  "numbers_not_in_facts": [
+   "450"
+  ],
+  "fact_budget": {
+   "fact_words": 533,
+   "floor": 1500,
+   "ratio": 0.36,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    7,
+    0
+   ],
+   "applied": [
+    {
+     "id": "comparisonTable.rows[8].b",
+     "quote": "Subject to consumer banking overdraft disclosure and opt-in rules",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE forbids bank overdraft claims; only prepaid overdraft under Reg Z is covered."
+    },
+    {
+     "id": "comparisonTable.rows[9].b",
+     "quote": "Set by bank account agreement schedule; may include maintenance or withdrawal charges",
+     "replacement": "Not published",
+     "type": "unsupported",
+     "why": "SOURCE does not state bank checking account fee schedules or charges."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Bank checking accounts also carry fee schedules, but maintenance charges can often be waived through direct deposit agreements or average balance thresholds.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state bank fee waiver terms or balance thresholds."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Standard bank debit cards also follow strict federal overdraft consent rules, requiring consumers to opt in before an institution can assess overdraft fees on one-time debit and automated teller machine transactions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE forbids bank overdraft claims; only prepaid overdraft under Regulation Z is stated."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Neither payment card functions as a credit-building product.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE explicitly forbids credit-reporting claims."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Because both debit cards and prepaid cards draw on existing cash balances rather than extending a revolving line of credit, card activity is not reported to consumer credit bureaus.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE forbids credit-reporting claims; no bureau reporting facts are in SOURCE."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Readers comparing payment tools across the market can review our analysis of [credit card vs debit card](/compare/credit-card-vs-debit-card/) features to understand how revolving lines generate credit records while debit cards protect spenders from debt accumulation.",
+     "replacement": "Readers comparing payment tools across the market can review our analysis of [credit card vs debit card](/compare/credit-card-vs-debit-card/) features.",
+     "type": "unsupported",
+     "why": "SOURCE does not support revolving credit records or debt accumulation claims."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2554
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 18348
+  }
+ },
+ "seconds": 134.2,
+ "response_id": "XqYfa6-fCNvnytMPtcfXQA",
+ "generated_at": "2026-12-14T08:20:52+0000"
+}

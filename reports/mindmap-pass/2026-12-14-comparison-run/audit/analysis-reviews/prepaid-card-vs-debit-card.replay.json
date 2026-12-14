@@ -1,0 +1,30 @@
+{
+ "units": "USD, federal rule only",
+ "scenarios": [
+  {
+   "scenario": "Verified prepaid card, reported within two business days",
+   "unauthorizedTotal": 1000,
+   "maxLiability": 50,
+   "basis": "1005.6(b)(1) via verified account"
+  },
+  {
+   "scenario": "Debit card on a checking account, reported on business day 5",
+   "unauthorizedTotal": 1000,
+   "maxLiability": 500,
+   "basis": "1005.6(b)(2)"
+  },
+  {
+   "scenario": "Unverified prepaid card, reported within two business days",
+   "unauthorizedTotal": 1000,
+   "maxLiability": 1000,
+   "basis": "1005.18(e)(3)(i): federal limits not required; provider terms decide; full amount shown as ceiling"
+  }
+ ],
+ "assumptions": [
+  "thief takes $400 inside two business days and $600 after, before notice",
+  "financial institution can show later transfers would not have occurred with timely notice",
+  "no payroll or government benefit card",
+  "no provider voluntary zero-liability policy modeled"
+ ],
+ "counterexample": "An unverified prepaid account may carry no federal liability cap, so a reader holding a large balance on one should skip it or verify first."
+}

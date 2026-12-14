@@ -1,0 +1,150 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-1",
+  "route": "/compare/short-term-vs-long-term-capital-gains",
+  "readerQuestion": "Do you pay more tax on short-term or long-term capital gains? [PAA 3/6 on-topic (short vs long tax, examples of capital assets, how much tax on $100,000); 3/6 off-topic: the 6 year rule, $300,000, avoid taxes; ac 1/1]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/approval-manifest.json",
+      "sha256": "01911f1f2287c94975e2ab9d88c0186365942aa551695e8dd7d2265ee45f01d4"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/chart-review.json",
+      "sha256": "7303b8ba184fecf1d5982ade4a95742764b6ce38860d5599b2dee679bf9204f1"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Top-half scenario table after the opening answer",
+    "reason": "Three finite income levels explain the principle; the existing stock capital gains calculator handles reader-specific inputs and is linked prominently.",
+    "readerInputs": [
+      "Other taxable income",
+      "Filing status",
+      "Gain size"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three finite income scenarios answer the holding-period question; reader-specific inputs are served by linking the existing stock capital gains calculator rather than duplicating it."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Finite scenarios read faster as a static table; motion adds nothing."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers cannot see in dollars what waiting past one year saves at their income level, or that the saving shrinks in the middle bracket and grows again once the 24% bracket applies.",
+  "finding": "Federal tax on a $10,000 gain, single filer, 2026: short-term $1,200, $2,200 and $3,313.25 at other taxable income of $30,000, $90,000 and $250,000; long-term $0, $1,500 and $1,500. Saving $1,200, $700 and $1,813.25. The 3.8 percent net investment income tax adds $380 at the $250,000 level under either treatment.",
+  "conditions": "Single filer, 2026 federal brackets and Rev. Proc. 2025-32 long-term thresholds ($49,450 zero rate, $545,500 15 percent ceiling), taxable income equals modified adjusted gross income, other income is ordinary, federal only, no state tax, no losses, no phase-outs beyond NIIT.",
+  "whatWouldChange": "A price drop larger than the tax saved, a state with capital gains tax, a different filing status, a capital loss carryover, or a Congress or IRS change to rates or thresholds.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/short-term-vs-long-term-capital-gains/cases.json",
+    "sha256": "e64fdc259f0d13687da610e9ffe943b609e7268fd16802f79abe1dba3ca5c196"
+  },
+  "caseDecisions": "Retrieved records (fleet-military, group-smb-founders) do not bear on capital gains tax rates; none used. No client claim is made.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-topic-409.txt",
+      "sha256": "872d7d7025e3d4905ec2ea5dd6534bcf0858585a92383ca79290b1954c34a853"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-rev-proc-2025-32.txt",
+      "sha256": "b7920eb757817b5057028bd70fc150f08810b437119d35a64e33109edc19095d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-newsroom-2026-inflation-adjustments.txt",
+      "sha256": "1a58e7c22c980f26cf84c599d37124cff221233227f49a1f22870e748a767d2d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-topic-559-net-investment-income-tax.txt",
+      "sha256": "935e845cc31d306143b06257c468451bd062c1d04d0e7b88d90402b172ec6b70"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-pub-550.txt",
+      "sha256": "ba30f0faec766c5d0c588511a431b14280cbdd2510ebfe4d102b6b063d46f739"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-form-8949-instructions.txt",
+      "sha256": "f7c04c1a833f06890a787cf44485510bdaf95d5d068e49f6b070cf2fdadcfe2a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/coverage-lookup.txt",
+      "sha256": "2da5fa033fe5278add5b0ca5e1587eefc28a2c71f82162b4f7943119e3c158d8"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/keyword-volumes.json",
+      "sha256": "3f227d9ef57e1058f3fd59cb5bcd3f0ed6829f734f8a35d1d1bba8725430530e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/serp.json",
+      "sha256": "d2a95271fa3c26a9fc20facf282eac04f13a3877dd8cb16dcff655ff0e035b24"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/short-term-vs-long-term-capital-gains/calc.py",
+      "sha256": "3a59abccf52b5bc02120c047bf2b2f5803e12f1aa3d6cb13b02d0f578b759090"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/short-term-vs-long-term-capital-gains/calc-output.json",
+      "sha256": "96a84d1c9eed28a8e7e81cfe78f5fbf87708f3c5e4ac30c327f638f6d63f6a44"
+    }
+  ],
+  "method": "Python script (calc.py): ordinary tax is the bracket difference with and without the $10,000 stacked on other taxable income; long-term tax stacks the gain across the 0/15/20 percent thresholds; NIIT is 3.8 percent of the lesser of the gain or taxable income above $200,000, with MAGI approximated as taxable income.",
+  "units": "USD, tax year 2026, single filer, federal only",
+  "limitations": "Excludes state and local tax, AMT, itemized-deduction phase-outs, collectibles and unrecaptured section 1250 rates, and MAGI differences from taxable income.",
+  "counterexample": "Waiting loses when the price drop exceeds the tax saved: at $90,000 other income the saving is $700 or 7 percent of the gain, so a 7 percent price drop erases it. Retirement accounts also change the answer.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-14-comparison-run/evidence/short-term-vs-long-term-capital-gains/calc.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/short-term-vs-long-term-capital-gains/calc.py",
+      "sha256": "3a59abccf52b5bc02120c047bf2b2f5803e12f1aa3d6cb13b02d0f578b759090"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-topic-409.txt",
+        "sha256": "872d7d7025e3d4905ec2ea5dd6534bcf0858585a92383ca79290b1954c34a853"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-rev-proc-2025-32.txt",
+        "sha256": "b7920eb757817b5057028bd70fc150f08810b437119d35a64e33109edc19095d"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-newsroom-2026-inflation-adjustments.txt",
+        "sha256": "1a58e7c22c980f26cf84c599d37124cff221233227f49a1f22870e748a767d2d"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-topic-559-net-investment-income-tax.txt",
+        "sha256": "935e845cc31d306143b06257c468451bd062c1d04d0e7b88d90402b172ec6b70"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-pub-550.txt",
+        "sha256": "ba30f0faec766c5d0c588511a431b14280cbdd2510ebfe4d102b6b063d46f739"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/irs-form-8949-instructions.txt",
+        "sha256": "f7c04c1a833f06890a787cf44485510bdaf95d5d068e49f6b070cf2fdadcfe2a"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/short-term-vs-long-term-capital-gains/calc-output.json",
+      "sha256": "96a84d1c9eed28a8e7e81cfe78f5fbf87708f3c5e4ac30c327f638f6d63f6a44"
+    }
+  },
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [
+      "calc.py",
+      "calc-output.json",
+      "irs-rev-proc-2025-32.txt",
+      "irs-newsroom-2026-inflation-adjustments.txt",
+      "irs-topic-409.txt",
+      "irs-topic-559-net-investment-income-tax.txt"
+    ],
+    "scopeAndLimits": "Federal single-filer illustration at three income levels; not personal tax advice.",
+    "publicMethod": "In our internal scenario analysis, we modeled a $10,000 gain at three income levels using the 2026 IRS thresholds and brackets (inputs and formula beside the table).",
+    "placement": "Top-half scenario section and Our Takeaway"
+  },
+  "caseUses": []
+}

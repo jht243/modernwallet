@@ -1,0 +1,142 @@
+{
+  "slug": "short-term-vs-long-term-capital-gains",
+  "title": "Short-Term vs Long-Term Capital Gains Tax Rates in 2026",
+  "metaDescription": "Short-term vs long-term capital gains tax rates compared for 2026. See exact federal tax calculations on a $10,000 gain across three income brackets.",
+  "targetKeyword": "short term vs long term capital gains",
+  "optionA": "Short-Term Capital Gains",
+  "optionB": "Long-Term Capital Gains",
+  "segment": "Investing",
+  "h1": "Short-Term vs Long-Term Capital Gains Tax Rates in 2026",
+  "introText": "You pay more tax on short-term capital gains than on long-term gains. The [Internal Revenue Service](https://www.irs.gov/taxtopics/tc409) (IRS) taxes short-term profit as ordinary income at rates from 10% to 37%. Most long-term profit gets preferential federal rates of 0%, 15% or 20%.\n\nAccording to [IRS Topic 409](https://www.irs.gov/taxtopics/tc409), the dividing line is a holding period of more than one year. Hold a capital asset for one year or less and your profit is a short-term gain. Hold it longer and the profit is a long-term gain eligible for the lower rates.\n\nChoosing when to sell can change your tax bill by hundreds or thousands of dollars. In our three modeled cases, a single filer in 2026 saved $700 to $1,813.25 in federal income tax on a $10,000 capital gain by waiting past the one-year mark before selling.",
+  "comparisonTable": {
+    "rows": [
+      {
+        "dimension": "Holding period requirement",
+        "a": "One year or less",
+        "b": "More than one year"
+      },
+      {
+        "dimension": "Federal statutory tax rates",
+        "a": "10%, 12%, 22%, 24%, 32%, 35%, or 37%",
+        "b": "Most long-term gains: 0%, 15%, or 20% (up to 28% for collectibles and section 1202 stock gains, up to 25% for unrecaptured section 1250 gain)"
+      },
+      {
+        "dimension": "Tax rate classification",
+        "a": "Ordinary income brackets",
+        "b": "Preferential capital gains brackets"
+      },
+      {
+        "dimension": "Federal tax on $10,000 gain ($30,000 other income, single)",
+        "a": "$1,200 (12% bracket)",
+        "b": "$0 (0% bracket)"
+      },
+      {
+        "dimension": "Federal tax on $10,000 gain ($90,000 other income, single)",
+        "a": "$2,200 (22% bracket)",
+        "b": "$1,500 (15% bracket)"
+      },
+      {
+        "dimension": "Federal tax on $10,000 gain ($250,000 other income, single)",
+        "a": "$3,313.25 (straddles 32% and 35%)",
+        "b": "$1,500 (15% bracket)"
+      },
+      {
+        "dimension": "Net Investment Income Tax (NIIT 3.8%)",
+        "a": "Applies above statutory MAGI thresholds",
+        "b": "Applies above statutory MAGI thresholds"
+      },
+      {
+        "dimension": "Tax reporting forms",
+        "a": "Form 8949 and Schedule D (Form 1040)",
+        "b": "Form 8949 and Schedule D (Form 1040)"
+      }
+    ]
+  },
+  "verdictHeading": "Our Takeaway",
+  "verdict": "Based on our internal scenario analysis, long-term treatment is cheaper at all three modeled income levels. It saves $700 to $1,813.25 in 2026 federal tax on a $10,000 gain. These figures assume a single filer in 2026, taxable income equal to modified adjusted gross income and federal tax only. The 3.8% net investment income tax adds $380 at the $250,000 level under either treatment.\n\nWaiting is worth it if you are within weeks of the one-year mark and have no urgent reason to sell. Walk away from waiting if you expect a dollar loss on the position larger than the tax you would save, or if the asset sits in a tax-advantaged retirement account. Our answer would change with a drop larger than your tax saving, a state capital gains tax, a capital loss carryover or a change to federal rates. Use the [stock capital gains tax calculator](/stock-capital-gains-tax-calculator/) to check your own sale before you decide.",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Waiting past one year saved federal tax at all three income levels we modeled, but only $700 on a $10,000 gain at $90,000 of other income. A price drop of that size before the one-year mark erases the saving, so walk away from waiting in that case."
+  },
+  "sections": [
+    {
+      "heading": "Short-Term vs Long-Term Capital Gains Tax in 2026",
+      "content": "Short-term capital gains are taxed at ordinary income rates of 10% to 37%. Most long-term capital gains are taxed at 0%, 15% or 20%.\n\nHolding period decides which rate table applies. Your taxable income and filing status then set the rate. As [IRS Topic 409](https://www.irs.gov/taxtopics/tc409) outlines, an asset held one year or less produces a short-term gain or loss when sold. An asset held more than one year produces a long-term gain or loss.\n\nFor 2026, the [IRS inflation adjustments release](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill) sets seven ordinary brackets for single filers. They are 10% to $12,400, 12% to $50,400, 22% to $105,700, 24% to $201,775, 32% to $256,225, 35% to $640,600 and 37% above that. A short-term gain stacks on top of your other taxable income and is taxed at these rates.\n\nLong-term gains do not climb through those brackets. Under [IRS Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), most long-term gains face one of three rates: 0%, 15% or 20%. IRS Topic 409 names exceptions. Collectibles and section 1202 stock gains can be taxed at up to 28%, and unrecaptured section 1250 gain at up to 25%. The examples on this page do not cover those cases."
+    },
+    {
+      "heading": "What a $10,000 Gain Costs at Three Income Levels",
+      "content": "In our internal scenario analysis, we modeled a $10,000 capital gain at three income levels using the 2026 IRS brackets and thresholds. Long-term treatment saved between $700 and $1,813.25 in federal tax in every case.\n\nWe modeled a single filer with other taxable income of $30,000, $90,000 and $250,000. All scenarios assume federal tax only and taxable income equal to modified adjusted gross income (MAGI). They assume no state tax and no other deductions.\n\nAt $30,000 of other income, the gain brings taxable income to $40,000. As a short-term gain, it falls entirely in the 12% bracket, so the tax is $1,200. As a long-term gain, it sits below the $49,450 single-filer zero-rate limit in [IRS Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf). The tax is $0, a saving of $1,200.\n\nAt $90,000 of other income, taxable income reaches $100,000. A short-term gain sits in the 22% bracket and costs $2,200. A long-term gain falls in the 15% band and costs $1,500. The saving is $700.\n\nAt $250,000 of other income, a short-term gain straddles the 32% bracket (which ends at $256,225) and the 35% bracket. The tax is $3,313.25. As a long-term gain it costs $1,500. Waiting saves $1,813.25.\n\nUnder [IRS Topic 559](https://www.irs.gov/taxtopics/tc559), the 3.8% Net Investment Income Tax (NIIT) applies to the lesser of net investment income or the MAGI above $200,000 for single filers. At the $250,000 level it adds $380 under both treatments. The saving stays $1,813.25.\n\n| Other Taxable Income (Single Filer) | 2026 Short-Term Federal Tax | 2026 Long-Term Federal Tax | Net Investment Income Tax (3.8%) | Net Federal Tax Savings | Effective Holding Benefit |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| $30,000 | $1,200.00 | $0.00 | $0.00 | $1,200.00 | Saves 12.0% on full gain |\n| $90,000 | $2,200.00 | $1,500.00 | $0.00 | $700.00 | Saves 7.0% on full gain |\n| $250,000 | $3,313.25 | $1,500.00 | $380.00 (both) | $1,813.25 | Saves 18.13% on full gain |\n\nWhen to walk away (counterexample): Walk away from waiting if you expect the position to lose more than about $700 in value before the one-year mark. That is 7.0% of this $10,000 gain at $90,000 of other income, before tax effects. Selling now and paying short-term tax then keeps more cash. The break-even is a dollar loss on your position, not a percentage of its price. Skip waiting too for assets inside retirement accounts, where these rates do not apply. Enter your own numbers in our [stock capital gains tax calculator](/stock-capital-gains-tax-calculator/)."
+    },
+    {
+      "heading": "How the One-Year Holding Period Is Counted",
+      "content": "To decide whether a gain is short-term or long-term, count from the day after you acquire the asset through the day you sell it.\n\nAccording to [IRS Publication 550](https://www.irs.gov/publications/p550), the holding period begins the day after you acquired the property. The day you dispose of it is part of the holding period. For securities traded on an established market, it begins the day after the trade date you bought and ends on the trade date you sold.\n\nYou need to hold the asset for more than one year. Say you buy shares on June 10. Your holding period starts June 11. Selling on June 10 of the next year is exactly one year, so the profit stays short-term. Hold until at least June 11 to qualify for long-term rates.\n\nGifts, inherited property and nontaxable trades follow different holding-period rules. Read [IRS Publication 550](https://www.irs.gov/publications/p550) before you count your holding time."
+    },
+    {
+      "heading": "2026 Long-Term Rate Thresholds by Filing Status",
+      "content": "Long-term rates of 0%, 15% and 20% depend on your taxable income and filing status. Section 3.03 of [IRS Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) sets the 2026 thresholds. The 0% rate applies up to the maximum zero rate amount. The 15% rate applies above that, up to the maximum 15% rate amount. Taxable income above that faces 20%.\n\n| 2026 Filing Status | 0% Capital Gains Rate (Taxable Income) | 15% Capital Gains Rate (Taxable Income) | 20% Capital Gains Rate (Taxable Income) |\n| :--- | :--- | :--- | :--- |\n| Single | Up to $49,450 | $49,451 to $545,500 | Over $545,500 |\n| Married Filing Jointly / Surviving Spouse | Up to $98,900 | $98,901 to $613,700 | Over $613,700 |\n| Head of Household | Up to $66,200 | $66,201 to $579,600 | Over $579,600 |\n| Married Filing Separately | Up to $49,450 | $49,451 to $306,850 | Over $306,850 |\n\nCollectibles and section 1202 stock gains can be taxed at up to 28%, and unrecaptured section 1250 gain at up to 25% ([IRS Topic 409](https://www.irs.gov/taxtopics/tc409)). The table above does not cover them.\n\nHigh earners may also owe the Net Investment Income Tax. Under [IRS Topic 559](https://www.irs.gov/taxtopics/tc559), the 3.8% NIIT applies when modified adjusted gross income exceeds a threshold. The thresholds are $250,000 for married couples filing jointly or qualifying surviving spouses, $125,000 for married individuals filing separately and $200,000 for single or head of household filers. To see how brackets compare with regular earnings, read our guide to [ordinary income vs capital gains tax](/compare/ordinary-income-vs-capital-gains-tax/)."
+    },
+    {
+      "heading": "When Waiting Past One Year Is Not Worth It",
+      "content": "Holding an asset only to reach long-term treatment exposes you to price risk, and that risk can outweigh the tax saving.\n\nIf a volatile stock starts to fall, waiting weeks or months can cost more than you save. In our scenarios the saving was 7% to 18% of your gain in federal tax. Compare the dollars the position could lose with the dollars of tax you would save.\n\nOffsetting losses change the math too. Under [IRS Topic 409](https://www.irs.gov/taxtopics/tc409), capital losses offset gains. If you use [tax loss harvesting](/guides/tax-loss-harvesting/) in taxable accounts, losses can offset short-term gains. You then do not need to wait out the 12 months.\n\nThese rates matter only in taxable brokerage accounts. In a retirement account, these capital gains rates do not apply."
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do you pay more tax on short-term or long-term capital gains?",
+      "answer": "You pay more tax on short-term capital gains. Short-term gains on assets held one year or less are taxed as ordinary income at 10% to 37%. Most long-term gains, on assets held more than one year, are taxed at 0%, 15% or 20%."
+    },
+    {
+      "question": "What are examples of capital assets?",
+      "answer": "Examples include a home, personal-use items like household furnishings, and stocks or bonds held as investments. Sales are reported on Form 8949 and summarized on Schedule D of Form 1040."
+    },
+    {
+      "question": "How much capital gains tax will I pay on $100,000?",
+      "answer": "The tax you pay on a $100,000 capital gain depends entirely on your holding period, other taxable income, and filing status. Under 2026 federal rules, take a single filer with no other taxable income and taxable income equal to modified adjusted gross income. A $100,000 long-term gain incurs 0% tax on the first $49,450 and 15% tax on the remaining $50,550. If realized as a short-term gain, that same $100,000 stacks through the 10%, 12%, and 22% ordinary income brackets."
+    },
+    {
+      "question": "How does the Net Investment Income Tax affect capital gains?",
+      "answer": "Under IRS Topic 559, the Net Investment Income Tax adds a 3.8% tax on investment earnings for individuals whose modified adjusted gross income exceeds statutory limits. These thresholds are $200,000 for single filers, $250,000 for married couples filing jointly, and $125,000 for married individuals filing separately."
+    },
+    {
+      "question": "Where are capital gains reported on a federal tax return?",
+      "answer": "Capital asset transactions are recorded on Form 8949 and summarized on Schedule D (Form 1040), as instructed by the IRS."
+    }
+  ],
+  "sources": [
+    {
+      "label": "IRS Topic no. 409, Capital gains and losses",
+      "url": "https://www.irs.gov/taxtopics/tc409"
+    },
+    {
+      "label": "IRS Rev. Proc. 2025-32",
+      "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+    },
+    {
+      "label": "IRS Releases Tax Inflation Adjustments for Tax Year 2026",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+    },
+    {
+      "label": "IRS Topic no. 559, Net investment income tax",
+      "url": "https://www.irs.gov/taxtopics/tc559"
+    },
+    {
+      "label": "IRS Publication 550, Investment Income and Expenses",
+      "url": "https://www.irs.gov/publications/p550"
+    },
+    {
+      "label": "IRS Instructions for Form 8949",
+      "url": "https://www.irs.gov/instructions/i8949"
+    }
+  ],
+  "relatedComparisons": [
+    "ordinary-income-vs-capital-gains-tax"
+  ],
+  "calculatorLinks": [
+    {
+      "label": "Stock Capital Gains Tax Calculator",
+      "href": "/stock-capital-gains-tax-calculator/"
+    }
+  ],
+  "published": "2026-12-14",
+  "updated": "2026-12-14"
+}

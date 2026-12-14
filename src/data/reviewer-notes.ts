@@ -830,6 +830,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 13, 2026",
     note: "The origination fee comes out of your loan proceeds, so a $10,000 loan at the 9.99% maximum puts only $9,001 in your account, and you must borrow more to cover the gap. Skip a switch if the offer you receive from Best Egg shows a lower APR and fee than every other lender you are shown.",
   },
+  "/compare/hard-vs-soft-credit-inquiry/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Rate shopping within a tight window helps on a mortgage or auto loan, but the FICO grouping guidance does not mention card applications. Walk away from stacking card applications in one month, because each one can count as its own inquiry.",
+  },
+  "/compare/short-term-vs-long-term-capital-gains/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Waiting past one year saved federal tax at all three income levels we modeled, but only $700 on a $10,000 gain at $90,000 of other income. A price drop of that size before the one-year mark erases the saving, so walk away from waiting in that case.",
+  },
+  "/compare/prepaid-card-vs-debit-card/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Don't treat a prepaid card like a consequence-free substitute for a checking account before checking the verification status. If you skip identity registration, you may lose the federal $50 liability ceiling when fraud strikes.",
+  },
 
 };
 

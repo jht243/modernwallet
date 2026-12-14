@@ -1,0 +1,130 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-1",
+  "route": "/compare/hard-vs-soft-credit-inquiry",
+  "readerQuestion": "What is the difference between a hard and a soft credit inquiry? [PAA 3/6 on-topic (what do hard inquiries mean, is 3 hard inquiries in 2 months bad, does score go up when they fall off); 3/6 off-topic: loan score thresholds; ac 1/1]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/approval-manifest.json",
+      "sha256": "01911f1f2287c94975e2ab9d88c0186365942aa551695e8dd7d2265ee45f01d4"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/chart-review.json",
+      "sha256": "7303b8ba184fecf1d5982ade4a95742764b6ce38860d5599b2dee679bf9204f1"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Top-half scenario table after the opening answer",
+    "reason": "The reader needs a quick yes or no per situation, so a table of who pulls, score effect and visibility fits; no inputs change the answer.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Fixed rules, not variable inputs; a static scenario table answers it."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Finite scenarios read faster as a static table; motion adds nothing."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers cannot tell which credit checks cost points, how many count as one, and when inquiries stop mattering. Competitors define the terms but do not count inquiries under the published window rules.",
+  "finding": "Counting by the myFICO and CFPB rules: one mortgage rate shop of five lenders in 10 days counts as 1 inquiry (newer 45-day or older 14-day FICO); five credit card applications in 45 days count as 5; four weekly checks of your own report count as 0. Three card applications at days 0, 30 and 60 count 3 at day 340, 2 at day 366 and 1 at day 425. Per-inquiry effect is reported by myFICO as under five points for most people (credit-checks-inquiries page) and five to ten points on average (manage-inquiries page); the pages differ, so the page attributes both.",
+  "conditions": "Counting model only. Assumes a 365-day scoring window, same-loan-type grouping for mortgage/auto/student loans, each credit card application treated as its own inquiry, soft inquiries never counted, and the lender uses a FICO score. VantageScore windows are not stated. Effect size varies by credit history; inquiries are a minor part of a FICO Score (10 percent per myFICO).",
+  "whatWouldChange": "A lender that uses an older FICO version shortens the grouping window to 14 days; a scoring model with different inquiry rules; applications spread across loan types; myFICO publishing a different per-inquiry figure.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/hard-vs-soft-credit-inquiry/cases.json",
+    "sha256": "1a22b45c7c3e093ce5d37cf32b928ab7dacdc58b50e92f19d211f5c7d700a3b8"
+  },
+  "caseDecisions": "Retrieved record example-067 (wellness retailer automation discovery) does not overlap with credit inquiry counting; no client or fleet record is used on this page. No survey or client claim is made.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-hard-inquiry.txt",
+      "sha256": "281d5f3e4705d1b7258bbd77eaf7ad8f883b55295bbbcdddbe8ed3d1c954b590"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/myfico-hard-inquiries-how-long.txt",
+      "sha256": "453d6c373fe0dd6048473a2bcb01d02e1d4d6460990a7ae93b8cba6decb4275a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/myfico-manage-inquiries.txt",
+      "sha256": "56271b5e1834087b4c4981593c701e038ed43042c8fea42574e005aa966ef744"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/myfico-credit-checks-inquiries.txt",
+      "sha256": "a8979bdfbd0ece25dc283d08b817287ac5be787efe0ed06144831976d77438d0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/coverage-lookup.txt",
+      "sha256": "2da5fa033fe5278add5b0ca5e1587eefc28a2c71f82162b4f7943119e3c158d8"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/keyword-volumes.json",
+      "sha256": "3f227d9ef57e1058f3fd59cb5bcd3f0ed6829f734f8a35d1d1bba8725430530e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/serp.json",
+      "sha256": "d2a95271fa3c26a9fc20facf282eac04f13a3877dd8cb16dcff655ff0e035b24"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/hard-vs-soft-credit-inquiry/calc.py",
+      "sha256": "c63fb4090583a58a7cfa6131fb6aff05ab1241d3548201633ae340bc10a7e8af"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/hard-vs-soft-credit-inquiry/calc-output.json",
+      "sha256": "2f7a60dd13b53d713b9ff2b3da3dc5db18bca1572d89a37a2e4d4870e4da5f0d"
+    }
+  ],
+  "method": "Python rule-counting model (calc.py). Applications are placed on a day timeline; same-type mortgage/auto/student applications inside the window group into one inquiry from the earliest; card applications count individually; soft checks are excluded; only inquiries within 365 days of the scoring day count. Points are not simulated; a simple-sum ceiling on the two sourced per-inquiry figures is shown as arithmetic only.",
+  "units": "count of inquiries FICO scores",
+  "limitations": "Does not predict an actual score change. Per-inquiry points vary by file and the sourced figures are not additive guarantees. Grouping starts at the earliest inquiry, which is our assumption; FICO does not publish its exact algorithm. Excludes VantageScore, employer and rental pulls.",
+  "counterexample": "myFICO names only student, auto and mortgage loans for rate-shopping grouping, so plan on five card applications in 45 days counting as five inquiries; spreading them or prequalifying with soft pulls is the better path.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-14-comparison-run/evidence/hard-vs-soft-credit-inquiry/calc.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/hard-vs-soft-credit-inquiry/calc.py",
+      "sha256": "c63fb4090583a58a7cfa6131fb6aff05ab1241d3548201633ae340bc10a7e8af"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-hard-inquiry.txt",
+        "sha256": "281d5f3e4705d1b7258bbd77eaf7ad8f883b55295bbbcdddbe8ed3d1c954b590"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/myfico-hard-inquiries-how-long.txt",
+        "sha256": "453d6c373fe0dd6048473a2bcb01d02e1d4d6460990a7ae93b8cba6decb4275a"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/myfico-manage-inquiries.txt",
+        "sha256": "56271b5e1834087b4c4981593c701e038ed43042c8fea42574e005aa966ef744"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/myfico-credit-checks-inquiries.txt",
+        "sha256": "a8979bdfbd0ece25dc283d08b817287ac5be787efe0ed06144831976d77438d0"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/hard-vs-soft-credit-inquiry/calc-output.json",
+      "sha256": "2f7a60dd13b53d713b9ff2b3da3dc5db18bca1572d89a37a2e4d4870e4da5f0d"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [
+      "calc.py",
+      "calc-output.json",
+      "cfpb-hard-inquiry.txt",
+      "myfico-manage-inquiries.txt",
+      "myfico-credit-checks-inquiries.txt",
+      "myfico-hard-inquiries-how-long.txt"
+    ],
+    "scopeAndLimits": "Counting scenarios from published FICO window rules; not a score prediction and not product testing.",
+    "publicMethod": "In our internal scenario analysis, we counted inquiries for three scenarios under the myFICO window rules (inputs and rules listed beside the table).",
+    "placement": "Top-half scenario section and Our Takeaway"
+  },
+  "caseUses": []
+}

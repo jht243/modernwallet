@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "lastRun": "2026-12-07",
+  "lastRun": "2026-12-14",
   "dropped": [
     {
       "slug": "equipment-financing-vs-sba-loan",
@@ -875,6 +875,62 @@
       "format": "comparison",
       "reason": "DROPPED: 320/mo, no primary source (2026-12-07)",
       "score": 0
+    },
+    {
+      "slug": "fixed-rate-vs-adjustable-rate-mortgage",
+      "optionA": "Fixed-rate mortgage",
+      "optionB": "Adjustable-rate mortgage",
+      "format": "comparison",
+      "reason": "DUPLICATE of /compare/fixed-vs-arm-mortgage (2026-12-14)",
+      "score": 0
+    },
+    {
+      "slug": "lease-vs-buy-a-car",
+      "optionA": "Leasing a car",
+      "optionB": "Buying a car",
+      "format": "comparison",
+      "reason": "DUPLICATE of /compare/buying-vs-leasing-a-car (2026-12-14)",
+      "score": 0
+    },
+    {
+      "slug": "fico-vs-vantagescore",
+      "optionA": "FICO score",
+      "optionB": "VantageScore",
+      "format": "comparison",
+      "reason": "DUPLICATE of /compare/fico-score-vs-vantagescore (2026-12-14)",
+      "score": 0
+    },
+    {
+      "slug": "rent-vs-buy-a-home",
+      "optionA": "Renting",
+      "optionB": "Buying a home",
+      "format": "comparison",
+      "reason": "DUPLICATE of /compare/renting-vs-buying (2026-12-14)",
+      "score": 0
+    },
+    {
+      "slug": "fiduciary-vs-broker",
+      "optionA": "Fiduciary",
+      "optionB": "Broker",
+      "format": "comparison",
+      "reason": "DROPPED: 110/mo, covered by guides (2026-12-14)",
+      "score": 0
+    },
+    {
+      "slug": "cash-back-vs-travel-rewards-credit-cards",
+      "optionA": "Cash back",
+      "optionB": "Travel rewards",
+      "format": "comparison",
+      "reason": "DROPPED: 110/mo, roundups cover it (2026-12-14)",
+      "score": 0
+    },
+    {
+      "slug": "wire-transfer-vs-check",
+      "optionA": "Wire transfer",
+      "optionB": "Check",
+      "format": "comparison",
+      "reason": "DROPPED: 50/mo, ach-vs-wire covers (2026-12-14)",
+      "score": 0
     }
   ],
   "published": [
@@ -1589,6 +1645,21 @@
       "slug": "simple-vs-compound-interest",
       "format": "comparison",
       "date": "2026-12-07"
+    },
+    {
+      "slug": "hard-vs-soft-credit-inquiry",
+      "format": "comparison",
+      "date": "2026-12-14"
+    },
+    {
+      "slug": "short-term-vs-long-term-capital-gains",
+      "format": "comparison",
+      "date": "2026-12-14"
+    },
+    {
+      "slug": "prepaid-card-vs-debit-card",
+      "format": "comparison",
+      "date": "2026-12-14"
     }
   ]
 }

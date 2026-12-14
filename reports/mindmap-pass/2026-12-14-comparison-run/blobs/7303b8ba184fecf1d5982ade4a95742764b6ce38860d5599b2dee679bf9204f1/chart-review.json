@@ -1,0 +1,60 @@
+{
+  "jobId": "comparison-2026-12-14-modernwallet",
+  "reviewer": "mindmap-chart-review-1",
+  "round": 1,
+  "manifestSha256": "020b68a2cf1c452ffbfd01e1a65cfb05b80971ecd4608019e99c04d5de3915f7",
+  "manifestFileSha256": "01911f1f2287c94975e2ab9d88c0186365942aa551695e8dd7d2265ee45f01d4",
+  "readinessSha256": "baf71aa5f78a44da06bd38b4c78aad8da829ff6721d047385ec76a5a041e28f0",
+  "verdict": "PASS",
+  "evidence": "Preflight: own bundle preflight-chart-review, 33 parts read in 3-part ranges, workflow-preflight check = delivery-complete-sources-current. Duplicates verified against repo: grep of src/data/comparisons.ts confirms slugs fixed-vs-arm-mortgage, buying-vs-leasing-a-car (updated 2026-08-31, worked 3-year cost example), auto-loan-vs-lease, fico-score-vs-vantagescore, renting-vs-buying, ach-vs-wire-transfer, credit-card-vs-debit-card and ordinary-income-vs-capital-gains-tax exist; the three BUILD slugs (hard-vs-soft-credit-inquiry, short-term-vs-long-term-capital-gains, prepaid-card-vs-debit-card) exist nowhere in src or public, and no same-run overlap. All 10 intake candidates reconciled (3 build, 7 drop) in readiness.md, manifest candidateDispositions and exclusions; request.source sha 9ac99139 equals the frozen brief sha256 I recomputed. Volumes in keyword-volumes.json (SEMRUSH us 2026-12-14, 17/17 rows) match readiness table. Drops for fiduciary vs broker (110), cash back vs travel rewards (110) and wire transfer vs check (50) are weak-demand with existing guides/roundups/ach-vs-wire covering the intent; consistent with traffic-growth priority. Primary sources: independently recomputed A2 calc: 2026 single brackets and Rev. Proc. 2025-32 thresholds ($49,450 zero-rate, $545,500 15% ceiling) present in saved IRS text; 30k/90k/250k taxable income + $10,000 gain gives 1,200/0, 2,200/1,500, 3,313.25/1,500 and NIIT 380, matching calc-output.json. A1 figures (5-10 points average, 12-month scoring, 2-year report life, 45-day newer / 14-day older window) found verbatim in saved myFICO text; CFPB hard/soft definitions found in cfpb-hard-inquiry.txt. A3 Reg E 1005.18(e)(3) verification condition, 120-day alternative and $250,000 FDIC statement found in saved CFPB/eCFR text. Internal-link placements: all inspected sections exist and file hashes match sha256sum for guides.ts, comparisons.ts, calculators.ts. Testing honesty: all three pages basis modeled/reported/calculated, no TESTED label, no howWeTested; _experience.md section G excludes financial services; attribution wording is 'internal scenario analysis'. Risk floor HIGH is correct for tax and credit claims. 5-signal plan present per brief (P1 number hook, 180-240w 3-scenario table with walk-away counterexample, matched calculator link on A2, Publisher's Take registration, no Conclusion/Summary headings). Presentation decisions are specific and reasoned. No liabilityBlock or duplicate-collision. Findings below are carry-forward guardrails, none blocks approval.",
+  "findings": [
+    {
+      "id": "CR1-F1",
+      "severity": "substantive",
+      "summary": "A1 opening hook cites 'five to ten points on average' (myfico-manage-inquiries) but myfico-credit-checks-inquiries says one inquiry takes 'less than five points' for most people; the sources differ.",
+      "fix": "WRITE must attribute both myFICO statements with their pages and present the range honestly rather than a single unqualified figure in P1; keep 12-month scoring and 45/14-day windows as stated."
+    },
+    {
+      "id": "CR1-F2",
+      "severity": "substantive",
+      "summary": "A1 and A3 evidence basis is 'modeled' but no executed calc packet exists yet (only A2 has calc.py and calc-output.json).",
+      "fix": "WRITE must produce evidence.json with execution command, code, inputs and output for A1 and A3 scenario models (or label them reported-only with reasoning), and attribute as internal scenario analysis, never testing."
+    },
+    {
+      "id": "CR1-F3",
+      "severity": "substantive",
+      "summary": "A2 headline answer lists $3,313 vs $1,500 for the 250k case but omits that the 3.8% NIIT ($380) applies to both treatments and that figures assume single filer, taxable income equals MAGI, federal only.",
+      "fix": "State assumptions and NIIT beside the table, FAQ and takeaway; keep 'tax on $100,000' FAQ tied to stated assumptions."
+    },
+    {
+      "id": "CR1-F4",
+      "severity": "substantive",
+      "summary": "A3 must state Reg E liability tiers and prepaid verification condition exactly: $50 within two business days, up to $500 after, unlimited after 60 days, and prepaid limits apply only after verification (1005.18(e)(3)) with the 120-day alternative; fee amounts must not be invented.",
+      "fix": "Writer re-reads cfpb-reg-e-1005-6 and 1005-18 sources; no fee figures; deposit insurance stated as depends on the card and registration."
+    },
+    {
+      "id": "CR1-F5",
+      "severity": "mechanical",
+      "summary": "candidateDispositions entries carry no per-entry intake sha; the frozen intake sha is held in request.source only.",
+      "fix": "None required; request.source sha 9ac99139 matches the frozen brief. MAIN adds the 7 dropped candidates to reports/comparison-content-creator/cache.json per caller STEP 4."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "readiness.md table and manifest candidateDispositions/exclusions list all 10 candidates with volumes, coverage evidence and reasons; I verified each duplicate claim against src/data/comparisons.ts and the three builds against absence in src and public."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Three briefs are comparison table/database pages with top-half 3-scenario model, walk-away counterexample, PAA-based FAQ and primary-source links; routes do not duplicate existing /compare/ routes. A2 interlinks the ordinary-vs-capital page rather than repeating it."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "Saved verbatim IRS (Topic 409, 559, Rev. Proc. 2025-32, newsroom, Pub 550, Form 8949), CFPB, Reg E and myFICO text exist under research/sources and the key figures were found and recomputed; VantageScore claims correctly excluded as unsourced."
+    }
+  ]
+}

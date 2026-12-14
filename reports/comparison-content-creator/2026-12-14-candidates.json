@@ -1,0 +1,82 @@
+[
+  {
+    "optionA": "Fixed-rate mortgage",
+    "optionB": "Adjustable-rate mortgage (ARM)",
+    "segment": null,
+    "primaryKeyword": "fixed rate vs arm",
+    "slug": "fixed-rate-vs-adjustable-rate-mortgage",
+    "status": "NEW"
+  },
+  {
+    "optionA": "Leasing a car",
+    "optionB": "Buying a car",
+    "segment": null,
+    "primaryKeyword": "lease vs buy car",
+    "slug": "lease-vs-buy-a-car",
+    "status": "NEW"
+  },
+  {
+    "optionA": "FICO score",
+    "optionB": "VantageScore",
+    "segment": null,
+    "primaryKeyword": "fico vs vantagescore",
+    "slug": "fico-vs-vantagescore",
+    "status": "NEW"
+  },
+  {
+    "optionA": "Hard inquiry",
+    "optionB": "Soft inquiry",
+    "segment": null,
+    "primaryKeyword": "hard vs soft inquiry",
+    "slug": "hard-vs-soft-credit-inquiry",
+    "status": "NEW"
+  },
+  {
+    "optionA": "Renting",
+    "optionB": "Buying a home",
+    "segment": null,
+    "primaryKeyword": "rent vs buy",
+    "slug": "rent-vs-buy-a-home",
+    "status": "NEW"
+  },
+  {
+    "optionA": "Short-term capital gains",
+    "optionB": "Long-term capital gains",
+    "segment": null,
+    "primaryKeyword": "short term vs long term capital gains",
+    "slug": "short-term-vs-long-term-capital-gains",
+    "status": "NEW"
+  },
+  {
+    "optionA": "Fiduciary",
+    "optionB": "Broker",
+    "segment": null,
+    "primaryKeyword": "fiduciary vs broker",
+    "slug": "fiduciary-vs-broker",
+    "status": "NEW"
+  },
+  {
+    "optionA": "Cash back credit cards",
+    "optionB": "Travel rewards credit cards",
+    "segment": null,
+    "primaryKeyword": "cash back vs travel rewards",
+    "slug": "cash-back-vs-travel-rewards-credit-cards",
+    "status": "NEW"
+  },
+  {
+    "optionA": "Prepaid card",
+    "optionB": "Debit card",
+    "segment": null,
+    "primaryKeyword": "prepaid card vs debit card",
+    "slug": "prepaid-card-vs-debit-card",
+    "status": "NEW"
+  },
+  {
+    "optionA": "Wire transfer",
+    "optionB": "Check",
+    "segment": null,
+    "primaryKeyword": "wire transfer vs check",
+    "slug": "wire-transfer-vs-check",
+    "status": "NEW"
+  }
+]

@@ -1,0 +1,26 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write-1",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/compare/hard-vs-soft-credit-inquiry",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/compare/short-term-vs-long-term-capital-gains",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/compare/prepaid-card-vs-debit-card",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "comparison-2026-12-14-modernwallet"
+}

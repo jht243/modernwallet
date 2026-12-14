@@ -1,0 +1,195 @@
+SOURCE URL: https://www.myfico.com/credit-education/credit-reports/manage-credit-inquiries
+FINAL URL: https://www.myfico.com/credit-education/credit-reports/manage-credit-inquiries
+HTTP: 200
+RETRIEVED (UTC): 2026-12-14T08:05:58Z
+---VERBATIM PAGE TEXT---
+How Soft vs Hard Pull Credit Inquiries Work | myFICO
+ Skip Navigation
+Why FICO
+How It Works
+Pricing
+Education
+Community
+Support
+Member Dashboard
+ Log In
+ Log Out
+Start Plan
+Why FICO
+How It Works
+Pricing
+ Education
+Credit Education
+Credit Scores
+What Is a FICO Score?
+FICO Scores vs Credit Scores
+FICO Scores Versions
+New FICO Scores
+How Scores Are Calculated
+Payment History
+Amount of Debt
+Length of Credit History
+Credit Mix
+New Credit
+How to Improve Your Score
+How to Build Credit
+Credit and Financial Counseling
+Credit Reports
+What's in Your Report
+Credit Bureaus
+Inquiries
+Errors on Your Report?
+Blog
+Calculators
+Loan Savings
+Vehicle Payments
+How Much Can I Borrow?
+Should I Consolidate My Credit Cards?
+Know Your Rights
+Identity Theft
+FAQ
+Glossary
+Community
+Support
+Member Dashboard 
+ Log In
+ Log Out
+Our Products
+ Ongoing Credit Monitoring
+ Track your FICO® Score & identity
+ One-time Credit Reports
+ Be prepared for important transactions
+How Can We Help
+Monitor Credit & Identity
+Mortgages
+Credit Cards
+Auto Loans
+Credit Education
+Community
+Support
+Our Products
+ Ongoing Credit Monitoring
+ Track your FICO® Score & identity
+ One-time Credit Reports
+ Be prepared for important transactions
+Credit Education
+Credit Scores
+What Is a FICO Score?
+FICO Scores vs Credit Scores
+FICO Score Versions
+New FICO Scores
+How Scores Are Calculated
+Payment History
+Amount of Debt
+Length of Credit History
+Credit Mix
+New Credit
+How to Improve Your Score
+How to Build Credit
+Credit and Financial Counseling
+Credit Reports
+What's in Your Report
+Credit Bureaus
+Inquiries
+Errors on Your Report?
+Blog
+Calculators
+Loan Savings
+Vehicle Payments
+How Much Can I Borrow?
+Should I Consolidate My Credit Cards?
+Know Your Rights
+Identity Theft
+FAQ
+Glossary
+Estimate your FICO® Score range
+Answer 10 easy questions to get a free estimate of your FICO® Score range
+ Estimate for Free
+Get your FICO® Score for free
+90% of top lenders use FICO® Scores
+ Get Access Now
+No credit card required
+How to Deal with Unexpected Credit Inquiries
+Did you know that a single credit inquiry could impact your credit score? If you're unsure how this happens or how to deal with it, you're not alone. A focus group from the Consumer Financial Protection Bureau found that hard and soft inquiries are some of the most puzzling topics in the credit world. So, if you’re still asking yourself, “What are credit inquiries?” read on and we’ll break down the difference between soft and hard pulls, how unexpected credit checks can affect your score, and what to do if you find unauthorized inquiries on your credit report.
+What are credit inquiries?
+A credit inquiry is, in the simplest terms, a posting on your credit report indicating when an entity – such as a lender - checks your credit history. Think of your credit report like a resume that shows all your financial experiences in one place or a report card that grades you in various domains, such as mortgages, credit card payments, loans, and more. You might get a credit inquiry if:
+You’re applying for a loan – Lenders use your credit score to determine whether to approve loans (like mortgages, car loans, or personal loans). A lower score can lead to higher interest rates or even loan denials.
+You’re applying for an apartment or house – Whether you’re renting or buying, many landlords check your credit history when considering your application.
+You’re applying for a job – Some employers may perform credit checks, especially for positions that require handling finances.
+Soft pull vs hard pull: what’s the difference?
+Credit inquiries are checks made on your credit history. They come in two main types: soft pulls and hard pulls. Soft pulls do not impact your credit score, while hard pulls do.
+Soft Pulls
+Soft pulls are credit checks that do not impact your credit score. For example, your credit won't be affected when reviewing your credit report through AnnualCreditReport.com or through myFICO. Pre-approved credit card offers are also often based on soft pulls, and when some employers perform credit checks on you during a job application process; those tend to be soft pulls.
+Hard Pulls
+Hard pulls are credit checks that can impact your credit score. When you apply for a new credit card, mortgage, auto, or personal loan, the lender typically performs a hard pull. Additionally, some landlords may perform hard credit checks on prospective tenants – be sure to ask your prospective landlord if you are unsure.
+Why are unexpected credit inquiries a problem?
+Hard inquiries can lower your credit score. Unauthorized hard inquiries can occur when someone uses your personal information to apply for credit, such as a loan, or a mortgage in your name.
+How to spot unauthorized credit inquiries
+The easiest way to spot unauthorized credit inquiries is to monitor your credit report consistently. As you check, look for sudden drops in your score or inquiries from companies you don't recognize. The myFICO Free Plan is a great way to be alerted to inquiries on your credit file at Equifax.
+How to handle unexpected credit inquiries
+Check your credit report — Visit AnnualCreditReport.com to access your free annual credit reports from Equifax, Experian, and TransUnion. Then, carefully examine the "Inquiries" section of each report. Alternatively, sign up for a myFICO subscription and get notified by email and/or mobile app push notifications when new inquiries hit your credit file.
+Identify the inquiry type – Soft pulls generally don't impact your score, even if the pull is unexpected. If it's an unexpected inquiry, research the company listed to see if you have any recent interactions with them, like loan or credit card applications.
+Dispute unauthorized inquiries – If you believe an inquiry is unauthorized, submit a dispute letter to the credit bureau that reported it, or better yet, submit your dispute online. If possible, contact the company that inquired to see if you can work it out directly with them.
+Protect against future inquiries – If you suspect that you have been the victim of identity theft, ask the bureaus (Experian, Equifax, TransUnion) about setting up fraud alerts. These alerts notify potential creditors that you may be a victim of identity theft. You can also place a lock or freeze through the bureaus, which restricts access to your credit report. Most importantly, continue to review your credit reports and monitor your credit score for any suspicious activity.
+How do hard credit inquiries affect your credit score?
+Hard inquiries can lower your credit score, on average, five to ten points. Hard credit inquiries may lower your score because they indicate to lenders that you are seeking new credit you have yet to prove you can manage, which could suggest increased financial risk to lenders.
+Hard inquiries typically remain on your credit report for up to two years. However, FICO Scores only consider inquiries from the last 12 months.
+Hard inquiries may also have a more significant effect when multiple inquiries occur quickly. For recent versions of the FICO Score, numerous hard inquiries of the same type (student, auto, or mortgage loans) within a 45-day window are counted as a single inquiry. This is often referred to as the "rate shopping window." For older versions of the FICO Score, this rate shopping window period is a 14-day span.
+Managing credit inquiries
+If there's one thing you take away from this article: Checking your credit report is the key to identifying unauthorized inquiries that can negatively impact your credit score. Be sure to take proactive steps for your credit health, including setting fraud alerts, locking your credit file if you feel you’re at risk, monitoring your credit score, and reporting suspicious activity.
+Estimate your FICO® Score range
+Answer 10 easy questions to get a free estimate of your FICO® Score range
+ Estimate for Free
+Get your FICO® Score for free
+90% of top lenders use FICO® Scores
+ Get Access Now
+No credit card required
+Page footer
+ProductsView product links
+Home
+Why FICO
+How It Works
+Pricing
+LearnView learn links
+Education
+Community
+Support
+Blog
+CompanyView company links
+About Us
+Terms of Use
+Your Privacy Choices 
+Trust Center
+Privacy Policy
+Accessibility
+Get Our App
+Download iOS app on the App Store
+Get Android app on the Google Play Store
+Follow Us
+Twitter
+Facebook
+Instagram
+Credit EducationView credit education links
+Credit scores
+What is a FICO Score?
+FICO Score versions
+How scores are calculated
+Payment history
+Amount of debt
+Length of credit history
+Credit mix
+New credit
+Credit reports
+What's in your report
+Bureaus
+Inquiries
+Errors on your report?
+Calculators
+Know your rights
+Identity theft
+FAQ
+Glossary
+Copyright ©2001- Fair Isaac Corporation. All rights reserved.
+IMPORTANT INFORMATION:
+All FICO® Score products made available on myFICO.com include a FICO® Score 8, and may include additional FICO® Score versions. Your lender or insurer may use a different FICO® Score than the versions you receive from myFICO, or another type of credit score altogether. Learn more
+FICO, myFICO, Score Watch, The score lenders use, and The Score That Matters are trademarks or registered trademarks of Fair Isaac Corporation. Equifax Credit Report is a trademark of Equifax, Inc. and its affiliated companies. Many factors affect your FICO Scores and the interest rates you may receive. Fair Isaac is not a credit repair organization as defined under federal or state law, including the Credit Repair Organizations Act. Fair Isaac does not provide "credit repair" services or advice or assistance regarding "rebuilding" or "improving" your credit record, credit history or credit rating. FTC's website on credit.

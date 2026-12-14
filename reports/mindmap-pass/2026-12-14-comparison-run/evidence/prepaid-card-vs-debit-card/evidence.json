@@ -1,0 +1,137 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write-1",
+  "route": "/compare/prepaid-card-vs-debit-card",
+  "readerQuestion": "What is the difference between a prepaid card and a debit card? [PAA 3/6 on-topic (is a debit card a prepaid card, pros and cons of prepaid, safest prepaid); 3/6 off-topic: overdraft banks, limits; ac 1/1]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/approval-manifest.json",
+      "sha256": "01911f1f2287c94975e2ab9d88c0186365942aa551695e8dd7d2265ee45f01d4"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/chart-review.json",
+      "sha256": "7303b8ba184fecf1d5982ade4a95742764b6ce38860d5599b2dee679bf9204f1"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Top-half scenario table after the opening answer",
+    "reason": "Finite attributes (money location, liability, insurance, fees, overdraft) read best as a comparison table plus three reader scenarios.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Rules are fixed; fee levels vary by card and are not invented."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Finite scenarios read faster as a static table; motion adds nothing."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Readers assume prepaid and debit cards carry identical fraud protection. Regulation E 1005.18(e)(3) lets a provider skip the liability limits until it verifies the account.",
+  "finding": "One stolen-card case with $1,000 taken ($400 inside two business days, $600 after): a verified prepaid card reported inside two business days limits liability to $50; a debit card reported on business day 5 limits it to $500; an unverified prepaid card has no federal cap required, so the full $1,000 is the ceiling unless the provider terms are better. Reg E tiers: $50 within two business days, up to $500 after, unlimited for transfers after 60 days on an unreported statement. Prepaid providers may instead apply the limits to transfers reported within 120 days.",
+  "conditions": "Federal rule only. Assumes the institution can show later transfers would not have occurred with timely notice, not a payroll or government benefit card, no voluntary zero-liability policy modeled, no fee amounts modeled. Deposit insurance depends on the card and registration; bank checking accounts are insured up to $250,000 per CFPB.",
+  "whatWouldChange": "A prepaid provider that verifies identity before issuing the card, a provider policy that exceeds the federal limits, a payroll or government benefit card, or a change to Regulation E.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/prepaid-card-vs-debit-card/cases.json",
+    "sha256": "927ce13e91524ee2aaab848a9baff03a1df20fb5cae8a6817bcc02b8bf9b1ef4"
+  },
+  "caseDecisions": "Retrieved records (example-067, fleet-jet, product-slimbooks) are operations/business records unrelated to card liability; none used. No client claim is made.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-prepaid-cards.txt",
+      "sha256": "8e0a112fa1b9351e6ca932996ee94decda167ad38a61675202840f6df20b48e5"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-prepaid-know-your-rights.txt",
+      "sha256": "3536b50fc25b662917d072f580905639c0c316411f70ceeb17ddf5577d1503ea"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-prepaid-rule.txt",
+      "sha256": "b0e8ee520429dd4616b5d009523c0df734b07e6ae41931aacb6cdda980444115"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-reg-e-1005-6-liability.txt",
+      "sha256": "6e127293bca79684429728376fff26b4e24240fdd153fbfd7793e5270ca5c82e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-reg-e-1005-18-prepaid.txt",
+      "sha256": "d94cd33dbef26f02ad4b033156ab3dd5ca0d5230a581c5d3282deca78e6b3d83"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/coverage-lookup.txt",
+      "sha256": "2da5fa033fe5278add5b0ca5e1587eefc28a2c71f82162b4f7943119e3c158d8"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/keyword-volumes.json",
+      "sha256": "3f227d9ef57e1058f3fd59cb5bcd3f0ed6829f734f8a35d1d1bba8725430530e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/serp.json",
+      "sha256": "d2a95271fa3c26a9fc20facf282eac04f13a3877dd8cb16dcff655ff0e035b24"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/prepaid-card-vs-debit-card/calc.py",
+      "sha256": "70220a3d042282f42b5e978645947faedc3511f40ff8401eabbafd2b6fa1bd94"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/prepaid-card-vs-debit-card/calc-output.json",
+      "sha256": "e632a9fa2cbedb30f7f95eb256ed2c9eec7fa7153d014914f93160f871efb793"
+    }
+  ],
+  "method": "Python script (calc.py) applies the 1005.6(b) tiers to one case and treats unverified prepaid accounts under 1005.18(e)(3)(i) as not required to apply the limits.",
+  "units": "USD, federal rule only",
+  "limitations": "Does not model provider-specific voluntary protections, state law, fees, overdraft, or whether a given prepaid program verifies at purchase.",
+  "counterexample": "An unverified prepaid account may lack the federal liability limit, so a reader holding a large balance on one should skip it or complete verification first.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-14-comparison-run/evidence/prepaid-card-vs-debit-card/calc.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/prepaid-card-vs-debit-card/calc.py",
+      "sha256": "70220a3d042282f42b5e978645947faedc3511f40ff8401eabbafd2b6fa1bd94"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-prepaid-cards.txt",
+        "sha256": "8e0a112fa1b9351e6ca932996ee94decda167ad38a61675202840f6df20b48e5"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-prepaid-know-your-rights.txt",
+        "sha256": "3536b50fc25b662917d072f580905639c0c316411f70ceeb17ddf5577d1503ea"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-prepaid-rule.txt",
+        "sha256": "b0e8ee520429dd4616b5d009523c0df734b07e6ae41931aacb6cdda980444115"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-reg-e-1005-6-liability.txt",
+        "sha256": "6e127293bca79684429728376fff26b4e24240fdd153fbfd7793e5270ca5c82e"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-14-comparison-run/research/sources/cfpb-reg-e-1005-18-prepaid.txt",
+        "sha256": "d94cd33dbef26f02ad4b033156ab3dd5ca0d5230a581c5d3282deca78e6b3d83"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-14-comparison-run/evidence/prepaid-card-vs-debit-card/calc-output.json",
+      "sha256": "e632a9fa2cbedb30f7f95eb256ed2c9eec7fa7153d014914f93160f871efb793"
+    }
+  },
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [
+      "calc.py",
+      "calc-output.json",
+      "cfpb-reg-e-1005-6-liability.txt",
+      "cfpb-reg-e-1005-18-prepaid.txt",
+      "cfpb-prepaid-know-your-rights.txt"
+    ],
+    "scopeAndLimits": "Illustrative federal-rule liability scenarios; not legal advice and not product testing.",
+    "publicMethod": "In our internal scenario analysis, we applied the Regulation E liability tiers to one stolen-card case (inputs and rules beside the table).",
+    "placement": "Top-half scenario section and Our Takeaway"
+  },
+  "caseUses": []
+}

@@ -1605,7 +1605,7 @@ export const COMPARISONS: ComparisonEntry[] = [
       },
       {
         "heading": "What Happens When a Card Is Stolen",
-        "content": "A stolen debit card puts your own money at risk first, and how much you can lose depends on how fast you report it. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/) lays out the timing rules for debit card losses.\n\nReport a lost or stolen debit card to your bank or credit union within two business days of discovering it, and you cannot be held responsible for more than $50 or the amount of the unauthorized transactions, whichever is less. Wait longer than two business days, and you could be responsible for up to $500.\n\nA separate clock runs on your statement. If an unauthorized withdrawal shows up there, notify the bank within 60 days. Wait longer, and you could also have to pay the full amount of any transactions that happened after the 60-day period and before you told the bank.\n\nTake an $800 fraudulent charge as an example. Reported within two business days, your share is capped at $50; reported after two business days, your share could reach $500, which is $450 more for the same theft. On a $30 charge reported in time, your share is $30, because the lesser of the two amounts applies.\n\nGetting the money back takes time. Once you notify the bank of an unauthorized transaction, it generally has ten business days to investigate. It must correct an error within one business day after determining one occurred, and then has three business days to report its findings.\n\nDuring those days, the money is already gone from your account. A debit dispute can leave you short on cash while the bank investigates. A credit card dispute works differently, because it is a disagreement over money the lender fronted and your checking balance is not the money in question.\n\nCredit cards carry their own federal dispute protections. Check your card agreement for the credit card liability rules. The terms that apply to your account are in your card agreement, so read its section on unauthorized charges before you rely on any number."
+        "content": "A stolen debit card puts your own money at risk first, and how much you can lose depends on how fast you report it. The [Consumer Financial Protection Bureau (CFPB)](https://www.consumerfinance.gov/ask-cfpb/how-do-i-get-my-money-back-after-i-discover-an-unauthorized-transaction-or-money-missing-from-my-bank-account-en-1017/) lays out the timing rules for debit card losses.\n\nReport a lost or stolen debit card to your bank or credit union within two business days of discovering it, and you cannot be held responsible for more than $50 or the amount of the unauthorized transactions, whichever is less. Wait longer than two business days, and you could be responsible for up to $500.\n\nA separate clock runs on your statement. If an unauthorized withdrawal shows up there, notify the bank within 60 days. Wait longer, and you could also have to pay the full amount of any transactions that happened after the 60-day period and before you told the bank.\n\nTake an $800 fraudulent charge as an example. Reported within two business days, your share is capped at $50; reported after two business days, your share could reach $500, which is $450 more for the same theft. On a $30 charge reported in time, your share is $30, because the lesser of the two amounts applies.\n\nGetting the money back takes time. Once you notify the bank of an unauthorized transaction, it generally has ten business days to investigate. It must correct an error within one business day after determining one occurred, and then has three business days to report its findings.\n\nDuring those days, the money is already gone from your account. A debit dispute can leave you short on cash while the bank investigates. A credit card dispute works differently, because it is a disagreement over money the lender fronted and your checking balance is not the money in question.\n\nCredit cards carry their own federal dispute protections. Check your card agreement for the credit card liability rules. The terms that apply to your account are in your card agreement, so read its section on unauthorized charges before you rely on any number. If you are weighing a prepaid card instead, our [prepaid card vs debit card](/compare/prepaid-card-vs-debit-card/) comparison covers how identity verification changes the $50 limit."
       },
       {
         "heading": "Credit History and the Cost of Carrying a Balance",
@@ -14983,7 +14983,7 @@ export const COMPARISONS: ComparisonEntry[] = [
       {
         heading: "Short-Term vs Long-Term Capital Gains",
         content:
-          "Hold an asset for one year or less before selling, and the profit counts as a short-term capital gain, taxed at the same rate as your wages. Hold it for more than one year, and the profit becomes a long-term capital gain, taxed at the separate 0%, 15%, or 20% rate instead.\n\nThe clock starts the day after you buy the asset and ends the day you sell it. If you bought on March 1, you have to wait until March 2 of the following year to sell and still qualify for the long-term rate. Selling on March 1 itself is one day too early.\n\nThat single extra day carries real money. A single filer in the 32% bracket sells a stock position with a $15,000 gain one day short of the one-year mark. The IRS taxes that gain as ordinary income, for a $4,800 federal bill.\n\nWait until day 366, and the same $15,000 gain drops into the 15% long-term rate for a $2,250 bill. That's a savings of $2,550 for changing nothing but the sale date. To see the tax on your own sale, enter your income, basis and holding period in our [stock capital gains tax calculator](/stock-capital-gains-tax-calculator/).",
+          "Hold an asset for one year or less before selling, and the profit counts as a short-term capital gain, taxed at the same rate as your wages. Hold it for more than one year, and the profit becomes a long-term capital gain, taxed at the separate 0%, 15%, or 20% rate instead.\n\nThe clock starts the day after you buy the asset and ends the day you sell it. If you bought on March 1, you have to wait until March 2 of the following year to sell and still qualify for the long-term rate. Selling on March 1 itself is one day too early.\n\nThat single extra day carries real money. A single filer in the 32% bracket sells a stock position with a $15,000 gain one day short of the one-year mark. The IRS taxes that gain as ordinary income, for a $4,800 federal bill.\n\nWait until day 366, and the same $15,000 gain drops into the 15% long-term rate for a $2,250 bill. That's a savings of $2,550 for changing nothing but the sale date. To see the tax on your own sale, enter your income, basis and holding period in our [stock capital gains tax calculator](/stock-capital-gains-tax-calculator/). For the full comparison at three income levels, see [short-term vs long-term capital gains](/compare/short-term-vs-long-term-capital-gains/).",
       },
       {
         heading: "Ordinary Income vs Capital Gains Tax Rates for 2026",
@@ -23731,7 +23731,421 @@ export const COMPARISONS: ComparisonEntry[] = [
       "note": "At 5% over 30 years, $10,000 earns $33,219.42 compounded annually versus $15,000 simple, but a $10,000 card balance at 24% costs $282.42 more a year when it compounds monthly. If a contract does not state how often interest compounds, walk away until you confirm how it is added.",
       "reviewedDate": "December 7, 2026"
     }
-  }
+  },
+  // ── mindmap-pass 2026-12-14 (comparison-content-creator): hard-vs-soft-credit-inquiry ──
+  {
+    "updated": "2026-12-14",
+    "published": "2026-12-14",
+    "slug": "hard-vs-soft-credit-inquiry",
+    "title": "Hard vs Soft Credit Inquiry: What Each Does to Your Score",
+    "metaDescription": "Hard vs soft credit inquiries explained: see how each affects your score, how long they stay on reports, rate-shopping windows, and how FICO counts them.",
+    "targetKeyword": "hard inquiry vs soft inquiry",
+    "optionA": "Hard Credit Inquiry",
+    "optionB": "Soft Credit Inquiry",
+    "segment": "Credit",
+    "h1": "Hard vs Soft Credit Inquiry: What Each Does to Your Score",
+    "introText": "A hard credit inquiry happens when a lender reviews your credit file after you apply for credit. A soft credit inquiry happens when you check your own score or when a business reviews your file for a reason other than a new application. Hard inquiries stay on your credit report for up to two years, but [Fair Isaac Corporation](https://www.myfico.com/credit-education/credit-reports/credit-checks-and-inquiries) (FICO) scoring models count only the last 12 months.\n\nSoft inquiries never reduce your score. Knowing which type a check will be lets you protect your score before you apply.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Trigger",
+          "a": "Submitting an application for a credit card, credit line increase, auto loan, or mortgage",
+          "b": "Checking your own report, prescreened offers, existing account reviews, or employer checks"
+        },
+        {
+          "dimension": "Score Impact",
+          "a": "Can lower your score: under 5 points for most people per one [myFICO](https://www.myfico.com/credit-education/credit-reports/credit-checks-and-inquiries) page, 5 to 10 points on average per another",
+          "b": "Zero impact on credit scores"
+        },
+        {
+          "dimension": "Visibility to Other Lenders",
+          "a": "Visible to third parties when they purchase your credit report from a bureau",
+          "b": "Visible only to you on your personal credit report disclosure"
+        },
+        {
+          "dimension": "Report Retention Period",
+          "a": "Remains on your credit report for up to two years",
+          "b": "Shown only to you when you review your own report"
+        },
+        {
+          "dimension": "Scoring Impact Window",
+          "a": "Counted by FICO Scores for only the first 12 months (365 days)",
+          "b": "Do not affect your credit scores"
+        },
+        {
+          "dimension": "Rate Shopping Grouping",
+          "a": "Same-type mortgage, auto or student loan inquiries group into one within 45 days (newer FICO) or a 14-day span (older FICO)",
+          "b": "Not applicable because soft inquiries never affect your score"
+        }
+      ]
+    },
+    "tableHeading": "Hard Inquiry vs Soft Inquiry Comparison",
+    "verdictHeading": "Our Takeaway",
+    "verdict": "Based on our internal scenario analysis of [myFICO](https://www.myfico.com/credit-education/credit-reports/credit-checks-and-inquiries)'s published counting rules, a hard inquiry costs a few points for a limited time and a soft inquiry costs none. Five lender applications for one mortgage count as one inquiry. If you shop for a mortgage, auto loan or student loan, apply inside the rate-shopping window so FICO treats the applications as one. Plan on each credit card application counting separately, and finish loan shopping inside 14 days in case your lender uses an older FICO version.\n\nThis answer changes if a lender uses a scoring model other than FICO, or if myFICO publishes a different per-inquiry figure. It does not cover VantageScore windows. It is also not for anyone planning several card applications in one month, because each one counts. Before you apply for new credit, ask the lender whether it offers a prequalification that does not affect your score.",
+    "sections": [
+      {
+        "heading": "Hard Inquiry vs Soft Inquiry at a Glance",
+        "content": "A hard credit inquiry is a request from a lender to look at your credit file after you apply for credit. According to the [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-inquiry-en-1317/) (CFPB), hard inquiries affect your score because scoring models look at how recently and how often you apply. Other companies can see them on your report when they purchase it from a credit reporting company.\n\nA soft credit inquiry is a check that is not tied to a new credit application you made. The CFPB lists reviews of existing accounts by lenders or insurers, prescreening by prospective lenders, employment screening and your own report requests. Soft inquiries never change your score. Only you see them when you review your own report.\n\n[myFICO](https://www.myfico.com/credit-education/credit-reports/credit-checks-and-inquiries) says one additional inquiry takes less than five points off FICO Scores for most people, on its [Credit Checks and Inquiries page](https://www.myfico.com/credit-education/credit-reports/credit-checks-and-inquiries). On its [Credit Inquiries: How to Manage Them page](https://www.myfico.com/credit-education/credit-reports/manage-credit-inquiries), it says hard inquiries can lower a score by five to ten points on average. The two pages differ, so treat both as rough guides. Inquiries play only a minor part in the 10 percent of a FICO Score they influence. They can matter more if you have few accounts or a short credit history."
+      },
+      {
+        "heading": "What Happens to Your Score in Three Scenarios",
+        "content": "In our internal scenario analysis, we counted how many inquiries FICO would score in three situations, using the published myFICO window rules. We assumed a 365-day scoring window and grouped same-type loan inquiries from the earliest application. We counted each credit card application on its own and left out soft inquiries. The point columns are simple-sum estimates, our own arithmetic on the two myFICO per-inquiry figures (under five points, and five to ten points). They are not myFICO figures, and effects are not guaranteed to add up.\n\nIn scenario one, a borrower shops five mortgage lenders over 10 days. Under both the newer 45-day window and the older 14-day span, those five applications count as 1 inquiry. In scenario two, an applicant submits five credit card applications within 45 days. myFICO's grouping guidance names student, auto and mortgage loans, so we counted each card on its own: 5 inquiries. In scenario three, a consumer pulls their own report once a week for four weeks. That is a soft inquiry, so FICO counts 0 inquiries.\n\n| Scenario Description | Total Checks | Hard Inquiries | Inquiries Counted by FICO | Simple Sum at Under 5 Points Each | Simple Sum at 5 to 10 Points Each |\n| --- | --- | --- | --- | --- | --- |\n| One mortgage shop: 5 lenders in 10 days (45-day window) | 5 | 5 | 1 | under 5 | 5 to 10 |\n| One mortgage shop: 5 lenders in 10 days (14-day window) | 5 | 5 | 1 | under 5 | 5 to 10 |\n| Five credit card applications in 45 days | 5 | 5 | 5 | under 25 | 25 to 50 |\n| Checking your own credit report weekly for 4 weeks | 4 | 0 | 0 | 0 | 0 |\n\nWhen to walk away (counterexample): Walk away from stacking card applications in one month. myFICO's grouping guidance names student, auto and mortgage loans and does not say card applications group. Plan on five card applications in 45 days counting as five inquiries unless the issuer says otherwise, and skip applying for them together when you want to protect your score. What would change our answer: a lender that uses an older FICO version shrinks the window to 14 days, and a scoring model other than FICO may count inquiries differently."
+      },
+      {
+        "heading": "Scoring Model Inquiry Rules in Practice",
+        "content": "Take an applicant who submits three card applications on day 0, day 30 and day 60. At day 90 and at day 340, FICO counts all 3. On day 366 the day-0 inquiry falls outside the 365-day window, so the count drops to 2. It is still 2 on day 395. By day 425, only 1 remains.\n\nHard inquiries stay on your report for up to two years. FICO Scores count an inquiry for only 12 months."
+      },
+      {
+        "heading": "Which Checks Are Hard and Which Are Soft",
+        "content": "Hard inquiries come from applications for credit, such as a credit card, a credit line increase, an auto loan, a mortgage or a personal loan. Some landlords also run hard credit checks, so ask before you apply. In each case the business purchases your credit report from a credit reporting company, and others can see the inquiry later.\n\nSoft inquiries include checks of your own report or score, such as through [AnnualCreditReport.com](https://www.annualcreditreport.com/). A lender or insurer reviewing an existing account is a soft inquiry. So are employment background checks and pre-approved offers. None of them change your score.\n\nThe CFPB says you can review your credit reports once per year with no effect on your scores. Since the pandemic, the nationwide credit reporting companies have given weekly access on request. Checking your reports often helps you spot unauthorized inquiries. Our guide to [FICO score ranges](/guides/what-is-a-good-credit-score/) shows where your score falls."
+      },
+      {
+        "heading": "How Rate Shopping Windows Treat Hard Inquiries",
+        "content": "Rate shopping windows let you compare lenders without stacking inquiries. According to myFICO, FICO scores treat several inquiries of the same type (student, auto or mortgage loans) as one when they fall within a set period. For recent FICO versions the window is 45 days. For older versions it is any 14-day span. Each lender chooses which version it uses.\n\nFor these loan types, FICO also ignores inquiries made in the 30 days before scoring. If you find a loan within 30 days, the inquiries do not affect your scores while you shop.\n\nGrouping is for the same type of loan. A mortgage inquiry and an auto loan inquiry are separate types, so plan on separate counts. myFICO's guidance names student, auto and mortgage loans and does not say card applications group. Plan on each card application counting separately unless the issuer says otherwise. For how another scoring model compares, see [FICO Score vs VantageScore](/compare/fico-score-vs-vantagescore/)."
+      },
+      {
+        "heading": "How to Apply Without Stacking Hard Inquiries",
+        "content": "Fewer hard inquiries means fewer points at risk. Three habits help.\n\n1. Use prequalification tools before you apply. As myFICO notes on its [Hard Credit Inquiries timing page](https://www.myfico.com/credit-education/credit-reports/how-long-do-hard-inquiries-stay-on-your-credit-report), prequalification tools offered by lenders, most commonly credit card issuers, often give an eligibility estimate without affecting your score. Ask the lender whether its tool uses a soft pull before you submit.\n2. Keep loan shopping inside 14 days. That keeps every application within both the older 14-day span and the newer 45-day window. Spreading mortgage or auto applications over several months can create separate inquiries.\n3. Do not apply for several types of credit at once. A credit card, an auto loan and a personal loan in the same month produce separate hard inquiries. myFICO suggests spacing out applications for different products."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What do hard inquiries mean on a credit report?",
+        "answer": "A hard inquiry indicates that a lender reviewed your credit report after you applied for credit, such as a mortgage, auto loan, or credit card. It shows future creditors how frequently and recently you have sought new financing."
+      },
+      {
+        "question": "Is 3 hard inquiries in 2 months bad?",
+        "answer": "Three hard inquiries in two months is not catastrophic, but their impact depends on the credit type. If the inquiries are for the same mortgage, auto, or student loan within a rate-shopping window, FICO scores them as one inquiry. If they are for three separate credit cards, plan on each counting as its own inquiry, which can lower your score for the 12 months FICO scores it."
+      },
+      {
+        "question": "Does your credit score go up when hard inquiries fall off?",
+        "answer": "Your score may increase when hard inquiries age out, but the effect is often subtle. FICO scoring models only consider inquiries from the past 12 months. An inquiry stops affecting your score after one year. It remains visible on your bureau report for up to two years."
+      },
+      {
+        "question": "Does checking your own credit score count as a hard inquiry?",
+        "answer": "No. Checking your own credit score or pulling your personal credit report is classified as a soft inquiry. Soft inquiries do not impact your credit scores and are never visible to prospective lenders reviewing your file."
+      }
+    ],
+    "sources": [
+      {
+        "label": "What is a credit inquiry?, Consumer Financial Protection Bureau",
+        "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-credit-inquiry-en-1317/"
+      },
+      {
+        "label": "Do Credit Inquiries Lower Your FICO Score?, myFICO",
+        "url": "https://www.myfico.com/credit-education/credit-reports/credit-checks-and-inquiries"
+      },
+      {
+        "label": "How Soft vs Hard Pull Credit Inquiries Work, myFICO",
+        "url": "https://www.myfico.com/credit-education/credit-reports/manage-credit-inquiries"
+      },
+      {
+        "label": "Hard Credit Inquiries: When and Why They Matter, myFICO",
+        "url": "https://www.myfico.com/credit-education/credit-reports/how-long-do-hard-inquiries-stay-on-your-credit-report"
+      }
+    ],
+    "relatedComparisons": [
+      "fico-score-vs-vantagescore"
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "note": "Rate shopping within a tight window helps on a mortgage or auto loan, but the FICO grouping guidance does not mention card applications. Walk away from stacking card applications in one month, because each one can count as its own inquiry.",
+      "reviewedDate": "December 14, 2026"
+    }
+  },
+  // ── mindmap-pass 2026-12-14 (comparison-content-creator): short-term-vs-long-term-capital-gains ──
+  {
+    "updated": "2026-12-14",
+    "published": "2026-12-14",
+    "slug": "short-term-vs-long-term-capital-gains",
+    "title": "Short-Term vs Long-Term Capital Gains Tax Rates in 2026",
+    "metaDescription": "Short-term vs long-term capital gains tax rates compared for 2026. See exact federal tax calculations on a $10,000 gain across three income brackets.",
+    "targetKeyword": "short term vs long term capital gains",
+    "optionA": "Short-Term Capital Gains",
+    "optionB": "Long-Term Capital Gains",
+    "segment": "Investing",
+    "h1": "Short-Term vs Long-Term Capital Gains Tax Rates in 2026",
+    "introText": "You pay more tax on short-term capital gains than on long-term gains. The [Internal Revenue Service](https://www.irs.gov/taxtopics/tc409) (IRS) taxes short-term profit as ordinary income at rates from 10% to 37%. Most long-term profit gets preferential federal rates of 0%, 15% or 20%.\n\nAccording to [IRS Topic 409](https://www.irs.gov/taxtopics/tc409), the dividing line is a holding period of more than one year. Hold a capital asset for one year or less and your profit is a short-term gain. Hold it longer and the profit is a long-term gain eligible for the lower rates.\n\nChoosing when to sell can change your tax bill by hundreds or thousands of dollars. In our three modeled cases, a single filer in 2026 saved $700 to $1,813.25 in federal income tax on a $10,000 capital gain by waiting past the one-year mark before selling.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Holding period requirement",
+          "a": "One year or less",
+          "b": "More than one year"
+        },
+        {
+          "dimension": "Federal statutory tax rates",
+          "a": "10%, 12%, 22%, 24%, 32%, 35%, or 37%",
+          "b": "Most long-term gains: 0%, 15%, or 20% (up to 28% for collectibles and section 1202 stock gains, up to 25% for unrecaptured section 1250 gain)"
+        },
+        {
+          "dimension": "Tax rate classification",
+          "a": "Ordinary income brackets",
+          "b": "Preferential capital gains brackets"
+        },
+        {
+          "dimension": "Federal tax on $10,000 gain ($30,000 other income, single)",
+          "a": "$1,200 (12% bracket)",
+          "b": "$0 (0% bracket)"
+        },
+        {
+          "dimension": "Federal tax on $10,000 gain ($90,000 other income, single)",
+          "a": "$2,200 (22% bracket)",
+          "b": "$1,500 (15% bracket)"
+        },
+        {
+          "dimension": "Federal tax on $10,000 gain ($250,000 other income, single)",
+          "a": "$3,313.25 (straddles 32% and 35%)",
+          "b": "$1,500 (15% bracket)"
+        },
+        {
+          "dimension": "Net Investment Income Tax (NIIT 3.8%)",
+          "a": "Applies above statutory MAGI thresholds",
+          "b": "Applies above statutory MAGI thresholds"
+        },
+        {
+          "dimension": "Tax reporting forms",
+          "a": "Form 8949 and Schedule D (Form 1040)",
+          "b": "Form 8949 and Schedule D (Form 1040)"
+        }
+      ]
+    },
+    "verdictHeading": "Our Takeaway",
+    "verdict": "Based on our internal scenario analysis, long-term treatment is cheaper at all three modeled income levels. It saves $700 to $1,813.25 in 2026 federal tax on a $10,000 gain. These figures assume a single filer in 2026, taxable income equal to modified adjusted gross income and federal tax only. The 3.8% net investment income tax adds $380 at the $250,000 level under either treatment.\n\nWaiting is worth it if you are within weeks of the one-year mark and have no urgent reason to sell. Walk away from waiting if you expect a dollar loss on the position larger than the tax you would save, or if the asset sits in a tax-advantaged retirement account. Our answer would change with a drop larger than your tax saving, a state capital gains tax, a capital loss carryover or a change to federal rates. Use the [stock capital gains tax calculator](/stock-capital-gains-tax-calculator/) to check your own sale before you decide.",
+    "sections": [
+      {
+        "heading": "Short-Term vs Long-Term Capital Gains Tax in 2026",
+        "content": "Short-term capital gains are taxed at ordinary income rates of 10% to 37%. Most long-term capital gains are taxed at 0%, 15% or 20%.\n\nHolding period decides which rate table applies. Your taxable income and filing status then set the rate. As [IRS Topic 409](https://www.irs.gov/taxtopics/tc409) outlines, an asset held one year or less produces a short-term gain or loss when sold. An asset held more than one year produces a long-term gain or loss.\n\nFor 2026, the [IRS inflation adjustments release](https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill) sets seven ordinary brackets for single filers. They are 10% to $12,400, 12% to $50,400, 22% to $105,700, 24% to $201,775, 32% to $256,225, 35% to $640,600 and 37% above that. A short-term gain stacks on top of your other taxable income and is taxed at these rates.\n\nLong-term gains do not climb through those brackets. Under [IRS Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf), most long-term gains face one of three rates: 0%, 15% or 20%. IRS Topic 409 names exceptions. Collectibles and section 1202 stock gains can be taxed at up to 28%, and unrecaptured section 1250 gain at up to 25%. The examples on this page do not cover those cases."
+      },
+      {
+        "heading": "What a $10,000 Gain Costs at Three Income Levels",
+        "content": "In our internal scenario analysis, we modeled a $10,000 capital gain at three income levels using the 2026 IRS brackets and thresholds. Long-term treatment saved between $700 and $1,813.25 in federal tax in every case.\n\nWe modeled a single filer with other taxable income of $30,000, $90,000 and $250,000. All scenarios assume federal tax only and taxable income equal to modified adjusted gross income (MAGI). They assume no state tax and no other deductions.\n\nAt $30,000 of other income, the gain brings taxable income to $40,000. As a short-term gain, it falls entirely in the 12% bracket, so the tax is $1,200. As a long-term gain, it sits below the $49,450 single-filer zero-rate limit in [IRS Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf). The tax is $0, a saving of $1,200.\n\nAt $90,000 of other income, taxable income reaches $100,000. A short-term gain sits in the 22% bracket and costs $2,200. A long-term gain falls in the 15% band and costs $1,500. The saving is $700.\n\nAt $250,000 of other income, a short-term gain straddles the 32% bracket (which ends at $256,225) and the 35% bracket. The tax is $3,313.25. As a long-term gain it costs $1,500. Waiting saves $1,813.25.\n\nUnder [IRS Topic 559](https://www.irs.gov/taxtopics/tc559), the 3.8% Net Investment Income Tax (NIIT) applies to the lesser of net investment income or the MAGI above $200,000 for single filers. At the $250,000 level it adds $380 under both treatments. The saving stays $1,813.25.\n\n| Other Taxable Income (Single Filer) | 2026 Short-Term Federal Tax | 2026 Long-Term Federal Tax | Net Investment Income Tax (3.8%) | Net Federal Tax Savings | Effective Holding Benefit |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| $30,000 | $1,200.00 | $0.00 | $0.00 | $1,200.00 | Saves 12.0% on full gain |\n| $90,000 | $2,200.00 | $1,500.00 | $0.00 | $700.00 | Saves 7.0% on full gain |\n| $250,000 | $3,313.25 | $1,500.00 | $380.00 (both) | $1,813.25 | Saves 18.13% on full gain |\n\nWhen to walk away (counterexample): Walk away from waiting if you expect the position to lose more than about $700 in value before the one-year mark. That is 7.0% of this $10,000 gain at $90,000 of other income, before tax effects. Selling now and paying short-term tax then keeps more cash. The break-even is a dollar loss on your position, not a percentage of its price. Skip waiting too for assets inside retirement accounts, where these rates do not apply. Enter your own numbers in our [stock capital gains tax calculator](/stock-capital-gains-tax-calculator/)."
+      },
+      {
+        "heading": "How the One-Year Holding Period Is Counted",
+        "content": "To decide whether a gain is short-term or long-term, count from the day after you acquire the asset through the day you sell it.\n\nAccording to [IRS Publication 550](https://www.irs.gov/publications/p550), the holding period begins the day after you acquired the property. The day you dispose of it is part of the holding period. For securities traded on an established market, it begins the day after the trade date you bought and ends on the trade date you sold.\n\nYou need to hold the asset for more than one year. Say you buy shares on June 10. Your holding period starts June 11. Selling on June 10 of the next year is exactly one year, so the profit stays short-term. Hold until at least June 11 to qualify for long-term rates.\n\nGifts, inherited property and nontaxable trades follow different holding-period rules. Read [IRS Publication 550](https://www.irs.gov/publications/p550) before you count your holding time."
+      },
+      {
+        "heading": "2026 Long-Term Rate Thresholds by Filing Status",
+        "content": "Long-term rates of 0%, 15% and 20% depend on your taxable income and filing status. Section 3.03 of [IRS Rev. Proc. 2025-32](https://www.irs.gov/pub/irs-drop/rp-25-32.pdf) sets the 2026 thresholds. The 0% rate applies up to the maximum zero rate amount. The 15% rate applies above that, up to the maximum 15% rate amount. Taxable income above that faces 20%.\n\n| 2026 Filing Status | 0% Capital Gains Rate (Taxable Income) | 15% Capital Gains Rate (Taxable Income) | 20% Capital Gains Rate (Taxable Income) |\n| :--- | :--- | :--- | :--- |\n| Single | Up to $49,450 | $49,451 to $545,500 | Over $545,500 |\n| Married Filing Jointly / Surviving Spouse | Up to $98,900 | $98,901 to $613,700 | Over $613,700 |\n| Head of Household | Up to $66,200 | $66,201 to $579,600 | Over $579,600 |\n| Married Filing Separately | Up to $49,450 | $49,451 to $306,850 | Over $306,850 |\n\nCollectibles and section 1202 stock gains can be taxed at up to 28%, and unrecaptured section 1250 gain at up to 25% ([IRS Topic 409](https://www.irs.gov/taxtopics/tc409)). The table above does not cover them.\n\nHigh earners may also owe the Net Investment Income Tax. Under [IRS Topic 559](https://www.irs.gov/taxtopics/tc559), the 3.8% NIIT applies when modified adjusted gross income exceeds a threshold. The thresholds are $250,000 for married couples filing jointly or qualifying surviving spouses, $125,000 for married individuals filing separately and $200,000 for single or head of household filers. To see how brackets compare with regular earnings, read our guide to [ordinary income vs capital gains tax](/compare/ordinary-income-vs-capital-gains-tax/)."
+      },
+      {
+        "heading": "When Waiting Past One Year Is Not Worth It",
+        "content": "Holding an asset only to reach long-term treatment exposes you to price risk, and that risk can outweigh the tax saving.\n\nIf a volatile stock starts to fall, waiting weeks or months can cost more than you save. In our scenarios the saving was 7% to 18% of your gain in federal tax. Compare the dollars the position could lose with the dollars of tax you would save.\n\nOffsetting losses change the math too. Under [IRS Topic 409](https://www.irs.gov/taxtopics/tc409), capital losses offset gains. If you use [tax loss harvesting](/guides/tax-loss-harvesting/) in taxable accounts, losses can offset short-term gains. You then do not need to wait out the 12 months.\n\nThese rates matter only in taxable brokerage accounts. In a retirement account, these capital gains rates do not apply."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do you pay more tax on short-term or long-term capital gains?",
+        "answer": "You pay more tax on short-term capital gains. Short-term gains on assets held one year or less are taxed as ordinary income at 10% to 37%. Most long-term gains, on assets held more than one year, are taxed at 0%, 15% or 20%."
+      },
+      {
+        "question": "What are examples of capital assets?",
+        "answer": "Examples include a home, personal-use items like household furnishings, and stocks or bonds held as investments. Sales are reported on Form 8949 and summarized on Schedule D of Form 1040."
+      },
+      {
+        "question": "How much capital gains tax will I pay on $100,000?",
+        "answer": "The tax you pay on a $100,000 capital gain depends entirely on your holding period, other taxable income, and filing status. Under 2026 federal rules, take a single filer with no other taxable income and taxable income equal to modified adjusted gross income. A $100,000 long-term gain incurs 0% tax on the first $49,450 and 15% tax on the remaining $50,550. If realized as a short-term gain, that same $100,000 stacks through the 10%, 12%, and 22% ordinary income brackets."
+      },
+      {
+        "question": "How does the Net Investment Income Tax affect capital gains?",
+        "answer": "Under IRS Topic 559, the Net Investment Income Tax adds a 3.8% tax on investment earnings for individuals whose modified adjusted gross income exceeds statutory limits. These thresholds are $200,000 for single filers, $250,000 for married couples filing jointly, and $125,000 for married individuals filing separately."
+      },
+      {
+        "question": "Where are capital gains reported on a federal tax return?",
+        "answer": "Capital asset transactions are recorded on Form 8949 and summarized on Schedule D (Form 1040), as instructed by the IRS."
+      }
+    ],
+    "sources": [
+      {
+        "label": "IRS Topic no. 409, Capital gains and losses",
+        "url": "https://www.irs.gov/taxtopics/tc409"
+      },
+      {
+        "label": "IRS Rev. Proc. 2025-32",
+        "url": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+      },
+      {
+        "label": "IRS Releases Tax Inflation Adjustments for Tax Year 2026",
+        "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2026-including-amendments-from-the-one-big-beautiful-bill"
+      },
+      {
+        "label": "IRS Topic no. 559, Net investment income tax",
+        "url": "https://www.irs.gov/taxtopics/tc559"
+      },
+      {
+        "label": "IRS Publication 550, Investment Income and Expenses",
+        "url": "https://www.irs.gov/publications/p550"
+      },
+      {
+        "label": "IRS Instructions for Form 8949",
+        "url": "https://www.irs.gov/instructions/i8949"
+      }
+    ],
+    "relatedComparisons": [
+      "ordinary-income-vs-capital-gains-tax"
+    ],
+    "calculatorLinks": [
+      {
+        "label": "Stock Capital Gains Tax Calculator",
+        "href": "/stock-capital-gains-tax-calculator/"
+      }
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "note": "Waiting past one year saved federal tax at all three income levels we modeled, but only $700 on a $10,000 gain at $90,000 of other income. A price drop of that size before the one-year mark erases the saving, so walk away from waiting in that case.",
+      "reviewedDate": "December 14, 2026"
+    }
+  },
+  // ── mindmap-pass 2026-12-14 (comparison-content-creator): prepaid-card-vs-debit-card ──
+  {
+    "updated": "2026-12-14",
+    "published": "2026-12-14",
+    "slug": "prepaid-card-vs-debit-card",
+    "title": "Prepaid Card vs Debit Card: Protections, Fees and Limits",
+    "metaDescription": "Prepaid card vs debit card compared on Regulation E liability rules, identity verification, FDIC deposit insurance, overdraft features, and card fees.",
+    "targetKeyword": "prepaid card vs debit card",
+    "optionA": "Prepaid Card",
+    "optionB": "Debit Card",
+    "segment": "Banking",
+    "h1": "Prepaid Card vs Debit Card: Protections, Fees and Limits",
+    "introText": "A debit card draws directly on your own bank checking account, while a prepaid card draws on a stored balance held at a card provider. Under federal rules, both can cap unauthorized transfer liability at $50 if you report card loss or theft within two business days. Most prepaid accounts receive this legal shield only after the provider completes identity verification.\n\nVerification status is the main difference between the two cards. When you open a checking account at an insured bank, deposit insurance and electronic transfer safeguards apply right away. A prepaid card works differently. Buying one at a store or ordering one online does not automatically give you those protections. To get them, you generally need to register the card with your personal details.",
+    "comparisonTable": {
+      "rows": [
+        {
+          "dimension": "Funding Source",
+          "a": "Stored balance held by the prepaid card provider",
+          "b": "Direct link to an individual bank checking account"
+        },
+        {
+          "dimension": "Deposit Insurance Coverage",
+          "a": "Depends on the specific card program and successful identity registration",
+          "b": "Insured up to $250,000 per individual bank account by the FDIC (or NCUA at credit unions)"
+        },
+        {
+          "dimension": "Federal Regulation E Liability Caps",
+          "a": "Applies only after the provider successfully verifies your identity (payroll and government benefit cards are exempt from this carve-out)",
+          "b": "Applies by default to your consumer asset account"
+        },
+        {
+          "dimension": "Prompt Notice Liability Cap (Within 2 Business Days)",
+          "a": "$50 maximum liability once the account is verified",
+          "b": "$50 maximum liability"
+        },
+        {
+          "dimension": "Notice After Two Business Days (Up to 60 Days)",
+          "a": "Up to $500 maximum liability once verified",
+          "b": "Up to $500 maximum liability"
+        },
+        {
+          "dimension": "Notice Beyond 60 Days of Statement / History",
+          "a": "Unlimited liability for unauthorized transfers occurring after 60 days",
+          "b": "Unlimited liability for unauthorized transfers occurring after 60 days"
+        },
+        {
+          "dimension": "Alternative Notice Timeline",
+          "a": "Provider may alternatively limit liability for notices given within 120 days of transfer",
+          "b": "Standard 60-day periodic statement notice window"
+        },
+        {
+          "dimension": "Error Resolution Investigation Credit",
+          "a": "Provider generally credits disputed funds if investigation exceeds 10 business days",
+          "b": "Bank generally credits disputed funds if investigation exceeds 10 business days"
+        },
+        {
+          "dimension": "Overdraft Features",
+          "a": "Regulated under Regulation Z credit rules when offered in conjunction with cards",
+          "b": "Varies by bank"
+        },
+        {
+          "dimension": "Account Fees",
+          "a": "Terms vary by card; most charge fees for account maintenance, purchases, or withdrawals",
+          "b": "Varies by bank"
+        }
+      ]
+    },
+    "tableHeading": "Prepaid Card vs Debit Card Feature Comparison",
+    "verdictHeading": "Our Takeaway",
+    "verdict": "Based on our internal scenario analysis of the Regulation E liability tiers, pick a debit card on a bank checking account for everyday spending. The $50 and $500 limits apply from the start, and bank deposits are insured up to $250,000 per the CFPB. Pick a prepaid card if you want to partition a specific spending budget or manage funds outside a bank account, provided you immediately submit your personal details for identity verification. What would change our answer is holding an unregistered prepaid card or a card without pass-through deposit insurance. In those cases, the possible lack of a federal liability cap makes holding meaningful cash balances risky. Check your cardholder agreement today to verify that your account registration is active and confirmed.",
+    "sections": [
+      {
+        "heading": "Prepaid Card vs Debit Card at a Glance",
+        "content": "A debit card connects to your checking account. A prepaid card spends a balance you loaded in advance at a card provider. When you swipe a debit card, the purchase settles against money in your checking account. When you swipe a prepaid card, it settles against the balance held by the provider.\n\nFederal protections also start at different points. A checking account falls under federal electronic banking safeguards from the day it opens. The provider of a general-purpose prepaid card sold off a store shelf is not required to apply federal liability limits or formal error resolution until it completes identity verification. That holds if it disclosed the risks of not registering. The [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/consumer-tools/prepaid-cards/know-your-rights/) (CFPB) says you have these protections on a prepaid card you have successfully registered. Payroll cards and government benefit cards are exempt from that verification carve-out."
+      },
+      {
+        "heading": "What Happens After Fraud: Three Scenarios",
+        "content": "In our internal scenario analysis, we applied the Regulation E liability tiers to one stolen-card case. A thief spends $1,000 in total: $400 in the first two business days and $600 after that. Notice timing differs by scenario. We assumed the institution can show the later $600 would not have occurred with timely notice.\n\nScenario one is a verified prepaid card. You give notice within two business days of learning of the loss. Under 12 CFR 1005.6(b)(1), your liability is the lesser of $50 or the transfers before notice. It is $50 no matter how much was spent.\n\nScenario two is a debit card on a checking account. You give notice on business day five. The first tier would give $50, and the $600 charged afterward would add up to $650. Section 1005.6(b)(2) caps liability at $500, so $500 applies.\n\nScenario three is an unverified prepaid card reported within two business days. Section 1005.18(e)(3)(i) does not require the provider to apply federal liability caps if it disclosed the risks of not registering. Your exposure can reach the unauthorized total of up to $1,000 unless the issuer's own terms are better.\n\n| Scenario | Notice timing | Federal maximum liability |\n| --- | --- | --- |\n| Verified prepaid card | Within two business days | $50 |\n| Debit card on a checking account | Business day five | $500 |\n| Unverified prepaid card | Within two business days | Not required by federal rule; up to $1,000 at risk |\n\nWhen to walk away (counterexample): Walk away from an unverified prepaid card if you plan to store a large balance on it. An unverified account may not carry the federal liability caps unless the issuer's own terms provide them. Skip it for emergency savings, and verify your identity before you add a significant balance."
+      },
+      {
+        "heading": "Where the Money Sits and Who Insures It",
+        "content": "Bank checking accounts hold your deposits at a chartered institution. According to the [CFPB](https://www.consumerfinance.gov/consumer-tools/prepaid-cards/know-your-rights/), the [Federal Deposit Insurance Corporation](https://www.fdic.gov/resources/deposit-insurance/) (FDIC) guarantees deposits up to $250,000 per individual bank account if the bank fails. Credit union accounts have similar insurance through the [National Credit Union Administration](https://ncua.gov/) (NCUA). If you want bank-held cash with debit access, see our guide to [money market accounts with debit cards](/guides/money-market-account-debit-card/).\n\nPrepaid cards handle insurance differently. Coverage depends on the card program and on registration. A prepaid card is not guaranteed to carry deposit insurance. If the program holds pooled funds at an insured bank, insurance may pass through to you if the requirements are met and your card is registered. The CFPB prepaid rule requires the provider to say before you buy whether the funds are eligible for FDIC or NCUA insurance.\n\nCard packaging shows a short-form statement. Depending on the program, it reads 'Register your card for FDIC insurance eligibility and other protections,' 'Not FDIC insured. Register your card for other protections,' or 'Treat this card like cash. Not FDIC insured.' If the program has no pass-through insurance, or you skip registration, your money may be at risk if the holding bank fails."
+      },
+      {
+        "heading": "Federal Liability Tiers and Error Resolution Rules",
+        "content": "Regulation E sets three liability tiers for unauthorized debit card transfers. Notify the institution within two business days after you learn of the loss or theft, and your liability cannot exceed the lesser of $50 or the unauthorized transfers before notice. Say a card is lost Monday and you learn of it Wednesday. Notifying by midnight Friday keeps the $50 cap.\n\nNotify later than that and liability can reach $500. This tier covers transfers after the two business days and before notice. The institution must show those transfers would not have happened with prompt notice. If an unauthorized transfer shows on your periodic statement, report it within 60 calendar days after the statement is sent. Otherwise you face unlimited liability for later transfers. Again the institution must show timely notice would have prevented them.\n\nFor general-purpose prepaid cards, Section 1005.18(e)(3) says the provider need not apply these limits or formal error resolution until it completes identity verification. It must disclose the risks of not registering. Verification can use your full name, address, date of birth and a Social Security or other government ID number. After verification, the provider must apply Regulation E protections to later transfers.\n\nA provider may also use the alternative in Section 1005.18(e)(1)(ii). It limits liability for transfers you report within 120 days. If an error investigation runs longer than 10 business days, the provider is generally required to credit the disputed amount while it finishes."
+      },
+      {
+        "heading": "Fees and Overdraft Features Compared",
+        "content": "Prepaid cards and bank debit cards have different fee terms. The CFPB says each prepaid card has its own terms and fees. Most prepaid cards charge fees to maintain the account, make purchases or withdraw money. Providers disclose these fees in a short-form table before you buy.\n\nOverdraft works differently on prepaid accounts. The CFPB prepaid rule regulates overdraft credit features that a provider, its affiliate or its business partner offers with a prepaid account. Those features fall under Regulation Z and the Truth in Lending Act. Fees for bank debit cards vary by bank. To compare a third card type, read our review of [credit card vs debit card](/compare/credit-card-vs-debit-card/) features."
+      },
+      {
+        "heading": "Who Should Pick Which",
+        "content": "Choose a bank debit card if you already have a checking account. Regulation E protection applies from day one, and an FDIC-insured bank account is insured up to $250,000 per depositor. You may also avoid the maintenance, purchase and withdrawal fees common on prepaid cards.\n\nChoose a prepaid card if you want to separate spending money from your main balance, give a family member a controlled card, or manage cash without a checking account. Most prepaid cards limit spending to the balance you loaded, though some programs offer an overdraft credit feature that Regulation Z regulates. Register the card right away with your name, address, date of birth and ID number to activate the liability limits and insurance eligibility.\n\nIf you will not verify your identity, or the card says 'Treat this card like cash,' lost or stolen funds may not be recoverable under federal law. Check the cardholder agreement for deposit insurance before you load a large balance."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is a debit card also called a prepaid card?",
+        "answer": "No, a debit card is not the same as a prepaid card. A debit card draws money directly from your personal checking account at a bank or credit union. A prepaid card draws from a balance you load in advance with a prepaid card provider. While both cards use payment processing networks for transactions, prepaid cards require identity registration before federal liability caps apply."
+      },
+      {
+        "question": "What are the pros and cons of a prepaid card?",
+        "answer": "A prepaid card prevents overspending by restricting purchases to the funds loaded on the card, and it allows individuals without a bank account to make electronic transactions. The drawbacks include separate fee structures for account maintenance, purchases, or ATM withdrawals. Federal limited liability protections may not apply until the provider completes identity verification."
+      },
+      {
+        "question": "What is the safest prepaid card?",
+        "answer": "A prepaid card is safer when it is verified and its short-form disclosure says funds are eligible for FDIC or NCUA insurance. Check the disclosure on the packaging before you buy. A card that says 'Treat this card like cash' is not insured."
+      },
+      {
+        "question": "Does a prepaid card protect against fraud like a bank debit card?",
+        "answer": "A prepaid card provides the same Regulation E fraud protections as a debit card only after the provider has verified your identity under 12 CFR Section 1005.18(e)(3). Those include the $50 liability limit for prompt notice. An unverified prepaid card has no federal requirement to cap cardholder liability for unauthorized charges."
+      },
+      {
+        "question": "Can an employer force employees to take pay on a prepaid payroll card?",
+        "answer": "No, federal rules prohibit employers from requiring workers to receive wages on a payroll card. The employer must provide at least one alternative payment method, such as a paper check or direct deposit into a financial account selected by the employee."
+      }
+    ],
+    "sources": [
+      {
+        "label": "CFPB: Prepaid Cards and Other Prepaid Accounts",
+        "url": "https://www.consumerfinance.gov/consumer-tools/prepaid-cards/"
+      },
+      {
+        "label": "CFPB: Know Your Rights with Prepaid Cards",
+        "url": "https://www.consumerfinance.gov/consumer-tools/prepaid-cards/know-your-rights/"
+      },
+      {
+        "label": "CFPB: 12 CFR § 1005.6 Liability of Consumer for Unauthorized Transfers",
+        "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/6/"
+      },
+      {
+        "label": "CFPB: 12 CFR § 1005.18 Requirements for Financial Institutions Offering Prepaid Accounts",
+        "url": "https://www.consumerfinance.gov/rules-policy/regulations/1005/18/"
+      },
+      {
+        "label": "CFPB: Final Rule on Prepaid Accounts Under Regulation E and Regulation Z",
+        "url": "https://www.consumerfinance.gov/rules-policy/final-rules/prepaid-accounts-under-electronic-fund-transfer-act-regulation-e-and-truth-lending-act-regulation-z/"
+      }
+    ],
+    "relatedComparisons": [
+      "credit-card-vs-debit-card"
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "note": "Don't treat a prepaid card like a consequence-free substitute for a checking account before checking the verification status. If you skip identity registration, you may lose the federal $50 liability ceiling when fraud strikes.",
+      "reviewedDate": "December 14, 2026"
+    }
+  },
 ];
 
 export const COMPARISON_BY_SLUG = Object.fromEntries(

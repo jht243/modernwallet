@@ -1,0 +1,138 @@
+{
+ "slug": "hard-vs-soft-credit-inquiry",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: RuntimeError: every anthropic key in the pool failed: CONTENT_ANTHROPIC_KEY: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. ",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2040,
+ "floor": 1500,
+ "input_tokens": 35699,
+ "output_tokens": 3552,
+ "thinking_tokens": null,
+ "cached_tokens": 16740,
+ "est_cost_usd": 0.0288,
+ "guards": {
+  "repairs": [
+   "added relatedLinks: [] (undefined crashes next build)",
+   "removed 1 off-list link(s), kept the text"
+  ],
+  "flags": [
+   "missing 'metaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'subtitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaTitle' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaText' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'ctaButton' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'faqItems' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "auditor: verify the sentences that cited ['https://www.annualcreditreport.com'] are still supported",
+   "claim check: 1 claim(s) still unsupported after 2 pass(es) \u2014 auditor must cut or source: '| Scenario Description | Total Checks | Hard Inquiries | Inquiries Counted by FI'"
+  ],
+  "tested": {
+   "mode": "no"
+  },
+  "disallowed_urls_removed": [
+   "https://www.annualcreditreport.com"
+  ],
+  "words": 2040,
+  "numbers_not_in_facts": [
+   "24"
+  ],
+  "fact_budget": {
+   "fact_words": 570,
+   "floor": 1500,
+   "ratio": 0.38,
+   "thin": false
+  },
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    5,
+    2
+   ],
+   "applied": [
+    {
+     "id": "sections[2].content",
+     "quote": "By day 395, the second inquiry rolls off, leaving 2 active inquiries from day 60.",
+     "replacement": "On day 395, FICO still counts 2 active inquiries.",
+     "type": "contradicted",
+     "why": "At day 395 FICO still counts 2 inquiries from days 30 and 60."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "The CFPB confirms that hard inquiries occur when you apply for a credit card, auto loan, mortgage, personal loan, or credit line increase.",
+     "replacement": "Hard inquiries occur when you apply for credit, such as a credit card, auto loan, mortgage, personal loan, or credit line increase.",
+     "type": "unsupported",
+     "why": "CFPB does not list these specific credit types."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "In each of these situations, the lender or business purchases your report from Equifax, Experian, or TransUnion to evaluate financial risk.",
+     "replacement": "In each of these situations, the lender or business purchases your credit report from a credit reporting company.",
+     "type": "unsupported",
+     "why": "SOURCE does not name Equifax, Experian, or TransUnion."
+    },
+    {
+     "id": "sections[3].content",
+     "quote": "When an existing credit card company checks your file to adjust your credit limit or manage risk, it logs a soft inquiry.",
+     "replacement": "When a lender or insurance company reviews your existing account, it logs a soft inquiry.",
+     "type": "unsupported",
+     "why": "SOURCE describes reviews of existing accounts without mentioning credit limit adjustments."
+    },
+    {
+     "id": "sections[5].content",
+     "quote": "Submitting applications for a department store card, an auto loan, and a personal loan within the same month produces individual hard pulls that compound on your credit profile.",
+     "replacement": "Submitting applications for a credit card, an auto loan, and a personal loan within the same month produces individual hard pulls that compound on your credit profile.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention department store cards."
+    },
+    {
+     "id": "sections[4].content",
+     "quote": "Comparing terms between [FICO Score vs VantageScore](/compare/fico-score-vs-vantagescore) shows that different algorithms handle consumer inquiry calculations according to their own proprietary window schedules.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE explicitly states VantageScore windows and rules are not stated / omit VantageScore window figures."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [
+    {
+     "quote": "| Scenario Description | Total Checks | Hard Inquiries | Inquiries Counted by FICO | Arithmetic Ceiling (at under 5 pts) | Arithmetic Ceiling (at 5 to 10 pts) | | --- | --- | --- | --- | --- | --- | | One mortgage shop: 5 lenders in 10 days (45-day window) | 5 | 5 | 1 | under 5 | 5 to 10 | | One mortgage shop: 5 lenders in 10 days (14-day window) | 5 | 5 | 1 | under 5 | 5 to 10 | | Five credit card applications in 45 days | 5 | 5 | 5 | under 25 | 25 to 50 | | Checking your own credit report weekly for 4 weeks | 4 | 0 | 0 | 0 | 0 |",
+     "type": "unsupported",
+     "why": "SOURCE forbids raw Markdown pipe-table rows inside JSON string paragraph arrays.",
+     "replacement": "",
+     "id": "sections[2].content",
+     "reason": "replacement would change the table's columns"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "sections[2].content",
+     "quote": "| Scenario Description | Total Checks | Hard Inquiries | Inquiries Counted by FICO | Arithmetic Ceiling (at under 5 pts) | Arithmetic Ceiling (at 5 to 10 pts) | | --- | --- | --- | --- | --- | --- | | One mortgage shop: 5 lenders in 10 days (45-day window) | 5 | 5 | 1 | under 5 | 5 to 10 | | One mortgage shop: 5 lenders in 10 days (14-day window) | 5 | 5 | 1 | under 5 | 5 to 10 | | Five credit card applications in 45 days | 5 | 5 | 5 | under 25 | 25 to 50 | | Checking your own credit report weekly for 4 weeks | 4 | 0 | 0 | 0 | 0 |",
+     "type": "unsupported",
+     "reason": "replacement would change the table's columns"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2080
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 18069
+  }
+ },
+ "seconds": 112.1,
+ "response_id": "b6Ufa4j0JJygo_UPovuN4Q4",
+ "generated_at": "2026-12-14T08:16:29+0000"
+}

@@ -1,0 +1,77 @@
+dationSupport",
+      "status": "open",
+      "evidence": "'Worth waiting if within weeks of the threshold' is conditioned correctly, but the break-even sentence mixes 7% of the gain with an asset price decline, so the supported threshold is not stated accurately (A2-F2)."
+    },
+    {
+      "id": "R1-2-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title 55, description 149, keyword in title/H1/P1, Title Case headings, FAQ sentence case. Language gates failed: 15+ sentences over 30 words (44, 40, 36, 38, 38, 36, 51, 46, 49 words) and the pseudo-cleft 'The difference comes down entirely to how long you own the asset' (A2-F1)."
+    },
+    {
+      "id": "A3-F1",
+      "status": "open",
+      "evidence": "Replace with 'Verification status is the main difference between the two cards.' Replace 'depository checking ledger' with 'your checking account' and 'card ledger' with 'card'. Split the longest sentences in Federal Liability Tiers and Who Should Pick Which and add two or three short sentences so no 10-sentence run stays in the 15+ band."
+    },
+    {
+      "id": "A3-F2",
+      "status": "open",
+      "evidence": "Rewrite setup: 'A thief spends $1,000: $400 in the first two business days and $600 later. Notice timing differs by scenario.' Scenario 1: 'notice within two business days of learning of the loss, so liability is $50 no matter how much was spent'. Scenario 2: 'notice on business day five: $50 plus the $600 charged afterwards would be $650, so the $500 cap applies'. Scenario 3: 'unverified prepaid card: federal limits not required, so exposure can reach the unauthorized total of up to $1,000 unless the issuer's terms are better'."
+    },
+    {
+      "id": "A3-F3",
+      "status": "open",
+      "evidence": "Change to 'Most prepaid cards limit spending to the balance you loaded, though some programs offer an overdraft credit feature that Regulation Z regulates.'"
+    },
+    {
+      "id": "A3-F4",
+      "status": "open",
+      "evidence": "Change FAQ to 'A prepaid card is safer when it is verified and its short-form disclosure says funds are eligible for FDIC or NCUA insurance.' Change walk-away to 'an unverified account may not carry the federal liability caps unless the issuer's own terms provide them.'"
+    },
+    {
+      "id": "A3-F5",
+      "status": "open",
+      "evidence": "Link FDIC to https://www.fdic.gov/resources/deposit-insurance/ and NCUA to https://ncua.gov/ at first mention; keep the CFPB know-your-rights link on the $250,000 sentence."
+    },
+    {
+      "id": "A3-F6",
+      "status": "open",
+      "evidence": "Add a 3-row table (scenario, notice timing, federal maximum liability: $50, $500, up to $1,000) under the fraud scenarios, and move the payroll paragraph to the FAQ only."
+    },
+    {
+      "id": "R1-3-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "All external CFPB links return 200. But the first-mention link on 'Federal Deposit Insurance Corporation' points to the CFPB know-your-rights page, not FDIC, and 'National Credit Union Administration (NCUA)' is unlinked (A3-F5). Inbound links from credit-card-vs-debit-card and money-market guide render."
+    },
+    {
+      "id": "R1-3-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Checked against saved eCFR 1005.6 and 1005.18: $50 within two business days, $500 tier, unlimited after 60 days, (e)(3)(i)-(ii) verification carve-out, (e)(1)(ii) 120-day alternative, payroll and government-benefit exemption, 10-business-day provisional credit all match; CFPB $250,000 FDIC text matches. Unsupported: FAQ says 'The safest prepaid card is one that...' with no source (A3-F4). CR1-F4 guardrail met: exact tiers, 120-day alternative, no invented fee figures."
+    },
+    {
+      "id": "R1-3-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Read whole path. Takeaway, table and FAQ agree on verified-prepaid vs debit. Inconsistencies: the fraud model says the thief took $600 after the two-day window before notice, yet scenarios 1 and 3 report notice within two business days; scenario 2 explains the $500 cap as '$50 plus $450 of subsequent charges' though subsequent charges are $600; and 'A prepaid card strictly limits transaction capability to the amount loaded' conflicts with the page's own overdraft section (A3-F2, A3-F3)."
+    },
+    {
+      "id": "R1-3-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "Debit-card-first and 'register immediately' recommendations follow from 1005.18(e)(3); 'The safest prepaid card is...' superlative has no source and 'strictly limits transaction capability' conflicts with the overdraft section (A3-F3, A3-F4)."
+    },
+    {
+      "id": "R1-3-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title 56, description 150, keyword in title/H1/P1, headings Title Case. Language gates failed: 66 of 77 sentences 15+ words, two 10-sentence runs entirely 15+ words, sentences of 54, 50, 39 and 38 words, and abstract filler ('That single regulatory boundary creates the core difference') (A3-F1)."
+    },
+    {
+      "id": "R1-3-factualReview-truthfulEvidence",
+      "status": "open",
+      "evidence": "Evidence basis modeled is honest and no testing is claimed, but the stated scenario facts are internally inconsistent ($600 after the window versus notice within two business days) and the $450 explanation misstates how the $500 cap arises (A3-F2)."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-14-comparison-run/handoff-audit-r2.json",
+    "sha256": "896beae7d324af6d1d4e4057ad0dadde3902483955b184df341d64dc6835f762"
+  }
+}
+

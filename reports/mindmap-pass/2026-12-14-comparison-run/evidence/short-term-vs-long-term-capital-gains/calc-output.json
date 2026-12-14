@@ -1,0 +1,29 @@
+{
+ "units": "USD, tax year 2026, single filer, federal only",
+ "scenarios": [
+  {
+   "otherTaxableIncome": 30000,
+   "gain": 10000,
+   "shortTermFederalTax": 1200.0,
+   "longTermFederalTax": 0,
+   "niitIfMagiEqualsTaxableIncome": 0.0,
+   "federalDifference": 1200.0
+  },
+  {
+   "otherTaxableIncome": 90000,
+   "gain": 10000,
+   "shortTermFederalTax": 2200.0,
+   "longTermFederalTax": 1500.0,
+   "niitIfMagiEqualsTaxableIncome": 0.0,
+   "federalDifference": 700.0
+  },
+  {
+   "otherTaxableIncome": 250000,
+   "gain": 10000,
+   "shortTermFederalTax": 3313.25,
+   "longTermFederalTax": 1500.0,
+   "niitIfMagiEqualsTaxableIncome": 380.0,
+   "federalDifference": 1813.25
+  }
+ ]
+}

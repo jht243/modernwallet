@@ -1,0 +1,39 @@
+# WRITE-stage targeted edits applied to generated drafts (Rung 0 / single-sentence corrections; originals kept as *.json.generated)
+
+- hard-vs-soft-credit-inquiry [introText] moved 2-year/12-month sentence into P1 for number hook; expanded FICO -> 
+- hard-vs-soft-credit-inquiry [cell] Can reduce FICO Scores (less than 5 points for most, or 5 to 10 points -> Can lower your score: under 5 points for most people on one myFICO pag
+- hard-vs-soft-credit-inquiry [cell] Shown on personal consumer files; ignored entirely by commercial scori -> Shown only to you when you review your own report
+- hard-vs-soft-credit-inquiry [cell] Never counted by scoring models at any point -> Do not affect your credit scores
+- hard-vs-soft-credit-inquiry [section] Because credit cards do not receive rate-shopping grouping, FICO count -> Because myFICO lists only student, auto and mortgage loans for rate-sh
+- hard-vs-soft-credit-inquiry [section] Five card applications in 45 days count as five inquiries, so skip sub -> myFICO names only student, auto and mortgage loans for grouping, so pl
+- hard-vs-soft-credit-inquiry [section] moved scenario pipe table from section 3 into scenario section (mechanical) -> 
+- hard-vs-soft-credit-inquiry [section] your FICO Score completely stops penalizing you after month 12. -> FICO Scores count an inquiry for only 12 months.
+- hard-vs-soft-credit-inquiry [section] Federal rules give you the right to review your credit reports once pe -> The CFPB says you can review your credit reports once per year with no
+- hard-vs-soft-credit-inquiry [section] routine account monitoring, promotional marketing, or identity verific -> routine account monitoring or promotional marketing.
+- hard-vs-soft-credit-inquiry [section] services like AnnualCreditReport.com creates -> services like [AnnualCreditReport.com](https://www.annualcreditreport.
+- hard-vs-soft-credit-inquiry [section] Furthermore, rate-shopping consolidation does not apply to revolving c -> The myFICO manage-inquiries page lists student, auto and mortgage loan
+- hard-vs-soft-credit-inquiry [section] sticking to a 14-day window guarantees full grouping protection even i -> keeping all submissions inside 14 days keeps them within both the olde
+- hard-vs-soft-credit-inquiry [section]  Sequence your borrowing needs by prioritizing major installment loans -> 
+- hard-vs-soft-credit-inquiry [section] converted First/Second/Finally paragraphs into a numbered list -> 
+- hard-vs-soft-credit-inquiry [verdict] Hard inquiries cost a few points for a limited time, while soft inquir -> Based on our internal scenario analysis of myFICO's published counting
+- hard-vs-soft-credit-inquiry [verdict] Plan on each credit card application counting separately. -> Plan on each credit card application counting separately, and finish l
+- hard-vs-soft-credit-inquiry [note] Rate shopping within a tight window protects your score on a mortgage  -> Rate shopping within a tight window helps on a mortgage or auto loan, 
+- hard-vs-soft-credit-inquiry [faq] each counts individually and will temporarily reduce your score. -> plan on each counting as its own inquiry, which can lower your score f
+- short-term-vs-long-term-capital-gains [introText] the Internal Revenue Service treats -> the [Internal Revenue Service](https://www.irs.gov/taxtopics/tc409) (I
+- short-term-vs-long-term-capital-gains [introText] On a $10,000 capital gain, a single filer in 2026 can save anywhere fr -> In our three modeled cases, a single filer in 2026 saved $700 to $1,81
+- short-term-vs-long-term-capital-gains [section] long-term capital gains face only three rate tiers: 0%, 15%, and 20%. -> most long-term capital gains face one of three rate tiers: 0%, 15%, or
+- short-term-vs-long-term-capital-gains [section] to save 7% to 18% in federal taxes -> to save 7% to 18% of your gain in federal tax in our scenarios
+- short-term-vs-long-term-capital-gains [verdict] on a $10,000 gain. It is worth -> on a $10,000 gain. These figures assume a single filer in 2026, taxabl
+- short-term-vs-long-term-capital-gains [faq] Under 2026 rules for a single filer with no other taxable income, -> Under 2026 federal rules for a single filer with no other taxable inco
+- short-term-vs-long-term-capital-gains [note] replaced unsupported first sentence ("almost in half") -> 
+- prepaid-card-vs-debit-card [introText] but prepaid accounts receive this legal shield -> but most prepaid accounts receive this legal shield
+- prepaid-card-vs-debit-card [section] A consumer purchasing a general-purpose prepaid card off a store shelf -> The provider of a general-purpose prepaid card sold off a store shelf 
+- prepaid-card-vs-debit-card [cell] Applies only after the provider successfully verifies your identity -> Applies only after the provider successfully verifies your identity (p
+- prepaid-card-vs-debit-card [cell] "Not published" -> "Varies by bank" in debit card overdraft and fee cells -> 
+- prepaid-card-vs-debit-card [section] the Federal Deposit Insurance Corporation (FDIC) guarantees -> the [Federal Deposit Insurance Corporation](https://www.consumerfinanc
+- prepaid-card-vs-debit-card [section] the National Credit Union Administration (NCUA) provides an identical  -> the National Credit Union Administration (NCUA) provides similar insur
+- prepaid-card-vs-debit-card [section] may pass through to individual cardholders only after the provider suc -> may pass through to individual cardholders if the insurance requiremen
+- prepaid-card-vs-debit-card [heading] Fees, Credit Reporting and Overdraft Features Compared -> Fees and Overdraft Features Compared (credit reporting claim removed by claim check) -> 
+- prepaid-card-vs-debit-card [verdict] Pick a debit card connected to a bank checking account for daily expen -> Based on our internal scenario analysis of the Regulation E liability 
+- prepaid-card-vs-debit-card [verdict] the lack of federal liability caps makes -> the possible lack of a federal liability cap makes
+- prepaid-card-vs-debit-card [note] you surrender the federal fifty-dollar liability ceiling that makes el -> you may lose the federal $50 liability ceiling when fraud strikes.

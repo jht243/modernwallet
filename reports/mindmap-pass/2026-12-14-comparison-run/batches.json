@@ -1,0 +1,62 @@
+{
+  "status": "PASS",
+  "jobId": "comparison-2026-12-14-modernwallet",
+  "subBatchingRecommended": true,
+  "batchCount": 2,
+  "totalNewPages": 3,
+  "totalEnrichments": 0,
+  "totalSubstantiveRoutes": 3,
+  "totalRoutes": 11,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "newPageRoutes": [
+        "/compare/hard-vs-soft-credit-inquiry",
+        "/compare/short-term-vs-long-term-capital-gains",
+        "/compare/prepaid-card-vs-debit-card"
+      ],
+      "existingRoutes": [
+        "/guides/what-is-a-good-credit-score",
+        "/guides/how-to-build-credit-fast",
+        "/guides/does-closing-a-credit-card-hurt-your-credit-score",
+        "/compare/ordinary-income-vs-capital-gains-tax",
+        "/guides/tax-loss-harvesting"
+      ],
+      "routes": [
+        "/compare/hard-vs-soft-credit-inquiry",
+        "/compare/short-term-vs-long-term-capital-gains",
+        "/compare/prepaid-card-vs-debit-card",
+        "/guides/what-is-a-good-credit-score",
+        "/guides/how-to-build-credit-fast",
+        "/guides/does-closing-a-credit-card-hurt-your-credit-score",
+        "/compare/ordinary-income-vs-capital-gains-tax",
+        "/guides/tax-loss-harvesting"
+      ],
+      "routeFlags": "--route /compare/hard-vs-soft-credit-inquiry --route /compare/short-term-vs-long-term-capital-gains --route /compare/prepaid-card-vs-debit-card --route /guides/what-is-a-good-credit-score --route /guides/how-to-build-credit-fast --route /guides/does-closing-a-credit-card-hurt-your-credit-score --route /compare/ordinary-income-vs-capital-gains-tax --route /guides/tax-loss-harvesting"
+    },
+    {
+      "batchIndex": 2,
+      "label": "batch-2",
+      "actionIds": [],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/stock-capital-gains-tax-calculator/",
+        "/compare/credit-card-vs-debit-card",
+        "/guides/money-market-account-debit-card"
+      ],
+      "routes": [
+        "/stock-capital-gains-tax-calculator/",
+        "/compare/credit-card-vs-debit-card",
+        "/guides/money-market-account-debit-card"
+      ],
+      "routeFlags": "--route /stock-capital-gains-tax-calculator/ --route /compare/credit-card-vs-debit-card --route /guides/money-market-account-debit-card"
+    }
+  ]
+}
