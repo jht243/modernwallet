@@ -9598,10 +9598,22 @@
           "at": "2026-12-14T16:45:00+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-14T16:51:07+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-14T16:35:56+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-14T16:51:07+00:00",
       "claimedOn": "2026-12-14",
       "attempts": 1,
       "lastNextAt": "2026-12-14T16:35:56+00:00",
@@ -9653,7 +9665,12 @@
           }
         ],
         "recordedAt": "2026-12-14T16:45:00+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/freetaxusa/",
+      "commit": "27d8e27e",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-14",
+      "bodyWords": 1545
     },
     {
       "vendor": "Trust & Will",
@@ -10386,10 +10403,22 @@
           "at": "2026-12-14T16:45:00+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-14T16:51:07+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-14T16:33:59+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-14T16:51:07+00:00",
       "precheck": {
         "checkedAt": "2026-12-14T16:33:53+00:00",
         "checkedUrl": "https://optimataxrelief.com/",
@@ -10439,7 +10468,12 @@
           }
         ],
         "recordedAt": "2026-12-14T16:45:00+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/optima-tax-relief/",
+      "commit": "27d8e27e",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-14",
+      "bodyWords": 1563
     },
     {
       "vendor": "Rho",
@@ -10476,10 +10510,22 @@
           "at": "2026-12-14T16:45:00+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-14T16:51:07+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-14T16:33:59+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-14T16:51:07+00:00",
       "precheck": {
         "checkedAt": "2026-12-14T16:33:53+00:00",
         "checkedUrl": "https://www.rho.co/pricing",
@@ -10557,7 +10603,12 @@
           }
         ],
         "recordedAt": "2026-12-14T16:45:00+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/rho/",
+      "commit": "27d8e27e",
+      "indexnow": "submitted",
+      "seoUpgraded": "2026-12-14",
+      "bodyWords": 1694
     },
     {
       "vendor": "Kabbage",
