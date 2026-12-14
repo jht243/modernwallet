@@ -1,0 +1,137 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-writer",
+  "route": "/guides/aca-id-verification-december-15-deadline/",
+  "readerQuestion": "Which states extended the ACA Dec 15 deadline after the state marketplace outage, and what must I redo? [verb-only - no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/approval-manifest.json",
+      "sha256": "fb3cdefeb7d83eab66898eb19cb0a95d6fef0d2cdd22ea1841a328a2f802c980"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/chart-review.json",
+      "sha256": "3404b30ba9d5b89f686393df1dbd8bf6553c294a72c40351a6fb8e72330dcd41"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "New section 1, after the intro, top half",
+    "reason": "Finite state cases with fixed dates are answered by a scannable table; the reader's own state determines the row",
+    "readerInputs": [
+      "State of residence"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Five fixed state rows; a lookup table answers it without input widgets. The existing ACA subsidy calculator is linked for cost."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static dates; motion adds nothing"
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "After the Dec 10-13 state exchange outage, readers cannot tell which exchanges moved the Jan 1 deadline, to what date, and what must be redone.",
+  "finding": "As of Dec 14, Georgia and Pennsylvania list Dec 22 and Illinois lists Dec 31 for Jan 1 coverage; Pennsylvania and Illinois say Dec 10 actions must be redone; Nevada states Dec 31 with its platform not operational; HealthCare.gov's dates page still lists Dec 15. That leaves 1 day for HealthCare.gov enrollees, 8 for Georgia and Pennsylvania, and 17 for Illinois and Nevada.",
+  "conditions": "Dates are as published by each exchange on Dec 14, 2026 and can change. Georgia's release has no redo statement. Nevada's Dec 31 matches its standing date and is not shown to be an extension. Other state exchanges were not verified.",
+  "whatWouldChange": "A CMS extension for HealthCare.gov, a new state notice, or Nevada confirming an extension would change the table.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/run-2026-12-14-xtrends/evidence/aca-id-verification-december-15-deadline/cases.json",
+    "sha256": "7bed244cfb0393a54628965bfad2732d63e95f58f164067a5497f5578e516afa"
+  },
+  "caseDecisions": "cases.json reviewed; no approved client or operator case overlaps state exchange outage deadlines, so none is used.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/brief.txt",
+      "sha256": "d8c6c91701da95313f50eba40cca98c8b0e45306bb932d5e3b767bd8a9fff915"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/coverage-lookup.txt",
+      "sha256": "373e7b3d8d77568f0f7e2318d91410d72c0f22aa2e75f23cf0dbc0c330c5c668"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/keyword-volumes.json",
+      "sha256": "41fc9ef5252b49e04b670a04e7625129fa926f1cfa8e9b53b82d2b4009675838"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/autocomplete.json",
+      "sha256": "401804dd0c2832a49241f615bd05b408a3d7f6eafce1bd98afce4450b2ab8ad1"
+    },
+    {
+      "path": "reports/x-trends/2026-12-14.md",
+      "sha256": "d8c6c91701da95313f50eba40cca98c8b0e45306bb932d5e3b767bd8a9fff915"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/georgia-access-press-release.txt",
+      "sha256": "21828ca44a8006245d7ecb7c681db71ce90928b8fa1dba8c7372f2a165dde8d0"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/get-covered-illinois-notice.txt",
+      "sha256": "6e424c331eae832842ddbfa14a1d7582ef8267e6934d6a07ec1cefa10ff1b142"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/healthcare-gov-dates.txt",
+      "sha256": "0a34323778669c26962d7c3bfad4c2bfea4a9540e6a2a4c23383ff2595239587"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/isitahack-vimo-incident.txt",
+      "sha256": "d671487e5953b11e325a73a4bf4cc84a9039f13cdf426d416592f0be91fb055c"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/nbc-news-vimo-outage.txt",
+      "sha256": "c8a75669633b2116eca517238f961804494ba0ddc8a9da9d76c6d19d6b1c2377"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/nevada-health-link-notice.txt",
+      "sha256": "c042d0ce7f78666923003a106fa9a3d38a35101a1e55c80a46522c374a05af21"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/pennie-outage-notice.txt",
+      "sha256": "5d942340cb3889a54f185eb270c89d688953a4d0dc16e354beaf9983e31d20a7"
+    }
+  ],
+  "method": "Count calendar days from the Dec 14, 2026 as-of date to each exchange's published deadline for Jan 1 coverage. Deadlines come from saved primary captures in research/sources.",
+  "units": "calendar days",
+  "limitations": "No product or workflow testing. Counts calendar days only, not processing time or portal capacity. Cause of the outage is unconfirmed and not modeled.",
+  "counterexample": "Walk away from waiting on an extension if you use HealthCare.gov or a state exchange not listed: the Dec 15 date still stands on the dates page, with 1 day left.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/run-2026-12-14-xtrends/evidence/aca-id-verification-december-15-deadline/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/evidence/aca-id-verification-december-15-deadline/model.py",
+      "sha256": "f55726687fedce325761d0463832dcdeb298f0dd4b35106b3a901e5bf9ed2c0b"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/run-2026-12-14-xtrends/brief.txt",
+        "sha256": "d8c6c91701da95313f50eba40cca98c8b0e45306bb932d5e3b767bd8a9fff915"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/georgia-access-press-release.txt",
+        "sha256": "21828ca44a8006245d7ecb7c681db71ce90928b8fa1dba8c7372f2a165dde8d0"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/get-covered-illinois-notice.txt",
+        "sha256": "6e424c331eae832842ddbfa14a1d7582ef8267e6934d6a07ec1cefa10ff1b142"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/healthcare-gov-dates.txt",
+        "sha256": "0a34323778669c26962d7c3bfad4c2bfea4a9540e6a2a4c23383ff2595239587"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/nevada-health-link-notice.txt",
+        "sha256": "c042d0ce7f78666923003a106fa9a3d38a35101a1e55c80a46522c374a05af21"
+      },
+      {
+        "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/pennie-outage-notice.txt",
+        "sha256": "5d942340cb3889a54f185eb270c89d688953a4d0dc16e354beaf9983e31d20a7"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/evidence/aca-id-verification-december-15-deadline/output.json",
+      "sha256": "6b19ef5f159aa6ee41bb3049fd8e94be02fcafa33952db8eb0d6156a47c34a96"
+    }
+  }
+}

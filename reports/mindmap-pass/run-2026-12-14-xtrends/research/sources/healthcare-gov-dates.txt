@@ -1,0 +1,5 @@
+URL: https://www.healthcare.gov/quick-guide/dates-and-deadlines/
+Retrieved (UTC): 2026-12-14T16:51:02Z
+Capture note: WebFetch condensed extraction; quoted fragments exact.
+- "Coverage starts for those who enroll in or change plans by December 15 and pay their first premium."
+- Open Enrollment ends Jan 15. Page does not discuss state-based marketplaces.

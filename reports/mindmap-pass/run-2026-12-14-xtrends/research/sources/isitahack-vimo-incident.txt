@@ -1,0 +1,5 @@
+URL: https://isitahack.com/incidents/2026-12-vimo-state-health-marketplaces-outage.html
+Retrieved (UTC): 2026-12-14T16:51:02Z
+Capture note: secondary aggregator (untrusted); used only as a pointer. Condensed extraction.
+- Dec 10 ~9pm ET Vimo (formerly GetInsured) took exchange systems offline in nine states; status as of Dec 14: PA and IL back; Nevada not operational. Cause unconfirmed (verdict "Still unclear"); CMS via NBC: HealthCare.gov remains operational.
+- Not used as a source for any claim in the page; every used fact is traced to a state/NBC/HealthCare.gov source above.

@@ -1,0 +1,61 @@
+7e6934d6a07ec1cefa10ff1b142/get-covered-illinois-notice.txt",
+      "sha256": "6e424c331eae832842ddbfa14a1d7582ef8267e6934d6a07ec1cefa10ff1b142",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/get-covered-illinois-notice.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/0a34323778669c26962d7c3bfad4c2bfea4a9540e6a2a4c23383ff2595239587/healthcare-gov-dates.txt",
+      "sha256": "0a34323778669c26962d7c3bfad4c2bfea4a9540e6a2a4c23383ff2595239587",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/healthcare-gov-dates.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/d671487e5953b11e325a73a4bf4cc84a9039f13cdf426d416592f0be91fb055c/isitahack-vimo-incident.txt",
+      "sha256": "d671487e5953b11e325a73a4bf4cc84a9039f13cdf426d416592f0be91fb055c",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/isitahack-vimo-incident.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/c8a75669633b2116eca517238f961804494ba0ddc8a9da9d76c6d19d6b1c2377/nbc-news-vimo-outage.txt",
+      "sha256": "c8a75669633b2116eca517238f961804494ba0ddc8a9da9d76c6d19d6b1c2377",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/nbc-news-vimo-outage.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/c042d0ce7f78666923003a106fa9a3d38a35101a1e55c80a46522c374a05af21/nevada-health-link-notice.txt",
+      "sha256": "c042d0ce7f78666923003a106fa9a3d38a35101a1e55c80a46522c374a05af21",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/nevada-health-link-notice.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/5d942340cb3889a54f185eb270c89d688953a4d0dc16e354beaf9983e31d20a7/pennie-outage-notice.txt",
+      "sha256": "5d942340cb3889a54f185eb270c89d688953a4d0dc16e354beaf9983e31d20a7",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/pennie-outage-notice.txt"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/run-2026-12-14-xtrends/handoff-write.json",
+    "sha256": "25ae53b80b815cc7309a1fd8c879f80aa4580d9118ccd14f1c02f3d9007ec158"
+  }
+}
+

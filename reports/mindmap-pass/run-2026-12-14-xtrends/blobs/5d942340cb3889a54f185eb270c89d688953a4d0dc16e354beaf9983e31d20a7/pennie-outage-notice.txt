@@ -1,0 +1,7 @@
+URL: https://www.pennie.com
+Retrieved (UTC): 2026-12-14T16:51:02Z
+Capture note: WebFetch condensed extraction; quoted fragments exact.
+- Banner: "The Pennie system was down from Dec 10 – Dec 13 to address a cyber security incident, but it is now safely back online."
+- "Due to this outage, the deadline for Jan 1 coverage has been extended until Dec 22."
+- "If you enrolled or made updates on Dec 10, you will need to take those actions again."
+Corroboration: Philadelphia Inquirer (https://www.inquirer.com/health/pennie-down-cybersecurity-extended-enrollment-deadline-20261212.html, Dec 12 2026): Pennie "extended the deadline to enroll for 2027 coverage by a week, until Dec. 22".

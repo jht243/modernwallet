@@ -1,0 +1,14 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-writer",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/guides/aca-id-verification-december-15-deadline/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "xtrends-2026-12-14-modernwallet"
+}

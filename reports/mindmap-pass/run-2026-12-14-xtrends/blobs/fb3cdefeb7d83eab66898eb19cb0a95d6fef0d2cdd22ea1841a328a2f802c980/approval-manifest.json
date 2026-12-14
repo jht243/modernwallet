@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "preparationMode": "full",
+  "jobId": "xtrends-2026-12-14-modernwallet",
+  "author": "mindmap-build",
+  "date": "2026-12-14",
+  "source": "reports/mindmap-pass/run-2026-12-14-xtrends/brief.txt",
+  "interpretedBrief": "Enrich the existing ACA ID-verification/Dec 15 deadline guide with the state-marketplace outage (Vimo vendor) deadline extensions that primary sources confirm: Georgia and Pennsylvania Dec 22, Illinois Dec 31, redo-after-Dec-10 notes for Pennsylvania and Illinois, Nevada outage and its own Dec 31 date (not confirmed as an extension), HealthCare.gov states keep Dec 15. Drop unverified state claims.",
+  "chartPath": "reports/mindmap-pass/2026-12-14-xtrends.md",
+  "request": {
+    "source": {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/brief.txt",
+      "sha256": "d8c6c91701da95313f50eba40cca98c8b0e45306bb932d5e3b767bd8a9fff915"
+    },
+    "goal": "A reader on the ACA deadline page on Dec 14 learns which state exchanges moved their Jan 1 deadline, to what date, what to redo, and that HealthCare.gov states still use Dec 15.",
+    "requirements": [
+      {
+        "id": "REQ-1",
+        "description": "Add state-by-state outage deadline extensions only where primary sources confirm them (GA/PA Dec 22, IL Dec 31; Nevada stated date and outage), drop unverified claims",
+        "acceptance": "New section in the guide lists each verified state with date and a linked primary source; no unverified state appears",
+        "actionIds": [
+          "A1"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "description": "Include redo-after-Dec-10 notes and that HealthCare.gov states keep Dec 15",
+        "acceptance": "Section states PA and IL Dec 10 actions were not retained and must be redone, and HealthCare.gov states keep Dec 15",
+        "actionIds": [
+          "A1"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "description": "Honor 5-signal guardrail, modeled not tested",
+        "acceptance": "P1 number+unit hook, top-half 180-240w 3-scenario modeled table with walk-away counterexample, link to /budget/aca-subsidy-calculator/, registered Publisher's Take, no testing claim",
+        "actionIds": [
+          "A1"
+        ]
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "problem": "lookup: /guides/aca-id-verification-december-15-deadline - reader goal: finish ACA enrollment by Dec 15 when ID checks stall; page (updated 2026-12-11) has none of the Dec 10-13 state exchange outage extensions. Adjacent-demand evidence (autocomplete estimates, NOT measured): pennie deadline extended 150-1500/mo, georgia access deadline 50-500/mo. No other page covers state extensions. Checked commits: git log of src/data/guides.ts shows the 2026-12-11 creation only.",
+      "solution": "Add a first section 'States That Extended the Dec 15 Deadline' (state table, redo notes, modeled 3-scenario days-left table with walk-away counterexample) to /guides/aca-id-verification-december-15-deadline/, update intro, FAQ, takeaway and sources, refresh Publisher's Take.",
+      "bucket": "update existing body text",
+      "target": "/guides/aca-id-verification-december-15-deadline/",
+      "format": "article section with table",
+      "best_medium": "text + comparison table",
+      "resolved_deliverable": "text + comparison table",
+      "serp_verdict": "unread (DataForSEO unavailable)",
+      "serp_evidence": "SERP not readable this run (no DataForSEO access); fresh news trend, keyword tools lag; news coverage from Inquirer, NBC, state sites.",
+      "reader_question": "Which states extended the ACA Dec 15 deadline after the state marketplace outage, and what must I redo? [verb-only - no PAA, no completions]",
+      "answer": "Georgia and Pennsylvania moved Jan 1 coverage deadlines to Dec 22 and Illinois to Dec 31; Pennsylvania and Illinois users must redo Dec 10 actions; HealthCare.gov states keep Dec 15 (shape: list/figure).",
+      "answer_placement": "section 1: 'States That Extended the Dec 15 Deadline'",
+      "presentation": {
+        "medium": "text + comparison table",
+        "placement": "New section 1, after the intro, top half",
+        "reason": "Finite state cases with fixed dates are answered by a scannable table; the reader's own state determines the row",
+        "readerInputs": [
+          "State of residence"
+        ],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Five fixed state rows; a lookup table answers it without input widgets. The existing ACA subsidy calculator is linked for cost."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static dates; motion adds nothing"
+        }
+      }
+    }
+  ],
+  "emergingClusters": [
+    "No emerging clusters detected this run."
+  ],
+  "exclusions": [
+    "Nevada 'extended to Dec 31': not confirmed as an extension (Dec 31 is Nevada's standing Jan 1 deadline in its 2025 release); stated only as Nevada's own deadline with outage status.",
+    "MN, NJ, NM, OR, VA deadlines: no primary source retrieved; omitted, reader told to check their exchange.",
+    "Outage cause/cyberattack: unconfirmed, WSJ/AP claims via secondary sources not used.",
+    "X posts (ABC7Chicago, ReinventTrust) and isitahack.com: untrusted/secondary, not used as claim sources.",
+    "Testing label: no tests run; ordinary presentation, modeled analysis only."
+  ],
+  "preparation": {
+    "status": "PASS",
+    "readiness": {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/readiness.md",
+      "sha256": "a33a35da8bc3f39c4fc1d01f78dffe65d1b72c6699221b5a1dfe4ad53eda6a75"
+    }
+  },
+  "evidenceFiles": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/brief.txt",
+      "sha256": "d8c6c91701da95313f50eba40cca98c8b0e45306bb932d5e3b767bd8a9fff915"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/coverage-lookup.txt",
+      "sha256": "373e7b3d8d77568f0f7e2318d91410d72c0f22aa2e75f23cf0dbc0c330c5c668"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/keyword-volumes.json",
+      "sha256": "41fc9ef5252b49e04b670a04e7625129fa926f1cfa8e9b53b82d2b4009675838"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/autocomplete.json",
+      "sha256": "401804dd0c2832a49241f615bd05b408a3d7f6eafce1bd98afce4450b2ab8ad1"
+    },
+    {
+      "path": "reports/x-trends/2026-12-14.md",
+      "sha256": "d8c6c91701da95313f50eba40cca98c8b0e45306bb932d5e3b767bd8a9fff915"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/georgia-access-press-release.txt",
+      "sha256": "21828ca44a8006245d7ecb7c681db71ce90928b8fa1dba8c7372f2a165dde8d0"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/get-covered-illinois-notice.txt",
+      "sha256": "6e424c331eae832842ddbfa14a1d7582ef8267e6934d6a07ec1cefa10ff1b142"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/healthcare-gov-dates.txt",
+      "sha256": "0a34323778669c26962d7c3bfad4c2bfea4a9540e6a2a4c23383ff2595239587"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/isitahack-vimo-incident.txt",
+      "sha256": "d671487e5953b11e325a73a4bf4cc84a9039f13cdf426d416592f0be91fb055c"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/nbc-news-vimo-outage.txt",
+      "sha256": "c8a75669633b2116eca517238f961804494ba0ddc8a9da9d76c6d19d6b1c2377"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/nevada-health-link-notice.txt",
+      "sha256": "c042d0ce7f78666923003a106fa9a3d38a35101a1e55c80a46522c374a05af21"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/pennie-outage-notice.txt",
+      "sha256": "5d942340cb3889a54f185eb270c89d688953a4d0dc16e354beaf9983e31d20a7"
+    }
+  ],
+  "executionPlan": [
+    {
+      "phase": 1,
+      "action": "Record advisory cannibalization check (no destructive merges)."
+    },
+    {
+      "phase": 2,
+      "action": "Apply any approved metadata updates (or N/A when none in chart)."
+    },
+    {
+      "phase": 3,
+      "action": "Generate net-new approved routes with verified evidence packets."
+    },
+    {
+      "phase": 4,
+      "action": "Run independent Phase 4 rendered-page audit on all changed routes."
+    },
+    {
+      "phase": 5,
+      "action": "Apply any approved existing-page body enrichments (or N/A when none)."
+    },
+    {
+      "phase": 6,
+      "action": "Add approved inbound and outbound internal links across inspected routes."
+    },
+    {
+      "phase": 7,
+      "action": "Update sitemaps and prepare IndexNow URL list without pre-deploy ping."
+    },
+    {
+      "phase": 8,
+      "action": "Compile Phase 8 execution and cluster summary."
+    },
+    {
+      "phase": 9,
+      "action": "Commit, deploy to main, verify HTTP 200 live renders, and submit IndexNow."
+    }
+  ],
+  "publicationScope": {
+    "commit": true,
+    "push": true,
+    "liveVerification": true,
+    "indexNow": true
+  }
+}

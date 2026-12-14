@@ -687,13 +687,13 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
   },
   "/guides/aca-id-verification-december-15-deadline/": {
     label: "Publisher's Take",
-    reviewedDate: "December 11, 2026",
-    note: "Try the steps in order, and go direct to HealthCare.gov only if Experian has failed and your agent can't offer another verification partner. You'll need to finish enrolling by Dec 15 for Jan 1 coverage, and your insurer sets the first-payment date.",
+    reviewedDate: "December 14, 2026",
+    note: "State exchange deadlines vary after the December 10 to 13 outages, and Pennsylvania and Illinois instruct residents to redo actions taken on December 10. The HealthCare.gov dates page still lists December 15 as of December 14, so do not count on an extension when using the federal marketplace.",
   },
   "/aca-id-verification-december-15-deadline/": {
     label: "Publisher's Take",
-    reviewedDate: "December 11, 2026",
-    note: "Try the steps in order, and go direct to HealthCare.gov only if Experian has failed and your agent can't offer another verification partner. You'll need to finish enrolling by Dec 15 for Jan 1 coverage, and your insurer sets the first-payment date.",
+    reviewedDate: "December 14, 2026",
+    note: "State exchange deadlines vary after the December 10 to 13 outages, and Pennsylvania and Illinois instruct residents to redo actions taken on December 10. The HealthCare.gov dates page still lists December 15 as of December 14, so do not count on an extension when using the federal marketplace.",
   },
   "/alternatives/rocket-money/": {
     label: "Publisher's Take",

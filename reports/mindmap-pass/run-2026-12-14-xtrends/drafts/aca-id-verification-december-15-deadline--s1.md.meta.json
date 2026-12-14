@@ -1,0 +1,67 @@
+{
+ "slug": "aca-id-verification-december-15-deadline--s1",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: RuntimeError: every anthropic key in the pool failed: CONTENT_ANTHROPIC_KEY: HTTP 400: {\"type\":\"error\",\"error\":{\"type\":\"invalid_request_error\",\"message\":\"Your credit balance is too low to access the Anthropic API. ",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 329,
+ "floor": 0,
+ "input_tokens": 23015,
+ "output_tokens": 630,
+ "thinking_tokens": 15321,
+ "cached_tokens": 17026,
+ "est_cost_usd": 0.0656,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 329,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    1,
+    1
+   ],
+   "applied": [
+    {
+     "id": "L13",
+     "quote": "Both exchanges confirmed that actions taken on December 10 were not retained, meaning you will need to take those actions again.",
+     "replacement": "Both exchanges stated that people who enrolled or made updates on December 10 will need to take those actions again.",
+     "type": "unsupported",
+     "why": "Pennie did not state that actions taken on December 10 were not retained."
+    },
+    {
+     "id": "L17",
+     "quote": "If you live in Minnesota, New Jersey, New Mexico, Oregon, Virginia, or any state exchange not listed here, check your own exchange directly because we did not verify them.",
+     "replacement": "",
+     "type": "unlinked-directive",
+     "why": "Directs reader to an outside exchange to check without providing a markdown link."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 359
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 9104
+  }
+ },
+ "seconds": 165.4,
+ "response_id": "hR8ga7G-GLGlo_UP0ODJSA",
+ "generated_at": "2026-12-14T16:58:17+0000"
+}

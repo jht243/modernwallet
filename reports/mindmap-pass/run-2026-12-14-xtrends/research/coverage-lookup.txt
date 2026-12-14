@@ -1,0 +1,23 @@
+coverage_lookup: 1 candidate(s) vs 997 repo pages / 1050 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1596 past-chart lines
+
+### /guides/aca-id-verification-december-15-deadline/  — row - · create new content
+keyword: ACA deadline extended state Vimo outage Georgia Pennsylvania Illinois Nevada
+reader question (new page intent): Which states extended the ACA Dec 15 deadline after the Vimo outage and what must I redo?
+lookup terms: aca id verification december v15 deadline extended state vimo outage georgia pennsylvania illinoi nevada   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/aca-id-verification-december-15-deadline  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.43 on aca id verification december v15 deadline]
+    title: Affordable Care Act (ACA) Dec 15 Deadline and ID Steps
+    desc:  Enroll by December 15 for January 1 Affordable Care Act (ACA) coverage. If identification (ID) verification stalls your application, see three ways to finish.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-11-xtrends.md [table] | Lens 1 news-driven (settlement announced Dec 10). lookup: exact existing page /alternatives/rocket-money (updated 2026-11-16) has no mention of the FTC/state settlement; keyword is_rocket_money_legit 4400/mo KD39, rock
+- 2026-12-11-xtrends.md [table] | Inbound link: /compare/aca-vs-medicaid/ mentions Dec 15 but has no pointer to the ID-proofing explanation. | Add one contextual inbound link in the existing Marketplace-vs-Medicaid enrollment timing passage (no other e
+- 2026-12-11-xtrends.md [table] | Inbound link: ACA subsidy calculator 'what to do if premium jumped' section is the natural bridge to enrollment mechanics. | Add one contextual inbound link in the existing section that mentions Dec 15 (no other edits)
+- 2026-12-11-xtrends.md [exclusions] - Bullet claim 'the deadline is Monday': corrected - Dec 15, 2026 is a Tuesday; pages state the date, not a weekday.
+- 2026-12-12-xtrends.md [table] | lookup: /guides/medicaid-work-requirements-2027-hold-harmless/ (reader goal: understand the Jan 1 rule and the hold-harmless mechanics; names only Oregon as verified, predates Dec 11 state decisions). KFF Dec 11 count 
+- 2026-12-12-xtrends.md [exclusions] - Georgia/New York protection and family-caregiver claims from the scout bullet are unverified at primary level (Stateline/AP unreachable here): WRITE must verify or attribute/omit them; no unverified state is listed as 
+Commits naming the topic: none
+Same run overlap: none
+

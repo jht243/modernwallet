@@ -1,0 +1,7 @@
+## Our Takeaway
+
+Work through ID steps in order: wait 30 minutes or call Experian, ask your broker for Persona or ID.me, or apply directly on [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/). Finish by Dec 15 and ask your insurer for your first-payment date. Missing that date means a Feb 1 start with 31 uncovered days in January.
+
+In our internal deadline analysis, we modeled days left as of Dec 14. The dates page still lists Dec 15 for HealthCare.gov states (1 day left). The [Georgia Office of the Commissioner of Insurance and Safety Fire](https://oci.georgia.gov/press-releases/2026-12-11/georgia-access-announces-enrollment-extension-and-system-maintenance) and Pennsylvania on [Pennie](https://www.pennie.com) list Dec 22 (8 days), while [Get Covered Illinois](https://getcovered.illinois.gov/latest-news.html) lists Dec 31 (17 days). [Nevada Health Link](https://www.nevadahealthlink.com) states Dec 31, but its platform was not operational as of Dec 14 and that is not confirmed as an extension. Pennsylvania and Illinois users must redo Dec 10 actions, and readers on other state exchanges should check their own exchange.
+
+Skip waiting for an extension if your exchange is unlisted. A new notice from CMS or an exchange, or Nevada confirming an extension, would change our answer. Check your subsidy on our [ACA subsidy calculator](/budget/aca-subsidy-calculator/) and submit your application before your ACA deadline.

@@ -1,0 +1,6 @@
+URL: https://oci.georgia.gov/press-releases/2026-12-11/georgia-access-announces-enrollment-extension-and-system-maintenance
+Retrieved (UTC): 2026-12-14T16:51:02Z
+Capture note: WebFetch condensed extraction (verbatim reproduction refused by tool); quoted fragment is exact.
+- Dated December 11, 2026. Office of the Commissioner of Insurance and Safety Fire learned late Thursday of unusual activity in some state technology systems nationwide; cited recent reports of fraudulent enrollments through HealthCare.gov; unscheduled maintenance to add security measures; Georgia Access portal temporarily unavailable.
+- Exact fragment: "are, therefore, extending the enrollment deadline for January coverage from December 15 to December 22."
+- Page does not mention any redo of actions and does not itself say whether Georgia Access is a state-based exchange.

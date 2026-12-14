@@ -1,0 +1,1 @@
+State exchange deadlines vary after the December 10 to 13 outages, and Pennsylvania and Illinois instruct residents to redo actions taken on December 10. The HealthCare.gov dates page still lists December 15 as of December 14, so do not count on an extension when using the federal marketplace.

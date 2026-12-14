@@ -1,0 +1,31 @@
+{
+  "asOf": "2026-12-14",
+  "rows": [
+    {
+      "scenario": "HealthCare.gov state",
+      "deadline": "2026-12-15",
+      "source": "healthcare-gov-dates.txt",
+      "daysLeftFromAsOf": 1
+    },
+    {
+      "scenario": "Georgia or Pennsylvania",
+      "deadline": "2026-12-22",
+      "source": "georgia-access-press-release.txt; pennie-outage-notice.txt",
+      "daysLeftFromAsOf": 8
+    },
+    {
+      "scenario": "Illinois",
+      "deadline": "2026-12-31",
+      "source": "get-covered-illinois-notice.txt",
+      "daysLeftFromAsOf": 17
+    },
+    {
+      "scenario": "Nevada (stated deadline, not confirmed as extension)",
+      "deadline": "2026-12-31",
+      "source": "nevada-health-link-notice.txt",
+      "daysLeftFromAsOf": 17
+    }
+  ],
+  "uncoveredDaysIfMissed": 31,
+  "counterexample": "A reader in a state not listed here, or on HealthCare.gov, has 1 day; extra days elsewhere do not transfer."
+}

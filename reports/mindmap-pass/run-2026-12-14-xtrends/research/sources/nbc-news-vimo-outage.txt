@@ -1,0 +1,7 @@
+URL: https://www.nbcnews.com/tech/security/unusual-cyber-activity-causes-states-take-health-insurance-marketplace-rcna614175
+Retrieved (UTC): 2026-12-14T16:51:02Z
+Capture note: WebFetch condensed extraction.
+- Steve Kopack, NBC News; published Dec. 11, 2026 10:33 PM EST, updated Dec. 12, 2026 3:32 PM EST.
+- Marketplace sites offline in at least nine states (NJ, OR, IL, MN, GA, VA, NM, NV, PA); some outages into a third day; officials cited "unusual activity".
+- Per Vimo as of Dec 12: restored GA, MN, NJ, NM, OR, VA; working on timelines for IL, NV, PA.
+- Extensions named in article: Illinois Dec. 31; Pennsylvania Dec. 22.

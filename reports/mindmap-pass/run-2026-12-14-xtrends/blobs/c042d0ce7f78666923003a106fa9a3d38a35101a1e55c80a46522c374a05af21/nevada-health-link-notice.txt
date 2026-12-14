@@ -1,0 +1,7 @@
+URL: https://www.nevadahealthlink.com
+Retrieved (UTC): 2026-12-14T16:51:02Z
+Capture note: WebFetch condensed extraction; quoted fragments exact.
+- "Nevada Health Link's enrollment platform is currently not operational."
+- "Nevadans have until 12/31/2026 to enroll or change plans for a January 1, 2027 coverage start date."
+- General open enrollment Nov 1 - Jan 15.
+Context: Nevada Health Link's 2025 launch release (nevadahealthlink.com/wp-content/uploads/2025/11/NVHL-PR-OEPLaunch-PY26-FINAL.pdf) also set Dec 31 for Jan 1 coverage, so Dec 31 is Nevada's standing date. The brief's "extended to Dec 31" for Nevada is NOT confirmed as an extension: DROPPED as an extension claim; kept only as Nevada's stated deadline plus outage status.

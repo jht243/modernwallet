@@ -1,0 +1,54 @@
+{
+  "jobId": "xtrends-2026-12-14-modernwallet",
+  "reviewer": "mindmap-chart-reviewer",
+  "round": 1,
+  "manifestSha256": "beccede5a53a8fe4106016fa4f00cc4ce76bfbd3654f44d9d39ef2e12de3b738",
+  "manifestFileSha256": "fb3cdefeb7d83eab66898eb19cb0a95d6fef0d2cdd22ea1841a328a2f802c980",
+  "readinessSha256": "a33a35da8bc3f39c4fc1d01f78dffe65d1b72c6699221b5a1dfe4ad53eda6a75",
+  "verdict": "PASS",
+  "evidence": "Preflight check (delivery-complete-sources-current, 34 parts) passed. Read research/sources/*.txt from disk (no live refetch). Verified against saved primary captures: Georgia OCI release (Dec 15->Dec 22, no redo language, so none may be claimed for GA); Pennie banner (down Dec 10-13, Jan 1 deadline to Dec 22, Dec 10 actions redone, 'cyber security incident' is Pennie's own wording); Get Covered Illinois (down Dec 10-13, deadline Dec 31, Dec 10 actions not retained); NBC (corroborates IL Dec 31 / PA Dec 22, nine states, Vimo restoration list); HealthCare.gov dates page (Dec 15, no state-exchange discussion). Nevada narrowing is correct: nevadahealthlink.com states 12/31/2026 as its deadline and platform not operational, but the capture itself notes Dec 31 is Nevada's standing date, so 'extended' is rightly dropped. MN/NJ/NM/OR/VA and WSJ/AP/X/isitahack claims correctly excluded; cause not stated as cyberattack. Duplicate check: coverage-lookup.txt shows only the exact-slug target; guides.ts lines 44-140 confirm no Vimo/state-extension content and /budget/aca-subsidy-calculator/ already in tools. Date arithmetic checked (Dec14->15=1, ->22=8, ->31=17). Demand honestly labeled autocomplete estimate/not measured, SERP unread recorded; fresh-trend rule applied. Testing: no test claimed, modeled label, ordinary presentation. Manifest hashes, request mapping (REQ-1..3 -> A1), presentation decision and publicationScope are consistent. One substantive finding: caveats below must be carried into WRITE/AUDIT; none block approval.",
+  "findings": [
+    {
+      "id": "CR-1",
+      "severity": "substantive",
+      "summary": "Nevada must not be grouped under an 'extended' row.",
+      "fix": "In the modeled table, either give Nevada its own row or footnote it as 'Nevada's stated deadline, platform not operational as of our Dec 14 check; not confirmed as an extension'. Do not put NV in the same 'extended to Dec 31' row as Illinois."
+    },
+    {
+      "id": "CR-2",
+      "severity": "substantive",
+      "summary": "Redo language is source-specific.",
+      "fix": "State redo-Dec-10 only for Pennsylvania and Illinois. Georgia's release has no redo statement and no source says Georgia Access is state-based; do not assert either. Attribute 'security incident' wording to Pennie/Illinois and do not say cyberattack or name Vimo as cause as fact."
+    },
+    {
+      "id": "CR-3",
+      "severity": "substantive",
+      "summary": "Reconcile inherited statements with the new section.",
+      "fix": "Intro paragraph 2, 'Who This Is Not For' ('skip these steps if you live in a state that runs its own marketplace'), FAQ 'Can I still enroll after Dec 15' and Our Takeaway must agree with the new first section; state-exchange readers now have action items. Use 'as of Dec 14' timestamps and tell readers in MN/NJ/NM/OR/VA or other state exchanges to check their own exchange; do not say HealthCare.gov states have no extension beyond 'dates page still lists Dec 15'."
+    },
+    {
+      "id": "CR-4",
+      "severity": "mechanical",
+      "summary": "Source captures are condensed WebFetch extractions, not verbatim page text.",
+      "fix": "AUDIT should recheck the exact quoted fragments (Pennie, Illinois, Georgia, Nevada) live if feasible. The Nevada 2025-release context line is not saved as its own capture; do not cite it on the page."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "Plan lists exactly GA/PA Dec 22 and IL Dec 31 with linked primary sources (OCI, Pennie, Get Covered Illinois, NBC corroboration), Nevada as stated date plus outage only, unverified states dropped and recorded in exclusions; matches captures in research/sources."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "PA and IL redo-Dec-10 language is verbatim in the Pennie and Get Covered Illinois captures; HealthCare.gov Dec 15 is in the dates capture and phrased as 'dates page still lists Dec 15' rather than a CMS no-extension assertion; placed in section 1."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "Existing page already has P1 hook, Publisher's Take and calculator link; plan backfills a top-half 180-240w modeled 3-scenario table with walk-away counterexample, refreshed Publisher's Take registered under both route aliases, honest 'internal deadline analysis, modeled' label, no testing claim. Date arithmetic reproducible."
+    }
+  ]
+}

@@ -1,0 +1,142 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-12-14-modernwallet",
+  "producer": "x-trends-main",
+  "routes": [
+    "/guides/aca-id-verification-december-15-deadline/"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/fb3cdefeb7d83eab66898eb19cb0a95d6fef0d2cdd22ea1841a328a2f802c980/approval-manifest.json",
+      "sha256": "fb3cdefeb7d83eab66898eb19cb0a95d6fef0d2cdd22ea1841a328a2f802c980",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/ba47174d68ffc00d2c4fc504b746c3ecc10b01e12db929c2e0fb68d691ec26b0/2026-12-14-xtrends.md",
+      "sha256": "ba47174d68ffc00d2c4fc504b746c3ecc10b01e12db929c2e0fb68d691ec26b0",
+      "originPath": "reports/mindmap-pass/2026-12-14-xtrends.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/a33a35da8bc3f39c4fc1d01f78dffe65d1b72c6699221b5a1dfe4ad53eda6a75/readiness.md",
+      "sha256": "a33a35da8bc3f39c4fc1d01f78dffe65d1b72c6699221b5a1dfe4ad53eda6a75",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/3404b30ba9d5b89f686393df1dbd8bf6553c294a72c40351a6fb8e72330dcd41/chart-review.json",
+      "sha256": "3404b30ba9d5b89f686393df1dbd8bf6553c294a72c40351a6fb8e72330dcd41",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/d8c6c91701da95313f50eba40cca98c8b0e45306bb932d5e3b767bd8a9fff915/brief.txt",
+      "sha256": "d8c6c91701da95313f50eba40cca98c8b0e45306bb932d5e3b767bd8a9fff915",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/373e7b3d8d77568f0f7e2318d91410d72c0f22aa2e75f23cf0dbc0c330c5c668/coverage-lookup.txt",
+      "sha256": "373e7b3d8d77568f0f7e2318d91410d72c0f22aa2e75f23cf0dbc0c330c5c668",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/41fc9ef5252b49e04b670a04e7625129fa926f1cfa8e9b53b82d2b4009675838/keyword-volumes.json",
+      "sha256": "41fc9ef5252b49e04b670a04e7625129fa926f1cfa8e9b53b82d2b4009675838",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/401804dd0c2832a49241f615bd05b408a3d7f6eafce1bd98afce4450b2ab8ad1/autocomplete.json",
+      "sha256": "401804dd0c2832a49241f615bd05b408a3d7f6eafce1bd98afce4450b2ab8ad1",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/autocomplete.json"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/d8c6c91701da95313f50eba40cca98c8b0e45306bb932d5e3b767bd8a9fff915/2026-12-14.md",
+      "sha256": "d8c6c91701da95313f50eba40cca98c8b0e45306bb932d5e3b767bd8a9fff915",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/x-trends/2026-12-14.md"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/21828ca44a8006245d7ecb7c681db71ce90928b8fa1dba8c7372f2a165dde8d0/georgia-access-press-release.txt",
+      "sha256": "21828ca44a8006245d7ecb7c681db71ce90928b8fa1dba8c7372f2a165dde8d0",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/georgia-access-press-release.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/6e424c331eae832842ddbfa14a1d7582ef8267e6934d6a07ec1cefa10ff1b142/get-covered-illinois-notice.txt",
+      "sha256": "6e424c331eae832842ddbfa14a1d7582ef8267e6934d6a07ec1cefa10ff1b142",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/get-covered-illinois-notice.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/0a34323778669c26962d7c3bfad4c2bfea4a9540e6a2a4c23383ff2595239587/healthcare-gov-dates.txt",
+      "sha256": "0a34323778669c26962d7c3bfad4c2bfea4a9540e6a2a4c23383ff2595239587",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/healthcare-gov-dates.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/d671487e5953b11e325a73a4bf4cc84a9039f13cdf426d416592f0be91fb055c/isitahack-vimo-incident.txt",
+      "sha256": "d671487e5953b11e325a73a4bf4cc84a9039f13cdf426d416592f0be91fb055c",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/isitahack-vimo-incident.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/c8a75669633b2116eca517238f961804494ba0ddc8a9da9d76c6d19d6b1c2377/nbc-news-vimo-outage.txt",
+      "sha256": "c8a75669633b2116eca517238f961804494ba0ddc8a9da9d76c6d19d6b1c2377",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/nbc-news-vimo-outage.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/c042d0ce7f78666923003a106fa9a3d38a35101a1e55c80a46522c374a05af21/nevada-health-link-notice.txt",
+      "sha256": "c042d0ce7f78666923003a106fa9a3d38a35101a1e55c80a46522c374a05af21",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/nevada-health-link-notice.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/run-2026-12-14-xtrends/blobs/5d942340cb3889a54f185eb270c89d688953a4d0dc16e354beaf9983e31d20a7/pennie-outage-notice.txt",
+      "sha256": "5d942340cb3889a54f185eb270c89d688953a4d0dc16e354beaf9983e31d20a7",
+      "checkedAt": "2026-12-14T16:53:20.338772+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/run-2026-12-14-xtrends/research/sources/pennie-outage-notice.txt"
+    }
+  ],
+  "findings": [],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet"
+}

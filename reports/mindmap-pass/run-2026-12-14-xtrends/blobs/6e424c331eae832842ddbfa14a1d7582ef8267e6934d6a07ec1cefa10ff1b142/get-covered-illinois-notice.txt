@@ -1,0 +1,6 @@
+URL: https://getcovered.illinois.gov/latest-news.html
+Retrieved (UTC): 2026-12-14T16:51:02Z
+Capture note: WebFetch condensed extraction; quoted fragments exact.
+- "was down from December 10-13 to address a security incident"
+- "the deadline for January 1 coverage has been extended to December 31."
+- "The system did not retain any actions taken on Thursday, December 10." Consumers who applied, enrolled or made updates that day "will need to take those actions again".
