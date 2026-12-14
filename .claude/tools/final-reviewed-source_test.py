@@ -506,6 +506,90 @@ class FinalReviewedSourceTests(unittest.TestCase):
         subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'feature'], env=self.env, check=True)
         self.assertIsNone(self.mod._three_way_integrate_reviewed(self.root, 'src/utils/reviewerNotes.ts', conflict_exp, mb))
 
+    def test_three_way_integrate_python_reviewer_notes(self):
+        import ast
+        base_py = (
+            '"""Reviewer notes."""\n'
+            'from __future__ import annotations\n\n'
+            'REVIEWER_NOTES: dict[str, dict[str, str]] = {\n'
+            '    "/gi-bill/payment-schedule/": {\n'
+            '        "label": "Publisher\'s Note",\n'
+            '        "note": "Keep a cash buffer — first-term payments lag.",\n'
+            '    },\n'
+            '}\n\n\n'
+            'def get_reviewer_note(path: str):\n'
+            '    return REVIEWER_NOTES.get(path)\n'
+        ).encode('utf-8')
+        orig_py = (
+            '"""Reviewer notes."""\n'
+            'from __future__ import annotations\n\n'
+            'REVIEWER_NOTES: dict[str, dict[str, str]] = {\n'
+            '    "/gi-bill/payment-schedule/": {\n'
+            '        "label": "Publisher\'s Note",\n'
+            '        "note": "Keep a cash buffer — first-term payments lag.",\n'
+            '    },\n'
+            '    "/explainers/best-tsp-funds/": {\n'
+            '        "label": "Publisher\'s Note",\n'
+            '        "note": "Match allocation to your timeline.",\n'
+            '    },\n'
+            '}\n\n\n'
+            'def get_reviewer_note(path: str):\n'
+            '    return REVIEWER_NOTES.get(path)\n'
+        ).encode('utf-8')
+        exp_py = (
+            '"""Reviewer notes."""\n'
+            'from __future__ import annotations\n\n'
+            'REVIEWER_NOTES: dict[str, dict[str, str]] = {\n'
+            '    "/gi-bill/payment-schedule/": {\n'
+            '        "label": "Publisher\'s Note",\n'
+            '        "note": "Keep a cash buffer — first-term payments lag.",\n'
+            '    },\n'
+            '    "/explainers/fers-vs-tsp/": {\n'
+            '        "label": "Publisher\'s Note",\n'
+            '        "note": "Don’t pick survivor election on monthly pay alone.",\n'
+            '    },\n'
+            '}\n\n\n'
+            'def get_reviewer_note(path: str):\n'
+            '    return REVIEWER_NOTES.get(path)\n'
+        ).encode('utf-8')
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'main'], env=self.env, check=True)
+        self.write_bytes('src/reviewer_notes.py', base_py)
+        self.commit_all('base reviewer_notes.py')
+        mb = subprocess.check_output(['git', '-C', str(self.root), 'rev-parse', 'HEAD'], text=True).strip()
+        subprocess.run(['git', '-C', str(self.root), 'push', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-B', 'feature'], env=self.env, check=True)
+        self.write_bytes('src/reviewer_notes.py', exp_py)
+        self.commit_all('feat reviewer_notes.py')
+
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'main'], env=self.env, check=True)
+        self.write_bytes('src/reviewer_notes.py', orig_py)
+        self.commit_all('main reviewer_notes.py')
+        subprocess.run(['git', '-C', str(self.root), 'push', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'fetch', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'feature'], env=self.env, check=True)
+
+        merged = self.mod._three_way_integrate_reviewed(self.root, 'src/reviewer_notes.py', exp_py, mb)
+        self.assertIsNotNone(merged)
+        merged_str = merged.decode('utf-8')
+        ast.parse(merged_str)
+        self.assertIn('"/gi-bill/payment-schedule/"', merged_str)
+        self.assertIn('"/explainers/best-tsp-funds/"', merged_str)
+        self.assertIn('"/explainers/fers-vs-tsp/"', merged_str)
+        self.assertIn('def get_reviewer_note(path: str):', merged_str)
+        self.assertTrue(self.mod._is_py_record_map_path('src/reviewer_notes.py'))
+        blank_variant = merged_str.replace('\n}\n', '\n\n}\n').encode('utf-8')
+        self.assertTrue(self.mod._record_maps_equal('src/reviewer_notes.py', merged, blank_variant))
+
+        # Conflicting edit to the same Python key fails closed.
+        conflict_exp = exp_py.replace(b'Keep a cash buffer', b'Feat cash buffer')
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'main'], env=self.env, check=True)
+        self.write_bytes('src/reviewer_notes.py', orig_py.replace(b'Keep a cash buffer', b'Main cash buffer'))
+        self.commit_all('main conflict reviewer_notes.py')
+        subprocess.run(['git', '-C', str(self.root), 'push', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'fetch', '-q', 'origin', 'main'], env=self.env, check=True)
+        subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'feature'], env=self.env, check=True)
+        self.assertIsNone(self.mod._three_way_integrate_reviewed(self.root, 'src/reviewer_notes.py', conflict_exp, mb))
+
 
 if __name__ == '__main__':
     unittest.main()

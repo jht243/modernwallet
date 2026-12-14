@@ -1359,6 +1359,75 @@ class Gates(unittest.TestCase):
         people_after = json.loads((self.root / 'src/data/people.json').read_text())
         self.assertEqual([p['slug'] for p in people_after], ['founder-zero', 'fixture'])
 
+    def test_prune_failed_routes_reverts_dict_pages_and_top_level_dicts(self):
+        tools_dir = self.root / '.claude/tools'
+        tools_dir.mkdir(parents=True, exist_ok=True)
+        src_q = Path(__file__).with_name('quarantine.py')
+        if src_q.is_file():
+            (tools_dir / 'quarantine.py').write_bytes(src_q.read_bytes())
+
+        subprocess.run(['git', 'init', '-q'], cwd=self.root, check=True)
+        subprocess.run(['git', 'config', 'user.email', 'test@example.com'], cwd=self.root, check=True)
+        subprocess.run(['git', 'config', 'user.name', 'Test'], cwd=self.root, check=True)
+        (self.root / 'data').mkdir(parents=True, exist_ok=True)
+        (self.root / 'public').mkdir(parents=True, exist_ok=True)
+        (self.root / 'data/books-ledger.json').write_text(json.dumps({'pages': {'existing': {'hub': 'guides'}}}) + '\n')
+        (self.root / 'data/related.json').write_text(json.dumps({'existing': ['a']}) + '\n')
+        (self.root / 'public/sitemap-guides.xml').write_text('<urlset><url><loc>https://fixture.invalid/guides/existing</loc></url></urlset>\n')
+        subprocess.run(['git', 'add', '.'], cwd=self.root, check=True)
+        subprocess.run(['git', 'commit', '-qm', 'init'], cwd=self.root, check=True)
+
+        row2 = copy.deepcopy(self.row)
+        row2.update(id='A2', target='/guides/bad-page', reader_question='Who is bad-page?')
+        brief2 = copy.deepcopy(self.brief)
+        brief2.update(
+            actionId='A2',
+            target='/guides/bad-page',
+            readerAndAnswer={'question': row2['reader_question'], 'answer': row2['answer'], 'placement': row2['answer_placement']},
+            inboundLinks={'required': 1, 'placements': [self.link('/existing', '/guides/bad-page')]},
+            outboundLinks={'placements': [self.link('/guides/bad-page', '/existing')]},
+        )
+        self.plan['actions'].append(row2)
+        self.plan['newPageBriefs'].append(brief2)
+        self.plan['request']['requirements'][0]['actionIds'] = ['A1', 'A2']
+        self.bind_plan()
+        g.chart(self.root, self.plan, self.review())
+
+        (self.root / 'data/books-ledger.json').write_text(json.dumps({'pages': {
+            'existing': {'hub': 'guides'},
+            'fixture': {'hub': 'guides'},
+            'bad-page': {'hub': 'guides'},
+        }}, indent=2) + '\n')
+        (self.root / 'data/related.json').write_text(json.dumps({
+            'existing': ['a'],
+            'fixture': ['existing'],
+            'bad-page': ['existing'],
+        }, indent=2) + '\n')
+        (self.root / 'public/sitemap-guides.xml').write_text(
+            '<urlset>\n'
+            '  <url><loc>https://fixture.invalid/guides/existing</loc></url>\n'
+            '  <url><loc>https://fixture.invalid/guides/fixture</loc></url>\n'
+            '  <url><loc>https://fixture.invalid/guides/bad-page</loc></url>\n'
+            '</urlset>\n'
+        )
+
+        pruned = g.prune_failed_routes(
+            self.root,
+            manifest_path='plan.json',
+            review_path='review.json',
+            failed_routes=['/guides/bad-page'],
+            reason='Final audit blocker on /guides/bad-page',
+            skill='competitor-monitor-auto',
+        )
+        self.assertEqual(pruned['status'], 'PASS')
+        books_after = json.loads((self.root / 'data/books-ledger.json').read_text())
+        self.assertEqual(sorted(books_after['pages'].keys()), ['existing', 'fixture'])
+        related_after = json.loads((self.root / 'data/related.json').read_text())
+        self.assertEqual(sorted(related_after.keys()), ['existing', 'fixture'])
+        sm_after = (self.root / 'public/sitemap-guides.xml').read_text()
+        self.assertIn('/guides/fixture', sm_after)
+        self.assertNotIn('/guides/bad-page', sm_after)
+
     def test_rebind_mechanical_carry_round1_guardrails_preserves_findings_and_blocks_duplicates(self):
         self.bind_plan()
         # 1. Duplicate-collision finding in Round 1 must still be blocked

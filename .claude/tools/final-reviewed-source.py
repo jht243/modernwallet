@@ -330,15 +330,107 @@ def _is_ts_record_map_path(name):
     )
 
 
+def _is_py_record_map_path(name):
+    return (
+        name in ('src/reviewer_notes.py', 'src/data/reviewer_notes.py', 'lib/reviewer_notes.py')
+        or name.endswith('/reviewer_notes.py')
+    )
+
+
+def _is_record_map_path(name):
+    return _is_ts_record_map_path(name) or _is_py_record_map_path(name)
+
+
 def _norm_ts_entry(raw_entry):
     import re
     return re.sub(r'\s+', ' ', raw_entry).strip()
 
 
-def _ts_record_maps_equal(a_bytes, b_bytes):
+def _parse_py_record_map(text):
+    """Parse a Python REVIEWER_NOTES dict-literal module into (header, entries, footer)."""
+    import ast
     try:
-        a_parsed = _parse_ts_record_map(a_bytes.decode('utf-8'))
-        b_parsed = _parse_ts_record_map(b_bytes.decode('utf-8'))
+        tree = ast.parse(text)
+    except SyntaxError:
+        return None
+    raw_bytes = text.encode('utf-8')
+    byte_lines = raw_bytes.splitlines(keepends=True)
+    line_starts = [0]
+    for bl in byte_lines:
+        line_starts.append(line_starts[-1] + len(bl))
+
+    def _byte_off(lineno, col_offset):
+        if lineno < 1 or lineno > len(line_starts):
+            return None
+        return line_starts[lineno - 1] + col_offset
+
+    dict_nodes = []
+    for node in tree.body:
+        if (
+            isinstance(node, ast.Assign)
+            and len(node.targets) == 1
+            and isinstance(node.targets[0], ast.Name)
+            and isinstance(node.value, ast.Dict)
+        ):
+            dict_nodes.append((node.targets[0].id, node.value))
+        elif (
+            isinstance(node, ast.AnnAssign)
+            and isinstance(node.target, ast.Name)
+            and isinstance(node.value, ast.Dict)
+        ):
+            dict_nodes.append((node.target.id, node.value))
+    named = [d for var_name, d in dict_nodes if var_name == 'REVIEWER_NOTES']
+    if len(named) == 1:
+        dict_node = named[0]
+    elif len(named) == 0 and len(dict_nodes) == 1:
+        dict_node = dict_nodes[0][1]
+    else:
+        return None
+
+    dict_start = _byte_off(dict_node.lineno, dict_node.col_offset)
+    dict_end = _byte_off(dict_node.end_lineno, dict_node.end_col_offset)
+    if dict_start is None or dict_end is None:
+        return None
+    if raw_bytes[dict_start:dict_start + 1] != b'{' or raw_bytes[dict_end - 1:dict_end] != b'}':
+        return None
+
+    header = raw_bytes[:dict_start + 1].decode('utf-8')
+    footer = raw_bytes[dict_end - 1:].decode('utf-8')
+    entries = []
+    prev_end = dict_start + 1
+    for k_node, v_node in zip(dict_node.keys, dict_node.values):
+        if k_node is None or not isinstance(k_node, ast.Constant) or not isinstance(k_node.value, str):
+            return None
+        k_start = _byte_off(k_node.lineno, k_node.col_offset)
+        v_end = _byte_off(v_node.end_lineno, v_node.end_col_offset)
+        if k_start is None or v_end is None or k_start < prev_end or v_end > dict_end - 1:
+            return None
+        gap = raw_bytes[prev_end:k_start].decode('utf-8')
+        if gap.strip().strip(','):
+            return None
+        raw_entry = raw_bytes[k_start:v_end].decode('utf-8').strip().rstrip(',')
+        entries.append((k_node.value, raw_entry))
+        prev_end = v_end
+
+    tail_gap = raw_bytes[prev_end:dict_end - 1].decode('utf-8')
+    if tail_gap.strip().strip(','):
+        return None
+    keys = [key for key, _ in entries]
+    if len(keys) != len(set(keys)):
+        return None
+    return header, entries, footer
+
+
+def _record_map_parser_and_indent(name):
+    if _is_py_record_map_path(name):
+        return _parse_py_record_map, '    ', True
+    return _parse_ts_record_map, '  ', False
+
+
+def _record_maps_equal_with(a_bytes, b_bytes, parse_fn):
+    try:
+        a_parsed = parse_fn(a_bytes.decode('utf-8'))
+        b_parsed = parse_fn(b_bytes.decode('utf-8'))
     except UnicodeDecodeError:
         return False
     if a_parsed is None or b_parsed is None:
@@ -352,12 +444,22 @@ def _ts_record_maps_equal(a_bytes, b_bytes):
     )
 
 
-def _merge_ts_record_entries(base_bytes, orig_bytes, exp_bytes):
-    """Fail-closed 3-way merge for TypeScript object-map files like src/data/reviewer-notes.ts."""
+def _ts_record_maps_equal(a_bytes, b_bytes):
+    return _record_maps_equal_with(a_bytes, b_bytes, _parse_ts_record_map)
+
+
+def _record_maps_equal(name, a_bytes, b_bytes):
+    parse_fn, _, _ = _record_map_parser_and_indent(name)
+    return _record_maps_equal_with(a_bytes, b_bytes, parse_fn)
+
+
+def _merge_record_map_entries(base_bytes, orig_bytes, exp_bytes, parse_fn, indent='  ', validate_syntax=False):
+    """Fail-closed 3-way merge for TypeScript or Python route->note record maps."""
+    import ast
     try:
-        b_parsed = _parse_ts_record_map(base_bytes.decode('utf-8'))
-        o_parsed = _parse_ts_record_map(orig_bytes.decode('utf-8'))
-        e_parsed = _parse_ts_record_map(exp_bytes.decode('utf-8'))
+        b_parsed = parse_fn(base_bytes.decode('utf-8'))
+        o_parsed = parse_fn(orig_bytes.decode('utf-8'))
+        e_parsed = parse_fn(exp_bytes.decode('utf-8'))
     except UnicodeDecodeError:
         return None
     if not b_parsed or not o_parsed or not e_parsed:
@@ -400,14 +502,28 @@ def _merge_ts_record_entries(base_bytes, orig_bytes, exp_bytes):
         if k not in seen and k in (exp_changed - orig_changed):
             seen.add(k)
             merged_entries.append((k, v))
-    indent = '  '
     body_text = ',\n'.join(indent + val.lstrip() for _, val in merged_entries)
     if merged_entries:
         body_text = '\n' + body_text + ',\n'
     out = merged_hdr + body_text + merged_ftr.lstrip('\r\n')
-    if _parse_ts_record_map(out) is None:
+    if parse_fn(out) is None:
         return None
+    if validate_syntax:
+        try:
+            ast.parse(out)
+        except SyntaxError:
+            return None
     return out.encode('utf-8')
+
+
+def _merge_ts_record_entries(base_bytes, orig_bytes, exp_bytes):
+    """Fail-closed 3-way merge for TypeScript object-map files like src/data/reviewer-notes.ts."""
+    return _merge_record_map_entries(base_bytes, orig_bytes, exp_bytes, _parse_ts_record_map, indent='  ', validate_syntax=False)
+
+
+def _merge_py_record_entries(base_bytes, orig_bytes, exp_bytes):
+    """Fail-closed 3-way merge for Python dict-map files like src/reviewer_notes.py."""
+    return _merge_record_map_entries(base_bytes, orig_bytes, exp_bytes, _parse_py_record_map, indent='    ', validate_syntax=True)
 
 
 def _parse_python_top_level_units(text):
@@ -593,6 +709,10 @@ def _three_way_integrate_reviewed(root, name, expected, merge_base):
             res_ts = _merge_ts_record_entries(base_bytes, origin_bytes, expected)
             if res_ts is not None:
                 return res_ts
+        if _is_py_record_map_path(name):
+            res_py_map = _merge_py_record_entries(base_bytes, origin_bytes, expected)
+            if res_py_map is not None:
+                return res_py_map
         if name == 'scripts/generate_seo_pages.py' or name.endswith('/generate_seo_pages.py'):
             res_py = _merge_python_page_registry(base_bytes, origin_bytes, expected)
             if res_py is not None:

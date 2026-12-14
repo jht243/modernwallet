@@ -468,6 +468,33 @@ def check_paid_publisher(root: Path, *, site: str = 'https://www.layer3labs.io',
                 continue
             if _account_has_unsolicited_hold(profiles_by_key, open_paylater_keys, r, now_utc):
                 continue
+            cooldown_24h = dt.timedelta(hours=24)
+            hold_chk_raw = str(r.get('accountHoldCheckedAt') or '').strip()
+            if hold_chk_raw:
+                try:
+                    hc_dt = dt.datetime.fromisoformat(hold_chk_raw.replace('Z', '+00:00'))
+                    if hc_dt.tzinfo is not None and (now_utc - hc_dt.astimezone(dt.timezone.utc)) < cooldown_24h:
+                        continue
+                except ValueError:
+                    pass
+            dest_host = str(r.get('destinationSite') or r.get('site') or '').strip().lower()
+            if dest_host.startswith(('http://', 'https://')):
+                dest_host = urllib.parse.urlsplit(dest_host).hostname or ''
+            dest_host = dest_host.removeprefix('www.') or 'layer3labs.io'
+            astro_domains = {
+                'thehoaguide.com', 'droneanddefense.com', 'jetandbeyond.com', 'chalkbox.org',
+                'shavingschool.com', 'diyrepairguide.com', 'newparentpicks.com', 'orbitalintel.org',
+                'partygamekit.com', 'undertheload.com', 'medicalfrontier.org',
+            }
+            if dest_host != 'layer3labs.io' and dest_host not in astro_domains and r.get('allowExisting'):
+                nofit_raw = str(r.get('existingNoFitAt') or '').strip()
+                if nofit_raw:
+                    try:
+                        nf_dt = dt.datetime.fromisoformat(nofit_raw.replace('Z', '+00:00'))
+                        if nf_dt.tzinfo is not None and (now_utc - nf_dt.astimezone(dt.timezone.utc)) < cooldown_24h:
+                            continue
+                    except ValueError:
+                        pass
             send_after_raw = str(r.get('sendAfter') or '').strip()
             if send_after_raw:
                 try:

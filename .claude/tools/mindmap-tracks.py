@@ -1934,12 +1934,13 @@ def match_site_calculators_and_usage(root: Path, query_text: str, target_route: 
             norm_trig = norm_trig.rstrip('/')
         if norm_trig == clean_target.rstrip('/'):
             continue
-        hits = sum(
-            1
+        hit_kws = [
+            kw
             for kw in trig_kws
             if re.search(rf'\b{re.escape(kw)}\b', hay_low)
             or re.search(rf'\b{re.escape(kw.replace("-", " "))}\b', hay_norm_space)
-        )
+        ]
+        hits = len(hit_kws)
         if hits >= min_hits:
             if norm_trig not in discovered and has_git_checkout:
                 t_slug = norm_trig.strip('/').split('/')[-1] or 'tools'

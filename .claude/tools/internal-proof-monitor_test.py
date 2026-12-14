@@ -969,6 +969,80 @@ class InternalProofMonitorTest(unittest.TestCase):
         self.assertFalse(res_masked["usedInternalProof"])
         self.assertEqual(res_masked["qualityTier"], "empty")
 
+    def test_orbitalintel_launch_constellation_guard_and_nested_ts_data_resolution(self):
+        # 1. Commercial rocket /launch/ contract mentioning bare "constellation" must not demand consumer
+        #    /tools/satellite-service-matcher, while /satellites/* still requires it and /launch/ payload still requires rideshare calculator.
+        launch_txt = "Amazon signed a 70-launch contract on Relativity Terran R for its low-Earth-orbit constellation."
+        passed_launch, tools_launch, _ = ipm._check_matching_calculator(
+            "jht243/orbitalintel", "/launch/amazon-leo-terran-r-launch-contract", launch_txt
+        )
+        # Grading must not get easier: a bare "constellation" still demands the matcher on /launch/ (reword the page instead).
+        self.assertFalse(passed_launch)
+        self.assertIn("/tools/satellite-service-matcher", tools_launch)
+
+        sat_txt = "TeraWave is a planned broadband satellite constellation targeting enterprise and consumer terminals."
+        passed_sat, tools_sat, _ = ipm._check_matching_calculator(
+            "jht243/orbitalintel", "/satellites/terawave-explained", sat_txt
+        )
+        self.assertFalse(passed_sat)
+        self.assertIn("/tools/satellite-service-matcher", tools_sat)
+
+        payload_txt = "Terran R carries 23,500 kg reusable payload mass to low Earth orbit for constellation deployment."
+        passed_pay, tools_pay, _ = ipm._check_matching_calculator(
+            "jht243/orbitalintel", "/launch/terran-r-explained", payload_txt
+        )
+        self.assertFalse(passed_pay)
+        self.assertIn("/tools/rideshare-payload-fit-calculator", tools_pay)
+
+        # 2. Nested TypeScript article modules under src/data/autocomplete-pass/ must resolve and match CONTENT_PATH_RE.
+        self.assertTrue(
+            ipm.CONTENT_PATH_RE.match("src/data/autocomplete-pass/service-robots__robotaxi-service-explained.ts")
+        )
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            (repo / "src/data/autocomplete-pass").mkdir(parents=True)
+            nested_file = repo / "src/data/autocomplete-pass/service-robots__robotaxi-service-explained.ts"
+            nested_file.write_text(
+                'const article = {\n'
+                '  slug: "service-robots/robotaxi-service-explained",\n'
+                '  seoTitle: "Robotaxi Service Explained",\n'
+                '  summary: "Waymo runs 200,000+ weekly paid rides and Miami Cybercab launched at a $5 fare across 200+ cars.",\n'
+                '  sections: [\n'
+                '    {\n'
+                '      heading: "Three Rider Scenarios",\n'
+                '      body: ["We calculated fare and wait-time tradeoffs across three rider profiles using published $5 launch and 60% to 75% driver-pay figures. '
+                + ("Published geofence and fleet-supply breakdown covering Miami, Phoenix, and San Francisco rideshare parity. " * 22)
+                + 'When traditional rideshare is still the better fit: multi-stop airport or highway commutes outside the geofence."],\n'
+                '      table: { columns: ["Profile", "Cost"], rows: [["Scenario 1", "$5"], ["Scenario 2", "15% lower"], ["Scenario 3", "20% higher"]] }\n'
+                '    }\n'
+                '  ]\n'
+                '};\n'
+                'export default article;\n'
+            )
+            (repo / "src/data/reviewer-notes.ts").write_text(
+                'export const REVIEWER_NOTES = {\n'
+                '  "/service-robots/robotaxi-service-explained/": {\n'
+                '    label: "Publisher\'s Take",\n'
+                '    note: "Promo launch fares draw riders in, but geofence borders still strand anyone heading to the airport or outer suburbs. Stick with human rideshare whenever your route crosses highway boundaries."\n'
+                '  }\n'
+                '};\n'
+            )
+            resolved = ipm._resolve_page_text(
+                "jht243/the_bot_scout", "/service-robots/robotaxi-service-explained", repo_root=repo
+            )
+            self.assertIn("200,000+ weekly paid rides", resolved)
+            ev = {
+                "route": "/service-robots/robotaxi-service-explained",
+                "routine": "x-trends-mindmap-auto",
+                "usedInternalProof": True,
+                "legitimateExemption": False,
+            }
+            scored = ipm.evaluate_page_quality(ev, "jht243/the_bot_scout", repo_root=repo)
+            self.assertEqual(scored["qualityTier"], "strong", scored)
+            self.assertEqual(scored["qualitySignals"]["qualityScorePct"], 100, scored)
+            self.assertEqual(scored["qualityFlags"], [])
+
 
 if __name__ == "__main__":
     unittest.main()

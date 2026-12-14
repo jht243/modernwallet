@@ -576,6 +576,7 @@ CONTENT_PATH_RE = re.compile(
     r'^('
     r'(?:src/)?data/(?!ia(?:\.|[-_])|related(?:\.|[-_])|links?(?:\.|[-_])|nav(?:igation)?(?:\.|[-_])|menu(?:\.|[-_])|categor(?:y|ies)|destinations(?:\.|[-_])|clusters?(?:\.|[-_])|hubs?(?:\.|[-_])|routes?(?:\.|[-_])|redirects?(?:\.|[-_])|taxonom(?:y|ies)|authors?(?:\.|[-_])|team(?:\.|[-_])|site(?:\.|[-_])|config(?:\.|[-_])|tested-methods|placement|testing-|alternatives-pages|sponsored|affiliate|paid-placements|reviewer-notes|pricing|gear-prices|search-index|sitemap|ledger|backlog|snapshot|seeds?(?:\.|[-_])|[^/]*[-_]seeds?\.)[^/]+\.(?:ts|tsx|json)|'
     r'(?:src/)?data/(?:alternatives|explainers|toolPages)/[^/]+\.json|'
+    r'(?:src/)?data/(?:autocomplete-pass|search-gap|guides|articles|posts|pages|spokes)/[^/]+\.(?:ts|tsx|json)|'
     r'lib/(?!rates|utils|seo|sitemap|schema|constants|ia|related|nav|navigation)[^/]*(?:content|trends|guides|articles|posts|alternatives|comparisons|reviews)[^/]*\.(?:ts|tsx|json)|'
     r'scripts/(?:vr|kw|sg|xtr)[0-9a-z_]+\.py|'
     r'src/content/.*\.(?:md|mdx|json)|'
@@ -1426,10 +1427,24 @@ def _resolve_page_text(
                 except Exception:
                     pass
 
-        # 3. Check TypeScript data stores
-        for pattern in ('src/data/*.ts', 'data/*.ts', 'lib/*.ts'):
+        # 3. Check TypeScript data stores (including nested subfolder modules like src/data/autocomplete-pass/*)
+        seen_ts: set[Path] = set()
+        for pattern in (
+            f'src/data/**/*{slug}.ts',
+            f'data/**/*{slug}.ts',
+            'src/data/*.ts',
+            'src/data/**/*.ts',
+            'data/*.ts',
+            'data/**/*.ts',
+            'lib/*.ts',
+        ):
             for p in sorted(local_dir.glob(pattern)):
-                if not p.is_file() or any(x in p.name for x in ('reviewer-notes', 'reviewerNotes', 'pricing.ts', 'site.ts', 'registry.ts')):
+                if p in seen_ts or not p.is_file():
+                    continue
+                seen_ts.add(p)
+                if any(part in ('node_modules', '__tests__') for part in p.parts):
+                    continue
+                if any(x in p.name for x in ('reviewer-notes', 'reviewerNotes', 'pricing.ts', 'site.ts', 'registry.ts', '.test.', '_test.')):
                     continue
                 rel = str(p.relative_to(local_dir))
                 if repo_root is not None:

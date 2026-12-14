@@ -111,6 +111,7 @@ with tempfile.TemporaryDirectory() as parent:
   (conc/'src/data/reviewer-notes.ts').write_text('export const REVIEWER_NOTES = {\n  "/a/one/": {\n    label: "Take",\n    note: "One",\n  },\n};\n\nexport function getReviewerNote(p: string) { return REVIEWER_NOTES[p]; }\n')
   (conc/'src/utils').mkdir(parents=True,exist_ok=True)
   (conc/'src/utils/reviewerNotes.ts').write_text('export const REVIEWER_NOTES = {\n  "/a/one/": {\n    label: "Take",\n    note: "One",\n  },\n\n};\n')
+  (conc/'src/reviewer_notes.py').write_text('REVIEWER_NOTES: dict[str, dict[str, str]] = {\n    "/a/one/": {\n        "label": "Take",\n        "note": "One",\n    },\n}\n\n\ndef get_reviewer_note(p: str):\n    return REVIEWER_NOTES.get(p)\n')
   git(conc,'add','.');git(conc,'commit','-qm','concurrent base');git(conc,'push','-q','origin','HEAD:main')
   c_base=git(conc,'rev-parse','HEAD').decode().strip()
   c_feat=home/'conc_feat';git(home,'clone','-q',str(remote),str(c_feat));git(c_feat,'config','user.name','fixture');git(c_feat,'config','user.email','fixture@invalid.test')
@@ -119,6 +120,7 @@ with tempfile.TemporaryDirectory() as parent:
    (conc/'public/search-index.json').write_text('[{"t":"One","u":"/a/one","c":"Hub","k":"one","w":0},{"t":"Main","u":"/a/main","c":"Hub","k":"main","w":0}]')
    (conc/'src/data/reviewer-notes.ts').write_text('export const REVIEWER_NOTES = {\n  "/a/one/": {\n    label: "Take",\n    note: "One",\n  },\n  "/a/main/": {\n    label: "Take",\n    note: "Main",\n  },\n};\n\nexport function getReviewerNote(p: string) { return REVIEWER_NOTES[p]; }\n')
    (conc/'src/utils/reviewerNotes.ts').write_text('export const REVIEWER_NOTES = {\n  "/a/one/": {\n    label: "Take",\n    note: "One",\n  },\n  "/a/main/": {\n    label: "Take",\n    note: "Main",\n  },\n\n};\n')
+   (conc/'src/reviewer_notes.py').write_text('REVIEWER_NOTES: dict[str, dict[str, str]] = {\n    "/a/one/": {\n        "label": "Take",\n        "note": "One",\n    },\n    "/a/main/": {\n        "label": "Take",\n        "note": "Main",\n    },\n}\n\n\ndef get_reviewer_note(p: str):\n    return REVIEWER_NOTES.get(p)\n')
    git(conc,'add','.');git(conc,'commit','-qm','concurrent main append');git(conc,'push','-q','origin','HEAD:main')
    os.chdir(c_feat);m=module(c_feat)
    lease=m.marker(c_feat,'search-gap-recovery/leases/');lease.parent.mkdir(parents=True,exist_ok=True)
@@ -126,6 +128,7 @@ with tempfile.TemporaryDirectory() as parent:
    (c_feat/'public/search-index.json').write_text('[{"t":"One","u":"/a/one","c":"Hub","k":"one","w":0},{"t":"Feat","u":"/a/feat","c":"Hub","k":"feat","w":0}]')
    (c_feat/'src/data/reviewer-notes.ts').write_text('export const REVIEWER_NOTES = {\n  "/a/one/": {\n    label: "Take",\n    note: "One",\n  },\n  "/a/feat/": {\n    label: "Take",\n    note: "Feat",\n  },\n};\n\nexport function getReviewerNote(p: string) { return REVIEWER_NOTES[p]; }\n')
    (c_feat/'src/utils/reviewerNotes.ts').write_text('export const REVIEWER_NOTES = {\n  "/a/one/": {\n    label: "Take",\n    note: "One",\n  },\n  "/a/feat/": {\n    label: "Take",\n    note: "Feat",\n  },\n\n};\n')
+   (c_feat/'src/reviewer_notes.py').write_text('REVIEWER_NOTES: dict[str, dict[str, str]] = {\n    "/a/one/": {\n        "label": "Take",\n        "note": "One",\n    },\n    "/a/feat/": {\n        "label": "Take",\n        "note": "Feat",\n    },\n}\n\n\ndef get_reviewer_note(p: str):\n    return REVIEWER_NOTES.get(p)\n')
    crd=c_feat/'reports';crd.mkdir(exist_ok=True);chtml=crd/'c.html';chtml.write_text('<main>conc reviewed</main>');cnote=crd/'c.txt';cnote.write_text('conc finding')
    csnap=crd/'snap.json';csnap.write_text(json.dumps({'manifest':{'canonicalBase':'https://fixture.test','workflowKind':'mindmap-pass','jobId':'conc-job','reviewDependencies':[{'path':'reports/c.txt','sha256':h(cnote)}]},'baseUrl':'http://localhost:4455','reviewSourceArchive':m.snapshot_sources(c_feat,crd),'routes':[{'path':'/a/feat','htmlFile':'reports/c.html','htmlSha256':h(chtml)}]}))
    crev=crd/'rev.json';crev.write_text(json.dumps({'fixture':True,'history':[{'path':'reports/c.txt','sha256':h(cnote)}]}))
@@ -140,11 +143,18 @@ with tempfile.TemporaryDirectory() as parent:
    m_idx=frs._three_way_integrate_reviewed(c_feat,'public/search-index.json',(c_feat/'public/search-index.json').read_bytes(),c_base)
    m_rn=frs._three_way_integrate_reviewed(c_feat,'src/data/reviewer-notes.ts',(c_feat/'src/data/reviewer-notes.ts').read_bytes(),c_base)
    m_rn_utils=frs._three_way_integrate_reviewed(c_feat,'src/utils/reviewerNotes.ts',(c_feat/'src/utils/reviewerNotes.ts').read_bytes(),c_base)
-   assert m_idx is not None and m_rn is not None and m_rn_utils is not None
+   m_rn_py=frs._three_way_integrate_reviewed(c_feat,'src/reviewer_notes.py',(c_feat/'src/reviewer_notes.py').read_bytes(),c_base)
+   assert m_idx is not None and m_rn is not None and m_rn_utils is not None and m_rn_py is not None
    (c_feat/'public/search-index.json').write_bytes(m_idx)
    (c_feat/'src/data/reviewer-notes.ts').write_bytes(m_rn)
    # Simulate deploy-run-to-main.sh preserving blank line before closing brace.
    (c_feat/'src/utils/reviewerNotes.ts').write_text(m_rn_utils.decode().replace('\n};\n','\n\n};\n'))
+   (c_feat/'src/reviewer_notes.py').write_bytes(m_rn_py)
    git(c_feat,'add','public','src');git(c_feat,'commit','-qm','integrated concurrent main')
-   m.require_search_archive(c_feat,{'public/search-index.json','src/data/reviewer-notes.ts','src/utils/reviewerNotes.ts'})
+   m.require_search_archive(c_feat,{'public/search-index.json','src/data/reviewer-notes.ts','src/utils/reviewerNotes.ts','src/reviewer_notes.py'})
+   py_base='REVIEWER_NOTES: dict[str, dict[str, str]] = {\n    "/a/one/": {\n        "label": "Take",\n        "note": "One",\n    },\n}\n'
+   py_rev='REVIEWER_NOTES: dict[str, dict[str, str]] = {\n    "/a/one/": {\n        "label": "Take",\n        "note": "One",\n    },\n    "/a/feat/": {\n        "label": "Take",\n        "note": "Feat",\n    },\n    "/a/held/": {\n        "label": "Take",\n        "note": "Held",\n    },\n}\n'
+   py_cur='REVIEWER_NOTES: dict[str, dict[str, str]] = {\n    "/a/one/": {\n        "label": "Take",\n        "note": "One",\n    },\n    "/a/feat/": {\n        "label": "Take",\n        "note": "Feat",\n    },\n}\n'
+   assert m._verified_route_subset(c_feat,'src/reviewer_notes.py',py_cur.encode(),py_rev.encode(),None,held_routes=('/a/held',),pub_route_set={'/a/feat'},base_bytes_override=py_base.encode())
+   assert not m._verified_route_subset(c_feat,'src/reviewer_notes.py',py_rev.encode(),py_rev.encode(),None,held_routes=('/a/held',),pub_route_set={'/a/feat'},base_bytes_override=py_base.encode())
   os.chdir(original)

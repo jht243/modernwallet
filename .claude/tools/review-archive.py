@@ -356,8 +356,8 @@ def require_search_archive(root, changed):
                     frs=_load_final_reviewed_source()
                     if not exp_b.returncode and frs is not None:
                         integrated=frs._three_way_integrate_reviewed(root,name,exp_b.stdout,saved['baseCommit'])
-                        ts_eq=(hasattr(frs,'_is_ts_record_map_path') and hasattr(frs,'_ts_record_maps_equal') and frs._is_ts_record_map_path(name) and frs._ts_record_maps_equal(integrated,head.stdout)) if integrated is not None else False
-                        if integrated is not None and (integrated==head.stdout or ts_eq):
+                        rec_eq=(hasattr(frs,'_is_record_map_path') and hasattr(frs,'_record_maps_equal') and frs._is_record_map_path(name) and frs._record_maps_equal(name,integrated,head.stdout)) if integrated is not None else False
+                        if integrated is not None and (integrated==head.stdout or rec_eq):
                             matched.add(name)
                 except Exception:
                     pass
@@ -509,36 +509,36 @@ def _verified_route_subset(root, name, current_bytes, reviewed_bytes, base_rev, 
                     return True
         except Exception:
             return False
-    if name == 'src/data/reviewer-notes.ts' or name.endswith('/reviewer-notes.ts'):
-        frs = _load_final_reviewed_source()
-        if frs is not None:
-            bp = frs._parse_ts_record_map(base_str) if base_str.strip() else ('', [], '')
-            cp = frs._parse_ts_record_map(cur_str)
-            rp = frs._parse_ts_record_map(rev_str)
-            if bp and cp and rp:
-                b_map = {k.rstrip('/') or '/': frs._norm_ts_entry(v) for k, v in bp[1]}
-                c_map = {k.rstrip('/') or '/': frs._norm_ts_entry(v) for k, v in cp[1]}
-                r_map = {k.rstrip('/') or '/': frs._norm_ts_entry(v) for k, v in rp[1]}
-                pub_slugs = {'/' + p.strip('/').rsplit('/', 1)[-1] for p in pub_route_set if p.strip('/')}
-                def _is_pub_ts(k):
-                    return k in pub_route_set or k in pub_slugs
-                if cp[0].strip() == rp[0].strip() and cp[2].strip() == rp[2].strip():
-                    ok = True
-                    for k, val in b_map.items():
-                        if not _is_pub_ts(k) and c_map.get(k) != val:
-                            ok = False
-                            break
-                    if ok:
-                        for k, val in c_map.items():
-                            if _is_pub_ts(k):
-                                if r_map.get(k) != val:
-                                    ok = False
-                                    break
-                            elif b_map.get(k) != val:
+    frs = _load_final_reviewed_source()
+    if frs is not None and frs._is_record_map_path(name):
+        parse_fn = frs._parse_py_record_map if frs._is_py_record_map_path(name) else frs._parse_ts_record_map
+        bp = parse_fn(base_str) if base_str.strip() else ('', [], '')
+        cp = parse_fn(cur_str)
+        rp = parse_fn(rev_str)
+        if bp and cp and rp:
+            b_map = {k.rstrip('/') or '/': frs._norm_ts_entry(v) for k, v in bp[1]}
+            c_map = {k.rstrip('/') or '/': frs._norm_ts_entry(v) for k, v in cp[1]}
+            r_map = {k.rstrip('/') or '/': frs._norm_ts_entry(v) for k, v in rp[1]}
+            pub_slugs = {'/' + p.strip('/').rsplit('/', 1)[-1] for p in pub_route_set if p.strip('/')}
+            def _is_pub_ts(k):
+                return k in pub_route_set or k in pub_slugs
+            if cp[0].strip() == rp[0].strip() and cp[2].strip() == rp[2].strip():
+                ok = True
+                for k, val in b_map.items():
+                    if not _is_pub_ts(k) and c_map.get(k) != val:
+                        ok = False
+                        break
+                if ok:
+                    for k, val in c_map.items():
+                        if _is_pub_ts(k):
+                            if r_map.get(k) != val:
                                 ok = False
                                 break
-                    if ok:
-                        return True
+                        elif b_map.get(k) != val:
+                            ok = False
+                            break
+                if ok:
+                    return True
     if current_bytes == reviewed_bytes:
         return not held_routes
     if not held_routes:

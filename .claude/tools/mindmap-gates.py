@@ -4644,6 +4644,21 @@ def plan_batches(root, manifest_path, max_new_pages=3, max_routes=8, out=None):
     return result
 
 
+def _revert_dict_store_keys(cur_map, head_map, failed_set, failed_slugs):
+    """Revert or remove failed route/slug entries from a dict-keyed JSON store."""
+    changed = False
+    for k in list(cur_map.keys()):
+        k_norm = (str(k).rstrip('/') or '/') if str(k).startswith('/') else str(k)
+        k_slug = k_norm.strip('/').rsplit('/', 1)[-1].lower()
+        if k_norm in failed_set or k_slug in failed_slugs:
+            if isinstance(head_map, dict) and k in head_map:
+                cur_map[k] = head_map[k]
+            else:
+                del cur_map[k]
+            changed = True
+    return changed
+
+
 def prune_failed_routes(
     root,
     manifest_path,
@@ -4926,16 +4941,11 @@ def prune_failed_routes(
                                 new_pages.append(item)
                             if changed_store:
                                 cur_doc['pages'] = new_pages
+                        elif isinstance(cur_doc, dict) and isinstance(cur_doc.get('pages'), dict):
+                            head_pages = head_doc.get('pages') if isinstance(head_doc, dict) and isinstance(head_doc.get('pages'), dict) else {}
+                            changed_store = _revert_dict_store_keys(cur_doc['pages'], head_pages, failed_set, failed_slugs)
                         elif isinstance(cur_doc, dict):
-                            for k in list(cur_doc.keys()):
-                                k_norm = (str(k).rstrip('/') or '/') if str(k).startswith('/') else str(k)
-                                k_slug = k_norm.strip('/').rsplit('/', 1)[-1].lower()
-                                if k_norm in failed_set or k_slug in failed_slugs:
-                                    if isinstance(head_doc, dict) and k in head_doc:
-                                        cur_doc[k] = head_doc[k]
-                                    else:
-                                        del cur_doc[k]
-                                    changed_store = True
+                            changed_store = _revert_dict_store_keys(cur_doc, head_doc, failed_set, failed_slugs)
                         elif isinstance(cur_doc, list):
                             head_by_slug = {}
                             if isinstance(head_doc, list):
