@@ -8626,7 +8626,7 @@ export const GUIDES: Guide[] = [
   },
   {
     "slug": "dell-trump-account-250",
-    "updated": "2026-12-01",
+    "updated": "2026-12-13",
     "title": "Dell Trump Account: Who Gets the $250 Deposit?",
     "metaDescription": "Check if your child qualifies for the $250 Dell Trump Account deposit: birth years 2016 to 2024, ZIP code median family income limits, and funding details.",
     "h1": "Dell Trump Account: Who Gets the $250 Deposit?",
@@ -8692,6 +8692,10 @@ export const GUIDES: Guide[] = [
       {
         "question": "Why do some articles say $150,000?",
         "answer": "The initial December 2025 announcement estimated a $150,000 cutoff before automatic enrollment was implemented. After Treasury finished automatic enrollment on October 1, 2026, the income ceiling was adjusted down to $117,300 to cap recipients at 25 million."
+      },
+      {
+        "question": "How do you get or claim the Michael Dell $250 Trump Account deposit?",
+        "answer": "To get the Michael Dell $250 Trump Account deposit, there is no separate grant application — Dell $250 Trump Account eligibility is automatic for U.S.-citizen children with an SSN born January 1, 2016 through December 31, 2024 whose Treasury-recorded ZIP code as of September 29, 2026 has a Census table B19113 median family income of $117,300 or less. Parents claim the child's auto-enrolled account at TrumpAccounts.gov or in the official Trump Accounts app to view and manage the $250 balance."
       },
       {
         "question": "What is the official Trump Account website?",
