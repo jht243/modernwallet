@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-13T16:08:20.183Z",
+  "generated": "2026-12-14T16:08:22.482Z",
   "rows": [
     {
       "vertical": "dataannotation-alternatives",
@@ -68,21 +68,10 @@
       "vertical": "investment-apps-for-beginners",
       "label": "investment apps",
       "roundupSlug": "best-investment-apps-for-beginners",
-      "route": "ENRICH",
-      "qualified": 5,
+      "route": "ACCRUE",
+      "qualified": 4,
       "listed": 4,
-      "missing": [
-        {
-          "domain": "elearning.fcetomoku.edu.ng",
-          "name": "The Top Trading Apps For Beginner Investors Blueprint",
-          "site_url": "https://elearning.fcetomoku.edu.ng",
-          "one_liner": "Dec 3, 2025 — Webull is another excellent choice, especially if you're keen on advanced charting tools and a more in-depth trading experience. While it's ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 14,
-          "primary_email": null
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "money-market-accounts",
@@ -214,31 +203,10 @@
       "vertical": "custodial-roth-ira-providers",
       "label": "custodial Roth IRA providers",
       "roundupSlug": "best-custodial-roth-ira-providers",
-      "route": "ENRICH",
-      "qualified": 5,
+      "route": "ACCRUE",
+      "qualified": 3,
       "listed": 3,
-      "missing": [
-        {
-          "domain": "merceradvisors.com",
-          "name": "merceradvisors.com",
-          "site_url": "https://merceradvisors.com",
-          "one_liner": "",
-          "site_kind": "vendor",
-          "has_pricing": false,
-          "serp_rank": 5,
-          "primary_email": null
-        },
-        {
-          "domain": "tiaa.org",
-          "name": "How a Roth IRA can give your adult children and ...",
-          "site_url": "https://tiaa.org",
-          "one_liner": "Parents and grandparents can fund Roth IRA contributions up to $7,500 annually (2026 limit) for adult children who have earned income, providing a powerful way ... Read more",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": 6,
-          "primary_email": null
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "balance-transfer-credit-cards",
@@ -253,21 +221,10 @@
       "vertical": "personal-loan-rates-by-lender",
       "label": "personal loan lenders",
       "roundupSlug": "personal-loan-rates-by-lender",
-      "route": "ENRICH",
-      "qualified": 23,
+      "route": "ACCRUE",
+      "qualified": 22,
       "listed": 22,
-      "missing": [
-        {
-          "domain": "wealthcone.com",
-          "name": "Local-first personal finance and retirement tax planner (static demo)",
-          "site_url": "https://wealthcone.com/",
-          "one_liner": "Show HN: Local-first personal finance and retirement tax planner (static demo)",
-          "site_kind": "unknown",
-          "has_pricing": false,
-          "serp_rank": null,
-          "primary_email": null
-        }
-      ]
+      "missing": []
     },
     {
       "vertical": "student-loans-bad-credit",
@@ -309,10 +266,21 @@
       "vertical": "cash-back-credit-cards",
       "label": "cash back credit cards",
       "roundupSlug": "best-cash-back-credit-cards",
-      "route": "ACCRUE",
-      "qualified": 0,
+      "route": "ENRICH",
+      "qualified": 1,
       "listed": 0,
-      "missing": []
+      "missing": [
+        {
+          "domain": "streetdirectory.com",
+          "name": "Cash Back Credit Cards Best",
+          "site_url": "https://streetdirectory.com",
+          "one_liner": "The best cash back credit cards offer up to 5% back on eligible purchases and 1% back on all other purchases. 1% regular cash rebate on the total spending.",
+          "site_kind": "unknown",
+          "has_pricing": false,
+          "serp_rank": 6,
+          "primary_email": null
+        }
+      ]
     },
     {
       "vertical": "student-credit-cards",
