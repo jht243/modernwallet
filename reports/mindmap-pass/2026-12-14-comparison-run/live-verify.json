@@ -1,0 +1,107 @@
+{
+  "status": "all-live",
+  "attempts": 1,
+  "verifiedCount": 11,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/compare/hard-vs-soft-credit-inquiry",
+      "finalUrl": "https://www.themodernwallet.com/compare/hard-vs-soft-credit-inquiry",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/hard-vs-soft-credit-inquiry/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/short-term-vs-long-term-capital-gains",
+      "finalUrl": "https://www.themodernwallet.com/compare/short-term-vs-long-term-capital-gains",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/short-term-vs-long-term-capital-gains/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/prepaid-card-vs-debit-card",
+      "finalUrl": "https://www.themodernwallet.com/compare/prepaid-card-vs-debit-card",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/prepaid-card-vs-debit-card/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/what-is-a-good-credit-score",
+      "finalUrl": "https://www.themodernwallet.com/guides/what-is-a-good-credit-score",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/what-is-a-good-credit-score/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/how-to-build-credit-fast",
+      "finalUrl": "https://www.themodernwallet.com/guides/how-to-build-credit-fast",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/how-to-build-credit-fast/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/does-closing-a-credit-card-hurt-your-credit-score",
+      "finalUrl": "https://www.themodernwallet.com/guides/does-closing-a-credit-card-hurt-your-credit-score",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/does-closing-a-credit-card-hurt-your-credit-score/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/ordinary-income-vs-capital-gains-tax",
+      "finalUrl": "https://www.themodernwallet.com/compare/ordinary-income-vs-capital-gains-tax",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/ordinary-income-vs-capital-gains-tax/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/tax-loss-harvesting",
+      "finalUrl": "https://www.themodernwallet.com/guides/tax-loss-harvesting",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/tax-loss-harvesting/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/stock-capital-gains-tax-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/stock-capital-gains-tax-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/stock-capital-gains-tax-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/compare/credit-card-vs-debit-card",
+      "finalUrl": "https://www.themodernwallet.com/compare/credit-card-vs-debit-card",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/compare/credit-card-vs-debit-card/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/money-market-account-debit-card",
+      "finalUrl": "https://www.themodernwallet.com/guides/money-market-account-debit-card",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/money-market-account-debit-card/"
+    }
+  ]
+}
