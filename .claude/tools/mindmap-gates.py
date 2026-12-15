@@ -2078,11 +2078,9 @@ def _safe_cycle_jobs(root, pol, cycle):
         return jobs
 
 
-def _prior_cycle_committed_or_durable(root, journal, cycle):
+def _has_continuation_job(root, old_job):
     import subprocess
-    cid = str((cycle or {}).get('cycleId') or '').strip()
-    old_job = str((cycle or {}).get('jobId') or '').strip()
-    if not cid or not old_job:
+    if not old_job:
         return False
     try:
         git_dir = Path(subprocess.check_output(['git', '-C', str(root), 'rev-parse', '--git-dir'], text=True, timeout=5).strip())
@@ -2093,11 +2091,20 @@ def _prior_cycle_committed_or_durable(root, journal, cycle):
             for mf in cont_dir.glob('*.json'):
                 try:
                     if old_job in mf.read_text(errors='ignore'):
-                        return False
+                        return True
                 except Exception:
                     pass
     except Exception:
         pass
+    return False
+
+
+def _prior_cycle_committed_in_head(root, journal, cycle):
+    import subprocess
+    cid = str((cycle or {}).get('cycleId') or '').strip()
+    old_job = str((cycle or {}).get('jobId') or '').strip()
+    if not cid or not old_job or _has_continuation_job(root, old_job):
+        return False
     cid_bytes = cid.encode()
     try:
         rel = str(journal.path.relative_to(root))
@@ -2106,6 +2113,27 @@ def _prior_cycle_committed_or_durable(root, journal, cycle):
             return True
     except Exception:
         pass
+    return False
+
+
+def _stale_non_search_gap_committed_prior_cycle(root, journal, cycle):
+    old_job = str((cycle or {}).get('jobId') or '').strip()
+    if not old_job or old_job.startswith(('search-gap-', 'sg-')) or 'search-gap' in old_job.lower():
+        return False
+    if cycle.get('liabilityBlocked'):
+        return False
+    return _prior_cycle_committed_in_head(root, journal, cycle)
+
+
+def _prior_cycle_committed_or_durable(root, journal, cycle, dur=None):
+    import subprocess
+    cid = str((cycle or {}).get('cycleId') or '').strip()
+    old_job = str((cycle or {}).get('jobId') or '').strip()
+    if not cid or not old_job or _has_continuation_job(root, old_job):
+        return False
+    if _prior_cycle_committed_in_head(root, journal, cycle):
+        return True
+    cid_bytes = cid.encode()
     for dref in ('refs/heads/automation/content-review-journals', 'refs/remotes/origin/automation/content-review-journals'):
         try:
             dstate = subprocess.run(['git', '-C', str(root), 'show', dref + ':state.json'], capture_output=True, timeout=10)
@@ -2118,6 +2146,19 @@ def _prior_cycle_committed_or_durable(root, journal, cycle):
                         return True
         except Exception:
             pass
+    try:
+        if dur is not None and hasattr(dur, 'backend'):
+            pair = dur.backend(root)
+            if pair is not None:
+                _wcs, store = pair
+                revision, st = store.read()
+                jhead = ((st.get('reviewJournals') or {}).get(journal.key) or {}).get('head') if revision and isinstance(st, dict) else None
+                if jhead:
+                    dj = _wcs.git(root, 'show', f'{revision}:artifacts/{jhead}', check=False, timeout=20)
+                    if dj.returncode == 0 and cid_bytes in dj.stdout:
+                        return True
+    except Exception:
+        pass
     return False
 
 
@@ -2143,6 +2184,15 @@ def _prewrite_check_review_slots_and_archive(root, manifest_file, plan, target_r
         ['git', 'show-ref', '--quiet', 'refs/remotes/origin/automation/content-review-journals'],
         cwd=root, capture_output=True
     ).returncode == 0
+    if not has_durable_ref:
+        try:
+            if subprocess.run(['git', 'remote', 'get-url', 'origin'], cwd=root, capture_output=True, timeout=5).returncode == 0:
+                has_durable_ref = subprocess.run(
+                    ['git', 'ls-remote', '--exit-code', 'origin', 'refs/heads/automation/content-review-journals'],
+                    cwd=root, capture_output=True, timeout=15
+                ).returncode == 0
+        except Exception:
+            pass
     import importlib.util
     spec_p = importlib.util.spec_from_file_location('_prewrite_review_policy', policy_file)
     pol = importlib.util.module_from_spec(spec_p)
@@ -2176,9 +2226,11 @@ def _prewrite_check_review_slots_and_archive(root, manifest_file, plan, target_r
                 ):
                     is_settled = cycle.get('status') == 'passed' or pol.exhausted(cycle)
                     if (
-                        is_settled
-                        and job_id not in _safe_cycle_jobs(root, pol, cycle)
-                        and _prior_cycle_committed_or_durable(root, loaded, cycle)
+                        job_id not in _safe_cycle_jobs(root, pol, cycle)
+                        and (
+                            (is_settled and _prior_cycle_committed_or_durable(root, loaded, cycle, dur=dur))
+                            or _stale_non_search_gap_committed_prior_cycle(root, loaded, cycle)
+                        )
                     ):
                         loaded.append('published', {
                             'cycleId': cycle['cycleId'],

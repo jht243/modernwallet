@@ -652,7 +652,7 @@ GENERIC_TAGLINE_RE = re.compile(
 # Substantive proof signals (evaluated AFTER stripping generic boilerplate taglines)
 SUBSTANTIVE_MATH_RE = re.compile(
     r'worked\s+cost\s+(?:example|model)|'
-    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|margin|vram|bandwidth|two-year|24-month|3-year|annual|orbital(?:\s+cadence)?(?:\s+and\s+power)?|cadence|power|hardware(?:\s+and\s+memory)?|memory|room-sizing|governance|provenance|storage|battery)\s+(?:modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)|'
+    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|interface(?:-count)?|architecture|acquisition|latency|throughput|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|margin|vram|bandwidth|two-year|24-month|3-year|annual|orbital(?:\s+cadence)?(?:\s+and\s+power)?|cadence|power|hardware(?:\s+and\s+memory)?|memory|room-sizing|governance|provenance|storage|battery)\s+(?:model|modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)\b|'
     r'in\s+our\s+(?:internal\s+modeling|internal\s+calculation|internal\s+price\s+calculation|calculated\s+comparison|simple\s+arithmetic\s+from\s+the\s+published\s+figures|scenario\s+modeling|specification\s+modeling)|'
     r'(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|production\s+|representative\s+|verified\s+|publishing\s+|hardware\s+|recording\s+|buyer\s+|travel\s+|carry-on\s+|procurement\s+|site-readiness\s+|deployment\s+|observing\s+|hoa\s+|community\s+|transfer\s+|launch\s+|payload\s+|supplement\s+)?(?:workloads?|scenarios?|profiles?|provenance\s+scenarios?|sizes?|tiers?)|'
     r'(?:buyer|procurement|operator|hoa|board)\s+(?:verification|readiness|decision)\s+(?:checklist|matrix)|'
@@ -755,6 +755,10 @@ def _has_substantive_internal_proof(text: str) -> tuple[bool, list[str], bool]:
             or re.search(r'<table\b[\s\S]*?<tr[\s\S]*?<tr', cleaned, re.I)
         )
         and re.search(r'(?:\$\s*\d|\b\d+(?:\.\d+)?\s*(?:%|credits?|months?|years?|days?|hours?|minutes?|recordings?|languages?|gb\b|tb\b|tops\b))', cleaned, re.I)
+    ) or (
+        re.search(r'\|\s*:?-{2,}:?\s*\|', cleaned)
+        and len(re.findall(r'\bscenario\s*[123a-c]\b', cleaned, re.I)) >= 3
+        and re.search(r'\|\s*[^|\n]*\b\d+(?:\.\d+)?\b', cleaned)
     ):
         proof_types.append('internal_cost_or_spec_modeling')
     for sm in SURVEY_N_RE.finditer(cleaned):
@@ -941,6 +945,19 @@ def _route_keys_for_filename_or_route(val: str) -> list[str]:
     if not stem:
         return [s]
     return list(dict.fromkeys([s, f'/{stem}']))
+
+
+def _slug_for_content_file(fname: str) -> str:
+    """Return the route slug for one content file; `content/compare/index.md` is `/compare`, not `/index`."""
+    p = Path(fname)
+    if p.stem != 'index':
+        return p.stem
+    parts = list(p.parent.parts)
+    if parts[:1] == ['src']:
+        parts = parts[1:]
+    if parts[:1] in (['content'], ['posts']):
+        parts = parts[1:]
+    return '/'.join(parts) or p.stem
 
 
 def _discover_fleet_repos() -> list[tuple[str, str]]:
@@ -1664,7 +1681,10 @@ def _estimate_analysis_words_and_offset(text: str) -> tuple[int, int, float, boo
 
     # Locate first substantive proof offset percentage in `cleaned`
     first_pos = len(cleaned)
-    table_rx = re.compile(r'["\']?(?:scenarioTable|table)["\']?\s*:\s*\{|<table\b', re.I)
+    table_rx = re.compile(
+        r'["\']?(?:scenarioTable|table)["\']?\s*:\s*\{|<table\b|\|[^\n]*\bscenario\b[^\n]*\|\s*\n\|\s*:?-{2,}:?\s*\|',
+        re.I,
+    )
     for rx in (SUBSTANTIVE_MATH_RE, SUBSTANTIVE_LIVE_OR_TEST_RE, SUBSTANTIVE_OPERATOR_RE, table_rx):
         m = rx.search(cleaned)
         if m and m.start() < first_pos:
@@ -1683,7 +1703,7 @@ def _estimate_analysis_words_and_offset(text: str) -> tuple[int, int, float, boo
     else:
         segments = re.split(r'\n\s*\n|(?:\"\s*,\s*\")|(?:\},\s*\{)', cleaned)
     analysis_cue_re = re.compile(
-        r'in\s+our\s+(?:internal\s+)?(?:cost|scenario|specification|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|testing|modeling|analysis|calculation|comparison|evaluation|breakdown)|'
+        r'in\s+our\s+(?:internal\s+)?(?:cost|scenario|specification|interface(?:-count)?|architecture|acquisition|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|testing|modeling|model|analysis|calculation|comparison|evaluation|breakdown)|'
         r'we\s+(?:modeled|calculated|tested)|worked\s+cost\s+example|scenariotable|'
         r'(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|travel\s+|carry-on\s+|workload\s+|procurement\s+|site-readiness\s+|deployment\s+|buyer\s+|observing\s+)?(?:scenarios?|workloads?|profiles?)|'
         r'(?:buyer|procurement|operator)\s+(?:verification|readiness)\s+checklist|'
@@ -2100,7 +2120,7 @@ def _scan_repo_window(item: tuple[str, str], since_iso: str) -> list[dict]:
                 fname.endswith(('.md', '.mdx'))
                 or is_single_page_json
             ):
-                slugs = [Path(fname).stem]
+                slugs = [_slug_for_content_file(fname)]
             if not slugs:
                 continue
             had_concrete_slug = True
@@ -2149,7 +2169,8 @@ def _scan_repo_window(item: tuple[str, str], since_iso: str) -> list[dict]:
                 route_txt = full_txt or patch_added
                 route_has_internal = has_internal
                 route_detected_types = detected_types
-                if fname.endswith(('.ts', '.tsx')) or route in mapped_parent_routes:
+                # A planning list only names pages: grade the published page itself, not its list entry.
+                if fname.endswith(('.ts', '.tsx')) or route in mapped_parent_routes or Path(fname).name == 'page-plan.json':
                     resolved_ts = _resolve_page_text(
                         full_repo,
                         route,

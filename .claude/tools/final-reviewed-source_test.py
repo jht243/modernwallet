@@ -435,6 +435,43 @@ class FinalReviewedSourceTests(unittest.TestCase):
         subprocess.run(['git', '-C', str(self.root), 'checkout', '-qf', 'feature'], env=self.env, check=True)
         self.assertIsNone(self.mod._three_way_integrate_reviewed(self.root, 'scripts/generate_seo_pages.py', conflict_exp, mb))
 
+    def test_three_way_integrate_python_registry_with_static_register_calls_and_legacy_dups(self):
+        base_py = (
+            b'from typing import Any\n'
+            b'PAGES: dict[str, Any] = {}\n\n'
+            b'def _register(path: str, title: str):\n'
+            b'    PAGES[path] = title\n\n'
+            b'def main():\n    pass\n\n'
+            b'if __name__ == "__main__":\n    main()\n\n'
+            b'def main():\n    pass\n\n'
+            b'if __name__ == "__main__":\n    main()\n\n'
+            b'_register(path="/labs/base", title="Base")\n'
+            b'_register(path="/biomarkers/wbc-count", title="WBC Base")\n\n'
+            b'def _register_kw1201_pages():\n    _register(path="/labs/k1", title="K1")\n\n'
+            b'_register_kw1201_pages()\n'
+        )
+        orig_py = base_py + (
+            b'\n\ndef _register_kw1215_pages():\n    _register(path="/labs/podcast", title="Podcast")\n\n'
+            b'_register_kw1215_pages()\n'
+        )
+        exp_py = base_py.replace(b'title="WBC Base"', b'title="WBC 6.4"') + (
+            b'\n\ndef _register_sg1215_pages():\n    _register(path="/labs/microalbumin", title="Micro")\n\n'
+            b'_register_sg1215_pages()\n'
+        )
+        merged = self.mod._merge_python_page_registry(base_py, orig_py, exp_py)
+        self.assertIsNotNone(merged)
+        ns: dict = {}
+        exec(merged.decode('utf-8'), ns)
+        self.assertEqual(ns['PAGES'], {
+            '/labs/base': 'Base',
+            '/biomarkers/wbc-count': 'WBC 6.4',
+            '/labs/k1': 'K1',
+            '/labs/podcast': 'Podcast',
+            '/labs/microalbumin': 'Micro',
+        })
+        orig_overlap = orig_py.replace(b'title="WBC Base"', b'title="WBC Main"')
+        self.assertIsNone(self.mod._merge_python_page_registry(base_py, orig_overlap, exp_py))
+
     def test_three_way_integrate_reviewer_notes_utils_camel_case(self):
         base_ts = (
             b"export const REVIEWER_NOTES: Record<string, { label: string; note: string }> = {\n"

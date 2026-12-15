@@ -969,6 +969,67 @@ class InternalProofMonitorTest(unittest.TestCase):
         self.assertFalse(res_masked["usedInternalProof"])
         self.assertEqual(res_masked["qualityTier"], "empty")
 
+    def _scan_one_commit(self, repo, files, file_texts):
+        def fake_run(cmd, **kwargs):
+            url = cmd[2] if len(cmd) > 2 else ""
+            out = ""
+            if "mindmap-gates.py" in url:
+                out = "abc123"
+            elif "/commits/" in url:
+                out = json.dumps({"files": files})
+            elif "/commits" in url:
+                out = json.dumps([{
+                    "sha": "a" * 40,
+                    "commit": {"message": "Publish guides", "committer": {"date": "2026-12-15T09:00:00Z"}},
+                }])
+            return subprocess.CompletedProcess(cmd, 0 if out else 1, stdout=out, stderr="")
+
+        graded = {}
+
+        def fake_grade(ev, full_repo, page_text="", ref="main", **kwargs):
+            graded[ev.get("route")] = page_text
+            return dict(ev)
+
+        with mock.patch.object(ipm, "_local_scratch_root", return_value=None), mock.patch.object(
+            ipm, "_fetch_file_text_at_ref", return_value=""
+        ), mock.patch.object(
+            ipm, "_get_cached_repo_file", side_effect=lambda r, f, ref="main": file_texts.get(f, "")
+        ), mock.patch.object(ipm.subprocess, "run", side_effect=fake_run), mock.patch.object(
+            ipm, "evaluate_page_quality", side_effect=fake_grade
+        ):
+            ipm._scan_repo_window((repo, "main"), "2026-12-15T00:00:00Z")
+        return graded
+
+    def test_folder_index_pages_are_graded_under_their_own_routes(self):
+        self.assertEqual(ipm._slug_for_content_file("content/compare/index.md"), "compare")
+        self.assertEqual(ipm._slug_for_content_file("src/content/guides/foo/index.mdx"), "guides/foo")
+        self.assertEqual(ipm._slug_for_content_file("src/content/guides/foo.md"), "foo")
+        texts = {
+            "content/compare/index.md": "Compare hub body.",
+            "content/padel/index.md": "Padel page body.",
+        }
+        files = [
+            {"filename": f, "status": "modified", "patch": "+" + ("plain added wording " * 20)} for f in texts
+        ]
+        graded = self._scan_one_commit("jht243/next-court", files, texts)
+        self.assertEqual(graded, {"/compare": "Compare hub body.", "/padel": "Padel page body."})
+
+    def test_planning_list_entry_is_graded_on_the_published_page(self):
+        plan = json.dumps([{"hub": "trips", "slug": "real-guide", "title": "Real guide " * 30}], indent=1)
+        files = [{
+            "filename": "data/page-plan.json",
+            "status": "modified",
+            "patch": "\n".join("+" + ln for ln in plan.splitlines()),
+        }]
+        page = "src/content/guides/real-guide.md"
+        graded = self._scan_one_commit(
+            "jht243/colombia-concierge", files, {"data/page-plan.json": plan, page: "Published page body."}
+        )
+        self.assertEqual(graded, {"/real-guide": "Published page body."})
+        # A listed page whose published text cannot be found is still graded, never dropped.
+        graded = self._scan_one_commit("jht243/colombia-concierge", files, {"data/page-plan.json": plan})
+        self.assertEqual(graded, {"/real-guide": plan})
+
     def test_orbitalintel_launch_constellation_guard_and_nested_ts_data_resolution(self):
         # 1. Commercial rocket /launch/ contract mentioning bare "constellation" must not demand consumer
         #    /tools/satellite-service-matcher, while /satellites/* still requires it and /launch/ payload still requires rideshare calculator.
@@ -1042,6 +1103,44 @@ class InternalProofMonitorTest(unittest.TestCase):
             self.assertEqual(scored["qualityTier"], "strong", scored)
             self.assertEqual(scored["qualitySignals"]["qualityScorePct"], 100, scored)
             self.assertEqual(scored["qualityFlags"], [])
+
+    def test_markdown_interface_model_and_scenario_table_recognized(self):
+        mosa_md = (
+            "---\n"
+            'title: "Modular Open Systems Approach (MOSA) Explained"\n'
+            'introText:\n'
+            '  - "In our 24-part interface model, replacing one part touches 23 custom interfaces vs 1 standard (23x)."\n'
+            "---\n\n"
+            "## Modeled Interface Count\n\n"
+            "In our internal interface-count model, we compared three architectures across component counts.\n\n"
+            "| Scenario | Components (n) | Custom | Standard |\n"
+            "|---|---|---|---|\n"
+            "| **Scenario A** | 6 | 15 | 6 |\n"
+            "| **Scenario B** | 12 | 66 | 12 |\n"
+            "| **Scenario C** | 24 | 276 | 24 |\n\n"
+            + ("Statutory interface verification and data rights tradeoff analysis. " * 22)
+            + "\n\nWhen to walk away (counterexample): Skip when n = 3 components.\n"
+        )
+        notes = {
+            "/defense/mosa-explained": (
+                "Federal statute asks for MOSA to the maximum extent practicable, so always verify data rights before accepting open-architecture claims."
+            )
+        }
+        ev = {"route": "/defense/mosa-explained", "routine": "podcast-pain-pass", "usedInternalProof": False, "legitimateExemption": False}
+        with mock.patch.object(ipm, "_get_repo_reviewer_notes", return_value=(True, notes)):
+            scored = ipm.evaluate_page_quality(ev, "jht243/orbitalintel", page_text=mosa_md)
+        self.assertTrue(scored["usedInternalProof"], scored)
+        self.assertEqual(scored["qualityTier"], "strong", scored)
+        self.assertLess(scored["qualitySignals"]["signal3_aboveTheFold"]["firstProofOffsetPct"], 40.0)
+        self.assertEqual(scored["qualityFlags"], [])
+
+        # Plain Markdown spec table without internal modeling or scenarios must STILL fail Signal 1
+        plain_md = (
+            "# Plain Reference\n\n"
+            "| Spec | Value |\n|---|---|\n| Limit | 10 |\n| Max | 20 |\n"
+        )
+        has_p, _, _ = ipm._has_substantive_internal_proof(plain_md)
+        self.assertFalse(has_p)
 
 
 if __name__ == "__main__":

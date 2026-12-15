@@ -2456,6 +2456,105 @@ class Gates(unittest.TestCase):
             plan_promoted['actions'][1]['bucket'] = 'update existing body text'
             g._verify_link_only_targets_five_signal_compliant(repo, plan_promoted)
 
+    def test_prewrite_check_autoclose_single_branch_durable_and_stale_non_search_gap(self):
+        import hashlib
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp).resolve()
+            remote = tmp_path / 'remote.git'
+            seed = tmp_path / 'seed'
+            checkout = tmp_path / 'cloud'
+            subprocess.run(['git', 'init', '--bare', '-q', str(remote)], check=True)
+            subprocess.run(['git', 'clone', '-q', str(remote), str(seed)], check=True)
+            subprocess.run(['git', 'config', 'user.email', 't@example.com'], cwd=seed, check=True)
+            subprocess.run(['git', 'config', 'user.name', 'T'], cwd=seed, check=True)
+            subprocess.run(['git', 'checkout', '-b', 'main'], cwd=seed, check=True)
+            tools = seed / '.claude/tools'
+            tools.mkdir(parents=True, exist_ok=True)
+            (seed / '.claude/content-review-policy.json').write_bytes(
+                (Path(__file__).resolve().parents[1] / 'content-review-policy.json').read_bytes()
+            )
+            for fn in ('content-review-policy.py', 'content-review-durable.py', 'workflow-control-store.py'):
+                src_f = Path(__file__).with_name(fn)
+                if src_f.is_file():
+                    (tools / fn).write_bytes(src_f.read_bytes())
+
+            import importlib.util
+            sp = importlib.util.spec_from_file_location('_t_pol_sb', tools / 'content-review-policy.py')
+            pol = importlib.util.module_from_spec(sp)
+            sp.loader.exec_module(pol)
+            sd = importlib.util.spec_from_file_location('_t_dur_sb', tools / 'content-review-durable.py')
+            dur = importlib.util.module_from_spec(sd)
+            sd.loader.exec_module(dur)
+            sw = importlib.util.spec_from_file_location('_t_wcs_sb', tools / 'workflow-control-store.py')
+            wcs = importlib.util.module_from_spec(sw)
+            sw.loader.exec_module(wcs)
+
+            base = 'https://www.layer3labs.io'
+            jdir = seed / 'reports/content-review-journals'
+            r_fail = {'verdict': 'FAIL'}
+            r_bytes = json.dumps(r_fail).encode()
+            r_sha = hashlib.sha256(r_bytes).hexdigest()
+            b1 = jdir / 'blobs' / r_sha / 'review.json'
+            b1.parent.mkdir(parents=True, exist_ok=True)
+            b1.write_bytes(r_bytes)
+            r_ref = {'path': str(b1.relative_to(seed)), 'sha256': r_sha}
+
+            # Stale non-search-gap 1/2 FAIL committed in HEAD
+            with pol.Journal(seed, base, '/cities/san-jose-costa-rica') as j_head:
+                j_head.append('begin', {'cycleId': 'cyc-head-old', 'jobId': 'autocomplete-2026-11-18-safetotravel', 'profile': 'high'})
+                adm_h = {'path': 'a', 'sha256': 'a' * 64}
+                j_head.append('reserve', {'number': 1, 'reviewer': 'r', 'fingerprint': 'fp-h', 'admission': adm_h})
+                j_head.append('record', {'number': 1, 'admission': adm_h, 'maximumRounds': 2, 'profile': 'high', 'report': r_ref, 'reportObjectSha256': pol.digest(r_fail), 'verdict': 'FAIL'})
+            # Unfinished search-gap 1/2 FAIL committed in HEAD must STILL block
+            with pol.Journal(seed, base, '/guides/still-locked') as j_blk:
+                j_blk.append('begin', {'cycleId': 'cyc-sg-open', 'jobId': 'search-gap-open-old', 'profile': 'high'})
+                adm_b = {'path': 'a', 'sha256': 'b' * 64}
+                j_blk.append('reserve', {'number': 1, 'reviewer': 'r', 'fingerprint': 'fp-b', 'admission': adm_b})
+                j_blk.append('record', {'number': 1, 'admission': adm_b, 'maximumRounds': 2, 'profile': 'high', 'report': r_ref, 'reportObjectSha256': pol.digest(r_fail), 'verdict': 'FAIL'})
+
+            subprocess.run(['git', 'add', '.'], cwd=seed, check=True)
+            subprocess.run(['git', 'commit', '-q', '-m', 'main-base'], cwd=seed, check=True)
+            subprocess.run(['git', 'push', '-q', '-u', 'origin', 'main'], cwd=seed, check=True)
+
+            # Create durable-only exhausted journal in origin/automation/content-review-journals (not in main HEAD!)
+            with pol.Journal(seed, base, '/guides/chatgpt-plus-free-trial') as j_dur:
+                j_dur.append('begin', {'cycleId': 'cyc-dur-exh', 'jobId': 'namedrop-sitewide-positioning-20261121', 'profile': 'standard'})
+                adm_d1 = {'path': 'a', 'sha256': 'c' * 64}
+                adm_d2 = {'path': 'a', 'sha256': 'd' * 64}
+                j_dur.append('reserve', {'number': 1, 'reviewer': 'r', 'fingerprint': 'fp-d1', 'admission': adm_d1})
+                j_dur.append('record', {'number': 1, 'admission': adm_d1, 'maximumRounds': 2, 'profile': 'standard', 'report': r_ref, 'reportObjectSha256': pol.digest(r_fail), 'verdict': 'FAIL'})
+                j_dur.append('reserve', {'number': 2, 'reviewer': 'r', 'fingerprint': 'fp-d2', 'admission': adm_d2})
+                j_dur.append('record', {'number': 2, 'admission': adm_d2, 'maximumRounds': 2, 'profile': 'standard', 'report': r_ref, 'reportObjectSha256': pol.digest(r_fail), 'verdict': 'FAIL'})
+            rel_dur = str(j_dur.path.relative_to(seed))
+            raw_dur = j_dur.path.read_bytes()
+            sha_dur = wcs.sha(raw_dur)
+            store = wcs.Store(seed, ref=dur.REF)
+            store.mutate(
+                lambda st: st.update({
+                    'version': 1,
+                    'job': {'artifacts': {}},
+                    'reviewJournals': {j_dur.key: {'identity': j_dur.identity, 'head': sha_dur, 'artifacts': {rel_dur: sha_dur}}},
+                }),
+                artifacts=[rel_dur],
+            )
+
+            # Simulate --single-branch cloud checkout (no refs/heads or refs/remotes/origin/automation/content-review-journals!)
+            subprocess.run(['git', 'clone', '-q', '--single-branch', '--branch', 'main', str(remote), str(checkout)], check=True)
+            m_file = checkout / 'reports/run/approval-manifest.json'
+            m_file.parent.mkdir(parents=True, exist_ok=True)
+            plan = {'canonicalBase': base, 'jobId': 'search-gap-newrun'}
+            g._prewrite_check_review_slots_and_archive(checkout, m_file, plan, ['/guides/chatgpt-plus-free-trial', '/cities/san-jose-costa-rica'])
+
+            sp_c = importlib.util.spec_from_file_location('_t_pol_chk', checkout / '.claude/tools/content-review-policy.py')
+            pol_c = importlib.util.module_from_spec(sp_c)
+            sp_c.loader.exec_module(pol_c)
+            for rt in ('/guides/chatgpt-plus-free-trial', '/cities/san-jose-costa-rica'):
+                with pol_c.Journal(checkout, base, rt) as j_chk:
+                    self.assertEqual(j_chk.cycle['status'], 'published')
+
+            with self.assertRaises(ValueError):
+                g._prewrite_check_review_slots_and_archive(checkout, m_file, plan, ['/guides/still-locked'])
+
 
 if __name__ == '__main__':
     unittest.main()

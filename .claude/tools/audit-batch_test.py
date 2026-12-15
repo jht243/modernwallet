@@ -415,6 +415,93 @@ class AuditBatchPendingResumeTests(unittest.TestCase):
             self.assertEqual(appended[0][1]['release'], 'auto-closed-prior-run')
             self.assertEqual(appended[0][1]['supersededByJobId'], 'search-gap-bf8583767d4f46a1bb2d3dfd240fd332')
 
+    def test_reserve_or_repair_route_single_branch_durable_and_stale_non_search_gap(self):
+        import subprocess
+        mod = load_audit_batch()
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            subprocess.run(['git', 'init', '-q'], cwd=root, check=True)
+            subprocess.run(['git', 'config', 'user.email', 't@example.com'], cwd=root, check=True)
+            subprocess.run(['git', 'config', 'user.name', 'T'], cwd=root, check=True)
+            base = 'https://www.layer3labs.io'
+            rt_sg = '/guides/chatgpt-plus-free-trial'
+            k_sg = hashlib.sha256(f'jht243/layer3labs\0{base}\0{rt_sg}'.encode()).hexdigest()
+            j_sg = root / f'reports/content-review-journals/{k_sg}.jsonl'
+            rt_old = '/cities/san-jose-costa-rica'
+            k_old = hashlib.sha256(f'jht243/layer3labs\0{base}\0{rt_old}'.encode()).hexdigest()
+            j_old = root / f'reports/content-review-journals/{k_old}.jsonl'
+            j_old.parent.mkdir(parents=True, exist_ok=True)
+            j_old.write_text('{"kind":"begin","data":{"cycleId":"cyc-auto-1"}}\n')
+            subprocess.run(['git', 'add', '.'], cwd=root, check=True)
+            subprocess.run(['git', 'commit', '-q', '-m', 'init'], cwd=root, check=True)
+
+            # Case 1: --single-branch durable-only exhausted journal (not in HEAD, no local durable refs)
+            appended_sg = []
+
+            class JournalSg:
+                def __init__(self, r, b, rt):
+                    self.path = j_sg if rt == rt_sg else j_old
+                    self.key = k_sg if rt == rt_sg else k_old
+                    self.cycle = (
+                        {
+                            'cycleId': 'cyc-namedrop-20261121',
+                            'jobId': 'namedrop-sitewide-positioning-20261121',
+                            'status': 'needs-fix',
+                            'rounds': [{'number': 1, 'status': 'complete', 'verdict': 'FAIL'},
+                                       {'number': 2, 'status': 'complete', 'verdict': 'FAIL'}],
+                        }
+                        if rt == rt_sg
+                        else {
+                            'cycleId': 'cyc-auto-1',
+                            'jobId': 'autocomplete-2026-11-18-safetotravel',
+                            'status': 'needs-fix',
+                            'rounds': [{'number': 1, 'status': 'complete', 'verdict': 'FAIL'}],
+                        }
+                    )
+
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *args):
+                    return False
+
+                def append(self, kind, data):
+                    appended_sg.append((self.key, kind, data))
+                    if kind == 'published':
+                        self.cycle['status'] = 'published'
+
+            fake_wcs = types.SimpleNamespace(
+                git=lambda r, *a, **kw: types.SimpleNamespace(
+                    returncode=0, stdout=b'{"kind":"begin","data":{"cycleId":"cyc-namedrop-20261121"}}\n'
+                )
+            )
+            fake_store = types.SimpleNamespace(
+                read=lambda: ('deadbeef' * 5, {'version': 1, 'reviewJournals': {k_sg: {'head': 'h1'}}})
+            )
+            crp = types.SimpleNamespace(
+                durable_reviews=lambda r: types.SimpleNamespace(
+                    restore=lambda r2, j: None,
+                    cache=lambda *a: None,
+                    backend=lambda r2: (fake_wcs, fake_store),
+                ),
+                Journal=JournalSg,
+                cycle_jobs=lambda r, c: {c['jobId']},
+                exhausted=lambda c: c['jobId'] == 'namedrop-sitewide-positioning-20261121',
+                reserve=lambda *a: {'number': 1, 'admissionArtifact': {'path': 'reports/run/adm.json', 'sha256': 'c' * 64}},
+            )
+            snap = {
+                'manifest': {'canonicalBase': base},
+                'routes': [{'path': rt_sg, 'fingerprint': 'fp1'}, {'path': rt_old, 'fingerprint': 'fp2'}],
+            }
+            for route_obj in snap['routes']:
+                res = mod._reserve_or_repair_route(
+                    root, crp, snap, root / 'reports/run/snap.json',
+                    route_obj, 'search-gap-new', 'independent-auditor', root / 'reports/run/adm.json',
+                    prior_reports=(), preflight=None, accepts_preflight=True, repair_pending_failure=None,
+                )
+                self.assertEqual(res['number'], 1)
+            self.assertEqual([x[0] for x in appended_sg], [k_sg, k_old])
+
 
 if __name__ == '__main__':
     unittest.main()

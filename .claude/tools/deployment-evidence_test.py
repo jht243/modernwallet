@@ -75,4 +75,19 @@ class Tests(unittest.TestCase):
         with patch.object(p,'git',side_effect=git),self.assertRaises(ValueError):
             p.verify(self.root,{**cf_val,'serviceType':'worker'},'https://fixture.invalid'+p.ENDPOINT,'2'*40)
 
+    def test_fetch_falls_back_to_blobless_promisor_on_partial_clone_error(self):
+        import subprocess
+        calls=[]
+        def fake_run(cmd, cwd=None, capture_output=True, text=False, timeout=None):
+            calls.append(list(cmd))
+            if '--filter=blob:none' in cmd:
+                return subprocess.CompletedProcess(cmd, 0, stdout=b'', stderr=b'')
+            return subprocess.CompletedProcess(cmd, 128, stdout=b'', stderr=b'fatal: missing blob object')
+        with patch.object(p.subprocess,'run',side_effect=fake_run):
+            out=p.git(self.root,'fetch','--quiet','--no-tags','--no-write-fetch-head','origin','a'*40)
+        self.assertEqual(out,'')
+        self.assertEqual(len(calls),2)
+        self.assertIn('--filter=blob:none',calls[1])
+        self.assertIn('remote.origin.partialclonefilter=blob:none',calls[1])
+
 if __name__=='__main__':unittest.main()

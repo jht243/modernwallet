@@ -555,22 +555,29 @@ def _parse_python_top_level_units(text):
                 break
         raw_starts.append(start_ln)
 
-    # Identify first keyed definition (FunctionDef / ClassDef / single-Name Assign / AnnAssign)
+    # Identify first keyed definition (FunctionDef / ClassDef / single-Name Assign / AnnAssign / _register)
     def _node_key(node):
         if isinstance(node, (ast.FunctionDef, ast.AsyncFunctionDef)):
-            return f'fn:{node.name}', node.name
+            return f'fn:{node.name}', node.name, True
         if isinstance(node, ast.ClassDef):
-            return f'cls:{node.name}', None
+            return f'cls:{node.name}', None, True
         if isinstance(node, ast.Assign) and len(node.targets) == 1 and isinstance(node.targets[0], ast.Name):
-            return f'var:{node.targets[0].id}', None
+            return f'var:{node.targets[0].id}', None, True
         if isinstance(node, ast.AnnAssign) and isinstance(node.target, ast.Name):
-            return f'var:{node.target.id}', None
-        return None, None
+            return f'var:{node.target.id}', None, True
+        if isinstance(node, ast.Expr) and isinstance(node.value, ast.Call) and isinstance(node.value.func, ast.Name):
+            if node.value.func.id == '_register':
+                for kw in node.value.keywords:
+                    if kw.arg == 'path' and isinstance(kw.value, ast.Constant) and isinstance(kw.value.value, str):
+                        return f'reg:{kw.value.value}', None, True
+        import hashlib
+        digest = hashlib.sha256(ast.dump(node, include_attributes=False).encode('utf-8')).hexdigest()[:16]
+        return f'stmt:{digest}', None, False
 
     first_def_idx = None
     for idx, node in enumerate(tree.body):
-        ukey, _ = _node_key(node)
-        if ukey is not None:
+        ukey, _, strict_unique = _node_key(node)
+        if strict_unique:
             first_def_idx = idx
             break
     if first_def_idx is None:
@@ -582,11 +589,14 @@ def _parse_python_top_level_units(text):
     i = first_def_idx
     while i < n_body:
         node = tree.body[i]
-        ukey, fn_name = _node_key(node)
+        ukey, fn_name, _ = _node_key(node)
         if ukey is None:
             return None
         if ukey in seen_keys:
-            return None
+            suffix = 2
+            while f'{ukey}#{suffix}' in seen_keys:
+                suffix += 1
+            ukey = f'{ukey}#{suffix}'
         seen_keys.add(ukey)
         next_i = i + 1
         # Bundle immediately following top-level `_register_foo()` call with `def _register_foo():`

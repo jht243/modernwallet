@@ -29,7 +29,18 @@ def config(root):
     return value
 
 def git(root,*args):
+    promisor=['-c','remote.origin.promisor=true','-c','remote.origin.partialclonefilter=blob:none']
     result=subprocess.run(['git',*args],cwd=root,capture_output=True,timeout=60)
+    if result.returncode!=0 and args:
+        if args[0]=='fetch':
+            result=subprocess.run(['git',*promisor,'fetch','--filter=blob:none',*args[1:]],cwd=root,capture_output=True,timeout=60)
+        elif args[:2]==('merge-base','--is-ancestor'):
+            sh=subprocess.run(['git','rev-parse','--is-shallow-repository'],cwd=root,capture_output=True,text=True,timeout=10)
+            if sh.returncode==0 and sh.stdout.strip()=='true':
+                subprocess.run(['git',*promisor,'fetch','--filter=blob:none','--quiet','--no-tags','--no-write-fetch-head','--deepen=200','origin'],cwd=root,capture_output=True,timeout=60)
+                result=subprocess.run(['git',*args],cwd=root,capture_output=True,timeout=60)
+        elif args[0]=='diff':
+            result=subprocess.run(['git',*promisor,*args],cwd=root,capture_output=True,timeout=60)
     require(result.returncode==0,'Repository lineage could not be verified')
     return result.stdout.decode().strip()
 

@@ -85,13 +85,10 @@ def _sync_snapshot_path_if_mutable(root: Path, snapshot_path: Path, doc: dict) -
     _write_snapshot_preserving_order(resolved_snap, doc)
 
 
-def _cycle_is_committed_or_durable(root: Path, journal, cycle: dict) -> bool:
+def _has_continuation_job(root: Path, old_job: str) -> bool:
     import subprocess as _sp
-    cid = str(cycle.get('cycleId') or '').strip()
-    old_job = str(cycle.get('jobId') or '').strip()
-    if not cid or not old_job:
+    if not old_job:
         return False
-    # Never auto-close a cycle bound to an active Search Gap continuation marker in this repo
     try:
         git_dir = Path(_sp.check_output(['git', '-C', str(root), 'rev-parse', '--git-dir'], text=True, timeout=5).strip())
         if not git_dir.is_absolute():
@@ -101,11 +98,20 @@ def _cycle_is_committed_or_durable(root: Path, journal, cycle: dict) -> bool:
             for mf in cont_dir.glob('*.json'):
                 try:
                     if old_job in mf.read_text(errors='ignore'):
-                        return False
+                        return True
                 except Exception:
                     pass
     except Exception:
         pass
+    return False
+
+
+def _cycle_is_committed_in_head(root: Path, journal, cycle: dict) -> bool:
+    import subprocess as _sp
+    cid = str((cycle or {}).get('cycleId') or '').strip()
+    old_job = str((cycle or {}).get('jobId') or '').strip()
+    if not cid or not old_job or _has_continuation_job(root, old_job):
+        return False
     cid_bytes = cid.encode()
     try:
         rel = str(journal.path.relative_to(root))
@@ -114,6 +120,27 @@ def _cycle_is_committed_or_durable(root: Path, journal, cycle: dict) -> bool:
             return True
     except Exception:
         pass
+    return False
+
+
+def _stale_non_search_gap_committed_prior_cycle(root: Path, journal, cycle: dict) -> bool:
+    old_job = str((cycle or {}).get('jobId') or '').strip()
+    if not old_job or old_job.startswith(('search-gap-', 'sg-')) or 'search-gap' in old_job.lower():
+        return False
+    if cycle.get('liabilityBlocked'):
+        return False
+    return _cycle_is_committed_in_head(root, journal, cycle)
+
+
+def _cycle_is_committed_or_durable(root: Path, journal, cycle: dict, crp=None) -> bool:
+    import subprocess as _sp
+    cid = str(cycle.get('cycleId') or '').strip()
+    old_job = str(cycle.get('jobId') or '').strip()
+    if not cid or not old_job or _has_continuation_job(root, old_job):
+        return False
+    if _cycle_is_committed_in_head(root, journal, cycle):
+        return True
+    cid_bytes = cid.encode()
     for dref in ('refs/heads/automation/content-review-journals', 'refs/remotes/origin/automation/content-review-journals'):
         try:
             dstate = _sp.run(['git', '-C', str(root), 'show', dref + ':state.json'], capture_output=True, timeout=10)
@@ -126,6 +153,24 @@ def _cycle_is_committed_or_durable(root: Path, journal, cycle: dict) -> bool:
                         return True
         except Exception:
             pass
+    try:
+        durable = crp.durable_reviews(root) if (crp is not None and hasattr(crp, 'durable_reviews')) else None
+        if durable is None or not hasattr(durable, 'backend'):
+            df = root / '.claude/tools/content-review-durable.py'
+            if df.is_file() and crp is None:
+                durable = _load('_durable_review_check', df)
+        if durable is not None and hasattr(durable, 'backend'):
+            pair = durable.backend(root)
+            if pair is not None:
+                _wcs, store = pair
+                revision, st = store.read()
+                jhead = ((st.get('reviewJournals') or {}).get(journal.key) or {}).get('head') if revision and isinstance(st, dict) else None
+                if jhead:
+                    dj = _wcs.git(root, 'show', f'{revision}:artifacts/{jhead}', check=False, timeout=20)
+                    if dj.returncode == 0 and cid_bytes in dj.stdout:
+                        return True
+    except Exception:
+        pass
     return False
 
 
@@ -245,12 +290,17 @@ def _reserve_or_repair_route(root, crp, snapshot, snapshot_path, page, job, revi
         return crp.repair_pending(
             root, repaired_snap or snapshot_path, page['path'], repair_job, reviewer, target_adm, failure_file,
         )
+    is_settled = cycle is not None and (
+        cycle.get('status') == 'passed' or (hasattr(crp, 'exhausted') and crp.exhausted(cycle))
+    )
     if (
         cycle is not None
         and cycle.get('status') != 'published'
-        and (cycle.get('status') == 'passed' or (hasattr(crp, 'exhausted') and crp.exhausted(cycle)))
         and job not in _safe_cycle_jobs(root, crp, cycle)
-        and _cycle_is_committed_or_durable(root, journal, cycle)
+        and (
+            (is_settled and _cycle_is_committed_or_durable(root, journal, cycle, crp=crp))
+            or _stale_non_search_gap_committed_prior_cycle(root, journal, cycle)
+        )
     ):
         with crp.Journal(root, snapshot['manifest']['canonicalBase'], page['path']) as j_close:
             if j_close.cycle and j_close.cycle.get('cycleId') == cycle.get('cycleId') and j_close.cycle.get('status') != 'published':
