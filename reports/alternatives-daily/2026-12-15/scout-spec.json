@@ -1,0 +1,386 @@
+{
+ "track": "alternatives",
+ "jobId": "mindmap-alternatives-2026-12-15",
+ "canonicalBase": "https://www.themodernwallet.com",
+ "candidates": [
+  {
+   "target": "/alternatives/ally-invest/",
+   "subject": "Ally Invest",
+   "title": "Ally Invest Alternatives 2026: Brokerage Fees Compared",
+   "officialUrl": "https://www.ally.com/invest/",
+   "officialHosts": [
+    "ally.com",
+    "www.ally.com"
+   ],
+   "primaryKeyword": "ally invest alternatives",
+   "readerQuestion": "What can I use instead of Ally Invest? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Fidelity, Charles Schwab, Webull, Firstrade, Fidelity Go and Schwab Intelligent Portfolios are Ally Invest alternatives. Ally Invest lists $0 commissions on U.S.-listed stocks and ETFs and $0.50 per options contract, against $0.65 at Fidelity and Schwab and $0 at Webull and Firstrade.",
+   "counterexample": "Walk away from a switch if you trade fewer than 20 options contracts a month, since the $0.50 contract fee costs only $10 a month; skip a move to Firstrade when you want an in-house robo portfolio.",
+   "scenarios": [
+    {
+     "name": "20 options contracts a month",
+     "seats": 1,
+     "monthlyVolume": 20
+    },
+    {
+     "name": "100 options contracts a month",
+     "seats": 1,
+     "monthlyVolume": 100
+    },
+    {
+     "name": "400 options contracts a month",
+     "seats": 1,
+     "monthlyVolume": 400
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Ally Invest",
+     "planName": "Ally Invest Self-Directed Trading",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.5,
+     "bestFit": "DIY investors who also bank with Ally",
+     "notes": "$0 commission on stocks and ETFs; $0.50 per options contract; Robo Portfolios from $100 with $0 or 0.30% a year",
+     "limits": "",
+     "sourceUrl": "https://www.ally.com/invest/self-directed-trading/",
+     "modeled": true
+    },
+    {
+     "name": "Fidelity",
+     "planName": "Fidelity Online Trading",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.65,
+     "bestFit": "investors wanting $0 commissions and no minimums",
+     "notes": "$0 online US stock and ETF trades; options $0.65 per contract; no account minimums",
+     "limits": "",
+     "sourceUrl": "https://www.fidelity.com/trading/commissions-margin-rates",
+     "modeled": true
+    },
+    {
+     "name": "Charles Schwab",
+     "planName": "Schwab Online Trading",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.65,
+     "bestFit": "investors wanting a large branch and service network",
+     "notes": "$0 online stock and ETF commissions; options $0.65 per contract; no account minimums",
+     "limits": "",
+     "sourceUrl": "https://www.schwab.com/trading/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Webull",
+     "planName": "Webull Trading",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "active traders wanting $0 options commissions",
+     "notes": "$0 commissions on US-listed stocks, ETFs and options; $0.50 per contract on certain index options",
+     "limits": "",
+     "sourceUrl": "https://www.webull.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Firstrade",
+     "planName": "Firstrade Brokerage",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "options traders wanting $0 contract fees",
+     "notes": "$0 commission and $0 options contract fees; no minimums",
+     "limits": "",
+     "sourceUrl": "https://www.firstrade.com/",
+     "modeled": true
+    },
+    {
+     "name": "Fidelity Go",
+     "planName": "Fidelity Go",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "investors wanting a robo-advisor from $10",
+     "notes": "No advisory fee under $25,000; 0.35% a year at $25,000 and above",
+     "limits": "",
+     "sourceUrl": "https://www.fidelity.com/managed-accounts/fidelity-go/overview",
+     "modeled": false
+    },
+    {
+     "name": "Schwab Intelligent Portfolios",
+     "planName": "Schwab Intelligent Portfolios",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "investors wanting a robo-advisor with no advisory fee",
+     "notes": "No advisory fee; $5,000 minimum",
+     "limits": "",
+     "sourceUrl": "https://www.schwab.com/intelligent-portfolios",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/chase/",
+   "subject": "Chase",
+   "title": "Chase Alternatives 2026: Checking Account Fees Compared",
+   "officialUrl": "https://www.chase.com/personal/checking",
+   "officialHosts": [
+    "chase.com",
+    "www.chase.com"
+   ],
+   "primaryKeyword": "chase alternatives",
+   "readerQuestion": "What can I use instead of Chase checking? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Capital One 360 Checking, Ally Spending, SoFi Checking, Chime and Wells Fargo are Chase checking alternatives. Chase Total Checking lists a $15 monthly service fee unless you meet a waiver, against $0 monthly fees at Capital One, Ally, SoFi and Chime.",
+   "counterexample": "Walk away from Chase if you cannot meet a waiver such as $500 in qualifying electronic deposits a month, since $15 a month is $180 a year; skip a switch when you rely on in-person branches.",
+   "scenarios": [
+    {
+     "name": "1 checking account with no fee waiver",
+     "seats": 1,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "2 checking accounts with no fee waiver",
+     "seats": 2,
+     "monthlyVolume": 0
+    },
+    {
+     "name": "4 checking accounts with no fee waiver",
+     "seats": 4,
+     "monthlyVolume": 0
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Chase",
+     "planName": "Chase Total Checking",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 15,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want a large branch and ATM network",
+     "notes": "$15 monthly service fee or $0 with a waiver; Secure Banking $4.95 or $0 with waiver; Premier Plus $25; Private Client $35",
+     "limits": "",
+     "sourceUrl": "https://www.chase.com/personal/checking",
+     "modeled": true
+    },
+    {
+     "name": "Capital One",
+     "planName": "Capital One 360 Checking",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people wanting no monthly fee, no minimum and no overdraft fee",
+     "notes": "No monthly fees, no minimums, no overdraft fees; 70,000+ fee-free ATMs",
+     "limits": "",
+     "sourceUrl": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+     "modeled": true
+    },
+    {
+     "name": "Ally Bank",
+     "planName": "Ally Spending Account",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "online-only banking with no monthly maintenance fee",
+     "notes": "$0 monthly maintenance, $0 overdraft items, no minimum deposit",
+     "limits": "",
+     "sourceUrl": "https://www.ally.com/bank/online-checking-account/",
+     "modeled": true
+    },
+    {
+     "name": "SoFi",
+     "planName": "SoFi Checking and Savings",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people wanting no account fees and a combined savings rate",
+     "notes": "No account, service or maintenance fees; fees apply to outgoing wires and instant transfers",
+     "limits": "",
+     "sourceUrl": "https://www.sofi.com/banking/",
+     "modeled": true
+    },
+    {
+     "name": "Chime",
+     "planName": "Chime Checking",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people wanting fee-free banking and early pay access",
+     "notes": "Fee-free banking; SpotMe overdraft up to $200 with no fee for eligible members",
+     "limits": "",
+     "sourceUrl": "https://www.chime.com/",
+     "modeled": true
+    },
+    {
+     "name": "Wells Fargo",
+     "planName": "Wells Fargo Everyday Checking",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 15,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people wanting a national branch network",
+     "notes": "Everyday Checking $15 or $0 with waiver; Clear Access Banking $5 or $0; Prime $25; Premier $35",
+     "limits": "",
+     "sourceUrl": "https://www.wellsfargo.com/checking/",
+     "modeled": true
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/happy-money/",
+   "subject": "Happy Money",
+   "title": "Happy Money Alternatives 2026: Personal Loan Fees Compared",
+   "officialUrl": "https://www.happymoney.com/",
+   "officialHosts": [
+    "happymoney.com",
+    "www.happymoney.com"
+   ],
+   "primaryKeyword": "happy money alternatives",
+   "readerQuestion": "What can I use instead of Happy Money? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Upgrade, Prosper, Best Egg, Upstart, Discover and Happen Bank are Happy Money alternatives. Happy Money lists a 2% to 12% origination fee on $5,000 to $50,000 loans, against 1.85% to 9.99% at Upgrade and no fees at Discover.",
+   "counterexample": "Walk away from Happy Money if your offer lands at the 12% fee ceiling, since 12% of $20,000 is $2,400 deducted from your proceeds; skip a switch when an alternative's APR on your offer is higher.",
+   "scenarios": [
+    {
+     "name": "$5,000 loan",
+     "seats": 1,
+     "monthlyVolume": 5000
+    },
+    {
+     "name": "$20,000 loan",
+     "seats": 1,
+     "monthlyVolume": 20000
+    },
+    {
+     "name": "$40,000 loan",
+     "seats": 1,
+     "monthlyVolume": 40000
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Happy Money",
+     "planName": "The Payoff Loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.12,
+     "bestFit": "borrowers consolidating credit card balances",
+     "notes": "$5,000-$50,000; APR 8.95%-35.99%; 24-84 months; 2%-12% origination fee (modeled at the 12% ceiling)",
+     "limits": "",
+     "sourceUrl": "https://www.happymoney.com/rates-and-terms",
+     "modeled": true
+    },
+    {
+     "name": "Upgrade",
+     "planName": "Upgrade Personal Loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.0999,
+     "bestFit": "borrowers wanting amounts from $1,000 to $75,000",
+     "notes": "$1,000-$75,000; APR 7.74%-35.99%; 24-84 months; 1.85%-9.99% origination fee (modeled at 9.99%)",
+     "limits": "",
+     "sourceUrl": "https://www.upgrade.com/personal-loans/",
+     "modeled": true
+    },
+    {
+     "name": "Prosper",
+     "planName": "Prosper Personal Loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.0999,
+     "bestFit": "borrowers comparing peer-funded fixed-rate loans",
+     "notes": "$2,000-$50,000; APR 8.99%-35.99%; 2-6 years; 1%-9.99% origination fee (modeled at 9.99%)",
+     "limits": "",
+     "sourceUrl": "https://www.prosper.com/personal-loans",
+     "modeled": true
+    },
+    {
+     "name": "Best Egg",
+     "planName": "Best Egg Personal Loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.0999,
+     "bestFit": "borrowers wanting a $2,000 to $50,000 fixed-rate loan",
+     "notes": "$2,000-$50,000; APR 6.99%-35.99%; origination fee up to 9.99% (modeled at 9.99%)",
+     "limits": "",
+     "sourceUrl": "https://www.bestegg.com/personal-loans/",
+     "modeled": true
+    },
+    {
+     "name": "Upstart",
+     "planName": "Upstart Personal Loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers wanting a loan up to $75,000",
+     "notes": "$1,000-$75,000; APR 6.1%-35.99%; 3- or 5-year terms; origination fee may apply, percentage not published",
+     "limits": "",
+     "sourceUrl": "https://www.upstart.com/personal-loans/",
+     "modeled": false
+    },
+    {
+     "name": "Discover",
+     "planName": "Discover Personal Loan",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "borrowers who want no loan fees",
+     "notes": "$2,500-$40,000; no fees of any kind",
+     "limits": "",
+     "sourceUrl": "https://www.discover.com/personal-loans/",
+     "modeled": true
+    },
+    {
+     "name": "Happen Bank",
+     "planName": "Happen Bank Personal Loan (formerly LendingClub)",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0.08,
+     "bestFit": "borrowers wanting to pay creditors directly",
+     "notes": "APR 5.96%-35.99% including origination fee; most origination fees 0%-8% (modeled at 8%)",
+     "limits": "",
+     "sourceUrl": "https://www.lendingclub.com/personal-loans",
+     "modeled": true
+    }
+   ]
+  }
+ ]
+}

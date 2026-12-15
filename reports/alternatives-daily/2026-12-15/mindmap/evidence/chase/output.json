@@ -1,0 +1,183 @@
+{
+  "subject": "Chase",
+  "scenarioCount": 3,
+  "scenarios": [
+    {
+      "scenario": "1 checking account with no fee waiver",
+      "seats": 1,
+      "monthlyVolume": 0,
+      "requiresAddon": false,
+      "lowestCostVendor": "Capital One",
+      "lowestMonthlyUsd": 0.0,
+      "lowestAnnualUsd": 0.0,
+      "quotes": {
+        "Chase": {
+          "monthlyUsd": 15.0,
+          "annualUsd": 180.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Chase Total Checking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Capital One": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Capital One 360 Checking",
+          "savingsVsSubjectMonthlyUsd": 15.0,
+          "savingsVsSubjectAnnualUsd": 180.0
+        },
+        "Ally Bank": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Ally Spending Account",
+          "savingsVsSubjectMonthlyUsd": 15.0,
+          "savingsVsSubjectAnnualUsd": 180.0
+        },
+        "SoFi": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "SoFi Checking and Savings",
+          "savingsVsSubjectMonthlyUsd": 15.0,
+          "savingsVsSubjectAnnualUsd": 180.0
+        },
+        "Chime": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Chime Checking",
+          "savingsVsSubjectMonthlyUsd": 15.0,
+          "savingsVsSubjectAnnualUsd": 180.0
+        },
+        "Wells Fargo": {
+          "monthlyUsd": 15.0,
+          "annualUsd": 180.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Wells Fargo Everyday Checking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "2 checking accounts with no fee waiver",
+      "seats": 2,
+      "monthlyVolume": 0,
+      "requiresAddon": false,
+      "lowestCostVendor": "Capital One",
+      "lowestMonthlyUsd": 0.0,
+      "lowestAnnualUsd": 0.0,
+      "quotes": {
+        "Chase": {
+          "monthlyUsd": 30.0,
+          "annualUsd": 360.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Chase Total Checking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Capital One": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Capital One 360 Checking",
+          "savingsVsSubjectMonthlyUsd": 30.0,
+          "savingsVsSubjectAnnualUsd": 360.0
+        },
+        "Ally Bank": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Ally Spending Account",
+          "savingsVsSubjectMonthlyUsd": 30.0,
+          "savingsVsSubjectAnnualUsd": 360.0
+        },
+        "SoFi": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "SoFi Checking and Savings",
+          "savingsVsSubjectMonthlyUsd": 30.0,
+          "savingsVsSubjectAnnualUsd": 360.0
+        },
+        "Chime": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Chime Checking",
+          "savingsVsSubjectMonthlyUsd": 30.0,
+          "savingsVsSubjectAnnualUsd": 360.0
+        },
+        "Wells Fargo": {
+          "monthlyUsd": 30.0,
+          "annualUsd": 360.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Wells Fargo Everyday Checking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    },
+    {
+      "scenario": "4 checking accounts with no fee waiver",
+      "seats": 4,
+      "monthlyVolume": 0,
+      "requiresAddon": false,
+      "lowestCostVendor": "Capital One",
+      "lowestMonthlyUsd": 0.0,
+      "lowestAnnualUsd": 0.0,
+      "quotes": {
+        "Chase": {
+          "monthlyUsd": 60.0,
+          "annualUsd": 720.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Chase Total Checking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Capital One": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Capital One 360 Checking",
+          "savingsVsSubjectMonthlyUsd": 60.0,
+          "savingsVsSubjectAnnualUsd": 720.0
+        },
+        "Ally Bank": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Ally Spending Account",
+          "savingsVsSubjectMonthlyUsd": 60.0,
+          "savingsVsSubjectAnnualUsd": 720.0
+        },
+        "SoFi": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "SoFi Checking and Savings",
+          "savingsVsSubjectMonthlyUsd": 60.0,
+          "savingsVsSubjectAnnualUsd": 720.0
+        },
+        "Chime": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Chime Checking",
+          "savingsVsSubjectMonthlyUsd": 60.0,
+          "savingsVsSubjectAnnualUsd": 720.0
+        },
+        "Wells Fargo": {
+          "monthlyUsd": 60.0,
+          "annualUsd": 720.0,
+          "unitOverageUsd": 0.0,
+          "plan": "Wells Fargo Everyday Checking",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        }
+      }
+    }
+  ]
+}

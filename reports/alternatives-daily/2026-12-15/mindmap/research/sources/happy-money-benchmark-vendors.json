@@ -1,0 +1,123 @@
+{
+  "retrievedAt": "2026-12-15T16:37:01Z",
+  "route": "/alternatives/happy-money/",
+  "subject": "Happy Money",
+  "officialUrl": "https://www.happymoney.com/",
+  "vendors": [
+    {
+      "name": "Happy Money",
+      "planName": "The Payoff Loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.12,
+      "bestFit": "borrowers consolidating credit card balances",
+      "notes": "$5,000-$50,000; APR 8.95%-35.99%; 24-84 months; 2%-12% origination fee (modeled at the 12% ceiling)",
+      "limits": "",
+      "sourceUrl": "https://www.happymoney.com/rates-and-terms",
+      "modeled": true
+    },
+    {
+      "name": "Upgrade",
+      "planName": "Upgrade Personal Loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.0999,
+      "bestFit": "borrowers wanting amounts from $1,000 to $75,000",
+      "notes": "$1,000-$75,000; APR 7.74%-35.99%; 24-84 months; 1.85%-9.99% origination fee (modeled at 9.99%)",
+      "limits": "",
+      "sourceUrl": "https://www.upgrade.com/personal-loans/",
+      "modeled": true
+    },
+    {
+      "name": "Prosper",
+      "planName": "Prosper Personal Loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.0999,
+      "bestFit": "borrowers comparing peer-funded fixed-rate loans",
+      "notes": "$2,000-$50,000; APR 8.99%-35.99%; 2-6 years; 1%-9.99% origination fee (modeled at 9.99%)",
+      "limits": "",
+      "sourceUrl": "https://www.prosper.com/personal-loans",
+      "modeled": true
+    },
+    {
+      "name": "Best Egg",
+      "planName": "Best Egg Personal Loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.0999,
+      "bestFit": "borrowers wanting a $2,000 to $50,000 fixed-rate loan",
+      "notes": "$2,000-$50,000; APR 6.99%-35.99%; origination fee up to 9.99% (modeled at 9.99%)",
+      "limits": "",
+      "sourceUrl": "https://www.bestegg.com/personal-loans/",
+      "modeled": true
+    },
+    {
+      "name": "Upstart",
+      "planName": "Upstart Personal Loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers wanting a loan up to $75,000",
+      "notes": "$1,000-$75,000; APR 6.1%-35.99%; 3- or 5-year terms; origination fee may apply, percentage not published",
+      "limits": "",
+      "sourceUrl": "https://www.upstart.com/personal-loans/",
+      "modeled": false
+    },
+    {
+      "name": "Discover",
+      "planName": "Discover Personal Loan",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "borrowers who want no loan fees",
+      "notes": "$2,500-$40,000; no fees of any kind",
+      "limits": "",
+      "sourceUrl": "https://www.discover.com/personal-loans/",
+      "modeled": true
+    },
+    {
+      "name": "Happen Bank",
+      "planName": "Happen Bank Personal Loan (formerly LendingClub)",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.08,
+      "bestFit": "borrowers wanting to pay creditors directly",
+      "notes": "APR 5.96%-35.99% including origination fee; most origination fees 0%-8% (modeled at 8%)",
+      "limits": "",
+      "sourceUrl": "https://www.lendingclub.com/personal-loans",
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$5,000 loan",
+      "seats": 1,
+      "monthlyVolume": 5000
+    },
+    {
+      "name": "$20,000 loan",
+      "seats": 1,
+      "monthlyVolume": 20000
+    },
+    {
+      "name": "$40,000 loan",
+      "seats": 1,
+      "monthlyVolume": 40000
+    }
+  ]
+}

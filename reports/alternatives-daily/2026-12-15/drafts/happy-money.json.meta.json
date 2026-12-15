@@ -1,0 +1,201 @@
+{
+ "slug": "happy-money",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2290,
+ "floor": 1500,
+ "input_tokens": 32855,
+ "output_tokens": 4785,
+ "thinking_tokens": 10044,
+ "cached_tokens": 17609,
+ "est_cost_usd": 0.0684,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2290,
+  "numbers_not_in_facts": [
+   "1.96",
+   "17600",
+   "18002",
+   "36",
+   "60",
+   "72",
+   "9000"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    11,
+    9
+   ],
+   "applied": [
+    {
+     "id": "rows[5].pricing",
+     "quote": "$2,500 to $40,000 loan amounts; APR 7.99% to 24.99%; no fees of any kind",
+     "replacement": "$2,500 to $40,000 loan amounts; no fees of any kind",
+     "type": "unsupported",
+     "why": "SOURCE does not state an APR range for Discover."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "In our direct client work, we frequently observe that individuals consolidating debt underestimate how upfront origination fees dilute the immediate financial relief of balance transfers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SITE SELF-DESCRIPTION does not support direct client work with debt consolidation individuals."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Happy Money competes effectively against Best Egg when borrowers value specialized credit counseling and structured payment tools designed exclusively around credit card consolidation.",
+     "replacement": "Happy Money competes effectively against Best Egg when borrowers want a loan specifically focused on consolidating credit card balances.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Happy Money offers specialized credit counseling or structured tools."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Best Egg functions as a standard personal lender, while Happy Money tailors communication and account milestone tracking specifically to eliminating credit card balances.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Happy Money tailors communication or milestone tracking."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Discover issues personal loans between $2,500 and $40,000 with Annual Percentage Rates running from 7.99% to 24.99%.",
+     "replacement": "Discover issues personal loans between $2,500 and $40,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not state an APR range for Discover."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Furthermore, Discover's maximum APR ceiling of 24.99% is 11 percentage points lower than Happy Money's 35.99% ceiling, capping the maximum interest exposure for borrowers who qualify.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Discover's maximum APR ceiling."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Happy Money also offers repayment schedules reaching 84 months, whereas Discover provides shorter term arrangements.",
+     "replacement": "Happy Money also offers repayment schedules reaching 84 months.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Discover's loan term lengths."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Borrowers seeking loans between $5,000 and $50,000 who want predictable fixed payments, zero prepayment fees, and dedicated tools to avoid accumulating new card balances will find Happy Money well suited to their goals.",
+     "replacement": "Borrowers seeking loans between $5,000 and $50,000 who want predictable fixed payments to consolidate credit card balances will find Happy Money well suited to their goals.",
+     "type": "unsupported",
+     "why": "SOURCE does not state zero prepayment fees or dedicated tools for Happy Money."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "Happy Money charges no prepayment penalties, meaning you can pay off your loan early without incurring extra fees.",
+     "replacement": "Happy Money does not list prepayment penalties in its published terms, but charges an origination fee of 2% to 12%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state whether Happy Money charges prepayment penalties."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "However, the origination fee paid at disbursement is non-refundable.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state whether Happy Money's origination fee is non-refundable."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Yes, lenders like Happen Bank and Discover offer direct creditor payment features that route loan proceeds straight to your credit card issuers to streamline consolidation.",
+     "replacement": "Yes, lenders like Happen Bank offer direct creditor payment features that route loan proceeds straight to your credit card issuers to streamline consolidation.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Discover offers direct creditor payment."
+    },
+    {
+     "id": "rows[0].bestFit",
+     "quote": "fits people who are consolidating credit card balances with a dedicated payoff plan",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state with a dedicated payoff plan."
+    },
+    {
+     "id": "rows[1].bestFit",
+     "quote": "fits people who want amounts from $1,000 to $75,000 with flexible terms",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state with flexible terms."
+    },
+    {
+     "id": "rows[2].bestFit",
+     "quote": "fits people who want peer-funded fixed-rate loans with predictable monthly payments",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state with predictable monthly payments."
+    },
+    {
+     "id": "rows[3].bestFit",
+     "quote": "fits people who want a $2,000 to $50,000 fixed-rate loan with competitive starting rates",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state with competitive starting rates."
+    },
+    {
+     "id": "rows[4].bestFit",
+     "quote": "fits people who want a loan up to $75,000 evaluated across broad underwriting criteria",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state evaluated across broad underwriting criteria."
+    },
+    {
+     "id": "rows[5].bestFit",
+     "quote": "fits people who want no loan fees and complete origination waivers",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state and complete origination waivers."
+    },
+    {
+     "id": "rows[6].bestFit",
+     "quote": "fits people who want to pay creditors directly during balance consolidation",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state during balance consolidation."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Upgrade serves a wider variety of borrowing purposes and accommodates smaller funding amounts.",
+     "replacement": "Upgrade accommodates smaller funding amounts.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Upgrade serves a wider variety of borrowing purposes."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Happy Money provides significantly more term flexibility, offering repayment periods of 24, 36, 48, 60, 72, and 84 months.",
+     "replacement": "Happy Money provides significantly more term flexibility, offering repayment periods from 24 to 84 months.",
+     "type": "unsupported",
+     "why": "SOURCE lists 24-84 months, not specific intermediate intervals."
+    }
+   ],
+   "deleted_final": 9,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2501
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 14309
+  }
+ },
+ "seconds": 208.6,
+ "response_id": "0Gwha-jPK4fC39IPyvX-gA8",
+ "generated_at": "2026-12-15T16:41:03+0000"
+}

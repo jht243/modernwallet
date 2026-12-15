@@ -945,6 +945,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 14, 2026",
     note: "New tax-advantaged account structures always sound appealing when first proposed, but their actual value comes down to withdrawal rules and investment restrictions. Make sure you compare them against established vehicles like 529 plans or custodial Roth IRAs before redirecting long-term capital.",
   },
+  "/alternatives/chase/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 15, 2026",
+    note: "Chase Total Checking costs $0 for people who receive $500 or more a month in qualifying electronic deposits; otherwise it costs $180 a year. Chase fits people who use branches often, while Capital One, Ally, SoFi and Chime list $0 monthly fees.",
+  },
+  "/alternatives/happy-money/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 15, 2026",
+    note: "Origination comes out of the proceeds, so a 12% fee turns a $20,000 loan into $17,600 in hand. The net amount and APR on each offer decide the cost, and Discover lists no fees of any kind.",
+  },
+  "/alternatives/ally-invest/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 15, 2026",
+    note: "The $0.50 contract fee costs $10 a month at 20 contracts and $200 at 400, so volume decides the gap. Ally Invest fits people who bank at Ally and trade lightly, while Webull and Firstrade fit heavier options volume.",
+  },
 
 };
 

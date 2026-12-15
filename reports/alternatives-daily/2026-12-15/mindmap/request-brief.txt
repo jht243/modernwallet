@@ -1,0 +1,5 @@
+# Unified Mindmap Scout Intake (alternatives) — mindmap-alternatives-2026-12-15
+
+1. Target `/alternatives/ally-invest/` — Ally Invest Alternatives 2026: Brokerage Fees Compared: What can I use instead of Ally Invest? [verb-only — no PAA, no completions]
+2. Target `/alternatives/chase/` — Chase Alternatives 2026: Checking Account Fees Compared: What can I use instead of Chase checking? [verb-only — no PAA, no completions]
+3. Target `/alternatives/happy-money/` — Happy Money Alternatives 2026: Personal Loan Fees Compared: What can I use instead of Happy Money? [verb-only — no PAA, no completions]

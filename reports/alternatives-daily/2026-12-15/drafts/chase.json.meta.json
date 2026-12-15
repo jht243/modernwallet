@@ -1,0 +1,239 @@
+{
+ "slug": "chase",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1483,
+ "floor": 1500,
+ "input_tokens": 29556,
+ "output_tokens": 3095,
+ "thinking_tokens": null,
+ "cached_tokens": 17609,
+ "est_cost_usd": 0.0219,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "1483 words < depth floor 1500",
+   "1483 words < floor 1500 after removing unsupported claims: the fact list is too thin for this page. Expand it with SOURCED facts, then regenerate (Rung 2). Never pad."
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1483,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    18,
+    8,
+    0
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "While Chase offers physical branches nationwide, keeping an account open without meeting direct deposit or minimum balance requirements costs $180 every year in maintenance charges.",
+     "replacement": "While Chase offers a large branch and ATM network, keeping an account open without meeting a fee waiver costs $180 every year in maintenance charges.",
+     "type": "unsupported",
+     "why": "SOURCE does not state minimum balance requirements or a nationwide branch network for Chase."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Capital One 360 Checking operates as a full-service banking option that removes recurring account overhead.",
+     "replacement": "Capital One 360 Checking removes recurring account overhead.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Capital One as a full-service banking option."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "This setup fits people who want an established banking institution with a large ATM presence but want to avoid monthly qualification hurdles.",
+     "replacement": "This setup fits people wanting no monthly fee, no minimum and no overdraft fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Capital One as an established banking institution."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Unlike Chase Total Checking, which requires specific qualifying deposits or daily balances to avoid the $15 monthly fee, Capital One keeps standard checking open without fee penalties.",
+     "replacement": "Unlike Chase Total Checking, which lists a $15 monthly fee unless waived, Capital One charges $0 in monthly fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Chase requires daily balances to avoid fees."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Chase retains an advantage for consumers who need full teller counters for routine branch transactions.",
+     "replacement": "Chase retains an advantage for people who want a large branch and ATM network.",
+     "type": "unsupported",
+     "why": "SOURCE does not state teller counters or routine branch transactions."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "This structure fits people who prioritize digital tools and do not require in-person cash handling.",
+     "replacement": "This setup fits people who want online-only banking with no monthly maintenance fee.",
+     "type": "unsupported",
+     "why": "SOURCE best fit is online-only banking with no monthly maintenance fee."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Ally does not operate brick-and-mortar branches, relying instead on digital access and customer support channels.",
+     "replacement": "Ally operates as an online-only bank without physical branches.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention customer support channels."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Consumers who regularly deposit paper currency or require instant counter service will find Chase more practical.",
+     "replacement": "Consumers who want a large branch and ATM network will find Chase more practical.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention paper currency deposits or instant counter service."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "SoFi operates without a physical branch network, which means in-person cash services are unavailable.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state in-person cash services are unavailable."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "If physical branch visits and teller interactions are required, Chase remains the more established fit.",
+     "replacement": "If in-person branch access is required, Chase remains the better fit.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Chase as established or mention teller interactions."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Chime delivers fee-free financial technology banking services centered on mobile management.",
+     "replacement": "Chime provides fee-free banking services through Chime Checking.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Chime as financial technology centered on mobile management."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Chime does not provide branch access or higher-tier relationship banking programs like Chase Premier Plus ($25 per month) or Chase Private Client ($35 per month).",
+     "replacement": "Chime does not provide branch access or higher-tier plans like Chase Premier Plus ($25 per month) or Chase Private Client ($35 per month).",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Chase tiers as relationship banking programs."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Wells Fargo provides a traditional branch banking network comparable in physical footprint to Chase.",
+     "replacement": "Wells Fargo provides a national branch network alongside Chase.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Wells Fargo as traditional or compare physical footprints."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "With thousands of retail locations across the United States, Chase provides accessible in-person assistance, commercial teller windows, and direct cashier service that digital platforms do not supply.",
+     "replacement": "Chase provides a large branch and ATM network that online platforms do not supply.",
+     "type": "unsupported",
+     "why": "SOURCE does not state thousands of locations, teller windows, or cashier services."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Chase also supports tiered relationship banking for higher-balance customers.",
+     "replacement": "Chase also offers higher tiers including Premier Plus and Private Client.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention relationship banking for higher-balance customers."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Tiers like Chase Premier Plus ($25 per month) and Chase Private Client ($35 per month) bundle dedicated advisory resources, fee waivers on select banking services, and priority branch counters.",
+     "replacement": "Tiers include Chase Premier Plus at $25 per month and Chase Private Client at $35 per month.",
+     "type": "unsupported",
+     "why": "SOURCE does not state advisory resources, fee waivers, or priority counters."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "If your monthly financial routine involves regular cash deposits, business teller visits, or maintaining balances above waiver thresholds, Chase provides infrastructure that online-only alternatives cannot match.",
+     "replacement": "If your routine requires in-person branch access or maintaining qualifying waiver deposits, Chase remains a practical fit.",
+     "type": "unsupported",
+     "why": "SOURCE does not state business teller visits or unlisted infrastructure."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Wells Fargo offers a national retail branch network with Everyday Checking at $15 per month (or $0 with waiver), and Capital One provides access to select retail branches and cafes alongside 70,000 fee-free ATMs.",
+     "replacement": "Wells Fargo offers a national branch network with Everyday Checking at $15 per month (or $0 with waiver), while Capital One provides 70,000+ fee-free ATMs.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Capital One provides retail branches or cafes."
+    },
+    {
+     "id": "intro",
+     "quote": "Capital One 360 Checking, Ally Spending, SoFi Checking, Chime and Wells Fargo are primary Chase checking alternatives.",
+     "replacement": "Capital One 360 Checking, Ally Spending, SoFi Checking, Chime and Wells Fargo are Chase checking alternatives.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe these alternatives as primary."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Account holders receive access to more than 70,000 fee-free ATMs nationwide.",
+     "replacement": "Account holders receive access to more than 70,000 fee-free ATMs.",
+     "type": "unsupported",
+     "why": "SOURCE lists 70,000+ fee-free ATMs but does not state nationwide."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "However, for everyday digital spending and cash withdrawals, Capital One eliminates the risk of paying up to $180 annually in maintenance fees.",
+     "replacement": "Capital One eliminates the risk of paying up to $180 annually in maintenance fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not state digital spending or cash withdrawal use cases."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "For individuals handling transactions electronically via transfers and direct deposits, Ally removes recurring fee friction without requiring balance minimums.",
+     "replacement": "Ally removes recurring fee friction without requiring balance minimums.",
+     "type": "unsupported",
+     "why": "SOURCE does not state transfers or direct deposits for Ally."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "This option fits people looking to eliminate checking fees while keeping their funds in a unified platform that integrates higher savings yields.",
+     "replacement": "This option fits people wanting no account fees and a combined savings rate.",
+     "type": "unsupported",
+     "why": "SOURCE states best fit is no account fees and a combined savings rate."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "This platform fits people seeking simple mobile checking with early direct deposit access and overdraft protection.",
+     "replacement": "This platform fits people wanting fee-free banking and early pay access.",
+     "type": "unsupported",
+     "why": "SOURCE states best fit is fee-free banking and early pay access."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "For users whose primary requirements are straightforward digital transactions and debit spending, Chime avoids recurring maintenance charges.",
+     "replacement": "Chime avoids recurring maintenance charges.",
+     "type": "unsupported",
+     "why": "SOURCE does not state digital transaction or debit spending use cases."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Capital One 360 Checking, Ally Spending, SoFi Checking, Chime, and Wells Fargo are primary alternatives.",
+     "replacement": "Capital One 360 Checking, Ally Spending, SoFi Checking, Chime, and Wells Fargo are Chase checking alternatives.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe these alternatives as primary."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 1631
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12404
+  }
+ },
+ "seconds": 203.7,
+ "response_id": "0Gwha5PFHomf_uMP0rveoAY",
+ "generated_at": "2026-12-15T16:40:58+0000"
+}

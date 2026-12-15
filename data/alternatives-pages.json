@@ -637,6 +637,30 @@
         "freetaxusa.com",
         "www.freetaxusa.com"
       ]
+    },
+    {
+      "route": "/alternatives/ally-invest/",
+      "vendorHost": "ally.com",
+      "officialHosts": [
+        "ally.com",
+        "www.ally.com"
+      ]
+    },
+    {
+      "route": "/alternatives/chase/",
+      "vendorHost": "chase.com",
+      "officialHosts": [
+        "chase.com",
+        "www.chase.com"
+      ]
+    },
+    {
+      "route": "/alternatives/happy-money/",
+      "vendorHost": "happymoney.com",
+      "officialHosts": [
+        "happymoney.com",
+        "www.happymoney.com"
+      ]
     }
   ]
 }

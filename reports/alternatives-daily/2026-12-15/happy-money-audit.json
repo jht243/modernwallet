@@ -1,0 +1,76 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "### Who This Is Not For",
+   "problem": "Rendered page shows literal '### Who This Is Not For' and '### What Would Change Our Answer' as paragraph text (confirmed in dist/alternatives/happy-money/index.html). Required H2 sections are missing as real headings; the template only renders alternatives[].heading as H2.",
+   "fix": "Move both sections into alternatives[] as {heading, body} entries and remove the ### blocks from verdict.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Discover is the clear choice because it waives origination fees entirely, saving borrowers anywhere from $400 to $4,800 in upfront deductions on loans up to $40,000.",
+   "problem": "Ranks and recommends, which the adapter forbids. The range is also wrong: at $40,000 the minimum Happy Money fee is 2% = $800, and at $5,000 it is $100. Also 'Our recommendation would change if...'.",
+   "fix": "'Discover lists no fees of any kind; on a $20,000 loan Happy Money's 2% to 12% fee is $400 to $2,400.' Replace 'recommendation' with 'reading'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Borrowers carrying balances below $1,000 should use standard cash savings or direct creditor hardship arrangements",
+   "problem": "Personalised financial advice ('should'), plus 'Taking out a personal loan while continuing to spend on cleared cards doubles debt exposure and risks default' (unsupported by any source).",
+   "fix": "Rewrite as 'This comparison does not fit people with balances under $1,000 or who need a loan below each lender's minimum', with no advice or causal claim.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Happen Bank's 8% maximum origination fee sits four percentage points below Happy Money's 12% ceiling.",
+   "problem": "Happen Bank's page says 'Most origination fees range from 0% to 8%... may be higher for applications submitted through or referred by select partners.' 8% is not a maximum; the same error appears in 'origination fees between 0% and 8%'.",
+   "fix": "Use 'most origination fees 0% to 8%' and drop 'maximum' and 'lower fee ceiling' wording in that section.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "Happy Money provides significantly more term flexibility",
+   "problem": "Filler adjectives and hype: 'significantly' (x3), 'notable cost difference', 'presents a compelling alternative', 'streamline consolidation'.",
+   "fix": "State the fact: 'Happy Money lists 24 to 84 months; Upstart lists 36 or 60 months.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "The company provides loan repayment schedules ranging from 24 up to 84 months",
+   "problem": "coy-abstraction: 'The company', 'the platform would offer', 'the provider's lowest origination tier'.",
+   "fix": "Name Happy Money.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F7",
+   "quote": "borrowers should check the exact dollar deduction itemized on their disclosure statement before accepting terms.",
+   "problem": "unlinked-directive, repeated in the verdict ('calculate your required loan proceeds ... compare APR disclosures across three prequalified lenders') and the FAQ.",
+   "fix": "Convert to statements; link /personal-loan/ in the verdict next action.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F8",
+   "quote": "Rhythm run across the five alternative sections and verdict",
+   "problem": "monotone-rhythm: sentences in the page prose run 25 consecutive in the 15+ word band (68 of 72 are long; two short, two medium). Several sentences exceed 30 words (48-word verdict closer).",
+   "fix": "Vary real sentence lengths with short factual sentences (fee amounts, term limits); split the 48-, 33- and 32-word sentences.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F9",
+   "quote": "the minimum rate for loan amounts above $15,000 is 8.89% APR",
+   "problem": "Happy Money's page lists an 8.95% headline floor but 8.89% above $15,000; the prose repeatedly calls 8.95% 'the floor'. Minor accuracy point.",
+   "fix": "Say 'a published APR range of 8.95% to 35.99%' and avoid 'floor'.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F10",
+   "quote": "Happy Money does not list prepayment penalties in its published terms",
+   "problem": "Happy Money's page affirmatively states 'no prepayment or early-payment fees'; the hedged wording is weaker than the source.",
+   "fix": "'Happy Money lists no prepayment or early-payment fees.'",
+   "hard_blocker": false
+  }
+ ]
+}

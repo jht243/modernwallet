@@ -1,0 +1,123 @@
+{
+  "retrievedAt": "2026-12-15T16:37:01Z",
+  "route": "/alternatives/ally-invest/",
+  "subject": "Ally Invest",
+  "officialUrl": "https://www.ally.com/invest/",
+  "vendors": [
+    {
+      "name": "Ally Invest",
+      "planName": "Ally Invest Self-Directed Trading",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.5,
+      "bestFit": "DIY investors who also bank with Ally",
+      "notes": "$0 commission on stocks and ETFs; $0.50 per options contract; Robo Portfolios from $100 with $0 or 0.30% a year",
+      "limits": "",
+      "sourceUrl": "https://www.ally.com/invest/self-directed-trading/",
+      "modeled": true
+    },
+    {
+      "name": "Fidelity",
+      "planName": "Fidelity Online Trading",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.65,
+      "bestFit": "investors wanting $0 commissions and no minimums",
+      "notes": "$0 online US stock and ETF trades; options $0.65 per contract; no account minimums",
+      "limits": "",
+      "sourceUrl": "https://www.fidelity.com/trading/commissions-margin-rates",
+      "modeled": true
+    },
+    {
+      "name": "Charles Schwab",
+      "planName": "Schwab Online Trading",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0.65,
+      "bestFit": "investors wanting a large branch and service network",
+      "notes": "$0 online stock and ETF commissions; options $0.65 per contract; no account minimums",
+      "limits": "",
+      "sourceUrl": "https://www.schwab.com/trading/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Webull",
+      "planName": "Webull Trading",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "active traders wanting $0 options commissions",
+      "notes": "$0 commissions on US-listed stocks, ETFs and options; $0.50 per contract on certain index options",
+      "limits": "",
+      "sourceUrl": "https://www.webull.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Firstrade",
+      "planName": "Firstrade Brokerage",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "options traders wanting $0 contract fees",
+      "notes": "$0 commission and $0 options contract fees; no minimums",
+      "limits": "",
+      "sourceUrl": "https://www.firstrade.com/",
+      "modeled": true
+    },
+    {
+      "name": "Fidelity Go",
+      "planName": "Fidelity Go",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors wanting a robo-advisor from $10",
+      "notes": "No advisory fee under $25,000; 0.35% a year at $25,000 and above",
+      "limits": "",
+      "sourceUrl": "https://www.fidelity.com/managed-accounts/fidelity-go/overview",
+      "modeled": false
+    },
+    {
+      "name": "Schwab Intelligent Portfolios",
+      "planName": "Schwab Intelligent Portfolios",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "investors wanting a robo-advisor with no advisory fee",
+      "notes": "No advisory fee; $5,000 minimum",
+      "limits": "",
+      "sourceUrl": "https://www.schwab.com/intelligent-portfolios",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "20 options contracts a month",
+      "seats": 1,
+      "monthlyVolume": 20
+    },
+    {
+      "name": "100 options contracts a month",
+      "seats": 1,
+      "monthlyVolume": 100
+    },
+    {
+      "name": "400 options contracts a month",
+      "seats": 1,
+      "monthlyVolume": 400
+    }
+  ]
+}

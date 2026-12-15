@@ -1,0 +1,156 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/chase/",
+  "readerQuestion": "What can I use instead of Chase checking? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-15/mindmap/approval-manifest.json",
+      "sha256": "0a9b80c37d3f72fb1d8c9dc3b81fb9aa27c7607cc93d6becb8e2b8d1e732d9a8"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-15/mindmap/chart-review.json",
+      "sha256": "694c5f87008b99f23f1c91ce12259ad49fa50f2e3fc69dadb42ff24a5b5b381d"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing Chase options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Published pricing pages list per-plan sticker rates in isolation without modeling seat scaling, volume overages, or add-on break-even thresholds across Chase and its top alternatives.",
+  "finding": "Capital One 360 Checking, Ally Spending, SoFi Checking, Chime and Wells Fargo are Chase checking alternatives. Chase Total Checking lists a $15 monthly service fee unless you meet a waiver, against $0 monthly fees at Capital One, Ally, SoFi and Chime.",
+  "conditions": "Applies to published self-serve USD/EUR rates converted at parity as of the verification date on annual billing unless noted.",
+  "whatWouldChange": "A reduction in Chase add-on or overage pricing, or removal of free/starter tier allowances on competing platforms, would shift the break-even threshold.",
+  "method": "Deterministic total-cost-of-ownership calculation across 3 standardized team/usage scenarios using published base fees, per-seat charges, included volume caps, overage blocks, and mandatory channel add-ons.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes negotiated enterprise discounts, implementation labor, and third-party telephony/LLM API pass-through usage outside published plan allowances.",
+  "counterexample": "Walk away from Chase if you cannot meet a waiver such as $500 in qualifying electronic deposits a month, since $15 a month is $180 a year; skip a switch when you rely on in-person branches.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-15/mindmap/evidence/chase/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-15/mindmap/evidence/chase/model.py",
+      "sha256": "8107c07ae1a882c2550429741891fb41ca70ce5e3ac8838255b67148dda4aa6a"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-15/mindmap/research/sources/chase-vendors.json",
+        "sha256": "d605a331fd1f21134ebd82ace2a881e5997c5407a0bd54f58a52ea072be50419"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-15/mindmap/evidence/chase/output.json",
+      "sha256": "a5bb2bceff8153782329e22aadaccb7cce39003ae72ba335576cc5cb2391f58a"
+    }
+  },
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-15/mindmap/evidence/chase/cases.json",
+    "sha256": "78182d887e88d84fabf22704852d378eb57754a60a6519b2bdc3efc7029f397f"
+  },
+  "caseDecisions": "Evaluated retrieved _approved-cases.json candidates; relied on deterministic vendor-rate scenario modeling and publisher catalog context without claiming unverified client outcomes.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Multi-vendor published pricing tiers and usage caps directly govern switching TCO.",
+      "scope": "Published self-serve tiers across 6 compared vendors as of 2026-12-15.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-15/mindmap/evidence/chase/comparison-plan.json",
+        "sha256": "31bf98ae1e8d77dee11575b989e79464e5a657c2204ca257ab8debc97dccd602"
+      },
+      "coveredItems": [
+        "Chase",
+        "Capital One",
+        "Ally Bank",
+        "SoFi",
+        "Chime",
+        "Wells Fargo"
+      ],
+      "excludedItems": {},
+      "sources": [
+        {
+          "item": "Chase",
+          "url": "https://www.chase.com/personal/checking",
+          "checkedAt": "2026-12-15T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-15/mindmap/research/sources/chase-vendors.json",
+            "sha256": "d605a331fd1f21134ebd82ace2a881e5997c5407a0bd54f58a52ea072be50419"
+          },
+          "extractedFacts": "Chase (Chase Total Checking): base=$0/mo, perSeat=$15/mo, includedVolume=0.0001. Best fit: people who want a large branch and ATM network. Features/Notes: $15 monthly service fee or $0 with a waiver; Secure Banking $4.95 or $0 with waiver; Premier Plus $25; Private Client $35."
+        },
+        {
+          "item": "Capital One",
+          "url": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+          "checkedAt": "2026-12-15T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-15/mindmap/research/sources/chase-vendors.json",
+            "sha256": "d605a331fd1f21134ebd82ace2a881e5997c5407a0bd54f58a52ea072be50419"
+          },
+          "extractedFacts": "Capital One (Capital One 360 Checking): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people wanting no monthly fee, no minimum and no overdraft fee. Features/Notes: No monthly fees, no minimums, no overdraft fees; 70,000+ fee-free ATMs."
+        },
+        {
+          "item": "Ally Bank",
+          "url": "https://www.ally.com/bank/online-checking-account/",
+          "checkedAt": "2026-12-15T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-15/mindmap/research/sources/chase-vendors.json",
+            "sha256": "d605a331fd1f21134ebd82ace2a881e5997c5407a0bd54f58a52ea072be50419"
+          },
+          "extractedFacts": "Ally Bank (Ally Spending Account): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: online-only banking with no monthly maintenance fee. Features/Notes: $0 monthly maintenance, $0 overdraft items, no minimum deposit."
+        },
+        {
+          "item": "SoFi",
+          "url": "https://www.sofi.com/banking/",
+          "checkedAt": "2026-12-15T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-15/mindmap/research/sources/chase-vendors.json",
+            "sha256": "d605a331fd1f21134ebd82ace2a881e5997c5407a0bd54f58a52ea072be50419"
+          },
+          "extractedFacts": "SoFi (SoFi Checking and Savings): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people wanting no account fees and a combined savings rate. Features/Notes: No account, service or maintenance fees; fees apply to outgoing wires and instant transfers."
+        },
+        {
+          "item": "Chime",
+          "url": "https://www.chime.com/",
+          "checkedAt": "2026-12-15T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-15/mindmap/research/sources/chase-vendors.json",
+            "sha256": "d605a331fd1f21134ebd82ace2a881e5997c5407a0bd54f58a52ea072be50419"
+          },
+          "extractedFacts": "Chime (Chime Checking): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001. Best fit: people wanting fee-free banking and early pay access. Features/Notes: Fee-free banking; SpotMe overdraft up to $200 with no fee for eligible members."
+        },
+        {
+          "item": "Wells Fargo",
+          "url": "https://www.wellsfargo.com/checking/",
+          "checkedAt": "2026-12-15T00:00:00Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-15/mindmap/research/sources/chase-vendors.json",
+            "sha256": "d605a331fd1f21134ebd82ace2a881e5997c5407a0bd54f58a52ea072be50419"
+          },
+          "extractedFacts": "Wells Fargo (Wells Fargo Everyday Checking): base=$0/mo, perSeat=$15/mo, includedVolume=0.0001. Best fit: people wanting a national branch network. Features/Notes: Everyday Checking $15 or $0 with waiver; Clear Access Banking $5 or $0; Prime $25; Premier $35."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-15/mindmap/research/sources/chase-vendors.json",
+      "sha256": "d605a331fd1f21134ebd82ace2a881e5997c5407a0bd54f58a52ea072be50419"
+    }
+  ]
+}

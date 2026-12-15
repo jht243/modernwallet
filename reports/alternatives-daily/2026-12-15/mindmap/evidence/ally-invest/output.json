@@ -1,0 +1,177 @@
+{
+  "mode": "saas-tco",
+  "subject": "Ally Invest",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Webull"
+  ],
+  "scenarios": [
+    {
+      "scenario": "20 options contracts a month",
+      "lowestCostVendor": "Webull",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Ally Invest": {
+          "monthlyUsd": 10.0,
+          "annualUsd": 120.0,
+          "plan": "Ally Invest Self-Directed Trading",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Fidelity": {
+          "monthlyUsd": 13.0,
+          "annualUsd": 156.0,
+          "plan": "Fidelity Online Trading",
+          "savingsVsSubjectMonthlyUsd": -3.0,
+          "savingsVsSubjectAnnualUsd": -36.0
+        },
+        "Charles Schwab": {
+          "monthlyUsd": 13.0,
+          "annualUsd": 156.0,
+          "plan": "Schwab Online Trading",
+          "savingsVsSubjectMonthlyUsd": -3.0,
+          "savingsVsSubjectAnnualUsd": -36.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull Trading",
+          "savingsVsSubjectMonthlyUsd": 10.0,
+          "savingsVsSubjectAnnualUsd": 120.0
+        },
+        "Firstrade": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Firstrade Brokerage",
+          "savingsVsSubjectMonthlyUsd": 10.0,
+          "savingsVsSubjectAnnualUsd": 120.0
+        }
+      }
+    },
+    {
+      "scenario": "100 options contracts a month",
+      "lowestCostVendor": "Webull",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Ally Invest": {
+          "monthlyUsd": 50.0,
+          "annualUsd": 600.0,
+          "plan": "Ally Invest Self-Directed Trading",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Fidelity": {
+          "monthlyUsd": 65.0,
+          "annualUsd": 780.0,
+          "plan": "Fidelity Online Trading",
+          "savingsVsSubjectMonthlyUsd": -15.0,
+          "savingsVsSubjectAnnualUsd": -180.0
+        },
+        "Charles Schwab": {
+          "monthlyUsd": 65.0,
+          "annualUsd": 780.0,
+          "plan": "Schwab Online Trading",
+          "savingsVsSubjectMonthlyUsd": -15.0,
+          "savingsVsSubjectAnnualUsd": -180.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull Trading",
+          "savingsVsSubjectMonthlyUsd": 50.0,
+          "savingsVsSubjectAnnualUsd": 600.0
+        },
+        "Firstrade": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Firstrade Brokerage",
+          "savingsVsSubjectMonthlyUsd": 50.0,
+          "savingsVsSubjectAnnualUsd": 600.0
+        }
+      }
+    },
+    {
+      "scenario": "400 options contracts a month",
+      "lowestCostVendor": "Webull",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Ally Invest": {
+          "monthlyUsd": 200.0,
+          "annualUsd": 2400.0,
+          "plan": "Ally Invest Self-Directed Trading",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Fidelity": {
+          "monthlyUsd": 260.0,
+          "annualUsd": 3120.0,
+          "plan": "Fidelity Online Trading",
+          "savingsVsSubjectMonthlyUsd": -60.0,
+          "savingsVsSubjectAnnualUsd": -720.0
+        },
+        "Charles Schwab": {
+          "monthlyUsd": 260.0,
+          "annualUsd": 3120.0,
+          "plan": "Schwab Online Trading",
+          "savingsVsSubjectMonthlyUsd": -60.0,
+          "savingsVsSubjectAnnualUsd": -720.0
+        },
+        "Webull": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Webull Trading",
+          "savingsVsSubjectMonthlyUsd": 200.0,
+          "savingsVsSubjectAnnualUsd": 2400.0
+        },
+        "Firstrade": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Firstrade Brokerage",
+          "savingsVsSubjectMonthlyUsd": 200.0,
+          "savingsVsSubjectAnnualUsd": 2400.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Ally Invest",
+      "Fidelity",
+      "Charles Schwab",
+      "Webull",
+      "Firstrade",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "20 options contracts a month",
+        "$10.00/mo",
+        "$13.00/mo",
+        "$13.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Webull ($0.00/mo)"
+      ],
+      [
+        "100 options contracts a month",
+        "$50.00/mo",
+        "$65.00/mo",
+        "$65.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Webull ($0.00/mo)"
+      ],
+      [
+        "400 options contracts a month",
+        "$200.00/mo",
+        "$260.00/mo",
+        "$260.00/mo",
+        "$0.00/mo",
+        "$0.00/mo",
+        "Webull ($0.00/mo)"
+      ]
+    ]
+  }
+}

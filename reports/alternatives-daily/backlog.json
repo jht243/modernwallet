@@ -9129,10 +9129,15 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-15T16:33:37+00:00",
+          "status": "held",
+          "note": "zero-cost precheck: official site unreadable (unrendered_js_shell)"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "held",
+      "updatedAt": "2026-12-15T16:33:37+00:00"
     },
     {
       "vendor": "Bank of America",
@@ -9154,10 +9159,15 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-15T16:33:37+00:00",
+          "status": "held",
+          "note": "zero-cost precheck: official site unreadable (http_403)"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "held",
+      "updatedAt": "2026-12-15T16:33:37+00:00"
     },
     {
       "vendor": "Merrill Edge",
@@ -9179,10 +9189,15 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-15T16:33:37+00:00",
+          "status": "held",
+          "note": "zero-cost precheck: official site unreadable (http_403)"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "held",
+      "updatedAt": "2026-12-15T16:33:37+00:00"
     },
     {
       "vendor": "Toast",
@@ -9304,10 +9319,93 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-15T16:33:37+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.chase.com/personal/checking)"
+        },
+        {
+          "at": "2026-12-15T16:33:44+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-15"
+        },
+        {
+          "at": "2026-12-15T16:43:01+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-15T16:56:13+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-15T16:43:01+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-15T16:33:41+00:00",
+        "checkedUrl": "https://www.chase.com/personal/checking",
+        "chars": 45198
+      },
+      "claimedOn": "2026-12-15",
+      "attempts": 1,
+      "lastNextAt": "2026-12-15T16:33:44+00:00",
+      "writer": "content_gen",
+      "slug": "chase",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "This platform fits people wanting fee-free banking and early pay access.",
+            "problem": "coy-abstraction ('This platform') where Chime is named; also 'set by the provider' and 'set by the bank' in What Would Change Our Answer and Overdraft sections.",
+            "fix": "Name Chime; replace 'the provider/the bank' with the named banks or drop the clause.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Read each account's overdraft terms before moving a paycheck, since limits and eligibility are set by the bank.",
+            "problem": "unlinked-directive (three occurrences: this one, 'Check each bank's current account page before opening or closing anything', and the verdict 'Next step: check whether your paycheck reaches $500...'). No allowed link target exists.",
+            "fix": "Convert to statements ('Overdraft limits and eligibility are set by each bank and can change') and end the verdict on an internal link such as /investing/high-yield-savings-calculator/.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "The practical difference is how a declined payment is handled, not whether a fee appears.",
+            "problem": "Compressed 'X, not Y' antithesis, a single-instance ban.",
+            "fix": "Write: 'The practical difference is how each bank handles a payment it will not cover.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Chase remains the better choice for consumers who actively utilize a physical branch network",
+            "problem": "'utilize' is on the inflated-word list; 'remains the better choice' reads as a recommendation.",
+            "fix": "'Chase fits people who use branches often and keep a qualifying balance.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Chase Total Checking lists a $15 fee, waived with $500 or more in qualifying electronic deposits, a $1,500 balance at the start of each day, a $5,000 average beginning-day balance across linked accounts, or a linked qualifying primary checking account.",
+            "problem": "40-word overloaded sentence (waiver facts verified correct against chase.com).",
+            "fix": "Split into a lead sentence and a list or two sentences.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F6",
+            "quote": "Next step: check whether your paycheck reaches $500 a month in qualifying electronic deposits at Chase",
+            "problem": "Personal-advice directive in the verdict and Publisher's Take ('confirm your paycheck reaches $500'); site rule is 'fits people who', never 'you should'.",
+            "fix": "'Chase Total Checking costs $0 for people who receive $500 or more a month in qualifying electronic deposits; otherwise it costs $180 a year.'",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-15T16:56:13+00:00"
+      }
     },
     {
       "vendor": "Goodbudget",
@@ -9398,10 +9496,107 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-15T16:33:37+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.ally.com/invest/)"
+        },
+        {
+          "at": "2026-12-15T16:33:44+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-15"
+        },
+        {
+          "at": "2026-12-15T16:43:01+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-15T16:56:12+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-15T16:43:01+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-15T16:33:41+00:00",
+        "checkedUrl": "https://www.ally.com/invest/",
+        "chars": 24183
+      },
+      "claimedOn": "2026-12-15",
+      "attempts": 1,
+      "lastNextAt": "2026-12-15T16:33:44+00:00",
+      "writer": "content_gen",
+      "slug": "ally-invest",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "Ally Invest](https://www.ally.com/invest/) lists $0 commissions on U.S.-listed stocks and exchange-traded funds (ETFs)",
+            "problem": "Ally's page says no commissions only for stocks and ETFs priced $2 and higher; low-priced securities carry a $4.95 base plus $0.01 per share, and OTC/Pink Sheet orders have a $100 minimum purchase. The blanket $0 claim (intro, FAQ, verdict, table) overstates the published fee.",
+            "fix": "Write '$0 commissions on stocks and ETFs priced $2 and higher' in intro, verdict, FAQ 2 and the table row.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Firstrade does not offer a proprietary robo-advisor portfolio tier",
+            "problem": "Absence claim not supported by the fetched Firstrade page; sources.json does not back it.",
+            "fix": "Delete the claim or state only what the Firstrade page shows ($0 commission, $0 contract fee, no minimums).",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Check each provider's current fee page before moving money",
+            "problem": "unlinked-directive and coy-abstraction ('the provider'); the only allowed external link is the subject site, so the directive has no target.",
+            "fix": "Replace with a plain statement: 'Commissions and advisory fees can change; the figures here were published December 15, 2026.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Next step: list your expected monthly options contracts, multiply by each provider's per-contract fee, and compare the annual totals before opening a new account.",
+            "problem": "33-word overloaded directive sentence and an unlinked-directive; reads as personal advice, against the site's 'fits people who' rule. 'Retain Ally Invest if you value integrated banking' is also second-person advice.",
+            "fix": "End on a concrete next action linking /investing/compound-interest-calculator/ in the verdict, phrased as 'Ally Invest fits people who...'. Split into two sentences.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "The platform charges no advisory fee for account balances under $25,000.",
+            "problem": "coy-abstraction: 'The platform' where Fidelity Go is the named subject.",
+            "fix": "Replace with 'Fidelity Go charges...'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "its $5,000 entry requirement is significantly higher than the $100 minimum required by Ally Invest Robo Portfolios or the $10 minimum on Fidelity Go.",
+            "problem": "Filler 'significantly'; 36-word overloaded sentence.",
+            "fix": "Split: 'Schwab Intelligent Portfolios needs $5,000 to open. Ally Invest Robo Portfolios needs $100 and Fidelity Go needs $10.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F7",
+            "quote": "Selecting the right alternative depends on your monthly transaction volume and whether you prefer self-directed execution or algorithmic wealth management.",
+            "problem": "Hedged non-conclusion; restates the intro and verdict, and 'typically look for three specific capabilities' is filler. Verdict also repeats intro sentences 1 and 2 verbatim (restatement).",
+            "fix": "Delete the closing intro paragraph; rewrite the verdict's first two sentences so they do not duplicate the intro.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F8",
+            "quote": "Also does not suit people who trade futures, forex or crypto, because the fee figures here cover commissions on U.S.-listed stocks, ETFs and options plus the advisory fees on automated portfolios.",
+            "problem": "Overloaded sentences over 30 words (also in 'At 20 contracts...' and 'If Ally Invest raises the 0.30%...').",
+            "fix": "Split each into two sentences; vary sentence length (section has no sentence of 8 words or fewer).",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-15T16:56:12+00:00"
+      }
     },
     {
       "vendor": "Apple Cash",
@@ -9498,10 +9693,121 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-15T16:33:37+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.happymoney.com/)"
+        },
+        {
+          "at": "2026-12-15T16:33:44+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-15"
+        },
+        {
+          "at": "2026-12-15T16:43:01+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-15T16:56:13+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-15T16:43:01+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-15T16:33:41+00:00",
+        "checkedUrl": "https://www.happymoney.com/",
+        "chars": 6562
+      },
+      "claimedOn": "2026-12-15",
+      "attempts": 1,
+      "lastNextAt": "2026-12-15T16:33:44+00:00",
+      "writer": "content_gen",
+      "slug": "happy-money",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "id": "F1",
+            "quote": "### Who This Is Not For",
+            "problem": "Rendered page shows literal '### Who This Is Not For' and '### What Would Change Our Answer' as paragraph text (confirmed in dist/alternatives/happy-money/index.html). Required H2 sections are missing as real headings; the template only renders alternatives[].heading as H2.",
+            "fix": "Move both sections into alternatives[] as {heading, body} entries and remove the ### blocks from verdict.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F2",
+            "quote": "Discover is the clear choice because it waives origination fees entirely, saving borrowers anywhere from $400 to $4,800 in upfront deductions on loans up to $40,000.",
+            "problem": "Ranks and recommends, which the adapter forbids. The range is also wrong: at $40,000 the minimum Happy Money fee is 2% = $800, and at $5,000 it is $100. Also 'Our recommendation would change if...'.",
+            "fix": "'Discover lists no fees of any kind; on a $20,000 loan Happy Money's 2% to 12% fee is $400 to $2,400.' Replace 'recommendation' with 'reading'.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F3",
+            "quote": "Borrowers carrying balances below $1,000 should use standard cash savings or direct creditor hardship arrangements",
+            "problem": "Personalised financial advice ('should'), plus 'Taking out a personal loan while continuing to spend on cleared cards doubles debt exposure and risks default' (unsupported by any source).",
+            "fix": "Rewrite as 'This comparison does not fit people with balances under $1,000 or who need a loan below each lender's minimum', with no advice or causal claim.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F4",
+            "quote": "Happen Bank's 8% maximum origination fee sits four percentage points below Happy Money's 12% ceiling.",
+            "problem": "Happen Bank's page says 'Most origination fees range from 0% to 8%... may be higher for applications submitted through or referred by select partners.' 8% is not a maximum; the same error appears in 'origination fees between 0% and 8%'.",
+            "fix": "Use 'most origination fees 0% to 8%' and drop 'maximum' and 'lower fee ceiling' wording in that section.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F5",
+            "quote": "Happy Money provides significantly more term flexibility",
+            "problem": "Filler adjectives and hype: 'significantly' (x3), 'notable cost difference', 'presents a compelling alternative', 'streamline consolidation'.",
+            "fix": "State the fact: 'Happy Money lists 24 to 84 months; Upstart lists 36 or 60 months.'",
+            "hard_blocker": true
+          },
+          {
+            "id": "F6",
+            "quote": "The company provides loan repayment schedules ranging from 24 up to 84 months",
+            "problem": "coy-abstraction: 'The company', 'the platform would offer', 'the provider's lowest origination tier'.",
+            "fix": "Name Happy Money.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F7",
+            "quote": "borrowers should check the exact dollar deduction itemized on their disclosure statement before accepting terms.",
+            "problem": "unlinked-directive, repeated in the verdict ('calculate your required loan proceeds ... compare APR disclosures across three prequalified lenders') and the FAQ.",
+            "fix": "Convert to statements; link /personal-loan/ in the verdict next action.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F8",
+            "quote": "Rhythm run across the five alternative sections and verdict",
+            "problem": "monotone-rhythm: sentences in the page prose run 25 consecutive in the 15+ word band (68 of 72 are long; two short, two medium). Several sentences exceed 30 words (48-word verdict closer).",
+            "fix": "Vary real sentence lengths with short factual sentences (fee amounts, term limits); split the 48-, 33- and 32-word sentences.",
+            "hard_blocker": true
+          },
+          {
+            "id": "F9",
+            "quote": "the minimum rate for loan amounts above $15,000 is 8.89% APR",
+            "problem": "Happy Money's page lists an 8.95% headline floor but 8.89% above $15,000; the prose repeatedly calls 8.95% 'the floor'. Minor accuracy point.",
+            "fix": "Say 'a published APR range of 8.95% to 35.99%' and avoid 'floor'.",
+            "hard_blocker": false
+          },
+          {
+            "id": "F10",
+            "quote": "Happy Money does not list prepayment penalties in its published terms",
+            "problem": "Happy Money's page affirmatively states 'no prepayment or early-payment fees'; the hedged wording is weaker than the source.",
+            "fix": "'Happy Money lists no prepayment or early-payment fees.'",
+            "hard_blocker": false
+          }
+        ],
+        "recordedAt": "2026-12-15T16:56:13+00:00"
+      }
     },
     {
       "vendor": "Earnest",

@@ -1,0 +1,48 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "This platform fits people wanting fee-free banking and early pay access.",
+   "problem": "coy-abstraction ('This platform') where Chime is named; also 'set by the provider' and 'set by the bank' in What Would Change Our Answer and Overdraft sections.",
+   "fix": "Name Chime; replace 'the provider/the bank' with the named banks or drop the clause.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Read each account's overdraft terms before moving a paycheck, since limits and eligibility are set by the bank.",
+   "problem": "unlinked-directive (three occurrences: this one, 'Check each bank's current account page before opening or closing anything', and the verdict 'Next step: check whether your paycheck reaches $500...'). No allowed link target exists.",
+   "fix": "Convert to statements ('Overdraft limits and eligibility are set by each bank and can change') and end the verdict on an internal link such as /investing/high-yield-savings-calculator/.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "The practical difference is how a declined payment is handled, not whether a fee appears.",
+   "problem": "Compressed 'X, not Y' antithesis, a single-instance ban.",
+   "fix": "Write: 'The practical difference is how each bank handles a payment it will not cover.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Chase remains the better choice for consumers who actively utilize a physical branch network",
+   "problem": "'utilize' is on the inflated-word list; 'remains the better choice' reads as a recommendation.",
+   "fix": "'Chase fits people who use branches often and keep a qualifying balance.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "Chase Total Checking lists a $15 fee, waived with $500 or more in qualifying electronic deposits, a $1,500 balance at the start of each day, a $5,000 average beginning-day balance across linked accounts, or a linked qualifying primary checking account.",
+   "problem": "40-word overloaded sentence (waiver facts verified correct against chase.com).",
+   "fix": "Split into a lead sentence and a list or two sentences.",
+   "hard_blocker": false
+  },
+  {
+   "id": "F6",
+   "quote": "Next step: check whether your paycheck reaches $500 a month in qualifying electronic deposits at Chase",
+   "problem": "Personal-advice directive in the verdict and Publisher's Take ('confirm your paycheck reaches $500'); site rule is 'fits people who', never 'you should'.",
+   "fix": "'Chase Total Checking costs $0 for people who receive $500 or more a month in qualifying electronic deposits; otherwise it costs $180 a year.'",
+   "hard_blocker": false
+  }
+ ]
+}

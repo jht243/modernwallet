@@ -1,0 +1,62 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "id": "F1",
+   "quote": "Ally Invest](https://www.ally.com/invest/) lists $0 commissions on U.S.-listed stocks and exchange-traded funds (ETFs)",
+   "problem": "Ally's page says no commissions only for stocks and ETFs priced $2 and higher; low-priced securities carry a $4.95 base plus $0.01 per share, and OTC/Pink Sheet orders have a $100 minimum purchase. The blanket $0 claim (intro, FAQ, verdict, table) overstates the published fee.",
+   "fix": "Write '$0 commissions on stocks and ETFs priced $2 and higher' in intro, verdict, FAQ 2 and the table row.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F2",
+   "quote": "Firstrade does not offer a proprietary robo-advisor portfolio tier",
+   "problem": "Absence claim not supported by the fetched Firstrade page; sources.json does not back it.",
+   "fix": "Delete the claim or state only what the Firstrade page shows ($0 commission, $0 contract fee, no minimums).",
+   "hard_blocker": true
+  },
+  {
+   "id": "F3",
+   "quote": "Check each provider's current fee page before moving money",
+   "problem": "unlinked-directive and coy-abstraction ('the provider'); the only allowed external link is the subject site, so the directive has no target.",
+   "fix": "Replace with a plain statement: 'Commissions and advisory fees can change; the figures here were published December 15, 2026.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F4",
+   "quote": "Next step: list your expected monthly options contracts, multiply by each provider's per-contract fee, and compare the annual totals before opening a new account.",
+   "problem": "33-word overloaded directive sentence and an unlinked-directive; reads as personal advice, against the site's 'fits people who' rule. 'Retain Ally Invest if you value integrated banking' is also second-person advice.",
+   "fix": "End on a concrete next action linking /investing/compound-interest-calculator/ in the verdict, phrased as 'Ally Invest fits people who...'. Split into two sentences.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F5",
+   "quote": "The platform charges no advisory fee for account balances under $25,000.",
+   "problem": "coy-abstraction: 'The platform' where Fidelity Go is the named subject.",
+   "fix": "Replace with 'Fidelity Go charges...'.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F6",
+   "quote": "its $5,000 entry requirement is significantly higher than the $100 minimum required by Ally Invest Robo Portfolios or the $10 minimum on Fidelity Go.",
+   "problem": "Filler 'significantly'; 36-word overloaded sentence.",
+   "fix": "Split: 'Schwab Intelligent Portfolios needs $5,000 to open. Ally Invest Robo Portfolios needs $100 and Fidelity Go needs $10.'",
+   "hard_blocker": true
+  },
+  {
+   "id": "F7",
+   "quote": "Selecting the right alternative depends on your monthly transaction volume and whether you prefer self-directed execution or algorithmic wealth management.",
+   "problem": "Hedged non-conclusion; restates the intro and verdict, and 'typically look for three specific capabilities' is filler. Verdict also repeats intro sentences 1 and 2 verbatim (restatement).",
+   "fix": "Delete the closing intro paragraph; rewrite the verdict's first two sentences so they do not duplicate the intro.",
+   "hard_blocker": true
+  },
+  {
+   "id": "F8",
+   "quote": "Also does not suit people who trade futures, forex or crypto, because the fee figures here cover commissions on U.S.-listed stocks, ETFs and options plus the advisory fees on automated portfolios.",
+   "problem": "Overloaded sentences over 30 words (also in 'At 20 contracts...' and 'If Ally Invest raises the 0.30%...').",
+   "fix": "Split each into two sentences; vary sentence length (section has no sentence of 8 words or fewer).",
+   "hard_blocker": false
+  }
+ ]
+}

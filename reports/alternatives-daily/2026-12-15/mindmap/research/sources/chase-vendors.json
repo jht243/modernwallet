@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-15T00:00:00Z",
+  "subject": "Chase",
+  "officialUrl": "https://www.chase.com/personal/checking",
+  "vendors": [
+    {
+      "name": "Chase",
+      "planName": "Chase Total Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 15,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want a large branch and ATM network",
+      "notes": "$15 monthly service fee or $0 with a waiver; Secure Banking $4.95 or $0 with waiver; Premier Plus $25; Private Client $35",
+      "limits": "",
+      "sourceUrl": "https://www.chase.com/personal/checking",
+      "modeled": true
+    },
+    {
+      "name": "Capital One",
+      "planName": "Capital One 360 Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people wanting no monthly fee, no minimum and no overdraft fee",
+      "notes": "No monthly fees, no minimums, no overdraft fees; 70,000+ fee-free ATMs",
+      "limits": "",
+      "sourceUrl": "https://www.capitalone.com/bank/checking-accounts/online-checking-account/",
+      "modeled": true
+    },
+    {
+      "name": "Ally Bank",
+      "planName": "Ally Spending Account",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "online-only banking with no monthly maintenance fee",
+      "notes": "$0 monthly maintenance, $0 overdraft items, no minimum deposit",
+      "limits": "",
+      "sourceUrl": "https://www.ally.com/bank/online-checking-account/",
+      "modeled": true
+    },
+    {
+      "name": "SoFi",
+      "planName": "SoFi Checking and Savings",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people wanting no account fees and a combined savings rate",
+      "notes": "No account, service or maintenance fees; fees apply to outgoing wires and instant transfers",
+      "limits": "",
+      "sourceUrl": "https://www.sofi.com/banking/",
+      "modeled": true
+    },
+    {
+      "name": "Chime",
+      "planName": "Chime Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people wanting fee-free banking and early pay access",
+      "notes": "Fee-free banking; SpotMe overdraft up to $200 with no fee for eligible members",
+      "limits": "",
+      "sourceUrl": "https://www.chime.com/",
+      "modeled": true
+    },
+    {
+      "name": "Wells Fargo",
+      "planName": "Wells Fargo Everyday Checking",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 15,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people wanting a national branch network",
+      "notes": "Everyday Checking $15 or $0 with waiver; Clear Access Banking $5 or $0; Prime $25; Premier $35",
+      "limits": "",
+      "sourceUrl": "https://www.wellsfargo.com/checking/",
+      "modeled": true
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "1 checking account with no fee waiver",
+      "seats": 1,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "2 checking accounts with no fee waiver",
+      "seats": 2,
+      "monthlyVolume": 0
+    },
+    {
+      "name": "4 checking accounts with no fee waiver",
+      "seats": 4,
+      "monthlyVolume": 0
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,198 @@
+{
+  "mode": "saas-tco",
+  "subject": "Happy Money",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Discover"
+  ],
+  "scenarios": [
+    {
+      "scenario": "$5,000 loan",
+      "lowestCostVendor": "Discover",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Happy Money": {
+          "monthlyUsd": 600.0,
+          "annualUsd": 7200.0,
+          "plan": "The Payoff Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Upgrade": {
+          "monthlyUsd": 499.5,
+          "annualUsd": 5994.0,
+          "plan": "Upgrade Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 100.5,
+          "savingsVsSubjectAnnualUsd": 1206.0
+        },
+        "Prosper": {
+          "monthlyUsd": 499.5,
+          "annualUsd": 5994.0,
+          "plan": "Prosper Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 100.5,
+          "savingsVsSubjectAnnualUsd": 1206.0
+        },
+        "Best Egg": {
+          "monthlyUsd": 499.5,
+          "annualUsd": 5994.0,
+          "plan": "Best Egg Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 100.5,
+          "savingsVsSubjectAnnualUsd": 1206.0
+        },
+        "Discover": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Discover Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 600.0,
+          "savingsVsSubjectAnnualUsd": 7200.0
+        },
+        "Happen Bank": {
+          "monthlyUsd": 400.0,
+          "annualUsd": 4800.0,
+          "plan": "Happen Bank Personal Loan (formerly LendingClub)",
+          "savingsVsSubjectMonthlyUsd": 200.0,
+          "savingsVsSubjectAnnualUsd": 2400.0
+        }
+      }
+    },
+    {
+      "scenario": "$20,000 loan",
+      "lowestCostVendor": "Discover",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Happy Money": {
+          "monthlyUsd": 2400.0,
+          "annualUsd": 28800.0,
+          "plan": "The Payoff Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Upgrade": {
+          "monthlyUsd": 1998.0,
+          "annualUsd": 23976.0,
+          "plan": "Upgrade Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 402.0,
+          "savingsVsSubjectAnnualUsd": 4824.0
+        },
+        "Prosper": {
+          "monthlyUsd": 1998.0,
+          "annualUsd": 23976.0,
+          "plan": "Prosper Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 402.0,
+          "savingsVsSubjectAnnualUsd": 4824.0
+        },
+        "Best Egg": {
+          "monthlyUsd": 1998.0,
+          "annualUsd": 23976.0,
+          "plan": "Best Egg Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 402.0,
+          "savingsVsSubjectAnnualUsd": 4824.0
+        },
+        "Discover": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Discover Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 2400.0,
+          "savingsVsSubjectAnnualUsd": 28800.0
+        },
+        "Happen Bank": {
+          "monthlyUsd": 1600.0,
+          "annualUsd": 19200.0,
+          "plan": "Happen Bank Personal Loan (formerly LendingClub)",
+          "savingsVsSubjectMonthlyUsd": 800.0,
+          "savingsVsSubjectAnnualUsd": 9600.0
+        }
+      }
+    },
+    {
+      "scenario": "$40,000 loan",
+      "lowestCostVendor": "Discover",
+      "lowestMonthlyUsd": 0.0,
+      "quotes": {
+        "Happy Money": {
+          "monthlyUsd": 4800.0,
+          "annualUsd": 57600.0,
+          "plan": "The Payoff Loan",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Upgrade": {
+          "monthlyUsd": 3996.0,
+          "annualUsd": 47952.0,
+          "plan": "Upgrade Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 804.0,
+          "savingsVsSubjectAnnualUsd": 9648.0
+        },
+        "Prosper": {
+          "monthlyUsd": 3996.0,
+          "annualUsd": 47952.0,
+          "plan": "Prosper Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 804.0,
+          "savingsVsSubjectAnnualUsd": 9648.0
+        },
+        "Best Egg": {
+          "monthlyUsd": 3996.0,
+          "annualUsd": 47952.0,
+          "plan": "Best Egg Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 804.0,
+          "savingsVsSubjectAnnualUsd": 9648.0
+        },
+        "Discover": {
+          "monthlyUsd": 0.0,
+          "annualUsd": 0.0,
+          "plan": "Discover Personal Loan",
+          "savingsVsSubjectMonthlyUsd": 4800.0,
+          "savingsVsSubjectAnnualUsd": 57600.0
+        },
+        "Happen Bank": {
+          "monthlyUsd": 3200.0,
+          "annualUsd": 38400.0,
+          "plan": "Happen Bank Personal Loan (formerly LendingClub)",
+          "savingsVsSubjectMonthlyUsd": 1600.0,
+          "savingsVsSubjectAnnualUsd": 19200.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Happy Money",
+      "Upgrade",
+      "Prosper",
+      "Best Egg",
+      "Discover",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "$5,000 loan",
+        "$600.00/mo",
+        "$499.50/mo",
+        "$499.50/mo",
+        "$499.50/mo",
+        "$0.00/mo",
+        "Discover ($0.00/mo)"
+      ],
+      [
+        "$20,000 loan",
+        "$2,400.00/mo",
+        "$1,998.00/mo",
+        "$1,998.00/mo",
+        "$1,998.00/mo",
+        "$0.00/mo",
+        "Discover ($0.00/mo)"
+      ],
+      [
+        "$40,000 loan",
+        "$4,800.00/mo",
+        "$3,996.00/mo",
+        "$3,996.00/mo",
+        "$3,996.00/mo",
+        "$0.00/mo",
+        "Discover ($0.00/mo)"
+      ]
+    ]
+  }
+}
