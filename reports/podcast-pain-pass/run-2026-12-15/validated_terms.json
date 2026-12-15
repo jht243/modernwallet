@@ -1,0 +1,122 @@
+[
+ {
+  "phrase": "how to calculate net worth",
+  "volume": 135000,
+  "kd": "52",
+  "source": "semrush",
+  "confidence": "high",
+  "volume_low": 135000,
+  "volume_high": 135000,
+  "scored_volume": 135000,
+  "theme": "net-worth",
+  "hub": "/net-worth"
+ },
+ {
+  "phrase": "mortgage payoff calculator",
+  "volume": 40500,
+  "kd": "52",
+  "source": "semrush",
+  "confidence": "high",
+  "volume_low": 40500,
+  "volume_high": 40500,
+  "scored_volume": 40500,
+  "theme": "real-estate",
+  "hub": "/real-estate"
+ },
+ {
+  "phrase": "roth vs traditional ira",
+  "volume": 27100,
+  "kd": "61",
+  "source": "semrush",
+  "confidence": "high",
+  "volume_low": 27100,
+  "volume_high": 27100,
+  "scored_volume": 27100,
+  "theme": "retirement",
+  "hub": "/retirement"
+ },
+ {
+  "phrase": "coast fire calculator",
+  "volume": 27100,
+  "kd": "24",
+  "source": "semrush",
+  "confidence": "high",
+  "volume_low": 27100,
+  "volume_high": 27100,
+  "scored_volume": 27100,
+  "theme": "retirement",
+  "hub": "/retirement"
+ },
+ {
+  "phrase": "50 30 20 rule",
+  "volume": 18100,
+  "kd": "67",
+  "source": "semrush",
+  "confidence": "high",
+  "volume_low": 18100,
+  "volume_high": 18100,
+  "scored_volume": 18100,
+  "theme": "budget",
+  "hub": "/budget"
+ },
+ {
+  "phrase": "how much do i need to retire",
+  "volume": 12100,
+  "kd": "64",
+  "source": "semrush",
+  "confidence": "high",
+  "volume_low": 12100,
+  "volume_high": 12100,
+  "scored_volume": 12100,
+  "theme": "retirement",
+  "hub": "/retirement"
+ },
+ {
+  "phrase": "trust vs will",
+  "volume": 9900,
+  "kd": "34",
+  "source": "semrush",
+  "confidence": "high",
+  "volume_low": 9900,
+  "volume_high": 9900,
+  "scored_volume": 9900,
+  "theme": "tax-estate",
+  "hub": "/estate-planning"
+ },
+ {
+  "phrase": "average net worth by age",
+  "volume": 8100,
+  "kd": "51",
+  "source": "semrush",
+  "confidence": "high",
+  "volume_low": 8100,
+  "volume_high": 8100,
+  "scored_volume": 8100,
+  "theme": "net-worth",
+  "hub": "/net-worth"
+ },
+ {
+  "phrase": "house hacking",
+  "volume": 4400,
+  "kd": "29",
+  "source": "semrush",
+  "confidence": "high",
+  "volume_low": 4400,
+  "volume_high": 4400,
+  "scored_volume": 4400,
+  "theme": "real-estate",
+  "hub": "/real-estate"
+ },
+ {
+  "phrase": "index funds vs etf",
+  "volume": 3600,
+  "kd": "44",
+  "source": "semrush",
+  "confidence": "high",
+  "volume_low": 3600,
+  "volume_high": 3600,
+  "scored_volume": 3600,
+  "theme": "investing",
+  "hub": "/investing"
+ }
+]
