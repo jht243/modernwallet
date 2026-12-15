@@ -108,7 +108,13 @@
     "Buzzsprout-20133163",
     "Buzzsprout-20097635",
     "Buzzsprout-20097661",
-    "Buzzsprout-17277112"
+    "Buzzsprout-17277112",
+    "Buzzsprout-20226338",
+    "Buzzsprout-17169355",
+    "Buzzsprout-17215882",
+    "Buzzsprout-17169290",
+    "Buzzsprout-17124236",
+    "Buzzsprout-17118012"
    ]
   },
   "How to Money": {
@@ -218,7 +224,13 @@
     "e0f0909a-05f0-4dc1-b8cb-b4ef01441ada",
     "cb42537b-fabe-4a7d-9d88-b4fd016023c8",
     "6a826529-0591-465c-9a4a-b5070135f1c4",
-    "c3db2ac9-f5cd-4170-88f7-b4f60140fb4f"
+    "c3db2ac9-f5cd-4170-88f7-b4f60140fb4f",
+    "72b042ba-9cf0-45f4-a98a-b5190117f85a",
+    "13575a89-6cf8-4783-89a3-b51c016abe68",
+    "5c900af2-6f4d-4911-bbef-b4fe014604d8",
+    "9b448fad-2530-4cdd-af84-b50501605a89",
+    "e02fcdce-5fef-417b-9e62-b51600ebc90a",
+    "3d2f63bc-ee21-492c-aa05-b51501555050"
    ]
   },
   "Suze Orman's Women & Money": {
@@ -328,7 +340,13 @@
     "3720e3b2-d72c-4af6-889b-b5090155880d",
     "ed38afbd-bf85-4c9c-9666-b50700371180",
     "5b59e4a9-a88e-4130-a5e5-b501010af295",
-    "adeb265e-4ee6-4e4f-8edc-b5000010ea4e"
+    "adeb265e-4ee6-4e4f-8edc-b5000010ea4e",
+    "461f31cc-b0d4-4d38-80a4-b51e017a9c65",
+    "00127473-5081-4e9d-b0b2-b51c001c407b",
+    "9452f8b6-a8bc-470f-bd32-b517015fe9df",
+    "23e4433f-cdbb-41a8-84c6-b515002e4e7c",
+    "807eb6c2-a8ca-4447-a308-b4fc004533c4",
+    "9e7a84c5-cf76-4171-830e-b4f8017cffa7"
    ]
   },
   "The Better Budgeting Podcast": {
@@ -514,7 +532,13 @@
     "5c6c1974-cae6-4124-99ea-46ad92028656",
     "9e4b89f8-b8be-4604-821a-cfdde8dbe23f",
     "e1398765-cac1-4035-8f8f-4b3167a99e30",
-    "5c62782a-4649-485b-a8d4-e17fb94a949a"
+    "5c62782a-4649-485b-a8d4-e17fb94a949a",
+    "bec1c599-8db1-4564-a43e-646c9bd3501b",
+    "74bb3701-9eb4-4b86-b008-d0a14c143fe9",
+    "602de10f-6e32-4f3a-88f0-0eef12c632a3",
+    "31070d3b-c95a-46aa-8d31-3cb5052fe09d",
+    "9104f1e7-3964-49a8-9f63-d7c9eddeeba5",
+    "8043a6e3-3f6c-4be5-bf41-43e859271948"
    ]
   },
   "The Simply Investing Dividend Podcast": {
@@ -670,7 +694,13 @@
     "https://api.spreaker.com/episode/76032481",
     "https://api.spreaker.com/episode/76091020",
     "https://api.spreaker.com/episode/75703000",
-    "https://api.spreaker.com/episode/63004421"
+    "https://api.spreaker.com/episode/63004421",
+    "https://api.spreaker.com/episode/76055076",
+    "https://api.spreaker.com/episode/75861088",
+    "https://api.spreaker.com/episode/62891711",
+    "https://api.spreaker.com/episode/62879858",
+    "https://api.spreaker.com/episode/62758277",
+    "https://api.spreaker.com/episode/62755350"
    ]
   },
   "The Personal Finance Club Show": {
@@ -708,7 +738,9 @@
     "Buzzsprout-17974987",
     "Buzzsprout-17942946",
     "Buzzsprout-17902034",
-    "20a7b9d6-e51c-43bb-a1ee-c14444251dcb"
+    "20a7b9d6-e51c-43bb-a1ee-c14444251dcb",
+    "0a4449d3-8801-4187-aacb-3b058efc9ecd",
+    "0f3b47ae-321a-40a2-86aa-c36a79129c1a"
    ]
   }
  },
@@ -880,7 +912,38 @@
      "note": "2026-12-01: 90/mo KD21 uncovered; needs Blanchett/EBRI/BLS source, bls.gov 403. || 2026-12-08 recovery (run 471d6231c1ce4ab89f3f7978a02dd543): primary-source probe: bls.gov 403; no Blanchett/EBRI source; not built."
     }
    ]
+  },
+  {
+   "date": "2026-12-15",
+   "run_id": "1d6de7a06bef476cb052256b34c623aa",
+   "reason": "2026-12-15: 32 new episodes mined (80 pain sentences, 6 themes); 10 validated + 19 overflow terms deduped vs site: all head terms already covered by existing slugs. No build this run (not a source-freshness block: pipeline not executed). Residual uncovered candidates queued.",
+   "rows": [
+    {
+     "slug": "0-capital-gains-bracket",
+     "kw": "0 capital gains bracket",
+     "vol": 260,
+     "note": "only passing mentions in guides.ts/comparisons.ts; needs IRS Rev. Proc. thresholds + Topic 409"
+    },
+    {
+     "slug": "capital-gains-harvesting",
+     "kw": "capital gains harvesting",
+     "vol": 260,
+     "note": "no page; pair with 0% bracket; IRS Topic 409 / Pub 550"
+    },
+    {
+     "slug": "target-date-fund-fees",
+     "kw": "target date fund fees",
+     "vol": 320,
+     "note": "no dedicated page (best-target-date-funds exists); needs SEC/investor.gov fee facts"
+    },
+    {
+     "slug": "closing-costs-explained",
+     "kw": "closing costs explained",
+     "vol": 320,
+     "note": "purchase-side closing costs; only refinance page exists; needs CFPB Loan Estimate facts"
+    }
+   ]
   }
  ],
- "last_run": "2026-12-01"
+ "last_run": "2026-12-15"
 }
