@@ -97,6 +97,10 @@ LONG = re.compile(
     r"\b(?:npm|pnpm|yarn)\s+(?:ci|install)\b|content_gen\.py|/gen(_all)?\.sh|\bgen\.sh\b|"
     r"humanize_intro\.py|npm run build|next build|astro build|npx tsc|"
     r"deploy-run-to-main\.sh push|land-run\.sh\s+(?:land|push|verify)|"
+    r"gsc_url_inspection\.py|routine-fast-exit\.py|verify-live-urls\.py|deployment-evidence\.py|"
+    r"sales_failover\.(?:completion|primary_fast_exit|primary_upsells)|"
+    r"autocomplete\.py|check_depth\.mjs|validate_pages\.py|"
+    r"scripts/(?:trend_pass|ga4_top_pages|keyword_gap|question_gap|ai_citations|search_gap|indexing_issues|ga4|gsc)/[A-Za-z0-9_.-]+\.py|"
     r"job_worker\.py\s+end-run|\bsleep\s+(1[2-9]\d|[2-9]\d\d|\d{4,})"
 )
 if enforce_fg and tool == "Bash" and LONG.search(cmd) and (inp.get("timeout") or 0) < 600000:
