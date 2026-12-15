@@ -2555,6 +2555,12 @@ class Gates(unittest.TestCase):
             with self.assertRaises(ValueError):
                 g._prewrite_check_review_slots_and_archive(checkout, m_file, plan, ['/guides/still-locked'])
 
+            # Regression guard: unclosed prior cycle without a matching job_id raises cleanly via _safe_cycle_jobs.
+            with pol.Journal(checkout, base, '/guides/unclosed-prior-slot') as j_missing:
+                j_missing.append('begin', {'cycleId': 'c_miss', 'jobId': 'old-open-job', 'profile': 'standard'})
+            with self.assertRaisesRegex(ValueError, 'canonical review slot locked'):
+                g._prewrite_check_review_slots_and_archive(checkout, m_file, plan, ['/guides/unclosed-prior-slot'])
+
 
 if __name__ == '__main__':
     unittest.main()

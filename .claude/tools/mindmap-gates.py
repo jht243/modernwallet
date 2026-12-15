@@ -2239,7 +2239,7 @@ def _prewrite_check_review_slots_and_archive(root, manifest_file, plan, target_r
                         })
                         cycle['status'] = 'published'
                         continue
-                    if job_id not in pol.cycle_jobs(root, cycle):
+                    if job_id not in _safe_cycle_jobs(root, pol, cycle):
                         if pol._can_auto_close_stale_prior_cycle(root, loaded, cycle, job_id, manifest_file):
                             continue
                         blocked.append(

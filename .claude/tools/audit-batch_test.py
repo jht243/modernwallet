@@ -502,6 +502,196 @@ class AuditBatchPendingResumeTests(unittest.TestCase):
                 self.assertEqual(res['number'], 1)
             self.assertEqual([x[0] for x in appended_sg], [k_sg, k_old])
 
+    def test_unmocked_single_branch_durable_stale_november_cycle_autoclosed_and_reserved(self):
+        import shutil
+        import subprocess
+        mod = load_audit_batch()
+        src_tools = Path(__file__).resolve().parent
+        src_claude = src_tools.parent
+        with tempfile.TemporaryDirectory() as tmp:
+            tmp_path = Path(tmp).resolve()
+            remote = tmp_path / 'origin.git'
+            seed = tmp_path / 'seed'
+            checkout = tmp_path / 'checkout'
+            subprocess.run(['git', 'init', '--bare', '-q', str(remote)], check=True)
+            subprocess.run(['git', 'clone', '-q', str(remote), str(seed)], check=True)
+            subprocess.run(['git', '-C', str(seed), 'config', 'user.email', 'test@example.com'], check=True)
+            subprocess.run(['git', '-C', str(seed), 'config', 'user.name', 'Test'], check=True)
+            subprocess.run(['git', '-C', str(seed), 'checkout', '-q', '-b', 'main'], check=True)
+
+            (seed / '.claude' / 'tools').mkdir(parents=True)
+            (seed / '.claude' / 'commands').mkdir(parents=True)
+            for fn in (
+                'content-review-policy.py',
+                'content-review-durable.py',
+                'workflow-control-store.py',
+                'rendered-audit.py',
+            ):
+                shutil.copy2(src_tools / fn, seed / '.claude' / 'tools' / fn)
+            shutil.copy2(
+                src_claude / 'commands' / '_content-review-policy.md',
+                seed / '.claude' / 'commands' / '_content-review-policy.md',
+            )
+            for cfg_name in ('content-review-policy.json', 'content-review-policy-legacy.json'):
+                cfg_src = src_claude / cfg_name
+                if cfg_src.is_file():
+                    shutil.copy2(cfg_src, seed / '.claude' / cfg_name)
+            subprocess.run(['git', '-C', str(seed), 'add', '.claude'], check=True)
+            subprocess.run(['git', '-C', str(seed), 'commit', '-q', '-m', 'seed tools'], check=True)
+            subprocess.run(['git', '-C', str(seed), 'push', '-q', '-u', 'origin', 'main'], check=True)
+
+            crp_seed = mod._load('t_crp_seed', seed / '.claude' / 'tools' / 'content-review-policy.py')
+            dur = mod._load('t_dur_seed', seed / '.claude' / 'tools' / 'content-review-durable.py')
+            wcs = mod._load('t_wcs_seed', seed / '.claude' / 'tools' / 'workflow-control-store.py')
+            base = 'https://www.layer3labs.io'
+            route = '/guides/chatgpt-plus-free-trial'
+
+            blob_dir = seed / 'reports' / 'content-review-journals' / 'blobs'
+            blob_dir.mkdir(parents=True, exist_ok=True)
+            adm1_rel = 'reports/content-review-journals/blobs/adm1.json'
+            adm2_rel = 'reports/content-review-journals/blobs/adm2.json'
+            r1_rel = 'reports/content-review-journals/blobs/r1.json'
+            r2_rel = 'reports/content-review-journals/blobs/r2.json'
+            adm1_bytes = json.dumps({'jobId': 'namedrop-sitewide-positioning-20261121', 'reviewer': 'r1'}).encode()
+            adm2_bytes = json.dumps({'jobId': 'namedrop-sitewide-positioning-20261121', 'reviewer': 'r1'}).encode()
+            r1_bytes = json.dumps({'verdict': 'FAIL'}).encode()
+            r2_bytes = json.dumps({'verdict': 'FAIL'}).encode()
+            (seed / adm1_rel).write_bytes(adm1_bytes)
+            (seed / adm2_rel).write_bytes(adm2_bytes)
+            (seed / r1_rel).write_bytes(r1_bytes)
+            (seed / r2_rel).write_bytes(r2_bytes)
+            sha_adm1 = wcs.sha(adm1_bytes)
+            sha_adm2 = wcs.sha(adm2_bytes)
+            sha_r1 = wcs.sha(r1_bytes)
+            sha_r2 = wcs.sha(r2_bytes)
+
+            with crp_seed.Journal(seed, base, route) as j_dur:
+                j_dur.append('begin', {
+                    'cycleId': '4eb3e1213d67446099ec0b9853cd7547',
+                    'jobId': 'namedrop-sitewide-positioning-20261121',
+                    'profile': 'high',
+                })
+                j_dur.append('reserve', {
+                    'cycleId': '4eb3e1213d67446099ec0b9853cd7547',
+                    'number': 1,
+                    'admission': {'path': adm1_rel, 'sha256': sha_adm1},
+                })
+                j_dur.append('record', {
+                    'cycleId': '4eb3e1213d67446099ec0b9853cd7547',
+                    'number': 1,
+                    'profile': 'standard',
+                    'maximumRounds': 2,
+                    'verdict': 'FAIL',
+                    'liabilityBlock': None,
+                    'admission': {'path': adm1_rel, 'sha256': sha_adm1},
+                    'report': {'path': r1_rel, 'sha256': sha_r1},
+                    'reportObjectSha256': crp_seed.digest({'verdict': 'FAIL'}),
+                })
+                j_dur.append('reserve', {
+                    'cycleId': '4eb3e1213d67446099ec0b9853cd7547',
+                    'number': 2,
+                    'admission': {'path': adm2_rel, 'sha256': sha_adm2},
+                })
+                j_dur.append('record', {
+                    'cycleId': '4eb3e1213d67446099ec0b9853cd7547',
+                    'number': 2,
+                    'profile': 'standard',
+                    'maximumRounds': 2,
+                    'verdict': 'FAIL',
+                    'liabilityBlock': None,
+                    'admission': {'path': adm2_rel, 'sha256': sha_adm2},
+                    'report': {'path': r2_rel, 'sha256': sha_r2},
+                    'reportObjectSha256': crp_seed.digest({'verdict': 'FAIL'}),
+                })
+                rel_dur = str(j_dur.path.relative_to(seed))
+                raw_dur = j_dur.path.read_bytes()
+
+            sha_dur = wcs.sha(raw_dur)
+            store = wcs.Store(seed, ref=dur.REF)
+            store.mutate(
+                lambda st: st.update({
+                    'version': 1,
+                    'job': {'artifacts': {}},
+                    'reviewJournals': {
+                        j_dur.key: {
+                            'identity': j_dur.identity,
+                            'head': sha_dur,
+                            'artifacts': {
+                                rel_dur: sha_dur,
+                                adm1_rel: sha_adm1,
+                                adm2_rel: sha_adm2,
+                                r1_rel: sha_r1,
+                                r2_rel: sha_r2,
+                            },
+                        }
+                    },
+                }),
+                artifacts=[rel_dur, adm1_rel, adm2_rel, r1_rel, r2_rel],
+            )
+
+            subprocess.run(['git', 'clone', '-q', '--single-branch', '--branch', 'main', str(remote), str(checkout)], check=True)
+            crp_chk = mod._load('t_crp_chk', checkout / '.claude' / 'tools' / 'content-review-policy.py')
+            rend_chk = mod._load('t_rend_chk', checkout / '.claude' / 'tools' / 'rendered-audit.py')
+
+            snap_rel = 'reports/run-new/rendered-snapshot.json'
+            snap_file = checkout / snap_rel
+            snap_file.parent.mkdir(parents=True, exist_ok=True)
+            body_words = ' '.join(['ChatGPT Plus free trial details pricing and billing cycle verification.'] * 30)
+            html_text = (
+                f'<html><head><title>ChatGPT Plus Free Trial Guide</title>'
+                f'<link rel="canonical" href="{base}{route}">'
+                f'<script type="application/ld+json">{{"@context":"https://schema.org","@type":"Article","headline":"ChatGPT Plus Free Trial Guide"}}</script>'
+                f'</head><body><main><h1>ChatGPT Plus Free Trial Guide</h1><p>{body_words}</p></main></body></html>'
+            )
+            html_file = checkout / 'reports/run-new/page.html'
+            html_file.write_text(html_text)
+            parsed_route = rend_chk.parse(html_text, {'path': route}, base, base, 200)
+            page_text = parsed_route['semantic']['text']
+            text_file = checkout / 'reports/run-new/page.txt'
+            text_file.write_text(page_text)
+            parsed_route['htmlFile'] = 'reports/run-new/page.html'
+            parsed_route['textFile'] = 'reports/run-new/page.txt'
+            parsed_route['textSha256'] = hashlib.sha256(page_text.encode()).hexdigest()
+            snap_doc = {
+                'capturedAt': '2026-12-15T20:00:00+00:00',
+                'baseUrl': base,
+                'manifest': {
+                    'author': 'writer',
+                    'workflowKind': 'mindmap-pass',
+                    'canonicalBase': base,
+                    'routes': [{'path': route}],
+                },
+                'routes': [parsed_route],
+            }
+            rend_chk.attach_review_evidence(snap_doc, snap_file.parent)
+            snap_doc['snapshotSha256'] = rend_chk.digest(snap_doc)
+            snap_file.write_text(json.dumps(snap_doc, indent=2) + '\n')
+            adm_file = checkout / 'reports/run-new/admit-r1.json'
+
+            res = mod._reserve_or_repair_route(
+                checkout,
+                crp_chk,
+                snap_doc,
+                snap_file,
+                snap_doc['routes'][0],
+                'search-gap-content-auto-new',
+                'mindmap-audit',
+                adm_file,
+                prior_reports=(),
+                preflight=None,
+                accepts_preflight=True,
+                repair_pending_failure=None,
+            )
+            self.assertEqual(res['number'], 1)
+            self.assertTrue(adm_file.exists())
+
+            with crp_chk.Journal(checkout, base, route) as j_after:
+                serialized = json.dumps(j_after.events)
+                self.assertEqual(len(j_after.events), 8, serialized)
+                self.assertIn('"published"', serialized)
+                self.assertEqual(j_after.cycle['jobId'], 'search-gap-content-auto-new')
+                self.assertEqual(j_after.cycle['status'], 'open')
+
 
 if __name__ == '__main__':
     unittest.main()
