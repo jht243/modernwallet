@@ -17,13 +17,13 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
   },
   "/guides/529-leftover-money-options/": {
     label: "Publisher's Take",
-    reviewedDate: "November 24, 2026",
-    note: "Parents hesitate to fund 529 plans because they worry about locking money up if their kid skips college or gets a scholarship. With the newer Roth IRA rollover rules and beneficiary-transfer options, unused balances have far more flexibility than most families realize, so check the holding-period rules before paying a penalty.",
+    reviewedDate: "December 14, 2026",
+    note: "Parents often worry about overfunding a 529 plan if their child skips college or receives a scholarship. Between rolling up to $35,000 into a Roth IRA and transferring funds to another family member, you have plenty of ways to avoid withdrawal penalties. Review the 15-year account age rule before liquidating anything early.",
   },
   "/debt-payoff-calculator/": {
     label: "Publisher's Take",
-    reviewedDate: "November 25, 2026",
-    note: "Mathematical modeling shows the avalanche strategy eliminates debt with the lowest overall interest cost, yet the behavioral momentum of early snowball wins cannot be discounted for individuals seeking immediate milestones. Reviewing the spread between your highest and lowest borrowing rates clarifies whether the interest savings justify delaying that first account closure.",
+    reviewedDate: "December 14, 2026",
+    note: "Paying off your highest-interest debt first saves the most money, but may not have the biggest motivational impact. Knocking out a couple of smaller balances early gives people the momentum they need to actually stick with the plan.",
   },
   "/guides/compound-interest-formula-excel-google-sheets/": {
     label: "Publisher's Take",
@@ -87,8 +87,8 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
   },
   "/alternatives/stripe/": {
     label: "Publisher's Take",
-    reviewedDate: "November 28, 2026",
-    note: "After month one, the fee that stings is usually the first $15 dispute or the first batch of international cards at an extra 1.5%. If a large share of your buyers are overseas, price those lines before moving, and skip the switch if a $25 monthly gateway fee would outweigh the rate you save.",
+    reviewedDate: "December 14, 2026",
+    note: "Most business owners only compare Stripe's base swipe rate and overlook international card fees and chargeback costs. If a big share of your customers are overseas, run the numbers on those extra fees before switching processors.",
   },
   "/guides/surprise-anesthesia-bill-no-surprises-act/": {
     label: "Publisher's Take",
@@ -442,8 +442,8 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
   },
   "/roundup/best-ai-investing-apps/": {
     label: "Publisher's Take",
-    reviewedDate: "December 8, 2026",
-    note: "The trap with AI investing apps is paying a yearly subscription for research you then never act on, because every buy and sell still sits with you. Walk away if you would not trade at least a few times a month, and use a free tier or a robo-advisor instead.",
+    reviewedDate: "December 14, 2026",
+    note: "Many AI investing tools charge steep subscription fees for stock research, but still require you to manually execute every trade. If you are not actively rebalancing a portfolio each month, you will get better returns simply using an automated robo-advisor.",
   },
   "/roundup/best-independent-insurance-agencies-in-california/": {
     label: "Publisher's Take",
@@ -572,8 +572,8 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
   },
   "/roundup/best-money-market-accounts/": {
     label: "Publisher's Take",
-    reviewedDate: "December 9, 2026",
-    note: "A money market account earns its place only when the balance stays above the fee waiver line, so check the minimum before the headline rate. Walk away from any account whose monthly fee would outrun a year of interest on the balance you will really hold.",
+    reviewedDate: "December 14, 2026",
+    note: "Always check the minimum balance requirements before chasing an advertised interest rate. A single monthly maintenance fee can quickly erase your earnings if your balance drops below the bank's waiver threshold. Make sure you can comfortably maintain that balance year-round before opening the account.",
   },
   "/roundup/best-secured-credit-cards/": {
     label: "Publisher's Take",
@@ -642,13 +642,13 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
   },
   "/guides/how-to-open-a-trump-account/": {
     label: "Publisher's Take",
-    reviewedDate: "December 10, 2026",
-    note: "For an account-only election, if a parent is available, don't have a grandparent sign Form 4547, because the signer attests under penalties of perjury that nobody higher on the IRS priority list could act. Let the parent claim the auto-enrolled account first, then send the grandparent's gift inside the shared $5,000 cap.",
+    reviewedDate: "December 14, 2026",
+    note: "If a parent is available, don't let a grandparent sign Form 4547 to open the account. The IRS priority list requires higher-ranking guardians to act first under penalty of perjury. Have the parent claim the account, and then let other family members contribute under the shared limit.",
   },
   "/how-to-open-a-trump-account/": {
     label: "Publisher's Take",
-    reviewedDate: "December 10, 2026",
-    note: "For an account-only election, if a parent is available, don't have a grandparent sign Form 4547, because the signer attests under penalties of perjury that nobody higher on the IRS priority list could act. Let the parent claim the auto-enrolled account first, then send the grandparent's gift inside the shared $5,000 cap.",
+    reviewedDate: "December 14, 2026",
+    note: "If a parent is available, don't let a grandparent sign Form 4547 to open the account. The IRS priority list requires higher-ranking guardians to act first under penalty of perjury. Have the parent claim the account, and then let other family members contribute under the shared limit.",
   },
   "/alternatives/pocketguard/": {
     label: "Publisher's Take",
@@ -859,6 +859,91 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     label: "Publisher's Take",
     reviewedDate: "December 14, 2026",
     note: "The savings are real only if you file one state return, since a second one doubles the $15.99 and can erase a cheaper rival's lead. Skip it if you want a phone number to call during a notice, because its Pro Support add-on is listed at $44.99.",
+  },
+  "/stripe/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Most business owners only compare Stripe's base swipe rate and overlook international card fees and chargeback costs. If a big share of your customers are overseas, run the numbers on those extra fees before switching processors.",
+  },
+  "/best-money-market-accounts/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Always check the minimum balance requirements before chasing an advertised interest rate. A single monthly maintenance fee can quickly erase your earnings if your balance drops below the bank's waiver threshold. Make sure you can comfortably maintain that balance year-round before opening the account.",
+  },
+  "/best-ai-investing-apps/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Many AI investing tools charge steep subscription fees for stock research, but still require you to manually execute every trade. If you are not actively rebalancing a portfolio each month, you will get better returns simply using an automated robo-advisor.",
+  },
+  "/529-leftover-money-options/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Parents often worry about overfunding a 529 plan if their child skips college or receives a scholarship. Between rolling up to $35,000 into a Roth IRA and transferring funds to another family member, you have plenty of ways to avoid withdrawal penalties. Review the 15-year account age rule before liquidating anything early.",
+  },
+  "/guides/trump-account-worth-it/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Claiming the initial $1,000 federal seed is a simple win for eligible kids. However, putting your own cash in afterward requires extra thought, since withdrawals are taxed as ordinary income and the money is locked until age 18. If your primary goal is funding college, a standard 529 plan usually delivers better tax savings.",
+  },
+  "/mileage-deduction/irs-mileage-rate-2026/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Taking only the required minimum each year feels safe, but it often leaves a massive account balance in year ten. That forced final payout can easily push you into the top federal tax bracket and trigger steep Medicare premium surcharges. Spreading distributions evenly across the full decade protects your net cash flow and keeps your tax rate predictable.",
+  },
+  "/guides/trump-account-scams/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Government benefit rollouts always attract aggressive phishing campaigns and copycat domains. If a portal asks for an upfront processing fee or your credit card number to release funds, close the tab immediately. The Treasury will never charge you to deposit your child's initial seed money.",
+  },
+  "/guides/inherited-ira-taxes-explained/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Non-spouse beneficiaries often wait until year ten to empty an inherited traditional IRA, only to get pushed into a much higher federal tax bracket. Spreading withdrawals evenly across the entire ten-year window helps keep your annual taxable income predictable and lowers your total tax bill. Talk with a CPA early to model the optimal payout schedule for your current income level.",
+  },
+  "/guides/tax-deductions-checklist/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Running rough numbers on your mortgage interest and state taxes early in the year prevents a lot of wasted time tracking receipts. If your total deductible expenses fall short of the standard deduction threshold, itemizing won't save you any extra money. Focus on above-the-line contributions like retirement accounts first, since you get those tax benefits either way.",
+  },
+  "/guides/trump-account-rules/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Families need to coordinate early so multiple relatives do not accidentally trigger excess contribution penalties. Because the five-thousand-dollar annual cap applies to the child rather than each donor, gifts from grandparents and parents all pull from the same limit. Keep one person in charge of tracking deposits each calendar year to avoid tax headaches later.",
+  },
+  "/investing/high-yield-savings-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Chasing an extra quarter-point yield by switching banks every few months usually isn't worth the administrative headache. If you're parking cash for an emergency fund or short-term goal, pick an established bank with reliable transfer speeds and clean customer support over a promotional rate that drops after ninety days.",
+  },
+  "/guides/trump-gold-coin/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Buyers need to remember that this dollar coin has a gold-colored finish, not actual gold bullion. If you are looking for precious metal value to hedge against inflation, this is purely a collectible keepsake. Avoid third-party resellers who charge a premium by claiming it has real melt value.",
+  },
+  "/social-security-cola-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Retirees often celebrate an upcoming COLA bump without accounting for rising Medicare Part B premiums deducted directly from their checks. If your healthcare premiums increase alongside the adjustment, your actual net monthly deposit changes very little. Always model your net benefit rather than relying on the headline percentage increase alone.",
+  },
+  "/guides/is-social-security-taxable/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Many retirees assume their Social Security checks arrive completely tax-free. However, pulling extra income from a traditional 401(k) or pension can easily push your combined income over the federal thresholds, exposing up to 85 percent of your benefits to income taxes. Coordinate your withdrawals carefully so an unexpected tax bill doesn't disrupt your monthly cash flow.",
+  },
+  "/trump-account/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "The initial seed money makes this account attractive, but the backend tax treatment is very different from a 529 plan. Because the earnings and federal seed are taxed as ordinary income at maturity, a standard 529 usually leaves more money for college. If your goal is funding higher education, run the numbers on both accounts before locking away your annual savings.",
+  },
+  "/guides/senior-deduction-social-security/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "Taking the senior standard deduction helps offset your tax bill, but it doesn't change how much of your Social Security is exposed to tax. The IRS determines your taxable benefits using provisional income long before you subtract any deductions. If you have significant IRA withdrawals alongside your benefits, model that taxable portion first so you aren't surprised at filing time.",
+  },
+  "/guides/trump-accounts/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 14, 2026",
+    note: "New tax-advantaged account structures always sound appealing when first proposed, but their actual value comes down to withdrawal rules and investment restrictions. Make sure you compare them against established vehicles like 529 plans or custodial Roth IRAs before redirecting long-term capital.",
   },
 
 };
