@@ -9343,10 +9343,22 @@
           "at": "2026-12-15T16:56:13+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-15T17:04:33+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-15T16:43:01+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-15T17:04:33+00:00",
       "precheck": {
         "checkedAt": "2026-12-15T16:33:41+00:00",
         "checkedUrl": "https://www.chase.com/personal/checking",
@@ -9405,7 +9417,12 @@
           }
         ],
         "recordedAt": "2026-12-15T16:56:13+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/chase/",
+      "commit": "183024b6",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-15",
+      "bodyWords": 1700
     },
     {
       "vendor": "Goodbudget",
@@ -9520,10 +9537,22 @@
           "at": "2026-12-15T16:56:12+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-15T17:04:32+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-15T16:43:01+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-15T17:04:32+00:00",
       "precheck": {
         "checkedAt": "2026-12-15T16:33:41+00:00",
         "checkedUrl": "https://www.ally.com/invest/",
@@ -9596,7 +9625,12 @@
           }
         ],
         "recordedAt": "2026-12-15T16:56:12+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/ally-invest/",
+      "commit": "183024b6",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-15",
+      "bodyWords": 1700
     },
     {
       "vendor": "Apple Cash",
@@ -9717,10 +9751,22 @@
           "at": "2026-12-15T16:56:13+00:00",
           "status": "in_progress",
           "note": "audit FAIL"
+        },
+        {
+          "at": "2026-12-15T17:04:33+00:00",
+          "status": "published",
+          "note": "live-verified",
+          "fields": [
+            "bodyWords",
+            "commit",
+            "indexnow",
+            "liveUrl",
+            "seoUpgraded"
+          ]
         }
       ],
-      "status": "in_progress",
-      "updatedAt": "2026-12-15T16:43:01+00:00",
+      "status": "published",
+      "updatedAt": "2026-12-15T17:04:33+00:00",
       "precheck": {
         "checkedAt": "2026-12-15T16:33:41+00:00",
         "checkedUrl": "https://www.happymoney.com/",
@@ -9807,7 +9853,12 @@
           }
         ],
         "recordedAt": "2026-12-15T16:56:13+00:00"
-      }
+      },
+      "liveUrl": "https://www.themodernwallet.com/alternatives/happy-money/",
+      "commit": "183024b6",
+      "indexnow": "200",
+      "seoUpgraded": "2026-12-15",
+      "bodyWords": 1700
     },
     {
       "vendor": "Earnest",
