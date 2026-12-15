@@ -3315,6 +3315,7 @@ export const ROUNDUPS: RoundupEntry[] = [
 
   // ── 7. Best 401(k) Providers for Small Business ──────────────────────────
   {
+    updated: "2026-12-15",
     slug: "best-401k-providers-for-small-business",
     title: "7 Best 401(k) Providers for Small Business, Payroll-Synced (2026)",
     metaDescription:
@@ -3325,7 +3326,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     segment: "small business",
     h1: "Best 401(k) Providers for Small Business in 2026",
     introText:
-      "The best 401(k) provider for a small business keeps the compliance burden manageable, fees low enough to preserve employee returns, and payroll integration seamless.\n\nWe evaluated seven providers based on monthly plan cost, per-employee fees, investment options, payroll integration, automated compliance (including Form 5500 and nondiscrimination testing) and setup complexity.",
+      "The best 401(k) provider for a small business keeps the compliance burden manageable, fees low enough to preserve employee returns, and payroll integration seamless. For a small business with less than 10 employees, Guideline ($49/month base + $8/month per active participant) and Human Interest (~$120/month base + $4/month per employee) stand out for automated payroll-synced plans, while self-employed owners with no W-2 employees pay $0 in plan fees with a Fidelity or Vanguard Solo 401(k).\n\nWe evaluated seven providers based on monthly plan cost, per-employee fees, investment options, payroll integration, automated compliance (including Form 5500 and nondiscrimination testing) and setup complexity.",
     rankingCriteria:
       "We prioritized total plan cost (employer fees + fund expense ratios passed to employees), automated compliance support, payroll integration depth, quality of investment lineup, and ease of setup. Providers that hide fees in fund expense ratios or require manual compliance work were penalized.\n\nSize of business matters significantly here: a solo 401(k) at Fidelity is ideal for self-employed individuals, while Guideline or Human Interest suit teams of 2–50. Larger small businesses (50–100 employees) may need ADP or Paychex for the added HR integration.",
     options: [
@@ -3493,6 +3494,11 @@ export const ROUNDUPS: RoundupEntry[] = [
           "Small business 401(k) fees fall into three categories: plan-level fees (monthly base fee charged to the employer), participant fees (per-employee monthly charges), and fund expense ratios (charged inside the investment funds, paid by employees).\n\nThe last category is the most common source of hidden costs. A plan that advertises $0 employer fees but offers funds with 0.80%+ expense ratios is shifting costs onto employees — which reduces their retirement savings. Index-fund-based providers like Guideline and Fidelity use funds with 0.03–0.15% expense ratios, dramatically reducing this drag.\n\nAlways ask any prospective provider for the 'all-in cost' — employer fees plus the average weighted fund expense ratio that employees pay.",
       },
       {
+        heading: "Best 401(k) for a small business with less than 10 employees",
+        content:
+          "If your business has fewer than 10 employees, your best 401(k) choice splits cleanly between zero-employee solo plans and micro-team plans with 1 to 9 W-2 workers.\n\n- **0 W-2 employees (other than a spouse):** Choose **Fidelity Self-Employed 401(k)** or **Vanguard Small Business 401(k)**. Both charge $0 setup and $0 annual administrative fees for a solo 401(k), while letting owners contribute up to $24,500 as an employee and $72,000 combined in 2026 ($80,000 at 50+; $83,250 at 60–63).\n- **1 to 9 W-2 employees:** **Guideline** is typically the lowest-cost full-service option on published rates, starting at $49/month base plus $8/month per active participant with no setup fee, ~0.07% average fund expense ratios, automated Form 5500 and nondiscrimination testing, and 25+ payroll integrations. At 5 active participants on that base tier, the published schedule equals $89/month ($1,068/year); at 9 participants, $121/month ($1,452/year). **Human Interest** is the runner-up at ~$120/month base plus $4/month per employee (~$140/month for 5 employees; ~$156/month for 9), and **ShareBuilder 401k** offers flat-fee quote-based plans with Safe Harbor support.\n- **Already on ADP or Paychex payroll:** **ADP** and **Paychex** are custom-quoted and make the most sense if native sync with your existing payroll system outweighs transparent standalone pricing.\n\nEligible small businesses under 50 employees can offset up to $5,000 per year for three years using the SECURE 2.0 startup tax credit. If your team of fewer than 10 employees wants to avoid Form 5500 filing and nondiscrimination testing altogether, compare a [SIMPLE IRA vs. 401(k)](/compare/simple-ira-vs-401k/) ($17,000 employee deferral limit in 2026 with a mandatory match or 2% non-elective contribution).",
+      },
+      {
         heading: "How to choose a 401(k) provider for your small business",
         content:
           "Choosing a 401(k) provider comes down to four questions, in this order: does it sync with your payroll, who carries the fiduciary responsibility, what is the all-in cost at your headcount, and how much setup work lands on you.\n\nStart with payroll, because contribution sync is where small plans break. A provider with native integration to your payroll system (Guideline with Gusto, ADP and Paychex with their own platforms, Human Interest with most major systems) posts deferrals automatically every pay run. Deciding between the two payroll-native routes? See our [Gusto 401(k) vs Paychex 401(k) comparison](/compare/gusto-401k-vs-paychex-401k/). Without that, someone on your team uploads a contribution file every payday — and late deposits are one of the most common Department of Labor compliance findings against small plans. Next, fiduciary coverage: a provider that acts as 3(38) investment fiduciary and 3(16) administrator takes fund selection, nondiscrimination testing, and Form 5500 filing off your desk. If a provider offers those only as add-ons, price them in — the responsibility doesn't disappear, it just stays with you.\n\nOn setup effort, the modern providers have compressed what used to be a months-long process. Fully digital onboarding at providers like Guideline and Human Interest typically gets a new plan live in a few weeks, with the provider handling plan documents, employee notices, and auto-enrollment setup (required for most new plans starting in 2025 under SECURE 2.0). Traditional providers may involve a sales and design consultation cycle. Whichever route you take, start the process at least a quarter before you want payroll deductions to begin, and claim the SECURE 2.0 startup credit — up to $5,000 per year for three years — which for many businesses under 50 employees makes the first years of the plan effectively free.",
@@ -3533,6 +3539,11 @@ export const ROUNDUPS: RoundupEntry[] = [
         question: "Do part-time or seasonal employees have to be included in a 401(k) plan?",
         answer:
           "Yes, in some cases. SECURE 2.0 requires 401(k) plans to let certain long-term part-time employees make their own salary-deferral contributions once they meet a service-length and hours-worked threshold. That rule applies even if the employee never crosses the plan's regular full-time eligibility rule. The threshold has changed as the law has phased in, so check the current service-length and hours requirement at [irs.gov's retirement plans guidance](https://www.irs.gov/retirement-plans) before assuming a seasonal or part-time employee is excluded. Several of the providers above build this SECURE 2.0 eligibility tracking into their automated compliance, which removes the need to track it by hand.",
+      },
+      {
+        question: "What is the best 401(k) for a small business with less than 10 employees?",
+        answer:
+          "For a business with 1 to 9 W-2 employees, **Guideline** is typically the strongest value on published pricing: $49/month base plus $8/month per active participant ($89/month at 5 participants, $121/month at 9) with automated Form 5500 filing, nondiscrimination testing, and 25+ payroll integrations. **Human Interest** (~$120/month base + $4/month per employee) is a close alternative, while solo owners with 0 full-time W-2 employees (other than a spouse) pay $0 administrative fees at **Fidelity** or **Vanguard**. Eligible employers under 50 employees can also claim up to $5,000/year for three years via the SECURE 2.0 startup tax credit.",
       },
     ],
     sources: [
@@ -4155,6 +4166,16 @@ export const ROUNDUPS: RoundupEntry[] = [
         heading: "When you don't need a tax-relief company",
         content:
           "Most straightforward IRS collection cases don't require any of the firms in this roundup. A streamlined online installment agreement for balances of $50,000 or less costs $22 to set up (direct debit) and can be done through the IRS's Online Payment Agreement application in about 15 minutes. First Time Abate is available via a phone call to the toll-free number on your penalty notice if you've been penalty-free for the last 3 years. Currently Not Collectible status uses Form 433-F and is filed directly with the IRS.\n\nHiring a professional makes sense when the case has real complexity: an Offer in Compromise (the RCP math is nuanced), a Partial Pay Installment Agreement (Form 433-F financials + 2-year mandatory reviews), a Collection Due Process appeal after Letter 1058, or an Innocent Spouse Relief case. For those, an Enrolled Agent ($150–$300/hour, $3,000–$7,500 for OIC) is usually the right hire — see our [tax attorney vs CPA vs enrolled agent comparison](/compare/tax-attorney-vs-cpa-vs-enrolled-agent/) for the specific problem-shape guidance.",
+      },
+      {
+        heading: "Balance transfer cards and fair credit: what is realistic",
+        content:
+          "If you are looking for a balance transfer credit card with fair credit (roughly 580 to 669 FICO), approval for a dedicated 0% intro APR card with no annual fee is unlikely. As our [balance transfer approval odds guide](/guides/balance-transfer-credit-card-approval-odds/) explains, issuers generally reserve their longest 0% intro balance transfer offers for good-to-excellent scores around 690 and up (with the strongest terms near 720).\n\nSome issuers may offer balance transfer features on credit-building cards at less favorable ongoing rates, which rarely beat paying down the balance aggressively or checking a fixed-rate [personal loan](/personal-loan/). If existing debt is holding back your score, paying down revolving utilization or consulting an accredited nonprofit counselor through the [National Foundation for Credit Counseling](https://www.nfcc.org/) can help move your profile toward the 670+ good-credit tier needed for dedicated [best balance transfer credit cards](/roundup/best-balance-transfer-credit-cards/).",
+      },
+      {
+        heading: "Checking instant approval odds and store cards with fair credit",
+        content:
+          "Many online credit card applications return a fast automated decision, though approval is never automatic. To protect your score before taking a hard inquiry, check whether an issuer offers a prequalification tool—a soft credit pull that estimates approval odds with zero impact on your credit score.\n\nIf you want to avoid score-only rejections after a recent decline, **Petal 2** evaluates bank-account cash flow alongside or instead of a traditional score, while **Chime Card** (requires an eligible Chime deposit account) and **OpenSky® Secured Visa®** require no credit check to apply. Co-branded retail store cards—such as the My Best Buy Credit Card—are outside this six-card roundup because we did not verify their current underwriting thresholds; check the issuer's soft-pull prequalification check if offered rather than guessing.",
       },
       {
         heading: "How we ranked",
@@ -7448,6 +7469,7 @@ export const ROUNDUPS: RoundupEntry[] = [
   // roundup deliberately sticks to structural facts (secured vs. unsecured, deposit required,
   // bureau reporting, upgrade path) rather than quoting precise rates that go stale within weeks.
   {
+    updated: "2026-12-15",
     slug: "best-credit-cards-for-fair-credit",
     title: "Best Credit Cards for Fair Credit (2026)",
     metaDescription:
@@ -7457,7 +7479,7 @@ export const ROUNDUPS: RoundupEntry[] = [
     angle: "best",
     h1: "Best Credit Cards for Fair Credit of 2026",
     introText:
-      "A fair credit score (roughly 580 to 669 on the FICO scale) falls into a range where most premium rewards cards are out of reach, but real options still exist. We compared six widely available cards based on the factors that matter most for this credit tier: whether they require a security deposit, whether the issuer reports to all three credit bureaus, whether there is a real path to an unsecured card later, and how the fee structure works.\n\nCard APRs and fees change often, so treat every dollar figure below as directional and confirm the current terms on the issuer's own page before applying. Once you have a card, run your own balance through the [credit card payoff calculator](/credit-card-payoff/), since the interest math matters more than the sign-up terms once you're carrying any balance month to month.",
+      "A fair credit score (roughly 580 to 669 on the FICO scale) falls into a range where most premium rewards cards are out of reach, but real options still exist. For most applicants with fair credit, the Capital One Platinum Credit Card is the best no-deposit unsecured card (no annual fee, three-bureau reporting), while the Discover it® Secured Credit Card is the top secured card with cash back rewards, and Petal 2, Capital One QuicksilverOne, Chime Card, and OpenSky® Secured Visa® round out our six picks based on deposit rules, bureau reporting, upgrade paths, and fee structure.\n\nCard APRs and fees change often, so treat every figure below as directional and confirm the current terms on the issuer's own page before applying. Once you have a card, run your own balance through the [credit card payoff calculator](/credit-card-payoff/), since the interest math matters more than the sign-up terms once you're carrying any balance month to month.",
     rankingCriteria:
       "Rankings weighted four factors that matter most for fair-credit applicants: whether all three major credit bureaus receive monthly reporting (25%, since building history is usually the main goal at this tier), deposit requirement and refundability for secured cards (25%), a documented path to graduate to an unsecured card or a higher limit (25%), and overall fee transparency, including whether the annual fee, if any, is clearly disclosed up front (25%). We did not weight rewards value heavily, since most fair-credit cards offer thin or no rewards, and a card that builds credit faster is worth more at this stage than a card offering 1% back on groceries.",
     options: [
@@ -7590,6 +7612,16 @@ export const ROUNDUPS: RoundupEntry[] = [
           "Payment history is the single biggest factor in both the FICO and VantageScore models, so paying on time every month matters more than which card from this list you pick. Credit utilization, the share of your limit you're using, is the second-biggest factor, and it applies per card and across all your cards combined, so keeping balances low relative to your limit helps even on a card with a small starting limit.\n\nA hard inquiry from applying dings your score slightly and temporarily, which is one reason cash-flow underwriting products like Petal 2 or no-credit-check products like OpenSky can appeal to someone who has already applied for, and been declined by, a score-based card recently. Confirm which type of inquiry an issuer runs, soft or hard, before you apply if minimizing inquiries matters to your situation.",
       },
       {
+        heading: "Balance transfer cards and fair credit: what is realistic",
+        content:
+          "If you are looking for a balance transfer credit card with fair credit (roughly 580 to 669 FICO), approval for a dedicated 0% intro APR card with no annual fee is unlikely. As our [balance transfer approval odds guide](/guides/balance-transfer-credit-card-approval-odds/) explains, issuers generally reserve their longest 0% intro balance transfer offers for good-to-excellent scores around 690 and up (with the strongest terms near 720).\n\nSome issuers may offer balance transfer features on credit-building cards at less favorable ongoing rates, which rarely beat paying down the balance aggressively or checking a fixed-rate [personal loan](/personal-loan/). If existing debt is holding back your score, paying down revolving utilization or consulting an accredited nonprofit counselor through the [National Foundation for Credit Counseling](https://www.nfcc.org/) can help move your profile toward the 670+ good-credit tier needed for dedicated [best balance transfer credit cards](/roundup/best-balance-transfer-credit-cards/).",
+      },
+      {
+        heading: "Checking instant approval odds and store cards with fair credit",
+        content:
+          "Many online credit card applications return a fast automated decision, though approval is never automatic. To protect your score before taking a hard inquiry, check whether an issuer offers a prequalification tool—a soft credit pull that estimates approval odds with zero impact on your credit score.\n\nIf you want to avoid score-only rejections after a recent decline, **Petal 2** evaluates bank-account cash flow alongside or instead of a traditional score, while **Chime Card** (requires an eligible Chime deposit account) and **OpenSky® Secured Visa®** require no credit check to apply. Co-branded retail store cards—such as the My Best Buy Credit Card—are outside this six-card roundup because we did not verify their current underwriting thresholds; check the issuer's soft-pull prequalification check if offered rather than guessing.",
+      },
+      {
         heading: "How we ranked",
         content:
           "We weighted three-bureau reporting, deposit structure and refundability, a documented upgrade path, and fee transparency equally, and deliberately did not weight rewards value heavily, since most cards genuinely available at this credit tier offer thin or no rewards. Every card listed is a widely available national product rather than a regional or co-branded card with narrower eligibility. Where an issuer did not publish a specific number, such as an exact annual fee or deposit range, we noted that the figure changes and should be confirmed directly rather than importing a third-party estimate that may be outdated.",
@@ -7625,6 +7657,21 @@ export const ROUNDUPS: RoundupEntry[] = [
         question: "Will applying for one of these cards hurt my credit score?",
         answer:
           "A standard credit card application typically triggers a hard inquiry, which causes a small, temporary dip in your score. Cash-flow underwriting products like Petal 2 and some no-credit-check products may use a soft inquiry instead for a pre-qualification step, though a hard inquiry can still apply once you formally apply. Check each issuer's specific process, since it varies by product.",
+      },
+      {
+        question: "What is the best credit card for a fair credit score?",
+        answer:
+          "For most people in the 580–669 fair-credit range, the **Capital One Platinum Credit Card** is the top overall choice because it is unsecured (no security deposit), charges no annual fee, reports to all three bureaus, and reviews accounts for a limit increase starting around six months. If you want rewards and can put down a refundable deposit, **Discover it® Secured** is the standout secured card; if you have a thin credit file, **Petal 2** uses cash-flow underwriting with no deposit and no annual fee.",
+      },
+      {
+        question: "Can I get a balance transfer credit card with fair credit?",
+        answer:
+          "Approval for a dedicated 0% intro APR balance transfer card with fair credit is unlikely, because issuers generally reserve those offers for good-to-excellent credit (roughly 690+ FICO). Check our [balance transfer approval odds guide](/guides/balance-transfer-credit-card-approval-odds/) for realistic score tiers, or compare a [personal loan](/personal-loan/) while building your score toward the [best balance transfer credit cards](/roundup/best-balance-transfer-credit-cards/).",
+      },
+      {
+        question: "Are there instant-approval or store credit cards (like Best Buy) for fair credit?",
+        answer:
+          "Online applications often give an automated decision quickly, and checking an issuer's soft-pull prequalification tool first lets you preview your odds without a hard inquiry. If avoiding a credit check matters, **Chime Card** (with an eligible Chime deposit account) and **OpenSky® Secured Visa®** do not require a credit check to apply. Retail store cards like the My Best Buy Credit Card are not included in this six-card roundup because we have not verified their current underwriting cutoffs; use the issuer's prequalification tool when available before submitting a full application.",
       },
     ],
     sources: [
@@ -7926,6 +7973,16 @@ export const ROUNDUPS: RoundupEntry[] = [
         heading: "Forgiveness features matter more than the headline number",
         content:
           "A card's advertised intro APR length only tells part of the story. What happens if you're late on a single payment matters just as much, since some issuers respond to a missed due date by ending the promotional rate and applying the card's regular, much higher APR.\n\nCiti Simplicity's no-late-fee, no-penalty-APR structure removes that risk almost entirely, which can make it a stronger choice than a card with a longer headline intro window but a harsher penalty policy, if you think there's any real chance you'll miss a due date. Set up autopay for at least the minimum payment on whichever card you choose. A forgiving card still benefits from an on-time payment history, and a less forgiving card depends on it.",
+      },
+      {
+        heading: "Balance transfer cards and fair credit: what is realistic",
+        content:
+          "If you are looking for a balance transfer credit card with fair credit (roughly 580 to 669 FICO), approval for a dedicated 0% intro APR card with no annual fee is unlikely. As our [balance transfer approval odds guide](/guides/balance-transfer-credit-card-approval-odds/) explains, issuers generally reserve their longest 0% intro balance transfer offers for good-to-excellent scores around 690 and up (with the strongest terms near 720).\n\nSome issuers may offer balance transfer features on credit-building cards at less favorable ongoing rates, which rarely beat paying down the balance aggressively or checking a fixed-rate [personal loan](/personal-loan/). If existing debt is holding back your score, paying down revolving utilization or consulting an accredited nonprofit counselor through the [National Foundation for Credit Counseling](https://www.nfcc.org/) can help move your profile toward the 670+ good-credit tier needed for dedicated [best balance transfer credit cards](/roundup/best-balance-transfer-credit-cards/).",
+      },
+      {
+        heading: "Checking instant approval odds and store cards with fair credit",
+        content:
+          "Many online credit card applications return a fast automated decision, though approval is never automatic. To protect your score before taking a hard inquiry, check whether an issuer offers a prequalification tool—a soft credit pull that estimates approval odds with zero impact on your credit score.\n\nIf you want to avoid score-only rejections after a recent decline, **Petal 2** evaluates bank-account cash flow alongside or instead of a traditional score, while **Chime Card** (requires an eligible Chime deposit account) and **OpenSky® Secured Visa®** require no credit check to apply. Co-branded retail store cards—such as the My Best Buy Credit Card—are outside this six-card roundup because we did not verify their current underwriting thresholds; check the issuer's soft-pull prequalification check if offered rather than guessing.",
       },
       {
         heading: "How we ranked",

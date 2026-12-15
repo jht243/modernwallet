@@ -347,7 +347,7 @@ export const GUIDES: Guide[] = [
   },
   // ── mindmap-pass 2026-11-30 (Musk child share brief): trump-account-donations ──
   {
-    "updated": "2026-12-01",
+    "updated": "2026-12-15",
     "published": "2026-12-01",
     "slug": "trump-account-donations",
     "title": "Who Is Funding Trump Accounts? Treasury, Dell, SpaceX",
@@ -371,6 +371,10 @@ export const GUIDES: Guide[] = [
       {
         "heading": "Can Anyone Give a Child Stock, and Who Can't Sell It?",
         "body": "T.D. 10056 lets eligible donors give stock to Trump Accounts through Treasury, and families generally cannot sell those shares until the earlier of five years or the end of the year the child turns 17. The rules below come from the regulation text, with our reading labeled.\n\nUnder the regulation, a qualified general contribution is made by the Treasury Secretary and funded by a general funding contribution. The eligible funders are a State or political subdivision, the United States, the District of Columbia, an Indian Tribal government or a section 501(c)(3) organization. The money goes in equal amounts to every account beneficiary in a qualified class.\n\nA general funding contribution may consist of qualified stock. That means publicly traded stock issued by a domestic corporation, with no pre-existing transfer restrictions when it is contributed. Qualified stock must generally be held for five years, with exceptions such as liquidation at the end of the growth period or the issuer being acquired.\n\nFamilies cannot refuse stock gifts, according to CNBC's reading of the temporary regulations. CNBC and 24/7 Wall St both report that the shares generally cannot be sold until the earlier of five years or the end of the calendar year in which the child turns 17.\n\nOur reading: the regulation provides a route for eligible donors; SpaceX has not said which route it will use. We do not cover how donated shares are taxed for the child or the donor. Ask a tax professional before you make plans around a stock gift.\n\nA family that wants SpaceX stock in a child's name today cannot use a Trump Account for it. Families cannot buy individual stocks such as SpaceX inside a Trump Account. Read [how to buy SpaceX stock](/guides/how-to-buy-spacex-stock/) and [how to open a custodial brokerage account for kids](/guides/how-to-open-a-custodial-brokerage-account-for-kids/) instead."
+      },
+      {
+        "heading": "Which Companies Are Donating and How Donated Shares Policy Works",
+        "body": "Companies donating to Trump Accounts fall into two buckets: broad public pledges and workplace matches for employees' children. SpaceX is the only corporation with a broad public stock pledge—one newly issued Class A share for every currently active Trump Account, matched personally by Elon Musk—while [Michael and Susan Dell](/guides/dell-trump-account-250/) pledged $6.25 billion ($250 per qualifying child) through Invest America.\n\nFor employees' own children, [CNBC](https://www.cnbc.com/2026/10/02/trump-accounts-funding.html) counted 55 to roughly 72 corporate pledges as of early October 2026. Our [Trump Account employer contributions](/guides/trump-account-employer-contributions/) guide tracks companies that announced matches (most matching the $1,000 federal seed for eligible employees' children), including Robinhood, Charles Schwab, BlackRock, BNY, Dell Technologies, JPMorgan Chase, Bank of America, Wells Fargo, Nvidia, Uber, Comcast, Chipotle, Intel, Coinbase, Goldman Sachs, Citi, Vanguard, Visa, Franklin Templeton, State Street, and Chime. Under Internal Revenue Code Section 128, employer contributions are capped at $2,500 per employee per year and count inside the child's $5,000 annual limit.\n\nSeparately, SpaceX's November 25 release notes that SpaceX President and COO Gwynne Shotwell announced a personal gift of over 2 million SpaceX shares. In July 2026, [The Next Web](https://thenextweb.com/news/shotwell-spacex-stock-trump-accounts) reported that Shotwell and her husband pledged one share each (then about $162 per share, over $320 million total) to roughly 2 million children. SpaceX's release does not tie Shotwell's gift to Trump Accounts, whereas CNBC ties it to Trump Accounts and reports expected December delivery.\n\nUnder the Trump Accounts donated shares policy in [T.D. 10056](https://www.federalregister.gov/documents/2026/09/30/2026-20026/trump-accounts), eligible government or 501(c)(3) funders may contribute publicly traded domestic corporate stock with no pre-existing transfer restrictions in equal amounts across a qualified class of beneficiaries. Families cannot refuse stock gifts, and donated shares generally cannot be sold until the earlier of five years or the end of the year the child turns 17, after which the trustee reinvests proceeds into the account's broad U.S. stock index fund."
       },
       {
         "heading": "What Parents Should Do Now",
@@ -406,6 +410,18 @@ export const GUIDES: Guide[] = [
       {
         "question": "Can a family sell donated stock right away?",
         "answer": "Generally no. CNBC and 24/7 Wall St report that donated shares generally cannot be sold until the earlier of five years or the end of the calendar year the child turns 17, and families cannot refuse stock gifts. For how the shares are taxed, ask a tax professional."
+      },
+      {
+        "question": "How much did Michael and Susan Dell donate to Trump Accounts?",
+        "answer": "Michael and Susan Dell pledged $6.25 billion to deposit $250 each into Trump Accounts for 25 million children born from 2016 through 2024 in ZIP codes with a median family income of $117,300 or less (final cutoff per [Invest America](https://investamerica.org/check-dell-250-eligibility/), down from the preliminary $150,000 threshold). Separately, Dell Technologies pledged to match the $1,000 federal seed for eligible U.S. employees' children born 2025 to 2028."
+      },
+      {
+        "question": "What companies are donating to Trump Accounts for kids?",
+        "answer": "For broad public gifts, SpaceX has announced one Class A share per currently active Trump Account (matched personally by Elon Musk), alongside the Dell $250 philanthropic deposit. For employees' own children, roughly 55 to 72 companies—including Robinhood, Charles Schwab, BlackRock, JPMorgan Chase, Bank of America, Wells Fargo, Nvidia, Uber, Comcast, Chipotle, Intel, Coinbase, Goldman Sachs, Citi, Vanguard, Visa, and Dell Technologies—have pledged workplace matches up to $2,500 per employee per year under IRC Section 128; see our [employer contributions guide](/guides/trump-account-employer-contributions/)."
+      },
+      {
+        "question": "What is Gwynne Shotwell's SpaceX stock donation to Trump Accounts?",
+        "answer": "SpaceX's November 25, 2026 release says SpaceX President and COO Gwynne Shotwell separately announced a personal gift of over 2 million SpaceX shares without tying it to Trump Accounts. [CNBC](https://www.cnbc.com/2026/11/25/spacex-musk-trump-account-stock.html) ties the gift to Trump Accounts and reports expected December delivery, while [The Next Web](https://thenextweb.com/news/shotwell-spacex-stock-trump-accounts) reported her July 2026 pledge of one share each to roughly 2 million children."
       }
     ],
     "sources": [
@@ -4994,13 +5010,13 @@ export const GUIDES: Guide[] = [
   },
   // ── mindmap-pass 2026-10-19 (Musk SpaceX share brief): how-to-buy-spacex-stock ──
   {
-    "updated": "2026-12-01",
+    "updated": "2026-12-15",
     "slug": "how-to-buy-spacex-stock",
     "title": "How to Buy SpaceX Stock (SPCX): 4-Step Guide",
     "metaDescription": "Learn how to buy SpaceX stock on Nasdaq under ticker SPCX. Follow four steps to place whole or fractional share orders through a standard brokerage account.",
     "h1": "How to Buy SpaceX Stock (SPCX)",
     "cardBlurb": "SpaceX trades on Nasdaq under the ticker SPCX, and you can buy shares through any standard brokerage account.",
-    "introText": "You can buy [SpaceX](https://www.spacex.com/) stock through an ordinary U.S. brokerage account that offers [Nasdaq](https://www.nasdaq.com/)-listed stocks, because SpaceX trades publicly on Nasdaq under the ticker SPCX. The order types below follow [Investor.gov's](https://www.investor.gov/introduction-investing/investing-basics/glossary/limit-order) glossary. Buying SpaceX no longer requires private-share or pre-IPO secondary-market routes. The shares have traded on a public exchange since June 12, 2026.\n\nTo understand the transition from a private company to a publicly traded corporation, read our guide on [what an IPO is](/guides/what-is-an-ipo/).",
+    "introText": "You can buy [SpaceX](https://www.spacex.com/) stock right now through any ordinary U.S. brokerage account that offers [Nasdaq](https://www.nasdaq.com/)-listed stocks, because SpaceX trades publicly on Nasdaq under the ticker SPCX. SpaceX already completed its IPO—pricing 555,555,555 Class A shares at $135 each and beginning public trading on June 12, 2026—so pre-IPO routes are over and anyone buying stock in SpaceX today uses a standard market or buy limit order.\n\nThe order types below follow [Investor.gov's](https://www.investor.gov/introduction-investing/investing-basics/glossary/limit-order) glossary. To understand the transition from a private company to a publicly traded corporation, read our guide on [what an IPO is](/guides/what-is-an-ipo/).",
     "sections": [
       {
         "heading": "How to Buy SpaceX (SPCX) Stock in 4 Steps",
@@ -5012,7 +5028,7 @@ export const GUIDES: Guide[] = [
       },
       {
         "heading": "Why Pre-IPO Routes Are Over",
-        "body": "Private-market secondary platforms and pre-IPO routes are no longer required to buy SpaceX stock.\n\nOnce SpaceX listed its Class A shares on Nasdaq under the ticker SPCX, those secondary private routes ended for public buyers. Listed SPCX shares are bought through ordinary U.S. brokerage accounts that offer Nasdaq-listed stocks.\n\nIf you encounter websites or brokers claiming to sell private placement shares or pre-IPO allocations for SpaceX, treat those claims as outdated."
+        "body": "Private-market secondary platforms and pre-IPO routes are no longer how you buy SpaceX stock. If you are searching how to buy SpaceX stock before the IPO or before it goes public, that pre-IPO window closed when SpaceX priced 555,555,555 Class A shares at $135 per share and listed on Nasdaq under the ticker SPCX on June 12, 2026.\n\nOnce SpaceX went public on Nasdaq, secondary private-share allocations ended for public buyers. Today, anyone buying stock in SpaceX—whether whole shares or fractional shares—places an order through an ordinary U.S. brokerage account that offers Nasdaq-listed stocks, or gets indirect exposure through space ETFs.\n\nIf you encounter websites or brokers claiming to sell private placement shares or pre-IPO allocations for SpaceX, treat those claims as outdated."
       },
       {
         "heading": "Custodial Accounts and Rules for Minors",
@@ -5053,6 +5069,18 @@ export const GUIDES: Guide[] = [
       {
         "question": "Can I buy SpaceX stock for my child?",
         "answer": "You can buy SpaceX stock for a child by opening a custodial brokerage account under the Uniform Transfers to Minors Act (UTMA) or Uniform Gifts to Minors Act (UGMA). You cannot purchase individual SpaceX stock inside a Trump Account, because families can invest a Trump Account only in one low-cost fund tracking the S&P 500 or a similar broad U.S. index."
+      },
+      {
+        "question": "Can you still buy SpaceX stock before its IPO?",
+        "answer": "No—SpaceX already went public, so there is no pre-IPO route left before it goes public. SpaceX priced its IPO of 555,555,555 Class A shares at $135 each and began trading publicly on Nasdaq under ticker SPCX on June 12, 2026. Treat any website or broker still offering pre-IPO SpaceX shares as outdated."
+      },
+      {
+        "question": "How do I buy stock in SpaceX right now?",
+        "answer": "You can buy stock in SpaceX now in four steps: open a U.S. brokerage account with access to Nasdaq-listed securities, fund the account, search for ticker SPCX, and submit a market order or buy limit order for whole shares ($127.44 at the November 25, 2026 close) or fractional shares where your broker supports them."
+      },
+      {
+        "question": "Can I get SpaceX exposure without buying single SPCX shares?",
+        "answer": "Yes. Several space-focused exchange-traded funds hold SPCX within a broader aerospace basket, including Procure Space ETF (UFO), ARK Space & Defense Innovation ETF (ARKX), and Tema Space Innovators ETF (NASA). See our [space ETFs with SpaceX exposure](/guides/space-etfs-with-spacex-exposure/) guide for weights and expense ratios."
       }
     ],
     "sources": [
@@ -8464,12 +8492,12 @@ export const GUIDES: Guide[] = [
   // ── mindmap-pass 2026-10-08 ──
   {
     "slug": "how-to-claim-a-trump-account",
-    "updated": "2026-12-01",
+    "updated": "2026-12-15",
     "title": "How to Claim a Trump Account After Auto-Enrollment",
     "metaDescription": "Step-by-step instructions to claim your child's auto-enrolled Trump Account through the official app or website, unblock deposits, and verify the $1,000 seed.",
     "h1": "How to Claim a Trump Account After Auto-Enrollment",
     "cardBlurb": "Learn how to claim your child's auto-enrolled Trump Account, verify your identity, unblock contributions, and confirm the federal seed deposit.",
-    "introText": "You claim an auto-enrolled Trump Account in the official Trump Accounts app or on the web version at trumpaccount.com. At ModernWallet, we publish this site's [Trump Account calculator](/trump-account/) and guides, so we follow each [Treasury](https://home.treasury.gov/news/press-releases/sb0642) and [IRS](https://www.irs.gov/trumpaccounts) notice on the program.\n\nTreasury announced in press release SB-0642 that automatic enrollment was complete on October 1, 2026, and about 60 to 70 million children now have accounts, depending on the source.\n\nUntil a parent or guardian claims the account, family, friends and employers cannot contribute to it. For a child born 2025 through 2028, Treasury also says the account must be claimed to receive the $1,000 seed.",
+    "introText": "To claim a Trump Account for your child, sign in to the official \"Trump Accounts: Official App\" or the web portal at trumpaccount.com, verify your identity and parent or guardian relationship, confirm your child's details, and accept the account terms. At ModernWallet, we publish this site's [Trump Account calculator](/trump-account/) and guides, so we follow each [Treasury](https://home.treasury.gov/news/press-releases/sb0642) and [IRS](https://www.irs.gov/trumpaccounts) notice on the program.\n\nTreasury announced in press release SB-0642 that automatic enrollment was complete on October 1, 2026, and about 60 to 70 million children now have accounts, depending on the source.\n\nUntil a parent or guardian claims the account for their child, family, friends and employers cannot contribute to it. For a child born 2025 through 2028, Treasury also says the account must be claimed to receive the $1,000 seed.",
     "sections": [
       {
         "heading": "How to Claim an Auto-Enrolled Trump Account, Step by Step",
@@ -8538,6 +8566,18 @@ export const GUIDES: Guide[] = [
       {
         "question": "Can I claim without the app?",
         "answer": "Yes. If you do not have an iOS or Android smartphone, you can complete the claim flow online via a web browser at trumpaccount.com or access program tools through TrumpAccounts.gov."
+      },
+      {
+        "question": "How do I claim a Trump Account for my child?",
+        "answer": "To claim a Trump Account for your child, open \"Trump Accounts: Official App\" on iOS or Android (or visit trumpaccount.com), verify your identity and your relationship as parent or guardian, review your child's legal name, date of birth, and Social Security number, and accept the account terms. If your child was born from 2025 through 2028, call 1-866-USA-4547 to confirm an IRS Form 4547 pilot election is on file for the $1,000 seed."
+      },
+      {
+        "question": "What do I need to claim a child's Trump Account?",
+        "answer": "Have your child's legal name, date of birth, and valid Social Security number ready, along with your own identifying details to verify your identity and parental or guardian relationship (Treasury has not published the exact identity document list used in the app). Check that you are using the official app published by the U.S. Department of the Treasury, trumpaccount.com, or [TrumpAccounts.gov](https://trumpaccounts.gov)."
+      },
+      {
+        "question": "What if I don't see an auto-enrolled Trump Account for my child?",
+        "answer": "Treasury auto-enrolled eligible children under 18 with a valid Social Security number on October 1, 2026. If no account appears when you try to claim your child's profile, call the official call center at 1-866-USA-4547 to check records, or review [how to open a Trump Account](/guides/how-to-open-a-trump-account/) (including filing IRS Form 4547) to establish an account directly."
       }
     ],
     "sources": [
