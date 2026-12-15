@@ -122,4 +122,23 @@ class Tests(unittest.TestCase):
   next_ticket=p.reserve(fresh,snapshot,'/guide','fixture-job','independent',fresh/'reports/next-admission.json')
   self.assertEqual(next_ticket['number'],2)
   self.assertEqual(corrupted.read_bytes(),self.fixture.snapshot_path.read_bytes())
+ def test_batch_session_coalesces_multiple_route_checkpoints_into_single_git_commit(self):
+  spec_d=importlib.util.spec_from_file_location('durable_batch_t',Path(__file__).with_name('content-review-durable.py'))
+  d_mod=importlib.util.module_from_spec(spec_d);spec_d.loader.exec_module(d_mod)
+  snap_multi=self.fixture.snapshot('multi route batch')
+  r0=snap_multi['routes'][0];m0=snap_multi['manifest']['routes'][0]
+  for extra in ('/guide-two','/guide-three'):
+   rc=json.loads(json.dumps(r0));rc['path']=extra;rc['url']='https://example.com'+extra;rc['semantic']['canonical']='https://example.com'+extra;rc['fingerprint']=p.renderer_module().digest(rc['semantic'])
+   mc=json.loads(json.dumps(m0));mc['path']=extra
+   snap_multi['routes'].append(rc);snap_multi['manifest']['routes'].append(mc)
+  unsigned={k:v for k,v in snap_multi.items() if k!='snapshotSha256'}
+  snap_multi['snapshotSha256']=p.renderer_module().digest(unsigned)
+  multi_path=self.fixture.put('reports/multi-snap.json',snap_multi)
+  with d_mod.batch_session(self.root):
+   a1=p.reserve(self.root,multi_path,'/guide','batch-job-1','independent',self.root/'reports/b-adm-1.json')
+   a2=p.reserve(self.root,multi_path,'/guide-two','batch-job-1','independent',self.root/'reports/b-adm-2.json')
+   a3=p.reserve(self.root,multi_path,'/guide-three','batch-job-1','independent',self.root/'reports/b-adm-3.json')
+  self.assertEqual([a1['number'],a2['number'],a3['number']],[1,1,1])
+  commits=subprocess.check_output(['git','-C',str(self.remote),'rev-list','--count','refs/heads/automation/content-review-journals']).decode().strip()
+  self.assertEqual(int(commits),1)
 if __name__=='__main__':unittest.main()

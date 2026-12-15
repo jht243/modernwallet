@@ -5,10 +5,17 @@ import os
 from pathlib import Path
 import re
 import subprocess
+import sys
 import tempfile
 REF = "refs/heads/automation/mindmap-control"
 # Historical review indexes grow independently of individual evidence artifacts.
 STATE_LIMIT_BYTES = 96_000_000
+JOB_ARTIFACTS_INLINE_CAP = 2500
+JOB_ARTIFACTS_INLINE_KEEP = 2000
+
+
+def _state_bytes_cache():
+    return sys.__dict__.setdefault('_layer3_wcs_state_cache', {})
 SECRET = re.compile(rb'(?<![A-Za-z0-9_-])(?:sk-(?:proj-|ant-)?[A-Za-z0-9_-]{20,}|-----BEGIN [A-Z ]*PRIVATE KEY|ri_[A-Za-z0-9_-]{20,}|AQ\.[A-Za-z0-9_-]{20,})')
 
 # Public article URLs whose path slug begins a segment with "sk-<company>-" (e.g.
@@ -90,14 +97,21 @@ class Store:
         if listing.returncode:
             raise ControlError('Durable control store unavailable; do not duplicate work')
         revision = listing.stdout.split()[0].decode()
-        no_lazy = dict(os.environ, GIT_NO_LAZY_FETCH='1')
-        if git(self.root, 'cat-file', '-e', revision + '^{commit}', env=no_lazy, check=False).returncode:
-            fetched = git(self.root, 'fetch', '--filter=blob:none', '--quiet', '--no-tags', '--no-write-fetch-head',
-                          'origin', revision, check=False, timeout=90)
-            if fetched.returncode:
-                git(self.root, 'fetch', '--quiet', '--no-tags', '--no-write-fetch-head',
-                    'origin', revision, timeout=180)
-        data = git(self.root, 'show', revision + ':state.json').stdout
+        cache = _state_bytes_cache()
+        cache_key = (str(self.root), self.ref, revision)
+        data = cache.get(cache_key)
+        if data is None:
+            no_lazy = dict(os.environ, GIT_NO_LAZY_FETCH='1')
+            if git(self.root, 'cat-file', '-e', revision + '^{commit}', env=no_lazy, check=False).returncode:
+                fetched = git(self.root, 'fetch', '--filter=blob:none', '--quiet', '--no-tags', '--no-write-fetch-head',
+                              'origin', revision, check=False, timeout=90)
+                if fetched.returncode:
+                    git(self.root, 'fetch', '--quiet', '--no-tags', '--no-write-fetch-head',
+                        'origin', revision, timeout=180)
+            data = git(self.root, 'show', revision + ':state.json').stdout
+            if len(cache) >= 8:
+                cache.clear()
+            cache[cache_key] = data
         state = json.loads(data)
         if state.get('version') != 1:
             raise ControlError('Unsupported durable control state')
@@ -142,6 +156,23 @@ class Store:
             result = fn(state)
             for rel, (digest, _) in blobs.items():
                 state['job'].setdefault('artifacts', {})[rel] = digest
+            spill_blobs = {}
+            if (isinstance(state.get('job'), dict)
+                    and isinstance(state['job'].get('artifacts'), dict)
+                    and len(state['job']['artifacts']) > JOB_ARTIFACTS_INLINE_CAP):
+                art_map = state['job']['artifacts']
+                protected = set(blobs.keys())
+                all_keys = list(art_map.keys())
+                keep_tail = set(all_keys[-JOB_ARTIFACTS_INLINE_KEEP:]) | protected
+                spilled = {k: art_map[k] for k in all_keys if k not in keep_tail}
+                if spilled:
+                    spill_raw = (json.dumps(spilled, sort_keys=True, separators=(',', ':')) + '\n').encode()
+                    spill_digest = sha(spill_raw)
+                    spill_blobs[spill_digest] = spill_raw
+                    state['job']['artifacts'] = {k: art_map[k] for k in all_keys if k in keep_tail}
+                    shards = state['job'].setdefault('archivedArtifactShards', [])
+                    if spill_digest not in shards:
+                        shards.append(spill_digest)
             # Keep every record while avoiding whitespace exhausting the bounded store.
             state_bytes = (json.dumps(state, sort_keys=True, separators=(',', ':')) + '\n').encode()
             if len(state_bytes) > STATE_LIMIT_BYTES:
@@ -158,7 +189,7 @@ class Store:
             )
             state_oid = git(self.root, 'hash-object', '-w', '--stdin', data=state_bytes, env=no_lazy_env).stdout.decode().strip()
             new_art_oids = {}
-            for digest, data in blobs.values():
+            for digest, data in list(blobs.values()) + list(spill_blobs.items()):
                 if digest not in new_art_oids:
                     new_art_oids[digest] = git(
                         self.root, 'hash-object', '-w', '--stdin', data=data,
@@ -219,6 +250,10 @@ class Store:
                     return result
                 continue
             if not push.returncode:
+                cache = _state_bytes_cache()
+                if len(cache) >= 8:
+                    cache.clear()
+                cache[(str(self.root), self.ref, commit)] = state_bytes
                 return result
         raise ControlError('Control ref contention/unavailable; retry later without duplicating work')
 

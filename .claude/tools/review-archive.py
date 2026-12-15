@@ -269,6 +269,12 @@ def persist(root,store,d,refs,base,files,job,job_id,release,history=None,invalid
         index_file=d.cache(root,'release-index.json',index,index_bytes)
         paths[str(index_file.relative_to(root))]=index
         archived=set((state.get('job') or {}).get('artifacts',{}).values())
+        if revision:
+            ls_art=call(root,'ls-tree',revision+':artifacts',check=False)
+            if ls_art.returncode==0:
+                for ln in ls_art.stdout.decode(errors='ignore').splitlines():
+                    if '\t' in ln:
+                        archived.add(ln.split('\t',1)[1].strip())
         missing={value:name for name,value in paths.items() if value not in archived}
         def register(current):
             if current.get('job') is None:current['job']={'artifacts':{}}

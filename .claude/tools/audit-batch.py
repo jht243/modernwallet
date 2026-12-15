@@ -9,9 +9,20 @@ import importlib.util
 import inspect
 import json
 import os
+from contextlib import nullcontext
 from pathlib import Path
 import sys
 import uuid
+
+
+def _durable_batch_ctx(root: Path, crp):
+    try:
+        durable = crp.durable_reviews(root)
+        if hasattr(durable, 'batch_session'):
+            return durable.batch_session(root)
+    except Exception:
+        pass
+    return nullcontext()
 
 
 def _load(name, path):
@@ -338,48 +349,49 @@ def _reserve_batch_in_root(root, snapshot_path, job, reviewer, out_dir, skeleton
     summaries = []
     shared_cont_state = {}
 
-    for idx, page in enumerate(selected_pages, 1):
-        _, spec = crp.route_in(snapshot, page['path'])
-        adm_path = out_dir / f'admission-{idx}.json'
-        adm = _reserve_or_repair_route(
-            root, crp, snapshot, snapshot_path, page, job, reviewer, adm_path,
-            prior_reports, preflight, accepts_preflight, repair_pending_failure,
-            renderer=renderer, shared_cont_state=shared_cont_state,
-        )
-        text = crp.claim_text(page['semantic'])
-        text_sha = crp.sha(text.encode())
-        mentions = crp.flags(text)
-        already_high = _route_already_high(root, crp, cfg, text, spec)
-        prov = adm.get('provisionalProfile') or crp.profile(
-            root, page['semantic'], spec.get('claimCategories', []), spec.get('reviewProfile')
-        )
-        fact_keys = list(crp.FACTS[prov]) + ['riskClassification', 'seoQuality']
-        if has_local:
-            fact_keys.append('instructionUnderstanding')
-        skeleton_routes.append({
-            'path': page['path'],
-            'fingerprint': page['fingerprint'],
-            'reviewProfile': prov,
-            'reviewBudget': adm['admissionArtifact'],
-            'verdict': 'UNREVIEWED',
-            'riskAssessment': {
-                'textSha256': text_sha,
-                'rationale': '',
-                'consequentialClaims': [],
-                'incidentalMentions': [] if already_high else [{'quote': m['quote'], 'reason': ''} for m in mentions],
-            },
-            'checks': {k: {'status': 'UNREVIEWED', 'evidence': ''} for k in checks_keys},
-            'factualReview': {k: {'status': 'UNREVIEWED', 'evidence': ''} for k in fact_keys},
-            'findings': [],
-        })
-        summaries.append({
-            'route': page['path'],
-            'round': adm['number'],
-            'maximumRounds': adm['maximumRounds'],
-            'provisionalProfile': prov,
-            'riskPassageCount': 0 if already_high else len(mentions),
-            'admission': adm['admissionArtifact'],
-        })
+    with _durable_batch_ctx(root, crp):
+        for idx, page in enumerate(selected_pages, 1):
+            _, spec = crp.route_in(snapshot, page['path'])
+            adm_path = out_dir / f'admission-{idx}.json'
+            adm = _reserve_or_repair_route(
+                root, crp, snapshot, snapshot_path, page, job, reviewer, adm_path,
+                prior_reports, preflight, accepts_preflight, repair_pending_failure,
+                renderer=renderer, shared_cont_state=shared_cont_state,
+            )
+            text = crp.claim_text(page['semantic'])
+            text_sha = crp.sha(text.encode())
+            mentions = crp.flags(text)
+            already_high = _route_already_high(root, crp, cfg, text, spec)
+            prov = adm.get('provisionalProfile') or crp.profile(
+                root, page['semantic'], spec.get('claimCategories', []), spec.get('reviewProfile')
+            )
+            fact_keys = list(crp.FACTS[prov]) + ['riskClassification', 'seoQuality']
+            if has_local:
+                fact_keys.append('instructionUnderstanding')
+            skeleton_routes.append({
+                'path': page['path'],
+                'fingerprint': page['fingerprint'],
+                'reviewProfile': prov,
+                'reviewBudget': adm['admissionArtifact'],
+                'verdict': 'UNREVIEWED',
+                'riskAssessment': {
+                    'textSha256': text_sha,
+                    'rationale': '',
+                    'consequentialClaims': [],
+                    'incidentalMentions': [] if already_high else [{'quote': m['quote'], 'reason': ''} for m in mentions],
+                },
+                'checks': {k: {'status': 'UNREVIEWED', 'evidence': ''} for k in checks_keys},
+                'factualReview': {k: {'status': 'UNREVIEWED', 'evidence': ''} for k in fact_keys},
+                'findings': [],
+            })
+            summaries.append({
+                'route': page['path'],
+                'round': adm['number'],
+                'maximumRounds': adm['maximumRounds'],
+                'provisionalProfile': prov,
+                'riskPassageCount': 0 if already_high else len(mentions),
+                'admission': adm['admissionArtifact'],
+            })
 
     if shared_cont_state.get('doc') is not None:
         snapshot = shared_cont_state['doc']
@@ -701,15 +713,16 @@ def _finalize_review_in_root(root, snapshot_path, review_path, target_path, job=
                 page, _ = crp.route_in(snapshot, rr['path'])
                 crp.audit_preflight_check(root, preflight, job, bind_reviewer, page['path'])
         shared_cont_state = {}
-        for idx, rr in enumerate(routes, 1):
-            page, _ = crp.route_in(snapshot, rr['path'])
-            adm_path = out_dir / f'admission-{idx}.json'
-            adm = _reserve_or_repair_route(
-                root, crp, snapshot, snapshot_path, page, job, bind_reviewer, adm_path,
-                prior_reports, preflight, accepts_preflight, repair_pending_failure,
-                renderer=renderer, shared_cont_state=shared_cont_state,
-            )
-            rr['reviewBudget'] = adm['admissionArtifact']
+        with _durable_batch_ctx(root, crp):
+            for idx, rr in enumerate(routes, 1):
+                page, _ = crp.route_in(snapshot, rr['path'])
+                adm_path = out_dir / f'admission-{idx}.json'
+                adm = _reserve_or_repair_route(
+                    root, crp, snapshot, snapshot_path, page, job, bind_reviewer, adm_path,
+                    prior_reports, preflight, accepts_preflight, repair_pending_failure,
+                    renderer=renderer, shared_cont_state=shared_cont_state,
+                )
+                rr['reviewBudget'] = adm['admissionArtifact']
         if shared_cont_state.get('doc') is not None:
             prev_sha = shared_cont_state.get('prevSha256')
             snapshot = shared_cont_state['doc']
@@ -1021,13 +1034,25 @@ def finish_audit(root, snapshot_path, review_path, out_path=None, job=None,
     rev_rel = fin['review']
     snap_rel = str(Path(snapshot_path).resolve().relative_to(root))
 
-    rec_proc = _sp.run(
-        [_sys.executable, '.claude/tools/content-review-policy.py', 'record', '--review', rev_rel],
-        cwd=str(root), capture_output=True, text=True,
-    )
-    if rec_proc.returncode != 0:
-        raise ValueError('content-review-policy.py record failed: ' + (rec_proc.stderr or rec_proc.stdout).strip())
-    rec_json = json.loads(rec_proc.stdout) if rec_proc.stdout.strip() else {}
+    crp_rec = _load('repo_crp_rec_batch', root / '.claude/tools/content-review-policy.py')
+    if hasattr(crp_rec, 'record') and hasattr(crp_rec, 'inside'):
+        prev_cwd = Path.cwd()
+        os.chdir(str(root))
+        try:
+            with _durable_batch_ctx(root, crp_rec):
+                rec_json = crp_rec.record(root, crp_rec.inside(root, rev_rel))
+        except (ValueError, KeyError, OSError) as exc:
+            raise ValueError('content-review-policy.py record failed: BLOCKED: ' + str(exc)) from None
+        finally:
+            os.chdir(str(prev_cwd))
+    else:
+        rec_proc = _sp.run(
+            [_sys.executable, '.claude/tools/content-review-policy.py', 'record', '--review', rev_rel],
+            cwd=str(root), capture_output=True, text=True,
+        )
+        if rec_proc.returncode != 0:
+            raise ValueError('content-review-policy.py record failed: ' + (rec_proc.stderr or rec_proc.stdout).strip())
+        rec_json = json.loads(rec_proc.stdout) if rec_proc.stdout.strip() else {}
 
     chk_proc = _sp.run(
         [_sys.executable, '.claude/tools/rendered-audit.py', 'check', '--snapshot', snap_rel, '--review', rev_rel],

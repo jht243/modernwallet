@@ -2,9 +2,34 @@
 
 This stores existing evidence only; it never creates a verdict or a review round.
 """
+from contextlib import contextmanager
 from pathlib import Path
-import importlib.util,json,os,subprocess,hashlib,tempfile
+import importlib.util,json,os,subprocess,sys,hashlib,tempfile
 REF='refs/heads/automation/content-review-journals'
+
+def _batch_registry():
+ return sys.__dict__.setdefault('_layer3_durable_batch_sessions',{})
+
+@contextmanager
+def batch_session(root):
+ """Coalesce restore() reads and checkpoint() pushes across a multi-route batch."""
+ key=str(Path(root).resolve())
+ reg=_batch_registry()
+ if key in reg:
+  reg[key]['depth']+=1
+  try:yield reg[key]
+  finally:reg[key]['depth']-=1
+  return
+ sess={'depth':1,'connection':None,'revision':None,'state':None,'pending':{}}
+ reg[key]=sess
+ try:
+  yield sess
+ finally:
+  try:
+   if sess['pending']:
+    _flush_batch_session(Path(key),sess)
+  finally:
+   reg.pop(key,None)
 def sha(raw):return hashlib.sha256(raw).hexdigest()
 def require(ok,message):
  if not ok:raise ValueError(message)
@@ -79,7 +104,8 @@ def _search_gap_job_closed_for_restart(root,journal,old_job_id):
  import re,urllib.parse,urllib.request
  url,svc_key=_resolve_supabase_env(root)
  if not url or not svc_key or not isinstance(old_job_id,str) or not old_job_id:return False
- raw=[os.environ.get('SEARCH_SITE',''),urllib.parse.urlsplit(journal.base).hostname or '']
+ j_base=getattr(journal,'base',None) or (getattr(journal,'identity',None) or {}).get('canonicalBase') or ''
+ raw=[os.environ.get('SEARCH_SITE',''),urllib.parse.urlsplit(j_base).hostname or '']
  cfg=root/'.claude/content-review-policy.json'
  if cfg.is_file():
   try:raw.extend(json.loads(cfg.read_text()).get('canonicalHosts') or [])
@@ -97,7 +123,8 @@ def _search_gap_job_closed_for_restart(root,journal,old_job_id):
   with urllib.request.urlopen(req,timeout=15) as resp:rows=json.loads(resp.read() or b'[]')
  except Exception:return False
  if not isinstance(rows,list):return False
- norm_route=journal.route.rstrip('/') or '/'
+ j_route=getattr(journal,'route',None) or (getattr(journal,'identity',None) or {}).get('route') or '/'
+ norm_route=j_route.rstrip('/') or '/'
  closed_match=False
  for row in rows:
   if not isinstance(row,dict) or not _job_matches_search_gap_row(old_job_id,row):continue
@@ -207,27 +234,55 @@ def restore_reference_correction(root,module,revision,ref,journal=None):
  for item in json.loads(hydrate(doc['report']))['routes']:hydrate(item['reviewBudget'])
 
 def restore(root,journal):
- connection=backend(root)
- if connection is None:return None
- module,store=connection;revision,state=store.read();entry=state.get('reviewJournals',{}).get(journal.key)
+ root_resolved=Path(root).resolve()
+ sess=_batch_registry().get(str(root_resolved))
+ if sess is not None and sess.get('connection') is not None and sess.get('state') is not None:
+  module,store=sess['connection'];revision=sess['revision'];state=sess['state']
+ else:
+  connection=backend(root)
+  if connection is None:return None
+  module,store=connection;revision,state=store.read()
+  if sess is not None:
+   sess['connection']=connection;sess['revision']=revision;sess['state']=state
+ entry=state.get('reviewJournals',{}).get(journal.key)
  if entry:
   require(entry.get('identity')==journal.identity,'Durable review canonical identity changed')
   retired=_maybe_retire_closed_search_gap_cycle(root,journal,module,store,revision,entry)
-  if isinstance(retired,dict):return retired
-  if isinstance(retired,tuple):revision,entry=retired
+  if isinstance(retired,dict):
+   if sess is not None:sess['revision']=None;sess['state']=None
+   return retired
+  if isinstance(retired,tuple):
+   revision,entry=retired
+   if sess is not None:sess['revision']=revision;sess['state']=None
  head=entry.get('head') if entry else None
  if entry:
   paths=entry['artifacts'];rel=str(journal.path.relative_to(root));require(paths.get(rel)==head,'Durable review identity changed')
+  if head:
+   jtarget=(root/rel).resolve();require(root.resolve() in jtarget.parents and rel.startswith('reports/'),'Internal review evidence only')
+   if not (jtarget.is_file() and sha(jtarget.read_bytes())==head):
+    jraw=module.git(root,'show',revision+':artifacts/'+head).stdout;require(sha(jraw)==head,'Durable review artifact changed')
+    if jtarget.exists():
+     current=jtarget.read_bytes()
+     require(jraw.startswith(current) or current.startswith(jraw),'Divergent review histories; preserve both before continuation')
+     if not current.startswith(jraw):jtarget.write_bytes(jraw)
+    else:
+     jtarget.parent.mkdir(parents=True,exist_ok=True);jtarget.write_bytes(jraw)
+   j_events=[json.loads(ln) for ln in jtarget.read_bytes().splitlines() if ln.strip()]
+   act_ev=active_review_events(j_events)
+   cycle_published=bool(act_ev) and any(e.get('kind')=='published' for e in act_ev)
+   replay_digests=_journal_replay_digests(root,j_events,paths,module=module,revision=revision) if cycle_published else None
+  else:
+   cycle_published=False
+   replay_digests=None
   for name,expected in paths.items():
+   if name==rel:continue
+   if cycle_published and not entry.get('referenceCorrection') and replay_digests is not None and expected not in replay_digests:
+    continue
    target=(root/name).resolve();require(root.resolve() in target.parents and name.startswith('reports/'),'Internal review evidence only')
    if target.is_file() and sha(target.read_bytes())==expected:continue
    raw=module.git(root,'show',revision+':artifacts/'+expected).stdout;require(sha(raw)==expected,'Durable review artifact changed')
    if target.exists():
-    current=target.read_bytes()
-    if name==rel:
-     require(raw.startswith(current) or current.startswith(raw),'Divergent review histories; preserve both before continuation')
-     if current.startswith(raw):continue
-    else:cache(root,name,expected,raw);continue
+    cache(root,name,expected,raw);continue
    target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(raw)
  # A correction is retained metadata of this canonical journal, never a
  # repository-wide default. Other journals and new keys keep their own evidence.
@@ -618,32 +673,201 @@ def collect(root,journal,extra=None,invalid=None,correction_ref=None):
  for event in active_events:visit(event)
  return paths
 
+def _journal_replay_digests(root,events,known_paths=None,module=None,revision=None):
+ """Return SHA-256 digests of direct event-level artifacts replayed by Journal._load() across all cycles."""
+ digests=set()
+ adm_refs_for_recovery=[]
+ has_rec=any(e.get('kind')=='recover-continuation' for e in events)
+ for ev in events:
+  data=ev.get('data')
+  if not isinstance(data,dict):continue
+  for val in data.values():
+   if isinstance(val,dict) and isinstance(val.get('path'),str) and isinstance(val.get('sha256'),str) and len(val['sha256'])==64:
+    digests.add(val['sha256'])
+   elif isinstance(val,list):
+    for sub in val:
+     if isinstance(sub,dict) and isinstance(sub.get('path'),str) and isinstance(sub.get('sha256'),str) and len(sub['sha256'])==64:
+      digests.add(sub['sha256'])
+  if has_rec:
+   for ak in ('previousAdmission','admission','originalAdmission'):
+    aref=data.get(ak)
+    if isinstance(aref,dict) and isinstance(aref.get('path'),str) and isinstance(aref.get('sha256'),str):
+     adm_refs_for_recovery.append(aref)
+ for aref in adm_refs_for_recovery:
+  ap=(root/aref['path']).resolve()
+  araw=None
+  if ap.is_file() and sha(ap.read_bytes())==aref['sha256']:
+   araw=ap.read_bytes()
+  else:
+   cp=cache_path(root,aref['path'],aref['sha256'])
+   if cp.is_file() and sha(cp.read_bytes())==aref['sha256']:
+    araw=cp.read_bytes()
+   elif module is not None and revision:
+    probe=module.git(root,'show',revision+':artifacts/'+aref['sha256'],check=False)
+    if probe.returncode==0 and sha(probe.stdout)==aref['sha256']:
+     araw=probe.stdout
+  if araw is not None:
+   try:
+    adoc=json.loads(araw)
+    for sk in ('snapshot','transferEvidence','failureEvidence','repairOf'):
+     sref=adoc.get(sk)
+     if isinstance(sref,dict) and isinstance(sref.get('sha256'),str) and len(sref['sha256'])==64:
+      digests.add(sref['sha256'])
+   except Exception:
+    pass
+ return digests
+
+def _active_cycle_id(events):
+ act=active_review_events(events)
+ if act and act[0].get('kind')=='begin':
+  return (act[0].get('data') or {}).get('cycleId')
+ return None
+
+def _prepare_checkpoint_item(root,journal,context):
+ if context is None or not journal.path.is_file():return None
+ expected=context['expectedHead']
+ raw_j=journal.path.read_bytes()
+ if expected and sha(raw_j)==expected:return None
+ events=[json.loads(line) for line in raw_j.splitlines() if line.strip()]
+ cycle_id=_active_cycle_id(events)
+ inv_digests={digest for _,digest in invalidated(journal)}
+ replay_digests=_journal_replay_digests(root,events)
+ paths=collect(root,journal,correction_ref=context.get('referenceCorrection'))
+ rel=str(journal.path.relative_to(root));head=paths[rel]
+ correction=reference_correction(root,journal,events,context.get('referenceCorrection'))
+ return {
+  'journal':journal,'context':context,'expected':expected,'head':head,'rel':rel,
+  'paths':paths,'cycleId':cycle_id,'invalidDigests':inv_digests,'replayDigests':replay_digests,'correction':correction,
+ }
+
+def _apply_checkpoint_item_to_state(state,item,extra_archive_files=None):
+ journal=item['journal'];expected=item['expected'];head=item['head'];paths=item['paths']
+ entries=state.setdefault('reviewJournals',{});existing=entries.get(journal.key,{});current=existing.get('head')
+ require(current in (expected,head),'Another worker advanced this canonical review; restore its actual history before retrying')
+ state.setdefault('job',{'artifacts':{}})
+ if state['job'] is None:state['job']={'artifacts':{}}
+ prev_arts=existing.get('artifacts') or {}
+ same_cycle=bool(item['cycleId'] and existing.get('activeCycleId')==item['cycleId'])
+ if same_cycle:
+  merged={**prev_arts,**paths}
+ else:
+  keep_digests=item['invalidDigests']|item['replayDigests']
+  kept_prior={k:v for k,v in prev_arts.items() if v in keep_digests}
+  merged={**kept_prior,**paths}
+ new_entry={'identity':journal.identity,'head':head,'artifacts':merged}
+ if item['cycleId']:
+  new_entry['activeCycleId']=item['cycleId']
+ prior_archives=list(existing.get('archivedArtifactMaps') or [])
+ dropped={k:v for k,v in prev_arts.items() if k not in merged}
+ if dropped and extra_archive_files is not None:
+  drop_bytes=(json.dumps(dropped,sort_keys=True,separators=(',',':'))+'\n').encode()
+  drop_sha=sha(drop_bytes)
+  saved_drop=cache(item['journal'].path.parents[2],f'archived-journal-map-{journal.key}.json',drop_sha,drop_bytes)
+  extra_archive_files.add(str(saved_drop.relative_to(item['journal'].path.parents[2])))
+  if drop_sha not in prior_archives:
+   prior_archives.append(drop_sha)
+ if prior_archives:
+  new_entry['archivedArtifactMaps']=prior_archives[-16:]
+ correction=item['correction']
+ if correction and (journal.identity or {}).get('route') in correction.get('document',{}).get('cycles',{}):
+  new_entry['referenceCorrection']=correction['reference']
+ elif existing.get('referenceCorrection') and (journal.identity or {}).get('route') in ((correction or {}).get('document') or {}).get('cycles',{}):
+  new_entry['referenceCorrection']=existing['referenceCorrection']
+ entries[journal.key]=new_entry
+
+def _verify_archived_items(root,store,items):
+ revision,remote=store.read()
+ all_digests=set()
+ for item in items:
+  journal=item['journal'];head=item['head'];paths=item['paths']
+  saved=remote.get('reviewJournals',{}).get(journal.key,{})
+  if saved.get('head') != head or not (paths.items() <= saved.get('artifacts',{}).items()):
+   raise ValueError('Remote did not confirm the exact review journal and its evidence; resume the original slot')
+  all_digests.update(saved['artifacts'].values())
+ archive=Path(__file__).with_name('review-archive.py')
+ if not archive.is_file() and os.environ.get('CLAUDE_CODE_REMOTE_SESSION_ID'):
+  raise ValueError('Missing native review archive verifier')
+ if archive.is_file() and all_digests:
+  spec=importlib.util.spec_from_file_location('review_archive_check',archive);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
+  module.verified_objects(root,revision,all_digests)
+ for item in items:
+  item['context']['expectedHead']=item['head']
+ return revision,remote
+
+def _flush_batch_session(root,sess):
+ pending_entries=list(sess['pending'].values())
+ sess['pending'].clear()
+ items=[]
+ for journal,context in pending_entries:
+  item=_prepare_checkpoint_item(root,journal,context)
+  if item is not None:items.append(item)
+ if not items:return
+ store=items[0]['context']['store']
+ union_paths=[]
+ seen_paths=set()
+ extra_archive_files=set()
+ _,preview_state=store.read()
+ for item in items:
+  prev_arts=((preview_state.get('reviewJournals') or {}).get(item['journal'].key) or {}).get('artifacts') or {}
+  same_cycle=bool(item['cycleId'] and (((preview_state.get('reviewJournals') or {}).get(item['journal'].key) or {}).get('activeCycleId')==item['cycleId']))
+  if not same_cycle:
+   keep_digests=item['invalidDigests']|item['replayDigests']
+   kept_prior={k:v for k,v in prev_arts.items() if v in keep_digests}
+   merged_preview={**kept_prior,**item['paths']}
+   dropped={k:v for k,v in prev_arts.items() if k not in merged_preview}
+   if dropped:
+    drop_bytes=(json.dumps(dropped,sort_keys=True,separators=(',',':'))+'\n').encode()
+    drop_sha=sha(drop_bytes)
+    saved_drop=cache(root,f'archived-journal-map-{item["journal"].key}.json',drop_sha,drop_bytes)
+    extra_archive_files.add(str(saved_drop.relative_to(root)))
+  for p in item['paths']:
+   if p not in seen_paths:
+    seen_paths.add(p);union_paths.append(p)
+ for ep in sorted(extra_archive_files):
+  if ep not in seen_paths:
+   seen_paths.add(ep);union_paths.append(ep)
+ def retain_all(state):
+  for item in items:
+   _apply_checkpoint_item_to_state(state,item,extra_archive_files=extra_archive_files)
+ store.mutate(retain_all,union_paths)
+ rev,remote=_verify_archived_items(root,store,items)
+ sess['revision']=rev;sess['state']=remote
+
 def checkpoint(root,journal,context):
  if context is None or not journal.path.is_file():return
  expected=context['expectedHead']
  if expected and sha(journal.path.read_bytes())==expected:return  # restore already verified this exact archive
- paths=collect(root,journal,correction_ref=context.get('referenceCorrection'));rel=str(journal.path.relative_to(root));head=paths[rel]
+ sess=_batch_registry().get(str(Path(root).resolve()))
+ if sess is not None:
+  if journal.key in sess['pending']:
+   prev_journal,prev_ctx=sess['pending'][journal.key]
+   # Preserve the initial baseline expectedHead from the first restore in this batch
+   merged_ctx=dict(context,expectedHead=prev_ctx['expectedHead'])
+   sess['pending'][journal.key]=(journal,merged_ctx)
+  else:
+   sess['pending'][journal.key]=(journal,dict(context))
+  return
+ item=_prepare_checkpoint_item(root,journal,context)
+ if item is None:return
+ extra_archive_files=set()
+ _,preview_state=context['store'].read()
+ prev_arts=((preview_state.get('reviewJournals') or {}).get(journal.key) or {}).get('artifacts') or {}
+ same_cycle=bool(item['cycleId'] and (((preview_state.get('reviewJournals') or {}).get(journal.key) or {}).get('activeCycleId')==item['cycleId']))
+ if not same_cycle:
+  keep_digests=item['invalidDigests']|item['replayDigests']
+  kept_prior={k:v for k,v in prev_arts.items() if v in keep_digests}
+  merged_preview={**kept_prior,**item['paths']}
+  dropped={k:v for k,v in prev_arts.items() if k not in merged_preview}
+  if dropped:
+   drop_bytes=(json.dumps(dropped,sort_keys=True,separators=(',',':'))+'\n').encode()
+   drop_sha=sha(drop_bytes)
+   saved_drop=cache(root,f'archived-journal-map-{journal.key}.json',drop_sha,drop_bytes)
+   extra_archive_files.add(str(saved_drop.relative_to(root)))
+ upload_paths=list(item['paths'])+[ep for ep in sorted(extra_archive_files) if ep not in item['paths']]
  def retain(state):
-  entries=state.setdefault('reviewJournals',{});existing=entries.get(journal.key,{});current=existing.get('head')
-  require(current in (expected,head),'Another worker advanced this canonical review; restore its actual history before retrying')
-  state.setdefault('job',{'artifacts':{}})
-  if state['job'] is None:state['job']={'artifacts':{}}
-  merged={**existing.get('artifacts',{}),**paths}
-  entries[journal.key]={'identity':journal.identity,'head':head,'artifacts':merged}
-  correction=reference_correction(root,journal,[json.loads(line) for line in journal.path.read_bytes().splitlines() if line.strip()],context.get('referenceCorrection'))
-  if correction and (journal.identity or {}).get('route') in correction.get('document',{}).get('cycles',{}):entries[journal.key]['referenceCorrection']=correction['reference']
- context['store'].mutate(retain,list(paths))
- revision,remote=context['store'].read()
- saved=remote.get('reviewJournals',{}).get(journal.key,{})
- if saved.get('head') != head or not (paths.items() <= saved.get('artifacts',{}).items()):
-  raise ValueError('Remote did not confirm the exact review journal and its evidence; resume the original slot')
- archive=Path(__file__).with_name('review-archive.py')
- if not archive.is_file() and os.environ.get('CLAUDE_CODE_REMOTE_SESSION_ID'):
-  raise ValueError('Missing native review archive verifier')
- if archive.is_file():
-  spec=importlib.util.spec_from_file_location('review_archive_check',archive);module=importlib.util.module_from_spec(spec);spec.loader.exec_module(module)
-  module.verified_objects(root,revision,saved['artifacts'].values())
- context['expectedHead']=head
+  _apply_checkpoint_item_to_state(state,item,extra_archive_files=extra_archive_files)
+ context['store'].mutate(retain,upload_paths)
+ _verify_archived_items(root,context['store'],[item])
 
 
 def main():

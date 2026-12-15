@@ -806,7 +806,8 @@ def _auto_resolve_publish_pairs(root, manifest_path, out_path, resolved_job, rou
 def auto_seal(root, phase, manifest_path, producer, out_path, job_id=None, previous_path=None,
               snapshot_path=None, review_path=None, chart_review_path=None, readiness_path=None,
               extra_candidates=(), extra_sources=(), explicit_routes=(), next_action=None,
-              actor=None, pack_out=None, rework=False, review_pairs=(), batch_handoffs=()):
+              actor=None, pack_out=None, rework=False, review_pairs=(), batch_handoffs=(),
+              run_id=None):
     """Build, validate, and seal a canonical stage handoff (plus optional focused packet) in 1 command."""
     require(not out_path.exists(), 'Handoffs are immutable; use a new output path: ' + str(out_path))
     manifest_obj = read(manifest_path)
@@ -1179,42 +1180,48 @@ def auto_seal(root, phase, manifest_path, producer, out_path, job_id=None, previ
     role_flag = f' --instruction {role_agent}' if is_layer3_local else ''
     run_parent = out_path.parent.resolve()
     rel_parent = str(run_parent.relative_to(root.resolve()))
+    active_run_id = (str(run_id or os.environ.get('WORKFLOW_RUN_ID') or '').strip()) or None
     prior_preflight = None
     prior_mdoc = None
     reports_root = (root / 'reports').resolve()
-    pf_search_dirs = [run_parent]
-    if (
-        run_parent.parent != root.resolve()
-        and run_parent.parent.name != 'reports'
-        and run_parent.parent.parent != reports_root
-        and root.resolve() in run_parent.parent.parents
-    ):
-        pf_search_dirs.append(run_parent.parent)
-    pf_cands = []
-    for sdir in pf_search_dirs:
-        pf_cands.extend(sdir.glob(f'preflight-{phase}*'))
-        if sdir.parent != reports_root and sdir.name != 'reports':
-            pf_cands.extend(sdir.glob(f'*/preflight-{phase}*'))
-    for cand in sorted(set(pf_cands), key=lambda p: p.stat().st_mtime if p.exists() else 0):
-        mfile = cand / 'manifest.json'
-        if mfile.is_file():
-            try:
-                mdoc = json.loads(mfile.read_text(encoding='utf-8'))
-                if mdoc.get('phase') != phase or mdoc.get('delivered') != list(range(1, len(mdoc.get('parts') or []) + 1)):
-                    continue
-                href = mdoc.get('handoff')
-                if resolved_job and isinstance(href, str) and href:
-                    hpath = (root / href).resolve()
-                    if hpath.is_file() and root.resolve() in hpath.parents:
-                        hdoc = json.loads(hpath.read_text(encoding='utf-8'))
-                        if str(hdoc.get('jobId') or '') and str(hdoc.get('jobId')) != resolved_job:
-                            continue
-                if actor and str(mdoc.get('actor') or '') != actor:
-                    continue
-                prior_preflight = cand
-                prior_mdoc = mdoc
-            except Exception:
-                pass
+    # NEVER auto-detect --reuse on a fresh Round-1 stage or fresh disjoint sub-batch (`not rework`):
+    # disjoint sub-batches (Batch 2+) MUST run in a fresh spawned worker with epoch 1 and zero Batch-1 context bloat.
+    if rework:
+        pf_search_dirs = [run_parent]
+        if (
+            run_parent.parent != root.resolve()
+            and run_parent.parent.name != 'reports'
+            and run_parent.parent.parent != reports_root
+            and root.resolve() in run_parent.parent.parents
+        ):
+            pf_search_dirs.append(run_parent.parent)
+        pf_cands = []
+        for sdir in pf_search_dirs:
+            pf_cands.extend(sdir.glob(f'preflight-{phase}*'))
+            if sdir.parent != reports_root and sdir.name != 'reports':
+                pf_cands.extend(sdir.glob(f'*/preflight-{phase}*'))
+        for cand in sorted(set(pf_cands), key=lambda p: p.stat().st_mtime if p.exists() else 0):
+            mfile = cand / 'manifest.json'
+            if mfile.is_file():
+                try:
+                    mdoc = json.loads(mfile.read_text(encoding='utf-8'))
+                    if mdoc.get('phase') != phase or mdoc.get('delivered') != list(range(1, len(mdoc.get('parts') or []) + 1)):
+                        continue
+                    if active_run_id and str(mdoc.get('runId') or '') and str(mdoc.get('runId')) != active_run_id:
+                        continue
+                    href = mdoc.get('handoff')
+                    if resolved_job and isinstance(href, str) and href:
+                        hpath = (root / href).resolve()
+                        if hpath.is_file() and root.resolve() in hpath.parents:
+                            hdoc = json.loads(hpath.read_text(encoding='utf-8'))
+                            if str(hdoc.get('jobId') or '') and str(hdoc.get('jobId')) != resolved_job:
+                                continue
+                    if actor and str(mdoc.get('actor') or '') != actor:
+                        continue
+                    prior_preflight = cand
+                    prior_mdoc = mdoc
+                except Exception:
+                    pass
     next_pf_name = f'preflight-{phase}'
     if (run_parent / next_pf_name).exists():
         idx = 2
@@ -1222,10 +1229,11 @@ def auto_seal(root, phase, manifest_path, producer, out_path, job_id=None, previ
             idx += 1
         next_pf_name = f'preflight-{phase}-r{idx}'
     reuse_flag = ''
-    eff_run_id = '<RUN_ID>'
+    eff_run_id = active_run_id or '<RUN_ID>'
     eff_actor = actor or '<ACTOR>'
     eff_ctx_id = '<CONTEXT_ID>'
     eff_epoch = '<EPOCH>'
+    res['spawnFreshWorker'] = not bool(rework)
     if prior_preflight is not None:
         reuse_rel = str(prior_preflight.resolve().relative_to(root.resolve()))
         reuse_flag = f' --reuse {reuse_rel}'
@@ -1276,6 +1284,7 @@ def main(argv=None):
     q.add_argument('--actor', help='Target stage actor for immediate independence check')
     q.add_argument('--pack-out', help='Optional focused context-packet JSON output path')
     q.add_argument('--rework', action='store_true', help='Increment rework counter for a Round-2+ rework handoff')
+    q.add_argument('--run-id', help='Active workflow runId (prevents reusing stale preflight receipts from older runs)')
     q = sub.add_parser('check'); q.add_argument('--handoff', required=True)
     q = sub.add_parser('reconcile-findings'); q.add_argument('--handoff', required=True); q.add_argument('--review', required=True); q.add_argument('--out', required=True)
     q = sub.add_parser('snapshot'); q.add_argument('--file', required=True); q.add_argument('--directory', required=True)
@@ -1300,6 +1309,7 @@ def main(argv=None):
             rework=args.rework,
             review_pairs=args.review_pair,
             batch_handoffs=[inside(ROOT, bh) for bh in args.batch_handoff],
+            run_id=args.run_id,
         )
         print(json.dumps(res, indent=2))
     elif args.command == 'check':

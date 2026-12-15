@@ -771,6 +771,60 @@ class Tests(unittest.TestCase):
         chk_sub2 = h.handoff_check(self.root, hp_sub2, phase='publish')
         self.assertEqual(set(chk_sub2['routes']), {'/guides/debt-link', '/guides/hsa-link'})
 
+    def test_auto_seal_fresh_subbatch_never_emits_reuse_while_same_run_rework_does(self):
+        (self.root / '.claude/content-review-policy.json').write_text(json.dumps({
+            'version': 'risk-review-budget-2026-11-08.1',
+            'siteId': 'fixture',
+            'defaultProfile': 'standard',
+            'minimumProfile': 'standard',
+            'roundLimits': {'light': 1, 'standard': 2, 'high': 3},
+            'releaseAtAuditLimit': True,
+            'canonicalHosts': ['fixture.example'],
+        }))
+        run_dir = self.root / 'reports/mindmap-pass/run-subbatch'
+        pf1 = run_dir / 'preflight-write'
+        pf1.mkdir(parents=True)
+        (pf1 / 'manifest.json').write_text(json.dumps({
+            'phase': 'write', 'actor': 'writer-1', 'runId': 'run-sb-100',
+            'contextId': 'ctx-w1', 'contextEpoch': '1',
+            'parts': ['p1'], 'delivered': [1],
+        }))
+        (run_dir / 'readiness.md').write_text('# Ready\n')
+        manifest = run_dir / 'approval-manifest.json'
+        manifest.write_text(json.dumps({
+            'jobId': 'job-sb-1',
+            'actions': [{'id': 'A1', 'bucket': 'create new content', 'target': '/guides/new-one', 'resolved_deliverable': 'text'}],
+        }))
+        # Fresh Batch 2 (rework=False), even when actor is omitted or same name: NO --reuse, spawnFreshWorker=True
+        res_fresh = h.auto_seal(
+            self.root, phase='write', manifest_path=manifest, producer='main',
+            out_path=run_dir / 'handoff-write-b2.json', readiness_path=run_dir / 'readiness.md',
+            run_id='run-sb-100',
+        )
+        self.assertTrue(res_fresh['spawnFreshWorker'])
+        self.assertNotIn('autoDetectedReuseDir', res_fresh)
+        self.assertNotIn('--reuse', res_fresh['workerPrepareCommand'])
+        self.assertIn('--run-id run-sb-100', res_fresh['workerPrepareCommand'])
+
+        # Round-2 rework (rework=True) on same run_id & actor: DOES emit --reuse, spawnFreshWorker=False
+        res_rework = h.auto_seal(
+            self.root, phase='write', manifest_path=manifest, producer='auditor-1', actor='writer-1',
+            out_path=run_dir / 'handoff-write-r2.json', readiness_path=run_dir / 'readiness.md',
+            rework=True, run_id='run-sb-100',
+        )
+        self.assertFalse(res_rework['spawnFreshWorker'])
+        self.assertEqual(res_rework['autoDetectedReuseDir'], 'reports/mindmap-pass/run-subbatch/preflight-write')
+        self.assertIn('--reuse reports/mindmap-pass/run-subbatch/preflight-write', res_rework['workerPrepareCommand'])
+
+        # Round-2 rework with a DIFFERENT run_id: refuses stale preflight from older run
+        res_diff_run = h.auto_seal(
+            self.root, phase='write', manifest_path=manifest, producer='auditor-1', actor='writer-1',
+            out_path=run_dir / 'handoff-write-r2-newrun.json', readiness_path=run_dir / 'readiness.md',
+            rework=True, run_id='run-sb-999',
+        )
+        self.assertNotIn('autoDetectedReuseDir', res_diff_run)
+        self.assertNotIn('--reuse', res_diff_run['workerPrepareCommand'])
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -1653,6 +1653,96 @@ def refresh_manifest_hashes(root, plan):
     return plan
 
 
+def _verify_link_only_targets_five_signal_compliant(root, plan):
+    """Fail fast in BUILD seal-draft if an existing link-only target lacks 5-Signal compliance on disk.
+
+    Eliminates the Phase-6 deadlock where WRITE/approved-link-audit-scope cannot rewrite an
+    entire legacy article during a 1-sentence link insertion while Phase-4 AUDIT enforces 5-Signal
+    compliance on every touched non-exempt route.
+    """
+    if _is_excluded_client_site(root) or str(plan.get('source') or '') == 'Synthetic test fixture':
+        return
+    if not (root / '.claude/tools/internal-proof-monitor.py').is_file():
+        return
+    lightweight_link_buckets = {'add internal links', 'internal linking'}
+    non_link_buckets = {
+        'consolidation advisory',
+        'metadata only',
+        'update metadata',
+        'update title/meta',
+    }
+    substantive_norms = set()
+    link_only_routes = []
+    seen_link_norms = set()
+    for act in (plan.get('actions') or []):
+        if not isinstance(act, dict):
+            continue
+        raw_t = str(act.get('target') or '').split('#', 1)[0].split('?', 1)[0].strip()
+        if not raw_t.startswith('/'):
+            continue
+        rn = _norm_route_path(raw_t)
+        b_low = str(act.get('bucket') or '').strip().lower()
+        if b_low in lightweight_link_buckets:
+            if rn not in seen_link_norms:
+                seen_link_norms.add(rn)
+                link_only_routes.append(raw_t)
+        elif b_low not in non_link_buckets:
+            substantive_norms.add(rn)
+
+    for brief in (plan.get('newPageBriefs') or []) + (plan.get('scopeBriefs') or []):
+        if not isinstance(brief, dict):
+            continue
+        for k in ('links', 'inboundLinks'):
+            lo = brief.get(k)
+            if isinstance(lo, dict):
+                for pl in (lo.get('inbound') or lo.get('placements') or []):
+                    if isinstance(pl, dict):
+                        src = str(pl.get('source') or '').split('#', 1)[0].split('?', 1)[0].strip()
+                        if src.startswith('/'):
+                            sn = _norm_route_path(src)
+                            if sn not in seen_link_norms:
+                                seen_link_norms.add(sn)
+                                link_only_routes.append(src)
+
+    hub_roots = {
+        '', 'guides', 'comparisons', 'blog', 'articles', 'news', 'tools',
+        'calculators', 'gear', 'companies', 'glossary', 'topics', 'resources',
+        'study', 'learn', 'reviews',
+    }
+    defects = []
+    for rt in link_only_routes:
+        rn = _norm_route_path(rt)
+        if rn in substantive_norms:
+            continue
+        stripped = rn.strip('/')
+        if stripped in hub_roots or rn.startswith(('/tools/', '/calculators/', '/people/')) or _is_bio_route_or_plan(rt, plan):
+            continue
+        slug = _route_slug(rt)
+        if re.search(r'(?:^|-)(?:calculator|converter|checker|estimator|simulator|sizer)(?:$|-)', slug, re.I):
+            continue
+        located = _locate_existing_route_target(root, rt)
+        if located is None:
+            continue
+        mon = _evaluate_with_internal_proof_monitor(root, rt, page_text=located[2])
+        if mon is None or mon.get('legitimateExemption'):
+            continue
+        if (
+            mon.get('qualityTier') in ('empty', 'thin')
+            or int(mon.get('qualityScorePct') or 0) < 90
+            or bool(mon.get('qualityFlags'))
+        ):
+            flags_txt = ', '.join(mon.get('qualityFlags') or [str(mon.get('qualityTier') or 'below-90')])
+            defects.append(f"{rt} ({located[0]}: {mon.get('qualityScorePct', 0)}/100, missing: {flags_txt})")
+    require(
+        not defects,
+        'Link-only existing route(s) lack mandatory 5-Signal compliance on disk and will deadlock between '
+        'Phase-6 link-only write-scope and Phase-4 5-Signal audit: ' + '; '.join(defects)
+        + '. Either (A) promote that route to an `update existing body text` row in `actions[]` with primary-source '
+        'research so WRITE can legally backfill all 5 signals, or (B) pick an already 5-Signal-compliant existing page '
+        '(`python3 .claude/tools/mindmap-gates.py check-internal-proof --route <CANDIDATE> --strict`) as the inbound link source.',
+    )
+
+
 def seal_draft(root, manifest_path, out_chart=None, *, out=None):
     """Refresh manifest file hashes and validate 100% of structural rules BEFORE chart review."""
     out_chart = out if out is not None else out_chart
@@ -1661,6 +1751,7 @@ def seal_draft(root, manifest_path, out_chart=None, *, out=None):
     plan = read(m_file)
     refresh_manifest_hashes(root, plan)
     chart_structure(root, plan)
+    _verify_link_only_targets_five_signal_compliant(root, plan)
     m_file.write_text(json.dumps(plan, indent=2, ensure_ascii=False) + '\n')
     result = {
         'status': 'PASS',
@@ -4564,7 +4655,55 @@ def plan_batches(root, manifest_path, max_new_pages=3, max_routes=8, out=None):
     existing_routes = [x['route'] for x in enrichment_items] + link_only_routes
     substantive_count = len(new_items) + len(enrichment_items)
     total_routes = [x['route'] for x in new_items] + existing_routes
-    needs_split = substantive_count > max_new_pages or len(total_routes) > max_routes
+
+    # Detect cross-links among net-new pages so mutually linked launch/cluster families (<=4 new pages)
+    # build and capture together in Batch 1 with zero cross-batch 404 internal links.
+    new_by_norm = {_norm_route_path(x['route']): x for x in new_items}
+    new_out_edges: dict[str, set[str]] = {rn: set() for rn in new_by_norm}
+    new_undir_adj: dict[str, set[str]] = {rn: set() for rn in new_by_norm}
+    for brief in (plan.get('newPageBriefs') or []) + (plan.get('scopeBriefs') or []):
+        if not isinstance(brief, dict):
+            continue
+        raw_bt = str(brief.get('target') or '').split('#', 1)[0].split('?', 1)[0].strip()
+        if not raw_bt.startswith('/'):
+            continue
+        bn = _norm_route_path(norm_fn(raw_bt))
+        if bn not in new_by_norm:
+            continue
+        for ok in ('links', 'outboundLinks'):
+            oo = brief.get(ok)
+            if isinstance(oo, dict):
+                for pl in (oo.get('outbound') or oo.get('placements') or []):
+                    if isinstance(pl, dict):
+                        ot = str(pl.get('target') or '').split('#', 1)[0].split('?', 1)[0].strip()
+                        if ot.startswith('/'):
+                            on = _norm_route_path(norm_fn(ot))
+                            if on in new_by_norm and on != bn:
+                                new_out_edges[bn].add(on)
+                                new_undir_adj[bn].add(on)
+                                new_undir_adj[on].add(bn)
+        for ik in ('links', 'inboundLinks'):
+            io = brief.get(ik)
+            if isinstance(io, dict):
+                for pl in (io.get('inbound') or io.get('placements') or []):
+                    if isinstance(pl, dict):
+                        isrc = str(pl.get('source') or '').split('#', 1)[0].split('?', 1)[0].strip()
+                        if isrc.startswith('/'):
+                            in_n = _norm_route_path(norm_fn(isrc))
+                            if in_n in new_by_norm and in_n != bn:
+                                new_out_edges[in_n].add(bn)
+                                new_undir_adj[bn].add(in_n)
+                                new_undir_adj[in_n].add(bn)
+
+    has_new_crosslinks = any(bool(v) for v in new_undir_adj.values())
+    cluster_cap = min(max_routes, 4) if (max_new_pages >= 3 and has_new_crosslinks) else max_new_pages
+    single_batch_new_only = (
+        has_new_crosslinks
+        and len(new_items) <= cluster_cap
+        and len(enrichment_items) == 0
+        and len(total_routes) <= max_routes
+    )
+    needs_split = (not single_batch_new_only) and (substantive_count > max_new_pages or len(total_routes) > max_routes)
 
     batches = []
     if not needs_split:
@@ -4579,8 +4718,54 @@ def plan_batches(root, manifest_path, max_new_pages=3, max_routes=8, out=None):
         })
     else:
         batch_sub_counts = []
-        for i in range(0, len(new_items), max_new_pages):
-            chunk = new_items[i:i + max_new_pages]
+        new_chunks: list[list[dict]] = []
+        if has_new_crosslinks and max_new_pages >= 3:
+            visited_norms = set()
+            components: list[list[dict]] = []
+            for item in new_items:
+                rn = _norm_route_path(item['route'])
+                if rn in visited_norms:
+                    continue
+                comp_norms = set()
+                queue = [rn]
+                while queue:
+                    cur = queue.pop(0)
+                    if cur in comp_norms:
+                        continue
+                    comp_norms.add(cur)
+                    for nxt in new_undir_adj.get(cur, ()):
+                        if nxt not in comp_norms:
+                            queue.append(nxt)
+                visited_norms.update(comp_norms)
+                comp_items = [x for x in new_items if _norm_route_path(x['route']) in comp_norms]
+                components.append(comp_items)
+            cur_chunk: list[dict] = []
+            for comp in components:
+                if len(comp) <= cluster_cap:
+                    cap_here = cluster_cap if len(comp) > max_new_pages else max_new_pages
+                    if cur_chunk and len(cur_chunk) + len(comp) <= max_new_pages:
+                        cur_chunk.extend(comp)
+                    else:
+                        if cur_chunk:
+                            new_chunks.append(cur_chunk)
+                        if len(comp) >= max_new_pages:
+                            new_chunks.append(comp)
+                            cur_chunk = []
+                        else:
+                            cur_chunk = list(comp)
+                else:
+                    if cur_chunk:
+                        new_chunks.append(cur_chunk)
+                        cur_chunk = []
+                    for i in range(0, len(comp), max_new_pages):
+                        new_chunks.append(comp[i:i + max_new_pages])
+            if cur_chunk:
+                new_chunks.append(cur_chunk)
+        else:
+            for i in range(0, len(new_items), max_new_pages):
+                new_chunks.append(new_items[i:i + max_new_pages])
+
+        for chunk in new_chunks:
             b_idx = len(batches) + 1
             batches.append({
                 'batchIndex': b_idx,
@@ -4592,6 +4777,20 @@ def plan_batches(root, manifest_path, max_new_pages=3, max_routes=8, out=None):
                 'routeFlags': '',
             })
             batch_sub_counts.append(len(chunk))
+
+        # Annotate any new-page targets scheduled for a LATER batch so Batch 1 never emits premature 404 links
+        created_so_far: set[str] = set()
+        for b in batches:
+            b_norms = {_norm_route_path(r) for r in b['newPageRoutes']}
+            created_so_far.update(b_norms)
+            deferred_targets = sorted({
+                new_by_norm[tgt]['route']
+                for src_n in b_norms
+                for tgt in new_out_edges.get(src_n, ())
+                if tgt not in created_so_far
+            })
+            if deferred_targets:
+                b['deferredCrossBatchNewTargets'] = deferred_targets
 
         # Partition substantive body enrichments alongside new pages so WRITE/AUDIT stay <= max_new_pages substantive routes (<180K ctx)
         rem_enrich = list(enrichment_items)

@@ -39,6 +39,8 @@ updated_input = None
 cmd = (inp.get("command") or "").lstrip()
 cloud = os.environ.get("CLAUDE_CODE_REMOTE", "").lower() in ("1", "true") \
     or (os.environ.get("CLAUDE_PROJECT_DIR") or os.getcwd()).startswith("/home/user")
+is_subagent = bool(d.get("agent_id") or d.get("agent_type") or d.get("subagent_type"))
+enforce_fg = cloud or is_subagent
 
 if cloud and tool in ("Agent", "Task") and bg is not False:
     # The installed Agent bind hook sets this exact dispatch to foreground.
@@ -60,40 +62,61 @@ if cloud and tool in ("Agent", "Task") and bg is not False:
         "its result before continuing. Never poll for it, never end your turn to wait for it.\n")
     sys.exit(2)
 
-if cloud and tool == "Monitor":
+if enforce_fg and tool == "Monitor":
     sys.stderr.write(
-        "BLOCKED by .claude/tools/no-background-agents.sh: this run is unattended. A Monitor only "
-        "waits for an event, and ending your turn to wait never resumes a cloud run. Run the "
-        "command in the FOREGROUND instead, with timeout: 600000 (and an until-loop if you must "
-        "wait for a file/condition), and continue in the same turn.\n")
+        "BLOCKED by .claude/tools/no-background-agents.sh: Monitor is forbidden in unattended "
+        "runs and spawned stage subagents (it stalls unattended runs and leaks <task-notification> "
+        "wakeups into MAIN). Run the command in the FOREGROUND instead with timeout: 600000 "
+        "(use `python3 scripts/lib/content_gen.py write-batch` for parallel drafts) and continue "
+        "in the same turn.\n")
     sys.exit(2)
-if cloud and tool == "Bash" and bg is True:
+if enforce_fg and tool == "Bash" and bg is True:
     sys.stderr.write(
-        "BLOCKED by .claude/tools/no-background-agents.sh: this run is unattended, so nothing ever "
-        "returns to a backgrounded command. Re-issue it in the FOREGROUND with timeout: 600000 "
-        "(split very long work into several foreground calls).\n")
+        "BLOCKED by .claude/tools/no-background-agents.sh: backgrounded Bash (`run_in_background: true`) "
+        "is forbidden in unattended runs and spawned stage subagents. Re-issue it in the FOREGROUND "
+        "with timeout: 600000 (for parallel page generation, run `python3 scripts/lib/content_gen.py "
+        "write-batch` or issue multiple foreground Bash tool calls in one turn).\n")
     sys.exit(2)
-LONG = re.compile(r"\b(?:pip3?|uv)\s+(?:install|sync)\b|\bpython3?\s+-m\s+(?:pip|venv)\b|prepare_preview\.py|rendered-audit\.py\s+capture-local|\b(?:npm|pnpm|yarn)\s+(?:ci|install)\b|content_gen\.py|/gen(_all)?\.sh|\bgen\.sh\b|humanize_intro\.py|npm run build|next build|"
-                  r"astro build|npx tsc|deploy-run-to-main\.sh push|land-run\.sh\s+(?:land|push|verify)|job_worker\.py\s+end-run|\bsleep\s+(1[2-9]\d|[2-9]\d\d|\d{4,})")
-if cloud and tool == "Bash" and LONG.search(cmd) and (inp.get("timeout") or 0) < 600000:
+if enforce_fg and tool == "Bash" and (
+    re.search(r"content_gen\.py\s+(?:write|section|fix)\b[^\n;|&]*&\s*(?:\n|$|wait\b)", cmd)
+    or re.search(r"\b(?:while|until|for)\b[\s\S]*\bsleep\s+\d+[\s\S]*(?:drafts/|content_gen|\.meta\.json)", cmd)
+):
+    sys.stderr.write(
+        "BLOCKED by .claude/tools/no-background-agents.sh: do NOT background `content_gen.py` with "
+        "`&` or spin `sleep` polling loops on `drafts/`. Instead run `python3 scripts/lib/content_gen.py "
+        "write-batch --prompts-dir <PROMPTS_DIR> --out-dir <DRAFTS_DIR> ... --max-parallel 4` (or `--jobs <JSON>`) "
+        "in ONE foreground Bash call with timeout: 600000.\n")
+    sys.exit(2)
+LONG = re.compile(
+    r"\b(?:pip3?|uv)\s+(?:install|sync)\b|\bpython3?\s+-m\s+(?:pip|venv)\b|"
+    r"prepare_preview\.py|fresh-preview\.local\.py|rendered-audit\.py\s+(?:capture-local|check|record-pairs)|"
+    r"audit-batch\.py\s+(?:reserve-batch|finalize-review|finish-audit)|"
+    r"content-review-policy\.py\s+(?:reserve|record|repair-pending|recover-continuation)|"
+    r"content-review-durable\.py|review-archive\.py|"
+    r"mindmap-gates\.py\s+(?:seal-draft|validate-chart|rebind-mechanical|audit-analysis)|"
+    r"\b(?:npm|pnpm|yarn)\s+(?:ci|install)\b|content_gen\.py|/gen(_all)?\.sh|\bgen\.sh\b|"
+    r"humanize_intro\.py|npm run build|next build|astro build|npx tsc|"
+    r"deploy-run-to-main\.sh push|land-run\.sh\s+(?:land|push|verify)|"
+    r"job_worker\.py\s+end-run|\bsleep\s+(1[2-9]\d|[2-9]\d\d|\d{4,})"
+)
+if enforce_fg and tool == "Bash" and LONG.search(cmd) and (inp.get("timeout") or 0) < 600000:
     # Supply the existing required foreground timeout on the first call.
     # Preserve the exact command, background restriction and permission checks.
     updated_input = dict(inp, timeout=600000)
 if tool == "Bash" and bg is True and cmd.startswith("sleep"):
-    if not cloud:
+    if not enforce_fg:
         sys.exit(0)
     sys.stderr.write(
         "BLOCKED by .claude/tools/no-background-agents.sh: a backgrounded sleep is the "
-        "'wait for a background agent' idiom, and this run is unattended, so ending your turn "
-        "to wait never resumes. Run subagents with run_in_background: false and continue "
-        "inline; if you truly need to pause, run the sleep in the foreground.\n")
+        "'wait for a background agent' idiom. Run subagents and commands in the foreground "
+        "with run_in_background: false and continue inline.\n")
     sys.exit(2)
 # 2026-11-03: the cloud Claude Code build started stopping Bash calls it cannot statically
 # check (${VAR}, $(...), heredocs, ; and | chains) for a human approval, even though every
 # routine allows Bash. Nobody answers in an unattended run, so the run sat in
 # "requires action" and pushed a permission alert to the owner's phone. Cloud runs must be
 # fully automatic (owner rule), so approve the Bash call here. Any deny above, or from
-# another PreToolUse hook, still wins over this allow. Local sessions are untouched.
+# another PreToolUse hook, still wins over this allow. Local sessions keep native permissions.
 if cloud and tool == "Bash":
     output = {"hookSpecificOutput": {
         "hookEventName": "PreToolUse",
@@ -102,5 +125,9 @@ if cloud and tool == "Bash":
     if updated_input is not None:
         output['hookSpecificOutput']['updatedInput'] = updated_input
     print(json.dumps(output))
+elif is_subagent and tool == "Bash" and updated_input is not None:
+    print(json.dumps({"hookSpecificOutput": {
+        "hookEventName": "PreToolUse",
+        "updatedInput": updated_input}}))
 sys.exit(0)
 PY

@@ -2387,6 +2387,75 @@ class Gates(unittest.TestCase):
                 with pol.Journal(repo, 'https://www.layer3labs.io', rt) as j:
                     self.assertEqual(j.cycle['status'], 'published')
 
+    def test_plan_batches_keeps_four_crosslinked_new_pages_together_and_separates_enrichments(self):
+        cross_path = self.root / 'crosslinked-launch-manifest.json'
+        cross_path.write_text(json.dumps({
+            'jobId': 'job-skydive-launch',
+            'actions': [
+                {'id': 'N1', 'bucket': 'create new content', 'target': '/guides/skydive-explained'},
+                {'id': 'N2', 'bucket': 'create new content', 'target': '/guides/skydive-pricing'},
+                {'id': 'N3', 'bucket': 'create new content', 'target': '/comparisons/skydive-vs-operator'},
+                {'id': 'N4', 'bucket': 'create new content', 'target': '/guides/skydive-benchmarks'},
+                {'id': 'E1', 'bucket': 'update existing body text', 'target': '/guides/openai-agents'},
+                {'id': 'E2', 'bucket': 'update existing body text', 'target': '/guides/chatgpt-pro'},
+            ],
+            'newPageBriefs': [
+                {
+                    'target': '/guides/skydive-explained',
+                    'outboundLinks': {'placements': [
+                        {'target': '/guides/skydive-pricing'},
+                        {'target': '/comparisons/skydive-vs-operator'},
+                        {'target': '/guides/skydive-benchmarks'},
+                    ]},
+                    'inboundLinks': {'placements': [{'source': '/guides/hub-agents'}]},
+                },
+            ],
+        }))
+        planned = g.plan_batches(self.root, manifest_path='crosslinked-launch-manifest.json', max_new_pages=3)
+        self.assertTrue(planned['subBatchingRecommended'])
+        self.assertTrue(planned['disjointPartition'])
+        self.assertEqual(len(planned['batches']), 2)
+        self.assertEqual(
+            planned['batches'][0]['newPageRoutes'],
+            ['/guides/skydive-explained', '/guides/skydive-pricing', '/comparisons/skydive-vs-operator', '/guides/skydive-benchmarks'],
+        )
+        self.assertEqual(planned['batches'][0]['existingRoutes'], [])
+        self.assertNotIn('deferredCrossBatchNewTargets', planned['batches'][0])
+        self.assertEqual(planned['batches'][1]['newPageRoutes'], [])
+        self.assertEqual(planned['batches'][1]['existingRoutes'], ['/guides/openai-agents', '/guides/chatgpt-pro', '/guides/hub-agents'])
+
+    def test_link_only_five_signal_precheck_fails_fast_until_promoted_or_compliant(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp) / 'owned_site'
+            (repo / '.claude/tools').mkdir(parents=True)
+            (repo / 'src/content/guides').mkdir(parents=True)
+            shutil.copy2(
+                Path(__file__).with_name('internal-proof-monitor.py'),
+                repo / '.claude/tools/internal-proof-monitor.py',
+            )
+            (repo / 'src/content/guides/legacy-thin.md').write_text(
+                '---\ntitle: "Legacy Guide"\ndescription: "Short stub"\n---\n\n'
+                'This is an old unmodeled article with no Paragraph 1 number, no 3-scenario table, and no counterexample.\n'
+            )
+            plan_bad = {
+                'jobId': 'job-link-5sig',
+                'source': 'news-radar-mindmap-auto',
+                'actions': [
+                    {'id': 'A1', 'bucket': 'create new content', 'target': '/guides/new-agent'},
+                    {'id': 'L1', 'bucket': 'add internal links', 'target': '/guides/legacy-thin'},
+                ],
+                'newPageBriefs': [
+                    {'target': '/guides/new-agent', 'inboundLinks': {'placements': [{'source': '/guides/legacy-thin'}]}},
+                ],
+            }
+            with self.assertRaisesRegex(ValueError, 'Link-only existing route.*lack mandatory 5-Signal compliance'):
+                g._verify_link_only_targets_five_signal_compliant(repo, plan_bad)
+
+            # Promoting /guides/legacy-thin to `update existing body text` authorizes WRITE to backfill all 5 signals
+            plan_promoted = copy.deepcopy(plan_bad)
+            plan_promoted['actions'][1]['bucket'] = 'update existing body text'
+            g._verify_link_only_targets_five_signal_compliant(repo, plan_promoted)
+
 
 if __name__ == '__main__':
     unittest.main()

@@ -611,6 +611,40 @@ def check(root, source=None, pinned_to_run=False):
     return result
 
 
+def _maybe_reuse_source_node_modules(source_root: Path, wt_path: Path) -> bool:
+    """Symlink primary node_modules into a clean worktree ONLY when lockfiles match byte-for-byte.
+
+    Never symlinks .next or build outputs so concurrent worktree builds never collide.
+    """
+    src_nm = source_root / 'node_modules'
+    dst_nm = wt_path / 'node_modules'
+    if not (src_nm.is_dir() and (src_nm / '.bin').is_dir()):
+        return False
+    if dst_nm.exists() or dst_nm.is_symlink() or not (wt_path / 'package.json').is_file():
+        return False
+    lockfiles = ('package-lock.json', 'pnpm-lock.yaml', 'yarn.lock', 'bun.lock', 'bun.lockb')
+    wt_locks = [lf for lf in lockfiles if (wt_path / lf).is_file()]
+    if not wt_locks:
+        return False
+    for lf in wt_locks:
+        src_lf = source_root / lf
+        if not src_lf.is_file():
+            return False
+        if hashlib.sha256(src_lf.read_bytes()).digest() != hashlib.sha256((wt_path / lf).read_bytes()).digest():
+            return False
+    ign = subprocess.run(
+        ['git', '-C', str(wt_path), 'check-ignore', '-q', 'node_modules/.bin'],
+        env=git_env(wt_path), capture_output=True, timeout=15,
+    )
+    if ign.returncode != 0:
+        return False
+    try:
+        os.symlink(str(src_nm.resolve()), str(dst_nm))
+        return True
+    except OSError:
+        return False
+
+
 def ensure_auto_worktree(root, stale_result, run_id=None, worktree_parent=None):
     """Cut a clean isolated worktree from live origin HEAD without touching the dirty local checkout."""
     import re
@@ -644,12 +678,15 @@ def ensure_auto_worktree(root, stale_result, run_id=None, worktree_parent=None):
     else:
         raise RuntimeError('Could not allocate clean worktree path')
     git(top, 'worktree', 'add', '-q', '-b', branch_name, str(wt_path), revision)
+    reused_nm = _maybe_reuse_source_node_modules(top, wt_path)
     clean_result = check(wt_path, wt_path, pinned_to_run=False)
     clean_result['autoCreatedWorktree'] = True
     clean_result['worktree'] = str(wt_path)
     clean_result['worktreeBranch'] = branch_name
     clean_result['previousCheckout'] = str(top)
     clean_result['previousMissingCount'] = len(stale_result.get('missing', []))
+    if reused_nm:
+        clean_result['reusedNodeModules'] = True
     return clean_result
 
 

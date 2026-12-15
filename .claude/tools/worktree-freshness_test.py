@@ -542,5 +542,53 @@ class PinnedRunAndCleanWorktreeTests(unittest.TestCase):
         self.assertEqual(calls[0], 'Bearer bad-tok')
         self.assertEqual(calls.count('Bearer good-tok'), 3)
 
+    def test_auto_worktree_symlinks_node_modules_only_when_lockfile_matches_and_never_symlinks_next(self):
+        remote = Path(self.tmp.name) / 'origin_nm.git'
+        subprocess.check_call(['git', 'init', '--bare', '-q', '-b', 'main', str(remote)])
+        (self.source / '.gitignore').write_text('node_modules/\n.next/\n')
+        (self.source / 'package.json').write_text('{"name":"nm-test"}\n')
+        (self.source / 'package-lock.json').write_text('{"name":"nm-test","lockfileVersion":3}\n')
+        subprocess.check_call(['git', '-C', str(self.source), 'add', '.'])
+        subprocess.check_call(['git', '-C', str(self.source), 'commit', '-qm', 'add package lock'])
+        subprocess.check_call(['git', '-C', str(self.source), 'remote', 'add', 'origin', str(remote)])
+        subprocess.check_call(['git', '-C', str(self.source), 'push', '-q', 'origin', 'HEAD:main'])
+
+        # Populate primary node_modules/.bin and .next plus a dirty tracked edit to trigger auto-worktree
+        (self.source / 'node_modules/.bin').mkdir(parents=True)
+        (self.source / 'node_modules/.bin/next').write_text('#!/bin/sh\n')
+        (self.source / '.next').mkdir(parents=True)
+        (self.source / 'a.txt').write_text('dirty local edit\n')
+
+        peer = Path(self.tmp.name) / 'peer_nm'
+        subprocess.check_call(['git', 'clone', '-q', str(remote), str(peer)])
+        for k, v in [('user.email', 't@e.invalid'), ('user.name', 'Fixture')]:
+            subprocess.check_call(['git', '-C', str(peer), 'config', k, v])
+        (peer / 'a.txt').write_text('upstream change\n')
+        subprocess.check_call(['git', '-C', str(peer), 'add', 'a.txt'])
+        subprocess.check_call(['git', '-C', str(peer), 'commit', '-qm', 'upstream a.txt'])
+        subprocess.check_call(['git', '-C', str(peer), 'push', '-q', 'origin', 'HEAD:main'])
+
+        stale = freshness.check(self.source)
+        self.assertEqual(stale['status'], 'stale')
+        wt_parent = Path(self.tmp.name) / 'nm-wts'
+        res = freshness.ensure_auto_worktree(self.source, stale, run_id='abcdef123456', worktree_parent=wt_parent)
+        self.assertEqual(res['status'], 'current')
+        self.assertEqual(res['missing'], [])
+        self.assertTrue(res.get('reusedNodeModules'))
+        wt_path = Path(res['worktree'])
+        self.assertTrue((wt_path / 'node_modules').is_symlink())
+        self.assertFalse((wt_path / '.next').exists())
+
+        # When upstream lockfile differs from primary, node_modules is NOT symlinked
+        (peer / 'package-lock.json').write_text('{"name":"nm-test","lockfileVersion":3,"updated":true}\n')
+        subprocess.check_call(['git', '-C', str(peer), 'add', 'package-lock.json'])
+        subprocess.check_call(['git', '-C', str(peer), 'commit', '-qm', 'bump lock'])
+        subprocess.check_call(['git', '-C', str(peer), 'push', '-q', 'origin', 'HEAD:main'])
+        stale2 = freshness.check(self.source)
+        res2 = freshness.ensure_auto_worktree(self.source, stale2, run_id='fedcba654321', worktree_parent=wt_parent)
+        self.assertEqual(res2['status'], 'current')
+        self.assertFalse(res2.get('reusedNodeModules'))
+        self.assertFalse((Path(res2['worktree']) / 'node_modules').exists())
+
 if __name__ == '__main__':
     unittest.main()
