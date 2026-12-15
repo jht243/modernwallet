@@ -294,7 +294,7 @@ class Journal:
         self.cycle = None
         for event in self.events:
             data = event['data'];kind = event['kind']
-            require(kind in ['begin','reserve','repair-pending','record','published','recover-continuation'],'Unknown journal event')
+            require(kind in ['begin','reserve','repair-pending','transfer-pending-reviewer','record','reconcile-source-history','published','recover-continuation'],'Unknown journal event')
             if kind == 'begin':
                 require(self.cycle is None or self.cycle['status']=='published', 'An unfinished page cannot start a new budget')
                 self.cycle = {**data,'rounds':[],'status':'open'};self.cycles.append(self.cycle)
@@ -309,6 +309,18 @@ class Journal:
                 require(data.get('invalidatedReferences')==[old['snapshot']] and new['number']==old['number'] and new['cycleId']==old['cycleId'] and new['jobId']==old['jobId'],'Keep the original slot, job and actual lost capture reference')
                 artifact(self.root,data['failureEvidence'])
                 item.update(admission=data['admission'],fingerprint=new['fingerprint'],reviewer=new['reviewer'],repaired=True)
+            elif kind == 'transfer-pending-reviewer':
+                require(self.cycle is not None and data.get('number')==len(self.cycle['rounds']),'Transfer only the existing final pending slot')
+                item=self.cycle['rounds'][-1]
+                require(item['status']=='pending' and item['admission']==data.get('previousAdmission') and not item.get('repaired'),'Cannot transfer a completed or repaired slot')
+                old=read(artifact(self.root,item['admission']));new=read(artifact(self.root,data.get('admission')))
+                require(new.get('transferOf')==data.get('previousAdmission') and new['number']==old['number'] and new['cycleId']==old['cycleId'] and new['jobId']==old['jobId'],'Keep the original slot, cycle and job across reviewer transfer')
+                if new.get('transferEvidence'):artifact(self.root,new['transferEvidence'])
+                item.update(admission=data['admission'],fingerprint=new['fingerprint'],reviewer=new['reviewer'],transferredFrom=old.get('reviewer'))
+            elif kind == 'reconcile-source-history':
+                require(self.cycle is not None and isinstance(data.get('receipt'),dict),'Source-history reconciliation requires an active cycle and receipt')
+                artifact(self.root,data['receipt'])
+                self.cycle.setdefault('reconciliations',[]).append(data['receipt'])
             elif kind == 'record':
                 recorded = read(artifact(self.root,data['report'])) if data.get('report') else {}
                 if data.get('report'):
@@ -1400,6 +1412,13 @@ def sources(root, report_path):
                     if id(event) in active_events:snapshot_files(repaired['snapshot'],row['path'])
                     else:add(repaired['snapshot'])
                     add(data['failureEvidence'])
+                if event['kind']=='transfer-pending-reviewer':
+                    transferred=read(add(data['admission']))
+                    if transferred.get('transferEvidence'):add(transferred['transferEvidence'])
+                    if id(event) in active_events:snapshot_files(transferred['snapshot'],row['path'])
+                    else:add(transferred['snapshot'])
+                if event['kind']=='reconcile-source-history':
+                    add(data['receipt'])
                 if event['kind']=='recover-continuation':
                     for name in ['admission','previousAdmission','originalAdmission','originalReport','originalJournal','failureEvidence']:
                         add(data[name])

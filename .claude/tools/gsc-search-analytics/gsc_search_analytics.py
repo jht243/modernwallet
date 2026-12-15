@@ -145,6 +145,38 @@ _SA_ENV_KEYS = (
 )
 
 
+def _read_env_file_vars(ef: Path) -> dict[str, str]:
+    """Read simple KEY=VALUE lines from an env/config file cleanly."""
+    if not ef.is_file():
+        return {}
+    try:
+        lines = ef.read_text(encoding="utf-8", errors="ignore").splitlines()
+    except OSError:
+        return {}
+    vals: dict[str, str] = {}
+    for raw in lines:
+        line = raw.strip()
+        if not line or line.startswith("#") or "=" not in line:
+            continue
+        if line.startswith("export "):
+            line = line[7:].strip()
+        k, _, v = line.partition("=")
+        k = k.strip()
+        v = v.strip()
+        if len(v) >= 2 and v[0] == v[-1] and v[0] in ('"', "'"):
+            v = v[1:-1]
+        if v:
+            vals[k] = v
+    return vals
+
+
+def _read_routines_config_gsc_property(repo_root: Optional[Path] = None) -> Optional[str]:
+    """Read optional GSC_PROPERTY override (e.g. URL-prefix property) from .claude/routines.config."""
+    root = repo_root or Path.cwd()
+    val = _read_env_file_vars(root / ".claude" / "routines.config").get("GSC_PROPERTY", "").strip()
+    return val or None
+
+
 def _parse_env_files_for_sa(repo_root: Optional[Path] = None) -> list[tuple[str, str]]:
     """Collect fallback GSC SA values from local/home env files without overriding env vars."""
     root = repo_root or Path.cwd()
@@ -157,26 +189,7 @@ def _parse_env_files_for_sa(repo_root: Optional[Path] = None) -> list[tuple[str,
         Path.home() / ".claude" / "secrets.env",
     ]
     for ef in env_files:
-        if not ef.is_file():
-            continue
-        try:
-            lines = ef.read_text(encoding="utf-8", errors="ignore").splitlines()
-        except OSError:
-            continue
-        vals: dict[str, str] = {}
-        for raw in lines:
-            line = raw.strip()
-            if not line or line.startswith("#") or "=" not in line:
-                continue
-            if line.startswith("export "):
-                line = line[7:].strip()
-            k, _, v = line.partition("=")
-            k = k.strip()
-            v = v.strip()
-            if len(v) >= 2 and v[0] == v[-1] and v[0] in ('"', "'"):
-                v = v[1:-1]
-            if k in _SA_ENV_KEYS and v:
-                vals[k] = v
+        vals = _read_env_file_vars(ef)
         for k in _SA_ENV_KEYS:
             if k in vals:
                 found.append((f"{ef}:{k}", vals[k]))
@@ -685,7 +698,7 @@ def main(argv: list[str] | None = None) -> int:
     if not args.page and not args.stdin and not args.top_pages:
         ap.error("--page, --stdin, or --top-pages required")
 
-    site_url = derive_site_url(args.base_url, args.site_url)
+    site_url = derive_site_url(args.base_url, args.site_url or _read_routines_config_gsc_property())
     creds = load_credentials(args.sa_file)
     session = build_session(creds)
 

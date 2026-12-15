@@ -2328,10 +2328,18 @@ class Gates(unittest.TestCase):
             )
             sp = importlib.util.spec_from_file_location('_t_pol2', repo / '.claude/tools/content-review-policy.py')
             pol = importlib.util.module_from_spec(sp); sp.loader.exec_module(pol)
-            if all((repo_root / f'reports/content-review-journals/{k}.jsonl').is_file() for k in keys) and all((repo_root / f'reports/content-review-journals/blobs/{b}').is_file() for b in blobs):
+            import re as _re
+            ref_blobs = list(blobs)
+            if all((repo_root / f'reports/content-review-journals/{k}.jsonl').is_file() for k in keys):
+                for k in keys:
+                    jtxt = (repo_root / f'reports/content-review-journals/{k}.jsonl').read_text(errors='ignore')
+                    for bm in _re.findall(r'reports/content-review-journals/blobs/([^"\s]+)', jtxt):
+                        if bm not in ref_blobs:
+                            ref_blobs.append(bm)
+            if all((repo_root / f'reports/content-review-journals/{k}.jsonl').is_file() for k in keys) and all((repo_root / f'reports/content-review-journals/blobs/{b}').is_file() for b in ref_blobs):
                 for k in keys:
                     (jdir / f'{k}.jsonl').write_bytes((repo_root / f'reports/content-review-journals/{k}.jsonl').read_bytes())
-                for b in blobs:
+                for b in ref_blobs:
                     dst_b = jdir / 'blobs' / b
                     dst_b.parent.mkdir(parents=True, exist_ok=True)
                     dst_b.write_bytes((repo_root / f'reports/content-review-journals/blobs/{b}').read_bytes())

@@ -2498,15 +2498,36 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
             ])
             if pool_info.get('requiresPublishersTake'):
                 if isinstance(voice_prof, dict) and voice_prof.get('verifiedCareerHistory'):
+                    q_toks = set(re.findall(r'[a-z0-9]{3,}', row_query_blob.lower()))
+                    raw_samples = list(voice_prof.get('sampleQuotes') or [])
+                    scored_s = sorted(
+                        enumerate(raw_samples),
+                        key=lambda iq: (
+                            len(
+                                q_toks
+                                & set(
+                                    re.findall(
+                                        r'[a-z0-9]{3,}',
+                                        (
+                                            (iq[1].get('topic', '') + ' ' + iq[1].get('note', ''))
+                                            if isinstance(iq[1], dict)
+                                            else str(iq[1])
+                                        ).lower(),
+                                    )
+                                )
+                            ),
+                            -iq[0],
+                        ),
+                        reverse=True,
+                    )
                     samples = [
                         f'  - "{q.get("note") if isinstance(q, dict) else q}"'
-                        for q in (voice_prof.get('sampleQuotes') or [])[:2]
+                        for _, q in sorted(scored_s[:6], key=lambda x: x[0])
                     ]
                     all_careers = [
                         str(c) for c in (voice_prof.get('verifiedCareerHistory') or [])
                         if 'dapper labs' not in str(c).lower()
                     ]
-                    q_toks = set(re.findall(r'[a-z0-9]{3,}', row_query_blob.lower()))
                     scored_c = sorted(
                         enumerate(all_careers),
                         key=lambda ic: (
@@ -2518,7 +2539,7 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
                     )
                     career_lines = [f'  - {c}' for _, c in sorted(scored_c[:4], key=lambda x: x[0])]
                     rule_lines = [
-                        f'  - {r}' for r in (voice_prof.get('voiceRules') or [])[:4]
+                        f'  - {r}' for r in (voice_prof.get('voiceRules') or [])[:6]
                         if 'concrete number' not in str(r).lower()
                     ]
                     default_label = voice_prof.get('defaultLabel') or "Publisher's Take"
@@ -2528,13 +2549,14 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
                         '',
                         f"## Generate Fresh Page-Specific Reviewer Note (Required — {rev_name})",
                         f"- **Label:** `{default_label}` · **Angle:** {site_cred_angle}",
-                        '- **Verified Career Lines (use ONLY these facts; never invent anecdotes, never cite Dapper Labs, and never restate vendor sticker prices—name a post-month-1 friction point or, on news/claim-ledger pages, which unverified claim or missing price/spec readers should wait on before acting; numbers are optional):**',
+                        '- **Jonathan\'s Calm Executive Voice (CRITICAL):** Write 2 to 3 short, clean sentences (10–22 words per sentence; ~22–55 words total) in plain executive business English explaining ONE clear high-level takeaway and why the owner or buyer actually cares. NEVER cram multiple pricing tiers into a run-on sentence, and NEVER use robotic AI Mad-Libs ("The friction after month one is...", "The biggest trap...", "walk away", "on paper", "blow past your base seat").',
+                        '- **Verified Background Context (reference ONLY when genuinely natural; never paste stiff boilerplate, never invent anecdotes, and never cite Dapper Labs):**',
                         *career_lines,
                         '- **Voice Rules (enforced by automated lint; concrete numbers NOT required):**',
                         *rule_lines,
-                        '- **Style Reference Only (NEVER copy verbatim):**',
+                        '- **Real Examples Written by Jonathan (Match This Calm, Direct Cadence — NEVER copy verbatim):**',
                         *samples,
-                        f'- **Publish Registration:** Include `"reviewerNote": {{"label": "{default_label}", "note": "<fresh 2-sentence plain-English quote; numbers optional>"}}` AND run `python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<fresh 2-sentence quote>"`.',
+                        f'- **Publish Registration (prefer dedicated voice call):** Run `python3 .claude/tools/mindmap-tracks.py generate-reviewer-note --route "{target}" --title "{ident.get("title") or slug}" --register` (or include `"reviewerNote": {{"label": "{default_label}", "note": "<2-3 short calm executive sentences>"}}` and run `python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<fresh 2-3 sentence quote>"`).',
                     ])
                 else:
                     default_label = (voice_prof.get('defaultLabel') if isinstance(voice_prof, dict) else None) or "Publisher's Take"
@@ -2543,9 +2565,9 @@ def prepare_write_packets(root, manifest_path, out_dir, evidence_dir=None, voice
                         '## Generate Fresh Page-Specific Reviewer Note (Required on Non-Medical Sites)',
                         f'- **Label:** `{default_label}`',
                         '- **Voice Rules (enforced by automated lint; concrete numbers NOT required):**',
-                        '  - Write 2 crisp plain-English sentences (20-65 words total) naming concrete post-month-1 operational friction and when to walk away or what to do first, grounded strictly in THIS page\'s verified facts.',
-                        '  - NEVER restate vendor sticker prices verbatim, NEVER invent personal anecdotes, and NEVER use em-dashes, en-dashes, spaced hyphens, "not X, but Y", or banned AI buzzwords.',
-                        f'- **Publish Registration:** Include `"reviewerNote": {{"label": "{default_label}", "note": "<fresh 2-sentence plain-English quote; numbers optional>"}}` AND run `python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<fresh 2-sentence quote>"`.',
+                        '  - Write 2 to 3 short, clean sentences (10-22 words per sentence; 22-55 words total) in calm, direct executive business English giving ONE high-level practical takeaway and why the owner or buyer actually cares.',
+                        '  - NEVER cram pricing tables into a run-on sentence, NEVER use robotic AI Mad-Libs ("The friction after month one is...", "The biggest trap...", "walk away", "on paper"), NEVER invent personal anecdotes, and NEVER use em-dashes, en-dashes, spaced hyphens, "not X, but Y", or banned AI buzzwords.',
+                        f'- **Publish Registration (prefer dedicated voice call):** Run `python3 .claude/tools/mindmap-tracks.py generate-reviewer-note --route "{target}" --title "{ident.get("title") or slug}" --register` (or include `"reviewerNote": {{"label": "{default_label}", "note": "<2-3 short calm executive sentences>"}}` and run `python3 .claude/tools/mindmap-tracks.py register-reviewer-note --route "{target}" --note "<fresh 2-3 sentence quote>"`).',
                     ])
             if hasattr(tracks_mod, 'match_operator_benchmarks'):
                 op_benches = tracks_mod.match_operator_benchmarks(

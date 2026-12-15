@@ -89,27 +89,6 @@ def _is_non_runtime_diff(paths,root=None):
         return bool(paths) and all(p in NON_RUNTIME_FILES or p.startswith(NON_RUNTIME_PREFIXES+('scripts/',)) for p in paths)
     return bool(paths) and all(_is_non_runtime_path(root,p) for p in paths)
 
-def _try_merge_base(root,ancestor,descendant):
-    try:
-        git(root,'merge-base','--is-ancestor',ancestor,descendant)
-        return True
-    except ValueError:
-        return False
-
-def _require_ancestor(root,ancestor,descendant,fetch_target):
-    if _try_merge_base(root,ancestor,descendant):return
-    if _try_merge_base(root,descendant,ancestor):raise ValueError('Repository lineage could not be verified')
-    try:shallow=git(root,'rev-parse','--is-shallow-repository')=='true'
-    except ValueError:shallow=False
-    if not shallow:raise ValueError('Repository lineage could not be verified')
-    for step in (50,150,300,500):
-        git(root,'fetch','--quiet','--no-tags','--no-write-fetch-head',f'--deepen={step}','origin',fetch_target)
-        if _try_merge_base(root,ancestor,descendant):return
-        try:
-            if git(root,'rev-parse','--is-shallow-repository')!='true':break
-        except ValueError:break
-    raise ValueError('Repository lineage could not be verified')
-
 def verify(root,value,url,expected=None):
     c=config(root)
     endpoint=urllib.parse.urlsplit(url)
@@ -122,15 +101,15 @@ def verify(root,value,url,expected=None):
     listing=git(root,'ls-remote','origin','refs/heads/'+c['branch']).split()
     require(len(listing)==2 and re.fullmatch('[0-9a-f]{40}',listing[0]),'Current published source unavailable')
     git(root,'fetch','--quiet','--no-tags','--no-write-fetch-head','origin',listing[0])
-    _require_ancestor(root,actual,listing[0],listing[0])
+    git(root,'merge-base','--is-ancestor',actual,listing[0])
     effective_commit=actual
     if expected is not None:
         try:
-            _require_ancestor(root,expected,actual,listing[0])
+            git(root,'merge-base','--is-ancestor',expected,actual)
             effective_commit=expected
         except ValueError:
-            _require_ancestor(root,expected,listing[0],listing[0])
-            _require_ancestor(root,actual,expected,listing[0])
+            git(root,'merge-base','--is-ancestor',expected,listing[0])
+            git(root,'merge-base','--is-ancestor',actual,expected)
             changed=[line.strip() for line in git(root,'diff','--name-only',actual,expected).splitlines() if line.strip()]
             require(_is_non_runtime_diff(changed,root),'Host commit precedes expected commit across runtime files')
             effective_commit=expected

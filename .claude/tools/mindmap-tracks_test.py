@@ -374,11 +374,22 @@ class MindmapTracksTests(unittest.TestCase):
         tr_hw = tracks.build_workload_translations('Comparing 24GB VRAM vs 64GB unified memory for local LLM 70B Q4 models.')
         self.assertTrue(any(x['kind'] == 'local_llm_usable_memory_headroom' for x in tr_hw))
 
-        # 5. Reviewer note lint rejects bland vendor summaries and accepts sharp operator trade-offs
+        # 5. Reviewer note lint rejects bland vendor summaries + AI Mad-Libs clichés, and accepts Jonathan's calm executive voice
         bland_issues = tracks.lint_reviewer_note('Framer AI offers three monthly pricing plans starting at fifteen dollars per month for basic personal sites and thirty dollars for pro teams.')
         self.assertTrue(any('summarizes specs/pricing' in i for i in bland_issues))
         sharp_issues = tracks.lint_reviewer_note("Cheap intro builder tiers look fine in month one, but Year-2 renewal jumps and CMS export lock-in hurt growing sites. Skip proprietary builders unless your team refuses Git workflows.")
         self.assertEqual(sharp_issues, [])
+        madlibs_issues = tracks.lint_reviewer_note("The friction after month one is the seat band, because Wrike sells seats in groups of five and pushes teams onto Business.")
+        self.assertTrue(any('Mad-Libs' in i for i in madlibs_issues))
+        for jonathan_real_note in (
+            "Business owners need to be careful when usage is almost at its limit. When ChatGPT hits its rolling cap, it will switch to a weaker model mid-conversation without warning, reducing the quality of output. This can cause issues if the content created is customer-facing.",
+            "One complicated prompt using a frontier model can easily wipe out pooled usage across an entire team. Admins need to create per-user spend caps to avoid a single user impacting the entire organization.",
+            "Wrike makes you buy seats in blocks of five, and if your organization has more than 15 users, you're pushed into a much more expensive plan. If you have a smaller team with basic task tracking, a simple per-seat tool like ClickUp or Trello makes much more financial sense.",
+            "If you're looking to escape an expensive all-encompassing tool like Semrush, ensure you've done the proper financial calculations. Other tools may not cover the entire Semrush suite, so you may end up paying more after purchasing 3 or 4 new tool subscriptions.",
+            "Getting off WordPress is one of the first sprints we complete with new clients. However, this requires a strict supervised process to ensure we don't lose hard-won search rankings.",
+            "Paying off your highest-interest debt first saves the most money, but may not have the biggest motivational impact. Knocking out a couple of smaller balances early gives people the momentum they need to actually stick with the plan.",
+        ):
+            self.assertEqual(tracks.lint_reviewer_note(jonathan_real_note), [], msg=jonathan_real_note)
 
         # 6. Survey N >= 25 threshold and generic Publisher's Take flag in assess_draft_proof_quality
         with tempfile.TemporaryDirectory() as tmp:

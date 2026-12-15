@@ -108,6 +108,11 @@
       "sha256": "e3e531da53baaeba2355ca49fb3143f3461594d1c242df7f120b60895f457fd1",
       "commit": "c4fe9df0cdcb39a117e48a098de9049533b72302",
       "reason": "Preserve completed and pending independent review history across the November 13 fleet audit-exhaustion auto-publish and narrow direct legal-liability block update."
+    },
+    {
+      "sha256": "a7168697ed8eba0ddde7ae1ee37160d8c62954f1fe072691953b97c2b6ea89ee",
+      "commit": "ea03f30fc9ce81fc4bb959eed90170a795d919f4",
+      "reason": "Preserve completed and pending independent review history across the November 13 fleet audit-exhaustion auto-publish and narrow direct legal-liability block update."
     }
   ],
   "releaseAtAuditLimit": true,

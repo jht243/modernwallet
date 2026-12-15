@@ -300,6 +300,95 @@ _REVIEWER_NOTE_BANNED_WORDS = (
     'game-changer', 'game changer', 'dive in', 'unpack',
 )
 
+_AI_MADLIBS_NOTE_RE = re.compile(
+    r'\b(?:'
+    r'the\s+friction\s+after\s+(?:month\s+one|the\s+first\s+month|setup)|'
+    r'after\s+(?:month\s+one|the\s+first\s+month),?\s+the\s+(?:friction|trap|pain|fee\s+that\s+stings)|'
+    r'the\s+trap\s+after\s+(?:month\s+one|the\s+first\s+month)|'
+    r'the\s+biggest\s+trap\s+in\s+[\w.\'\s-]{1,35}\s+lineup|'
+    r'don\'?t\s+let\s+a\s+[\$\w\s.,-]{1,35}\s+(?:sticker\s+price|initial\s+prompt|initial\s+invoice)\s+fool\s+you|'
+    r'eat\s+the\s+whole\s+group\'?s\s+allowance|'
+    r'blow\s+past\s+your\s+base\s+seat|'
+    r'mathematical\s+modeling\s+shows|'
+    r'cannot\s+be\s+discounted\s+for\s+individuals\s+seeking|'
+    r'based\s+on\s+our\s+work\s+optimizing\s+operations\s+across\s+over|'
+    r'walk\s+away\s+from\s+this\s+page'
+    r')\b',
+    re.I,
+)
+
+_BLAND_SPEC_CATALOG_RE = re.compile(
+    r'\b(?:'
+    r'(?:offers|provides|includes|features|lists|publishes)\s+(?:three|two|four|five|\d+|multiple|several)\s+'
+    r'(?:monthly\s+|paid\s+|annual\s+)?(?:pricing\s+)?(?:plans?|tiers?|editions?)|'
+    r'easiest\s+to\s+judge\s+by\s+what\s+\w+\s+itself\s+states|'
+    r'check\s+the\s+plan\s+amounts\s+for\s+your\s+location\s+before\s+you\s+build|'
+    r'second\s+term\s+is\s+billed\s+at\s+the\s+renewal\s+rate\s+\w+\s+states|'
+    r'pricing\s+page\s+does\s+not\s+say\s+what\s+one\s+credit\s+buys'
+    r')\b',
+    re.I,
+)
+
+_NOTE_ADVISORY_SIGNAL_RE = re.compile(
+    r'\b(?:'
+    r'need|needs|careful|ensure|avoid|before|however|if\s+you|if\s+your|if\s+a|when\s+usage|when\s+you|'
+    r'can\s+cause|can\s+easily|can\'?t|cannot|may\s+not|may\s+end\s+up|will\s+switch|pushed\s+into|'
+    r'makes?\s+(?:much\s+)?more\s+(?:financial\s+)?sense|better\s+off|saves?\s+the\s+most|momentum|'
+    r'overlook|surprise|upfront|always\s+review|always\s+check|built\s+and\s+priced\s+for|'
+    r'not\s+an?\s+|run\s+the\s+numbers|run\s+out\s+of|wipe\s+out|lose\s+hard-won|strict\s+supervised|'
+    r'bottleneck|trap|catch|break|breaks|skip|walk\s+away|instead|unless|stop|wait|overkill|'
+    r'lock-in|locked|rework|retries|cap|caps|limit|limits|margin|renewal|overage|overages|'
+    r'hurt|hurts|waste|payback|break-even|stay\s+on|stick\s+with|switch|don\'?t|do\s+not|never|rarely|mistake|fail|fails|risk'
+    r')\b',
+    re.I,
+)
+
+
+def _is_bland_spec_restatement(text: str) -> bool:
+    """Return True when a note merely describes catalog plan counts/prices with zero executive takeaway."""
+    t = (text or '').strip()
+    if not t:
+        return True
+    if _BLAND_SPEC_CATALOG_RE.search(t) and not re.search(
+        r'\b(?:however|but|avoid|ensure|careful|if\s+you|if\s+your|instead|unless|skip|don\'?t|before\s+switching|before\s+committing|makes\s+much\s+more)\b',
+        t,
+        re.I,
+    ):
+        return True
+    if not _NOTE_ADVISORY_SIGNAL_RE.search(t):
+        return True
+    return False
+
+
+def _split_note_sentences(text: str) -> list[str]:
+    protected = re.sub(r'\b(U\.S|Dr|Mr|Mrs|Ms|vs|e\.g|i\.e|Inc|Corp|Ltd)\.', r'\1<DOT>', (text or '').strip())
+    parts = [p.replace('<DOT>', '.').strip() for p in re.split(r'(?<=[.!?])\s+', protected) if p.strip()]
+    return parts
+
+
+def _note_opener_prefix(text: str, words: int = 3) -> str:
+    toks = re.findall(r"[a-z0-9']+", (text or '').lower())
+    return ' '.join(toks[:words])
+
+
+def _extract_recent_store_notes(raw: str, exclude_route: str = '', limit: int = 12) -> list[str]:
+    """Extract the last `limit` note strings from a TS/Py REVIEWER_NOTES store file."""
+    notes: list[str] = []
+    clean_ex = '/' + (exclude_route or '').strip().strip('/')
+    for m in re.finditer(
+        r'(?:["\'](/[^"\']*)["\']\s*:\s*\{[^{}]*?\bnote\s*:\s*(?:"((?:[^"\\]|\\.)*)"|\'((?:[^\'\\]|\\.)*)\'))',
+        raw or '',
+        re.S,
+    ):
+        rt = '/' + (m.group(1) or '').strip().strip('/')
+        if clean_ex != '/' and rt == clean_ex:
+            continue
+        val = m.group(2) if m.group(2) is not None else (m.group(3) or '')
+        val = val.replace('\\"', '"').replace("\\'", "'").strip()
+        if val and (not notes or notes[-1] != val):
+            notes.append(val)
+    return notes[-limit:]
+
 
 def load_reviewer_voice_profile(root: Path) -> dict | None:
     """Load `.claude/reviewer-voice-profile.json` containing Jonathan Teplitsky's verified career
@@ -314,8 +403,12 @@ def load_reviewer_voice_profile(root: Path) -> dict | None:
         return None
 
 
-def lint_reviewer_note(note_text: str, profile: dict | None = None) -> list[str]:
-    """Lint a newly generated page-specific Reviewer Note against Jonathan's real voice standards."""
+def lint_reviewer_note(
+    note_text: str,
+    profile: dict | None = None,
+    recent_notes: list[str] | None = None,
+) -> list[str]:
+    """Lint a newly generated page-specific Reviewer Note against Jonathan's calm executive voice standards."""
     issues = []
     t = (note_text or '').strip()
     if not t:
@@ -330,16 +423,26 @@ def lint_reviewer_note(note_text: str, profile: dict | None = None) -> list[str]
     for w in _REVIEWER_NOTE_BANNED_WORDS:
         if re.search(rf'\b{re.escape(w)}\b', low):
             issues.append(f'Contains banned AI buzzword: "{w}"')
+    madlibs_hit = _AI_MADLIBS_NOTE_RE.search(t)
+    if madlibs_hit:
+        issues.append(
+            f'Contains robotic AI Mad-Libs cliché ("{madlibs_hit.group(0)}") — rewrite in Jonathan\'s calm, natural executive advisor voice'
+        )
     word_count = len(t.split())
     if word_count < 18 or word_count > 95:
-        issues.append(f'Word count {word_count} outside crisp 2-sentence range (18-95 words)')
-    if not re.search(
-        r'\b(bottleneck|trap|catch|break|breaks|broken|skip|avoid|walk away|instead|unless|stop|wait|overkill|'
-        r'lock-in|locked|rework|retries|retry|cap|caps|limit|limits|margin|margins|renewal|renewals|overage|'
-        r'overages|surprise|surprises|hurt|hurts|waste|wastes|payback|break-even|stay on|switch|only if|when|don\'t|do not|never|rarely|mistake|fail|fails|risk)\b',
-        low,
-    ):
-        issues.append('Reviewer note merely summarizes specs/pricing without naming a concrete operational friction point, post-month-1 trap, or who should walk away')
+        issues.append(f'Word count {word_count} outside crisp 2-to-3-sentence range (18-95 words)')
+    sentences = _split_note_sentences(t)
+    for sent in sentences:
+        sw = len(sent.split())
+        if sw > 42:
+            issues.append(
+                f'Contains {sw}-word run-on sentence — split into 2 to 3 short, clean sentences (10-22 words each)'
+            )
+            break
+    if _is_bland_spec_restatement(t):
+        issues.append(
+            'Reviewer note merely summarizes specs/pricing without a clear executive takeaway explaining why a business owner or buyer cares'
+        )
     if profile:
         norm_t = re.sub(r'\s+', ' ', low).strip()
         for sample in (profile.get('sampleQuotes') or []):
@@ -347,6 +450,12 @@ def lint_reviewer_note(note_text: str, profile: dict | None = None) -> list[str]
             if s_txt and re.sub(r'\s+', ' ', s_txt.lower()).strip() == norm_t:
                 issues.append('Verbatim copy of a sample quote — generate a fresh quote tailored specifically to this new page')
                 break
+    if recent_notes:
+        op = _note_opener_prefix(t, 3)
+        if op and sum(1 for rn in recent_notes if _note_opener_prefix(rn, 3) == op) >= 2:
+            issues.append(
+                f'Repeated 3-word opener ("{op}...") already used multiple times in recent notes — vary sentence opening naturally'
+            )
     return issues
 
 
@@ -370,10 +479,6 @@ def register_reviewer_note(
             'reason': 'Physician-reviewed medical/psychedelic and excluded client sites never require or register editorial voice quotes.',
         }
     profile = load_reviewer_voice_profile(root)
-    lint_issues = lint_reviewer_note(note_text, profile=profile)
-    if lint_issues:
-        raise ValueError(f'Reviewer note failed Jonathan voice lint: {lint_issues}')
-
     store_rel = (profile or {}).get('reviewerNotesStorePath') or ''
     candidates = [store_rel] if store_rel else [
         'src/data/reviewer-notes.ts',
@@ -386,6 +491,10 @@ def register_reviewer_note(
         if rel and (root / rel).is_file():
             store_path = root / rel
             break
+    recent_notes = _extract_recent_store_notes(store_path.read_text(errors='ignore'), exclude_route=clean_route, limit=12) if store_path else []
+    lint_issues = lint_reviewer_note(note_text, profile=profile, recent_notes=recent_notes)
+    if lint_issues:
+        raise ValueError(f'Reviewer note failed Jonathan voice lint: {lint_issues}')
     if store_path is None:
         raise FileNotFoundError(f'No reviewer-notes store file found in {root}')
 
@@ -519,6 +628,143 @@ def has_registered_reviewer_note(root: Path, route: str) -> bool:
         if f'"{cand}"' in raw or f"'{cand}'" in raw:
             return True
     return False
+
+
+def generate_reviewer_note(
+    root: Path,
+    route: str,
+    title: str = '',
+    context_text: str = '',
+    register: bool = False,
+    also_bare_alias: bool = False,
+    label: str | None = None,
+    reviewed_date: str | None = None,
+    model: str | None = None,
+) -> dict:
+    """Dedicated voice-calibrated generator for Jonathan Teplitsky's Publisher's Take.
+
+    Runs outside the bulk 2,000-word SEO JSON call so the model adopts Jonathan's calm,
+    direct executive advisor voice (2-3 short sentences, 10-22 words each, one practical
+    high-level takeaway explaining why an owner or buyer cares, zero Mad-Libs clichés).
+    """
+    root = root.resolve()
+    clean_route = '/' + (route or '').strip().strip('/')
+    if _is_medical_or_excluded_no_quote_site(root):
+        return {
+            'status': 'SKIPPED_MEDICAL_NO_QUOTE_SITE',
+            'route': clean_route,
+            'note': None,
+        }
+    profile = load_reviewer_voice_profile(root) or {}
+    store_rel = profile.get('reviewerNotesStorePath') or ''
+    candidates = [store_rel] if store_rel else [
+        'src/data/reviewer-notes.ts',
+        'src/utils/reviewerNotes.ts',
+        'lib/reviewer-notes.ts',
+        'src/reviewer_notes.py',
+    ]
+    store_path = next((root / rel for rel in candidates if rel and (root / rel).is_file()), None)
+    recent_notes = _extract_recent_store_notes(store_path.read_text(errors='ignore'), exclude_route=clean_route, limit=12) if store_path else []
+    recent_openers = sorted({_note_opener_prefix(rn, 3) for rn in recent_notes if _note_opener_prefix(rn, 3)})
+
+    samples = [
+        (q.get('note') if isinstance(q, dict) else str(q)).strip()
+        for q in (profile.get('sampleQuotes') or [])
+        if (q.get('note') if isinstance(q, dict) else str(q)).strip()
+    ]
+    rules = [str(r).strip() for r in (profile.get('voiceRules') or []) if str(r).strip()]
+    cred_angle = str(profile.get('siteCredentialAngle') or 'Founder, Operating Executive & Harvard Business School MBA').strip()
+
+    sys_prompt = '\n'.join([
+        'You are writing a "Publisher\'s Take" callout box in the exact personal voice of Jonathan Teplitsky (' + cred_angle + ').',
+        'Return ONLY the 2 or 3 plain-text sentences of the note itself (no quotation marks around it, no markdown, no label prefix).',
+        '',
+        '### Jonathan\'s Exact Voice & Structure Rules',
+        *(f'- {r}' for r in (rules or [
+            'Write 2 to 3 short, clean sentences (10-22 words per sentence; 22-50 words total) in calm, direct executive business English.',
+            'Give ONE high-level practical takeaway and explain why the business owner or buyer actually cares — never cram pricing tables into a run-on sentence.',
+            'Never use em-dashes, en-dashes, "not X, but Y", "after month one", "the biggest trap", "walk away", "on paper", or AI buzzwords.',
+        ])),
+        '',
+        '### Real Examples Written Directly by Jonathan (Match This Calm, Direct Cadence — Never Copy Verbatim)',
+        *(f'{idx}. "{s}"' for idx, s in enumerate(samples[:10], 1)),
+    ])
+
+    avoid_line = (
+        f'\nDo NOT start with any of these recently used 3-word openers: {", ".join(repr(o) for o in recent_openers)}.'
+        if recent_openers else ''
+    )
+    trimmed_ctx = (context_text or '').strip()[:3500]
+    user_prompt = '\n'.join([
+        f'Page Route: {clean_route}',
+        f'Page Title / Topic: {title or clean_route}',
+        'Verified Page Facts / Context:',
+        trimmed_ctx or '(Use general verified domain knowledge without inventing any unverified numbers or personal anecdotes.)',
+        avoid_line,
+        '\nWrite Jonathan\'s 2-to-3 sentence Publisher\'s Take now:',
+    ])
+
+    cg_path = root / 'scripts/lib/content_gen.py'
+    if not cg_path.is_file():
+        cg_path = Path(__file__).resolve().parents[2] / 'scripts/lib/content_gen.py'
+    spec = importlib.util.spec_from_file_location('content_gen_voice', cg_path)
+    cg = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(cg)
+
+    last_note = ''
+    last_issues: list[str] = []
+    prompt_cur = user_prompt
+    for _attempt in range(3):
+        raw_out = cg.complete(
+            sys_prompt,
+            prompt_cur,
+            model=model,
+            max_tokens=4000,
+            thinking='low',
+            json_mode=False,
+            writer_scope=False,
+        )
+        cand = (raw_out or '').strip().strip('"').strip("'").strip()
+        cand = re.sub(r'^(?:Publisher\'s Take|Editor\'s Note)\s*[:\-—]\s*', '', cand, flags=re.I).strip().strip('"')
+        cand = cand.replace('\u2014', ', ').replace('\u2013', ' to ')
+        cand = re.sub(r'\s+', ' ', cand).strip()
+        issues = lint_reviewer_note(cand, profile=profile, recent_notes=recent_notes)
+        last_note, last_issues = cand, issues
+        if not issues:
+            break
+        prompt_cur = (
+            user_prompt
+            + f'\n\nYour previous draft was:\n"{cand}"\nIt failed voice lint for: {issues}\nRewrite cleanly fixing every issue while keeping Jonathan\'s calm 2-3 sentence advisor tone:'
+        )
+
+    if last_issues:
+        raise ValueError(f'Generated note still failed Jonathan voice lint after retries: {last_issues} | note={last_note!r}')
+
+    reg_res = None
+    if register:
+        reg_res = register_reviewer_note(
+            root,
+            route=clean_route,
+            note_text=last_note,
+            label=label,
+            reviewed_date=reviewed_date,
+        )
+        if also_bare_alias and '/' in clean_route.lstrip('/'):
+            bare = '/' + clean_route.strip('/').split('/')[-1]
+            if bare != clean_route:
+                register_reviewer_note(
+                    root,
+                    route=bare,
+                    note_text=last_note,
+                    label=label,
+                    reviewed_date=reviewed_date,
+                )
+    return {
+        'status': 'GENERATED_AND_REGISTERED' if register else 'GENERATED',
+        'route': clean_route,
+        'note': last_note,
+        'registered': reg_res,
+    }
 
 
 _REGULATED_MEDICAL_REPO_TOKENS = frozenset({
@@ -1173,14 +1419,11 @@ def assess_draft_proof_quality(
         if isinstance(rn_obj, dict)
         else (rn_obj.strip() if isinstance(rn_obj, str) else '')
     )
-    if rn_text and not re.search(
-        r'\b(bottleneck|trap|catch|break|breaks|broken|skip|avoid|walk away|instead|unless|stop|wait|overkill|'
-        r'lock-in|locked|rework|retries|retry|cap|caps|limit|limits|margin|margins|renewal|renewals|overage|'
-        r'overages|surprise|surprises|hurt|hurts|waste|wastes|payback|break-even|stay on|switch|only if|when|don\'t|do not|never|rarely|mistake|fail|fails|risk)\b',
-        rn_text.lower(),
-    ):
+    if rn_text and (_is_bland_spec_restatement(rn_text) or _AI_MADLIBS_NOTE_RE.search(rn_text)):
         flags.append('generic-publishers-take-restates-pricing')
-        suggestions.append("Rewrite reviewerNote (Publisher's Take) to name a concrete post-month-1 operational friction point and who should walk away, rather than restating vendor pricing.")
+        suggestions.append(
+            "Rewrite reviewerNote (Publisher's Take) in Jonathan's calm 2-3 sentence executive advisor voice giving one clear high-level business or buyer takeaway (why the owner cares), without robotic 'after month one / walk away' formulas or stuffed pricing recaps."
+        )
 
     if not signal1_types:
         tier = 'empty'
@@ -2984,7 +3227,7 @@ def compile_track_system(
         'Write publication-ready, primary-source-grounded content strictly honoring the active format track, '
         'approved brief, `evidence.json` packet, visible attribution rules, and anti-AI writing rules below. '
         'Never invent benchmarks, prices, dates, citations, or unexecuted product tests. '
-        'When the per-page prompt includes a `Reviewer Voice & Career Profile` for Jonathan Teplitsky, generate a fresh, unique, page-specific 2-sentence `reviewerNote` (`{"label", "reviewedDate", "note"}`) grounded strictly in Jonathan\'s verified career dossier and THIS page\'s verified `SOURCE` facts (zero em-dashes, zero AI buzzwords, never copying a sample quote verbatim), and register it via `mindmap-tracks.py register-reviewer-note` on publish. '
+        'When the per-page prompt includes a `Reviewer Voice & Career Profile` for Jonathan Teplitsky, generate a fresh, unique, page-specific 2-to-3-sentence `reviewerNote` (`{"label", "reviewedDate", "note"}`) in Jonathan\'s calm, direct executive advisor voice (10-22 words per sentence; one clear high-level business or buyer takeaway explaining why the owner cares; zero em-dashes, zero AI buzzwords, zero robotic "after month one / biggest trap / walk away" clichés, zero stuffed pricing-table recaps, and never copying a sample quote verbatim), and register it via `mindmap-tracks.py generate-reviewer-note --register` or `register-reviewer-note` on publish. '
         'CLOSED-SOURCE FACT DISCIPLINE (CRITICAL FOR ZERO REWORK): Every concrete product claim, feature, '
         'integration name, channel capability, billing option, cap, and arithmetic figure you state MUST appear '
         'explicitly in the per-page prompt / `SOURCE` facts (`<slug>.prompt.md`). Do NOT add unstated training-memory '
@@ -3999,6 +4242,17 @@ def main() -> int:
     p_rn.add_argument('--label')
     p_rn.add_argument('--reviewed-date')
 
+    p_grn = sub.add_parser('generate-reviewer-note', help="Generate (and optionally register) a dedicated voice-calibrated Publisher's Take in Jonathan's voice")
+    p_grn.add_argument('--route', required=True)
+    p_grn.add_argument('--title', default='')
+    p_grn.add_argument('--context', default='')
+    p_grn.add_argument('--context-file', help='Optional draft JSON/MD or prompt file providing verified page context')
+    p_grn.add_argument('--register', action='store_true', help='Atomically lint and register into the site reviewer-notes store')
+    p_grn.add_argument('--also-bare-alias', action='store_true', help='Also register under bare /<slug> alias when route has a hub prefix')
+    p_grn.add_argument('--label')
+    p_grn.add_argument('--reviewed-date')
+    p_grn.add_argument('--model')
+
     p_ep = sub.add_parser('evidence-pool', help='Resolve page type and emit the unranked Internal Proof Evidence Pool receipt')
     p_ep.add_argument('--route', required=True)
     p_ep.add_argument('--track', default='guide')
@@ -4087,6 +4341,26 @@ def main() -> int:
             reviewed_date=args.reviewed_date,
         )
         print(json.dumps(res, indent=2))
+        return 0
+
+    if args.cmd == 'generate-reviewer-note':
+        ctx = args.context or ''
+        if args.context_file:
+            cp = Path(args.context_file) if Path(args.context_file).is_absolute() else (root / args.context_file)
+            if cp.is_file():
+                ctx = (ctx + '\n' + cp.read_text(errors='ignore')[:4000]).strip()
+        res = generate_reviewer_note(
+            root,
+            route=args.route,
+            title=args.title,
+            context_text=ctx,
+            register=args.register,
+            also_bare_alias=args.also_bare_alias,
+            label=args.label,
+            reviewed_date=args.reviewed_date,
+            model=args.model,
+        )
+        print(json.dumps(res, indent=2, ensure_ascii=False))
         return 0
 
     if args.cmd == 'evidence-pool':

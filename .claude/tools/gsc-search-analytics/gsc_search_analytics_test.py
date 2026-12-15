@@ -144,6 +144,25 @@ class GscCredentialValidationTest(unittest.TestCase):
             self.assertEqual(info2["client_email"], "b64@proj.iam.gserviceaccount.com")
             self.assertEqual(label2, "env:GOOGLE_REPORTING_SA_JSON")
 
+    def test_routines_config_gsc_property_used_when_site_url_omitted(self):
+        with tempfile.TemporaryDirectory() as td:
+            root = Path(td)
+            (root / ".claude").mkdir()
+            (root / ".claude/routines.config").write_text('PRODUCTION_URL="https://darklightcollection.com"\nGSC_PROPERTY="https://darklightcollection.com/"\n')
+            self.assertEqual(gsc._read_routines_config_gsc_property(root), "https://darklightcollection.com/")
+            seen = {}
+            def fake_top(_sess, site_url, _days, _limit):
+                seen["site_url"] = site_url
+                return []
+            with mock.patch.object(gsc, "load_credentials", return_value=object()), \
+                 mock.patch.object(gsc, "build_session", return_value=object()), \
+                 mock.patch.object(gsc, "fetch_top_pages", side_effect=fake_top), \
+                 mock.patch.object(gsc.Path, "cwd", return_value=root):
+                out_path = root / "out.json"
+                rc = gsc.main(["--base-url", "https://darklightcollection.com", "--top-pages", "5", "--json", str(out_path)])
+            self.assertEqual(rc, 0)
+            self.assertEqual(seen["site_url"], "https://darklightcollection.com/")
+
 
 if __name__ == "__main__":
     unittest.main()

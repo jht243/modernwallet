@@ -1180,5 +1180,38 @@ class HistoricalMixedSnapshotSourcesTests(unittest.TestCase):
                 self.assertIn(self.current_page['path'],paths)
                 self.assertNotIn(self.old_page['path'],paths)
 
+    def test_transfer_pending_reviewer_and_reconcile_source_history_preserve_slot_and_retain_receipts(self):
+        cfg=self.root/p.CONFIG;cfg.parent.mkdir(parents=True,exist_ok=True);cfg.write_text(json.dumps({'version':p.VERSION,'siteId':'synthetic-site','defaultProfile':'high','minimumProfile':'light','roundLimits':p.LIMITS}))
+        ct=self.root/p.CONTRACT;ct.parent.mkdir(parents=True,exist_ok=True);ct.write_text('Synthetic policy only.')
+        subprocess.run(['git','init'],cwd=self.root,check=True,capture_output=True)
+        snap=self.save('snap.json',self.current)
+        ident={'siteId':'synthetic-site','canonicalBase':'https://example.com','route':'/guide'}
+        a1=self.save('admit-1.json',{'cycleId':'c1','jobId':'j1','number':1,'fingerprint':'fp1','reviewer':'/root/old','snapshot':snap,'identity':ident})
+        ev=self.save('transfer-err.json',{'error':'reviewer quota exhausted'})
+        a2=self.save('admit-2.json',{'cycleId':'c1','jobId':'j1','number':1,'fingerprint':'fp1','reviewer':'/root/new','snapshot':snap,'identity':ident,'transferOf':a1,'transferEvidence':ev})
+        rc=self.save('reconcile-receipt.json',{'schemaVersion':1})
+        rp=self.save('fail-r1.json',{'snapshotSha256':'0'*64,'routes':[{'path':'/guide','reviewBudget':a2,'factualReview':{}}]})
+        with p.Journal(self.root,'https://example.com','/guide') as j:
+            j.append('begin',{'cycleId':'c1','jobId':'j1','profile':'high'})
+            j.append('reserve',{'number':1,'admission':a1,'fingerprint':'fp1','reviewer':'/root/old'})
+            j.append('transfer-pending-reviewer',{'number':1,'previousAdmission':a1,'admission':a2})
+            j.append('record',{'number':1,'admission':a2,'fingerprint':'fp1','profile':'high','verdict':'FAIL','report':rp,'reportObjectSha256':p.digest(p.read(self.root/rp['path'])),'maximumRounds':2})
+            j.append('reconcile-source-history',{'receipt':rc})
+        with mock.patch.object(p,'saved_applications',return_value=None):
+            paths=p.sources(self.root,self.root/rp['path'])['paths']
+        self.assertIn(ev['path'],paths);self.assertIn(rc['path'],paths)
+        with p.Journal(self.root,'https://example.com','/guide') as j:
+            self.assertEqual(len(j.cycle['rounds']),1)
+            self.assertEqual(j.cycle['rounds'][0]['admission'],a2)
+            self.assertEqual(j.cycle['rounds'][0]['reviewer'],'/root/new')
+            self.assertEqual(j.cycle['rounds'][0]['status'],'complete')
+            self.assertEqual(j.cycle['status'],'needs-fix')
+            self.assertEqual(j.cycle['reconciliations'],[rc])
+            with self.assertRaisesRegex(ValueError,'Cannot transfer a completed or repaired slot'):
+                j.events.append({'identity':j.identity,'kind':'transfer-pending-reviewer','data':{'number':1,'previousAdmission':a2,'admission':a2},'previous':j.events[-1]['eventSha256'],'recordedAt':p.now()})
+                j.events[-1]['eventSha256']=p.digest({k:v for k,v in j.events[-1].items() if k!='eventSha256'})
+                j.path.write_bytes(b''.join(json.dumps(x,sort_keys=True,separators=(',',':')).encode()+b'\n' for x in j.events))
+                j._load()
+
 
 if __name__=='__main__':unittest.main()

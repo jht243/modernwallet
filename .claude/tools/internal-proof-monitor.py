@@ -16,7 +16,7 @@ STRICT GUARDRAILS:
   1. Close the Generic Tagline Loophole (Kill False Positives)
   2. Depth & Volume Check (Target: 15%-20% / 150-250+ Word Original Analysis + Multi-Scenario Breakdown + Counterexample)
   3. Above-the-Fold Placement Check (Paragraph 1 Numeric Hook + Top-Half Proof Placement)
-  4. Publisher's Take / Reviewer Note Quality & Visibility (Present + Wired to Template + Names Post-Month-1 Friction & Walk-Away)
+  4. Publisher's Take / Reviewer Note Quality & Visibility (Present + Wired to Template + Calm Executive Takeaway in Jonathan's Voice)
   5. Matching Interactive Tool / Calculator Check (Embeds or Calls Out Matching Site Calculator/Tool)
 """
 from __future__ import annotations
@@ -710,15 +710,13 @@ P1_CONCRETE_NUMBER_RE = re.compile(
     re.I,
 )
 
-# Weak Publisher's Take detector: flags notes that merely restate vendor pricing/facts without post-month-1 friction + walk-away guidance
+# Weak Publisher's Take detector: flags notes that merely restate vendor catalog boilerplate or robotic AI clichés
 STRONG_NOTE_FRICTION_OR_WALKAWAY_RE = re.compile(
     r'\b(?:'
-    r'walk\s+away|skip\s+|avoid\s+|stay\s+on\s+|stick\s+with|don\'?t\s+buy|don\'?t\s+judge|don\'?t\s+build|before\s+you\s+(?:commit|waive|switch|sign|pay|upgrade)|'
-    r'only\s+makes\s+sense\s+when|only\s+if\s+you|unless\s+you|until\s+a\s+deferred|surprise\s+special\s+assessment|'
-    r'bottleneck|rate\s+limits?\s+interrupt|rework\s+loops?|arrears|lags?\s+while|inertia|blind\s+spots?|'
-    r'single\s+point\s+of\s+failure|contested\s+conflict|kill\s+more\s+deals|front-desk\s+surprises|'
-    r'tax\s+bracket\s+and\s+owner\s+bandwidth|redirect\s+map|over-withholds|carryover\s+worksheet|'
-    r'lease\s+ended\s+within\s+months|fire-code\s+and\s+insurance|outside\s+audit\s+before'
+    r'need|needs|careful|ensure|avoid|before|however|if\s+you|if\s+your|makes?\s+(?:much\s+)?more\s+(?:financial\s+)?sense|'
+    r'better\s+off|saves?\s+the\s+most|momentum|overlook|surprise|upfront|always\s+review|always\s+check|'
+    r'walk\s+away|skip\s+|stay\s+on\s+|stick\s+with|don\'?t\s+buy|don\'?t\s+judge|don\'?t\s+build|'
+    r'only\s+makes\s+sense\s+when|only\s+if\s+you|unless\s+you|bottleneck|rework\s+loops?|blind\s+spots?'
     r')\b',
     re.I,
 )
@@ -728,7 +726,8 @@ WEAK_PRICING_RESTATEMENT_NOTE_RE = re.compile(
     r'second\s+term\s+is\s+billed\s+at\s+the\s+renewal\s+rate\s+\w+\s+states|'
     r'pricing\s+page\s+does\s+not\s+say\s+what\s+one\s+credit\s+buys|'
     r'only\s+free\s+until\s+you\s+need\s+a\s+custom\s+domain,\s+payments\s+or\s+your\s+own\s+branding|'
-    r'shares\s+a\s+name\s+with\s+the\s+agency,\s+but\s+\w+\s+says\s+the\s+agency\s+has\s+no\s+affiliation',
+    r'shares\s+a\s+name\s+with\s+the\s+agency,\s+but\s+\w+\s+says\s+the\s+agency\s+has\s+no\s+affiliation|'
+    r'mathematical\s+modeling\s+shows.*cannot\s+be\s+discounted\s+for\s+individuals\s+seeking',
     re.I,
 )
 
