@@ -860,5 +860,29 @@ class RelatedCardsLiveCompareTests(_UnconfiguredRootTestCase):
    with self.assertRaisesRegex(ValueError, r"Rendered content differs: \['/guide'\] \[/guide: schema\]"):
     a.compare(approved, live, rev)
 
+ def test_build_artifact_is_fresh_skips_only_when_marker_newer_than_sources_and_ignores_reports(self):
+  import os, tempfile, time
+  from pathlib import Path
+  with tempfile.TemporaryDirectory() as td:
+   root = Path(td)
+   (root / 'src').mkdir()
+   (root / 'reports').mkdir()
+   (root / 'dist').mkdir()
+   src_file = root / 'src/page.md'
+   src_file.write_text('hello')
+   now = time.time()
+   os.utime(src_file, (now - 30, now - 30))
+   marker = root / 'dist/index.html'
+   marker.write_text('<html></html>')
+   os.utime(marker, (now - 5, now - 5))
+   # Touching reports/ after build does NOT invalidate the fresh build artifact:
+   rep_file = root / 'reports/manifest.json'
+   rep_file.write_text('{}')
+   os.utime(rep_file, (now, now))
+   self.assertTrue(a._build_artifact_is_fresh(root, marker))
+   # Touching src/ after build MUST invalidate the artifact and force a rebuild:
+   os.utime(src_file, (now, now))
+   self.assertFalse(a._build_artifact_is_fresh(root, marker))
+
 
 if __name__=='__main__': unittest.main()

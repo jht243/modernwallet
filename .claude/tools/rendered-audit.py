@@ -1363,9 +1363,45 @@ def init_manifest(approval_manifest_path, author, out_path, root=None, explicit_
     return manifest
 
 
+_NON_BUILD_DIRS = frozenset({'.git', 'node_modules', '.next', 'dist', 'reports', '.astro', '.turbo', '.cache', '__pycache__'})
+
+
+def _build_artifact_is_fresh(root: Path, marker: Path, max_age_seconds: float = 900.0) -> bool:
+    """Return True ONLY when `marker` exists, was built recently, and is strictly newer
+    than every non-reports / non-build-cache file in `root`."""
+    try:
+        root_res = root.resolve()
+        if not marker.is_file():
+            return False
+        m_stat = marker.stat()
+        now_ts = time.time()
+        if m_stat.st_mtime <= 0 or (now_ts - m_stat.st_mtime) > max_age_seconds:
+            return False
+        cutoff = m_stat.st_mtime - 1.0
+        for dirpath, dirnames, filenames in os.walk(root_res):
+            rel_dir = Path(dirpath).resolve().relative_to(root_res)
+            if rel_dir.parts and rel_dir.parts[0] in _NON_BUILD_DIRS:
+                dirnames[:] = []
+                continue
+            dirnames[:] = [d for d in dirnames if d not in _NON_BUILD_DIRS]
+            for fn in filenames:
+                if fn.endswith('.pyc') or fn == '.DS_Store':
+                    continue
+                fp = Path(dirpath) / fn
+                try:
+                    st = fp.lstat()
+                except OSError:
+                    return False
+                if st.st_mtime >= cutoff:
+                    return False
+        return True
+    except Exception:
+        return False
+
+
 def capture_local(manifest_path, run_id, out, dom_dir=None, build=False, root=None,
                   auto_manifest=None, author=None, explicit_routes=(), claim_categories=('ordinary',),
-                  only_rework_from=None, skip_scope_check=False):
+                  only_rework_from=None, skip_scope_check=False, force_build=False):
     """One-shot build (optional) + owned loopback preview + complete capture + stop."""
     import importlib.util
     root = Path(root or Path(__file__).resolve().parents[2]).resolve()
@@ -1394,7 +1430,8 @@ def capture_local(manifest_path, run_id, out, dom_dir=None, build=False, root=No
     kind = preview_mod.framework(root)
     if kind not in ('wsgi', 'static-root'):
         marker = root / ('.next/BUILD_ID' if kind == 'next' else 'dist/index.html')
-        if (build or not marker.is_file()) and (root / 'package.json').is_file():
+        need_build = force_build or not marker.is_file() or (build and not _build_artifact_is_fresh(root, marker))
+        if need_build and (root / 'package.json').is_file():
             if not (root / 'node_modules').is_dir():
                 install_cmd = ['npm', 'ci', '--prefer-offline', '--no-audit', '--no-fund'] if (root / 'package-lock.json').is_file() else ['npm', 'install', '--prefer-offline', '--no-audit', '--no-fund']
                 inst = subprocess.run(install_cmd, cwd=str(root), env=env, capture_output=True, text=True)
@@ -1514,7 +1551,7 @@ def main(argv=None):
     parser=argparse.ArgumentParser(); sub=parser.add_subparsers(dest='command',required=True)
     p=sub.add_parser('init-manifest'); p.add_argument('--approval-manifest',required=True); p.add_argument('--author',required=True); p.add_argument('--out',required=True); p.add_argument('--route',action='append',default=[]); p.add_argument('--claim-category',action='append',default=[]); p.add_argument('--canonical-base'); p.add_argument('--volatile-ads'); p.add_argument('--volatile-region',action='append',default=[],help='Opt every route into a known first-party rolling-feed region, e.g. latest-briefings'); p.add_argument('--only-rework-from',help='Prior review JSON path to emit ONLY rework-eligible FAIL routes')
     p=sub.add_parser('capture'); p.add_argument('--manifest',required=True); p.add_argument('--base-url',required=True); p.add_argument('--out',required=True); p.add_argument('--dom-dir',help='Existing hydrated DOM input by route; not an output directory. Omit for complete server-rendered HTTP HTML.'); p.add_argument('--cache-bust',action='store_true',help='Append cache-busting query token on non-local HTTPS fetches')
-    p=sub.add_parser('capture-local'); p.add_argument('--manifest',required=True); p.add_argument('--run-id',required=True); p.add_argument('--out',required=True); p.add_argument('--dom-dir'); p.add_argument('--build',action='store_true'); p.add_argument('--auto-manifest',help='Optional approval-manifest.json to auto-generate --manifest'); p.add_argument('--author',help='Writer actor identity when using --auto-manifest'); p.add_argument('--route',action='append',default=[]); p.add_argument('--claim-category',action='append',default=[]); p.add_argument('--only-rework-from',help='Prior review JSON path to capture ONLY rework-eligible FAIL routes'); p.add_argument('--skip-scope-check',action='store_true')
+    p=sub.add_parser('capture-local'); p.add_argument('--manifest',required=True); p.add_argument('--run-id',required=True); p.add_argument('--out',required=True); p.add_argument('--dom-dir'); p.add_argument('--build',action='store_true'); p.add_argument('--force-build',action='store_true'); p.add_argument('--auto-manifest',help='Optional approval-manifest.json to auto-generate --manifest'); p.add_argument('--author',help='Writer actor identity when using --auto-manifest'); p.add_argument('--route',action='append',default=[]); p.add_argument('--claim-category',action='append',default=[]); p.add_argument('--only-rework-from',help='Prior review JSON path to capture ONLY rework-eligible FAIL routes'); p.add_argument('--skip-scope-check',action='store_true')
     p=sub.add_parser('inspect-pack'); p.add_argument('--snapshot',required=True); p.add_argument('--route',action='append',default=[]); p.add_argument('--out')
     p=sub.add_parser('check'); p.add_argument('--snapshot',required=True); p.add_argument('--review',required=True); p.add_argument('--recapture',action='store_true'); p.add_argument('--base-url')
     p=sub.add_parser('compare'); p.add_argument('--approved',required=True); p.add_argument('--live',required=True); p.add_argument('--review',required=True); p.add_argument('--template-drift',help='Independent reviewer template-drift-acceptance-v1 JSON'); p.add_argument('--commit',help='Deployed publication commit (required with --template-drift)')
@@ -1534,7 +1571,7 @@ def main(argv=None):
     elif a.command=='capture':
         s=capture(read(a.manifest),a.base_url,a.out,a.dom_dir,cache_bust=a.cache_bust); valid_snapshot(s); print(f"Captured {len(s['routes'])} complete routes")
     elif a.command=='capture-local':
-        s=capture_local(a.manifest,a.run_id,a.out,a.dom_dir,a.build,auto_manifest=a.auto_manifest,author=a.author,explicit_routes=a.route,claim_categories=a.claim_category or ['ordinary'],only_rework_from=a.only_rework_from,skip_scope_check=a.skip_scope_check)
+        s=capture_local(a.manifest,a.run_id,a.out,a.dom_dir,a.build,auto_manifest=a.auto_manifest,author=a.author,explicit_routes=a.route,claim_categories=a.claim_category or ['ordinary'],only_rework_from=a.only_rework_from,skip_scope_check=a.skip_scope_check,force_build=a.force_build)
         print(json.dumps({'status':'captured','routes':len(s['routes']),'snapshot':a.out,'snapshotSha256':s['snapshotSha256']}))
     elif a.command=='inspect-pack':
         pack=inspect_pack(read(a.snapshot),a.route)
