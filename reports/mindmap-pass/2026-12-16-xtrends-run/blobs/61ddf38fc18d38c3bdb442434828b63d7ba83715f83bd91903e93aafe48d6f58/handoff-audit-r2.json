@@ -1,0 +1,511 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-12-16",
+  "producer": "main-dispatcher",
+  "routes": [
+    "/guides/aca-id-verification-december-15-deadline/",
+    "/guides/buy-now-pay-later-risks/"
+  ],
+  "nextAction": "Independently audit captured rendered Mindmap routes against primary sources and editorial standards.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/a36d95ba08f930ee1650f8dc30865f58ecc76aceaee93f6927909c76c00e3c28/approval-manifest.json",
+      "sha256": "a36d95ba08f930ee1650f8dc30865f58ecc76aceaee93f6927909c76c00e3c28",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/7539de2fe2fafc1c66b33ab61a8bce365c0b4ac352dc81275ef512cd70ba02dc/2026-12-16-xtrends.md",
+      "sha256": "7539de2fe2fafc1c66b33ab61a8bce365c0b4ac352dc81275ef512cd70ba02dc",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/883e51cee2a412eb758be6c8a625b9b405107e9e1c636bd1595e6dbe591cb397/preview-snapshot-r2.json",
+      "sha256": "883e51cee2a412eb758be6c8a625b9b405107e9e1c636bd1595e6dbe591cb397",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/audit/preview-snapshot-r2.json"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/a076322cdb4f0e856f08290c1d40855aed899366fd8ac119e18801595552656b/readiness.md",
+      "sha256": "a076322cdb4f0e856f08290c1d40855aed899366fd8ac119e18801595552656b",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/958635a0cde97f95c49fc452dffa64be33e63267be1cbd828286e7be586ab52e/chart-review.json",
+      "sha256": "958635a0cde97f95c49fc452dffa64be33e63267be1cbd828286e7be586ab52e",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/02de57d471a032317dee3aceb66cf6d4a77b5cc0ba8f8fe566ba84b9ceaa23ce/brief.txt",
+      "sha256": "02de57d471a032317dee3aceb66cf6d4a77b5cc0ba8f8fe566ba84b9ceaa23ce",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/a6fd95b069f407c53b9ad1e7bc71bbd3570c048da5aedf7a7788bd2fd4d31d0e/cms-extension-bulletin.txt",
+      "sha256": "a6fd95b069f407c53b9ad1e7bc71bbd3570c048da5aedf7a7788bd2fd4d31d0e",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/cms-extension-bulletin.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/fa6825ba91f8294253253b82f70fee24baaf6c7cb3c3371795f247a6a78996f1/ftc-credit-card-dispute.txt",
+      "sha256": "fa6825ba91f8294253253b82f70fee24baaf6c7cb3c3371795f247a6a78996f1",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-credit-card-dispute.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/a3a6bca882ee7e33d1400c923a8ed5af64413a12b5a96ab0bb5d26933d85520d/ftc-klarna-press-release.txt",
+      "sha256": "a3a6bca882ee7e33d1400c923a8ed5af64413a12b5a96ab0bb5d26933d85520d",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-klarna-press-release.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/08f0b57c7aef17dcc59ab2c78fb3f53489ea45702e43d872121c7225278d5a83/idaho-check.txt",
+      "sha256": "08f0b57c7aef17dcc59ab2c78fb3f53489ea45702e43d872121c7225278d5a83",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/idaho-check.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/32c758a9c1d8885cc4e9033b17c0c7edb05bdab19e523dedcb423d5b2e6dd15d/nbc-reuters-aca-extension.txt",
+      "sha256": "32c758a9c1d8885cc4e9033b17c0c7edb05bdab19e523dedcb423d5b2e6dd15d",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/nbc-reuters-aca-extension.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/f494f40f7f5360f05d7fcee7f6f6a50e491a14fa6e60d09b4d0e0cb15d57edf8/paymentsdive-klarna.txt",
+      "sha256": "f494f40f7f5360f05d7fcee7f6f6a50e491a14fa6e60d09b4d0e0cb15d57edf8",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/paymentsdive-klarna.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/0e16d9498119f381807eeaebc9447044027192c6be7e620c44aab16c36bffb03/coverage-lookup.txt",
+      "sha256": "0e16d9498119f381807eeaebc9447044027192c6be7e620c44aab16c36bffb03",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/9de66140f277726b95013e518c6ef5420eae18728b4d486242fdfdefa0b8c69f/keyword-volumes.json",
+      "sha256": "9de66140f277726b95013e518c6ef5420eae18728b4d486242fdfdefa0b8c69f",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/80802b3106a7eba51cda16d9727f7ea0cb98357468436a678b0dd1090279480d/serp.json",
+      "sha256": "80802b3106a7eba51cda16d9727f7ea0cb98357468436a678b0dd1090279480d",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/252d40eb86bb96c367ad9346c63d32ae50393b875cde8cc568af00e388c4821f/ac-klarna.csv",
+      "sha256": "252d40eb86bb96c367ad9346c63d32ae50393b875cde8cc568af00e388c4821f",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/ac-klarna.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/44dff869cac7fa931a383e8208559c71c55856c0fa67ba162e4d1a2fcd03efac/ac-aca.csv",
+      "sha256": "44dff869cac7fa931a383e8208559c71c55856c0fa67ba162e4d1a2fcd03efac",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/ac-aca.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/537c72b86cc9020de33d2cbf40b4d904e68ccd95790e80d7bf23224b7270c46f/model-output.json",
+      "sha256": "537c72b86cc9020de33d2cbf40b4d904e68ccd95790e80d7bf23224b7270c46f",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/aca-id-verification-december-15-deadline/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/de9b2b256763e6c9167d48b6d62d878094e616c6a067bb0cc5736a8bf3f8f1d0/model.py",
+      "sha256": "de9b2b256763e6c9167d48b6d62d878094e616c6a067bb0cc5736a8bf3f8f1d0",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/aca-id-verification-december-15-deadline/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/15858daf7cadd63b8af2ff8abae3a9475a459eb775c2f70c6c86ca79f167c10e/model-output.json",
+      "sha256": "15858daf7cadd63b8af2ff8abae3a9475a459eb775c2f70c6c86ca79f167c10e",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/9a47d005aa4e16e4e631a09152dce5c212be0c645034503776fb9ce07dcae89d/model.py",
+      "sha256": "9a47d005aa4e16e4e631a09152dce5c212be0c645034503776fb9ce07dcae89d",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/cbd235686c9c90d1707f09481edacd33d572c82235724baf2e962bae7dfd9c01/review.json",
+      "sha256": "cbd235686c9c90d1707f09481edacd33d572c82235724baf2e962bae7dfd9c01",
+      "checkedAt": "2026-12-16T17:16:26.387356+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/audit/review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/a076322cdb4f0e856f08290c1d40855aed899366fd8ac119e18801595552656b/readiness.md",
+      "sha256": "a076322cdb4f0e856f08290c1d40855aed899366fd8ac119e18801595552656b",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/958635a0cde97f95c49fc452dffa64be33e63267be1cbd828286e7be586ab52e/chart-review.json",
+      "sha256": "958635a0cde97f95c49fc452dffa64be33e63267be1cbd828286e7be586ab52e",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/02de57d471a032317dee3aceb66cf6d4a77b5cc0ba8f8fe566ba84b9ceaa23ce/brief.txt",
+      "sha256": "02de57d471a032317dee3aceb66cf6d4a77b5cc0ba8f8fe566ba84b9ceaa23ce",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/a6fd95b069f407c53b9ad1e7bc71bbd3570c048da5aedf7a7788bd2fd4d31d0e/cms-extension-bulletin.txt",
+      "sha256": "a6fd95b069f407c53b9ad1e7bc71bbd3570c048da5aedf7a7788bd2fd4d31d0e",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/cms-extension-bulletin.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/fa6825ba91f8294253253b82f70fee24baaf6c7cb3c3371795f247a6a78996f1/ftc-credit-card-dispute.txt",
+      "sha256": "fa6825ba91f8294253253b82f70fee24baaf6c7cb3c3371795f247a6a78996f1",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-credit-card-dispute.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/a3a6bca882ee7e33d1400c923a8ed5af64413a12b5a96ab0bb5d26933d85520d/ftc-klarna-press-release.txt",
+      "sha256": "a3a6bca882ee7e33d1400c923a8ed5af64413a12b5a96ab0bb5d26933d85520d",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-klarna-press-release.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/08f0b57c7aef17dcc59ab2c78fb3f53489ea45702e43d872121c7225278d5a83/idaho-check.txt",
+      "sha256": "08f0b57c7aef17dcc59ab2c78fb3f53489ea45702e43d872121c7225278d5a83",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/idaho-check.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/32c758a9c1d8885cc4e9033b17c0c7edb05bdab19e523dedcb423d5b2e6dd15d/nbc-reuters-aca-extension.txt",
+      "sha256": "32c758a9c1d8885cc4e9033b17c0c7edb05bdab19e523dedcb423d5b2e6dd15d",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/nbc-reuters-aca-extension.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/f494f40f7f5360f05d7fcee7f6f6a50e491a14fa6e60d09b4d0e0cb15d57edf8/paymentsdive-klarna.txt",
+      "sha256": "f494f40f7f5360f05d7fcee7f6f6a50e491a14fa6e60d09b4d0e0cb15d57edf8",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/paymentsdive-klarna.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/0e16d9498119f381807eeaebc9447044027192c6be7e620c44aab16c36bffb03/coverage-lookup.txt",
+      "sha256": "0e16d9498119f381807eeaebc9447044027192c6be7e620c44aab16c36bffb03",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/9de66140f277726b95013e518c6ef5420eae18728b4d486242fdfdefa0b8c69f/keyword-volumes.json",
+      "sha256": "9de66140f277726b95013e518c6ef5420eae18728b4d486242fdfdefa0b8c69f",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/80802b3106a7eba51cda16d9727f7ea0cb98357468436a678b0dd1090279480d/serp.json",
+      "sha256": "80802b3106a7eba51cda16d9727f7ea0cb98357468436a678b0dd1090279480d",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/252d40eb86bb96c367ad9346c63d32ae50393b875cde8cc568af00e388c4821f/ac-klarna.csv",
+      "sha256": "252d40eb86bb96c367ad9346c63d32ae50393b875cde8cc568af00e388c4821f",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/ac-klarna.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/44dff869cac7fa931a383e8208559c71c55856c0fa67ba162e4d1a2fcd03efac/ac-aca.csv",
+      "sha256": "44dff869cac7fa931a383e8208559c71c55856c0fa67ba162e4d1a2fcd03efac",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/ac-aca.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/537c72b86cc9020de33d2cbf40b4d904e68ccd95790e80d7bf23224b7270c46f/model-output.json",
+      "sha256": "537c72b86cc9020de33d2cbf40b4d904e68ccd95790e80d7bf23224b7270c46f",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/aca-id-verification-december-15-deadline/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/de9b2b256763e6c9167d48b6d62d878094e616c6a067bb0cc5736a8bf3f8f1d0/model.py",
+      "sha256": "de9b2b256763e6c9167d48b6d62d878094e616c6a067bb0cc5736a8bf3f8f1d0",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/aca-id-verification-december-15-deadline/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/15858daf7cadd63b8af2ff8abae3a9475a459eb775c2f70c6c86ca79f167c10e/model-output.json",
+      "sha256": "15858daf7cadd63b8af2ff8abae3a9475a459eb775c2f70c6c86ca79f167c10e",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/9a47d005aa4e16e4e631a09152dce5c212be0c645034503776fb9ce07dcae89d/model.py",
+      "sha256": "9a47d005aa4e16e4e631a09152dce5c212be0c645034503776fb9ce07dcae89d",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/cbd235686c9c90d1707f09481edacd33d572c82235724baf2e962bae7dfd9c01/review.json",
+      "sha256": "cbd235686c9c90d1707f09481edacd33d572c82235724baf2e962bae7dfd9c01",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/audit/review.json"
+    }
+  ],
+  "findings": [
+    {
+      "id": "ACA-1",
+      "status": "open",
+      "evidence": "FIX table: 'New or changing enrollee finishes by Dec 22' -> 'New enrollee, or current enrollee switching plans, finishes by Dec 22'; 'Misses Dec 22 but enrolls by Jan 31' -> 'New enrollee with no 2026 plan misses Dec 22 but enrolls by Jan 31'. FIX miss section: 'if you are a new or changing enrollee and you enroll by Jan 31' -> 'if you have no 2026 marketplace plan and you enroll by Jan 31'; add: 'Current enrollees who want a different plan and miss December 22 are auto re-enrolled for January 1 in their current plan, and a plan selected by January 31 starts February 1 per the CMS bulletin; confirm any gap on HealthCare.gov.' FIX Takeaway: 'A miss means a Feb 1 start and 31 uncovered January days.' -> 'For a new enrollee, a miss means a Feb 1 start and 31 uncovered January days.' FIX Publisher's Take (both reviewer-notes.ts aliases, keep 2 sentences): '...so you don't risk a February 1 start date and 31 uncovered January days.' -> '...so a new enrollee does not risk a February 1 start date and 31 uncovered January days.' FIX FAQ 'Can I still enroll after Dec 22?': 'That later timeline leaves 31 uncovered January days' -> 'For someone with no 2026 plan, that later timeline leaves 31 uncovered January days'."
+    },
+    {
+      "id": "ACA-2",
+      "status": "open",
+      "evidence": "FIX intro: 'while state exchanges follow their own dates, as shown in our first section with dates as of Dec 14.' -> 'while state exchanges follow their own dates (table below, as of Dec 14).' FIX Who This Is Not For: 'read the state dates in the section above as of Dec 14 and check your exchange directly' -> 'use the state table dated Dec 14 as a starting point and check your exchange directly'."
+    },
+    {
+      "id": "ACA-3",
+      "status": "open",
+      "evidence": "FIX: 'under a CMS bulletin that moved the deadline' -> 'under a Centers for Medicare & Medicaid Services (CMS) bulletin that moved the deadline'; then change the later 'another notice from the Centers for Medicare & Medicaid Services (CMS)' to 'another notice from CMS'."
+    },
+    {
+      "id": "ACA-4",
+      "status": "open",
+      "evidence": "FIX Publisher's Take (both aliases): 'that hard deadline' -> 'the December 22 cutoff'."
+    },
+    {
+      "id": "ACA-5",
+      "status": "open",
+      "evidence": "FIX benefits-comparisons.ts ~188: 'Marketplace Open Enrollment: November 1 to January 15. Enroll by December 15 for coverage that starts January 1, or by January 15 for coverage that starts February 1. See [what to do if ID verification stalls before December 15]' -> 'Marketplace Open Enrollment in HealthCare.gov states: enroll by December 22, 2026 (5:00 a.m. ET December 23) for coverage that starts January 1, or by January 31, 2027 (5:00 a.m. ET February 1) for coverage that starts February 1. See [what to do if ID verification stalls before December 22]'. FIX benefits-spokes.ts ~104: '[finish enrollment by December 15 when ID checks stall]' -> '[finish enrollment by December 22 when ID checks stall]'. Link-only/anchor edits: keep other date fields unless sentence meaning is treated as substantive (it is a date correction, so bump updated). Capture and audit both routes before publishing. public/search-index.json already shows the Dec 22 title."
+    },
+    {
+      "id": "ACA-6",
+      "status": "open",
+      "evidence": "Next refresh: re-fetch the KFF, CMS fact sheet and HealthSherpa pages and save raw text; until then keep the existing attribution in prose."
+    },
+    {
+      "id": "ACA-7",
+      "status": "open",
+      "evidence": "Consider a future slug change with a 301 redirect; do not change it in this run."
+    },
+    {
+      "id": "R1-1-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "Canonical, no robots noindex, external primary links present and first company mentions linked in rendered HTML. FAIL on inherited contradiction on other routes: benefits-comparisons.ts line 188 and benefits-spokes.ts line 104 still link here with 'December 15' (finding ACA-5); CMS acronym used before its definition (ACA-3)."
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Checked against research/sources/raw/cms.txt (CMS bulletin 4367295 verbatim: Dec 22 5:00 am ET Dec 23, Jan 31 5:00 am ET Feb 1, auto re-enrollment), nbc-reuters-aca-extension.txt and evidence model-output.json; reran calendar arithmetic (6, 46 and 31 days). Dates verified. FAIL: the 31-uncovered-days outcome is attached to changing enrollees, contradicting the bulletin's auto re-enrollment and the page's own switch-plan counterexample (ACA-1). Several inherited claims (29 states, high-risk groups, 315,000 enrollments, Nov 25 special enrollment period) have no saved source this run."
+    },
+    {
+      "id": "R1-1-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Top answer, table, timeline and Dec 22 headings agree on the dates. Contradiction: Scenario B and the miss section say a 'changing enrollee' who misses Dec 22 faces 31 uncovered days, while the Dec 22 counterexample says current enrollees keep auto re-enrollment; the Take and Our Takeaway repeat the broad claim (ACA-1). No stale Dec 15 or Jan 15 deadline statements remain except history."
+    },
+    {
+      "id": "R1-1-factualReview-centralFacts",
+      "status": "open",
+      "evidence": "Checked against research/sources/raw/cms.txt (CMS bulletin 4367295 verbatim: Dec 22 5:00 am ET Dec 23, Jan 31 5:00 am ET Feb 1, auto re-enrollment), nbc-reuters-aca-extension.txt and evidence model-output.json; reran calendar arithmetic (6, 46 and 31 days). Dec 22/Jan 31 dates, times and re-enrollment rule verified; the coverage-gap scope is wrong for changing enrollees (ACA-1)."
+    },
+    {
+      "id": "R1-1-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Strongest counterexample to '31 uncovered days': a current 2026 enrollee. The bulletin auto re-enrolls them for Jan 1, so a gap applies to people with no 2026 plan, not to every changing enrollee (ACA-1)."
+    },
+    {
+      "id": "R1-1-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "Recommendation to finish by Dec 22 is supported. The claim that anyone who switches plans after Dec 22 faces a coverage gap is not supported by the bulletin and conflicts with auto re-enrollment (ACA-1)."
+    },
+    {
+      "id": "R1-1-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title 54 chars with Dec 22 and primary keyword, meta description and Title Case headings OK, word count 3,413 above floor, internal links and FAQ schema present. FAIL: page self-reference 'as shown in our first section' and 'the section above', CMS acronym undefined at first use (ACA-2, ACA-3)."
+    },
+    {
+      "id": "BNPL-1",
+      "status": "open",
+      "evidence": "FIX: replace the three sentences with 'Choose a credit card over Klarna for airline flights, hotel stays and concert tickets, and avoid the Klarna One-Time Card for them, because the FTC lists those purchases as excluded from buyer protection. Klarna can still suit ordinary goods you can pay off on schedule, though the FTC alleges buyer protection was not reliably honored. This recommendation changes if the court alters the proposed order or Klarna changes its buyer-protection terms.'"
+    },
+    {
+      "id": "BNPL-2",
+      "status": "open",
+      "evidence": "FIX: ', meaning even eligible orders lacked guaranteed refunds.' -> ', and says thousands of consumers could not get refunds through Klarna, so an order outside the listed exclusions is still not a guaranteed refund.'"
+    },
+    {
+      "id": "BNPL-3",
+      "status": "open",
+      "evidence": "FIX each: 'The FTC release does not state a refund process or refund amount' -> 'The reports we reviewed (the FTC release summary and Payments Dive) describe no refund process or amount'; 'Because the FTC release does not state a refund process' -> 'Because the reports we reviewed describe no refund process'; 'the FTC release states no refund process' -> 'the reports we reviewed describe no refund process'; \"Klarna's FTC order, covered in the first section, targets misleading buyer-protection claims and does not create a federal dispute right for Klarna payments.\" -> \"Klarna's proposed FTC order targets misleading buyer-protection claims, and the reports we reviewed do not describe a new federal dispute right for Klarna payments.\""
+    },
+    {
+      "id": "BNPL-4",
+      "status": "open",
+      "evidence": "FIX FAQ: 'If you bought excluded services using a standard credit card rather than Klarna, you can rely on the credit card dispute process to contest billing errors.' -> 'If you bought excluded services with a credit card instead of Klarna, the card issuer's billing-error process may apply, for example when a service was not delivered as agreed. Quality disagreements are generally not billing errors, so read the FTC credit card page before you dispute.'"
+    },
+    {
+      "id": "BNPL-5",
+      "status": "open",
+      "evidence": "FIX src/data/guides.ts record for slug buy-now-pay-later-risks (~line 24101): add '\"published\": \"2026-09-25\",' beside updated (use the true first-publication date if deployment history differs; the HEAD render showed 2026-09-25). Keep updated 2026-12-16."
+    },
+    {
+      "id": "BNPL-6",
+      "status": "open",
+      "evidence": "FIX: 'Under the FCBA billing-error process, you can withhold payment on the disputed amount during the investigation, and these deadlines apply:' then a numbered list: '1. Your dispute letter must reach the card issuer within 60 days after the first bill with the error was sent.' '2. The issuer must acknowledge the dispute within 30 days.' '3. The issuer must resolve the dispute within 90 days.' This also breaks the long-band run. Keep the next sentence 'The sources we reviewed do not say whether federal card-dispute rights apply to Klarna One-Time Card purchases.'"
+    },
+    {
+      "id": "BNPL-7",
+      "status": "open",
+      "evidence": "FIX opener: split into 'Klarna agreed to pay $16 million to settle Federal Trade Commission (FTC) allegations over buyer protection. The FTC lists services and event purchases and Klarna One-Time Card purchases as excluded (proposed order, subject to court approval).' FIX: delete the sentence 'The guide starts with what Klarna buyer protection left out, then covers stacking, reporting, and federal protections to help you manage short-term installment debt.' FIX: 'risks still center on' -> 'risks center on'."
+    },
+    {
+      "id": "BNPL-8",
+      "status": "open",
+      "evidence": "FIX first CFPB use ('according to the CFPB') -> 'according to the Consumer Financial Protection Bureau (CFPB)'; the 'covered in the first section' phrase is replaced as in BNPL-3."
+    },
+    {
+      "id": "BNPL-9",
+      "status": "open",
+      "evidence": "FIX Take (2 sentences, replace both): \"Klarna's buyer protection excluded services and event purchases, so flights, lodging and concert tickets sit outside it. Paying for those with a credit card instead of Klarna keeps the card issuer's billing-error process available, so decide that before you tap.\" Register under '/guides/buy-now-pay-later-risks/' and add the bare alias '/buy-now-pay-later-risks/' with the same text and reviewedDate December 16, 2026."
+    },
+    {
+      "id": "BNPL-10",
+      "status": "open",
+      "evidence": "For the owner: remove the neutrality sentence from the template footer on pages carrying the Robinhood and American Express line; on next refresh state FICO Score 10 BNPL availability as of 2026 from the FICO source. Do not edit in this run."
+    },
+    {
+      "id": "BNPL-11",
+      "status": "open",
+      "evidence": "FIX: -> 'Before you tap pay on your next BNPL purchase, list every open installment date in our monthly budget calculator.'"
+    },
+    {
+      "id": "R1-2-checks-datesAndSchema",
+      "status": "open",
+      "evidence": "Visible 'Updated December 16, 2026' and dateModified 2026-12-16 are right, but Article JSON-LD datePublished is 2026-12-16 for a page whose record said updated 2026-09-25 at HEAD: the guides.ts record has no published field, so the template falls back to the updated date (BNPL-5)."
+    },
+    {
+      "id": "R1-2-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Checked against research/sources/paymentsdive-raw.txt (verbatim) and the FTC summary files; FTC page raw fetch failed (raw/ftc-klarna.html is a 1,301-byte error page, curl 404), so FTC-only statements are summary-level. Verified: $16 million, FTC Act and Gramm-Leach-Bliley Act, exclusion list, One-Time Card, buried in nested menus, 10-year compliance reports (Payments Dive), no admit or deny. FAIL: overstated allegation, flat negatives about an FTC page the run could not read in full, and incomplete FCBA limits (BNPL-2, BNPL-3, BNPL-4)."
+    },
+    {
+      "id": "R1-2-checks-wholePageCoherence",
+      "status": "open",
+      "evidence": "Top answer, section 1, FAQ and Take agree that excluded categories point to using a credit card. Inconsistency: the walk-away paragraph says the recommendation 'flips if the merchant delivers', which is not a reason to use Klarna for excluded categories, and it tells readers to 'skip the card switch' for goods while saying even eligible orders lacked guaranteed refunds (BNPL-1, BNPL-2)."
+    },
+    {
+      "id": "R1-2-factualReview-centralFacts",
+      "status": "open",
+      "evidence": "Checked against research/sources/paymentsdive-raw.txt (verbatim) and the FTC summary files; FTC page raw fetch failed (raw/ftc-klarna.html is a 1,301-byte error page, curl 404), so FTC-only statements are summary-level. Core settlement facts verified against Payments Dive raw; failures are the overstated 'even eligible orders lacked guaranteed refunds', the flat 'FTC release does not state a refund process', and the muddled counterexample."
+    },
+    {
+      "id": "R1-2-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Strongest counterexample: the FCBA covers billing errors (for example goods not delivered as agreed), not quality disputes, and the page's FAQ says readers 'can rely on' it; and the order is only proposed, so refund and dispute-right negatives rest on summary-level sources (BNPL-3, BNPL-4)."
+    },
+    {
+      "id": "R1-2-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "Using a credit card for flights, lodging and event tickets is a reasonable inference from the FTC exclusion list, but the 'walk away from Klarna' wording, the 'use Klarna only for ordinary goods' advice and the merchant-delivers flip condition go beyond the sources (BNPL-1)."
+    },
+    {
+      "id": "R1-2-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title 52 chars, meta description and Title Case headings OK, word count 3,061 above floor, FAQ schema, internal calculator links present. FAIL: 37-word opening sentence, page self-reference 'The guide starts with...', CFPB undefined at first use, monotone rhythm sentences 18 to 28 (BNPL-6, BNPL-7, BNPL-8)."
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "previous": {
+    "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/bc004abac7bf76bacfac2f6d29f056ffcef8b709a19b1b3df4087892b1153d36/handoff-write-r2.json",
+    "sha256": "bc004abac7bf76bacfac2f6d29f056ffcef8b709a19b1b3df4087892b1153d36",
+    "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/handoff-write-r2.json"
+  },
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/883e51cee2a412eb758be6c8a625b9b405107e9e1c636bd1595e6dbe591cb397/preview-snapshot-r2.json",
+    "sha256": "883e51cee2a412eb758be6c8a625b9b405107e9e1c636bd1595e6dbe591cb397",
+    "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/audit/preview-snapshot-r2.json"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "status": "all-live",
+  "attempts": 1,
+  "verifiedCount": 2,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/guides/aca-id-verification-december-15-deadline/",
+      "finalUrl": "https://www.themodernwallet.com/guides/aca-id-verification-december-15-deadline/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/aca-id-verification-december-15-deadline/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/guides/buy-now-pay-later-risks/",
+      "finalUrl": "https://www.themodernwallet.com/guides/buy-now-pay-later-risks/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/guides/buy-now-pay-later-risks/"
+    }
+  ]
+}
