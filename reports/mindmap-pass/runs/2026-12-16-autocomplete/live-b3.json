@@ -1,0 +1,26 @@
+{
+  "status": "all-live",
+  "attempts": 1,
+  "verifiedCount": 2,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/paycheck-calculator/bonus-paycheck-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/paycheck-calculator/bonus-paycheck-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/paycheck-calculator/bonus-paycheck-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/inflation-calculator/historical-inflation-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/inflation-calculator/historical-inflation-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/inflation-calculator/historical-inflation-calculator/"
+    }
+  ]
+}

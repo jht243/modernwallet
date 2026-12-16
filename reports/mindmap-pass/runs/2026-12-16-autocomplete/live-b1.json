@@ -1,0 +1,35 @@
+{
+  "status": "all-live",
+  "attempts": 1,
+  "verifiedCount": 3,
+  "pendingCount": 0,
+  "results": [
+    {
+      "url": "https://www.themodernwallet.com/student-loan-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/student-loan-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/student-loan-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/apy-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/apy-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/apy-calculator/"
+    },
+    {
+      "url": "https://www.themodernwallet.com/salary-calculator/raise-calculator/",
+      "finalUrl": "https://www.themodernwallet.com/salary-calculator/raise-calculator/",
+      "ok": true,
+      "status": 200,
+      "hasH1": true,
+      "completeHtml": true,
+      "canonical": "https://www.themodernwallet.com/salary-calculator/raise-calculator/"
+    }
+  ]
+}
