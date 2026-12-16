@@ -1,0 +1,84 @@
+{
+  "status": "PASS",
+  "jobId": "tool-usage-2026-12-16",
+  "subBatchingRecommended": true,
+  "batchCount": 3,
+  "totalNewPages": 3,
+  "totalEnrichments": 4,
+  "totalSubstantiveRoutes": 7,
+  "totalRoutes": 14,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A7",
+        "A8",
+        "A9"
+      ],
+      "newPageRoutes": [
+        "/mortgage/pmi-calculator/",
+        "/real-estate/1031-exchange-calculator/",
+        "/auto-loan/lease-vs-buy-calculator/"
+      ],
+      "existingRoutes": [],
+      "routes": [
+        "/mortgage/pmi-calculator/",
+        "/real-estate/1031-exchange-calculator/",
+        "/auto-loan/lease-vs-buy-calculator/"
+      ],
+      "routeFlags": "--route /mortgage/pmi-calculator/ --route /real-estate/1031-exchange-calculator/ --route /auto-loan/lease-vs-buy-calculator/"
+    },
+    {
+      "batchIndex": 2,
+      "label": "batch-2",
+      "actionIds": [
+        "A1",
+        "A3",
+        "A5"
+      ],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/mortgage/",
+        "/budget/",
+        "/tax-resolution/"
+      ],
+      "routes": [
+        "/mortgage/",
+        "/budget/",
+        "/tax-resolution/"
+      ],
+      "routeFlags": "--route /mortgage/ --route /budget/ --route /tax-resolution/"
+    },
+    {
+      "batchIndex": 3,
+      "label": "batch-3",
+      "actionIds": [
+        "A6"
+      ],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/stock-capital-gains-tax-calculator/",
+        "/real-estate/capital-gains-calculator/",
+        "/auto-loan/",
+        "/mortgage/down-payment-calculator/",
+        "/guides/pmi-cancellation-housing-order/",
+        "/guides/avoid-capital-gains-tax-on-land-sale/",
+        "/guides/auto-lease-buyout-calculator/",
+        "/guides/how-to-buy-a-car/"
+      ],
+      "routes": [
+        "/stock-capital-gains-tax-calculator/",
+        "/real-estate/capital-gains-calculator/",
+        "/auto-loan/",
+        "/mortgage/down-payment-calculator/",
+        "/guides/pmi-cancellation-housing-order/",
+        "/guides/avoid-capital-gains-tax-on-land-sale/",
+        "/guides/auto-lease-buyout-calculator/",
+        "/guides/how-to-buy-a-car/"
+      ],
+      "routeFlags": "--route /stock-capital-gains-tax-calculator/ --route /real-estate/capital-gains-calculator/ --route /auto-loan/ --route /mortgage/down-payment-calculator/ --route /guides/pmi-cancellation-housing-order/ --route /guides/avoid-capital-gains-tax-on-land-sale/ --route /guides/auto-lease-buyout-calculator/ --route /guides/how-to-buy-a-car/"
+    }
+  ]
+}

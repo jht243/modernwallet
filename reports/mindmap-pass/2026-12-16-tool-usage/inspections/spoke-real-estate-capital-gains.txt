@@ -1,0 +1,32 @@
+# Inspection: src/data/spokes-real-estate.ts capital-gains-calculator spoke head (from line 470)
+    slug: "capital-gains-calculator",
+    updated: "2026-10-21",
+    title: "Rental Property Capital Gains Calculator: Net Proceeds",
+    metaDescription:
+      "See exactly what you'll net after selling a rental property — capital gains tax plus the 25% depreciation recapture the IRS always collects.",
+    targetKeyword: "rental property capital gains calculator",
+    estimatedVolume: 3600,
+    estimatedKD: 40,
+    h1: "Rental Property Capital Gains Calculator",
+    introText:
+      "Selling a rental property triggers capital gains tax on the profit, along with depreciation recapture tax on every dollar of depreciation you claimed while you owned it. It's essential to understand the full tax cost before selling, in some cases, a 1031 exchange or installment sale can change the math dramatically. This page breaks down how each component is calculated, using the property in the calculator above as a worked example.",
+    howItWorks:
+      "The taxable gain on a rental property sale is calculated in two layers, each taxed at a different rate.\n\nLayer 1 — Depreciation recapture: All accumulated depreciation deductions taken during ownership are recaptured and taxed at a maximum 25% federal rate under IRS Section 1250 (Unrecaptured Section 1250 Gain). This applies regardless of how long you held the property.\n\nLayer 2 — Long-term capital gain: The remaining profit above the adjusted basis (after removing recaptured depr
+    commonMistakes: [
+      "Forgetting that depreciation recapture is taxed at 25%, not at the long-term capital gains rate. Many investors plan for 15% on all of their gain and are surprised by the higher rate on the recaptured amount.",
+      "Assuming you can avoid depreciation recapture by not claiming depreciation. The IRS taxes recapture on amounts 'allowed or allowable,' so even if you skipped the deduction during ownership, you owe the 25% recapture tax at sale.",
+      "Leaving out selling costs from the gain calculation. Real estate commissions (typically 5–6%), title insurance, and closing costs reduce your net proceeds and therefore reduce the taxable gain. These are legitimate deductions from the sale price.",
+      "Treating a 1031 exchange as tax elimination. A 1031 exchange defers capital gains and depreciation recapture into the replacement property — it does not eliminate them permanently unless you hold until death (when a step-up in basis may apply to heirs).",
+      "Not accounting for state capital gains taxes. Many states impose their own capital gains tax on top of federal rates. California, for example, taxes capital gains as ordinary income at rates up to 13.3%.",
+    ],
+    workedExample:
+      "A property purchased for $250,000 (with $7,500 in closing costs) is sold for $380,000 after 10 years. Selling costs are $22,800 (6% commission). The depreciable basis was $206,000 (82% of total cost basis of $257,500). Annual depreciation was $7,491 ($206,000 ÷ 27.5), and 10 years of deductions total $74,909. Adjusted basis at sale: $257,500 − $74,909 = $182,591. Net sale proceeds: $380,000 − $22,800 = $357,200. Total gain: $357,200 − $182,591 = $174,609. Of that, $74,909 is deprec
+    faqs: [
+      {
+        question: "What is the capital gains tax on a rental property sale?",
+        answer:
+          "Selling a rental property triggers two types of federal tax. First, accumulated depreciation is recaptured at a maximum 25% rate (IRS Unrecaptured Section 1250 Gain). Second, the remaining profit is taxed at the long-term capital gains rate — 0%, 15%, or 20% depending on your income. Most sellers pay 15% on the non-recapture portion, for a blended effective rate around 18–22%.",
+      },
+      {
+        question: "What is depreciation recapture and how is it taxed?",
+        answer:

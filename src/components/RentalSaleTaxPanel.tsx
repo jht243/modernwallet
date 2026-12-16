@@ -122,7 +122,7 @@ export default function RentalSaleTaxPanel({ purchasePrice, closingCostsPct }: P
             </>
           )}
           <div style={UI.disclaimer}>
-            Estimate only. The depreciation part is shown at its 25% maximum rate; it is taxed lower if your ordinary bracket is under 25%. Not included: state tax, the 3.8% NIIT, a 1031 exchange or installment sale. Have a tax professional confirm the numbers before you sign.
+            Estimate only. The depreciation part is shown at its 25% maximum rate; it is taxed lower if your ordinary bracket is under 25%. Not included: state tax, the 3.8% NIIT, a 1031 exchange or installment sale. To see how much tax an exchange would defer on this sale, use our <a href="/real-estate/1031-exchange-calculator/">1031 exchange calculator</a>. Have a tax professional confirm the numbers before you sign.
           </div>
           {hasSale && r.gain > 0 && (
             <ToolPicks

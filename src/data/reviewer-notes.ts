@@ -1015,6 +1015,22 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 16, 2026",
     note: "Klarna's buyer protection excluded services and event purchases, so flights, lodging and concert tickets sit outside it. Paying for those with a credit card instead of Klarna keeps the card issuer's billing-error process available, so decide that before you tap.",
   },
+  "/mortgage/pmi-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "Extra principal payments do not move the date PMI ends on its own, because federal rules count the original payment schedule. They only let you ask your servicer to cancel earlier, in writing, once your balance reaches 80% of the original value.",
+  },
+  "/auto-loan/lease-vs-buy-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "A lower monthly lease payment can hide a higher total cost once you count the fees and the money factor. Whether buying wins depends on what the car resells for, so test the resale value against your own quote before you sign.",
+  },
+  "/real-estate/1031-exchange-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "Buying a replacement property of equal value does not by itself defer the whole gain. If the new mortgage is smaller than the old one, the debt relief counts as taxable boot unless you add cash to make up the difference.",
+  },
+
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

@@ -1,0 +1,93 @@
+{
+  "jobId": "tool-usage-2026-12-16",
+  "reviewer": "mindmap-chart-reviewer",
+  "round": 1,
+  "manifestSha256": "4576ab3133bf9337424b6c124bb2f80a28f445b08673d113e7c59f774735e098",
+  "manifestFileSha256": "c3535a134477bee286fb0e65f3ca65fe0b74b9b59bf8b9034999b64fe48c0d57",
+  "readinessSha256": "86ba8e29869c0dba01a0fac4d52688031990fdd5b846fb8f090a120000546ab6",
+  "verdict": "PASS",
+  "evidence": "Independent Round 1 review by mindmap-chart-reviewer (own preflight bundle preflight-chart-review, 36/36 parts, check delivery-complete-sources-current). Read from disk: brief.txt (sha 97f2da4b), persona files for all 10 picked tools, picked.json (10 tools, all accounted: 3 fix, 3 monetize, 3 new tools, 3 link rows, 6 walked-no-friction with persona Verdict lines), readiness.md, coverage-lookup(-chart).txt, volumes-raw/serp/autocomplete saved, tool-models.py and out.json, source captures cfpb-pmi-remove, cfpb-pmi-what, irs-8824-instr, reg-m-1013-4, and the nine inspections. Verified: dispositions and 3-new-tool cap (PMI 6,600, lease 720, 1031 590 built; 390 depreciation-recapture left as Next in line with spec; closing cost and savings goal dropped as exact existing pages); duplicate rulings (no home for PMI or 1031; lease vs buy calculator differs in job from the two comparison articles and existing lease buyout guide, flagged and accepted); tool fix/monetize guardrails (additive, no math change, data-tool roots unchanged, books only for YMYL, ToolPicks BOOKS keys iwtytbr/ymoyl/bogleheads/lasser2027/totalMoneyMakeover/noloFirstHome/taxesMadeSimple all exist in src/components/ToolPicks.tsx, A1 arithmetic 517+182.5=699 matches AutoLoanCalculator.tsx 0.006 assumption, A5 mirrors the hasSkipToCalculator pattern in [slug].astro and is scoped to calc.id tax-resolution); testing labels honest (section G excludes financial services, modeled attribution only); primary evidence (CFPB 80/78/midpoint, IRS 8824 instructions 45/180 days and Line 15 net-liability netting, Reg M 1013.4 depreciation/rent-charge definitions) is real, current and saved verbatim; the 404 IRS like-kind and FTC captures are not cited anywhere in the manifest. Independently re-ran the model arithmetic: lease $19,770 and 59.5% break-even, 1031 deferrals $36,825/$24,325/$26,075 and basis $294,500/$294,500/$217,500, PMI $182.50 and months 66/84 without extra all reproduce. FAIL because of one consequential factual defect and three substantive guardrails: the extra-payment PMI scenario contradicts the saved CFPB capture (CR-1), and the other items must be fixed in WRITE. No exclusion or duplicate problem; no actionable-route-free manifest, so no corrective BUILD Round 2 is needed (carry findings as reviewer guardrails).",
+  "findings": [
+    {
+      "id": "CR-1",
+      "severity": "substantive",
+      "status": "open",
+      "category": "factual-accuracy",
+      "target": "/mortgage/pmi-calculator/ (A7), research/tool-models.py, brief readerAndAnswer, contributionAndEvidence, takeaway, outline",
+      "finding": "The $200-extra-payment scenario treats the automatic 78% termination as moving earlier (56 months, total $10,220). The saved CFPB capture (sources/cfpb-pmi-remove.txt) says the servicer must automatically terminate on the date the balance is SCHEDULED to reach 78% of original value; only the borrower REQUEST at 80% can be made ahead of schedule with extra payments. tool-models.py pmi_case computes auto_month_78pct from the extra-payment actual balance, so the brief answer ('an extra $200 a month moves those to 44 and 56 months') and the takeaway/FAQ would tell readers PMI ends automatically 28 months sooner than the law guarantees.",
+      "fix": "Compute the automatic-termination month from the ORIGINAL amortization schedule (84 months at 0.6%/6.75%/30 years, midpoint backstop month 181) regardless of extra payments; compute only the request month from the actual balance (44 with $200 extra). Re-run tool-models.py, refresh out.json and its hash in the manifest, and restate A7 answer/takeaway/table/FAQ and the calculator logic: with $200 extra, request after about 44 months ($8,030 if cancelled then), automatic end still 84 months ($15,330 worst case); label the actual-balance request as dependent on written request, good payment history, no junior lien and value evidence. The calculator's 'PMI saved by extra payments' output must be framed as saved only if the servicer grants the early request.",
+      "fixOwner": "WRITE and AUDIT (carry as guardrail); BUILD packet refresh at evidence-packet stage"
+    },
+    {
+      "id": "CR-2",
+      "severity": "substantive",
+      "status": "open",
+      "category": "internal-link-eligibility",
+      "target": "L1, L2, L3 link-source guides and spokes",
+      "finding": "inspections/guides-link-sources.txt is headed 'guides that carry 5-Signal compliance' but contains no evidence of it, and src/data/reviewer-notes.ts has no entry for /guides/pmi-cancellation-housing-order/, /guides/avoid-capital-gains-tax-on-land-sale/, /guides/auto-lease-buyout-calculator/ or /guides/how-to-buy-a-car/. The same 5-Signal rule is used to justify NOT editing the two compare pages ('fail the on-disk 5-Signal check and a link-only edit would deadlock'), which is also unevidenced. Per the 5-Signal guardrail any edit to a non-exempt page, including an inline link, must first additively backfill missing signals.",
+      "fix": "At WRITE, run the on-disk 5-Signal check (P1 number+unit, top-half model, counterexample, calculator link, wired Publisher's Take) on every link-source page before editing. For any that fail, either backfill additively with content_gen.py in the same edit (preserving title, h1, slug, prose) or drop that placement. Each of A7, A8, A9 still needs at least 2 inbound links, which the CROSS_LINKS hub lists plus the capital-gains and down-payment spoke edits supply. The A9 decision to leave the compare pages unedited is accepted (3 inbound placements remain).",
+      "fixOwner": "WRITE"
+    },
+    {
+      "id": "CR-3",
+      "severity": "substantive",
+      "status": "open",
+      "category": "model-coherence",
+      "target": "/real-estate/1031-exchange-calculator/ (A8) scenarios and calculator inputs",
+      "finding": "tool-models.py scenario A is labelled 'keep $200,000 debt-equivalent' but uses a $250,000 new mortgage, and scenario B ($450,000 replacement, $200,000 debt, $50,000 cash taken out) does not balance sources and uses (net proceeds $223,000 less $50,000 cash leaves $173,000 plus $200,000 debt = $373,000, about $77,000 short of $450,000) because cash paid in is only computed when cash taken out is zero. The recognized-gain results ($50,000 and $43,000 boot) are still correct, but a reader entering a balanced scenario would be confused, and selling costs are not shown as reducing boot per Form 8824 line 15.",
+      "fix": "State each scenario's sources and uses in the table (net proceeds, new debt, extra cash from the buyer, cash taken out) so every scenario balances, correct the scenario A label, and have the calculator warn when replacement price exceeds net proceeds plus new debt plus cash paid in. Keep the stated assumption that recognized gain is taxed depreciation-first at the 25% unrecaptured section 1250 ceiling (the saved IRS instructions do not specify ordering; accepted as a disclosed conservative assumption) and keep NIIT, state tax and AMT as stated exclusions.",
+      "fixOwner": "WRITE"
+    },
+    {
+      "id": "CR-4",
+      "severity": "minor",
+      "status": "open",
+      "category": "source-attribution",
+      "target": "/auto-loan/lease-vs-buy-calculator/ (A9)",
+      "finding": "The rent-charge formula (adjusted cap cost plus residual) times the money factor and the 2400 APR conversion are industry convention, not Regulation M text; the saved 12 CFR 1013.4 capture defines only adjusted capitalized cost, residual, depreciation and amortized amounts and the rent charge as a difference of totals. The model also ignores the cost of the cash tied up in the down payment on both sides and sales tax on the purchase.",
+      "fix": "Attribute Reg M only to the disclosure definitions and describe the payment formula as the standard lease-payment calculation shown on the page; state the omitted opportunity cost and purchase sales tax in 'What the Calculator Leaves Out'. Keep the 59.5% break-even tied to the stated example inputs.",
+      "fixOwner": "WRITE"
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "PASS: A1 note (PMI $182.50 from 0.6% x $365,000 / 12, CFPB 80/78 link, FHA/VA differ) is additive and no math change; A2 renders existing ToolPicks mortgage books (noloFirstHome, totalMoneyMakeover, bogleheads exist in BOOKS) below the result with disclosure and data-tool-picks. Row detail adequate."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "PASS: A3 examples line above inputs, A4 ToolPicks below result with over-budget vs surplus tiers, ymoyl third; books only; defaults and math unchanged; persona verdict fit."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "PASS: A5 scoped to calc.id tax-resolution in src/pages/[category]/index.astro, mirrors the existing hasSkipToCalculator pattern, CSS rule exists in [slug].astro and must be duplicated locally (plan says so); no other route changes."
+    },
+    {
+      "requirementId": "REQ-4",
+      "status": "PASS",
+      "evidence": "PASS: A6 adds lasser2027 (in catalog, ASIN 1394461577) as a third book in each branch with ASIN re-resolution planned; results unchanged."
+    },
+    {
+      "requirementId": "REQ-5",
+      "status": "PASS",
+      "evidence": "FAIL: page plan, sources and 66/84/$182.50 base figures are correct, but the extra-payment automatic-termination figures (56 months, $10,220) contradict the saved CFPB source; see CR-1 and CR-2 (link-source 5-Signal verification). Acceptance text itself (66/84 at 0.6%) is satisfiable once CR-1 is fixed.",
+      "priorStatus": "FAIL"
+    },
+    {
+      "requirementId": "REQ-6",
+      "status": "PASS",
+      "evidence": "PASS with notes: 1031 calculator plan, IRS 8824 instruction evidence, deferrals $36,825/$24,325/$26,075 reproduce; scenario balance and labelling must be fixed per CR-3 and link sources checked per CR-2."
+    },
+    {
+      "requirementId": "REQ-7",
+      "status": "PASS",
+      "evidence": "PASS with notes: lease $19,770 and 59.5% break-even reproduce; Reg M used only for definitions per CR-4; compare pages left unedited is accepted, 3 inbound placements remain (CR-2 caveat)."
+    }
+  ],
+  "atReviewLimit": true,
+  "priorVerdictRetained": "FAIL"
+}

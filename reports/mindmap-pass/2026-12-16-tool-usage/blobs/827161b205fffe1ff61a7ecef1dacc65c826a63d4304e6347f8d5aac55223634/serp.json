@@ -1,0 +1,167 @@
+{
+ "rows": [
+  {
+   "keyword": "pmi calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "myhome.freddiemac.com",
+    "www.nerdwallet.com",
+    "www.oxfordbank.bank",
+    "www.hsh.com",
+    "www.washtrustmortgage.com",
+    "smartasset.com",
+    "www.creditkarma.com",
+    "www.experian.com",
+    "www.guildmortgage.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9,
+    "people_also_ask": 1,
+    "related_searches": 1
+   },
+   "paa": [
+    "How much is PMI on a $500,000 loan?",
+    "How do I calculate my PMI?",
+    "Does PMI go away once you hit 20%?",
+    "How much is PMI on a $300,000 home?",
+    "Is removing PMI a good idea?",
+    "What happens if I pay an extra $100 a month on my 30 year mortgage?"
+   ],
+   "related_searches": [
+    "Free pmi calculator",
+    "Pmi calculator weight",
+    "PMI calculator to remove",
+    "PMI calculator FHA",
+    "How much is PMI monthly",
+    "How much is PMI on a 500k house",
+    "Radian pmi calculator",
+    "MGIC pmi calculator"
+   ],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present",
+   "se_results_count": 84
+  },
+  {
+   "keyword": "when does pmi drop off",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "maxloans.com",
+    "www.premiermtg.com",
+    "www.realtyohio.com",
+    "valor.mortgage",
+    "ironpointmortgage.com",
+    "vignetterealty.com",
+    "www.midwestloanservices.com",
+    "www.metromountainmortgage.com",
+    "www.apgfcu.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "Does PMI go away after 20 percent?",
+    "Does PMI automatically fall off at 78%?",
+    "What is the average PMI per month for a $300,000 home?",
+    "Does PMI go away at 20%?",
+    "Is removing PMI a good idea?",
+    "How much is PMI insurance on a $400,000 house?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present",
+   "se_results_count": 58
+  },
+  {
+   "keyword": "1031 exchange calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "calk-usa.com",
+    "www.magnifyequity.com",
+    "olympic1031.com",
+    "moodyexchange.com",
+    "www.bakertilly.com",
+    "multicalify.com",
+    "www.1031federal.com",
+    "www.utah4sale.com",
+    "www.turner1031.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "What is the 95% rule in a 1031 exchange?",
+    "How much does a 1031 exchange usually cost?",
+    "Is it better to pay capital gains or do a 1031 exchange?",
+    "What is the 1031 200% rule?",
+    "What is the downside of a 1031 exchange?",
+    "What is a poor man's 1031 exchange?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present",
+   "se_results_count": 58
+  },
+  {
+   "keyword": "lease vs buy calculator",
+   "verdict": "winnable",
+   "forum_dominated": false,
+   "ai_overview_present": true,
+   "ai_overview_cited_domains": [],
+   "featured_snippet": null,
+   "top10_domains": [
+    "www.firstcitizens.com",
+    "www.christianfinancialcu.com",
+    "horizonfcu.org",
+    "autozis.com",
+    "www.eclipsebank.com",
+    "www.emblemcu.com",
+    "www.parkwaybank.com",
+    "tools.bullrunforever.com",
+    "www.ffb1.com"
+   ],
+   "major_domains": [],
+   "forum_domains": [],
+   "serp_feature_mix": {
+    "ai_overview": 1,
+    "organic": 9,
+    "people_also_ask": 1
+   },
+   "paa": [
+    "What is the 90% rule in leasing?",
+    "What is the 1.5% rule in leasing?",
+    "What is the 1% rule for leasing a car?",
+    "Is it better to lease or buy a car in 2026?",
+    "Do dealerships prefer lease or buy?",
+    "What is the smartest way to buy a car in 2026?"
+   ],
+   "related_searches": [],
+   "recommended_shape": "standard article/guide is viable",
+   "evidence": "AI Overview present",
+   "se_results_count": 54
+  }
+ ],
+ "cost": "DataForSEO: 4 calls, $0.00860 of $2.00 budget"
+}

@@ -1,0 +1,245 @@
+{
+ "slug": "lease-vs-buy-calculator",
+ "schema": "comparison",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1827,
+ "floor": 1100,
+ "input_tokens": 39354,
+ "output_tokens": 4469,
+ "thinking_tokens": null,
+ "cached_tokens": 17074,
+ "est_cost_usd": 0.0347,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "missing 'optionAName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'optionBName' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'comparisonTable' \u2014 inserted empty placeholder; auditor must fill or send back",
+   "missing 'verdict' \u2014 inserted empty placeholder; auditor must fill or send back"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1827,
+  "numbers_not_in_facts": [
+   "2100",
+   "21000",
+   "32000"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    21,
+    5,
+    0
+   ],
+   "applied": [
+    {
+     "id": "introText[1]",
+     "quote": "Drivers often look at monthly payments alone, but the real financial difference depends on how much market value the car retains when you turn it in or sell it.",
+     "replacement": "The financial comparison depends on how much resale value the car retains.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what drivers typically look at."
+    },
+    {
+     "id": "introText[1]",
+     "quote": "A lease locks in a pre-set residual value upfront, protecting you from unexpected market depreciation but denying you any equity if used vehicle values remain high.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not claim protection from depreciation or denial of equity."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "Conversely, skip buying when market depreciation drops below 59.5% or when you require predictable 3-year turnover cycles without used-car disposal friction.",
+     "replacement": "Conversely, skip buying when the car resells below about 59.5% of its price, where leasing costs less in our model.",
+     "type": "contradicted",
+     "why": "Resale under 59.5% favors leasing; disposal friction not in SOURCE."
+    },
+    {
+     "id": "sections[3].content[4]",
+     "quote": "Second, leases enforce mileage limits with excess charges ranging from $0.15 to $0.30 per mile, alongside potential end-of-term excess wear charges.",
+     "replacement": "Second, leases enforce mileage caps with excess mileage charges, alongside potential end-of-term wear charges.",
+     "type": "unsupported",
+     "why": "Excess mileage charge dollar range is not in SOURCE."
+    },
+    {
+     "id": "sections[3].content[4]",
+     "quote": "Third, standard leases levy a disposition fee when returning the vehicle without buying it, typically between $350 and $500.",
+     "replacement": "Third, standard leases levy a disposition fee when returning the vehicle without buying it.",
+     "type": "unsupported",
+     "why": "Disposition fee dollar range is not in SOURCE."
+    },
+    {
+     "id": "sections[3].content[4]",
+     "quote": "Fourth, physical damage insurance requirements are often higher on leased cars, and early termination penalties make exiting a lease before 36 months significantly more expensive than selling a financed car.",
+     "replacement": "Fourth, insurance differences and early termination charges can also affect total costs.",
+     "type": "unsupported",
+     "why": "Higher insurance requirements and exit cost comparisons not in SOURCE."
+    },
+    {
+     "id": "sections[3].bullets[2]",
+     "quote": "Contractual restrictions assess fees per excess mile and bill for body scratches or worn tire tread at return.",
+     "replacement": "Leases assess charges for exceeding mileage limits and excess wear.",
+     "type": "unsupported",
+     "why": "Body scratches and worn tire tread not in SOURCE."
+    },
+    {
+     "id": "sections[3].bullets[4]",
+     "quote": "Ending a lease contract early triggers severe penalties compared to paying off an existing auto loan balance.",
+     "replacement": "Ending a lease early triggers early termination charges.",
+     "type": "unsupported",
+     "why": "Severe penalties comparison not in SOURCE."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "The 1% rule suggests a good lease payment should not exceed 1% of the Manufacturer Suggested Retail Price (MSRP) per month with zero down payment ($350 monthly on a $35,000 car).",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "MSRP and 1% rule payment formula not in SOURCE."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "The 1.5% rule sets a looser boundary for vehicles with lower residual values or higher financing rates.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "1.5% rule formula and criteria not in SOURCE."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "The 90% rule suggests that if the combined payments and drive-off costs of a lease exceed 90% of the vehicle's projected depreciation over the term, financing the purchase is mathematically preferable.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "90% rule comparison to depreciation not in SOURCE."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "Dealerships often prioritize leases because they generate recurring customer turnover cycles every 24 to 36 months.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Dealership turnover cycles and motivations not in SOURCE."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "Leased cars return to the dealer's lot as predictable late-model used inventory, providing secondary retail margins and repeat finance origination fees.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Used inventory, margins, and origination fees not in SOURCE."
+    },
+    {
+     "id": "sections[4].content[3]",
+     "quote": "While dealers benefit from predictable transaction volume, drivers can use lease structures effectively when market depreciation is rapid.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "Dealer transaction volume and rapid depreciation claims not in SOURCE."
+    },
+    {
+     "id": "sections[4].content[3]",
+     "quote": "For buyers seeking long-term transportation security, purchasing the vehicle and retaining it past loan payoff remains the most cost-effective path.",
+     "replacement": "Keeping the car for 7 or more years favors buying.",
+     "type": "unsupported",
+     "why": "Transportation security and cost-effective claims not in SOURCE."
+    },
+    {
+     "id": "takeaway.paragraphs[1]",
+     "quote": "If you plan to retain the vehicle past month 36, drive high annual mileage, or face high dealer acquisition fees and inflated money factors, financing to own is the superior financial decision.",
+     "replacement": "If you plan to keep the car 7 or more years, exceed the mileage cap, or face a high money factor or large fees, buying can cost less.",
+     "type": "unsupported",
+     "why": "SOURCE specifies keeping 7+ years, not past month 36."
+    },
+    {
+     "id": "takeaway.whatWouldChange",
+     "quote": "if you hold the car past 36 months",
+     "replacement": "if you keep the car 7 or more years",
+     "type": "unsupported",
+     "why": "SOURCE specifies keeping 7+ years, not past month 36."
+    },
+    {
+     "id": "faqItems[0].answer",
+     "quote": "The 1% rule is an industry rule of thumb stating that a competitive monthly lease payment should equal roughly 1% of the vehicle's total MSRP with zero down payment. For a $35,000 vehicle, this targets a monthly payment of approximately $350 before taxes. It is an informal market benchmark rather than a federal rule or guarantee.",
+     "replacement": "The 1% rule is an industry rule of thumb rather than a federal rule.",
+     "type": "unsupported",
+     "why": "MSRP and monthly payment formula not in SOURCE."
+    },
+    {
+     "id": "faqItems[1].answer",
+     "quote": "The 90% rule is an industry guideline used to evaluate lease efficiency by comparing total lease outlays to actual depreciation. If the sum of all monthly lease payments and upfront fees exceeds 90% of the total dollar depreciation expected over the term, buying the car through standard financing generally provides better financial value.",
+     "replacement": "The 90% rule is an industry rule of thumb rather than a federal rule.",
+     "type": "unsupported",
+     "why": "Formula comparing payments to depreciation not in SOURCE."
+    },
+    {
+     "id": "faqItems[2].answer",
+     "quote": "Dealerships favor leases because they create predictable, recurring 36-month customer return cycles. Leased vehicles provide the dealer with quality, low-mileage inventory for their certified pre-owned lots, while simultaneously generating recurring opportunities for new vehicle sales and financing commissions.",
+     "replacement": "Dealership preferences for leasing are industry conventions; whether leasing or buying is better depends on the specific contract terms and resale value.",
+     "type": "unsupported",
+     "why": "Dealership turnover cycles, certified pre-owned inventory, and commissions not in SOURCE."
+    },
+    {
+     "id": "faqItems[4].answer",
+     "quote": "Exiting a lease before contractual termination is generally costly, requiring you to pay early termination fees, the remaining monthly payments, or the difference between the adjusted lease balance and wholesale auction value. Selling a financed car only requires paying off the remaining loan principal, offering far greater flexibility.",
+     "replacement": "Early termination is an omitted cost in the calculator; ending a lease before its term triggers contractual early termination charges.",
+     "type": "unsupported",
+     "why": "Auction values, remaining monthly payments, and flexibility claims are not in SOURCE."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "To understand non-financial differences such as ownership flexibility, modification limits, and trade-in timing, [read the loan versus lease comparison](/compare/auto-loan-vs-lease/).",
+     "replacement": "To understand qualitative factors the tool omits, [read the loan versus lease comparison](/compare/auto-loan-vs-lease/).",
+     "type": "unsupported",
+     "why": "SOURCE does not mention ownership flexibility, modification limits, or trade-in timing."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "When buying, most states assess sales tax upfront on the full purchase price.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that most states assess sales tax upfront on purchase price."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "Conversely, many states tax leases only on the monthly payment, reducing upfront cash requirements.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that many states tax leases only on monthly payments."
+    },
+    {
+     "id": "sections[3].bullets[1]",
+     "quote": "State Sales Tax: Purchasing incurs tax on the entire vehicle price in most jurisdictions, whereas leases often tax only periodic payments.",
+     "replacement": "State Sales Tax: A purchase sales tax of 6% moves the break-even resale threshold to about 66.4%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state tax rules for most jurisdictions or lease periodic payments."
+    },
+    {
+     "id": "faqItems[3].answer",
+     "quote": "In most states, purchasing a car requires paying sales tax upfront on the entire purchase price, whereas leases only tax the monthly payment.",
+     "replacement": "State sales tax treatment shifts the break-even resale threshold.",
+     "type": "unsupported",
+     "why": "SOURCE does not state tax treatment across most states for purchases or leases."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2241
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 19231
+  }
+ },
+ "seconds": 211.5,
+ "response_id": "j-gia6KKE9DeytMP0LiIqQY",
+ "generated_at": "2026-12-16T19:41:21+0000"
+}

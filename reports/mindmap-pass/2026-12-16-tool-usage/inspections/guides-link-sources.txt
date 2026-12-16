@@ -1,0 +1,45 @@
+# Inspection: guides that carry 5-Signal compliance and serve as inbound link sources (src/data/guides.ts, first 3500 chars after each slug)
+
+## auto-lease-buyout-calculator
+    slug: "auto-lease-buyout-calculator",
+    title: "Auto Lease Buyout Calculator: Is It Worth It?",
+    metaDescription:
+      "Calculate your lease buyout cost — residual value, purchase-option fee, and sales tax — then compare it to financing a used car or leasing again.",
+    h1: "Auto Lease Buyout Calculator: Is It Worth It?",
+    cardBlurb: "Residual value, purchase-option fees, sales tax, and a side-by-side against financing a comparable used car.",
+    introText:
+      "A lease buyout price isn't just the residual value listed in your lease contract. It's the residual value plus a purchase-option fee and, in most states, sales tax on that amount. If you're buying out early, the math gets even more complex. This guide explains where the number comes from and how to determine whether buying out is better than turning in the car.",
+    sections: [
+      {
+        heading: "What a lease buyout actually costs",
+        body: "Your total buyout cost is the residual value stated in your lease, plus a purchase-option fee (commonly $300 to $500), plus sales tax on that amount in most states, according to the [CFPB's guidance on leasing versus buying](https://www.consumerfinance.gov/ask-cfpb/what-should-i-know-about-leasing-versus-buying-a-car-en-815/).\n\nSay your residual value is $21,000, your purchase-option fee is $350, and your state charges 6% sales tax on the residual. Sales tax adds $21,000 × 0.06 = $1,260. Your total buyout cost is $21,000 + $350 + $1,260 = $22,610.",
+      },
+      {
+        heading: "How the residual value was set in the first place",
+        body: "The residual value was calculated when you signed the lease, as a projected percentage of the car's value at lease-end. Your monthly lease payment itself is built from two pieces: depreciation (the drop from cap cost to residual, spread over the term) and a finance charge based on the money factor, the lease equivalent of an interest rate.\n\nOn a car with a $35,000 capitalized cost, a $21,000 residual (60%), a 0.00125 money factor, and a 36-month term: depreciation is ($35,000 − $21,000) ÷ 36 = $388.89 a month, and the finance charge is ($35,000 + $21,000) × 0.00125 = $70.00 a month. Total payment (before tax): $458.89. The residual value you'll pay to buy out the car is the same $21,000 baked into that payment from day one.",
+      },
+      {
+        heading: "Early buyout vs. end-of-lease buyout",
+        body: "Buying out before your lease term ends usually costs more than waiting, because an early payoff includes the present value of your remaining scheduled payments on top of the residual — not just the residual alone. Most leases don't print this early-payoff number in the contract; you have to call your leasing company for the exact figure.\n\nIf you're near the natural end of your lease term, waiting for the standard end-of-lease buyout is almost always cheaper than paying out early, unless you're facing steep mileage-overage or wear-and-tear charges that a buyout would avoid entirely.",
+      },
+      {
+        heading: "Buyout vs. financing a comparable used car vs. leasing again",
+        body: "| | Buy out your lease | Finance a used car | Lease again |\n|---|---|---|\n| You already know the car's condition | Yes | No — unknown history | Yes (new car) |\n| Avoids mileage/wear-and-tear fees | Yes | N/A | No — new limits apply |\n| Upfront cost | Residual + fee + tax | Down payment + fees | Often lowest |\n| Long-term ownership | Yes, onc
+
+## how-to-buy-a-car
+    slug: "how-to-buy-a-car",
+    title: "How to Buy a Car: A Step-by-Step Car Buying Guide",
+    metaDescription:
+      "Learn how to buy a car the smart way. This car buying guide walks you through budget, financing, interest, payoff, and the traps to avoid.",
+    h1: "How to Buy a Car: A Smart Step-by-Step Guide",
+    cardBlurb: "Set a real budget, get preapproved, know the interest, and dodge the dealership traps.",
+    introText:
+      "Learning how to buy a car starts with one key idea: the sticker price isn't the real price. This car buying guide takes you through every step, from setting a budget to signing the loan. You'll learn what a car truly costs, how to avoid the most common traps, and how to run the numbers yourself at every stage using the free tools linked below.",
+    sections: [
+      { heading: "Step 1: Set a realistic budget before you shop", body: "Your car budget should cover far more than the monthly payment. A common rule is 20/4/10: put 20% down, finance for no more than four years, and keep total car costs under 10% of your income. The CFPB warns that the true cost of ownership also includes insurance, registration, gas, maintenance, and repairs.\n\nFigure out a safe price range before you fall in love with a car. Use our [car affordability calculator](/auto-loan/car-affordability-calculator/) to see what you can comfortably spend. Knowing your ceiling keeps you from stretching the loan to fit the car. Already leasing and thinking about keeping the car instead? The buying math is different — see our [auto lease buyout calculator guide](/guides/auto-lease-buyout-calculator/) for what you'd actually pay. Still deciding between the two paths in the first place? Our [buying vs. leasing a car](/compare/buying-vs-leasing-a-car/) comparison breaks down the real cost difference with a worked example." },
+      { heading: "Step 2: Get preapproved and understand the loan", body: "Getting preapproved before you visit a dealer puts you in control. A preapproval is a loan offer from a bank or credit union that lists your rate, term, and maximum amount. The CFPB recommends getting preapproved so you can shop around and compare it against any dealer financing.\n\nFour things shape every car loan: the price, your down payment, the interest rate, and the loan term. Change any one and the payment moves. Test different combinations with our [auto loan calculator](/auto-loan/) so you know your numbers before you negotiate. With a bankruptcy in your past, follow [the steps to finance a car after Chapter 7](/guides/buying-a-car-after-bankruptcy/)." },
+      { heading: "Step 3: Know what the interest really costs", body: "Interest is the price you pay to borrow, and it adds up quietly over the years. The CFPB advises comparing the APR and total amount financed, not just the monthly payment. A lower payment often hides a higher total cost.\n\nSee exactly how much interest you would pay over the life of a loan with our [auto loan interest calculator](/auto-loan/interest-calculator/). When you can see the full interest cost, a slightly higher payment on a shorter loan often looks like the better deal." },
+      { heading: "Step 4: Plan to pay it off faster and save", body: "Paying extra each month shrinks both your loan and your total interest. Because interest is charged on the balance you still owe, lowering that balance sooner saves real money. Even small extra payments can shorten the loan by months.\n\nBefore you sign, model a 
+
+## rental-property-tax-deductions
+

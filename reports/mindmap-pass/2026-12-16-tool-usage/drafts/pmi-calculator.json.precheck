@@ -1,0 +1,185 @@
+{
+  "slug": "pmi-calculator",
+  "metaTitle": "PMI Calculator: Monthly Cost and When PMI Ends",
+  "metaDescription": "Calculate your monthly private mortgage insurance (PMI) cost, scheduled removal at 80% loan-to-value, and automatic termination at 78% under CFPB rules.",
+  "h1": "PMI Calculator: Monthly Cost and When PMI Ends",
+  "subtitle": "Estimate monthly private mortgage insurance premiums, projected cancellation dates, and total lifetime cost on conventional home loans.",
+  "introText": [
+    "On a conventional loan of $365,000 with 14% down on a $425,000 home at an assumed 0.6% annual rate, private mortgage insurance (PMI) costs $182.50 a month. You can request cancellation after 66 payments once your principal balance reaches 80% of the original property value, while your loan servicer must automatically terminate coverage after 84 payments once the balance reaches 78% on the original schedule.",
+    "Those dates represent a total lifetime cost of $12,045 if canceled by written request at payment 66, compared to $15,330 if you wait for automatic termination at payment 84. In our internal calculation based on rules established under the Homeowners Protection Act of 1998, asking your servicer to cancel coverage the moment you cross the 80% threshold saves $3,285 on that exact loan profile.",
+    "Paying an extra $200 toward principal every month accelerates your balance reduction, bringing your loan down to 80% loan-to-value (LTV) at payment 44 instead of payment 66. However, under Consumer Financial Protection Bureau guidelines, extra payments do not move the automatic cancellation date from month 84 because federal law ties automatic termination strictly to the original amortization schedule."
+  ],
+  "inlineCta": {
+    "text": "Need to price your full monthly housing commitment including principal, interest, property taxes, and hazard insurance alongside PMI?",
+    "buttonLabel": "View Mortgage Calculator",
+    "buttonHref": "/mortgage"
+  },
+  "sections": [
+    {
+      "id": "modeled-scenarios",
+      "heading": "How We Modeled PMI on a $425,000 Home",
+      "content": [
+        "In our internal calculation, we evaluated three conventional loan scenarios for a $425,000 purchase with $60,000 down, creating an initial loan balance of $365,000 at a 6.75% fixed interest rate over 30 years. The monthly principal and interest payment across all three base cases is $2,367.38. We then applied two common annual PMI rates alongside an accelerated principal prepayment schedule to isolate how premiums accumulate over time.",
+        "Scenario A assumes a standard annual premium of 0.6% with no prepayments. This yields a monthly PMI cost of $182.50. Under the loan's standard amortization schedule, the borrower reaches the 80% loan-to-value benchmark at payment 66, having paid $12,045 in total PMI fees. If the borrower misses the request window, the balance reaches the mandatory 78% threshold at payment 84, pushing cumulative insurance premiums to $15,330.",
+        "Scenario B evaluates a higher annual premium of 1.0%, reflecting a borrower with a lower credit tier or higher risk characteristics. Here, monthly PMI jumps to $304.17. The timeline to reach the 80% and 78% thresholds remains identical at 66 and 84 months, but total out-of-pocket costs rise to $20,075 at the request date and $25,550 at automatic termination. Scenario C returns to the 0.6% premium but adds $200 a month in extra principal. The accelerated principal drops the balance to 80% at payment 44, cutting total PMI paid to $8,030 if the servicer approves the early request. The automatic termination date remains fixed at payment 84.",
+        "When to walk away (counterexample): Walk away if you put down 20% or more, which equals $85,000 on a $425,000 purchase. At an 80% starting loan-to-value ratio, conventional loans carry zero monthly PMI, making both cancellation schedules and prepayment strategies irrelevant. Similarly, skip this calculator model when evaluating government-backed mortgages; loans insured by the Federal Housing Administration (FHA) charge a mortgage insurance premium (MIP) that generally persists for the entire life of the loan regardless of your remaining balance."
+      ],
+      "table": {
+        "caption": "Conventional Mortgage PMI Scenarios ($425,000 Purchase, $365,000 Loan, 6.75% Interest Rate)",
+        "headers": [
+          "Scenario Name",
+          "Annual PMI Rate",
+          "Monthly PMI Cost",
+          "Request Month (80% LTV)",
+          "Automatic End Month (78% LTV)",
+          "Total PMI (Request Date)",
+          "Total PMI (Automatic End)"
+        ],
+        "rows": [
+          [
+            "Scenario A (Base Case)",
+            "0.60%",
+            "$182.50",
+            "Month 66",
+            "Month 84",
+            "$12,045.00",
+            "$15,330.00"
+          ],
+          [
+            "Scenario B (Higher Risk Tier)",
+            "1.00%",
+            "$304.17",
+            "Month 66",
+            "Month 84",
+            "$20,075.00",
+            "$25,550.00"
+          ],
+          [
+            "Scenario C ($200 Extra Monthly Principal)",
+            "0.60%",
+            "$182.50",
+            "Month 44",
+            "Month 84",
+            "$8,030.00",
+            "$15,330.00"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "pmi-removal-rules",
+      "heading": "When Can You Remove Private Mortgage Insurance",
+      "content": [
+        "Federal rights governing the cancellation and termination of private mortgage insurance stem from the Homeowners Protection Act of 1998, with regulatory oversight provided by the Consumer Financial Protection Bureau. These statutory protections apply specifically to conventional mortgages on single-family primary residences closed on or after July 29, 1999.",
+        "The law establishes two distinct mechanisms for eliminating coverage: borrower-requested cancellation at 80% loan-to-value and automatic servicer termination at 78% loan-to-value. Confusing these two standards is the primary reason homeowners leave thousands of dollars in unnecessary insurance payments on the table.",
+        "Borrower-requested cancellation gives you the right to submit a formal written request to your mortgage servicer once your principal balance reaches 80% of the original value of the property. Under published guidelines from the [Consumer Financial Protection Bureau on when you can remove PMI](https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/), your servicer must approve this cancellation if you satisfy four statutory conditions:",
+        "First, you must deliver your request in writing directly to the loan servicer. Second, you must possess an acceptable payment track record, defined as being fully current on your payments with no 30-day late payments within the past twelve months and no 60-day late payments within the past twenty-four months. Third, you must verify that the property has no junior liens, such as a second mortgage or a home equity line of credit. Fourth, you must provide documentation, typically through a professional appraisal ordered by the servicer, demonstrating that the market value of your home has not declined below its original purchase valuation.",
+        "If you make accelerated principal payments, you can submit this written request as soon as your outstanding balance touches the 80% threshold. In our Scenario C model with $200 in monthly prepayments, that point arrives at payment 44. If approved, you stop paying insurance fees twenty-two months ahead of schedule, saving $4,015 compared to the standard request timeline.",
+        "Automatic termination functions under a separate, rigid standard that does not require an appraisal or a written borrower request. The loan servicer must terminate PMI coverage automatically on the date your principal balance is scheduled to touch 78% of the original value, provided your account is current. Crucially, the statute commands servicers to compute this termination date using the original amortization schedule. Prepaying your principal does not move this automatic milestone forward.",
+        "The Homeowners Protection Act provides a third backstop known as final termination. If you have not qualified for earlier cancellation due to prior delinquency or property encumbrances, the servicer must drop PMI the month following the midpoint of your original loan amortization schedule. For a standard 30-year fixed mortgage comprising 360 monthly payments, final termination takes effect at payment 181, provided your payments are up to date."
+      ],
+      "bullets": [
+        "Written cancellation request permitted at 80% loan-to-value based on original property value.",
+        "Good payment history required: zero 30-day delinquencies in the past year, zero 60-day delinquencies in two years.",
+        "No subordinate financing: property must be free of second mortgages or junior home equity lines.",
+        "Value preservation: homeowner must document that property value has not fallen below original appraisal.",
+        "Automatic servicer termination mandated at 78% loan-to-value based strictly on original amortization schedule.",
+        "Midpoint rule ends coverage at payment 181 on a 30-year loan regardless of remaining loan balance."
+      ]
+    },
+    {
+      "id": "original-value-rules",
+      "heading": "Understanding Original Value and Executive Actions",
+      "content": [
+        "A critical legal definition in the Homeowners Protection Act is original value. Federal guidelines dictate that original value equals the lesser of the contract sales price or the appraised property value at the exact time of purchase. If you purchased a residence for $425,000 but the lender appraisal arrived at $420,000, your 80% cancellation threshold is calculated against $420,000 ($336,000 maximum balance), not the contract price.",
+        "If you subsequently complete a mortgage refinance, the new appraised value established during that refinancing transaction replaces the purchase figure as your updated original value for all subsequent cancellation calculations.",
+        "Homeowners frequently inquire whether rapid home appreciation allows them to bypass the original amortization schedule. While the Homeowners Protection Act guarantees removal rights based on the original value, Fannie Mae and Freddie Mac maintain separate servicing guidelines that permit cancellation based on current market value. These investor guidelines typically require you to hold the loan for at least two years and establish a lower loan-to-value ratio, such as 75% for loans between two and five years old or 80% for loans seasoning past five years, supported by an official servicer-ordered broker price opinion or appraisal.",
+        "Federal policy initiatives periodically generate confusion regarding these statutory requirements. In October 2026, an executive housing order addressed mortgage insurance mechanisms. However, as detailed in our guide on [automatic PMI cancellation under the 2026 housing order](/guides/pmi-cancellation-housing-order), that administrative action merely authorized a future pilot program under the Federal Housing Finance Agency for newly originated loans. It did not alter existing Consumer Financial Protection Bureau regulations or cancel PMI on loans already active in the market today."
+      ]
+    },
+    {
+      "id": "what-changes-pmi-cost",
+      "heading": "What Changes Private Mortgage Insurance Rates",
+      "content": [
+        "Private mortgage insurance is arranged by your lender through private underwriters to protect the investor against financial loss if you default. As outlined by the [Consumer Financial Protection Bureau on private mortgage insurance details](https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/), PMI premiums vary significantly across borrowers because pricing is structured around individual default risk.",
+        "The primary pricing driver is your credit score. Underwriters assign the lowest annual premium multipliers to borrowers with credit scores of 760 or above, where rates typically range from 0.3% to 0.6% of the original loan balance. Borrowers with credit scores below 660 can face premium multipliers exceeding 1.2% to 1.5% for identical property transactions.",
+        "Loan-to-value ratio represents the second major cost variable. A borrower putting down 15% presents substantially lower risk to an insurer than a borrower putting down 3% or 5%, resulting in a lower initial rate multiplier. To evaluate how altering your upfront equity changes your financing structure, [see how a bigger down payment avoids PMI](/mortgage/down-payment-calculator/) entirely by crossing the 20% equity threshold.",
+        "Loan structure and occupancy also alter premium rates. Fixed-rate loans carry lower insurance pricing than adjustable-rate mortgages because interest rate volatility introduces default risk. Similarly, financing a primary single-family residence qualifies for preferable rates compared to multi-unit properties, second homes, or investment purchases.",
+        "Borrowers can also choose between alternative premium payment structures. While monthly premiums added to the standard escrow billing represent the standard choice, lenders may offer single-premium upfront policies paid at closing or split-premium options that combine an upfront fee with reduced monthly installments. In our calculator models, we utilize an annual rate of 0.6% assessed against the original loan amount, divided across twelve monthly installments."
+      ]
+    },
+    {
+      "id": "faq",
+      "heading": "Frequently Asked Questions About PMI",
+      "content": [
+        "Review common operational questions regarding private mortgage insurance calculations, early cancellation requests, and loan program distinctions."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway on Managing Mortgage Insurance",
+    "paragraphs": [
+      "Submitting a formal written cancellation request to your mortgage servicer the moment your loan touches 80% loan-to-value is almost always preferable to waiting for automatic termination at 78%. On our baseline $365,000 loan, that eighteen-month difference between payment 66 and payment 84 saves $3,285 in out-of-pocket insurance fees. Making extra principal payments of $200 per month accelerates your ability to request removal to payment 44, potentially reducing your total insurance expense to $8,030. However, because federal law ties automatic cancellation to the original amortization schedule, prepayments only produce savings if you fulfill all servicer verification requirements and your servicer approves the early request in writing."
+    ],
+    "conditions": "Applies to conventional mortgages on single-family primary residences where original value is based on the purchase price. Assumes the borrower maintains on-time payments, holds zero junior liens, and can prove property value has not fallen below the purchase baseline.",
+    "whatWouldChange": "The analysis flips if you put down 20% or more (eliminating PMI entirely), hold an FHA loan subject to lifelong mortgage insurance premiums, hold a VA loan with zero mortgage insurance, or experience a decline in home value that prevents the servicer from granting an early cancellation request."
+  },
+  "faqItems": [
+    {
+      "question": "How much is PMI on a $300,000 loan?",
+      "answer": "At an assumed annual premium rate of 0.5%, monthly PMI on a $300,000 loan is $125.00. If your credit profile or loan-to-value ratio results in a 1.0% annual rate, the monthly cost doubles to $250.00."
+    },
+    {
+      "question": "How much is PMI on a $500,000 loan?",
+      "answer": "At an assumed annual rate of 0.5%, monthly PMI on a $500,000 loan is $208.33. At an annual rate of 1.0%, the monthly payment rises to $416.67."
+    },
+    {
+      "question": "Does PMI go away once you hit 20% equity?",
+      "answer": "PMI does not disappear automatically the moment your equity reaches 20%. You must submit a written request to your servicer, have a clean payment history, verify no second mortgages exist, and demonstrate that your property value has not declined."
+    },
+    {
+      "question": "Does PMI automatically fall off at 78%?",
+      "answer": "Yes, federal law requires your servicer to terminate PMI automatically on the date your principal balance is scheduled to reach 78% of the original property value, provided your payments are current. This automatic date is based on your original amortization schedule and is not moved forward by extra principal payments."
+    },
+    {
+      "question": "Is removing PMI early worth the cost of an appraisal?",
+      "answer": "Removing PMI early is usually worth the investment. An appraisal typically costs between $400 and $600, whereas eliminating a $182.50 monthly PMI payment recovers that cost in approximately three months."
+    },
+    {
+      "question": "Does PMI apply to FHA loans?",
+      "answer": "No, FHA mortgages do not use private mortgage insurance. Instead, FHA loans require federal mortgage insurance premiums (MIP), which include an upfront fee paid at closing and an annual premium that generally persists for the entire life of the loan when putting down less than 10%."
+    }
+  ],
+  "ctaTitle": "Calculate Your Complete Monthly Mortgage Obligation",
+  "ctaText": "Use our mortgage calculation tools to model your total principal, interest, taxes, and insurance payments across different down payment scenarios.",
+  "ctaButton": "Explore Mortgage Tools",
+  "relatedLinks": [
+    {
+      "title": "Mortgage Calculator",
+      "description": "Calculate complete monthly payments including principal, interest, property taxes, and homeowners insurance.",
+      "href": "/mortgage",
+      "category": "Mortgage Tools"
+    },
+    {
+      "title": "Down Payment Calculator",
+      "description": "Evaluate required cash down payments, loan-to-value ratios, and options to avoid PMI.",
+      "href": "/mortgage/down-payment-calculator/",
+      "category": "Mortgage Spoke"
+    },
+    {
+      "title": "Probate vs Living Trust Calculator",
+      "description": "Compare estate administration costs, attorney statutory fees, and asset transfer timelines.",
+      "href": "/probate/cost-vs-trust-calculator",
+      "category": "Estate Planning"
+    }
+  ],
+  "sourceNote": "Federal cancellation thresholds and servicer obligations derived from the Homeowners Protection Act of 1998 and Consumer Financial Protection Bureau bulletin guidelines. Monthly premium examples and amortization dates reflect our internal mathematical modeling based on stated loan inputs.",
+  "pricingNote": "Assumed 0.6% and 1.0% annual PMI rates are baseline analytical modeling figures. Actual private mortgage insurance premiums are determined by individual private underwriters based on borrower credit tier, loan-to-value ratio, and property occupancy.",
+  "publishedDate": "2026-12-16",
+  "updatedDate": "2026-12-16",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-12-16",
+    "note": "Many homebuyers assume mortgage insurance simply drops off the moment their home builds twenty percent equity. However, servicers require a formal written request and proof of property value before removing coverage ahead of the standard schedule. Taking the time to monitor your loan balance and submit that paperwork immediately can save thousands of dollars in unnecessary fees."
+  }
+}

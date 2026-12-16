@@ -386,6 +386,7 @@ export const CROSS_LINKS: Record<string, CrossLink[]> = {
     { href: "/business-loan-payoff/", label: "Paying down a business loan early?" },
   ],
   "auto-loan": [
+    { href: "/auto-loan/lease-vs-buy-calculator/", label: "Lease or buy? Compare the full cost" },
     { href: "/debt-to-income-ratio-calculator/", label: "Check your debt-to-income ratio before you apply" },
     { href: "/auto-loan/car-affordability-calculator/", label: "How much car can I afford?" },
     { href: "/budget/", label: "Does this fit your budget?" },
@@ -396,6 +397,7 @@ export const CROSS_LINKS: Record<string, CrossLink[]> = {
     { href: "/guides/should-you-get-the-discount-tire-credit-card/", label: "Financing new tires? Read this first" },
   ],
   "mortgage": [
+    { href: "/mortgage/pmi-calculator/", label: "Estimate your PMI and when it ends" },
     { href: "/rent-vs-buy-calculator/", label: "Should you rent or buy? Find the break-even year" },
     { href: "/debt-to-income-ratio-calculator/", label: "How to calculate your debt-to-income ratio" },
     { href: "/commercial-mortgage-calculator/", label: "Buying commercial property? Model the balloon and DSCR" },
@@ -409,6 +411,7 @@ export const CROSS_LINKS: Record<string, CrossLink[]> = {
     { href: "/guides/40-year-mortgage-explained/", label: "Considering a 40-year term?" },
   ],
   "real-estate": [
+    { href: "/real-estate/1031-exchange-calculator/", label: "See how much a 1031 exchange would defer" },
     { href: "/mortgage/", label: "Finance the purchase" },
     { href: "/commercial-mortgage-calculator/", label: "Buying commercial property? Model the loan" },
     { href: "/investing/", label: "Compare to stock-market returns" },

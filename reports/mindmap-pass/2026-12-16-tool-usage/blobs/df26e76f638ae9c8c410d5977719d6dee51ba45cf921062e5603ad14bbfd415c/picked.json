@@ -1,0 +1,138 @@
+[
+ {
+  "tool": "real-estate",
+  "path": "/real-estate/capital-gains-calculator/",
+  "people": 21,
+  "uses": 29,
+  "views": 67,
+  "use_rate": 0.433,
+  "people_7d": 1,
+  "lane": "persona",
+  "mindmapEligible": false,
+  "choiceBuckets": {
+   "filing_status": {
+    "topChoice": "mfj",
+    "share": 1.0,
+    "samples": 14
+   }
+  }
+ },
+ {
+  "tool": "social-security-taxable-benefits-calculator",
+  "path": "/social-security-taxable-benefits-calculator/",
+  "people": 15,
+  "uses": 15,
+  "views": 28,
+  "use_rate": 0.536,
+  "people_7d": 1,
+  "lane": "persona",
+  "mindmapEligible": false
+ },
+ {
+  "tool": "mortgage",
+  "path": "/mortgage/",
+  "people": 6,
+  "uses": 6,
+  "views": 62,
+  "use_rate": 0.097,
+  "people_7d": 0,
+  "lane": "persona",
+  "mindmapEligible": false
+ },
+ {
+  "tool": "auto-loan",
+  "path": "/auto-loan/payoff-calculator/",
+  "people": 6,
+  "uses": 6,
+  "views": 43,
+  "use_rate": 0.14,
+  "people_7d": 0,
+  "lane": "persona",
+  "mindmapEligible": false
+ },
+ {
+  "tool": "budget",
+  "path": "/budget/",
+  "people": 6,
+  "uses": 6,
+  "views": 25,
+  "use_rate": 0.24,
+  "people_7d": 0,
+  "lane": "persona",
+  "mindmapEligible": false
+ },
+ {
+  "tool": "tax-resolution",
+  "path": "/tax-resolution/",
+  "people": 2,
+  "uses": 5,
+  "views": 50,
+  "use_rate": 0.1,
+  "people_7d": 0,
+  "lane": "low-use",
+  "mindmapEligible": false
+ },
+ {
+  "tool": "cancel-subscription-planner",
+  "path": "/checklists/cancel-subscription-planner/",
+  "people": 2,
+  "uses": 2,
+  "views": 16,
+  "use_rate": 0.125,
+  "people_7d": 0,
+  "lane": "low-use",
+  "mindmapEligible": false
+ },
+ {
+  "tool": "trump-account",
+  "path": "/trump-account/",
+  "people": 110,
+  "uses": 116,
+  "views": 221,
+  "use_rate": 0.525,
+  "people_7d": 1,
+  "lane": "monetize",
+  "mindmapEligible": true
+ },
+ {
+  "tool": "stock-capital-gains-tax-calculator",
+  "path": "/stock-capital-gains-tax-calculator/",
+  "people": 60,
+  "uses": 61,
+  "views": 142,
+  "use_rate": 0.43,
+  "people_7d": 0,
+  "lane": "monetize",
+  "mindmapEligible": true,
+  "choiceBuckets": {
+   "filing_status": {
+    "topChoice": "single",
+    "share": 0.76,
+    "samples": 33
+   },
+   "holding_period": {
+    "topChoice": "long",
+    "share": 0.97,
+    "samples": 33
+   }
+  }
+ },
+ {
+  "tool": "self-employment-tax",
+  "path": "/self-employment-tax/1099-tax-calculator/",
+  "people": 47,
+  "uses": 48,
+  "views": 183,
+  "use_rate": 0.262,
+  "people_7d": 0,
+  "lane": "monetize",
+  "mindmapEligible": true,
+  "choiceBuckets": {
+   "p0": {
+    "topChoice": "on",
+    "share": 1.0,
+    "samples": 26
+   }
+  }
+ }
+]

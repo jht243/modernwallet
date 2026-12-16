@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "tool-usage-2026-12-16",
+  "producer": "mindmap-build",
+  "routes": [
+    "/mortgage/",
+    "/budget/",
+    "/tax-resolution/",
+    "/stock-capital-gains-tax-calculator/",
+    "/mortgage/pmi-calculator/",
+    "/real-estate/1031-exchange-calculator/",
+    "/auto-loan/lease-vs-buy-calculator/",
+    "/real-estate/capital-gains-calculator/",
+    "/auto-loan/",
+    "/mortgage/down-payment-calculator/",
+    "/guides/pmi-cancellation-housing-order/",
+    "/guides/avoid-capital-gains-tax-on-land-sale/",
+    "/guides/auto-lease-buyout-calculator/",
+    "/guides/how-to-buy-a-car/"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/c3535a134477bee286fb0e65f3ca65fe0b74b9b59bf8b9034999b64fe48c0d57/approval-manifest.json",
+      "sha256": "c3535a134477bee286fb0e65f3ca65fe0b74b9b59bf8b9034999b64fe48c0d57",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/a9cf2c5ed9a635f0cbbd56fd4db044d50867ded1ab943de2dd124e5d6ad38f5e/2026-12-16-tool-usage.md",
+      "sha256": "a9cf2c5ed9a635f0cbbd56fd4db044d50867ded1ab943de2dd124e5d6ad38f5e",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/86ba8e29869c0dba01a0fac4d52688031990fdd5b846fb8f090a120000546ab6/readiness.md",
+      "sha256": "86ba8e29869c0dba01a0fac4d52688031990fdd5b846fb8f090a120000546ab6",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/cd6a83af5f9d7e86ce8a604b5b7da25a05285c2ebaa0031a101613ab5deda73c/chart-review.json",
+      "sha256": "cd6a83af5f9d7e86ce8a604b5b7da25a05285c2ebaa0031a101613ab5deda73c",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/97f2da4b78202fe52b15dc55eb86c843c374bc41eaba495ccab402e5b4511a39/brief.txt",
+      "sha256": "97f2da4b78202fe52b15dc55eb86c843c374bc41eaba495ccab402e5b4511a39",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/df26e76f638ae9c8c410d5977719d6dee51ba45cf921062e5603ad14bbfd415c/picked.json",
+      "sha256": "df26e76f638ae9c8c410d5977719d6dee51ba45cf921062e5603ad14bbfd415c",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-16/picked.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/de93800de6c3c546be3c18a82911b0a80b630a133d2108b0144f4274f3b1c407/auto-loan.md",
+      "sha256": "de93800de6c3c546be3c18a82911b0a80b630a133d2108b0144f4274f3b1c407",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-16/personas/auto-loan.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/3b9fdb3024a2bd43111f4514cd823d552bf5c99b116af2102daf7c1dc7941f2b/budget.md",
+      "sha256": "3b9fdb3024a2bd43111f4514cd823d552bf5c99b116af2102daf7c1dc7941f2b",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-16/personas/budget.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/ce736089a8eac460a45beea0194a7a68fcb77b41367d9b32dc32346cf230285f/cancel-subscription-planner.md",
+      "sha256": "ce736089a8eac460a45beea0194a7a68fcb77b41367d9b32dc32346cf230285f",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-16/personas/cancel-subscription-planner.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/dc73d727ec67946aa984cd3f9b7b532407ab3e17e231c54c8aab30b9762e17a4/mortgage.md",
+      "sha256": "dc73d727ec67946aa984cd3f9b7b532407ab3e17e231c54c8aab30b9762e17a4",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-16/personas/mortgage.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/df951c041aff193e5ceb95e6e2d3e680e422c92c9fbaec063ab25d44a69506ec/real-estate.md",
+      "sha256": "df951c041aff193e5ceb95e6e2d3e680e422c92c9fbaec063ab25d44a69506ec",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-16/personas/real-estate.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/3b3b1600e49eaaae95d858a4092c54b626f0222641f99eb98c421334113a5b58/self-employment-tax.md",
+      "sha256": "3b3b1600e49eaaae95d858a4092c54b626f0222641f99eb98c421334113a5b58",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-16/personas/self-employment-tax.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/4e268fb5e2e1d642a2abe22ce6b40899ea35746da6764ed189dbe708d2517c15/social-security-taxable-benefits-calculator.md",
+      "sha256": "4e268fb5e2e1d642a2abe22ce6b40899ea35746da6764ed189dbe708d2517c15",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-16/personas/social-security-taxable-benefits-calculator.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/cb165b6a53513a5be58bf05d44b40e9bd602c9ddf38072abccf88037717360d1/stock-capital-gains-tax-calculator.md",
+      "sha256": "cb165b6a53513a5be58bf05d44b40e9bd602c9ddf38072abccf88037717360d1",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-16/personas/stock-capital-gains-tax-calculator.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/7b85e539dfab51c8515f3ee34d4737e8ee6699ada6ba2163c73e9a13fa7ebef4/tax-resolution.md",
+      "sha256": "7b85e539dfab51c8515f3ee34d4737e8ee6699ada6ba2163c73e9a13fa7ebef4",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-16/personas/tax-resolution.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/18ad7fc886b76b217888d90ca440bdca36f674962b46b685e3263dc6adfc1e61/trump-account.md",
+      "sha256": "18ad7fc886b76b217888d90ca440bdca36f674962b46b685e3263dc6adfc1e61",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/tool-usage-pass/2026-12-16/personas/trump-account.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/df8722cee37c7147f558f7741707ac3da0ff2f44e815bd851c3fb6693280e061/coverage-lookup.txt",
+      "sha256": "df8722cee37c7147f558f7741707ac3da0ff2f44e815bd851c3fb6693280e061",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/670df670dd70aa087dd9d07bf482d5ac6198d103e25640a738d0d434d09eeb2b/volumes-raw.json",
+      "sha256": "670df670dd70aa087dd9d07bf482d5ac6198d103e25640a738d0d434d09eeb2b",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/research/volumes-raw.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/827161b205fffe1ff61a7ecef1dacc65c826a63d4304e6347f8d5aac55223634/serp.json",
+      "sha256": "827161b205fffe1ff61a7ecef1dacc65c826a63d4304e6347f8d5aac55223634",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/60b8377529b05363ebcdbb7fde48932f94ba86c2d2cd33c853be50cea468810d/tool-models.py",
+      "sha256": "60b8377529b05363ebcdbb7fde48932f94ba86c2d2cd33c853be50cea468810d",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/research/tool-models.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/a0821a919eb96a45aa0d5826bb44ac9b16fac8b82d06f4d9845738bce0a26539/tool-models.out.json",
+      "sha256": "a0821a919eb96a45aa0d5826bb44ac9b16fac8b82d06f4d9845738bce0a26539",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/research/tool-models.out.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-16-tool-usage/handoff-write.json",
+    "sha256": "9c2e6d8e38fdd2892124c2774f5c55ac7011705386f50435c4855ed7c0ca8e1e"
+  }
+}

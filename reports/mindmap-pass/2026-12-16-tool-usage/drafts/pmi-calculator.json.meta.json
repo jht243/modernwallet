@@ -1,0 +1,261 @@
+{
+ "slug": "pmi-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2133,
+ "floor": 1100,
+ "input_tokens": 43175,
+ "output_tokens": 4564,
+ "thinking_tokens": 1303,
+ "cached_tokens": 17074,
+ "est_cost_usd": 0.0429,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2133,
+  "numbers_not_in_facts": [
+   "0.5",
+   "336000",
+   "420000"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    17,
+    7,
+    5
+   ],
+   "applied": [
+    {
+     "id": "sections[0].content[3]",
+     "quote": "Similarly, skip this calculator model when evaluating government-backed mortgages; loans insured by the Federal Housing Administration (FHA) charge a mortgage insurance premium (MIP) that generally persists for the entire life of the loan regardless of your remaining balance.",
+     "replacement": "Similarly, skip this calculator model when evaluating government-backed mortgages; loans insured by the Federal Housing Administration (FHA) follow HUD mortgage insurance rules rather than this tool.",
+     "type": "unsupported",
+     "why": "SOURCE does not state FHA MIP persists for the entire loan life."
+    },
+    {
+     "id": "sections[1].content[1]",
+     "quote": " Confusing these two standards is the primary reason homeowners leave thousands of dollars in unnecessary insurance payments on the table.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state why homeowners leave money on the table."
+    },
+    {
+     "id": "sections[1].content[3]",
+     "quote": "Second, you must possess an acceptable payment track record, defined as being fully current on your payments with no 30-day late payments within the past twelve months and no 60-day late payments within the past twenty-four months.",
+     "replacement": "Second, you must have a good payment history and be current on your payments.",
+     "type": "unsupported",
+     "why": "SOURCE does not define payment history with 30-day or 60-day delinquency rules."
+    },
+    {
+     "id": "sections[1].bullets[1]",
+     "quote": "Good payment history required: zero 30-day delinquencies in the past year, zero 60-day delinquencies in two years.",
+     "replacement": "Good payment history required: must have a good payment history and be current on payments.",
+     "type": "unsupported",
+     "why": "SOURCE does not define payment history with 30-day or 60-day rules."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "Homeowners frequently inquire whether rapid home appreciation allows them to bypass the original amortization schedule.",
+     "replacement": "Some lenders and servicers may allow removal of PMI under their own standards.",
+     "type": "unsupported",
+     "why": "SOURCE does not state what homeowners frequently inquire about home appreciation."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": " While the Homeowners Protection Act guarantees removal rights based on the original value, Fannie Mae and Freddie Mac maintain separate servicing guidelines that permit cancellation based on current market value.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Fannie Mae or Freddie Mac guidelines."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": " These investor guidelines typically require you to hold the loan for at least two years and establish a lower loan-to-value ratio, such as 75% for loans between two and five years old or 80% for loans seasoning past five years, supported by an official servicer-ordered broker price opinion or appraisal.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state seasoning periods, 75% ratios, or broker price opinions."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "Underwriters assign the lowest annual premium multipliers to borrowers with credit scores of 760 or above, where rates typically range from 0.3% to 0.6% of the original loan balance.",
+     "replacement": "A higher credit score generally lowers your monthly mortgage insurance cost.",
+     "type": "unsupported",
+     "why": "SOURCE does not state 760 credit scores or 0.3% to 0.6% rates."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": " Borrowers with credit scores below 660 can face premium multipliers exceeding 1.2% to 1.5% for identical property transactions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit scores below 660 or 1.2% to 1.5% rates."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "A borrower putting down 15% presents substantially lower risk to an insurer than a borrower putting down 3% or 5%, resulting in a lower initial rate multiplier.",
+     "replacement": "Your down payment amount also influences the total cost of your loan offer.",
+     "type": "unsupported",
+     "why": "SOURCE does not list 15%, 3%, or 5% down payment examples."
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": "Loan structure and occupancy also alter premium rates.",
+     "replacement": "Loan type also influences mortgage insurance options.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that occupancy alters premium rates."
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": " Fixed-rate loans carry lower insurance pricing than adjustable-rate mortgages because interest rate volatility introduces default risk.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention adjustable-rate mortgages or interest rate volatility pricing."
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": " Similarly, financing a primary single-family residence qualifies for preferable rates compared to multi-unit properties, second homes, or investment purchases.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention multi-unit properties, second homes, or investment purchases."
+    },
+    {
+     "id": "takeaway.whatWouldChange",
+     "quote": "hold an FHA loan subject to lifelong mortgage insurance premiums, hold a VA loan with zero mortgage insurance",
+     "replacement": "hold an FHA or VA loan subject to different requirements",
+     "type": "unsupported",
+     "why": "SOURCE does not state VA has zero mortgage insurance or FHA is lifelong."
+    },
+    {
+     "id": "faqItems[4].answer",
+     "quote": "An appraisal typically costs between $400 and $600, whereas eliminating a $182.50 monthly PMI payment recovers that cost in approximately three months.",
+     "replacement": "Eliminating a $182.50 monthly PMI payment can quickly offset the cost of proving the property value has not declined.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that an appraisal costs between $400 and $600."
+    },
+    {
+     "id": "faqItems[5].answer",
+     "quote": "Instead, FHA loans require federal mortgage insurance premiums (MIP), which include an upfront fee paid at closing and an annual premium that generally persists for the entire life of the loan when putting down less than 10%.",
+     "replacement": "Instead, FHA loans follow HUD mortgage insurance rules and different requirements.",
+     "type": "unsupported",
+     "why": "SOURCE does not state FHA fee structures or 10% down rules."
+    },
+    {
+     "id": "pricingNote",
+     "quote": "and property occupancy",
+     "replacement": "and lender terms",
+     "type": "unsupported",
+     "why": "SOURCE does not state property occupancy determines PMI premiums."
+    },
+    {
+     "id": "sections[0].content[0]",
+     "quote": "We then applied two common annual PMI rates alongside an accelerated principal prepayment schedule to isolate how premiums accumulate over time.",
+     "replacement": "We then applied two assumed annual PMI rates alongside an accelerated principal prepayment schedule to isolate how premiums accumulate over time.",
+     "type": "unsupported",
+     "why": "SOURCE designates the PMI rates as assumptions, not common rates."
+    },
+    {
+     "id": "sections[0].content[1]",
+     "quote": "Scenario A assumes a standard annual premium of 0.6% with no prepayments.",
+     "replacement": "Scenario A assumes an annual premium of 0.6% with no prepayments.",
+     "type": "unsupported",
+     "why": "SOURCE states the 0.6% PMI rate is an assumption, not standard."
+    },
+    {
+     "id": "sections[0].table.rows[1][0]",
+     "quote": "Scenario B (Higher Risk Tier)",
+     "replacement": "Scenario B (1.0% PMI)",
+     "type": "unsupported",
+     "why": "SOURCE names Scenario B 1.0% PMI, no extra payment without risk label."
+    },
+    {
+     "id": "sections[1].content[3]",
+     "quote": "typically through a professional appraisal ordered by the servicer,",
+     "replacement": "for example through an appraisal,",
+     "type": "unsupported",
+     "why": "SOURCE specifies evidence like an appraisal, not ordered by the servicer."
+    },
+    {
+     "id": "sections[1].content[4]",
+     "quote": "If approved, you stop paying insurance fees twenty-two months ahead of schedule, saving $4,015 compared to the standard request timeline.",
+     "replacement": "If approved, you pay $8,030 in total PMI, saving $7,300 compared to automatic termination at payment 84.",
+     "type": "contradicted",
+     "why": "CORRECTIONS forbid 22 months shorter and define saving as $7,300 versus automatic termination."
+    },
+    {
+     "id": "sections[1].content[6]",
+     "quote": "If you have not qualified for earlier cancellation due to prior delinquency or property encumbrances, the servicer must drop PMI the month following the midpoint of your original loan amortization schedule.",
+     "replacement": "The servicer must drop PMI the month following the midpoint of your original loan amortization schedule.",
+     "type": "unsupported",
+     "why": "SOURCE does not condition midpoint cancellation on prior delinquency or encumbrances."
+    },
+    {
+     "id": "faqItems[4].answer",
+     "quote": "Removing PMI early is usually worth the investment. Eliminating a $182.50 monthly PMI payment can quickly offset the cost of proving the property value has not declined.",
+     "replacement": "Asking to cancel in writing at 80% usually beats waiting for 78%, which is worth $3,285 in PMI on our base loan.",
+     "type": "unsupported",
+     "why": "SOURCE does not state appraisal costs or offsetting them."
+    },
+    {
+     "id": "sections[0].content[2]",
+     "quote": "Scenario B evaluates a higher annual premium of 1.0%, reflecting a borrower with a lower credit tier or higher risk characteristics.",
+     "replacement": "Scenario B evaluates a higher annual premium of 1.0%.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Scenario B reflects lower credit tier or higher risk characteristics."
+    },
+    {
+     "id": "sections[3].content[0]",
+     "quote": "As outlined by the [Consumer Financial Protection Bureau on private mortgage insurance details](https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/), PMI premiums vary significantly across borrowers because pricing is structured around individual default risk.",
+     "replacement": "As outlined by the [Consumer Financial Protection Bureau on private mortgage insurance details](https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/), PMI can increase the cost of your loan.",
+     "type": "unsupported",
+     "why": "SOURCE does not state pricing is structured around individual default risk."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "A higher credit score generally lowers your monthly mortgage insurance cost.",
+     "replacement": "Your credit score is one of the factors that changes your mortgage insurance cost.",
+     "type": "unsupported",
+     "why": "SOURCE mentions credit score influences cost, but does not state this directional comparison."
+    },
+    {
+     "id": "faqItems[0].answer",
+     "quote": "If your credit profile or loan-to-value ratio results in a 1.0% annual rate, the monthly cost doubles to $250.00.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not calculate a 1.0% annual rate on a $300,000 loan."
+    },
+    {
+     "id": "faqItems[1].answer",
+     "quote": "At an annual rate of 1.0%, the monthly payment rises to $416.67.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not calculate a 1.0% rate on a $500,000 loan."
+    }
+   ],
+   "deleted_final": 5,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2470
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 22052
+  }
+ },
+ "seconds": 251.0,
+ "response_id": "j-gia9LqHPDG0_gP5e6okAQ",
+ "generated_at": "2026-12-16T19:42:01+0000"
+}

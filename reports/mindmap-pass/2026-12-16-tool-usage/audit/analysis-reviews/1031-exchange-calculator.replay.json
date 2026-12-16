@@ -1,0 +1,143 @@
+{
+  "inputs": {
+    "sale": 450000,
+    "sell_pct": 6,
+    "cost": 250000,
+    "closing": 7500,
+    "improv": 20000,
+    "depr": 60000,
+    "other": 90000,
+    "filing_status": "mfj",
+    "old_mortgage": 200000,
+    "units": "USD"
+  },
+  "scenarios": [
+    {
+      "name": "A: full deferral. Buy $500,000, new mortgage $250,000, add $27,000 cash",
+      "sale_price": 450000,
+      "selling_cost_pct": 6,
+      "amount_realized": 423000.0,
+      "adjusted_basis": 217500,
+      "realized_gain": 205500.0,
+      "sources_and_uses": {
+        "net_proceeds_after_old_mortgage": 223000.0,
+        "cash_taken_out": 0,
+        "new_mortgage": 250000,
+        "extra_cash_added": 27000.0,
+        "replacement_price": 500000,
+        "balances": true
+      },
+      "cash_received": 0.0,
+      "net_mortgage_relief": 0.0,
+      "boot": 0.0,
+      "recognized_gain": 0.0,
+      "deferred_gain": 205500.0,
+      "replacement_basis": 294500.0,
+      "tax_plain_sale": 36825.0,
+      "tax_now_with_exchange": 0.0,
+      "tax_deferred": 36825.0
+    },
+    {
+      "name": "B: cash boot. Buy $450,000, new mortgage $277,000, take $50,000 cash out",
+      "sale_price": 450000,
+      "selling_cost_pct": 6,
+      "amount_realized": 423000.0,
+      "adjusted_basis": 217500,
+      "realized_gain": 205500.0,
+      "sources_and_uses": {
+        "net_proceeds_after_old_mortgage": 223000.0,
+        "cash_taken_out": 50000,
+        "new_mortgage": 277000,
+        "extra_cash_added": 0.0,
+        "replacement_price": 450000,
+        "balances": true
+      },
+      "cash_received": 50000.0,
+      "net_mortgage_relief": 0.0,
+      "boot": 50000.0,
+      "recognized_gain": 50000.0,
+      "deferred_gain": 155500.0,
+      "replacement_basis": 294500.0,
+      "tax_plain_sale": 36825.0,
+      "tax_now_with_exchange": 12500.0,
+      "tax_deferred": 24325.0
+    },
+    {
+      "name": "C: mortgage relief. Buy $380,000, new mortgage $100,000, add $57,000 cash",
+      "sale_price": 450000,
+      "selling_cost_pct": 6,
+      "amount_realized": 423000.0,
+      "adjusted_basis": 217500,
+      "realized_gain": 205500.0,
+      "sources_and_uses": {
+        "net_proceeds_after_old_mortgage": 223000.0,
+        "cash_taken_out": 0,
+        "new_mortgage": 100000,
+        "extra_cash_added": 57000.0,
+        "replacement_price": 380000,
+        "balances": true
+      },
+      "cash_received": 0.0,
+      "net_mortgage_relief": 43000.0,
+      "boot": 43000.0,
+      "recognized_gain": 43000.0,
+      "deferred_gain": 162500.0,
+      "replacement_basis": 217500.0,
+      "tax_plain_sale": 36825.0,
+      "tax_now_with_exchange": 10750.0,
+      "tax_deferred": 26075.0
+    }
+  ],
+  "boundary_unspent_cash": {
+    "sale_price": 450000,
+    "selling_cost_pct": 6,
+    "amount_realized": 423000.0,
+    "adjusted_basis": 217500,
+    "realized_gain": 205500.0,
+    "sources_and_uses": {
+      "net_proceeds_after_old_mortgage": 223000.0,
+      "cash_taken_out": 0,
+      "new_mortgage": 200000,
+      "extra_cash_added": 0.0,
+      "replacement_price": 400000,
+      "balances": false
+    },
+    "cash_received": 23000.0,
+    "net_mortgage_relief": 0.0,
+    "boot": 23000.0,
+    "recognized_gain": 23000.0,
+    "deferred_gain": 182500.0,
+    "replacement_basis": 217500.0,
+    "tax_plain_sale": 36825.0,
+    "tax_now_with_exchange": 5750.0,
+    "tax_deferred": 31075.0
+  },
+  "boundary_no_gain": {
+    "sale_price": 200000,
+    "selling_cost_pct": 6,
+    "amount_realized": 188000.0,
+    "adjusted_basis": 217500,
+    "realized_gain": -29500.0,
+    "sources_and_uses": {
+      "net_proceeds_after_old_mortgage": 188000.0,
+      "cash_taken_out": 0,
+      "new_mortgage": 0,
+      "extra_cash_added": 12000.0,
+      "replacement_price": 200000,
+      "balances": true
+    },
+    "cash_received": 0.0,
+    "net_mortgage_relief": 0.0,
+    "boot": 0.0,
+    "recognized_gain": 0.0,
+    "deferred_gain": 0.0,
+    "replacement_basis": 229500.0,
+    "tax_plain_sale": 0.0,
+    "tax_now_with_exchange": 0.0,
+    "tax_deferred": 0.0
+  },
+  "counterexample": {
+    "case": "Gain is small, the replacement cannot be identified within 45 days, or the replacement is sold soon",
+    "note": "Deferred gain is carried into a lower replacement basis, so the tax comes due when the replacement is sold."
+  }
+}

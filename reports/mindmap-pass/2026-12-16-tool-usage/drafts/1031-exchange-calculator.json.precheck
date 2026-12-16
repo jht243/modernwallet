@@ -1,0 +1,281 @@
+{
+  "slug": "1031-exchange-calculator",
+  "metaTitle": "1031 Exchange Calculator: Gain, Boot, and Basis",
+  "metaDescription": "Calculate 1031 exchange deferred gain, taxable boot, and replacement basis. Modeled across three real estate scenarios using IRS Form 8824 rules.",
+  "h1": "1031 Exchange Calculator: Deferred Gain, Boot and New Basis",
+  "subtitle": "Calculate deferred capital gains, taxable boot from cash or mortgage relief, and your replacement property basis under Internal Revenue Service rules.",
+  "introText": [
+    "On a $450,000 rental property sale with $60,000 of depreciation and a $205,500 realized gain, completing a full like-kind exchange defers the entire $205,500 gain and an estimated $36,825 federal tax liability into a $294,500 replacement basis.",
+    "Section 1031 of the Internal Revenue Code allows real estate investors to postpone paying federal taxes on investment property dispositions when reinvesting all proceeds into qualifying replacement real estate. However, taking cash out or reducing debt without adding cash creates taxable boot.",
+    "This calculator computes realized gain, cash boot, net mortgage relief boot, recognized taxable gain, deferred gain, and carryover replacement basis under federal tax rules."
+  ],
+  "inlineCta": {
+    "text": "Planning a Section 1031 exchange requires coordinating strict identification windows and intermediary escrow accounts before closing.",
+    "buttonLabel": "Explore Real Estate Tools",
+    "buttonHref": "/real-estate"
+  },
+  "sections": [
+    {
+      "id": "calculator-results-and-overview",
+      "heading": "1031 Exchange Calculator",
+      "content": [
+        "A Section 1031 exchange postpones capital gains and depreciation recapture taxes by rolling equity from a relinquished investment property into a replacement property. In our baseline scenario, selling a $450,000 rental with 6% selling costs yields a $423,000 amount realized. Subtracting an adjusted basis of $217,500 ($250,000 original purchase plus $7,500 closing costs plus $20,000 improvements minus $60,000 accumulated depreciation) produces a realized gain of $205,500. Without an exchange, a married couple filing jointly with $90,000 in other taxable income faces an estimated $36,825 federal tax bill.",
+        "Executing a full deferral requires acquiring a replacement property of equal or greater value while replacing all existing mortgage debt and rolling over all net cash proceeds. When debt is eliminated without injecting cash or when cash is pulled out of escrow, the Internal Revenue Service classifies that difference as boot, making that portion immediately taxable.",
+        "The calculator evaluates whether your replacement purchase, new debt structure, and equity rollover satisfy complete deferral requirements or generate taxable boot under official reporting standards."
+      ]
+    },
+    {
+      "id": "scenario-modeling-analysis",
+      "heading": "How We Modeled a Rental Sale Exchange",
+      "content": [
+        "In our internal calculation, we modeled three distinct transaction scenarios for a $450,000 rental property sale with an existing $200,000 mortgage payoff and $223,000 in net sale proceeds ($423,000 amount realized minus $200,000 debt). Each scenario shows exact sources and uses where net proceeds minus cash taken out plus new mortgage plus extra cash added balances to the replacement purchase price.",
+        "In Scenario A (Full Deferral), the investor purchases a $500,000 replacement property using $223,000 in net sale proceeds, takes out a $250,000 new mortgage, and adds $27,000 in personal cash. Because debt increased and zero cash was withheld, boot is $0. Recognized gain is $0, deferring the entire $205,500 gain and $36,825 in federal tax. The replacement basis becomes $294,500 ($217,500 old adjusted basis plus $250,000 new mortgage plus $27,000 cash added minus $200,000 old mortgage minus $0 cash received plus $0 recognized gain).",
+        "In Scenario B (Cash Boot), the investor acquires a $450,000 replacement property with a $277,000 mortgage, reinvests $173,000 of net proceeds, and pockets $50,000 in cash. That $50,000 represents cash boot, creating $50,000 in recognized gain taxed at $12,500 today while deferring $155,500 in gain and $24,325 in federal tax. The replacement basis remains $294,500.",
+        "In Scenario C (Mortgage Relief Boot), the investor downsizes into a $380,000 replacement property with a $100,000 new mortgage and injects $57,000 in added cash. Relieving $200,000 in old debt while adding only $100,000 in new debt and $57,000 in cash creates $43,000 in net mortgage relief boot ($200,000 old debt minus $100,000 new debt minus $57,000 cash added). This triggers $43,000 in recognized gain taxed at $10,750 today, deferring $162,500 in gain and $26,075 in tax, leaving a replacement basis of $217,500.",
+        "When to walk away (counterexample): Walk away if your realized gain is minimal, if transactional intermediary and legal costs exceed immediate tax deferral, or if you cannot identify viable replacement property within 45 days. You should also skip a 1031 exchange if you intend to sell the replacement asset shortly after acquisition, as deferred gain is merely postponed and reduces your new depreciation deductions."
+      ],
+      "table": {
+        "caption": "1031 Exchange Sources, Uses, Boot, and Tax Impact Across Three Scenarios",
+        "headers": [
+          "Metric",
+          "Plain Sale (No Exchange)",
+          "Scenario A: Full Deferral",
+          "Scenario B: Cash Boot ($50k Out)",
+          "Scenario C: Debt Relief ($43k Boot)"
+        ],
+        "rows": [
+          [
+            "Relinquished Sale Price",
+            "$450,000",
+            "$450,000",
+            "$450,000",
+            "$450,000"
+          ],
+          [
+            "Selling Costs (6%)",
+            "$27,000",
+            "$27,000",
+            "$27,000",
+            "$27,000"
+          ],
+          [
+            "Amount Realized",
+            "$423,000",
+            "$423,000",
+            "$423,000",
+            "$423,000"
+          ],
+          [
+            "Old Mortgage Payoff",
+            "$200,000",
+            "$200,000",
+            "$200,000",
+            "$200,000"
+          ],
+          [
+            "Net Proceeds from Escrow",
+            "$223,000",
+            "$223,000",
+            "$223,000",
+            "$223,000"
+          ],
+          [
+            "Replacement Purchase Price",
+            "N/A",
+            "$500,000",
+            "$450,000",
+            "$380,000"
+          ],
+          [
+            "New Mortgage Placed",
+            "N/A",
+            "$250,000",
+            "$277,000",
+            "$100,000"
+          ],
+          [
+            "Extra Cash Injected",
+            "N/A",
+            "$27,000",
+            "$0",
+            "$57,000"
+          ],
+          [
+            "Cash Withdrawn (Boot)",
+            "N/A",
+            "$0",
+            "$50,000",
+            "$0"
+          ],
+          [
+            "Sources and Uses Balanced",
+            "N/A",
+            "Yes ($500,000)",
+            "Yes ($450,000)",
+            "Yes ($380,000)"
+          ],
+          [
+            "Total Taxable Boot",
+            "N/A",
+            "$0",
+            "$50,000",
+            "$43,000"
+          ],
+          [
+            "Recognized Gain (Taxed Now)",
+            "$205,500",
+            "$0",
+            "$50,000",
+            "$43,000"
+          ],
+          [
+            "Deferred Capital Gain",
+            "$0",
+            "$205,500",
+            "$155,500",
+            "$162,500"
+          ],
+          [
+            "Federal Tax Due Now",
+            "$36,825",
+            "$0",
+            "$12,500",
+            "$10,750"
+          ],
+          [
+            "Federal Tax Deferred",
+            "$0",
+            "$36,825",
+            "$24,325",
+            "$26,075"
+          ],
+          [
+            "New Replacement Basis",
+            "N/A",
+            "$294,500",
+            "$294,500",
+            "$217,500"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "exchange-deadlines-and-statutory-rules",
+      "heading": "The 45-Day and 180-Day Rules",
+      "content": [
+        "Statutory exchange timelines are non-negotiable under federal tax law. Investors must comply with exact filing instructions detailed in the official IRS Form 8824 instructions (https://www.irs.gov/instructions/i8824) to avoid immediate disqualification of deferred status.",
+        "Two binding deadlines govern deferred exchanges from the date the relinquished property deed transfers:",
+        "First, the 45-day identification period requires investors to formally identify potential replacement real estate in an unambiguous written document delivered to the qualified intermediary. The document must be signed and postmarked or transmitted before midnight on the 45th calendar day.",
+        "Second, the 180-day exchange period dictates that the investor must receive and take title to the replacement property by the earlier of 180 calendar days after the relinquished property closing or the due date (including extensions) of the federal income tax return for the tax year of the sale.",
+        "Section 1031 treatment applies exclusively to real property held for productive use in a trade or business or for investment. Exchanges between related parties carry a mandatory two-year holding period, and personal residences remain strictly excluded from Section 1031 deferral."
+      ],
+      "bullets": [
+        "45-Day Identification Window: Unambiguous written identification of prospective replacement properties delivered to the qualified intermediary within 45 calendar days of closing.",
+        "180-Day Receipt Window: Legal closing and title conveyance of the designated replacement asset within 180 calendar days or the tax return due date, whichever occurs first.",
+        "Qualified Intermediary Mandate: An independent escrow agent must hold all transaction funds; constructive receipt of proceeds by the seller immediately invalidates the exchange.",
+        "Real Estate Limitation: Following statutory changes, Section 1031 applies solely to real property held for business or investment use, excluding inventory, personal residences, stocks, and partnership interests.",
+        "Related-Party Holding Rule: Property acquired from or transferred to related parties must generally be held for at least two years post-exchange to retain tax-deferred standing."
+      ]
+    },
+    {
+      "id": "understanding-boot-and-debt-relief",
+      "heading": "Boot and Mortgage Relief",
+      "content": [
+        "Boot represents any non-like-kind property, cash, or net debt relief received by an investor during an exchange. According to the IRS Form 8824 instructions (https://www.irs.gov/instructions/i8824), realized gain is taxable up to the total fair market value of boot received.",
+        "Boot occurs primarily in two forms: cash boot and mortgage relief boot. Cash boot arises when an investor withholds funds from the sale proceeds or unspent escrow balances remain after acquiring the replacement property. Mortgage relief boot occurs when the investor's liabilities decrease upon transferring the relinquished property.",
+        "Under Treasury netting rules, debt relief can be offset by taking on equal or greater debt on the replacement asset or by injecting additional out-of-pocket cash into the transaction. However, excess debt assumed cannot offset cash boot received. If an investor pulls $50,000 cash out of escrow, taking on a larger mortgage will not shield that cash from taxation.",
+        "In our modeling calculations, recognized gain is taxed depreciation-first at the 25% unrecaptured section 1250 ceiling, followed by long-term capital gains brackets (0%, 15%, or 20% under 2026 married filing jointly thresholds). While the IRS Form 8824 instructions do not mandate a specific ordering sequence between capital gains and unrecaptured depreciation on partial boot, applying depreciation recapture first represents a prudent, conservative modeling assumption."
+      ]
+    },
+    {
+      "id": "basis-adjustments-and-depreciation-tracking",
+      "heading": "What Deferral Does to Your Basis",
+      "content": [
+        "A Section 1031 exchange postpones income tax liability rather than eliminating it. The primary mechanism enforcing this deferral is a downward basis adjustment on the replacement property, ensuring unrealized gains remain subject to future taxation.",
+        "The tax basis of replacement real estate equals its purchase price reduced by the deferred gain from the relinquished sale. In Scenario A, purchasing a $500,000 replacement asset while deferring $205,500 in gain produces an adjusted replacement tax basis of $294,500 ($500,000 purchase price minus $205,500 deferred gain).",
+        "This suppressed basis has ongoing operational implications for rental property owners. Annual depreciation deductions on the new property must reflect the reduced carryover basis rather than the full acquisition purchase price. If the replacement property is eventually sold in a conventional taxable transaction, the cumulative deferred gain plus any new post-exchange appreciation becomes recognized and taxable."
+      ]
+    },
+    {
+      "id": "frequently-asked-questions",
+      "heading": "1031 Exchange Questions",
+      "content": [
+        "Evaluating a like-kind exchange involves navigating statutory identification limits, transaction fees, and long-term tax trade-offs."
+      ]
+    }
+  ],
+  "faqItems": [
+    {
+      "question": "What is the 95% rule in a 1031 exchange?",
+      "answer": "The 95% rule is a statutory identification safe harbor allowing an investor to identify more than three replacement properties of any cumulative value, provided they ultimately acquire at least 95% of the aggregate fair market value of all identified assets before the 180-day receipt deadline."
+    },
+    {
+      "question": "What is the 1031 exchange 200% rule?",
+      "answer": "The 200% rule permits an investor to identify four or more potential replacement properties, provided their total combined fair market value does not exceed 200% of the gross sale price of the relinquished property."
+    },
+    {
+      "question": "How much does a 1031 exchange usually cost?",
+      "answer": "Standard qualified intermediary fees typically range from $800 to $1,500 for a straightforward delayed exchange, while complex reverse or construction exchanges requiring an exchange accommodation titleholder can cost several thousand dollars."
+    },
+    {
+      "question": "Is it better to pay capital gains or do a 1031 exchange?",
+      "answer": "A 1031 exchange is generally preferable when significant capital gains and depreciation recapture taxes would severely erode reinvestment capital. However, paying taxes upfront can be superior if your taxable gain is negligible, transaction costs exceed tax savings, or you require immediate liquidity."
+    },
+    {
+      "question": "What is the downside of a 1031 exchange?",
+      "answer": "Downsides include strict 45-day identification deadlines, qualified intermediary transaction costs, reduced depreciation deductions resulting from carryover basis, and total illiquidity of rolled equity."
+    },
+    {
+      "question": "What is a poor man's 1031 exchange?",
+      "answer": "A colloquial term often describing refinancing a property post-sale or executing tax-loss harvesting in equity portfolios to offset gains, though neither strategy provides statutory tax-deferred rollover status under Section 1031."
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway",
+    "paragraphs": [
+      "A Section 1031 exchange is worth planning when you reinvest all net escrow proceeds and replace all outstanding mortgage liabilities. In our modeled $450,000 rental sale, full reinvestment defers $205,500 in realized gains and approximately $36,825 in estimated federal taxes. Conversely, taking $50,000 cash out or leaving $43,000 in unreplaced debt creates immediate recognized taxable boot.",
+      "These figures reflect our internal modeling based on statutory IRS Form 8824 instructions using conservative depreciation-first tax ordering under 2026 married filing jointly tax thresholds. Results exclude state taxes, the 3.8% Net Investment Income Tax, and alternative minimum tax liabilities. Always verify exchange plans with a certified public accountant and a licensed qualified intermediary."
+    ],
+    "conditions": "Applies to real property held for investment or business use exchanged for like-kind real estate, meeting the 45-day written identification and 180-day acquisition deadlines under IRS Form 8824 guidelines.",
+    "whatWouldChange": "Our recommendation flips if your realized gain is minor, if intermediary expenses exceed deferred taxes, if you cannot secure a viable replacement property within 45 days, or if you intend to liquidate the replacement asset in the near term."
+  },
+  "ctaTitle": "Model Your Real Estate Tax Strategy",
+  "ctaText": "Calculate your exposure to capital gains, depreciation recapture, and mortgage liabilities across your real estate portfolio before listing your property.",
+  "ctaButton": "View Real Estate Calculators",
+  "relatedLinks": [
+    {
+      "title": "Real Estate Calculators & Tools",
+      "description": "Comprehensive analysis tools for mortgage payments, rental property returns, and property disposition taxes.",
+      "href": "/real-estate",
+      "category": "Real Estate"
+    },
+    {
+      "title": "Capital Gains Tax Calculator",
+      "description": "Calculate capital gains and depreciation recapture liabilities on direct rental property sales.",
+      "href": "/real-estate/capital-gains-calculator/",
+      "category": "Taxes"
+    },
+    {
+      "title": "1031 Exchange vs Opportunity Zone",
+      "description": "Compare capital gain rollover rules, holding period requirements, and tax deferral benefits between programs.",
+      "href": "/compare/1031-exchange-vs-opportunity-zone/",
+      "category": "Tax Planning"
+    },
+    {
+      "title": "Landlord Checklist",
+      "description": "Essential operational steps and compliance requirements for rental property owners.",
+      "href": "/checklists/landlord-checklist",
+      "category": "Checklists"
+    },
+    {
+      "title": "Estate Tax Exposure Calculator",
+      "description": "Estimate federal and state estate tax liabilities for generational wealth planning.",
+      "href": "/estate-planning/estate-tax-calculator",
+      "category": "Estate Planning"
+    }
+  ],
+  "sourceNote": "Tax calculations and exchange rules modeled from official IRS Form 8824 Instructions for Like-Kind Exchanges.",
+  "pricingNote": "Qualified intermediary escrow and transaction fees typically range from $800 to $1,500 for standard forward exchanges.",
+  "publishedDate": "2026-12-16",
+  "updatedDate": "2026-12-16"
+}

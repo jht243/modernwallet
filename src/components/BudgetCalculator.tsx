@@ -1,6 +1,7 @@
 import { useMemo, useState } from "react";
 import { computeBudget, BUDGET_LINES, BUCKET_LABEL, type Bucket, type BudgetMode } from "../lib/budget";
 import { fmtUSD, fmtPct } from "../lib/format";
+import ToolPicks, { book } from "./ToolPicks";
 
 // Budget island: the 50/30/20 rule with a zero-based ("every dollar a job") toggle. Enter take-home
 // income and spending by line; see bucket targets vs. actuals, leftover-to-assign, and savings rate.
@@ -59,6 +60,7 @@ export default function BudgetCalculator({ initialData, heading, subheading }: P
           <Field label="Monthly take-home income">
             <Money v={income} on={setIncome} />
           </Field>
+          <p style={S.examplesNote} data-budget-examples-note="true">The amounts below are examples for a $5,000 monthly income. Replace each one with your own, or the total will not match your budget.</p>
           {BUCKETS.map((b) => (
             <div key={b} style={S.groupCard}>
               <div style={S.groupTitle}>
@@ -133,6 +135,20 @@ export default function BudgetCalculator({ initialData, heading, subheading }: P
               );
             })}
           </div>
+
+          {income > 0 && r.totalSpending > 0 && (
+            <ToolPicks
+              tool="budget"
+              heading={r.leftover < 0 ? "Further reading for a budget that is over" : "Further reading for a budget with room left"}
+              picks={[
+                r.leftover < 0
+                  ? book("totalMoneyMakeover", "A step-by-step plan for clearing debt when the numbers above run over your income.")
+                  : book("bogleheads", "Where to put the money left over after the bills: a plain guide to index investing."),
+                book("iwtytbr", "A system for automating savings and bills so the budget runs without daily effort."),
+                book("ymoyl", "A way to decide which lines to trim by what each dollar costs in hours of work."),
+              ]}
+            />
+          )}
         </div>
       </div>
     </div>
@@ -170,6 +186,7 @@ const S: Record<string, React.CSSProperties> = {
   head: { marginBottom: 16 },
   heading: { fontSize: "1.2rem", fontWeight: 700 },
   subheading: { fontSize: "0.95rem", color: "#555", marginTop: 2 },
+  examplesNote: { fontSize: "0.85rem", color: "#444", lineHeight: 1.5, margin: 0, padding: "8px 12px", background: "#F4FAF8", border: "1px solid #D8EEE6", borderRadius: 8 },
   modeRow: { display: "flex", gap: 8, marginBottom: 16 },
   modeBtn: { flex: 1, padding: "9px 0", border: "1px solid #D0DAD6", background: "#fff", borderRadius: 8, fontWeight: 600, fontSize: "0.9rem", cursor: "pointer", color: "#444" },
   modeOn: { borderColor: PRIMARY, background: "#E4F4EF", color: PRIMARY },

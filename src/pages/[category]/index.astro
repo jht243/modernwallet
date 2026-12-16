@@ -47,6 +47,8 @@ const canonicalUrl = new URL(`/${calc.id}/`, Astro.site).toString();
 const isLegal = LEGAL_PILLARS.has(calc.id);
 const reviewer = isLegal ? REVIEWER : undefined;
 const disclaimerScope = calc.id === TAX_PILLAR ? "tax" : "legal";
+// Tool-usage pass (2026-12-16): phone readers on the tax-resolution hub started the calculator about 950 px below the top, so this hub (and only this hub) gets a jump link and a tool-section id.
+const hasSkipToCalculator = calc.id === "tax-resolution";
 
 const jsonLdBreadcrumb = {
   "@context": "https://schema.org",
@@ -120,12 +122,13 @@ const jsonLdArticle = articleSchema({
     <header class="hero">
       <h1>{calc.h1}</h1>
       <Byline reviewer={reviewer} updated={calc.updated} />
+      {hasSkipToCalculator && <a class="skip-tool" href="#calculator-tool">Skip to the calculator</a>}
       {paragraphs(calc.introText).map((para) => <p class="lede" set:html={linkify(para)} />)}
     </header>
 
     <div class="tool-wrap">
       <ShareButton title={calc.h1} />
-    <section class="tool-section" aria-label={calc.id === "checklists" ? "Interactive checklist" : "Interactive calculator"} data-tool={calc.id}>
+    <section class="tool-section" id={hasSkipToCalculator ? "calculator-tool" : undefined} aria-label={calc.id === "checklists" ? "Interactive checklist" : "Interactive calculator"} data-tool={calc.id}>
       <div class="tool-badge"><span class="dot"></span> {calc.id === "checklists" ? "Interactive — answer a few questions" : "Interactive — edit any field"}</div>
       <CalculatorIsland client:only="react" calculatorId={calc.islandId} initialData={calc.defaultPreset} mortgageMode={calc.id === "mortgage"} />
     </section>
@@ -202,6 +205,9 @@ const jsonLdArticle = articleSchema({
     .crumb-current { color: #999; }
     .hero { padding: 8px 0 16px; }
     .hero h1 { font-size: 2.3rem; margin: 0 0 14px; line-height: 1.2; }
+    .skip-tool { display: inline-block; margin: 2px 0 14px; padding: 8px 14px; border-radius: 999px; background: #E4F4EF; color: #0B5E4E; font-weight: 600; font-size: 0.92rem; text-decoration: none; }
+    .skip-tool::after { content: " \2193"; }
+    #calculator-tool { scroll-margin-top: 72px; }
     .lede { font-size: 1.15rem; color: #3a3a3a; margin: 0 0 14px; line-height: 1.7; }
     .lede:last-of-type { margin-bottom: 0; }
     .tool-wrap { position: relative; }

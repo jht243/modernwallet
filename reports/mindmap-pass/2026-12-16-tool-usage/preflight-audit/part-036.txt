@@ -1,0 +1,12 @@
+apshot.json",
+    "sha256": "f185ec5a707fae60311c0a3acfd674a8f9b5ea15d4d41c41ad34769c8d262ff6",
+    "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/audit/preview-snapshot.json"
+  },
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-16-tool-usage/handoff-audit.json",
+    "sha256": "8a9940abf1eb6e5246f471f32f831b097054d3490907f36c3b529b96fd75c67b"
+  }
+}
+

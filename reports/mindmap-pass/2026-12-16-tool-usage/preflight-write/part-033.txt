@@ -1,0 +1,45 @@
+40a738d0d434d09eeb2b/volumes-raw.json",
+      "sha256": "670df670dd70aa087dd9d07bf482d5ac6198d103e25640a738d0d434d09eeb2b",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/research/volumes-raw.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/827161b205fffe1ff61a7ecef1dacc65c826a63d4304e6347f8d5aac55223634/serp.json",
+      "sha256": "827161b205fffe1ff61a7ecef1dacc65c826a63d4304e6347f8d5aac55223634",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/60b8377529b05363ebcdbb7fde48932f94ba86c2d2cd33c853be50cea468810d/tool-models.py",
+      "sha256": "60b8377529b05363ebcdbb7fde48932f94ba86c2d2cd33c853be50cea468810d",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/research/tool-models.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/blobs/a0821a919eb96a45aa0d5826bb44ac9b16fac8b82d06f4d9845738bce0a26539/tool-models.out.json",
+      "sha256": "a0821a919eb96a45aa0d5826bb44ac9b16fac8b82d06f4d9845738bce0a26539",
+      "checkedAt": "2026-12-16T19:27:22.674667+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-tool-usage/research/tool-models.out.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-16-tool-usage/handoff-write.json",
+    "sha256": "9c2e6d8e38fdd2892124c2774f5c55ac7011705386f50435c4855ed7c0ca8e1e"
+  }
+}
+

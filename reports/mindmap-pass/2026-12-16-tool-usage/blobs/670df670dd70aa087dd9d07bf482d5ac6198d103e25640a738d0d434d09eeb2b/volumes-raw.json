@@ -1,0 +1,160 @@
+{
+ "rows": [
+  {
+   "keyword": "pmi calculator",
+   "volume": 6600,
+   "volume_low": 6600,
+   "volume_high": 6600,
+   "kd": "48",
+   "cpc": "1",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "when does pmi drop off",
+   "volume": 260,
+   "volume_low": 260,
+   "volume_high": 260,
+   "kd": "25",
+   "cpc": "0.42",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "how to remove pmi",
+   "volume": 1600,
+   "volume_low": 1600,
+   "volume_high": 1600,
+   "kd": "28",
+   "cpc": "0.82",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "pmi removal calculator",
+   "volume": 1000,
+   "volume_low": 1000,
+   "volume_high": 1000,
+   "kd": "6",
+   "cpc": "2.96",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "1031 exchange calculator",
+   "volume": 590,
+   "volume_low": 590,
+   "volume_high": 590,
+   "kd": "14",
+   "cpc": "1.3",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "depreciation recapture calculator",
+   "volume": 390,
+   "volume_low": 390,
+   "volume_high": 390,
+   "kd": "13",
+   "cpc": "0",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "lease vs buy calculator",
+   "volume": 720,
+   "volume_low": 720,
+   "volume_high": 720,
+   "kd": "20",
+   "cpc": "2.43",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "savings goal calculator",
+   "volume": 2900,
+   "volume_low": 2900,
+   "volume_high": 2900,
+   "kd": "50",
+   "cpc": "1.9",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "closing cost calculator",
+   "volume": 18100,
+   "volume_low": 18100,
+   "volume_high": 18100,
+   "kd": "57",
+   "cpc": "2.08",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "pmi cost calculator",
+   "volume": 170,
+   "volume_low": 170,
+   "volume_high": 170,
+   "kd": "42",
+   "cpc": "3.35",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  }
+ ],
+ "notes": [
+  "volume: using semrush (quality order semrush > dataforseo)",
+  "semrush returned volume for 10/10 phrases",
+  "kd: using semrush (quality order semrush > dataforseo)",
+  "Autocomplete: 10/10 rows corroborated live"
+ ]
+}

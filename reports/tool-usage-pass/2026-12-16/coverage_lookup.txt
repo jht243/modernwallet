@@ -1,0 +1,86 @@
+coverage_lookup: 3 candidate(s) vs 1004 repo pages / 1059 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1645 past-chart lines
+
+### /mortgage/pmi-calculator  — row A7 · create new content
+keyword: pmi calculator
+reader question (new page intent): How much is my PMI, and when does it go away? [PAA 5/6 on-topic (how much on $500,000 / $300,000, how to calculate, goes away at 20%, is removing it good); 1/6 adjacent (extra $100 a month); ac question sweep 100 completions]
+lookup terms: pmi   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /mortgage/down-payment-calculator  [in sitemap · src/data/spokes-mortgage.ts · topic match 1.0 on pmi · same format: calculator]
+    title: Down Payment Calculator: How Much You Need (+ PMI)
+    desc:  Use our down payment calculator to see how much cash you need, your loan amount, and whether putting under 20% down triggers PMI.
+- /guides/pmi-cancellation-housing-order  [in sitemap · src/data/guides.ts · topic match 1.0 on pmi]
+    title: Automatic PMI Cancellation Under the 2026 Housing Order
+    desc:  Learn whether automatic PMI cancellation applies to your loan under the 2026 housing executive order, how current rules work, and what may change.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-16-tool-usage.md [table] | mortgage (6 people, 6 uses, 62 views; 69 days tracked). Persona 2026-12-16, first-time buyer, $425,000 price, $60,000 down (14%), 6.75%, $200 extra, phone: 'Taxes, insurance + PMI $699' lumps PMI with no basis (tax $4,
+- 2026-12-16-tool-usage.md [table] | Seed mortgage (6 people, 62 views; persona first-time buyer, $425,000 price, $60,000 down, 6.75%): after '$699 taxes, insurance + PMI' the next job is 'how much of that is PMI, and when does it stop?'. lookup: no match
+- 2026-12-16-tool-usage.md [table] | Inbound links to the new PMI calculator (A7) are missing: no seed tool page, hub or related spoke points to it. | Add 'Estimate your PMI and when it ends' to the CROSS_LINKS 'mortgage' list in src/data/cross-links.ts (
+Commits naming the topic: none
+Same run overlap: none
+
+### /real-estate/1031-exchange-calculator  — row A8 · create new content
+keyword: 1031 exchange calculator
+reader question (new page intent): How much tax does a 1031 exchange defer on my rental sale? [PAA 6/6 on-topic (95% rule, cost, capital gains versus 1031, 200% rule, downside, poor man's 1031); ac question sweep 72 completions]
+lookup terms: v1031 exchange   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /compare/1031-exchange-vs-opportunity-zone  [in sitemap · src/data/comparisons.ts · topic match 1.0 on v1031 exchange]
+    title: 1031 Exchange vs Opportunity Zone: Which Cuts Your Tax?
+    desc:  1031 exchange vs opportunity zone: compare deadlines, hold periods, and which capital gains qualify to pick the right tax deferral strategy.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-07-xtrends.md [exclusions] - Scout wording '9pm-4am ET Sun-Fri, limit orders only' corrected: session starts Sunday 9 p.m. through Thursday evenings, 8-9 p.m. pause Mon-Thu, close 8 p.m. Friday; market and pegged orders are rejected overnight, oth
+- 2026-12-14-xtrends.md [table] | lookup: /guides/aca-id-verification-december-15-deadline - reader goal: finish ACA enrollment by Dec 15 when ID checks stall; page (updated 2026-12-11) has none of the Dec 10-13 state exchange outage extensions. Adjace
+- 2026-12-14-xtrends.md [exclusions] - MN, NJ, NM, OR, VA deadlines: no primary source retrieved; omitted, reader told to check their exchange.
+- 2026-12-16-tool-usage.md [table] | Seed real-estate capital gains (21 people, 29 uses, 67 views; persona landlord, $450,000 sale, $60,000 depreciation, 8 years rented, MFJ): after 'up to $36,825 owed' the next job is 'how much of that would a 1031 excha
+- 2026-12-16-tool-usage.md [table] | Inbound links to the new 1031 exchange calculator (A8) are missing: the seed capital gains page, the real-estate hub and the land-sale 1031 guide do not point to it. | Add 'See how much a 1031 exchange would defer' to 
+- 2026-12-16-xtrends.md [table] | lookup: /guides/aca-id-verification-december-15-deadline - reader goal: finish ACA enrollment by the Jan 1 deadline; page (updated 2026-12-14) says HealthCare.gov deadline Dec 15 with 1 day left, now contradicted by th
+Commits naming the topic: none
+Same run overlap: none
+
+### /auto-loan/lease-vs-buy-calculator  — row A9 · create new content
+keyword: lease vs buy calculator
+reader question (new page intent): Is it cheaper to lease or buy this car? [PAA 6/6 on-topic (90% rule, 1.5% rule, 1% rule, lease or buy in 2026, dealers prefer, smartest way to buy); ac sweep 34 completions incl. 'lease vs buy car calculator']
+lookup terms: lease buy   format cues: calculator vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /rent-vs-buy-calculator  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on buy · same format: calculator vs]
+    title: Rent vs Buy Calculator with Break-Even Year and Net Worth
+    desc:  Rent vs buy calculator. Compare buying a home with renting and investing the same cash to see your net worth, break-even year, and monthly costs.
+- /guides/can-you-buy-a-cybercab  [in sitemap · src/data/guides.ts · topic match 0.5 on buy]
+    title: Can You Buy a Cybercab Today and Who Is Eligible
+    desc:  An individual cannot buy a Tesla Cybercab today. Tesla opened an interest form for commercial fleets, but consumer sales and pricing remain unannounced.
+- /guides/how-to-buy-a-car  [in sitemap · src/data/guides.ts · topic match 0.5 on buy]
+    title: How to Buy a Car: A Step-by-Step Car Buying Guide
+    desc:  Learn how to buy a car the smart way. This car buying guide walks you through budget, financing, interest, payoff, and the traps to avoid.
+- /compare/i-bonds-vs-ee-bonds  [in sitemap · src/data/comparisons.ts · topic match 0.5 on buy · same format: vs]
+    title: I Bonds vs EE Bonds: Which Savings Bond Wins?
+    desc:  I bonds vs EE bonds compared: current Treasury rates, the 20-year doubling guarantee, purchase limits, penalties, and which fits your timeline.
+- /compare/voo-vs-spy  [in sitemap · src/data/comparisons.ts · topic match 0.5 on buy · same format: vs]
+    title: VOO vs SPY: Vanguard vs SPDR S&P 500 ETF
+    desc:  VOO vs SPY compared: expense ratio, fund structure, and liquidity, so you can see which S&P 500 ETF fits your investing style.
+- /compare/auto-loan-vs-lease  [in sitemap · src/data/comparisons.ts · topic match 0.5 on lease · same format: vs]
+    title: Auto Loan vs Lease: How to Choose for Your Car
+    desc:  Compare an auto loan vs lease on monthly payments, equity, mileage caps, and exit fees to see whether financing or leasing matches your vehicle budget.
+- /compare/new-car-vs-used-car  [in sitemap · src/data/comparisons.ts · topic match 0.5 on buy · same format: vs]
+    title: New Car vs Used Car: How to Decide Which to Buy in 2026
+    desc:  New car vs used car compared on depreciation, financing rates, warranties, and total costs so you can decide which vehicle purchase makes financial sense.
+- /guides/auto-lease-buyout-calculator  [in sitemap · src/data/guides.ts · topic match 0.5 on lease · same format: calculator]
+    title: Auto Lease Buyout Calculator: Is It Worth It?
+    desc:  Calculate your lease buyout cost — residual value, purchase-option fee, and sales tax — then compare it to financing a used car or leasing again.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-14-comparison.md [exclusions] - rent-vs-buy-a-home: drop, duplicate of /compare/renting-vs-buying and /rent-vs-buy-calculator/
+- 2026-12-16-tool-usage.md [table] | budget monetization (same persona; verdict fit in reports/tool-usage-pass/2026-12-16/personas/budget.md). A person who just saw where their money goes buys a system, not a gadget. BudgetCalculator.tsx renders no ToolPi
+- 2026-12-16-tool-usage.md [table] | Seed auto-loan payoff calculator (6 people, 6 uses, 43 views; persona 34-year-old nurse trading in a car with a dealer quote in hand): after pricing the loan the next job is 'would leasing cost less for the 3 years I k
+- 2026-12-16-tool-usage.md [table] | Inbound links to the new lease vs buy calculator (A9) are missing: the seed auto-loan pages, the auto-loan hub and the related lease guides do not point to it. | Add 'Lease or buy? Compare the full cost' to the CROSS_L
+- 2026-12-16-tool-usage.md [exclusions] - Monetization no-fit: tax-resolution (next step is a licensed tax professional), cancel-subscription-planner (nothing to buy for a cancellation script), auto-loan (two car books already ship); already shipping and uncha
+- 2026-12-16-xtrends.md [table] | lookup: /guides/buy-now-pay-later-risks - reader goal: understand BNPL risks and protections; page (updated 2026-09-25) has no Klarna or FTC buyer-protection content and says protections depend on user agreements. Klar
+Commits naming the topic: none
+Same run overlap: none
+

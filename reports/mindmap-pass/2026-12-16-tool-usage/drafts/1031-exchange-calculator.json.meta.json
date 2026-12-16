@@ -1,0 +1,218 @@
+{
+ "slug": "1031-exchange-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1956,
+ "floor": 1100,
+ "input_tokens": 41771,
+ "output_tokens": 4603,
+ "thinking_tokens": null,
+ "cached_tokens": 17074,
+ "est_cost_usd": 0.0371,
+ "guards": {
+  "repairs": [
+   "slug 'real-estate/1031-exchange-calculator' -> '1031-exchange-calculator'"
+  ],
+  "flags": [
+   "emptied by the claim check (nothing in the fact list could carry it): [\"FAQ: What is a poor man's 1031 exchange?\"] \u2014 source facts for it and regenerate, or drop the section; never refill it unsourced",
+   "claim check: 1 claim(s) still unsupported after 3 pass(es) \u2014 auditor must cut or source: \"What is a poor man's 1031 exchange?\""
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1956,
+  "numbers_not_in_facts": [
+   "173000",
+   "43"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    17,
+    2,
+    2
+   ],
+   "applied": [
+    {
+     "id": "sections[1].content[4]",
+     "quote": "When to walk away (counterexample): Walk away if your realized gain is minimal, if transactional intermediary and legal costs exceed immediate tax deferral, or if you cannot identify viable replacement property within 45 days.",
+     "replacement": "When to walk away (counterexample): Walk away if your realized gain is small, or if you cannot identify a viable replacement property within 45 days.",
+     "type": "unsupported",
+     "why": "SOURCE does not state intermediary or legal costs exceed tax deferral."
+    },
+    {
+     "id": "sections[1].content[4]",
+     "quote": "You should also skip a 1031 exchange if you intend to sell the replacement asset shortly after acquisition, as deferred gain is merely postponed and reduces your new depreciation deductions.",
+     "replacement": "You should also skip a 1031 exchange if you intend to sell the replacement asset shortly after acquisition, as deferred gain is carried into a lower replacement basis and comes due when that property is sold.",
+     "type": "unsupported",
+     "why": "SOURCE does not state deferred gain reduces new depreciation deductions."
+    },
+    {
+     "id": "sections[2].content[2]",
+     "quote": "The document must be signed and postmarked or transmitted before midnight on the 45th calendar day.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state signing, postmarking, or transmitting before midnight."
+    },
+    {
+     "id": "sections[2].content[4]",
+     "quote": "Exchanges between related parties carry a mandatory two-year holding period, and personal residences remain strictly excluded from Section 1031 deferral.",
+     "replacement": "Exchanges between related parties are subject to special rules, and personal residences remain strictly excluded from Section 1031 deferral.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a two-year holding period for related parties."
+    },
+    {
+     "id": "sections[2].bullets[2]",
+     "quote": "Qualified Intermediary Mandate: An independent escrow agent must hold all transaction funds; constructive receipt of proceeds by the seller immediately invalidates the exchange.",
+     "replacement": "Qualified Intermediary Mandate: A qualified intermediary holds transaction funds, and unspent proceeds count as boot.",
+     "type": "unsupported",
+     "why": "SOURCE does not state constructive receipt immediately invalidates the exchange."
+    },
+    {
+     "id": "sections[2].bullets[3]",
+     "quote": "Real Estate Limitation: Following statutory changes, Section 1031 applies solely to real property held for business or investment use, excluding inventory, personal residences, stocks, and partnership interests.",
+     "replacement": "Real Estate Limitation: Following statutory changes, Section 1031 applies solely to real property held for business or investment use, excluding personal residences and stocks.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention inventory or partnership interests."
+    },
+    {
+     "id": "sections[2].bullets[4]",
+     "quote": "Related-Party Holding Rule: Property acquired from or transferred to related parties must generally be held for at least two years post-exchange to retain tax-deferred standing.",
+     "replacement": "Related-Party Holding Rule: Property acquired from or transferred to related parties is subject to statutory limits under IRS rules.",
+     "type": "unsupported",
+     "why": "SOURCE does not state a two-year holding period."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "This suppressed basis has ongoing operational implications for rental property owners.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state operational implications for rental owners."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "Annual depreciation deductions on the new property must reflect the reduced carryover basis rather than the full acquisition purchase price.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention depreciation deductions on replacement property."
+    },
+    {
+     "id": "faqItems[0].answer",
+     "quote": "The 95% rule is a statutory identification safe harbor allowing an investor to identify more than three replacement properties of any cumulative value, provided they ultimately acquire at least 95% of the aggregate fair market value of all identified assets before the 180-day receipt deadline.",
+     "replacement": "Identification rules under IRS Form 8824 require identifying replacement property in writing within 45 days.",
+     "type": "unsupported",
+     "why": "SOURCE does not state the terms of the 95% rule."
+    },
+    {
+     "id": "faqItems[1].answer",
+     "quote": "The 200% rule permits an investor to identify four or more potential replacement properties, provided their total combined fair market value does not exceed 200% of the gross sale price of the relinquished property.",
+     "replacement": "Replacement property identification must be delivered in writing within the 45-day window under IRS Form 8824.",
+     "type": "unsupported",
+     "why": "SOURCE does not state the terms of the 200% rule."
+    },
+    {
+     "id": "faqItems[2].answer",
+     "quote": "Standard qualified intermediary fees typically range from $800 to $1,500 for a straightforward delayed exchange, while complex reverse or construction exchanges requiring an exchange accommodation titleholder can cost several thousand dollars.",
+     "replacement": "Exchange fees and replacement closing costs vary and are excluded from our calculation model.",
+     "type": "unsupported",
+     "why": "SOURCE does not state qualified intermediary fees or cost ranges."
+    },
+    {
+     "id": "faqItems[3].answer",
+     "quote": "However, paying taxes upfront can be superior if your taxable gain is negligible, transaction costs exceed tax savings, or you require immediate liquidity.",
+     "replacement": "However, paying taxes upfront can be superior if your taxable gain is small or if you plan to sell the replacement property soon.",
+     "type": "unsupported",
+     "why": "SOURCE does not state transaction costs exceed savings or immediate liquidity."
+    },
+    {
+     "id": "faqItems[4].answer",
+     "quote": "Downsides include strict 45-day identification deadlines, qualified intermediary transaction costs, reduced depreciation deductions resulting from carryover basis, and total illiquidity of rolled equity.",
+     "replacement": "Downsides include strict 45-day identification and 180-day closing deadlines, and deferred gain is carried into a lower replacement basis rather than forgiven.",
+     "type": "unsupported",
+     "why": "SOURCE does not state reduced depreciation deductions or illiquidity of equity."
+    },
+    {
+     "id": "faqItems[5].answer",
+     "quote": "A colloquial term often describing refinancing a property post-sale or executing tax-loss harvesting in equity portfolios to offset gains, though neither strategy provides statutory tax-deferred rollover status under Section 1031.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not define or describe a poor man's 1031 exchange."
+    },
+    {
+     "id": "takeaway.whatWouldChange",
+     "quote": "Our recommendation flips if your realized gain is minor, if intermediary expenses exceed deferred taxes, if you cannot secure a viable replacement property within 45 days, or if you intend to liquidate the replacement asset in the near term.",
+     "replacement": "Our recommendation flips if your realized gain is small, if you cannot secure a viable replacement property within 45 days, or if you intend to sell the replacement asset soon.",
+     "type": "unsupported",
+     "why": "SOURCE does not state intermediary expenses exceeding deferred taxes."
+    },
+    {
+     "id": "pricingNote",
+     "quote": "Qualified intermediary escrow and transaction fees typically range from $800 to $1,500 for standard forward exchanges.",
+     "replacement": "Exchange fees and replacement closing costs vary and are excluded from the model.",
+     "type": "unsupported",
+     "why": "SOURCE does not state qualified intermediary fee ranges."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "Under Treasury netting rules, debt relief can be offset by taking on equal or greater debt on the replacement asset or by injecting additional out-of-pocket cash into the transaction.",
+     "replacement": "Under IRS Form 8824 boot netting rules, debt relief can be offset by taking on equal or greater debt on the replacement asset or by injecting additional out-of-pocket cash into the transaction.",
+     "type": "unsupported",
+     "why": "SOURCE does not name Treasury netting rules."
+    },
+    {
+     "id": "takeaway.paragraphs[1]",
+     "quote": "Always verify exchange plans with a certified public accountant and a licensed qualified intermediary.",
+     "replacement": "Always confirm exchange plans with a CPA and a qualified intermediary.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe the qualified intermediary as licensed."
+    },
+    {
+     "id": "takeaway.paragraphs[1]",
+     "quote": "Always confirm exchange plans with a CPA and a qualified intermediary.",
+     "replacement": "Confirm with a CPA and a qualified intermediary.",
+     "type": "unlinked-directive",
+     "why": "Directs checking with CPA and QI without a markdown link in the sentence."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [
+    {
+     "quote": "What is a poor man's 1031 exchange?",
+     "type": "unsupported",
+     "why": "SOURCE contains no substantive facts or definition for a poor man's 1031 exchange.",
+     "replacement": "",
+     "id": "faqItems[5].question",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "faqItems[5].question",
+     "quote": "What is a poor man's 1031 exchange?",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2135
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 20676
+  }
+ },
+ "seconds": 277.5,
+ "response_id": "j-gia7fgIOWp5NoPiPy4eQ",
+ "generated_at": "2026-12-16T19:42:27+0000"
+}

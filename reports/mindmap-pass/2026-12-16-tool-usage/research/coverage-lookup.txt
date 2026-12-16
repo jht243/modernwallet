@@ -1,0 +1,125 @@
+coverage_lookup: 5 candidate(s) vs 1004 repo pages / 1059 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1620 past-chart lines
+
+### /mortgage/pmi-calculator/  — row - · create new content
+keyword: pmi calculator; when does pmi drop off; remove pmi
+reader question (new page intent): How much is my PMI and when can I drop it?
+lookup terms: pmi drop off remove   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-14.md [exclusions] - **stimulus check 2026, 401k/IRA contribution limits 2026, 2027 calendar, chinese new year 2027, social security office/appointment/number/name change:** DROP. These came from expansion but are off-brief or navigational
+- 2026-10-27-podcast.md [table] | 4 | Direct intent (podcast: How to Money #1117 "Cutting Up 13 Credit Cards"). Cluster: does closing a credit card hurt your credit score 1,900/mo KD 21 (DataForSEO measured); ac: does closing a credit card affect/lower
+- 2026-10-28-autocomplete.md [exclusions] - `mortgage payment calculator with pmi` (2,400, KD 66), down payment and home affordability variants (`home affordability calculator by income` est.; `how much is 10 percent down payment` 10): DROP, /mortgage/ calculato
+- 2026-11-16-xtrends.md [table] | Lens 1 direct intent plus release news (Google blog Nov 13 2026). lookup: no match in repo, sitemap or past charts; /roundup/best-budgeting-apps is an app ranking (different reader goal). Autocomplete question sweep ru
+- 2026-11-23-xtrends.md [exclusions] - GTA 6 PlayStation refund: DROP. Sony policy verified (14-day cancel only before download/stream starts; faulty content exempt) but gaming-consumer topic is off-mission for a personal finance site, no existing games con
+- 2026-11-30-musk-child-share.md [table] | Page (2026-10-19) uses the Oct 16 close ($146.03) as the latest price context and says Musk 'did not set up a claim website' with no mention that SpaceX tied the gift to Trump Accounts on Nov 25. Reader intent (buy SPC
+Commits naming the topic: none
+Same run overlap: none
+
+### /real-estate/1031-exchange-calculator/  — row - · create new content
+keyword: 1031 exchange calculator; depreciation recapture 1031 deferral
+reader question (new page intent): How much tax does a 1031 exchange defer on my rental sale?
+lookup terms: v1031 exchange depreciation recapture deferral   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-21-tool-usage.md [table] | 3 | Lens 1 (tool usage, real-estate — same persona, reading the body). The page's howItWorks states "For 2024, long-term CG rates are 0% (taxable income under ~$47,025 single / ~$94,050 married) … 20% (income above ~$5
+- 2026-10-21-tool-usage.md [table] | 12 | Lens C (monetize, real-estate). Result = an estimated federal tax on the sale incl. recapture. Verdict fit — YMYL → books. Pick types: RE-investor tax strategy, advanced RE tax planning, annual income-tax guide. |
+- 2026-10-21-tool-usage.md [table] | Rental sale tax (capital gains + recapture) | capital gains tax on rental property (880); rental property capital gains calculator (110); How much capital gains will I pay on a rental property? (PAA) | intent mismatch 
+- 2026-10-28-autocomplete.md [table] | 2 | Lens 1 (seed "capital gains tax calculator", 281 completions). `capital gains tax calculator stocks` 480/mo KD 18 CPC $7.02 and `stock capital gains tax calculator` 480/mo KD 18 (DataForSEO measured); completions "
+- 2026-11-04-tool-usage.md [exclusions] - Next in line (specs, cap of 3 builds, 2 built): depreciation-recapture-calculator, 1031-exchange-calculator (prior specs); Social Security withholding (W-4V) estimator; capital loss carryover calculator; Florida homest
+- 2026-11-25-tool-usage.md [exclusions] - Depreciation-recapture and 1031-exchange calculators: stay specced (Next in line); 3-new-tools cap reached.
+Commits naming the topic: none
+Same run overlap: none
+
+### /mortgage/closing-costs-calculator/  — row - · create new content
+keyword: closing costs calculator; how much are closing costs
+reader question (new page intent): How much cash do I need at closing?
+lookup terms: closing   format cues: calculator pricing
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /mortgage/closing-cost-calculator  [in sitemap · src/data/spokes-mortgage.ts · topic match 1.0 on closing · same format: calculator pricing]
+    title: Closing Cost Calculator: Estimate Your Total
+    desc:  Use this closing cost calculator to estimate what you'll pay at closing. See typical 2-5% costs, what's included, and how to compare lender quotes.
+- /guides/mortgage-refinance-closing-costs  [in sitemap · src/data/guides.ts · topic match 1.0 on closing · same format: pricing]
+    title: Mortgage Refinance Closing Costs: What You'll Actually Pay
+    desc:  How much does refinancing a mortgage cost? See the real refinance closing cost breakdown, no-closing-cost tradeoffs, and a worked break-even example.
+- /checklists/final-walkthrough-checklist  [in sitemap · src/data/spokes-checklists.ts · topic match 1.0 on closing]
+    title: Final Walkthrough Checklist: What to Check Before Closing
+    desc:  Use this customizable, printable final walkthrough checklist before closing to verify repairs, test systems, and protect your contract rights.
+- /guides/does-closing-a-credit-card-hurt-your-credit-score  [in sitemap · src/data/guides.ts · topic match 1.0 on closing]
+    title: Does Closing a Credit Card Hurt Your Credit Score?
+    desc:  Does closing a credit card hurt your credit score? See CFPB guidance, how credit utilization changes with card size, when to cancel, and how to protect scores.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms: none
+Commits naming the topic: none
+Same run overlap: none
+
+### /budget/savings-goal-calculator/  — row - · create new content
+keyword: savings goal calculator; sinking fund calculator
+reader question (new page intent): How much do I save each month to hit my goal by a date?
+lookup terms: saving goal sinking fund   format cues: calculator release
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /investing/savings-goal-calculator  [EXACT SLUG · in sitemap · src/data/spokes-investing.ts · topic match 0.5 on saving goal · same format: calculator]
+    title: Savings Goal Calculator: How Much to Save Monthly
+    desc:  Use this savings goal calculator to find the monthly amount you need to save to hit a target by your deadline. See a worked example and avoid mistakes.
+- /compare/bonds-vs-bond-funds  [in sitemap · src/data/comparisons.ts · topic match 0.75 on saving goal fund]
+    title: Bonds vs Bond Funds for Your Savings and Income Goals
+    desc:  Compare individual bonds vs bond funds using Investor.gov and FINRA guidance. Learn how maturity dates, rising interest rates, and fees affect each option.
+- /guides/what-is-a-sinking-fund  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.5 on sinking fund]
+    title: What Is a Sinking Fund? Definition and How to Use One
+    desc:  Learn what a sinking fund is, how to calculate monthly targets, where to keep the money, and how it differs from an emergency fund.
+- /compare/sinking-fund-vs-emergency-fund  [in sitemap · src/data/comparisons.ts · topic match 0.5 on sinking fund]
+    title: Sinking Fund vs Emergency Fund: How to Use Both
+    desc:  Compare a sinking fund vs emergency fund: how planned expenses differ from unexpected crises, how to size each account, and where to keep them.
+- /compare/traditional-bank-vs-online-bank  [in sitemap · src/data/comparisons.ts · topic match 0.5 on saving goal]
+    title: Traditional Bank vs Online Bank for Your Cash and Savings
+    desc:  Traditional bank vs online bank compared on deposit insurance, cash deposits, branches, savings yields, fees, and how to spot a fake online bank.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-02-autocomplete.md [exclusions] - Deferred (37): retirement age / full retirement age (volume 2,900-4,400, KD 66-84; SSA/OPM primary pages returned HTTP 403 to automated fetch), state and local pension systems, savings goals by age, savings rate, vacat
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+- 2026-12-06-xtrends.md [table] | lookup: /guides/fed-rate-hike-savings-investments — reader goal: how a Fed hike affects savings, bonds and deposits; its Oct hold section stops at the Dec 8-9 meeting and has no credit card/HELOC/ARM pricing or pre-CPI
+- 2026-12-09-autocomplete.md [table] | Lens 1 direct intent. 'hsa calculator' est. 50-500/mo (autocomplete estimate, NOT measured; no SEMRUSH/DataForSEO key in this run); 174 completions: hsa tax savings calculator (2025, 2026), hsa contribution calculator,
+- 2026-12-09-tool-usage.md [table] | Seed self-employment-tax (68 people, 72 uses, 223 views; persona 33-year-old freelance UX designer, $95,000 profit; walked with no friction). After the set-aside number she asks what she can deduct. lookup: /guides/hom
+- 2026-12-10-xtrends.md [table] | lookup: /guides/fed-rate-hike-savings-investments/ - reader wants the effect of the Fed hike on borrowing and saving costs (same reader goal; exact existing home). Guide updated Dec 6 is pre-decision: still says Fed 'e
+Commits naming the topic: none
+Same run overlap: none
+
+### /auto-loan/lease-vs-buy-calculator/  — row - · create new content
+keyword: lease vs buy calculator; car lease vs buy
+reader question (new page intent): Is it cheaper to lease or buy this car?
+lookup terms: lease buy car   format cues: calculator vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/how-to-buy-a-car  [PARENT PAGE · in sitemap · src/data/guides.ts · topic match 0.67 on buy car]
+    title: How to Buy a Car: A Step-by-Step Car Buying Guide
+    desc:  Learn how to buy a car the smart way. This car buying guide walks you through budget, financing, interest, payoff, and the traps to avoid.
+- /compare/new-car-vs-used-car  [in sitemap · src/data/comparisons.ts · topic match 0.67 on buy car · same format: vs]
+    title: New Car vs Used Car: How to Decide Which to Buy in 2026
+    desc:  New car vs used car compared on depreciation, financing rates, warranties, and total costs so you can decide which vehicle purchase makes financial sense.
+- /compare/auto-loan-vs-lease  [in sitemap · src/data/comparisons.ts · topic match 0.67 on lease car · same format: vs]
+    title: Auto Loan vs Lease: How to Choose for Your Car
+    desc:  Compare an auto loan vs lease on monthly payments, equity, mileage caps, and exit fees to see whether financing or leasing matches your vehicle budget.
+- /compare/certified-pre-owned-vs-used-car  [in sitemap · src/data/comparisons.ts · topic match 0.67 on buy car · same format: vs]
+    title: Certified Pre-Owned vs Used Car: Is the CPO Premium Worth It
+    desc:  Certified pre-owned vs used car compared on warranties, multi-point inspections, pricing, and perks so you know whether the CPO premium is worth paying.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-10.md [table] | Lens 2 (adjacent — buying a car after bankruptcy). `buying a car after chapter 7` (390, KD 25), `car loan after bankruptcy` (est.); PAA "Does CarMax work with chapter 13?"; AIO cites reddit.com, creditacceptance.com, c
+- 2026-10-21-tool-usage.md [exclusions] - **`lease vs buy car calculator` (1,000/mo):** HOLD for a later run — `/compare/auto-loan-vs-lease` partly serves the reader; a calculator needs residual/money-factor assumptions not on our fact list this week.
+- 2026-10-25.md [table] | 4 | **Lens 1 (direct intent — brief item 3, renting as a tenant; house vs apartment switch is the user's example).** `questions to ask when renting an apartment` **700/KD 0**, `what to look for when renting an apartmen
+- 2026-10-26-moving.md [table] | 1 | **Lens 1 (direct intent — the brief).** `moving checklist` **12,100/mo, KD 32** (dataforseo; close variants merged — "checklist for moving", "moving to do checklist", "moving list checklist" KD 16). Folded secondar
+- 2026-11-23-trend-lane-c.md [exclusions] - best financial way to buy a car and best way to buy a car financially: covered by compare/buying-vs-leasing-a-car and compare/new-car-vs-used-car.
+- 2026-12-14-comparison.md [exclusions] - lease-vs-buy-a-car: drop, duplicate of /compare/buying-vs-leasing-a-car and /compare/auto-loan-vs-lease
+Commits naming the topic: none
+Same run overlap: none
+

@@ -37,20 +37,24 @@ export default function StockCapitalGainsCalculator({ initialData, heading, subh
       ? [
           book("lasser2027", "A full reference for the 2026 return, including Form 8960 and the 20% band at this income."),
           book("taxesMadeSimple", "A plain-English overview of how capital gains are taxed."),
+          book("bogleheads", "Tax-efficient fund placement so the next sale triggers less of this tax."),
         ]
       : r.isLoss
         ? [
             book("taxesMadeSimple", "How the $3,000 loss limit and the carryforward work."),
             book("bogleheads", "Staying invested through a loss, and harvesting losses without a wash sale."),
+            book("lasser2027", "The reference for reporting this sale on Form 8949 and Schedule D."),
           ]
         : !v.longTerm && r.gain > 0
           ? [
               book("taxesMadeSimple", "Why a short-term gain is taxed at your ordinary income rates."),
               book("bogleheads", "Buy-and-hold habits that turn future gains into long-term ones."),
+              book("lasser2027", "The reference for reporting this sale on Form 8949 and Schedule D."),
             ]
           : [
               book("taxesMadeSimple", "Why part of a gain can be taxed at 0%, and how to use that band on purpose."),
               book("bogleheads", "Tax-efficient fund placement for your next sale."),
+              book("lasser2027", "The reference for reporting this sale on Form 8949 and Schedule D."),
             ];
 
   let verdict = "Enter your cost basis and what you sold for.";

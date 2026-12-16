@@ -1,0 +1,70 @@
+# Inspection: src/data/comparisons.ts slugs 1031-exchange-vs-opportunity-zone, auto-loan-vs-lease, buying-vs-leasing-a-car (first 2500 chars each)
+
+## 1031-exchange-vs-opportunity-zone
+slug: "1031-exchange-vs-opportunity-zone",
+    title: "1031 Exchange vs Opportunity Zone: Which Cuts Your Tax?",
+    metaDescription:
+      "1031 exchange vs opportunity zone: compare deadlines, hold periods, and which capital gains qualify to pick the right tax deferral strategy.",
+    targetKeyword: "1031 exchange vs opportunity zone",
+    optionA: "1031 Exchange",
+    optionB: "Opportunity Zone",
+    segment: "Real Estate & Capital Gains Tax Planning",
+    h1: "1031 Exchange vs Opportunity Zone: Which Defers Your Capital Gains Tax?",
+    introText:
+      "A 1031 exchange lets you defer [capital gains tax](/guides/avoid-capital-gains-tax-on-land-sale/) on investment real estate by rolling the sale proceeds into a new like-kind property. You have 45 days to identify the property and 180 days to close, and a qualified intermediary must hold the funds the entire time.\n\nA Qualified Opportunity Fund (QOF) investment, on the other hand, defers tax on any capital gain, whether it comes from real estate or not. It can also erase tax on new growth after a 10-year hold.\n\nWhich option is right for you depends on where the gain comes from, how long you can lock up the money, and whether you plan to keep trading real estate for decades.",
+    comparisonTable: {
+      rows: [
+        { dimension: "what gains qualify", a: "Real property held for investment or business use only", b: "Any capital gain: real estate, stocks, crypto, or a business sale" },
+        { dimension: "reinvestment deadline", a: "45 days to identify a replacement property, 180 days to close", b: "180 days from the gain to invest in a QOF" },
+        { dimension: "who holds the money", a: "A qualified intermediary. You never touch the sale proceeds", b: "You invest directly. No intermediary is required" },
+        { dimension: "geographic restriction", a: "None. The replacement property can sit anywhere in the U.S.", b: "The fund must invest inside a designated Opportunity Zone census tract" },
+        { dimension: "hold period for the full benefit", a: "No minimum, and the exchange can repeat indefinitely", b: "10 years to eliminate tax on the fund investment's own growth" },
+        { dimension: "cap on the amount you can defer", a: "None. Deferral scales with the property's value", b: "None on the original gain you invest" },
+        { dimension: "what happens to the deferred tax", a: "Stays deferred through unlimited future exchanges, and disappears if heirs inherit at a stepped-up basis", b
+
+## auto-loan-vs-lease
+slug: "auto-loan-vs-lease",
+    title: "Auto Loan vs Lease: How to Choose for Your Car",
+    metaDescription:
+      "Compare an auto loan vs lease on monthly payments, equity, mileage caps, and exit fees to see whether financing or leasing matches your vehicle budget.",
+    targetKeyword: "auto loan vs lease",
+    optionA: "Auto Loan",
+    optionB: "Car Lease",
+    h1: "Auto Loan vs Lease: Which Fits Your Budget?",
+    introText:
+      "An auto loan finances the total purchase price of a vehicle so you build equity, while a car lease pays only for expected depreciation over a set term without ownership.\n\nAt ModernWallet, we evaluate vehicle financing decisions by analyzing cash outlay, equity formation, and contractual exit terms across our debt calculators. The financial structures work in opposite directions.\n\nFinancing creates an asset you own outright once the final loan payment clears, whereas leasing functions like a structured multi-year rental. Monthly payments differ because the payment calculations cover different costs. Comparing an auto loan vs lease requires looking at your yearly mileage, your planned holding period, and how you handle maintenance obligations.",
+    comparisonTable: {
+      rows: [
+        { dimension: "Monthly payment calculation", a: "Principal on full purchase price plus interest", b: "Expected vehicle depreciation plus rent charge and fees" },
+        { dimension: "Equity accumulation", a: "Builds vehicle equity with every monthly payment", b: "Builds no equity unless purchase option is exercised" },
+        { dimension: "Annual mileage allowances", a: "Unlimited driving with no contractual per-mile penalties", b: "Typically capped at 15,000 miles or less per year" },
+        { dimension: "End-of-term requirements", a: "Keep the vehicle outright with zero future payments", b: "Return vehicle and pay for excess wear or missing parts" },
+        { dimension: "Early termination options", a: "Sell, trade in, or pay off vehicle balance at any time", b: "Pay substantial early termination charges to exit contract" },
+        { dimension: "Commitment length", a: "Typically 3 to 7 years (36 to 84 months)", b: "Set by lease agreement, commonly shorter than a loan term" },
+      ],
+    },
+    verdict:
+      "Choose an auto loan if you drive over 15,000 miles per year, want to build vehicle equity, and plan to keep the car after final payoff. Choose a car lease if you want lower monthly payments, log modest annual miles, and pref
+
+## buying-vs-leasing-a-car
+slug: "buying-vs-leasing-a-car",
+  updated: "2026-08-31",
+  draft: false,
+  title: "Buying vs Leasing a Car: The Real 3-Year Cost Compared",
+  metaDescription:
+    "Buying vs leasing a car compared with a real worked example: monthly cost, mileage caps, money factor, residual value, and who each option fits.",
+  targetKeyword: "buying vs leasing a car",
+  optionA: "Buying",
+  optionB: "Leasing",
+  h1: "Buying vs Leasing a Car: Which Costs Less?",
+  introText:
+    "Buying usually costs less over 3 years once you factor in the equity you keep, while leasing usually costs less each month while you're driving the car. In the guides we publish here, we often see readers focus only on the monthly payment and overlook the equity number that actually decides which option wins.\n\nFor a $35,000 vehicle financed over 5 years, a typical loan payment is around $624 a month. Leasing that same car over 3 years commonly costs closer to $420 a month. The loan payment is higher because you're financing the entire purchase price. The lease payment is lower because you're financing only the vehicle's expected depreciation, plus a finance charge, over a shorter term.",
+  comparisonTable: {
+    rows: [
+      { dimension: "Typical monthly payment", a: "Higher, since you finance the full purchase price", b: "Lower, since you finance only the expected depreciation plus a finance charge" },
+      { dimension: "Cash due upfront", a: "A down payment, commonly 10% to 20% of the purchase price", b: "Due-at-signing fees plus any cap cost reduction, often less than a loan down payment" },
+      { dimension: "Mileage", a: "Unlimited. High mileage just lowers resale value later", b: "Capped, typically 10,000 to 15,000 miles a year, with a per-mile fee over the limit" },
+      { dimension: "What you have when the term ends", a: "A car you own outright and can keep driving payment-free", b: "Nothing, unless you buy it at its residual value or sign a new lease" },
+      { dimension: "Repairs once the term ends", a: "Your responsibility once the manufacturer's warranty runs out", b: "Not applicable. You're usually still under warranty for the full lease" },
+      { dimension: "Wear and tear", a: "No inspection. Wear just lowers what the car is worth when you sell it", b: "Charged at lease-end if the leasing company judges the damage beyond normal wear" },
+      { dimension: "Best fit", a: "A driver who racks up miles, or who keeps a car well past the loan term", b: "A driver under about 12,00

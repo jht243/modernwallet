@@ -1,0 +1,92 @@
+{
+  "workflowKind": "mindmap-pass",
+  "author": "mindmap-write",
+  "canonicalBase": "https://www.themodernwallet.com",
+  "routes": [
+    {
+      "path": "/mortgage/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/budget/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/tax-resolution/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/stock-capital-gains-tax-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/pmi-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/real-estate/1031-exchange-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/auto-loan/lease-vs-buy-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/real-estate/capital-gains-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/auto-loan/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/mortgage/down-payment-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/pmi-cancellation-housing-order/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/avoid-capital-gains-tax-on-land-sale/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/auto-lease-buyout-calculator/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    },
+    {
+      "path": "/guides/how-to-buy-a-car/",
+      "claimCategories": [
+        "ordinary"
+      ]
+    }
+  ],
+  "jobId": "tool-usage-2026-12-16"
+}

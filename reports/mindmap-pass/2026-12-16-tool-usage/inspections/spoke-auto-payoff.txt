@@ -1,0 +1,17 @@
+# Inspection: src/data/spokes-auto.ts payoff-calculator spoke head
+    slug: "payoff-calculator",
+    title: "Auto Loan Payoff Calculator: See Your Payoff Date Fast",
+    metaDescription:
+      "Use our free auto loan payoff calculator to find your payoff date and full payment schedule, and see how much extra payments save in interest instantly.",
+    targetKeyword: "auto loan payoff calculator",
+    estimatedVolume: 8100,
+    estimatedKD: 48,
+    h1: "Auto Loan Payoff Calculator",
+    introText:
+      "This auto loan payoff calculator shows exactly when you'll pay off your car loan and how much sooner you can get there with extra payments. Enter your balance, rate, term, and any extra monthly amount in the calculator above. It will map out your payoff date and the interest you'll save, so y
+    howItWorks:
+      "An auto loan payoff calculator works by recreating your loan's monthly schedule, called an amortization schedule. Enter your current balance, and the payoff date it returns tells you exactly how many months you have left. The schedule below that date shows your exact remaining balance after a
+    commonMistakes: [
+      "Assuming your extra payment automatically reduces principal. The CFPB notes lenders apply payments to fees and interest first. Some servicers hold the extra and apply it to your next scheduled payment unless you tell them in writing to apply it to principal.",
+      "Forgetting to check for a prepayment penalty. Auto loans can carry one, especially on terms under five years. Review your contract and Truth in Lending disclosures before making a large lump-sum payment.",
+      "Overlooking precomputed interest. On these less common loans, interest is set upfront, so paying early saves far less. You may only get a partial refund of unearned interest.",

@@ -1,0 +1,35 @@
+# Inspection: src/data/spokes-mortgage.ts down-payment-calculator FAQ on PMI (lines 783-798)
+
+  {
+    calculator: "mortgage",
+    slug: "down-payment-calculator",
+    title: "Down Payment Calculator: How Much You Need (+ PMI)",
+    metaDescription:
+      "Use our down payment calculator to see how much cash you need, your loan amount, and whether putting under 20% down triggers PMI.",
+    targetKeyword: "down payment calculator",
+    estimatedVolume: 18000,
+    estimatedKD: 44,
+    h1: "Down Payment Calculator",
+    islandId: "mortgage-extras",
+    introText:
+      "This down payment calculator shows how much cash you'll need to buy a home and whether your down payment will trigger private mortgage insurance (PMI). Enter the home price and down payment percentage in the calculator above to see your down payment amount, loan amount, and loan-to-value (LTV) ratio.\n\nYou may be surprised to learn that you do not need 20% down. Conventional loans can require as little as 3% down, while FHA loans start at 3.5%. However, putting down less than 20% on a conventional loan usually means paying PMI until you build enough equity.",
+    howItWorks:
+      "The down payment calculator above uses two numbers: your home price and your down payment percent. It multiplies them to find your down payment in dollars. It then subtracts that from the price to show your loan amount. Finally, it divides the loan amount by the price to find your LTV ratio.\n\nLTV is the figure lenders watch most. A 20% down payment means an 80% LTV, which avoids PMI on a conventional loan. Anything under 20% down pushes your LTV above 80% and usually adds PMI. Once you have a price in mind, see how much you can borrow with the [home affordability calculator](/mortgage
+    commonMistakes: [
+      "Assuming you must put 20% down. Conventional loans go as low as 3%, and FHA loans start at 3.5%. You can buy with far less.",
+      "Forgetting that under 20% down usually means PMI. This extra cost is added to your monthly payment until you reach 20% equity.",
+      "Budgeting only for the down payment. Closing costs are separate and due at the same time. Estimate them with the closing cost calculator.",
+      "Treating PMI as permanent. You can request cancellation at 80% LTV, and it auto-terminates at 78% LTV under federal law.",
+      "Draining all your savings into the down payment. Leave a cushion for moving, repairs, and emergencies after closing.",
+    ],
+    workedExample:
+      "Say you are buying a $400,000 home and put 10% down. Your down payment is $40,000, leaving a loan amount of $360,000. That puts your loan-to-value ratio at 90%. Because that is under 20% down, PMI is likely. If you could put down $40,000 more, your total down payment would reach $80,000, or 20%. That larger down payment would avoid PMI and lower both your loan and your lifetime interest.",
+    faqs: [
+      { question: "How much down payment do I need?", answer: "It depends on your loan type. Conventional loans can require as little as 3% down, and FHA loans require at least 3.5%. Use the down payment calculator above to turn a percent into a dollar amount for your home price. A 20% down payment is the threshold that avoids PMI on a conventional loan, but it is not required to buy." },
+      { question: "Does a down payment under 20% mean I pay PMI?", answer: "Usually, yes. On a conventional loan, a down payment under 20% means your loan-to-value is above 80%, so lenders typically require private mortgage insurance (PMI). PMI protects the lender, not you. It is added to your monthly payment until you build enough equity to remove it." },
+      { question: "When can I stop paying PMI?", answer: "You can request PMI cancellation in writing once your balance is scheduled to reach 80% of the home's original value. Your servicer must also automatically terminate PMI at 78% of the original value, as long as you are current on payments. This rule comes from the federal Homeowners Protection Act." },
+      { question: "Why does a bigger down payment cost less over time?", answer: "A bigger down payment lowers your loan amount, so you borrow less and pay interest on a smaller balance. Reaching 20% down also avoids PMI entirely. Together, that reduces both your monthly payment and the total interest you pay over the life of the loan." },
+    ],
+    sources: [
+      { label: "CFPB — What is private mortgage insurance?", url: "https://www.consumerfinance.gov/ask-cfpb/what-is-private-mortgage-insurance-en-122/" },
+      { label: "CFPB — When can I remove PMI from my loan?", url: "https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/" },

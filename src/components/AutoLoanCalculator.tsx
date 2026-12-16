@@ -238,6 +238,12 @@ export default function AutoLoanCalculator({ initialData, heading, subheading, m
             </div>
           )}
 
+          {mortgageMode && pmiMonthly > 0 && (
+            <p style={S.hint} data-pmi-note="mortgage">
+              About {fmtUSD(pmiMonthly, { cents: true })} of the taxes, insurance and PMI amount is PMI. It assumes 0.6% of the loan a year because your down payment is under 20%. Your real PMI depends on your lender, credit score and loan-to-value. On a conventional loan you can ask to cancel PMI once the balance is scheduled to reach 80% of the home's original value, and it ends automatically at 78% (<a href="https://www.consumerfinance.gov/ask-cfpb/when-can-i-remove-private-mortgage-insurance-pmi-from-my-loan-en-202/" target="_blank" rel="noopener noreferrer">CFPB</a>). FHA and VA loans follow different rules. See the exact months in our <a href="/mortgage/pmi-calculator/">PMI calculator</a>.
+            </p>
+          )}
+
           {!mortgageMode && (result.taxes ?? 0) > 0 && (
             <div style={S.statRow}>
               <Stat label="Sales tax" value={fmtUSD(result.taxes, { cents: true })} />
@@ -289,6 +295,12 @@ export default function AutoLoanCalculator({ initialData, heading, subheading, m
           )}
 
           {!mortgageMode && result.monthlyPaymentPI != null && (
+            <p style={S.hint} data-lease-link="auto-loan">
+              Deciding between this loan and a lease? <a href="/auto-loan/lease-vs-buy-calculator/">Compare the full cost of leasing and buying</a> over the years you keep the car.
+            </p>
+          )}
+
+          {!mortgageMode && result.monthlyPaymentPI != null && (
             <ToolPicks
               tool="auto-loan"
               heading="Further reading on paying for a car"
@@ -304,7 +316,7 @@ export default function AutoLoanCalculator({ initialData, heading, subheading, m
             />
           )}
 
-          {existingLoanOption && result.monthlyPaymentPI != null && (
+          {mortgageMode && result.monthlyPaymentPI != null && (
             <ToolPicks
               tool="mortgage"
               heading={hasExtra || isExisting ? "Further reading on paying off a mortgage early" : "Further reading on buying a home"}

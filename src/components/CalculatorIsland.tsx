@@ -120,6 +120,9 @@ import BonusPaycheckCalculator from "./BonusPaycheckCalculator";
 import ChecklistBuilder from "./ChecklistBuilder";
 import SubscriptionCancellationPlanner from "./SubscriptionCancellationPlanner";
 import ViewingChecklist from "./ViewingChecklist";
+import PmiCalculator from "./PmiCalculator";
+import Exchange1031Calculator from "./Exchange1031Calculator";
+import LeaseVsBuyCalculator from "./LeaseVsBuyCalculator";
 import { SnapBenefitsCalculator, AcaSubsidyCalculator } from "./BenefitsCalculators";
 
 // Single React entry point for every calculator island. Astro imports THIS component literally
@@ -127,6 +130,10 @@ import { SnapBenefitsCalculator, AcaSubsidyCalculator } from "./BenefitsCalculat
 // on the client. Phase 2 adds the other calculators to the map below.
 
 const ISLANDS: Record<string, React.ComponentType<any>> = {
+  // Tool-usage pass (2026-12-16).
+  "pmi-calculator": PmiCalculator,
+  "1031-exchange-calculator": Exchange1031Calculator,
+  "lease-vs-buy-calculator": LeaseVsBuyCalculator,
   "snap-benefits": SnapBenefitsCalculator,
   "aca-subsidy": AcaSubsidyCalculator,
   "inherited-ira-withdrawal-calculator": InheritedIraWithdrawalCalculator,

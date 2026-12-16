@@ -133,6 +133,8 @@ export const CALCULATORS: CalculatorDef[] = [
     id: "mortgage",
     islandId: "mortgage", // not yet registered → "upcoming" until Phase 2
     label: "Mortgage",
+    published: "2026-11-24",
+    updated: "2026-12-16",
     navOrder: 2,
     metaTitle: "Free Mortgage Calculator: Instant Home Loan Estimate",
     metaDescription:
@@ -157,7 +159,7 @@ export const CALCULATORS: CalculatorDef[] = [
       {
         question: "Does this calculator include PMI?",
         answer:
-          "No, this calculator does not include private mortgage insurance (PMI). According to the CFPB, PMI is required on a conventional loan when your down payment is under 20 percent, and it protects the lender, not you. PMI is an extra monthly cost on top of the P&I shown above until you reach 20 percent equity.",
+          "The P&I figure does not include private mortgage insurance (PMI), but the monthly total adds an estimate of 0.6 percent of the loan a year when your down payment is under 20 percent. According to the CFPB, conventional PMI protects the lender, not you. You can ask your servicer in writing to cancel it once the balance is scheduled to reach 80 percent of the original home value, and it ends automatically at 78 percent. See the exact months in our [PMI calculator](/mortgage/pmi-calculator/).",
       },
       {
         question: "What is the current 30-year mortgage rate?",
@@ -386,6 +388,8 @@ export const CALCULATORS: CalculatorDef[] = [
     id: "budget",
     islandId: "budget",
     label: "Budget",
+    published: "2026-11-24",
+    updated: "2026-12-16",
     navOrder: 8,
     metaTitle: "Budget Calculator: Plan Your Monthly Spending",
     metaDescription:
@@ -427,6 +431,8 @@ export const CALCULATORS: CalculatorDef[] = [
     id: "tax-resolution",
     islandId: "tax-resolution",
     label: "Tax Resolution",
+    published: "2026-11-24",
+    updated: "2026-12-16",
     navOrder: 9,
     metaTitle: "Tax Resolution Calculator: What Are Your IRS Options?",
     metaDescription:
@@ -3323,7 +3329,8 @@ export const CALCULATORS: CalculatorDef[] = [
         "url": "https://www.irs.gov/taxtopics/tc703"
       }
     ],
-    "updated": "2026-11-04",
+    "published": "2026-11-04",
+    "updated": "2026-12-16",
     "defaultPreset": {
       "status": "single",
       "taxableIncome": 85000,

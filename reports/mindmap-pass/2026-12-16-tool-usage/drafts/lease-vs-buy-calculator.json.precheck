@@ -1,0 +1,187 @@
+{
+  "slug": "lease-vs-buy-calculator",
+  "metaTitle": "Lease vs Buy Calculator: Which Costs Less Over Your Hold?",
+  "metaDescription": "Compare leasing vs buying a $35,000 vehicle over 36 months. See payments, total cash outlay, and the exact 59.5% break-even resale threshold.",
+  "h1": "Lease vs Buy Calculator: Which Costs Less Over Your Hold",
+  "subtitle": "Model dealer quotes, calculate monthly depreciation and rent charges, and pinpoint the break-even resale value before signing.",
+  "introText": [
+    "On a $35,000 car held over 36 months with a 60% residual and a 0.0025 money factor, leasing costs $19,770 in total payments against a net cost of $20,296 to buy at a 58% resale value or $23,096 at a 50% resale value. Buying only costs less than leasing when the car resells above 59.5% of its original price, which equals $20,826 in our baseline model with sales tax set to zero.",
+    "Deciding whether to lease or finance a vehicle comes down to a balance between cash flow and residual asset equity. Drivers often look at monthly payments alone, but the real financial difference depends on how much market value the car retains when you turn it in or sell it. A lease locks in a pre-set residual value upfront, protecting you from unexpected market depreciation but denying you any equity if used vehicle values remain high.",
+    "Our interactive modeling breaks down both financing structures to evaluate total out-of-pocket costs across identical holding periods. By matching cash inputs, acquisition fees, and financing rates, you can see the precise point where owning and selling outperforms surrendering the keys at lease expiration."
+  ],
+  "inlineCta": {
+    "text": "Need to price alternative vehicle financing structures or check amortized equity on a purchase loan? Run our loan interest tools before visiting the dealer.",
+    "buttonLabel": "Check Auto Loan Rates",
+    "buttonHref": "/auto-loan"
+  },
+  "sections": [
+    {
+      "id": "calculator-result-and-break-even",
+      "heading": "Lease vs Buy Calculator and Baseline Analysis",
+      "content": [
+        "Leasing a $35,000 vehicle with $3,000 down yields a base monthly payment of $438.06 over a 36-month term when using a 60% residual and a 0.0025 money factor. In contrast, financing the same car with an auto loan at a 6.5% Annual Percentage Rate (APR) over 60 months requires a monthly payment of $626.12. If you sell the purchased vehicle at month 36, the remaining principal balance on that loan is $14,055.43.",
+        "To test how loan terms and rate changes adjust financing costs on the ownership side, evaluate your loan structure with our dedicated auto loan tools.",
+        "The comparison between these two payment paths shifts when factoring in resale proceeds. Under the lease, the driver walks away after 36 months having spent $19,770.00 across the down payment, periodic payments, and fees. Under the loan, the driver makes 36 payments of $626.12 plus $3,000 down and $1,000 in upfront fees, netting out any proceeds left over after paying off the $14,055.43 balance."
+      ]
+    },
+    {
+      "id": "how-we-modeled-35000-car",
+      "heading": "How We Modeled a $35,000 Car Across Three Resale Scenarios",
+      "content": [
+        "In our internal calculation, we modeled three distinct resale outcomes for a $35,000 car over a 36-month hold to find the financial tipping point. Each scenario uses a $3,000 capitalized cost reduction or down payment, $1,000 in upfront documentation and acquisition fees on both sides, and zero sales tax. The lease model applies a 60% residual ($21,000) and a 0.0025 money factor, yielding a $438.06 monthly payment split into $305.56 in base depreciation and $132.50 in rent charge. Total leasing outlay over the term equals $19,770.00.",
+        "The financing model uses a standard 60-month amortizing auto loan at a 6.5% Annual Percentage Rate (APR), resulting in a $626.12 monthly payment and a remaining loan balance of $14,055.43 at month 36. You can analyze how interest accumulates over different terms using the [Auto Loan Interest Calculator: See What Your Car Loan Really Costs](/auto-loan/interest-calculator). Buying nets $23,095.63 in cost if the car resells at 50% ($17,500), making the lease $3,325.63 cheaper. At a 58% resale value ($20,300), buying costs $20,295.63, leaving leasing $525.63 cheaper. At a 66% resale value ($23,100), buying costs $17,495.63, saving $2,274.37 over leasing.",
+        "When to walk away (counterexample): Walk away if you plan to keep the car for 7 or more years, exceed annual mileage caps, or expect the vehicle to retain over 59.5% ($20,825.63) of its initial purchase price, because buying saves money under those conditions. Conversely, skip buying when market depreciation drops below 59.5% or when you require predictable 3-year turnover cycles without used-car disposal friction."
+      ],
+      "table": {
+        "caption": "Cost Comparison for a $35,000 Vehicle Over a 36-Month Period",
+        "headers": [
+          "Scenario Resale %",
+          "Resale Value",
+          "Total Lease Outlay",
+          "Ending Loan Balance",
+          "Net Buying Outlay",
+          "Cost Advantage"
+        ],
+        "rows": [
+          [
+            "50% Resale",
+            "$17,500.00",
+            "$19,770.00",
+            "$14,055.43",
+            "$23,095.63",
+            "Leasing saves $3,325.63"
+          ],
+          [
+            "58% Resale",
+            "$20,300.00",
+            "$19,770.00",
+            "$14,055.43",
+            "$20,295.63",
+            "Leasing saves $525.63"
+          ],
+          [
+            "59.5% Break-Even",
+            "$20,825.63",
+            "$19,770.00",
+            "$14,055.43",
+            "$19,770.00",
+            "Exact Cost Parity ($0.00)"
+          ],
+          [
+            "66% Resale",
+            "$23,100.00",
+            "$19,770.00",
+            "$14,055.43",
+            "$17,495.63",
+            "Buying saves $2,274.37"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "regulation-m-disclosure-terms",
+      "heading": "What Money Factor, Residual, and Rent Charge Mean",
+      "content": [
+        "Consumer automotive leases are federally regulated under [Regulation M (12 CFR 1013.4)](https://www.ecfr.gov/current/title-12/section-1013.4), which mandates transparent disclosure of key leasing figures. It is essential to distinguish between what federal law requires lenders to disclose and the industry formulas used to calculate monthly payments.",
+        "Under 12 CFR 1013.4, lessors must explicitly state the gross capitalized cost, capitalized cost reduction, adjusted capitalized cost, residual value, and rent charge. Gross capitalized cost represents the agreed-upon value of the vehicle plus any options, service contracts, or administrative fees rolled into the contract. Subtracting the capitalized cost reduction (trade-in allowances, rebates, or cash down) yields the adjusted capitalized cost. The residual value is the projected market worth of the car at scheduled termination, while depreciation reflects adjusted capitalized cost minus residual.",
+        "The standard payment formula used across consumer leases is an established industry convention rather than statutory language in Regulation M. Base monthly depreciation is calculated by dividing total depreciation by the lease term in months: ($32,000 adjusted cap cost - $21,000 residual) / 36 = $305.56 per month.",
+        "The monthly rent charge uses an industry pricing formula multiplying the sum of the adjusted capitalized cost and the residual value by the money factor: ($32,000 + $21,000) * 0.0025 = $132.50 per month. Multiplying the money factor by 2,400 provides the approximate APR equivalent (0.0025 * 2,400 = 6.0% APR). This 2,400 multiplier is an industry shortcut to translate lease rent into an annualized interest rate, not a government-mandated metric."
+      ]
+    },
+    {
+      "id": "what-the-calculator-leaves-out",
+      "heading": "What the Baseline Calculator Leaves Out",
+      "content": [
+        "A baseline comparison strips out variable ownership friction to isolate pure financing math, but real-world leasing carries distinct secondary expenses. Before signing a contract, borrowers must review transaction variables that can eliminate the initial paper savings of a lease agreement.",
+        "To understand non-financial differences such as ownership flexibility, modification limits, and trade-in timing, [read the loan versus lease comparison](/compare/auto-loan-vs-lease/).",
+        "Our baseline scenario assumes zero sales tax, but state tax treatment can shift the break-even threshold. When buying, most states assess sales tax upfront on the full purchase price. On a $35,000 car, a 6% sales tax adds $2,100 to the purchase price, increasing loan payments to $667.21 per month and lifting the break-even resale threshold from 59.5% to approximately 66.4% ($23,227.22). Conversely, many states tax leases only on the monthly payment, reducing upfront cash requirements.",
+        "The calculation also omits several specific fees and financial tradeoffs:",
+        "First, the opportunity cost of cash tied up in down payments or capitalized cost reductions on either side is not modeled. Second, leases enforce mileage limits with excess charges ranging from $0.15 to $0.30 per mile, alongside potential end-of-term excess wear charges. Third, standard leases levy a disposition fee when returning the vehicle without buying it, typically between $350 and $500. Fourth, physical damage insurance requirements are often higher on leased cars, and early termination penalties make exiting a lease before 36 months significantly more expensive than selling a financed car."
+      ],
+      "bullets": [
+        "Opportunity Cost: Upfront cash allocations of $3,000 or more forego investment returns over a 36-month horizon.",
+        "State Sales Tax: Purchasing incurs tax on the entire vehicle price in most jurisdictions, whereas leases often tax only periodic payments.",
+        "Mileage and Wear Charges: Contractual restrictions assess fees per excess mile and bill for body scratches or worn tire tread at return.",
+        "Disposition Fees: Lenders charge fixed administrative fees at vehicle turn-in if you decide not to purchase the car.",
+        "Early Termination: Ending a lease contract early triggers severe penalties compared to paying off an existing auto loan balance."
+      ]
+    },
+    {
+      "id": "industry-rules-of-thumb-and-market-dynamics",
+      "heading": "Evaluating Industry Rules of Thumb and Dealership Priorities",
+      "content": [
+        "Automotive shoppers frequently run across popular rules of thumb when researching lease options. It is important to emphasize that metrics like the 1% rule, the 1.5% rule, and the 90% rule are informal dealership and broker guidelines, not federal statutory rules.",
+        "The 1% rule suggests a good lease payment should not exceed 1% of the Manufacturer Suggested Retail Price (MSRP) per month with zero down payment ($350 monthly on a $35,000 car). The 1.5% rule sets a looser boundary for vehicles with lower residual values or higher financing rates. The 90% rule suggests that if the combined payments and drive-off costs of a lease exceed 90% of the vehicle's projected depreciation over the term, financing the purchase is mathematically preferable.",
+        "Dealerships often prioritize leases because they generate recurring customer turnover cycles every 24 to 36 months. Leased cars return to the dealer's lot as predictable late-model used inventory, providing secondary retail margins and repeat finance origination fees.",
+        "While dealers benefit from predictable transaction volume, drivers can use lease structures effectively when market depreciation is rapid. For buyers seeking long-term transportation security, purchasing the vehicle and retaining it past loan payoff remains the most cost-effective path."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway on Leasing Versus Buying",
+    "paragraphs": [
+      "Leasing costs less over a 36-month holding period when the car resells for less than 59.5% of its initial purchase price under our modeled inputs, while buying wins whenever resale value exceeds that mark. A vehicle that holds its value exceptionally well favors buying, while rapid depreciation favors leasing.",
+      "This baseline conclusion rests on our internal calculation using identical $3,000 down payments and $1,000 upfront fees. If you plan to retain the vehicle past month 36, drive high annual mileage, or face high dealer acquisition fees and inflated money factors, financing to own is the superior financial decision."
+    ],
+    "conditions": "Vehicle price $35,000, $3,000 down/cap reduction, 36-month hold, 60% residual, 0.0025 money factor, 6.5% 60-month loan APR, $1,000 upfront fees, zero sales tax.",
+    "whatWouldChange": "The break-even point flips if resale value exceeds 59.5%, if you hold the car past 36 months, if mileage overages accrue, or if local purchase sales taxes shift the loan balance."
+  },
+  "faqItems": [
+    {
+      "question": "What is the 1% rule for car leases?",
+      "answer": "The 1% rule is an industry rule of thumb stating that a competitive monthly lease payment should equal roughly 1% of the vehicle's total MSRP with zero down payment. For a $35,000 vehicle, this targets a monthly payment of approximately $350 before taxes. It is an informal market benchmark rather than a federal rule or guarantee."
+    },
+    {
+      "question": "What is the 90% rule in car leasing?",
+      "answer": "The 90% rule is an industry guideline used to evaluate lease efficiency by comparing total lease outlays to actual depreciation. If the sum of all monthly lease payments and upfront fees exceeds 90% of the total dollar depreciation expected over the term, buying the car through standard financing generally provides better financial value."
+    },
+    {
+      "question": "Why do car dealerships prefer that customers lease?",
+      "answer": "Dealerships favor leases because they create predictable, recurring 36-month customer return cycles. Leased vehicles provide the dealer with quality, low-mileage inventory for their certified pre-owned lots, while simultaneously generating recurring opportunities for new vehicle sales and financing commissions."
+    },
+    {
+      "question": "How does sales tax affect the lease vs buy break-even calculation?",
+      "answer": "In most states, purchasing a car requires paying sales tax upfront on the entire purchase price, whereas leases only tax the monthly payment. On a $35,000 car, a 6% purchase sales tax adds $2,100 to the loan, increasing the monthly payment to $667.21 and pushing the break-even resale threshold up from 59.5% to about 66.4%."
+    },
+    {
+      "question": "What happens if I want to exit my car lease early?",
+      "answer": "Exiting a lease before contractual termination is generally costly, requiring you to pay early termination fees, the remaining monthly payments, or the difference between the adjusted lease balance and wholesale auction value. Selling a financed car only requires paying off the remaining loan principal, offering far greater flexibility."
+    }
+  ],
+  "ctaTitle": "Calculate Your Optimal Auto Financing Strategy",
+  "ctaText": "Ready to model your own dealer quote? Use our auto loan payoff tools to evaluate amortization timelines and determine whether ownership or leasing makes sense for your hold period.",
+  "ctaButton": "Explore Loan Payoff Options",
+  "relatedLinks": [
+    {
+      "title": "Auto Loan Payoff Calculator",
+      "description": "Calculate your payoff timeline and see how fast a loan pays off with extra monthly principal.",
+      "href": "/auto-loan/payoff-calculator/",
+      "category": "Auto Financing Tools"
+    },
+    {
+      "title": "Auto Loan Interest Calculator",
+      "description": "Break down monthly interest, amortized balances, and total loan costs across various terms.",
+      "href": "/auto-loan/interest-calculator",
+      "category": "Auto Financing Tools"
+    },
+    {
+      "title": "Auto Loan vs Lease Comparison",
+      "description": "Review the qualitative tradeoffs between vehicle ownership and leasing contracts.",
+      "href": "/compare/auto-loan-vs-lease/",
+      "category": "Guides & Comparisons"
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-12-16",
+    "note": "Car shoppers often fixate on the lower monthly payment of a lease without calculating their net equity at the end of the term. If you consistently drive under the mileage limit and replace your vehicle every 3 years, a lease provides clean cost predictability. However, if you plan to keep the vehicle long-term, financing to own avoids the perpetual cycle of acquisition fees and disposition charges."
+  },
+  "sourceNote": "Calculations based on 12 CFR 1013.4 (Regulation M) consumer leasing disclosure definitions, standard automotive lease mathematical progression formulas, and amortizing loan schedules.",
+  "pricingNote": "Modeled on a $35,000 vehicle with $3,000 down payment, 60% residual, 0.0025 money factor, 6.5% loan APR over 60 months, and zero sales tax.",
+  "publishedDate": "2026-12-16",
+  "updatedDate": "2026-12-16",
+  "optionAName": "",
+  "optionBName": "",
+  "comparisonTable": [],
+  "verdict": []
+}

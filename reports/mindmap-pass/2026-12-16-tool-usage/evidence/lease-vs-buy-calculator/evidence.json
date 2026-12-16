@@ -1,0 +1,138 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/auto-loan/lease-vs-buy-calculator/",
+  "readerQuestion": "Is it cheaper to lease or buy this car? [PAA 6/6 on-topic (90% rule, 1.5% rule, 1% rule, lease or buy in 2026, dealers prefer, smartest way to buy); ac sweep 34 completions incl. 'lease vs buy car calculator']",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/approval-manifest.json",
+      "sha256": "8a930b6d67ced2c1b3b929d655b65643647d6631c095c8f385f26763125ad890"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/chart-review.json",
+      "sha256": "e4405fcce6259c8b2f2cceb1134aebdebb950d8bbeeb45679fbc7bc3f8263564"
+    },
+    "actionId": "A9"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Calculator and result directly under the H1",
+    "reason": "The answer flips with the reader's residual, money factor and resale, which an article's fixed example cannot reflect, so only a calculator resolves 'cheaper for me'.",
+    "readerInputs": [
+      "Vehicle price",
+      "Down payment or cap cost reduction",
+      "Residual value",
+      "Money factor or APR",
+      "Lease term",
+      "Fees",
+      "Loan APR and term",
+      "Expected resale value",
+      "Hold period"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Break-even resale value depends on all of the reader's quote numbers at once; a calculator that outputs it is the useful answer."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "A table plus a cost-by-resale bar updates live; motion would add nothing."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Existing pages compare leasing and buying in words with a fixed example, so a reader holding a dealer quote cannot see the break-even resale value for their own residual, money factor and loan.",
+  "finding": "On a $35,000 car with $3,000 down on both paths, a 60% residual, a 0.0025 money factor (6.0% APR equivalent), 36 months and $1,000 of fees on each side, the lease payment is $438.06 (depreciation $305.56 plus rent charge $132.50) and the lease total is $19,770. A 6.5% 60-month loan costs $626.12 a month with a $14,055 balance after 36 months. Buying nets $23,096 at a 50% resale value, $20,296 at 58% and $17,496 at 66%, so buying wins only when the car resells above about 59.5% of its price ($20,826). Sales tax is excluded in the example.",
+  "conditions": "The resale value is the reader's own assumption; sales tax is zero in the example; the lease and the hold cover the same 36 months; the opportunity cost of the cash put down, mileage and wear charges, disposition fees and insurance differences are left out.",
+  "whatWouldChange": "Driving over the mileage cap, keeping the car 7 or more years, a high money factor or large fees on the quote, a car that holds its value better than the residual implies, or a purchase sales tax (6% moves the break-even from 59.5% to about 66.4%) would change which path costs less.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-16-tool-usage/evidence/lease-vs-buy-calculator/cases.json",
+    "sha256": "94e4f049855247cd3d991eab1542906d2b382797c8f27ad96d2ebd087345009a"
+  },
+  "caseDecisions": "Retrieved cases.json was reviewed. The matches are anonymized client and operator records that do not support a claim about car lease outcomes, so no client or operator record is used. The page attributes its figures to our internal calculation.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/research/coverage-lookup.txt",
+      "sha256": "df8722cee37c7147f558f7741707ac3da0ff2f44e815bd851c3fb6693280e061"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/research/volumes-raw.json",
+      "sha256": "670df670dd70aa087dd9d07bf482d5ac6198d103e25640a738d0d434d09eeb2b"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/research/serp.json",
+      "sha256": "827161b205fffe1ff61a7ecef1dacc65c826a63d4304e6347f8d5aac55223634"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/research/autocomplete.lease-vs-buy-car.csv",
+      "sha256": "1e54056f03df0ac947b1615a99f8e1bf7ad0d142548365bd47bc5209d6abc88a"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/research/sources/reg-m-1013-4.txt",
+      "sha256": "8c4d9ffc08ad5be3b9bd23c1861155abfbfcaecccfee786af31c0ce0758d3930"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/readiness.md",
+      "sha256": "86ba8e29869c0dba01a0fac4d52688031990fdd5b846fb8f090a120000546ab6"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/LeaseVsBuyCalculator.tsx",
+      "sha256": "b16b6d70dc1ee6dc4decd87f39855d54fb050ce899bdf9bec8fec12ed0148a99"
+    },
+    {
+      "path": "src/lib/lease-vs-buy.ts",
+      "sha256": "d89c38a79ce104d5baefd11b1b347caf7091c3e17c2032cac69d1fee72ea8c8a"
+    }
+  ],
+  "method": "Lease: adjusted capitalized cost = price minus cap cost reduction; residual = price x residual %; depreciation part = (adjusted cap cost minus residual) / term; rent charge = (adjusted cap cost plus residual) x money factor; payment = depreciation part plus rent charge; lease total = cap cost reduction plus fees plus payments (plus lease sales tax). Buy: standard amortizing loan on price plus purchase tax minus down; net cost = down plus fees plus loan payments over the hold minus (resale value minus the loan balance at the end of the hold). Break-even resale % = (cash out minus lease total plus ending balance) / price.",
+  "units": "USD, USD per month, months, percent of price",
+  "limitations": "The payment formula (rent charge on the sum of adjusted cap cost and residual, money factor x 2,400 as APR) is industry convention; Regulation M defines the disclosure terms only. No opportunity cost of cash tied up, mileage or wear charges, disposition fee, insurance or early termination.",
+  "counterexample": "When the car resells above about 59.5% of its price, or you keep it well past the lease term, buying costs less; when it resells below that, leasing does.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/2026-12-16-tool-usage/evidence/lease-vs-buy-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/evidence/lease-vs-buy-calculator/model.py",
+      "sha256": "a8ddb0ed239cb0882565c4dd404735fee9bfd25c9c8fb7189c28f088dc44347a"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-16-tool-usage/research/sources/reg-m-1013-4.txt",
+        "sha256": "8c4d9ffc08ad5be3b9bd23c1861155abfbfcaecccfee786af31c0ce0758d3930"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-16-tool-usage/evidence/lease-vs-buy-calculator/output.json",
+      "sha256": "52c8901a940c3f87d33d68cab267842c6994d28850cdbb40a597ae04689b3fd9"
+    }
+  },
+  "sourceUrls": [
+    {
+      "url": "https://www.ecfr.gov/current/title-12/section-1013.4",
+      "checkedAt": "2026-12-16"
+    }
+  ],
+  "takeaway": "Leasing costs less over 36 months when the car resells for less than about 59.5% of its price, and buying wins above that, so a car that holds its value or a driver who keeps it past the lease favors buying. Basis: our internal calculation using the quote terms you enter. It changes with mileage over the cap, a high money factor or large fees, or a 7-year hold.",
+  "provenance": {
+    "basis": "modeled",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Resale value is the reader's assumption; several costs left out.",
+    "publicMethod": "In our internal calculation, we modeled leasing against buying a $35,000 car at three resale values; the quote terms and assumptions are shown beside the table on the page.",
+    "placement": "First finding in the top half of the page, repeated in Our Takeaway."
+  },
+  "growth": {
+    "originRoutine": "mindmap-pass tool-usage 2026-12-16",
+    "queryFamily": "is it cheaper to lease or buy this car",
+    "hypothesis": "A calculator with a sourced worked example answers the head-term query better than rules-only pages.",
+    "primaryMetric": "incremental Google clicks",
+    "baseline": "not-yet-published",
+    "comparator": "age-matched new calculator cohort",
+    "reviewWindows": {
+      "day28": "first 28 complete live days",
+      "day56": "second 28 complete live days"
+    },
+    "outcomeStatus": "not-yet-published"
+  }
+}

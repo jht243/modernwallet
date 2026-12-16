@@ -1,0 +1,28 @@
+# Inspection: src/components/AutoLoanCalculator.tsx PMI estimate and stat row (lines 86-96, 230-245)
+    hoaMonthly: Number(initialData?.hoaMonthly) || 0,
+  });
+  // No PMI estimate for an existing loan: we don't know the home's value, so the loan-to-value is unknown.
+  const pmiMonthly = mortgageMode && !isExisting && input.vehiclePrice > 0 && (result.loanAmount ?? 0) > 0 &&
+    (input.downPayment ?? 0) / input.vehiclePrice < 0.2
+    ? ((result.loanAmount ?? 0) * 0.006) / 12 : 0;
+  const escrowMonthly = escrow.propertyTaxAnnual / 12 + escrow.homeInsuranceAnnual / 12 + escrow.hoaMonthly + pmiMonthly;
+  const showPITI = mortgageMode && escrowMonthly > 0.5 && result.monthlyPaymentPI != null;
+  const totalMonthly = (result.monthlyPaymentPI ?? 0) + escrowMonthly;
+
+  const principalPct = result.loanAmount && result.totalCost
+            </span>
+            {showPITI && <span style={S.bigSub}>principal, interest, taxes & insurance (PITI)</span>}
+          </div>
+
+          {showPITI && (
+            <div style={S.statRow}>
+              <Stat label="Principal & interest" value={fmtUSD(result.monthlyPaymentPI)} />
+              <Stat label={`Taxes, insurance${pmiMonthly > 0 ? " + PMI" : ""}`} value={fmtUSD(escrowMonthly)} />
+            </div>
+          )}
+
+          {!mortgageMode && (result.taxes ?? 0) > 0 && (
+            <div style={S.statRow}>
+              <Stat label="Sales tax" value={fmtUSD(result.taxes, { cents: true })} />
+              <Stat label={input.includeTaxesFees ? "Tax + fees in the loan" : "Tax + fees paid up front"} value={fmtUSD((result.taxes ?? 0) + (input.titleFees ?? 0), { cents: true })} />
+            </div>
