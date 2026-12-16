@@ -11,7 +11,7 @@ export const MORTGAGE_SPOKES: SpokeEntry[] = [
   {
     calculator: "mortgage",
     slug: "payoff-calculator",
-    updated: "2026-10-14",
+    updated: "2026-12-16",
     title: "Mortgage Payoff Calculator: See Your Early Payoff Date",
     metaDescription:
       "Use our mortgage payoff calculator to see when your loan ends and how much extra payments save you in interest. Free, fast, and based on 2026 rules.",
@@ -20,7 +20,13 @@ export const MORTGAGE_SPOKES: SpokeEntry[] = [
     estimatedKD: 50,
     h1: "Mortgage Payoff Calculator",
     introText:
-      "A mortgage payoff calculator shows when you'll pay off your loan and how much interest you can save with extra payments. Enter your balance, rate, term, and any extra monthly amount in the calculator above to instantly see your new payoff date.\n\nThe biggest takeaway is that paying extra principal early in a 30-year loan saves far more than paying the same amount near the end. That's because interest is charged on your remaining balance, so reducing it sooner prevents more interest from ever accruing.",
+      "A mortgage payoff calculator shows when you'll pay off your loan and how much interest you can save with extra payments. Enter your balance, rate, term, and any extra monthly amount in the calculator above to instantly see your new payoff date. On a $300,000 loan at 6.5%, an extra $200 a month ends the loan 83 months early and saves $103,449 in interest.\n\nPaying extra principal early in a 30-year loan saves far more than paying the same amount near the end. That's because interest is charged on your remaining balance, so reducing it sooner prevents more interest from ever accruing.",
+        sections: [
+      {
+        heading: "How Much Sooner Will Extra Payments Pay Off Your Mortgage?",
+        body: "On a $300,000 mortgage at 6.5% over 30 years, an extra $200 a month, one $10,000 lump sum or biweekly payments each shorten the payoff by a different amount. In our internal calculation, we ran the amortization for each scenario on the same loan, the $300,000 at 6.5% used in the worked example below. The scheduled payment is $1,896.20 for 360 months, with $382,633.47 in total interest.\n\nComparison of Mortgage Payoff Strategies on a $300,000 Loan at 6.5%\n\n| Payment Strategy | New Payoff Timeline | Time Saved | Total Interest Paid | Total Interest Saved |\n| :--- | :--- | :--- | :--- | :--- |\n| Extra $200 each month (applied to principal) | 277 months (about 23.1 years) | 83 months (about 6.9 years) | $279,184.67 | $103,448.79 |\n| One $10,000 lump sum at first payment | 327 months (about 27.3 years) | 33 months (about 2.8 years) | $328,716.78 | $53,916.69 |\n| Biweekly half payments (26 half payments a year, interest credited each half payment) | 290 months (about 24.2 years) | 70 months (about 5.8 years) | $294,511.68 | $88,121.78 |\n\nExtra money saves the interest above only if your servicer applies it to principal instead of holding it or crediting a future payment. Skip prepaying if your mortgage has a prepayment penalty, or if you carry higher-rate debt or lack an emergency fund. Skip third-party biweekly programs that charge enrollment or processing fees, because the fees cut your savings. The biweekly row assumes 26 half payments a year with interest credited at each half payment, and some servicers hold half payments until a full installment arrives, which removes most of that saving. Test your own numbers with our [extra payment calculator](/mortgage/extra-payment-calculator/), see timeline reductions in our [early payoff calculator](/mortgage/early-payoff-calculator/), check every-two-week schedules in our [biweekly mortgage calculator](/biweekly-mortgage-calculator/), or see how a lower payment on the same term works in our [mortgage recast calculator](/mortgage-recast-calculator/).\n\nYour payoff quote also exceeds your statement balance because interest accrues daily: on this loan after 60 payments, the $280,832.93 balance adds $50.01 a day, and the questions below explain the payoff statement and quote.\n\nOur takeaway: on this loan a steady extra $200 a month beats a one-time $10,000 payment and a biweekly plan, but only if the money goes to principal. Before you send extra money, confirm the servicer applies it to principal and check your loan for a prepayment penalty.",
+      },
+    ],
     howItWorks:
       "This calculator compares two paths: your scheduled payoff and a faster payoff with extra principal. It uses your balance, interest rate, and term to build an amortization schedule, then adds your extra payment to principal each month.\n\nEvery dollar of extra payment lowers your balance, so less interest is charged going forward. The CFPB explains that most of an early payment goes to interest, with the rest reducing principal and building equity. As your balance falls, more of each regular payment shifts to principal, which speeds up payoff. Always confirm with your servicer that extra money is applied to principal, not held or pushed to next month's bill.\n\nIf you have a lump sum rather than a monthly extra, the [mortgage recast calculator](/mortgage-recast-calculator/) shows how much a recast lowers your payment.",
     commonMistakes: [
@@ -77,6 +83,14 @@ export const MORTGAGE_SPOKES: SpokeEntry[] = [
         question: "Should I use extra money to pay off my mortgage or invest it instead?",
         answer:
           "Paying off a mortgage early earns a guaranteed return equal to your interest rate, while investing the same money offers a higher potential return with real market risk attached. On the $300,000-at-6.5% example above, the $200 extra payment saves $103,449 in guaranteed interest; invested instead for the full 30-year term, that same $200 a month grows to roughly $221,236 to $243,994 at a 6.5% to 7% return, before taxes. See the full [mortgage payoff vs. investing comparison](/guides/pay-off-debt-or-invest/) for the complete numbers and how to weigh the guaranteed savings against the uncertain upside.",
+      },
+      {
+        question: "How do biweekly payments accelerate a 30-year mortgage payoff?",
+        answer: "Biweekly schedules accelerate loan repayment by submitting half of your monthly payment every 14 days, resulting in 26 half payments or 13 full monthly payments each year. In our internal calculation for a $300,000 loan at 6.5%, making 628 biweekly half payments, with interest credited at each half payment, retires the balance in 290 months instead of 360 months, eliminating 70 months of payments and saving $88,121.78 in total interest. Confirm how your servicer handles the funds, because some servicers hold partial payments until a full installment accumulates.",
+      },
+      {
+        question: "Does a one-time lump sum save more interest than recurring extra payments?",
+        answer: "A one-time lump sum provides immediate interest relief, but consistent monthly prepayments yield greater total interest savings over the life of the loan. On a $300,000 mortgage at 6.5%, applying a single $10,000 lump sum to principal before the first payment saves $53,916.69 and cuts 33 months off the schedule. In contrast, paying an extra $200 every month cuts 83 months and saves $103,448.79 in interest, assuming the servicer applies all excess cash to principal.",
       },
     ],
     sources: [

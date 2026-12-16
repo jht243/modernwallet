@@ -1396,7 +1396,7 @@ export const CALCULATORS: CalculatorDef[] = [
       {
         question: "What is the difference between APY and interest rate on a CD?",
         answer:
-          "The annual percentage yield includes the effect of compounding over the year. A plain interest rate reflects only the base rate before compounding occurs. Because APY captures compounding, it represents the accurate annual metric for comparing returns.",
+          "The annual percentage yield includes the effect of compounding over the year. A plain interest rate reflects only the base rate before compounding occurs. Because APY captures compounding, it represents the accurate annual metric for comparing returns. If a CD lists only a stated rate and a compounding schedule, convert it with the [APY calculator](/apy-calculator/) before you enter it here.",
       },
       {
         question: "Is CD interest taxable?",
@@ -3502,7 +3502,7 @@ export const CALCULATORS: CalculatorDef[] = [
       },
       {
         "question": "Does this salary calculator show pay after taxes?",
-        "answer": "No. The salary calculator shows gross pay before taxes and deductions. To estimate take-home pay after federal income tax and payroll tax, use the [paycheck calculator](/paycheck-calculator/). Do not use the gross monthly figure as an after-tax budget amount."
+        "answer": "No. The salary calculator shows gross pay before taxes and deductions. To estimate take-home pay after federal income tax and payroll tax, use the [paycheck calculator](/paycheck-calculator/). Do not use the gross monthly figure as an after-tax budget amount. To see what a raise adds to your pay and whether it beats inflation, use the [raise calculator](/salary-calculator/raise-calculator/)."
       },
       {
         "question": "What if I work fewer than 52 weeks a year?",
@@ -4713,6 +4713,166 @@ export const CALCULATORS: CalculatorDef[] = [
     "published": "2026-12-09",
     "updated": "2026-12-09",
     "defaultPreset": {"employee": false, "officeSqft": 150, "homeSqft": 1500, "monthsUsed": 12, "mortgageInterest": 12000, "realEstateTaxes": 4000, "operatingExpenses": 8000, "depreciation": 0, "grossIncome": 60000, "otherExpenses": 10000},
+  },
+  // Autocomplete pass (2026-12-16), student-loan-calculator. Prose generated via scripts/lib/content_gen.py (gemini-3.8-flash fallback; drafts + meta in reports/mindmap-pass/runs/2026-12-16-autocomplete/drafts/).
+  {
+    "id": "student-loan-calculator",
+    "islandId": "student-loan-calculator",
+    "label": "Student Loan",
+    "navOrder": 99,
+    "metaTitle": "Student Loan Calculator: Payment, Interest and Payoff Date",
+    "metaDescription": "Calculate your monthly student loan payment, total interest, and payoff date under 2026-27 federal rates. See how extra monthly payments cut your balance.",
+    "targetKeyword": "student loan calculator",
+    "h1": "Student Loan Calculator: Payment, Interest and Payoff Date",
+    "introText": "On a $30,000 balance repaid over an illustrative 10-year term, your monthly payment is $340.95 at the 6.52% undergraduate federal Direct Loan rate for loans first disbursed July 1, 2026 through June 30, 2027, requiring $10,913.92 in total interest across 120 payments.\n\nThis calculator estimates your monthly payment, total interest charge, total lifetime cost, and final payoff date based on your outstanding principal balance, annual interest rate, and repayment term in years. For borrowers holding federal debt first disbursed between July 1, 2026, and June 30, 2027, the tool includes preset buttons for standard undergraduate, graduate unsubsidized, and PLUS loans.\n\nIf you hold loans disbursed before July 2026, carry private debt, or have refinanced, you can type your servicer rate directly into the interest rate field to model your amortization schedule. A 10-year term is the legacy Standard plan and the shortest Tiered Standard tier, and loans first disbursed on or after July 1, 2026 get a term set by balance, so enter the term from your servicer and confirm the details on studentaid.gov. Our [standard repayment plan guide](/guides/student-loan-standard-repayment-plan/) explains how terms are set. Adding an optional extra monthly payment shows immediately how many months you eliminate from your repayment schedule and the dollar amount of interest you save over the life of the loan.",
+    "howItWorks": "For a borrower with fixed-rate federal or private loans on a set term, the calculator's payment estimates what you owe each month, and an extra payment applied to principal saves more interest at higher rates, so the 9.07% PLUS balance gains most.\n\nIn our internal calculation using the [Federal Student Aid](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-04/interest-rates-federal-direct-loans-first-disbursed-between-july-1-2026-and-june-30-2027) 2026-27 rate schedule, an extra $100 monthly payment on a $30,000 balance saves $3,359.17 at 6.52%, $4,342.76 at 8.07%, and $5,019.18 at 9.07%, while shortening repayment by nearly three full years in each case.\n\nWalk away from this tool if you are on an income-driven plan, in deferment, or in default, because your monthly obligation follows income formulas or administrative rules that fixed level-payment amortization does not model.\n\nConditions: Applies to fixed-rate federal or private student loans on level repayment schedules without active deferment, forbearance, or income-driven adjustments.\n\nWhat would change our answer: The verdict and payment numbers flip if your loans carry interest rates from earlier disbursement windows, if interest capitalizes, or if you enroll in an income-driven repayment plan.",
+    "howItWorksHeading": "Our Takeaway on Student Loan Payments",
+    "sectionsFirst": true,
+    "sections": [
+      {
+        "heading": "Your Student Loan Payment, Total Interest and Payoff Date",
+        "body": "Your monthly payment on a fixed-term loan follows the fixed-rate amortization equation: payment = P x r / (1 - (1 + r)^-n), where P represents the loan balance, r is your monthly interest rate calculated as the annual rate divided by 12, and n represents the total number of monthly billing cycles. On a 10-year term, n equals 120 months.\n\nApplying this standard formula to a $30,000 balance over 10 years at the 2026-27 undergraduate rate of 6.52% gives a monthly payment of $340.95. Over 120 billing periods, total payments amount to $40,913.92, which consists of the original $30,000 principal plus $10,913.92 in cumulative interest. At zero percent interest, that same $30,000 debt across 10 years would require an even $250.00 monthly payment. Interest adds $90.95 to each monthly payment.\n\nThe calculator processes your loan balance, interest rate, term length, and extra monthly contribution to generate an immediate payoff summary and an annual amortization schedule. The inputs and outputs reflect level-payment amortization.\n\nBorrowers comparing other fixed-rate loans can use our standalone [loan payment calculator](/loan-payment-calculator/), while this page provides federal rate presets, a payoff date, and a year-by-year schedule for student debt.\n\n- Balance: The outstanding principal balance owed across your loan accounts.\n- Interest Rate: Your fixed annual percentage rate, selectable via 2026-27 federal Direct Loan presets or custom entry.\n- Term in Years: Your repayment window. The calculator starts at an illustrative 10 years, so enter the term from your servicer.\n- Extra Monthly Payment: Additional cash applied directly to principal reduction each billing cycle.\n- Outputs: Level monthly payment, total interest paid, total loan cost, months to payoff, and overall calendar payoff date."
+      },
+      {
+        "heading": "2026-27 Federal Rates and What They Cost on $30,000",
+        "body": "Federal student loan interest rates are set once a year by formulas in the Higher Education Act of 1965. Each rate is the high yield of the May 10-year Treasury Note auction plus a fixed add-on for the loan type. For all federal Direct Loans first disbursed between July 1, 2026, and June 30, 2027, the benchmark 10-year Treasury auction yield was 4.468%, establishing fixed rates across three distinct loan categories.\n\nIn our internal calculation, we ran the amortization formula for three [2026-27 federal Direct Loan rates](https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-04/interest-rates-federal-direct-loans-first-disbursed-between-july-1-2026-and-june-30-2027) on $30,000 over 10 years to determine the baseline monthly obligation, total financing expense, and the financial impact of a recurring $100 monthly prepayment against principal. The underlying statutory margin is 2.05% for Direct Subsidized and Unsubsidized loans for undergraduate students (6.52% total), 3.60% for Direct Unsubsidized loans for graduate and professional students (8.07% total), and 4.60% for Direct PLUS Loans for parents of dependent undergraduate students and for graduate or professional students (9.07% total).\n\nThe scenario model shows that higher rates raise borrowing costs and make each prepaid dollar save more. On a $30,000 balance, moving from the undergraduate rate of 6.52% to the PLUS rate of 9.07% adds $40.21 to each monthly payment and $4,825.85 in cumulative interest charges over a 10-year term. Contributing an extra $100 each month reduces the repayment timeline from 120 months down to 86 months for undergraduate debt, and down to 85 months for graduate and PLUS debt.\n\nComparison of 2026-27 Federal Direct Loan Rates on a $30,000 Balance Over 10 Years\n\n| Loan Category & Rate | Base Monthly Payment | Total Interest (10 Yr) | Total Lifetime Cost | Payoff With +$100/mo | Interest Saved (+$100/mo) |\n| :--- | :--- | :--- | :--- | :--- | :--- |\n| Direct Undergraduate (6.52%) | $340.95 | $10,913.92 | $40,913.92 | 86 months (saves 34 mos) | $3,359.17 |\n| Direct Graduate Unsubsidized (8.07%) | $365.09 | $13,811.20 | $43,811.20 | 85 months (saves 35 mos) | $4,342.76 |\n| Direct PLUS Loan (9.07%) | $381.16 | $15,739.77 | $45,739.77 | 85 months (saves 35 mos) | $5,019.18 |\n\nWhen to walk away (counterexample): Walk away if you are repaying federal student loans under an income-driven repayment plan, or if your loans are currently paused in deferment or forbearance. On income-driven plans, your required monthly payment is set by income or rules rather than your loan balance or repayment term, so a fixed-term amortization does not apply. Borrowers on income-driven plans should review available [forgiveness programs](/guides/student-loan-forgiveness-programs/) rather than prepaying principal on a fixed-term schedule."
+      },
+      {
+        "heading": "How Extra Payments Cut Months and Interest",
+        "body": "Extra payments accelerate loan payoff by retiring principal earlier than scheduled, which reduces the remaining balance upon which interest is calculated. Because interest is calculated on the remaining balance, a smaller principal balance generates lower interest charges throughout every subsequent billing cycle.\n\nOn an undergraduate loan of $30,000 at 6.52%, adding $100 per month raises your total monthly outlay to $440.95. This continuous prepayment reduces your required repayment period from 120 months to 86 months, eliminating nearly three full years of payments. Cumulative interest drops from $10,913.92 to $7,554.74, generating a total direct cash savings of $3,359.17.\n\nPrepayments save more as the interest rate rises. For graduate borrowers carrying $30,000 at 8.07%, an identical $100 extra payment trims 35 months off the schedule and preserves $4,342.76 in interest. For PLUS borrowers at 9.07%, that same $100 monthly addition cuts the term to 85 months and saves $5,019.18 in cumulative interest charges.\n\nPrepayments only produce these savings when your loan servicer applies the extra funds directly toward the principal balance. Because the servicer decides allocation, verify that excess funds are applied directly to principal to shorten your term and save interest.\n\n- Rate Effect: Higher-interest obligations generate greater savings per dollar of prepayment.\n- Term Compression: A consistent $100 monthly extra contribution eliminates approximately 34 to 35 months of payments on a 10-year $30,000 balance.\n- Servicer Allocation: Extra payments reduce interest only if applied to principal, which the servicer decides."
+      },
+      {
+        "heading": "Federal vs Private Loans in the Calculator",
+        "body": "This calculator amortizes both federal and private student loans using standard fixed-term mathematics, but borrowers must account for structural differences in how interest rates, terms, and borrower protections operate across loan types. The preset buttons on the calculator apply strictly to federal Direct Loans first disbursed between July 1, 2026, and June 30, 2027.\n\nFederal Direct Loans carry fixed statutory interest rates established by congressional legislation. Federal student loans are also subject to statutory borrowing limits. Borrowers evaluating total federal capacity can verify annual and aggregate thresholds via our guide on [federal borrowing limits](/guides/student-loan-borrowing-limits/).\n\nPrivate student loans, by contrast, require you to enter the rate provided by your lender or servicer. Private loans may feature fixed interest rates or variable rates. If you carry a variable-rate private loan, this calculator models your payments accurately only for periods where the rate remains constant; any benchmark movement will adjust your actual monthly obligation and total interest.\n\nBorrowers in severe default facing administrative collection actions or salary offsets should be aware that standard amortization does not apply to involuntary collections. Those facing wage garnishment should consult our [student loan wage garnishment calculator](/student-loan-wage-garnishment-calculator/) to evaluate garnishment rules.\n\n- Undergraduate Borrowing: Federal direct loans carry statutory rate ceilings and strict aggregate loan caps.\n- Graduate and PLUS Debt: Graduate unsubsidized and Direct PLUS loans carry higher add-on margins and interest rates. Confirm current eligibility for new borrowing on studentaid.gov.\n- Private Fixed Loans: Enter your approved contractual interest rate manually into the rate field.\n- Private Variable Loans: Calculator estimates reflect the current rate setting; adjustments occur whenever the benchmark changes.\n- Protection Differences: Federal loans offer access to income-driven plans and discharge programs, whereas private loans adhere strictly to contractual terms."
+      },
+      {
+        "heading": "Common Mistakes With This Calculator",
+        "body": "Using a fixed-term student loan calculator requires entering figures that match your actual promissory note and servicer billing records. Small input discrepancies can alter your estimated payoff date and total interest projections by thousands of dollars.\n\nThe most common mistake is selecting the 2026-27 federal rate presets for loans disbursed during earlier academic cycles. Federal interest rates change every year on July 1. Loans first disbursed during different 12-month periods carry different fixed interest rates. Always check your actual loan statement from your servicer to identify your exact fixed rate before calculating payments.\n\nAnother frequent error is ignoring capitalized interest. If you entered repayment after an unsubsidized deferment, forbearance, or grace period where unpaid interest was added to your principal balance, your starting balance in the calculator must reflect that higher capitalized total. Amortizing an original borrowed amount rather than your current capitalized balance will underestimate your monthly payment.\n\nFinally, do not rely on this calculator to project payments for income-driven plans. These plans set payments based on income or rules, meaning your balance does not determine your monthly bill.\n\n- Selecting Current Presets for Older Loans: Check your actual servicer account for historical rates rather than assuming 2026-27 figures apply to older debt.\n- Overlooking Capitalized Interest: Ensure your balance input includes all unpaid interest that was added to principal at the conclusion of deferment or school status.\n- Applying Fixed Schedules to Income Plans: Do not use level amortization to estimate payments on income-driven repayment structures.\n- Assuming Automatic Principal Allocation: Verify that your loan servicer applies extra payments toward principal reduction."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Is this student loan calculator accurate?",
+        "answer": "Yes, the calculator uses the standard mathematical formula for level-payment installment loans: payment = P x r / (1 - (1 + r)^-n). It estimates monthly payment and interest for fixed-rate debt, assuming payments begin immediately on the stated balance and no additional fees or interest capitalization occur."
+      },
+      {
+        "question": "Is this student loan calculator free to use?",
+        "answer": "Yes, this student loan calculator is completely free to use with no account registration, login credentials, or personal information required."
+      },
+      {
+        "question": "How is interest calculated on student loans?",
+        "answer": "In this calculator, interest is calculated using monthly level-payment amortization where the monthly rate is the annual rate divided by 12. Each month, your payment first covers the interest that accrued over the prior billing cycle, and all remaining funds reduce your outstanding principal balance."
+      },
+      {
+        "question": "How long will it take to pay off my student loan?",
+        "answer": "A 10-year term is the legacy Standard plan and the shortest Tiered Standard tier, and loans first disbursed on or after July 1, 2026 get a term set by balance, so enter the term from your servicer or confirm it on studentaid.gov. Our [standard repayment plan guide](/guides/student-loan-standard-repayment-plan/) explains how terms are set. An extra monthly payment shows how many months you eliminate; for example, adding $100 per month to a $30,000 loan at 6.52% over 10 years reduces your repayment timeline from 120 months to 86 months."
+      },
+      {
+        "question": "Can I use this calculator for private student loans?",
+        "answer": "Yes, you can enter any private student loan balance, interest rate, and repayment term into the calculator. If your private loan features a variable interest rate, note that your monthly payment will fluctuate whenever the underlying reference rate adjusts."
+      },
+      {
+        "question": "Should I refinance my student loans to get a lower payment?",
+        "answer": "Refinancing to a lower interest rate reduces both your required monthly payment and your total lifetime interest expense. However, refinancing federal loans into private debt forfeits federal benefits, including income-driven repayment plans and deferment options. Review our guide on the [best student loan refinance companies](/roundup/best-student-loan-refinance/) to compare current market rates before relinquishing federal protections."
+      }
+    ],
+    "sources": [
+      {
+        "label": "Federal Student Aid: Interest Rates for Direct Loans First Disbursed July 1, 2026 to June 30, 2027 (GENERAL-26-33)",
+        "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-04/interest-rates-federal-direct-loans-first-disbursed-between-july-1-2026-and-june-30-2027"
+      },
+      {
+        "label": "Consumer Financial Protection Bureau: Student loans",
+        "url": "https://www.consumerfinance.gov/consumer-tools/student-loans/"
+      }
+    ],
+    "updated": "2026-12-16",
+    "published": "2026-12-16",
+    "defaultPreset": {
+      "balance": 30000,
+      "ratePct": 6.52,
+      "years": 10,
+      "extraMonthly": 0
+    }
+  },
+  // Autocomplete pass (2026-12-16), apy-calculator. Prose generated via scripts/lib/content_gen.py (gemini-3.8-flash fallback; drafts + meta in reports/mindmap-pass/runs/2026-12-16-autocomplete/drafts/).
+  {
+    "id": "apy-calculator",
+    "islandId": "apy-calculator",
+    "label": "APY",
+    "navOrder": 100,
+    "metaTitle": "APY Calculator: Convert Rate to APY and See Earnings",
+    "metaDescription": "Convert a stated rate to APY, or APY back to a rate, and see what savings earn. A 4.00% rate compounded daily is 4.08% APY, or $408.08 on $10,000.",
+    "targetKeyword": "apy calculator",
+    "h1": "APY Calculator: Convert Rate to APY and See Earnings",
+    "introText": "A 4.00% nominal interest rate compounded daily produces an Annual Percentage Yield (APY) of 4.08%, earning $408.08 on a $10,000 balance over one full year.\n\nCompounding frequency changes the interest credited to your balance, so two accounts with the same stated rate can pay different dollar amounts by year end.\n\nOur interactive calculator converts a stated interest rate into APY, models ongoing monthly contributions, and performs reverse calculations from APY back to an underlying nominal interest rate.",
+    "howItWorks": "A stated rate is not comparable across accounts until it is an APY, and on a fixed rate the compounding schedule moves a $10,000 balance by only a few dollars a year, so compare the APY between accounts first.\n\nWalk away from the number if the rate is promotional, tiered or variable, because future rate reductions will invalidate initial yield projections.\n\nConditions: Regulation DD assumes a 365-day year and that principal and interest stay on deposit for the term. The stated-rate form (1 + r/n)^n - 1 equals the Regulation DD interest-based formula for a fixed rate compounded n times in a 365-day year. Monthly deposits are added at month end and earn from the next month.\n\nWhat would change our answer: A promotional, tiered or variable rate, or interest paid on a schedule the 365-day formula does not model, makes today's APY overstate future earnings.",
+    "howItWorksHeading": "Our Takeaway on Stated Rates and APY",
+    "sectionsFirst": true,
+    "sections": [
+      {
+        "heading": "Your APY and What It Earns",
+        "body": "Annual Percentage Yield (APY) is the total interest an account pays over a 365-day period, based on the stated rate and the compounding frequency. Unlike a simple rate, APY includes interest earned on earlier interest, so you can compare deposit accounts directly.\n\nWhen an account advertises an APY, that percentage already incorporates compounding. For example, a 5.00% APY on a $1,000.00 initial deposit generates exactly $50.00 in total interest over one year if no additional deposits or withdrawals occur. Similarly, a 4.00% APY on a $5,000.00 initial deposit generates exactly $200.00 in interest over the course of a 365-day year.\n\nA nominal rate without compounding generates lower earnings than an equivalent stated APY. A 4.00% nominal interest rate compounded daily on a $5,000.00 deposit generates $204.04 in interest over one year, which is an effective yield of 4.08% APY.\n\nThe table below outlines common starting balances, comparing the dollar earnings produced by a stated APY against the dollar earnings produced by a nominal rate compounded daily.\n\nFirst-Year Interest Comparison Across Stated APY and Daily Compounded Rates\n\n| Deposit Amount | Stated APY | Interest from Stated APY | Equivalent Rate Compounded Daily | Interest from Daily Rate |\n| :--- | :--- | :--- | :--- | :--- |\n| $1,000.00 | 5.00% APY | $50.00 | 5.00% nominal rate | $51.27 |\n| $5,000.00 | 4.00% APY | $200.00 | 4.00% nominal rate | $204.04 |\n| $10,000.00 | 4.00% APY | $400.00 | 4.00% nominal rate | $408.08 |\n| $10,000.00 | 4.08% APY | $408.00 | 4.00% nominal rate | $408.08 |"
+      },
+      {
+        "heading": "Same Rate, Three Compounding Schedules",
+        "body": "In our internal calculation, we ran the [Regulation DD](https://www.ecfr.gov/current/title-12/chapter-X/part-1030/appendix-Appendix%20A%20to%20Part%201030) formula for a 4.00% stated rate on $10,000 across compounding schedules to measure how frequency influences real dollar returns over a 365-day year.\n\nWhen evaluating a $10,000.00 principal balance at a 4.00% nominal interest rate, daily compounding generates an APY of 4.0808% and credits $408.08 in first-year interest. Monthly compounding at that same 4.00% rate yields an APY of 4.0742% and credits $407.42 in first-year interest. Annual compounding adds interest once, so the APY is 4.0000% and first-year interest is $400.00.\n\nQuarterly compounding on the same 4.00% rate yields an APY of 4.0604% and credits $406.04 in first-year interest, while semiannual compounding generates an APY of 4.0400% and credits $404.00 in first-year interest. Across a $10,000.00 balance, the difference between daily compounding and monthly compounding is only $0.66 over the entire year, while the gap between daily compounding and annual compounding is $8.08.\n\nModeled Compounding Scenarios for a 4.00% Stated Rate on $10,000 Principal\n\n| Compounding Frequency | Compounding Periods (n) | Resulting APY | First-Year Interest Earned | Ending Balance (Year 1) |\n| :--- | :--- | :--- | :--- | :--- |\n| Daily Compounding | 365 | 4.0808% | $408.08 | $10,408.08 |\n| Monthly Compounding | 12 | 4.0742% | $407.42 | $10,407.42 |\n| Quarterly Compounding | 4 | 4.0604% | $406.04 | $10,406.04 |\n| Semiannual Compounding | 2 | 4.0400% | $404.00 | $10,404.00 |\n| Annual Compounding | 1 | 4.0000% | $400.00 | $10,400.00 |\n\nWhen to walk away (counterexample): Walk away if an account uses promotional introductory rates, tiered balance caps, or variable interest schedules, because APY from today's nominal rate will overstate future earnings. That happens once a promotional window ends or deposits pass the balance cap. If you want to model ongoing wealth accumulation, use our [high-yield savings calculator](/investing/high-yield-savings-calculator/) to test your exact monthly savings schedule.\n\nTo evaluate fixed terms against savings products, check our [CD calculator](/cd-calculator/) or explore broader wealth-building strategies in our [investing hub](/investing/)."
+      },
+      {
+        "heading": "How APY Is Calculated",
+        "body": "Federal regulations require financial institutions to follow standardized mathematical formulas when publishing deposit yields. Deposit account disclosures and mathematical formulas are codified in Regulation DD (12 CFR Part 1030).\n\nThe official general formula for advertising and account disclosures appears in Appendix A to Part 1030 of Title 12 in the Electronic Code of Federal Regulations (eCFR). The Regulation DD formula defines APY as: APY = 100 * [(1 + Interest / Principal) ^ (365 / Days in term) - 1]. In this rule, Principal represents the beginning deposit amount, Interest represents the total dollar amount of interest earned during the term, and Days in term represents the actual duration of the disclosure period.\n\nFor accounts without a fixed maturity date, such as standard savings accounts and transaction accounts, Regulation DD establishes an assumed term of 365 days. The calculation mandates two primary baseline assumptions: first, that all principal and interest remain on deposit for the entire 365-day term; and second, that no additional deposits or account withdrawals take place during that term.\n\nWhen an institution states a nominal interest rate (denoted as r) compounded n times per 365-day year, the equivalent mathematical equation for calculating APY is: APY = (1 + r / n) ^ n - 1. For daily compounding with a 365-day year, n equals 365. For monthly compounding, n equals 12.\n\nTo observe the mechanics of the formula, consider a nominal interest rate of 4.00% (r = 0.04) compounded daily (n = 365). Dividing the nominal rate by 365 produces a daily periodic rate of approximately 0.000109589. Adding 1 yields 1.000109589. Raising that base to the 365th power yields 1.04080849. Subtracting 1 and multiplying by 100 results in an APY of 4.0808%.\n\nWhen regular deposits occur alongside compound interest, earnings expand across consecutive months. In our internal calculation, an initial principal of $10,000.00 with recurring end-of-month deposits of $200.00 at an APY of 4.08% grows over 5 years (60 months) to an ending balance of $25,475.08. Of that total, $12,000.00 comes from cumulative monthly deposits, $10,000.00 represents starting principal, and $3,475.08 represents total accumulated compound interest.\n\n- Regulation DD Formula: APY = 100 * [(1 + Interest / Principal) ^ (365 / Days in term) - 1] as defined by Regulation DD.\n- Periodic Compounding Form: APY = (1 + r / n) ^ n - 1 where r is the stated annual interest rate and n is the compounding frequency per year.\n- Daily Frequency Basis: n = 365 under the Regulation DD calculation. Check your account disclosure if it states a different day count.\n- Compounding Baseline: Assumes zero intermediate withdrawals and that all earned interest remains credited to the principal balance throughout the term."
+      },
+      {
+        "heading": "Convert APY Back to an Interest Rate",
+        "body": "A saver holding an account with a published APY often needs to determine the underlying nominal interest rate used to compute daily periodic earnings. Because banks calculate interest accrual on daily ledger balances using the periodic rate rather than the annualized APY, converting APY back to a nominal rate shows the daily rate applied.\n\nTo convert a known APY back to a nominal rate (r) under n compounding periods per year, invert the compounding equation: r = n * [(1 + APY) ^ (1 / n) - 1]. In this equation, APY is expressed as a decimal value rather than a percentage.\n\nFor example, if a high-yield savings account advertises an APY of 4.08% (0.0408) with daily compounding (n = 365), you first add 1 to obtain 1.0408. Taking the 365th root of 1.0408 yields approximately 1.000109567. Subtracting 1 gives a daily periodic rate of 0.000109567. Multiplying that daily rate by 365 produces a nominal interest rate of 3.9992%, which rounds to a 4.00% base rate.\n\nSimilarly, if an account quotes an APY of 4.00% (0.0400) with monthly compounding (n = 12), calculating the 12th root of 1.0400 yields 1.0032737. Subtracting 1 gives a monthly periodic rate of 0.0032737. Multiplying by 12 produces an underlying nominal interest rate of 3.9285%.\n\nConvert in both directions before you compare deposit agreements. A bank's truth-in-savings disclosure must list both the interest rate and the APY. When reviewing account terms, the stated interest rate will always be equal to or lower than the APY, never higher, provided compounding occurs at least once per year."
+      },
+      {
+        "heading": "APY vs APR on Savings and Loans",
+        "body": "Financial institutions use two distinct percentage metrics to describe money: Annual Percentage Yield (APY) and Annual Percentage Rate (APR). While both figures express annualized percentages, they serve opposite sides of consumer banking transactions.\n\nAnnual Percentage Rate (APR) measures the simple cost of borrowing or nominal annual interest without factoring in compounding within the year. For consumer credit products, APR can also include mandatory upfront financing fees. In contrast, APY measures deposit earnings and explicitly incorporates the compounding of interest.\n\nBecause compounding increases the effective yield, APY is the governing metric for savings accounts, money market deposit accounts, and certificates of deposit. Conversely, APR is the standard disclosure metric for mortgages, auto loans, and credit cards.\n\nConfusing these metrics can distort financial decisions. For a detailed review of how regulatory disclosures divide borrowing expenses from deposit returns, consult our [APR vs APY](/compare/apr-vs-apy/) comparison.\n\n- APY Measures Yield: Standard metric for consumer deposit products, reflecting compound interest credited to the saver over a 365-day year.\n- APR Measures Borrowing Cost: Standard metric for consumer debt, reflecting the annual contract interest rate and required finance charges before deposit compounding.\n- Compounding Direction: Compounding works in favor of the consumer on APY deposit accounts, while compounding works against the consumer on revolving debt balances.\n- Regulatory Oversight: APY calculations and account disclosures are governed by Regulation DD (12 CFR Part 1030)."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is 5% APY on $1000?",
+        "answer": "A 5.00% APY on a $1,000.00 deposit earns exactly $50.00 in interest after one full 365-day year, resulting in an ending balance of $1,050.00. If the account instead pays a 5.00% nominal rate compounded daily, that account earns $51.27 over that same year."
+      },
+      {
+        "question": "What's 4% APY on $5000?",
+        "answer": "A 4.00% APY on a $5,000.00 deposit earns exactly $200.00 in interest over one year, bringing the total balance to $5,200.00. If the 4.00% figure represents a nominal rate compounded daily rather than an APY, the account earns $204.04 in interest over 365 days."
+      },
+      {
+        "question": "How is APY calculated monthly?",
+        "answer": "When interest compounds monthly, the annual nominal rate is divided by 12 to establish a monthly periodic rate. That monthly rate is applied to the balance at the end of each cycle, and the compounding formula uses n = 12: APY = (1 + r / 12) ^ 12 - 1. For example, a 4.00% nominal rate compounded monthly generates an APY of 4.0742%."
+      },
+      {
+        "question": "Is an APY calculator accurate?",
+        "answer": "An APY calculator using the 365-day Regulation DD formula is mathematically accurate for fixed-rate accounts that do not charge administrative maintenance fees or alter rates. It will not predict returns accurately if an account has variable rate adjustments, balance tiers with lower marginal yields, or unexpected early withdrawal penalties."
+      },
+      {
+        "question": "What is the difference between nominal interest rate and APY?",
+        "answer": "The nominal interest rate is the base percentage a financial institution pays on principal before accounting for compounding. APY is the effective annualized return that includes the compound interest accumulated across all compounding periods during a 365-day year."
+      },
+      {
+        "question": "Which institutions offer the highest yields on cash balances?",
+        "answer": "To inspect current market options, view our roundup of the [best high-yield savings accounts](/roundup/best-high-yield-savings-accounts/)."
+      }
+    ],
+    "sources": [
+      {
+        "label": "eCFR: 12 CFR Part 1030, Appendix A, Annual Percentage Yield Calculation (Regulation DD)",
+        "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1030/appendix-Appendix%20A%20to%20Part%201030"
+      }
+    ],
+    "updated": "2026-12-16",
+    "published": "2026-12-16",
+    "defaultPreset": {
+      "mode": "rate-to-apy",
+      "ratePct": 4,
+      "frequency": "daily",
+      "balance": 10000,
+      "monthlyDeposit": 0,
+      "years": 1
+    }
   },
 ];
 

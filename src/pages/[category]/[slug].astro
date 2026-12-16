@@ -64,7 +64,7 @@ const stats = spokeStats(entry);
 const isBenefitsTool = ["snap-benefits", "aca-subsidy"].includes(entry.islandId ?? "");
 const isUtilityTool = ["inherited-ira-withdrawal-calculator", "medicare-irmaa-calculator", "mileage-log-checker", "snap-benefits", "aca-subsidy"].includes(entry.islandId ?? "");
 // Trend pass Lane C (2026-11-14): the loan-cost islands report usage under their own route slug (Phase 3c data-tool root).
-const isSlugTool = ["loan-401k", "hard-money-loan", "bridge-loan"].includes(entry.islandId ?? "");
+const isSlugTool = ["loan-401k", "hard-money-loan", "bridge-loan", "raise-calculator"].includes(entry.islandId ?? "");
 // Tool-usage pass (2026-12-09): phone readers on these two calculators started 1,100+ px below the first input, so they get a jump link and a tool-section id. Scoped by route, never site-wide.
 const hasSkipToCalculator = (calc.id === "elder-care" && entry.slug === "long-term-care-cost-calculator") || (calc.id === "probate" && entry.slug === "timeline-calculator");
 const stateLinks = (entry.stateVariants ?? [])

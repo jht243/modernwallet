@@ -64,6 +64,9 @@ import BridgeLoanCalculator from "./BridgeLoanCalculator";
 import HelocCalculator from "./HelocCalculator";
 import CommercialMortgageCalculator from "./CommercialMortgageCalculator";
 import CdCalculator from "./CdCalculator";
+import StudentLoanCalculator from "./StudentLoanCalculator";
+import ApyCalculator from "./ApyCalculator";
+import RaiseCalculator from "./RaiseCalculator";
 import EmergencyFundCalculator from "./EmergencyFundCalculator";
 import InflationCalculator from "./InflationCalculator";
 import ExpenseRatioCalculator from "./ExpenseRatioCalculator";
@@ -190,6 +193,10 @@ const ISLANDS: Record<string, React.ComponentType<any>> = {
   "commercial-mortgage-calculator": CommercialMortgageCalculator,
   // autocomplete-pass (2026-10-07): CD maturity/penalty, emergency fund target, debt consolidation comparison.
   "cd-calculator": CdCalculator,
+  // Autocomplete pass (2026-12-16): student loan payment/payoff, rate-to-APY conversion, raise with real change.
+  "student-loan-calculator": StudentLoanCalculator,
+  "apy-calculator": ApyCalculator,
+  "raise-calculator": RaiseCalculator,
   "emergency-fund-calculator": EmergencyFundCalculator,
   "debt-consolidation-calculator": DebtConsolidationCalculator,
   // Autocomplete pass (2026-11-25): several debts, avalanche vs snowball vs minimums-only payoff date, interest and order.

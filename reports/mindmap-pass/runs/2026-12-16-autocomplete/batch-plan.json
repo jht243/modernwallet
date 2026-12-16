@@ -1,0 +1,78 @@
+{
+  "status": "PASS",
+  "jobId": "mindmap-2026-12-16-autocomplete",
+  "subBatchingRecommended": true,
+  "batchCount": 3,
+  "totalNewPages": 3,
+  "totalEnrichments": 1,
+  "totalSubstantiveRoutes": 4,
+  "totalRoutes": 13,
+  "disjointPartition": true,
+  "batches": [
+    {
+      "batchIndex": 1,
+      "label": "batch-1",
+      "actionIds": [
+        "A1",
+        "A2",
+        "A3"
+      ],
+      "newPageRoutes": [
+        "/student-loan-calculator/",
+        "/apy-calculator/",
+        "/salary-calculator/raise-calculator/"
+      ],
+      "existingRoutes": [],
+      "routes": [
+        "/student-loan-calculator/",
+        "/apy-calculator/",
+        "/salary-calculator/raise-calculator/"
+      ],
+      "routeFlags": "--route /student-loan-calculator/ --route /apy-calculator/ --route /salary-calculator/raise-calculator/"
+    },
+    {
+      "batchIndex": 2,
+      "label": "batch-2",
+      "actionIds": [
+        "A4"
+      ],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/mortgage/payoff-calculator/",
+        "/guides/student-loan-standard-repayment-plan/",
+        "/guides/how-to-calculate-your-monthly-student-loan-payment/",
+        "/guides/should-you-refinance-student-loans/",
+        "/compare/apr-vs-apy/",
+        "/investing/high-yield-savings-calculator/",
+        "/cd-calculator/",
+        "/salary-calculator/"
+      ],
+      "routes": [
+        "/mortgage/payoff-calculator/",
+        "/guides/student-loan-standard-repayment-plan/",
+        "/guides/how-to-calculate-your-monthly-student-loan-payment/",
+        "/guides/should-you-refinance-student-loans/",
+        "/compare/apr-vs-apy/",
+        "/investing/high-yield-savings-calculator/",
+        "/cd-calculator/",
+        "/salary-calculator/"
+      ],
+      "routeFlags": "--route /mortgage/payoff-calculator/ --route /guides/student-loan-standard-repayment-plan/ --route /guides/how-to-calculate-your-monthly-student-loan-payment/ --route /guides/should-you-refinance-student-loans/ --route /compare/apr-vs-apy/ --route /investing/high-yield-savings-calculator/ --route /cd-calculator/ --route /salary-calculator/"
+    },
+    {
+      "batchIndex": 3,
+      "label": "batch-3",
+      "actionIds": [],
+      "newPageRoutes": [],
+      "existingRoutes": [
+        "/paycheck-calculator/bonus-paycheck-calculator/",
+        "/inflation-calculator/historical-inflation-calculator/"
+      ],
+      "routes": [
+        "/paycheck-calculator/bonus-paycheck-calculator/",
+        "/inflation-calculator/historical-inflation-calculator/"
+      ],
+      "routeFlags": "--route /paycheck-calculator/bonus-paycheck-calculator/ --route /inflation-calculator/historical-inflation-calculator/"
+    }
+  ]
+}

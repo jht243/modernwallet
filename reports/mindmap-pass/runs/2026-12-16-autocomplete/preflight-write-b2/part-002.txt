@@ -1,0 +1,21 @@
+mplete/blobs/7c50a3b8c3b5d47b05dc0cd011e4c19e4fe5169c1bd3025a9d4a06860ec6673e/cfpb-student-loans.txt",
+      "sha256": "7c50a3b8c3b5d47b05dc0cd011e4c19e4fe5169c1bd3025a9d4a06860ec6673e",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/cfpb-student-loans.txt"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/handoff-write.json",
+    "sha256": "2e71967f78685d852ec1e6903962dbf10a4ecb23f4a0f428602b528be8ce8a6a"
+  }
+}
+

@@ -1,0 +1,222 @@
+coverage_lookup: 8 candidate(s) vs 1000 repo pages / 1053 sitemap routes (https://themodernwallet.com) / 0 redirects / 1604 past-chart lines
+
+### /apy-calculator/  — row - · create new content
+keyword: apy calculator
+reader question (new page intent): How do I convert an interest rate to APY and see what my savings earn?
+lookup terms: apy   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /alternatives/varo  [in sitemap · src/data/alternatives.json · topic match 1.0 on apy]
+    title: Varo Alternatives: Bank Account Fees and APY Compared
+    desc:  Explore top Varo alternatives like Chime, SoFi, Ally, and Capital One 360 with compared savings APY rates, ATM networks, and fee structures.
+- /compare/apr-vs-apy  [in sitemap · src/data/comparisons.ts · topic match 1.0 on apy]
+    title: APR vs APY: Which Rate Shows the Real Cost or Yield?
+    desc:  APR measures borrowing costs before compounding while APY measures deposit earnings with compounding. See formulas, side-by-side math, and modeled scenarios.
+- /guides/axos-bank-review  [in sitemap · src/data/guides.ts · topic match 1.0 on apy]
+    title: Axos Bank Review 2026: High APYs and No Monthly Fees
+    desc:  Our Axos Bank review breaks down the Summit Savings APY, Axos Checking fees, FDIC insurance limits, and who should bank somewhere with a branch instead.
+- /investing/high-yield-savings-calculator  [in sitemap · src/data/spokes-investing.ts · topic match 1.0 on apy · same format: calculator]
+    title: High Yield Savings (HYSA) Calculator: APY Earnings
+    desc:  Use this high yield savings calculator to see how much your money earns over time at a given APY, with monthly deposits and compounding.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms: none
+Commits naming the topic: none
+Same run overlap: none
+
+### /mortgage/payoff-calculator/  — row - · create new content
+keyword: mortgage payoff calculator with extra payments
+reader question (new page intent): How fast can I pay off my mortgage with extra payments?
+lookup terms: payoff mortgage extra payment   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /auto-loan/payoff-calculator  [EXACT SLUG · in sitemap · src/data/spokes-auto.ts · topic match 0.25 on payoff · same format: calculator]
+    title: Auto Loan Payoff Calculator: See Your Payoff Date Fast
+    desc:  Use our free auto loan payoff calculator to find your payoff date and full payment schedule, and see how much extra payments save in interest instantly.
+- /mortgage/payoff-calculator  [EXACT SLUG · in sitemap · (sitemap only) · title fetched live · topic match 0.25 on payoff · same format: calculator]
+    title: Mortgage Payoff Calculator: See Your Early Payoff Date
+    desc:  Use our mortgage payoff calculator to see when your loan ends and how much extra payments save you in interest. Free, fast, and based on 2026 rules.
+- /auto-loan/extra-payment-calculator  [PARENT PAGE · in sitemap · src/data/spokes-auto.ts · topic match 0.5 on extra payment · same format: calculator]
+    title: Auto Loan Extra Payment Calculator: Biweekly vs Extra
+    desc:  Use this auto loan extra payment calculator to compare biweekly vs. extra monthly payments and see how much interest and time you save on your car loan.
+- /mortgage/extra-payment-calculator  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on extra payment · same format: calculator]
+    title: Mortgage Extra Payment Calculator: See Your Savings
+    desc:  Use this mortgage extra payment calculator to see how extra monthly payments cut years off your loan and save thousands in interest. Free 2026 tool.
+- /personal-loan/extra-payment-calculator  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on extra payment · same format: calculator]
+    title: Personal Loan Extra Payment Calculator: See Your Savings
+    desc:  Free personal loan extra payment calculator: see how much interest you save and how many months you cut by adding extra to your monthly payment.
+- /guides/commercial-mortgage-calculator-explained  [in sitemap · src/data/guides.ts · topic match 0.5 on mortgage payment · same format: calculator]
+    title: Commercial Mortgage Calculator: Payment & Balloon
+    desc:  Estimate a commercial mortgage payment, the DSCR lenders require, and the balloon balance due at the end of a typical 10-year loan term.
+- /mortgage/piti-calculator  [in sitemap · src/data/spokes-mortgage.ts · topic match 0.5 on mortgage payment · same format: calculator]
+    title: PITI Mortgage Calculator: All-In Monthly Payment
+    desc:  Calculate your full PITI mortgage payment — principal, interest, property taxes, homeowner's insurance, and PMI — to see what you truly owe each month.
+- /mortgage/50-year-mortgage-calculator  [in sitemap · src/data/spokes-mortgage.ts · topic match 0.5 on mortgage payment · same format: calculator]
+    title: 50-Year Mortgage Calculator: Payment and Total Interest
+    desc:  Compare payments and total interest on 15-, 30-, 40-, and 50-year mortgages. Enter your loan amount and rate to see what a longer term changes.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: no 50-year page (lookup found none); /compare/15-year-vs-30-year-mortgage compares two terms; /guides/40-year-mortgage-explained covers 40 years). Cluster evidence: Primary: 50 yea
+- 2026-12-06-keyword-gap.md [exclusions] - Already served: fidelity aarp 401k warning (early 401k withdrawal cost; /retirement/401k-early-withdrawal-calculator/ and guides), us inflation calculator (/inflation-calculator/), salary/paycheck/tax-bracket tools liv
+- 2026-12-07-comparison.md [table] | Lens 1/3 comparison: 'home equity loan vs cash out refinance' 1300/mo KD 47 (semrush, 2026-12-07). lookup: no dedicated /compare/ page; closest pages cover it in passing or not at all. SERP winnable, AI Overview presen
+- 2026-12-09-tool-usage.md [table] | interest-per-day (54 people, 57 uses, 115 views; 62 days tracked). Persona 2026-12-09, homeowner at $250,000 and 6.75%: per-day $46.23 is right, but the screen then shows 'Effective annual yield (APY) 6.982%' and 'What
+- 2026-12-13-keyword-gap.md [table] | Direct-intent calculator clusters 'mortgage calculator <state>' across 19 states (22 clusters, about 85,000 combined monthly searches in the brief, KD 17-79; Texas 9,900, Florida 12,100, California 6,600, Ohio 6,600). 
+- 2026-12-13-keyword-gap.md [exclusions] - No-addition: annual/yearly/gross income and salary clusters - /salary-calculator already converts to annual and every pay period with worked sections; daily compound interest - /investing/compound-interest-calculator h
+Commits naming the topic: none
+Same run overlap: row - /guides/why-is-mortgage-payoff-higher-than-balance/ (0.5)
+
+### /student-loan-calculator/  — row - · create new content
+keyword: student loan calculator
+reader question (new page intent): What will my student loan payment be and how long to pay off?
+lookup terms: student loan   format cues: calculator
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/student-loan-deferment  [in sitemap · src/data/guides.ts · topic match 1.0 on student loan]
+    title: How to Get a Student Loan Deferment on Federal Loans
+    desc:  Student loan deferment pauses federal Direct Loan payments. See how to request it, who qualifies, how interest grows, and the rule for loans from July 2027.
+- /guides/should-you-refinance-student-loans  [in sitemap · src/data/guides.ts · topic match 1.0 on student loan]
+    title: Should You Refinance Your Student Loans?
+    desc:  Refinancing student loans can save money or cost you PSLF and income-driven repayment for good. See the math on when it's worth it.
+- /guides/student-loan-borrowing-limits  [in sitemap · src/data/guides.ts · topic match 1.0 on student loan]
+    title: Student Loan Borrowing Limits: Federal Caps and Rules
+    desc:  Learn current federal student loan borrowing limits for undergrad, graduate, and professional programs, including lifetime caps and key 2026 rules.
+- /guides/types-of-student-loans  [in sitemap · src/data/guides.ts · topic match 1.0 on student loan]
+    title: Types of Student Loans: Federal vs Private Explained
+    desc:  Compare the main types of student loans. Learn how subsidized, unsubsidized, Direct PLUS, and private loans work so you can borrow the right way.
+- /roundup/best-student-loan-refinance  [in sitemap · src/data/roundups.ts · topic match 1.0 on student loan]
+    title: Best Student Loan Refinance Companies of 2026: Compare Rates
+    desc:  Compare the best student loan refinance companies of 2026 by rate, fees, and requirements, and see what refinancing costs you if you have federal loans.
+- /student-loan-wage-garnishment-calculator  [in sitemap · (sitemap only) · title fetched live · topic match 1.0 on student loan · same format: calculator]
+    title: Student Loan Wage Garnishment Calculator: 15% Rule
+    desc:  Free student loan wage garnishment calculator. See how much of your paycheck, tax refund and Social Security could be taken for a defaulted federal loan.
+- /compare/subsidized-vs-unsubsidized-student-loans  [in sitemap · src/data/comparisons.ts · topic match 1.0 on student loan]
+    title: Subsidized vs Unsubsidized Student Loans Compared for 2026
+    desc:  Subsidized vs unsubsidized student loans compared on who qualifies, who pays interest in school, annual and aggregate limits, and the 150% time rule.
+- /guides/student-loan-forgiveness-programs  [in sitemap · src/data/guides.ts · topic match 1.0 on student loan]
+    title: Student Loan Forgiveness Programs and Who Qualifies
+    desc:  See which student loan forgiveness programs exist, the test for each one, and why private loans and the Tiered Standard plan offer no forgiveness.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-07-xtrends.md [exclusions] - Law-firm and aggregator claims that employers could not submit payroll contributions are unconfirmed (not a Principal statement) and are not asserted; the page says Principal has not published contribution or loan proc
+- 2026-12-09-autocomplete.md [exclusions] - Covered by existing pages (407 completions): /paycheck-calculator/ + /salary-calculator/ (take-home, deductions, filing status, 401k, hourly/weekly conversions), /tax-bracket-calculator/ + /guides/2026-tax-brackets/ + 
+- 2026-12-09-tool-usage.md [table] | interest-per-day (54 people, 57 uses, 115 views; 62 days tracked). Persona 2026-12-09, homeowner at $250,000 and 6.75%: per-day $46.23 is right, but the screen then shows 'Effective annual yield (APY) 6.982%' and 'What
+- 2026-12-09-tool-usage.md [table] | net-worth (37 people, 38 uses, 106 views). Persona 2026-12-09, 27-year-old renter with $32,000 student loans: net worth -$29,200 ($12,000 assets minus $41,200 debt, hand-checked), 'Liquid net worth -$35,200', 'Debt-to-
+- 2026-12-14-comparison.md [table] | lookup: no match for hard vs soft inquiry; only /guides/how-to-build-credit-fast and /guides/what-is-a-good-credit-score touch inquiries in passing. Lens 1/3 comparison: hard inquiry vs soft inquiry 390/mo KD31, hard p
+- 2026-12-14-comparison.md [exclusions] - lease-vs-buy-a-car: drop, duplicate of /compare/buying-vs-leasing-a-car and /compare/auto-loan-vs-lease
+Commits naming the topic: none
+Same run overlap: row - /student-loan-calculator/rap-vs-ibr/ (1.0)
+
+### /student-loan-calculator/rap-vs-ibr/  — row - · create new content
+keyword: student loan calculator rap vs ibr
+reader question (new page intent): Should I choose RAP or IBR?
+lookup terms: rap ibr student loan   format cues: calculator vs
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/types-of-student-loans  [in sitemap · src/data/guides.ts · topic match 0.5 on student loan · same format: vs]
+    title: Types of Student Loans: Federal vs Private Explained
+    desc:  Compare the main types of student loans. Learn how subsidized, unsubsidized, Direct PLUS, and private loans work so you can borrow the right way.
+- /guides/student-loan-deferment  [in sitemap · src/data/guides.ts · topic match 0.5 on student loan]
+    title: How to Get a Student Loan Deferment on Federal Loans
+    desc:  Student loan deferment pauses federal Direct Loan payments. See how to request it, who qualifies, how interest grows, and the rule for loans from July 2027.
+- /guides/should-you-refinance-student-loans  [in sitemap · src/data/guides.ts · topic match 0.5 on student loan]
+    title: Should You Refinance Your Student Loans?
+    desc:  Refinancing student loans can save money or cost you PSLF and income-driven repayment for good. See the math on when it's worth it.
+- /guides/student-loan-borrowing-limits  [in sitemap · src/data/guides.ts · topic match 0.5 on student loan]
+    title: Student Loan Borrowing Limits: Federal Caps and Rules
+    desc:  Learn current federal student loan borrowing limits for undergrad, graduate, and professional programs, including lifetime caps and key 2026 rules.
+- /roundup/best-student-loan-refinance  [in sitemap · src/data/roundups.ts · topic match 0.5 on student loan]
+    title: Best Student Loan Refinance Companies of 2026: Compare Rates
+    desc:  Compare the best student loan refinance companies of 2026 by rate, fees, and requirements, and see what refinancing costs you if you have federal loans.
+- /compare/subsidized-vs-unsubsidized-student-loans  [in sitemap · src/data/comparisons.ts · topic match 0.5 on student loan · same format: vs]
+    title: Subsidized vs Unsubsidized Student Loans Compared for 2026
+    desc:  Subsidized vs unsubsidized student loans compared on who qualifies, who pays interest in school, annual and aggregate limits, and the 150% time rule.
+- /student-loan-wage-garnishment-calculator  [in sitemap · (sitemap only) · title fetched live · topic match 0.5 on student loan · same format: calculator]
+    title: Student Loan Wage Garnishment Calculator: 15% Rule
+    desc:  Free student loan wage garnishment calculator. See how much of your paycheck, tax refund and Social Security could be taken for a defaulted federal loan.
+- /guides/student-loan-forgiveness-programs  [in sitemap · src/data/guides.ts · topic match 0.5 on student loan]
+    title: Student Loan Forgiveness Programs and Who Qualifies
+    desc:  See which student loan forgiveness programs exist, the test for each one, and why private loans and the Tiered Standard plan offer no forgiveness.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-10-21-tool-usage.md [table] | 14 | Lens 2 (next tool after net-worth and auto-loan — the homeowner tallying debts and the car buyer whose lender checks the ratio). `debt to income ratio calculator` **22,200/mo KD 57** (dataforseo; Autocomplete ques
+- 2026-10-28-competitor.md [table] | 2 | Lens 1, NerdWallet "How to Get a Student Loan Deferment" and "Unemployment Deferment" (both updated 2026-10-27). lookup: no match (guides cover refinancing, forgiveness, repayment plans, not deferment). Cluster: st
+- 2026-10-28-competitor.md [table] | Student loan deferment | student loan deferment; how does student loan deferment work; how long does student loan deferment last | rule change for loans disbursed from 2027-07-01 | none | create new content | /guides/s
+- 2026-11-23-comparison.md [exclusions] - Candidate 10 fixed vs variable rate student loans (390/mo KD 17): DEFER. studentaid.gov JS shell, no verbatim federal rate primary.
+- 2026-12-09-autocomplete.md [exclusions] - Covered by existing pages (407 completions): /paycheck-calculator/ + /salary-calculator/ (take-home, deductions, filing status, 401k, hourly/weekly conversions), /tax-bracket-calculator/ + /guides/2026-tax-brackets/ + 
+- 2026-12-09-tool-usage.md [table] | net-worth (37 people, 38 uses, 106 views). Persona 2026-12-09, 27-year-old renter with $32,000 student loans: net worth -$29,200 ($12,000 assets minus $41,200 debt, hand-checked), 'Liquid net worth -$35,200', 'Debt-to-
+Commits naming the topic: none
+Same run overlap: row - /student-loan-calculator/ (0.5)
+
+### /salary-calculator/hourly-to-salary/  — row - · create new content
+keyword: salary calculator hourly to annual
+reader question (new page intent): What is my hourly wage as annual salary?
+lookup terms: hourly salary annual   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent. Cluster 'salary calculator' 339,600 combined vol (primary 246,000), KD 29, 2 competitors (calculator.net, smartasset.com; measured, SEMRUSH/DataForSEO intake 2026-11-15) plus annual salar
+- 2026-11-15-keyword-gap.md [table] | Adjacent-demand direct intent. Cluster 'paycheck tax calculator' 18,100 (KD 65), salary take home calculator 6,600 (KD 62), after tax income calculator 9,900 (KD 70), post tax income calculator 8,100 (KD 34); measured 
+- 2026-12-02-tool-usage.md [table] | s-corp-tax (14 people, 14 uses). Persona 2026-12-02: freelance consultant, laptop, $150k profit, gets net saving $5,131 and then has nowhere to learn how the election, payroll and Form 1120-S work. Verdict fit, books o
+- 2026-12-09-autocomplete.md [table] | Lens 1 direct intent plus Lens 2. 'inflation calculator by year' est. 500-5,000/mo (autocomplete estimate, NOT measured); 134 completions: by year/month/date, since 2020/2000, past vs present, what was money worth, sal
+- 2026-12-09-autocomplete.md [exclusions] - Covered by existing pages (407 completions): /paycheck-calculator/ + /salary-calculator/ (take-home, deductions, filing status, 401k, hourly/weekly conversions), /tax-bracket-calculator/ + /guides/2026-tax-brackets/ + 
+- 2026-12-13-keyword-gap.md [exclusions] - No-addition: annual/yearly/gross income and salary clusters - /salary-calculator already converts to annual and every pay period with worked sections; daily compound interest - /investing/compound-interest-calculator h
+Commits naming the topic: none
+Same run overlap: none
+
+### /salary-calculator/raise-calculator/  — row - · create new content
+keyword: salary calculator raise percentage
+reader question (new page intent): What is my new salary after a raise?
+lookup terms: raise salary percentage   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-09-05.md [table] | **Lens 3 (pricing/decision intent) — highest commercial intent in the whole cluster, zero coverage.** "s corp reasonable salary calculator" 260/mo but KD 3 and CPC $23.14 — the cheapest winnable, most valuable query fo
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/why-is-mortgage-payoff-higher-than-balance/  — row - · create new content
+keyword: why is mortgage payoff higher than balance
+reader question (new page intent): Why is my mortgage payoff amount higher than my balance?
+lookup terms: mortgage payoff higher balance   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/mortgage-early-payoff-tax-implications  [in sitemap · src/data/guides.ts · topic match 0.5 on mortgage payoff]
+    title: Tax Implications of Paying Off Your Mortgage Early
+    desc:  The real tax implications of paying off your mortgage early: the deduction you lose, retirement withdrawal taxes, and the payoff-vs-invest math worked out.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-25-autocomplete.md [exclusions] - 659 covered completions: existing mortgage spokes, compound-interest/investing tools, 401k loan/early-withdrawal/RMD/Roth tools, /guides/pay-off-debt-or-invest/, /credit-card-payoff/ (see candidate-dispositions.csv for
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+- 2026-12-06-keyword-gap.md [table] | Direct-intent calculator gap (lookup: /compare/home-equity-loan-vs-personal-loan and /compare/heloc-vs-home-equity-loan are comparisons; /heloc-calculator/ models a variable line of credit (draw/repay), not a fixed-rat
+- 2026-12-06-keyword-gap.md [exclusions] - Already served: fidelity aarp 401k warning (early 401k withdrawal cost; /retirement/401k-early-withdrawal-calculator/ and guides), us inflation calculator (/inflation-calculator/), salary/paycheck/tax-bracket tools liv
+- 2026-12-09-tool-usage.md [table] | interest-per-day (54 people, 57 uses, 115 views; 62 days tracked). Persona 2026-12-09, homeowner at $250,000 and 6.75%: per-day $46.23 is right, but the screen then shows 'Effective annual yield (APY) 6.982%' and 'What
+- 2026-12-13-keyword-gap.md [exclusions] - No-addition: annual/yearly/gross income and salary clusters - /salary-calculator already converts to annual and every pay period with worked sections; daily compound interest - /investing/compound-interest-calculator h
+Commits naming the topic: none
+Same run overlap: row - /mortgage/payoff-calculator/ (0.5)
+
+### /salary-calculator/salary-by-state/  — row - · create new content
+keyword: salary calculator by state after taxes
+reader question (new page intent): What is my take-home salary in each state?
+lookup terms: salary by state after taxe   format cues: calculator
+
+Possible existing homes: none found in the repo page data, the search index or the sitemaps.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-12-xtrends.md [table] | lookup: /guides/medicaid-work-requirements-2027-hold-harmless/ (reader goal: understand the Jan 1 rule and the hold-harmless mechanics; names only Oregon as verified, predates Dec 11 state decisions). KFF Dec 11 count 
+- 2026-12-12-xtrends.md [exclusions] - No new page for 'medicaid work requirements by state': exact reader intent is served by the enriched /guides/medicaid-work-requirements-2027-hold-harmless/ (coverage lookup: exact slug match); a second page would canni
+- 2026-12-13-keyword-gap.md [table] | Direct-intent calculator clusters 'mortgage calculator <state>' across 19 states (22 clusters, about 85,000 combined monthly searches in the brief, KD 17-79; Texas 9,900, Florida 12,100, California 6,600, Ohio 6,600). 
+- 2026-12-13-keyword-gap.md [exclusions] - No-addition: annual/yearly/gross income and salary clusters - /salary-calculator already converts to annual and every pay period with worked sections; daily compound interest - /investing/compound-interest-calculator h
+- 2026-12-14-comparison.md [table] | lookup: no match for hard vs soft inquiry; only /guides/how-to-build-credit-fast and /guides/what-is-a-good-credit-score touch inquiries in passing. Lens 1/3 comparison: hard inquiry vs soft inquiry 390/mo KD31, hard p
+- 2026-12-14-xtrends.md [table] | lookup: /guides/aca-id-verification-december-15-deadline - reader goal: finish ACA enrollment by Dec 15 when ID checks stall; page (updated 2026-12-11) has none of the Dec 10-13 state exchange outage extensions. Adjace
+Commits naming the topic: none
+Same run overlap: none
+

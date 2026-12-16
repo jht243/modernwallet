@@ -1,0 +1,158 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/mortgage/payoff-calculator/",
+  "readerQuestion": "How fast can I pay off my mortgage with extra payments, and why is the payoff amount higher than my balance? [PAA 6/6 on-topic: 'How to calculate your mortgage payoff?', 'What happens if I pay an extra $1000 a month on my mortgage?', 'Why is my mortgage payoff amount higher than my balance?'; ac 113/301 mortgage-payoff completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/approval-manifest.json",
+      "sha256": "41e106fc27d391d45a0f44f60a29dd8f801bc0679c5e025d2ab0d66a51c673d3"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/chart-review.json",
+      "sha256": "e7bd2ee431d96b8ecb44605bdfacc38fc3a3ce80ec82d39871a09d23f29c952b"
+    },
+    "actionId": "A4"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Top half, immediately after the calculator's opening answer",
+    "reason": "The three payoff levers are a finite set of cases, so a table answers faster than another input form; the existing calculator already takes the extra payment.",
+    "readerInputs": [
+      "Existing calculator inputs: balance, rate, remaining term, extra payment"
+    ],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The existing mortgage payoff island above already takes the extra-payment input; the new section is three finite cases plus one worked example, so a second widget adds nothing a table does not."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "The result and schedule update instantly on input change; a static layout with a reduced-motion-safe table answers faster than decorative motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers cannot see how an extra monthly payment, a one-time lump sum and biweekly payments compare on the same loan, and why the payoff quote exceeds the statement balance.",
+  "finding": "On $300,000 at 6.5% over 30 years (payment $1,896.20), an extra $200 a month pays the loan off in 277 months and saves $103,448.79 of interest, biweekly half payments (interest credited each half payment) in 290 months saving $88,121.78, and one $10,000 lump sum at the first payment in 327 months saving $53,916.69. After 60 payments the principal is $280,832.93 and 20 days of interest at $50.01 a day lifts the payoff to $281,833.16 before fees.",
+  "conditions": "Extra money must be applied to principal; biweekly is modeled as 26 half payments with interest at rate/26 per period, which approximates a servicer program; payoff example uses simple daily interest on a 365-day year with no fees or escrow.",
+  "whatWouldChange": "A prepayment penalty, a servicer that holds extra payments unapplied, a biweekly program that charges a fee or only applies full payments, or higher-return debt or an unfunded emergency fund reverses the prepay-first answer.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/payoff-calculator/cases.json",
+    "sha256": "f34dd5f285ff5e1f47c8bd0e8a8d0713135e726797c52d141c842f651c335747"
+  },
+  "caseDecisions": "Retrieved cases.json reviewed; matches are anonymized owned-app and finance-operations records. None supports a mortgage payoff outcome claim, so no client record is used; the page attributes figures to our internal calculation.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/keyword-pass/2026-12-16.autocomplete.brief.txt",
+      "sha256": "696042f49ab1c293f92d9bad3d09e47e9991b880f5db72028aeb41ce54bd4388"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/candidate-dispositions.csv",
+      "sha256": "4b57df2d80f6c218b7b93409647e5b639cd6f8d8a40aa40f920004616e1fe92f"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/coverage-lookup.txt",
+      "sha256": "d6a3b9908bc02e9ec609caf4966df4b4fccb0b1915ece62499b39ba4dbbd24ee"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/keyword-volumes.json",
+      "sha256": "42647280125a47843bf88149b2d3738a7661fa1397f2278d398630c78b8e5063"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/serp.json",
+      "sha256": "7ca8a6ecdc2664446223f82fc5d203db41f60583637e5e32cf5215d6164f52ba"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/ecfr-reg-dd-apy-appendix-a.txt",
+      "sha256": "779a4fb7428ed95c45c7bb9b94855358cbed6476af504938a2a100b338effd9f"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/fsa-direct-loan-rates-2026-27.txt",
+      "sha256": "6ed73b28e2ba9df084e5c089c0bee3aff2995b0b8d3d1d44b902b19813ca632c"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/bls-eci-news-release.txt",
+      "sha256": "2ef52296cd56b4081304a0407c0c61fbeaad3c6298f0111532d7cd1471927471"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/bls-cpi-news-release.txt",
+      "sha256": "6d420e473ee9b7f5b730d8e32eb4e60db6758e32992509a29c207a57de0eb592"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/ecfr-reg-z-1026-36.txt",
+      "sha256": "8f2b7d5b4282a5c4e4f053c52de7295c3ab14ba63294f62c7d5aa72356396c22"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/cfpb-payoff-statement.txt",
+      "sha256": "4f2d858b2e4c056ed1190e19aeec263b4c99c796ae11d176c3f65b26d32ad8c3"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/cfpb-student-loans.txt",
+      "sha256": "7c50a3b8c3b5d47b05dc0cd011e4c19e4fe5169c1bd3025a9d4a06860ec6673e"
+    }
+  ],
+  "method": "Monthly amortization with P&I = P r / (1 - (1+r)^-n); extra payment and lump sum applied to principal; biweekly modeled as 26 half payments a year with interest at rate/26 per period; payoff = principal + per-diem interest x days.",
+  "units": "USD, months, years",
+  "limitations": "Fixed-rate loan; no escrow, fees, taxes, recast or servicer-specific allocation rules.",
+  "counterexample": "With a prepayment penalty, unapplied extra payments, or higher-rate debt, prepaying the mortgage is not the better use of the cash.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/payoff-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/payoff-calculator/model.py",
+      "sha256": "fef4799df6a9b269e16ada4bebbf36e55b7cdf480832f8b2ead82a0110d507d6"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/cfpb-payoff-statement.txt",
+        "sha256": "4f2d858b2e4c056ed1190e19aeec263b4c99c796ae11d176c3f65b26d32ad8c3"
+      },
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/ecfr-reg-z-1026-36.txt",
+        "sha256": "8f2b7d5b4282a5c4e4f053c52de7295c3ab14ba63294f62c7d5aa72356396c22"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/payoff-calculator/output.json",
+      "sha256": "d7fea52d4e7f5f5906d872294604664c451dca12150fb586a4edddeda9f60b68"
+    }
+  },
+  "takeaway": "For a fixed-rate mortgage with no prepayment penalty, an extra monthly amount beats a one-time $10,000 payment and biweekly payments on the same $300,000 loan. Walk away from prepaying if the loan has a penalty or you carry higher-rate debt. Basis: our internal calculation. It changes if the servicer does not apply extra money to principal.",
+  "presentationArtifacts": [
+    {
+      "path": "src/data/spokes-mortgage.ts",
+      "sha256": "395f858e09ab3bc9955c3dde7400c18bfbc6d580201793bd09d2d3a40ab39834"
+    }
+  ],
+  "sourceUrls": [
+    {
+      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-payoff-statement-en-1943/",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "url": "https://www.ecfr.gov/api/renderer/v1/content/enhanced/current/title-12?part=1026&section=1026.36",
+      "checkedAt": "2026-12-16"
+    }
+  ],
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Fixed-rate loan; no escrow, fees, taxes, recast or servicer-specific allocation rules.",
+    "publicMethod": "In our internal calculation, we ran the amortization for each scenario on the same loan; inputs and assumptions are shown beside the table.",
+    "placement": "Top-half section 1 table."
+  },
+  "growth": {
+    "originRoutine": "mindmap-pass autocomplete 2026-12-16",
+    "queryFamily": "mortgage payoff calculator",
+    "hypothesis": "Additive payoff-lever table improves coverage for payoff queries",
+    "primaryMetric": "incremental Google clicks",
+    "baseline": "existing page pre-edit GSC window",
+    "comparator": "unchanged mortgage spokes",
+    "reviewWindows": {
+      "day28": "first 28 complete live days",
+      "day56": "second 28 complete live days"
+    },
+    "outcomeStatus": "not-yet-published"
+  }
+}

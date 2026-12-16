@@ -1,0 +1,107 @@
+{
+  "inputs": {
+    "salary": 60000,
+    "cpi_pct": 3.7,
+    "eci_wages_pct": 3.1,
+    "pay_periods": 26,
+    "units": "USD, percent"
+  },
+  "scenarios": [
+    {
+      "raise_pct": 3,
+      "new_salary": 61800.0,
+      "annual_gain": 1800.0,
+      "biweekly_gain": 69.23,
+      "real_change_pct_vs_cpi": -0.675
+    },
+    {
+      "raise_pct": 5,
+      "new_salary": 63000.0,
+      "annual_gain": 3000.0,
+      "biweekly_gain": 115.38,
+      "real_change_pct_vs_cpi": 1.2536
+    },
+    {
+      "raise_pct": 10,
+      "new_salary": 66000.0,
+      "annual_gain": 6000.0,
+      "biweekly_gain": 230.77,
+      "real_change_pct_vs_cpi": 6.0752
+    }
+  ],
+  "other": {
+    "hourly_18_at_4pct": {
+      "new_hourly": 18.72,
+      "annual_gain_2080h": 1497.6
+    },
+    "five_year_3pct_on_60000": [
+      60000.0,
+      61800.0,
+      63654.0,
+      65563.62,
+      67530.53,
+      69556.44
+    ],
+    "five_year_3pct_real_series_vs_cpi": [
+      {
+        "year": 0,
+        "nominal": 60000.0,
+        "gain": 0.0,
+        "real_today_dollars": 60000.0
+      },
+      {
+        "year": 1,
+        "nominal": 61800.0,
+        "gain": 1800.0,
+        "real_today_dollars": 59594.99
+      },
+      {
+        "year": 2,
+        "nominal": 63654.0,
+        "gain": 3654.0,
+        "real_today_dollars": 59192.71
+      },
+      {
+        "year": 3,
+        "nominal": 65563.62,
+        "gain": 5563.62,
+        "real_today_dollars": 58793.14
+      },
+      {
+        "year": 4,
+        "nominal": 67530.53,
+        "gain": 7530.53,
+        "real_today_dollars": 58396.27
+      },
+      {
+        "year": 5,
+        "nominal": 69556.44,
+        "gain": 9556.44,
+        "real_today_dollars": 58002.08
+      }
+    ],
+    "five_year_3pct_real_vs_cpi_year5": 58002.08,
+    "raise_matching_cpi_pct": 3.7,
+    "raise_needed_to_match_eci_pct": 3.1
+  },
+  "boundaries": {
+    "zero_raise": {
+      "new": 60000.0,
+      "real_change_pct": -3.568
+    },
+    "pay_cut_5pct": {
+      "new": 57000.0,
+      "annual_gain": -3000.0,
+      "real_change_pct": -8.3896
+    },
+    "dollar_raise_2000": {
+      "new": 62000.0,
+      "raise_pct": 3.3333,
+      "real_change_pct": -0.3536
+    }
+  },
+  "counterexample": {
+    "case": "Personal costs rising faster than CPI (rent, childcare)",
+    "note": "A raise that beats CPI can still lose to your own cost increases."
+  }
+}

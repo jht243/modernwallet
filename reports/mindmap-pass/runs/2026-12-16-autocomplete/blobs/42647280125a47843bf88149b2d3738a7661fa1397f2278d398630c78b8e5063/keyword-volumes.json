@@ -1,0 +1,191 @@
+{
+ "rows": [
+  {
+   "keyword": "apy calculator",
+   "volume": 27100,
+   "volume_low": 27100,
+   "volume_high": 27100,
+   "kd": "33",
+   "cpc": "2.29",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "student loan calculator",
+   "volume": 27100,
+   "volume_low": 27100,
+   "volume_high": 27100,
+   "kd": "82",
+   "cpc": "3.05",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "student loan payoff calculator",
+   "volume": 4400,
+   "volume_low": 4400,
+   "volume_high": 4400,
+   "kd": "19",
+   "cpc": "3.8",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "student loan repayment calculator",
+   "volume": 12100,
+   "volume_low": 12100,
+   "volume_high": 12100,
+   "kd": "81",
+   "cpc": "4.2",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "raise calculator",
+   "volume": 5400,
+   "volume_low": 5400,
+   "volume_high": 5400,
+   "kd": "32",
+   "cpc": "2.43",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "salary raise calculator",
+   "volume": 8100,
+   "volume_low": 8100,
+   "volume_high": 8100,
+   "kd": "0",
+   "cpc": "2.51",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "mortgage payoff calculator",
+   "volume": 40500,
+   "volume_low": 40500,
+   "volume_high": 40500,
+   "kd": "52",
+   "cpc": "0.68",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "mortgage payoff amount",
+   "volume": 90,
+   "volume_low": 90,
+   "volume_high": 90,
+   "kd": "32",
+   "cpc": "0",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 5,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "apy to apr calculator",
+   "volume": 880,
+   "volume_low": 880,
+   "volume_high": 880,
+   "kd": "24",
+   "cpc": "11.93",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "student loan calculator extra payments",
+   "volume": 50,
+   "volume_low": 50,
+   "volume_high": 50,
+   "kd": "64",
+   "cpc": "0",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 9,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "hourly to salary calculator",
+   "volume": 40500,
+   "volume_low": 40500,
+   "volume_high": 40500,
+   "kd": "53",
+   "cpc": "0.52",
+   "source": "semrush",
+   "confidence": "high",
+   "kd_source": "semrush",
+   "autocomplete": {
+    "completions": 10,
+    "corroborates": true
+   }
+  },
+  {
+   "keyword": "why is my mortgage payoff higher than my balance",
+   "volume": 75,
+   "volume_low": 75,
+   "volume_high": 750,
+   "kd": "",
+   "cpc": "",
+   "source": "estimate",
+   "confidence": "low",
+   "evidence": "Google Autocomplete \u2014 exact autocomplete match from its own prefix (est. 75-750/mo, NOT measured)",
+   "autocomplete": {
+    "completions": 5,
+    "corroborates": true
+   }
+  }
+ ],
+ "notes": [
+  "volume: using semrush (quality order semrush > dataforseo)",
+  "semrush returned volume for 11/12 phrases",
+  "kd: using semrush (quality order semrush > dataforseo)",
+  "No tool volume for 1 phrases \u2014 autocomplete band (source=estimate, NOT measured)",
+  "Autocomplete: 12/12 rows corroborated live"
+ ]
+}

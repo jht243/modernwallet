@@ -1,0 +1,24 @@
+ "checkedAt": "2026-12-16T08:50:56.636072+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/audit/review-b2.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/5200632d1f84d29d03742ae504203450d23c134b5725ab29674b50d694eec5d3/preview-snapshot-b2r2.json",
+    "sha256": "5200632d1f84d29d03742ae504203450d23c134b5725ab29674b50d694eec5d3",
+    "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/audit/preview-snapshot-b2r2.json"
+  },
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/handoff-audit-b2r2.json",
+    "sha256": "5c7d839ad6fc927154a544ca79e73b365ef89d0438ca694644d22f41cc1a119c"
+  }
+}
+

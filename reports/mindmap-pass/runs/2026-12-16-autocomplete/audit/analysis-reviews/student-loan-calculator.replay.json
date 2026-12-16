@@ -1,0 +1,72 @@
+{
+  "inputs": {
+    "balance": 30000,
+    "years": 10,
+    "rates": {
+      "undergraduate": 6.52,
+      "graduate_unsubsidized": 8.07,
+      "plus": 9.07
+    },
+    "extra_monthly": 100,
+    "source": "FSA GENERAL-26-33 posted 2026-06-04",
+    "units": "USD and months"
+  },
+  "scenarios": [
+    {
+      "loan": "undergraduate",
+      "rate_pct": 6.52,
+      "monthly_payment": 340.95,
+      "total_interest": 10913.92,
+      "total_cost": 40913.92,
+      "with_100_extra": {
+        "months": 86,
+        "total_interest": 7554.74,
+        "interest_saved": 3359.17,
+        "months_saved": 34
+      }
+    },
+    {
+      "loan": "graduate_unsubsidized",
+      "rate_pct": 8.07,
+      "monthly_payment": 365.09,
+      "total_interest": 13811.2,
+      "total_cost": 43811.2,
+      "with_100_extra": {
+        "months": 85,
+        "total_interest": 9468.45,
+        "interest_saved": 4342.76,
+        "months_saved": 35
+      }
+    },
+    {
+      "loan": "plus",
+      "rate_pct": 9.07,
+      "monthly_payment": 381.16,
+      "total_interest": 15739.77,
+      "total_cost": 45739.77,
+      "with_100_extra": {
+        "months": 85,
+        "total_interest": 10720.59,
+        "interest_saved": 5019.18,
+        "months_saved": 35
+      }
+    }
+  ],
+  "boundaries": {
+    "zero_rate_30000_10y": {
+      "payment": 250.0
+    },
+    "one_month_term_30000_at_6.52": {
+      "payment": 30163.0,
+      "interest": 163.0
+    },
+    "extra_above_balance_1000_at_6.52_12m_extra_5000": {
+      "months": 1,
+      "interest": 5.43
+    }
+  },
+  "counterexample": {
+    "case": "Income-driven plan, deferment or capitalized interest",
+    "note": "The fixed-term payment is not what the borrower will pay; this model does not run those plans."
+  }
+}

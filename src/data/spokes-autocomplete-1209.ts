@@ -69,7 +69,7 @@ export const AUTOCOMPLETE_1209_SPOKES: SpokeEntry[] = [
       },
       {
         "question": "How do I tell if my raise kept up with inflation?",
-        "answer": "Multiply your original pay by the end-year index and divide by the start-year index. For example, a $50,000 salary in 2000 needed to reach $93,466.90 in 2025 to preserve baseline purchasing power. If your current salary is above that adjusted threshold, your real earnings grew."
+        "answer": "Multiply your original pay by the end-year index and divide by the start-year index. For example, a $50,000 salary in 2000 needed to reach $93,466.90 in 2025 to preserve baseline purchasing power. If your current salary is above that adjusted threshold, your real earnings grew. To check a single raise against the current inflation rate, use the [raise calculator](/salary-calculator/raise-calculator/)."
       },
       {
         "question": "What is $100 from 1980 worth today?",
@@ -166,7 +166,7 @@ export const AUTOCOMPLETE_1209_SPOKES: SpokeEntry[] = [
       },
       {
         "question": "Does a bonus affect my tax refund?",
-        "answer": "A bonus can increase your tax refund or reduce the amount you owe. If your regular earnings place you in the 10% or 12% bracket, withholding at 22% takes more than your final tax liability. That surplus withholding is credited to your return and sent back as a refund."
+        "answer": "A bonus can increase your tax refund or reduce the amount you owe. If your regular earnings place you in the 10% or 12% bracket, withholding at 22% takes more than your final tax liability. That surplus withholding is credited to your return and sent back as a refund. If you also got a pay raise, the [raise calculator](/salary-calculator/raise-calculator/) shows your new base pay and what it adds to each paycheck."
       }
     ],
     "sources": [

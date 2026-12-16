@@ -1,0 +1,12 @@
+view-snapshot-b3.json",
+    "sha256": "3531892c1c5ec2c1a1e02e54907ab287252653459d92259b2b10fbf4d7de5e91",
+    "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/audit/preview-snapshot-b3.json"
+  },
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/handoff-audit-b3.json",
+    "sha256": "401de8e6dc786922a6c22348eff3bcf052bf9c9aa92501262654f981056c13a7"
+  }
+}
+

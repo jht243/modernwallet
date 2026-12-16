@@ -1,0 +1,72 @@
+um.
+- **Printable output prints like a real worksheet.** If the result is meant to be printed, Print shows ONLY the
+  output (no site header, page copy or controls), on a white page with margins, with a title, Name/Date lines
+  where students fill it in, one line of directions, and rows spaced to fill the page. Use the repo's shared print
+  component if it has one (e.g. Chalkbox `src/components/tools/PrintSheet.tsx`); otherwise mirror the existing
+  tool's print CSS. Check it with a print-to-PDF before Phase 4.
+- No new runtime dependency over ~30 KB gz (the bundle gate fails the build anyway).
+
+## 4. Write the page around it
+Generate the page prose with the API writer exactly as for an article row (same row prompt
+template, same standards, same depth floor the repo uses for tool pages — else match the mirrored
+tool page's depth). The prose explains how to use the tool, how it works (the logic + named
+assumptions, one worked example with real numbers), when its answer is wrong for you, and the
+FAQ — and must describe the tool you actually built (labels, steps and defaults match the code).
+Place the tool where the mirrored tool sits (above the fold, before the long prose).
+
+## 5. Wire it up and build
+- Registry/IA entry, nav/hub listing and sitemap source exactly as the mirrored tool has them.
+- Run the site's full build (Node 20 for Node sites). It must pass, including any bundle/depth/
+  markup gates. Confirm the new route rendered in the build output.
+
+Record each built tool's route in the chart row (`built: /route`). **Auto-continue to Phase 4.**
+
+<!-- mindmap-execution-v1 -->
+Follow `_mindmap-execution.md` for the approved manifest, relevant analysis/case selection and required flags on framing-prose writer calls. Build the actual useful asset; audit its complete rendered page, logic, inputs/outputs and exports.
+<!-- /mindmap-execution-v1 -->
+
+[Source: .claude/commands/mindmap-pass/phase-5-body.md]
+[Repeated passage at this position: .claude/commands/mindmap-pass/phase-3-new-content.md, paragraph 1. Use its exact text under this source/section context.]
+
+# Phase 5 — Body text updates
+
+<!-- chart-obligation: p5-enrichment-placement-and-monetization -->
+**Where an `update existing body text` row carries `reader_question` / `answer` / `answer_placement` (cols 10–12), the added section IS that answer and goes in the named slot** — section 1 or 2, ahead of the page's existing scope/definition material, preserving unrelated content and bumping the rendered "Last updated" date + `dateModified`. **Legacy 5-Signal Backfill on Existing Non-Exempt Pages:** Whenever editing an existing non-exempt page (`body` refresh in `search-gap`, `autocomplete`, `page-1-2`, or `mindmap-pass`), if that existing page currently lacks a Paragraph-1 numeric hook with unit (`P1_CONCRETE_NUMBER_RE`), a top-half (`<=40%` offset) `180–240w` 3-scenario breakdown + walk-away counterexample, a matched site calculator link, or a wired 2-sentence (`>=18w`) *Publisher's Take* (on non-medical sites), additively backfill those missing 5-Signal elements in the same edit while preserving `<title>`, `<h1>`, `slug`, and existing copy. Any addition longer than one sentence uses `content_gen.py section` with closed facts + `.meta.json`. Where the inline affiliate engine (`src/utils/affiliateInject.ts` + `data/affiliate/catalog.ts`) exists, plan natural-fit-only monetization (never force an off-intent block, double-monetize, or fabricate referral URLs).
+<!-- /chart-obligation -->
+
+[Repeated passage at this position: .claude/commands/_content-standard.md, paragraph 16. Use its exact text under this source/section context.]
+
+
+**Where an `update existing body text` row carries `reader_question` / `answer` / `answer_placement` (cols 10–12), the added section IS that answer and goes in the named slot** — section 1 or 2, ahead of the page's existing scope/definition material, preserving unrelated content and bumping the rendered "Last updated" date + `dateModified`. Any addition longer than one sentence uses `content_gen.py section` with closed facts + `.meta.json`. Where the inline affiliate engine (`src/utils/affiliateInject.ts` + `data/affiliate/catalog.ts`) exists, plan natural-fit-only monetization (never force an off-intent block, double-monetize, or fabricate referral URLs).
+
+<!-- intent-takeaway-v1 -->
+**Intent-based takeaway:** Read `_decision-evidence.md` in the active project's `.claude/commands/`, especially “Close with a takeaway that answers the page's intent.” Pass the planned conclusion, applicable reader/task, actual evidence basis and decision-changing condition into the existing writer brief. Reuse a sufficient verdict; preserve the no-addition branch and local exclusions. For global commands, resolve/install the sibling shared contract in the active project while preserving local rules.
+<!-- /intent-takeaway-v1 -->
+
+<!-- decision-evidence-v1 -->
+## Decision evidence before drafting
+
+Read and apply `.claude/commands/_decision-evidence.md` inside this phase, before assembling the writer prompt. Reuse the approved reader question, produce the strongest feasible evidence and counterexample, then select the presentation. Calculators remain an option, not a quota. Give the writer the evidence packet, including the supported provenance and its visible placement, with its closed facts; ask for explicit, natural phrasing at the relevant finding: “In our internal analysis/modeling/testing, we [specific action]…” matched to the evidence, followed by what we found and how readers can check the method or inputs. Merely naming the source of inputs is insufficient; preserve the existing API-writing, review and permission rules. Evidence labels take precedence over automatic TESTED-format eligibility: simulated/calculated data never licenses a firsthand-testing claim.
+<!-- /decision-evidence-v1 -->
+
+[Repeated passage at this position: .claude/commands/mindmap-pass/phase-3-new-content.md, paragraph 11. Use its exact text under this source/section context.]
+
+> **‼️ GOVERNING RULE — ENRICHMENT PROSE IS GENERATED BY THE API WRITER (2026-09-06).** This phase
+> adds to or rewrites parts of EXISTING pages. **Any reader-facing addition longer than ONE
+> sentence — an FAQ answer, a new section, body paragraphs, an answer block, an expansion, a
+> rewritten section or intro — is generated with `scripts/lib/content_gen.py section` per the
+> "Enrichment" chapter of `.claude/commands/_content-generation.md`, never written in-context.**
+> You still choose WHAT to add and WHERE, assemble the closed fact list + closed URL list, hand
+> the writer the page's CURRENT text, run the generator, then splice the verified draft in with a
+> targeted `Edit` (TS/JSON stores: one paragraph → one `content[]` string / the FAQ `answer`
+> field, no re-wording). Commit the `<slug>--<section-id>.md.meta.json` beside the draft. The
+> reviewer gate below audits the addition with the fact list beside it, exactly as before.
+> **Exempt (write in-context, `_anti-ai-language.md` still applies):** titles, descriptions, a
+> single clarifying sentence, an internal-link sentence, a number/date correction, alt text,
+> schema fields. Every instruction below that says "write", "draft", "add a section/answer" means
+> "generate it through the section command"; the prose rules below are the writer's system
+> prompt, not a licence to write the prose yourself.
+
+**Where an `update existing body text` row carries `reader_question` / `answer` / `answer_placement` (cols 10–12), the added section IS that answer and goes in the named slot** — section 1 or 2, ahead of the page's existing scope/definition material, preserving unrelated content and bumping the rendered "Last updated" date + `dateModified`. **Legacy 5-Signal Backfill on Existing Non-Exempt Pages:** Whenever editing an existing non-exempt page (`body` refresh in `search-gap`, `autocomplete`, `page-1-2`, or `mindmap-pass`), if that existing page currently lacks a Paragraph-1 numeric hook with unit (`P1_CONCRETE_NUMBER_RE`), a top-half (`<=40%` offset) `180–240w` 3-scenario breakdown + walk-away counterexample, a matched site calculator link, or a wired 2-sentence (`>=18w`) *Publisher's Take* (on non-medical sites), additively backfill those missing 5-Signal elements in the same edit while preserving `<title>`, `<h1>`, `slug`, and existing copy. Any addition longer than one sentence uses `content_gen.py section` with closed facts + `.meta.json`. Where the inline affiliate engine (`src/utils/affiliateInject.ts` + `data/affiliate/catalog.ts`) exists, plan natural-fit-only monetization (never force an off-intent block, double-monetize, or fabricate referral URLs).
+
+**Where the row carries `reader_question` / `answer` / `answer_placement` (cols 10–12), the added section IS that answer and goes in the named slot** — section 1 or 2, ahead of the page's existing scope/definition material, exactly as a new page would. Copy all three into the `section` command's row prompt. An enrich

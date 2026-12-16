@@ -1,0 +1,86 @@
+{
+  "jobId": "mindmap-2026-12-16-autocomplete",
+  "reviewer": "mindmap-chart-review",
+  "round": 1,
+  "manifestSha256": "e238446ea83c1954965d1d3d5a12b2dea310fd0b6aed0f43a4cf011c1b92b750",
+  "manifestFileSha256": "41e106fc27d391d45a0f44f60a29dd8f801bc0679c5e025d2ab0d66a51c673d3",
+  "readinessSha256": "f9033111583468eb063248e4ac39012a1c1fd4f8f413760631a62fc29be3dba0",
+  "verdict": "PASS",
+  "evidence": "Independent Round-1 review by mindmap-chart-review (own preflight bundle preflight-chart-review, 32 parts, check returned delivery-complete-sources-current). Intake accounting: re-parsed reports/keyword-pass/2026-12-16.autocomplete.brief.txt (frozen SHA 696042f4...4388, matches manifest request.source) and compared row by row with candidate-dispositions.csv: 1177 intake rows, 1177 unique candidate IDs C0001-C1177, zero seed/completion/via mismatches, every row has a disposition and a non-empty target or reason (new 284, enrich 113, covered 195, deferred 545, dropped 40; per-seed 252/301/324/300 match). All evidenceFiles and link-inspection SHA-256s recomputed and match; readiness SHA f9033111... and file SHA 41e106fc... match. Primary sources read from disk (not re-fetched): FSA GENERAL-26-33 capture confirms 6.52% undergraduate, 8.07% graduate unsubsidized, 9.07% PLUS, 4.468% May 12 2026 auction, fixed for life of loan and first-disbursed 2026-07-01 to 2027-06-30 scope; BLS CPI capture confirms all items +3.7% over 12 months ending November (2026 M11); BLS ECI capture confirms wages and salaries +3.1% for 12 months ending September 2026; Reg DD Appendix A capture confirms the APY formula, 365-day basis and the assumption that principal and interest stay on deposit; Reg Z 1026.36(c)(3) capture confirms the 7-business-day payoff statement rule. Recomputed the planned worked numbers independently: 4.00% on $10,000 gives APY 4.0808% daily ($408.08), 4.0742% monthly, 4.00% annual (matches A2 answer); $30,000 over 10 years pays $340.95/$365.09/$381.16 a month at 6.52/8.07/9.07 percent; 3% raise on $60,000 = $61,800 and 1.03/1.037-1 = -0.68% real, 5% raise = +1.25% real (matches A3 takeaway 'about 1.3%'); $300,000 at 6.75% over 30 years is $1,945.79 a month, extra $200 a month pays off in 276 months, a $10,000 lump sum in 325, biweekly half-payments in about 23.9 years (all three levers shorten payoff by different amounts, as A4 claims). Keyword/SERP: keyword-volumes.json shows SEMRUSH volume and KD for 11/12 phrases and one clearly labelled autocomplete estimate (75/mo band, source estimate, not measured); serp.json shows six DataForSEO reads, all winnable, no forum domination, AI Overview present, PAA captured for 4 heads and none for student loan and hourly to salary (A1 correctly tagged verb-only). Duplicate/existing-page review: grepped src/data for student-loan-calculator, apy-calculator, raise-calculator (no existing route or slug); no existing calculator computes APY from a nominal rate (compound-interest-calculator has compounding frequency but no APY output; HYSA and CD calculators take APY as input), no raise calculator, and no student-loan payment calculator (loan-payment-calculator is generic). /mortgage/payoff-calculator/ exists (spokes-mortgage.ts, updated 2026-10-14), is the exact home of the 40,500/mo head, has 0 biweekly mentions and 1 lump-sum mention, so additive enrichment is the right lever and no new URL is created. hourly-to-salary 40,500/mo is correctly a no-addition against /salary-calculator/ (metaTitle 'Salary Calculator to Convert Hourly Wage and Annual Pay'). Commits-naming-the-topic: none confirmed in coverage-lookup.txt. All 17 internal link source/target routes exist. Testing-label honesty: all four routes use the ordinary presentation; section G excludes financial services; basis is calculated/modeled with 'our internal calculation' wording and no howWeTested, tested title, byline or schema; Reg Z and CFPB content is attributed, not presented as our test. Counterexamples are strong and primary-source based (income-driven plan, promotional/tiered APY, CPI above raise, loan rate below after-tax return). Unreachable studentaid.gov means RAP/IBR figures are honestly excluded and deferred. Preparation, 5-signal plan (P1 number hook, top-half 3-scenario table, walk-away, matched calculator link, Publisher's Take registered under canonical and bare-slug alias), presentation decisions, link plans and technical wiring are specific and feasible. No modelLaunch, hype intake or liability issue applies. Guardrails for WRITE and AUDIT are recorded as non-blocking findings below; none rejects a route, an exclusion or the plan, so Round-1 verdict is PASS.",
+  "findings": [
+    {
+      "id": "F-ALL-1",
+      "severity": "medium",
+      "target": "newPageBriefs A1-A3 testingAndReview; readiness section 1",
+      "summary": "Review profile is under-stated as STANDARD floor escalated only if the auditor finds a consequential claim; these pages state loan payments, payoff dates, APY earnings and real-pay conclusions that readers act on.",
+      "evidence": "content-review policy: consequential financial claims require HIGH, and missing or uncertain classification stays HIGH. A1 (loan payment/payoff), A2 (deposit APY earnings), A4 (mortgage payoff) and A3 (real pay change against CPI) all present decision-driving financial figures.",
+      "fix": "AUDIT classifies A1, A2 and A4 as HIGH (A3 per its own risk assessment, defaulting to HIGH if uncertain) with current primary sources, jurisdiction/conditions and counterexample review; budget remains the shared per-page limit and release at first genuine PASS."
+    },
+    {
+      "id": "F-A4-1",
+      "severity": "medium",
+      "target": "A4 solution and takeaway; dispositions rows routed to A4 biweekly/extra/lump",
+      "summary": "A4 plans a 3-scenario extra/lump-sum/biweekly table on /mortgage/payoff-calculator/ but the duplicate review never names the sibling pages that already own those intents: /mortgage/extra-payment-calculator/, /mortgage/early-payoff-calculator/ (both in spokes-mortgage.ts) and /biweekly-mortgage-calculator/.",
+      "evidence": "coverage-lookup.txt lists /mortgage/extra-payment-calculator at topic match 0.5; spokes-mortgage.ts shows extra-payment and early-payoff spokes already explain extra principal and a biweekly warning; calculators.ts has the biweekly-mortgage-calculator hub (LIVE_IDS). The payoff page itself already has FAQs on payoff amount vs statement balance, the 7-business-day payoff statement, quote validity and pay-off-vs-invest.",
+      "fix": "WRITE keeps the A4 section additive and compact: lead with the payoff-date answer for the head term, make the genuinely new contribution the worked per-diem payoff-amount example and the 3-scenario comparison, link (not replicate) to the extra-payment, early-payoff and biweekly pages with descriptive anchors, and do not repeat the existing payoff-amount, payoff-statement or invest FAQs. Disposition links should read /biweekly-mortgage-calculator/, not /mortgage/biweekly-mortgage-calculator/."
+    },
+    {
+      "id": "F-A1-1",
+      "severity": "medium",
+      "target": "A1 conditions and planned copy",
+      "summary": "The 2026-27 FSA rates apply only to Direct Loans first disbursed 2026-07-01 through 2027-06-30; the presets must not be presented as every student's rate, and the source's PLUS row covers parent and graduate/professional PLUS without confirming current grad-PLUS availability.",
+      "evidence": "fsa-direct-loan-rates-2026-27.txt lines 26-47: rate is fixed for the life of each loan but differs by disbursement year; 9.07% row is labelled 'Parents of Dependent Undergraduate Students and for Graduate or Professional Students'.",
+      "fix": "State the disbursement window beside the preset table and in the first answer, tell readers with older loans to enter their servicer's rate, describe the 9.07% preset exactly as FSA labels it without asserting new graduate PLUS eligibility, and keep income-driven, deferment, capitalization and servicer payment allocation of extra payments as stated conditions."
+    },
+    {
+      "id": "F-A1-2",
+      "severity": "minor",
+      "target": "A1 whyNewPage and outboundLinks",
+      "summary": "The existing generic /loan-payment-calculator/ already returns payment, total interest and the effect of an extra payment, but A1's duplicate rationale and outbound links do not mention it.",
+      "evidence": "calculators.ts loan-payment-calculator metaDescription: 'monthly payment, total interest, and what an extra payment saves'; not listed among A1 existing-page matches in the manifest.",
+      "fix": "A1 copy states the distinct reader job (federal presets, payoff date, schedule for student debt) and links the loan payment calculator once for non-student fixed-rate loans; no change to the create decision."
+    },
+    {
+      "id": "F-A2-1",
+      "severity": "minor",
+      "target": "A2 answer formula wording",
+      "summary": "A2 answer states APY = (1 + r/n)^n - 1, while the cited Reg DD source states the interest-based formula APY = 100[(1 + Interest/Principal)^(365/Days) - 1].",
+      "evidence": "ecfr-reg-dd-apy-appendix-a.txt lines 16-27. The two agree for a fixed stated rate compounded n times over a 365-day year, and the A2 dollar figures reproduce, but the rate-and-frequency form is a derivation, not the quoted regulation.",
+      "fix": "WRITE shows the Reg DD formula as the sourced definition and presents (1 + r/n)^n - 1 as the equivalent form for a stated rate; daily compounding on a 365-day year as the stated assumption."
+    },
+    {
+      "id": "F-A3-1",
+      "severity": "minor",
+      "target": "A3 technicalAndMeasurement",
+      "summary": "The new spoke data file src/data/spokes-autocomplete-1216.ts must be registered in the spokes aggregator (src/data/spokes.ts, as spokes-autocomplete-1209 is) or the route will not render.",
+      "evidence": "spokes-autocomplete-1209.ts is imported in src/data/spokes.ts; the A3 plan names the new file but not the aggregator wiring.",
+      "fix": "WRITE adds the import and spread in spokes.ts and confirms the built route /salary-calculator/raise-calculator/ in the rendered capture."
+    },
+    {
+      "id": "F-MECH-1",
+      "severity": "mechanical",
+      "target": "manifest A1 problem/reader_question counts; manifest exclusions; candidate-dispositions.csv",
+      "summary": "Small accounting text mismatches: A1 is credited with 129 intake rows but the CSV routes 130 rows to A1 (new 284 = 130+142+12); exclusions say dropped rows include exact duplicates but all 40 dropped rows are alphabet-sweep noise and no exact duplicate exists; three dropped rows are arguably adjacent rather than noise (C0734 'salary calculator lausd', C1038 'student loan calculator kansas', C0851 'salary calculator x city').",
+      "evidence": "Python recount of candidate-dispositions.csv and exact-duplicate check over completions (none).",
+      "fix": "Correct 129 to 130 in text, drop the 'exact duplicates' clause, and re-label the three rows deferred in the next mechanical rebind or run summary; none changes any action, target or counter."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "REQ-1 PASS: all 1177 intake rows re-parsed from the frozen brief (SHA 696042f4...) match candidate-dispositions.csv one-to-one by seed, completion and via; 1177 unique IDs, every row has a disposition and reason; only 40 noise rows are dropped, 545 off-topic/non-US/brand rows are deferred rather than dropped, 195 covered rows name existing routes that exist in src/data. Minor text and re-label items recorded as F-MECH-1."
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "REQ-2 PASS: A1 /student-loan-calculator/, A2 /apy-calculator/ and A3 /salary-calculator/raise-calculator/ each fill a verified gap (no existing route, 27,100/27,100/5,400-8,100 monthly SEMRUSH volume), plan a working client-side calculator with sourced constants (FSA, Reg DD, BLS), a section-1 answer, a top-half 3-scenario table, a walk-away counterexample and matched calculator links; numbers recomputed and match. Guardrails F-A1-1, F-A1-2, F-A2-1 and F-A3-1 carry into WRITE and AUDIT."
+    },
+    {
+      "requirementId": "REQ-3",
+      "status": "PASS",
+      "evidence": "REQ-3 PASS: A4 enriches the existing /mortgage/payoff-calculator/ (the exact home of the 40,500/mo head) additively with no new URL and no title/H1/slug change, with the 5-signal backfill and an updated-date bump planned; lever choice is correct, subject to F-A4-1 which keeps the section compact and linked to the sibling extra-payment, early-payoff and biweekly pages."
+    }
+  ]
+}

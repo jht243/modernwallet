@@ -1,0 +1,63 @@
+{
+  "inputs": {
+    "balance": 300000.0,
+    "rate_pct": 6.5,
+    "term_months": 360,
+    "units": "USD, months, years"
+  },
+  "monthly_payment": 1896.2,
+  "scenarios": [
+    {
+      "scenario": "base (scheduled)",
+      "months": 360,
+      "years": 30.0,
+      "months_saved": 0,
+      "total_interest": 382633.47,
+      "interest_saved": 0.0,
+      "note": "no extra"
+    },
+    {
+      "scenario": "extra $200 a month",
+      "months": 277,
+      "years": 23.08,
+      "months_saved": 83,
+      "total_interest": 279184.67,
+      "interest_saved": 103448.79,
+      "note": "applied to principal each month"
+    },
+    {
+      "scenario": "one $10,000 lump sum at the first payment",
+      "months": 327,
+      "years": 27.25,
+      "months_saved": 33,
+      "total_interest": 328716.78,
+      "interest_saved": 53916.69,
+      "note": "applied to principal before month 1"
+    },
+    {
+      "scenario": "biweekly half payments",
+      "months": 290,
+      "years": 24.17,
+      "months_saved": 70,
+      "total_interest": 294511.68,
+      "interest_saved": 88121.78,
+      "note": "628 half payments; ~24.15 years"
+    }
+  ],
+  "payoff_example": {
+    "principal_after_60_payments": 280832.93,
+    "per_diem_interest": 50.01,
+    "days_of_interest": 20,
+    "interest_accrued_20_days": 1000.23,
+    "payoff_before_fees": 281833.16,
+    "assumption": "simple daily interest on the unpaid principal, 365-day year; fees and escrow not included"
+  },
+  "boundaries": {
+    "zero_extra_equals_base": true,
+    "extra_above_balance_months": 1
+  },
+  "counterexample": {
+    "case": "Mortgage with a prepayment penalty, an interest-bearing recast need, or a servicer that holds extra money unapplied",
+    "note": "Extra payments save the modeled interest only if applied to principal; high-rate debt or an unfunded emergency fund can beat prepaying."
+  }
+}

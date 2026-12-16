@@ -1,0 +1,150 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/salary-calculator/raise-calculator/",
+  "readerQuestion": "What is my new salary after a raise, and is the raise really a raise? [PAA 6/6 on-topic: 'What is a 5% raise on a $60,000 salary?', 'Is a 3% raise really a raise?', 'How do I calculate my raise?'; ac 12/324 salary-calculator completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/approval-manifest.json",
+      "sha256": "41e106fc27d391d45a0f44f60a29dd8f801bc0679c5e025d2ab0d66a51c673d3"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/chart-review.json",
+      "sha256": "e7bd2ee431d96b8ecb44605bdfacc38fc3a3ce80ec82d39871a09d23f29c952b"
+    },
+    "actionId": "A3"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Opening section above the explanation",
+    "reason": "The new salary, per-paycheck gain and real change all depend on the reader's own pay and raise, which a static table cannot show.",
+    "readerInputs": [
+      "Current salary or hourly pay",
+      "Raise as percent or dollar amount",
+      "Pay periods per year",
+      "Years of repeated raises",
+      "Inflation rate (default BLS CPI)"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Percent versus dollar raise, repeated yearly raises and an inflation comparison all change the result for the reader's own numbers."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "The result and schedule update instantly on input change; a static layout with a reduced-motion-safe table answers faster than decorative motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers know their raise percent but not what it adds to each paycheck or whether it beats inflation, and no page on the site computes a new salary after a raise or the real change.",
+  "finding": "A 3% raise on $60,000 is $61,800 (+$1,800 a year, +$69.23 per biweekly paycheck gross), but against the BLS 3.7% CPI-U change for the 12 months ending November 2026 the real change is -0.68%. A 5% raise gives +$115.38 per paycheck and +1.25% real; a 10% raise gives +$230.77 and +6.08% real. BLS reports wages and salaries up 3.1% in the 12 months ending September 2026.",
+  "conditions": "Gross pay before tax; one raise of the stated size applied once per year; the inflation rate is the reader's choice with the BLS all-items CPI-U figure as the default. The CPI is an average basket, not the reader's own costs.",
+  "whatWouldChange": "If the reader's own expenses (rent, childcare, insurance) rise faster than CPI the real change is worse than shown, and a revised CPI changes every real-change figure.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/raise-calculator/cases.json",
+    "sha256": "6f9a75643a5028806898ab71d1661f13649619e5733dcba841bc507c0cf81667"
+  },
+  "caseDecisions": "Retrieved cases.json was reviewed. The matches are anonymized owned-app and finance-operations records; none supports a claim about raises or wage outcomes, so no client or operator record is used and the page attributes its figures to our internal calculation plus the two named BLS releases.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/keyword-pass/2026-12-16.autocomplete.brief.txt",
+      "sha256": "696042f49ab1c293f92d9bad3d09e47e9991b880f5db72028aeb41ce54bd4388"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/candidate-dispositions.csv",
+      "sha256": "4b57df2d80f6c218b7b93409647e5b639cd6f8d8a40aa40f920004616e1fe92f"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/coverage-lookup.txt",
+      "sha256": "d6a3b9908bc02e9ec609caf4966df4b4fccb0b1915ece62499b39ba4dbbd24ee"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/keyword-volumes.json",
+      "sha256": "42647280125a47843bf88149b2d3738a7661fa1397f2278d398630c78b8e5063"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/serp.json",
+      "sha256": "7ca8a6ecdc2664446223f82fc5d203db41f60583637e5e32cf5215d6164f52ba"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/bls-cpi-news-release.txt",
+      "sha256": "6d420e473ee9b7f5b730d8e32eb4e60db6758e32992509a29c207a57de0eb592"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/bls-eci-news-release.txt",
+      "sha256": "2ef52296cd56b4081304a0407c0c61fbeaad3c6298f0111532d7cd1471927471"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/readiness.md",
+      "sha256": "f9033111583468eb063248e4ac39012a1c1fd4f8f413760631a62fc29be3dba0"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/RaiseCalculator.tsx",
+      "sha256": "754b62b3dc509db0dd648df03b494cbf2f15b978d0ffa6e15b0f64add9061235"
+    },
+    {
+      "path": "src/lib/raise.ts",
+      "sha256": "38f71e52cdd08fdf1b820f0e8a68fed20d60a081220710faefcd6cccd13cf80b"
+    }
+  ],
+  "method": "New pay = pay x (1 + raise%) or pay + dollars. Per-paycheck gain = annual gain / pay periods. Real change = (1 + raise%) / (1 + inflation%) - 1. Multi-year projection repeats the same raise each year and deflates by the inflation rate.",
+  "units": "USD per year, USD per paycheck, percent",
+  "limitations": "Gross pay only; no tax, benefits, overtime, hours changes or promotions. One inflation rate for every year of the projection.",
+  "counterexample": "A raise that matches CPI still loses to a household whose rent or childcare rises faster than CPI, so the headline real change is not that household's real change.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/raise-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/raise-calculator/model.py",
+      "sha256": "443587dbe3c9583ef46179e4a1d602c510cb526247e946ce673ccbc2115cff64"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/bls-cpi-news-release.txt",
+        "sha256": "6d420e473ee9b7f5b730d8e32eb4e60db6758e32992509a29c207a57de0eb592"
+      },
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/bls-eci-news-release.txt",
+        "sha256": "2ef52296cd56b4081304a0407c0c61fbeaad3c6298f0111532d7cd1471927471"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/raise-calculator/output.json",
+      "sha256": "d58c3c9ed710989b7a16ccda72871d89037cfdc27ed4006684a8efcdb3c614cf"
+    }
+  },
+  "sourceUrls": [
+    {
+      "url": "https://www.bls.gov/news.release/cpi.nr0.htm",
+      "checkedAt": "2026-12-16"
+    },
+    {
+      "url": "https://www.bls.gov/news.release/eci.nr0.htm",
+      "checkedAt": "2026-12-16"
+    }
+  ],
+  "takeaway": "A raise is only a raise if it beats the price increase you face: at the BLS 3.7% CPI reading a 3% raise lowers purchasing power, while a 5% raise adds about 1.25% in real terms. Walk away from the comparison if your own expenses rise faster than CPI, because then the real change is worse than shown. Basis: our internal calculation using the BLS CPI and ECI releases. It changes when CPI is revised or your costs differ from the average basket.",
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Gross pay only; no tax, benefits, overtime, hours changes or promotions. One inflation rate for every year of the projection.",
+    "publicMethod": "In our internal calculation, we ran the formula in a saved script and cross-checked it against the calculator's engine; the inputs and assumptions are shown beside the table on the page.",
+    "placement": "First finding in the top half of the page, repeated in Our Takeaway."
+  },
+  "growth": {
+    "originRoutine": "mindmap-pass autocomplete 2026-12-16",
+    "queryFamily": "What is my new salary after a raise, and is the raise really a raise?",
+    "hypothesis": "A calculator with the sourced worked example answers the head-term query better than rules-only pages.",
+    "primaryMetric": "incremental Google clicks",
+    "baseline": "not-yet-published",
+    "comparator": "age-matched new calculator cohort",
+    "reviewWindows": {
+      "day28": "first 28 complete live days",
+      "day56": "second 28 complete live days"
+    },
+    "outcomeStatus": "not-yet-published"
+  }
+}

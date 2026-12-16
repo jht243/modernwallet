@@ -1,0 +1,154 @@
+{
+ "slug": "apy-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2448,
+ "floor": 1100,
+ "input_tokens": 36068,
+ "output_tokens": 5388,
+ "thinking_tokens": 1029,
+ "cached_tokens": 17079,
+ "est_cost_usd": 0.0396,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2448,
+  "numbers_not_in_facts": [
+   "0.000109567",
+   "0.000109589",
+   "0.0032737",
+   "0.04",
+   "0.0408",
+   "0.66",
+   "1.000109567",
+   "1.000109589",
+   "1.0032737",
+   "1.04",
+   "1.0408",
+   "1.04080849",
+   "10400",
+   "10404",
+   "10406.04",
+   "10407.42",
+   "10408.08",
+   "1050",
+   "12000",
+   "5200",
+   "60"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    8,
+    3
+   ],
+   "applied": [
+    {
+     "id": "introText[1]",
+     "quote": "At The Modern Wallet, we examine banking disclosures to help savers evaluate how compounding mechanics alter cash returns before depositing funds.",
+     "replacement": "At The Modern Wallet, we show the math to explain how compounding alters cash returns.",
+     "type": "unsupported",
+     "why": "SITE SELF-DESCRIPTION does not support examining banking disclosures."
+    },
+    {
+     "id": "sections[2].content[0]",
+     "quote": "Under federal law, the Consumer Financial Protection Bureau (CFPB) codifies deposit account disclosures in Regulation DD (12 CFR Part 1030).",
+     "replacement": "Deposit account disclosures and mathematical formulas are codified in Regulation DD (12 CFR Part 1030).",
+     "type": "unsupported",
+     "why": "SOURCE does not name the Consumer Financial Protection Bureau or CFPB."
+    },
+    {
+     "id": "sections[4].content[2]",
+     "quote": "Conversely, APR is the standard disclosure metric for mortgages, auto loans, and credit cards under the Truth in Lending Act (Regulation Z).",
+     "replacement": "Conversely, APR is the standard disclosure metric for mortgages, auto loans, and credit cards.",
+     "type": "unsupported",
+     "why": "SOURCE does not name the Truth in Lending Act or Regulation Z."
+    },
+    {
+     "id": "sections[4].content[3]",
+     "quote": "A loan quoting a 12.00% APR with monthly compounding costs more in annual interest than 12.00% simple interest because the compounding creates an effective annual borrowing rate of 12.68%.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state loan calculations for 12.00% APR or 12.68%."
+    },
+    {
+     "id": "sections[4].bullets[3]",
+     "quote": "Regulatory Oversight: APY is governed by CFPB Regulation DD (Truth in Savings), while APR is governed by CFPB Regulation Z (Truth in Lending).",
+     "replacement": "Regulatory Oversight: APY calculations and account disclosures are governed by Regulation DD (12 CFR Part 1030).",
+     "type": "unsupported",
+     "why": "SOURCE does not name CFPB, Truth in Savings, Regulation Z, or Truth in Lending."
+    },
+    {
+     "id": "faqItems[5].answer",
+     "quote": "Online banks and credit unions frequently offer higher savings yields than traditional brick-and-mortar institutions due to lower physical branch overhead. ",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state causes for yield differences between institutions."
+    },
+    {
+     "id": "sourceNote",
+     "quote": "Calculation formulas derived from the Consumer Financial Protection Bureau (CFPB) Regulation DD, 12 CFR Part 1030, Appendix A (Annual Percentage Yield Calculation), based on an assumed 365-day year.",
+     "replacement": "Calculation formulas derived from Regulation DD, 12 CFR Part 1030, Appendix A (Annual Percentage Yield Calculation), based on an assumed 365-day year.",
+     "type": "unsupported",
+     "why": "SOURCE does not name the Consumer Financial Protection Bureau or CFPB."
+    },
+    {
+     "id": "sections[0].content[2]",
+     "quote": "If a bank quotes a 5.00% nominal interest rate compounded daily rather than an APY, that account earns $51.27 on a $1,000.00 deposit in one year, which equals an effective yield of 5.13% APY.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state 5.13% APY."
+    },
+    {
+     "id": "takeaway.paragraphs[1]",
+     "quote": "Based on our internal cost modeling and calculation from the Regulation DD formula, the difference between daily compounding and monthly compounding on a $10,000 balance at 4.00% is only $0.66 in the first year, whereas an APY gap of 0.25% across institutions equals $25.00.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state 0.25% gap equals $25.00."
+    },
+    {
+     "id": "faqItems[0].answer",
+     "quote": "the effective yield is 5.13% APY, which earns $51.27 over that same year.",
+     "replacement": "that account earns $51.27 over that same year.",
+     "type": "unsupported",
+     "why": "SOURCE does not state 5.13% APY."
+    }
+   ],
+   "deleted_final": 3,
+   "unapplied": [
+    {
+     "quote": "A bank's truth-in-savings disclosure must list both the interest rate and the APY.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that disclosures must list both rate and APY.",
+     "replacement": "",
+     "id": "sections[3].content[4]",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2612
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 17944
+  }
+ },
+ "seconds": 135.0,
+ "response_id": "rUsia7S0FNisytMPuPLjyQQ",
+ "generated_at": "2026-12-16T08:30:42+0000"
+}

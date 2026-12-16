@@ -22237,7 +22237,7 @@ export const COMPARISONS: ComparisonEntry[] = [
       },
       {
         "question": "What is 5% APY on $1000?",
-        "answer": "A 5% APY on a $1,000 deposit earns exactly $50.00 in interest over one year. Because APY already includes the mathematical effect of compounding interest, you multiply the initial principal by 0.05 to find the final annual return of $1,050.00."
+        "answer": "A 5% APY on a $1,000 deposit earns exactly $50.00 in interest over one year. Because APY already includes the mathematical effect of compounding interest, you multiply the initial principal by 0.05 to find the final annual return of $1,050.00. For your own rate and compounding schedule, use the [APY calculator](/apy-calculator/)."
       },
       {
         "question": "Which APR is good?",

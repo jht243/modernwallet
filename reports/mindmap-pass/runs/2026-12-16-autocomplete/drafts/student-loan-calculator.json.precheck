@@ -1,0 +1,212 @@
+{
+  "slug": "student-loan-calculator",
+  "metaTitle": "Student Loan Calculator: Payment, Interest and Payoff Date",
+  "metaDescription": "Calculate your monthly student loan payment, total interest, and payoff date under 2026-27 federal rates. See how extra monthly payments cut your balance.",
+  "h1": "Student Loan Calculator: Payment, Interest and Payoff Date",
+  "subtitle": "Estimate monthly payments across 2026-27 federal Direct Loan rates, track cumulative interest, and model how extra principal accelerates your payoff date.",
+  "introText": [
+    "On a standard $30,000 balance repaid over 10 years, your monthly payment is $340.95 at the 6.52% undergraduate federal Direct Loan rate, requiring $10,913.92 in total interest across 120 payments.",
+    "This calculator computes your exact monthly payment, total interest charge, total lifetime cost, and final payoff date based on your outstanding principal balance, annual interest rate, and repayment term in years. For borrowers holding federal debt first disbursed between July 1, 2026, and June 30, 2027, the tool includes preset buttons for standard undergraduate, graduate unsubsidized, and PLUS loans.",
+    "If you hold loans disbursed before July 2026, carry private debt, or have refinanced, you can type your servicer rate directly into the interest rate field to model your amortization schedule. Adding an optional extra monthly payment shows immediately how many months you eliminate from your repayment schedule and the exact dollar amount of interest you save over the life of the loan."
+  ],
+  "inlineCta": {
+    "text": "Need to map out repayment across multiple student loans or personal debt obligations? Review your numbers across our dedicated debt planning tools.",
+    "buttonLabel": "Explore Loan Payment Calculator",
+    "buttonHref": "/loan-payment-calculator"
+  },
+  "sections": [
+    {
+      "id": "payment-interest-and-payoff-date",
+      "heading": "Your Student Loan Payment, Total Interest and Payoff Date",
+      "content": [
+        "Your monthly payment on a standard installment plan is determined by the fixed-rate amortization equation: payment = P x r / (1 - (1 + r)^-n), where P represents the loan balance, r is your monthly interest rate calculated as the annual rate divided by 12, and n represents the total number of monthly billing cycles. On a standard 10-year repayment schedule, n equals 120 months.",
+        "Applying this standard formula to a $30,000 balance over 10 years at the 2026-27 undergraduate rate of 6.52% yields an exact monthly payment of $340.95. Over 120 billing periods, total payments amount to $40,913.92, which consists of the original $30,000 principal plus $10,913.92 in cumulative interest. At zero percent interest, that same $30,000 debt across 10 years would require an even $250.00 monthly payment, highlighting that interest alone adds $90.95 to each monthly obligation.",
+        "The calculator processes your loan balance, interest rate, term length, and extra monthly contribution to generate an immediate payoff summary and an annual amortization schedule. The inputs and outputs reflect level-payment amortization where interest accrues daily on the unpaid principal balance.",
+        "Borrowers comparing other fixed-rate financing options can use our standalone [loan payment calculator](/loan-payment-calculator) to evaluate personal, auto, or consolidation notes that do not involve federal student loan statutory provisions."
+      ],
+      "bullets": [
+        "Balance: The outstanding principal balance owed across your loan accounts.",
+        "Interest Rate: Your fixed annual percentage rate, selectable via 2026-27 federal Direct Loan presets or custom entry.",
+        "Term in Years: The contractual repayment window, defaulting to 10 years for standard federal repayment.",
+        "Extra Monthly Payment: Additional cash applied directly to principal reduction each billing cycle.",
+        "Outputs: Level monthly payment, total interest paid, total loan cost, months to payoff, and overall calendar payoff date."
+      ]
+    },
+    {
+      "id": "federal-rates-and-30000-cost-comparison",
+      "heading": "2026-27 Federal Rates and What They Cost on $30,000",
+      "content": [
+        "Federal student loan interest rates are set annually by statutory formulas established under the Higher Education Act of 1965, indexed to the high yield of the 10-year Treasury Note auction held in May plus fixed statutory add-on margins. For all federal Direct Loans first disbursed between July 1, 2026, and June 30, 2027, the benchmark 10-year Treasury auction yield was 4.468%, establishing fixed rates across three distinct loan categories.",
+        "In our internal calculation, we ran the amortization formula for three 2026-27 federal rates on $30,000 over 10 years to determine the baseline monthly obligation, total financing expense, and the financial impact of a recurring $100 monthly prepayment against principal. The underlying statutory margin is 2.05% for Direct Subsidized and Unsubsidized loans for undergraduate students (6.52% total), 3.60% for Direct Unsubsidized loans for graduate and professional students (8.07% total), and 4.60% for Direct PLUS Loans for parents of dependent undergraduate students and for graduate or professional students (9.07% total).",
+        "The scenario model demonstrates that higher interest rates significantly increase borrowing costs and simultaneously magnify the financial benefit of principal prepayments. On a $30,000 balance, moving from the undergraduate rate of 6.52% to the PLUS rate of 9.07% adds $40.21 to each monthly payment and $4,825.85 in cumulative interest charges over a standard 10-year term. Contributing an extra $100 each month reduces the repayment timeline from 120 months down to 86 months for undergraduate debt, and down to 85 months for graduate and PLUS debt.",
+        "When to walk away (counterexample): Walk away if you are repaying federal student loans under an income-driven repayment plan, or if your loans are currently paused in deferment or forbearance. On income-driven plans, your required monthly payment is determined strictly by your discretionary income and family size rather than your loan balance or repayment term, rendering standard amortization calculations inapplicable. Borrowers targeting public service loan forgiveness or income-contingent discharge should review available [forgiveness programs](/guides/student-loan-forgiveness-programs/) rather than prepaying principal on a fixed-term schedule."
+      ],
+      "table": {
+        "caption": "Comparison of 2026-27 Federal Direct Loan Rates on a $30,000 Balance Over 10 Years",
+        "headers": [
+          "Loan Category & Rate",
+          "Base Monthly Payment",
+          "Total Interest (10 Yr)",
+          "Total Lifetime Cost",
+          "Payoff With +$100/mo",
+          "Interest Saved (+$100/mo)"
+        ],
+        "rows": [
+          [
+            "Direct Undergraduate (6.52%)",
+            "$340.95",
+            "$10,913.92",
+            "$40,913.92",
+            "86 months (saves 34 mos)",
+            "$3,359.17"
+          ],
+          [
+            "Direct Graduate Unsubsidized (8.07%)",
+            "$365.09",
+            "$13,811.20",
+            "$43,811.20",
+            "85 months (saves 35 mos)",
+            "$4,342.76"
+          ],
+          [
+            "Direct PLUS Loan (9.07%)",
+            "$381.16",
+            "$15,739.77",
+            "$45,739.77",
+            "85 months (saves 35 mos)",
+            "$5,019.18"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "how-extra-payments-cut-months-and-interest",
+      "heading": "How Extra Payments Cut Months and Interest",
+      "content": [
+        "Extra payments accelerate loan payoff by retiring principal earlier than scheduled, which reduces the remaining balance upon which daily interest is calculated. Because student loan interest accrues each day according to the simple daily interest formula (Principal Balance x Annual Interest Rate / 365.25), a smaller principal balance automatically generates lower daily interest accruals throughout every subsequent billing cycle.",
+        "On an undergraduate loan of $30,000 at 6.52%, adding $100 per month raises your total monthly outlay to $440.95. This continuous prepayment reduces your required repayment period from 120 months to 86 months, eliminating nearly three full years of payments. Cumulative interest drops from $10,913.92 to $7,554.74, generating a total direct cash savings of $3,359.17.",
+        "The financial leverage of prepayments increases as the contractual interest rate rises. For graduate borrowers carrying $30,000 at 8.07%, an identical $100 extra payment trims 35 months off the schedule and preserves $4,342.76 in interest. For PLUS borrowers at 9.07%, that same $100 monthly addition cuts the term to 85 months and saves $5,019.18 in cumulative interest charges.",
+        "Prepayments only produce these savings when your loan servicer applies the extra funds directly toward the principal balance rather than treating the transfer as an advance payment toward future monthly installments. Under federal loan servicer guidelines, you should explicitly specify that excess funds must be allocated to your principal balance to shorten your loan term and minimize financing costs."
+      ],
+      "bullets": [
+        "Daily Interest Accrual: Every dollar of principal retired immediately reduces future daily interest charges.",
+        "Rate-Driven Leverage: Higher-interest obligations generate greater savings per dollar of prepayment.",
+        "Term Compression: A consistent $100 monthly extra contribution eliminates approximately 34 to 35 months of payments on a 10-year $30,000 balance.",
+        "Servicer Instructions: Direct your servicer to apply excess transfers to principal rather than advancing the next billing due date."
+      ]
+    },
+    {
+      "id": "federal-vs-private-loans-in-the-calculator",
+      "heading": "Federal vs Private Loans in the Calculator",
+      "content": [
+        "This calculator amortizes both federal and private student loans using standard fixed-term mathematics, but borrowers must account for structural differences in how interest rates, terms, and borrower protections operate across loan types. The preset buttons on the calculator apply strictly to federal Direct Loans first disbursed between July 1, 2026, and June 30, 2027.",
+        "Federal loans carry fixed statutory interest rates established by congressional legislation, regardless of the borrower's credit score or financial history. Undergraduate Direct Loans are also subject to strict statutory borrowing limits that restrict total borrowing across dependent and independent academic years. Borrowers evaluating total federal capacity can verify annual and aggregate thresholds via our guide on [federal borrowing limits](/guides/student-loan-borrowing-limits/).",
+        "Private student loans, by contrast, are issued by commercial banks, online lenders, and credit unions. Rates on private loans vary based on creditworthiness, debt-to-income ratios, and whether a creditworthy cosigner joins the application. Private loans may feature fixed interest rates or variable rates tied to an underlying financial benchmark such as the Secured Overnight Financing Rate (SOFR). If you carry a variable-rate private loan, this calculator models your payments accurately only for periods where the rate remains constant; any benchmark movement will adjust your actual monthly obligation and total interest.",
+        "Borrowers in severe default facing administrative collection actions or salary offsets should be aware that standard amortization does not apply to involuntary collections. Those navigating active administrative enforcement should consult our [student loan wage garnishment calculator](/student-loan-wage-garnishment-calculator) to understand statutory withholding maximums and disposable pay calculations under federal law."
+      ],
+      "bullets": [
+        "Undergraduate Borrowing: Federal direct loans carry statutory rate ceilings and strict aggregate loan caps.",
+        "Graduate and PLUS Debt: Graduate unsubsidized and Direct PLUS loans carry higher statutory margins and interest rates.",
+        "Private Fixed Loans: Enter your approved contractual interest rate manually into the rate field.",
+        "Private Variable Loans: Calculator estimates reflect the current rate setting; adjustments occur whenever the benchmark changes.",
+        "Protection Differences: Federal loans offer access to income-driven plans and discharge programs, whereas private loans adhere strictly to contractual terms."
+      ]
+    },
+    {
+      "id": "common-mistakes-with-this-calculator",
+      "heading": "Common Mistakes With This Calculator",
+      "content": [
+        "Using a fixed-term student loan calculator requires entering figures that match your actual promissory note and servicer billing records. Small input discrepancies can alter your estimated payoff date and total interest projections by thousands of dollars.",
+        "The most common mistake is selecting the 2026-27 federal rate presets for loans disbursed during earlier academic cycles. Federal interest rates change every year on July 1. For instance, loans issued during historically low-rate periods carried undergraduate rates below 4.0%, while loans from other cycles carried higher rates. Always check your actual loan statement from your servicer (such as MOHELA, Nelnet, Aidvantage, or ECSI) to identify your exact fixed rate before calculating payments.",
+        "Another frequent error is ignoring capitalized interest. If you entered repayment after an unsubsidized deferment, forbearance, or grace period where unpaid interest was added to your principal balance, your starting balance in the calculator must reflect that higher capitalized total. Amortizing an original borrowed amount rather than your current capitalized balance will underestimate your monthly payment.",
+        "Finally, do not rely on this calculator to project payments for income-driven plans such as Saving on a Valuable Education (SAVE), Pay As You Earn (PAYE), or Income-Based Repayment (IBR). These plans recalculate payment obligations annually based on adjusted gross income and household size, meaning your balance does not determine your monthly bill."
+      ],
+      "bullets": [
+        "Selecting Current Presets for Older Loans: Check your actual servicer account for historical rates rather than assuming 2026-27 figures apply to older debt.",
+        "Overlooking Capitalized Interest: Ensure your balance input includes all unpaid interest that was added to principal at the conclusion of deferment or school status.",
+        "Applying Fixed Schedules to Income Plans: Do not use level amortization to estimate payments on income-driven repayment structures.",
+        "Assuming Automatic Principal Allocation: Verify that your loan servicer applies extra payments toward principal reduction rather than holding them for upcoming monthly bills."
+      ]
+    }
+  ],
+  "takeaway": {
+    "heading": "Our Takeaway on Student Loan Payments",
+    "paragraphs": [
+      "For a borrower with fixed-rate federal or private loans on a set term, the calculator's payment is the payment, and an extra payment applied to principal saves interest in proportion to the rate: the 9.07% PLUS balance gains most.",
+      "In our internal calculation using the Federal Student Aid 2026-27 rate schedule, an extra $100 monthly payment on a $30,000 balance saves $3,359.17 at 6.52%, $4,342.76 at 8.07%, and $5,019.18 at 9.07%, while shortening repayment by nearly three full years in each case.",
+      "Walk away from this tool if you are on an income-driven plan, in deferment, or in default, because your monthly obligation follows income formulas or administrative rules that fixed level-payment amortization does not model."
+    ],
+    "conditions": "Applies to fixed-rate federal or private student loans on level repayment schedules without active deferment, forbearance, or income-driven adjustments.",
+    "whatWouldChange": "The verdict and payment numbers flip if your loans carry interest rates from earlier disbursement windows, if interest capitalizes, or if you enroll in an income-driven repayment plan."
+  },
+  "faqItems": [
+    {
+      "question": "Is this student loan calculator accurate?",
+      "answer": "Yes, the calculator uses the standard mathematical formula for level-payment installment loans: payment = P x r / (1 - (1 + r)^-n). It yields exact monthly payment and interest figures for fixed-rate debt, assuming payments begin immediately on the stated balance and no additional fees or interest capitalization occur."
+    },
+    {
+      "question": "Is this student loan calculator free to use?",
+      "answer": "Yes, this student loan calculator is completely free to use with no account registration, login credentials, or personal information required."
+    },
+    {
+      "question": "How is interest calculated on student loans?",
+      "answer": "Student loans typically use a simple daily interest formula: daily interest = (unpaid principal balance x annual interest rate) / 365.25. Each month, your payment first covers the interest that accrued over the prior billing cycle, and all remaining funds reduce your outstanding principal balance."
+    },
+    {
+      "question": "How long will it take to pay off my student loan?",
+      "answer": "Under the federal standard repayment plan, payoff takes exactly 10 years (120 monthly payments). Entering an extra monthly payment into the calculator shows how many months you eliminate; for example, adding $100 per month to a $30,000 loan at 6.52% reduces your repayment timeline from 120 months to 86 months."
+    },
+    {
+      "question": "Can I use this calculator for private student loans?",
+      "answer": "Yes, you can enter any private student loan balance, interest rate, and repayment term into the calculator. If your private loan features a variable interest rate, note that your monthly payment will fluctuate whenever the underlying reference rate adjusts."
+    },
+    {
+      "question": "Should I refinance my student loans to get a lower payment?",
+      "answer": "Refinancing to a lower interest rate reduces both your required monthly payment and your total lifetime interest expense. However, refinancing federal loans into private debt forfeits federal benefits, including income-driven repayment plans, deferment options, and public service loan forgiveness. Review our guide on the [best student loan refinance companies](/roundup/best-student-loan-refinance/) to compare current market rates before relinquishing federal protections."
+    }
+  ],
+  "ctaTitle": "Model Your Debt Payoff Strategy",
+  "ctaText": "Use our full suite of personal debt, mortgage, and installment calculators to compare financing costs and accelerate your payoff dates.",
+  "ctaButton": "View All Financial Calculators",
+  "relatedLinks": [
+    {
+      "title": "Loan Payment Calculator",
+      "description": "Calculate monthly payments, total interest, and amortization schedules across personal, auto, and consolidation loans.",
+      "href": "/loan-payment-calculator",
+      "category": "Calculators"
+    },
+    {
+      "title": "Federal Student Loan Borrowing Limits",
+      "description": "Examine annual and aggregate borrowing caps for undergraduate, graduate, and parent borrowers under federal law.",
+      "href": "/guides/student-loan-borrowing-limits/",
+      "category": "Guides"
+    },
+    {
+      "title": "Student Loan Forgiveness Programs",
+      "description": "Explore eligibility rules for Public Service Loan Forgiveness, income-driven discharge, and statutory relief programs.",
+      "href": "/guides/student-loan-forgiveness-programs/",
+      "category": "Guides"
+    },
+    {
+      "title": "Best Student Loan Refinance Companies",
+      "description": "Compare top private lenders offering fixed and variable refinancing rates to lower your monthly student debt payments.",
+      "href": "/roundup/best-student-loan-refinance/",
+      "category": "Roundups"
+    },
+    {
+      "title": "Student Loan Wage Garnishment Calculator",
+      "description": "Determine potential administrative wage withholding limits on defaulted federal student loans under statutory rules.",
+      "href": "/student-loan-wage-garnishment-calculator",
+      "category": "Calculators"
+    }
+  ],
+  "sourceNote": "Federal Direct Loan interest rates reflect official statutory announcements published by Federal Student Aid (Announcement GENERAL-26-33) for loans first disbursed between July 1, 2026, and June 30, 2027.",
+  "pricingNote": "Calculations assume fixed-rate standard amortization with level monthly payments and no capitalized fees. Income-driven plans, deferments, and variable-rate loans follow separate rules.",
+  "publishedDate": "2026-12-16",
+  "updatedDate": "2026-12-16",
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "reviewedDate": "2026-12-16",
+    "note": "Most borrowers focus entirely on their monthly payment and overlook how much interest compounds over a standard ten-year term. If you have extra cash flow, applying extra payments directly to your highest-rate balance gives you a guaranteed financial return that beats most traditional savings accounts."
+  }
+}

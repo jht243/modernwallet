@@ -1,0 +1,145 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/student-loan-calculator/",
+  "readerQuestion": "What will my student loan payment be, and how long will it take to pay off? [verb-only - no PAA returned for the head; ac 129/300 student-loan completions on payment, payoff, extra payment, amortization and interest]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/approval-manifest.json",
+      "sha256": "41e106fc27d391d45a0f44f60a29dd8f801bc0679c5e025d2ab0d66a51c673d3"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/chart-review.json",
+      "sha256": "e7bd2ee431d96b8ecb44605bdfacc38fc3a3ce80ec82d39871a09d23f29c952b"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Opening section above the explanation",
+    "reason": "The payment and payoff date change with balance, rate, term and extra payment, so a static table cannot show the reader their own number.",
+    "readerInputs": [
+      "Loan balance",
+      "Interest rate (or loan-type preset)",
+      "Term in years",
+      "Extra monthly payment"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Four inputs change both the payment and the payoff date; a finite table cannot cover a reader's own balance and rate."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "The result and schedule update instantly on input change; a static layout with a reduced-motion-safe table answers faster than decorative motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "Readers of the rules guides cannot see their own monthly payment, total interest or payoff date, and cannot see what an extra payment saves at each 2026-27 federal rate.",
+  "finding": "On a $30,000 balance repaid over 10 years, the 2026-27 federal Direct Loan rates of 6.52%, 8.07% and 9.07% give payments of $340.95, $365.09 and $381.16 and total interest of $10,913.92, $13,811.20 and $15,739.77. An extra $100 a month ends the loan in 86, 85 and 85 months and saves $3,359.17, $4,342.76 and $5,019.18, so the higher the rate, the more each extra dollar saves.",
+  "conditions": "Fixed-rate loan on a set term with equal monthly payments from the first month, no capitalized interest, no fees. The three rate presets apply only to Direct Loans first disbursed July 1, 2026 through June 30, 2027; older and private loans need the servicer's rate. The 9.07% row is the PLUS row exactly as Federal Student Aid labels it (parents of dependent undergraduates and graduate or professional students). Extra payments are assumed to go to principal; the servicer decides allocation.",
+  "whatWouldChange": "The fixed-term payment is not what a borrower pays on an income-driven plan, in deferment or forbearance, or when interest capitalizes, and a different disbursement year carries a different fixed rate. Any of these flips the answer for that borrower.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/student-loan-calculator/cases.json",
+    "sha256": "8169629cebc837ffb32bd409f356c1a661669324a745675e09e22ca81d85ee3e"
+  },
+  "caseDecisions": "Retrieved cases.json was reviewed. The only topical matches are anonymized owned-app records (a loan-payment widget) and unrelated finance-operations client work. None supports a claim about student loan outcomes, so no client or operator record is used; the page attributes its numbers to our internal calculation from the FSA rate table.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/keyword-pass/2026-12-16.autocomplete.brief.txt",
+      "sha256": "696042f49ab1c293f92d9bad3d09e47e9991b880f5db72028aeb41ce54bd4388"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/candidate-dispositions.csv",
+      "sha256": "4b57df2d80f6c218b7b93409647e5b639cd6f8d8a40aa40f920004616e1fe92f"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/coverage-lookup.txt",
+      "sha256": "d6a3b9908bc02e9ec609caf4966df4b4fccb0b1915ece62499b39ba4dbbd24ee"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/keyword-volumes.json",
+      "sha256": "42647280125a47843bf88149b2d3738a7661fa1397f2278d398630c78b8e5063"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/serp.json",
+      "sha256": "7ca8a6ecdc2664446223f82fc5d203db41f60583637e5e32cf5215d6164f52ba"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/fsa-direct-loan-rates-2026-27.txt",
+      "sha256": "6ed73b28e2ba9df084e5c089c0bee3aff2995b0b8d3d1d44b902b19813ca632c"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/cfpb-student-loans.txt",
+      "sha256": "7c50a3b8c3b5d47b05dc0cd011e4c19e4fe5169c1bd3025a9d4a06860ec6673e"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/readiness.md",
+      "sha256": "f9033111583468eb063248e4ac39012a1c1fd4f8f413760631a62fc29be3dba0"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/StudentLoanCalculator.tsx",
+      "sha256": "dc3966c8a82c396a111940a65eb0255d8441e3aa3fb8317537c975ef85930529"
+    },
+    {
+      "path": "src/lib/student-loan.ts",
+      "sha256": "ad184ff65f83e8b4a6fd2285d06046f1528955d797bbf658f10f7a7677eb0a61"
+    }
+  ],
+  "method": "Level-payment amortization: payment = P x r / (1 - (1 + r)^-n) with r = annual rate / 12 and n = months; an extra payment is applied to principal each month and the schedule is run month by month until the balance reaches zero. Rates are the 2026-27 FSA table.",
+  "units": "USD per month, USD total, months, percent per year",
+  "limitations": "No income-driven repayment, deferment, forbearance, capitalization, fees, rate discounts or servicer-specific allocation. Dollar figures are rounded to cents.",
+  "counterexample": "A borrower on an income-driven plan, or in deferment, pays an amount set by income or by rules, not the fixed-term payment; the page tells that borrower to stop using the figure and links forgiveness programs.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/student-loan-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/student-loan-calculator/model.py",
+      "sha256": "95caaf1b152ef8694680611439870704913d74409995154f3ba8c53ab24517c7"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/fsa-direct-loan-rates-2026-27.txt",
+        "sha256": "6ed73b28e2ba9df084e5c089c0bee3aff2995b0b8d3d1d44b902b19813ca632c"
+      },
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/cfpb-student-loans.txt",
+        "sha256": "7c50a3b8c3b5d47b05dc0cd011e4c19e4fe5169c1bd3025a9d4a06860ec6673e"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/student-loan-calculator/output.json",
+      "sha256": "1001e2fd3bbbcd9fe928c502faaec511912d4c2b0a6cae379792c964871a6b58"
+    }
+  },
+  "sourceUrls": [
+    {
+      "url": "https://fsapartners.ed.gov/knowledge-center/library/electronic-announcements/2026-06-04/interest-rates-federal-direct-loans-first-disbursed-between-july-1-2026-and-june-30-2027",
+      "checkedAt": "2026-12-16"
+    }
+  ],
+  "takeaway": "For a borrower with a fixed-rate federal or private loan on a set term, the calculator's payment is the payment, and an extra payment saves more interest the higher the rate, so the 9.07% PLUS balance gains most. Walk away from the figure if you are on an income-driven plan, in deferment or in default. Basis: our internal calculation from the Federal Student Aid 2026-27 rate table. It changes if your loan was disbursed in another year or the plan is income-driven.",
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "No income-driven repayment, deferment, forbearance, capitalization, fees, rate discounts or servicer-specific allocation. Dollar figures are rounded to cents.",
+    "publicMethod": "In our internal calculation, we ran the formula in a saved script and cross-checked it against the calculator's engine; the inputs and assumptions are shown beside the table on the page.",
+    "placement": "First finding in the top half of the page, repeated in Our Takeaway."
+  },
+  "growth": {
+    "originRoutine": "mindmap-pass autocomplete 2026-12-16",
+    "queryFamily": "What will my student loan payment be, and how long will it take to pay off?",
+    "hypothesis": "A calculator with the sourced worked example answers the head-term query better than rules-only pages.",
+    "primaryMetric": "incremental Google clicks",
+    "baseline": "not-yet-published",
+    "comparator": "age-matched new calculator cohort",
+    "reviewWindows": {
+      "day28": "first 28 complete live days",
+      "day56": "second 28 complete live days"
+    },
+    "outcomeStatus": "not-yet-published"
+  }
+}

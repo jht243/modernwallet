@@ -1,0 +1,138 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/apy-calculator/",
+  "readerQuestion": "What is the APY on my rate, and what will my savings earn? [PAA 6/6 on-topic: 'What is 5% APY on $1000?', 'How to calculate APY amount?', 'How is APY calculated monthly?'; ac 142/252 apy-calculator completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/approval-manifest.json",
+      "sha256": "41e106fc27d391d45a0f44f60a29dd8f801bc0679c5e025d2ab0d66a51c673d3"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/chart-review.json",
+      "sha256": "e7bd2ee431d96b8ecb44605bdfacc38fc3a3ce80ec82d39871a09d23f29c952b"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "interactive tool",
+    "placement": "Opening section above the explanation",
+    "reason": "The APY and dollars earned change with rate, compounding and deposits, and the reverse conversion is a distinct reader job a table cannot cover.",
+    "readerInputs": [
+      "Nominal interest rate or APY",
+      "Compounding frequency",
+      "Starting balance",
+      "Monthly deposit",
+      "Years"
+    ],
+    "interaction": {
+      "decision": "build",
+      "reason": "Rate-to-APY and APY-to-rate are formula conversions on reader-entered numbers; a finite table covers only a few rates."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "The result and schedule update instantly on input change; a static layout with a reduced-motion-safe table answers faster than decorative motion."
+    }
+  },
+  "basis": "calculated",
+  "decisionGap": "A stated savings rate does not tell the reader what the bank actually pays, and no page on the site converts a stated rate and compounding frequency into APY or APY back into a rate.",
+  "finding": "A 4.00% stated rate on $10,000 yields 4.0808% APY ($408.08 in the first year) compounded daily, 4.0742% ($407.42) monthly and 4.00% ($400.00) annually, so the compounding choice moves the first-year dollars by at most $8.08 while the APY gap between two accounts is usually larger. At a 4.08% APY, $10,000 plus $200 a month grows to $25,475.08 in 5 years, with $3,475.08 of interest.",
+  "conditions": "Regulation DD assumes a 365-day year and that principal and interest stay on deposit for the term. The stated-rate form (1 + r/n)^n - 1 equals the Regulation DD interest-based formula for a fixed rate compounded n times in a 365-day year. Monthly deposits are added at month end and earn from the next month.",
+  "whatWouldChange": "A promotional, tiered or variable rate, or interest paid on a schedule the 365-day formula does not model, makes today's APY overstate future earnings.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/apy-calculator/cases.json",
+    "sha256": "b42521656accac981542dcc80a1ad7c37a7908cd14249a3397ad314070c59e30"
+  },
+  "caseDecisions": "Retrieved cases.json was reviewed. The matches are anonymized owned-app records and unrelated finance-operations client work; none supports a claim about savings APY outcomes, so no client or operator record is used and the page attributes its figures to our internal calculation from the Regulation DD formula.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/keyword-pass/2026-12-16.autocomplete.brief.txt",
+      "sha256": "696042f49ab1c293f92d9bad3d09e47e9991b880f5db72028aeb41ce54bd4388"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/candidate-dispositions.csv",
+      "sha256": "4b57df2d80f6c218b7b93409647e5b639cd6f8d8a40aa40f920004616e1fe92f"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/coverage-lookup.txt",
+      "sha256": "d6a3b9908bc02e9ec609caf4966df4b4fccb0b1915ece62499b39ba4dbbd24ee"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/keyword-volumes.json",
+      "sha256": "42647280125a47843bf88149b2d3738a7661fa1397f2278d398630c78b8e5063"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/serp.json",
+      "sha256": "7ca8a6ecdc2664446223f82fc5d203db41f60583637e5e32cf5215d6164f52ba"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/ecfr-reg-dd-apy-appendix-a.txt",
+      "sha256": "779a4fb7428ed95c45c7bb9b94855358cbed6476af504938a2a100b338effd9f"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/readiness.md",
+      "sha256": "f9033111583468eb063248e4ac39012a1c1fd4f8f413760631a62fc29be3dba0"
+    }
+  ],
+  "presentationArtifacts": [
+    {
+      "path": "src/components/ApyCalculator.tsx",
+      "sha256": "9456662dd8b572ce6ed334da441185d2fec9e72662e56bf4fbe7c8486ae9e68a"
+    },
+    {
+      "path": "src/lib/apy.ts",
+      "sha256": "f384d20e48133f58db58ff8a7d142ba4b56349137bf5d6f9c2a18a64ea849d30"
+    }
+  ],
+  "method": "Rate to APY: APY = (1 + r/n)^n - 1, with n = 365 for daily compounding. Reverse: r = n[(1 + APY)^(1/n) - 1]. Earnings: the APY is converted to an effective monthly rate (1 + APY)^(1/12) - 1 and applied month by month with deposits at month end. The Regulation DD definition is APY = 100[(1 + Interest/Principal)^(365/Days) - 1].",
+  "units": "percent per year, USD",
+  "limitations": "Fixed rate only; no tiers, promotions, fees, taxes or withdrawals. Daily compounding on a 365-day basis only; accounts that quote a 360-day basis differ slightly.",
+  "counterexample": "When the rate is promotional, tiered or variable, the APY computed from today's rate overstates what the account pays after the rate drops; the page tells that reader to stop trusting the figure.",
+  "execution": {
+    "command": [
+      "python3",
+      "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/apy-calculator/model.py"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/apy-calculator/model.py",
+      "sha256": "724ba77a677b0487881a49313a5bcac8459ae4fad5fcb8eb83a3c84f3c11adf0"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/ecfr-reg-dd-apy-appendix-a.txt",
+        "sha256": "779a4fb7428ed95c45c7bb9b94855358cbed6476af504938a2a100b338effd9f"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/evidence/apy-calculator/output.json",
+      "sha256": "a5560d4191214e7b12c032cba3b349883b5e1ac9f08620a053173e24c50fdc9e"
+    }
+  },
+  "sourceUrls": [
+    {
+      "url": "https://www.ecfr.gov/current/title-12/chapter-X/part-1030/appendix-Appendix%20A%20to%20Part%201030",
+      "checkedAt": "2026-12-16"
+    }
+  ],
+  "takeaway": "A stated rate is not comparable across accounts until it is an APY, and on a fixed rate the compounding schedule moves a $10,000 balance by only a few dollars a year, so compare the APY between accounts first. Walk away from the number if the rate is promotional, tiered or variable. Basis: our internal calculation from the Regulation DD formula. It changes if the bank pays interest in a way the 365-day formula does not model.",
+  "provenance": {
+    "basis": "calculated",
+    "supportingRecordIds": [],
+    "scopeAndLimits": "Fixed rate only; no tiers, promotions, fees, taxes or withdrawals. Daily compounding on a 365-day basis only; accounts that quote a 360-day basis differ slightly.",
+    "publicMethod": "In our internal calculation, we ran the formula in a saved script and cross-checked it against the calculator's engine; the inputs and assumptions are shown beside the table on the page.",
+    "placement": "First finding in the top half of the page, repeated in Our Takeaway."
+  },
+  "growth": {
+    "originRoutine": "mindmap-pass autocomplete 2026-12-16",
+    "queryFamily": "What is the APY on my rate, and what will my savings earn?",
+    "hypothesis": "A calculator with the sourced worked example answers the head-term query better than rules-only pages.",
+    "primaryMetric": "incremental Google clicks",
+    "baseline": "not-yet-published",
+    "comparator": "age-matched new calculator cohort",
+    "reviewWindows": {
+      "day28": "first 28 complete live days",
+      "day56": "second 28 complete live days"
+    },
+    "outcomeStatus": "not-yet-published"
+  }
+}

@@ -1,0 +1,7 @@
+ [],
+  "handoff": {
+    "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/handoff-write.json",
+    "sha256": "2e71967f78685d852ec1e6903962dbf10a4ecb23f4a0f428602b528be8ce8a6a"
+  }
+}
+

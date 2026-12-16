@@ -1,0 +1,220 @@
+{
+ "slug": "student-loan-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2433,
+ "floor": 1100,
+ "input_tokens": 37125,
+ "output_tokens": 4948,
+ "thinking_tokens": 991,
+ "cached_tokens": 17079,
+ "est_cost_usd": 0.0386,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2433,
+  "numbers_not_in_facts": [
+   "120",
+   "40.21",
+   "440.95",
+   "4825.85",
+   "90.95"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    23,
+    0
+   ],
+   "applied": [
+    {
+     "id": "sections[0].content[2]",
+     "quote": "The inputs and outputs reflect level-payment amortization where interest accrues daily on the unpaid principal balance.",
+     "replacement": "The inputs and outputs reflect level-payment amortization.",
+     "type": "unsupported",
+     "why": "SOURCE specifies monthly level amortization (r = annual rate / 12), not daily interest accrual."
+    },
+    {
+     "id": "sections[0].content[3]",
+     "quote": "Borrowers comparing other fixed-rate financing options can use our standalone [loan payment calculator](/loan-payment-calculator) to evaluate personal, auto, or consolidation notes that do not involve federal student loan statutory provisions.",
+     "replacement": "Borrowers comparing other fixed-rate loans can use our standalone [loan payment calculator](/loan-payment-calculator), while this page provides federal rate presets, a payoff date, and a year-by-year schedule for student debt.",
+     "type": "unsupported",
+     "why": "SOURCE specifies linking it for other fixed-rate loans while stating this page's distinct job."
+    },
+    {
+     "id": "sections[1].content[3]",
+     "quote": "On income-driven plans, your required monthly payment is determined strictly by your discretionary income and family size rather than your loan balance or repayment term, rendering standard amortization calculations inapplicable.",
+     "replacement": "On income-driven plans, your required monthly payment is set by income or rules rather than your loan balance or repayment term, rendering standard amortization calculations inapplicable.",
+     "type": "unsupported",
+     "why": "SOURCE states payments follow income or rules, not discretionary income or family size."
+    },
+    {
+     "id": "sections[1].content[3]",
+     "quote": "Borrowers targeting public service loan forgiveness or income-contingent discharge should review available [forgiveness programs](/guides/student-loan-forgiveness-programs/) rather than prepaying principal on a fixed-term schedule.",
+     "replacement": "Borrowers on income-driven plans should review available [forgiveness programs](/guides/student-loan-forgiveness-programs/) rather than prepaying principal on a fixed-term schedule.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention public service loan forgiveness or income-contingent discharge."
+    },
+    {
+     "id": "sections[2].content[0]",
+     "quote": "Extra payments accelerate loan payoff by retiring principal earlier than scheduled, which reduces the remaining balance upon which daily interest is calculated.",
+     "replacement": "Extra payments accelerate loan payoff by retiring principal earlier than scheduled, which reduces the remaining balance upon which interest is calculated.",
+     "type": "unsupported",
+     "why": "SOURCE specifies monthly level-payment amortization, not daily interest calculation."
+    },
+    {
+     "id": "sections[2].content[0]",
+     "quote": "Because student loan interest accrues each day according to the simple daily interest formula (Principal Balance x Annual Interest Rate / 365.25), a smaller principal balance automatically generates lower daily interest accruals throughout every subsequent billing cycle.",
+     "replacement": "Because interest is calculated on the remaining balance, a smaller principal balance generates lower interest charges throughout every subsequent billing cycle.",
+     "type": "unsupported",
+     "why": "SOURCE does not contain the daily interest formula or dividing by 365.25."
+    },
+    {
+     "id": "sections[2].content[3]",
+     "quote": "Prepayments only produce these savings when your loan servicer applies the extra funds directly toward the principal balance rather than treating the transfer as an advance payment toward future monthly installments.",
+     "replacement": "Prepayments only produce these savings when your loan servicer applies the extra funds directly toward the principal balance.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention advance payments toward future monthly installments."
+    },
+    {
+     "id": "sections[2].content[3]",
+     "quote": "Under federal loan servicer guidelines, you should explicitly specify that excess funds must be allocated to your principal balance to shorten your loan term and minimize financing costs.",
+     "replacement": "Because the servicer decides allocation, verify that excess funds are applied directly to principal to shorten your term and save interest.",
+     "type": "unsupported",
+     "why": "SOURCE does not cite federal loan servicer guidelines; servicer decides allocation."
+    },
+    {
+     "id": "sections[2].bullets[0]",
+     "quote": "Daily Interest Accrual: Every dollar of principal retired immediately reduces future daily interest charges.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE specifies monthly level-payment amortization, not daily interest accrual."
+    },
+    {
+     "id": "sections[2].bullets[3]",
+     "quote": "Servicer Instructions: Direct your servicer to apply excess transfers to principal rather than advancing the next billing due date.",
+     "replacement": "Servicer Allocation: Extra payments reduce interest only if applied to principal, which the servicer decides.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention advancing billing due dates; servicer decides allocation."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "Federal loans carry fixed statutory interest rates established by congressional legislation, regardless of the borrower's credit score or financial history.",
+     "replacement": "Federal Direct Loans carry fixed statutory interest rates established by congressional legislation.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit scores or financial history."
+    },
+    {
+     "id": "sections[3].content[1]",
+     "quote": "Undergraduate Direct Loans are also subject to strict statutory borrowing limits that restrict total borrowing across dependent and independent academic years.",
+     "replacement": "Federal student loans are also subject to statutory borrowing limits.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention dependent and independent academic year borrowing limits."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "Private student loans, by contrast, are issued by commercial banks, online lenders, and credit unions.",
+     "replacement": "Private student loans, by contrast, require you to enter the rate provided by your lender or servicer.",
+     "type": "unsupported",
+     "why": "SOURCE does not name commercial banks, online lenders, or credit unions."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "Rates on private loans vary based on creditworthiness, debt-to-income ratios, and whether a creditworthy cosigner joins the application.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention creditworthiness, debt-to-income ratios, or cosigners."
+    },
+    {
+     "id": "sections[3].content[2]",
+     "quote": "Private loans may feature fixed interest rates or variable rates tied to an underlying financial benchmark such as the Secured Overnight Financing Rate (SOFR).",
+     "replacement": "Private loans may feature fixed interest rates or variable rates.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention SOFR."
+    },
+    {
+     "id": "sections[3].content[3]",
+     "quote": "Those navigating active administrative enforcement should consult our [student loan wage garnishment calculator](/student-loan-wage-garnishment-calculator) to understand statutory withholding maximums and disposable pay calculations under federal law.",
+     "replacement": "Those facing wage garnishment should consult our [student loan wage garnishment calculator](/student-loan-wage-garnishment-calculator) to evaluate garnishment rules.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention statutory withholding maximums or disposable pay calculations."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "For instance, loans issued during historically low-rate periods carried undergraduate rates below 4.0%, while loans from other cycles carried higher rates.",
+     "replacement": "Loans first disbursed during different 12-month periods carry different fixed interest rates.",
+     "type": "unsupported",
+     "why": "SOURCE does not state historical undergraduate rates below 4.0%."
+    },
+    {
+     "id": "sections[4].content[1]",
+     "quote": "Always check your actual loan statement from your servicer (such as MOHELA, Nelnet, Aidvantage, or ECSI) to identify your exact fixed rate before calculating payments.",
+     "replacement": "Always check your actual loan statement from your servicer to identify your exact fixed rate before calculating payments.",
+     "type": "unsupported",
+     "why": "SOURCE does not name MOHELA, Aidvantage, or ECSI."
+    },
+    {
+     "id": "sections[4].content[3]",
+     "quote": "Finally, do not rely on this calculator to project payments for income-driven plans such as Saving on a Valuable Education (SAVE), Pay As You Earn (PAYE), or Income-Based Repayment (IBR).",
+     "replacement": "Finally, do not rely on this calculator to project payments for income-driven plans.",
+     "type": "unsupported",
+     "why": "SOURCE does not name SAVE, PAYE, or IBR."
+    },
+    {
+     "id": "sections[4].content[3]",
+     "quote": "These plans recalculate payment obligations annually based on adjusted gross income and household size, meaning your balance does not determine your monthly bill.",
+     "replacement": "These plans set payments based on income or rules, meaning your balance does not determine your monthly bill.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention adjusted gross income or household size."
+    },
+    {
+     "id": "sections[4].bullets[3]",
+     "quote": "Assuming Automatic Principal Allocation: Verify that your loan servicer applies extra payments toward principal reduction rather than holding them for upcoming monthly bills.",
+     "replacement": "Assuming Automatic Principal Allocation: Verify that your loan servicer applies extra payments toward principal reduction.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention holding extra payments for upcoming monthly bills."
+    },
+    {
+     "id": "faqItems[2].answer",
+     "quote": "Student loans typically use a simple daily interest formula: daily interest = (unpaid principal balance x annual interest rate) / 365.25.",
+     "replacement": "In this calculator, interest is calculated using monthly level-payment amortization where the monthly rate is the annual rate divided by 12.",
+     "type": "unsupported",
+     "why": "SOURCE does not include the daily interest formula or dividing by 365.25."
+    },
+    {
+     "id": "faqItems[5].answer",
+     "quote": "However, refinancing federal loans into private debt forfeits federal benefits, including income-driven repayment plans, deferment options, and public service loan forgiveness.",
+     "replacement": "However, refinancing federal loans into private debt forfeits federal benefits, including income-driven repayment plans and deferment options.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention public service loan forgiveness."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2614
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 19163
+  }
+ },
+ "seconds": 208.8,
+ "response_id": "rEsia_GMMs2jo_UPtOLX2AM",
+ "generated_at": "2026-12-16T08:31:56+0000"
+}

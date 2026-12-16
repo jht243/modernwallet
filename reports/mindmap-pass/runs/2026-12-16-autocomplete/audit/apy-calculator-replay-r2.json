@@ -1,0 +1,79 @@
+{
+  "inputs": {
+    "balance": 10000,
+    "stated_rate_pct": 4.0,
+    "units": "percent and USD",
+    "year_basis_days": 365,
+    "source": "eCFR 12 CFR part 1030 Appendix A, retrieved 2026-12-16"
+  },
+  "scenarios": [
+    {
+      "compounding": "daily",
+      "n": 365,
+      "apy_pct": 4.0808,
+      "first_year_dollars_on_10000": 408.08
+    },
+    {
+      "compounding": "monthly",
+      "n": 12,
+      "apy_pct": 4.0742,
+      "first_year_dollars_on_10000": 407.42
+    },
+    {
+      "compounding": "annual",
+      "n": 1,
+      "apy_pct": 4.0,
+      "first_year_dollars_on_10000": 400.0
+    },
+    {
+      "compounding": "quarterly",
+      "n": 4,
+      "apy_pct": 4.0604,
+      "first_year_dollars_on_10000": 406.04
+    },
+    {
+      "compounding": "semiannual",
+      "n": 2,
+      "apy_pct": 4.04,
+      "first_year_dollars_on_10000": 404.0
+    }
+  ],
+  "paa": {
+    "5pct_apy_on_1000_first_year": 50.0,
+    "4pct_apy_on_5000_first_year": 200.0,
+    "5pct_rate_daily_on_1000_first_year": 51.27,
+    "4pct_rate_daily_on_5000_first_year": 204.04
+  },
+  "reverse": {
+    "apy_4.08_daily_nominal_rate_pct": 3.9992,
+    "apy_4.00_monthly_nominal_rate_pct": 3.9285
+  },
+  "boundaries": {
+    "zero_rate": {
+      "apy_pct": 0.0,
+      "earnings_on_10000": 0.0
+    },
+    "very_high_rate_50pct_daily": {
+      "apy_pct": 64.8157
+    },
+    "zero_deposits_schedule_matches_apy": {
+      "first_year": 408.0
+    }
+  },
+  "reg_dd_check": {
+    "interest_365_days_daily": 408.08,
+    "apy_from_interest_form_pct": 4.0808
+  },
+  "deposits_case": {
+    "start": 10000,
+    "monthly": 200,
+    "apy_pct": 4.08,
+    "years": 5,
+    "end_balance": 25475.08,
+    "interest": 3475.08
+  },
+  "counterexample": {
+    "case": "Promotional, tiered or variable rate",
+    "note": "APY from today's rate overstates future earnings when the rate drops or applies only to part of the balance."
+  }
+}

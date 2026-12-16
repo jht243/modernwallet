@@ -1,0 +1,96 @@
+{
+ "slug": "raise-calculator",
+ "schema": "guide",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 2058,
+ "floor": 1100,
+ "input_tokens": 36632,
+ "output_tokens": 4787,
+ "thinking_tokens": null,
+ "cached_tokens": 17079,
+ "est_cost_usd": 0.0339,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 2058,
+  "numbers_not_in_facts": [
+   "0.05",
+   "0.35",
+   "0.72",
+   "150",
+   "2000",
+   "2080",
+   "2220",
+   "3.33",
+   "3.57",
+   "34.62",
+   "3654",
+   "37440",
+   "38937.6",
+   "5563.62",
+   "58396.16",
+   "58793.1",
+   "59192.7",
+   "59594.99",
+   "7530.53",
+   "8.39",
+   "9556.44"
+  ],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    2,
+    1
+   ],
+   "applied": [
+    {
+     "id": "introText[1]",
+     "quote": "At The Modern Wallet, we evaluate wage adjustments against official economic benchmarks so workers know whether an increase represents genuine progress or a hidden loss in purchasing power.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "First-person claim not supported by SITE SELF-DESCRIPTION."
+    },
+    {
+     "id": "sections[1].content[2]",
+     "quote": "If your rent, childcare, or health insurance premiums jump by 8% or 10% over the year, a 5% raise still fails to maintain your standard of living despite showing a positive 1.25% gain against the national CPI-U basket.",
+     "replacement": "If your rent, childcare, or health insurance premiums rise faster than CPI over the year, a 5% raise still fails to maintain your standard of living despite showing a positive 1.25% gain against the national CPI-U basket.",
+     "type": "unsupported",
+     "why": "SOURCE does not state 8% or 10% figures."
+    },
+    {
+     "id": "faqItems[3].answer",
+     "quote": "This delivers a positive real purchasing power gain of approximately 1.01% against average inflation.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE execution output does not model or list a 4.75% raise or 1.01% real gain."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 2101
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 18563
+  }
+ },
+ "seconds": 126.1,
+ "response_id": "rUsia6yNAZeE1sgPkNaNiQ8",
+ "generated_at": "2026-12-16T08:30:33+0000"
+}

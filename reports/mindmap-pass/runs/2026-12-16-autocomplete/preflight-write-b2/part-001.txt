@@ -1,0 +1,141 @@
+[Source: reports/mindmap-pass/runs/2026-12-16-autocomplete/preflight-write-b2/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "mindmap-2026-12-16-autocomplete",
+  "producer": "mindmap-chart-review",
+  "routes": [
+    "/student-loan-calculator/",
+    "/apy-calculator/",
+    "/salary-calculator/raise-calculator/",
+    "/mortgage/payoff-calculator/",
+    "/guides/student-loan-standard-repayment-plan/",
+    "/guides/how-to-calculate-your-monthly-student-loan-payment/",
+    "/guides/should-you-refinance-student-loans/",
+    "/compare/apr-vs-apy/",
+    "/investing/high-yield-savings-calculator/",
+    "/cd-calculator/",
+    "/salary-calculator/",
+    "/paycheck-calculator/bonus-paycheck-calculator/",
+    "/inflation-calculator/historical-inflation-calculator/"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/41e106fc27d391d45a0f44f60a29dd8f801bc0679c5e025d2ab0d66a51c673d3/approval-manifest.json",
+      "sha256": "41e106fc27d391d45a0f44f60a29dd8f801bc0679c5e025d2ab0d66a51c673d3",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/6867a4af026be64d555d3ba67552fc97e35e75fa3b4c38cc80f93c31d51d98c9/2026-12-16-autocomplete.md",
+      "sha256": "6867a4af026be64d555d3ba67552fc97e35e75fa3b4c38cc80f93c31d51d98c9",
+      "originPath": "reports/mindmap-pass/2026-12-16-autocomplete.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/f9033111583468eb063248e4ac39012a1c1fd4f8f413760631a62fc29be3dba0/readiness.md",
+      "sha256": "f9033111583468eb063248e4ac39012a1c1fd4f8f413760631a62fc29be3dba0",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/e7bd2ee431d96b8ecb44605bdfacc38fc3a3ce80ec82d39871a09d23f29c952b/chart-review.json",
+      "sha256": "e7bd2ee431d96b8ecb44605bdfacc38fc3a3ce80ec82d39871a09d23f29c952b",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/696042f49ab1c293f92d9bad3d09e47e9991b880f5db72028aeb41ce54bd4388/2026-12-16.autocomplete.brief.txt",
+      "sha256": "696042f49ab1c293f92d9bad3d09e47e9991b880f5db72028aeb41ce54bd4388",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/keyword-pass/2026-12-16.autocomplete.brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/4b57df2d80f6c218b7b93409647e5b639cd6f8d8a40aa40f920004616e1fe92f/candidate-dispositions.csv",
+      "sha256": "4b57df2d80f6c218b7b93409647e5b639cd6f8d8a40aa40f920004616e1fe92f",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/candidate-dispositions.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/d6a3b9908bc02e9ec609caf4966df4b4fccb0b1915ece62499b39ba4dbbd24ee/coverage-lookup.txt",
+      "sha256": "d6a3b9908bc02e9ec609caf4966df4b4fccb0b1915ece62499b39ba4dbbd24ee",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/42647280125a47843bf88149b2d3738a7661fa1397f2278d398630c78b8e5063/keyword-volumes.json",
+      "sha256": "42647280125a47843bf88149b2d3738a7661fa1397f2278d398630c78b8e5063",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/7ca8a6ecdc2664446223f82fc5d203db41f60583637e5e32cf5215d6164f52ba/serp.json",
+      "sha256": "7ca8a6ecdc2664446223f82fc5d203db41f60583637e5e32cf5215d6164f52ba",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/779a4fb7428ed95c45c7bb9b94855358cbed6476af504938a2a100b338effd9f/ecfr-reg-dd-apy-appendix-a.txt",
+      "sha256": "779a4fb7428ed95c45c7bb9b94855358cbed6476af504938a2a100b338effd9f",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/ecfr-reg-dd-apy-appendix-a.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/6ed73b28e2ba9df084e5c089c0bee3aff2995b0b8d3d1d44b902b19813ca632c/fsa-direct-loan-rates-2026-27.txt",
+      "sha256": "6ed73b28e2ba9df084e5c089c0bee3aff2995b0b8d3d1d44b902b19813ca632c",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/fsa-direct-loan-rates-2026-27.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/2ef52296cd56b4081304a0407c0c61fbeaad3c6298f0111532d7cd1471927471/bls-eci-news-release.txt",
+      "sha256": "2ef52296cd56b4081304a0407c0c61fbeaad3c6298f0111532d7cd1471927471",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/bls-eci-news-release.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/6d420e473ee9b7f5b730d8e32eb4e60db6758e32992509a29c207a57de0eb592/bls-cpi-news-release.txt",
+      "sha256": "6d420e473ee9b7f5b730d8e32eb4e60db6758e32992509a29c207a57de0eb592",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/bls-cpi-news-release.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/8f2b7d5b4282a5c4e4f053c52de7295c3ab14ba63294f62c7d5aa72356396c22/ecfr-reg-z-1026-36.txt",
+      "sha256": "8f2b7d5b4282a5c4e4f053c52de7295c3ab14ba63294f62c7d5aa72356396c22",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/ecfr-reg-z-1026-36.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autocomplete/blobs/4f2d858b2e4c056ed1190e19aeec263b4c99c796ae11d176c3f65b26d32ad8c3/cfpb-payoff-statement.txt",
+      "sha256": "4f2d858b2e4c056ed1190e19aeec263b4c99c796ae11d176c3f65b26d32ad8c3",
+      "checkedAt": "2026-12-16T08:23:32.633392+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/runs/2026-12-16-autocomplete/research/sources/cfpb-payoff-statement.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/runs/2026-12-16-autoco

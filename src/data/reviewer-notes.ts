@@ -960,6 +960,31 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 15, 2026",
     note: "The $0.50 contract fee costs $10 a month at 20 contracts and $200 at 400, so volume decides the gap. Ally Invest fits people who bank at Ally and trade lightly, while Webull and Firstrade fit heavier options volume.",
   },
+  "/student-loan-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "Extra payments on a 9.07% PLUS balance save $5,019.18 over 10 years in our model, a return equal to that rate on the dollars prepaid. Build an emergency fund first, and skip prepaying if you are working toward Public Service Loan Forgiveness or another forgiveness plan.",
+  },
+  "/apy-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "Compounding changes less than the headline rate suggests: 4.00% on $10,000 pays $408.08 compounded daily and $400.00 compounded annually. If you're choosing between two accounts, compare their APYs first, because a half-point gap in APY is worth $50 a year on that balance.",
+  },
+  "/salary-calculator/raise-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "A raise only helps if it beats the price increases you face, and at 3.7% inflation a 3% raise on $60,000 is a small pay cut in real terms. If your rent or childcare costs are climbing faster than average, the real change is worse than the calculator shows.",
+  },
+  "/raise-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "A raise only helps if it beats the price increases you face, and at 3.7% inflation a 3% raise on $60,000 is a small pay cut in real terms. If your rent or childcare costs are climbing faster than average, the real change is worse than the calculator shows.",
+  },
+  "/mortgage/payoff-calculator/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "Extra payments only save interest if your servicer applies them to principal, so confirm that before you send money. Check your loan for a prepayment penalty first, and keep an emergency fund ahead of any extra mortgage payments.",
+  },
 
 };
 
