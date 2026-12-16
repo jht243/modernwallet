@@ -52,7 +52,7 @@ def _maybe_cron_stagger(site_url: str) -> int:
     )
     if not is_cloud:
         return 0
-    max_s = int(os.environ.get("GSC_CRON_JITTER_MAX_S", "150"))
+    max_s = int(os.environ.get("GSC_CRON_JITTER_MAX_S", "15"))
     delay = (int(hashlib.sha256(key.encode("utf-8")).hexdigest()[:8], 16) % max_s) if max_s > 0 else 0
     if delay > 0:
         print(f"  [gsc-stagger] cloud cron offset {delay}s for {site_url}", file=sys.stderr, flush=True)

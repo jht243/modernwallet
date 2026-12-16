@@ -126,6 +126,16 @@ class GscCredentialValidationTest(unittest.TestCase):
         self.assertTrue(0 <= d1 < 120)
         self.assertEqual(d2, 0)  # runs at most once per site per process
 
+        gsc._STAGGERED_SITES.clear()
+        clean_env = {"CLAUDE_CODE_REMOTE": "true", "GSC_CRON_JITTER": ""}
+        with mock.patch.dict(os.environ, clean_env, clear=False):
+            os.environ.pop("GSC_CRON_JITTER_MAX_S", None)
+            with mock.patch.object(gsc.time, "sleep") as sleep_mock:
+                d_getopt = gsc._maybe_cron_stagger("https://getopt.com/")
+                d_wallet = gsc._maybe_cron_stagger("https://www.themodernwallet.com/")
+        self.assertTrue(0 <= d_getopt < 15)
+        self.assertTrue(0 <= d_wallet < 15)
+
     def test_base64_encoded_sa_in_env_or_gsc_sa_b64_decodes_cleanly(self):
         valid_json = json.dumps({"client_email": "b64@proj.iam.gserviceaccount.com", "private_key": _make_valid_shaped_pem()})
         b64_val = base64.b64encode(valid_json.encode("utf-8")).decode("ascii")

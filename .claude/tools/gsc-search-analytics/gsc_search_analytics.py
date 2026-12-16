@@ -86,8 +86,8 @@ def _is_quota_403(status_code: int, body_text: str) -> bool:
     return any(tok in low for tok in _QUOTA_TOKENS)
 
 
-def compute_cron_stagger_seconds(site_url: str, max_s: int = 150) -> int:
-    """Deterministic per-site stagger (0..max_s-1s) so simultaneous 3:00/3:30 AM fleet cron runs spread out."""
+def compute_cron_stagger_seconds(site_url: str, max_s: int = 15) -> int:
+    """Deterministic per-site stagger (0..max_s-1s) so simultaneous 3:00/3:30 AM fleet cron runs spread out without blowing CLI tool timeouts."""
     if max_s <= 0 or not site_url:
         return 0
     digest = hashlib.sha256(site_url.strip().lower().encode("utf-8")).hexdigest()
@@ -111,7 +111,7 @@ def _maybe_cron_stagger(site_url: str) -> int:
     _STAGGERED_SITES.add(key)
     if not is_cloud:
         return 0
-    max_s = int(os.environ.get("GSC_CRON_JITTER_MAX_S", "150"))
+    max_s = int(os.environ.get("GSC_CRON_JITTER_MAX_S", "15"))
     delay = compute_cron_stagger_seconds(key, max_s=max_s)
     if delay > 0:
         print(f"[gsc-stagger] cloud cron offset {delay}s for {site_url}", file=sys.stderr, flush=True)

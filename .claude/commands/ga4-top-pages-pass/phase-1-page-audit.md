@@ -49,13 +49,16 @@ Everything else is **SKIPPED (cooldown)** — list it in the digest's per-page t
 Order the audited pages: GSC-invisible winners first, then by views desc (processing order only — there is no per-night audit limit; every eligible page in the top-10 gets a full audit).
 
 ## 3. Per-page GSC evidence (the SEO-traffic-data input for metadata + FAQ decisions)
-For each AUDITED page, pull its search-side performance:
+For all AUDITED pages, pull their search-side performance in **one batch** via `--stdin` (or `--page <url>` if only 1 page):
 
 ```bash
+printf '%s\n' \
+  '<BASE_URL_FROM_ROUTINE><route_1>' \
+  '<BASE_URL_FROM_ROUTINE><route_2>' | \
 GOOGLE_REPORTING_SA_JSON="$(echo '<BASE64_SA_FROM_ROUTINE>' | base64 -d)" \
 python3 .claude/tools/gsc-search-analytics/gsc_search_analytics.py \
   --base-url <BASE_URL_FROM_ROUTINE> \
-  --page <BASE_URL_FROM_ROUTINE><route> --trend
+  --stdin --trend
 ```
 (Same inline SA as the Phase 0 pull, prefixed on this command — env doesn't persist. GSC scope is derived automatically.)
 
