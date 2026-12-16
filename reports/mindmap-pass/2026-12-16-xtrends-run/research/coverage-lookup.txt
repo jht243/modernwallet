@@ -1,0 +1,44 @@
+coverage_lookup: 2 candidate(s) vs 1001 repo pages / 1056 sitemap routes (https://www.themodernwallet.com) / 0 redirects / 1613 past-chart lines
+
+### /guides/aca-id-verification-december-15-deadline/  — row - · create new content
+keyword: ACA deadline extended Dec 22 HealthCare.gov Jan 1 coverage
+reader question (new page intent): When is the ACA enrollment deadline for Jan 1 coverage after the extension?
+lookup terms: aca id verification december v15 deadline extended dec v22 healthcare gov jan v1 coverage   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/aca-id-verification-december-15-deadline  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.5 on aca id verification december v15 deadline dec]
+    title: Affordable Care Act (ACA) Dec 15 Deadline and ID Steps
+    desc:  Enroll by December 15 for January 1 Affordable Care Act (ACA) coverage. If identification (ID) verification stalls your application, see three ways to finish.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-12-12-xtrends.md [table] | lookup: /guides/medicaid-work-requirements-2027-hold-harmless/ (reader goal: understand the Jan 1 rule and the hold-harmless mechanics; names only Oregon as verified, predates Dec 11 state decisions). KFF Dec 11 count 
+- 2026-12-13-keyword-gap.md [table] | Direct-intent calculator clusters 'mortgage calculator <state>' across 19 states (22 clusters, about 85,000 combined monthly searches in the brief, KD 17-79; Texas 9,900, Florida 12,100, California 6,600, Ohio 6,600). 
+- 2026-12-13-keyword-gap.md [exclusions] - Dispositions for all 400 clusters: research/cluster-dispositions.json (A1 1, A2 22, covered 156, covered-brand-navigational 93, exclude 50, no-addition 30, deferred-state-data 28, exclude-volatile-rates 20).
+- 2026-12-14-xtrends.md [table] | lookup: /guides/aca-id-verification-december-15-deadline - reader goal: finish ACA enrollment by Dec 15 when ID checks stall; page (updated 2026-12-11) has none of the Dec 10-13 state exchange outage extensions. Adjace
+- 2026-12-14-xtrends.md [exclusions] - Nevada 'extended to Dec 31': not confirmed as an extension (Dec 31 is Nevada's standing Jan 1 deadline in its 2025 release); stated only as Nevada's own deadline with outage status.
+- 2026-12-16-autocomplete.md [table] | Lens 1 direct intent. 'student loan calculator' 27,100/mo KD 82, 'student loan repayment calculator' 12,100 KD 81, 'student loan payoff calculator' 4,400 KD 19 (SEMRUSH, 2026-12-16); 129 US payment/payoff/extra-payment
+Commits naming the topic: none
+Same run overlap: none
+
+### /guides/buy-now-pay-later-risks/  — row - · create new content
+keyword: Klarna FTC settlement buyer protection exclusions refund
+reader question (new page intent): Which purchases does Klarna buyer protection not cover and how do I get a refund?
+lookup terms: buy now pay later risk klarna ftc settlement buyer protection exclusion refund   format cues: -
+
+Possible existing homes (strongest first) — read title + description, state each page's reader intent, compare with the question above:
+- /guides/buy-now-pay-later-risks  [EXACT SLUG · in sitemap · src/data/guides.ts · topic match 0.42 on buy now pay later risk]
+    title: Buy Now Pay Later Risks: What to Know Before You Tap
+    desc:  Explore primary Buy Now, Pay Later (BNPL) risks, from hidden loan stacking and scattered repayment dates to shifting credit reporting and dispute rules.
+
+Redirects (topic deliberately merged elsewhere): none
+Past mindmap charts mentioning these terms:
+- 2026-11-30-musk-child-share.md [table] | Custodial page (2026-10-19) says Musk 'did not set up a claim website, application form, or delivery rules' and frames the pledge as $10.5-11B at the Oct 16 close. Accurate for Oct 19, now incomplete after the Nov 25 r
+- 2026-12-01-xtrends.md [table] | Reader gap, news-driven plus evergreen: Apple Cash had an Apple-listed issue Nov 30 4:00-7:12 p.m. PST (resolved) and readers search 'apple cash not working', 'apple cash pending', 'cancel apple cash payment' (autocomp
+- 2026-12-02-tool-usage.md [table] | 529-savings-calculator (12 people, 12 uses). Persona 2026-12-02: mother, phone, $300/mo into a 529 gets $116,206 at 18 and a shortfall line when she enters a college cost, but no next step on aid. Verdict fit, books on
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: the OCC closed United Fidelity Bank, fsb (Evansville, IN; about $5.9B assets, $5.4B deposits) on Nov 27, 2026; First-Citizens Bank & Trust assumed substantially all deposits (FDIC press rele
+- 2026-12-03-xtrends.md [table] | News-driven plus evergreen: a More Perfect Union exposé (Dec 2) on rent-splitting apps went viral; NCLC's 2026 comments report Flex charges a $5.99 subscription, a 0.5% processing fee on all rent and a 3% split fee on 
+- 2026-12-11-xtrends.md [table] | Lens 1 news-driven (settlement announced Dec 10). lookup: exact existing page /alternatives/rocket-money (updated 2026-11-16) has no mention of the FTC/state settlement; keyword is_rocket_money_legit 4400/mo KD39, rock
+Commits naming the topic: none
+Same run overlap: none
+

@@ -1,0 +1,7 @@
+## Our Takeaway
+
+HealthCare.gov readers have 6 days from Dec 16, until Dec 22 (5:00 a.m. ET Dec 23), to finish enrolling for Jan 1 coverage, though current enrollees who do nothing are auto re-enrolled. Work through the three identity paths: Experian credit questions, a selfie check via Persona or ID.me, or upload documents through your [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/) account. A miss means a Feb 1 start and 31 uncovered January days.
+
+Based on our internal date and exposure modeling, our calculations reflect the CMS bulletin dates alongside state exchange cutoffs recorded as of Dec 14. As of Dec 14, [Georgia Access](https://oci.georgia.gov/press-releases/2026-12-11/georgia-access-announces-enrollment-extension-and-system-maintenance) and [Pennie](https://www.pennie.com) set Dec 22, [Get Covered Illinois](https://getcovered.illinois.gov/latest-news.html) set Dec 31, and [Nevada Health Link](https://www.nevadahealthlink.com) states Dec 31 but is not confirmed as an extension. Skip relying on Dec 22 if you use a state exchange, because a further CMS notice or your state exchange's own date would change the answer.
+
+Calculate your net monthly premium with our [ACA subsidy calculator](/budget/aca-subsidy-calculator/) to finalize your plan selection before the ACA deadline.

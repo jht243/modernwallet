@@ -1,0 +1,16 @@
+mands/mindmap-pass/phase-6-internal-linking.md @ 5050a27f16f2)
+
+> **Anchor text should match the destination's `reader_question` (chart col 10) where one exists.** Plan inbound internal links to every new Phase-3 page (**target ~3 links each** from genuinely relevant existing pages; relevance wins over count — 1–2 strong placements beat a forced link, and homepage header/nav is never touched, footer/body only) plus descriptive outbound internal links to related hubs/spokes (never `"click here"`). Bump rendered updated dates on existing pages edited for links per the repo's date-bump rule, without bumping sitemap `<lastmod>` on link-only touches.
+
+## [p7-sitemap-and-indexnow-scope] (.claude/commands/mindmap-pass/phase-7-sitemap-indexnow.md @ 03b378823a11)
+
+Plan every new Phase-3 route for the correct discovered sitemap with today's `<lastmod>`, refresh `<lastmod>` ONLY for substantively changed pages (Phase 2/3/5 — never link-only Phase 6 touches), and prepare `<date>.indexnow.txt` for added + substantively updated canonical URLs while deferring actual IndexNow submission to Phase 9 after live verification.
+
+## [p8-growth-and-cluster-accounting] (.claude/commands/mindmap-pass/phase-8-summary.md @ 255d5b750714)
+
+For each substantive contribution, plan `growth.json` registration in `reports/content-evidence.jsonl` with a stable run/route ID, hypothesis, and honest baseline/comparator status (unavailable GSC is recorded as `unavailable`, never zero, and publishing is never claimed as uplift; respect terminal `no-addition` exemptions), plus complete accounting of emerging search clusters and PAA/completion vs `verb-only` question-evidence tags.
+
+## [p9-publication-and-live-scope] (.claude/commands/mindmap-pass/phase-9-commit-deliver.md @ cd6f5a919393)
+
+**Testing & live publication preparation:** Disclose explicit planned commit, default-branch land/push (or explicit local-only scope), host-provenance verification (`deployment-evidence.local.py` on Layer3 or `deployment-evidence.py` on fleet), exact `rendered-audit.py` live comparison across all affected and shared-template routes, `_testing-labels.md` adapter validation (blocking mismatched or unsupported leftover testing claims), and post-live canonical HTTP-200 IndexNow submission.
+

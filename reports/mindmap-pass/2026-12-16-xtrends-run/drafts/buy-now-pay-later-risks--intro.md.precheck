@@ -1,0 +1,3 @@
+[Klarna](https://www.klarna.com/us/) agreed to pay $16 million to settle [Federal Trade Commission (FTC)](https://www.ftc.gov/) allegations over buyer protection, and the FTC lists services and event purchases and Klarna One-Time Card purchases as excluded (proposed order, subject to court approval). Buy Now, Pay Later (BNPL) risks still center on loan stacking, fragmented credit reporting, and the absence of guaranteed credit-card-style billing rights.
+
+The guide starts with what Klarna buyer protection left out, then covers stacking, reporting, and federal protections to help you manage short-term installment debt.

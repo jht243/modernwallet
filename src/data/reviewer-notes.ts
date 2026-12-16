@@ -687,13 +687,13 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
   },
   "/guides/aca-id-verification-december-15-deadline/": {
     label: "Publisher's Take",
-    reviewedDate: "December 14, 2026",
-    note: "State exchange deadlines vary after the December 10 to 13 outages, and Pennsylvania and Illinois instruct residents to redo actions taken on December 10. The HealthCare.gov dates page still lists December 15 as of December 14, so do not count on an extension when using the federal marketplace.",
+    reviewedDate: "December 16, 2026",
+    note: "With only six days left until the December 22 HealthCare.gov cutoff, you don't want to leave your plan selection to the final hours. Because identity checks can take several tries, work backward from the December 22 cutoff so a new enrollee does not risk a February 1 start date and 31 uncovered January days.",
   },
   "/aca-id-verification-december-15-deadline/": {
     label: "Publisher's Take",
-    reviewedDate: "December 14, 2026",
-    note: "State exchange deadlines vary after the December 10 to 13 outages, and Pennsylvania and Illinois instruct residents to redo actions taken on December 10. The HealthCare.gov dates page still lists December 15 as of December 14, so do not count on an extension when using the federal marketplace.",
+    reviewedDate: "December 16, 2026",
+    note: "With only six days left until the December 22 HealthCare.gov cutoff, you don't want to leave your plan selection to the final hours. Because identity checks can take several tries, work backward from the December 22 cutoff so a new enrollee does not risk a February 1 start date and 31 uncovered January days.",
   },
   "/alternatives/rocket-money/": {
     label: "Publisher's Take",
@@ -1005,7 +1005,16 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 16, 2026",
     note: "Qapital is cheap at $3 a month, but it only helps if you actually use the saving rules. A budgeting app fits people who need a category-by-category spending plan.",
   },
-
+  "/guides/buy-now-pay-later-risks/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "Klarna's buyer protection excluded services and event purchases, so flights, lodging and concert tickets sit outside it. Paying for those with a credit card instead of Klarna keeps the card issuer's billing-error process available, so decide that before you tap.",
+  },
+  "/buy-now-pay-later-risks/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "Klarna's buyer protection excluded services and event purchases, so flights, lodging and concert tickets sit outside it. Paying for those with a credit card instead of Klarna keeps the card issuer's billing-error process available, so decide that before you tap.",
+  },
 };
 
 export function getReviewerNote(pathname: string): ReviewerNoteEntry | undefined {

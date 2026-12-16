@@ -1,0 +1,60 @@
+{
+ "slug": "aca-id-verification-december-15-deadline--takeaway",
+ "schema": "none",
+ "kind": "section",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 170,
+ "floor": 0,
+ "input_tokens": 20162,
+ "output_tokens": 393,
+ "thinking_tokens": 13313,
+ "cached_tokens": 17079,
+ "est_cost_usd": 0.055,
+ "guards": {
+  "repairs": [],
+  "flags": [],
+  "disallowed_urls_removed": [],
+  "words": 170,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 2,
+   "found": [
+    1,
+    0
+   ],
+   "applied": [
+    {
+     "id": "L3",
+     "quote": "Work through your identity verification steps in order: wait 30 minutes or call [Experian](https://www.experian.com/), ask your broker for [Persona](https://withpersona.com/) or [ID.me](https://www.id.me/), or apply directly on [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/).",
+     "replacement": "Work through the three identity paths: Experian credit questions, a selfie check via Persona or ID.me, or upload documents through your [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/) account.",
+     "type": "unsupported",
+     "why": "SOURCE lacks waiting 30 minutes, calling Experian, and URLs for Experian, Persona, and ID.me."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": false,
+   "words_before": 173
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 4567
+  }
+ },
+ "seconds": 120.7,
+ "response_id": "tMMia--IFKDnytMP-Ky4mQQ",
+ "generated_at": "2026-12-16T17:02:36+0000"
+}

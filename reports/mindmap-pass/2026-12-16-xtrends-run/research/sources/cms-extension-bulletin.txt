@@ -1,0 +1,8 @@
+URL: https://content.govdelivery.com/accounts/USCMSHIM/bulletins/4367295
+Retrieved: 2026-12-16T16:51:17Z (WebFetch; tool returns a faithful summary of the page, not raw HTML. Verbatim-limit noted.)
+Title: The Deadline to Enroll Consumers in 2027 Coverage Has Been Extended. Sent 12/15/2026 8:20 PM EST by Health Insurance Marketplace (CMS).
+- HealthCare.gov states: select and enroll by December 22, 2026 (5:00 am ET, December 23, 2026) for coverage effective January 1, 2027.
+- February 1, 2027 coverage: select and enroll by January 31, 2027 (5:00 am ET, February 1, 2027).
+- Current 2026 enrollees who do not make an active plan selection by December 22, 2026 are automatically re-enrolled effective January 1, 2027.
+- CMS encourages agents and brokers to help consumers update applications and select plans.
+- No state-exchange-specific notes; applies to HealthCare.gov states only.

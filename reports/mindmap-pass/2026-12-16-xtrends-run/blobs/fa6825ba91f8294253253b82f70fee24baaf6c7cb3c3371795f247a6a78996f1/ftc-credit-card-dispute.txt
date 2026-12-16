@@ -1,0 +1,5 @@
+URLs: https://consumer.ftc.gov/articles/what-do-if-youre-billed-things-you-never-got-or-you-get-unordered-products ; https://consumer.ftc.gov/articles/using-credit-cards-and-disputing-charges
+Retrieved: 2026-12-16T16:52:20Z (WebSearch summary of FTC pages; page-level fetch of the exact URLs should be re-confirmed by WRITE if a claim is lifted)
+- Under the Fair Credit Billing Act a credit card charge for something not delivered is a billing error; dispute in writing within 60 days of the first statement showing it.
+- Issuer acknowledges within 30 days, resolves within two billing cycles (max 90 days). Cardholder need not pay the disputed amount during investigation.
+- Quality disputes are not billing errors. Debit card protections differ.

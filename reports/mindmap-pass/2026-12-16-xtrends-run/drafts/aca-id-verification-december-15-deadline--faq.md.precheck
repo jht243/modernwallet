@@ -1,0 +1,7 @@
+### What is the ACA deadline for January 1 coverage?
+
+For [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/) states, the Affordable Care Act (ACA) deadline for January 1 coverage is December 22, 2026 (5:00 a.m. ET December 23), moved from December 15 per the [CMS bulletin](https://content.govdelivery.com/accounts/USCMSHIM/bulletins/4367295). Current enrollees who take no action are automatically re-enrolled for January 1, while anyone selecting February 1 coverage must enroll by Jan 31 (5:00 a.m. ET Feb 1). State exchanges set their own dates: as of Dec 14, [Georgia Access](https://oci.georgia.gov/press-releases/2026-12-11/georgia-access-announces-enrollment-extension-and-system-maintenance) and [Pennie](https://www.pennie.com) list December 22, [Get Covered Illinois](https://getcovered.illinois.gov/latest-news.html) lists December 31, and [Nevada Health Link](https://www.nevadahealthlink.com) states December 31 without a confirmed extension.
+
+### Can I still enroll after Dec 22?
+
+Yes, you can still enroll by Jan 31 (5:00 a.m. ET Feb 1) for a February 1 start in HealthCare.gov states. That later timeline leaves 31 uncovered January days, and your coverage begins only after you pay your first premium to your insurer. If you live in a state-based exchange state, check your own exchange for separate notices, while Medicaid and the Children's Health Insurance Program (CHIP) accept applications year-round.

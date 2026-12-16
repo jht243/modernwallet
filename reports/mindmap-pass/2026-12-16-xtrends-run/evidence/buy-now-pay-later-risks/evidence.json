@@ -1,0 +1,184 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-write",
+  "route": "/guides/buy-now-pay-later-risks/",
+  "readerQuestion": "Which purchases does Klarna buyer protection not cover, and how do I get a refund? [verb-only - no PAA; ac 'what is klarna buyer protection', 'how does klarna buyer protection work']",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/approval-manifest.json",
+      "sha256": "a36d95ba08f930ee1650f8dc30865f58ecc76aceaee93f6927909c76c00e3c28"
+    },
+    "review": {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/chart-review.json",
+      "sha256": "958635a0cde97f95c49fc452dffa64be33e63267be1cbd828286e7be586ab52e"
+    },
+    "actionId": "A2"
+  },
+  "presentation": {
+    "medium": "text + comparison table",
+    "placement": "Existing guide, new first section",
+    "reason": "Three finite purchase types show where buyer protection stops; static table is enough.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "The three finite cases decide the answer without reader inputs; the existing matched calculator is linked beside the table for readers who want their own numbers, so no new tool is built."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static table is quicker to read."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "The live guide has no Klarna or FTC buyer-protection content and says protections depend on user agreements, so the reader cannot tell which purchases Klarna buyer protection left out or how to get money back.",
+  "finding": "Per the FTC (Dec 15, 2026), services and event purchases (concert tickets, flights, accommodations) and purchases made with the Klarna One-Time Card were excluded from buyer protection. Klarna agreed to pay $16 million under a proposed order subject to court approval, and per Payments Dive did not admit or deny the allegations. The FTC release does not state a refund amount or process, so for excluded purchases a credit card's billing-error rights are the documented route.",
+  "conditions": "Order is proposed and needs court approval. Modeled amounts are hypothetical, not Klarna data or a measured refund rate. Scenario A is outside the FTC-listed exclusions but the FTC alleges the protection claims were misleading overall, so it is not a guarantee. FCBA applies only to credit-card payments.",
+  "whatWouldChange": "The court approving or altering the order, Klarna changing its buyer-protection terms, or a merchant delivering the service or goods.",
+  "caseSelection": {
+    "path": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/cases.json",
+    "sha256": "3fd45bc29dc1ede02260451ebf6cdf23d7e1dcf2e0083ce80e2413bbfaf647d5"
+  },
+  "caseDecisions": "cases.json records are email-marketing and operator contexts with no honest overlap with BNPL buyer-protection exclusions; none used. anchor-exempt: the anchor is our own exposure model.",
+  "sourceArtifacts": [
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/cms-extension-bulletin.txt",
+      "sha256": "a6fd95b069f407c53b9ad1e7bc71bbd3570c048da5aedf7a7788bd2fd4d31d0e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-credit-card-dispute.txt",
+      "sha256": "fa6825ba91f8294253253b82f70fee24baaf6c7cb3c3371795f247a6a78996f1"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-klarna-press-release.txt",
+      "sha256": "a3a6bca882ee7e33d1400c923a8ed5af64413a12b5a96ab0bb5d26933d85520d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/idaho-check.txt",
+      "sha256": "08f0b57c7aef17dcc59ab2c78fb3f53489ea45702e43d872121c7225278d5a83"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/nbc-reuters-aca-extension.txt",
+      "sha256": "32c758a9c1d8885cc4e9033b17c0c7edb05bdab19e523dedcb423d5b2e6dd15d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/paymentsdive-klarna.txt",
+      "sha256": "f494f40f7f5360f05d7fcee7f6f6a50e491a14fa6e60d09b4d0e0cb15d57edf8"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/coverage-lookup.txt",
+      "sha256": "0e16d9498119f381807eeaebc9447044027192c6be7e620c44aab16c36bffb03"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/keyword-volumes.json",
+      "sha256": "9de66140f277726b95013e518c6ef5420eae18728b4d486242fdfdefa0b8c69f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/serp.json",
+      "sha256": "80802b3106a7eba51cda16d9727f7ea0cb98357468436a678b0dd1090279480d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/ac-klarna.csv",
+      "sha256": "252d40eb86bb96c367ad9346c63d32ae50393b875cde8cc568af00e388c4821f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/ac-aca.csv",
+      "sha256": "44dff869cac7fa931a383e8208559c71c55856c0fa67ba162e4d1a2fcd03efac"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/aca-id-verification-december-15-deadline/model-output.json",
+      "sha256": "537c72b86cc9020de33d2cbf40b4d904e68ccd95790e80d7bf23224b7270c46f"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/aca-id-verification-december-15-deadline/model.py",
+      "sha256": "de9b2b256763e6c9167d48b6d62d878094e616c6a067bb0cc5736a8bf3f8f1d0"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model-output.json",
+      "sha256": "15858daf7cadd63b8af2ff8abae3a9475a459eb775c2f70c6c86ca79f167c10e"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model.py",
+      "sha256": "9a47d005aa4e16e4e631a09152dce5c212be0c645034503776fb9ce07dcae89d"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/brief.txt",
+      "sha256": "02de57d471a032317dee3aceb66cf6d4a77b5cc0ba8f8fe566ba84b9ceaa23ce"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/cms-raw-4367295.txt",
+      "sha256": "3291f5b4827fae53650c8b7b8a66b6f27afb2df42395c93a471600b6ee4f1bc5"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/paymentsdive-raw.txt",
+      "sha256": "155e8dd1cdca2a0505ca67ef909cacdadcfa9a96804db8d04a8f742b9c4cb6d3"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-klarna-refetch.txt",
+      "sha256": "27a27243eafeae3ac2894997afb5e255661c681b7749503169cc4e3812291cae"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-credit-card-refetch.txt",
+      "sha256": "52e12dfd38f654ac82f03f0d9a7916880ff17f98bdebca0c1b5535fdd38f8614"
+    }
+  ],
+  "method": "Three hypothetical purchases ($150 goods via standard Klarna checkout, $300 concert tickets via standard checkout, $600 flight via One-Time Card). Each is flagged excluded or not by the FTC-listed categories; amount outside listed protection is summed ($900 of $1,050).",
+  "units": "USD",
+  "limitations": "Hypothetical amounts; the 85.7% share is an artifact of the three chosen purchases, not a market statistic. No refund rate, claim outcome or Klarna policy detail is modeled. Modeled, not tested.",
+  "counterexample": "Walk away from skipping Klarna if the merchant delivers and the purchase is ordinary goods that the FTC does not list as excluded. For tickets, flights or lodging, paying with a credit card instead keeps the written-dispute route open. This flips if the merchant delivers, the court changes the order terms, or Klarna changes its policy.",
+  "execution": {
+    "command": [
+      "python3",
+      "-c",
+      "import os;os.chdir('reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks');exec(open('model.py').read())"
+    ],
+    "code": {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model.py",
+      "sha256": "9a47d005aa4e16e4e631a09152dce5c212be0c645034503776fb9ce07dcae89d"
+    },
+    "inputs": [
+      {
+        "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/cms-extension-bulletin.txt",
+        "sha256": "a6fd95b069f407c53b9ad1e7bc71bbd3570c048da5aedf7a7788bd2fd4d31d0e"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-credit-card-dispute.txt",
+        "sha256": "fa6825ba91f8294253253b82f70fee24baaf6c7cb3c3371795f247a6a78996f1"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-klarna-press-release.txt",
+        "sha256": "a3a6bca882ee7e33d1400c923a8ed5af64413a12b5a96ab0bb5d26933d85520d"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/idaho-check.txt",
+        "sha256": "08f0b57c7aef17dcc59ab2c78fb3f53489ea45702e43d872121c7225278d5a83"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/nbc-reuters-aca-extension.txt",
+        "sha256": "32c758a9c1d8885cc4e9033b17c0c7edb05bdab19e523dedcb423d5b2e6dd15d"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/paymentsdive-klarna.txt",
+        "sha256": "f494f40f7f5360f05d7fcee7f6f6a50e491a14fa6e60d09b4d0e0cb15d57edf8"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/cms-raw-4367295.txt",
+        "sha256": "3291f5b4827fae53650c8b7b8a66b6f27afb2df42395c93a471600b6ee4f1bc5"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/paymentsdive-raw.txt",
+        "sha256": "155e8dd1cdca2a0505ca67ef909cacdadcfa9a96804db8d04a8f742b9c4cb6d3"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-klarna-refetch.txt",
+        "sha256": "27a27243eafeae3ac2894997afb5e255661c681b7749503169cc4e3812291cae"
+      },
+      {
+        "path": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-credit-card-refetch.txt",
+        "sha256": "52e12dfd38f654ac82f03f0d9a7916880ff17f98bdebca0c1b5535fdd38f8614"
+      }
+    ],
+    "output": {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model-output.json",
+      "sha256": "15858daf7cadd63b8af2ff8abae3a9475a459eb775c2f70c6c86ca79f167c10e"
+    }
+  }
+}

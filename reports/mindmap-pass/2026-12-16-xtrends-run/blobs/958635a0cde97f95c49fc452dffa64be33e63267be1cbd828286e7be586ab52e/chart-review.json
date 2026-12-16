@@ -1,0 +1,80 @@
+{
+  "jobId": "xtrends-2026-12-16",
+  "reviewer": "chart-reviewer",
+  "round": 1,
+  "manifestSha256": "2a6cc4295386d1942e9eaae3af4e535958c18c18467313e31ee9f66efc6b349f",
+  "manifestFileSha256": "a36d95ba08f930ee1650f8dc30865f58ecc76aceaee93f6927909c76c00e3c28",
+  "readinessSha256": "a076322cdb4f0e856f08290c1d40855aed899366fd8ac119e18801595552656b",
+  "verdict": "PASS",
+  "evidence": "Independent Round 1 review by chart-reviewer (distinct from author mindmap-build). Own preflight bundle: 32/32 parts delivered, check status delivery-complete-sources-current (preflight-chart-review). Read from disk: research/sources/*.txt (CMS bulletin, NBC/Reuters, FTC Klarna release, Payments Dive, FTC dispute pages, Idaho check), coverage-lookup.txt, ac-aca.csv, ac-klarna.csv, keyword-volumes.err, serp.json, evidence/*/model.py outputs, readiness.md, approval-manifest.json, draft-chart.md, reports/x-trends/2026-12-16.md, and the live page records in src/data/guides.ts and src/data/reviewer-notes.ts. No live fetch was made (primary sources present on disk, but see S1). PASSED: (a) Intake accounting: 2 ENRICH candidates, both mapped to actions A1/A2; thinkorswim drop recorded with reason; Idaho Dec 18 correctly excluded (no source found). (b) Duplicate check: coverage_lookup shows exact-slug existing pages for both; ENRICH is the right lever, no new page, no cannibalization. (c) Facts on disk: CMS bulletin supports Dec 22 / 5:00 a.m. ET Dec 23, Jan 31 / Feb 1, auto re-enrollment; FTC release supports $16M, exclusions (services and event purchases, One-Time Card), no stated refund amount/method; 10-year reporting correctly attributed to Payments Dive only. (d) Model arithmetic reproduced: 6 days Dec 16 to Dec 22, 31 gap days, 900 of 1,050 = 85.7%. (e) Testing/labels: financial/insurance topics excluded from section G; modeled only, no tested label; honest. (f) Keyword evidence honestly labeled estimate/unavailable; SERP unread recorded; fresh-trend rule. (g) 5-signal plan present for both pages, Publisher's Take re-registration under both aliases for ACA and new registration for BNPL. (h) Takeaways are intent-based with change conditions. FAILED: the plan is incomplete on affected routes and on the ACA metadata decision (F1, F2), and several claim-scope guardrails must be written into the WRITE/AUDIT obligations (F3-F7). None is a liabilityBlock or duplicate-collision; all are carry-forward capable.",
+  "findings": [
+    {
+      "id": "F1",
+      "severity": "substantive",
+      "title": "Inherited stale Dec 15 anchor text on two other routes is not in scope",
+      "detail": "src/data/benefits-comparisons.ts line 188 links with 'what to do if ID verification stalls before December 15' and src/data/benefits-spokes.ts line 104 with 'finish enrollment by December 15 when ID checks stall' to the ACA guide. After the CMS extension these rendered sentences contradict the corrected destination and are not listed in any action, REQ acceptance, or readiness. _rendered-page-audit / rpa-prepare-answer-and-scope requires enumerating every route affected by link/date changes.",
+      "fix": "Add action A3 (bucket 'add internal links' or 'update existing body text', targeted anchor/sentence edits only, link-only so no updated-date bump unless the sentence meaning changes) for the benefits comparison route containing line 188 and the benefits spoke containing line 104; or record in readiness an explicit decision that the anchor text is accepted as a page-title reference with the new title. Also grep the whole repo (src/data/*.ts, search-index.json, hub/card listings, sitemap lastmod) for other 'aca-id-verification' / 'Dec 15' referrers before WRITE and list the enumerated routes in the handoff."
+    },
+    {
+      "id": "F2",
+      "severity": "substantive",
+      "title": "ACA title/H1/meta description change is not an actual action and ignores the Phase 2 gates",
+      "detail": "Readiness says metadata is 'treated as a factual correction inside the body row'. The manifest has no 'update existing metadata' action, REQ-1 mentions metadata, and the page was last updated 2026-12-14 (2 days ago), so Phase 2 Gate 1 (<7 days hard defer) would otherwise block a metadata rewrite. The current title, H1 and meta ('Dec 15 Deadline', 'Enroll by December 15') are now false. Reviewer ruling: correcting a now-false deadline in title/H1/meta description is a permitted factual correction (not a metadata experiment) and may bypass the cooldown, but only if it is explicit.",
+      "fix": "Record the ruling in the manifest/handoff: 'factual correction exception to Phase 2 cooldown, slug unchanged'. Specify new title (50-60 chars, e.g. around 'ACA Jan 1 Deadline Extended to Dec 22 and ID Steps'), H1, metaDescription, cardBlurb, JSON-LD headline/description/dateModified, 'updated' date, and sitemap lastmod. Keep the slug. Do not leave 'Dec 15' in title/H1/meta except as history. AUDIT must check rendered <title>, meta description, og/twitter tags, schema and search-index.json."
+    },
+    {
+      "id": "F3",
+      "severity": "substantive",
+      "title": "Stale-statement inventory for the ACA page must be explicit and include Jan 15 and the Publisher's Take",
+      "detail": "The existing page carries Dec 15 / 1 day / Jan 15 statements in introText, 'States That Extended the Dec 15 Deadline' table (HealthCare.gov row Dec 15 / 1 day), 'Enroll by Dec 15 for Jan 1 Coverage' timeline bullets (including 'January 15: Open enrollment ends'), 'Check Your Subsidy Before You Pay', 'Who This Is Not For', 'What Happens If You Miss Dec 15' (31 days, Dec 16-Jan 15 window, broker-extension-request paragraph now obsolete), 'Our Takeaway', FAQs ('Which states extended the ACA December 15 deadline?') and sources. The existing registered Publisher's Take says 'do not count on an extension' (reviewer-notes.ts 688/693), now false. CMS source on disk confirms Jan 31 for Feb 1 coverage but does not itself state the new open-enrollment end date; do not assert 'open enrollment ends Jan 31' beyond what the CMS bulletin says.",
+      "fix": "WRITE must replace every item above, re-register both aliases with reviewedDate December 16, 2026, and AUDIT must full-text search the rendered page for 'Dec 15', 'December 15', 'Jan 15', 'January 15', '1 day' and 'do not count on an extension' and justify each remaining hit as history. Describe the Feb 1 window as 'enroll by Jan 31 (5:00 a.m. ET Feb 1)' per the bulletin."
+    },
+    {
+      "id": "F4",
+      "severity": "substantive",
+      "title": "Primary sources on disk are WebFetch summaries, not verbatim page text",
+      "detail": "cms-extension-bulletin.txt, ftc-klarna-press-release.txt and ftc-credit-card-dispute.txt are explicitly tool summaries (the builder flagged it). The CMS and FTC pages are the sole support for central dated and consequential claims. Preparation cannot be treated as verbatim-verified for quoted wording, the 5:00 a.m. ET times, the exact exclusion list or the FCBA 60-day/two-cycle figures.",
+      "fix": "WRITE re-fetches (raw text, URL, UTC timestamp saved to research/sources/) the CMS bulletin 4367295, the FTC Klarna release, and the two FTC consumer dispute pages before any quoted wording, time, or figure is used; any claim that cannot be matched to raw text is narrowed or attributed to the secondary source. AUDIT independently re-reads the same raw files. Do not put quotation marks around any phrase not found in raw text."
+    },
+    {
+      "id": "F5",
+      "severity": "substantive",
+      "title": "Klarna order status and refund framing must not overstate",
+      "detail": "The FTC summary says the order is a proposed stipulated order that takes force only after the S.D.N.Y. judge approves it, Klarna neither admitted nor denied (Payments Dive), and the release gives no refund amount or distribution method. A2 answer says 'file a dispute with Klarna and use a credit card's billing-error rights for excluded purchases', which is over-broad: FCBA billing-error rights attach to credit-card charges, not to Klarna One-Time Card purchases or Klarna installment loans, and quality disputes are not billing errors (per the FTC dispute summary on disk). The scout line 'how to get a refund' invites a promised refund path that the sources do not provide.",
+      "fix": "Page must say 'proposed order, subject to court approval', 'settle allegations', 'did not admit or deny' (Payments Dive), and must not say consumers will be refunded or that the $16M funds refunds unless the raw FTC text says so. Advice: for service/event/travel purchases, paying with a credit card (not Klarna) is what preserves FCBA/chargeback rights; Klarna One-Time Card purchases are not stated to carry them. Keep the 10-year reporting line attributed to Payments Dive unless the raw FTC text confirms it. Do not use the scout's x.com/tech.eu links as sources; cite the FTC release and Payments Dive."
+    },
+    {
+      "id": "F6",
+      "severity": "substantive",
+      "title": "Modeled scenario labeling and counterexample integrity",
+      "detail": "BNPL model-output.json scenario A ($150 physical goods, standard checkout) is marked 'excluded_by_ftc_listed_categories: false' and 'amount_outside_listed_buyer_protection: 0'; the FTC allegation is that buyer protection claims were misleading overall, so scenario A must not read as 'protected'. The 85.7% share is of a hypothetical $1,050 basket and can be misread as a statistic. ACA model: premium example $281.15 is the on-page calculator example and the 6-day count for Georgia/Pennsylvania uses dates sourced Dec 11/14 and not re-verified.",
+      "fix": "Table headers and copy: 'hypothetical amounts, modeled by us from FTC-listed exclusions; not a measured refund rate', scenario A phrased 'not among the categories the FTC lists as excluded' with the allegation caveat; do not present 85.7% as a market statistic. Walk-away must state the condition that flips the recommendation (merchant delivers; court order terms change; Klarna policy change). ACA state rows keep 'as of Dec 14' attribution or are re-checked on the state sites; Nevada stays unconfirmed; Idaho not stated. Visible attribution: 'In our internal date and exposure modeling...' with inputs beside the table; no 'tested' wording anywhere (including inherited 'Tested' bylines/footer promises, which AUDIT must inspect on the rendered pages)."
+    },
+    {
+      "id": "F7",
+      "severity": "mechanical",
+      "title": "Placement, date and registry mechanics to carry into WRITE",
+      "detail": "BNPL slug/title/H1 are unchanged per plan but metaDescription/intro need the $16 million number+unit hook in paragraph 1; new section must land at offset <40% with 180-240 words, table, walk-away, link to /budget/monthly-budget-calculator/ or /credit-card-payoff/, and Publisher's Take registered under both '/guides/buy-now-pay-later-risks/' and '/buy-now-pay-later-risks/'. Both pages need updated + dateModified bumps, sitemap lastmod, IndexNow only after live 200. The intro of the BNPL page says protections depend on user agreements; ensure new section agrees and that the existing CFPB-withdrawal statement is not contradicted.",
+      "fix": "Carry as WRITE/AUDIT checklist items; no manifest rewrite needed.",
+      "status": "resolved"
+    }
+  ],
+  "resolvedFindingIds": [
+    "F7"
+  ],
+  "requestCoverage": [
+    {
+      "requirementId": "REQ-1",
+      "status": "PASS",
+      "evidence": "Plan covers the CMS Dec 22 / Jan 31 / auto re-enrollment / state caveat / Idaho exclusion on the ACA page itself, but REQ-1 and its acceptance mention metadata, which is not an explicit action and conflicts with Phase 2 cooldown (F2), the stale-statement inventory is incomplete (F3), and two other routes carry the stale Dec 15 anchor text without an owning action (F1). Raw-source re-fetch is required (F4). Request would be satisfied once F1-F4 are carried.",
+      "priorStatus": "FAIL"
+    },
+    {
+      "requirementId": "REQ-2",
+      "status": "PASS",
+      "evidence": "Plan satisfies REQ-2: P1 $16 million hook, excluded categories and One-Time Card from the FTC release on disk, explicit statement that the release gives no refund amount or method, modeled 3-scenario table with walk-away, calculator link and new Publisher's Take. Subject to F4-F6 wording guardrails, which narrow rather than change the plan."
+    }
+  ],
+  "atReviewLimit": true,
+  "priorVerdictRetained": "FAIL"
+}

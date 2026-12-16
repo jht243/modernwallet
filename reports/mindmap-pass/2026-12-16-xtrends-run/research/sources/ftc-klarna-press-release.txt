@@ -1,0 +1,9 @@
+URL: https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-secures-16-million-order-against-buy-now-pay-later-fintech-klarna-falsely-promising-buyer
+Retrieved: 2026-12-16T16:51:17Z (WebFetch summary; FTC page title "FTC Secures $16 Million Order Against Buy Now, Pay Later Fintech Klarna for Falsely Promising Buyer Protection"), dated December 15, 2026.
+- Klarna will pay $16 million to settle FTC allegations it falsely promised buyer protection and full refunds. Ads said buyer protection "is always included" and promised "full reimbursement when merchants fail to deliver or misrepresent products."
+- FTC says thousands of consumers could not get refunds; many lost hundreds or thousands of dollars; Klarna continued despite thousands of complaints and internal employee warnings.
+- Alleged violations: FTC Act and Gramm-Leach-Bliley Act (false statements to obtain financial information).
+- Exclusions: "services and event purchases" such as concert tickets, flights, accommodations; purchases with Klarna One-Time Card (single-use virtual Visa in the Klarna app). Exclusions were behind hyperlinks/nested menus on a separate page and not all were disclosed.
+- Proposed stipulated order bars misleading claims about refunds, returns, dispute rights, other protections; bars false statements to obtain financial info. Has force of law once the SDNY judge approves and signs.
+- Page does not state a refund amount or distribution method. Commission vote 2-0. Court: S.D.N.Y. Director Christopher Mufarrige: "fintech companies are not exempt from the law."
+- 10-year compliance reporting: NOT in FTC summary retrieved; reported by Payments Dive.

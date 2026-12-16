@@ -1,0 +1,1 @@
+Klarna's excluded categories hit big-ticket travel and events, so buyer protection is thinnest right where you're spending the most money. If you're booking flights, lodging, or concert tickets, paying with a credit card instead of Klarna keeps the card dispute process open, so check that before you tap.

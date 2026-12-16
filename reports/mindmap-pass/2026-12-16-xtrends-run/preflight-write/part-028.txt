@@ -1,0 +1,68 @@
+     "sha256": "80802b3106a7eba51cda16d9727f7ea0cb98357468436a678b0dd1090279480d",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/252d40eb86bb96c367ad9346c63d32ae50393b875cde8cc568af00e388c4821f/ac-klarna.csv",
+      "sha256": "252d40eb86bb96c367ad9346c63d32ae50393b875cde8cc568af00e388c4821f",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/ac-klarna.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/44dff869cac7fa931a383e8208559c71c55856c0fa67ba162e4d1a2fcd03efac/ac-aca.csv",
+      "sha256": "44dff869cac7fa931a383e8208559c71c55856c0fa67ba162e4d1a2fcd03efac",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/ac-aca.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/537c72b86cc9020de33d2cbf40b4d904e68ccd95790e80d7bf23224b7270c46f/model-output.json",
+      "sha256": "537c72b86cc9020de33d2cbf40b4d904e68ccd95790e80d7bf23224b7270c46f",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/aca-id-verification-december-15-deadline/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/de9b2b256763e6c9167d48b6d62d878094e616c6a067bb0cc5736a8bf3f8f1d0/model.py",
+      "sha256": "de9b2b256763e6c9167d48b6d62d878094e616c6a067bb0cc5736a8bf3f8f1d0",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/aca-id-verification-december-15-deadline/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/15858daf7cadd63b8af2ff8abae3a9475a459eb775c2f70c6c86ca79f167c10e/model-output.json",
+      "sha256": "15858daf7cadd63b8af2ff8abae3a9475a459eb775c2f70c6c86ca79f167c10e",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/9a47d005aa4e16e4e631a09152dce5c212be0c645034503776fb9ce07dcae89d/model.py",
+      "sha256": "9a47d005aa4e16e4e631a09152dce5c212be0c645034503776fb9ce07dcae89d",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model.py"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 0,
+    "reworks": 0
+  },
+  "siteId": "jht243/modernwallet",
+  "findings": [],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-16-xtrends-run/handoff-write.json",
+    "sha256": "7800a12dc7032fc0f8f3a47a8199ac059cebe08bc18aa93baa0a98fdee11649d"
+  }
+}
+

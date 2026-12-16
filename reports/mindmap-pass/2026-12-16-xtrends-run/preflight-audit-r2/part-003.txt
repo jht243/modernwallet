@@ -1,0 +1,119 @@
+06a7eba51cda16d9727f7ea0cb98357468436a678b0dd1090279480d/serp.json",
+      "sha256": "80802b3106a7eba51cda16d9727f7ea0cb98357468436a678b0dd1090279480d",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/serp.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/252d40eb86bb96c367ad9346c63d32ae50393b875cde8cc568af00e388c4821f/ac-klarna.csv",
+      "sha256": "252d40eb86bb96c367ad9346c63d32ae50393b875cde8cc568af00e388c4821f",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/ac-klarna.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/44dff869cac7fa931a383e8208559c71c55856c0fa67ba162e4d1a2fcd03efac/ac-aca.csv",
+      "sha256": "44dff869cac7fa931a383e8208559c71c55856c0fa67ba162e4d1a2fcd03efac",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/ac-aca.csv"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/537c72b86cc9020de33d2cbf40b4d904e68ccd95790e80d7bf23224b7270c46f/model-output.json",
+      "sha256": "537c72b86cc9020de33d2cbf40b4d904e68ccd95790e80d7bf23224b7270c46f",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/aca-id-verification-december-15-deadline/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/de9b2b256763e6c9167d48b6d62d878094e616c6a067bb0cc5736a8bf3f8f1d0/model.py",
+      "sha256": "de9b2b256763e6c9167d48b6d62d878094e616c6a067bb0cc5736a8bf3f8f1d0",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/aca-id-verification-december-15-deadline/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/15858daf7cadd63b8af2ff8abae3a9475a459eb775c2f70c6c86ca79f167c10e/model-output.json",
+      "sha256": "15858daf7cadd63b8af2ff8abae3a9475a459eb775c2f70c6c86ca79f167c10e",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model-output.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/9a47d005aa4e16e4e631a09152dce5c212be0c645034503776fb9ce07dcae89d/model.py",
+      "sha256": "9a47d005aa4e16e4e631a09152dce5c212be0c645034503776fb9ce07dcae89d",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/evidence/buy-now-pay-later-risks/model.py"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/cbd235686c9c90d1707f09481edacd33d572c82235724baf2e962bae7dfd9c01/review.json",
+      "sha256": "cbd235686c9c90d1707f09481edacd33d572c82235724baf2e962bae7dfd9c01",
+      "checkedAt": "2026-12-16T17:19:32.972153+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Recorded independent Phase 4 rendered-page audit report",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/audit/review.json"
+    }
+  ],
+  "reviewCounters": {
+    "reviews": 1,
+    "reworks": 1
+  },
+  "siteId": "jht243/modernwallet",
+  "snapshot": {
+    "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/883e51cee2a412eb758be6c8a625b9b405107e9e1c636bd1595e6dbe591cb397/preview-snapshot-r2.json",
+    "sha256": "883e51cee2a412eb758be6c8a625b9b405107e9e1c636bd1595e6dbe591cb397",
+    "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/audit/preview-snapshot-r2.json"
+  },
+  "findings": [
+    {
+      "id": "ACA-1",
+      "status": "open",
+      "evidence": "FIX table: 'New or changing enrollee finishes by Dec 22' -> 'New enrollee, or current enrollee switching plans, finishes by Dec 22'; 'Misses Dec 22 but enrolls by Jan 31' -> 'New enrollee with no 2026 plan misses Dec 22 but enrolls by Jan 31'. FIX miss section: 'if you are a new or changing enrollee and you enroll by Jan 31' -> 'if you have no 2026 marketplace plan and you enroll by Jan 31'; add: 'Current enrollees who want a different plan and miss December 22 are auto re-enrolled for January 1 in their current plan, and a plan selected by January 31 starts February 1 per the CMS bulletin; confirm any gap on HealthCare.gov.' FIX Takeaway: 'A miss means a Feb 1 start and 31 uncovered January days.' -> 'For a new enrollee, a miss means a Feb 1 start and 31 uncovered January days.' FIX Publisher's Take (both reviewer-notes.ts aliases, keep 2 sentences): '...so you don't risk a February 1 start date and 31 uncovered January days.' -> '...so a new enrollee does not risk a February 1 start date and 31 uncovered January days.' FIX FAQ 'Can I still enroll after Dec 22?': 'That later timeline leaves 31 uncovered January days' -> 'For someone with no 2026 plan, that later timeline leaves 31 uncovered January days'."
+    },
+    {
+      "id": "ACA-2",
+      "status": "open",
+      "evidence": "FIX intro: 'while state exchanges follow their own dates, as shown in our first section with dates as of Dec 14.' -> 'while state exchanges follow their own dates (table below, as of Dec 14).' FIX Who This Is Not For: 'read the state dates in the section above as of Dec 14 and check your exchange directly' -> 'use the state table dated Dec 14 as a starting point and check your exchange directly'."
+    },
+    {
+      "id": "ACA-3",
+      "status": "open",
+      "evidence": "FIX: 'under a CMS bulletin that moved the deadline' -> 'under a Centers for Medicare & Medicaid Services (CMS) bulletin that moved the deadline'; then change the later 'another notice from the Centers for Medicare & Medicaid Services (CMS)' to 'another notice from CMS'."
+    },
+    {
+      "id": "ACA-4",
+      "status": "open",
+      "evidence": "FIX Publisher's Take (both aliases): 'that hard deadline' -> 'the December 22 cutoff'."
+    },
+    {
+      "id": "ACA-5",
+      "status": "open",
+      "evidence": "FIX benefits-comparisons.ts ~188: 'Marketplace Open Enrollment: November 1 to January 15. Enroll by December 15 for coverage that starts January 1, or by January 15 for coverage that starts February 1. See [what to do if ID verification stalls before December 15]' -> 'Marketplace Open Enrollment in HealthCare.gov states: enroll by December 22, 2026 (5:00 a.m. ET December 23) for coverage that starts January 1, or by January 31, 2027 (5:00 a.m. ET February 1) for coverage that starts February 1. See [what to do if ID verification stalls before December 22]'. FIX benefits-spokes.ts ~104: '[finish enrollment by December 15 when ID checks stall]' -> '[finish enrollment by December 22 when ID checks stall]'. Link-only/anchor edits: keep other date fields unless sentence meaning is treated as substantive (it is a date correction, so bump updated). Capture and audit both routes before publishing. public/search-index.json already shows the Dec 22 title."
+    },
+    {
+      "id": "ACA-6",
+      "status": "open",
+      "evidence": "Next refresh: re-fetch the KFF, CMS fact sheet and HealthSherpa pages and save raw text; until then keep the existing attribution in prose."
+    },
+    {
+      "id": "ACA-7",
+      "status": "open",
+      "evidence": "Consider a future slug change with a 301 redirect; do not change it in this run."
+    },
+    {
+      "id": "R1-1-checks-linksAndIndexability",
+      "status": "open",
+      "evidence": "Canonical, no robots noindex, external primary links present and first company mentions linked in rendered HTML. FAIL on inherited contradiction on other routes: benefits-comparisons.ts line 188 and benefits-spokes.ts line 104 still link here with 'December 15' (finding ACA-5); CMS acronym used before its definition (ACA-3)."
+    },
+    {
+      "id": "R1-1-checks-sourceSupport",
+      "status": "open",
+      "evidence": "Checked against research/

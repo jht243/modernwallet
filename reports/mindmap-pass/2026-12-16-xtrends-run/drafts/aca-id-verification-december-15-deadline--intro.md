@@ -1,0 +1,5 @@
+The Affordable Care Act (ACA) enrollment deadline for January 1 coverage is December 22, 2026, leaving 6 days from December 16 to finish your application on [HealthCare.gov](https://www.healthcare.gov/quick-guide/dates-and-deadlines/). Current enrollees who do not act are auto re-enrolled for January 1, and you should ask your insurer for the first-payment date.
+
+Missing December 22 leaves 31 uncovered January days before February 1 coverage starts when you enroll by Jan 31 (5:00 a.m. ET Feb 1). The new ID rules apply across 29 federal-marketplace states, while state exchanges follow their own dates, as shown in our first section with dates as of Dec 14.
+
+You have three ways to resolve a stalled identification (ID) review: answer credit questions through [Experian](https://www.experian.com/), complete a selfie check via [Persona](https://withpersona.com/) or [ID.me](https://www.id.me/), or upload documents yourself through a federal account.

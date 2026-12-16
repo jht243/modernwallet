@@ -1,0 +1,1 @@
+With only six days left until the December 22 HealthCare.gov cutoff, you don't want to leave your plan selection to the final hours. Because identity checks can take several tries, work backward from that hard deadline so you don't risk a February 1 start date and 31 uncovered January days.

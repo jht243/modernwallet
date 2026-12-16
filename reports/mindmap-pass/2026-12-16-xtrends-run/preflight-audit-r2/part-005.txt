@@ -1,0 +1,30 @@
+if the merchant delivers', which is not a reason to use Klarna for excluded categories, and it tells readers to 'skip the card switch' for goods while saying even eligible orders lacked guaranteed refunds (BNPL-1, BNPL-2)."
+    },
+    {
+      "id": "R1-2-factualReview-centralFacts",
+      "status": "open",
+      "evidence": "Checked against research/sources/paymentsdive-raw.txt (verbatim) and the FTC summary files; FTC page raw fetch failed (raw/ftc-klarna.html is a 1,301-byte error page, curl 404), so FTC-only statements are summary-level. Core settlement facts verified against Payments Dive raw; failures are the overstated 'even eligible orders lacked guaranteed refunds', the flat 'FTC release does not state a refund process', and the muddled counterexample."
+    },
+    {
+      "id": "R1-2-factualReview-consequentialClaims",
+      "status": "open",
+      "evidence": "Strongest counterexample: the FCBA covers billing errors (for example goods not delivered as agreed), not quality disputes, and the page's FAQ says readers 'can rely on' it; and the order is only proposed, so refund and dispute-right negatives rest on summary-level sources (BNPL-3, BNPL-4)."
+    },
+    {
+      "id": "R1-2-factualReview-recommendationSupport",
+      "status": "open",
+      "evidence": "Using a credit card for flights, lodging and event tickets is a reasonable inference from the FTC exclusion list, but the 'walk away from Klarna' wording, the 'use Klarna only for ordinary goods' advice and the merchant-delivers flip condition go beyond the sources (BNPL-1)."
+    },
+    {
+      "id": "R1-2-factualReview-seoQuality",
+      "status": "open",
+      "evidence": "Title 52 chars, meta description and Title Case headings OK, word count 3,061 above floor, FAQ schema, internal calculator links present. FAIL: 37-word opening sentence, page self-reference 'The guide starts with...', CFPB undefined at first use, monotone rhythm sentences 18 to 28 (BNPL-6, BNPL-7, BNPL-8)."
+    }
+  ],
+  "resolvedFindingIds": [],
+  "handoff": {
+    "path": "reports/mindmap-pass/2026-12-16-xtrends-run/handoff-audit-r2.json",
+    "sha256": "61ddf38fc18d38c3bdb442434828b63d7ba83715f83bd91903e93aafe48d6f58"
+  }
+}
+

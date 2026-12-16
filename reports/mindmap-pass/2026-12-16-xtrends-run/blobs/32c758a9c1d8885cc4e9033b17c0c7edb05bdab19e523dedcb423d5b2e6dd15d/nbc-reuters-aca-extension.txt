@@ -1,0 +1,3 @@
+URL: https://www.nbcnews.com/health/health-care/trump-administration-extends-obamacare-enrollment-period-rcna614901
+Retrieved: 2026-12-16T16:51:17Z (WebFetch summary)
+Dated Dec 16 2026 (Reuters via NBC). Jan 1 coverage enrollment now closes Dec 22, up from Dec 15. Per WSJ, Feb coverage enrollment runs to end of January (HHS did not confirm to Reuters; CMS bulletin does confirm Jan 31). Reason: insurers/agents reported technical glitches; brokers complained identity-verification requirements led to more paperwork and glitches (JPMorgan analysts). AHIP spokesman Chris Bond quoted. Article does NOT cover auto re-enrollment or Idaho/state deadlines.

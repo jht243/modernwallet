@@ -1,0 +1,25 @@
+{
+ "scenarios": [
+  {
+   "name": "A: $150 physical goods, paid via standard Klarna checkout",
+   "excluded_by_ftc_listed_categories": false,
+   "amount": 150,
+   "amount_outside_listed_buyer_protection": 0
+  },
+  {
+   "name": "B: $300 concert tickets, paid via standard Klarna checkout",
+   "excluded_by_ftc_listed_categories": true,
+   "amount": 300,
+   "amount_outside_listed_buyer_protection": 300
+  },
+  {
+   "name": "C: $600 flight, paid with Klarna One-Time Card",
+   "excluded_by_ftc_listed_categories": true,
+   "amount": 600,
+   "amount_outside_listed_buyer_protection": 600
+  }
+ ],
+ "total_outside_listed_protection": 900,
+ "share_of_total_pct": 85.7,
+ "note": "modeled; amounts hypothetical. Scenario A is not a guarantee of refund; FTC alleges buyer protection claims were misleading overall."
+}

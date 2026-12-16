@@ -1,0 +1,32 @@
+{
+ "asof": "2026-12-16",
+ "days_left": {
+  "HealthCare.gov (CMS extension)": 6,
+  "Georgia Access": 6,
+  "Pennie (PA)": 6,
+  "Get Covered Illinois": 15
+ },
+ "jan_gap_days": 31,
+ "scenarios": [
+  {
+   "name": "A: Current enrollee does nothing",
+   "outcome": "Auto re-enrolled Jan 1 per CMS bulletin; coverage gap days",
+   "coverage_gap_days": 0,
+   "action_days_available": 0
+  },
+  {
+   "name": "B: New or changing enrollee finishes by Dec 22",
+   "outcome": "Jan 1 start",
+   "coverage_gap_days": 0,
+   "action_days_available": 6
+  },
+  {
+   "name": "C: Misses Dec 22, enrolls by Jan 31",
+   "outcome": "Feb 1 start",
+   "coverage_gap_days": 31,
+   "action_days_available": 46
+  }
+ ],
+ "illustrative_monthly_premium_after_credit": 281.15,
+ "note": "modeled; dates from CMS bulletin 12/15/2026 and state notices; premium example is the on-page calculator example, illustrative only"
+}

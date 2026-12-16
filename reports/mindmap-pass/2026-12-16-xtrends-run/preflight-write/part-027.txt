@@ -1,0 +1,123 @@
+ deployment/readiness checks. No new human gate.
+
+<!-- credential-free-deployment-proof-20261110 -->
+Before paid content production, use the installed `deployment-evidence.py --check --timeout 0` to confirm the native public host-source proof is available. Its endpoint contains only the actual provider-bound commit/repository metadata; no keys are needed. During publication, run `python3 .claude/tools/deployment-evidence.py --expected-commit FULL_CONTENT_COMMIT --out NEW_INTERNAL_HOST_PROOF.json` as one foreground command with the existing long Bash timeout. This waits boundedly for the actual deployed source to include the intended commit and verifies repository ancestry. Use the proof’s actual `commit` in `rendered-audit.py record-deployment`, together with exact live comparison and genuine retained reviews. Do not replace it with a URL/200 assertion or fabricate host evidence; genuine required customer/professional holds and platform protections remain. Competitor publication recovery begins with `competitor-handoff.py publication-plan --out NEW_INTERNAL_DIRECTORY/plan.json`, which selects the actual last per-route journal records and projects existing decisions without adding reviews. A remaining original content round is distinct from an exhausted budget. Native clients retain their scoped release rules.
+<!-- /credential-free-deployment-proof-20261110 -->
+
+For new scheduled editorial runs, use this repository’s checked-in land-run.sh mark and land commands from the start. Continue to build and compare the exact approved content live. An explicit production denial remains pending at its original boundary; never try a different release path after a denial.
+
+[Source: reports/mindmap-pass/2026-12-16-xtrends-run/preflight-write/task.json]
+{
+  "version": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "jobId": "xtrends-2026-12-16",
+  "producer": "main-dispatcher",
+  "routes": [
+    "/guides/aca-id-verification-december-15-deadline/",
+    "/guides/buy-now-pay-later-risks/"
+  ],
+  "nextAction": "Execute approved Mindmap write actions, lint, and capture local rendered preview.",
+  "candidates": [
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/a36d95ba08f930ee1650f8dc30865f58ecc76aceaee93f6927909c76c00e3c28/approval-manifest.json",
+      "sha256": "a36d95ba08f930ee1650f8dc30865f58ecc76aceaee93f6927909c76c00e3c28",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/approval-manifest.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/7539de2fe2fafc1c66b33ab61a8bce365c0b4ac352dc81275ef512cd70ba02dc/2026-12-16-xtrends.md",
+      "sha256": "7539de2fe2fafc1c66b33ab61a8bce365c0b4ac352dc81275ef512cd70ba02dc",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends.md"
+    }
+  ],
+  "sources": [
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/a076322cdb4f0e856f08290c1d40855aed899366fd8ac119e18801595552656b/readiness.md",
+      "sha256": "a076322cdb4f0e856f08290c1d40855aed899366fd8ac119e18801595552656b",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Preparation readiness checklist and evidence verification",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/readiness.md"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/958635a0cde97f95c49fc452dffa64be33e63267be1cbd828286e7be586ab52e/chart-review.json",
+      "sha256": "958635a0cde97f95c49fc452dffa64be33e63267be1cbd828286e7be586ab52e",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Independent chart review approval and obligation verification",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/chart-review.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/02de57d471a032317dee3aceb66cf6d4a77b5cc0ba8f8fe566ba84b9ceaa23ce/brief.txt",
+      "sha256": "02de57d471a032317dee3aceb66cf6d4a77b5cc0ba8f8fe566ba84b9ceaa23ce",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Original intake brief and candidate scope record",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/brief.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/a6fd95b069f407c53b9ad1e7bc71bbd3570c048da5aedf7a7788bd2fd4d31d0e/cms-extension-bulletin.txt",
+      "sha256": "a6fd95b069f407c53b9ad1e7bc71bbd3570c048da5aedf7a7788bd2fd4d31d0e",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/cms-extension-bulletin.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/fa6825ba91f8294253253b82f70fee24baaf6c7cb3c3371795f247a6a78996f1/ftc-credit-card-dispute.txt",
+      "sha256": "fa6825ba91f8294253253b82f70fee24baaf6c7cb3c3371795f247a6a78996f1",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-credit-card-dispute.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/a3a6bca882ee7e33d1400c923a8ed5af64413a12b5a96ab0bb5d26933d85520d/ftc-klarna-press-release.txt",
+      "sha256": "a3a6bca882ee7e33d1400c923a8ed5af64413a12b5a96ab0bb5d26933d85520d",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/ftc-klarna-press-release.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/08f0b57c7aef17dcc59ab2c78fb3f53489ea45702e43d872121c7225278d5a83/idaho-check.txt",
+      "sha256": "08f0b57c7aef17dcc59ab2c78fb3f53489ea45702e43d872121c7225278d5a83",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/idaho-check.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/32c758a9c1d8885cc4e9033b17c0c7edb05bdab19e523dedcb423d5b2e6dd15d/nbc-reuters-aca-extension.txt",
+      "sha256": "32c758a9c1d8885cc4e9033b17c0c7edb05bdab19e523dedcb423d5b2e6dd15d",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/nbc-reuters-aca-extension.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/f494f40f7f5360f05d7fcee7f6f6a50e491a14fa6e60d09b4d0e0cb15d57edf8/paymentsdive-klarna.txt",
+      "sha256": "f494f40f7f5360f05d7fcee7f6f6a50e491a14fa6e60d09b4d0e0cb15d57edf8",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/sources/paymentsdive-klarna.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/0e16d9498119f381807eeaebc9447044027192c6be7e620c44aab16c36bffb03/coverage-lookup.txt",
+      "sha256": "0e16d9498119f381807eeaebc9447044027192c6be7e620c44aab16c36bffb03",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/coverage-lookup.txt"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/9de66140f277726b95013e518c6ef5420eae18728b4d486242fdfdefa0b8c69f/keyword-volumes.json",
+      "sha256": "9de66140f277726b95013e518c6ef5420eae18728b4d486242fdfdefa0b8c69f",
+      "checkedAt": "2026-12-16T16:55:30.681880+00:00",
+      "refreshWhen": "Whenever primary evidence or approved plan changes",
+      "scope": "Inspected primary-source and preparation evidence",
+      "originPath": "reports/mindmap-pass/2026-12-16-xtrends-run/research/keyword-volumes.json"
+    },
+    {
+      "path": "reports/mindmap-pass/2026-12-16-xtrends-run/blobs/80802b3106a7eba51cda16d9727f7ea0cb98357468436a678b0dd1090279480d/serp.json",
+ 
