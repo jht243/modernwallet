@@ -1,0 +1,18 @@
+## Live verification
+- https://www.themodernwallet.com/auto-loan/ — 200
+- https://www.themodernwallet.com/auto-loan/lease-vs-buy-calculator/ — 200
+- https://www.themodernwallet.com/auto-loan/payoff-calculator/ — 200
+- https://www.themodernwallet.com/budget/ — 200
+- https://www.themodernwallet.com/checklists/cancel-subscription-planner/ — 200
+- https://www.themodernwallet.com/mortgage/ — 200
+- https://www.themodernwallet.com/mortgage/pmi-calculator/ — 200
+- https://www.themodernwallet.com/real-estate/1031-exchange-calculator/ — 200
+- https://www.themodernwallet.com/real-estate/capital-gains-calculator/ — 200
+- https://www.themodernwallet.com/self-employment-tax/1099-tax-calculator/ — 200
+- https://www.themodernwallet.com/social-security-taxable-benefits-calculator/ — 200
+- https://www.themodernwallet.com/stock-capital-gains-tax-calculator/ — 200
+- https://www.themodernwallet.com/tax-resolution/ — 200
+- https://www.themodernwallet.com/trump-account/ — 200
+- https://www.themodernwallet.com/mortgage/ — affiliate picks: OK (data-tool-picks="mortgage", tag soulcircle01-20, 3 pinned ASINs)
+- https://www.themodernwallet.com/budget/ — affiliate picks: OK (data-tool-picks="budget", tag soulcircle01-20, 3 pinned ASINs)
+- https://www.themodernwallet.com/stock-capital-gains-tax-calculator/ — affiliate picks: OK (data-tool-picks="stock-capital-gains-tax-calculator", tag soulcircle01-20, 3 pinned ASINs)
