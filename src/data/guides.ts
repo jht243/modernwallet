@@ -7531,7 +7531,7 @@ export const GUIDES: Guide[] = [
   // ── end ai-automation-agency ──
   // ── mindmap-pass 2026-10-09 (ai-money): ai-training-jobs ──
   {
-    "updated": "2026-10-09",
+    "updated": "2026-12-16",
     "slug": "ai-training-jobs",
     "title": "Which AI Training Jobs Are Real and What Each Platform Pays",
     "metaDescription": "Real AI training jobs pay $15 to $125+ per hour as 1099 contract work. Compare DataAnnotation, Outlier, Mercor, Mindrift, pay rails, and legal risks.",
@@ -7546,6 +7546,10 @@ export const GUIDES: Guide[] = [
       {
         "heading": "What the Work Involves Day to Day",
         "body": "Daily tasks in AI training jobs focus on refining language model outputs through human feedback. According to DataAnnotation's FAQ, contributors evaluate chatbot responses for accuracy, compare competing outputs, flag factual errors, test synthetic images, write challenging prompts, and review software code for mistakes.\n\nWorkers on Outlier generate prompts, rank AI outputs, and improve model responses. On the Handshake AI Fellowship, fellows create prompts, evaluate AI responses, and correct content with citations."
+      },
+      {
+        "heading": "Remote Work-From-Home AI Trainer Jobs: Mindrift vs. Other Platforms",
+        "body": "All of the platforms above offer remote, work-from-home AI trainer jobs structured as 1099 independent contractor gigs rather than fixed-hour employment. If you are looking to train AI from home, published pay and screening requirements separate generalist options from specialist networks.\n\nFor **Mindrift AI training jobs** (operated by Toloka AI BV), published pay is $15 to $30 per hour for entry-level freelance writers and editors and $60 to $100+ per hour for domain experts, paid per approved task twice monthly on the 5th and 20th via Payoneer or Tipalti. Mindrift shows task pay before you begin, and its blog states that joining and assessments are free.\n\nOther remote AI trainer jobs vary by credential floor and payout rail. **DataAnnotation** advertises general work starting at $25 to $50+ per hour and coding at $40 to $150+ per hour via PayPal, asking for a bachelor's degree or equivalent real-world experience. **Outlier** requires at least an associate degree, a resume, and a LinkedIn profile, paying weekly on Tuesdays via PayPal, Airtm, or ACH. **Alignerr** lists an $80 average hourly rate ($30 to $120 per hour across listings) paid weekly. For credentialed specialists, **Mercor** pays weekly on Wednesdays via Stripe Connect or Wise (TechCrunch reported an average over $85 per hour), and **Handshake AI** pays $30 to $125 per hour via Stripe, primarily for Master's, PhD, and Postdoc holders. Entry-level study participants on **Prolific** have a £6 ($8) per hour researcher minimum paid via PayPal.\n\nCompare more platform rules and pay floors in our [DataAnnotation alternatives roundup](/roundup/dataannotation-alternatives/)."
       },
       {
         "heading": "How Hiring and Assessment Tests Work",
@@ -7606,6 +7610,26 @@ export const GUIDES: Guide[] = [
       {
         "question": "Do AI training jobs send a 1099?",
         "answer": "It depends on the platform. Mercor provides a Form 1099-NEC through Stripe for contractors who submit a Form W-9 and earn more than $600 during the tax year. DataAnnotation and Outlier do not publish a tax-form policy."
+      },
+      {
+        "question": "What is an AI trainer job?",
+        "answer": "An AI trainer job is remote 1099 freelance contract work where contributors evaluate chatbot answers for accuracy, compare competing outputs, write challenging prompts, test synthetic images, review code, and verify factual citations. Published pay ranges from $15 to $30 per hour for entry-level tasks on Mindrift up to $40 to $150 or more per hour for specialized coding on DataAnnotation."
+      },
+      {
+        "question": "Are AI training jobs legit?",
+        "answer": "Yes. Verified platforms including DataAnnotation, Outlier, Mercor, Alignerr, Mindrift, Handshake AI, and Prolific offer real remote 1099 contract work. However, Trustpilot reviews (3.9/5 across 1,973 DataAnnotation reviews and 4.1/5 across 5,483 Outlier reviews as of October 2026) and worker discussions on forums like Reddit consistently flag project droughts, unpaid onboarding tests, and sudden deactivations. Any text or WhatsApp recruiter demanding upfront fees is a scam."
+      },
+      {
+        "question": "How do Mindrift AI training jobs work?",
+        "answer": "Mindrift (operated by Toloka AI BV) hires remote freelance writers, editors, and domain experts per approved task, publishing task pay before you start. Entry-level rates are $15 to $30 per hour and domain expert rates are $60 to $100+ per hour, paid twice a month on the 5th and 20th via Payoneer or Tipalti, with no fee to join or take assessments."
+      },
+      {
+        "question": "Is the Handshake AI trainer job legit?",
+        "answer": "Yes. Handshake AI (operated by Stryder Corp.) hires 1099 independent contractors for its Handshake AI Fellowship at $30 to $125 per hour, mostly targeting Master's, PhD, and Postdoc holders, with weekly Stripe payouts by Wednesday afternoon. Note that onboarding is unpaid unless a project explicitly promises pay, and Stryder Corp. was named in an FLSA unpaid-wage lawsuit (Boggs v. Stryder Corp.) filed July 20, 2026."
+      },
+      {
+        "question": "How do you get a job training AI from home?",
+        "answer": "Apply directly through verified platform websites—never via unsolicited text, WhatsApp, or Telegram job offers—and complete their identity and skills assessments. For example, DataAnnotation uses a one-attempt, roughly one-hour Starter Assessment with Persona photo-ID verification, while Outlier runs a 30-to-90-minute onboarding requiring at least an associate degree, a resume, and a LinkedIn profile."
       }
     ],
     "sources": [
@@ -8605,7 +8629,7 @@ export const GUIDES: Guide[] = [
   },
   {
     "slug": "trump-account-app",
-    "updated": "2026-10-08",
+    "updated": "2026-12-16",
     "title": "How to Use the Official Trump Accounts App",
     "metaDescription": "Download the official Trump Account app, claim your child's auto-enrolled balance, track deposits, or use the web portal if you do not have a smartphone.",
     "h1": "How to Use the Trump Account App",
@@ -8635,6 +8659,10 @@ export const GUIDES: Guide[] = [
       {
         "heading": "Who Publishes and Runs the Trump Account App",
         "body": "Treasury announced the app in press release SB-0508 on May 28, 2026. Treasury is the seller on the app stores, and [Robinhood Securities](https://cdn.robinhood.com/assets/robinhood/legal/trump_account_customer_agreement.pdf) is the trustee on Treasury's behalf and built the app.\n\nTreasury's SB-0642 release says over 60 million more children had accounts ready to claim as of October 1, 2026, and [CNBC](https://www.cnbc.com/2026/10/08/trump-accounts-70-million-enrolled.html) put the total near 70 million.\n\nAccording to a tax-practitioner analysis of the regulations, unclaimed accounts sit in a Treasury master group trust until a parent or guardian claims them. To see how the trustee arrangement works, read our comparison of [Trump Account trustees](/compare/trump-account-trustees/)."
+      },
+      {
+        "heading": "Is the Trump Account App Legit and Safe?",
+        "body": "Yes—the official app for Trump Accounts, titled **Trump Accounts: Official App**, is legitimate and safe when you install the verified listing linked directly from [TrumpAccounts.gov](https://trumpaccounts.gov). The app and web portal went live on July 4, 2026, list the **U.S. Department of the Treasury** as the App Store seller, and operate with trustee partner [Robinhood Securities](https://cdn.robinhood.com/assets/robinhood/legal/trump_account_customer_agreement.pdf).\n\nBecause copycat apps and phishing texts circulate alongside the federal rollout, verify three details before entering any personal information:\n\n- **Check the app store seller and link:** Confirm the Apple App Store listing names the U.S. Department of the Treasury as the seller, or open the download link directly from TrumpAccounts.gov rather than tapping an ad or search-result clone.\n- **Verify official web domains and email addresses:** On the web, official management uses TrumpAccounts.gov and trumpaccount.com. Per TrumpAccounts.gov, initial activation emails come only from `no-reply@TrumpAccounts.Treasury.gov`, with later account messages appearing inside the app or from `@trumpaccount.com`.\n- **Confirm zero upfront fees:** Opening or claiming an account and receiving the $1,000 federal seed is free. Legitimate Treasury or provider contacts never ask for a fee, card payment, gift card, cryptocurrency, password, or one-time code to unlock funds.\n\nIf you suspect a lookalike app or suspicious message, call Treasury's official line at 1-866-USA-4547 and review our guide to [Trump Account scams](/guides/trump-account-scams/)."
       },
       {
         "heading": "Next Steps to Take on Your Child's Account",
@@ -8671,6 +8699,10 @@ export const GUIDES: Guide[] = [
       {
         "question": "Is the Trump Account app real?",
         "answer": "Yes, the official app is legitimate and released by the U.S. Department of the Treasury on the Apple App Store and Google Play. Because fraudulent copycat apps exist, check that the [App Store listing](https://apps.apple.com/us/app/trump-accounts/id6767364919) names the U.S. Department of the Treasury as the seller and learn how to identify fake offers in our guide to [Trump Account scams](/guides/trump-account-scams/)."
+      },
+      {
+        "question": "Is the Trump Account app legit and safe?",
+        "answer": "Yes. Trump Accounts: Official App is the legitimate app for Trump Accounts, published by the U.S. Department of the Treasury and built with trustee Robinhood Securities. It is safe when downloaded via the official link on TrumpAccounts.gov or the verified App Store listing showing the U.S. Department of the Treasury as the seller; avoid unofficial apps from unfamiliar developers and never pay a fee or share passwords or one-time codes."
       }
     ],
     "sources": [

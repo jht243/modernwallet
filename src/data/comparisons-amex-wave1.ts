@@ -376,7 +376,7 @@ export const AMEX_COMPARISONS_WAVE1: ComparisonEntry[] = [
     ],
   },
   {
-    updated: "2026-11-19",
+    updated: "2026-12-16",
     slug: "amex-platinum-vs-chase-sapphire-reserve",
     title: "Amex Platinum vs Chase Sapphire Reserve (2026)",
     metaDescription:
@@ -459,6 +459,16 @@ export const AMEX_COMPARISONS_WAVE1: ComparisonEntry[] = [
         content:
           "Chase Ultimate Rewards has a crown jewel Amex lacks: 1:1 transfers to World of Hyatt, where points routinely fetch 2.0¢+ per point on luxury hotels. Amex Membership Rewards counters with a broader list of international airline partners (including ANA and Delta) and frequent 20%–30% transfer bonuses to Air France/KLM, British Airways, and Virgin Atlantic.",
       },
+      {
+        heading: "When to Use Amex Platinum vs. Chase Sapphire Reserve",
+        content:
+          "If you hold both cards—or are deciding which card fits your everyday wallet—the Chase Sapphire Reserve vs. Amex Platinum split is straightforward:\n\n- **Use Amex Platinum for:** Flights booked directly with airlines or via Amex Travel (5X points), prepaid Amex Travel hotels (5X points), airport visits requiring Centurion Lounges or Delta Sky Clubs (when flying Delta), and charges that trigger enrolled credits ($600 prepaid hotel, $400 Resy, $300 digital entertainment, $200 airline incidental, $200 Uber Cash + $120 Uber One, $219 CLEAR+, $300 Equinox, $300 lululemon, $200 Oura, Walmart+).\n- **Use Chase Sapphire Reserve for:** Dining worldwide (3X points), direct hotels and direct flights (4X points), Chase Travel portal bookings (8X points), car rentals where you want built-in primary Auto Rental Collision Damage Waiver, and general travel purchases (tolls, parking, Uber, airfare, hotels) that automatically clear the $300 annual travel credit.",
+      },
+      {
+        heading: "Chase Sapphire Reserve vs. Amex Platinum vs. Capital One Venture X",
+        content:
+          "Many shoppers comparing the Amex Platinum Card vs. Chase Sapphire Reserve also weigh the [Capital One Venture X](/compare/amex-platinum-vs-capital-one-venture-x/) ($395/year) as a lower-fee alternative or everyday backup:\n\n- **Annual fee and simple offset:** Venture X ($395) is $400 less than Chase Sapphire Reserve ($795) and $500 less than Amex Platinum ($895), and offsets its sticker fee with a $300 annual Capital One Travel credit plus 10,000 anniversary miles ($100+ value).\n- **Everyday earning:** Venture X earns a flat 2X miles on every purchase (with 10X hotels/rental cars and 5X flights through Capital One Travel), beating both Amex Platinum and Chase Sapphire Reserve on unbonused non-travel, non-dining spending.\n- **Lounges and car rental protection:** Venture X includes Capital One Lounges, Capital One Landings, Priority Pass Select, Hertz President's Circle status, and primary rental car CDW (matching CSR on primary CDW, though its proprietary lounge network is smaller than Amex Centurion + Delta Sky Clubs).",
+      },
     ],
     faqs: [
       {
@@ -480,6 +490,21 @@ export const AMEX_COMPARISONS_WAVE1: ComparisonEntry[] = [
         question: "Is it worth holding both Amex Platinum and Chase Sapphire Reserve?",
         answer:
           "Only for very frequent travelers who organically clear $1,690+ in combined credits. Most travelers are better off picking one flagship card and pairing it with a lower-fee everyday earner like Amex Gold or Capital One Venture X.",
+      },
+      {
+        question: "When should I use Amex Platinum vs. Chase Sapphire Reserve?",
+        answer:
+          "Use Amex Platinum for direct airline flights and prepaid Amex Travel hotels (5X), Centurion or Delta Sky Club lounge entry, and enrolled credit categories like Resy, Uber Cash, streaming, and CLEAR+. Use Chase Sapphire Reserve for dining worldwide (3X), direct hotels (4X), Chase Travel bookings (8X), everyday travel up to $300 for the automatic credit, and car rentals for built-in primary CDW.",
+      },
+      {
+        question: "How does Chase Sapphire Reserve vs. Amex Platinum compare to Venture X?",
+        answer:
+          "Capital One Venture X charges $395/year—compared with $795 for Chase Sapphire Reserve and $895 for Amex Platinum—and offsets its fee with a $300 annual Capital One Travel credit plus 10,000 anniversary miles ($100+ value). Venture X earns flat 2X on everyday purchases and includes primary rental CDW, whereas CSR wins on 3X dining, 4X direct hotels/flights, and Hyatt transfers, and Amex Platinum wins on 5X direct flights and Centurion/Delta lounges.",
+      },
+      {
+        question: "How do travelers decide between Chase Sapphire Reserve vs. Amex Platinum?",
+        answer:
+          "In cardholder discussions (including Reddit threads), the Chase Sapphire Reserve vs. Amex Platinum decision usually turns on the $100 fee gap ($795 vs. $895), home-airport lounges (Sapphire Lounges vs. Centurion and Delta Sky Clubs), and credit complexity. Travelers who want an automatic $300 travel credit, 3X dining, and World of Hyatt transfers pick CSR, while Delta flyers who maximize monthly and semi-annual credits pick Amex Platinum.",
       },
     ],
     sources: [
