@@ -1,0 +1,102 @@
+{
+  "mode": "saas-tco",
+  "subject": "OFX",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Airwallex"
+  ],
+  "scenarios": [
+    {
+      "scenario": "5 SWIFT payments a month",
+      "lowestCostVendor": "Airwallex",
+      "lowestMonthlyUsd": 75.0,
+      "quotes": {
+        "OFX": {
+          "monthlyUsd": 100.0,
+          "annualUsd": 1200.0,
+          "plan": "OFX Standard",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Airwallex": {
+          "monthlyUsd": 75.0,
+          "annualUsd": 900.0,
+          "plan": "Airwallex Explore",
+          "savingsVsSubjectMonthlyUsd": 25.0,
+          "savingsVsSubjectAnnualUsd": 300.0
+        }
+      }
+    },
+    {
+      "scenario": "25 SWIFT payments a month",
+      "lowestCostVendor": "Airwallex",
+      "lowestMonthlyUsd": 375.0,
+      "quotes": {
+        "OFX": {
+          "monthlyUsd": 500.0,
+          "annualUsd": 6000.0,
+          "plan": "OFX Standard",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Airwallex": {
+          "monthlyUsd": 375.0,
+          "annualUsd": 4500.0,
+          "plan": "Airwallex Explore",
+          "savingsVsSubjectMonthlyUsd": 125.0,
+          "savingsVsSubjectAnnualUsd": 1500.0
+        }
+      }
+    },
+    {
+      "scenario": "80 SWIFT payments a month",
+      "lowestCostVendor": "Airwallex",
+      "lowestMonthlyUsd": 1200.0,
+      "quotes": {
+        "OFX": {
+          "monthlyUsd": 1600.0,
+          "annualUsd": 19200.0,
+          "plan": "OFX Standard",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Airwallex": {
+          "monthlyUsd": 1200.0,
+          "annualUsd": 14400.0,
+          "plan": "Airwallex Explore",
+          "savingsVsSubjectMonthlyUsd": 400.0,
+          "savingsVsSubjectAnnualUsd": 4800.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "OFX",
+      "Airwallex",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "5 SWIFT payments a month",
+        "$100.00/mo",
+        "$75.00/mo",
+        "Airwallex ($75.00/mo)"
+      ],
+      [
+        "25 SWIFT payments a month",
+        "$500.00/mo",
+        "$375.00/mo",
+        "Airwallex ($375.00/mo)"
+      ],
+      [
+        "80 SWIFT payments a month",
+        "$1,600.00/mo",
+        "$1,200.00/mo",
+        "Airwallex ($1,200.00/mo)"
+      ]
+    ]
+  }
+}

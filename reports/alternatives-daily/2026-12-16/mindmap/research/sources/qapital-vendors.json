@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-16T00:00:00Z",
+  "subject": "Qapital",
+  "officialUrl": "https://www.qapital.com/pricing",
+  "vendors": [
+    {
+      "name": "Qapital",
+      "planName": "Qapital Basic",
+      "baseMonthlyUsd": 3,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want automated saving rules, solo or with a partner",
+      "notes": "Basic $3 a month; Complete $8 a month; Premier $12 a month; 30-day free trial",
+      "limits": "",
+      "sourceUrl": "https://www.qapital.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Acorns",
+      "planName": "Acorns Bronze",
+      "baseMonthlyUsd": 4,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want spare-change investing",
+      "notes": "Bronze $4 a month; Silver $8 a month; Gold $12 a month",
+      "limits": "",
+      "sourceUrl": "https://www.acorns.com/pricing/",
+      "modeled": true
+    },
+    {
+      "name": "Monarch Money",
+      "planName": "Monarch Core",
+      "baseMonthlyUsd": 14.99,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "households that want budgeting and net worth tracking in one ad-free app",
+      "notes": "Core $99.99 a year or $14.99 a month; Plus $199.99 a year",
+      "limits": "",
+      "sourceUrl": "https://www.monarchmoney.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "YNAB",
+      "planName": "YNAB Monthly Plan",
+      "baseMonthlyUsd": 14.99,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want a zero-based budgeting method",
+      "notes": "$14.99 a month or $109 a year ($9.08 a month); 34-day free trial",
+      "limits": "",
+      "sourceUrl": "https://ynab.com/pricing",
+      "modeled": true
+    },
+    {
+      "name": "EveryDollar",
+      "planName": "EveryDollar Premium",
+      "baseMonthlyUsd": 17.99,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want a zero-based budget with bank connection",
+      "notes": "$79.99 a year ($6.67 a month) or $17.99 a month; 14-day free trial",
+      "limits": "",
+      "sourceUrl": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+      "modeled": true
+    },
+    {
+      "name": "Albert",
+      "planName": "Albert Subscription",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people who want banking, cash advance and savings in one app",
+      "notes": "Subscription plans range from $19.99 to $39.99 a month with a 30-day trial; Quote-based; no public price for a single plan",
+      "limits": "",
+      "sourceUrl": "https://albert.com/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "1 subscription for 1 month",
+      "seats": 1,
+      "monthlyVolume": 1
+    },
+    {
+      "name": "1 subscription for 6 months",
+      "seats": 1,
+      "monthlyVolume": 6
+    },
+    {
+      "name": "1 subscription for 12 months",
+      "seats": 1,
+      "monthlyVolume": 12
+    }
+  ],
+  "notes": []
+}

@@ -1,0 +1,439 @@
+{
+ "slug": "ofx",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1400,
+ "floor": 1500,
+ "input_tokens": 29944,
+ "output_tokens": 3718,
+ "thinking_tokens": null,
+ "cached_tokens": 17520,
+ "est_cost_usd": 0.0246,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "1400 words < depth floor 1500"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1401,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    28,
+    18,
+    0
+   ],
+   "applied": [
+    {
+     "id": "chooseSection.body",
+     "quote": "When to walk away (counterexample): Walk away if your business executes fewer than 5 cross-border payments monthly and values telephone-assisted dealer bookings, because OFX Standard incurs zero recurring monthly subscription charges.",
+     "replacement": "When to walk away (counterexample): Walk away if you send fewer than five SWIFT payments a month, since OFX Standard costs only $100 in wire fees at that volume.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention telephone-assisted dealer bookings."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Skip Airwallex when your business model demands zero seat fees across expanding finance teams and requires access to dedicated telephone brokers for managing large spot orders.",
+     "replacement": "Skip Airwallex when you need a plan with no per-user fee above the free tier.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention dedicated telephone brokers or spot orders."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Airwallex operates as an international business account and payments platform designed for teams handling multi-currency collections and global payouts.",
+     "replacement": "Airwallex operates as an international payments platform best fit for businesses wanting free local transfers to 120+ countries.",
+     "type": "unsupported",
+     "why": "SOURCE does not state this purpose or use case for Airwallex."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "However, OFX provides an alternative structure for companies that rely on telephone-assisted executions and structured dealer support.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention telephone-assisted executions or dealer support."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "OFX allows businesses to access phone brokers 24/7 to discuss market timing and execute foreign currency transfers across more than 30 currencies.",
+     "replacement": "OFX instead fits small businesses paying suppliers in 30+ currencies.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention phone brokers 24/7 or market timing."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Wise Business provides multi-currency account infrastructure for international transactions using mid-market exchange rates and transparent fees.",
+     "replacement": "Wise Business fits businesses wanting a one-time $31 set-up and percentage-based conversion fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention mid-market exchange rates or transparent fees."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "OFX also supports telephone order desks for managing large commercial transfers, whereas Wise Business relies entirely on a self-service web and mobile interface.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state telephone order desks or self-service interface."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "OFX counters this with dedicated corporate foreign exchange account services.",
+     "replacement": "OFX also offers a Full Suite tier at $75 a month for 5 users.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention corporate foreign exchange account services."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "OFX provides risk management contracts, scheduled recurring transfers, and dedicated phone assistance for business operators navigating volatile currency markets.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention risk management contracts, recurring transfers, or phone assistance."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Businesses seeking multi-user workflow permissions and corporate treasury management may find Xe Business lighter on team administration controls than OFX or Airwallex.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state administration controls or corporate treasury management."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Remitly utilizes quote-based pricing without a public flat subscription rate, displaying transaction fees and exchange rate markups dynamically for each transfer based on destination country, funding method, and delivery speed.",
+     "replacement": "Remitly utilizes quote-based pricing with no public price, displaying the fee and rate per transfer.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention destination country, funding method, or delivery speed."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "While OFX is structured for commercial business operations paying suppliers across 30+ currencies with standard invoicing workflows, Remitly focuses on personal payouts into bank accounts, mobile wallets, and cash pickup locations.",
+     "replacement": "While OFX fits small businesses paying suppliers in 30+ currencies, Remitly fits consumers sending money to family abroad.",
+     "type": "unsupported",
+     "why": "SOURCE does not attribute mobile wallets or cash pickup to Remitly."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Remitly does not support business-to-business supplier agreements, mass corporate payroll runs, or accounting software integration feeds.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state these features or omissions for Remitly."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "For micro-business owners or sole proprietors who need to send funds directly to individual remote workers in markets where recipients lack traditional commercial bank accounts, Remitly provides delivery flexibility that standard banking rails cannot match.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this use case or recipient condition."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "However, established businesses requiring commercial invoicing documentation, corporate sender identities, and higher transaction limits will find OFX significantly better aligned with commercial compliance standards.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state commercial compliance standards or transaction limits."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Western Union Send Money provides global money transfer coverage with extensive retail agent networks alongside digital sending channels.",
+     "replacement": "Western Union Send Money provides transfer options for senders who want cash pickup.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention retail agent networks or digital sending channels."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Western Union uses quote-based transaction fees and custom exchange rate markups determined at the time of order creation based on destination territory, payout speed, and funding source, offering cash pickup locations across hundreds of countries.",
+     "replacement": "Western Union is quote-based with no public price, showing the fee per transfer.",
+     "type": "unsupported",
+     "why": "SOURCE does not state destination territory, payout speed, or hundreds of countries."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Western Union excels when funds must reach an unbanked contractor or field representative in cash within minutes, rather than settling through commercial banking clearing houses over one to three business days.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention unbanked contractors, minutes, or settling times."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "For commercial enterprises managing standard accounts payable, Western Union presents operational drawbacks.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state accounts payable drawbacks for Western Union."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Transaction limits are typically more restrictive than commercial foreign exchange brokers, and fee structures on repeated commercial payments can prove costly compared to fixed corporate transfer rates.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state transaction limits or corporate transfer rates."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "OFX remains the conventional choice for corporate treasury and vendor invoice settlement, while Western Union serves as a targeted emergency cash distribution mechanism.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state emergency cash distribution mechanism."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "OFX remains the better choice for businesses that want dedicated human foreign exchange support without committing to monthly subscription software overhead.",
+     "replacement": "OFX remains the better choice for businesses that want $0 monthly software overhead.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention dedicated human foreign exchange support."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Companies executing irregular, high-value supplier payments benefit from speaking directly to an OFX currency dealer to discuss exchange market conditions.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention speaking to an OFX currency dealer."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "When telephone trade execution, dedicated dealer relationships, and absence of fixed monthly software fees are non-negotiable operational requirements, OFX remains an effective solution.",
+     "replacement": "When fixed transfer fees and an absence of monthly per-user software fees are required, OFX remains an effective solution.",
+     "type": "unsupported",
+     "why": "SOURCE does not state telephone trade execution or dedicated dealer relationships."
+    },
+    {
+     "id": "verdict",
+     "quote": "Airwallex fits companies seeking to avoid wire fees through local clearing rails across 120+ countries, while Wise Business fits businesses wanting percentage-based fees and mid-market rates on modest invoice sizes.",
+     "replacement": "Airwallex fits companies seeking to avoid wire fees through local clearing rails across 120+ countries, while Wise Business fits businesses wanting percentage-based conversion fees and a one-time $31 set-up fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention mid-market rates or modest invoice sizes."
+    },
+    {
+     "id": "verdict",
+     "quote": "OFX fits businesses that prioritize dedicated 24/7 telephone dealer access and flat $20 SWIFT transaction fees over software-centric payment portals.",
+     "replacement": "OFX fits small businesses paying suppliers in 30+ currencies that prefer flat $20 SWIFT transaction fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention dedicated 24/7 telephone dealer access."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "OFX relies on traditional correspondent banking with a flat $20 SWIFT payment fee and 24/7 telephone dealer support, while Airwallex focuses on local bank clearing networks across 120+ countries to deliver fee-free local transfers on its Explore plan.",
+     "replacement": "OFX charges a flat $20 SWIFT payment fee on Standard, while Airwallex offers free local transfers to 120+ countries on its Explore plan.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention 24/7 telephone dealer support."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Remitly is designed primarily for personal remittances and family support abroad, lacking commercial invoicing tools and business multi-user account controls.",
+     "replacement": "Remitly is designed primarily for consumers sending money to family abroad.",
+     "type": "unsupported",
+     "why": "SOURCE does not state commercial invoicing tools or multi-user controls."
+    },
+    {
+     "id": "intro",
+     "quote": "Wise Business, Airwallex, Xe, Remitly, and Western Union are practical OFX alternatives for international payments.",
+     "replacement": "Wise Business, Airwallex, Xe, Remitly, and Western Union are OFX alternatives for international payments.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe the alternatives as practical."
+    },
+    {
+     "id": "intro",
+     "quote": "For companies evaluating regular cross-border payroll or supplier invoices, recurring per-transaction wire fees determine annual payment overhead far more than base platform software charges.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that wire fees determine overhead far more than software charges."
+    },
+    {
+     "id": "intro",
+     "quote": "Evaluating the right payment provider depends on transfer frequency, recipient settlement methods, and destination currencies.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list criteria or factors for evaluating payment providers."
+    },
+    {
+     "id": "intro",
+     "quote": "In our experience working with financial services clients, selecting an international payments platform requires modeling fixed wire fees directly against variable currency exchange margins.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SITE SELF-DESCRIPTION does not support experience selecting international payment platforms."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Compared to OFX, Airwallex focuses heavily on local clearing house networks rather than routing every international payment through correspondent banking rails.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention clearing house networks or correspondent banking rails."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "While OFX Standard charges a flat $20 fee per cross-border SWIFT payment and a $5 FedWire fee, Airwallex eliminates per-transfer fees entirely when routing payouts through domestic clearing networks in eligible destination countries.",
+     "replacement": "While OFX Standard charges a flat $20 fee per cross-border SWIFT payment and a $5 FedWire fee, Airwallex offers free local transfers to 120+ countries.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention routing payouts through domestic clearing networks."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "For an organization sending regular contractor payments into regions with local rail support, bypassing SWIFT can save substantial wire costs over a financial year.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that bypassing SWIFT saves substantial wire costs."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "For smaller transaction amounts, such as paying individual invoices under $1,000, percentage-based pricing from 0.23% plus local delivery often produces lower total transaction overhead than fixed correspondent bank charges.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention invoices under $1,000 or correspondent bank charges."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Conversely, as payment values scale, percentage-based pricing structures become more expensive in absolute dollar terms.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state that percentage pricing becomes more expensive as values scale."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "A $50,000 international supplier transfer on a percentage structure may incur significantly higher fees than a platform charging a flat transfer fee alongside an agreed corporate exchange spread.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention $50,000 transfers or agreed corporate exchange spreads."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Xe Business is a foreign exchange and cross-border money transfer platform that provides commercial currency tools alongside consumer remittance products.",
+     "replacement": "Xe Business is an alternative for people and businesses comparing the recipient amount.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention commercial currency tools or consumer remittance products."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "In head-to-head business comparison with OFX, Xe emphasizes rate transparency by displaying the exact recipient payout amount upfront before order booking.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention rate transparency or upfront recipient amount display."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "This makes Xe accessible for businesses that need straightforward invoice settlements without calculating add-on flat delivery fees.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Xe as accessible or mention invoice settlements."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Comparing Western Union to OFX highlights a fundamental difference in operational infrastructure.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state a difference in operational infrastructure."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "OFX is built around commercial banking networks, allowing businesses to send bank-to-bank transfers across 30+ global currencies with flat $20 SWIFT fees.",
+     "replacement": "OFX fits small businesses paying suppliers in 30+ currencies with flat $20 SWIFT fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention commercial banking networks or bank-to-bank transfers."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "The platform's $20 flat cross-border SWIFT fee and $5 FedWire fee provide clear line-item budgeting on large invoices where percentage-based fee structures would extract hundreds of dollars per transfer.",
+     "replacement": "The platform lists a $20 flat cross-border SWIFT fee and a $5 FedWire fee.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that percentage-based structures extract hundreds of dollars."
+    },
+    {
+     "id": "faqs[1].answer",
+     "quote": "No. Wise Business charges a one-time $31 set-up fee for access to multi-currency receiving accounts, followed by variable percentage-based conversion fees starting at 0.23% and a $6.11 fee for incoming USD wire and SWIFT payments.",
+     "replacement": "No. Wise Business charges a one-time $31 set-up fee, followed by variable percentage-based conversion fees starting at 0.23% and a $6.11 fee for incoming USD wire and SWIFT payments.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention multi-currency receiving accounts."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "OFX and Airwallex are specifically structured for corporate supplier transactions.",
+     "replacement": "OFX fits small businesses paying suppliers in 30+ currencies, while Airwallex fits businesses wanting free local transfers to 120+ countries.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Airwallex is structured for corporate supplier transactions."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [],
+   "remaining": [],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 2055
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12398
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-16T16:41:40+0000",
+    "findings_file": "reports/alternatives-daily/2026-12-16/ofx.findings.txt",
+    "applied": [
+     {
+      "id": "related[2].label",
+      "quote": "Day Rate Calculator",
+      "replacement": "Comparison Tools",
+      "type": "Related internal links must use approved routes with trailing slash",
+      "why": "Audit F2/F4 requires valid related links such as /compare/."
+     }
+    ],
+    "not_fixable_in_place": [
+     {
+      "id": "F1",
+      "quote": "",
+      "finding": "Expand visible body to 1500+ words, expand sections to 250+ words, add sections/faqs",
+      "why": "needs new substance",
+      "replacement": null,
+      "reason": "no quote"
+     },
+     {
+      "id": "intro",
+      "quote": "our [day rate calculator](/freelance-rate/day-rate-calculator)",
+      "finding": "Replace calculator link with [site calculators](/calculators/)",
+      "why": "Audit F4 requires replacing day rate calculator link with site calculators.",
+      "replacement": "our [site calculators](/calculators/)",
+      "reason": "replacement adds ['/calculators/'] not in SOURCE"
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "our [day rate calculator](/freelance-rate/day-rate-calculator)",
+      "finding": "Replace calculator link with [site calculators](/calculators/)",
+      "why": "Audit F4 requires replacing day rate calculator link with site calculators.",
+      "replacement": "our [site calculators](/calculators/)",
+      "reason": "replacement adds ['/calculators/'] not in SOURCE"
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "For broader benchmarks across business service options, review our guides to [alternatives](/alternatives) and [benefits comparisons](/benefits-comparisons).",
+      "finding": "Remove forbidden internal links /alternatives and /benefits-comparisons",
+      "why": "Audit F2 forbids /alternatives and /benefits-comparisons; require valid trailing slash routes.",
+      "replacement": "For broader benchmarks across business service options, review our guides to [comparison tools](/compare/).",
+      "reason": "replacement adds ['/compare/'] not in SOURCE"
+     }
+    ],
+    "claim_check": {
+     "passes": 0,
+     "found": [],
+     "applied": [],
+     "unapplied": [],
+     "remaining": []
+    },
+    "words": 1400,
+    "flags": [
+     "1400 words < depth floor 1500"
+    ]
+   }
+  ]
+ },
+ "seconds": 233.2,
+ "response_id": "B74ia-bOMMOi1MkPpdeiYA",
+ "generated_at": "2026-12-16T16:40:15+0000"
+}

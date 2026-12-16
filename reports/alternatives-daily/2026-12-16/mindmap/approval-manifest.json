@@ -1,0 +1,616 @@
+{
+  "schemaVersion": 1,
+  "canonicalBase": "https://www.themodernwallet.com",
+  "mindmapTrack": "alternatives",
+  "preparationMode": "full",
+  "jobId": "mindmap-alternatives-2026-12-16",
+  "author": "mindmap-scout-intake",
+  "date": "2026-12-16",
+  "source": "reports/alternatives-daily/2026-12-16/mindmap/request-brief.txt",
+  "interpretedBrief": "Unified Mindmap `alternatives` batch (3 page(s)) with pre-computed scenario modeling and first-party experience matching.",
+  "chartPath": "reports/alternatives-daily/2026-12-16/mindmap/chart.md",
+  "request": {
+    "source": {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/request-brief.txt",
+      "sha256": "b6b812b34f4ff7e1ba33b073834eacccb1240f66b2e29df040ecd38be39a10d3"
+    },
+    "goal": "Publish 3 `alternatives` page(s) meeting full evidence, modeling, and link standards.",
+    "requirements": [
+      {
+        "id": "REQ-1",
+        "description": "Publish /alternatives/ofx/ on the alternatives track with verified primary vendor rates, scenario break-even modeling, and actionable takeaway.",
+        "acceptance": "/alternatives/ofx/ passes track proof precheck, calculation replay, and link policy.",
+        "actionIds": [
+          "A1"
+        ]
+      },
+      {
+        "id": "REQ-2",
+        "description": "Publish /alternatives/ondeck/ on the alternatives track with verified primary vendor rates, scenario break-even modeling, and actionable takeaway.",
+        "acceptance": "/alternatives/ondeck/ passes track proof precheck, calculation replay, and link policy.",
+        "actionIds": [
+          "A2"
+        ]
+      },
+      {
+        "id": "REQ-3",
+        "description": "Publish /alternatives/qapital/ on the alternatives track with verified primary vendor rates, scenario break-even modeling, and actionable takeaway.",
+        "acceptance": "/alternatives/qapital/ passes track proof precheck, calculation replay, and link policy.",
+        "actionIds": [
+          "A3"
+        ]
+      }
+    ]
+  },
+  "actions": [
+    {
+      "id": "A1",
+      "track": "alternatives",
+      "problem": "Readers searching \"ofx alternatives\" lack verified 2026 plan caps and switching break-even math.",
+      "solution": "OFX Alternatives 2026: Business Transfer Fees Compared",
+      "bucket": "create new content",
+      "target": "/alternatives/ofx/",
+      "format": "comparison",
+      "best_medium": "structured comparison table with scenario cost model",
+      "resolved_deliverable": "structured comparison table with scenario cost model",
+      "serp_verdict": "GAP_CONFIRMED: existing SERP lists omit multi-seat/usage break-even counterexamples",
+      "serp_evidence": "Primary keyword \"ofx alternatives\" verified from backlog/SERP.",
+      "reader_question": "What can I use instead of OFX for international business payments? [verb-only — no PAA, no completions]",
+      "answer": "Wise Business, Airwallex, Xe, Remitly and Western Union are OFX alternatives. OFX Standard lists $0 per user a month and $20 per cross-border SWIFT payment, against a $15 to $25 SWIFT fee at Airwallex and a one-time $31 set-up fee at Wise Business.",
+      "answer_placement": "Section 1 (opening sentence)",
+      "presentation": {
+        "medium": "structured comparison table with scenario cost model",
+        "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+        "reason": "Buyers comparing OFX options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+        "readerInputs": [],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static scannable tables communicate pricing thresholds immediately."
+        }
+      }
+    },
+    {
+      "id": "A2",
+      "track": "alternatives",
+      "problem": "Readers searching \"ondeck alternatives\" lack verified 2026 plan caps and switching break-even math.",
+      "solution": "OnDeck Alternatives 2026: Business Loan Costs Compared",
+      "bucket": "create new content",
+      "target": "/alternatives/ondeck/",
+      "format": "comparison",
+      "best_medium": "structured comparison table with scenario cost model",
+      "resolved_deliverable": "structured comparison table with scenario cost model",
+      "serp_verdict": "GAP_CONFIRMED: existing SERP lists omit multi-seat/usage break-even counterexamples",
+      "serp_evidence": "Primary keyword \"ondeck alternatives\" verified from backlog/SERP.",
+      "reader_question": "What can I use instead of OnDeck for a small business loan? [verb-only — no PAA, no completions]",
+      "answer": "Bluevine, Headway Capital, Credibly, National Funding and Lendio are OnDeck alternatives. OnDeck publishes average rates of 53.2% APR on term loans and 59.8% APR on lines of credit, against a published 3.3% monthly interest and 2% draw fee at Headway Capital.",
+      "answer_placement": "Section 1 (opening sentence)",
+      "presentation": {
+        "medium": "structured comparison table with scenario cost model",
+        "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+        "reason": "Buyers comparing OnDeck options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+        "readerInputs": [],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static scannable tables communicate pricing thresholds immediately."
+        }
+      }
+    },
+    {
+      "id": "A3",
+      "track": "alternatives",
+      "problem": "Readers searching \"qapital alternatives\" lack verified 2026 plan caps and switching break-even math.",
+      "solution": "Qapital Alternatives 2026: Savings App Fees Compared",
+      "bucket": "create new content",
+      "target": "/alternatives/qapital/",
+      "format": "comparison",
+      "best_medium": "structured comparison table with scenario cost model",
+      "resolved_deliverable": "structured comparison table with scenario cost model",
+      "serp_verdict": "GAP_CONFIRMED: existing SERP lists omit multi-seat/usage break-even counterexamples",
+      "serp_evidence": "Primary keyword \"qapital alternatives\" verified from backlog/SERP.",
+      "reader_question": "What can I use instead of Qapital for saving and budgeting? [verb-only — no PAA, no completions]",
+      "answer": "Acorns, Albert, Monarch Money, YNAB and EveryDollar are Qapital alternatives. Qapital lists $3 a month for Basic, $8 for Complete and $12 for Premier, against $4 a month at Acorns Bronze and $14.99 a month at Monarch Core and YNAB.",
+      "answer_placement": "Section 1 (opening sentence)",
+      "presentation": {
+        "medium": "structured comparison table with scenario cost model",
+        "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+        "reason": "Buyers comparing Qapital options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+        "readerInputs": [],
+        "interaction": {
+          "decision": "not-useful",
+          "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+        },
+        "animation": {
+          "decision": "not-useful",
+          "reason": "Static scannable tables communicate pricing thresholds immediately."
+        }
+      }
+    }
+  ],
+  "newPageBriefs": [
+    {
+      "actionId": "A1",
+      "track": "alternatives",
+      "target": "/alternatives/ofx/",
+      "subjectOfficialUrl": "https://www.ofx.com/en-us/",
+      "subjectOfficialHosts": [
+        "ofx.com",
+        "www.ofx.com"
+      ],
+      "identity": {
+        "title": "OFX Alternatives 2026: Business Transfer Fees Compared",
+        "pageType": "comparison",
+        "format": "comparison",
+        "medium": "structured comparison table with scenario cost model"
+      },
+      "readerAndAnswer": {
+        "question": "What can I use instead of OFX for international business payments? [verb-only — no PAA, no completions]",
+        "answer": "Wise Business, Airwallex, Xe, Remitly and Western Union are OFX alternatives. OFX Standard lists $0 per user a month and $20 per cross-border SWIFT payment, against a $15 to $25 SWIFT fee at Airwallex and a one-time $31 set-up fee at Wise Business.",
+        "placement": "Section 1 (opening sentence)"
+      },
+      "keywordEvidence": "Validated backlog query \"ofx alternatives\" checked 2026-12-16.",
+      "serpAndQuestions": "Competitor lists repeat marketing bullets without multi-scenario seat/volume math or counterexamples.",
+      "whyNewPage": "No existing site route covers /alternatives/ofx/; verified deduplication against published pages and sitemap.",
+      "outline": [
+        {
+          "heading": "Best OFX Alternatives by Team Workload",
+          "purpose": "Direct switching map + 3-scenario monthly/annual break-even cost model and counterexample"
+        },
+        {
+          "heading": "Airwallex: Pricing, Caps, and Tradeoffs vs. OFX",
+          "purpose": "Verified Airwallex tiers, hard limits, ideal fit, and where OFX still wins"
+        },
+        {
+          "heading": "Wise Business: Pricing, Caps, and Tradeoffs vs. OFX",
+          "purpose": "Verified Wise Business tiers, hard limits, ideal fit, and where OFX still wins"
+        },
+        {
+          "heading": "Xe: Pricing, Caps, and Tradeoffs vs. OFX",
+          "purpose": "Verified Xe tiers, hard limits, ideal fit, and where OFX still wins"
+        },
+        {
+          "heading": "Remitly: Pricing, Caps, and Tradeoffs vs. OFX",
+          "purpose": "Verified Remitly tiers, hard limits, ideal fit, and where OFX still wins"
+        },
+        {
+          "heading": "Western Union: Pricing, Caps, and Tradeoffs vs. OFX",
+          "purpose": "Verified Western Union tiers, hard limits, ideal fit, and where OFX still wins"
+        },
+        {
+          "heading": "How to Choose a OFX Alternative",
+          "purpose": "Concrete buyer decision criteria and hidden overage traps"
+        },
+        {
+          "heading": "When OFX Is Still the Better Fit",
+          "purpose": "Explicit counterexample and retention scenarios"
+        },
+        {
+          "heading": "Who This Is Not For",
+          "purpose": "Clear scope boundaries"
+        },
+        {
+          "heading": "What Would Change Our Answer",
+          "purpose": "Specific vendor price or cap changes that would flip the verdict"
+        }
+      ],
+      "contributionAndEvidence": "Deterministic 3-scenario switching cost model + break-even counterexample over 6 verified vendor pricing pages (2026-12-16).",
+      "tablesToolsVisuals": "Comparison matrix (billing unit, entry price, plan limits, best fit) + 3-scenario workload cost & break-even table.",
+      "testingAndReview": "testedEligible=False (exclusion=type: guide is not a best-of/alternatives roundup or single-item review); basis=modeled; Standard review profile.",
+      "takeaway": "Wise Business, Airwallex, Xe, Remitly and Western Union are OFX alternatives. OFX Standard lists $0 per user a month and $20 per cross-border SWIFT payment, against a $15 to $25 SWIFT fee at Airwallex and a one-time $31 set-up fee at Wise Business.",
+      "inboundLinks": {
+        "required": 2,
+        "placements": [
+          {
+            "source": "/alternatives",
+            "target": "/alternatives/ofx/",
+            "section": "Overview",
+            "anchor": "OFX alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare OFX options.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/benefits-comparisons",
+            "target": "/alternatives/ofx/",
+            "section": "Overview",
+            "anchor": "OFX alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare OFX options.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "ec29dd233e518e633c48cfdd02fa0bf663ef12d81763c4c2b439cbca4fba6bc4"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/alternatives/ofx/",
+            "target": "/alternatives",
+            "section": "How to Choose",
+            "anchor": "alternatives",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/alternatives/ofx/",
+            "target": "/benefits-comparisons",
+            "section": "How to Choose",
+            "anchor": "benefits comparisons",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "ec29dd233e518e633c48cfdd02fa0bf663ef12d81763c4c2b439cbca4fba6bc4"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Canonical https://www.themodernwallet.com/alternatives/ofx/, structured schema + FAQPage, sitemap.",
+      "evidenceFiles": [
+        {
+          "path": "reports/alternatives-daily/2026-12-16/mindmap/request-brief.txt",
+          "sha256": "b6b812b34f4ff7e1ba33b073834eacccb1240f66b2e29df040ecd38be39a10d3"
+        },
+        {
+          "path": "reports/alternatives-daily/2026-12-16/mindmap/research/sources/ofx-vendors.json",
+          "sha256": "5bccdf6d2ec02b126bd9ab9fc2c86f1d3d76f378ad5f1ee67d09f6b3f340c88a"
+        }
+      ]
+    },
+    {
+      "actionId": "A2",
+      "track": "alternatives",
+      "target": "/alternatives/ondeck/",
+      "subjectOfficialUrl": "https://www.ondeck.com/",
+      "subjectOfficialHosts": [
+        "ondeck.com",
+        "www.ondeck.com"
+      ],
+      "identity": {
+        "title": "OnDeck Alternatives 2026: Business Loan Costs Compared",
+        "pageType": "comparison",
+        "format": "comparison",
+        "medium": "structured comparison table with scenario cost model"
+      },
+      "readerAndAnswer": {
+        "question": "What can I use instead of OnDeck for a small business loan? [verb-only — no PAA, no completions]",
+        "answer": "Bluevine, Headway Capital, Credibly, National Funding and Lendio are OnDeck alternatives. OnDeck publishes average rates of 53.2% APR on term loans and 59.8% APR on lines of credit, against a published 3.3% monthly interest and 2% draw fee at Headway Capital.",
+        "placement": "Section 1 (opening sentence)"
+      },
+      "keywordEvidence": "Validated backlog query \"ondeck alternatives\" checked 2026-12-16.",
+      "serpAndQuestions": "Competitor lists repeat marketing bullets without multi-scenario seat/volume math or counterexamples.",
+      "whyNewPage": "No existing site route covers /alternatives/ondeck/; verified deduplication against published pages and sitemap.",
+      "outline": [
+        {
+          "heading": "Best OnDeck Alternatives by Team Workload",
+          "purpose": "Direct switching map + 3-scenario monthly/annual break-even cost model and counterexample"
+        },
+        {
+          "heading": "Headway Capital: Pricing, Caps, and Tradeoffs vs. OnDeck",
+          "purpose": "Verified Headway Capital tiers, hard limits, ideal fit, and where OnDeck still wins"
+        },
+        {
+          "heading": "Bluevine: Pricing, Caps, and Tradeoffs vs. OnDeck",
+          "purpose": "Verified Bluevine tiers, hard limits, ideal fit, and where OnDeck still wins"
+        },
+        {
+          "heading": "Credibly: Pricing, Caps, and Tradeoffs vs. OnDeck",
+          "purpose": "Verified Credibly tiers, hard limits, ideal fit, and where OnDeck still wins"
+        },
+        {
+          "heading": "National Funding: Pricing, Caps, and Tradeoffs vs. OnDeck",
+          "purpose": "Verified National Funding tiers, hard limits, ideal fit, and where OnDeck still wins"
+        },
+        {
+          "heading": "Lendio: Pricing, Caps, and Tradeoffs vs. OnDeck",
+          "purpose": "Verified Lendio tiers, hard limits, ideal fit, and where OnDeck still wins"
+        },
+        {
+          "heading": "How to Choose a OnDeck Alternative",
+          "purpose": "Concrete buyer decision criteria and hidden overage traps"
+        },
+        {
+          "heading": "When OnDeck Is Still the Better Fit",
+          "purpose": "Explicit counterexample and retention scenarios"
+        },
+        {
+          "heading": "Who This Is Not For",
+          "purpose": "Clear scope boundaries"
+        },
+        {
+          "heading": "What Would Change Our Answer",
+          "purpose": "Specific vendor price or cap changes that would flip the verdict"
+        }
+      ],
+      "contributionAndEvidence": "Deterministic 3-scenario switching cost model + break-even counterexample over 6 verified vendor pricing pages (2026-12-16).",
+      "tablesToolsVisuals": "Comparison matrix (billing unit, entry price, plan limits, best fit) + 3-scenario workload cost & break-even table.",
+      "testingAndReview": "testedEligible=False (exclusion=type: guide is not a best-of/alternatives roundup or single-item review); basis=modeled; Standard review profile.",
+      "takeaway": "Bluevine, Headway Capital, Credibly, National Funding and Lendio are OnDeck alternatives. OnDeck publishes average rates of 53.2% APR on term loans and 59.8% APR on lines of credit, against a published 3.3% monthly interest and 2% draw fee at Headway Capital.",
+      "inboundLinks": {
+        "required": 2,
+        "placements": [
+          {
+            "source": "/alternatives",
+            "target": "/alternatives/ondeck/",
+            "section": "Overview",
+            "anchor": "OnDeck alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare OnDeck options.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/benefits-comparisons",
+            "target": "/alternatives/ondeck/",
+            "section": "Overview",
+            "anchor": "OnDeck alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare OnDeck options.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "ec29dd233e518e633c48cfdd02fa0bf663ef12d81763c4c2b439cbca4fba6bc4"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/alternatives/ondeck/",
+            "target": "/alternatives",
+            "section": "How to Choose",
+            "anchor": "alternatives",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/alternatives/ondeck/",
+            "target": "/benefits-comparisons",
+            "section": "How to Choose",
+            "anchor": "benefits comparisons",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "ec29dd233e518e633c48cfdd02fa0bf663ef12d81763c4c2b439cbca4fba6bc4"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Canonical https://www.themodernwallet.com/alternatives/ondeck/, structured schema + FAQPage, sitemap.",
+      "evidenceFiles": [
+        {
+          "path": "reports/alternatives-daily/2026-12-16/mindmap/request-brief.txt",
+          "sha256": "b6b812b34f4ff7e1ba33b073834eacccb1240f66b2e29df040ecd38be39a10d3"
+        },
+        {
+          "path": "reports/alternatives-daily/2026-12-16/mindmap/research/sources/ondeck-vendors.json",
+          "sha256": "b6e9220822754555e97f85c6a53876d97f04e4dab6696167b777de16253edb68"
+        }
+      ]
+    },
+    {
+      "actionId": "A3",
+      "track": "alternatives",
+      "target": "/alternatives/qapital/",
+      "subjectOfficialUrl": "https://www.qapital.com/pricing",
+      "subjectOfficialHosts": [
+        "qapital.com",
+        "www.qapital.com"
+      ],
+      "identity": {
+        "title": "Qapital Alternatives 2026: Savings App Fees Compared",
+        "pageType": "comparison",
+        "format": "comparison",
+        "medium": "structured comparison table with scenario cost model"
+      },
+      "readerAndAnswer": {
+        "question": "What can I use instead of Qapital for saving and budgeting? [verb-only — no PAA, no completions]",
+        "answer": "Acorns, Albert, Monarch Money, YNAB and EveryDollar are Qapital alternatives. Qapital lists $3 a month for Basic, $8 for Complete and $12 for Premier, against $4 a month at Acorns Bronze and $14.99 a month at Monarch Core and YNAB.",
+        "placement": "Section 1 (opening sentence)"
+      },
+      "keywordEvidence": "Validated backlog query \"qapital alternatives\" checked 2026-12-16.",
+      "serpAndQuestions": "Competitor lists repeat marketing bullets without multi-scenario seat/volume math or counterexamples.",
+      "whyNewPage": "No existing site route covers /alternatives/qapital/; verified deduplication against published pages and sitemap.",
+      "outline": [
+        {
+          "heading": "Best Qapital Alternatives by Team Workload",
+          "purpose": "Direct switching map + 3-scenario monthly/annual break-even cost model and counterexample"
+        },
+        {
+          "heading": "Acorns: Pricing, Caps, and Tradeoffs vs. Qapital",
+          "purpose": "Verified Acorns tiers, hard limits, ideal fit, and where Qapital still wins"
+        },
+        {
+          "heading": "Monarch Money: Pricing, Caps, and Tradeoffs vs. Qapital",
+          "purpose": "Verified Monarch Money tiers, hard limits, ideal fit, and where Qapital still wins"
+        },
+        {
+          "heading": "YNAB: Pricing, Caps, and Tradeoffs vs. Qapital",
+          "purpose": "Verified YNAB tiers, hard limits, ideal fit, and where Qapital still wins"
+        },
+        {
+          "heading": "EveryDollar: Pricing, Caps, and Tradeoffs vs. Qapital",
+          "purpose": "Verified EveryDollar tiers, hard limits, ideal fit, and where Qapital still wins"
+        },
+        {
+          "heading": "Albert: Pricing, Caps, and Tradeoffs vs. Qapital",
+          "purpose": "Verified Albert tiers, hard limits, ideal fit, and where Qapital still wins"
+        },
+        {
+          "heading": "How to Choose a Qapital Alternative",
+          "purpose": "Concrete buyer decision criteria and hidden overage traps"
+        },
+        {
+          "heading": "When Qapital Is Still the Better Fit",
+          "purpose": "Explicit counterexample and retention scenarios"
+        },
+        {
+          "heading": "Who This Is Not For",
+          "purpose": "Clear scope boundaries"
+        },
+        {
+          "heading": "What Would Change Our Answer",
+          "purpose": "Specific vendor price or cap changes that would flip the verdict"
+        }
+      ],
+      "contributionAndEvidence": "Deterministic 3-scenario switching cost model + break-even counterexample over 6 verified vendor pricing pages (2026-12-16).",
+      "tablesToolsVisuals": "Comparison matrix (billing unit, entry price, plan limits, best fit) + 3-scenario workload cost & break-even table.",
+      "testingAndReview": "testedEligible=False (exclusion=type: guide is not a best-of/alternatives roundup or single-item review); basis=modeled; Standard review profile.",
+      "takeaway": "Acorns, Albert, Monarch Money, YNAB and EveryDollar are Qapital alternatives. Qapital lists $3 a month for Basic, $8 for Complete and $12 for Premier, against $4 a month at Acorns Bronze and $14.99 a month at Monarch Core and YNAB.",
+      "inboundLinks": {
+        "required": 2,
+        "placements": [
+          {
+            "source": "/alternatives",
+            "target": "/alternatives/qapital/",
+            "section": "Overview",
+            "anchor": "Qapital alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Qapital options.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/benefits-comparisons",
+            "target": "/alternatives/qapital/",
+            "section": "Overview",
+            "anchor": "Qapital alternatives and pricing comparison",
+            "purpose": "Help readers evaluating software workflows compare Qapital options.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "ec29dd233e518e633c48cfdd02fa0bf663ef12d81763c4c2b439cbca4fba6bc4"
+            }
+          }
+        ]
+      },
+      "outboundLinks": {
+        "placements": [
+          {
+            "source": "/alternatives/qapital/",
+            "target": "/alternatives",
+            "section": "How to Choose",
+            "anchor": "alternatives",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/alternatives.ts",
+              "sha256": "b0abd7619030e9f484d93d2d56465a6d032bd984a3d9f244fda45dffdb09957b"
+            }
+          },
+          {
+            "source": "/alternatives/qapital/",
+            "target": "/benefits-comparisons",
+            "section": "How to Choose",
+            "anchor": "benefits comparisons",
+            "purpose": "Connect readers to broader site pricing and implementation benchmarks.",
+            "inspection": {
+              "path": "src/data/benefits-comparisons.ts",
+              "sha256": "ec29dd233e518e633c48cfdd02fa0bf663ef12d81763c4c2b439cbca4fba6bc4"
+            }
+          }
+        ]
+      },
+      "technicalAndMeasurement": "Canonical https://www.themodernwallet.com/alternatives/qapital/, structured schema + FAQPage, sitemap.",
+      "evidenceFiles": [
+        {
+          "path": "reports/alternatives-daily/2026-12-16/mindmap/request-brief.txt",
+          "sha256": "b6b812b34f4ff7e1ba33b073834eacccb1240f66b2e29df040ecd38be39a10d3"
+        },
+        {
+          "path": "reports/alternatives-daily/2026-12-16/mindmap/research/sources/qapital-vendors.json",
+          "sha256": "9c3c12b6cf2a4a4f6b6c86763abafa30f0f687ceaecf2bacbef4866f4b30004e"
+        }
+      ]
+    }
+  ],
+  "emergingClusters": [
+    "alternatives high-intent software switching cluster (2026-12-16)"
+  ],
+  "exclusions": [
+    "Excluded unreadable/defunct vendors and duplicate covered slugs prior to intake."
+  ],
+  "preparation": {
+    "status": "PASS",
+    "readiness": {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/readiness.md",
+      "sha256": "b6fe8c93772dfc80d2d9da8ef1bb976de7c6e2654960da8b4aca0d86d33d1691"
+    }
+  },
+  "evidenceFiles": [
+    {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/request-brief.txt",
+      "sha256": "b6b812b34f4ff7e1ba33b073834eacccb1240f66b2e29df040ecd38be39a10d3"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/research/sources/ofx-vendors.json",
+      "sha256": "5bccdf6d2ec02b126bd9ab9fc2c86f1d3d76f378ad5f1ee67d09f6b3f340c88a"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/research/sources/ondeck-vendors.json",
+      "sha256": "b6e9220822754555e97f85c6a53876d97f04e4dab6696167b777de16253edb68"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/research/sources/qapital-vendors.json",
+      "sha256": "9c3c12b6cf2a4a4f6b6c86763abafa30f0f687ceaecf2bacbef4866f4b30004e"
+    }
+  ],
+  "executionPlan": [
+    {
+      "phase": 1,
+      "action": "Advisory overlap check completed during scout intake (no destructive merges)."
+    },
+    {
+      "phase": 2,
+      "action": "N/A — no existing metadata-only updates in this scout batch."
+    },
+    {
+      "phase": 3,
+      "action": "Generate `alternatives` route(s) via track-sliced system.alternatives.md and pre-hashed evidence packets."
+    },
+    {
+      "phase": 4,
+      "action": "Run independent rendered-page + calculation-replay verification."
+    },
+    {
+      "phase": 5,
+      "action": "N/A — no existing-page body-only enrichments in this scout batch."
+    },
+    {
+      "phase": 6,
+      "action": "Apply approved inbound and outbound internal links across inspected routes."
+    },
+    {
+      "phase": 7,
+      "action": "Update sitemap and IndexNow list without pre-deploy ping."
+    },
+    {
+      "phase": 8,
+      "action": "Compile execution and cluster summary."
+    },
+    {
+      "phase": 9,
+      "action": "Land to main, verify live HTTP 200 output, and submit IndexNow."
+    }
+  ],
+  "publicationScope": {
+    "commit": true,
+    "push": true,
+    "liveVerification": true,
+    "indexNow": true
+  }
+}

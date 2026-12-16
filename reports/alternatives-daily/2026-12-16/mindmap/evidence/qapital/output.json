@@ -1,0 +1,177 @@
+{
+  "mode": "saas-tco",
+  "subject": "Qapital",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Qapital"
+  ],
+  "scenarios": [
+    {
+      "scenario": "1 subscription for 1 month",
+      "lowestCostVendor": "Qapital",
+      "lowestMonthlyUsd": 3.0,
+      "quotes": {
+        "Qapital": {
+          "monthlyUsd": 3.0,
+          "annualUsd": 36.0,
+          "plan": "Qapital Basic",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Acorns": {
+          "monthlyUsd": 4.0,
+          "annualUsd": 48.0,
+          "plan": "Acorns Bronze",
+          "savingsVsSubjectMonthlyUsd": -1.0,
+          "savingsVsSubjectAnnualUsd": -12.0
+        },
+        "Monarch Money": {
+          "monthlyUsd": 14.99,
+          "annualUsd": 179.88,
+          "plan": "Monarch Core",
+          "savingsVsSubjectMonthlyUsd": -11.99,
+          "savingsVsSubjectAnnualUsd": -143.88
+        },
+        "YNAB": {
+          "monthlyUsd": 14.99,
+          "annualUsd": 179.88,
+          "plan": "YNAB Monthly Plan",
+          "savingsVsSubjectMonthlyUsd": -11.99,
+          "savingsVsSubjectAnnualUsd": -143.88
+        },
+        "EveryDollar": {
+          "monthlyUsd": 17.99,
+          "annualUsd": 215.88,
+          "plan": "EveryDollar Premium",
+          "savingsVsSubjectMonthlyUsd": -14.99,
+          "savingsVsSubjectAnnualUsd": -179.88
+        }
+      }
+    },
+    {
+      "scenario": "1 subscription for 6 months",
+      "lowestCostVendor": "Qapital",
+      "lowestMonthlyUsd": 3.0,
+      "quotes": {
+        "Qapital": {
+          "monthlyUsd": 3.0,
+          "annualUsd": 36.0,
+          "plan": "Qapital Basic",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Acorns": {
+          "monthlyUsd": 4.0,
+          "annualUsd": 48.0,
+          "plan": "Acorns Bronze",
+          "savingsVsSubjectMonthlyUsd": -1.0,
+          "savingsVsSubjectAnnualUsd": -12.0
+        },
+        "Monarch Money": {
+          "monthlyUsd": 14.99,
+          "annualUsd": 179.88,
+          "plan": "Monarch Core",
+          "savingsVsSubjectMonthlyUsd": -11.99,
+          "savingsVsSubjectAnnualUsd": -143.88
+        },
+        "YNAB": {
+          "monthlyUsd": 14.99,
+          "annualUsd": 179.88,
+          "plan": "YNAB Monthly Plan",
+          "savingsVsSubjectMonthlyUsd": -11.99,
+          "savingsVsSubjectAnnualUsd": -143.88
+        },
+        "EveryDollar": {
+          "monthlyUsd": 17.99,
+          "annualUsd": 215.88,
+          "plan": "EveryDollar Premium",
+          "savingsVsSubjectMonthlyUsd": -14.99,
+          "savingsVsSubjectAnnualUsd": -179.88
+        }
+      }
+    },
+    {
+      "scenario": "1 subscription for 12 months",
+      "lowestCostVendor": "Qapital",
+      "lowestMonthlyUsd": 3.0,
+      "quotes": {
+        "Qapital": {
+          "monthlyUsd": 3.0,
+          "annualUsd": 36.0,
+          "plan": "Qapital Basic",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Acorns": {
+          "monthlyUsd": 4.0,
+          "annualUsd": 48.0,
+          "plan": "Acorns Bronze",
+          "savingsVsSubjectMonthlyUsd": -1.0,
+          "savingsVsSubjectAnnualUsd": -12.0
+        },
+        "Monarch Money": {
+          "monthlyUsd": 14.99,
+          "annualUsd": 179.88,
+          "plan": "Monarch Core",
+          "savingsVsSubjectMonthlyUsd": -11.99,
+          "savingsVsSubjectAnnualUsd": -143.88
+        },
+        "YNAB": {
+          "monthlyUsd": 14.99,
+          "annualUsd": 179.88,
+          "plan": "YNAB Monthly Plan",
+          "savingsVsSubjectMonthlyUsd": -11.99,
+          "savingsVsSubjectAnnualUsd": -143.88
+        },
+        "EveryDollar": {
+          "monthlyUsd": 17.99,
+          "annualUsd": 215.88,
+          "plan": "EveryDollar Premium",
+          "savingsVsSubjectMonthlyUsd": -14.99,
+          "savingsVsSubjectAnnualUsd": -179.88
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "Qapital",
+      "Acorns",
+      "Monarch Money",
+      "YNAB",
+      "EveryDollar",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "1 subscription for 1 month",
+        "$3.00/mo",
+        "$4.00/mo",
+        "$14.99/mo",
+        "$14.99/mo",
+        "$17.99/mo",
+        "Qapital ($3.00/mo)"
+      ],
+      [
+        "1 subscription for 6 months",
+        "$3.00/mo",
+        "$4.00/mo",
+        "$14.99/mo",
+        "$14.99/mo",
+        "$17.99/mo",
+        "Qapital ($3.00/mo)"
+      ],
+      [
+        "1 subscription for 12 months",
+        "$3.00/mo",
+        "$4.00/mo",
+        "$14.99/mo",
+        "$14.99/mo",
+        "$17.99/mo",
+        "Qapital ($3.00/mo)"
+      ]
+    ]
+  }
+}

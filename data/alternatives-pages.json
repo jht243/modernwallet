@@ -661,6 +661,30 @@
         "happymoney.com",
         "www.happymoney.com"
       ]
+    },
+    {
+      "route": "/alternatives/ofx/",
+      "vendorHost": "ofx.com",
+      "officialHosts": [
+        "ofx.com",
+        "www.ofx.com"
+      ]
+    },
+    {
+      "route": "/alternatives/ondeck/",
+      "vendorHost": "ondeck.com",
+      "officialHosts": [
+        "ondeck.com",
+        "www.ondeck.com"
+      ]
+    },
+    {
+      "route": "/alternatives/qapital/",
+      "vendorHost": "qapital.com",
+      "officialHosts": [
+        "qapital.com",
+        "www.qapital.com"
+      ]
     }
   ]
 }

@@ -1,0 +1,41 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "quote": "Wise Business, Airwallex, Xe, Remitly and Western Union are the main OFX alternatives for sending money abroad. [first 20 consecutive sentences, intro through the Airwallex section, all 15+ words]",
+   "problem": "monotone-rhythm: sentences 1-20 all fall in the long (15+) band; whole page is 63 long, 10 medium, 4 short of 77 sentences, and 19 sentences run past 30 words (e.g. 'OFX also publishes a $5 FedWire fee, a 1.5% foreign exchange margin ... and which currencies you pay.'). Fails the Sentence rhythm and overloaded-sentence gates.",
+   "fix": "Split the longest intro and Airwallex/Wise sentences into two or three real sentences and vary lengths (some 5 to 12 words) without changing any fact or number.",
+   "hard_blocker": true,
+   "id": "F1"
+  },
+  {
+   "quote": "Compare a live quote from each provider before you move any money.",
+   "problem": "unlinked-directive and coy-abstraction ('each provider') in the Verdict; it tells the reader to check an external source with no link, and the page rule forbids linking other vendors.",
+   "fix": "Delete the sentence or end the verdict on a concrete non-directive sentence, for example restate that OFX fits businesses sending frequent supplier wires at a flat $20.",
+   "hard_blocker": true,
+   "id": "F2"
+  },
+  {
+   "quote": "How to Choose a OFX Alternative",
+   "problem": "Heading grammar: 'a OFX' should be 'an OFX' (OFX is read 'oh-eff-ex'). Also the table's 'Lowest-Cost Pick' compares only OFX and Airwallex while the heading claims a general choice.",
+   "fix": "Rename heading to 'How to Choose an OFX Alternative' (the heading field; the SEO title and H1 are unaffected).",
+   "hard_blocker": false,
+   "id": "F3"
+  },
+  {
+   "quote": "Wise falls short versus OFX for businesses that want a dedicated account specialist or the OFX Full Suite approval workflows",
+   "problem": "Unsupported negative claim: the Wise Business pricing page fetched today says nothing about account specialists or approvals, so the page cannot assert Wise lacks them.",
+   "fix": "Reword to what the Wise page does state (flat $31 set-up, percentage fee, no monthly plan) or remove the specialist/approval comparison.",
+   "hard_blocker": false,
+   "id": "F4"
+  },
+  {
+   "quote": "Remitly publishes no fee schedule / It does not list the supplier-payment features OFX publishes",
+   "problem": "Advisory: the Remitly nav lists a Remitly Business product and a Rates and Fees link; the claim is limited to the rates page checked and is worded that way, so it is accurate but thin.",
+   "fix": "No change required; optionally add 'on the rates page checked'.",
+   "hard_blocker": false,
+   "id": "F5"
+  }
+ ]
+}

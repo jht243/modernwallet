@@ -1,0 +1,102 @@
+{
+  "mode": "saas-tco",
+  "subject": "OnDeck",
+  "scenarioCount": 3,
+  "distinctScenarioWinners": [
+    "Headway Capital"
+  ],
+  "scenarios": [
+    {
+      "scenario": "$10,000 balance carried for a month",
+      "lowestCostVendor": "Headway Capital",
+      "lowestMonthlyUsd": 330.0,
+      "quotes": {
+        "OnDeck": {
+          "monthlyUsd": 443.3,
+          "annualUsd": 5319.6,
+          "plan": "OnDeck Term Loan and Line of Credit",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Headway Capital": {
+          "monthlyUsd": 330.0,
+          "annualUsd": 3960.0,
+          "plan": "Headway Capital Line of Credit",
+          "savingsVsSubjectMonthlyUsd": 113.3,
+          "savingsVsSubjectAnnualUsd": 1359.6
+        }
+      }
+    },
+    {
+      "scenario": "$50,000 balance carried for a month",
+      "lowestCostVendor": "Headway Capital",
+      "lowestMonthlyUsd": 1650.0,
+      "quotes": {
+        "OnDeck": {
+          "monthlyUsd": 2216.5,
+          "annualUsd": 26598.0,
+          "plan": "OnDeck Term Loan and Line of Credit",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Headway Capital": {
+          "monthlyUsd": 1650.0,
+          "annualUsd": 19800.0,
+          "plan": "Headway Capital Line of Credit",
+          "savingsVsSubjectMonthlyUsd": 566.5,
+          "savingsVsSubjectAnnualUsd": 6798.0
+        }
+      }
+    },
+    {
+      "scenario": "$150,000 balance carried for a month",
+      "lowestCostVendor": "Headway Capital",
+      "lowestMonthlyUsd": 4950.0,
+      "quotes": {
+        "OnDeck": {
+          "monthlyUsd": 6649.5,
+          "annualUsd": 79794.0,
+          "plan": "OnDeck Term Loan and Line of Credit",
+          "savingsVsSubjectMonthlyUsd": 0.0,
+          "savingsVsSubjectAnnualUsd": 0.0
+        },
+        "Headway Capital": {
+          "monthlyUsd": 4950.0,
+          "annualUsd": 59400.0,
+          "plan": "Headway Capital Line of Credit",
+          "savingsVsSubjectMonthlyUsd": 1699.5,
+          "savingsVsSubjectAnnualUsd": 20394.0
+        }
+      }
+    }
+  ],
+  "scenarioTable": {
+    "caption": "Internal Plan & Workload Cost Model Across 3 Standardized Scenarios",
+    "headers": [
+      "Workload Scenario",
+      "OnDeck",
+      "Headway Capital",
+      "Lowest-Cost Pick"
+    ],
+    "rows": [
+      [
+        "$10,000 balance carried for a month",
+        "$443.30/mo",
+        "$330.00/mo",
+        "Headway Capital ($330.00/mo)"
+      ],
+      [
+        "$50,000 balance carried for a month",
+        "$2,216.50/mo",
+        "$1,650.00/mo",
+        "Headway Capital ($1,650.00/mo)"
+      ],
+      [
+        "$150,000 balance carried for a month",
+        "$6,649.50/mo",
+        "$4,950.00/mo",
+        "Headway Capital ($4,950.00/mo)"
+      ]
+    ]
+  }
+}

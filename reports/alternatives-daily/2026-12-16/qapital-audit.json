@@ -1,0 +1,41 @@
+{
+ "reviewer": "audit-subagent",
+ "verdict": "FAIL",
+ "findings": [
+  {
+   "quote": "Anyone who wants to avoid a recurring fee should know that every plan here is paid after its trial. [also FAQ: 'Every plan listed here is paid after its free trial.' and 'What Would Change Our Answer: ... or a free tier from a competitor']",
+   "problem": "Factual error: EveryDollar's own page (ramseysolutions.com/ramseyplus/everydollar) states 'EveryDollar has a free version you can use as long as you want' with Premium as the paid upgrade. The page lists EveryDollar only at $79.99 a year or $17.99 a month and says no competitor has a free tier, so the cost table, FAQ 'cheapest alternative', stillBetterFit and 'Lowest-Cost Pick' omit the actual lowest-cost option.",
+   "fix": "Add EveryDollar's free version to the row, EveryDollar section and FAQ; state that a free tier exists at EveryDollar (budgeting only, no automated saving rules), reword the 'every plan is paid' sentences in stillBetterFit and the FAQ, and adjust the 'What Would Change Our Answer' sentence. Keep Qapital Basic as lowest-cost among paid plans.",
+   "hard_blocker": true,
+   "id": "F1"
+  },
+  {
+   "quote": "The company describes its core feature as investing spare change ... The company says it makes money only from the subscription",
+   "problem": "coy-abstraction: 'The company' used twice (Acorns section and YNAB section) on a page that names its subjects.",
+   "fix": "Replace with 'Acorns' and 'YNAB'.",
+   "hard_blocker": true,
+   "id": "F2"
+  },
+  {
+   "quote": "Confirm each plan price on the provider's own site before you subscribe.",
+   "problem": "unlinked-directive plus coy-abstraction ('the provider') in the Verdict; no link can be added under the subject-only external link rule.",
+   "fix": "Delete the sentence or replace it with a concrete closing sentence (for example restate Basic at $3 a month and the zero-based budgeting alternatives).",
+   "hard_blocker": true,
+   "id": "F3"
+  },
+  {
+   "quote": "Albert | Quote-based; no public price (plans range from $19.99 to $39.99/mo with a 30-day trial)",
+   "problem": "Self-contradictory data cell: Albert's homepage footnote publishes a range ($19.99 to $39.99 a month, 30-day trial), so 'no public price' is inaccurate and conflicts with the $239.88 a year arithmetic in the Albert section.",
+   "fix": "Write 'Plans $19.99 to $39.99/mo (single plan price not listed); 30-day trial'.",
+   "hard_blocker": false,
+   "id": "F4"
+  },
+  {
+   "quote": "If you need a real spending plan, a budgeting app is worth the higher fee.",
+   "problem": "Publisher's Take (src/data/reviewer-notes.ts) leans on advice wording; site rule is 'fits people who...' not directives. Also the page has 18 sentences over 30 words (longest 60 words, the Albert 'Its page says subscription plans...' sentence) although no 10-sentence same-band run exists (max run 8).",
+   "fix": "Reword the Take to 'A budgeting app fits people who need a category-by-category spending plan.' and split the longest sentences.",
+   "hard_blocker": false,
+   "id": "F5"
+  }
+ ]
+}

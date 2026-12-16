@@ -990,6 +990,21 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 16, 2026",
     note: "Same-day funding is priced for speed, so convert any offer to a yearly rate and a total repayment figure before you sign. If the cash is not tied to a confirmed sale or a dated gap, waiting for a cheaper bank or SBA option usually wins.",
   },
+  "/alternatives/ofx/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "If you only send a few wires a month, OFX's flat $20 SWIFT fee is easy to budget and switching saves very little. If you pay suppliers every week, run your real payment count first because small fee gaps add up fast.",
+  },
+  "/alternatives/ondeck/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "OnDeck publishes average rates, but your own offer is what you will actually pay, so compare total repayment on every written quote. If your business is under a year old, check the minimums before you spend time applying.",
+  },
+  "/alternatives/qapital/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "Qapital is cheap at $3 a month, but it only helps if you actually use the saving rules. A budgeting app fits people who need a category-by-category spending plan.",
+  },
 
 };
 

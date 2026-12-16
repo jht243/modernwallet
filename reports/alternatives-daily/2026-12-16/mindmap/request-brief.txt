@@ -1,0 +1,5 @@
+# Unified Mindmap Scout Intake (alternatives) — mindmap-alternatives-2026-12-16
+
+1. Target `/alternatives/ofx/` — OFX Alternatives 2026: Business Transfer Fees Compared: What can I use instead of OFX for international business payments? [verb-only — no PAA, no completions]
+2. Target `/alternatives/ondeck/` — OnDeck Alternatives 2026: Business Loan Costs Compared: What can I use instead of OnDeck for a small business loan? [verb-only — no PAA, no completions]
+3. Target `/alternatives/qapital/` — Qapital Alternatives 2026: Savings App Fees Compared: What can I use instead of Qapital for saving and budgeting? [verb-only — no PAA, no completions]

@@ -9677,10 +9677,86 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-16T16:33:48+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.ofx.com/en-us/)"
+        },
+        {
+          "at": "2026-12-16T16:33:52+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-16"
+        },
+        {
+          "at": "2026-12-16T16:43:55+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-16T16:50:09+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-16T16:43:55+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-16T16:33:48+00:00",
+        "checkedUrl": "https://www.ofx.com/en-us/",
+        "chars": 6253
+      },
+      "claimedOn": "2026-12-16",
+      "attempts": 1,
+      "lastNextAt": "2026-12-16T16:33:52+00:00",
+      "writer": "content_gen",
+      "slug": "ofx",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "quote": "Wise Business, Airwallex, Xe, Remitly and Western Union are the main OFX alternatives for sending money abroad. [first 20 consecutive sentences, intro through the Airwallex section, all 15+ words]",
+            "problem": "monotone-rhythm: sentences 1-20 all fall in the long (15+) band; whole page is 63 long, 10 medium, 4 short of 77 sentences, and 19 sentences run past 30 words (e.g. 'OFX also publishes a $5 FedWire fee, a 1.5% foreign exchange margin ... and which currencies you pay.'). Fails the Sentence rhythm and overloaded-sentence gates.",
+            "fix": "Split the longest intro and Airwallex/Wise sentences into two or three real sentences and vary lengths (some 5 to 12 words) without changing any fact or number.",
+            "hard_blocker": true,
+            "id": "F1"
+          },
+          {
+            "quote": "Compare a live quote from each provider before you move any money.",
+            "problem": "unlinked-directive and coy-abstraction ('each provider') in the Verdict; it tells the reader to check an external source with no link, and the page rule forbids linking other vendors.",
+            "fix": "Delete the sentence or end the verdict on a concrete non-directive sentence, for example restate that OFX fits businesses sending frequent supplier wires at a flat $20.",
+            "hard_blocker": true,
+            "id": "F2"
+          },
+          {
+            "quote": "How to Choose a OFX Alternative",
+            "problem": "Heading grammar: 'a OFX' should be 'an OFX' (OFX is read 'oh-eff-ex'). Also the table's 'Lowest-Cost Pick' compares only OFX and Airwallex while the heading claims a general choice.",
+            "fix": "Rename heading to 'How to Choose an OFX Alternative' (the heading field; the SEO title and H1 are unaffected).",
+            "hard_blocker": false,
+            "id": "F3"
+          },
+          {
+            "quote": "Wise falls short versus OFX for businesses that want a dedicated account specialist or the OFX Full Suite approval workflows",
+            "problem": "Unsupported negative claim: the Wise Business pricing page fetched today says nothing about account specialists or approvals, so the page cannot assert Wise lacks them.",
+            "fix": "Reword to what the Wise page does state (flat $31 set-up, percentage fee, no monthly plan) or remove the specialist/approval comparison.",
+            "hard_blocker": false,
+            "id": "F4"
+          },
+          {
+            "quote": "Remitly publishes no fee schedule / It does not list the supplier-payment features OFX publishes",
+            "problem": "Advisory: the Remitly nav lists a Remitly Business product and a Rates and Fees link; the claim is limited to the rates page checked and is worded that way, so it is accurate but thin.",
+            "fix": "No change required; optionally add 'on the rates page checked'.",
+            "hard_blocker": false,
+            "id": "F5"
+          }
+        ],
+        "recordedAt": "2026-12-16T16:50:09+00:00"
+      }
     },
     {
       "vendor": "Self Financial",
@@ -10104,10 +10180,79 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-16T16:33:48+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.ondeck.com/)"
+        },
+        {
+          "at": "2026-12-16T16:33:52+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-16"
+        },
+        {
+          "at": "2026-12-16T16:43:55+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-16T16:50:10+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-16T16:43:55+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-16T16:33:48+00:00",
+        "checkedUrl": "https://www.ondeck.com/",
+        "chars": 7577
+      },
+      "claimedOn": "2026-12-16",
+      "attempts": 1,
+      "lastNextAt": "2026-12-16T16:33:52+00:00",
+      "writer": "content_gen",
+      "slug": "ondeck",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "quote": "You can estimate how financing costs fit your cash flow with our [invoice factoring calculator](/invoice-factoring-calculator/).",
+            "problem": "Broken internal link: /invoice-factoring-calculator/ does not exist in dist (404). Real route is /invoice-factoring/factoring-fee-calculator/. Also invoice factoring is a different product from a term loan or line of credit, so it is a weak match; the pool receipt matchedCalculators for this slug do not include it.",
+            "fix": "Replace with an existing matched calculator, for example [Auto Loan Interest Calculator](/auto-loan/interest-calculator/) is a poor topical fit, so prefer [site calculators](/calculators/) or [business line of credit](/business-line-of-credit/) if that page is a calculator; verify the target exists in dist and keep one contextual calculator link in intro or chooseSection.",
+            "hard_blocker": true,
+            "id": "F1"
+          },
+          {
+            "quote": "Bluevine, Headway Capital, Credibly, National Funding and Lendio are the main OnDeck alternatives for small business financing. [first 14 consecutive sentences]",
+            "problem": "monotone-rhythm: sentences 1-14 all in the long (15+) band; page has 60 long, 17 medium, 3 short of 80 sentences and 16 sentences over 30 words (e.g. 'OnDeck publishes average rates of 53.2% APR ... and a 625 personal FICO score.', 47 words).",
+            "fix": "Split the longest sentences in the intro, chooseSection and Bluevine/Credibly sections and add short sentences between long ones; keep all figures.",
+            "hard_blocker": true,
+            "id": "F2"
+          },
+          {
+            "quote": "Its own comparison notes that many lines of credit carry draw fees and that rates run higher with poor or no credit ... SBA underwriting, which Bluevine notes can take up to 90 days.",
+            "problem": "These Bluevine statements come from bluevine.com/small-business-loans (confirmed in the same-day fetch cache: 'Many lines of credit have draw fees', 'up to 90 days'), which is NOT listed in ondeck-sources.json; the sources file lists only the line-of-credit URL, which does not contain them.",
+            "fix": "Add https://www.bluevine.com/small-business-loans to reports/alternatives-daily/2026-12-16/ondeck-sources.json (no page edit needed).",
+            "hard_blocker": false,
+            "id": "F3"
+          },
+          {
+            "quote": "OnDeck publishes an average of 53.2% APR on term loans, which spread evenly over 12 months equals about $44.33 per $1,000 borrowed each month.",
+            "problem": "Math replays correctly ($443.30 / $2,216.50 / $6,649.50 vs $330 / $1,650 / $4,950; gaps $113.30 / $566.50 / $1,699.50) but compares an APR to a flat monthly rate. The page discloses this ('different measures'), so advisory only.",
+            "fix": "None required; keep the disclosure sentence.",
+            "hard_blocker": false,
+            "id": "F4"
+          }
+        ],
+        "recordedAt": "2026-12-16T16:50:10+00:00"
+      }
     },
     {
       "vendor": "Qapital",
@@ -10129,10 +10274,86 @@
           "at": "2026-12-07T16:40:04+00:00",
           "status": "pending",
           "note": "added: discovery 2026-12-07"
+        },
+        {
+          "at": "2026-12-16T16:33:48+00:00",
+          "status": "eligible",
+          "note": "zero-cost precheck: auto-qualified readable pending row (https://www.qapital.com/pricing)"
+        },
+        {
+          "at": "2026-12-16T16:33:52+00:00",
+          "status": "in_progress",
+          "note": "claimed for 2026-12-16"
+        },
+        {
+          "at": "2026-12-16T16:43:56+00:00",
+          "status": "in_progress",
+          "note": "drafted",
+          "fields": [
+            "slug",
+            "writer"
+          ]
+        },
+        {
+          "at": "2026-12-16T16:50:10+00:00",
+          "status": "in_progress",
+          "note": "audit FAIL"
         }
       ],
-      "status": "pending",
-      "updatedAt": "2026-12-07T16:40:04+00:00"
+      "status": "in_progress",
+      "updatedAt": "2026-12-16T16:43:56+00:00",
+      "precheck": {
+        "checkedAt": "2026-12-16T16:33:48+00:00",
+        "checkedUrl": "https://www.qapital.com/pricing",
+        "chars": 5027
+      },
+      "claimedOn": "2026-12-16",
+      "attempts": 1,
+      "lastNextAt": "2026-12-16T16:33:52+00:00",
+      "writer": "content_gen",
+      "slug": "qapital",
+      "audit": {
+        "reviewer": "audit-subagent",
+        "verdict": "FAIL",
+        "findings": [
+          {
+            "quote": "Anyone who wants to avoid a recurring fee should know that every plan here is paid after its trial. [also FAQ: 'Every plan listed here is paid after its free trial.' and 'What Would Change Our Answer: ... or a free tier from a competitor']",
+            "problem": "Factual error: EveryDollar's own page (ramseysolutions.com/ramseyplus/everydollar) states 'EveryDollar has a free version you can use as long as you want' with Premium as the paid upgrade. The page lists EveryDollar only at $79.99 a year or $17.99 a month and says no competitor has a free tier, so the cost table, FAQ 'cheapest alternative', stillBetterFit and 'Lowest-Cost Pick' omit the actual lowest-cost option.",
+            "fix": "Add EveryDollar's free version to the row, EveryDollar section and FAQ; state that a free tier exists at EveryDollar (budgeting only, no automated saving rules), reword the 'every plan is paid' sentences in stillBetterFit and the FAQ, and adjust the 'What Would Change Our Answer' sentence. Keep Qapital Basic as lowest-cost among paid plans.",
+            "hard_blocker": true,
+            "id": "F1"
+          },
+          {
+            "quote": "The company describes its core feature as investing spare change ... The company says it makes money only from the subscription",
+            "problem": "coy-abstraction: 'The company' used twice (Acorns section and YNAB section) on a page that names its subjects.",
+            "fix": "Replace with 'Acorns' and 'YNAB'.",
+            "hard_blocker": true,
+            "id": "F2"
+          },
+          {
+            "quote": "Confirm each plan price on the provider's own site before you subscribe.",
+            "problem": "unlinked-directive plus coy-abstraction ('the provider') in the Verdict; no link can be added under the subject-only external link rule.",
+            "fix": "Delete the sentence or replace it with a concrete closing sentence (for example restate Basic at $3 a month and the zero-based budgeting alternatives).",
+            "hard_blocker": true,
+            "id": "F3"
+          },
+          {
+            "quote": "Albert | Quote-based; no public price (plans range from $19.99 to $39.99/mo with a 30-day trial)",
+            "problem": "Self-contradictory data cell: Albert's homepage footnote publishes a range ($19.99 to $39.99 a month, 30-day trial), so 'no public price' is inaccurate and conflicts with the $239.88 a year arithmetic in the Albert section.",
+            "fix": "Write 'Plans $19.99 to $39.99/mo (single plan price not listed); 30-day trial'.",
+            "hard_blocker": false,
+            "id": "F4"
+          },
+          {
+            "quote": "If you need a real spending plan, a budgeting app is worth the higher fee.",
+            "problem": "Publisher's Take (src/data/reviewer-notes.ts) leans on advice wording; site rule is 'fits people who...' not directives. Also the page has 18 sentences over 30 words (longest 60 words, the Albert 'Its page says subscription plans...' sentence) although no 10-sentence same-band run exists (max run 8).",
+            "fix": "Reword the Take to 'A budgeting app fits people who need a category-by-category spending plan.' and split the longest sentences.",
+            "hard_blocker": false,
+            "id": "F5"
+          }
+        ],
+        "recordedAt": "2026-12-16T16:50:10+00:00"
+      }
     },
     {
       "vendor": "Wells Fargo",

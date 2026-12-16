@@ -1,0 +1,109 @@
+{
+  "retrievedAt": "2026-12-16T00:00:00Z",
+  "subject": "OnDeck",
+  "officialUrl": "https://www.ondeck.com/",
+  "vendors": [
+    {
+      "name": "OnDeck",
+      "planName": "OnDeck Term Loan and Line of Credit",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1000,
+      "overageUsdPerUnit": 44.33,
+      "bestFit": "owners with 1 year in business, $100K revenue and a 625 FICO score",
+      "notes": "Term loans $5K to $400K up to 24 months; lines of credit $6K to $200K over 12, 18 or 24 months; published average 53.2% APR on term loans and 59.8% on lines of credit (half-year ending June 30, 2026)",
+      "limits": "",
+      "sourceUrl": "https://www.ondeck.com/",
+      "modeled": true
+    },
+    {
+      "name": "Headway Capital",
+      "planName": "Headway Capital Line of Credit",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1000,
+      "overageUsdPerUnit": 33,
+      "bestFit": "owners comparing a revolving line over 12 to 24 months",
+      "notes": "Calculator example uses 3.3% monthly interest and a 2% draw fee; no draw fee in CO, GA, IN, NJ and OK; rate and limit vary by application",
+      "limits": "",
+      "sourceUrl": "https://www.headwaycapital.com/",
+      "modeled": true
+    },
+    {
+      "name": "Bluevine",
+      "planName": "Bluevine Line of Credit",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1000,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who want a line up to $250K with no maintenance fees",
+      "notes": "Line of credit up to $250K; term loan up to $500K from lending partners with repayment up to 24 months; SBA 7(a) connections up to $350K; Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://www.bluevine.com/business-line-of-credit",
+      "modeled": false
+    },
+    {
+      "name": "Credibly",
+      "planName": "Credibly Working Capital",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1000,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners with 6+ months in business and $15K monthly revenue",
+      "notes": "Financing up to $600,000; 6+ months in business; $15,000+ monthly revenue; 500+ credit score; Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://www.credibly.com/",
+      "modeled": false
+    },
+    {
+      "name": "National Funding",
+      "planName": "National Funding",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1000,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners wanting working capital or equipment financing",
+      "notes": "Working capital $6,000 to $500,000 over 4 to 24 months; equipment financing up to $150,000 over 2 to 5 years; Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://www.nationalfunding.com/",
+      "modeled": false
+    },
+    {
+      "name": "Lendio",
+      "planName": "Lendio Marketplace",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0,
+      "overageUnitSize": 1000,
+      "overageUsdPerUnit": 0,
+      "bestFit": "owners who want one application matched to multiple lenders",
+      "notes": "Loan marketplace with amounts from $1 to over $1M; Quote-based; no public price",
+      "limits": "",
+      "sourceUrl": "https://www.lendio.com/",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "$10,000 balance carried for a month",
+      "seats": 1,
+      "monthlyVolume": 10000
+    },
+    {
+      "name": "$50,000 balance carried for a month",
+      "seats": 1,
+      "monthlyVolume": 50000
+    },
+    {
+      "name": "$150,000 balance carried for a month",
+      "seats": 1,
+      "monthlyVolume": 150000
+    }
+  ],
+  "notes": []
+}

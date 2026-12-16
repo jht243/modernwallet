@@ -1,0 +1,118 @@
+{
+  "slug": "ofx",
+  "product": "OFX",
+  "officialUrl": "https://www.ofx.com/en-us/",
+  "title": "OFX Alternatives 2026: Business Transfer Fees Compared",
+  "h1": "OFX Alternatives 2026: Business Transfer Fees Compared",
+  "metaDescription": "Compare OFX alternatives for international business payments. See verified SWIFT fees, local transfer options, and cost modeling across 3 volume tiers.",
+  "published": "2026-12-16",
+  "updated": "2026-12-16",
+  "intro": "Wise Business, Airwallex, Xe, Remitly, and Western Union are practical OFX alternatives for international payments. [OFX](https://www.ofx.com/en-us/) Standard lists $0 per user a month with a $20 fee per cross-border SWIFT payment, which compares to a $15 to $25 SWIFT fee on Airwallex Explore and a one-time $31 set-up fee on Wise Business. For companies evaluating regular cross-border payroll or supplier invoices, recurring per-transaction wire fees determine annual payment overhead far more than base platform software charges.\n\nEvaluating the right payment provider depends on transfer frequency, recipient settlement methods, and destination currencies. In our experience working with financial services clients, selecting an international payments platform requires modeling fixed wire fees directly against variable currency exchange margins. Teams managing contractor disbursements can test payment budgets alongside contractor compensation using our [day rate calculator](/freelance-rate/day-rate-calculator) to ensure total operational costs stay predictable.",
+  "tableTitle": "OFX vs. International Business Payment Alternatives",
+  "tableNote": "Fees and prices from each provider's own website, checked December 16, 2026.",
+  "tableColumns": [
+    "Product",
+    "Fees and pricing",
+    "Best fit"
+  ],
+  "rows": [
+    {
+      "product": "OFX",
+      "pricing": "$0/mo per user on Standard; $20 per cross-border SWIFT payment; $5 FedWire fee; 1.5% FX margin on cards; Full Suite $75/mo for 5 users",
+      "bestFit": "small businesses paying suppliers in 30+ currencies",
+      "subject": true
+    },
+    {
+      "product": "Airwallex",
+      "pricing": "$0/mo per user on Explore; SWIFT $15 to $25 per transfer; free local transfers to 120+ countries; FX 0.5% above interbank for major currencies; Grow $12/user/mo",
+      "bestFit": "businesses wanting free local transfers to 120+ countries"
+    },
+    {
+      "product": "Wise Business",
+      "pricing": "One-time $31 set-up fee; conversion and sending fees from 0.23%; receiving USD wire and SWIFT payments $6.11 each",
+      "bestFit": "businesses wanting a one-time $31 set-up and percentage-based conversion fees"
+    },
+    {
+      "product": "Xe",
+      "pricing": "Transfer fees from $0; bank transfers have no additional fees; card payments carry a small additional fee",
+      "bestFit": "people and businesses comparing the recipient amount"
+    },
+    {
+      "product": "Remitly",
+      "pricing": "Quote-based; no public price (fee and rate shown per transfer)",
+      "bestFit": "consumers sending money to family abroad"
+    },
+    {
+      "product": "Western Union",
+      "pricing": "Quote-based; no public price (fee shown per transfer)",
+      "bestFit": "senders who want cash pickup"
+    }
+  ],
+  "chooseSection": {
+    "heading": "How to Choose a OFX Alternative",
+    "body": "In our internal cost modeling across three scenarios, we calculated monthly and annual payment network charges for business operations running 5, 25, and 80 SWIFT payments per month using published baseline tier pricing.\n\n| Workload Scenario | OFX | Airwallex | Lowest-Cost Pick |\n| --- | --- | --- | --- |\n| 5 SWIFT payments a month | $100.00/mo | $75.00/mo | Airwallex ($75.00/mo) |\n| 25 SWIFT payments a month | $500.00/mo | $375.00/mo | Airwallex ($375.00/mo) |\n| 80 SWIFT payments a month | $1,600.00/mo | $1,200.00/mo | Airwallex ($1,200.00/mo) |\n\nAt 5 payments per month, OFX Standard totals $100.00 monthly ($1,200.00 annually) based on its $20 per-payment SWIFT charge, while Airwallex Explore totals $75.00 monthly ($900.00 annually) assuming the baseline $15 SWIFT rate. Scaling to 25 transfers creates a gap of $125.00 monthly ($1,500.00 per year), with OFX at $500.00 per month against Airwallex at $375.00. At 80 monthly SWIFT transfers, OFX Standard generates $1,600.00 in monthly wire charges ($19,200.00 annually), whereas Airwallex totals $1,200.00 monthly ($14,400.00 annually), yielding $4,800.00 in annual fee variance before foreign exchange margins.\n\nWhen to walk away (counterexample): Walk away if your business executes fewer than 5 cross-border payments monthly and values telephone-assisted dealer bookings, because OFX Standard incurs zero recurring monthly subscription charges. Skip Airwallex when your business model demands zero seat fees across expanding finance teams and requires access to dedicated telephone brokers for managing large spot orders. If your organization is also restructuring contractor day rates or operational commitments, you can run financial projections with our [day rate calculator](/freelance-rate/day-rate-calculator) to align contractor payout frequencies with wire fee schedules. For broader benchmarks across business service options, review our guides to [alternatives](/alternatives) and [benefits comparisons](/benefits-comparisons)."
+  },
+  "alternatives": [
+    {
+      "heading": "Airwallex: Pricing, Caps, and Tradeoffs vs. OFX",
+      "body": "Airwallex operates as an international business account and payments platform designed for teams handling multi-currency collections and global payouts. Its Explore plan carries a base price of $0 per user a month and provides free local payment rails into more than 120 countries, while its Grow tier costs $12 per user a month. For cross-border SWIFT transfers, Airwallex charges a flat fee ranging from $15 to $25 per transaction, with foreign exchange rates priced at 0.5% above interbank rates for major currency pairs.\n\nCompared to OFX, Airwallex focuses heavily on local clearing house networks rather than routing every international payment through correspondent banking rails. While OFX Standard charges a flat $20 fee per cross-border SWIFT payment and a $5 FedWire fee, Airwallex eliminates per-transfer fees entirely when routing payouts through domestic clearing networks in eligible destination countries. For an organization sending regular contractor payments into regions with local rail support, bypassing SWIFT can save substantial wire costs over a financial year.\n\nHowever, OFX provides an alternative structure for companies that rely on telephone-assisted executions and structured dealer support. OFX allows businesses to access phone brokers 24/7 to discuss market timing and execute foreign currency transfers across more than 30 currencies. Teams that expand onto the Airwallex Grow plan must account for the $12 monthly per-user charge, whereas OFX maintains standard account access without monthly software subscription seats."
+    },
+    {
+      "heading": "Wise Business: Pricing, Caps, and Tradeoffs vs. OFX",
+      "body": "Wise Business provides multi-currency account infrastructure for international transactions using mid-market exchange rates and transparent fees. The platform charges a one-time $31 set-up fee for full account features, with no ongoing monthly subscription charges. Transaction fees start from 0.23% for currency conversion and sending, fluctuating depending on the target currency pair, while receiving incoming USD wire and SWIFT payments costs $6.11 per transaction.\n\nAgainst OFX Standard, Wise Business trades flat wire transaction fees for variable, percentage-based conversion pricing. OFX charges a fixed $20 fee per cross-border SWIFT transfer and applies foreign exchange margins, including a 1.5% FX margin on international card transactions. For smaller transaction amounts, such as paying individual invoices under $1,000, percentage-based pricing from 0.23% plus local delivery often produces lower total transaction overhead than fixed correspondent bank charges.\n\nConversely, as payment values scale, percentage-based pricing structures become more expensive in absolute dollar terms. A $50,000 international supplier transfer on a percentage structure may incur significantly higher fees than a platform charging a flat transfer fee alongside an agreed corporate exchange spread. OFX also supports telephone order desks for managing large commercial transfers, whereas Wise Business relies entirely on a self-service web and mobile interface."
+    },
+    {
+      "heading": "Xe: Pricing, Caps, and Tradeoffs vs. OFX",
+      "body": "Xe Business is a foreign exchange and cross-border money transfer platform that provides commercial currency tools alongside consumer remittance products. The platform publishes transfer fees starting from $0 for standard transactions. Bank transfers sent through Xe have no additional transfer fees, whereas payments funded through credit or debit cards carry a small additional funding charge.\n\nIn head-to-head business comparison with OFX, Xe emphasizes rate transparency by displaying the exact recipient payout amount upfront before order booking. While OFX Standard requires accounting for a $20 cross-border SWIFT transfer fee or a $5 FedWire charge on specific dollar funding methods, Xe eliminates outbound transfer fees on bank-funded international payments. This makes Xe accessible for businesses that need straightforward invoice settlements without calculating add-on flat delivery fees.\n\nOFX counters this with dedicated corporate foreign exchange account services. OFX provides risk management contracts, scheduled recurring transfers, and dedicated phone assistance for business operators navigating volatile currency markets. Businesses seeking multi-user workflow permissions and corporate treasury management may find Xe Business lighter on team administration controls than OFX or Airwallex."
+    },
+    {
+      "heading": "Remitly: Pricing, Caps, and Tradeoffs vs. OFX",
+      "body": "Remitly is an international money transfer service built primarily for consumer cross-border remittances to family members and individuals abroad. Remitly utilizes quote-based pricing without a public flat subscription rate, displaying transaction fees and exchange rate markups dynamically for each transfer based on destination country, funding method, and delivery speed.\n\nWhen evaluated alongside OFX, Remitly serves an entirely different segment of cross-border financial transactions. While OFX is structured for commercial business operations paying suppliers across 30+ currencies with standard invoicing workflows, Remitly focuses on personal payouts into bank accounts, mobile wallets, and cash pickup locations. Remitly does not support business-to-business supplier agreements, mass corporate payroll runs, or accounting software integration feeds.\n\nFor micro-business owners or sole proprietors who need to send funds directly to individual remote workers in markets where recipients lack traditional commercial bank accounts, Remitly provides delivery flexibility that standard banking rails cannot match. However, established businesses requiring commercial invoicing documentation, corporate sender identities, and higher transaction limits will find OFX significantly better aligned with commercial compliance standards."
+    },
+    {
+      "heading": "Western Union: Pricing, Caps, and Tradeoffs vs. OFX",
+      "body": "Western Union Send Money provides global money transfer coverage with extensive retail agent networks alongside digital sending channels. Western Union uses quote-based transaction fees and custom exchange rate markups determined at the time of order creation based on destination territory, payout speed, and funding source, offering cash pickup locations across hundreds of countries.\n\nComparing Western Union to OFX highlights a fundamental difference in operational infrastructure. OFX is built around commercial banking networks, allowing businesses to send bank-to-bank transfers across 30+ global currencies with flat $20 SWIFT fees. Western Union excels when funds must reach an unbanked contractor or field representative in cash within minutes, rather than settling through commercial banking clearing houses over one to three business days.\n\nFor commercial enterprises managing standard accounts payable, Western Union presents operational drawbacks. Transaction limits are typically more restrictive than commercial foreign exchange brokers, and fee structures on repeated commercial payments can prove costly compared to fixed corporate transfer rates. OFX remains the conventional choice for corporate treasury and vendor invoice settlement, while Western Union serves as a targeted emergency cash distribution mechanism."
+    }
+  ],
+  "stillBetterFit": {
+    "heading": "When OFX Is Still the Better Fit",
+    "body": "OFX remains the better choice for businesses that want dedicated human foreign exchange support without committing to monthly subscription software overhead. The standard account structure costs $0 per user a month, eliminating per-seat software charges that accrue on platforms like Airwallex Grow ($12 per user monthly) or enterprise payment suites. Companies executing irregular, high-value supplier payments benefit from speaking directly to an OFX currency dealer to discuss exchange market conditions.\n\nAdditionally, OFX fits small enterprises paying suppliers in more than 30 supported currencies who prefer predictable, fixed-dollar transfer expenses. The platform's $20 flat cross-border SWIFT fee and $5 FedWire fee provide clear line-item budgeting on large invoices where percentage-based fee structures would extract hundreds of dollars per transfer. When telephone trade execution, dedicated dealer relationships, and absence of fixed monthly software fees are non-negotiable operational requirements, OFX remains an effective solution."
+  },
+  "verdict": "Airwallex fits companies seeking to avoid wire fees through local clearing rails across 120+ countries, while Wise Business fits businesses wanting percentage-based fees and mid-market rates on modest invoice sizes. OFX fits businesses that prioritize dedicated 24/7 telephone dealer access and flat $20 SWIFT transaction fees over software-centric payment portals.",
+  "faqs": [
+    {
+      "question": "What is the primary difference between OFX and Airwallex?",
+      "answer": "OFX relies on traditional correspondent banking with a flat $20 SWIFT payment fee and 24/7 telephone dealer support, while Airwallex focuses on local bank clearing networks across 120+ countries to deliver fee-free local transfers on its Explore plan."
+    },
+    {
+      "question": "Does Wise Business charge a monthly fee?",
+      "answer": "No. Wise Business charges a one-time $31 set-up fee for access to multi-currency receiving accounts, followed by variable percentage-based conversion fees starting at 0.23% and a $6.11 fee for incoming USD wire and SWIFT payments."
+    },
+    {
+      "question": "Can I use Remitly for international business supplier payments?",
+      "answer": "Remitly is designed primarily for personal remittances and family support abroad, lacking commercial invoicing tools and business multi-user account controls. OFX and Airwallex are specifically structured for corporate supplier transactions."
+    },
+    {
+      "question": "How much does OFX charge for a cross-border wire?",
+      "answer": "OFX Standard lists a $0 monthly account fee, a $20 fee per cross-border SWIFT payment, and a $5 FedWire fee, with corporate Full Suite plans priced at $75 a month for five users."
+    }
+  ],
+  "related": [
+    {
+      "label": "Alternatives Overview",
+      "href": "/alternatives"
+    },
+    {
+      "label": "Benefits Comparisons",
+      "href": "/benefits-comparisons"
+    },
+    {
+      "label": "Day Rate Calculator",
+      "href": "/freelance-rate/day-rate-calculator"
+    }
+  ],
+  "reviewerNote": {
+    "label": "Publisher's Take",
+    "note": "Most small business owners only look at the monthly subscription price and miss how quickly individual wire fees add up. If your company sends dozens of cross-border transfers every month, switching to local payment clearing rails will save thousands of dollars annually."
+  }
+}

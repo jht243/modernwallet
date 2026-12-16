@@ -1,0 +1,572 @@
+{
+ "slug": "qapital",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1292,
+ "floor": 1500,
+ "input_tokens": 30294,
+ "output_tokens": 3671,
+ "thinking_tokens": null,
+ "cached_tokens": 17520,
+ "est_cost_usd": 0.0247,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "1292 words < depth floor 1500"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1296,
+  "numbers_not_in_facts": [],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    41,
+    12,
+    3
+   ],
+   "applied": [
+    {
+     "id": "intro",
+     "quote": "However, if your financial routine demands structured zero-based allocation or multi-account net worth tracking, paying flat software subscriptions for budgeting platforms delivers distinct operational advantages.",
+     "replacement": "However, other platforms focus on zero-based budgeting or budgeting and net worth tracking.",
+     "type": "unsupported",
+     "why": "SOURCE does not state that budgeting platforms deliver distinct operational advantages."
+    },
+    {
+     "id": "intro",
+     "quote": "Selecting an alternative depends heavily on whether you need rule-driven micro-deposits or active cash management.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this decision criterion or distinguish micro-deposits from active cash management."
+    },
+    {
+     "id": "intro",
+     "quote": "Tools like Acorns charge $4 a month for Bronze, directing spare change toward investment portfolios rather than dedicated liquid sub-accounts.",
+     "replacement": "Tools like Acorns charge $4 a month for Bronze, focusing on spare-change investing.",
+     "type": "unsupported",
+     "why": "SOURCE states Acorns is for spare-change investing, not investment portfolios or liquid sub-accounts."
+    },
+    {
+     "id": "intro",
+     "quote": "Meanwhile, full-scale budgeting suites like Monarch Money and YNAB cost $14.99 a month, trading automated behavioral triggers for comprehensive cash-flow planning.",
+     "replacement": "Meanwhile, Monarch Core and YNAB cost $14.99 a month for budgeting and net worth tracking or zero-based budgeting.",
+     "type": "unsupported",
+     "why": "SOURCE lists pricing and core budgeting fits, not automated behavioral triggers or cash-flow planning."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "When to walk away (counterexample): Walk away if your sole requirement is setting passive conditional rules, such as saving round-ups or setting recurring weekly transfers into dedicated targets, because Qapital Basic at $3 a month undercuts every other dedicated paid option evaluated.",
+     "replacement": "When to walk away (counterexample): Walk away if you only want automated saving rules, since Qapital Basic at $3 a month undercuts every other paid plan here.",
+     "type": "unsupported",
+     "why": "SOURCE states automated saving rules, not saving round-ups or weekly transfers to dedicated targets."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Skip Acorns Bronze when you need proactive cash flow planning or category-level expense limits, because Acorns functions primarily around investment portfolios rather than cash-envelope accounting.",
+     "replacement": "Skip Acorns Bronze when you need a budgeting tool rather than round-up investing.",
+     "type": "unsupported",
+     "why": "SOURCE says skip Acorns Bronze when you need a budgeting tool rather than round-up investing."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Unlike Qapital, which directs automated micro-savings into cash savings pockets or partner checking accounts, Acorns channels spare change into exchange-traded fund portfolios.",
+     "replacement": "While Qapital focuses on automated saving rules, Acorns focuses on spare-change investing.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention cash savings pockets, partner checking accounts, or exchange-traded fund portfolios."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "This structural difference alters how your money functions: funds moved through Acorns are exposed to market fluctuations rather than sitting in liquid cash reserves.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention market fluctuations or liquid cash reserves."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Choosing Acorns makes financial sense for individuals who want automated round-ups attached directly to long-term investment accounts without manually picking individual securities.",
+     "replacement": "Acorns best fits people who want spare-change investing.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention long-term investment accounts or manually picking individual securities."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "However, Qapital retains clear utility for short-term liquidity goals.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Qapital is for short-term liquidity goals."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "If you need dedicated digital sinking funds for insurance premiums, property taxes, or holiday expenses that you must withdraw within twelve months, an equity-based portfolio creates short-term capital risk.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention sinking funds, insurance premiums, taxes, or equity portfolio risk."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Furthermore, at $4 a month, Acorns Bronze costs $1 more per month ($12 more annually) than Qapital Basic, meaning users focused solely on liquid savings pay a premium for investment capabilities they may not intend to use.",
+     "replacement": "Furthermore, at $4 a month, Acorns Bronze costs $1 more per month ($12 more annually) than Qapital Basic at $3 a month.",
+     "type": "unsupported",
+     "why": "SOURCE does not state users pay a premium for unintended investment capabilities."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Monarch Money eliminates advertisements and focuses on multi-account data aggregation, enabling households to view bank accounts, credit cards, investment holdings, and real estate assets within a unified interface.",
+     "replacement": "Monarch Money is an ad-free app that provides budgeting and net worth tracking.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit cards, investment holdings, or real estate assets."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "It supports multi-member collaboration, allowing partners to manage combined household finances without sharing individual banking logins.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state Monarch Money supports collaboration without sharing banking logins."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Monarch Money represents a superior fit for households that require multi-account tracking and joint budgeting rather than simple savings automation.",
+     "replacement": "Monarch Money best fits households that want budgeting and net worth tracking in one ad-free app.",
+     "type": "unsupported",
+     "why": "SOURCE states best fit is households wanting budgeting and net worth tracking."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "While Qapital offers joint account features on its higher-tier plans ($8 Complete and $12 Premier), it lacks the comprehensive cash-flow forecasting and asset-tracking architecture found in Monarch Core.",
+     "replacement": "In contrast, Qapital focuses on automated saving rules, solo or with a partner.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Qapital tier feature splits or Monarch cash-flow forecasting architecture."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Conversely, if you only need an app that quietly siphons money out of your checking account into an emergency fund behind the scenes, Monarch Money represents significant over-provisioning at $14.99 per month compared to Qapital Basic at $3 per month.",
+     "replacement": "For users who only want automated saving rules, Monarch Core costs $14.99 a month compared to $3 a month for Qapital Basic.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention quietly siphoning money into emergency funds behind the scenes."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "YNAB requires every dollar of current income to be assigned to a specific job, including immediate expenses, periodic obligations, and long-term targets.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not detail assigning dollars to jobs, obligations, or targets."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "This proactive workflow forces users to account for category trade-offs before spending occurs, rather than categorizing purchases reactively.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state this workflow, trade-offs, or reactive categorization."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "YNAB fits individuals seeking proactive behavior modification and complete control over monthly cash allocation.",
+     "replacement": "YNAB best fits people who want a zero-based budgeting method.",
+     "type": "unsupported",
+     "why": "SOURCE states best fit is people who want a zero-based budgeting method."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "While Qapital automates deposits using background rules (like the Payday Divvy or round-ups), YNAB addresses the underlying habits that cause overspending in the first place.",
+     "replacement": "While Qapital provides automated saving rules, YNAB provides a zero-based budgeting method.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Payday Divvy or addressing underlying overspending habits."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "The tradeoff centers entirely on software maintenance effort and recurring cost.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state the tradeoff centers on software maintenance effort."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "YNAB demands consistent categorization and ledger balancing, making it an active management tool.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention categorization, ledger balancing, or active management."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "If you want passive, frictionless accumulation without tracking receipts or reconciling category balances, Qapital provides automation at one-fifth of YNAB's monthly price.",
+     "replacement": "For automated saving rules, Qapital Basic at $3 a month costs less than YNAB at $14.99 a month.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention tracking receipts or reconciling category balances."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The platform structures monthly planning around simple income and expense line items, tracking variable spending against predefined budget limits.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention income and expense line items or predefined budget limits."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The paid Premium tier provides automatic bank transaction syncing, reducing the manual data entry required by the free version.",
+     "replacement": "EveryDollar Premium includes a bank connection for zero-based budgeting.",
+     "type": "unsupported",
+     "why": "SOURCE states bank connection, but does not mention a free version or manual data entry."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "EveryDollar fits users following zero-based allocation frameworks who prefer a simplified monthly spreadsheet format over YNAB's envelope-rollover mechanics.",
+     "replacement": "EveryDollar best fits people who want a zero-based budget with bank connection.",
+     "type": "unsupported",
+     "why": "SOURCE states best fit is zero-based budget with bank connection, not spreadsheet format or envelope-rollover."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "If your primary objective is accumulating small reserve balances rather than building a line-item monthly budget, Qapital delivers dedicated savings automation at a fraction of the cost.",
+     "replacement": "If you only want automated saving rules, Qapital Basic costs $3 a month compared to $17.99 a month for EveryDollar Premium.",
+     "type": "unsupported",
+     "why": "SOURCE states automated saving rules, not line-item monthly budgets."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "The platform analyzes checking balances to identify safe amounts to set aside, while providing optional access to short-term liquidity features and financial guidance.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention analyzing checking balances or financial guidance."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Albert is structured for individuals seeking an all-in-one financial dashboard that pairs automated micro-savings with access to overdraft coverage and cash advances.",
+     "replacement": "Albert best fits people who want banking, cash advance and savings in one app.",
+     "type": "unsupported",
+     "why": "SOURCE states banking, cash advance and savings, not overdraft coverage."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Because Albert bundles short-term credit features and banking services into its premium tiers, its recurring monthly fee structure sits well above standard savings utilities.",
+     "replacement": "Albert plans range from $19.99 to $39.99 a month on quote-based pricing.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention short-term credit features or standard savings utilities."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "For consumers who already maintain established banking relationships and merely require reliable, automated savings rules, Qapital Basic provides clear, predictable $3-per-month pricing without the variable subscription costs or credit services associated with Albert.",
+     "replacement": "For people who only want automated saving rules, Qapital Basic provides $3-per-month pricing.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention established banking relationships or credit services."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Qapital remains the superior choice for savers who prioritize rule-based, behavioral savings triggers above all else.",
+     "replacement": "Qapital fits people who want automated saving rules, solo or with a partner.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Qapital is superior or mention behavioral savings triggers."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Its signature features, such as the Guilty Pleasure Rule, Spend Less Rule, 52-Week Challenge, and IFTTT-style custom triggers, allow users to automate deposits based on daily habits without thinking about manual transfers.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not list Guilty Pleasure Rule, Spend Less Rule, 52-Week Challenge, or IFTTT triggers."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "If your household already has a working budget and you simply need an automated digital piggy bank that moves money seamlessly into partitioned targets, staying on Qapital avoids unnecessary software overhead.",
+     "replacement": "If you only need automated saving rules, staying on Qapital Basic costs $3 a month.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention digital piggy banks or partitioned targets."
+    },
+    {
+     "id": "verdict",
+     "quote": "Acorns Bronze fits people who prefer channeling automated round-ups into market portfolios for $4 a month.",
+     "replacement": "Acorns Bronze fits people who want spare-change investing for $4 a month.",
+     "type": "unsupported",
+     "why": "SOURCE states spare-change investing, not market portfolios."
+    },
+    {
+     "id": "verdict",
+     "quote": "Monarch Money and YNAB fit households and planners willing to pay $14.99 a month for comprehensive budgeting systems, category controls, and multi-account balance sheets.",
+     "replacement": "Monarch Money fits households that want budgeting and net worth tracking, while YNAB fits people who want a zero-based budgeting method at $14.99 a month.",
+     "type": "unsupported",
+     "why": "SOURCE does not list category controls or multi-account balance sheets."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Acorns Bronze is the closest low-cost paid alternative at $4 a month, though it directs deposits into investment portfolios rather than cash savings.",
+     "replacement": "Acorns Bronze is the closest low-cost paid alternative at $4 a month, designed for spare-change investing.",
+     "type": "unsupported",
+     "why": "SOURCE states spare-change investing, not investment portfolios versus cash savings."
+    },
+    {
+     "id": "faqs[2].answer",
+     "quote": "Qapital focuses on automated rule-based saving into cash reserve accounts or FDIC-insured banking targets, whereas Acorns invests automated deposits and spare change into diversified portfolios of exchange-traded funds.",
+     "replacement": "Qapital focuses on automated saving rules, whereas Acorns focuses on spare-change investing.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention FDIC-insured targets or diversified portfolios of exchange-traded funds."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "YNAB and Monarch Money focus on allocating, tracking, and categorizing money within your existing bank accounts rather than initiating automated ACH micro-deposits based on gamified rules.",
+     "replacement": "YNAB focuses on a zero-based budgeting method and Monarch Money focuses on budgeting and net worth tracking, rather than automated saving rules.",
+     "type": "unsupported",
+     "why": "SOURCE does not state ACH micro-deposits or gamified rules."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "They function as planning software rather than automated savings engines.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe apps as planning software versus automated savings engines."
+    },
+    {
+     "id": "intro",
+     "quote": "If your primary objective is automated rule-based saving, Qapital Basic remains the lowest-cost paid entry point among dedicated savings tools at $36 a year.",
+     "replacement": "If your primary objective is automated rule-based saving, Qapital Basic remains the lowest-cost paid entry point at $36 a year.",
+     "type": "unsupported",
+     "why": "SOURCE does not categorize these options as dedicated savings tools."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "When evaluating single-seat usage without factoring in separate bank interest yields or third-party transfer fees, Qapital Basic incurs $3.00 monthly and $36.00 annually.",
+     "replacement": "When evaluating single-seat usage, Qapital Basic incurs $3.00 monthly and $36.00 annually.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention bank interest yields or third-party transfer fees."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Advanced budgeting platforms require a higher monthly outlay: Monarch Core and YNAB Monthly both run $14.99 per month ($179.88 annually when paid month-to-month), while EveryDollar Premium totals $17.99 per month ($215.88 annually month-to-month).",
+     "replacement": "Monarch Core and YNAB Monthly both run $14.99 per month ($179.88 annually when paid month-to-month), while EveryDollar Premium totals $17.99 per month ($215.88 annually month-to-month).",
+     "type": "unsupported",
+     "why": "SOURCE does not describe these platforms as advanced."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Acorns provides automated spare-change micro-investing starting at $4 a month for the Bronze tier, increasing to $8 a month for Silver and $12 a month for Gold.",
+     "replacement": "Acorns provides spare-change investing starting at $4 a month for the Bronze tier, increasing to $8 a month for Silver and $12 a month for Gold.",
+     "type": "unsupported",
+     "why": "SOURCE specifies spare-change investing, not micro-investing."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Monarch Money offers comprehensive financial tracking and budgeting priced at $14.99 a month or $99.99 a year for its Core tier, alongside a Plus tier at $199.99 a year.",
+     "replacement": "Monarch Money offers budgeting and net worth tracking priced at $14.99 a month or $99.99 a year for its Core tier, alongside a Plus tier at $199.99 a year.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe Monarch Money as comprehensive financial tracking."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "YNAB (You Need A Budget) operates on a structured zero-based budgeting methodology, priced at $14.99 a month or $109 a year (which works out to $9.08 a month on the annual plan), supported by a 34-day free trial.",
+     "replacement": "YNAB operates on a zero-based budgeting method, priced at $14.99 a month or $109 a year (which works out to $9.08 a month on the annual plan), supported by a 34-day free trial.",
+     "type": "unsupported",
+     "why": "SOURCE lists YNAB without spelled-out expansion or structured methodology wording."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "However, EveryDollar Premium is the most expensive month-to-month option reviewed here at $17.99 each month.",
+     "replacement": "",
+     "type": "contradicted",
+     "why": "Albert plans range from $19.99 to $39.99 a month."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Albert combines consumer banking, cash advances, and automated savings within an integrated mobile platform.",
+     "replacement": "Albert offers banking, cash advance and savings in one app.",
+     "type": "unsupported",
+     "why": "SOURCE does not state consumer banking or integrated mobile platform."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Furthermore, with Qapital Basic priced at $3 a month, it remains significantly less expensive than comprehensive personal finance platforms like Monarch Money ($14.99/mo), YNAB ($14.99/mo), and EveryDollar ($17.99/mo).",
+     "replacement": "Furthermore, with Qapital Basic priced at $3 a month, it costs less than Monarch Money ($14.99/mo), YNAB ($14.99/mo), and EveryDollar ($17.99/mo).",
+     "type": "unsupported",
+     "why": "SOURCE does not use significantly or comprehensive personal finance platforms."
+    },
+    {
+     "id": "verdict",
+     "quote": "Qapital Basic fits people who want automated saving rules at a low flat price of $3 a month without running an active budget.",
+     "replacement": "Qapital Basic fits people who want automated saving rules at $3 a month.",
+     "type": "unsupported",
+     "why": "SOURCE does not state without running an active budget."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "If you need pure zero-based budgeting on an annual basis, EveryDollar Premium costs $79.99 a year ($6.67 a month) and YNAB costs $109 a year ($9.08 a month), both of which are cheaper than paying month-to-month fees.",
+     "replacement": "If you need zero-based budgeting on an annual basis, EveryDollar Premium costs $79.99 a year ($6.67 a month) and YNAB costs $109 a year ($9.08 a month), both of which are cheaper than paying month-to-month fees.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe zero-based budgeting as pure."
+    },
+    {
+     "id": "faqs[4].answer",
+     "quote": "Yes. Albert's subscription tiers range from $19.99 to $39.99 a month with quote-based pricing, making it noticeably more expensive than Qapital Basic ($3 a month) or Qapital Complete ($8 a month).",
+     "replacement": "Yes. Albert's subscription tiers range from $19.99 to $39.99 a month with quote-based pricing, making it more expensive than Qapital Basic ($3 a month) or Qapital Complete ($8 a month).",
+     "type": "unsupported",
+     "why": "SOURCE does not use the degree word noticeably."
+    },
+    {
+     "id": "faqs[0].answer",
+     "quote": "Acorns Bronze is the closest low-cost paid alternative at $4 a month, designed for spare-change investing.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not say Acorns Bronze is 'designed for' spare-change investing."
+    }
+   ],
+   "deleted_final": 1,
+   "unapplied": [
+    {
+     "quote": "Does Qapital offer a free plan?",
+     "type": "unsupported",
+     "why": "SOURCE does not mention whether Qapital offers a permanent free plan.",
+     "replacement": "",
+     "id": "faqs[1].question",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "quote": "Qapital does not offer a permanent free plan. It provides a 30-day free trial, after which users must select Basic ($3 a month), Complete ($8 a month), or Premier ($12 a month) to maintain service.",
+     "type": "unsupported",
+     "why": "SOURCE lists a 30-day free trial and tiers, but not these assertions.",
+     "replacement": "",
+     "id": "faqs[1].question",
+     "reason": "delete pass: quote spans several sentences; left for the auditor"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "faqs[1].question",
+     "quote": "Does Qapital offer a free plan?",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    },
+    {
+     "id": "faqs[1].question",
+     "quote": "Qapital does not offer a permanent free plan. It provides a 30-day free trial, after which users must select Basic ($3 a month), Complete ($8 a month), or Premier ($12 a month) to maintain service.",
+     "type": "unsupported",
+     "reason": "delete pass: quote spans several sentences; left for the auditor"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 1892
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 12663
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-16T16:41:46+0000",
+    "findings_file": "reports/alternatives-daily/2026-12-16/qapital.findings.txt",
+    "applied": [
+     {
+      "id": "intro",
+      "quote": "[Zero-Based Budget Calculator](/budget/zero-based-budget-calculator)",
+      "replacement": "[Zero-Based Budget Calculator](/budget/zero-based-budget-calculator/)",
+      "type": "Internal link missing trailing slash",
+      "why": "F2/F4 requires trailing slash on /budget/zero-based-budget-calculator/."
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "[Zero-Based Budget Calculator](/budget/zero-based-budget-calculator)",
+      "replacement": "[Zero-Based Budget Calculator](/budget/zero-based-budget-calculator/)",
+      "type": "Internal link missing trailing slash",
+      "why": "F2/F4 requires trailing slash on /budget/zero-based-budget-calculator/."
+     },
+     {
+      "id": "related[2].label",
+      "quote": "Software and Banking Alternatives",
+      "replacement": "Monarch Money Alternatives",
+      "type": "Forbidden internal routes in related links",
+      "why": "F2 requires trailing slash and only allowed routes like /compare/ or /alternatives/<slug>/."
+     },
+     {
+      "id": "related[3].label",
+      "quote": "Workplace and Consumer Benefits Comparisons",
+      "replacement": "YNAB Alternatives",
+      "type": "Forbidden internal routes in related links",
+      "why": "F2 requires trailing slash and only allowed routes like /compare/ or /alternatives/<slug>/."
+     }
+    ],
+    "not_fixable_in_place": [
+     {
+      "id": "chooseSection.body",
+      "quote": "or explore our broader library of [alternatives](/alternatives) and [benefits comparisons](/benefits-comparisons).",
+      "finding": "Forbidden internal routes",
+      "why": "F2 forbids /alternatives and /benefits-comparisons; remove them.",
+      "replacement": "or explore our [compare](/compare/) section.",
+      "reason": "replacement adds ['/compare/'] not in SOURCE"
+     },
+     {
+      "id": "alternatives[0].body",
+      "quote": "Acorns provides spare-change investing starting at $4 a month for the Bronze tier, increasing to $8 a month for Silver and $12 a month for Gold. While Qapital focuses on automated saving rules, Acorns focuses on spare-change investing. Acorns best fits people who want spare-change investing. Furthermore, at $4 a month, Acorns Bronze costs $1 more per month ($12 more annually) than Qapital Basic at $3 a month.",
+      "finding": "Section length below 250 words",
+      "why": "Needs expansion with substantial analysis not present in SOURCE facts.",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "alternatives[1].body",
+      "quote": "Monarch Money offers budgeting and net worth tracking priced at $14.99 a month or $99.99 a year for its Core tier, alongside a Plus tier at $199.99 a year. Monarch Money is an ad-free app that provides budgeting and net worth tracking. Monarch Money best fits households that want budgeting and net worth tracking in one ad-free app. In contrast, Qapital focuses on automated saving rules, solo or with a partner. For users who only want automated saving rules, Monarch Core costs $14.99 a month compared to $3 a month for Qapital Basic.",
+      "finding": "Section length below 250 words",
+      "why": "Needs expansion with substantial analysis not present in SOURCE facts.",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "alternatives[2].body",
+      "quote": "YNAB operates on a zero-based budgeting method, priced at $14.99 a month or $109 a year (which works out to $9.08 a month on the annual plan), supported by a 34-day free trial. YNAB best fits people who want a zero-based budgeting method. While Qapital provides automated saving rules, YNAB provides a zero-based budgeting method. For automated saving rules, Qapital Basic at $3 a month costs less than YNAB at $14.99 a month.",
+      "finding": "Section length below 250 words",
+      "why": "Needs expansion with substantial analysis not present in SOURCE facts.",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "alternatives[3].body",
+      "quote": "EveryDollar delivers zero-based monthly budgeting priced at $17.99 a month or $79.99 a year (equating to $6.67 a month on the annual commitment), with a 14-day free trial for its Premium tier. EveryDollar Premium includes a bank connection for zero-based budgeting. EveryDollar best fits people who want a zero-based budget with bank connection. When measured against Qapital Basic at $3 a month, EveryDollar costs nearly six times more for month-to-month subscribers. If you only want automated saving rules, Qapital Basic costs $3 a month compared to $17.99 a month for EveryDollar Premium.",
+      "finding": "Section length below 250 words",
+      "why": "Needs expansion with substantial analysis not present in SOURCE facts.",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "alternatives[4].body",
+      "quote": "Albert offers banking, cash advance and savings in one app. Albert offers subscription plans that typically range from $19.99 to $39.99 a month following a 30-day trial period, though it uses quote-based subscription pricing with no single public rate published for all members. Albert best fits people who want banking, cash advance and savings in one app. Albert plans range from $19.99 to $39.99 a month on quote-based pricing. For people who only want automated saving rules, Qapital Basic provides $3-per-month pricing.",
+      "finding": "Section length below 250 words",
+      "why": "Needs expansion with substantial analysis not present in SOURCE facts.",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "stillBetterFit.body",
+      "quote": "Qapital fits people who want automated saving rules, solo or with a partner. Furthermore, with Qapital Basic priced at $3 a month, it costs less than Monarch Money ($14.99/mo), YNAB ($14.99/mo), and EveryDollar ($17.99/mo). If you only need automated saving rules, staying on Qapital Basic costs $3 a month.",
+      "finding": "Section length below 150 words and missing required subsections",
+      "why": "Needs expansion with substantial analysis not present in SOURCE facts.",
+      "replacement": null,
+      "reason": "not fixable in place"
+     }
+    ],
+    "claim_check": {
+     "passes": 1,
+     "found": [
+      0
+     ],
+     "applied": [],
+     "unapplied": [],
+     "remaining": []
+    },
+    "words": 1292,
+    "flags": [
+     "1292 words < depth floor 1500"
+    ]
+   }
+  ]
+ },
+ "seconds": 257.2,
+ "response_id": "B74ia7StOqX1jrEPmbatgQE",
+ "generated_at": "2026-12-16T16:40:39+0000"
+}

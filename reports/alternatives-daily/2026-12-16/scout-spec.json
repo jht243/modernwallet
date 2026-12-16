@@ -1,0 +1,358 @@
+{
+ "track": "alternatives",
+ "jobId": "mindmap-alternatives-2026-12-16",
+ "canonicalBase": "https://www.themodernwallet.com",
+ "candidates": [
+  {
+   "target": "/alternatives/ofx/",
+   "subject": "OFX",
+   "title": "OFX Alternatives 2026: Business Transfer Fees Compared",
+   "officialUrl": "https://www.ofx.com/en-us/",
+   "officialHosts": [
+    "ofx.com",
+    "www.ofx.com"
+   ],
+   "primaryKeyword": "ofx alternatives",
+   "readerQuestion": "What can I use instead of OFX for international business payments? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Wise Business, Airwallex, Xe, Remitly and Western Union are OFX alternatives. OFX Standard lists $0 per user a month and $20 per cross-border SWIFT payment, against a $15 to $25 SWIFT fee at Airwallex and a one-time $31 set-up fee at Wise Business.",
+   "counterexample": "Walk away from a switch if you send fewer than five SWIFT payments a month, since OFX Standard costs only $100 in wire fees at that volume; skip Airwallex when you need a plan with no per-user fee above the free tier.",
+   "scenarios": [
+    {
+     "name": "5 SWIFT payments a month",
+     "seats": 2,
+     "monthlyVolume": 5
+    },
+    {
+     "name": "25 SWIFT payments a month",
+     "seats": 5,
+     "monthlyVolume": 25
+    },
+    {
+     "name": "80 SWIFT payments a month",
+     "seats": 10,
+     "monthlyVolume": 80
+    }
+   ],
+   "vendors": [
+    {
+     "name": "OFX",
+     "planName": "OFX Standard",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 20,
+     "bestFit": "small businesses paying suppliers in 30+ currencies",
+     "notes": "$0 per user a month; $20 per cross-border SWIFT payment; $5 FedWire fee; 1.5% FX margin on international card payments; Full Suite $75 a month for 5 users",
+     "limits": "",
+     "sourceUrl": "https://www.ofx.com/en-us/business/pricing/",
+     "modeled": true
+    },
+    {
+     "name": "Airwallex",
+     "planName": "Airwallex Explore",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 15,
+     "bestFit": "businesses wanting free local transfers to 120+ countries",
+     "notes": "$0 per user a month on Explore; SWIFT $15 to $25 per transfer; local transfers to 120+ countries free; FX 0.5% above interbank for major currencies; Grow $12 per user a month",
+     "limits": "",
+     "sourceUrl": "https://www.airwallex.com/us/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Wise Business",
+     "planName": "Wise Business",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "businesses wanting a one-time $31 set-up and percentage-based conversion fees",
+     "notes": "One-time $31 set-up fee; conversion and sending fees from 0.23% and varying by currency; receiving USD wire and SWIFT payments $6.11 each",
+     "limits": "",
+     "sourceUrl": "https://wise.com/us/pricing/business",
+     "modeled": false
+    },
+    {
+     "name": "Xe",
+     "planName": "Xe Business",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people and businesses comparing the recipient amount",
+     "notes": "Transfer fees from $0; bank transfers have no additional fees; card payments carry a small additional fee",
+     "limits": "",
+     "sourceUrl": "https://www.xe.com/send-money/",
+     "modeled": false
+    },
+    {
+     "name": "Remitly",
+     "planName": "Remitly",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "consumers sending money to family abroad",
+     "notes": "Quote-based; no public price (fee and rate shown per transfer)",
+     "limits": "",
+     "sourceUrl": "https://www.remitly.com/us/en/pricing",
+     "modeled": false
+    },
+    {
+     "name": "Western Union",
+     "planName": "Western Union Send Money",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0.0001,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "senders who want cash pickup",
+     "notes": "Quote-based; no public price (fee shown per transfer)",
+     "limits": "",
+     "sourceUrl": "https://www.westernunion.com/us/en/web/send-money/start",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/ondeck/",
+   "subject": "OnDeck",
+   "title": "OnDeck Alternatives 2026: Business Loan Costs Compared",
+   "officialUrl": "https://www.ondeck.com/",
+   "officialHosts": [
+    "ondeck.com",
+    "www.ondeck.com"
+   ],
+   "primaryKeyword": "ondeck alternatives",
+   "readerQuestion": "What can I use instead of OnDeck for a small business loan? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Bluevine, Headway Capital, Credibly, National Funding and Lendio are OnDeck alternatives. OnDeck publishes average rates of 53.2% APR on term loans and 59.8% APR on lines of credit, against a published 3.3% monthly interest and 2% draw fee at Headway Capital.",
+   "counterexample": "Walk away from a switch if your offer from OnDeck prices below an alternative's quote, since APR is set per applicant; skip Headway Capital when you need more than 24 months of repayment.",
+   "scenarios": [
+    {
+     "name": "$10,000 balance carried for a month",
+     "seats": 1,
+     "monthlyVolume": 10000
+    },
+    {
+     "name": "$50,000 balance carried for a month",
+     "seats": 1,
+     "monthlyVolume": 50000
+    },
+    {
+     "name": "$150,000 balance carried for a month",
+     "seats": 1,
+     "monthlyVolume": 150000
+    }
+   ],
+   "vendors": [
+    {
+     "name": "OnDeck",
+     "planName": "OnDeck Term Loan and Line of Credit",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1000,
+     "overageUsdPerUnit": 44.33,
+     "bestFit": "owners with 1 year in business, $100K revenue and a 625 FICO score",
+     "notes": "Term loans $5K to $400K up to 24 months; lines of credit $6K to $200K over 12, 18 or 24 months; published average 53.2% APR on term loans and 59.8% on lines of credit (half-year ending June 30, 2026)",
+     "limits": "",
+     "sourceUrl": "https://www.ondeck.com/",
+     "modeled": true
+    },
+    {
+     "name": "Headway Capital",
+     "planName": "Headway Capital Line of Credit",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1000,
+     "overageUsdPerUnit": 33,
+     "bestFit": "owners comparing a revolving line over 12 to 24 months",
+     "notes": "Calculator example uses 3.3% monthly interest and a 2% draw fee; no draw fee in CO, GA, IN, NJ and OK; rate and limit vary by application",
+     "limits": "",
+     "sourceUrl": "https://www.headwaycapital.com/",
+     "modeled": true
+    },
+    {
+     "name": "Bluevine",
+     "planName": "Bluevine Line of Credit",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1000,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners who want a line up to $250K with no maintenance fees",
+     "notes": "Line of credit up to $250K; term loan up to $500K from lending partners with repayment up to 24 months; SBA 7(a) connections up to $350K; Quote-based; no public price",
+     "limits": "",
+     "sourceUrl": "https://www.bluevine.com/business-line-of-credit",
+     "modeled": false
+    },
+    {
+     "name": "Credibly",
+     "planName": "Credibly Working Capital",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1000,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners with 6+ months in business and $15K monthly revenue",
+     "notes": "Financing up to $600,000; 6+ months in business; $15,000+ monthly revenue; 500+ credit score; Quote-based; no public price",
+     "limits": "",
+     "sourceUrl": "https://www.credibly.com/",
+     "modeled": false
+    },
+    {
+     "name": "National Funding",
+     "planName": "National Funding",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1000,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners wanting working capital or equipment financing",
+     "notes": "Working capital $6,000 to $500,000 over 4 to 24 months; equipment financing up to $150,000 over 2 to 5 years; Quote-based; no public price",
+     "limits": "",
+     "sourceUrl": "https://www.nationalfunding.com/",
+     "modeled": false
+    },
+    {
+     "name": "Lendio",
+     "planName": "Lendio Marketplace",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1000,
+     "overageUsdPerUnit": 0,
+     "bestFit": "owners who want one application matched to multiple lenders",
+     "notes": "Loan marketplace with amounts from $1 to over $1M; Quote-based; no public price",
+     "limits": "",
+     "sourceUrl": "https://www.lendio.com/",
+     "modeled": false
+    }
+   ]
+  },
+  {
+   "target": "/alternatives/qapital/",
+   "subject": "Qapital",
+   "title": "Qapital Alternatives 2026: Savings App Fees Compared",
+   "officialUrl": "https://www.qapital.com/pricing",
+   "officialHosts": [
+    "qapital.com",
+    "www.qapital.com"
+   ],
+   "primaryKeyword": "qapital alternatives",
+   "readerQuestion": "What can I use instead of Qapital for saving and budgeting? [verb-only \u2014 no PAA, no completions]",
+   "workingAnswer": "Acorns, Albert, Monarch Money, YNAB and EveryDollar are Qapital alternatives. Qapital lists $3 a month for Basic, $8 for Complete and $12 for Premier, against $4 a month at Acorns Bronze and $14.99 a month at Monarch Core and YNAB.",
+   "counterexample": "Walk away from a switch if you only want automated saving rules, since Qapital Basic at $3 a month undercuts every other paid plan here; skip Acorns Bronze when you need a budgeting tool rather than round-up investing.",
+   "scenarios": [
+    {
+     "name": "1 subscription for 1 month",
+     "seats": 1,
+     "monthlyVolume": 1
+    },
+    {
+     "name": "1 subscription for 6 months",
+     "seats": 1,
+     "monthlyVolume": 6
+    },
+    {
+     "name": "1 subscription for 12 months",
+     "seats": 1,
+     "monthlyVolume": 12
+    }
+   ],
+   "vendors": [
+    {
+     "name": "Qapital",
+     "planName": "Qapital Basic",
+     "baseMonthlyUsd": 3,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want automated saving rules, solo or with a partner",
+     "notes": "Basic $3 a month; Complete $8 a month; Premier $12 a month; 30-day free trial",
+     "limits": "",
+     "sourceUrl": "https://www.qapital.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "Acorns",
+     "planName": "Acorns Bronze",
+     "baseMonthlyUsd": 4,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want spare-change investing",
+     "notes": "Bronze $4 a month; Silver $8 a month; Gold $12 a month",
+     "limits": "",
+     "sourceUrl": "https://www.acorns.com/pricing/",
+     "modeled": true
+    },
+    {
+     "name": "Monarch Money",
+     "planName": "Monarch Core",
+     "baseMonthlyUsd": 14.99,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "households that want budgeting and net worth tracking in one ad-free app",
+     "notes": "Core $99.99 a year or $14.99 a month; Plus $199.99 a year",
+     "limits": "",
+     "sourceUrl": "https://www.monarchmoney.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "YNAB",
+     "planName": "YNAB Monthly Plan",
+     "baseMonthlyUsd": 14.99,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want a zero-based budgeting method",
+     "notes": "$14.99 a month or $109 a year ($9.08 a month); 34-day free trial",
+     "limits": "",
+     "sourceUrl": "https://ynab.com/pricing",
+     "modeled": true
+    },
+    {
+     "name": "EveryDollar",
+     "planName": "EveryDollar Premium",
+     "baseMonthlyUsd": 17.99,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want a zero-based budget with bank connection",
+     "notes": "$79.99 a year ($6.67 a month) or $17.99 a month; 14-day free trial",
+     "limits": "",
+     "sourceUrl": "https://www.ramseysolutions.com/ramseyplus/everydollar",
+     "modeled": true
+    },
+    {
+     "name": "Albert",
+     "planName": "Albert Subscription",
+     "baseMonthlyUsd": 0,
+     "perSeatMonthlyUsd": 0,
+     "includedVolume": 0,
+     "overageUnitSize": 1,
+     "overageUsdPerUnit": 0,
+     "bestFit": "people who want banking, cash advance and savings in one app",
+     "notes": "Subscription plans range from $19.99 to $39.99 a month with a 30-day trial; Quote-based; no public price for a single plan",
+     "limits": "",
+     "sourceUrl": "https://albert.com/",
+     "modeled": false
+    }
+   ]
+  }
+ ]
+}

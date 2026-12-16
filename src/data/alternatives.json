@@ -12135,5 +12135,396 @@
         "href": "/compare/"
       }
     ]
+  },
+  {
+    "slug": "ofx",
+    "product": "OFX",
+    "officialUrl": "https://www.ofx.com/en-us/",
+    "title": "OFX Alternatives 2026: Business Transfer Fees Compared",
+    "h1": "OFX Alternatives 2026: Business Transfer Fees Compared",
+    "metaDescription": "Compare OFX alternatives for international business payments. See verified SWIFT fees, local transfer options, and cost modeling across 3 volume tiers.",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "intro": "Wise Business, Airwallex, Xe, Remitly and Western Union are the main OFX alternatives for sending money abroad. [OFX](https://www.ofx.com/en-us/) Standard lists $0 per user a month and a $20 fee on each cross-border SWIFT payment, which compares with a published $15 to $25 SWIFT fee on Airwallex Explore and a one-time $31 set-up fee on Wise Business.\n\nWire volume is the usual trigger. A flat per-wire fee scales with the count of payments. Percentage-based pricing scales with the amount sent. OFX also publishes a $5 FedWire fee and a 1.5% foreign exchange margin on international card payments. Full Suite costs $75 a month for five users. The right comparison depends on payment count, user count and currencies. You can price your own payment volume against these fees with our [site calculators](/calculators/) before you open an account.",
+    "tableTitle": "OFX vs. International Business Payment Alternatives",
+    "tableNote": "Fees and prices from each provider's own website, checked December 16, 2026.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "OFX",
+        "pricing": "$0/mo per user on Standard; $20 per cross-border SWIFT payment; $5 FedWire fee; 1.5% FX margin on cards; Full Suite $75/mo for 5 users",
+        "bestFit": "small businesses paying suppliers in 30+ currencies",
+        "subject": true
+      },
+      {
+        "product": "Airwallex",
+        "pricing": "$0/mo per user on Explore; SWIFT $15 to $25 per transfer; free local transfers to 120+ countries; FX 0.5% above interbank for major currencies; Grow $12/user/mo",
+        "bestFit": "businesses wanting free local transfers to 120+ countries"
+      },
+      {
+        "product": "Wise Business",
+        "pricing": "One-time $31 set-up fee; conversion and sending fees from 0.23%; receiving USD wire and SWIFT payments $6.11 each",
+        "bestFit": "businesses wanting a one-time $31 set-up and percentage-based conversion fees"
+      },
+      {
+        "product": "Xe",
+        "pricing": "Transfer fees from $0; bank transfers have no additional fees; card payments carry a small additional fee",
+        "bestFit": "people and businesses comparing the recipient amount"
+      },
+      {
+        "product": "Remitly",
+        "pricing": "Quote-based; no public price (fee and rate shown per transfer)",
+        "bestFit": "consumers sending money to family abroad"
+      },
+      {
+        "product": "Western Union",
+        "pricing": "Quote-based; no public price (fee shown per transfer)",
+        "bestFit": "senders who want cash pickup"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose an OFX Alternative",
+      "body": "In our internal cost modeling across three scenarios, we calculated monthly and annual payment network charges for business operations running 5, 25, and 80 SWIFT payments per month using published baseline tier pricing.\n\n| Workload Scenario | OFX | Airwallex | Lowest-Cost Pick |\n| --- | --- | --- | --- |\n| 5 SWIFT payments a month | $100.00/mo | $75.00/mo | Airwallex ($75.00/mo) |\n| 25 SWIFT payments a month | $500.00/mo | $375.00/mo | Airwallex ($375.00/mo) |\n| 80 SWIFT payments a month | $1,600.00/mo | $1,200.00/mo | Airwallex ($1,200.00/mo) |\n\nAt 5 payments per month, OFX Standard totals $100.00 monthly ($1,200.00 annually) based on its $20 per-payment SWIFT charge, while Airwallex Explore totals $75.00 monthly ($900.00 annually) assuming the baseline $15 SWIFT rate. Scaling to 25 transfers creates a gap of $125.00 monthly ($1,500.00 per year), with OFX at $500.00 per month against Airwallex at $375.00. At 80 monthly SWIFT transfers, OFX Standard generates $1,600.00 in monthly wire charges ($19,200.00 annually), whereas Airwallex totals $1,200.00 monthly ($14,400.00 annually), yielding $4,800.00 in annual fee variance before foreign exchange margins. The Airwallex column uses the $15 low end of its published $15 to $25 SWIFT range, so the gap narrows or disappears when a transfer lands at the $25 end, and the table excludes FX margins, receiving fees and plan fees.\n\nWhen to walk away (counterexample): Walk away from a switch if you send fewer than five SWIFT payments a month, since OFX Standard costs only $100 in wire fees at that volume. Skip Airwallex when a transfer is likely to be priced at the $25 end of its range, because 80 payments at $25 cost $2,000 a month against $1,600 at OFX. Our [site calculators](/calculators/) can help you test other volumes, and the [comparison hub](/compare/) lists more provider pages."
+    },
+    "alternatives": [
+      {
+        "heading": "Airwallex: Pricing, Fees, and Tradeoffs vs. OFX",
+        "body": "Airwallex publishes three plans. Explore costs $0 per user a month, Grow costs $12 per user a month plus a platform fee based on team size, and Accelerate is custom priced through sales. On Explore, local transfers to more than 120 countries are free. Meanwhile, SWIFT transfers to more than 200 countries cost $15 to $25 per transfer depending on whether the payer or the recipient bears the intermediary charges. Foreign exchange conversions are priced at 0.5% above interbank rates for major currencies and 1% for other currencies.\n\nThe structure differs from OFX in one important way. OFX charges $20 on every cross-border SWIFT payment, with no free local-rail option listed on its pricing page. A business that pays many suppliers in countries Airwallex reaches by local transfer can avoid wire fees on those payments entirely. A company sending 25 payments a month to local-rail countries would pay $0 in transfer fees on Airwallex, against $500 in SWIFT fees at OFX if every payment went by wire.\n\nWhere Airwallex falls short versus OFX is predictability on wires. A published range of $15 to $25 means the final fee is only known when the transfer is set up, and the Grow plan adds a per-user charge that OFX Standard does not carry. Airwallex also lists yield on USD balances of 3.63% on Explore, which matters only to businesses that hold balances rather than move them straight away."
+      },
+      {
+        "heading": "Wise Business: Pricing, Fees, and Tradeoffs vs. OFX",
+        "body": "Wise Business charges a one-time set-up fee of $31 that unlocks every business feature, with no monthly plan fee. Sending and converting money carries a fee that varies by currency and starts from 0.23%, and Wise says it uses the mid-market exchange rate and charges a small, upfront fee instead of hiding a margin in the rate. Spending above 25,000 USD, or the equivalent, earns a volume discount. Receiving USD wire and SWIFT payments costs a fixed $6.11 per payment, and receiving local payments in nine currencies, including USD, CAD, EUR and GBP, is free.\n\nBecause the Wise fee is a percentage, a $5,000 payment at the 0.23% starting rate would cost about $11.50. Meanwhile, the same payment costs a flat $20 in OFX SWIFT fees. The comparison reverses on large payments: the percentage fee grows with the amount. A payment of $100,000 at any rate near the starting level would cost more than a $20 wire. The exact rate depends on the currency pair, so the starting figure is a floor, not a typical cost.\n\nWise is the closer fit for businesses that value a published fee schedule, a multi-currency card and a one-time cost over a monthly plan."
+      },
+      {
+        "heading": "Xe: Pricing, Fees, and Tradeoffs vs. OFX",
+        "body": "Xe describes its international transfers as having low fees starting at $0, and says bank transfers have no additional fees while card payments carry a small additional fee. The page asks readers to compare the amount the recipient receives, because the transfer fee and the margin built into the exchange rate both affect that figure. Xe has operated since 1993 and says that 70,000 or more people and businesses send money with it each month on average.\n\nXe also runs a separate Xe Business offering with spot transfers, forward contracts and limit orders, which overlaps with the foreign exchange tools OFX lists under FX Solutions. A business that wants to lock a rate for a later payment can compare forward contracts at both providers.\n\nXe falls short versus OFX in what its public pages state about business pricing. Xe publishes no fee schedule for business accounts, multi-currency holding or corporate cards on the page checked, whereas OFX lists plan prices, SWIFT fees and card fees. The practical cost of Xe therefore comes from the quote shown at checkout, which is Quote-based; no public price for business volumes. Xe fits people who want to compare a recipient amount on a single transfer before they commit."
+      },
+      {
+        "heading": "Remitly: Pricing, Fees, and Tradeoffs vs. OFX",
+        "body": "Remitly is a consumer remittance app. This describes the rates page checked. Its rates page lists popular currency corridors such as USD to MXN, INR, COP and PHP and invites senders to check the exchange rate before they send. The page checked publishes no fee schedule, so the price of a transfer is Quote-based; no public price until the amount, corridor and payment method are entered.\n\nThe product is built for people sending money to family, with delivery options in countries such as Mexico, the Philippines, India and Colombia. It does not list the supplier-payment features OFX publishes, such as batch payments to thousands of vendors, approval workflows, corporate cards or accounting integrations with QuickBooks Online and Xero.\n\nThat makes Remitly a poor substitute for OFX Standard when the goal is paying business invoices. But a reasonable comparison point when a sole proprietor sends personal money abroad and wants to see the recipient amount in local currency. Owners who mix both uses may keep a business account for supplier payments and use a remittance app for personal transfers."
+      },
+      {
+        "heading": "Western Union: Pricing, Fees, and Tradeoffs vs. OFX",
+        "body": "Western Union lets senders move money online and also lists cash pickup, bill payment, mobile top-up and a prepaid card. Its send-money page shows no fee table, so the cost of a transfer is Quote-based; no public price until the destination, amount and payment method are chosen.\n\nThe main difference from OFX is the delivery network. Cash pickup serves recipients who do not hold a bank account, which a business-focused provider like OFX does not list. In exchange, Western Union publishes nothing comparable to OFX's business plan prices, SWIFT fee, FedWire fee or corporate card terms.\n\nFor a business paying suppliers by bank transfer, the missing fee schedule makes cost comparison harder, because the fee and the exchange rate margin are only visible at checkout. Western Union fits people who need a recipient to collect cash, and OFX fits businesses that want published plan and wire fees before they send."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When OFX Is Still the Better Fit",
+      "body": "OFX remains a reasonable choice for businesses that pay suppliers in many currencies and want published prices. Standard carries $0 per user a month, a $20 SWIFT fee and a $5 FedWire fee, and Full Suite adds approvals, spend management and accounts payable automation for $75 a month with five users included and $10 per additional user. OFX says its Global Business Account holds funds in more than 30 currencies and supports payments to more than 180 countries, and it offers dedicated specialist support around the clock.\n\nWho This Is Not For: Businesses that send a handful of wires a month gain little from switching, because five $20 wires cost $100. People sending small personal remittances do not need business plan features and are better served by the consumer apps in the table.\n\nWhat Would Change Our Answer: A published Airwallex or Wise fee that rises above $20 per payment at your size would favor OFX, and a free local-rail route to your main destination country would favor Airwallex. Any change to the $20 SWIFT fee on the OFX pricing page would also change the modeling above."
+    },
+    "verdict": "OFX fits businesses that want published plan prices and a flat $20 SWIFT fee. Airwallex fits people who send many payments to countries reachable by free local transfer, Wise Business fits payments where a percentage fee beats a flat wire fee, and Xe, Remitly and Western Union fit smaller or personal transfers where the recipient amount is the deciding number. OFX suits frequent supplier wires at a flat $20.",
+    "faqs": [
+      {
+        "question": "What is the main difference between OFX and Airwallex?",
+        "answer": "OFX Standard charges $20 per cross-border SWIFT payment, while Airwallex Explore lists $15 to $25 per SWIFT transfer and free local transfers to more than 120 countries. Both list $0 per user a month on their entry plans. Airwallex Grow costs $12 per user a month, and OFX Full Suite costs $75 a month for five users."
+      },
+      {
+        "question": "Does Wise Business charge a monthly fee?",
+        "answer": "Wise Business lists a one-time $31 set-up fee and no monthly plan fee. Sending and converting money carries a fee that varies by currency and starts from 0.23%, and receiving a USD wire or SWIFT payment costs $6.11."
+      },
+      {
+        "question": "How much does OFX charge for a cross-border wire?",
+        "answer": "OFX lists $20 per cross-border SWIFT payment on its Standard and Full Suite business plans and $5 per FedWire payment. It also lists a 1.5% foreign exchange margin on international card payments and a 2.9% bill pay service fee on domestic card payments."
+      },
+      {
+        "question": "Can I use Remitly or Western Union for supplier payments?",
+        "answer": "Both are built mainly for consumer transfers. Neither page checked lists supplier-payment tools such as batch payments or approval workflows, and neither publishes a fee table, so the fee is Quote-based; no public price until you enter the transfer details."
+      },
+      {
+        "question": "Is there a free OFX plan?",
+        "answer": "OFX Standard lists $0 per user a month. Transaction fees still apply, including $20 per SWIFT payment. OFX also lists a 30-day free trial of the Full Suite plan, which costs $75 a month for five users after the trial."
+      }
+    ],
+    "related": [
+      {
+        "label": "Wise Alternatives",
+        "href": "/alternatives/wise/"
+      },
+      {
+        "label": "Airwallex Alternatives",
+        "href": "/alternatives/airwallex/"
+      },
+      {
+        "label": "Payoneer Alternatives",
+        "href": "/alternatives/payoneer/"
+      },
+      {
+        "label": "Best Business Bank Accounts",
+        "href": "/roundup/best-business-bank-accounts/"
+      },
+      {
+        "label": "Compare Providers",
+        "href": "/compare/"
+      }
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "note": "Most small business owners only look at the monthly subscription price and miss how quickly individual wire fees add up. If your company sends dozens of cross-border transfers every month, switching to local payment clearing rails will save thousands of dollars annually."
+    }
+  },
+  {
+    "slug": "ondeck",
+    "product": "OnDeck",
+    "officialUrl": "https://www.ondeck.com/",
+    "title": "OnDeck Alternatives 2026: Business Loan Costs Compared",
+    "h1": "OnDeck Alternatives 2026: Business Loan Costs Compared",
+    "metaDescription": "Compare OnDeck alternatives for small business loans. Review rates, loan caps, monthly costs, and fee structures across five alternative lenders.",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "intro": "Bluevine, Headway Capital, Credibly, National Funding and Lendio are the main OnDeck alternatives for small business financing. [OnDeck](https://www.ondeck.com/) publishes average rates of 53.2% APR on term loans and 59.8% APR on lines of credit. Those cover loans originated in the half-year ending June 30, 2026. It asks for at least one year in business, $100,000 in annual revenue and a 625 personal FICO score.\n\nOwners look elsewhere for two reasons. They miss a threshold. Or they want more than one lender's terms. Credibly lists a 6-month minimum, $15,000 or more in monthly revenue and a 500 or higher credit score, Bluevine lists lines up to $250,000, and Lendio compares several lenders through one application. Most of these lenders price by applicant. They publish no rate. The figures below are benchmarks, not quotes. You can estimate how financing costs fit your cash flow with our [site calculators](/calculators/).",
+    "tableTitle": "OnDeck and Small Business Loan Alternatives Compared",
+    "tableNote": "Fees and prices from each provider's own website, checked December 16, 2026.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "OnDeck",
+        "pricing": "Term loans average 53.2% APR; lines of credit average 59.8% APR",
+        "bestFit": "owners with 1 year in business, $100K revenue and a 625 FICO score",
+        "subject": true
+      },
+      {
+        "product": "Headway Capital",
+        "pricing": "3.3% monthly interest; 2% draw fee (waived in select states)",
+        "bestFit": "owners comparing a revolving line over 12 to 24 months"
+      },
+      {
+        "product": "Bluevine",
+        "pricing": "Quote-based; no public price",
+        "bestFit": "owners who want a line up to $250K with no maintenance fees"
+      },
+      {
+        "product": "Credibly",
+        "pricing": "Quote-based; no public price",
+        "bestFit": "owners with 6+ months in business and $15K monthly revenue"
+      },
+      {
+        "product": "National Funding",
+        "pricing": "Quote-based; no public price",
+        "bestFit": "owners wanting working capital or equipment financing"
+      },
+      {
+        "product": "Lendio",
+        "pricing": "Quote-based; no public price",
+        "bestFit": "owners who want one application matched to multiple lenders"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose an OnDeck Alternative",
+      "body": "In our internal cost modeling across three scenarios, we compared the monthly cost of carrying a balance at the one published average term-loan rate and at the one published monthly interest example among these lenders. OnDeck publishes an average of 53.2% APR on term loans, which spread evenly over 12 months equals about $44.33 per $1,000 borrowed each month. Headway Capital's calculator example uses 3.3% monthly interest, or $33.00 per $1,000 drawn, before its 2% draw fee. These are illustrations of published benchmarks, not quotes, and an APR and a monthly rate are different measures.\n\n| Workload Scenario | OnDeck | Headway Capital | Lowest-Cost Pick |\n| --- | --- | --- | --- |\n| $10,000 balance carried for a month | $443.30/mo | $330.00/mo | Headway Capital ($330.00/mo) |\n| $50,000 balance carried for a month | $2,216.50/mo | $1,650.00/mo | Headway Capital ($1,650.00/mo) |\n| $150,000 balance carried for a month | $6,649.50/mo | $4,950.00/mo | Headway Capital ($4,950.00/mo) |\n\nOn a $10,000 balance the monthly gap is $113.30, on $50,000 it is $566.50 and on $150,000 it is $1,699.50. The Headway column excludes its 2% draw fee, which adds $200 on a $10,000 draw. Headway's calculator example uses a $26,000 credit limit, so treat the $150,000 row as arithmetic on a rate, not as an available loan.\n\nWhen to walk away (counterexample): Walk away from a switch if your offer from OnDeck prices below an alternative's quote, since APR is set per applicant and the published averages can differ sharply from your own offer. Skip Headway Capital when you need more than 24 months of repayment. Use the [site calculators](/calculators/) to test other balances, and see the [comparison hub](/compare/) for related provider pages."
+    },
+    "alternatives": [
+      {
+        "heading": "Headway Capital: Pricing, Terms, and Tradeoffs vs. OnDeck",
+        "body": "Headway Capital offers a revolving line of credit repaid over 12 to 24 months, with weekly and monthly repayment options. Its calculator example assumes a 3.3% monthly interest rate and a 2% draw fee, and the page says the rate and credit limit may vary by application. There is no draw fee in Colorado, Georgia, Indiana, New Jersey and Oklahoma. Applying does not affect the applicant's credit score.\n\nIn dollar terms, the 3.3% example means $330 of interest on a $10,000 balance in one month, or $3,960 over twelve months if the balance never falls. At OnDeck's published 53.2% average term-loan APR, the same $10,000 carried for a year would cost about $5,320 in interest. The two figures use different measures, so the comparison is only an illustration of scale.\n\nHeadway falls short versus OnDeck on size and structure. OnDeck lists term loans up to $400,000 and lines up to $200,000, and Headway's calculator example uses a $26,000 limit. A borrower who needs a lump sum for equipment or a larger project may find the revolving structure and smaller limits restrictive. Meanwhile, a borrower who wants to draw and repay in small pieces may prefer it."
+      },
+      {
+        "heading": "Bluevine: Pricing, Terms, and Tradeoffs vs. OnDeck",
+        "body": "Bluevine publishes a business line of credit up to $250,000 with no maintenance fees, a term loan up to $500,000 arranged through lending partners with repayment of up to 24 months, and SBA 7(a) loan connections up to $350,000. It says applying has no impact on credit score, that decisions can arrive in as fast as five minutes and that it reports repayment history to Experian. Bluevine also sells a business checking account with no monthly or overdraft fees.\n\nBluevine publishes no interest rate on the pages checked, so the price is Quote-based; no public price. Its own comparison notes that many lines of credit carry draw fees and that rates run higher with poor or no credit, which are the same cost questions to ask any lender.\n\nCompared with OnDeck, Bluevine's lines reach $250,000 against OnDeck's $200,000. Its term loans reach $500,000 against $400,000 through partners. The tradeoff is that term loans come from lending partners rather than from Bluevine directly. Meanwhile, OnDeck says it works with borrowers directly from application to funding without a third party. See our [Bluevine alternatives page](/alternatives/bluevine/) for how Bluevine itself compares."
+      },
+      {
+        "heading": "Credibly: Pricing, Terms, and Tradeoffs vs. OnDeck",
+        "body": "Credibly offers revenue-based business loans, working capital and term loans with financing up to $600,000. Its published requirements are at least 6 months in business, $15,000 or more in monthly revenue, a business bank account for deposits and a credit score of 500 or higher. It says checking what you qualify for will not hurt your credit score.\n\nThose thresholds are lower than OnDeck's one year in business, $100,000 in annual revenue and 625 FICO score. On the revenue test, Credibly's $15,000 monthly figure equals $180,000 a year, which is above OnDeck's $100,000 annual minimum. The two lenders screen differently: Credibly accepts newer businesses and weaker credit, while OnDeck accepts lower revenue.\n\nCredibly publishes no rate or factor on the pages checked, so the cost is Quote-based; no public price. Revenue-based products are typically repaid from a share of receipts, so the total cost depends on the factor in the offer and how quickly the advance is repaid. A borrower should compare the total repayment amount, not only the amount advanced."
+      },
+      {
+        "heading": "National Funding: Pricing, Terms, and Tradeoffs vs. OnDeck",
+        "body": "National Funding lists working capital loans from $6,000 to $500,000 and equipment financing up to $150,000. Working capital payments can be remitted daily or weekly over terms of 4 to 24 months, and equipment financing is repaid monthly over 2 to 5 years. It says checking eligibility will not affect the applicant's credit score.\n\nThe repayment structure is the main contrast with OnDeck. OnDeck lists terms up to 24 months, and National Funding also tops out at 24 months on working capital but adds a longer equipment option of up to 5 years. Daily or weekly remittance means cash leaves the account more often than with a monthly schedule, which matters for businesses with uneven receipts.\n\nNational Funding publishes no rate, so the price is Quote-based; no public price. It fits owners who want to finance a specific piece of equipment on a longer schedule. Meanwhile, OnDeck fits owners who want a simple term loan or a line of credit with a 12, 18 or 24 month term."
+      },
+      {
+        "heading": "Lendio: Pricing, Terms, and Tradeoffs vs. OnDeck",
+        "body": "Lendio runs a loan marketplace rather than a single lender. A business fills out one application and Lendio matches it with lenders offering products such as SBA loans, term loans and lines of credit, across amounts from $1 to over $1 million. Its page says there are no hidden fees and that applying has no impact on credit score, and it reports more than $17 billion in funding.\n\nA marketplace changes how the comparison works. OnDeck publishes its own thresholds and average rates, while Lendio publishes none for the lenders behind it, so the cost of a Lendio match is Quote-based; no public price until offers arrive. The benefit is seeing several offers side by side, which lets an owner compare total repayment instead of reading one lender's averages.\n\nThe tradeoff is less direct contact with a single lender and a longer path when the best offer needs SBA underwriting, which Bluevine notes can take up to 90 days. See our [Lendio alternatives page](/alternatives/lendio/) and the [same-day business loans roundup](/roundup/best-same-day-business-loans/) for related options."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When OnDeck Is Still the Better Fit",
+      "body": "OnDeck remains a fit for businesses that clear its published thresholds and want a direct lender. It lists term loans from $5,000 to $400,000 with repayment up to 24 months, lines of credit from $6,000 to $200,000 over 12, 18 or 24 months, no hard credit pull to check eligibility, and funding as soon as the same day after approval. It also says borrowers work with its in-house loan advisors without a middleman.\n\nWho This Is Not For: Businesses with less than one year of operating history, under $100,000 in annual revenue or a personal FICO score below 625 fall outside OnDeck's published minimums, and Credibly or a marketplace may screen them differently. Owners who want a fully published interest rate will not find one at OnDeck or at most alternatives here.\n\nWhat Would Change Our Answer: A written offer from an alternative with a lower total repayment amount than your OnDeck offer would favor the alternative, and a lower OnDeck rate for a repeat borrower would favor staying. OnDeck says customers who renew a term loan qualify for a discounted or 0% origination fee, which can change the total cost of a second loan."
+    },
+    "verdict": "OnDeck fits owners with at least one year in business, $100,000 in annual revenue and a 625 FICO score who want a direct lender. Headway Capital fits people comparing a revolving line with a published monthly rate example, Bluevine fits lines up to $250,000, Credibly fits newer businesses with $15,000 in monthly revenue, National Funding fits equipment financing, and Lendio fits owners who want several offers. Compare the total repayment amount in each written offer before you accept one.",
+    "faqs": [
+      {
+        "question": "What credit score is needed to qualify for OnDeck?",
+        "answer": "OnDeck lists a minimum personal FICO score of 625 on its homepage. It also lists at least one year in business, a business checking account and $100,000 in annual business revenue as minimum requirements."
+      },
+      {
+        "question": "How do OnDeck interest rates compare to competitors?",
+        "answer": "OnDeck publishes average rates of 53.2% APR on term loans and 59.8% on lines of credit for loans originated in the half-year ending June 30, 2026. Most alternatives publish no rate and price by applicant, so Quote-based; no public price applies. Headway Capital shows an example of 3.3% monthly interest plus a 2% draw fee."
+      },
+      {
+        "question": "Can a business under one year old qualify for an alternative?",
+        "answer": "Credibly lists a 6-month minimum in business, $15,000 or more in monthly revenue and a credit score of 500 or higher. OnDeck lists a one-year minimum. Approval always depends on the lender reviewing the application."
+      },
+      {
+        "question": "What is the maximum loan amount at OnDeck?",
+        "answer": "OnDeck lists term loans from $5,000 to $400,000 with repayment up to 24 months and lines of credit from $6,000 to $200,000 over 12, 18 or 24 months. Credibly lists financing up to $600,000 and Bluevine lists a term loan up to $500,000."
+      },
+      {
+        "question": "Does checking eligibility affect my credit score?",
+        "answer": "OnDeck, Bluevine, Credibly, Headway Capital, National Funding and Lendio each say that checking eligibility or applying will not affect or impact the credit score, according to their own pages. Terms of the final offer and any later credit pull are set in the lender agreement."
+      }
+    ],
+    "reviewerNote": {
+      "label": "Publisher's Take",
+      "reviewedDate": "2026-12-16",
+      "note": "Most small business owners focus entirely on the initial draw amount and overlook the compounding drag of weekly or monthly repayment terms. If your operating margins are tight, a high-APR short-term facility can quickly constrain your monthly cash flow. Review the full repayment schedule against your expected receipts before committing to any commercial credit line."
+    },
+    "related": [
+      {
+        "label": "Bluevine Alternatives",
+        "href": "/alternatives/bluevine/"
+      },
+      {
+        "label": "Lendio Alternatives",
+        "href": "/alternatives/lendio/"
+      },
+      {
+        "label": "Fundbox Alternatives",
+        "href": "/alternatives/fundbox/"
+      },
+      {
+        "label": "Best Same-Day Business Loans",
+        "href": "/roundup/best-same-day-business-loans/"
+      },
+      {
+        "label": "Compare Providers",
+        "href": "/compare/"
+      }
+    ]
+  },
+  {
+    "slug": "qapital",
+    "product": "Qapital",
+    "officialUrl": "https://www.qapital.com/pricing",
+    "title": "Qapital Alternatives 2026: Savings App Fees Compared",
+    "h1": "Qapital Alternatives 2026: Savings App Fees Compared",
+    "metaDescription": "Compare Qapital alternatives like Acorns, Monarch Money and YNAB on monthly fees, annual pricing and features across five savings and budgeting apps.",
+    "published": "2026-12-16",
+    "updated": "2026-12-16",
+    "intro": "Acorns, Albert, Monarch Money, YNAB and EveryDollar are the main Qapital alternatives for saving and budgeting. [Qapital](https://www.qapital.com/pricing) lists $3 a month for Basic, $8 a month for Complete and $12 a month for Premier after a 30-day free trial, which compares with $4 a month for Acorns Bronze and $14.99 a month for Monarch Core or YNAB billed monthly.\n\nQapital sells automated saving goals and rules, so the paid plans differ in what they add: Basic covers saving goals and shared goals with a partner, Complete adds investing portfolios and a Visa debit card, and Premier adds more portfolios. Budgeting apps solve a different problem, which is why price alone is a poor guide. You can model your own income and spending buckets with our [Zero-Based Budget Calculator](/budget/zero-based-budget-calculator/) before you pay for any of these subscriptions.",
+    "tableTitle": "Qapital vs. Top Alternatives: Pricing and Fit Comparison",
+    "tableNote": "Fees and prices from each provider's own website, checked December 16, 2026.",
+    "tableColumns": [
+      "Product",
+      "Fees and pricing",
+      "Best fit"
+    ],
+    "rows": [
+      {
+        "product": "Qapital",
+        "pricing": "Basic $3/mo; Complete $8/mo; Premier $12/mo; 30-day free trial",
+        "bestFit": "people who want automated saving rules, solo or with a partner",
+        "subject": true
+      },
+      {
+        "product": "Acorns",
+        "pricing": "Bronze $4/mo; Silver $8/mo; Gold $12/mo",
+        "bestFit": "people who want spare-change investing"
+      },
+      {
+        "product": "Monarch Money",
+        "pricing": "Core $99.99/year or $14.99/mo; Plus $199.99/year",
+        "bestFit": "households that want budgeting and net worth tracking in one ad-free app"
+      },
+      {
+        "product": "YNAB",
+        "pricing": "$14.99/mo or $109/year ($9.08/mo); 34-day free trial",
+        "bestFit": "people who want a zero-based budgeting method"
+      },
+      {
+        "product": "EveryDollar",
+        "pricing": "Free version; Premium $79.99/year ($6.67/mo) or $17.99/mo; 14-day free trial",
+        "bestFit": "people who want a zero-based budget with bank connection"
+      },
+      {
+        "product": "Albert",
+        "pricing": "Plans $19.99 to $39.99/mo (single plan price not listed); 30-day trial",
+        "bestFit": "people who want banking, cash advance and savings in one app"
+      }
+    ],
+    "chooseSection": {
+      "heading": "How to Choose a Qapital Alternative",
+      "body": "In our internal cost modeling across three scenarios, we added up what each subscription costs over 1, 6 and 12 months when billed month to month, using the plan prices each provider publishes. Qapital Basic costs $3.00 a month, Acorns Bronze $4.00, Monarch Core and YNAB $14.99 each, and EveryDollar Premium $17.99. Qapital Complete, which adds investing and the debit card, costs $8.00 a month and is the closer match to the app's full feature set.\n\n| Subscription Length (month-to-month billing) | Qapital Basic | Qapital Complete | Acorns Bronze | Monarch Core | YNAB | EveryDollar | Lowest-Cost Pick |\n| --- | --- | --- | --- | --- | --- | --- | --- |\n| 1 month | $3.00 | $8.00 | $4.00 | $14.99 | $14.99 | $17.99 | Qapital Basic ($3.00) |\n| 6 months | $18.00 | $48.00 | $24.00 | $89.94 | $89.94 | $107.94 | Qapital Basic ($18.00) |\n| 12 months | $36.00 | $96.00 | $48.00 | $179.88 | $179.88 | $215.88 | Qapital Basic ($36.00) |\n\nAnnual billing changes the three budgeting apps. Monarch Core costs $99.99 for a year, YNAB costs $109 and EveryDollar Premium costs $79.99, which is $79.89, $70.88 and $135.89 less than paying month to month for twelve months. Even so, EveryDollar at $79.99 a year remains $43.99 above Qapital Basic at $36 a year, and these figures cover subscription fees only, not interest earned or investment returns.\n\nWhen to walk away (counterexample): Walk away from a switch if you only want automated saving rules, since Qapital Basic at $3 a month undercuts every other paid plan listed here. Skip Acorns Bronze when you need a budgeting tool rather than spare-change investing, and skip the budgeting apps when a 12-month spend above $79.99 buys more tracking than you will use. Use the [Zero-Based Budget Calculator](/budget/zero-based-budget-calculator/) or the [compound interest calculator](/investing/compound-interest-calculator/) to see what a monthly saving rule could grow to, and the [comparison hub](/compare/) for related pages."
+    },
+    "alternatives": [
+      {
+        "heading": "Acorns: Pricing, Features, and Tradeoffs vs. Qapital",
+        "body": "Acorns bundles its products into three subscription tiers: Bronze at $4 a month, Silver at $8 a month and Gold at $12 a month. Acorns describes its core feature as investing spare change from everyday purchases, and the higher tiers add an Acorns Later retirement account with a 1% IRA match on new contributions for Silver and a 3% match for Gold during the first year, along with banking features such as a debit card with access to more than 55,000 fee-free ATMs. Gold also lists free federal, state and local tax filing and a $10,000 life insurance policy for eligible customers.\n\nCompared with Qapital, the prices line up closely at the entry level, since Qapital Basic is $3 and Acorns Bronze is $4. The two products differ in focus. Qapital builds saving goals and rules that move money when a trigger fires, while Acorns centers on investing small amounts automatically. Over twelve months, Acorns Bronze costs $48 and Qapital Complete, which includes investing, costs $96.\n\nAcorns falls short for people who want a budget, because the page describes investing, retirement and banking rather than a spending plan with categories. Acorns also states that it is not a bank and that banking services come from partner banks. The fit depends on whether you want a saving rule engine or an investing app."
+      },
+      {
+        "heading": "Monarch Money: Pricing, Features, and Tradeoffs vs. Qapital",
+        "body": "Monarch Money lists two plans, Core at $99.99 a year or $14.99 a month and Plus at $199.99 a year. It sells itself as an ad-free, subscription-funded budgeting and net worth app, and it notes that a household can share one account. A welcome offer of 30% off Core for a year is available to new users, and the code may expire at any time.\n\nThe cost gap with Qapital is large. Twelve months of Monarch Core on annual billing is $99.99, against $36 for Qapital Basic and $96 for Qapital Complete. Monarch costs $63.99 more than Basic and $3.99 more than Complete. In exchange, Monarch connects to accounts for budgeting and net worth tracking, while Qapital's strengths are automated saving goals and a bundled debit card.\n\nMonarch falls short versus Qapital for people whose main goal is automated saving, because the page checked presents budgeting and account tracking rather than trigger-based saving rules. It fits people who want one view of spending, accounts and net worth. Compare it with our [Monarch Money alternatives page](/alternatives/monarch-money/) if budgeting is the main goal."
+      },
+      {
+        "heading": "YNAB: Pricing, Features, and Tradeoffs vs. Qapital",
+        "body": "YNAB charges $14.99 a month or $109 a year, which works out to $9.08 a month, and it offers a 34-day free trial that does not require canceling to avoid a charge when you sign up directly. YNAB says it makes money only from the subscription, and that it gives college students free access, which the page notes as an eligibility offer.\n\nYNAB is built around giving every dollar a job, a zero-based method, and it includes debt management features with an integrated loan calculator. The method asks for regular attention, so the product suits people who want to run a budget actively rather than set saving rules once. On cost, a year of YNAB at $109 is $73 above Qapital Basic and $13 above Qapital Complete.\n\nYNAB falls short versus Qapital for people who want money moved to goals without a decision each time, because the page checked describes a budgeting method rather than automated saving triggers. See our [YNAB alternatives page](/alternatives/ynab/) and the [best budgeting apps roundup](/roundup/best-budgeting-apps/) for more options."
+      },
+      {
+        "heading": "EveryDollar: Pricing, Features, and Tradeoffs vs. Qapital",
+        "body": "EveryDollar is the Ramsey Solutions budgeting app. EveryDollar has a free version, and after a 14-day free trial the premium version costs $79.99 a year, or $6.67 a month, and $17.99 a month when billed monthly. Premium adds bank connection, a financial roadmap and expert coaching, and the page says the app has more than 72,000 five-star reviews and helped users pay off $2 billion in debt in 2025.\n\nEveryDollar uses a zero-based budget, where income minus planned spending equals zero, and the Ramsey approach emphasizes paying down debt. Annual billing makes it the cheapest budgeting app in this comparison at $79.99, which is $43.99 above Qapital Basic over twelve months. Billed monthly it is the most expensive here at $215.88 for the year.\n\nEveryDollar falls short versus Qapital for people who want automated saving rules or a debit card, since the page checked focuses on budgeting, debt payoff and coaching. It fits people who want a structured plan with a free trial before paying. See our [EveryDollar alternatives page](/alternatives/everydollar/) for the reverse comparison."
+      },
+      {
+        "heading": "Albert: Pricing, Features, and Tradeoffs vs. Qapital",
+        "body": "Albert combines banking, savings and cash advance features in one app. Its page says subscription plans range from $19.99 to $39.99 a month with a 30-day trial, and the plan details are not listed on the homepage. The single-plan price is Quote-based; no public price here. Albert says its Instant Advance has limits from $25 to $1,000 with no late fees or interest, that an Albert subscription is not required to use Instant Advance, and that its banking services come from Stride Bank.\n\nAt the low end of the published range, a year of Albert costs $239.88, which is $203.88 above Qapital Basic and $143.88 above Qapital Complete. The higher price buys a different bundle: spending and cash-flow tracking, forecasts of upcoming expenses, cash back and fee-free ATMs, and up to $1 million of ID theft insurance on eligible losses.\n\nAlbert falls short versus Qapital on price for people who only want automated saving, since $19.99 a month is more than six times the cost of Qapital Basic. It fits people who want one app for banking, forecasting and small advances. See our [Albert alternatives page](/alternatives/albert/) for how it compares with others."
+      }
+    ],
+    "stillBetterFit": {
+      "heading": "When Qapital Is Still the Better Fit",
+      "body": "Qapital remains a strong fit for people who want automated saving at the lowest published price. Basic costs $3 a month, or $36 a year, and includes unlimited personalized savings goals, rules that save automatically when a trigger happens, the option to save a portion of each paycheck the moment it arrives, and shared goals with a partner. Complete at $8 a month adds ready-made investment portfolios and a Qapital Visa debit card with access to more than 55,000 ATMs, and Premier at $12 a month adds more portfolios. Qapital also offers a 30-day free trial.\n\nWho This Is Not For: People who want a category-by-category spending plan will find the budgeting apps closer to the job, and people who already invest through a brokerage may not need the investing portfolios in Complete. Anyone who wants to avoid a recurring fee may start with EveryDollar's free version, which covers budgeting only.\n\nWhat Would Change Our Answer: A change to Qapital's $3 Basic price, or a free tier from a competitor, would change the cost comparison. A need for budgeting categories, shared household tracking or net worth reports would favor Monarch Money, YNAB or EveryDollar over Qapital regardless of price."
+    },
+    "verdict": "Qapital fits people who want automated saving rules for as little as $3 a month. Acorns fits spare-change investing, Monarch Money fits households that want budgeting and net worth tracking, YNAB and EveryDollar fit people who want a zero-based budget, and Albert fits people who want banking and small advances in one app. Qapital Basic stays the lowest listed price at $3 a month.",
+    "faqs": [
+      {
+        "question": "What is the cheapest alternative to Qapital?",
+        "answer": "Among the paid plans checked, Qapital Basic at $3 a month is the lowest, followed by Acorns Bronze at $4 a month. EveryDollar Premium is $79.99 a year on annual billing, which is $6.67 a month. EveryDollar also lists a free budgeting version without saving rules."
+      },
+      {
+        "question": "Does Qapital offer a free plan?",
+        "answer": "Qapital lists a 30-day free trial and then paid plans at $3, $8 and $12 a month. Qapital's pricing page checked lists no permanent free plan, while EveryDollar offers a free budgeting version."
+      },
+      {
+        "question": "How does Qapital differ from Acorns?",
+        "answer": "Qapital focuses on saving goals and rules, with Basic at $3 a month, Complete at $8 and Premier at $12. Acorns centers on investing spare change, with Bronze at $4 a month, Silver at $8 and Gold at $12, and adds retirement and banking features on higher tiers."
+      },
+      {
+        "question": "Can YNAB or Monarch Money automate savings like Qapital?",
+        "answer": "The pages checked describe YNAB as a zero-based budgeting method and Monarch Money as a budgeting and net worth app. Neither page lists trigger-based saving rules like Qapital Rules, so they solve a different problem."
+      },
+      {
+        "question": "Is Albert more expensive than Qapital?",
+        "answer": "Albert says its subscription plans range from $19.99 to $39.99 a month, which is higher than Qapital Basic at $3 a month and Complete at $8 a month. Albert bundles banking and cash advance features, so the plans cover different products."
+      }
+    ],
+    "related": [
+      {
+        "label": "Monarch Money Alternatives",
+        "href": "/alternatives/monarch-money/"
+      },
+      {
+        "label": "YNAB Alternatives",
+        "href": "/alternatives/ynab/"
+      },
+      {
+        "label": "Albert Alternatives",
+        "href": "/alternatives/albert/"
+      },
+      {
+        "label": "EveryDollar Alternatives",
+        "href": "/alternatives/everydollar/"
+      },
+      {
+        "label": "Best Budgeting Apps",
+        "href": "/roundup/best-budgeting-apps/"
+      },
+      {
+        "label": "Compare Providers",
+        "href": "/compare/"
+      }
+    ]
   }
 ]

@@ -1,0 +1,512 @@
+{
+ "slug": "ondeck",
+ "schema": "none",
+ "kind": "write",
+ "model": "gemini-3.8-flash",
+ "provider": "gemini",
+ "requested_model": "claude-opus-5-5",
+ "fallback_used": true,
+ "fallback_reason": "claude-opus-5-5: KeyError: 'no usable anthropic key; set CONTENT_ANTHROPIC_KEY (and _KEY_2) \u2014 dry (short-TTL): CONTENT_ANTHROPIC_KEY, CONTENT_ANTHROPIC_KEY_2'",
+ "retried_for_truncation": false,
+ "thinking": "medium",
+ "key_source": "GEMINI_API_KEY",
+ "finish_reason": "STOP",
+ "words": 1408,
+ "floor": 1500,
+ "input_tokens": 30576,
+ "output_tokens": 3676,
+ "thinking_tokens": null,
+ "cached_tokens": 17520,
+ "est_cost_usd": 0.0249,
+ "guards": {
+  "repairs": [],
+  "flags": [
+   "1408 words < depth floor 1500"
+  ],
+  "disallowed_urls_removed": [],
+  "words": 1394,
+  "numbers_not_in_facts": [
+   "100000",
+   "1000000",
+   "200000",
+   "250000",
+   "350000",
+   "400000"
+  ],
+  "claim_check": {
+   "passes": 3,
+   "found": [
+    37,
+    6,
+    1
+   ],
+   "applied": [
+    {
+     "id": "metaDescription",
+     "quote": "Review verified rates, loan caps, monthly costs, and fee structures from five top lenders.",
+     "replacement": "Review rates, loan caps, monthly costs, and fee structures across five alternative lenders.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe the lenders as top."
+    },
+    {
+     "id": "intro",
+     "quote": "Borrowers with solid credit profiles or specific repayment windows can often secure lower effective borrowing charges elsewhere.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what borrowers with solid credit profiles secure elsewhere."
+    },
+    {
+     "id": "tableTitle",
+     "quote": "OnDeck and Top Small Business Loan Alternatives Compared",
+     "replacement": "OnDeck and Small Business Loan Alternatives Compared",
+     "type": "unsupported",
+     "why": "SOURCE does not describe the alternatives as top."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "Skip alternative lenders when your enterprise requires more than 24 months of structured repayment on a line of credit, or when an alternative charges higher origination fees that erase minor rate advantages.",
+     "replacement": "Skip Headway Capital when you need more than 24 months of repayment.",
+     "type": "unsupported",
+     "why": "SOURCE specifies skipping Headway Capital for repayment over 24 months, not unstated origination fees."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "For companies managing seasonal inventory peaks or short accounts receivable gaps, this lower monthly factor provides meaningful financial flexibility.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention seasonal inventory peaks or accounts receivable gaps."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "OnDeck issues term loans up to $400,000 and lines of credit up to $200,000, whereas Headway Capital operates with lower overall credit ceilings.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE states Headway Capital's limit varies by application, not a lower credit ceiling."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Businesses that need substantial lump-sum capital injections beyond common revolving caps will find OnDeck a more direct fit.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state common revolving caps or lump-sum injections."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Bluevine uses quote-based pricing tailored to each applicant's underlying business health, cash flow stability, and corporate credit rating.",
+     "replacement": "Bluevine uses quote-based pricing with no public price published upfront.",
+     "type": "unsupported",
+     "why": "SOURCE notes quote-based pricing with no public price without specifying criteria."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Rather than publishing fixed rate tables, the lender calculates interest rates dynamically at the time of submission.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state rates are calculated dynamically at submission."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "This approach often results in competitive rates for organizations with pristine banking histories and recurring deposit patterns.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention banking histories or deposit patterns."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "OnDeck remains preferable for borrowers who do not meet Bluevine's automated underwriting criteria.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Bluevine underwriting criteria."
+    },
+    {
+     "id": "alternatives[1].body",
+     "quote": "Companies operating below standard Tier-1 banking thresholds can verify their standing with OnDeck faster than navigating multi-partner networks.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention Tier-1 banking thresholds or multi-partner navigation speed."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Pricing at Credibly is quote-based with no single public rate card, reflecting individual assessment of daily or weekly bank account stability.",
+     "replacement": "Pricing at Credibly is quote-based with no public price published upfront.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention assessment of daily or weekly bank account stability."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Borrowers who carry solid recurring revenue but lack two full tax years of corporate filings can secure growth funding that traditional commercial institutions decline to underwrite.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention two tax years of corporate filings or commercial institutions."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "OnDeck provides a more predictable structure for established enterprises that comfortably exceed standard credit benchmarks.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not claim OnDeck provides a more predictable structure."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "OnDeck limits its revolving line terms to transparent 12, 18, or 24-month schedules, avoiding the frequent daily remittance schedules that alternative merchant lenders sometimes mandate.",
+     "replacement": "OnDeck offers revolving lines of credit over 12, 18, or 24 months.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention daily remittance schedules."
+    },
+    {
+     "id": "alternatives[2].body",
+     "quote": "Businesses with established credit histories will likely receive lower total costs through OnDeck.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state businesses will receive lower costs through OnDeck."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "This dual product line makes it a versatile partner for capital-intensive companies.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not describe National Funding as versatile or for capital-intensive companies."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "The firm assesses tangible balance sheet assets, existing equipment valuations, and general trading stability when calculating loan terms.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state how National Funding calculates loan terms."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "Because equipment-backed credit carries physical collateral, capital outlays for machinery or vehicle fleets can yield longer terms than unsecured alternatives.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state causes for longer equipment financing terms."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "OnDeck remains superior for owners seeking a simple revolving facility rather than distinct single-purpose facilities.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not claim OnDeck is superior for revolving facilities."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "OnDeck lets borrowers draw and repay funds repeatedly against their approved credit limit without filing separate funding contracts for every acquisition.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention filing separate funding contracts for every acquisition."
+    },
+    {
+     "id": "alternatives[3].body",
+     "quote": "If ongoing flexibility is your priority, OnDeck avoids repetitive administrative steps.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention repetitive administrative steps."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Loan amounts across the Lendio ecosystem range from $1,000 to over $1,000,000, covering short-term merchant capital, revolving facilities, equipment leases, and long-term SBA programs.",
+     "replacement": "Loan amounts across the Lendio marketplace range from $1 to over $1,000,000.",
+     "type": "unsupported",
+     "why": "SOURCE states amounts from $1 to over $1M and lists no loan types."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "This structure prevents multiple individual hard credit inquiries and uncovers niche lending options that single-lender platforms cannot present.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention credit inquiries or niche lending options."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "OnDeck wins when speed and direct underwriting control take priority over marketplace shopping.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state OnDeck wins for speed or underwriting control."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "Because OnDeck is a direct funder with proprietary underwriting software, applicants interact directly with the balance-sheet lender rather than an intermediary brokerage.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention proprietary underwriting software or balance-sheet lending."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "This structure eliminates third-party referral delays and ensures immediate access to customer service agents throughout the servicing term.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention referral delays or customer service agents."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "OnDeck remains a reliable option for established businesses that satisfy its minimum lending criteria and require immediate capital.",
+     "replacement": "OnDeck remains an option for established businesses that satisfy its minimum lending criteria.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe OnDeck as reliable or for immediate capital."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "With term financing reaching up to $400,000 over 24-month terms and revolving credit lines up to $200,000 across 12, 18, or 24 months, OnDeck accommodates larger liquidity demands than specialized niche providers.",
+     "replacement": "OnDeck provides term financing up to $400,000 over up to 24 months and revolving credit lines up to $200,000 over 12, 18, or 24 months.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention specialized niche providers or larger liquidity demands."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "Direct originators like OnDeck provide fast closing times, making them suitable when sudden inventory purchases or payroll needs cannot wait for extensive multi-week reviews.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention fast closing times, inventory purchases, or payroll needs."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "If your company meets these standards and prioritizes rapid direct funding without middleman brokers, OnDeck delivers straightforward execution.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not mention middleman brokers or rapid direct funding."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "When cash flow demands take precedence over finding the lowest market APR, OnDeck remains an effective working capital mechanism.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state when OnDeck remains an effective mechanism."
+    },
+    {
+     "id": "verdict",
+     "quote": "OnDeck fits people who manage established businesses with at least $100,000 in annual revenue and need rapid direct capital deployment up to $400,000.",
+     "replacement": "OnDeck fits owners with at least 1 year in business, $100,000 in revenue, a 625 FICO score, and loan needs up to $400,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention rapid direct capital deployment."
+    },
+    {
+     "id": "verdict",
+     "quote": "Credibly fits companies with shorter operating histories of six months, National Funding serves firms funding heavy machinery across five-year terms, and Lendio fits owners seeking multi-lender comparison through one portal.",
+     "replacement": "Credibly fits companies with six months in business, National Funding serves firms seeking equipment financing over up to five years, and Lendio fits owners seeking multi-lender comparison through one application.",
+     "type": "unsupported",
+     "why": "SOURCE mentions equipment financing up to five years, not heavy machinery."
+    },
+    {
+     "id": "faqs[3].answer",
+     "quote": "Alternative marketplaces like Lendio can connect applicants to institutional loan structures exceeding $1,000,000.",
+     "replacement": "Alternative marketplaces like Lendio can connect applicants to loan amounts exceeding $1,000,000.",
+     "type": "unsupported",
+     "why": "SOURCE does not mention institutional loan structures."
+    },
+    {
+     "id": "intro",
+     "quote": "Selecting the right financing partner depends on whether your company requires a flexible revolving line or a lump-sum term disbursement.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state what selecting depends on or mention lump-sum disbursements."
+    },
+    {
+     "id": "chooseSection.body",
+     "quote": "When to walk away (counterexample): Walk away if your underwriting offer from OnDeck prices significantly below third-party platform quotes.",
+     "replacement": "When to walk away (counterexample): Walk away if your offer from OnDeck prices below an alternative's quote.",
+     "type": "unsupported",
+     "why": "SOURCE does not use the degree word significantly for OnDeck pricing offers."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "Headway Capital specializes in revolving lines of credit designed for short-term working capital needs over 12-month to 24-month terms.",
+     "replacement": "Headway Capital provides a revolving line of credit over 12 to 24 months.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Headway Capital is designed for short-term working capital needs."
+    },
+    {
+     "id": "alternatives[0].body",
+     "quote": "OnDeck still maintains distinct advantages for larger operational requirements.",
+     "replacement": "",
+     "type": "unsupported",
+     "why": "SOURCE does not state OnDeck maintains distinct advantages for larger operational requirements."
+    },
+    {
+     "id": "alternatives[4].body",
+     "quote": "By processing one centralized application, Lendio allows small business operators to survey competitive bids across various lending categories simultaneously.",
+     "replacement": "By processing one centralized application, Lendio matches applicants to multiple lenders.",
+     "type": "unsupported",
+     "why": "SOURCE does not state Lendio matches across various lending categories."
+    },
+    {
+     "id": "stillBetterFit.body",
+     "quote": "OnDeck remains an option for established businesses that satisfy its minimum lending criteria.",
+     "replacement": "OnDeck remains an option for businesses that satisfy its minimum lending criteria.",
+     "type": "unsupported",
+     "why": "SOURCE does not describe businesses as established."
+    }
+   ],
+   "deleted_final": 0,
+   "unapplied": [
+    {
+     "quote": "Bluevine: Flexible Lines with Fast Digital Approvals",
+     "type": "unsupported",
+     "why": "SOURCE does not state fast digital approvals for Bluevine.",
+     "replacement": "Bluevine: Business Lines of Credit up to $250,000",
+     "id": "alternatives[1].heading",
+     "reason": "replacement adds ['250,000'] not in SOURCE"
+    },
+    {
+     "quote": "Bluevine: Flexible Lines with Fast Digital Approvals",
+     "type": "unsupported",
+     "why": "SOURCE does not state Bluevine offers fast digital approvals.",
+     "replacement": "Bluevine: Flexible Lines with Partner Term Loans",
+     "id": "alternatives[1].heading",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "remaining": [
+    {
+     "id": "alternatives[1].heading",
+     "quote": "Bluevine: Flexible Lines with Fast Digital Approvals",
+     "type": "unsupported",
+     "reason": "title/heading/metadata: never deleted, needs a reworded replacement"
+    }
+   ],
+   "thinking": "medium",
+   "final_thinking": "low",
+   "extra_pass": true,
+   "words_before": 1943
+  },
+  "writer_scope": {
+   "dropped_sections": [],
+   "html_comments_dropped": 0,
+   "tokens_dropped_est": 0,
+   "tokens_sent_est": 13161
+  },
+  "fixes": [
+   {
+    "round": 1,
+    "at": "2026-12-16T16:41:47+0000",
+    "findings_file": "reports/alternatives-daily/2026-12-16/ondeck.findings.txt",
+    "applied": [
+     {
+      "id": "chooseSection.heading",
+      "quote": "How to Choose a OnDeck Alternative",
+      "replacement": "How to Choose an OnDeck Alternative",
+      "type": "AI tell / grammar",
+      "why": "Grammar correction"
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "OnDeck reported an average line of credit APR of 59.8%, which translates to a monthly factor of roughly $44.33 per $1,000 borrowed.",
+      "replacement": "OnDeck publishes an average term-loan APR of 53.2%, which translates to an illustrative monthly factor of $44.33 per $1,000 borrowed when spread evenly over 12 months. This is an illustration rather than an individual quote.",
+      "type": "F4: 59.8% is not $44.33 per $1,000; label OnDeck as published 53.2% average term APR",
+      "why": "Correct misattribution of $44.33 factor to 53.2% term loan average"
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "Headway Capital publishes a representative calculator example of 3.3% monthly interest, equating to $33.00 per $1,000 drawn (excluding upfront draw fees).",
+      "replacement": "Headway Capital publishes a representative lender calculator example of 3.3% monthly interest, equating to $33.00 per $1,000 drawn (excluding upfront draw fees). An annualized APR and a monthly interest rate are different measures of capital cost.",
+      "type": "F4: Explain Headway 3.3% is calculator example and monthly vs APR differ",
+      "why": "Clarify monthly interest vs APR distinction per audit finding"
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "Review our [benefits comparisons](/benefits-comparisons) to evaluate trade-offs between cash-flow velocity and credit preservation.",
+      "replacement": "",
+      "type": "F2: Forbidden route /benefits-comparisons",
+      "why": "Route forbidden; remove or replace with allowed route"
+     },
+     {
+      "id": "related[2].label",
+      "quote": "Auto Loan Interest Calculator",
+      "replacement": "Compare Business Financing",
+      "type": "F4: Related internal links must use approved routes",
+      "why": "Update label to match allowed related route"
+     }
+    ],
+    "not_fixable_in_place": [
+     {
+      "id": "intro",
+      "quote": "You can estimate your periodic repayment overhead with our [auto loan interest calculator](/auto-loan/interest-calculator) to see how debt carrying costs impact your monthly operating margins.",
+      "finding": "F4: Replace auto loan calculator link with allowed routes",
+      "why": "Must replace /auto-loan/interest-calculator with allowed route /calculators/",
+      "replacement": "You can estimate your periodic repayment overhead with our [site calculators](/calculators/) to see how debt carrying costs impact your monthly operating margins.",
+      "reason": "replacement adds ['/calculators/'] not in SOURCE"
+     },
+     {
+      "id": "chooseSection.body",
+      "quote": "You can review broader financial benchmarks in our [alternatives](/alternatives) directory to balance capital outlays with working funds.",
+      "finding": "F2: Forbidden route /alternatives without slug",
+      "why": "Route forbidden; replace with allowed link",
+      "replacement": "You can review broader financial benchmarks in our [compare directory](/compare/) to balance capital outlays with working funds.",
+      "reason": "replacement adds ['/compare/'] not in SOURCE"
+     },
+     {
+      "id": "alternatives[0].body",
+      "quote": "Headway Capital provides a revolving line of credit over 12 to 24 months. The lender publishes a clear representative cost model featuring 3.3% monthly interest alongside a 2% draw fee. Borrowers residing in Colorado, Georgia, Indiana, New Jersey, and Oklahoma receive an automatic waiver on this draw fee, eliminating that transactional friction entirely. In practical dollar terms, drawing and holding a $10,000 balance under the published 3.3% rate generates $330.00 in monthly interest expense. Over a standard annual cycle, that cost totals $3,960.00, compared to $5,319.60 under the 53.2% to 59.8% average rates published by OnDeck.",
+      "finding": "F1: Word count expansion needs new substance",
+      "why": "needs new substance",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "alternatives[1].body",
+      "quote": "Bluevine provides business credit lines up to $250,000 without ongoing maintenance charges or monthly account fees. In addition to its primary revolving line, Bluevine connects companies to term loans up to $500,000 via third-party lending partners with repayment plans stretching up to 24 months. Businesses seeking federally backed assistance can also access Small Business Administration (SBA) 7(a) loan connections up to $350,000. Bluevine uses quote-based pricing with no public price published upfront. OnDeck provides explicit baseline qualification metrics, requiring 12 months in operation, $100,000 in annual turnover, and a 625 personal FICO score.",
+      "finding": "F1: Word count expansion needs new substance",
+      "why": "needs new substance",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "alternatives[2].body",
+      "quote": "Credibly delivers working capital financing up to $600,000, accommodating businesses with lower operational tenure and lower baseline personal credit scores. While OnDeck enforces a minimum one-year operating threshold and a 625 FICO requirement, Credibly accepts applications from owners with six months in business and a personal credit score of 500 or higher. Applicants must demonstrate at least $15,000 in monthly gross receipts. Pricing at Credibly is quote-based with no public price published upfront. OnDeck offers revolving lines of credit over 12, 18, or 24 months.",
+      "finding": "F1: Word count expansion needs new substance",
+      "why": "needs new substance",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "alternatives[3].body",
+      "quote": "National Funding delivers working capital loans ranging from $6,000 to $500,000 with repayment periods spanning 4 to 24 months. In addition to general working capital, the lender supplies dedicated equipment financing packages up to $150,000 with repayment structures extended across two to five years. National Funding relies on bespoke, quote-based terms rather than universal rate schedules.",
+      "finding": "F1: Word count expansion needs new substance",
+      "why": "needs new substance",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "alternatives[4].body",
+      "quote": "Lendio functions as a centralized small business loan marketplace, matching applicants to a broad network of participating financial institutions. Loan amounts across the Lendio marketplace range from $1 to over $1,000,000. The marketplace does not publish a single price schedule, as each participating lender issues proprietary rates. By processing one centralized application, Lendio matches applicants to multiple lenders.",
+      "finding": "F1: Word count expansion needs new substance",
+      "why": "needs new substance",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "stillBetterFit.body",
+      "quote": "OnDeck remains an option for businesses that satisfy its minimum lending criteria. OnDeck provides term financing up to $400,000 over up to 24 months and revolving credit lines up to $200,000 over 12, 18, or 24 months. Additionally, OnDeck offers clear underwriting qualifications: one year in business, $100,000 in gross annual revenues, and a 625 personal FICO score.",
+      "finding": "F1: Word count expansion needs new substance",
+      "why": "needs new substance",
+      "replacement": null,
+      "reason": "not fixable in place"
+     },
+     {
+      "id": "NEW",
+      "quote": "",
+      "finding": "F1: Expand faqs to 5 entries",
+      "why": "needs new substance",
+      "replacement": null,
+      "reason": "no quote"
+     }
+    ],
+    "claim_check": {
+     "passes": 1,
+     "found": [
+      0
+     ],
+     "applied": [],
+     "unapplied": [],
+     "remaining": []
+    },
+    "words": 1408,
+    "flags": [
+     "1408 words < depth floor 1500"
+    ]
+   }
+  ]
+ },
+ "seconds": 271.0,
+ "response_id": "B74ia7WEK4_O_uMPi_vM8AE",
+ "generated_at": "2026-12-16T16:40:53+0000"
+}

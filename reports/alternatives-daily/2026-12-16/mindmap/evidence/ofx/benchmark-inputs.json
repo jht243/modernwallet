@@ -1,0 +1,107 @@
+{
+  "mode": "saas-tco",
+  "subject": "OFX",
+  "items": [
+    {
+      "name": "OFX",
+      "planName": "OFX Standard",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 20,
+      "bestFit": "small businesses paying suppliers in 30+ currencies",
+      "notes": "$0 per user a month; $20 per cross-border SWIFT payment; $5 FedWire fee; 1.5% FX margin on international card payments; Full Suite $75 a month for 5 users",
+      "limits": "",
+      "sourceUrl": "https://www.ofx.com/en-us/business/pricing/",
+      "modeled": true
+    },
+    {
+      "name": "Airwallex",
+      "planName": "Airwallex Explore",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 15,
+      "bestFit": "businesses wanting free local transfers to 120+ countries",
+      "notes": "$0 per user a month on Explore; SWIFT $15 to $25 per transfer; local transfers to 120+ countries free; FX 0.5% above interbank for major currencies; Grow $12 per user a month",
+      "limits": "",
+      "sourceUrl": "https://www.airwallex.com/us/pricing",
+      "modeled": true
+    },
+    {
+      "name": "Wise Business",
+      "planName": "Wise Business",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "businesses wanting a one-time $31 set-up and percentage-based conversion fees",
+      "notes": "One-time $31 set-up fee; conversion and sending fees from 0.23% and varying by currency; receiving USD wire and SWIFT payments $6.11 each",
+      "limits": "",
+      "sourceUrl": "https://wise.com/us/pricing/business",
+      "modeled": false
+    },
+    {
+      "name": "Xe",
+      "planName": "Xe Business",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "people and businesses comparing the recipient amount",
+      "notes": "Transfer fees from $0; bank transfers have no additional fees; card payments carry a small additional fee",
+      "limits": "",
+      "sourceUrl": "https://www.xe.com/send-money/",
+      "modeled": false
+    },
+    {
+      "name": "Remitly",
+      "planName": "Remitly",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "consumers sending money to family abroad",
+      "notes": "Quote-based; no public price (fee and rate shown per transfer)",
+      "limits": "",
+      "sourceUrl": "https://www.remitly.com/us/en/pricing",
+      "modeled": false
+    },
+    {
+      "name": "Western Union",
+      "planName": "Western Union Send Money",
+      "baseMonthlyUsd": 0,
+      "perSeatMonthlyUsd": 0,
+      "includedVolume": 0.0001,
+      "overageUnitSize": 1,
+      "overageUsdPerUnit": 0,
+      "bestFit": "senders who want cash pickup",
+      "notes": "Quote-based; no public price (fee shown per transfer)",
+      "limits": "",
+      "sourceUrl": "https://www.westernunion.com/us/en/web/send-money/start",
+      "modeled": false
+    }
+  ],
+  "scenarios": [
+    {
+      "name": "5 SWIFT payments a month",
+      "seats": 2,
+      "monthlyVolume": 5
+    },
+    {
+      "name": "25 SWIFT payments a month",
+      "seats": 5,
+      "monthlyVolume": 25
+    },
+    {
+      "name": "80 SWIFT payments a month",
+      "seats": 10,
+      "monthlyVolume": 80
+    }
+  ]
+}

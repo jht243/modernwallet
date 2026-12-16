@@ -1,0 +1,126 @@
+{
+  "gateSchemaVersion": 1,
+  "author": "mindmap-scout-intake-writer",
+  "route": "/alternatives/ofx/",
+  "readerQuestion": "What can I use instead of OFX for international business payments? [verb-only — no PAA, no completions]",
+  "approvedPlan": {
+    "manifest": {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/approval-manifest.json",
+      "sha256": "f16014960b5f2fcf33506457a80e9cc04bd4b26d87bf0b1870dc29f50b65d123"
+    },
+    "review": {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/chart-review.json",
+      "sha256": "149a926decf929bcf52ac729cb1ddbc1ac0c6cd34126b2459b481f6aca323933"
+    },
+    "actionId": "A1"
+  },
+  "presentation": {
+    "medium": "structured comparison table with scenario cost model",
+    "placement": "Opening direct answer followed by comparison matrix and 3-scenario cost/break-even table",
+    "reason": "Buyers comparing OFX options need verifiable tier math and explicit break-even thresholds rather than generic prose.",
+    "readerInputs": [],
+    "interaction": {
+      "decision": "not-useful",
+      "reason": "Three pre-computed team/workload scenarios answer the switching math faster without widget friction."
+    },
+    "animation": {
+      "decision": "not-useful",
+      "reason": "Static scannable tables communicate pricing thresholds immediately."
+    }
+  },
+  "basis": "modeled",
+  "decisionGap": "Vendor pricing pages publish isolated tier or token numbers without normalizing multi-scenario workload caps, cache hits, or switching break-even math across OFX, Airwallex, Wise Business.",
+  "finding": "Wise Business, Airwallex, Xe, Remitly and Western Union are OFX alternatives. OFX Standard lists $0 per user a month and $20 per cross-border SWIFT payment, against a $15 to $25 SWIFT fee at Airwallex and a one-time $31 set-up fee at Wise Business.",
+  "conditions": "Published USD self-serve pricing and API token rates verified as of 2026-12-16.",
+  "whatWouldChange": "Any tier repricing, included-cap change, or cache-read rate cut among OFX, Airwallex, Wise Business shifts the break-even crossover.",
+  "method": "Deterministic 3-scenario seat, cap, and overage cost model over verified primary vendor pricing snapshots.",
+  "units": "USD/month and USD/year",
+  "limitations": "Excludes unpublished enterprise commits, custom volume discounts, and implementation labor.",
+  "counterexample": "Walk away from a switch if you send fewer than five SWIFT payments a month, since OFX Standard costs only $100 in wire fees at that volume; skip Airwallex when you need a plan with no per-user fee above the free tier.",
+  "caseSelection": {
+    "path": "reports/alternatives-daily/2026-12-16/mindmap/evidence/ofx/cases.json",
+    "sha256": "f73b3a6e98b9dd86bf52140f294045304bdc0094f370e600eb65f3d8010450c7"
+  },
+  "caseSearchContext": [],
+  "caseDecisions": "Searched first-party catalog for relevant anonymous operator/client context; numerical rankings rely strictly on verified pricing/benchmark artifacts.",
+  "caseUses": [],
+  "comparisons": [
+    {
+      "kind": "public-data",
+      "status": "used",
+      "basis": "modeled",
+      "reason": "Published pricing tiers, plan caps, and token rates directly determine total workload cost and break-even thresholds.",
+      "scope": "Verified public self-serve pricing across 2 of 6 compared options on 2026-12-16.",
+      "plan": {
+        "path": "reports/alternatives-daily/2026-12-16/mindmap/evidence/ofx/public-comparison-plan.json",
+        "sha256": "96fefd39d4f5f57231d6e417bc434e734c720f34da9860a8dc50e5b4afeeb5ac"
+      },
+      "coveredItems": [
+        "OFX",
+        "Airwallex"
+      ],
+      "excludedItems": {
+        "Wise Business": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Xe": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Remitly": "Quote-based / custom enterprise pricing; no public self-serve rate.",
+        "Western Union": "Quote-based / custom enterprise pricing; no public self-serve rate."
+      },
+      "sources": [
+        {
+          "item": "OFX",
+          "url": "https://www.ofx.com/en-us/business/pricing/",
+          "checkedAt": "2026-12-16T16:36:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-16/mindmap/research/sources/ofx-benchmark-vendors.json",
+            "sha256": "1f082ae15e25be12ec163b9bd0e655109cfe59b32ba44374160627c3046686ba"
+          },
+          "extractedFacts": "OFX (OFX Standard): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        },
+        {
+          "item": "Airwallex",
+          "url": "https://www.airwallex.com/us/pricing",
+          "checkedAt": "2026-12-16T16:36:06Z",
+          "snapshot": {
+            "path": "reports/alternatives-daily/2026-12-16/mindmap/research/sources/ofx-benchmark-vendors.json",
+            "sha256": "1f082ae15e25be12ec163b9bd0e655109cfe59b32ba44374160627c3046686ba"
+          },
+          "extractedFacts": "Airwallex (Airwallex Explore): base=$0/mo, perSeat=$0/mo, includedVolume=0.0001."
+        }
+      ]
+    }
+  ],
+  "sourceArtifacts": [
+    {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/research/sources/ofx-benchmark-vendors.json",
+      "sha256": "1f082ae15e25be12ec163b9bd0e655109cfe59b32ba44374160627c3046686ba"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/evidence/ofx/benchmark-inputs.json",
+      "sha256": "e50f138b510aec1e0976e71cab85d02a1ce890b23029d97db7223d98b4e3e48c"
+    },
+    {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/evidence/ofx/public-comparison-plan.json",
+      "sha256": "96fefd39d4f5f57231d6e417bc434e734c720f34da9860a8dc50e5b4afeeb5ac"
+    }
+  ],
+  "execution": {
+    "command": [
+      "python3",
+      "reports/alternatives-daily/2026-12-16/mindmap/evidence/ofx/model.py"
+    ],
+    "code": {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/evidence/ofx/model.py",
+      "sha256": "89bb19ee3a7ab6a1f0c7929e179f35e18c55ba182578af38652e0947c81e1257"
+    },
+    "inputs": [
+      {
+        "path": "reports/alternatives-daily/2026-12-16/mindmap/evidence/ofx/benchmark-inputs.json",
+        "sha256": "e50f138b510aec1e0976e71cab85d02a1ce890b23029d97db7223d98b4e3e48c"
+      }
+    ],
+    "output": {
+      "path": "reports/alternatives-daily/2026-12-16/mindmap/evidence/ofx/output.json",
+      "sha256": "b99b3620bece44b9d05e0c127eecdab5d97f0968a32be00ebc88a49edc3cdcba"
+    }
+  }
+}
