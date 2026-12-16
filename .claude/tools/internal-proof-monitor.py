@@ -652,7 +652,7 @@ GENERIC_TAGLINE_RE = re.compile(
 # Substantive proof signals (evaluated AFTER stripping generic boilerplate taglines)
 SUBSTANTIVE_MATH_RE = re.compile(
     r'worked\s+cost\s+(?:example|model)|'
-    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|interface(?:-count)?|architecture|acquisition|latency|throughput|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|margin|vram|bandwidth|two-year|24-month|3-year|annual|orbital(?:\s+cadence)?(?:\s+and\s+power)?|cadence|power|hardware(?:\s+and\s+memory)?|memory|room-sizing|governance|provenance|storage|battery)\s+(?:model|modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)\b|'
+    r'in\s+our\s+(?:internal\s+)?(?:cost|price|unit-cost|cost-per-serving|per-serving|per-door|per-unit|fee-and-fx|transfer-cost|scenario|specification|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|margin|vram|bandwidth|two-year|24-month|3-year|annual|orbital(?:\s+cadence)?(?:\s+and\s+power)?|cadence|power|hardware(?:\s+and\s+memory)?|memory|room-sizing|governance|provenance|storage|battery)\s+(?:modeling|analysis|calculation|comparison|translation|breakdown|evaluation|matrix)|'
     r'in\s+our\s+(?:internal\s+modeling|internal\s+calculation|internal\s+price\s+calculation|calculated\s+comparison|simple\s+arithmetic\s+from\s+the\s+published\s+figures|scenario\s+modeling|specification\s+modeling)|'
     r'(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|production\s+|representative\s+|verified\s+|publishing\s+|hardware\s+|recording\s+|buyer\s+|travel\s+|carry-on\s+|procurement\s+|site-readiness\s+|deployment\s+|observing\s+|hoa\s+|community\s+|transfer\s+|launch\s+|payload\s+|supplement\s+)?(?:workloads?|scenarios?|profiles?|provenance\s+scenarios?|sizes?|tiers?)|'
     r'(?:buyer|procurement|operator|hoa|board)\s+(?:verification|readiness|decision)\s+(?:checklist|matrix)|'
@@ -755,10 +755,6 @@ def _has_substantive_internal_proof(text: str) -> tuple[bool, list[str], bool]:
             or re.search(r'<table\b[\s\S]*?<tr[\s\S]*?<tr', cleaned, re.I)
         )
         and re.search(r'(?:\$\s*\d|\b\d+(?:\.\d+)?\s*(?:%|credits?|months?|years?|days?|hours?|minutes?|recordings?|languages?|gb\b|tb\b|tops\b))', cleaned, re.I)
-    ) or (
-        re.search(r'\|\s*:?-{2,}:?\s*\|', cleaned)
-        and len(re.findall(r'\bscenario\s*[123a-c]\b', cleaned, re.I)) >= 3
-        and re.search(r'\|\s*[^|\n]*\b\d+(?:\.\d+)?\b', cleaned)
     ):
         proof_types.append('internal_cost_or_spec_modeling')
     for sm in SURVEY_N_RE.finditer(cleaned):
@@ -1403,17 +1399,34 @@ def _resolve_page_text(
     if local_dir is not None:
         # 1. Check live published content files first (so post-draft enrichments take precedence)
         for pattern in (
-            f'src/content/**/*{slug}.md',
-            f'src/content/**/*{slug}.mdx',
-            f'content/**/*{slug}.md',
+            f'src/content/{rel_rt}.md',
+            f'src/content/{rel_rt}.mdx',
+            f'src/content/{rel_rt}/index.md',
+            f'content/{rel_rt}.md',
+            f'content/{rel_rt}/index.md',
+            f'src/content/**/{slug}.md',
+            f'src/content/**/{slug}.mdx',
+            f'src/content/**/{slug}/index.md',
+            f'content/**/{slug}.md',
+            f'content/**/{slug}/index.md',
             f'data/alternatives/{slug}.json',
             f'data/alternatives/{slug}-alternatives.json',
             f'data/toolPages/{slug}.json',
             f'data/explainers/{slug}.json',
             f'templates/tool_prose/{slug}.html',
+            f'src/content/**/*-{slug}.md',
+            f'src/content/**/*{slug}.md',
+            f'src/content/**/*-{slug}.mdx',
+            f'src/content/**/*{slug}.mdx',
+            f'content/**/*-{slug}.md',
+            f'content/**/*{slug}.md',
         ):
-            for p in local_dir.glob(pattern):
+            for p in sorted(local_dir.glob(pattern)):
                 if p.is_file():
+                    if repo_root is None:
+                        txt = _get_cached_repo_file(full_repo, str(p.relative_to(local_dir)), ref)
+                        if txt:
+                            return txt
                     try:
                         return p.read_text(encoding='utf-8', errors='ignore')
                     except OSError:
@@ -1681,10 +1694,7 @@ def _estimate_analysis_words_and_offset(text: str) -> tuple[int, int, float, boo
 
     # Locate first substantive proof offset percentage in `cleaned`
     first_pos = len(cleaned)
-    table_rx = re.compile(
-        r'["\']?(?:scenarioTable|table)["\']?\s*:\s*\{|<table\b|\|[^\n]*\bscenario\b[^\n]*\|\s*\n\|\s*:?-{2,}:?\s*\|',
-        re.I,
-    )
+    table_rx = re.compile(r'["\']?(?:scenarioTable|table)["\']?\s*:\s*\{|<table\b', re.I)
     for rx in (SUBSTANTIVE_MATH_RE, SUBSTANTIVE_LIVE_OR_TEST_RE, SUBSTANTIVE_OPERATOR_RE, table_rx):
         m = rx.search(cleaned)
         if m and m.start() < first_pos:
@@ -1703,7 +1713,7 @@ def _estimate_analysis_words_and_offset(text: str) -> tuple[int, int, float, boo
     else:
         segments = re.split(r'\n\s*\n|(?:\"\s*,\s*\")|(?:\},\s*\{)', cleaned)
     analysis_cue_re = re.compile(
-        r'in\s+our\s+(?:internal\s+)?(?:cost|scenario|specification|interface(?:-count)?|architecture|acquisition|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|testing|modeling|model|analysis|calculation|comparison|evaluation|breakdown)|'
+        r'in\s+our\s+(?:internal\s+)?(?:cost|scenario|specification|sizer|packing|fleet-readiness|procurement|site-readiness|workload|token|tco|break-even|testing|modeling|analysis|calculation|comparison|evaluation|breakdown)|'
         r'we\s+(?:modeled|calculated|tested)|worked\s+cost\s+example|scenariotable|'
         r'(?:across|comparing)\s+(?:three|3)\s+(?:standardized\s+|common\s+|travel\s+|carry-on\s+|workload\s+|procurement\s+|site-readiness\s+|deployment\s+|buyer\s+|observing\s+)?(?:scenarios?|workloads?|profiles?)|'
         r'(?:buyer|procurement|operator)\s+(?:verification|readiness)\s+checklist|'

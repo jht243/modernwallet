@@ -1104,43 +1104,30 @@ class InternalProofMonitorTest(unittest.TestCase):
             self.assertEqual(scored["qualitySignals"]["qualityScorePct"], 100, scored)
             self.assertEqual(scored["qualityFlags"], [])
 
-    def test_markdown_interface_model_and_scenario_table_recognized(self):
-        mosa_md = (
-            "---\n"
-            'title: "Modular Open Systems Approach (MOSA) Explained"\n'
-            'introText:\n'
-            '  - "In our 24-part interface model, replacing one part touches 23 custom interfaces vs 1 standard (23x)."\n'
-            "---\n\n"
-            "## Modeled Interface Count\n\n"
-            "In our internal interface-count model, we compared three architectures across component counts.\n\n"
-            "| Scenario | Components (n) | Custom | Standard |\n"
-            "|---|---|---|---|\n"
-            "| **Scenario A** | 6 | 15 | 6 |\n"
-            "| **Scenario B** | 12 | 66 | 12 |\n"
-            "| **Scenario C** | 24 | 276 | 24 |\n\n"
-            + ("Statutory interface verification and data rights tradeoff analysis. " * 22)
-            + "\n\nWhen to walk away (counterexample): Skip when n = 3 components.\n"
-        )
-        notes = {
-            "/defense/mosa-explained": (
-                "Federal statute asks for MOSA to the maximum extent practicable, so always verify data rights before accepting open-architecture claims."
-            )
-        }
-        ev = {"route": "/defense/mosa-explained", "routine": "podcast-pain-pass", "usedInternalProof": False, "legitimateExemption": False}
-        with mock.patch.object(ipm, "_get_repo_reviewer_notes", return_value=(True, notes)):
-            scored = ipm.evaluate_page_quality(ev, "jht243/orbitalintel", page_text=mosa_md)
-        self.assertTrue(scored["usedInternalProof"], scored)
-        self.assertEqual(scored["qualityTier"], "strong", scored)
-        self.assertLess(scored["qualitySignals"]["signal3_aboveTheFold"]["firstProofOffsetPct"], 40.0)
-        self.assertEqual(scored["qualityFlags"], [])
+    def test_resolve_page_text_prefers_exact_slug_and_origin_main_over_substring_or_stale_disk(self):
+        import tempfile
+        with tempfile.TemporaryDirectory() as tmp:
+            repo = Path(tmp)
+            guides_dir = repo / "src/content/guides"
+            guides_dir.mkdir(parents=True)
+            (guides_dir / "realistic-fiction-for-teens.md").write_text("SUBSTRING MATCH realistic-fiction-for-teens")
+            (guides_dir / "teens.md").write_text("EXACT MATCH teens disk")
 
-        # Plain Markdown spec table without internal modeling or scenarios must STILL fail Signal 1
-        plain_md = (
-            "# Plain Reference\n\n"
-            "| Spec | Value |\n|---|---|\n| Limit | 10 |\n| Max | 20 |\n"
-        )
-        has_p, _, _ = ipm._has_substantive_internal_proof(plain_md)
-        self.assertFalse(has_p)
+            resolved_local = ipm._resolve_page_text("jht243/readnext", "/books-for/teens", repo_root=repo)
+            self.assertEqual(resolved_local, "EXACT MATCH teens disk")
+
+            with mock.patch.object(ipm, "_local_scratch_root", return_value=repo), mock.patch.object(
+                ipm, "_get_cached_repo_file", return_value="ORIGIN MAIN teens content"
+            ) as mock_cached:
+                resolved_prod = ipm._resolve_page_text("jht243/readnext", "/books-for/teens")
+            self.assertEqual(resolved_prod, "ORIGIN MAIN teens content")
+            mock_cached.assert_called_once_with("jht243/readnext", "src/content/guides/teens.md", "main")
+
+            with mock.patch.object(ipm, "_local_scratch_root", return_value=repo), mock.patch.object(
+                ipm, "_get_cached_repo_file", return_value=""
+            ):
+                resolved_fallback = ipm._resolve_page_text("jht243/readnext", "/books-for/teens")
+            self.assertEqual(resolved_fallback, "EXACT MATCH teens disk")
 
 
 if __name__ == "__main__":
