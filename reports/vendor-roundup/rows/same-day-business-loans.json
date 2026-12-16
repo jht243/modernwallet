@@ -1,22 +1,33 @@
 {
-  "slug": "best-same-day-business-loans",
-  "rows": [
-    {
-      "name": "VIP Capital Funding",
-      "domain": "vipcapitalfunding.com",
-      "url": "https://vipcapitalfunding.com/",
-      "values": [
-        "Up to $15 million",
-        "Approval in 2-4 hours; same-day ACH or wire after approval",
-        "No score floor stated; needs 3 months of revenue",
-        "Not published"
-      ]
-    }
-  ],
-  "cut": [
-    {
-      "domain": "goviceversa.com",
-      "why": "category 3 — Viceversa offers revenue-based financing to SaaS/eCommerce firms (offices Milan, Dublin); US availability not stated on its site, offers in 3 days"
-    }
-  ]
+ "slug": "best-same-day-business-loans",
+ "rows": [
+  {
+   "name": "Fundshop",
+   "domain": "gofundshop.com",
+   "url": "https://www.gofundshop.com/",
+   "values": [
+    "Up to $3,000,000",
+    "Funds wired within 24–48 hours of approval",
+    "Not published; 3+ months in business required",
+    "Not published; working-capital terms 3 to 24 months"
+   ]
+  },
+  {
+   "name": "Upwise Capital",
+   "domain": "upwisecapital.com",
+   "url": "https://upwisecapital.com/",
+   "values": [
+    "Up to $10,000,000",
+    "Same day possible (line of credit); decisions in 24 hours",
+    "500+ FICO; also $120K+ revenue, 3+ months in business",
+    "Weekly or monthly (line of credit); terms 6–24 months"
+   ]
+  }
+ ],
+ "cut": [
+  {
+   "domain": "ibusinesslender.com",
+   "why": "category 1 — publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
 }

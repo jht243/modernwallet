@@ -1,1 +1,18 @@
-{"slug":"best-cash-back-credit-cards","rows":[],"cut":[{"domain":"streetdirectory.com","why":"category 1 — Singapore map/business directory, publishes card listings but has no product of its own"}]}
+{
+ "slug": "best-cash-back-credit-cards",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "ficoforums.myfico.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "usdailyreview.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "abc27.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
+}

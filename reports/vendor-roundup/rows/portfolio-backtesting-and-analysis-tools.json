@@ -1,10 +1,14 @@
 {
-  "slug": "best-portfolio-backtesting-and-analysis-tools",
-  "rows": [],
-  "cut": [
-    {
-      "domain": "findmymoat.com",
-      "why": "category 1 \u2014 directory of investing tools with no backtesting product of its own"
-    }
-  ]
+ "slug": "best-portfolio-backtesting-and-analysis-tools",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "finmasters.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "bogleheads.org",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
 }

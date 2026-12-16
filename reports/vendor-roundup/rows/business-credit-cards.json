@@ -1,22 +1,10 @@
 {
  "slug": "best-business-credit-cards",
- "rows": [
-  {
-   "name": "Keep",
-   "domain": "trykeep.com",
-   "url": "https://www.trykeep.com/pricing",
-   "values": [
-    "No",
-    "Pay-in-full card with fee-free days; secured option offered",
-    "No annual fee; $79 to $199 monthly plans",
-    "Small teams to larger businesses; not available in Quebec"
-   ]
-  }
- ],
+ "rows": [],
  "cut": [
   {
-   "domain": "zenbusiness.com",
-   "why": "category 4 — business formation and compliance service, no business credit card of its own"
+   "domain": "moneysupermarket.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   }
  ]
 }

@@ -1,1 +1,22 @@
-{"slug":"best-ai-trading-bots","rows":[{"name":"Galileo FX","domain":"store.galileofx.com","url":"https://store.galileofx.com/","values":["Traders running fully automated strategies on their own MetaTrader broker account","From €399 one-time on homepage; its FAQ cites $1,100 lifetime","Automated software on MetaTrader 4/5; you open your own broker account","Forex, CFDs, indexes, futures, metals via 400+ brokers; US eligibility not stated"]}],"cut":[]}
+{
+ "slug": "best-ai-trading-bots",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "innotechtoday.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "python.plainenglish.io",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "fxstreet.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "uk.investing.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
+}

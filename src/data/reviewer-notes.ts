@@ -985,6 +985,11 @@ export const REVIEWER_NOTES: Record<string, ReviewerNoteEntry> = {
     reviewedDate: "December 16, 2026",
     note: "Extra payments only save interest if your servicer applies them to principal, so confirm that before you send money. Check your loan for a prepayment penalty first, and keep an emergency fund ahead of any extra mortgage payments.",
   },
+  "/roundup/best-same-day-business-loans/": {
+    label: "Publisher's Take",
+    reviewedDate: "December 16, 2026",
+    note: "Same-day funding is priced for speed, so convert any offer to a yearly rate and a total repayment figure before you sign. If the cash is not tied to a confirmed sale or a dated gap, waiting for a cheaper bank or SBA option usually wins.",
+  },
 
 };
 

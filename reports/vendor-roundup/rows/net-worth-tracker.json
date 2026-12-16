@@ -1,18 +1,22 @@
 {
  "slug": "best-net-worth-tracker",
- "rows": [
+ "rows": [],
+ "cut": [
   {
-   "name": "trak-yo-dolla$",
-   "domain": "trakyodollas.com",
-   "url": "https://trakyodollas.com/",
-   "values": [
-    "Free",
-    "Not published",
-    "Real estate is a supported account type",
-    "Not published",
-    "Free tracker with no bank login; CSV import"
-   ]
+   "domain": "myassets.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "myonlinetraininghub.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "money.ca",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "wayfinderhomesllc.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   }
- ],
- "cut": []
+ ]
 }

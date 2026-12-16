@@ -1,1 +1,22 @@
-{"slug":"robinhood-agentic-trading-alternatives","rows":[],"cut":[{"domain":"startrader.com","why":"category 3 — forex/CFD broker whose site restricts access in the United States; no AI trading product"}]}
+{
+ "slug": "robinhood-agentic-trading-alternatives",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "toolify.ai",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "poe.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "thedefiant.io",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "moneysavingexpert.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
+}

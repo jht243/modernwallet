@@ -1,22 +1,14 @@
 {
-  "slug": "best-healthcare-directive-services",
-  "rows": [
-    {
-      "name": "FormsPal",
-      "domain": "formspal.com",
-      "url": "https://formspal.com/living-will/",
-      "values": [
-        "Free templates; form builder price Not published",
-        "Living will and medical power of attorney sections, witness and notary pages",
-        "None; states it is not a law firm",
-        "Filling in a living will yourself with state signing guidance"
-      ]
-    }
-  ],
-  "cut": [
-    {
-      "domain": "uclahealth.org",
-      "why": "category 3 \u2014 health system; no directive product found on its site"
-    }
-  ]
+ "slug": "best-healthcare-directive-services",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "americanbar.org",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "prepareforyourcare.org",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
 }

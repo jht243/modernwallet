@@ -1,18 +1,18 @@
 {
  "slug": "best-tax-relief-companies",
- "rows": [
+ "rows": [],
+ "cut": [
   {
-   "name": "Defense Tax Partners",
-   "domain": "defensetax.com",
-   "url": "https://www.defensetax.com/",
-   "values": [
-    "Not published",
-    "Federal tax lawyers and IRS tax attorneys",
-    "Not published; free quote by form or callback",
-    "Not published",
-    "Not published"
-   ]
+   "domain": "management.org",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "ensun.io",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "sitelike.org",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   }
- ],
- "cut": []
+ ]
 }

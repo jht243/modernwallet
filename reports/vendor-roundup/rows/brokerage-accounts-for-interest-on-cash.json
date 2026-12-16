@@ -1,10 +1,18 @@
 {
-  "slug": "best-brokerage-accounts-for-interest-on-cash",
-  "rows": [],
-  "cut": [
-    {
-      "domain": "folioclient.com",
-      "why": "category 4 \u2014 Goldman Sachs Custody Solutions advisor client sign-in, not a retail brokerage account"
-    }
-  ]
+ "slug": "best-brokerage-accounts-for-interest-on-cash",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "brokerlistings.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "moneywise.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "elitetrader.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
 }

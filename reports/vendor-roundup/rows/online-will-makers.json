@@ -3,12 +3,28 @@
  "rows": [],
  "cut": [
   {
-   "domain": "trustedcompanyreviews.com",
-   "why": "category 1 \u2014 review site, no product of its own"
+   "domain": "thelegalpractice.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   },
   {
-   "domain": "fixthephoto.com",
-   "why": "category 1 \u2014 review site, no product of its own"
+   "domain": "willsandtrustsguide.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "clark.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "uslegalwills.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "moneycrashers.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "retirementliving.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   }
  ]
 }

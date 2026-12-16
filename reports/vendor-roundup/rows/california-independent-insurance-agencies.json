@@ -1,17 +1,26 @@
 {
-  "slug": "best-independent-insurance-agencies-in-california",
-  "rows": [
-    {
-      "name": "Blackwell Insurance Agency",
-      "domain": "blackwellins.com",
-      "url": "https://www.blackwellins.com/",
-      "values": [
-        "Lake Forest, CA",
-        "Not published",
-        "Home, auto, umbrella, life, flood, earthquake and commercial lines",
-        "Families and small businesses wanting a family-owned independent agency (since 1960)"
-      ]
-    }
-  ],
-  "cut": []
+ "slug": "best-independent-insurance-agencies-in-california",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "mployeradvisor.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "insurance-forums.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "association-insight.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "dealstream.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "loopnet.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
 }

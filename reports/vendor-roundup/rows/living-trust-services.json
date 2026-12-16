@@ -1,23 +1,18 @@
 {
  "slug": "best-living-trust-services",
- "rows": [
-  {
-   "name": "We The People",
-   "domain": "wethepeopleusa.com",
-   "url": "https://www.wethepeopleusa.com/",
-   "values": [
-    "Not published; FAQ cites $250-$3,000 average for any method",
-    "Wills offered as a separate service",
-    "Not published; FAQ explains retitling assets",
-    "Not stated",
-    "No; legal document preparation service, not attorney-drafted"
-   ]
-  }
- ],
+ "rows": [],
  "cut": [
   {
-   "domain": "ethos.com",
-   "why": "category 4 — fits life insurance category"
+   "domain": "bryanfagan.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "trustpointinc.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "eforms.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   }
  ]
 }

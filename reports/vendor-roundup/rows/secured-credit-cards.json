@@ -1,3 +1,22 @@
-{"slug":"best-secured-credit-cards","rows":[
-{"name":"First Financial Bank Secured Visa Platinum","domain":"bankatfirst.com","url":"https://www.bankatfirst.com/personal/borrow/credit-cards.html","values":["Secured Visa Platinum","$300 to $2,500, held in a Secured Savings account","Not published","Not published","$0","Not published (subject to credit review and approval)"]}
-],"cut":[]}
+{
+ "slug": "best-secured-credit-cards",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "badcredit.org",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "besttexascreditpros.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "cardrates.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "hostmerchantservices.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
+}

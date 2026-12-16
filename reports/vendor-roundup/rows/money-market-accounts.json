@@ -1,4 +1,26 @@
-{"slug":"best-money-market-accounts","rows":[
-{"name":"Fifth Third Bank","domain":"53.com","url":"https://www.53.com/content/fifth-third/en/personal-banking/bank/savings/money-market.html","values":["Not published (relationship rate with Fifth Third checking)","$20, waived with checking, $5,000 average balance or military banking","Not published","Yes, states FDIC-insured","Not published"]},
-{"name":"BMO","domain":"bmo.com","url":"https://www.bmo.com/en-us/main/personal/savings-and-cds/money-markets/","values":["Not published","$10, waived with $5,000 minimum daily balance (Growth Money Market)","$5,000 daily balance waives the fee","Not published","Not published"]}
-],"cut":[]}
+{
+ "slug": "best-money-market-accounts",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "advisoryhq.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "supermoney.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "chasethedollar.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "annuityexpertadvice.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "thestreet.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
+}

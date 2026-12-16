@@ -1,1 +1,26 @@
-{"slug":"dataannotation-alternatives","rows":[],"cut":[{"domain":"swiftsalary.com","why":"category 1 — review/directory site, no work platform of its own"}]}
+{
+ "slug": "dataannotation-alternatives",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "cloudassess.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "peoplemanagingpeople.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "markets.apistemic.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "skillora.ai",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "globalremotehub.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
+}

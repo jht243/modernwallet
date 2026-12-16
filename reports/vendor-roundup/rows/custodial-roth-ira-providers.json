@@ -3,12 +3,16 @@
  "rows": [],
  "cut": [
   {
-   "domain": "merceradvisors.com",
-   "why": "category 4 \u2014 wealth-management RIA; no custodial Roth IRA product published on its homepage"
+   "domain": "investorsobserver.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   },
   {
-   "domain": "tiaa.org",
-   "why": "category 4 \u2014 SERP hit is an article on Roth IRAs for adult children, not a custodial Roth product; own pages blocked automated reading"
+   "domain": "rothira.kids",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "clevergirlfinance.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   }
  ]
 }

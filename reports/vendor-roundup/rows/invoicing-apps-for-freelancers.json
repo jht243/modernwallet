@@ -1,17 +1,34 @@
 {
-  "slug": "best-invoicing-apps-for-freelancers",
-  "rows": [
-    {
-      "name": "Flowlancerr",
-      "domain": "flowlancerr.com",
-      "url": "https://www.flowlancerr.com/",
-      "values": [
-        "Free plan (5 invoices a month); paid $6, $14 or $39 monthly",
-        "Not published",
-        "Not published",
-        "Freelancers managing clients, proposals, time tracking and invoices in one workspace"
-      ]
-    }
-  ],
-  "cut": []
+ "slug": "best-invoicing-apps-for-freelancers",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "appvizer.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "fluidwave.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "jobbers.io",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "spotsaas.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "softwareworld.co",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "gentletap.co",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "codester.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
 }

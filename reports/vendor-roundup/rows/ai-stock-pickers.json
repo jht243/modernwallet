@@ -1,17 +1,22 @@
 {
-  "slug": "best-ai-stock-pickers",
-  "rows": [
-    {
-      "name": "Stocxer AI",
-      "domain": "stocxer.in",
-      "url": "https://stocxer.in/",
-      "values": [
-        "Research on Indian stocks and options (NIFTY, BANKNIFTY)",
-        "AI analysis combining Smart Money Concepts, ML models and news sentiment",
-        "Yes, 100 free credits, no credit card required",
-        "Not published"
-      ]
-    }
-  ],
-  "cut": []
+ "slug": "best-ai-stock-pickers",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "finextra.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "britannica.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "perplexity.ai",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "uniindia.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
 }

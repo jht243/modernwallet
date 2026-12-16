@@ -1,22 +1,18 @@
 {
-  "slug": "best-student-loans-bad-credit",
-  "rows": [],
-  "cut": [
-    {
-      "domain": "scholaroo.nationaltoday.com",
-      "why": "category 1 \u2014 redirects to scholaroo.com, a scholarship and loan comparison site with no own lending product"
-    },
-    {
-      "domain": "elmselect.com",
-      "why": "category 1 \u2014 self-described private student loan comparison tool, not a lender"
-    },
-    {
-      "domain": "asapcreditrepairusa.com",
-      "why": "category 4 \u2014 credit repair service, no student loans; fits a credit repair page"
-    },
-    {
-      "domain": "matinmehrabi.com",
-      "why": "category 3 \u2014 personal portfolio of a CG and motion design artist, no financial product"
-    }
-  ]
+ "slug": "best-student-loans-bad-credit",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "research.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "help.collegeave.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "studentchoice.org",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
 }

@@ -4809,6 +4809,30 @@
       "Not published"
      ],
      "added": "2026-11-01"
+    },
+    {
+     "name": "Fundshop",
+     "domain": "gofundshop.com",
+     "url": "https://www.gofundshop.com/",
+     "values": [
+      "Up to $3,000,000",
+      "Funds wired within 24–48 hours of approval",
+      "Not published; 3+ months in business required",
+      "Not published; working-capital terms 3 to 24 months"
+     ],
+     "added": "2026-12-16"
+    },
+    {
+     "name": "Upwise Capital",
+     "domain": "upwisecapital.com",
+     "url": "https://upwisecapital.com/",
+     "values": [
+      "Up to $10,000,000",
+      "Same day possible (line of credit); decisions in 24 hours",
+      "500+ FICO; also $120K+ revenue, 3+ months in business",
+      "Weekly or monthly (line of credit); terms 6–24 months"
+     ],
+     "added": "2026-12-16"
     }
    ]
   },

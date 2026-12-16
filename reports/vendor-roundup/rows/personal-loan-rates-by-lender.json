@@ -3,8 +3,12 @@
  "rows": [],
  "cut": [
   {
-   "domain": "wealthcone.com",
-   "why": "category 4 \u2014 local desktop planning software, not a personal loan lender (fits net-worth-tracker category, not this page)"
+   "domain": "wsj.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "creditinfocenter.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
   }
  ]
 }

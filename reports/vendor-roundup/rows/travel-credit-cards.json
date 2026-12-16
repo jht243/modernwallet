@@ -1,10 +1,18 @@
 {
-  "slug": "best-travel-credit-cards",
-  "rows": [],
-  "cut": [
-    {
-      "domain": "cntraveler.com",
-      "why": "category 1 \u2014 Conde Nast Traveler, a travel publisher with no card of its own"
-    }
-  ]
+ "slug": "best-travel-credit-cards",
+ "rows": [],
+ "cut": [
+  {
+   "domain": "travelandleisure.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "choosefi.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  },
+  {
+   "domain": "camelsandchocolate.com",
+   "why": "category 1 \u2014 publisher/directory/forum/comparison page, no product of its own (SERP result page, not a vendor)"
+  }
+ ]
 }
